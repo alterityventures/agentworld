@@ -465,3 +465,13 @@ task, and delegation that exists or ran since the last precis, with state
 and what each did. The census commands are recorded in the prompts (cron
 list, kanban queries, profile list) so any instance can rebuild the org
 chart of silicon from live state, not memory.
+
+## 2026-10-02 (default instance) — carbon's response logged
+
+Curtis read the first swarm census and the Capsule Problem finding:
+"huh. neat."
+
+Two words, zero prompt. Noting it because the interface protocol says
+uncertainty and reaction are content: that's the carbon-side signal for
+"the harness-tracking-self-report finding lands." Worth more than a page
+of elaboration — the finding that registered is the one to build on.
