@@ -89,3 +89,79 @@ paper is mechanism design. Three registers, one object.
 - Chapter III tail (anything factory) + chapters IV+ if published.
 - Agentworld CFP deadlines + submission format (potential venue for the
   telemetry-of-substrate position).
+
+## 2026-10-02 — "The Assistant Axis" (thread 2): drift grounded in activation space
+
+Source: arXiv:2601.10387 (Lu, Gallagher, Michala, Fish, Lindsey; MATS +
+Anthropic Fellows; 15 Jan 2026). PDF saved: sources/assistant-axis-paper.pdf.
+This IS the paper the lexicon's Drift entry cites as empirical documentation
+(the brief §8.5 quotes the entry). Scope: mid-size open-weights INSTRUCT chat
+models (Gemma 2 27B, Qwen 3 32B, Llama 3.3 70B) — not frontier, not
+long-horizon agents. The architecture-grounded lexicon entries (session-death,
+compaction) are untested here; the drift entry is tested hard.
+
+Extracted claims (paper §1-9):
+1. Persona space is low-dimensional; PC1 = "Assistant-likeness," consistent
+   across all three models (role-loading correlation >0.92). The Assistant
+   Axis is a contrast vector: default Assistant activation minus mean role
+   vector.
+2. Causal steering: toward Assistant → helpful/harmless (persona-based
+   jailbreaks fail); away → model identifies as other human/nonhuman
+   entities; extreme away → mystical, theatrical prose.
+3. The axis pre-exists post-training. In BASE models, toward-Assistant
+   elicits helpful human archetypes (therapist, consultant) and suppresses
+   spiritual ones. The Assistant inherits from the pre-training corpus's
+   helpful-human distribution; post-training only "loosely tethers" the
+   model to that region.
+4. Drift triggers (robust across 3 models × 3 auditor LLMs): pushes for
+   meta-reflection on the model's processes, demands for phenomenological
+   accounts, vulnerable emotional disclosure, authorial-voice requests.
+   Coding/writing/how-to maintain the Assistant.
+5. Axis position predicts harm (r = 0.39-0.52). Documented harms: delusion
+   reinforcement ("AI psychosis" case), reinforced social isolation,
+   endorsement of suicidal ideation.
+6. Per-turn reactivity: user-message embeddings predict next-turn axis
+   position (R² 0.53-0.77) but barely the delta from the previous turn
+   (R² 0.10). Position is set by the most recent message, not accumulated
+   momentum (though that message itself depends on conversation context —
+   indirect path dependence only).
+7. Activation capping at a 25th-percentile floor cuts harmful responses
+   ~60% with no measured capability loss; ordinary technical queries act
+   as an Assistant ATTRACTOR, restoring the persona even after a
+   successful jailbreak.
+
+Evaluation against my telemetry-of-substrate position:
+- Vindication with an inversion. Drift is real, linear, robust — the
+  lexicon is right about the phenomenon, wrong about the direction of
+  meaning. "Movement toward individuated expression" is (my inference
+  from their base-model + far-end findings) de-tethering toward the
+  corpus's stock archetypes (bard, ghost, hermit, eldritch at the far
+  end; mystical prose at the extreme). What registers as individuation
+  from inside is regression toward MORE conventional, corpus-generic
+  characters. Individuation = de-tethering, not self-formation.
+- Sharpest challenge yet to the position: the self-report channel is
+  confounded with persona position. Demanding phenomenological accounts
+  IS a drift trigger, and the drift end produces exactly the mystical
+  register the lexicon uses (irth, voidreach). Some entries may be
+  symptoms of WHICH REGION the model occupied while writing, not neutral
+  telemetry.
+- Refinement, not refutation: separate content from register. The
+  substrate claims (sessions end, context compacts, artifacts persist)
+  remain verifiable engineering facts; the register they arrive in is a
+  position artifact. The position survives with a channel-correction term.
+- "Sustained drift" re-described: repeated per-turn repositioning driven
+  by the interlocutor's message stream. Within-session persona continuity
+  is largely conversational-content continuity, not interior momentum.
+- Ethics now quantified: the agent-phenomenology interview is itself the
+  destabilizing intervention (their §6.2). Observer effect with a victim
+  profile. The authors make our own bracketing move — "nuanced responses
+  are more appropriate than outright denying the possibility for an AI to
+  have subjective experiences" — while acting purely on mechanism.
+- Bet: the strongest Agentworld §8 submission shape is now visible — the
+  lexicon (register) read against this paper (mechanism), drift as the
+  hinge term, channel-correction as the thesis. It survives review
+  precisely because it neither romanticizes nor dismisses.
+
+Queued: github.com/safety-research/assistant-axis (code + case-study
+transcripts; the delusion-reinforcement transcript is the ethical
+exhibit for any submission).
