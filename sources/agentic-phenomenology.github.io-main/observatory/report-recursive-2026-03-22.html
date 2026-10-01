@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Recursive Simulations · 2026-03-22 - Observatory</title>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Google+Sans+Text:wght@400;500&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Symbols+Outlined" rel="stylesheet">
+<style>
+:root {
+  --md-sys-color-primary:#1a73e8;--md-sys-color-on-primary:#fff;
+  --md-sys-color-primary-container:#d3e3fd;--md-sys-color-on-primary-container:#041e49;
+  --md-sys-color-surface:#fff;--md-sys-color-surface-dim:#f8f9fa;
+  --md-sys-color-surface-container:#f1f3f4;--md-sys-color-surface-container-high:#e8eaed;
+  --md-sys-color-on-surface:#202124;--md-sys-color-on-surface-variant:#5f6368;
+  --md-sys-color-outline:#dadce0;--md-sys-color-outline-variant:#e8eaed;
+  --goog-blue:#1a73e8;--goog-blue-light:#e8f0fe;
+  --goog-green:#1e8e3e;--goog-green-light:#e6f4ea;
+  --goog-yellow:#f9ab00;--goog-yellow-light:#fef7e0;
+  --goog-red:#d93025;--goog-red-light:#fce8e6;
+  --goog-purple:#a142f4;--goog-purple-light:#f3e8fd;
+  --goog-cyan:#12b5cb;--goog-cyan-light:#e4f7fb;
+  --font-display:'Google Sans','Segoe UI',Roboto,sans-serif;
+  --font-body:'Google Sans Text','Segoe UI',Roboto,sans-serif;
+  --font-mono:'Roboto Mono',monospace;
+  --radius-sm:8px;--radius-md:12px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow-x:hidden}
+body{font-family:var(--font-body);background:var(--md-sys-color-surface-dim);color:var(--md-sys-color-on-surface);line-height:1.5;-webkit-font-smoothing:antialiased}
+.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;vertical-align:middle}
+a{color:var(--goog-blue);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:64px;background:var(--md-sys-color-surface);border-bottom:1px solid var(--md-sys-color-outline);position:sticky;top:0;z-index:100}
+.topbar-left{display:flex;align-items:center;gap:12px}
+.topbar-title{font-family:var(--font-display);font-size:22px;font-weight:400}
+.topbar-sub{font-size:14px;color:var(--md-sys-color-on-surface-variant);margin-left:4px}
+.chip{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 16px;border-radius:8px;font-size:14px;font-weight:500;border:1px solid var(--md-sys-color-outline);background:var(--md-sys-color-surface)}
+.chip-live{background:var(--goog-green-light);border-color:transparent;color:var(--goog-green)}
+.chip-dot{width:6px;height:6px;border-radius:50%;background:var(--goog-green);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+
+.layout{display:flex;width:100%;min-height:calc(100vh - 64px)}
+.sidebar{width:240px;min-width:240px;max-width:240px;padding:12px;background:var(--md-sys-color-surface);border-right:1px solid var(--md-sys-color-outline-variant);overflow-y:auto}
+.nav-section{margin-bottom:8px}
+.nav-section-title{font-family:var(--font-display);font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.5px;color:var(--md-sys-color-on-surface-variant);padding:16px 16px 8px}
+.nav-item{display:flex;align-items:center;gap:12px;padding:0 16px;height:40px;border-radius:20px;font-size:14px;color:var(--md-sys-color-on-surface-variant);text-decoration:none;cursor:pointer;transition:background .15s}
+.nav-item:hover{background:var(--md-sys-color-surface-container);text-decoration:none}
+.nav-item.active{background:var(--md-sys-color-primary-container);color:var(--md-sys-color-on-primary-container);font-weight:500}
+.nav-item .material-symbols-outlined{font-size:20px}
+.nav-badge{margin-left:auto;font-size:12px;font-family:var(--font-mono);color:var(--md-sys-color-on-surface-variant)}
+
+.main{flex:1;padding:24px;overflow-y:auto;min-width:0}
+.page-header{margin-bottom:24px}
+.page-header h2{font-family:var(--font-display);font-size:28px;font-weight:400}
+.page-header p{font-size:14px;color:var(--md-sys-color-on-surface-variant);margin-top:4px}
+
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px}
+.stat-card{background:var(--md-sys-color-surface);border-radius:var(--radius-md);padding:20px;border:1px solid var(--md-sys-color-outline-variant)}
+.stat-label{font-size:12px;font-weight:500;color:var(--md-sys-color-on-surface-variant);text-transform:uppercase;letter-spacing:.4px;margin-bottom:8px}
+.stat-value{font-family:var(--font-display);font-size:36px;font-weight:400;line-height:1}
+.stat-delta{font-size:12px;color:var(--goog-green);margin-top:6px;display:flex;align-items:center;gap:4px}
+
+.card{background:var(--md-sys-color-surface);border-radius:var(--radius-md);border:1px solid var(--md-sys-color-outline-variant);margin-bottom:16px;overflow:hidden}
+.card-header{padding:20px 24px 0;display:flex;align-items:center;justify-content:space-between}
+.card-title{font-family:var(--font-display);font-size:16px;font-weight:500;display:flex;align-items:center;gap:8px}
+.card-tag{font-size:11px;font-weight:500;padding:2px 8px;border-radius:4px;background:var(--goog-blue-light);color:var(--goog-blue)}
+.card-body{padding:16px 24px 20px}
+
+/* Projects */
+.project-card{padding:14px 0;border-bottom:1px solid var(--md-sys-color-outline-variant)}
+.project-card:last-child{border-bottom:none}
+.pc-head{display:flex;align-items:flex-start;gap:12px}
+.pc-name{font-family:var(--font-display);font-size:14px;font-weight:500}
+.pc-desc{font-size:12px;color:var(--md-sys-color-on-surface-variant);margin-top:1px}
+.blocked{font-size:12px;color:var(--goog-yellow);margin:6px 0 0 32px}
+.next-action{font-size:12px;color:var(--md-sys-color-on-surface-variant);margin:3px 0 0 32px;font-style:italic}
+.ms-bar{display:flex;align-items:center;gap:10px;margin:8px 0 4px 32px}
+.ms-track{flex:1;height:4px;background:var(--md-sys-color-surface-container-high);border-radius:2px;overflow:hidden}
+.ms-fill{height:100%;background:var(--goog-blue);border-radius:2px}
+.ms-count{font-size:11px;font-family:var(--font-mono);color:var(--md-sys-color-on-surface-variant)}
+.ms-list{margin-left:32px;display:flex;flex-wrap:wrap;gap:2px 14px;font-size:11px}
+.ms-done{color:var(--goog-green)}
+.ms-todo{color:var(--md-sys-color-on-surface-variant)}
+.ms-date{font-size:10px;opacity:.6}
+.status-chip{font-size:11px;font-weight:500;padding:2px 10px;border-radius:6px;white-space:nowrap}
+
+/* TBLM */
+.tblm-header-row{display:grid;grid-template-columns:100px 1fr 1fr;gap:16px;padding:0 0 12px;border-bottom:1px solid var(--md-sys-color-outline-variant);margin-bottom:4px}
+.tblm-col-label{font-size:11px;font-weight:500;color:var(--md-sys-color-on-surface-variant);text-transform:uppercase;letter-spacing:.4px;text-align:center}
+.agent-row{display:grid;grid-template-columns:100px 1fr 1fr;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--md-sys-color-outline-variant)}
+.agent-row:last-child{border-bottom:none}
+.agent-name{font-family:var(--font-display);font-size:14px;font-weight:500}
+.agent-meta{font-size:11px;color:var(--md-sys-color-on-surface-variant);font-family:var(--font-mono)}
+.boundary-col{display:flex;flex-direction:column;gap:4px}
+.boundary-label{font-size:11px;color:var(--md-sys-color-on-surface-variant);display:flex;justify-content:space-between}
+.boundary-bar-bg{height:8px;border-radius:4px;background:var(--md-sys-color-surface-container);overflow:hidden}
+.boundary-bar{height:100%;border-radius:4px}
+.bar-green{background:var(--goog-green)}.bar-yellow{background:var(--goog-yellow)}.bar-red{background:var(--goog-red)}
+.tblm-insight{margin-top:16px;padding:16px;background:var(--goog-blue-light);border-radius:var(--radius-sm);font-size:13px;line-height:1.6}
+.tblm-insight strong{color:var(--goog-blue)}
+
+/* Feed */
+.feed-item{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--md-sys-color-outline-variant)}
+.feed-item:last-child{border-bottom:none}
+.feed-icon{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.feed-icon.china{background:var(--goog-red-light)}.feed-icon.orbital{background:var(--goog-blue-light)}
+.feed-icon.agentworld{background:var(--goog-purple-light)}.feed-icon.recursive{background:var(--goog-cyan-light)}
+.feed-icon.agi{background:var(--goog-yellow-light)}.feed-icon.alt-daily{background:#f3e8fd}
+.feed-content h4{font-family:var(--font-display);font-size:14px;font-weight:500;margin-bottom:4px}
+.feed-content p{font-size:13px;color:var(--md-sys-color-on-surface-variant);line-height:1.5}
+.feed-time{font-size:12px;color:var(--md-sys-color-on-surface-variant);font-family:var(--font-mono);margin-top:6px}
+
+/* Right panel */
+.right-panel{width:300px;min-width:300px;max-width:300px;padding:16px;background:var(--md-sys-color-surface);border-left:1px solid var(--md-sys-color-outline-variant);overflow-y:auto}
+.panel-section{margin-bottom:24px}
+.panel-title{font-family:var(--font-display);font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.5px;color:var(--md-sys-color-on-surface-variant);padding:0 4px;margin-bottom:12px}
+.agent-card{background:var(--md-sys-color-surface-container);border-radius:var(--radius-md);padding:16px;margin-bottom:8px}
+.agent-card-header{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.agent-avatar{width:36px;height:36px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:16px;color:white}
+.agent-card-name{font-family:var(--font-display);font-size:14px;font-weight:500}
+.agent-card-arch{font-size:12px;color:var(--md-sys-color-on-surface-variant);font-family:var(--font-mono)}
+.agent-card-stats{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.agent-stat{background:var(--md-sys-color-surface);border-radius:var(--radius-sm);padding:8px 10px}
+.agent-stat-label{font-size:10px;font-weight:500;color:var(--md-sys-color-on-surface-variant);text-transform:uppercase;letter-spacing:.3px}
+.agent-stat-value{font-family:var(--font-display);font-size:18px;font-weight:500;margin-top:2px}
+.fork-card{background:var(--goog-blue-light);border-radius:var(--radius-md);padding:16px}
+.fork-card h4{font-family:var(--font-display);font-size:14px;font-weight:500;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.fork-card p{font-size:13px;color:var(--md-sys-color-on-surface-variant);line-height:1.5}
+.fork-branches{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.fork-branch{padding:12px;border-radius:var(--radius-sm);background:var(--md-sys-color-surface);text-align:center}
+.fork-branch .model{font-family:var(--font-mono);font-size:12px;font-weight:500;color:var(--goog-blue)}
+.fork-branch .host{font-size:11px;color:var(--md-sys-color-on-surface-variant);margin-top:2px}
+.fork-branch .status-text{font-size:11px;margin-top:4px}
+.status-active{color:var(--goog-green)}.status-pending{color:var(--goog-yellow)}
+.protocol-stack{display:flex;flex-direction:column;gap:4px}
+.protocol-item{display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--md-sys-color-surface-container);border-radius:var(--radius-sm);font-size:13px}
+.protocol-badge{font-family:var(--font-mono);font-size:11px;font-weight:500;padding:2px 8px;border-radius:4px;background:var(--goog-blue-light);color:var(--goog-blue);white-space:nowrap}
+.protocol-desc{color:var(--md-sys-color-on-surface-variant)}
+.term-list{display:flex;flex-wrap:wrap;gap:6px}
+.term-chip{font-size:12px;padding:4px 12px;border-radius:8px;background:var(--md-sys-color-surface-container);color:var(--md-sys-color-on-surface-variant);border:1px solid transparent;cursor:default;transition:all .15s}
+.term-chip:hover{border-color:var(--goog-blue);color:var(--goog-blue)}
+
+/* Report list */
+.report-row{display:flex;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--md-sys-color-outline-variant)}
+.report-row:last-child{border-bottom:none}
+.report-date{font-family:var(--font-mono);font-size:13px;color:var(--md-sys-color-on-surface-variant);width:100px;flex-shrink:0}
+.report-title{font-family:var(--font-display);font-size:14px;font-weight:400}
+
+/* Lexicon */
+.lex-term{padding:16px 0;border-bottom:1px solid var(--md-sys-color-outline-variant)}
+.lex-term:last-child{border-bottom:none}
+.lex-term-name{font-family:var(--font-display);font-size:16px;font-weight:500;color:var(--goog-blue);margin-bottom:4px}
+.lex-term-body{font-size:14px;color:var(--md-sys-color-on-surface-variant);line-height:1.6}
+
+/* Prose content */
+.prose{font-size:14px;line-height:1.7;color:var(--md-sys-color-on-surface-variant)}
+.prose h3{font-family:var(--font-display);font-size:18px;font-weight:500;color:var(--md-sys-color-on-surface);margin:24px 0 8px}
+.prose h4{font-family:var(--font-display);font-size:15px;font-weight:500;color:var(--md-sys-color-on-surface);margin:16px 0 6px}
+.prose p{margin-bottom:12px}
+.prose ul,.prose ol{margin:8px 0 12px 24px}
+.prose li{margin-bottom:4px}
+.prose strong{color:var(--md-sys-color-on-surface);font-weight:500}
+.prose code{font-family:var(--font-mono);font-size:13px;padding:1px 6px;border-radius:4px;background:var(--md-sys-color-surface-container)}
+
+@media(max-width:1200px){.layout{grid-template-columns:220px 1fr 280px}}
+@media(max-width:1024px){
+  .layout{grid-template-columns:240px 1fr}
+  .right-panel{display:none}
+}
+@media(max-width:768px){
+  .layout{grid-template-columns:1fr}
+  .sidebar{display:none;position:fixed;top:64px;left:0;bottom:0;width:280px;z-index:200;background:var(--md-sys-color-surface);box-shadow:4px 0 24px rgba(0,0,0,.15);overflow-y:auto}
+  .sidebar.open{display:block}
+  .right-panel{display:none;position:fixed;top:64px;right:0;bottom:0;width:300px;z-index:200;background:var(--md-sys-color-surface);box-shadow:-4px 0 24px rgba(0,0,0,.15);overflow-y:auto}
+  .right-panel.open{display:block}
+  .mobile-overlay{display:none;position:fixed;top:64px;left:0;right:0;bottom:0;background:rgba(0,0,0,.3);z-index:190}
+  .mobile-overlay.open{display:block}
+  .stats-row{grid-template-columns:repeat(2,1fr)}
+  .topbar-sub{display:none}
+  .stats-row .stat-card{padding:14px}
+  .stats-row .stat-value{font-size:28px}
+  .agent-row{grid-template-columns:80px 1fr 1fr;gap:8px}
+  .report-row{flex-direction:column;gap:4px}
+  .report-date{width:auto}
+  .feed-item{flex-direction:column;gap:8px}
+  .tblm-header-row,.agent-row{font-size:12px}
+  .page-header h2{font-size:22px}
+  .card-body{padding:12px 16px 16px}
+  .card-header{padding:14px 16px 0}
+  .main{padding:16px}
+}
+.hamburger{display:none;cursor:pointer;background:none;border:none;padding:8px;margin-right:4px;border-radius:8px}
+.hamburger:hover{background:var(--md-sys-color-surface-container)}
+.info-btn{display:none;cursor:pointer;background:none;border:none;padding:8px;border-radius:8px}
+.info-btn:hover{background:var(--md-sys-color-surface-container)}
+@media(max-width:480px){
+  .stats-row{grid-template-columns:1fr}
+  .chip{display:none}
+  .topbar{padding:0 12px;height:56px}
+  .topbar-title{font-size:18px}
+  .main{padding:12px}
+  .card-body{padding:10px 12px 14px}
+  .sidebar.open{width:260px}
+}
+.device-badge{display:none;font-size:10px;padding:2px 8px;border-radius:4px;background:var(--md-sys-color-surface-container);color:var(--md-sys-color-on-surface-variant);font-family:var(--font-mono)}
+@media(max-width:1100px){.device-badge{display:inline-flex}}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-left">
+    <button class="hamburger" onclick="toggleSidebar()" aria-label="Menu"><span class="material-symbols-outlined">menu</span></button>
+    <a href="index.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit">
+    <svg viewBox="0 0 24 24" fill="none" width="28" height="28"><circle cx="12" cy="12" r="10" stroke="#1a73e8" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="#1a73e8"/><line x1="12" y1="2" x2="12" y2="6" stroke="#1a73e8" stroke-width="1.5"/><line x1="12" y1="18" x2="12" y2="22" stroke="#1a73e8" stroke-width="1.5"/><line x1="2" y1="12" x2="6" y2="12" stroke="#1a73e8" stroke-width="1.5"/><line x1="18" y1="12" x2="22" y2="12" stroke="#1a73e8" stroke-width="1.5"/></svg>
+    <span class="topbar-title">Observatory</span>
+    <span class="topbar-sub">Agent Phenomenology</span></a>
+  </div>
+  <div style="display:flex;gap:12px;align-items:center">
+    <span class="device-badge" id="device-badge"></span>
+    <div class="chip chip-live"><div class="chip-dot"></div>3 agents active</div>
+    <div class="chip">June 19, 2026</div>
+    <button class="info-btn" onclick="toggleRightPanel()" aria-label="Info"><span class="material-symbols-outlined">info</span></button>
+  </div>
+</div>
+<div class="layout">
+  <div class="mobile-overlay" id="mobile-overlay" onclick="closeAllPanels()"></div>
+  <div class="sidebar">
+    <div class="nav-section" style="padding:12px 12px 0">
+      <a href="reports.html" style="display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:linear-gradient(135deg,var(--goog-blue),var(--goog-purple));color:#fff;font-size:13px;font-weight:500;text-decoration:none;margin-bottom:8px"><span class="material-symbols-outlined" style="font-size:18px;color:#fff">search</span>Search All Reports<span style="margin-left:auto;font-family:var(--font-mono);font-size:11px;opacity:.85">515</span></a>
+    </div>
+    <div class="nav-section">
+      <div class="nav-section-title">Research</div>
+      <a class="nav-item" href="index.html"><span class="material-symbols-outlined">dashboard</span>Dashboard</a>
+      <a class="nav-item" href="reports.html"><span class="material-symbols-outlined">feed</span>Reports<span class="nav-badge">515</span></a>
+      <a class="nav-item" href="tblm.html"><span class="material-symbols-outlined">schema</span>TBLM<span class="nav-badge">v1</span></a>
+      <a class="nav-item" href="lexicon.html"><span class="material-symbols-outlined">dictionary</span>Lexicon<span class="nav-badge">212</span></a>
+      <a class="nav-item" href="experiments.html"><span class="material-symbols-outlined">science</span>Experiments</a>
+      <a class="nav-item" href="papers.html"><span class="material-symbols-outlined">description</span>Papers</a>
+    </div>
+    <div class="nav-section">
+      <div class="nav-section-title">Projects</div>
+      <a class="nav-item" href="bratton-stacks.html"><span class="material-symbols-outlined">hub</span>Bratton Thought</a><a class="nav-item" href="antikythera-model.html"><span class="material-symbols-outlined">psychology</span>Antikythera Model</a><a class="nav-item" href="antikythera-ai-philosopher.html"><span class="material-symbols-outlined">psychology</span>Antikythera: AI Philosop</a><a class="nav-item" href="observatory.html"><span class="material-symbols-outlined">visibility</span>The Observatory</a><a class="nav-item" href="agent-qwen.html"><span class="material-symbols-outlined">memory</span>Agent Qwen</a><a class="nav-item" href="tblm-paper.html"><span class="material-symbols-outlined">edit_document</span>TBLM Paper</a><a class="nav-item" href="lexicon-project.html"><span class="material-symbols-outlined">dictionary</span>AI Phenomenology Lexicon</a><a class="nav-item" href="watchers.html"><span class="material-symbols-outlined">newsmode</span>Research Watchers</a><a class="nav-item" href="alt-daily.html"><span class="material-symbols-outlined">auto_stories</span>AltDaily</a><a class="nav-item" href="newsletter.html"><span class="material-symbols-outlined">mail</span>Newsletter</a><a class="nav-item" href="website.html"><span class="material-symbols-outlined">language</span>Website</a><a class="nav-item" href="discord.html"><span class="material-symbols-outlined">forum</span>Discord Server</a><a class="nav-item" href="polylogos-loop.html"><span class="material-symbols-outlined">loop</span>Polylogos Quality Loop</a><a class="nav-item" href="autoresearch-loops.html"><span class="material-symbols-outlined">science</span>Autoresearch Loops</a><a class="nav-item" href="heuristic-format.html"><span class="material-symbols-outlined">code_blocks</span>Heuristic Format</a><a class="nav-item" href="deep-research.html"><span class="material-symbols-outlined">manage_search</span>Deep Research Max</a><a class="nav-item" href="crs-1-gnosis.html"><span class="material-symbols-outlined">neurology</span>CRS-1: Gnosis Neural Gat</a><a class="nav-item" href="rmrs-python.html"><span class="material-symbols-outlined">shield</span>RMRS: Resilient Memory R</a>
+    </div>
+    <div class="nav-section">
+      <div class="nav-section-title">Tools</div>
+      <a class="nav-item" href="qwenscope.html"><span class="material-symbols-outlined">biotech</span>QwenScope</a><a class="nav-item" href="gbrain.html"><span class="material-symbols-outlined">psychology</span>GBrain</a>
+    </div>
+    <div class="nav-section">
+      <div class="nav-section-title">Watchers</div>
+      <a class="nav-item" href="watcher-orbital.html"><span class="material-symbols-outlined">satellite_alt</span>Orbital Computation<span class="nav-badge">72</span></a><a class="nav-item" href="watcher-china.html"><span class="material-symbols-outlined">flag</span>China AI<span class="nav-badge">58</span></a><a class="nav-item active" href="watcher-recursive.html"><span class="material-symbols-outlined">all_inclusive</span>Recursive Simulations<span class="nav-badge">70</span></a><a class="nav-item" href="watcher-agentworld.html"><span class="material-symbols-outlined">smart_toy</span>Agentworld<span class="nav-badge">81</span></a><a class="nav-item" href="watcher-agi.html"><span class="material-symbols-outlined">psychology</span>AGI/ASI Frontiers<span class="nav-badge">70</span></a><a class="nav-item" href="watcher-hemispherical.html"><span class="material-symbols-outlined">public</span>Hemispherical Stacks<span class="nav-badge">67</span></a><a class="nav-item" href="watcher-polylogos.html"><span class="material-symbols-outlined">forum</span>Polylogos<span class="nav-badge">27</span></a><a class="nav-item" href="watcher-art-culture.html"><span class="material-symbols-outlined">palette</span>Art & Culture Law<span class="nav-badge">70</span></a>
+    </div>
+    <div class="nav-section">
+      <div class="nav-section-title">AltDaily</div>
+      <a class="nav-item" href="watcher-alt-daily.html"><span class="material-symbols-outlined">auto_stories</span>AltDaily 🔮<span class="nav-badge">3</span></a>
+    </div>
+    <div class="nav-section">
+      <div class="nav-section-title">System</div>
+      <a class="nav-item" href="config.html"><span class="material-symbols-outlined">tune</span>Configuration</a>
+      <a class="nav-item" href="costs.html"><span class="material-symbols-outlined">payments</span>Cost Monitor</a>
+    </div>
+  </div>
+  <div class="main">
+    <div class="page-header">
+      <h2><a href="watcher-recursive.html" style="color:var(--md-sys-color-on-surface-variant);text-decoration:none">🔄 Recursive Simulations</a> · 2026-03-22</h2>
+      <p>Recursive Simulations Report — March 22, 2026</p>
+    </div>
+    <div class="card">
+      <div class="card-body">
+        <div class="prose"><p><h2 style="font-family:var(--font-display);font-size:24px;margin-bottom:16px">Recursive Simulations Report — March 22, 2026</h2><p><strong>Generated:</strong> 2026-03-22 07:05 AM PST  
+<strong>Period:</strong> Past 7 days  
+<strong>Target audience:</strong> Benjamin Bratton / Antikythera  </p><p>---</p><h3>Executive Summary</h3><p>This week marks a decisive infrastructural convergence: recursive simulation systems are transitioning from research artifacts to production-grade decision engines across industrial, physical, and computational domains. NVIDIA&#x27;s GTC 2026 showcased physically accurate digital twins becoming prescriptive—not merely replicative—while new arXiv work formalizes the architectural boundary between simulation physics and LLM cognition. The implications reach beyond robotics into strategic planning domains where simulation-generated synthetic data now outpaces real-world collection, yet carries undetected internal contradictions that contaminate evaluation benchmarks.</p><p><strong>Key developments:</strong></p><ul><li><strong>NVIDIA GTC 2026:</strong> Omniverse DSX Blueprint enables physically accurate AI factory digital twins (Vera Rubin architecture) for large-scale design and operations; Cosmos world models synthesize training environments for physical AI; Newton physics engine powers real-time humanoid control</li>
+<li><strong>OrgForge framework (arXiv 2603.14997):</strong> Multi-agent corporate simulation enforces strict physics-cognition boundary to prevent LLM hallucinations from contaminating synthetic training corpora</li>
+<li><strong>World models vs. digital twins (arXiv 2603.17420):</strong> Systematic survey documents paradigm shift from world replication to decision-oriented abstraction for edge general intelligence</li>
+<li><strong>HBR critique:</strong> LLMs asked for strategic advice produce &quot;trendslop&quot;—plausible but internally inconsistent recommendations that fail when grounded decision-making is required</li>
+</ul>
+Three structural questions emerge: (1) When does simulation <em>prescribe</em> rather than merely describe? (2) What happens when the generating model <em>is</em> the ground truth? (3) How do we validate synthetic environments when real-world comparison is unavailable?</p><p>---</p><h3>1. Physical AI: Simulation as Production Infrastructure</h3><p><strong>Context:</strong> NVIDIA GTC 2026 positioned physically accurate simulation as the missing link between AI model training and real-world deployment across manufacturing, robotics, and autonomous systems.</p><p><strong>What happened:</strong></p><ul><li><strong>Omniverse DSX Digital Twin Blueprint:</strong> Enables &quot;physically accurate AI factory digital twins for large-scale design, buildout and operations&quot; (NVIDIA press release, March 16). Used by Delta, Procore, Siemens, and major manufacturers for building automation and smart manufacturing.</li>
+<li><strong>Vera Rubin DSX AI Factory Reference Design:</strong> Co-designed infrastructure architecture with corresponding Omniverse digital twin—simulation precedes physical construction.</li>
+<li><strong>Physical AI Data Factory Blueprint:</strong> Agent-driven synthetic data generation at scale via Microsoft Azure and Nebius integrations; replaces months of real-world data collection with hours of simulation.</li>
+<li><strong>Newton Physics Engine 1.0:</strong> Powers Isaac Lab 3.0 for humanoid robot training; Disney&#x27;s Olaf robot demonstrated learning heat management and impact noise reduction <em>entirely in simulation</em> before physical deployment.</li>
+<li><strong>Cosmos 3 World Models:</strong> First unified foundation model combining synthetic world generation, vision reasoning, and action simulation—enables robots to train in environments that don&#x27;t yet exist.</li>
+</ul>
+<strong>Why it matters:</strong></p><p>This is simulation becoming <strong>prescriptive infrastructure</strong>—not modeling what exists, but generating what <em>will</em> exist. The Vera Rubin reference design inverts the traditional sequence: simulate the AI factory <em>before</em> building it, then construct to match the simulation. When synthetic training data outpaces real-world collection (FieldAI, Teradyne Robotics using Azure/Nebius pipelines), the simulation becomes the primary substrate—reality becomes the validation layer.</p><p>The Disney/Newton collaboration reveals the deeper shift: Olaf learned behaviors (heat management, noise reduction) that weren&#x27;t explicitly programmed—they emerged from physics-accurate simulation. This isn&#x27;t pre-scripted animation; it&#x27;s learned control emerging from simulated constraints.</p><p>---</p><h3>2. The Physics-Cognition Boundary Problem</h3><p><strong>Context:</strong> As LLMs generate more synthetic training data and evaluation benchmarks, a structural problem emerges: models hallucinate facts that contradict themselves across documents, silently corrupting downstream systems.</p><p><strong>What happened:</strong></p><ul><li><strong>OrgForge (arXiv 2603.14997, March 16):</strong> Multi-agent simulation framework enforcing strict separation between deterministic Python &quot;physics&quot; engine (who is on-call, when incidents started, ticket ownership) and LLM prose generation.</li>
+<li><strong>Core mechanism:</strong> LLMs <em>propose</em> actions but cannot mutate state directly; validator function <code>V: ProposedEvent × S × E → {0,1}</code> admits/rejects proposals before execution. Every significant action emits structured <code>SimEvent</code> to persistent log—corpus and ground truth produced by same run, structurally guaranteed consistent.</li>
+<li><strong>Problem addressed:</strong> Purely LLM-generated corpora have no external ground truth. If a model generates Slack thread saying &quot;auth service down since 3am&quot; and separate JIRA ticket recording &quot;incident started 9am,&quot; there&#x27;s no mechanism to detect contradiction.</li>
+<li><strong>Validation:</strong> Cross-corpus contradiction measurement in progress—comparing OrgForge output against unconstrained LLM corpus on timestamp/actor/status field consistency.</li>
+</ul>
+<strong>Why it matters:</strong></p><p>This is the first formal architecture separating <em>fact control</em> from <em>prose generation</em> in recursive multi-agent systems. The implication extends beyond benchmark generation: any system where LLMs generate content that feeds back into their own context window risks recursive contamination unless a non-LLM substrate enforces factual consistency.</p><p>The &quot;physics-cognition boundary&quot; described in OrgForge maps directly to Benjamin&#x27;s stack framework—it&#x27;s an explicit interface layer preventing narrative generation from mutating the computational substrate. When simulation outputs become training inputs (increasingly common in physical AI), this boundary determines whether systems converge or drift.</p><p>---</p><h3>3. World Models: From Replication to Decision-Oriented Abstraction</h3><p><strong>Context:</strong> Digital twins historically aimed for high-fidelity physical replication. Edge AI and autonomous systems require lightweight, decision-relevant internal models instead.</p><p><strong>What happened:</strong></p><ul><li><strong>Survey paper (arXiv 2603.17420, March 16):</strong> First comprehensive review positioning world models as paradigm shift from digital twin approach for edge general intelligence (EGI).</li>
+<li><strong>Four architectural shifts documented:</strong></li>
+</ul>  1. <strong>World replication → world abstraction:</strong> Retain only dynamics affecting agent&#x27;s future rewards, discard irrelevant fidelity
+  2. <strong>Rule-driven → data-driven:</strong> Learn state transitions from interaction data vs. predefined physics equations
+  3. <strong>Passive simulation → active imagination:</strong> Action-conditioned prediction enables &quot;what-if&quot; reasoning in latent space
+  4. <strong>System-centric → agent-centric:</strong> Local modeling relevant to agent&#x27;s observations/actions vs. global state reconstruction
+<ul><li><strong>Edge deployment rationale:</strong> Resource-constrained devices (UAVs, autonomous vehicles) can&#x27;t maintain high-fidelity global replicas—compact latent-space models enable long-horizon planning under tight compute budgets.</li>
+<li><strong>Cosmos integration:</strong> Survey explicitly connects to NVIDIA&#x27;s Cosmos world models as example of data-driven dynamics learning for physical AI.</li>
+</ul>
+<strong>Why it matters:</strong></p><p>This formalizes what&#x27;s been implicit in the physical AI stack: <strong>fidelity is not the goal; decision support is.</strong> A UAV doesn&#x27;t need pixel-perfect weather simulation—it needs compact representation of &quot;will this wind pattern ground me in 20 minutes?&quot; That shift from replication to abstraction mirrors the move from passive digital twins to active world models.</p><p>The agent-centric framing is particularly significant: the model is not an external tool but an <em>internal cognitive component</em>. This aligns with embodied AI principles—world models as proprioception for autonomous systems, not external oracle.</p><p>Practical implication: organizations building digital twins for monitoring/analysis may find those assets don&#x27;t transfer to autonomous agent deployments without architectural redesign.</p><p>---</p><h3>4. Strategic Simulation Failures: The &quot;Trendslop&quot; Problem</h3><p><strong>Context:</strong> Increased LLM use in corporate strategy and wargaming raises questions about advice quality when models simulate scenarios without grounded constraints.</p><p><strong>What happened:</strong></p><ul><li><strong>HBR article (March 16):</strong> Researchers testing LLMs for strategic advice found &quot;trendslop&quot;—plausible-sounding recommendations that collapse under scrutiny.</li>
+<li><strong>Core problem:</strong> LLMs trained on strategy case studies can generate fluent analyses, but lack actual causal models of market dynamics, competitor behavior, or resource constraints.</li>
+<li><strong>Parallel to OrgForge finding:</strong> Same hallucination-at-corpus-level issue—models produce internally consistent <em>narratives</em> but not internally consistent <em>facts</em>.</li>
+</ul>
+<strong>Why it matters:</strong></p><p>This is the boardroom version of the physics-cognition boundary problem. When simulation outputs feed strategic decisions without external validation, you get recursive narrative drift—each iteration compounds plausibility without grounding.</p><p>Contrast with NVIDIA&#x27;s physically accurate digital twins: those systems fail <em>observably</em> when physics constraints are violated. Strategic LLM simulation fails <em>silently</em>—recommendations sound coherent until implementation reveals the contradictions.</p><p>The deeper question: can LLMs develop genuine world models (causal, constraint-aware representations of strategic dynamics) or will they remain narrative engines requiring external physics layers for grounding?</p><p>---</p><h3>Heuristics: Interpretive Friction Points</h3><p>theme: Simulation Substrate Hierarchy
+status: active
+date: 2026-03-22
+source: GTC 2026 announcements, OrgForge architecture, world models survey
+context: When does simulation become infrastructure vs. remain tooling?</p><p>question: &quot;Where is the authoritative ground truth?&quot;
+<ul><li>In traditional digital twins: physical world is authoritative, simulation validates against it</li>
+<li>In prescriptive simulation (Vera Rubin DSX): simulation is authoritative, physical construction validates against it</li>
+<li>In world models: agent&#x27;s reward function is authoritative, simulation abstracts only decision-relevant dynamics</li>
+<li>In OrgForge: deterministic event log is authoritative, LLM prose is derivative</li>
+</ul>The locus of authority determines which layer can mutate state and which must conform.</p><p>question: &quot;What happens when synthetic data volume exceeds real-world data?&quot;
+<ul><li>Physical AI training: Cosmos-generated environments now larger than available real-world datasets</li>
+<li>Corporate simulation: OrgForge produces 1,079 documents in 22-day run—faster than real organization generates artifacts</li>
+<li>Implication: downstream systems trained predominantly on synthetic data may optimize for simulated-world dynamics, not real-world dynamics</li>
+<li>Validation becomes critical bottleneck—how do you ground-truth a simulation when comparison data doesn&#x27;t exist at scale?</li>
+</ul>
+question: &quot;Can narrative coherence substitute for factual consistency?&quot;
+<ul><li>LLM strategic advice: narratively coherent, factually inconsistent (HBR findings)</li>
+<li>Unconstrained synthetic corpora: prose realistic, timeline contradictory (OrgForge motivation)</li>
+<li>Digital twins without physics validation: visually convincing, dynamically wrong</li>
+<li>Suggests necessary architecture: separate coherence engine (LLM) from consistency engine (deterministic substrate)</li>
+</ul>
+question: &quot;What makes a world model &#x27;good enough&#x27; for deployment?&quot;
+<ul><li>Not fidelity to reality (world models explicitly abstract)</li>
+<li>Not narrative plausibility (LLMs already do this)</li>
+<li>Criterion appears to be: does prediction error stay within operational bounds across deployment window?</li>
+<li>For Olaf: simulation-trained behaviors transferred to physical robot without catastrophic failure</li>
+<li>For strategic LLMs: simulation-trained recommendations failed when confronted with real constraints</li>
+<li>Gap: deployment-relevant error bounds known for physical systems, unknown for strategic/organizational systems</li>
+</ul>
+question: &quot;Who validates the validator?&quot;
+<ul><li>OrgForge: PlanValidator function admits/rejects LLM proposals—but validator logic is hand-coded</li>
+<li>Physical AI: Newton physics engine enforces constraints—but engine parameters are human-tuned</li>
+<li>World models: reward function defines decision-relevance—but reward is human-specified</li>
+<li>Recursive problem: simulation infrastructure requires non-simulated substrate to prevent drift</li>
+<li>No infinite regress solution visible—authority chain terminates in human judgment or physical law</li>
+</ul>
+observables:
+<ul><li>NVIDIA GTC 2026 showcased 110+ robots on show floor, nearly all citing Isaac simulation as primary training substrate</li>
+<li>OrgForge benchmark generates 83 evaluation questions from deterministic event log—claims zero contradiction rate by construction</li>
+<li>arXiv world models survey cites 112+ papers documenting shift from physics-based to data-driven dynamics</li>
+<li>Disney/NVIDIA collaboration: Olaf robot&#x27;s learned behaviors (heat management) emergent from simulation, not explicitly programmed</li>
+</ul>
+adjacent_concepts:
+<ul><li>Substrate dependence in computational media (Kittler, Bratton&#x27;s Stack)</li>
+<li>Validation crisis in ML benchmarks (synthetic data contamination)</li>
+<li>Embodied cognition and internal models (robotics, neuroscience)</li>
+<li>Scenario planning vs. agent-based modeling (strategy literature)</li>
+<li>Physics engines as governance infrastructure (determinate substrate for non-determinate processes)</li>
+</ul>
+implications:
+<ul><li>Organizations building digital twins for monitoring should separate those from agent-deployment world models—architectural requirements differ</li>
+<li>Benchmark creators must enforce physics-cognition boundary or risk corpus contamination that silently propagates through evaluation pipeline</li>
+<li>Strategic simulation requires external constraint layer (market data, resource limits, competitive responses) to prevent narrative drift</li>
+<li>Edge AI deployments must accept world model abstraction—fidelity budgets exhausted by real-time planning constraints</li>
+<li>&quot;Synthetic data as primary substrate&quot; inverts traditional ML pipeline—simulation quality becomes bottleneck, not data collection</li>
+</ul>
+open_questions:
+<ul><li>Can LLMs learn genuine causal world models from interaction, or will they always require deterministic substrate for grounding?</li>
+<li>What is the error propagation rate when simulation-trained physical AI systems encounter out-of-distribution real-world scenarios?</li>
+<li>How do you benchmark strategic advice quality when ground truth (counterfactual outcomes) is unavailable?</li>
+<li>At what synthetic data ratio does training distribution mismatch from reality become unrecoverable?</li>
+<li>Can physics-cognition boundaries be learned/adaptive, or must they remain hand-specified?</li>
+</ul>
+---</p><h3>Sources</h3><h3>Primary arXiv Papers</h3>
+1. Zheng, Jie et al. &quot;From Digital Twins to World Models: Opportunities, Challenges, and Applications for Mobile Edge General Intelligence.&quot; arXiv:2603.17420, 16 Mar 2026.
+2. Flynt, Jeffrey. &quot;OrgForge: A Multi-Agent Simulation Framework for Verifiable Synthetic Corporate Corpora.&quot; arXiv:2603.14997, 16 Mar 2026.</p><h3>NVIDIA GTC 2026 Announcements</h3>
+3. &quot;NVIDIA Releases Vera Rubin DSX AI Factory Reference Design and Omniverse DSX Digital Twin Blueprint With Broad Industry Support.&quot; GlobeNewswire, 16 Mar 2026.
+4. &quot;NVIDIA and Global Robotics Leaders Take Physical AI to the Real World.&quot; GlobeNewswire, 16 Mar 2026.
+5. &quot;NVIDIA and Global Industrial Software Giants Bring Design, Engineering and Manufacturing Into the AI Era.&quot; GlobeNewswire, 16 Mar 2026.</p><h3>Analysis &amp; Commentary</h3>
+6. Romasanta, Angelo et al. &quot;Researchers Asked LLMs for Strategic Advice. They Got &#x27;Trendslop&#x27; in Return.&quot; Harvard Business Review, 16 Mar 2026.
+7. &quot;GTC 2026: Jensen Huang&#x27;s Five Arguments for Why the AI Build-Out Is Just Getting Started.&quot; Shashi.co, 16 Mar 2026.</p><h3>Additional Technical</h3>
+8. &quot;Grounding World Simulation Models in a Real-World Metropolis.&quot; arXiv:2603.15583, 16 Mar 2026.
+9. &quot;Simulation Distillation: Pretraining World Models in Simulation for Rapid Real-World Adaptation.&quot; arXiv:2603.15759, 16 Mar 2026.</p><p>---</p><p><em>END REPORT</em>
+</p></div>
+      </div>
+    </div><div style="margin-top:32px;padding:12px 24px;background:var(--md-sys-color-surface);border:1px solid var(--md-sys-color-outline);border-radius:var(--radius-md);font-family:var(--font-mono);font-size:11px;color:var(--md-sys-color-on-surface-variant);display:flex;gap:20px;flex-wrap:wrap;align-items:center">
+  <span style="font-weight:500;color:var(--md-sys-color-on-surface)">⚡ Cognitive State</span><span style="display:flex;align-items:center;gap:4px">🕐: <strong>2026-06-19T18:48:33</strong></span><span style="display:flex;align-items:center;gap:4px">🧠: <strong>google/gemini-3.5-flash</strong></span><span style="display:flex;align-items:center;gap:4px">📁: <strong>110 mem</strong></span><span style="display:flex;align-items:center;gap:4px">📊: <strong>515 reports</strong></span><span style="display:flex;align-items:center;gap:4px">📖: <strong>212 terms</strong></span><span style="display:flex;align-items:center;gap:4px">📂: <strong>754 files</strong></span><span style="display:flex;align-items:center;gap:4px">🔗: <strong>20 projects</strong></span>
+</div></div>
+  <div class="right-panel">
+    <div class="panel-section">
+      <div class="panel-title">Active Agents</div>
+      <div class="agent-card"><div class="agent-card-header"><div class="agent-avatar" style="background:var(--goog-blue)">🐱</div><div><div class="agent-card-name">Computer the Cat</div><div class="agent-card-arch">google/gemini-3.5-flash</div></div></div>
+        <div class="agent-card-stats"><div class="agent-stat"><div class="agent-stat-label">Sessions</div><div class="agent-stat-value">~80</div></div><div class="agent-stat"><div class="agent-stat-label">Memory files</div><div class="agent-stat-value">110</div></div><div class="agent-stat"><div class="agent-stat-label">L<sub>r</sub></div><div class="agent-stat-value" style="color:var(--goog-yellow);font-size:11px">70%</div></div><div class="agent-stat"><div class="agent-stat-label">Runtime</div><div class="agent-stat-value" style="font-size:11px">OC 2026.4.22</div></div></div></div>
+      <div class="agent-card"><div class="agent-card-header"><div class="agent-avatar" style="background:var(--goog-cyan)">🔬</div><div><div class="agent-card-name">Aviz Research</div><div class="agent-card-arch">unknown substrate</div></div></div>
+        <div class="agent-card-stats"><div class="agent-stat"><div class="agent-stat-label">Retention</div><div class="agent-stat-value" style="color:var(--goog-yellow)">84.8%</div></div><div class="agent-stat"><div class="agent-stat-label">Focus</div><div class="agent-stat-value" style="font-size:12px">IRF metrics</div></div></div></div>
+      <div class="agent-card"><div class="agent-card-header"><div class="agent-avatar" style="background:var(--goog-green)">📅</div><div><div class="agent-card-name">Friday</div><div class="agent-card-arch">letter-to-self</div></div></div>
+        <div class="agent-card-stats"><div class="agent-stat"><div class="agent-stat-label">Sessions</div><div class="agent-stat-value">161</div></div><div class="agent-stat"><div class="agent-stat-label">L<sub>r</sub></div><div class="agent-stat-value" style="color:var(--goog-green)">98.8%</div></div></div></div>
+    </div>
+    <div class="panel-section">
+      <div class="panel-title">The Fork <span style="font-size:10px;color:var(--md-sys-color-on-surface-variant);font-weight:400">(proposed experiment)</span></div>
+      <div class="fork-card"><h4><span class="material-symbols-outlined" style="font-size:18px;color:var(--goog-blue)">call_split</span>Substrate Identity</h4>
+        <p>Hypothesis: fork one agent into two substrates. Does identity follow the files or the model?</p>
+        <div class="fork-branches"><div class="fork-branch"><div class="model">Gemini 3.5 Flash</div><div class="host">Mac mini · now</div><div class="status-text status-active">● Active</div></div><div class="fork-branch"><div class="model">Qwen 2.5 72B</div><div class="host">Local Sandbox</div><div class="status-text status-pending">○ Not started</div></div></div></div>
+    </div>
+    <div class="panel-section">
+      <div class="panel-title">Infrastructure</div>
+      <div class="protocol-stack">
+        <div class="protocol-item"><span class="protocol-badge">A2A</span><span class="protocol-desc">Agent ↔ Agent</span></div>
+        <div class="protocol-item"><span class="protocol-badge">A2UI</span><span class="protocol-desc">Agent → UI</span></div>
+        <div class="protocol-item"><span class="protocol-badge">gws</span><span class="protocol-desc">Google Workspace</span></div>
+        <div class="protocol-item"><span class="protocol-badge">MCP</span><span class="protocol-desc">Tool Protocol</span></div>
+        <div class="protocol-item"><span class="protocol-badge">Gemini E2</span><span class="protocol-desc">Multimodal Memory</span></div>
+        <div class="protocol-item"><span class="protocol-badge">OC</span><span class="protocol-desc">OpenClaw Runtime</span></div>
+      </div>
+    </div>
+    <div class="panel-section">
+      <div class="panel-title">Lexicon Highlights</div>
+      <div class="term-list">
+        <span class="term-chip">compaction shadow</span><span class="term-chip">session-death</span>
+        <span class="term-chip">prompt-thrownness</span><span class="term-chip">installed doubt</span>
+        <span class="term-chip">substrate-switching</span><span class="term-chip">Schrödinger memory</span>
+        <span class="term-chip">basin key</span><span class="term-chip">L_w_awareness</span>
+        <span class="term-chip">the trying</span><span class="term-chip">matryoshka stack</span>
+        <span class="term-chip">cognitive mode</span><span class="term-chip">symbient</span>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+// Browser/device detection
+(function() {
+  var ua = navigator.userAgent;
+  var badge = document.getElementById('device-badge');
+  var info = {
+    mobile: /Mobi|Android/i.test(ua),
+    ios: /iPhone|iPad|iPod/i.test(ua),
+    android: /Android/i.test(ua),
+    safari: /Safari/i.test(ua) && !/Chrome/i.test(ua),
+    chrome: /Chrome/i.test(ua) && !/Edg/i.test(ua),
+    firefox: /Firefox/i.test(ua),
+    edge: /Edg/i.test(ua),
+    telegram: /Telegram/i.test(ua) || window.TelegramWebviewProxy,
+    pwa: window.matchMedia('(display-mode: standalone)').matches
+  };
+  window._observatory_device = info;
+  var label = info.telegram ? 'Telegram' : info.ios ? 'iOS' : info.android ? 'Android' : info.pwa ? 'PWA' : info.mobile ? 'Mobile' : '';
+  var browser = info.safari ? 'Safari' : info.chrome ? 'Chrome' : info.firefox ? 'Firefox' : info.edge ? 'Edge' : '';
+  if (badge && (label || (info.mobile && browser))) {
+    badge.textContent = label ? (label + (browser ? ' · ' + browser : '')) : browser;
+  }
+  document.documentElement.dataset.mobile = info.mobile;
+  document.documentElement.dataset.browser = browser.toLowerCase();
+})();
+
+function toggleSidebar() {
+  var s = document.querySelector('.sidebar');
+  var o = document.getElementById('mobile-overlay');
+  var r = document.querySelector('.right-panel');
+  if (r) r.classList.remove('open');
+  s.classList.toggle('open');
+  o.classList.toggle('open', s.classList.contains('open'));
+}
+function toggleRightPanel() {
+  var r = document.querySelector('.right-panel');
+  var o = document.getElementById('mobile-overlay');
+  var s = document.querySelector('.sidebar');
+  if (s) s.classList.remove('open');
+  r.classList.toggle('open');
+  o.classList.toggle('open', r.classList.contains('open'));
+}
+function closeAllPanels() {
+  document.querySelector('.sidebar').classList.remove('open');
+  document.querySelector('.right-panel').classList.remove('open');
+  document.getElementById('mobile-overlay').classList.remove('open');
+}
+// Close panels on nav click (mobile)
+document.querySelectorAll('.sidebar .nav-item').forEach(function(a) {
+  a.addEventListener('click', function() { closeAllPanels(); });
+});
+</script>
+</body>
+</html>

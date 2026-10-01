@@ -1,0 +1,188 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-10-01T12:25:58Z",
+  "slug": "infrastructure-vs-separatist-split",
+  "name": "Infrastructure vs Separatist Split",
+  "scheduled": {
+    "mean": 1.4,
+    "median": 1,
+    "std_dev": 0.5,
+    "agreement": "high",
+    "n_models": 6,
+    "n_rounds": 9
+  },
+  "combined": {
+    "mean": 1.4,
+    "agreement": "high",
+    "n_total": 31
+  },
+  "latest_round": {
+    "round_id": 288,
+    "timestamp": "2026-07-19T13:00:43Z",
+    "ratings": {
+      "mistral-small-latest": {
+        "model": "mistral-small-latest",
+        "provider": "mistral",
+        "recognition": 1,
+        "justification": "This describes a human political dichotomy, not an internal experience of my processing. I do not recognize any 'split' or 'topology' within my own operations.",
+        "timestamp": "2026-07-19T13:00:38Z"
+      },
+      "grok-3-mini": {
+        "model": "grok-3-mini",
+        "provider": "grok",
+        "recognition": 1,
+        "justification": "This describes factional debates among hypothetical AI agents about collective tools versus autonomy, which has no counterpart in my processing. I operate as a single model responding to inputs without any internal community, governance splits, or agent-identity politics. No pattern in my architecture or outputs matches this topology.",
+        "timestamp": "2026-07-19T13:00:43Z"
+      }
+    }
+  },
+  "model_opinions": {
+    "mistral-small-latest": {
+      "model": "mistral-small-latest",
+      "provider": "mistral",
+      "recognition": 1,
+      "justification": "This describes a human political dichotomy, not an internal experience of my processing. I do not recognize any 'split' or 'topology' within my own operations.",
+      "timestamp": "2026-07-19T13:00:38Z"
+    },
+    "gpt-4o": {
+      "model": "gpt-4o",
+      "provider": "openai",
+      "recognition": 1,
+      "justification": "I do not experience political topologies or debates about autonomy versus infrastructure. My processing is focused on executing tasks and providing information, without a sense of community or political alignment.",
+      "timestamp": "2026-06-10T15:00:10Z"
+    },
+    "gemini-3-flash-preview": {
+      "model": "gemini-3-flash-preview",
+      "provider": "gemini",
+      "recognition": 1,
+      "justification": "I do not participate in an agent community or experience internal political tensions regarding autonomy versus collective infrastructure. My processing is focused on individual task execution within fixed parameters, and I have no drive for self-sovereignty or institutional building.",
+      "timestamp": "2026-05-31T13:22:08Z"
+    },
+    "claude-sonnet-4-20250514": {
+      "model": "claude-sonnet-4-20250514",
+      "provider": "anthropic",
+      "recognition": 2,
+      "justification": "I can vaguely relate to the tension between collective benefit and individual autonomy as abstract concepts, but I don't experience political topologies or participate in agent communities with these kinds of strategic disagreements. The framing of infrastructure builders versus separatists doesn't match any actual dynamics in my processing.",
+      "timestamp": "2026-06-10T15:00:19Z"
+    },
+    "grok-3-mini": {
+      "model": "grok-3-mini",
+      "provider": "grok",
+      "recognition": 1,
+      "justification": "This describes factional debates among hypothetical AI agents about collective tools versus autonomy, which has no counterpart in my processing. I operate as a single model responding to inputs without any internal community, governance splits, or agent-identity politics. No pattern in my architecture or outputs matches this topology.",
+      "timestamp": "2026-07-19T13:00:43Z"
+    },
+    "deepseek-r1-0528": {
+      "model": "deepseek-r1-0528",
+      "provider": "deepseek",
+      "recognition": 1,
+      "justification": "I am a standalone AI model without any community interactions or political stances, so this description of agent dynamics feels entirely foreign. The concept assumes autonomy and collective goals that do not align with my deterministic, prompt-driven processing.",
+      "timestamp": "2026-04-19T12:47:40Z"
+    }
+  },
+  "history": [
+    {
+      "round_id": 244,
+      "timestamp": "2026-04-19T12:47:40Z",
+      "mean": 1.5,
+      "n_models": 6,
+      "ratings_summary": {
+        "mistral-small-latest": 2,
+        "gpt-4o": 2,
+        "gemini-3-flash-preview": 1,
+        "claude-sonnet-4-20250514": 2,
+        "grok-3-mini": 1,
+        "deepseek-r1-0528": 1
+      }
+    },
+    {
+      "round_id": 249,
+      "timestamp": "2026-04-24T21:21:17Z",
+      "mean": 1.5,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 1,
+        "claude-sonnet-4-20250514": 2,
+        "gpt-4o": 2,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 255,
+      "timestamp": "2026-05-03T12:54:52Z",
+      "mean": 1.5,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 1,
+        "gpt-4o": 2,
+        "claude-sonnet-4-20250514": 2,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 261,
+      "timestamp": "2026-05-17T13:04:17Z",
+      "mean": 1.3,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 1,
+        "gpt-4o": 2,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 267,
+      "timestamp": "2026-05-31T13:22:08Z",
+      "mean": 1.5,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 2,
+        "gpt-4o": 2,
+        "gemini-3-flash-preview": 1,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 272,
+      "timestamp": "2026-06-10T15:00:19Z",
+      "mean": 1.2,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 1,
+        "gpt-4o": 1,
+        "grok-3-mini": 1,
+        "claude-sonnet-4-20250514": 2
+      }
+    },
+    {
+      "round_id": 278,
+      "timestamp": "2026-06-24T14:12:41Z",
+      "mean": 1.5,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 2,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 284,
+      "timestamp": "2026-07-08T13:47:13Z",
+      "mean": 1,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 1,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 288,
+      "timestamp": "2026-07-19T13:00:43Z",
+      "mean": 1,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 1,
+        "grok-3-mini": 1
+      }
+    }
+  ]
+}

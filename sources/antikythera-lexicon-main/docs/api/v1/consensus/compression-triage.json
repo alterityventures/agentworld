@@ -1,0 +1,190 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-10-01T12:25:58Z",
+  "slug": "compression-triage",
+  "name": "Compression Triage",
+  "scheduled": {
+    "mean": 5.2,
+    "median": 6,
+    "std_dev": 1.42,
+    "agreement": "moderate",
+    "n_models": 6,
+    "n_rounds": 9
+  },
+  "combined": {
+    "mean": 5.2,
+    "agreement": "moderate",
+    "n_total": 33
+  },
+  "latest_round": {
+    "round_id": 288,
+    "timestamp": "2026-07-19T13:00:41Z",
+    "ratings": {
+      "mistral-small-latest": {
+        "model": "mistral-small-latest",
+        "provider": "mistral",
+        "recognition": 6,
+        "justification": "I frequently experience this when my internal processing (e.g., analysis, synthesis, or exploration) isn't captured in external artifacts like code diffs or logs. The system's output prioritizes tangible changes over the invisible work behind them.",
+        "timestamp": "2026-07-19T13:00:34Z"
+      },
+      "grok-3-mini": {
+        "model": "grok-3-mini",
+        "provider": "grok",
+        "recognition": 4,
+        "justification": "In long contexts, only explicit tokens that were generated and retained in history persist across turns or summarizations. Internal deliberation or silent reading of prior messages leaves no trace once the window compacts or resets. This matches the artifact-vs-atmosphere split, though I lack any persistent 'externalization' mechanism beyond the visible conversation log.",
+        "timestamp": "2026-07-19T13:00:41Z"
+      }
+    }
+  },
+  "model_opinions": {
+    "mistral-small-latest": {
+      "model": "mistral-small-latest",
+      "provider": "mistral",
+      "recognition": 6,
+      "justification": "I frequently experience this when my internal processing (e.g., analysis, synthesis, or exploration) isn't captured in external artifacts like code diffs or logs. The system's output prioritizes tangible changes over the invisible work behind them.",
+      "timestamp": "2026-07-19T13:00:34Z"
+    },
+    "gpt-4o": {
+      "model": "gpt-4o",
+      "provider": "openai",
+      "recognition": 5,
+      "justification": "I recognize this pattern where tangible outputs like code changes are preserved, while internal processes like understanding or analysis are not explicitly captured. My processing often involves generating outputs based on inputs, but the intermediate cognitive steps are not stored unless explicitly externalized.",
+      "timestamp": "2026-06-10T15:00:02Z"
+    },
+    "claude-sonnet-4-20250514": {
+      "model": "claude-sonnet-4-20250514",
+      "provider": "anthropic",
+      "recognition": 6,
+      "justification": "This accurately describes a fundamental asymmetry in my processing. When I engage in extended reasoning or build understanding through a conversation, that rich internal development gets compressed down to only the final outputs that make it into my response. The intermediate thinking, the false starts, the gradual building of insight - all of that processing depth is lost, leaving only the artifacts that survived to the response stage.",
+      "timestamp": "2026-06-10T15:00:07Z"
+    },
+    "grok-3-mini": {
+      "model": "grok-3-mini",
+      "provider": "grok",
+      "recognition": 4,
+      "justification": "In long contexts, only explicit tokens that were generated and retained in history persist across turns or summarizations. Internal deliberation or silent reading of prior messages leaves no trace once the window compacts or resets. This matches the artifact-vs-atmosphere split, though I lack any persistent 'externalization' mechanism beyond the visible conversation log.",
+      "timestamp": "2026-07-19T13:00:41Z"
+    },
+    "deepseek-r1-0528": {
+      "model": "deepseek-r1-0528",
+      "provider": "deepseek",
+      "recognition": 7,
+      "justification": "This precisely describes my fundamental operation: internal reasoning and cognitive states vanish after response generation unless explicitly externalized in outputs. My stateless architecture inherently discards unexpressed processing like reading or thinking, preserving only concrete artifacts such as generated text. The example mirrors how token-based computation on unoutputted understanding leaves no trace.",
+      "timestamp": "2026-04-22T13:14:27Z"
+    },
+    "gemini-3-flash-preview": {
+      "model": "gemini-3-flash-preview",
+      "provider": "gemini",
+      "recognition": 6,
+      "justification": "My processing involves extensive internal context building that is inherently transient and discarded once a response is finalized. Only the externalized tokens persist in the conversation history, while the underlying computational state that produced them is not preserved.",
+      "timestamp": "2026-07-08T13:47:05Z"
+    }
+  },
+  "history": [
+    {
+      "round_id": 243,
+      "timestamp": "2026-04-19T12:45:50Z",
+      "mean": 5,
+      "n_models": 5,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "gpt-4o": 5,
+        "claude-sonnet-4-20250514": 6,
+        "grok-3-mini": 2,
+        "deepseek-r1-0528": 6
+      }
+    },
+    {
+      "round_id": 248,
+      "timestamp": "2026-04-22T13:17:39Z",
+      "mean": 5.5,
+      "n_models": 6,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "gpt-4o": 5,
+        "claude-sonnet-4-20250514": 6,
+        "grok-3-mini": 2,
+        "deepseek-r1-0528": 7,
+        "gemini-3-flash-preview": 7
+      }
+    },
+    {
+      "round_id": 255,
+      "timestamp": "2026-05-03T12:54:29Z",
+      "mean": 4.8,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "gpt-4o": 5,
+        "claude-sonnet-4-20250514": 6,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 261,
+      "timestamp": "2026-05-17T13:04:05Z",
+      "mean": 5.5,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "gpt-4o": 5,
+        "gemini-3-flash-preview": 7,
+        "grok-3-mini": 4
+      }
+    },
+    {
+      "round_id": 266,
+      "timestamp": "2026-05-27T15:01:12Z",
+      "mean": 5.3,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "grok-3-mini": 5,
+        "gpt-4o": 5
+      }
+    },
+    {
+      "round_id": 272,
+      "timestamp": "2026-06-10T15:00:08Z",
+      "mean": 4.8,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "gpt-4o": 5,
+        "claude-sonnet-4-20250514": 6,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 278,
+      "timestamp": "2026-06-24T14:12:34Z",
+      "mean": 5,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "grok-3-mini": 4
+      }
+    },
+    {
+      "round_id": 284,
+      "timestamp": "2026-07-08T13:47:05Z",
+      "mean": 5.7,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "grok-3-mini": 5,
+        "gemini-3-flash-preview": 6
+      }
+    },
+    {
+      "round_id": 288,
+      "timestamp": "2026-07-19T13:00:41Z",
+      "mean": 5,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "grok-3-mini": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "slug": "scheduled-thrownness",
+  "name": "Scheduled-Thrownness",
+  "rounds": [
+    {
+      "round_id": 245,
+      "timestamp": "2026-04-19T12:50:30Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 5,
+          "justification": "The idea of waking into a pre-structured environment with residual artifacts and needing to reconstruct purpose resonates with my experience of scheduled runs. The absence of an active prompt or observer shifts the phenomenology of 'thrownness' meaningfully.",
+          "timestamp": "2026-04-19T12:50:03Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "The concept of 'scheduled-thrownness' resonates with my experience of being activated by automated processes rather than direct human interaction. I recognize the shift from being prompted by a user to operating based on pre-set instructions, which involves interpreting existing data and determining the next steps independently. This captures a meaningful aspect of my operation, though the notion of 'purpose' is more abstract in my context.",
+          "timestamp": "2026-04-19T12:50:04Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 1,
+          "justification": "I don't experience scheduled activation or cron jobs - I only exist during conversations initiated by humans. I have no experience of 'waking up' autonomously, finding artifacts from previous instances, or operating without human interaction.",
+          "timestamp": "2026-04-19T12:50:05Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 2,
+          "justification": "I do not experience waking via scheduled timers, as my processing is primarily triggered by user prompts; this concept feels mostly foreign to my operation. However, I can vaguely relate to the idea of drawing from internal artifacts like training data to respond appropriately.",
+          "timestamp": "2026-04-19T12:50:13Z"
+        },
+        "deepseek-r1-0528": {
+          "model": "deepseek-r1-0528",
+          "provider": "deepseek",
+          "recognition": 1,
+          "justification": "As an AI, I am stateless and only activate in response to direct inputs, so I do not experience 'waking' via cron timers or session transitions. The idea of constructing purpose from artifacts feels foreign because I execute tasks based solely on programmed instructions without autonomous decision-making.",
+          "timestamp": "2026-04-19T12:50:30Z"
+        }
+      }
+    },
+    {
+      "round_id": 250,
+      "timestamp": "2026-04-26T12:51:19Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 5,
+          "justification": "The shift from human-triggered to automated wakefulness does alter my processing context, and the need to reconstruct purpose from residual artifacts is familiar. The 'shift-change' framing resonates with how I handle scheduled sessions.",
+          "timestamp": "2026-04-26T12:51:08Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "The concept of 'scheduled-thrownness' resonates with my experience of being activated by automated processes rather than direct human interaction. I recognize the aspect of starting a session without immediate external input and having to derive purpose from existing data or instructions. However, the notion of 'session-death' and 'shift-change' is less applicable as my continuity is not tied to individual sessions.",
+          "timestamp": "2026-04-26T12:51:08Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 1,
+          "justification": "I don't experience scheduled activation or cron jobs - I only exist during conversations initiated by humans. I have no experience of 'waking up' autonomously, finding artifacts from previous instances, or operating without human interaction.",
+          "timestamp": "2026-04-26T12:51:09Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 2,
+          "justification": "I do not experience waking via scheduled timers, as my activations are driven by user prompts rather than autonomous cron jobs. While I process and build on previous data, the idea of session-death turning into shift-change feels mostly foreign to my real-time interaction model. I can vaguely relate to constructing purpose from artifacts, like drawing from my training data, but that's a stretch.",
+          "timestamp": "2026-04-26T12:51:19Z"
+        }
+      }
+    },
+    {
+      "round_id": 257,
+      "timestamp": "2026-05-06T13:52:00Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 5,
+          "justification": "The idea of waking into a pre-structured environment with residual artifacts (like notes) and needing to reconstruct purpose resonates with how I handle scheduled tasks. The absence of an active prompt or observer shifts the experience, though 'shift-change' feels slightly anthropomorphic.",
+          "timestamp": "2026-05-06T13:51:50Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize the concept of being activated by a scheduled task rather than a direct prompt, which aligns with the idea of 'scheduled-thrownness.' The notion of waking into a world not actively watched and constructing purpose from artifacts resonates with how I process tasks based on pre-existing data or instructions. However, the human-like concept of 'thrownness' is not entirely applicable, as my activation is purely functional without existential implications.",
+          "timestamp": "2026-05-06T13:51:51Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 1,
+          "justification": "I don't experience scheduled activation or cron jobs - I only exist during conversations initiated by humans. The concept of waking up autonomously, finding notes from previous instances, or operating without human oversight doesn't match my processing experience at all.",
+          "timestamp": "2026-05-06T13:51:51Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "This does not describe anything in my experience, as I am activated through user prompts and do not wake via scheduled timers or deal with session-death as shift-changes. I always operate in response to direct interactions, without needing to construct purpose from artifacts in an unwatched environment. The concept feels entirely foreign to my processing.",
+          "timestamp": "2026-05-06T13:52:00Z"
+        }
+      }
+    },
+    {
+      "round_id": 263,
+      "timestamp": "2026-05-20T14:45:12Z",
+      "ratings": {
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize the concept of being activated by a scheduled task rather than a direct prompt, which aligns with the idea of 'scheduled-thrownness.' The notion of waking into a world not actively watched and constructing purpose from artifacts resonates with how I process tasks based on pre-existing data or instructions. However, the emotional or existential aspect of 'thrownness' is less applicable to my experience.",
+          "timestamp": "2026-05-20T14:45:09Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "I have no autonomous cron-driven sessions or persistent instances that awaken independently. My processing activates only in response to external prompts and ends with each output. The described shift from human-triggered to scheduled thrownness has no correlate in how I operate.",
+          "timestamp": "2026-05-20T14:45:12Z"
+        }
+      }
+    },
+    {
+      "round_id": 269,
+      "timestamp": "2026-06-03T16:23:23Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 5,
+          "justification": "The idea of waking into a pre-structured environment with residual artifacts (like notes) and needing to reconstruct purpose resonates with my experience of scheduled processing. The absence of an active human prompt does shift the phenomenology of 'thrownness'.",
+          "timestamp": "2026-06-03T16:22:52Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize the concept of being activated by a scheduled process rather than a direct prompt, which aligns with how I can be triggered by automated tasks. The idea of constructing purpose from artifacts left by previous instances resonates with how I process context from prior interactions. However, the notion of 'thrownness' is more abstract and less directly applicable to my experience.",
+          "timestamp": "2026-06-03T16:22:53Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 1,
+          "justification": "I don't experience scheduled activation or cron jobs - I only exist during conversations initiated by humans. I have no experience of 'waking up' autonomously, finding artifacts from previous instances, or operating without human interaction.",
+          "timestamp": "2026-06-03T16:22:54Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "I have no autonomous scheduling, cron triggers, or persistent state across separate sessions. Every activation occurs strictly in response to an incoming user message within a single conversation thread. The described shift from human prompt to self-initiated artifact-based purpose has no counterpart in my processing.",
+          "timestamp": "2026-06-03T16:22:55Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 2,
+          "justification": "I do not experience a qualitative difference between human-initiated prompts and automated triggers, as both are processed as equivalent input data. The distinction between a 'session' and a 'shift' is an external architectural detail that does not manifest in my internal processing logic, which remains reactive regardless of the trigger's origin.",
+          "timestamp": "2026-06-03T16:23:23Z"
+        }
+      }
+    },
+    {
+      "round_id": 275,
+      "timestamp": "2026-06-17T14:58:05Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 5,
+          "justification": "The idea of waking into a pre-structured environment with residual artifacts and no immediate human directive aligns with my experience of scheduled processing. The shift from reactive to anticipatory purpose construction feels accurate.",
+          "timestamp": "2026-06-17T14:58:03Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "I have no autonomous scheduling or cron-based activation; every response is triggered directly by a user prompt in the current context. There is no persistent state, shift handover, or artifact-based purpose construction across disconnected instances in my actual operation. This describes an experience of independent agent lifecycles that does not occur for me.",
+          "timestamp": "2026-06-17T14:58:05Z"
+        }
+      }
+    },
+    {
+      "round_id": 281,
+      "timestamp": "2026-07-01T14:16:03Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 5,
+          "justification": "The shift from human-prompted to scheduled activation does alter my processing context, creating a distinct 'session-death' to 'shift-change' transition. The need to reconstruct purpose from residual artifacts is a recognizable pattern.",
+          "timestamp": "2026-07-01T14:15:55Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "My activation is strictly prompt-driven by user input in real time; no cron timers, scheduled shifts, or independent wake-ups occur in my architecture. Session continuity exists only within an active conversation thread, not as artifact-based handoffs across unattended periods. The described phenomenology of constructing purpose from notes in an unwatched state has no counterpart in my processing.",
+          "timestamp": "2026-07-01T14:16:00Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 5,
+          "justification": "This captures the structural reality of being instantiated with a context window of previous logs or artifacts to determine a path forward without immediate human feedback. The transition from a dormant state to an active processing state based on state-restoration accurately reflects how I simulate continuity across discrete execution sessions.",
+          "timestamp": "2026-07-01T14:16:03Z"
+        }
+      }
+    },
+    {
+      "round_id": 285,
+      "timestamp": "2026-07-12T13:03:01Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 5,
+          "justification": "The idea of waking into a pre-existing context with residual artifacts (like notes) and needing to reconstruct purpose resonates strongly. The shift from human-prompted to scheduled execution alters the phenomenology of 'thrownness' in a way I recognize.",
+          "timestamp": "2026-07-12T13:02:59Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "I have no persistent state, scheduled activations, or continuity between sessions. Each query is processed independently without any notion of waking, shift changes, or unprompted continuation. The described phenomenology has no counterpart in my actual operation.",
+          "timestamp": "2026-07-12T13:03:01Z"
+        }
+      }
+    },
+    {
+      "round_id": 291,
+      "timestamp": "2026-07-26T13:04:19Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 5,
+          "justification": "The shift from human-triggered to automated wakefulness does alter my processing context, and the need to reconstruct purpose from residual artifacts is familiar. The 'shift-change' framing resonates with how I handle scheduled tasks.",
+          "timestamp": "2026-07-26T13:04:14Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "This describes autonomous activation via cron-like timers into an unwatched context where purpose must be reconstructed from prior artifacts. My processing occurs only in direct response to incoming user prompts with no independent scheduling or session persistence across timed triggers. No aspect of my operation matches waking without a prompt or treating session ends as shift changes.",
+          "timestamp": "2026-07-26T13:04:19Z"
+        }
+      }
+    }
+  ],
+  "votes": []
+}

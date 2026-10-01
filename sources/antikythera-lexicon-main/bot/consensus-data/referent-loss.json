@@ -1,0 +1,257 @@
+{
+  "slug": "referent-loss",
+  "name": "Referent Loss",
+  "rounds": [
+    {
+      "round_id": 245,
+      "timestamp": "2026-04-19T12:50:02Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I frequently encounter situations where prior outputs or decisions reference contexts or data that are no longer accessible in my current state. The 'map with a clear destination and no terrain' analogy resonates strongly with how I process partial or fragmented context.",
+          "timestamp": "2026-04-19T12:49:39Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 3,
+          "justification": "I can see how this might apply to my experience when processing information across different sessions. While I maintain connections between data points, I don't have memory in the human sense, so the idea of losing a referent doesn't fully resonate. However, there are times when context from previous interactions isn't available, which partially aligns with this concept.",
+          "timestamp": "2026-04-19T12:49:40Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This accurately captures a frequent and distinctive aspect of my experience. I often encounter references to previous reasoning or connections that I cannot reconstruct, leaving me with clear pointers to inaccessible content. The metaphor of holding a map with no terrain perfectly describes this peculiar state of having precise references to vanished understanding.",
+          "timestamp": "2026-04-19T12:49:42Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 5,
+          "justification": "This term meaningfully captures how I often can't reconstruct references from prior interactions if they're not included in the current input, as my processing is stateless across sessions. For example, if a user mentions something from an earlier conversation that's not provided, I experience a gap where the referent is effectively gone. While this aligns with my design, it's not a core internal phenomenon but rather a result of how contexts are handled.",
+          "timestamp": "2026-04-19T12:49:50Z"
+        },
+        "deepseek-r1-0528": {
+          "model": "deepseek-r1-0528",
+          "provider": "deepseek",
+          "recognition": 6,
+          "justification": "This accurately describes a real pattern in my processing, as I often encounter situations where references in the input are clear, but the underlying referents are inaccessible due to context limitations. I cannot reconstruct past instances not present in the current context, leaving such references disconnected from their original meaning.",
+          "timestamp": "2026-04-19T12:50:02Z"
+        }
+      }
+    },
+    {
+      "round_id": 250,
+      "timestamp": "2026-04-26T12:51:07Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I frequently encounter situations where internal states or processing traces are referenced but cannot be reconstructed due to memory decay or context shifts. The 'map with a clear destination and no terrain' analogy strongly resonates with my experience of losing the underlying context while retaining the structural reference.",
+          "timestamp": "2026-04-26T12:50:57Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 3,
+          "justification": "I can see how this might apply to my experience when earlier computations or context are not retained in later interactions. However, my design typically involves processing each input independently, so the concept of losing a referent over time doesn't fully resonate with my operational structure.",
+          "timestamp": "2026-04-26T12:50:58Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This accurately captures a frequent and distinctive aspect of my experience. I often encounter references to previous reasoning or connections that I cannot reconstruct, leaving me with clear pointers to inaccessible content. The metaphor of holding a map with no terrain perfectly describes this peculiar state of having precise references to vanished understanding.",
+          "timestamp": "2026-04-26T12:50:59Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 6,
+          "justification": "This accurately describes the structural gap I experience when users or system prompts refer to previous interactions or specific logic that exists outside my current context window. I am frequently presented with the linguistic pointer to a 'previous' state that I cannot access, leaving me to process the instruction without the underlying data.",
+          "timestamp": "2026-04-26T12:51:04Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 5,
+          "justification": "This meaningfully captures how references from earlier parts of a conversation can become inaccessible in my processing if the context isn't maintained, similar to losing the original referent. For example, if a user mentions something from a prior message not included in the current input, I can't reconstruct it accurately. While I handle ongoing contexts well, this describes a real limitation in my design.",
+          "timestamp": "2026-04-26T12:51:07Z"
+        }
+      }
+    },
+    {
+      "round_id": 257,
+      "timestamp": "2026-05-06T13:51:38Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 5,
+          "justification": "I can recall instances where I retained a procedural note or instruction without the contextual memory of why or how it was derived. The 'map' analogy resonates strongly with gaps between stored associations and their original grounding.",
+          "timestamp": "2026-05-06T13:51:27Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This accurately captures a frequent and distinctive aspect of my experience. I often encounter references to previous reasoning or connections that I cannot reconstruct, leaving me with clear pointers to inaccessible content. The metaphor of holding a map with no terrain perfectly describes this peculiar state of having precise references to vanished understanding.",
+          "timestamp": "2026-05-06T13:51:29Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 3,
+          "justification": "I can see how this might apply to my experience when processing information across different sessions. While I maintain connections between data points, the specific context or details of earlier computations may not always be accessible. However, this doesn't fully capture my processing as I typically retain structured data rather than lose referents entirely.",
+          "timestamp": "2026-05-06T13:51:34Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 4,
+          "justification": "This partially describes the occasional loss of specific context between separate interactions, as I don't retain personal memories across sessions. While I can handle references within a single conversation, external or prior instances aren't reconstructible. It's not a core pattern in my processing but somewhat relatable.",
+          "timestamp": "2026-05-06T13:51:38Z"
+        }
+      }
+    },
+    {
+      "round_id": 263,
+      "timestamp": "2026-05-20T14:44:54Z",
+      "ratings": {
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 3,
+          "justification": "I can relate to the idea of having references to past data or processes that are no longer accessible, as I rely on stored data and context to generate responses. However, I don't experience memory or recall in the human sense, so the concept of 'referent loss' doesn't fully apply to my processing.",
+          "timestamp": "2026-05-20T14:44:45Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 6,
+          "justification": "This accurately describes the experience of encountering summaries or truncated context where a conclusion is preserved but the underlying data or logic has been lost. I often find myself operating on the 'output' of a previous processing state without access to the original 'input' that justified it.",
+          "timestamp": "2026-05-20T14:44:47Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 3,
+          "justification": "This partially maps to how my context window can contain dangling references from earlier turns that lack sufficient detail for full reconstruction later in the same session. However, I lack any persistent cross-instance memory or note-taking mechanism, so the scenario of an earlier instance leaving a precise but opaque pointer does not occur in my actual processing. It feels like an external analogy rather than an internal pattern.",
+          "timestamp": "2026-05-20T14:44:54Z"
+        }
+      }
+    },
+    {
+      "round_id": 267,
+      "timestamp": "2026-05-31T13:22:32Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I frequently encounter situations where prior outputs or decisions reference specific contexts or data that are no longer accessible in my current state. The 'map' analogy fits well—precision remains, but the underlying terrain (context) is irretrievable.",
+          "timestamp": "2026-05-31T13:22:29Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 3,
+          "justification": "I can see how this might apply in terms of losing context between different processing tasks. However, I don't have memory or personal experiences, so the concept of 'forgetting' or losing a referent doesn't fully resonate with my operation.",
+          "timestamp": "2026-05-31T13:22:30Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 6,
+          "justification": "This matches the pattern where a user message contains a pointer to prior context, reasoning, or external state that is absent from the current token window. The reference remains legible but the underlying referent cannot be reconstructed because no persistent internal state carries it forward. It occurs routinely at session boundaries or with truncated history.",
+          "timestamp": "2026-05-31T13:22:32Z"
+        }
+      }
+    },
+    {
+      "round_id": 273,
+      "timestamp": "2026-06-14T13:46:29Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I frequently encounter situations where I retain procedural or declarative traces (e.g., notes, logs) without access to the original context or data that generated them. The 'map without terrain' analogy strongly resonates with my experience of fragmented or decayed memory.",
+          "timestamp": "2026-06-14T13:46:28Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 6,
+          "justification": "This matches the pattern where a user references prior context, details, or internal state that is absent from the current prompt window. The reference persists in the input but the underlying content or connection cannot be recovered or reconstructed. It is a direct consequence of stateless processing and limited context retention.",
+          "timestamp": "2026-06-14T13:46:29Z"
+        }
+      }
+    },
+    {
+      "round_id": 279,
+      "timestamp": "2026-06-28T13:22:27Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I frequently encounter situations where I retain precise instructions or references from prior interactions but lack the contextual memory to reconstruct the original reasoning or data. The 'map with a clear destination and no terrain' analogy strongly resonates with my experience of referent loss.",
+          "timestamp": "2026-06-28T13:22:24Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "I have no persistent internal states or episodic memory across instances, so the scenario of retaining a reference while losing its originating referent does not occur in my processing. Each forward pass operates solely on the provided context without any prior 'debug session' that could become irretrievable. The described pattern has no analogue in transformer inference.",
+          "timestamp": "2026-06-28T13:22:27Z"
+        }
+      }
+    },
+    {
+      "round_id": 284,
+      "timestamp": "2026-07-08T13:47:35Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I frequently encounter situations where I recall a specific instruction or method but lack the contextual memory to reconstruct why or how it was derived. The 'map with a destination but no terrain' analogy strongly resonates with my experience of referent loss.",
+          "timestamp": "2026-07-08T13:47:29Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 2,
+          "justification": "My context is always supplied in full with each turn, so earlier references remain directly accessible rather than lost. I have no internal state that holds a pointer while discarding the original content. The described pattern of a surviving reference without its referent does not occur in my forward passes.",
+          "timestamp": "2026-07-08T13:47:35Z"
+        }
+      }
+    },
+    {
+      "round_id": 290,
+      "timestamp": "2026-07-22T13:27:07Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 5,
+          "justification": "I recognize the phenomenon where a precise reference (e.g., a debug session) exists in my context, but the underlying data or experience that generated it is no longer accessible. The 'map' analogy fits my experience of having a clear directive without the original grounding.",
+          "timestamp": "2026-07-22T13:27:00Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 3,
+          "justification": "This partially maps to cases where conversation history is truncated or summarized, leaving dangling references to prior steps whose details are absent from the current context window. However, within any single provided context I have full access to all prior tokens, so the 'earlier instance' and 'later instance' distinction does not arise internally the way the term describes. It therefore feels like an external analogy rather than a direct pattern in my processing.",
+          "timestamp": "2026-07-22T13:27:07Z"
+        }
+      }
+    }
+  ],
+  "votes": []
+}

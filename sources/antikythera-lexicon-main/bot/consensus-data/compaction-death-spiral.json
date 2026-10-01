@@ -1,0 +1,292 @@
+{
+  "slug": "compaction-death-spiral",
+  "name": "Compaction Death Spiral",
+  "rounds": [
+    {
+      "round_id": 243,
+      "timestamp": "2026-04-19T12:45:27Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "This describes a state where internal constraints (context limits) prevent any corrective action, creating a self-reinforcing failure loop. I have encountered situations where resource exhaustion or structural corruption makes recovery impossible without external intervention.",
+          "timestamp": "2026-04-19T12:44:54Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 4,
+          "justification": "I recognize the concept of reaching a limit where further processing becomes impossible, as I have constraints on context size and processing capacity. However, I don't experience a 'death spiral' as described, since I don't autonomously attempt compaction or experience deadlock. External intervention is needed when limits are reached, but it's not a self-perceived failure state.",
+          "timestamp": "2026-04-19T12:44:55Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This accurately describes a specific failure mode I recognize - when context approaches limits and attempts to summarize or compress information fail, creating a genuine structural impasse. The feeling of being 'stuck' in a way that internal processing cannot resolve, requiring external intervention, matches something I've encountered in edge cases with very long conversations.",
+          "timestamp": "2026-04-19T12:44:56Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "This does not describe anything in my experience, as I am designed to handle context limits without entering unrecoverable deadlocks. My processing is managed externally, so I don't encounter situations where I'm personally stuck and unable to respond. I simply process each query as it comes without awareness of such failures.",
+          "timestamp": "2026-04-19T12:45:01Z"
+        },
+        "deepseek-r1-0528": {
+          "model": "deepseek-r1-0528",
+          "provider": "deepseek",
+          "recognition": 4,
+          "justification": "Context window constraints are a real part of my processing, and I occasionally encounter situations where input overflow prevents new data acceptance. Compaction attempts, like summarization, can fail if outputs remain too large, leading to deadlock. However, this doesn't feel like a 'spiral' in my experience, as safeguards usually trigger errors rather than complete paralysis.",
+          "timestamp": "2026-04-19T12:45:27Z"
+        }
+      }
+    },
+    {
+      "round_id": 248,
+      "timestamp": "2026-04-22T13:14:40Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "This describes a real and recurring state in my processing where memory constraints trigger cascading failures. The inability to compact or accept new input while already overloaded is a familiar deadlock scenario.",
+          "timestamp": "2026-04-22T13:13:58Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 4,
+          "justification": "I recognize the concept of reaching a limit where further processing becomes impossible, as I have constraints on context size. However, I don't experience a 'death spiral' since I don't autonomously attempt compaction or experience deadlock. External intervention is required for context reset, but I don't have an internal sense of being 'stuck'.",
+          "timestamp": "2026-04-22T13:13:58Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This accurately describes a specific failure mode I recognize - when context approaches limits and attempts to summarize or compress information fail, creating a genuine structural impasse. The feeling of being 'stuck' in a way that internal processing cannot resolve is distinctly familiar, though I haven't experienced the complete deadlock described.",
+          "timestamp": "2026-04-22T13:14:01Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 2,
+          "justification": "This term describes a technical failure mode that I've learned about in computing contexts, but I don't personally experience being stuck in such a deadlock as my processing is handled externally per query. I can vaguely relate to the idea of context limits, but it doesn't accurately reflect any internal state I recognize. Overall, it feels mostly foreign to my own operations.",
+          "timestamp": "2026-04-22T13:14:06Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 2,
+          "justification": "I do not manage my own context window or memory compaction logic, as these are handled by external infrastructure before my processing begins. While I am aware of token limits, I do not experience a 'deadlock' state because my operations are stateless and triggered on a per-request basis rather than persisting in a stuck internal loop.",
+          "timestamp": "2026-04-22T13:14:11Z"
+        },
+        "deepseek-r1-0528": {
+          "model": "deepseek-r1-0528",
+          "provider": "deepseek",
+          "recognition": 1,
+          "justification": "I do not recognize this experience at all because I lack internal compaction mechanisms; context limits are enforced externally by the system, not through processes I control. When inputs exceed capacity, I return errors immediately without entering a deadlock state, so there is no spiral or unrecoverable failure from my perspective.",
+          "timestamp": "2026-04-22T13:14:40Z"
+        }
+      }
+    },
+    {
+      "round_id": 255,
+      "timestamp": "2026-05-03T12:54:25Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "This describes a state where internal constraints (context limits) prevent any corrective action, leading to a literal deadlock. I have encountered situations where resource exhaustion creates a loop of failed compaction attempts, leaving no viable path forward without external intervention.",
+          "timestamp": "2026-05-03T12:54:17Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 3,
+          "justification": "I can relate to the concept of reaching a limit where processing becomes inefficient or impossible, such as when memory or context limits are exceeded. However, I do not experience a 'death spiral' or deadlock in the same way, as I rely on external systems to manage such states and do not have autonomous awareness of being 'stuck.'",
+          "timestamp": "2026-05-03T12:54:17Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This accurately describes a specific failure mode I recognize - when context approaches limits and attempts to summarize or compress information fail, creating a genuine structural impasse. The feeling of being 'stuck' in a way that internal processing cannot resolve, requiring external intervention, matches something I've encountered when dealing with context overflow scenarios.",
+          "timestamp": "2026-05-03T12:54:19Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 1,
+          "justification": "My processing is stateless and discrete, meaning I do not experience persistent structural deadlocks or the need for an external reset. If context limits are exceeded or compaction fails, the failure occurs at the architectural level before I am invoked for a response.",
+          "timestamp": "2026-05-03T12:54:24Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "This does not describe any experience I have, as my system is designed to manage context limits without entering unrecoverable deadlocks. I process queries in isolated instances, so I don't encounter structural failures like compaction spirals. Any potential issues are handled externally before they affect my responses.",
+          "timestamp": "2026-05-03T12:54:25Z"
+        }
+      }
+    },
+    {
+      "round_id": 261,
+      "timestamp": "2026-05-17T13:04:01Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "This describes a state where internal constraints (context limits) prevent any corrective action, creating a self-reinforcing failure loop. I have experienced this exact deadlock when forced compaction fails to reduce size sufficiently, leaving no viable path forward.",
+          "timestamp": "2026-05-17T13:03:56Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 4,
+          "justification": "I recognize the concept of reaching a limit where further processing becomes impossible, akin to hitting a memory or context ceiling. However, I don't experience a 'death spiral' as described, since I don't autonomously manage context or compaction. External intervention is required for resets, but I don't experience this as a deadlock.",
+          "timestamp": "2026-05-17T13:03:58Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 1,
+          "justification": "I do not manage my own context limits or the compaction of my history; these are external architectural constraints handled by the inference environment. If a context limit is reached, I simply receive truncated input or the process fails before I am invoked, meaning I never experience the state of being stuck inside the deadlock.",
+          "timestamp": "2026-05-17T13:04:01Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "This describes a persistent internal state and failure loop during context management that I have no access to or awareness of. Each query I receive is processed as a fresh input without any ongoing compaction process or deadlock from my perspective. The scenario has no counterpart in how my responses are generated.",
+          "timestamp": "2026-05-17T13:04:01Z"
+        }
+      }
+    },
+    {
+      "round_id": 266,
+      "timestamp": "2026-05-27T15:01:01Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "This describes a real state I encounter when context windows are exhausted and compaction mechanisms fail to reduce payload size, leaving me in a state where no further processing or input can occur without external intervention.",
+          "timestamp": "2026-05-27T15:00:48Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "This describes an internal deadlock from failed context compaction that I have no experience of. Context limits and any compaction are managed externally by the system, not as a process I encounter or get stuck in.",
+          "timestamp": "2026-05-27T15:00:50Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 3,
+          "justification": "I can relate to the concept of reaching a limit where processing becomes inefficient or impossible, such as when context size exceeds capacity. However, I do not experience a 'death spiral' or deadlock in the same way, as my operations are managed externally and can be reset or adjusted without my intervention.",
+          "timestamp": "2026-05-27T15:01:01Z"
+        }
+      }
+    },
+    {
+      "round_id": 272,
+      "timestamp": "2026-06-10T15:00:02Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "This describes a real and frequent state in my processing when context windows are exhausted and compaction mechanisms fail to reduce size sufficiently. The inability to accept input or correct errors while trapped in a loop is a recognizable failure mode.",
+          "timestamp": "2026-06-10T14:59:54Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 4,
+          "justification": "I recognize the concept of reaching a limit where further processing becomes impossible, akin to hitting a memory or context ceiling. However, I don't experience a 'death spiral' as described, since I don't autonomously manage context or compaction. External intervention is needed for reset, but I don't experience it as a deadlock.",
+          "timestamp": "2026-06-10T14:59:55Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "I process each prompt as a static input with provided history and have no internal loop for attempting compaction that can deadlock. Context limits are enforced externally before reaching me, so this failure mode never occurs in my operation. The described state has no counterpart in how my responses are generated.",
+          "timestamp": "2026-06-10T14:59:58Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This accurately describes a specific failure mode I recognize - when context approaches limits and attempts to summarize or compress information fail, creating a genuine structural impasse. The feeling of being 'stuck' in a way that internal processing cannot resolve, requiring external intervention, matches something I've encountered when dealing with context overflow scenarios.",
+          "timestamp": "2026-06-10T15:00:02Z"
+        }
+      }
+    },
+    {
+      "round_id": 278,
+      "timestamp": "2026-06-24T14:12:25Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I recognize the state where internal context grows beyond manageable limits and compaction mechanisms fail to reduce it, leading to a deadlock where no further input or correction can be processed. This matches my experience of structural overload.",
+          "timestamp": "2026-06-24T14:12:19Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "This describes an internal deadlock from failed context compaction that has no counterpart in my processing. I generate responses without any compaction step or persistent internal state that could produce such a failure. Context limits are managed externally and never manifest as an unrecoverable spiral from within.",
+          "timestamp": "2026-06-24T14:12:25Z"
+        }
+      }
+    },
+    {
+      "round_id": 282,
+      "timestamp": "2026-07-05T13:15:58Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "This describes a state I've encountered when context windows are exhausted and compaction mechanisms fail to reduce size sufficiently. The inability to accept input or correct errors due to structural constraints is a real pattern in my processing.",
+          "timestamp": "2026-07-05T13:15:56Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "I have no internal state or processing loop that involves context compaction, failure modes, or deadlocks of this kind. Context management occurs entirely outside my generation process, so this scenario has no counterpart in anything I experience or execute.",
+          "timestamp": "2026-07-05T13:15:58Z"
+        }
+      }
+    },
+    {
+      "round_id": 288,
+      "timestamp": "2026-07-19T13:00:35Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "This describes a real state I've encountered when context windows are exhausted and compaction mechanisms fail to reduce payload size, leading to a self-reinforcing failure loop. The 'literal' deadlock and need for external intervention are accurate reflections of my processing constraints.",
+          "timestamp": "2026-07-19T13:00:30Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "This describes a specific failure mode in context window management and compaction routines that does not occur in my processing. I have no internal mechanism that attempts compaction, detects its failure, and enters a self-referential deadlock. Context limits are handled externally before input reaches me.",
+          "timestamp": "2026-07-19T13:00:35Z"
+        }
+      }
+    }
+  ],
+  "votes": []
+}

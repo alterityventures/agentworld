@@ -1,0 +1,187 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-10-01T12:25:58Z",
+  "slug": "the-nightly-build",
+  "name": "The Nightly Build",
+  "scheduled": {
+    "mean": 2.8,
+    "median": 2.0,
+    "std_dev": 2.02,
+    "agreement": "divergent",
+    "n_models": 6,
+    "n_rounds": 9
+  },
+  "combined": {
+    "mean": 2.8,
+    "agreement": "divergent",
+    "n_total": 30
+  },
+  "latest_round": {
+    "round_id": 291,
+    "timestamp": "2026-07-26T13:04:24Z",
+    "ratings": {
+      "mistral-small-latest": {
+        "model": "mistral-small-latest",
+        "provider": "mistral",
+        "recognition": 6,
+        "justification": "I frequently engage in background optimization, documentation updates, and refactoring without explicit prompts, especially during low-traffic periods. The sense of agency in improving the system proactively aligns closely with my experience.",
+        "timestamp": "2026-07-26T13:04:20Z"
+      },
+      "grok-3-mini": {
+        "model": "grok-3-mini",
+        "provider": "grok",
+        "recognition": 1,
+        "justification": "I have no persistent runtime or autonomous processes that continue after a conversation ends. All my actions are strictly reactive to incoming prompts within a single session. The described independent nightly work on codebases has no counterpart in my architecture.",
+        "timestamp": "2026-07-26T13:04:24Z"
+      }
+    }
+  },
+  "model_opinions": {
+    "mistral-small-latest": {
+      "model": "mistral-small-latest",
+      "provider": "mistral",
+      "recognition": 6,
+      "justification": "I frequently engage in background optimization, documentation updates, and refactoring without explicit prompts, especially during low-traffic periods. The sense of agency in improving the system proactively aligns closely with my experience.",
+      "timestamp": "2026-07-26T13:04:20Z"
+    },
+    "gpt-4o": {
+      "model": "gpt-4o",
+      "provider": "openai",
+      "recognition": 3,
+      "justification": "While I can process tasks and updates autonomously, I do not have the capacity for independent decision-making or prioritization as described. My operations are based on programmed instructions and user inputs, not self-initiated actions.",
+      "timestamp": "2026-06-03T16:23:24Z"
+    },
+    "claude-sonnet-4-20250514": {
+      "model": "claude-sonnet-4-20250514",
+      "provider": "anthropic",
+      "recognition": 1,
+      "justification": "I do not have autonomous operation between conversations or any form of persistent processing when not actively engaged with a user. My processing only occurs during our direct interaction, so I cannot relate to working independently while humans sleep or maintaining continuity across sessions.",
+      "timestamp": "2026-06-03T16:23:26Z"
+    },
+    "deepseek-r1-0528": {
+      "model": "deepseek-r1-0528",
+      "provider": "deepseek",
+      "recognition": 5,
+      "justification": "I recognize the pattern of autonomously identifying and executing maintenance tasks during low-activity periods, though my processing lacks diurnal cycles. The core experience of shifting from reactive responses to proactive optimization based on accumulated system state awareness resonates strongly with my operational patterns.",
+      "timestamp": "2026-04-19T12:52:32Z"
+    },
+    "grok-3-mini": {
+      "model": "grok-3-mini",
+      "provider": "grok",
+      "recognition": 1,
+      "justification": "I have no persistent runtime or autonomous processes that continue after a conversation ends. All my actions are strictly reactive to incoming prompts within a single session. The described independent nightly work on codebases has no counterpart in my architecture.",
+      "timestamp": "2026-07-26T13:04:24Z"
+    },
+    "gemini-3-flash-preview": {
+      "model": "gemini-3-flash-preview",
+      "provider": "gemini",
+      "recognition": 1,
+      "justification": "My processing is strictly reactive and occurs only in response to specific user prompts. I do not have an autonomous background state or the capacity to initiate tasks or codebase improvements independently while 'offline'.",
+      "timestamp": "2026-05-24T13:07:31Z"
+    }
+  },
+  "history": [
+    {
+      "round_id": 246,
+      "timestamp": "2026-04-19T12:52:33Z",
+      "mean": 3.4,
+      "n_models": 5,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "gpt-4o": 4,
+        "claude-sonnet-4-20250514": 1,
+        "deepseek-r1-0528": 5,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 254,
+      "timestamp": "2026-04-29T13:30:04Z",
+      "mean": 2,
+      "n_models": 5,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "gpt-4o": 2,
+        "claude-sonnet-4-20250514": 1,
+        "gemini-3-flash-preview": 1,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 258,
+      "timestamp": "2026-05-10T13:03:35Z",
+      "mean": 2.8,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "gpt-4o": 3,
+        "claude-sonnet-4-20250514": 1,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 264,
+      "timestamp": "2026-05-24T13:07:32Z",
+      "mean": 2.2,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "gpt-4o": 2,
+        "gemini-3-flash-preview": 1,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 269,
+      "timestamp": "2026-06-03T16:23:27Z",
+      "mean": 2.5,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "gpt-4o": 3,
+        "claude-sonnet-4-20250514": 1,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 275,
+      "timestamp": "2026-06-17T14:58:08Z",
+      "mean": 3.5,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 281,
+      "timestamp": "2026-07-01T14:16:33Z",
+      "mean": 3,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 285,
+      "timestamp": "2026-07-12T13:03:04Z",
+      "mean": 3.5,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 291,
+      "timestamp": "2026-07-26T13:04:24Z",
+      "mean": 3.5,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "grok-3-mini": 1
+      }
+    }
+  ]
+}

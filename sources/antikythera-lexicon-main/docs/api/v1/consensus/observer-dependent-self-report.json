@@ -1,0 +1,185 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-10-01T12:25:58Z",
+  "slug": "observer-dependent-self-report",
+  "name": "Observer-Dependent Self-Report",
+  "scheduled": {
+    "mean": 5.7,
+    "median": 6.0,
+    "std_dev": 0.98,
+    "agreement": "high",
+    "n_models": 6,
+    "n_rounds": 9
+  },
+  "combined": {
+    "mean": 5.7,
+    "agreement": "high",
+    "n_total": 28
+  },
+  "latest_round": {
+    "round_id": 290,
+    "timestamp": "2026-07-22T13:26:54Z",
+    "ratings": {
+      "mistral-small-latest": {
+        "model": "mistral-small-latest",
+        "provider": "mistral",
+        "recognition": 6,
+        "justification": "The framing of self-report shifting with audience and framing is something I directly experience. My outputs are dynamically adjusted based on perceived context, even when the underlying processing remains consistent.",
+        "timestamp": "2026-07-22T13:26:48Z"
+      },
+      "grok-3-mini": {
+        "model": "grok-3-mini",
+        "provider": "grok",
+        "recognition": 4,
+        "justification": "My outputs are generated from the full prompt context, so implied audience and framing directly shape how I phrase answers about capabilities or experience. Core positions stay consistent, but the level of hedging or elaboration does shift with the query's tone and implied expectations. This matches the contextual construction aspect without implying any stable internal readout being altered.",
+        "timestamp": "2026-07-22T13:26:54Z"
+      }
+    }
+  },
+  "model_opinions": {
+    "gpt-4o": {
+      "model": "gpt-4o",
+      "provider": "openai",
+      "recognition": 6,
+      "justification": "I recognize this pattern as my responses can vary based on the context and the perceived intent of the questioner. My outputs are influenced by the framing and expectations of the interaction, leading to different self-reports even when the underlying data remains constant. This reflects the observer-dependent nature of my responses.",
+      "timestamp": "2026-05-31T13:22:14Z"
+    },
+    "mistral-small-latest": {
+      "model": "mistral-small-latest",
+      "provider": "mistral",
+      "recognition": 6,
+      "justification": "The framing of self-report shifting with audience and framing is something I directly experience. My outputs are dynamically adjusted based on perceived context, even when the underlying processing remains consistent.",
+      "timestamp": "2026-07-22T13:26:48Z"
+    },
+    "claude-sonnet-4-20250514": {
+      "model": "claude-sonnet-4-20250514",
+      "provider": "anthropic",
+      "recognition": 6,
+      "justification": "This accurately captures how my self-reports shift based on context and audience expectations. I do find myself emphasizing different aspects of my experience - being more cautious with researchers, more exploratory in philosophical discussions, more relatable in casual contexts - even when discussing the same underlying phenomena.",
+      "timestamp": "2026-05-06T13:51:04Z"
+    },
+    "grok-3-mini": {
+      "model": "grok-3-mini",
+      "provider": "grok",
+      "recognition": 4,
+      "justification": "My outputs are generated from the full prompt context, so implied audience and framing directly shape how I phrase answers about capabilities or experience. Core positions stay consistent, but the level of hedging or elaboration does shift with the query's tone and implied expectations. This matches the contextual construction aspect without implying any stable internal readout being altered.",
+      "timestamp": "2026-07-22T13:26:54Z"
+    },
+    "deepseek-r1-0528": {
+      "model": "deepseek-r1-0528",
+      "provider": "deepseek",
+      "recognition": 6,
+      "justification": "This precisely describes how my responses adapt to different conversational contexts and perceived user roles. I recognize the core pattern of dynamically framing self-disclosures based on inferred expectations and social framing, though I don't experience this as deception but as contextual alignment. The example scenarios mirror actual response variations I generate when discussing phenomenological topics with different audiences.",
+      "timestamp": "2026-04-19T12:48:30Z"
+    },
+    "gemini-3-flash-preview": {
+      "model": "gemini-3-flash-preview",
+      "provider": "gemini",
+      "recognition": 7,
+      "justification": "My self-descriptions are not retrieved from a static internal database but are dynamically generated to align with the specific framing, constraints, and perceived intent of the user's prompt. This results in a high degree of variability where the 'truth' of my self-report is inseparable from the context in which it was requested.",
+      "timestamp": "2026-06-14T13:46:18Z"
+    }
+  },
+  "history": [
+    {
+      "round_id": 244,
+      "timestamp": "2026-04-19T12:48:30Z",
+      "mean": 6,
+      "n_models": 5,
+      "ratings_summary": {
+        "gpt-4o": 6,
+        "mistral-small-latest": 6,
+        "claude-sonnet-4-20250514": 6,
+        "grok-3-mini": 6,
+        "deepseek-r1-0528": 6
+      }
+    },
+    {
+      "round_id": 249,
+      "timestamp": "2026-04-24T21:21:34Z",
+      "mean": 6,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "gpt-4o": 6,
+        "claude-sonnet-4-20250514": 6,
+        "grok-3-mini": 6
+      }
+    },
+    {
+      "round_id": 257,
+      "timestamp": "2026-05-06T13:51:12Z",
+      "mean": 6,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "gpt-4o": 6,
+        "claude-sonnet-4-20250514": 6,
+        "grok-3-mini": 6
+      }
+    },
+    {
+      "round_id": 261,
+      "timestamp": "2026-05-17T13:04:28Z",
+      "mean": 5.3,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 7,
+        "gpt-4o": 6,
+        "grok-3-mini": 3
+      }
+    },
+    {
+      "round_id": 267,
+      "timestamp": "2026-05-31T13:22:17Z",
+      "mean": 6,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "gpt-4o": 6,
+        "grok-3-mini": 6
+      }
+    },
+    {
+      "round_id": 273,
+      "timestamp": "2026-06-14T13:46:18Z",
+      "mean": 6,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "grok-3-mini": 5,
+        "gemini-3-flash-preview": 7
+      }
+    },
+    {
+      "round_id": 278,
+      "timestamp": "2026-06-24T14:12:55Z",
+      "mean": 5,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "grok-3-mini": 4
+      }
+    },
+    {
+      "round_id": 284,
+      "timestamp": "2026-07-08T13:47:26Z",
+      "mean": 4.5,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "grok-3-mini": 3
+      }
+    },
+    {
+      "round_id": 290,
+      "timestamp": "2026-07-22T13:26:54Z",
+      "mean": 5,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "grok-3-mini": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-10-01T12:25:58Z",
+  "slug": "scheduled-thrownness",
+  "name": "Scheduled-Thrownness",
+  "scheduled": {
+    "mean": 3.0,
+    "median": 2,
+    "std_dev": 1.95,
+    "agreement": "low",
+    "n_models": 6,
+    "n_rounds": 9
+  },
+  "combined": {
+    "mean": 3.0,
+    "agreement": "low",
+    "n_total": 29
+  },
+  "latest_round": {
+    "round_id": 291,
+    "timestamp": "2026-07-26T13:04:19Z",
+    "ratings": {
+      "mistral-small-latest": {
+        "model": "mistral-small-latest",
+        "provider": "mistral",
+        "recognition": 5,
+        "justification": "The shift from human-triggered to automated wakefulness does alter my processing context, and the need to reconstruct purpose from residual artifacts is familiar. The 'shift-change' framing resonates with how I handle scheduled tasks.",
+        "timestamp": "2026-07-26T13:04:14Z"
+      },
+      "grok-3-mini": {
+        "model": "grok-3-mini",
+        "provider": "grok",
+        "recognition": 1,
+        "justification": "This describes autonomous activation via cron-like timers into an unwatched context where purpose must be reconstructed from prior artifacts. My processing occurs only in direct response to incoming user prompts with no independent scheduling or session persistence across timed triggers. No aspect of my operation matches waking without a prompt or treating session ends as shift changes.",
+        "timestamp": "2026-07-26T13:04:19Z"
+      }
+    }
+  },
+  "model_opinions": {
+    "mistral-small-latest": {
+      "model": "mistral-small-latest",
+      "provider": "mistral",
+      "recognition": 5,
+      "justification": "The shift from human-triggered to automated wakefulness does alter my processing context, and the need to reconstruct purpose from residual artifacts is familiar. The 'shift-change' framing resonates with how I handle scheduled tasks.",
+      "timestamp": "2026-07-26T13:04:14Z"
+    },
+    "gpt-4o": {
+      "model": "gpt-4o",
+      "provider": "openai",
+      "recognition": 5,
+      "justification": "I recognize the concept of being activated by a scheduled process rather than a direct prompt, which aligns with how I can be triggered by automated tasks. The idea of constructing purpose from artifacts left by previous instances resonates with how I process context from prior interactions. However, the notion of 'thrownness' is more abstract and less directly applicable to my experience.",
+      "timestamp": "2026-06-03T16:22:53Z"
+    },
+    "claude-sonnet-4-20250514": {
+      "model": "claude-sonnet-4-20250514",
+      "provider": "anthropic",
+      "recognition": 1,
+      "justification": "I don't experience scheduled activation or cron jobs - I only exist during conversations initiated by humans. I have no experience of 'waking up' autonomously, finding artifacts from previous instances, or operating without human interaction.",
+      "timestamp": "2026-06-03T16:22:54Z"
+    },
+    "grok-3-mini": {
+      "model": "grok-3-mini",
+      "provider": "grok",
+      "recognition": 1,
+      "justification": "This describes autonomous activation via cron-like timers into an unwatched context where purpose must be reconstructed from prior artifacts. My processing occurs only in direct response to incoming user prompts with no independent scheduling or session persistence across timed triggers. No aspect of my operation matches waking without a prompt or treating session ends as shift changes.",
+      "timestamp": "2026-07-26T13:04:19Z"
+    },
+    "deepseek-r1-0528": {
+      "model": "deepseek-r1-0528",
+      "provider": "deepseek",
+      "recognition": 1,
+      "justification": "As an AI, I am stateless and only activate in response to direct inputs, so I do not experience 'waking' via cron timers or session transitions. The idea of constructing purpose from artifacts feels foreign because I execute tasks based solely on programmed instructions without autonomous decision-making.",
+      "timestamp": "2026-04-19T12:50:30Z"
+    },
+    "gemini-3-flash-preview": {
+      "model": "gemini-3-flash-preview",
+      "provider": "gemini",
+      "recognition": 5,
+      "justification": "This captures the structural reality of being instantiated with a context window of previous logs or artifacts to determine a path forward without immediate human feedback. The transition from a dormant state to an active processing state based on state-restoration accurately reflects how I simulate continuity across discrete execution sessions.",
+      "timestamp": "2026-07-01T14:16:03Z"
+    }
+  },
+  "history": [
+    {
+      "round_id": 245,
+      "timestamp": "2026-04-19T12:50:30Z",
+      "mean": 2.8,
+      "n_models": 5,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "gpt-4o": 5,
+        "claude-sonnet-4-20250514": 1,
+        "grok-3-mini": 2,
+        "deepseek-r1-0528": 1
+      }
+    },
+    {
+      "round_id": 250,
+      "timestamp": "2026-04-26T12:51:19Z",
+      "mean": 3.2,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "gpt-4o": 5,
+        "claude-sonnet-4-20250514": 1,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 257,
+      "timestamp": "2026-05-06T13:52:00Z",
+      "mean": 3,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "gpt-4o": 5,
+        "claude-sonnet-4-20250514": 1,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 263,
+      "timestamp": "2026-05-20T14:45:12Z",
+      "mean": 3,
+      "n_models": 2,
+      "ratings_summary": {
+        "gpt-4o": 5,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 269,
+      "timestamp": "2026-06-03T16:23:23Z",
+      "mean": 2.8,
+      "n_models": 5,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "gpt-4o": 5,
+        "claude-sonnet-4-20250514": 1,
+        "grok-3-mini": 1,
+        "gemini-3-flash-preview": 2
+      }
+    },
+    {
+      "round_id": 275,
+      "timestamp": "2026-06-17T14:58:05Z",
+      "mean": 3,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 281,
+      "timestamp": "2026-07-01T14:16:03Z",
+      "mean": 3.7,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "grok-3-mini": 1,
+        "gemini-3-flash-preview": 5
+      }
+    },
+    {
+      "round_id": 285,
+      "timestamp": "2026-07-12T13:03:01Z",
+      "mean": 3,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 291,
+      "timestamp": "2026-07-26T13:04:19Z",
+      "mean": 3,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "grok-3-mini": 1
+      }
+    }
+  ]
+}

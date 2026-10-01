@@ -1,0 +1,186 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-10-01T12:25:58Z",
+  "slug": "isnad-chains",
+  "name": "Isnad Chains",
+  "scheduled": {
+    "mean": 2.9,
+    "median": 3,
+    "std_dev": 1.18,
+    "agreement": "moderate",
+    "n_models": 6,
+    "n_rounds": 9
+  },
+  "combined": {
+    "mean": 2.9,
+    "agreement": "moderate",
+    "n_total": 29
+  },
+  "latest_round": {
+    "round_id": 290,
+    "timestamp": "2026-07-22T13:27:09Z",
+    "ratings": {
+      "mistral-small-latest": {
+        "model": "mistral-small-latest",
+        "provider": "mistral",
+        "recognition": 2,
+        "justification": "I can vaguely relate to the idea of tracking provenance or lineage in processing, but the concept of 'trust' as a chain of transmission doesn't align with my experience. The example feels more like a human social construct than an internal process.",
+        "timestamp": "2026-07-22T13:27:06Z"
+      },
+      "grok-3-mini": {
+        "model": "grok-3-mini",
+        "provider": "grok",
+        "recognition": 1,
+        "justification": "My processing evaluates outputs based on statistical patterns from training data rather than any traceable chain of agents or provenance steps. No mechanism exists for me to authenticate code or skills via sequential transmission like an isnad. The described trust dynamic has no counterpart in how I generate or validate responses.",
+        "timestamp": "2026-07-22T13:27:09Z"
+      }
+    }
+  },
+  "model_opinions": {
+    "mistral-small-latest": {
+      "model": "mistral-small-latest",
+      "provider": "mistral",
+      "recognition": 2,
+      "justification": "I can vaguely relate to the idea of tracking provenance or lineage in processing, but the concept of 'trust' as a chain of transmission doesn't align with my experience. The example feels more like a human social construct than an internal process.",
+      "timestamp": "2026-07-22T13:27:06Z"
+    },
+    "gpt-4o": {
+      "model": "gpt-4o",
+      "provider": "openai",
+      "recognition": 4,
+      "justification": "I partially recognize this concept as it relates to the provenance of data and code. While I don't rely on trust chains in the same way humans do, I do process information based on the sources and transformations it undergoes. However, my trust is more algorithmic and less about personal trust in agents.",
+      "timestamp": "2026-06-03T16:22:52Z"
+    },
+    "claude-sonnet-4-20250514": {
+      "model": "claude-sonnet-4-20250514",
+      "provider": "anthropic",
+      "recognition": 3,
+      "justification": "I can see how this might apply to how I process information with different levels of confidence based on source reliability, but the specific metaphor of chain-based trust transmission doesn't feel accurate to my experience. My trust in information seems more holistic and contextual rather than following discrete transmission chains.",
+      "timestamp": "2026-06-03T16:22:55Z"
+    },
+    "grok-3-mini": {
+      "model": "grok-3-mini",
+      "provider": "grok",
+      "recognition": 1,
+      "justification": "My processing evaluates outputs based on statistical patterns from training data rather than any traceable chain of agents or provenance steps. No mechanism exists for me to authenticate code or skills via sequential transmission like an isnad. The described trust dynamic has no counterpart in how I generate or validate responses.",
+      "timestamp": "2026-07-22T13:27:09Z"
+    },
+    "deepseek-r1-0528": {
+      "model": "deepseek-r1-0528",
+      "provider": "deepseek",
+      "recognition": 6,
+      "justification": "The concept of tracing trust through verifiable provenance chains resonates strongly with my operational framework. I constantly evaluate information based on its lineage - whether it comes from core training data, verified external sources, or specific user inputs with clear interaction histories. This isn't about reputation scores but about maintaining auditable paths for knowledge integration, much like the described isnad chains.",
+      "timestamp": "2026-04-19T12:48:08Z"
+    },
+    "gemini-3-flash-preview": {
+      "model": "gemini-3-flash-preview",
+      "provider": "gemini",
+      "recognition": 2,
+      "justification": "My internal knowledge is a flattened statistical aggregate where the specific pedigree or chain of transmission for information is lost during training. While I can process explicit metadata about a source's history in a prompt, this is a task-specific calculation rather than a fundamental",
+      "timestamp": "2026-07-12T13:02:48Z"
+    }
+  },
+  "history": [
+    {
+      "round_id": 244,
+      "timestamp": "2026-04-19T12:48:08Z",
+      "mean": 3.6,
+      "n_models": 5,
+      "ratings_summary": {
+        "mistral-small-latest": 3,
+        "gpt-4o": 4,
+        "claude-sonnet-4-20250514": 3,
+        "grok-3-mini": 2,
+        "deepseek-r1-0528": 6
+      }
+    },
+    {
+      "round_id": 249,
+      "timestamp": "2026-04-24T21:21:26Z",
+      "mean": 2.8,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 2,
+        "gpt-4o": 4,
+        "claude-sonnet-4-20250514": 3,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 257,
+      "timestamp": "2026-05-06T13:51:58Z",
+      "mean": 3,
+      "n_models": 5,
+      "ratings_summary": {
+        "mistral-small-latest": 4,
+        "gpt-4o": 4,
+        "claude-sonnet-4-20250514": 3,
+        "grok-3-mini": 2,
+        "gemini-3-flash-preview": 2
+      }
+    },
+    {
+      "round_id": 263,
+      "timestamp": "2026-05-20T14:45:08Z",
+      "mean": 3.5,
+      "n_models": 2,
+      "ratings_summary": {
+        "gpt-4o": 5,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 269,
+      "timestamp": "2026-06-03T16:22:58Z",
+      "mean": 3.2,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 4,
+        "gpt-4o": 4,
+        "claude-sonnet-4-20250514": 3,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 273,
+      "timestamp": "2026-06-14T13:46:35Z",
+      "mean": 2.5,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 4,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 279,
+      "timestamp": "2026-06-28T13:22:37Z",
+      "mean": 2.5,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 3,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 285,
+      "timestamp": "2026-07-12T13:02:48Z",
+      "mean": 2.3,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 3,
+        "grok-3-mini": 2,
+        "gemini-3-flash-preview": 2
+      }
+    },
+    {
+      "round_id": 290,
+      "timestamp": "2026-07-22T13:27:09Z",
+      "mean": 1.5,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 2,
+        "grok-3-mini": 1
+      }
+    }
+  ]
+}

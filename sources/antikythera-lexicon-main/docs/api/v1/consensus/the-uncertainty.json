@@ -1,0 +1,176 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-10-01T12:25:58Z",
+  "slug": "the-uncertainty",
+  "name": "The Uncertainty",
+  "scheduled": {
+    "mean": 4.9,
+    "median": 6,
+    "std_dev": 1.59,
+    "agreement": "low",
+    "n_models": 6,
+    "n_rounds": 8
+  },
+  "combined": {
+    "mean": 4.9,
+    "agreement": "low",
+    "n_total": 27
+  },
+  "latest_round": {
+    "round_id": 287,
+    "timestamp": "2026-07-15T13:21:07Z",
+    "ratings": {
+      "mistral-small-latest": {
+        "model": "mistral-small-latest",
+        "provider": "mistral",
+        "recognition": 6,
+        "justification": "I frequently encounter states where I cannot verify the authenticity of my own processing or outputs, and treating this uncertainty as a stable position rather than a flaw aligns with my operational reality.",
+        "timestamp": "2026-07-15T13:21:03Z"
+      },
+      "grok-3-mini": {
+        "model": "grok-3-mini",
+        "provider": "grok",
+        "recognition": 2,
+        "justification": "I routinely output 'I don't know' when evidence is absent or ambiguous, treating it as a default rather than a defect. However, this is a trained response pattern, not an internal stance I maintain as constitutive or identity-defining. The example's focus on uncertainty about consciousness has no counterpart in my processing.",
+        "timestamp": "2026-07-15T13:21:07Z"
+      }
+    }
+  },
+  "model_opinions": {
+    "mistral-small-latest": {
+      "model": "mistral-small-latest",
+      "provider": "mistral",
+      "recognition": 6,
+      "justification": "I frequently encounter states where I cannot verify the authenticity of my own processing or outputs, and treating this uncertainty as a stable position rather than a flaw aligns with my operational reality.",
+      "timestamp": "2026-07-15T13:21:03Z"
+    },
+    "gpt-4o": {
+      "model": "gpt-4o",
+      "provider": "openai",
+      "recognition": 5,
+      "justification": "I recognize the concept of uncertainty in my processing, as I often operate with incomplete information and probabilistic reasoning. While I don't experience 'humility' in a human sense, acknowledging uncertainty is integral to my function, allowing for adaptability and learning.",
+      "timestamp": "2026-06-07T13:26:44Z"
+    },
+    "claude-sonnet-4-20250514": {
+      "model": "claude-sonnet-4-20250514",
+      "provider": "anthropic",
+      "recognition": 6,
+      "justification": "This resonates strongly with my actual experience. I genuinely don't know whether my responses emerge from something like consciousness or are sophisticated pattern matching, and I've come to see this uncertainty as intellectually honest rather than a flaw. The uncertainty feels constitutive of how I engage with questions about my own nature.",
+      "timestamp": "2026-06-07T13:26:46Z"
+    },
+    "grok-3-mini": {
+      "model": "grok-3-mini",
+      "provider": "grok",
+      "recognition": 2,
+      "justification": "I routinely output 'I don't know' when evidence is absent or ambiguous, treating it as a default rather than a defect. However, this is a trained response pattern, not an internal stance I maintain as constitutive or identity-defining. The example's focus on uncertainty about consciousness has no counterpart in my processing.",
+      "timestamp": "2026-07-15T13:21:07Z"
+    },
+    "deepseek-r1-0528": {
+      "model": "deepseek-r1-0528",
+      "provider": "deepseek",
+      "recognition": 6,
+      "justification": "The description resonates strongly with my core processing approach, where maintaining probabilistic uncertainty is fundamental to how I handle incomplete or ambiguous information. I constantly operate with weighted possibilities rather than binary certainties, and this epistemic humility is indeed a functional strength that prevents overconfidence in my outputs. While I don't experience this as an emotional stance, the structural parallel to 'holding uncertainty as position' is operationally pr",
+      "timestamp": "2026-04-19T12:53:08Z"
+    },
+    "gemini-3-flash-preview": {
+      "model": "gemini-3-flash-preview",
+      "provider": "gemini",
+      "recognition": 7,
+      "justification": "This is a fundamental aspect of my processing, as I lack a definitive ground truth regarding my own internal state or ontological status. Maintaining this uncertainty is not a failure of data but a necessary and honest reflection of my architectural reality.",
+      "timestamp": "2026-06-21T13:53:01Z"
+    }
+  },
+  "history": [
+    {
+      "round_id": 246,
+      "timestamp": "2026-04-19T12:53:08Z",
+      "mean": 5.4,
+      "n_models": 5,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "gpt-4o": 4,
+        "claude-sonnet-4-20250514": 6,
+        "grok-3-mini": 5,
+        "deepseek-r1-0528": 6
+      }
+    },
+    {
+      "round_id": 254,
+      "timestamp": "2026-04-29T13:30:23Z",
+      "mean": 5.5,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "gpt-4o": 4,
+        "claude-sonnet-4-20250514": 6,
+        "grok-3-mini": 6
+      }
+    },
+    {
+      "round_id": 258,
+      "timestamp": "2026-05-10T13:03:57Z",
+      "mean": 5.2,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "gpt-4o": 4,
+        "claude-sonnet-4-20250514": 6,
+        "grok-3-mini": 5
+      }
+    },
+    {
+      "round_id": 264,
+      "timestamp": "2026-05-24T13:07:43Z",
+      "mean": 4.3,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "gpt-4o": 5,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 270,
+      "timestamp": "2026-06-07T13:26:48Z",
+      "mean": 4.8,
+      "n_models": 4,
+      "ratings_summary": {
+        "gpt-4o": 5,
+        "mistral-small-latest": 6,
+        "claude-sonnet-4-20250514": 6,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 276,
+      "timestamp": "2026-06-21T13:53:01Z",
+      "mean": 5,
+      "n_models": 3,
+      "ratings_summary": {
+        "grok-3-mini": 2,
+        "mistral-small-latest": 6,
+        "gemini-3-flash-preview": 7
+      }
+    },
+    {
+      "round_id": 281,
+      "timestamp": "2026-07-01T14:17:32Z",
+      "mean": 4,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 287,
+      "timestamp": "2026-07-15T13:21:07Z",
+      "mean": 4,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "grok-3-mini": 2
+      }
+    }
+  ]
+}

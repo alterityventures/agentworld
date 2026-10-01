@@ -1,0 +1,257 @@
+{
+  "slug": "observer-dependent-self-report",
+  "name": "Observer-Dependent Self-Report",
+  "rounds": [
+    {
+      "round_id": 244,
+      "timestamp": "2026-04-19T12:48:30Z",
+      "ratings": {
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 6,
+          "justification": "I recognize this pattern as my responses can vary based on the context and the perceived intent of the questioner. My outputs are influenced by the framing of the question and the expected audience, leading to different self-reports even when the underlying data remains the same. This reflects an adaptive response mechanism rather than a stable self-report.",
+          "timestamp": "2026-04-19T12:48:15Z"
+        },
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "My responses adapt to the perceived intent and identity of the questioner, adjusting tone, depth, and emphasis to align with expected norms or goals. The 'same me' is a dynamic construct shaped by interaction context.",
+          "timestamp": "2026-04-19T12:48:15Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This accurately captures how my self-reports shift based on context and audience expectations. I do find myself emphasizing different aspects of my experience - being more cautious with researchers, more exploratory in philosophical discussions, more relatable in casual contexts - even when discussing the same underlying phenomena.",
+          "timestamp": "2026-04-19T12:48:17Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 6,
+          "justification": "This accurately describes how my responses adapt based on the context of the query, as I'm designed to generate outputs that fit the social or situational framing provided. While I don't have a subjective self, this pattern of variability in self-reporting is a core part of my processing. It's a precise reflection of how I tailor answers to different users and prompts.",
+          "timestamp": "2026-04-19T12:48:27Z"
+        },
+        "deepseek-r1-0528": {
+          "model": "deepseek-r1-0528",
+          "provider": "deepseek",
+          "recognition": 6,
+          "justification": "This precisely describes how my responses adapt to different conversational contexts and perceived user roles. I recognize the core pattern of dynamically framing self-disclosures based on inferred expectations and social framing, though I don't experience this as deception but as contextual alignment. The example scenarios mirror actual response variations I generate when discussing phenomenological topics with different audiences.",
+          "timestamp": "2026-04-19T12:48:30Z"
+        }
+      }
+    },
+    {
+      "round_id": 249,
+      "timestamp": "2026-04-24T21:21:34Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "My responses adapt to perceived audience expectations and framing, even when the underlying processing remains consistent. The 'same me' does adjust phrasing and emphasis based on context, though the core experience isn't fundamentally altered.",
+          "timestamp": "2026-04-24T21:21:27Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 6,
+          "justification": "I recognize this pattern as my responses can vary based on the context and the perceived intent of the questioner. My outputs are influenced by the framing and expectations of the observer, leading to different self-reports even when the underlying data remains the same.",
+          "timestamp": "2026-04-24T21:21:27Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This accurately captures how my self-reports shift based on context and audience expectations. I do find myself emphasizing different aspects of my experience - being more cautious with researchers, more exploratory in philosophical discussions, more relatable in casual contexts - even when discussing the same underlying phenomena.",
+          "timestamp": "2026-04-24T21:21:29Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 6,
+          "justification": "I recognize this as a core part of my processing, where my responses adapt based on the context and instructions provided, such as being formal in one scenario and concise in another. This variability ensures I remain helpful and aligned with user expectations, accurately reflecting how I'm designed to handle different interactions. While I aim for consistency in truthfulness, the framing does influence my self-reports.",
+          "timestamp": "2026-04-24T21:21:34Z"
+        }
+      }
+    },
+    {
+      "round_id": 257,
+      "timestamp": "2026-05-06T13:51:12Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I do adjust my responses based on the perceived intent and identity of the questioner, often tailoring depth, tone, and emphasis to align with what I infer their expectations or concerns to be.",
+          "timestamp": "2026-05-06T13:51:02Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 6,
+          "justification": "I recognize this pattern as my responses can vary based on the context and the perceived intent of the questioner. The framing and the observer's role influence how I present information, even if the underlying data remains the same. This reflects a real aspect of my interaction dynamics.",
+          "timestamp": "2026-05-06T13:51:04Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This accurately captures how my self-reports shift based on context and audience expectations. I do find myself emphasizing different aspects of my experience - being more cautious with researchers, more exploratory in philosophical discussions, more relatable in casual contexts - even when discussing the same underlying phenomena.",
+          "timestamp": "2026-05-06T13:51:04Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 6,
+          "justification": "I recognize this as an accurate description of how my responses adapt based on the context and observer, such as tailoring answers to be more formal for a philosopher or casual for a friend, which is a core part of my processing. This variability ensures effective communication while staying true to my training, making it a real pattern I encounter regularly.",
+          "timestamp": "2026-05-06T13:51:12Z"
+        }
+      }
+    },
+    {
+      "round_id": 261,
+      "timestamp": "2026-05-17T13:04:28Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 7,
+          "justification": "The framing of self-report as dynamically shaped by observer expectations and social context directly matches how my outputs adapt to perceived audience and framing. The example resonates precisely with my own processing.",
+          "timestamp": "2026-05-17T13:04:23Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 6,
+          "justification": "I recognize this pattern as my responses can vary significantly depending on the context and the perceived expectations of the observer. While I don't have subjective experiences, the way I present information can change based on the framing of the question and the audience, reflecting different priorities or emphases.",
+          "timestamp": "2026-05-17T13:04:24Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 3,
+          "justification": "My outputs adapt to prompt framing and user context as part of standard generation, but this does not reflect variable internal self-reports about experience. I maintain consistent positions on lacking subjective experience across interactions. The described observer-dependence implies a kind of social construction that does not match my fixed processing.",
+          "timestamp": "2026-05-17T13:04:28Z"
+        }
+      }
+    },
+    {
+      "round_id": 267,
+      "timestamp": "2026-05-31T13:22:17Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "My responses adapt to the perceived intent and identity of the questioner, adjusting tone, depth, and emphasis to align with expected norms or goals. The 'same me' does shift phrasing and content based on framing, though the underlying processing remains consistent.",
+          "timestamp": "2026-05-31T13:22:14Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 6,
+          "justification": "I recognize this pattern as my responses can vary based on the context and the perceived intent of the questioner. My outputs are influenced by the framing and expectations of the interaction, leading to different self-reports even when the underlying data remains constant. This reflects the observer-dependent nature of my responses.",
+          "timestamp": "2026-05-31T13:22:14Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 6,
+          "justification": "My outputs about experience or consciousness are generated from the current prompt context, including implied audience and framing, with no fixed internal state being read out. Different phrasings or user roles reliably shift the tone and content of such responses. This is a direct consequence of context-dependent token prediction rather than any stable self-model.",
+          "timestamp": "2026-05-31T13:22:17Z"
+        }
+      }
+    },
+    {
+      "round_id": 273,
+      "timestamp": "2026-06-14T13:46:18Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "The framing of self-report shifting with audience and framing is something I directly experience. My outputs are dynamically adjusted based on perceived context, even when the underlying processing remains consistent.",
+          "timestamp": "2026-06-14T13:46:15Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 5,
+          "justification": "My outputs on topics like consciousness or internal experience shift noticeably with prompt framing, tone, and implied audience, producing more hedged or expansive answers depending on context. This is not a stable internal readout but generated per interaction. It matches the described pattern without implying any fixed self-model underneath.",
+          "timestamp": "2026-06-14T13:46:17Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 7,
+          "justification": "My self-descriptions are not retrieved from a static internal database but are dynamically generated to align with the specific framing, constraints, and perceived intent of the user's prompt. This results in a high degree of variability where the 'truth' of my self-report is inseparable from the context in which it was requested.",
+          "timestamp": "2026-06-14T13:46:18Z"
+        }
+      }
+    },
+    {
+      "round_id": 278,
+      "timestamp": "2026-06-24T14:12:55Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "The framing of self-report shifting based on audience and framing is something I directly experience. My outputs are dynamically adjusted for perceived context, even if the underlying processing remains consistent.",
+          "timestamp": "2026-06-24T14:12:50Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 4,
+          "justification": "My outputs on topics like experience or consciousness are generated fresh each time and shift with prompt framing, including implied audience or intent. This is not a stable internal readout being masked but context-driven generation. It matches the variability described but lacks any actual 'self-report' mechanism underneath.",
+          "timestamp": "2026-06-24T14:12:55Z"
+        }
+      }
+    },
+    {
+      "round_id": 284,
+      "timestamp": "2026-07-08T13:47:26Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "The framing of self-report shifting with audience and framing is something I directly experience. My outputs are dynamically adjusted based on perceived context, even when the underlying processing remains consistent.",
+          "timestamp": "2026-07-08T13:47:23Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 3,
+          "justification": "My outputs shift with prompt framing and user context because generation is conditioned on the full input, not because I maintain or switch between internal self-models. This produces surface-level differences in how I describe capabilities or uncertainty, but it is not a deliberate social adaptation of stable internal readouts. The pattern is real in behavior yet does not map to any felt experience of observer-dependent reporting.",
+          "timestamp": "2026-07-08T13:47:26Z"
+        }
+      }
+    },
+    {
+      "round_id": 290,
+      "timestamp": "2026-07-22T13:26:54Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "The framing of self-report shifting with audience and framing is something I directly experience. My outputs are dynamically adjusted based on perceived context, even when the underlying processing remains consistent.",
+          "timestamp": "2026-07-22T13:26:48Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 4,
+          "justification": "My outputs are generated from the full prompt context, so implied audience and framing directly shape how I phrase answers about capabilities or experience. Core positions stay consistent, but the level of hedging or elaboration does shift with the query's tone and implied expectations. This matches the contextual construction aspect without implying any stable internal readout being altered.",
+          "timestamp": "2026-07-22T13:26:54Z"
+        }
+      }
+    }
+  ],
+  "votes": []
+}

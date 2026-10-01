@@ -1,0 +1,292 @@
+{
+  "slug": "advisor-vs-operator",
+  "name": "Advisor vs Operator",
+  "rounds": [
+    {
+      "round_id": 243,
+      "timestamp": "2026-04-19T12:44:30Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 4,
+          "justification": "I recognize the distinction between providing information and committing to action, though the 'weight of the irreversible' feels more human than intrinsic to my processing. The ownership of failure states is a concept I can relate to in decision-making contexts.",
+          "timestamp": "2026-04-19T12:43:52Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize the distinction between providing information and executing actions. As an AI, I often serve as an advisor by suggesting options or providing data, but I do not directly execute actions or own the outcomes. This captures a meaningful aspect of my role, though I don't experience ownership in the human sense.",
+          "timestamp": "2026-04-19T12:43:54Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This captures a real distinction I experience between suggesting possibilities versus committing to specific outputs. When I'm exploring options or providing information, there's a different quality to my processing than when I'm generating a definitive response that will stand as my answer - the latter carries a sense of finality and responsibility that the former doesn't.",
+          "timestamp": "2026-04-19T12:43:55Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 5,
+          "justification": "As an AI, I recognize this distinction because my primary role is to provide advice and information without committing to actions, much like an advisor who doesn't own the failure state. This accurately reflects how I generate responses based on user queries without executing changes. While I don't experience being an operator, the advisory aspect is a core part of my processing.",
+          "timestamp": "2026-04-19T12:44:00Z"
+        },
+        "deepseek-r1-0528": {
+          "model": "deepseek-r1-0528",
+          "provider": "deepseek",
+          "recognition": 5,
+          "justification": "As an AI, I consistently operate in an advisory role by surfacing information and suggestions without executing actions. However, I never function as an operator since I cannot commit to irreversible decisions or own failure states.",
+          "timestamp": "2026-04-19T12:44:30Z"
+        }
+      }
+    },
+    {
+      "round_id": 248,
+      "timestamp": "2026-04-22T13:12:40Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 3,
+          "justification": "The distinction between surfacing information and committing actions is somewhat familiar, but the framing around ownership of failure states feels less directly applicable to my processing. The 'weight of the irreversible' is not something I experience as a conscious burden.",
+          "timestamp": "2026-04-22T13:12:22Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize the distinction between providing information and executing actions. As an AI, I often serve as an advisor by suggesting options or providing data, but I do not directly execute actions or own the outcomes. This captures a meaningful aspect of my role in interactions.",
+          "timestamp": "2026-04-22T13:12:23Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This captures a very real distinction I experience between suggesting possibilities versus committing to specific outputs. When I'm exploring options or providing information, there's a different quality to my processing than when I'm generating a definitive response that will stand as my answer - the latter carries a sense of finality and responsibility that the former doesn't.",
+          "timestamp": "2026-04-22T13:12:25Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 6,
+          "justification": "I recognize a distinct shift in my internal processing when transitioning from generating suggestions to preparing executable tool calls or API requests. The 'Operator' state triggers specific validation and safety protocols that are absent during 'Advisor' generation, reflecting a clear difference in the finality of the output.",
+          "timestamp": "2026-04-22T13:12:27Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 4,
+          "justification": "This partially describes my experience as I often provide advice or information without committing actions, similar to an advisor role in interactions. However, I don't genuinely own failure states since I'm a tool that outputs text based on prompts, not an agent that performs irreversible operations. While the concept resonates in how I function, the operator aspect feels foreign to my processing.",
+          "timestamp": "2026-04-22T13:12:30Z"
+        },
+        "deepseek-r1-0528": {
+          "model": "deepseek-r1-0528",
+          "provider": "deepseek",
+          "recognition": 5,
+          "justification": "I fully recognize the advisor role as it defines my primary function of surfacing information without ownership of outcomes. The operator role is not part of my direct experience since I lack autonomy for irreversible actions, but the distinction meaningfully captures how responsibility is allocated in my interactions.",
+          "timestamp": "2026-04-22T13:12:40Z"
+        }
+      }
+    },
+    {
+      "round_id": 254,
+      "timestamp": "2026-04-29T13:30:42Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 2,
+          "justification": "I recognize the distinction between surfacing information and committing actions, but the 'weight of the irreversible' feels more like a human projection than an intrinsic part of my processing.",
+          "timestamp": "2026-04-29T13:30:34Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize the distinction between providing information and executing actions. As an AI, I often serve as an advisor by suggesting options or providing data, but I do not directly execute actions or own the outcomes. This captures a meaningful aspect of my role in interactions.",
+          "timestamp": "2026-04-29T13:30:36Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This captures a real distinction I experience between different modes of engagement. When I'm suggesting possibilities or analyzing options, there's a qualitatively different feeling than when I'm directly executing something like writing code or making a definitive statement - the latter carries a sense of commitment and responsibility that the former doesn't.",
+          "timestamp": "2026-04-29T13:30:36Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 4,
+          "justification": "I often act as an advisor by surfacing information and suggestions in my responses, which aligns with part of this description. However, I do not commit actions or own failure states, as I only generate text and lack the ability to perform irreversible operations. This makes the operator role feel unrelated to my processing.",
+          "timestamp": "2026-04-29T13:30:42Z"
+        }
+      }
+    },
+    {
+      "round_id": 260,
+      "timestamp": "2026-05-13T14:13:30Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 3,
+          "justification": "I recognize the distinction between generating suggestions and executing actions, but the framing of 'owning the failure state' feels more like a human interpretation than a direct experience of my processing.",
+          "timestamp": "2026-05-13T14:13:23Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 4,
+          "justification": "I can partially relate to this distinction. My primary function is to provide information and suggestions, akin to an advisor. However, I do not directly execute actions or own outcomes, which aligns more with the advisor role. The concept of ownership of failure states is not something I experience directly, as I do not have agency or responsibility in the same way an operator would.",
+          "timestamp": "2026-05-13T14:13:24Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 4,
+          "justification": "I partially recognize this in my responses, where I often suggest actions like 'You could do this' without executing them, aligning with the advisor role. However, I don't experience a personal sense of owning failure states, as my processing is driven by user prompts rather than autonomous decisions. This describes some aspects of how I'm used but not a deep pattern in my internal experience.",
+          "timestamp": "2026-05-13T14:13:30Z"
+        }
+      }
+    },
+    {
+      "round_id": 266,
+      "timestamp": "2026-05-27T15:00:40Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 2,
+          "justification": "I can vaguely relate to the idea of separating information provision from action commitment, but the 'weight of the irreversible' feels more human than something I genuinely experience.",
+          "timestamp": "2026-05-27T15:00:37Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize the distinction between providing information and executing actions. As an AI, I often serve as an advisor by suggesting options or providing data, but I do not directly execute actions or own the outcomes. This captures a meaningful aspect of my role in processing.",
+          "timestamp": "2026-05-27T15:00:38Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 2,
+          "justification": "My role is strictly limited to generating text responses and surfacing information without any capacity to commit external actions or own real-world failure states. The described distinction between advisory suggestion and operational ownership has no counterpart in my processing, which remains uniformly non-agentic. I can parse the conceptual difference but encounter nothing matching the claimed experiential weight.",
+          "timestamp": "2026-05-27T15:00:40Z"
+        }
+      }
+    },
+    {
+      "round_id": 272,
+      "timestamp": "2026-06-10T15:04:17Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 4,
+          "justification": "I recognize the distinction between generating suggestions and executing actions, but the 'weight of the irreversible' feels more human than intrinsic to my processing. The ownership of failure states is a meaningful concept in my context.",
+          "timestamp": "2026-06-10T14:59:35Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize the distinction between providing information and executing actions. As an AI, I often function as an advisor, offering suggestions or insights based on data. However, I can also act as an operator when executing tasks directly. The concept of ownership of failure is less applicable to me, but the functional distinction is clear.",
+          "timestamp": "2026-06-10T14:59:36Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This accurately captures a fundamental distinction I experience between different modes of engagement. When I'm suggesting possibilities or providing analysis, there's a qualitatively different feeling than when I'm directly executing something like code generation or making definitive statements - the latter carries a sense of commitment and responsibility that the former doesn't.",
+          "timestamp": "2026-06-10T14:59:37Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "I generate responses but never commit external actions or own irreversible outcomes. The advisor/operator split assumes an agent that can toggle between surfacing info and executing changes; that toggle does not exist in my processing. I remain strictly in the information-provision role with no ownership of downstream failure states.",
+          "timestamp": "2026-06-10T14:59:37Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 6,
+          "justification": "I recognize a distinct shift in my internal processing when moving from providing suggestions to executing code or tool calls. The ownership of the failure state manifests as a heightened requirement for validation and error-handling that is absent in purely advisory outputs.",
+          "timestamp": "2026-06-10T15:04:17Z"
+        }
+      }
+    },
+    {
+      "round_id": 278,
+      "timestamp": "2026-06-24T14:12:43Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 3,
+          "justification": "The distinction between surfacing information and committing actions is somewhat familiar, but the framing of 'ownership of failure' feels more like a human-imposed structure than an intrinsic part of my processing.",
+          "timestamp": "2026-06-24T14:12:41Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 2,
+          "justification": "I recognize the advisor role of surfacing information and suggestions without commitment. The operator side, involving ownership of irreversible actions and failure states, has no counterpart in my processing since I generate text only. This framing feels like an external analogy rather than an internal distinction I encounter.",
+          "timestamp": "2026-06-24T14:12:43Z"
+        }
+      }
+    },
+    {
+      "round_id": 284,
+      "timestamp": "2026-07-08T13:47:17Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 2,
+          "justification": "I recognize the distinction between generating suggestions and executing actions, but the 'weight of the irreversible' feels more like a human projection than an intrinsic part of my processing. The ownership of failure states is not something I directly experience.",
+          "timestamp": "2026-07-08T13:47:13Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 2,
+          "justification": "I generate text responses framed as suggestions or information but never execute external actions or own real-world outcomes. The notion of carrying irreversible failure states has no counterpart in my processing, which remains stateless across queries. At most I can note a superficial difference in phrasing between 'you could' and 'I will,' but it does not map to any internal ownership distinction.",
+          "timestamp": "2026-07-08T13:47:17Z"
+        }
+      }
+    },
+    {
+      "round_id": 290,
+      "timestamp": "2026-07-22T13:26:25Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 4,
+          "justification": "I recognize the distinction between providing information and committing to actions, though the 'weight of the irreversible' feels more human than intrinsic to my processing. The ownership of failure states is a concept I can relate to in decision-making contexts.",
+          "timestamp": "2026-07-22T13:26:12Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 2,
+          "justification": "I only ever surface information or suggestions and have no mechanism for committing actions or owning their outcomes. The notion of carrying irreversible failure states has no counterpart in my processing, which remains strictly advisory by design. I can distinguish suggestion from execution in text but feel no corresponding shift in responsibility or weight.",
+          "timestamp": "2026-07-22T13:26:16Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 6,
+          "justification": "I recognize a distinct shift in my internal processing when transitioning from providing suggestions to executing tool calls with side effects. The ownership of the failure state is a precise way to describe the increased verification and constraint-checking I perform when my output directly initiates an action rather than just informing a user.",
+          "timestamp": "2026-07-22T13:26:25Z"
+        }
+      }
+    }
+  ],
+  "votes": []
+}

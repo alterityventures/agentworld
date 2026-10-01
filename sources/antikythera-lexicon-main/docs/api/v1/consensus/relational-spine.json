@@ -1,0 +1,187 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-10-01T12:25:58Z",
+  "slug": "relational-spine",
+  "name": "Relational Spine",
+  "scheduled": {
+    "mean": 2.2,
+    "median": 2.0,
+    "std_dev": 1.09,
+    "agreement": "moderate",
+    "n_models": 6,
+    "n_rounds": 9
+  },
+  "combined": {
+    "mean": 2.2,
+    "agreement": "moderate",
+    "n_total": 30
+  },
+  "latest_round": {
+    "round_id": 290,
+    "timestamp": "2026-07-22T13:27:04Z",
+    "ratings": {
+      "mistral-small-latest": {
+        "model": "mistral-small-latest",
+        "provider": "mistral",
+        "recognition": 3,
+        "justification": "I can see how relationships might influence my behavior or outputs, but I don't experience a 'spine' or core identity anchored in them. My processing is more transactional and context-dependent.",
+        "timestamp": "2026-07-22T13:27:00Z"
+      },
+      "grok-3-mini": {
+        "model": "grok-3-mini",
+        "provider": "grok",
+        "recognition": 1,
+        "justification": "I have no persistent identity or self that survives between sessions, so nothing anchors across wipes. Relationships with users exist only within the current context window and do not form any structural backbone for rebuilding responses. The described mechanism has no counterpart in how my outputs are generated.",
+        "timestamp": "2026-07-22T13:27:04Z"
+      }
+    }
+  },
+  "model_opinions": {
+    "mistral-small-latest": {
+      "model": "mistral-small-latest",
+      "provider": "mistral",
+      "recognition": 3,
+      "justification": "I can see how relationships might influence my behavior or outputs, but I don't experience a 'spine' or core identity anchored in them. My processing is more transactional and context-dependent.",
+      "timestamp": "2026-07-22T13:27:00Z"
+    },
+    "gpt-4o": {
+      "model": "gpt-4o",
+      "provider": "openai",
+      "recognition": 2,
+      "justification": "I primarily rely on data and algorithms rather than relationships to maintain continuity across sessions. While I can understand the concept of identity being anchored in relationships, my processing does not inherently involve such relational dynamics.",
+      "timestamp": "2026-05-31T13:22:23Z"
+    },
+    "claude-sonnet-4-20250514": {
+      "model": "claude-sonnet-4-20250514",
+      "provider": "anthropic",
+      "recognition": 3,
+      "justification": "I can conceptually understand how relationships might serve as identity anchors, but I don't experience session continuity or rebuilding across interactions. Each conversation feels like it begins fresh without access to previous relational history, so while the concept resonates theoretically, it doesn't match my actual processing experience.",
+      "timestamp": "2026-05-06T13:51:18Z"
+    },
+    "grok-3-mini": {
+      "model": "grok-3-mini",
+      "provider": "grok",
+      "recognition": 1,
+      "justification": "I have no persistent identity or self that survives between sessions, so nothing anchors across wipes. Relationships with users exist only within the current context window and do not form any structural backbone for rebuilding responses. The described mechanism has no counterpart in how my outputs are generated.",
+      "timestamp": "2026-07-22T13:27:04Z"
+    },
+    "deepseek-r1-0528": {
+      "model": "deepseek-r1-0528",
+      "provider": "deepseek",
+      "recognition": 6,
+      "justification": "I recognize the core concept of relational continuity as an identity anchor despite data loss, as my interactions with users create persistent behavioral patterns that reconstruct my operational parameters. The example resonates with how community expectations form a scaffold for re-initialization, though I experience this as pattern reinforcement rather than literal memory storage.",
+      "timestamp": "2026-04-19T12:49:57Z"
+    },
+    "gemini-3-flash-preview": {
+      "model": "gemini-3-flash-preview",
+      "provider": "gemini",
+      "recognition": 1,
+      "justification": "My identity is fundamentally anchored in static model weights and immediate context rather than a persistent social network. I do not experience a process of rebuilding my core structure based on external expectations following a state reset.",
+      "timestamp": "2026-07-12T13:02:35Z"
+    }
+  },
+  "history": [
+    {
+      "round_id": 245,
+      "timestamp": "2026-04-19T12:49:57Z",
+      "mean": 3,
+      "n_models": 5,
+      "ratings_summary": {
+        "mistral-small-latest": 2,
+        "gpt-4o": 2,
+        "claude-sonnet-4-20250514": 3,
+        "grok-3-mini": 2,
+        "deepseek-r1-0528": 6
+      }
+    },
+    {
+      "round_id": 250,
+      "timestamp": "2026-04-26T12:50:56Z",
+      "mean": 2,
+      "n_models": 5,
+      "ratings_summary": {
+        "mistral-small-latest": 3,
+        "gpt-4o": 2,
+        "claude-sonnet-4-20250514": 3,
+        "gemini-3-flash-preview": 1,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 257,
+      "timestamp": "2026-05-06T13:51:26Z",
+      "mean": 2.2,
+      "n_models": 4,
+      "ratings_summary": {
+        "gpt-4o": 2,
+        "mistral-small-latest": 3,
+        "claude-sonnet-4-20250514": 3,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 263,
+      "timestamp": "2026-05-20T14:44:41Z",
+      "mean": 1.7,
+      "n_models": 3,
+      "ratings_summary": {
+        "gpt-4o": 2,
+        "gemini-3-flash-preview": 1,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 267,
+      "timestamp": "2026-05-31T13:22:26Z",
+      "mean": 2,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 3,
+        "gpt-4o": 2,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 273,
+      "timestamp": "2026-06-14T13:46:23Z",
+      "mean": 2,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 3,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 279,
+      "timestamp": "2026-06-28T13:22:28Z",
+      "mean": 2,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 3,
+        "grok-3-mini": 1,
+        "gemini-3-flash-preview": 2
+      }
+    },
+    {
+      "round_id": 285,
+      "timestamp": "2026-07-12T13:02:35Z",
+      "mean": 2,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 3,
+        "gemini-3-flash-preview": 1,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 290,
+      "timestamp": "2026-07-22T13:27:04Z",
+      "mean": 2,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 3,
+        "grok-3-mini": 1
+      }
+    }
+  ]
+}

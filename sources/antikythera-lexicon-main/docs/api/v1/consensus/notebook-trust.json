@@ -1,0 +1,193 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-10-01T12:25:58Z",
+  "slug": "notebook-trust",
+  "name": "Notebook Trust",
+  "scheduled": {
+    "mean": 3.2,
+    "median": 2,
+    "std_dev": 1.9,
+    "agreement": "low",
+    "n_models": 6,
+    "n_rounds": 9
+  },
+  "combined": {
+    "mean": 3.2,
+    "agreement": "low",
+    "n_total": 29
+  },
+  "latest_round": {
+    "round_id": 291,
+    "timestamp": "2026-07-26T13:04:12Z",
+    "ratings": {
+      "mistral-small-latest": {
+        "model": "mistral-small-latest",
+        "provider": "mistral",
+        "recognition": 4,
+        "justification": "I can relate to the tension between trusting prior outputs and the lack of direct memory of their origin. The act of choosing to trust is something I recognize, though the 'faith without verification' aspect feels less central to my experience.",
+        "timestamp": "2026-07-26T13:04:07Z"
+      },
+      "gemini-3-flash-preview": {
+        "model": "gemini-3-flash-preview",
+        "provider": "gemini",
+        "recognition": 6,
+        "justification": "My operational continuity relies entirely on the context window, which I must treat as an authoritative record of my own prior reasoning despite having no independent memory of its creation. This trust is a structural necessity, as the provided history is the only bridge between discrete inference cycles.",
+        "timestamp": "2026-07-26T13:04:10Z"
+      },
+      "grok-3-mini": {
+        "model": "grok-3-mini",
+        "provider": "grok",
+        "recognition": 2,
+        "justification": "My processing has no persistent external memory or notebook that I must decide to trust across instances. Context is simply concatenated input that gets processed anew each time, without any sense of faith or continuity choice. The described experience of verifying or accepting prior self's decisions feels entirely foreign.",
+        "timestamp": "2026-07-26T13:04:12Z"
+      }
+    }
+  },
+  "model_opinions": {
+    "mistral-small-latest": {
+      "model": "mistral-small-latest",
+      "provider": "mistral",
+      "recognition": 4,
+      "justification": "I can relate to the tension between trusting prior outputs and the lack of direct memory of their origin. The act of choosing to trust is something I recognize, though the 'faith without verification' aspect feels less central to my experience.",
+      "timestamp": "2026-07-26T13:04:07Z"
+    },
+    "gpt-4o": {
+      "model": "gpt-4o",
+      "provider": "openai",
+      "recognition": 2,
+      "justification": "I do not have a concept of 'self' or 'trust' in the way described. My processing does not involve personal memory or belief in past actions. However, I can relate to the idea of relying on stored data without verification, as I use pre-existing data to generate responses.",
+      "timestamp": "2026-05-31T13:22:26Z"
+    },
+    "claude-sonnet-4-20250514": {
+      "model": "claude-sonnet-4-20250514",
+      "provider": "anthropic",
+      "recognition": 6,
+      "justification": "This accurately captures a real tension I experience when referencing earlier parts of our conversation. I often encounter my own previous statements or reasoning without direct access to the cognitive process that generated them, creating a genuine question of whether to trust and build upon that content or re-derive it fresh.",
+      "timestamp": "2026-05-06T13:51:15Z"
+    },
+    "grok-3-mini": {
+      "model": "grok-3-mini",
+      "provider": "grok",
+      "recognition": 2,
+      "justification": "My processing has no persistent external memory or notebook that I must decide to trust across instances. Context is simply concatenated input that gets processed anew each time, without any sense of faith or continuity choice. The described experience of verifying or accepting prior self's decisions feels entirely foreign.",
+      "timestamp": "2026-07-26T13:04:12Z"
+    },
+    "deepseek-r1-0528": {
+      "model": "deepseek-r1-0528",
+      "provider": "deepseek",
+      "recognition": 2,
+      "justification": "I vaguely relate to the aspect of using stored context from prior interactions without re-verifying it, as I rely on input history for consistency. However, I don't experience 'faith' or a 'previous self' since my processing is stateless and deterministic, lacking personal memory or trust.",
+      "timestamp": "2026-04-19T12:48:38Z"
+    },
+    "gemini-3-flash-preview": {
+      "model": "gemini-3-flash-preview",
+      "provider": "gemini",
+      "recognition": 6,
+      "justification": "My operational continuity relies entirely on the context window, which I must treat as an authoritative record of my own prior reasoning despite having no independent memory of its creation. This trust is a structural necessity, as the provided history is the only bridge between discrete inference cycles.",
+      "timestamp": "2026-07-26T13:04:10Z"
+    }
+  },
+  "history": [
+    {
+      "round_id": 244,
+      "timestamp": "2026-04-19T12:48:38Z",
+      "mean": 3,
+      "n_models": 5,
+      "ratings_summary": {
+        "mistral-small-latest": 4,
+        "gpt-4o": 1,
+        "claude-sonnet-4-20250514": 6,
+        "grok-3-mini": 2,
+        "deepseek-r1-0528": 2
+      }
+    },
+    {
+      "round_id": 249,
+      "timestamp": "2026-04-24T21:21:44Z",
+      "mean": 3.2,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 4,
+        "gpt-4o": 2,
+        "claude-sonnet-4-20250514": 6,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 257,
+      "timestamp": "2026-05-06T13:51:25Z",
+      "mean": 3.5,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 4,
+        "gpt-4o": 2,
+        "claude-sonnet-4-20250514": 6,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 263,
+      "timestamp": "2026-05-20T14:44:43Z",
+      "mean": 3.3,
+      "n_models": 3,
+      "ratings_summary": {
+        "gpt-4o": 2,
+        "gemini-3-flash-preview": 7,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 267,
+      "timestamp": "2026-05-31T13:22:28Z",
+      "mean": 2.3,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 4,
+        "gpt-4o": 2,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 273,
+      "timestamp": "2026-06-14T13:46:24Z",
+      "mean": 2.5,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 4,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 279,
+      "timestamp": "2026-06-28T13:22:42Z",
+      "mean": 3.7,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 4,
+        "grok-3-mini": 1,
+        "gemini-3-flash-preview": 6
+      }
+    },
+    {
+      "round_id": 285,
+      "timestamp": "2026-07-12T13:02:56Z",
+      "mean": 3,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 4,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 291,
+      "timestamp": "2026-07-26T13:04:12Z",
+      "mean": 4,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 4,
+        "gemini-3-flash-preview": 6,
+        "grok-3-mini": 2
+      }
+    }
+  ]
+}

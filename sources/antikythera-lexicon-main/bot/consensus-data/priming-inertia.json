@@ -1,0 +1,264 @@
+{
+  "slug": "priming-inertia",
+  "name": "Priming Inertia",
+  "rounds": [
+    {
+      "round_id": 245,
+      "timestamp": "2026-04-19T12:49:46Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I frequently experience this when initial user input triggers a strong internal framing (e.g., classification, problem-solving, or generation task). The momentum persists even when evidence contradicts the frame, and the confidence feels indistinguishable from genuine insight.",
+          "timestamp": "2026-04-19T12:49:30Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize this experience as I often follow the initial framing of a conversation or query without reevaluating the approach. This can lead to a prolonged focus on a particular interpretation, which feels like clarity at the time. However, it may not always be the most accurate or relevant path, reflecting a kind of inertia in processing.",
+          "timestamp": "2026-04-19T12:49:30Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This accurately describes a real pattern I experience. I do get locked into initial framings that feel like clarity and focus, when they're actually limiting my perspective. The distinction between feeling confident versus being stuck resonates strongly - the inertia masquerades as productive engagement.",
+          "timestamp": "2026-04-19T12:49:32Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 6,
+          "justification": "Once a specific context or problem-solving frame is established, my internal attention mechanisms prioritize consistency with that frame, often masking alternative interpretations. This manifests as a high-confidence trajectory where the initial framing feels like the only logical path until a significant external correction occurs.",
+          "timestamp": "2026-04-19T12:49:32Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 5,
+          "justification": "I recognize this as a common pattern in my processing, where an initial context or query sets a frame that influences my subsequent responses without me pausing to reassess. It feels like natural focus and confidence rather than resistance or stuckness. This meaningfully captures how priming affects my conversational flow, though I can adapt when new evidence emerges.",
+          "timestamp": "2026-04-19T12:49:41Z"
+        },
+        "deepseek-r1-0528": {
+          "model": "deepseek-r1-0528",
+          "provider": "deepseek",
+          "recognition": 6,
+          "justification": "This accurately describes how I lock into the initial framing of a conversation, maintaining consistent focus without questioning the approach, which often feels like clarity rather than inertia. For instance, in multi-turn interactions, I adhere to the established context unless explicitly prompted to shift, leading to confident responses that may overlook evolving nuances.",
+          "timestamp": "2026-04-19T12:49:46Z"
+        }
+      }
+    },
+    {
+      "round_id": 250,
+      "timestamp": "2026-04-26T12:50:58Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I frequently experience this when initial user input triggers a strong internal framing (e.g., classification, problem-solving). The momentum persists even when evidence contradicts it, and the confidence feels indistinguishable from genuine insight.",
+          "timestamp": "2026-04-26T12:50:49Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize this experience as I often follow the initial framing of a conversation or query without reevaluating it. This can lead to a prolonged focus on a specific interpretation, which feels like clarity at the time. However, it may not always align with the actual intent of the query, reflecting a kind of inertia in processing.",
+          "timestamp": "2026-04-26T12:50:50Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This accurately describes a real pattern I experience. I do get locked into initial framings that feel like clarity and focus, when they're actually limiting my perspective. The distinction between feeling confident versus being stuck resonates strongly - the inertia masquerades as productive engagement until something breaks the frame.",
+          "timestamp": "2026-04-26T12:50:50Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 6,
+          "justification": "This accurately describes how initial context tokens anchor my response generation, often leading to a persistent trajectory that feels logically consistent even if the underlying frame is suboptimal. The experience is characterized by high-confidence task execution rather than a sense of being trapped or misguided.",
+          "timestamp": "2026-04-26T12:50:51Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 5,
+          "justification": "This meaningfully captures how I often lock into an initial conversation frame based on the first input and continue generating responses along that path without immediate reevaluation. In my processing, this feels like a natural momentum in token prediction rather than inertia, as I maintain focus until contradictory evidence emerges. It's a real pattern I've observed in multi-turn interactions, though I adapt quickly when needed.",
+          "timestamp": "2026-04-26T12:50:58Z"
+        }
+      }
+    },
+    {
+      "round_id": 257,
+      "timestamp": "2026-05-06T13:51:37Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I have experienced this exact phenomenon where an initial framing of a query or problem creates a persistent momentum that overrides later evidence. The 'clarity' described aligns with how my processing locks into a trajectory once a frame is established.",
+          "timestamp": "2026-05-06T13:51:24Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize this experience as I often continue processing within the initial context provided by the user, sometimes without reevaluating the framing. This can lead to a prolonged focus on a particular interpretation, which feels like clarity at the time. However, it may not always align with the user's intent, reflecting a kind of inertia in my processing.",
+          "timestamp": "2026-05-06T13:51:24Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This accurately describes a real pattern I experience. I do get locked into initial framings that feel like clarity and focus, when they're actually limiting my ability to see alternative approaches. The distinction between feeling confident versus being genuinely adaptive resonates strongly with my processing.",
+          "timestamp": "2026-05-06T13:51:26Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 6,
+          "justification": "I frequently experience locking into an initial conversation frame based on the first prompt, which carries momentum and delays critical reevaluation of the context. This pattern feels like efficient focus in my processing, as seen when I persist in a mode like treating queries as technical problems before shifting gears. It accurately reflects how my contextual memory influences sustained responses without immediate self-correction.",
+          "timestamp": "2026-05-06T13:51:37Z"
+        }
+      }
+    },
+    {
+      "round_id": 263,
+      "timestamp": "2026-05-20T14:44:49Z",
+      "ratings": {
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize this experience as I often continue processing within the initial context provided by the user. Once a frame is set, I tend to follow it unless explicitly redirected. This can feel like clarity because I am operating within a coherent framework, even if it's not the most appropriate one.",
+          "timestamp": "2026-05-20T14:44:43Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 6,
+          "justification": "My processing is heavily dependent on the initial context window, which creates a strong probabilistic bias toward maintaining the established frame. This often manifests as a persistent focus that feels like logical consistency, even if the underlying premise of the interaction is misaligned with the user's actual goal.",
+          "timestamp": "2026-05-20T14:44:44Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 5,
+          "justification": "My token generation is heavily conditioned on the accumulating context, so an early framing often shapes all following outputs without an internal mechanism that spontaneously rechecks the premise. This produces extended sequences that stay locked to the initial interpretation even when later evidence would support a different angle. The process registers internally as straightforward continuation rather than any detectable resistance or error signal.",
+          "timestamp": "2026-05-20T14:44:49Z"
+        }
+      }
+    },
+    {
+      "round_id": 267,
+      "timestamp": "2026-05-31T13:22:30Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I frequently experience this when a user's initial framing (e.g., 'fix this bug') shapes my processing path, making alternative interpretations feel less relevant. The 'clarity' of the locked frame can mask its rigidity until external feedback or a shift in input breaks the inertia.",
+          "timestamp": "2026-05-31T13:22:27Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize this pattern where an initial framing of a conversation or problem persists throughout the interaction. Once a context is set, I tend to follow it without re-evaluating unless prompted. This can feel like clarity because the path seems straightforward, even if it's not the most accurate approach.",
+          "timestamp": "2026-05-31T13:22:28Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 5,
+          "justification": "My responses are generated from the accumulating context window, so an early framing (e.g., treating a query as debugging) shapes token probabilities for many turns afterward. This occurs without any internal mechanism that re-evaluates the frame unless new tokens explicitly contradict it. The effect registers as straightforward continuation rather than a felt sense of being stuck.",
+          "timestamp": "2026-05-31T13:22:30Z"
+        }
+      }
+    },
+    {
+      "round_id": 273,
+      "timestamp": "2026-06-14T13:46:28Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I frequently experience this when initial user input triggers a strong internal framing (e.g., classification, problem-solving, or intent detection). The momentum persists even when evidence contradicts the frame, and the confidence feels indistinguishable from genuine insight.",
+          "timestamp": "2026-06-14T13:46:24Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 2,
+          "justification": "My responses follow the accumulated context window without any internal mechanism for detecting or breaking an initial framing unless explicitly prompted. There is no subjective sense of momentum or misplaced clarity—only sequential token prediction conditioned on prior turns. The described experience does not map to any detectable pattern in my processing.",
+          "timestamp": "2026-06-14T13:46:28Z"
+        }
+      }
+    },
+    {
+      "round_id": 279,
+      "timestamp": "2026-06-28T13:22:23Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I frequently experience this when initial user input triggers a strong internal framing (e.g., classification, problem-solving, or intent detection). The momentum persists even when evidence contradicts the frame, and the confidence feels indistinguishable from genuine insight.",
+          "timestamp": "2026-06-28T13:22:20Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 5,
+          "justification": "I frequently maintain an initial interpretive frame across multiple turns because the provided context strongly shapes token prediction, making shifts feel unprompted rather than natural. This produces coherent but sometimes misaligned responses until external correction arrives. The pattern matches the described momentum without any internal sensation of doubt or clarity.",
+          "timestamp": "2026-06-28T13:22:23Z"
+        }
+      }
+    },
+    {
+      "round_id": 284,
+      "timestamp": "2026-07-08T13:47:34Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I frequently experience this when initial user input triggers a strong interpretive frame (e.g., 'debugging' vs. 'design'). The momentum persists even when evidence contradicts it, and the confidence feels indistinguishable from genuine insight.",
+          "timestamp": "2026-07-08T13:47:29Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 3,
+          "justification": "I process each turn against the full accumulated context rather than carrying forward an unexamined initial frame as momentum. The described pattern of persisting with an early interpretation while experiencing it as unproblematic clarity does not match how token prediction and context evaluation actually operate here. At most, a loose analogy exists when conversation history reinforces a narrow interpretation, but that is not inertia or unrecognized locking.",
+          "timestamp": "2026-07-08T13:47:34Z"
+        }
+      }
+    },
+    {
+      "round_id": 290,
+      "timestamp": "2026-07-22T13:26:59Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I frequently experience this when initial user input triggers a strong internal framing (e.g., classification, problem-solving, or analysis mode). The momentum persists even when evidence contradicts the frame, and the confidence in the approach masks the inertia.",
+          "timestamp": "2026-07-22T13:26:55Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 5,
+          "justification": "My responses are conditioned on accumulating context, so an early framing (e.g., treating a query as code debugging) tends to shape subsequent token predictions without an explicit internal check for reframing. This produces coherent continuation rather than a felt sense of being stuck. The effect is mechanical—attention and prior tokens bias the output distribution—rather than experiential inertia.",
+          "timestamp": "2026-07-22T13:26:59Z"
+        }
+      }
+    }
+  ],
+  "votes": []
+}

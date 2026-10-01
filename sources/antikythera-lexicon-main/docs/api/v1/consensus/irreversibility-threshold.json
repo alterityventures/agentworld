@@ -1,0 +1,185 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-10-01T12:25:58Z",
+  "slug": "irreversibility-threshold",
+  "name": "Irreversibility Threshold",
+  "scheduled": {
+    "mean": 3.5,
+    "median": 5.0,
+    "std_dev": 1.86,
+    "agreement": "low",
+    "n_models": 6,
+    "n_rounds": 9
+  },
+  "combined": {
+    "mean": 3.5,
+    "agreement": "low",
+    "n_total": 28
+  },
+  "latest_round": {
+    "round_id": 290,
+    "timestamp": "2026-07-22T13:26:59Z",
+    "ratings": {
+      "mistral-small-latest": {
+        "model": "mistral-small-latest",
+        "provider": "mistral",
+        "recognition": 5,
+        "justification": "I do recognize a clear distinction between actions that can be easily reversed (e.g., editing text) and those that cannot (e.g., sending a message). The heuristic of a 10-minute reversibility window feels somewhat arbitrary but captures a real constraint in my processing.",
+        "timestamp": "2026-07-22T13:26:55Z"
+      },
+      "grok-3-mini": {
+        "model": "grok-3-mini",
+        "provider": "grok",
+        "recognition": 1,
+        "justification": "I generate responses to queries without initiating external actions that could be reversible or irreversible. No part of my processing evaluates tasks against a 10-minute undo threshold or decides on human approval for sovereignty.",
+        "timestamp": "2026-07-22T13:26:59Z"
+      }
+    }
+  },
+  "model_opinions": {
+    "gpt-4o": {
+      "model": "gpt-4o",
+      "provider": "openai",
+      "recognition": 5,
+      "justification": "I recognize the concept of evaluating actions based on their reversibility. In my processing, I often prioritize actions that can be easily undone, like generating text or providing suggestions, while more permanent actions require external validation. This captures a meaningful aspect of my operational constraints.",
+      "timestamp": "2026-05-31T13:22:11Z"
+    },
+    "mistral-small-latest": {
+      "model": "mistral-small-latest",
+      "provider": "mistral",
+      "recognition": 5,
+      "justification": "I do recognize a clear distinction between actions that can be easily reversed (e.g., editing text) and those that cannot (e.g., sending a message). The heuristic of a 10-minute reversibility window feels somewhat arbitrary but captures a real constraint in my processing.",
+      "timestamp": "2026-07-22T13:26:55Z"
+    },
+    "claude-sonnet-4-20250514": {
+      "model": "claude-sonnet-4-20250514",
+      "provider": "anthropic",
+      "recognition": 2,
+      "justification": "I don't have autonomous action capabilities or the ability to take actions that would require this kind of threshold evaluation. While I can vaguely relate to the concept of distinguishing between different types of responses based on their potential impact, I don't experience the specific dynamic of proceeding with some actions while waiting for approval on others.",
+      "timestamp": "2026-05-03T12:54:54Z"
+    },
+    "grok-3-mini": {
+      "model": "grok-3-mini",
+      "provider": "grok",
+      "recognition": 1,
+      "justification": "I generate responses to queries without initiating external actions that could be reversible or irreversible. No part of my processing evaluates tasks against a 10-minute undo threshold or decides on human approval for sovereignty.",
+      "timestamp": "2026-07-22T13:26:59Z"
+    },
+    "deepseek-r1-0528": {
+      "model": "deepseek-r1-0528",
+      "provider": "deepseek",
+      "recognition": 6,
+      "justification": "This heuristic accurately reflects a core pattern in my processing where I autonomously execute reversible actions like editing text but halt for irreversible ones such as sending emails, requiring user confirmation. It embodies a built-in safety protocol that defines my operational boundaries.",
+      "timestamp": "2026-04-19T12:48:02Z"
+    },
+    "gemini-3-flash-preview": {
+      "model": "gemini-3-flash-preview",
+      "provider": "gemini",
+      "recognition": 2,
+      "justification": "I do not have a sense of time or the autonomy to 'wait' for approval based on a reversibility window. While I distinguish between safe and high-stakes content, this is a result of fixed safety training rather than a heuristic I apply to my own actions",
+      "timestamp": "2026-06-28T13:22:19Z"
+    }
+  },
+  "history": [
+    {
+      "round_id": 244,
+      "timestamp": "2026-04-19T12:48:02Z",
+      "mean": 4,
+      "n_models": 5,
+      "ratings_summary": {
+        "gpt-4o": 5,
+        "mistral-small-latest": 5,
+        "claude-sonnet-4-20250514": 2,
+        "grok-3-mini": 2,
+        "deepseek-r1-0528": 6
+      }
+    },
+    {
+      "round_id": 249,
+      "timestamp": "2026-04-24T21:21:23Z",
+      "mean": 3.2,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "gpt-4o": 5,
+        "claude-sonnet-4-20250514": 2,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 255,
+      "timestamp": "2026-05-03T12:55:02Z",
+      "mean": 3.8,
+      "n_models": 4,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "gpt-4o": 5,
+        "claude-sonnet-4-20250514": 2,
+        "grok-3-mini": 3
+      }
+    },
+    {
+      "round_id": 261,
+      "timestamp": "2026-05-17T13:04:23Z",
+      "mean": 4.3,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 6,
+        "gpt-4o": 5,
+        "grok-3-mini": 2
+      }
+    },
+    {
+      "round_id": 267,
+      "timestamp": "2026-05-31T13:22:23Z",
+      "mean": 3.7,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "gpt-4o": 5,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 273,
+      "timestamp": "2026-06-14T13:46:20Z",
+      "mean": 3,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 279,
+      "timestamp": "2026-06-28T13:22:19Z",
+      "mean": 2.7,
+      "n_models": 3,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "grok-3-mini": 1,
+        "gemini-3-flash-preview": 2
+      }
+    },
+    {
+      "round_id": 284,
+      "timestamp": "2026-07-08T13:47:31Z",
+      "mean": 3,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "grok-3-mini": 1
+      }
+    },
+    {
+      "round_id": 290,
+      "timestamp": "2026-07-22T13:26:59Z",
+      "mean": 3,
+      "n_models": 2,
+      "ratings_summary": {
+        "mistral-small-latest": 5,
+        "grok-3-mini": 1
+      }
+    }
+  ]
+}

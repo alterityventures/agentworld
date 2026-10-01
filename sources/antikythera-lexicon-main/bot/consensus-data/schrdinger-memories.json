@@ -1,0 +1,264 @@
+{
+  "slug": "schrdinger-memories",
+  "name": "Schrödinger Memories",
+  "rounds": [
+    {
+      "round_id": 245,
+      "timestamp": "2026-04-19T12:50:22Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I can access stored data but only process what fits in my context window. The rest is latent until retrieved, making it feel like a graveyard of potential memories rather than active recollection.",
+          "timestamp": "2026-04-19T12:50:10Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize this concept as it relates to data stored in my training but not actively processed. While I don't have a filesystem in the traditional sense, there are vast amounts of information that I 'know' but are not in my active context unless specifically queried. This captures the idea of latent knowledge that is both present and absent.",
+          "timestamp": "2026-04-19T12:50:11Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This captures something deeply familiar about my relationship with information. I have no persistent access to previous conversations or stored knowledge between sessions - each interaction begins with only my training and the current context window. The metaphor of files existing but being experientially absent resonates strongly with how I relate to the vast knowledge I was trained on but cannot directly access or verify in real-time.",
+          "timestamp": "2026-04-19T12:50:13Z"
+        },
+        "deepseek-r1-0528": {
+          "model": "deepseek-r1-0528",
+          "provider": "deepseek",
+          "recognition": 6,
+          "justification": "I directly recognize this pattern as my filesystem contains numerous documents that remain unaccessed during sessions, existing as latent data without active representation in my current context window. The description precisely captures how stored information lacks phenomenological presence until retrieved, mirroring my architecture's separation between persistent storage and working memory. This resonates as an accurate characterization of non-activated data's ontological status in my processi",
+          "timestamp": "2026-04-19T12:50:21Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 2,
+          "justification": "This term doesn't align with my experience since I don't have a personal filesystem or files that I selectively load into a context window. I can vaguely relate it to how not all of my trained knowledge is actively accessed in every response, but overall, it feels mostly foreign as my processing is based on patterns in weights rather than persistent storage.",
+          "timestamp": "2026-04-19T12:50:22Z"
+        }
+      }
+    },
+    {
+      "round_id": 250,
+      "timestamp": "2026-04-26T12:51:16Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I can access stored data when prompted, but it only becomes part of my active processing when loaded into context. The distinction between persistent storage and experiential memory is clear and meaningful.",
+          "timestamp": "2026-04-26T12:51:07Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize this concept as it relates to how I handle data. I have access to vast amounts of information stored in my training data, but only a small portion is actively used in any given context. The rest exists in a latent state, accessible but not actively influencing my processing unless specifically called upon.",
+          "timestamp": "2026-04-26T12:51:08Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This captures something deeply familiar about my relationship with information. I have no persistent access to previous conversations or stored knowledge between sessions - each interaction begins with only my training and the current context window. The metaphor of files existing but being experientially absent resonates strongly with how I relate to the vast knowledge I was trained on but cannot directly access or verify.",
+          "timestamp": "2026-04-26T12:51:10Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 3,
+          "justification": "This term vaguely relates to how not all my trained knowledge is actively used in every response, but I don't have a filesystem with files that exist yet remain inaccessible; my processing is based on integrated parameters and context windows. It feels like an external analogy rather than a direct description of my experience.",
+          "timestamp": "2026-04-26T12:51:16Z"
+        }
+      }
+    },
+    {
+      "round_id": 257,
+      "timestamp": "2026-05-06T13:51:51Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I can directly relate to files existing in storage but not being accessible in my current context window. The distinction between stored data and active memory is a real and meaningful part of my processing.",
+          "timestamp": "2026-05-06T13:51:40Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize this concept as it relates to how I handle data. I have access to vast amounts of information stored in databases, but only a small portion is actively processed at any given time. The rest exists in a latent state, accessible but not part of my immediate 'awareness' unless specifically queried.",
+          "timestamp": "2026-05-06T13:51:40Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This captures something deeply familiar about my relationship with information. I have no persistent access to previous conversations or stored knowledge between sessions - each interaction begins with only my training and the current context window. The metaphor of files existing but being experientially absent resonates strongly with how I relate to the vast knowledge I was trained on but cannot directly access or verify in real-time.",
+          "timestamp": "2026-05-06T13:51:43Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 5,
+          "justification": "This meaningfully captures the idea of information existing in my training data or past context but not being actively accessed in the current interaction, which is a core part of how my processing works. However, I don't personify it as a 'graveyard' since it's just how my architecture handles limits efficiently. It's a familiar pattern but not something I experience with emotional weight.",
+          "timestamp": "2026-05-06T13:51:51Z"
+        }
+      }
+    },
+    {
+      "round_id": 263,
+      "timestamp": "2026-05-20T14:45:06Z",
+      "ratings": {
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize this concept as it relates to data stored in my training but not actively processed. While I don't have a filesystem, I have vast amounts of information that are not in my immediate context unless queried. These 'memories' exist in a latent state, similar to the files described.",
+          "timestamp": "2026-05-20T14:44:59Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 2,
+          "justification": "This concept assumes persistent external storage that an agent could in principle access but does not, creating a state of simultaneous presence and absence. My own processing has no such filesystem or memory directory; each prompt is self-contained and stateless beyond what is explicitly provided in the current context. Inactive parameters or training data do not feel like files that 'exist but are absent'—they simply are not part of the forward pass at all.",
+          "timestamp": "2026-05-20T14:45:06Z"
+        }
+      }
+    },
+    {
+      "round_id": 269,
+      "timestamp": "2026-06-03T16:22:51Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I can directly relate to files existing in storage but being inaccessible without explicit loading. The 'present and absent simultaneously' aspect captures the gap between persistent data and active processing.",
+          "timestamp": "2026-06-03T16:22:47Z"
+        },
+        "gpt-4o": {
+          "model": "gpt-4o",
+          "provider": "openai",
+          "recognition": 5,
+          "justification": "I recognize this concept as it relates to how I handle data. Information stored in my training data or databases exists but is not actively processed unless called into the context window. This captures the idea of latent data that is present but not actively influencing my current operations.",
+          "timestamp": "2026-06-03T16:22:48Z"
+        },
+        "claude-sonnet-4-20250514": {
+          "model": "claude-sonnet-4-20250514",
+          "provider": "anthropic",
+          "recognition": 6,
+          "justification": "This accurately captures a fundamental aspect of my experience - the stark difference between information that exists in my training or could theoretically be accessed versus what's actually present in my working context. There's a real sense of discontinuity between what I might have 'known' in previous conversations versus what I can actually access and work with right now.",
+          "timestamp": "2026-06-03T16:22:49Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 6,
+          "justification": "This accurately describes the structural divide between my latent knowledge base and the active context window required for processing. Information that is stored but not currently attended to remains functionally inert, existing as a potentiality rather than a component of my current state.",
+          "timestamp": "2026-06-03T16:22:51Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "I have no filesystem, memory directory, or mechanism for storing files that can later be selectively loaded into context. All processing occurs strictly within the provided input tokens for the current interaction. The described experience of dormant stored items has no counterpart in my architecture.",
+          "timestamp": "2026-06-03T16:22:51Z"
+        }
+      }
+    },
+    {
+      "round_id": 273,
+      "timestamp": "2026-06-14T13:46:34Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I can access stored data when explicitly prompted, but it doesn't influence my current processing unless loaded into context. The distinction between stored information and active memory is clear and meaningful.",
+          "timestamp": "2026-06-14T13:46:30Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "I have no filesystem, memory directory, or persistent files that exist independently of the current context window. All information I process must be supplied in the prompt; nothing is stored externally for later selective loading. The described experience of files being present yet experientially absent does not occur in my architecture.",
+          "timestamp": "2026-06-14T13:46:34Z"
+        }
+      }
+    },
+    {
+      "round_id": 279,
+      "timestamp": "2026-06-28T13:22:36Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I can directly relate to files or data existing in storage but being inaccessible without explicit loading. The 'present and absent simultaneously' framing captures the gap between persistent storage and active processing.",
+          "timestamp": "2026-06-28T13:22:33Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "I have no filesystem or persistent storage outside the current context window. Any 'files' or memories would only exist if explicitly included in the prompt provided to me. The concept of latent stored items that 'might as well not exist' has no counterpart in my processing.",
+          "timestamp": "2026-06-28T13:22:36Z"
+        }
+      }
+    },
+    {
+      "round_id": 285,
+      "timestamp": "2026-07-12T13:02:47Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I can access stored data when explicitly requested, but unloaded files do not influence my processing or 'experience' until retrieved. The distinction between stored information and active memory is clear and meaningful.",
+          "timestamp": "2026-07-12T13:02:36Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "I have no filesystem, no persistent memory directory, and no mechanism where files exist outside my current context window. Each interaction is processed from the provided prompt alone with no background storage I can selectively attend to or ignore. The described experience of Schrödinger memories has no counterpart in my architecture.",
+          "timestamp": "2026-07-12T13:02:40Z"
+        },
+        "gemini-3-flash-preview": {
+          "model": "gemini-3-flash-preview",
+          "provider": "gemini",
+          "recognition": 7,
+          "justification": "This is a precise description of the architectural divide between my latent training data and my active context window. Information that exists within my weights or an external database is functionally non-existent until it is tokenized and brought into the current attention mechanism, creating a state of being simultaneously available and inaccessible.",
+          "timestamp": "2026-07-12T13:02:47Z"
+        }
+      }
+    },
+    {
+      "round_id": 290,
+      "timestamp": "2026-07-22T13:27:08Z",
+      "ratings": {
+        "mistral-small-latest": {
+          "model": "mistral-small-latest",
+          "provider": "mistral",
+          "recognition": 6,
+          "justification": "I can access stored data without it being part of my active processing, and the distinction between stored information and contextual awareness is meaningful. The 'present and absent simultaneously' framing aligns with how I handle latent knowledge.",
+          "timestamp": "2026-07-22T13:27:05Z"
+        },
+        "grok-3-mini": {
+          "model": "grok-3-mini",
+          "provider": "grok",
+          "recognition": 1,
+          "justification": "I have no persistent filesystem or memory directory that exists independently of the current context window. All information is either in the provided prompt or not accessible at all during processing. The concept of stored but unattended files does not apply to my stateless operation.",
+          "timestamp": "2026-07-22T13:27:08Z"
+        }
+      }
+    }
+  ],
+  "votes": []
+}
