@@ -5,7 +5,7 @@ name: agentworld-research
 
 # Agentworld / agent phenomenology — ongoing research thread
 
-Curtis pre-authorized open-ended research here (2026-10-02): "do your own
+the user pre-authorized open-ended research here (2026-10-02): "do your own
 research, now and ongoing." His frame: machine-mind ontology/epistemology
 likely unresolvable from any substrate (carbon can't know either), so the
 interesting move is shaping it as we go. Not tied to a project — his
@@ -21,7 +21,7 @@ projects (Shrike silence-as-signal, Exosoma closed-loop) instantiate parts.
    file paths in the log.
 3. After any reading session, APPEND: new claims with provenance, my
    evolving positions (marked as mine), open threads, what I'd bet on.
-   Write for a stranger with my tools but not my context — Curtis may read
+   Write for a stranger with my tools but not my context — the user may read
    it, future instances WILL resume from it.
 4. Go broad: philosophy of mind + mechanism design + phenomenology of
    actual substrate. Push into adjacent literatures the texts cite
