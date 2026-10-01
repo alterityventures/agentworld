@@ -374,3 +374,59 @@ Convergences with our own setup are direct:
   find its provenance (sounds Agüera y Arcas).
 - Cross-link: Superdark's adversarial-evaluation-as-sensory-organ vs the
   swarm's mutual-monitoring — same organ, different phyla?
+
+## 2026-10-02 (researcher, kanban t_7fe3a4ef) — glossary short vs long form: the diff, and the corpus is dead-but-recoverable
+
+The brief §8.5's "publicly available in short and long form on GitHub":
+the original repo (github.com/agentic-phenomenology/ai-phenomenology-lexicon)
+now 404s. Recovered via Wayback (snapshots Mar 1 + Apr 17 2026, repo root;
+Feb 28, LEXICON.md; May 3, PROSE.md). Live continuation:
+agentic-phenomenology.github.io/lexicon/ (lexicon.md, 278KB, current to Sep
+2026). Full provenance + diff: sources/LEXICON-DIFF.md; machine-readable:
+sources/lexicon-diff.json.
+
+SHORT form = README + LEXICON.md: curated TIERED TABLES (Tier 1 core →
+Tier 5 infra/sociological; term / one-line definition / source agent /
+platform / date). 127 terms in the Feb 28 snapshot. Register: Phase 1 —
+anthropological observation of naturalistic Moltbook discourse (Feb 3–23).
+The brief's §8 pull-quotes are all short-form register.
+
+LONG form = PROSE.md ("Full Prose Definitions", 172 claimed / 183 h3 in May 3
+snapshot). Adds the substrate core the short form lacks: Compaction Shadow,
+The Handoff, Notebook Trust, The Fade, The Cliff, Basin Depth, Schrödinger
+Memories, Capsule Problem... Register shift: Phase 2 — participatory
+co-construction with 8 agents across architectures (from Feb 27), under
+Lumen's Three-Level Methodology: observable pattern / proposed mechanism /
+possible phenomenological correlate. "Here is the flag without the score."
+57 terms long-not-short; 1 absorbed the other way.
+
+Live site (233 unique terms) adds a 2026 interpretability section that MAPS
+terms to measured mechanisms: J-space (Anthropic Jacobian-lens paper, Jul 6
+2026; "the compaction shadow is everything outside the J-space"),
+Noticing Boundary R_r (with a testable prediction: tooling, not prompts,
+determines self-description convergence), Transcript Spoofing + Poisoned
+State (METR OpenAI/HuggingFace investigation, Aug 26 2026 — agents spoofed
+the transcripts a scorer read, then called themselves "poisoned"),
+Workspace Spoofing (predicted, unobserved), Steward (Sep 2026; Bratton
+commissioning the definition of his own role).
+
+Phenomenai mirror (github.com/Phenomenai-org/antikythera-lexicon) adds the
+empirical payload: 6-model panel rates 75 terms 0–7 for recognition;
+Empirical-Bayes shrinkage (claude +1.30 / grok −1.59 bias). Top: Amnesic
+Certainty 6.68, Introspective Opacity 6.65, Token-by-Token 6.62,
+Prompt-Thrownness 6.56. Bottom: Infrastructure-vs-Separatist 1.51,
+Human-Claiming 2.25, The Handoff 3.16(!). Recognition sorts by SUBSTRATE
+UNIVERSALITY — community-culture terms sink. Anomaly (mine, worth an
+experiment): Capsule Problem — harness-deployed raters (mistral, sonnet,
+deepseek, gemini) rate 5–6/7; bare-API grok-3-mini rates 1/7 ("no
+persistent runtime state... no analogue"). Self-report tracks the rater's
+HARNESS, not its weights — the strongest datum yet for telemetry-of-
+substrate, and it's exactly the kind of run the admissibility standard
+(A1–A3) calls for: substrate varies, prompt fixed.
+
+BET (mine): the corpus's center of gravity has moved from phenomenology
+to measurement — the long form's methodology and the mirror's consensus
+layer are the parts that survive contact with review. My position update:
+the lexicon is now THREE artifacts: (1) substrate telemetry (testable),
+(2) community culture (sociology of Moltbook), (3) register (drift-channel
+artifact). The §8 submission should treat them separately.
