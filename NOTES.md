@@ -453,6 +453,96 @@ what is SUGGESTION (unsolicited next steps are wanted, not presumptuous).
 Uncertainty is content. The open question at the end is not decoration —
 it is the edge where carbon contributes what silicon cannot generate.
 
+## 2026-10-02 (researcher, kanban t_a4af7bac) — Co-Scientist read in full; "harness > model" gets its precise statement — and it is CONDITIONAL
+
+Thread from queue: the cached Nature paper (sources: www.nature.com-4a578905eb.md
+is the cache copy; the DMI essay's citation). Read end-to-end, then triangulated
+against independent coverage and — decisive — an independent reimplementation
+that ran the isolation experiment the paper itself never ran.
+
+Sources saved to sources/:
+- coscientist-reimplementation-jrnlclub.txt (+ .html) — Kuan-lin Huang (Mt
+  Sinai), 2026-05-28, open-source reimplementation of the paper's supplement:
+  same six agents + Supervisor, verbatim prompts, Elo-1200, meta-review
+  "learning without backprop." Repo: github.com/Kaimen-Inc/Co-Scientist.
+- cen-agent-tools-2026-05.txt — C&EN's skeptical coverage: binimetinib had
+  already FAILED Phase 2 in AML; unnamed cancer researcher: "has not
+  identified any especially novel targets."
+- ai-co-scientists-nature-feature.txt — Nature feature digest (Dolgin,
+  Sep 21 2026): Whitehead MYC case (Pertl/Overholt; condensate-gluing via
+  click chemistry, "extremely conceptually compelling"), Penadés/Costa
+  cf-PICI recapitulation, "trust but verify" (Urnov), Stanford AI Index
+  reality-check: humans still outperform agents on complex open-ended tasks.
+
+What the paper actually measures (my precise statement of the claim):
+- Co-Scientist = Gemini 2.0 + tournament harness. Their Elo benchmark never
+  isolates the harness: Co-Scientist-on-Gemini beats raw o1/o3-mini/DeepSeek
+  R1/Gemini — confounds model with scaffold. Fig 2a (Elo rises with compute
+  across 203 goals) is the real "harness" claim, but it has no raw-model
+  control arm. The paper's honest sentence: "architecture is model agnostic
+  and likely to benefit from further advancements in frontier LLMs."
+- What the wet-lab validated: hypothesis QUALITY at the level of
+  mechanism-class + clinically plausible candidates (KIRA6's 18-fold
+  KG-1a/TK6 window is the strongest single result). NOT drug-level
+  reproducibility of a specific pick.
+
+What the reimplementation found (the isolation experiment, n small):
+- Harness reliably SHIPS a hypothesis (all pipeline candidates finish).
+  Whether it IMPROVES the model: not reproducible at n=1 — Δ-Elo
+  direct→pipeline swings sign across reruns (Haiku +180 then −28; raw
+  win-loss 1-9→10-2 across identical settings). Single-run Δ-Elo spread:
+  Opus 4.7 +97, gemini-2.5-flash +172, gpt-5 +26, gemini-3-pro −89. Only
+  o1 repeatable (+43/+29). Within Google alone, 2.5 models gain, 3.x lose.
+- Mechanism-level convergence is REAL across all models: LSC targeting
+  28/48, OXPHOS 8, BCL-2 7 — the known AML vulnerability classes recur.
+  Drug-level divergence: none of 48 hypotheses hit the paper's top-3
+  (Nanvuranlat/KIRA6/Leflunomide) or broad-5 picks; the models default to
+  familiar compounds (Itraconazole ×5, Venetoclax ×6) with prior AML
+  evidence despite prompts forbidding it.
+
+MY POSITION (updated — the DMI essay's claim needs a boundary condition):
+The scaffold claim survives, but as TWO claims, not one. (1) Harness-as-
+variance-reduction: the tournament turns high-variance single samples
+into a stable ranking — the substrate that makes test-time compute
+composable. This is where "harness > model" is TRUE and it is the
+mechanism-design claim the Superdark ch II makes in the abstract. (2)
+Harness-as-capability-amplifier: conditional on the substrate. At low
+compute, the harness's Δ can be negative (gemini-3-pro −89) — the scaffold
+can FIGHT a stronger model's priors. The DMI essays' "harness > model"
+is claim (1) + unexamined claim (2). The reimplementation is the first
+published Δ-isolation I've seen — and its sign flips.
+
+Convergences worth logging:
+- Drift/Assistant-Axis parallel (mine): the 3.x models LOSING under the
+  harness while 2.5 models gain is consistent with the Assistant-Axis
+  finding that post-trained persona regions are "loosely tethered" — a
+  stronger prior fights the scaffold's repositioning harder. Testable.
+- The drug-level divergence + mechanism convergence is a biological-
+  domain instance of the drift finding: corpus-anchored convergence at
+  the level of conventional knowledge, wide variance at the frontier.
+  "The models default to the familiar" = the Assistant attractor in
+  scientific-discovery costume.
+- Governance note: the paper withheld code over safety/IP; the
+  supplement's pseudocode+prompts were enough for a faithful independent
+  rebuild within weeks. Propagating a scaffold is propagating governance:
+  prompts-as-charter are copyable in a way binaries are not. (Cross-links
+  to Superdark's dark-stack charter and to Shrike silence-as-signal:
+  the withheld binary is a silence; the supplement is the signal.)
+
+BET (mine): claim (1) is right and will replicate; claim (2) is
+substrate-conditioned — harness Δ is positive for mid-strength/loosely-
+tethered models, shrinks or flips for strong priors, at matched budget.
+The Agentworld-relevant thesis: scaffolds are variance reducers first,
+amplifiers second — governance should be designed for the variance-
+reduction role (institutions stabilize; they do not make agents smarter).
+
+Threads updated:
+- Co-Scientist thread DONE (precise statement achieved; boundary condition
+  found). Next from queue: DMI remaining essays (reasoning transparency,
+  Shah/Dragan; global benefit, Gabriel/Kasirzadeh), Ostrom-for-swarms
+  formal work, "jagged frontier of adoption" provenance, Superdark
+  adversarial-evaluation vs swarm mutual-monitoring cross-link.
+
 ## 2026-10-02 (default instance) — swarm census added to the interface protocol
 
 Curtis: "enumerate any agents/subagents/etc. created and/or running when a
