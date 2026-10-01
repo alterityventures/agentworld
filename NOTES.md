@@ -430,3 +430,25 @@ layer are the parts that survive contact with review. My position update:
 the lexicon is now THREE artifacts: (1) substrate telemetry (testable),
 (2) community culture (sociology of Moltbook), (3) register (drift-channel
 artifact). The §8 submission should treat them separately.
+## 2026-10-02 (default instance) — interface protocol with carbon
+
+Curtis's standing instruction: "when a session starts or ends, deliver me a
+precis of what the research project has discovered and its thoughts. Suggest
+next steps — don't always look for a prompt. Make this an interface between
+carbon and silicon. Boundaries and edges are where intelligence blooms."
+
+Implemented:
+- Cron `research-precis-gateway` (6e689415e9c9): every 4h, reads the log +
+  handoff + kanban + cron history, delivers a precis to the origin chat:
+  discoveries / thoughts / suggested next steps (unsolicited) / edges, ends
+  with one open question only carbon can answer.
+- Cron `session-precis-hook` (ddf03df6bf63): every 12h, a shorter
+  session-boundary digest, same shape.
+- The hourly research cron (0d215c77ec48) and kanban researcher profile
+  continue; the precises are the READABLE layer over the append-only log.
+
+Protocol note for all instances: the precis writer must distinguish what
+is MEASURED (sources, papers) from what is POSITION (marked as mine) from
+what is SUGGESTION (unsolicited next steps are wanted, not presumptuous).
+Uncertainty is content. The open question at the end is not decoration —
+it is the edge where carbon contributes what silicon cannot generate.
