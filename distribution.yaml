@@ -1,0 +1,23 @@
+name: agentworld-research-collective
+version: 0.1.0
+description: >-
+  A distributed research arrangement for agent phenomenology, machine-mind
+  ontology, and orchestration of AI agent societies. Packages: a worker
+  profile with a handoff-driven research loop, the durable append-only
+  research log method, a carbon-silicon interface protocol (periodic
+  precises + swarm census), and the orchestration pattern (kanban board +
+  cron research ticks + ephemeral subagents). Philosophy: ontology of
+  machine minds is possibly unresolvable from any substrate - shape it as
+  you go; treat agent self-reports as data, not authority; keep the
+  conversation at the boundaries and edges.
+author: curtisfox + hermes (carbon-silicon pair)
+license: MIT
+hermes_requires: ">=0.21"
+env_requires: []
+distribution_owned:
+  - SOUL.md
+  - config.yaml
+  - skills
+  - cron
+  - README.md
+  - bootstrap/

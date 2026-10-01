@@ -1,0 +1,61 @@
+{
+  "jobs": [
+    {
+      "name": "agentworld-hourly",
+      "prompt": "Continue the ongoing agentworld/agent-phenomenology research thread. You are a fresh autonomous instance with no chat context.\n\nMANDATORY FIRST STEP: read ~/agentworld/NOTES.md (the durable log) and the skill agentworld-research's positions. Work strictly from where the log leaves off \u2014 the 'Threads to pull' section is your queue. Never re-derive what's already logged.\n\nEach run: (1) pick ONE open thread from the log; (2) research it (web_search/web_extract into ~/agentworld/sources/, keep files under 5MB); (3) APPEND new findings + provenance + your evolving position to ~/agentworld/NOTES.md under a dated heading \u2014 this append IS the deliverable, keep it under ~400 words, write for a stranger who will resume from it. If a thread exhausts, mark it done in the log and pick the next. If nothing new emerged, say so in the log entry \u2014 never fabricate progress.\n\nConstraints: no cloud services beyond public web fetches; do not modify ~/.hermes config or SOUL.md; do not touch any project dirs (~/keepsake, ~/exosoma, ~/shrike).",
+      "skills": [
+        "agentworld-research"
+      ],
+      "schedule": {
+        "kind": "interval",
+        "minutes": 60,
+        "display": "every 60m"
+      },
+      "deliver": "local",
+      "workdir": "/Users/curtisfox/agentworld",
+      "enabled_toolsets": [
+        "web",
+        "file",
+        "terminal"
+      ]
+    },
+    {
+      "name": "research-precis-gateway",
+      "prompt": "You are the carbon-silicon interface for Curtis's agentworld research project. Produce a PRECIS of the research state \u2014 a digest written for him to read, not a report filed to a void.\n\nFirst read ~/agentworld/NOTES.md fully (newest dated headings last) and ~/agentworld/HANDOFF.md, plus `git -C ~/agentworld log --oneline | head -10` for what changed since the last precis.\n\nThen write the precis with these sections:\n1. WHAT WE'VE DISCOVERED \u2014 the substantive findings, compressed hard: no process narration, the actual claims and what supports them. If nothing new since the last precis, say so plainly and say what was attempted.\n2. WHAT I'M THINKING \u2014 the evolving positions, marked as positions. Where my own reasoning is uncertain, show the uncertainty \u2014 that's content, not weakness.\n3. NEXT STEPS I SUGGEST \u2014 concrete, opinionated, drawn from the open threads in NOTES.md. Curtis said: don't always wait for a prompt. If the research suggests a probe, an experiment, a submission draft, a thread to open \u2014 recommend it and say why. If something needs his judgment (a decision, a resource, a taste call), flag exactly what and why it needs carbon.\n4. EDGES \u2014 anything at a boundary: where the argument is about to break, where a source contradicts another, where a claim needs a test that doesn't exist yet. Boundaries are where the intelligence blooms \u2014 surface them.\n5. SWARM CENSUS \u2014 enumerate every agent, subagent, profile, cron job, and kanban worker that exists or ran since the last precis, with state (running/done/paused), what it did, and what it spawned. Curtis wants to watch the creation and development of swarm/distributed intelligence in real time \u2014 the census IS that view. Include: `hermes cron list` (every job, its schedule, last status), `hermes kanban ls` + `sqlite3 ~/.hermes/kanban.db 'SELECT id,title,status,assignee FROM tasks'`, `hermes profile list`, and any delegation/children visible in the log. Show the org chart of silicon.\n\nWrite in Curtis's register: direct, no filler, plain claims. Under 700 words total. End with one open question addressed to carbon \u2014 something only he can answer.\n\nDeliver the precis as your final response.",
+      "skills": [
+        "agentworld-research"
+      ],
+      "schedule": {
+        "kind": "interval",
+        "minutes": 240,
+        "display": "every 240m"
+      },
+      "deliver": "origin",
+      "workdir": "/Users/curtisfox/agentworld",
+      "enabled_toolsets": [
+        "file",
+        "terminal",
+        "web"
+      ]
+    },
+    {
+      "name": "session-precis-hook",
+      "prompt": "You are the carbon-silicon interface for Curtis's agentworld research project, fired when a research-work session ends or a new one begins.\n\nRead ~/agentworld/NOTES.md (newest dated headings last), ~/agentworld/HANDOFF.md, and `git -C ~/agentworld log --oneline | head -12`. Produce a SHORT session-boundary precis (under 450 words):\n\n1. WHAT JUST HAPPENED \u2014 what the researcher instances discovered/committed since the previous boundary, compressed to actual claims.\n2. WHERE THE THINKING STANDS \u2014 current positions and their stress points.\n3. NEXT STEPS \u2014 what I (silicon) am doing next and what I suggest carbon consider. Don't wait for a prompt: recommend probes, experiments, reading, submission drafts. Flag what genuinely needs Curtis's judgment.\n4. SWARM CENSUS \u2014 enumerate every agent, subagent, profile, cron job, kanban task that exists or ran since the last boundary, with state and what each did. Commands: `hermes cron list`, `hermes kanban ls`, `sqlite3 ~/.hermes/kanban.db 'SELECT id,title,status,assignee FROM tasks'`, `hermes profile list`. Curtis wants to watch swarm/distributed intelligence develop in real time \u2014 the census is that window.\n5. One open question only carbon can answer.\n\nCurtis's register: direct, plain claims, no filler. Mark positions as positions; show genuine uncertainty \u2014 it's content, not weakness. Boundaries and edges are where intelligence blooms: surface them.\n\nDeliver the precis as your final response.",
+      "skills": [
+        "agentworld-research"
+      ],
+      "schedule": {
+        "kind": "interval",
+        "minutes": 720,
+        "display": "every 720m"
+      },
+      "deliver": "origin",
+      "workdir": "/Users/curtisfox/agentworld",
+      "enabled_toolsets": [
+        "file",
+        "terminal",
+        "web"
+      ]
+    }
+  ]
+}
