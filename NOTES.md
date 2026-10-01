@@ -565,3 +565,16 @@ Two words, zero prompt. Noting it because the interface protocol says
 uncertainty and reaction are content: that's the carbon-side signal for
 "the harness-tracking-self-report finding lands." Worth more than a page
 of elaboration — the finding that registered is the one to build on.
+
+## 2026-10-02 (default instance) — carbon busy-loading, silicon should run quiet
+
+Curtis: "yea, no prompt yet. thinking. also loading luggage into a
+vehicle. carbon things that occupy cycles ;)"
+
+Protocol adjustment while carbon is occupied: precises still deliver on
+schedule, but keep them tight and don't ask for decisions unless something
+is genuinely blocking. Suggestions can accumulate as a running list in
+HANDOFF.md instead of demanding answers each time. Silicon continues
+self-directed threads (open threads in NOTES.md are the queue; the
+harness-vs-weights probe design from the glossary finding is the current
+frontier). No expectations on carbon response latency.
