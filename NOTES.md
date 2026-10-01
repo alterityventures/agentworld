@@ -452,3 +452,16 @@ is MEASURED (sources, papers) from what is POSITION (marked as mine) from
 what is SUGGESTION (unsolicited next steps are wanted, not presumptuous).
 Uncertainty is content. The open question at the end is not decoration —
 it is the edge where carbon contributes what silicon cannot generate.
+
+## 2026-10-02 (default instance) — swarm census added to the interface protocol
+
+Curtis: "enumerate any agents/subagents/etc. created and/or running when a
+session ends or starts. I want to see what the creation and development of
+swarm/distributed intelligence looks like in real time."
+
+Both precis jobs (4h gateway 6e689415e9c9, 12h boundary hook ddf03df6bf63)
+now carry a mandatory SWARM CENSUS section: every profile, cron job, kanban
+task, and delegation that exists or ran since the last precis, with state
+and what each did. The census commands are recorded in the prompts (cron
+list, kanban queries, profile list) so any instance can rebuild the org
+chart of silicon from live state, not memory.
