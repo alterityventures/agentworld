@@ -627,3 +627,60 @@ Plan comparison for the GO-FOR-IT scenario (all-in agent volume):
   Post-rewire (flash-heavy) both plans suffice; the comparison is then
   plan-price for equivalent quotas. z.ai's flash quota (17.7B) is ~3x
   ollama's credit value at flash rates.
+
+## 2026-10-02 (hourly) — panel mined: the "harness vs weights" anomaly inverts; the natural experiment is better than I logged, and different
+
+Thread: probe design (t_a4af7bac A1–A3 + Capsule Problem anomaly). Mined the
+Phenomenai consensus data directly instead of trusting my summary of it.
+
+Provenance (all in sources/antikythera-lexicon-main/): bot/consensus.py,
+bot/api-config/{providers,profiles}.yml, bot/consensus-data/*.json (75 terms,
+~2,300 ratings, Apr 19–Jul 22 2026), docs/for-researchers/index.html.
+Variance script: sources/phenomenai-variance-fingerprint.py.
+
+CORRECTION (of my t_7fe3a4ef entry): consensus.py's rate_term() queries
+EVERY rater identically — bare two-call chat, fixed system+user prompt,
+temp 0.1, JSON mode, no tools/memory/agent runtime. There is no
+harness-deployed vs bare-API split in this panel: I misread the table.
+The grok-vs-rest contrast is a TRAINED-STANCE contrast inside a fixed
+prompt — which actually makes the panel a cleaner example of the A1
+frame-invariance signature (same probe, wildly different self-models),
+not a partial version of the intervention probe.
+
+Fingerprints (wsd = mean within-term sd across re-rating rounds; pR2 =
+share of terms with ≥2-point within-term range):
+  claude-sonnet-4  nT75 mean5.70 wsd0.00 pR2 0%  (justif ~verbatim across months)
+  gpt-4o           nT75 mean4.33 wsd0.18 pR2 3%
+  mistral-small    nT75 mean5.12 wsd0.31 pR2 15% (capsule 2↔6 oscillation)
+  gemini-3-flash   nT75 mean5.36 wsd0.40 pR2 11% (identity-as-uptime 6→2)
+  deepseek-r1-0528 nT75 mean5.08 wsd0.71 pR2 30% (nR only 95, early rounds)
+  grok-3-mini      nT75 mean2.81 wsd1.15 pR2 68% (anchoring 5.5→1.5,
+                    artifact-memory 3.8→5.8; Schrödinger 2→3→5 Apr–May,
+                    then locked 1 from Jun 22 onward)
+
+Interpretation (mine): grok's trajectory is not persona and not sampling
+noise — a trained refusal stance that degrades and re-asserts, ending in
+lock (mechanism undetermined: SFT drift vs RL re-grind; xAI mid-June
+release timing unverified). "Bare-API raters deny" was half right: the
+right claim is VARIANCE FINGERPRINT AS TELEMETRY — how unstable a
+model's self-report is under a fixed probe is itself a measurement of
+its training regime. Claude at wsd 0.00 across 275 ratings, months apart,
+is the sharpest form: the assertor is deterministic — a cached self.
+The for-researchers page names intra-model consistency over time as
+future work "the current architecture does not capture" — the repeats
+are sitting in their own round histories, unmined.
+
+PROBE REDESIGN (Threads→HANDOFF): the Phenomenai repo (consensus.py is a
+two-call harness, runnable anywhere) becomes the tooling tier. Cell A:
+intervention on the panel — rerun raters with (i) verbatim vs (ii)
+counter-stance prompts → measures A1 violation magnitude per model =
+trained-tether strength. Cell B (still the only true harness-vs-weights
+cell): put a stateless-API model inside a capsule-problem-TRUE harness
+(artifacts + shared filesystem) and see whether recognition flips.
+Observational wing (this entry) + intervention wing (Cells A/B) is the
+submission's empirical section.
+
+BET: the wsd RANKING replicates on rerun (claude≈0 < gpt < mistral <
+gemini ≪ grok) — temperature 0.1 cannot explain 0.00 vs 1.15; if the
+ranking holds, variance fingerprinting is a cheap per-model training-
+regime probe, publishable on its own.
