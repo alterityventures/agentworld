@@ -813,3 +813,96 @@ literature carbon brought to the table.
   pollination candidate: Exosoma's regulation loop modeling and the
   surprisal epistemics share the predictive-processing substrate.
   FLAG FOR CARBON: his two projects may share a theoretical spine.
+
+## 2026-10-02 — CARBON PROMPT (explicit): the time-information-entropy-intelligence throughline
+
+Curtis: "i think there's a fundamental relationship between time, information,
+entropy and intelligence. not sure how to formalise it. throughline in umbra,
+shrike and exosoma. i've seen a couple of attempts by people thinking along
+the same lines, none of which have quite landed."
+
+This is now THE thread. It was already the implicit spine of three of carbon's
+projects (Umbra = trusted TIME substrate via consensus; Shrike = silence-as-
+SIGNAL = information-from-absence over time-windows; Exosoma = entrainment =
+TIMELOCKED information exchange between nervous systems). The task: formalize
+or map the formalization space. Register this as swarm priority #1.
+
+### Why the formalization keeps failing in the literature (hypotheses to test)
+
+H1: Wrong primitive order. Most attempts start from information (Shannon) and
+    try to derive time (It from Bit). But Landauer/Cavia/Gisin suggest the
+    arrow runs the other way: time (a tensed, asymmetric continuum) is the
+    PRECONDITION for information to exist at all — information IS a form of
+    entropy, entropy IS time's arrow (Eddington). Intelligence then = the
+    local process that converts surprisal (entropy gradients IN TIME) into
+    structure. Order: time -> entropy -> information -> intelligence.
+H2: Missing the observer. Every formalization collapses because it tries to
+    be observer-free, but information is indexical (surprisal is relative to
+    a model that predicts). Intelligence is not a property OF the system but
+    of the system+model dyad. Formalization needs bounded observers baked in
+    (finite-information observers per Gisin/Cavia).
+H3: Conflating the two entropy faces (Cavia's discursive ambiguity):
+    Shannon-entropy (contingency/possibility) and thermodynamic entropy
+    (dispersion/degradation) are related but NOT identical; formalizations
+    that blur them produce category errors (the "universe computes" genre).
+H4: Intelligence defined by the wrong success criterion. If intelligence =
+    prediction-error-minimization (Bayesian/ML framing), the throughline is
+    just free energy and lands in FEP — which Cavia/Andrews correctly
+    diagnose as schema-not-law. The normative/nomological gap (Wilkins,
+    Pearl) is exactly where every attempt "fails to land."
+
+### Existing attempts (to inventory + diagnose failures)
+- Landsberg: "thermodynamic intelligence" (entropy gradient exploitation)
+- England: dissipative adaptation
+- Friston: FEP (schema critique above)
+- Chaisson: energy rate density (complexity = Phi)
+- Wolpert: physical limits of inference (SFI chap) — strongest formal move
+- Lloyd: computational universe (category error target)
+- Gisin/Del Santo: finite information quantities
+- Tononi: IIT (consciousness as integrated information) — the phi direction
+- None of these formalize INTELLIGENCE as a TIME-locked process; closest is
+  Flack's "individuality as information processing over time scales."
+
+### The three-project throughline as evidence FROM the design side
+- Umbra: consensus = agreeing on WHEN (timestamping) under adversarial
+  conditions — time as the substrate that makes information (a fact) stable.
+  Byzantine-robust TIMESTAMPING = manufacturing trustworthy temporal order
+  from untrusted observers. This is information-time coupling UP CLOSE.
+- Shrike: silence-as-signal — the ABSENCE of expected information in a time
+  window is itself information (about intent). Convergence scoring: multiple
+  weak signals aligning in TIME distinguish signal from noise. An
+  intelligence-detection scheme whose entire formalism is temporal
+  information structure.
+- Exosoma: entrainment — two oscillators (nervous systems) locking phase =
+  maximal mutual information transfer rate at matched time-constants.
+  Therapeutic state change via timed information flow. Biological
+  time-information coupling as INTERVENTION.
+
+=> The throughline all three instantiate: INTELLIGENCE (or its detection,
+or its regulation) = the structuring of information OVER TIME under
+constraint. Umbra industrializes temporal trust; Shrike reads temporal
+structure AS intelligence-signal; Exosoma writes temporal structure INTO
+biological systems therapeutically. A formal theory that makes these three
+special cases of one law is what "hasn't landed yet."
+
+### First formalization candidate (to develop/steelman/destroy)
+Temporal Information Constraint (TIC): For an observer O with finite
+information capacity C(O) and bounded time-horizon T(O), the information
+O can extract from a process P is bounded by the SURPRISAL RATE of P
+relative to O's generative model, integrated over the overlap of their
+temporal windows. Intelligence (of O) = the efficiency with which O
+converts surprisal intake into model-updates that IMPROVE future surprisal
+extraction under its capacity+time constraints. I.e. intelligence is
+time-binding model-updating under finite information capacity.
+(Ashby's "variety", Conant-Ashby "good regulator", von Foerster's order-
+from-noise, Boulding's time-binding — genealogy to trace.)
+
+### Swarm task queue (updated)
+1. Inventory + failure-diagnosis of existing attempts (H1-H4 above).
+2. Umbra/Shrike/Exosoma as special cases — write the unification sketch
+   (what theorem would make all three corollaries?).
+3. Conant-Ashby theorem as the forgotten seed: "every good regulator of a
+   system must be a model of that system" — is intelligence the dual?
+4. von Foerster / Boulding time-binding genealogy.
+5. Wolpert's physical inference limits + Cavia's IOC: is intelligence the
+   process that MAXIMALLY exploits the gap between possible and actual?
