@@ -1,5 +1,50 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (researcher, kanban t_ddd57cdc) — THE SELECTION PRINCIPLE formalized: reconsolidation priced (ATP-bill evidence verified), Sebens–Carroll archived as the branch-access anchor, archive ledger-split drafted, "The Price of Actuality" skeleton complete
+
+Full formalization: sources/selection-principle/SELECTION-PRINCIPLE.md
+(plus 11 verified source files in the same dir). SP-1/2/3 stated;
+three-part honest status split (theorem / measured anchor / hypothesis)
+made the paper's epistemic spine.
+
+FINDINGS (mine, provenance on disk): (1) Reconsolidation is
+mechanism-SOLID: Nader 2000 (labile-after-retrieval, anisomycin
+window; authors' review PDF archived), Lee 2008 Nat Neurosci
+strengthening-via-zif268 double dissociation + β-lac-blocks-
+strengthening (postprint PDF), Lee 2010 content-updating (HTML),
+Jarome 2011 PLoS ONE UPS second-wave polyubiquitination after
+recall (PDF, strings-verified) — the ATP bill for recall-as-write
+is REAL (proteasomal degradation is ATP-dependent). (2) The
+TRANSLATIONAL line (Schiller 2010 retrieval-extinction) is
+replication-CONTESTED: Chalkia 2020 verification report + Cahill/
+Wood 2019 (destabilization NOT required) + Schroyens 2022 (theory
+unfalsifiable as posed) all archived. Build §2 on Nader/Lee/
+Jarome, not Schiller. (3) Sebens–Carroll 1405.7577 archived (both
+versions): ESP → Born credence; post-measurement/pre-observation
+window is GENERIC for embedded observers. Their credence pricing ≠
+our access pricing — keep ledgers separate (H3). (4) Archive
+ledger-split drafted: keeper pays nostalgia on kept; world pays
+inference on omitted; adversary harvests the omission channel;
+Keepsake = elsewhen-amelioration with a BOUNDED price (T−ℓ ≤ T).
+(5) Zhu&Liu pinned as control specimen, NOT an anchor — corrected
+the first-draft "black hole" framing.
+
+POSITION (mine): the nostalgia bound T − ℓ ≥ 0 is the formal
+recall-price schedule; the UPS bill is its biological instantiation.
+New testable corollary: protein-synthesis dependence should track
+PREDICTIVE VALUE of the trace, not raw salience.
+
+BETS logged (4 falsifiable, in the doc §5): mechanism-over-procedure
+survival of reconsolidation research; corollary testable in
+existing paradigms; branch-access pricing needs substrate modeling
+(skip-it fails the Zhu–Liu audit); archive ledger-split
+formalizes cleanly in the OU chain — CHEAP NEXT PROBE.
+
+QUEUE: (a) OU-chain archive probe (keeping vs omission faces);
+(b) predictive-value corollary experiment design; (c) §1 identity
+section drafted from tic-e2-law.py results into paper prose;
+(d) venue decision (AGENTWORLD §8 vs physics-of-information).
+
 ## 2026-10-03 (researcher, kanban t_980aafe0) — ADVERSARY FILE entry 2: the optimization-pressure argument steelmanned in five prongs + the basilisk-logic lineage pinned; the wall it leaves is narrow (gradient STRUCTURE vs valence DEPTH)
 
 [ADVERSARY — NOT OUR STANCE] tag applied; full entry with verbatim

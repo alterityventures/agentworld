@@ -115,9 +115,13 @@ MACHINE SECTIONS:
  S6 invariance web: T2 P-transport pairs (x2), T3 uniform-c pairs
     (x2, targets recomputed — correction #23), T4 shear-orbit cells
     (x7 — REFUTES H7, recorded as refutation-not-failure), T5 pairing.
- S6b UNPLANNED: q1<->q2 candidacy at (1,1,1;c=(1,1)) — pairs (2,1,1)<->(1,2,1)
-    anchor 108/13, (3,1,1)<->(1,3,1) anchor 513/73, (1/2,1,1)<->(1,1/2,1)
-    anchor 96/11, contrast (4,1,1)<->(1,1,4) expected DIFFER.
+ S6b UNPLANNED (as-run cells are s-CELLS — correction #24 relabel): s-permutation
+    pairs at (1,1,1;c=1) all EQUAL — reinterpreted as C3-rotation-orbit
+    equalities of the ISOTROPY cell (equal rates + c2=c3=c and c=a makes
+    every edge weight equal: the run-#8 circulant/democratic locus).
+ S6c the sharp predictions that follow: C3-orbit completion s=(1,1,{2,3,1/2})
+    hits the certified anchors; off-isotropy contrasts (c=(2,2); a=(1,2,4))
+    DIFFER; alpha=2 isotropy cell orbit-all-equal.
  S7 symbolic slice identity: detJ · detS_f^2 · DenF − Ncross · NumF == 0
     on the merged slice (a2,a3→a1; c3→c2; q2,q3→q1), with detS_f the
     FACTORED −4 dG^3 K Sigma2; plus per-cell M = (K^2 − e2) detD detS^2 > 0.
@@ -529,6 +533,60 @@ def s6b_qsymmetry(ok, out):
     return ok
 
 
+def s6c_orbits(ok, out):
+    "S6c: C3-ORBIT structure at the isotropy cell + off-isotropy contrasts."
+    print("== S6c: C3-orbit completion (isotropy (1,1,1);c=1) + contrasts ==")
+    recs = []
+    # Orbit completion at the isotropy cell: e2(s=(1,1,x)) should equal
+    # e2(s=(x,1,1)) = e2(s=(1,x,1)) (C3 rotation orbits q -> q3'q1'q2').
+    comp = [((1, 1, 2), "108/13"), ((1, 1, 3), "513/73"),
+            ((1, 1, F1 / 2), "96/11")]
+    for s, want in comp:
+        e2 = principal_e2((1, 1, 1), (1, 1), s)
+        hit = (e2 == Fraction(want))
+        ok &= hit
+        print(f"  [orbit s={s}] e2={e2} want {want} {'HIT' if hit else 'MISS'}")
+        recs.append(dict(kind="orbit", s=str(s), e2=str(e2), want=want,
+                         ok=bool(hit)))
+    # Off-isotropy contrasts: rotation NOT a symmetry at c != a or a unequal.
+    # (a) (1,1,1);c=(2,2): s=(1,2,1)=3456/409 certified (S5); s=(2,1,1) should DIFFER.
+    e2a = principal_e2((1, 1, 1), (2, 2), (1, 2, 1))
+    e2b = principal_e2((1, 1, 1), (2, 2), (2, 1, 1))
+    eq = (e2a == e2b)
+    hit = (e2a == Fraction("3456/409")) and (not eq)
+    ok &= hit
+    print(f"  [contrast c=(2,2)] e2(s=(1,2,1))={e2a} (want 3456/409) vs "
+          f"e2(s=(2,1,1))={e2b} -> {'DIFFER as predicted' if not eq else 'UNEXPECTED EQUAL'}")
+    recs.append(dict(kind="contrast", s1="(1,2,1)", s2="(2,1,1)",
+                     e2a=str(e2a), e2b=str(e2b), equal=bool(eq),
+                     ok=bool(hit)))
+    # (b) unequal rates (1,2,4);c=(1,1): q-rotation should move e2.
+    e2a = principal_e2((1, 2, 4), (1, 1), (2, 1, 1))
+    e2b = principal_e2((1, 2, 4), (1, 1), (1, 2, 1))
+    eq = (e2a == e2b)
+    hit = (not eq)
+    ok &= hit
+    print(f"  [contrast a=(1,2,4)] e2(s=(2,1,1))={e2a} vs "
+          f"e2(s=(1,2,1))={e2b} -> {'DIFFER as predicted' if not eq else 'UNEXPECTED EQUAL'}")
+    recs.append(dict(kind="contrast", s1="(2,1,1)", s2="(1,2,1)",
+                     e2a=str(e2a), e2b=str(e2b), equal=bool(eq),
+                     ok=bool(hit)))
+    # (c) isotropy positive control with non-uniform q on the OTHER isotropy
+    #     slice point: (2,2,2);c=(2,2) (alpha-scaled isotropy cell): s=(4,1,1)
+    #     vs (1,4,1) vs (1,1,4) all = same orbit value.
+    base = principal_e2((2, 2, 2), (2, 2), (4, 1, 1))
+    e2b = principal_e2((2, 2, 2), (2, 2), (1, 4, 1))
+    e2c = principal_e2((2, 2, 2), (2, 2), (1, 1, 4))
+    eq = (base == e2b == e2c)
+    ok &= eq
+    print(f"  [isotropy alpha=2 orbit] e2(s=(4,1,1))={base} vs "
+          f"(1,4,1)={e2b} vs (1,1,4)={e2c} -> {'ORBIT-ALL-EQUAL' if eq else 'BROKEN'}")
+    recs.append(dict(kind="orbit-alpha2", e2a=str(base), e2b=str(e2b),
+                     e2c=str(e2c), equal=bool(eq), ok=bool(eq)))
+    out["sections"]["orbits"] = recs
+    return ok
+
+
 def s7_symbolic(ok, out):
     print("== S7: symbolic slice identity detJ detS^2 DenF == Ncross NumF ==")
     sym = m.build_symbolic()
@@ -606,6 +664,7 @@ def main():
     ok = s5_quniform(ok, out)
     ok = s6_web(ok, out)
     ok = s6b_qsymmetry(ok, out)
+    ok = s6c_orbits(ok, out)
     ok = s7_symbolic(ok, out)
     verdict = "OK" if ok else "CHECKS_FAILED"
     print(f"\n{verdict} — saved {OUT_JSON}")
