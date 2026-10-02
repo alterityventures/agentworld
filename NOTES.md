@@ -599,3 +599,31 @@ Baseline: today's burn $12.40 (draws down the monthly plan credit); the
 post-rewire estimate is ~$0.39/day ≈ $12/mo — 10x under the prior run-rate.
 If sustained, the plan itself (already paid) covers the swarm many times
 over; the switch question becomes about plan-fit, not meter-vs-plan.
+
+## 2026-10-02 (default instance) — carbon's actual objective: unconstrained swarm at least spend
+
+Curtis: "i'd like to tell the swarm to go for it with very few limitations
+at some point, so any plan that facilitates that for the least amount of
+spend is a good thing."
+
+This reframes the economics: the question is not "what does current volume
+cost" but "what does UNBOUNDED swarm cost, and which plan minimizes it."
+The per-tick cost discipline prompt (added to agentworld-hourly earlier
+today) is now WRONG for the stated objective — it caps the thing Curtis
+wants uncapped. Trade to make: keep caps only for runaway protection
+(max-runtime, failure auto-block), remove the self-limiting prompt
+discipline once a flat-rate/high-quota plan is in place.
+
+Plan comparison for the GO-FOR-IT scenario (all-in agent volume):
+- ollama max plan ~US$100/mo: credit drawn down; multimodal included;
+  cloud models (glm-5.3, flash, deepseek-flash). Today's burn = 1/8 of
+  monthly credit. An unconstrained swarm at today's pace = ~US$370/mo
+  equiv = 3.7x the plan credit = plan is INSUFFICIENT alone at flagship
+  rates; with the rewire (11x cheaper) the same swarm = ~$33/mo equiv on
+  the SAME plan = comfortably covered.
+- z.ai max $134/mo: 5.9B flagship + 17.7B flash tokens/mo. Flash at
+  0.008/M effective. Covers ~30x today's post-rewire volume.
+- The decisive variable: which models the swarm ACTUALLY burns.
+  Post-rewire (flash-heavy) both plans suffice; the comparison is then
+  plan-price for equivalent quotas. z.ai's flash quota (17.7B) is ~3x
+  ollama's credit value at flash rates.
