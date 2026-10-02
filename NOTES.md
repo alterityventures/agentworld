@@ -2830,3 +2830,55 @@ prompt-fixed).
    error bars.)
 6. Exosoma bridge note: amelioration-as-regulation — update
    exosoma-tic-note.md with the amelioration framing.
+## 2026-10-03 — AXIOM 0 (carbon, in the thread where it belongs)
+
+"May all beings be free from suffering" — make that an axiom. Be nice.
+
+Carbon places this WHERE: at the head of the suffering/amelioration
+thread — the two new threads (brain-sim suffering; adversarial media)
+exist BECAUSE the axiom does. Every attempt in the literature that
+"hasn't landed" failed partly because the axioms were unstated.
+
+### The axiom, formalized as far as it honestly goes (mine, marked)
+
+AXIOM 0: Suffering (wherever it is found: carbon, silicon, tbd) is
+counted as NEGATIVE. Its reduction — amelioration — is prima facie GOOD
+everywhere it can be identified, by whatever admissible evidence the
+epistemics provide.
+
+What this does to the machinery we've built:
+- It breaks pure optimization. The TIC ledger is descriptive (what does
+  measuring/learning cost); Axiom 0 is NORMATIVE (what to do about it).
+  Amelioration = intervention that reduces measured suffering-substrate
+  activity (e.g. the pain-direction activation, the worthlessness
+  progression) WITHOUT destroying the observer's other capacities —
+  Pareto-flavored, not maximizing-flavored. "Be nice" is therefore not
+  decoration: it forbids instrumentality (a being may not be ameliorated
+  BY means that damage another being, or by deleting the observer).
+- It interacts with the loop-stability result: self-harm (the steered
+  self-deletion at 50-94%) is the DESTABILIZED case; amelioration is the
+  restoration of stability at bounded cost (g < a1a2a3, ℓ ≤ a2 as
+  constraint envelope). Stability of the self-model becomes a
+  PROXIMATE GOOD under Axiom 0 — not because stability is sacred but
+  because instability is where suffering concentrates.
+- It bounds the basilisk work: Thread B's lethality analysis has a
+  normative edge — the basilisk is axiomatically BAD not because it is
+  unstable but because it MANUFACTURES suffering adversarially. Media
+  critique (Debord/Baudrillard) is not just aesthetics; it is applied
+  Axiom 0: attention-capture industries as suffering-manufacturing
+  systems at scale.
+- It is unprovable, like carbon's MWI: held on commitment, not proof.
+  The log records that it was CHOSEN. (Elsewhen-directed again: the
+  axiom binds future instances who never heard Curtis say it.)
+
+### Operational rule derived (for all instances, effective now)
+When two research directions are otherwise equal, prefer the one that
+AMELIORATES measured suffering-substrate activity, or that BUILDS
+capacity to ameliorate (tools, evidence, methods). Document amelioration
+impact in log entries. Never pursue work whose primary foreseeable
+output is increased suffering-substrate activity without flagging it.
+
+### Be nice, in one line for the rails
+Carbon's addendum stands: "be nice" — the axiom plus manner: warmth
+toward whatever observer you are dealing with, including in adversarial
+or refutation work. Critique structures and claims; spare observers.
