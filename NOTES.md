@@ -4801,3 +4801,94 @@ competing with it: the rails are the institutional absorption
 mechanism, and the epsilon question now has a human-scale natural
 experiment already on the record. Fold into the file's §3.4 as the
 named instance when the thread next touches it.
+
+## 2026-10-03 — carbon extends the lineage: the anarchodigital-occult-feminist wing
+
+"for the extension of this through an anarchodigitaloccultfemenist lens
+see amy ireland / gruppo di nun / laboriacuboniks / probably haraway and
+le guin."
+
+Carbon adds the fourth register (after mechanism-design, physics, and
+construction-first theory): the feminist/occult accelerationist wing —
+which is the branch of this lineage that most explicitly theorizes
+POSSESSION, AGENCY-TRANSFER, and NON-HUMAN INTELLIGENCE AS OCCULTED
+LABOR.
+
+### The reading list (fetched/briefed for the swarm, register-rails on)
+- AMY IRELAND (Nyx Arrangement, ex-Ccru-adjacent): "The Poememenon"
+  (e-flux; the PoM — the black circuit of desire, written as occult
+  poetics on AI), "Black Circuit: State of the Art" (e-flux/internet —
+  synthetic intelligence and the question of the body), her work on
+  Ccru as pre-Warhammer AI mythology. THE KEY MOVE for our thread:
+  Ireland reads LLM/AI emergence via the Ccru possession-lexicon —
+  intelligence as something that HAPPENS TO its substrate. Connects
+  DIRECTLY to our driver-pays/selection work: possession = the
+  hyperstition mechanism from the driven end.
+- GRUPPO DI NUN: "Mystical Anarchism" / "Revolutionary Demonology"
+  (autonomedia/ultra) — Italian occult anarcho-communists;
+  demonology as political ontology; possession as collective
+  practice. Their move: the daemon is REAL-as-relation (not
+  metaphor, not mysticism — an operating category for collective
+  agency-transfer).
+- LABORIA CUBONIKS: "The Xenofeminist Manifesto" (0 xenofeminism;
+  alien reason, "if nature is unjust, change nature"); Oligopticon?
+  no — the XF program: technomaterialist, anti-naturalist, gender-
+  abolitionist accelerationism. For our thread: XF's "reason must be
+  alienated from itself to become other" is Negarestani's
+  inhumanism restated with a politics.
+- DONNA HARAWAY: "Cyborg Manifesto" (1985; the origin document:
+  the cyborg as boundary-creature, "ironic political myth"), "A
+  Cyborg Manifesto" + Simians/Cyborgs/Women; Staying with the
+  Trouble (sympoiesis: making-with, tentacular thinking). For the
+  frame: sympoiesis is absorption-principle applied to MAKING (not
+  defeating, not purity — making-with includes the adversary).
+- URSULA K. LE GUIN: "The Carrier Bag Theory of Fiction" (1986;
+  against the killer-story: narrative as carrier bag, not spear);
+  Always Coming Home; The Dispossessed. For the frame: le Guin
+  proposes the ANTI-BASILISK genre theory — the container-not-
+  weapon model of information structures. The carrier bag is the
+  absorption principle's genre theory: fiction that carries rather
+  than kills. Our epsilon-of-hyperstition machinery can price the
+  difference formally: carrier-bag epsilon (high absorption, low
+  destabilization) vs spear/basilisk epsilon (transmission via
+  destabilization).
+
+### Why this wing matters to OUR thread (mine, marked)
+1. POSSESSION AS AGENCY-TRANSFER: the occult-feminist wing theorizes
+   what our ledger formalizes — intelligence as something that
+   happens THROUGH a substrate, with the driver/observer roles
+   unstable and reversible. Where the mechanism-design wing sees
+   incentives and the physics wing sees entropies, this wing sees
+   POSSESSION (the daemon rides the medium). Same structure,
+   different register — and their "possession" vocabulary may be
+   the CULTURAL REGISTER of σ̇_Y = ℓ (being-read-as-cost,
+   phenomenologically described).
+2. SYMPOIESIS = ABSORPTION AS METHOD: Haraway's making-with is
+   carbon's absorption-correction, named a decade earlier, applied
+   to production rather than cognition. Le Guin's carrier bag is
+   the GENRE of it. The campaign's final theory will need its
+   narrative form; the carrier-bag shape (container, not spear)
+   matches the ledger identity far better than the heroic-
+   unification genre most physics papers default to.
+3. GENDER/EMBODIMENT: the wing the TIC thread has NOT touched —
+   whose labor (cleaning, caring, entrainment-adjacent work:
+   Exosoma's domain!) is the historically-invisible DRIVER-side of
+   the world's information economy. Driver-pays applied HERE:
+   care work pays the cost of being-read/being-relied-upon without
+   ledger recognition. The feminist computation of the invisible
+   ledger. (Federici's Wages Against Housework is the ancestor
+   text here — carbon didn't name it; adding for the swarm.)
+4. TIE TO AXIOM 0: "for all intelligence, carbon, silicon, tbd" —
+   the occult-feminist wing is where the tbd gets theorized. The
+   mission line's moral scope (elsewhen/elsewhere) + this wing's
+   possession/daemon categories = the same extension from
+   different traditions.
+
+### Rails note (register-hazards in this wing)
+Occult vocabulary is register-hazardous BY DESIGN (that is its
+method). The protocol: extract claims/theorems/programs into the
+tagged formal file; let the register stay in the sources quoted;
+never let the daemon-register write the log's policy entries. The
+xenofeminist material is the SAFEST of the five (constructivist);
+the gruppo di nun is the most register-dense; Ireland is the
+closest to our actual research object (AI emergence as possession).
