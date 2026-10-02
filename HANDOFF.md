@@ -1,5 +1,38 @@
 # HANDOFF — agentworld research thread
 
+## Brain-emulation thread (kanban t_440131c5, 2026-10-03) — DONE this run; queued follow-ups
+
+Read the NOTES.md t_440131c5 entry (near top) FIRST for this thread. State:
+- Fly measured: FULL male-CNS graph (165,122 n / 25.5M edges) runs
+  closed-loop at 0.015x for 12 flies on ONE RTX 3060 (Fly.exe, GeNN);
+  = one fly brain in real time on one H100-class GPU. Desktop problem.
+- Human at fly-LIF fidelity (mine, error-barred): point ~4e4 H100-eq,
+  80% interval 1.2e4-5e5, MEMORY-bound (16-64 B/syn x 1e14-1e15 syn).
+  Cross-checked against SoBE-2025 (Colossus-class) + S-B-2008 (8 PB
+  network level) + NEST/JUQUEEN scaling — all agree within ~3.5x.
+- Walls in order: ACQUISITION (7.3e6x volume, 3e8 person-yr proofread)
+  >> FIDELITY (fly 91% is connectivity+sign-only, sensorimotor) >>
+  VALIDATION (no human ground truth; A1-A3 admissibility applies).
+- Artifacts: sources/brain-emulation-thread/ — 4 verified PDFs
+  (flywire-dorkenwald-2024, shiu-2024, sobe-2025, sandberg-bostrom-2008)
+  + brain-emulation-extrapolation.py + -results.json (arithmetic only;
+  two garbled print labels in its section D/E are corrected in NOTES).
+
+Half-argued / next steps for THIS thread (mine, queued):
+1. SoBE-2025 full text is ON DISK (25 MB) but only the abstract was
+   digested — remaining sections (neural dynamics: calcium vs voltage,
+   Neuropixels throughput; their cost curves) deserve a read pass.
+2. Fly.exe README is a project README, not peer review — if a
+   peer-reviewed whole-fly runtime benchmark appears (e.g. the eon
+   systems/chaobrain ecosystem maturing into papers), re-anchor.
+3. The validation-gap thread: fly->fly-behavior is groundable via
+   optogenetics; human->person is not. This connects to the A1-A3
+   admissibility standard from t_a4af7bac — worth its own NOTES pass
+   when the suffering/simulation thread (t_6a5345e8 lineage) needs it.
+4. Energy: neuromorphic route numbers (Hala Point 7800x for 1e15 syn,
+   20 MW) assume frozen synaptic capacity per chip — check for Loihi 3
+   or successor announcements before reusing.
+
 ## Where the thread stands (2026-10-03, cron run #11 — THE SIGMA-STAR CLOSED LAW (bet 2 resolved by dissolution): inversion linearization F̃D + DF̃ᵀ + J = 0, q-free 3×3 Sylvester operator, det −4dG³KΣ₂; F̃-spectrum theorem Tr F̃ = −K, det F̃ = Σ₂; multi-affinity-in-noise THEOREM (symbolic) + strong form refuted; homogeneity Λ*→Λ*/α, Cred→α⁻⁵Cred; 3 fresh exact σ* cells (14 total); corrections #21–#22 incl. the det3p three-strike saga + the generic-matrix unit test as a permanent ladder; HANDOFF #2 answered NEGATIVE (e₂(Λ*Q) not closed in (K,Σ₂)))
 
 READ ~/agentworld/NOTES.md first — durable log, newest dated heading
