@@ -77,9 +77,20 @@ conjugation; killed by the machine before certification.
 e₂(Λ*Q) (the product of the two nonzero eigenvalues of the precision-
 noise operator) is NOT closed in (K, Σ₂): at (1,1,1,s=(1,2,1)) it
 reads 108/13 vs 9 at s = 1 (same a, c); at c=(2,2) it reads 144/19 vs
-9. Run-#10 bet 3 REFUTED. Surviving structure (mine, 12/12 cells):
-**e₂ ≤ KΣ₂ with equality only at the full-symmetric cell** — new bet
-(marked): e₂·(something c-scaled) is the σ* numerator's q-free part.
+9. Run-#10 bet 3 REFUTED. MY FIRST REPLACEMENT CONJECTURE (e₂ ≤ KΣ₂ /
+e₂ ≤ Σ₂²) was killed the same run by the scale-discriminating cell:
+at the symmetric a = 0.1 cell e₂ = 0.09 EXCEEDS both (KΣ₂ = 0.009,
+Σ₂² = 0.0009) — both forms are scale-broken (e₂ is rate-degree 2:
+scaled cell 36 = 9·2² exact). SURVIVOR (mine, 15/15 cells, 3 scale
+sweeps): **e₂(Λ*Q) ≤ K², with EQUALITY iff the full-symmetric cell**
+(equalities: (1,1,1) 9 = 9, (0.1-symmetric) 0.09 = 0.09, scaled 36 =
+36; the c-equal sweep peaks exactly at c = a: 9 > 8.75 > 7.58 > 4.14
+at c = 1, ¾, ½, ¼ and mirrors). Also observed (exact, unexplained):
+**e₂(c) = e₂(1/c) at (1,1,1,s=1)** — 144/19 at c = ½ and 2; 576/139
+at c = ¼ and 4 — consistent with the hand-found conjugacy
+P·A*(c)·P⁻¹ = A*(1/c), P = diag(c², 1, 1/c²) (entrywise-verified on
+paper; the Λ*-transport through P is NOT direct since P⁻¹P⁻ᵀ ≠ I —
+open mechanism).
 
 **(F) CORRECTIONS #21–#22 (campaign 22; the det3p saga).** #21a:
 "critical ARE is noise-free (CGC)" — REFUTED in-flight (quadratic
@@ -136,16 +147,24 @@ inverse-geometry is drift-locked (structure), while its cost is
 noise-priced (environment) — structure-reading and cost-reading are
 separable in exactly the sense TIC-2/TIC-3 measured at 2 nodes.
 
-**BETS (mine):** (1) e₂(Λ*Q) ≤ KΣ₂ is exact with equality iff the
-full-symmetric cell (12/12; derive from the pencil (GC, G)); (2) the
-378-monomial σ-num has a closed factorized form — likely
-(c-free-part)·(q-part with structure (1/q₁)(1/q₂)(1/q₃) + cross
-terms from adjG's v-products); coefficients are small-int products
-(49/507/8 fingerprints); (3) the multi-affinity theorem generalizes
-to N-loops (the Sylvester route is size-agnostic); (4) the detS
-factorization 4(H̃00+H̃11)(H̃00H̃11−H̃01H̃10) makes the FRESH-cell
-denominators predictable by hand — check (1,1,2): 3,732,480 =
-2·(4·...)·... against the factor table next run.
+**BETS (mine):** (1) e₂(Λ*Q) ≤ K² is exact with equality iff the
+full-symmetric cell (15/15 incl. 3 scale sweeps; derive from the
+pencil (GC, G); note e₂'s invariance facts: s-free at FIXED (a,c)
+across the s2-sweep is FALSE — s2 = ½/3/2 moves e₂ (8.73/7.03/8.31 vs
+9) — but the e₂(c) = e₂(1/c) pairing at (1,1,1,s=1) looks EXACT
+(verify the P-conjugacy transport next run); (2) the 378-monomial
+σ-num has a closed factorized form — likely (c-free-part)·(q-part
+with structure (1/q₁)(1/q₂)(1/q₃) + cross terms from adjG's
+v-products); coefficients are small-int products (49/507/8
+fingerprints); (3) the multi-affinity theorem generalizes to N-loops
+(the Sylvester route is size-agnostic); (4) the detS factorization
+4(H̃00+H̃11)(H̃00H̃11−H̃01H̃10) makes the FRESH-cell denominators
+predictable by hand — check (1,1,2): 3,732,480 = 2·(4·...)·...
+against the factor table next run. (Also note: the run-#11 σ-num
+q-degree-0 result REFUTES run-#9's bet-2 "factorized denominators"
+reading in its original form — the σ-num's q-degree is 0 because
+q-LINEAR × q-degree-+1 with q-FREE detS; the 49/507/8 pattern lives
+in (a,c)-factors + the Sylvester det, fully explained.)
 
 **NEXT per protocol:** (i) polish + read pass on submission-methods-
 draft.md (v1 + addendum on disk; carbon read pending); (ii) e₂

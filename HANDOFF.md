@@ -21,7 +21,17 @@ title; earlier entries below in run order).
    607/49, 35909/507, 121/8, 11/4, 19/4, 745/24, 9/4, 2761/196
    EXACTLY + 3 fresh: (1,1,2) = 8/5, (1,2,2) = 103/20,
    (1,1,1;c=(1,3)) = 401/81). Probe: tic-sigma-law.py +
-   tic-sigma-law-results.json.
+   tic-sigma-law-results.json (+ diags 1,2,5,6,7,8,9,10).
+6'. **e₂ BOUND (supersedes HANDOFF-#2 note above): e₂(Λ*Q) ≤ K²,
+   EQUALITY iff the full-symmetric cell** (15/15 cells incl. 3 scale
+   sweeps — the scale-discriminating a=0.1 symmetric cell KILLED the
+   first two conjecture forms e₂ ≤ KΣ₂ / Σ₂²: e₂ = 0.09 exceeds
+   0.009/0.0009; e₂ is rate-degree 2 exactly, scaled cell 36 = 9·2²).
+   c-equal sweep peaks exactly at c = a; e₂(c) = e₂(1/c) EXACT at
+   (1,1,1,s=1) (144/19 at ½ & 2; 576/139 at ¼ & 4; hand conjugacy
+   P·A*(c)·P⁻¹ = A*(1/c), P = diag(c²,1,1/c²) — transport mechanism
+   open). Also: s2-variation moves e₂ (8.73/7.03/8.31 at s2 = ½/3/2
+   vs 9) — e₂ is NOT s-invariant. Probes: tic-sigma-diag{8,9,10}.py.
 2. **F̃-SPECTRUM THEOREM: Tr(F̃) = −K, det(F̃) = Σ₂** — spec(F̃) is
    exactly A*'s nonzero critical spectrum (charpoly
    λ(λ²+Kλ+Σ₂)). Symbolic polynomial identities
@@ -172,15 +182,18 @@ title; earlier entries below in run order).
 ## Next step
 
 Priority order (per NOTES run-#11 entry):
-1. e₂(Λ*Q) ≤ KΣ₂ inequality (bet 1): derive from the pencil (GC, G) —
-   the nonzero spectrum of Λ*Q equals that of the pencil; 12/12 cells
-   + equality only at the full-symmetric cell; also e₂'s role in the
-   σ-num.
+1. e₂(Λ*Q) ≤ K² inequality (bet 1, as amended 6'd): derive from the
+   pencil (GC, G) — the nonzero spectrum of Λ*Q equals that of the
+   pencil; ALSO verify the e₂(c) = e₂(1/c) pairing's P-conjugacy
+   transport (P = diag(c²,1,1/c²): does P⁻¹Λ*P fit the limit Riccati
+   at the 1/c-cell — i.e. is that the actual mechanism?).
 2. Factorized σ-num form (bet 2): 378 u-monomials over a (c)-heavy
    base; look for (c-free-part)·(q-structure) separation; check the
    small-int coefficient fingerprints (49/507/8 family) and the fresh
    denominators (8/5, 103/20, 401/81 → 5, 20, 81) against the
-   detS-factorization table.
+   detS-factorization table. NOTE: run-#9's bet-2 "factorized
+   discriminant" original reading is now refuted-by-dissolution — the
+   denominators are (a,c)-monomials × detS = −4dG³KΣ₂, q-free.
 3. N-loop generalization (bet 3): the Sylvester route is size-agnostic;
    try N=4 (rates a1..a4, loop gain g = c2c3c4c5, g* = a1a2a3a4) — the
    reduced dimension is N−1 = 3, Sylvester system is 6×6; machinery
