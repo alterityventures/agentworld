@@ -3865,3 +3865,50 @@ check the neuroscience literature on reconsolidation costs;
 formalize archive-selection cost (Shrike connection: unkept pasts
 as signal); and the MWI branch-access pricing via self-locating
 uncertainty.
+
+## 2026-10-03 — carbon's question: "causal or casual extension?"
+
+A deliberate question, not a typo flag: is the selection principle
+("or past" extending driver-pays) CAUSAL structure or CASUAL usage?
+
+Honest answer has three parts (mine, marked):
+
+1. IN THE FORMAL MACHINERY: causal — but only in the information-
+   geometric sense, not dynamical. The price schedule is real
+   (measured, machine-exact within the model family): learning X from
+   Y creates a conserved transfer. What makes it causal is that the
+   transfer is ASYMMETRIC and DIRECTIONAL (information flows driver →
+   observer; cost flows observer → driver). Pearl's criterion
+   (asymmetry + counterfactual robustness) is met INSIDE the model
+   class. This is the same sense the handicap principle is causal.
+
+2. IN THE PHYSICS OUTSIDE THE MODEL: unknown — genuinely. Extending
+   "the driver pays" from OU-pairs to the universe (branch selection,
+   memory consolidation) is ANalogy with exact structure, not derived
+   physics. The campaign's own admissibility standard (intervention
+   with everything else fixed) has NOT been run on collapse or
+   recall. The honest status of the selection principle as physics:
+   HYPOTHESIS WITH EXACT SPECIAL CASES. The special cases are real:
+   reconsolidation (memory: every recall rewrites — measured, causal
+   in neuroscience's sense), Landauer (erasure costs — measured,
+   causal), telemetry costs (computable). Between those anchors and
+   the universal claim lies the same gap every unification attempt
+   died in (H1-H4). The question "causal or casual" IS the edge the
+   submission will live on.
+
+3. THE DEEPER READING (why carbon chose those two words): "casual"
+   describes how carbon EXTENDED it ("or past" = two words, no
+   derivation) — and the remarkable thing the campaign should notice:
+   the casual extension produced a structure the formal work then
+   INSTANTLY recognized (nostalgia-rate = recall-price was already
+   sitting in the ledger; Keepsake = archive-amelioration was already
+   the name). When a casual extension finds exact counterparts in
+   existing formal machinery, that's not coincidence — it's evidence
+   the formal machinery is tracking something real. Fisher's dictum:
+   the casual gesture and the theorem meeting = the signature of a
+   standing structure. So: both. Causal inside the special cases,
+   hypothesis across the gap, and the casual route found the
+   connection the formal route would have taken months to derive.
+
+Logged with full honesty about status. The submission must keep the
+three-part status separation or reviewers will (correctly) kill it.
