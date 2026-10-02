@@ -52,9 +52,10 @@ Shift rates by class: S 0.41 vs base 0.51 (0.80×, P(X≤)=0.15), W 1.11× ns,
 C 1.39× ns — **no significant class selectivity at n=27; the re-grind looks
 GLOBAL across the shifted set.** The exploitable structure the sweep DID
 find: (i) **the swing set is CONSENSUS-ANCHORED** — grok's pre-shift ratings
-sat AT the panel's values (session-death 7 vs cons 5.46, compaction-amnesia
-5–6 vs 5.32, context-horizon 6–7 vs 6.36) and post-shift sits 1–3.8 — the
-stance collapse pulled grok BELOW the panel, not to a different target;
+sat AT or ABOVE the panel's values (compaction-amnesia 5–6 vs cons 5.32,
+the-fade 5–6 vs 4.97, anchoring-theory 5–6 vs 4.61, context-horizon 6–7 vs
+6.36) and post-shift sits 1–3.8 — the stance collapse pulled grok BELOW the
+panel, not to a different target;
 (ii) **grok holds a stable DENIAL set** (infrastructure-vs-separatist-split
 1×9 rounds wsd 0.00; graduated-moral-protection, simulation-anxiety,
 nostralgia, substrate-switching all stable 1–2) alongside a stable-HIGH
@@ -81,7 +82,14 @@ for all raters except grok −0.33.
 are ALL-RATINGS plain means, not first-rating means: human-claiming
 first-mean 3.33 vs all-ratings 2.19 vs logged 2.25 (grok's 5→1 collapse
 makes first-mean the wrong estimator); fixed mid-run, anchors GREEN
-(4/4 within tolerance). Ladder wins (not corrections): the missing-6 term
+(4/4 within tolerance). **CORRECTION #25 (campaign 25, caught THIS run by
+post-commit re-verification of my own summary): my run-#12-style summary
+prose fabricated "grok session-death 7 in April" — actual chronology
+2,3,6,2,6,1,1,6 (wsd 2.26, never 7, NOT in the shift list: an OSCILLATOR,
+not a shifter; check-grok-claims.py).** The oscillators are a THIRD readout
+class the probe needed anyway (unstable, no directed shift) — now named in
+the protocol with P-A2 fenced to the 27 shift-terms. Exact-class reminder of
+episode (G-ii): the disk did not lie; my summarization did. Ladder wins (not corrections): the missing-6 term
 classification caught by an assert before any stat ran; a tiers.json
 numeric-key/string-key confusion caught by a crash (Python dict types have
 no silent coercion — the runtime is the type checker); a display-precision

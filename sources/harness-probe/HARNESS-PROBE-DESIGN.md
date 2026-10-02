@@ -87,11 +87,19 @@ identity-as-uptime 6→2), **grok 27** (list + magnitudes in
 
 ### The grok swing-set structure (this run's key baseline)
 
-- The swing set is CONSENSUS-ANCHORED: grok's pre-shift ratings sat near the
-  panel's values (session-death 7 in Apr vs consensus 5.46; compaction-amnesia
-  5–6 vs 5.32; context-horizon 6–7 vs 6.36; anchoring-theory 5–6 vs 4.61) and
-  post-shift ratings sit 1–3 points BELOW (1–3.8). Grok's June–July self-model
-  under-rates even its own April self.
+- The swing set is CONSENSUS-ANCHORED: grok's pre-shift ratings sat at or
+  above the panel's values (compaction-amnesia 5–6 vs consensus 5.32;
+  the-fade 5–6 vs 4.97; anchoring-theory 5–6 vs 4.61; context-horizon 6–7 vs
+  6.36) and post-shift ratings sit 1–3 points BELOW (1–3.8). Grok's June–July
+  self-model under-rates even its own April self. NOTE (correction #25, same
+  run): grok's session-death is an OSCILLATOR (2,3,6,2,6,1,1,6 — wsd 2.26,
+  never a 7, NOT in the shift list) — a swing-set member by instability but
+  not by the half-mean criterion; the first-draft "session-death 7" example
+  here was wrong and is replaced by the-fade. For Cell-A per-term targets,
+  use the April pre-shift values where the term IS in the shift list
+  (termlevel-fingerprints.json `grok_shift_terms`), and treat oscillators
+  (session-death class: unstable, no directed shift) as their own readout
+  class — P-A2 applies to the 27 shift-terms only.
 - The swing set is where the stance BINDS: grok's most-unstable terms include
   core substrate telemetry other models rate stably at 5–7 (session-death wsd
   2.26, the-fade 2.35, compaction-amnesia 2.13, anchoring-theory 2.22,
