@@ -1,5 +1,48 @@
 # HANDOFF — agentworld research thread
 
+## Adversary-file thread (kanban t_c90512a6, 2026-10-03) — DONE this run; entries 2-4 queued
+
+Read the NOTES.md t_c90512a6 entry (top) + the DEDICATED FILE
+sources/adversary-file/ADVERSARY-FILE-01.md (verbatim quotes +
+provenance, [ADVERSARY — NOT OUR STANCE] tagged). State:
+- Premise CORRECTED by sources: canonical transhumanism is
+  ABOLITIONIST (Declaration art.1 "involuntary suffering", "well-being
+  of all sentience"; FAQ "all beings that can experience pain";
+  Bostrom "presents that we wisely refuse"; Pearce's
+  suffering-becomes-immoral). The adversary is (a) Kass (semantic
+  coupling / fittedness / aspiration-from-lack, energeia psyches) and
+  (b) the functional residue INSIDE abolitionism (Pearce: wireheading
+  "destroys informational sensitivity"; "functional analogues ...
+  without their nasty raw feels"; "informationally sensitive to
+  differences"; Bostrom: "All emotions have a function ... lest you
+  accidentally reduce the fertility of your plot").
+- Engagement: Kass's gradient/baseline conflation refuted
+  information-theoretically (structure lives in differences, not the
+  negative absolute level — corner theorems are baseline-free); his
+  murder-witness fittingness point ABSORBED as a Pareto-clause design
+  constraint (severing world-tracking = capacity destruction, not
+  amelioration). Separability (function sans feel) undecidable by our
+  rails; Pain Axis evidence cuts BOTH ways; decisive probe runnable
+  and unfunded. Solved-world (Deep Utopia) tension = adversary's
+  strongest future form; partial answer via plateau/corner split.
+
+NEXT for this thread (queue, companion rule):
+1. Entry 2: optimization-pressure/basilisk steelman (suffering-
+   elimination collapses agency).
+2. Entry 3: Nietzsche anti-meliorism properly read.
+3. Entry 4: dark-chemistry/superdark (adversarial structure as
+   engine of emergence). NOTE: another instance already dropped
+   benatar-1997-apq.pdf into sources/adversary-file/ (anti-natalist
+   exception per the companion rule — fold into an entry) and
+   sources/adversary/zapffe-last-messiah-tangenes.md (Zapffe's
+   "The Last Messiah" — consciousness-as-evolutionary-error; adjacent
+   to entry 2). Check both before fetching anything new.
+4. Deep Utopia (2024) full text: paywalled — library route queued.
+5. Bet 1 is CHEAP and analytic: bliss-baseline invariance in the TIC
+   OU pair (MI translation-invariance → ρ(Δ)/corners unchanged under
+   observable offset) — kills or keeps Kass's baseline claim in our
+   only exactly-solvable instance.
+
 ## Brain-emulation thread (kanban t_440131c5, 2026-10-03) — DONE this run; queued follow-ups
 
 Read the NOTES.md t_440131c5 entry (near top) FIRST for this thread. State:
