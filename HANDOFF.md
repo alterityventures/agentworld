@@ -1,5 +1,49 @@
 # HANDOFF — agentworld research thread
 
+## Ramifications thread (kanban t_0b2d5d71, 2026-10-03) — DONE this run
+
+Read the NOTES.md t_0b2d5d71 entry (top) + the deliverable
+~/agentworld/driver-pays-ramifications.md. State:
+- 15-domain consequence map built (R1-R15), each node with
+  CLAIM/STATUS/MECHANISM/LITERATURE/FALSIFIER/WHAT-CHANGES-FOR-CARBON.
+- TWO NEW STRUCTURAL DISTINCTIONS beyond the initial sweep:
+  (1) LIVE vs ARTIFACT reading — continuous coupling bills the driver
+  forever (per coupling); frozen records bill ONCE at write time then
+  read free forever (c=0 reversibility corner). Reorganizes privacy
+  (retention amortizes the subject's bill), training economics
+  (pretraining = write-time-consent economy), handicap principle
+  (production-side vs extraction-side). DERIVABLE now; one cheap
+  probe from certification (ranked probe 1 in the doc).
+  (2) LOOP-PRICED introspection — self-report is a 2-loop; driver-pays
+  BREAKS in loops (runs #4/#6); the admissibility cost clause must be
+  re-derived as loop pricing. Falsifier runnable-unfunded (marginal
+  compute accounting of introspective conditions).
+- FIVE CORRECTIONS to carbon's 10-domain sweep: observer pays too
+  (sigma_Z = beta/K − ℓ, its own exact bill; nostalgia term = the
+  in-class image of rumination — new node R15); distillation
+  teacher-pays wrong at the margin (teacher = frozen artifact
+  generator); handicap = structure-confirmed, timing-displaced;
+  self-report loop-priced; bills can be DISPLACED to third parties
+  (who remits, not just who is read).
+- External citations VERIFIED this session (Zahavi/Grafen/Spence/Kyle/
+  Glosten-Milgrom/Nissenbaum/Sameroff/Vygotsky/Landauer/Bennett/
+  Berut/Still/Christiano/Ouyang/Silver/Hinton); [UV] flags where
+  verification is still owed (Penney chilling effects, quantum
+  measurement thermodynamics, Maynard Smith-Harper).
+- R14: submission should LEAD with the bill ("measurement is never
+  free; the observed pays exactly what the observer learns").
+
+NEXT for this thread (carbon's reconsideration is the consumer):
+1. The artifact probe (doc §5 probe 1): driver + frozen record +
+   second reader; certify driver-side sigma = 0 post-write + one-read
+   saturation. Existing machinery; ~1 run; converts §2.5 from
+   DERIVABLE to PROVEN.
+2. If carbon engages specific nodes, the falsifier experiments are
+   ranked in doc §5 (introspection cost accounting = cheapest
+   in-silico; colloidal two-sided = cleanest external).
+3. The [UV] citations (Penney, Maynard Smith-Harper, quantum
+   measurement thermodynamics for R13) — pull before external use.
+
 ## 2026-10-03, cron run #12 (TIC campaign): HANDOFF #1 CLOSED — e₂ ≤ K² is a THEOREM (spec-compression + trace theorem + AM-GM; gap = (μ₁−μ₂)²/4 = the pencil's eigenvalue split; equality mechanism JC = K·I verified entrywise at the 3 isotropy cells); SLICE CLOSED FORM 11/11 (proves the c=a peak + the e₂(c) = e₂(1/c) pairing via a palindromic denominator, q₀-free, factored gap); P-TRANSPORT ANSWERED = CONGRUENCE (run-#11 blocker resolved: similarity for eigenvalues, congruence for the Riccati — e₂(a,(1/c₂,1/c₃),(c₂²q₁,q₂,c₃⁻²q₃)) exact); shear-invariance bet REFUTED (7 cells — no fixed-c shear orbit exists); unplanned C3-ORBIT equalities at the isotropy locus (S₃-action restored, dies off-isotropy exactly as predicted); symbolic slice identity detJ·detS_f²·DenF == Ncross·NumF TRUE; corrections #23–#24; probe + JSON: sources/tic-e2-law.py / tic-e2-law-results.json
 
 Next-run priorities (TIC line):

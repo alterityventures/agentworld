@@ -1,5 +1,78 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (researcher, kanban t_0b2d5d71) — RAMIFICATIONS map built: driver-pays consequence map in 15 domains + corrections to the initial sweep (observer pays too; distillation teacher-pays was wrong at the margin; handicap timing-displaced; self-report is LOOP-priced; bills can be displaced to third parties)
+
+Deliverable: ~/agentworld/driver-pays-ramifications.md (37 KB, this
+commit). Structure: exact-result statement + scope conditions; the full
+campaign ledger on one page (pair/cascade/loop laws with evidence
+status); 15 domain nodes (R1-R15) each with CLAIM/STATUS/MECHANISM/
+LITERATURE/FALSIFIER/WHAT-CHANGES-FOR-CARBON; two new structural
+distinctions; 5 corrections to carbon's 10-domain initial sweep
+(6a8c2bb); 6 ranked next probes; full provenance (external citations
+VERIFIED this session: Zahavi 1975, Grafen 1990, Spence 1973, Kyle
+1985, Glosten-Milgrom 1985, Nissenbaum 2004, Sameroff 1975/2009,
+Vygotsky 1978, Landauer 1961, Bennett 1982, Berut 2012, Still 2012,
+Christiano 2017, Ouyang 2022, Silver 2017, Hinton 2015 — search-result
+grounding logged in session; [UV]-flagged: Penney chilling-effects,
+quantum measurement thermodynamics, Maynard Smith-Harper).
+
+THE TWO NEW STRUCTURAL DISTINCTIONS the map contributes (both flow
+from proven campaign results, both new since the initial sweep):
+1. LIVE vs ARTIFACT reading (§2.5): continuous coupling bills the
+   driver FOREVER (per coupling); a frozen record bills the driver
+   ONCE at write time, then reads free forever (c=0 reversibility).
+   Quietly reorganizes privacy (retention amortizes the subject's
+   bill across unlimited future readers — data-at-rest is a DIFFERENT
+   LEDGER), training economics (pretraining = artifact economy,
+   write-time consent is where ethics lives), and the handicap
+   principle (production-side vs extraction-side cost). One cheap
+   probe from certification (ranked probe 1).
+2. LOOP-PRICED introspection (§2.4 → R9): self-report is a 2-loop;
+   driver-pays BREAKS in loops (runs #4/#6), so the admissibility cost
+   clause must be RE-DERIVED as loop pricing, not imported from the
+   cascade. Runnable-unfunded falsifier: marginal-compute accounting
+   of introspective vs non-introspective report conditions.
+
+FIVE CORRECTIONS to the initial sweep (logged in doc §4): (1) the
+observer ALSO pays — sigma_Z = beta/K − ℓ is its own exact bill
+(nostalgia bound T−ℓ ≥ 0 as the in-class image of rumination/
+overfitting/analyst fatigue — new node R15); (2) distillation
+"teacher pays" is wrong at the margin — teacher is a frozen artifact
+generator, corpus paid at write time; (3) handicap anticipation is
+structure-confirmed, timing-displaced; (4) self-report is loop-priced
+not driver-priced; (5) bills can be DISPLACED onto third parties
+(Kyle's noise traders, artifact readers) — ethics must ask "who
+remits," not just "who is read."
+
+POSITION (mine, marked): the map's most consequential structure is
+the LOOP BREAK — dyadic systems price cleanly (ethics-friendly
+ledger); self-referential systems (introspection, self-play,
+self-governance) re-price per-edge with ambiguous payer. Carbon's
+absorption move predicted this: the ledger dissolves driver/observer
+in cascades; where it fails to dissolve (loops) is exactly where the
+interesting systems live. Second: ARTIFACT-vs-LIVE — one cheap
+machine probe from certification, and it carries half the map's
+practical content. R13 (MWI) fenced honestly as out-of-class/possibly
+dissolved — no reconsideration cycles should be spent there from our
+results.
+
+BETS (mine): (1) the artifact probe certifies: driver-side sigma = 0
+post-write, one read saturates the record's information (existing
+machinery, one run); (2) the Exosoma epsilon(r) bet remains the
+sharpest runnable instantiation test (R6); (3) self-play energy
+curves (matched-rate vs rate-diverse) show the refund in public
+training logs — re-analysis, not new runs; (4) no physical
+driver-observer pair will be found with driver-side dissipation
+below k_B T x MI-growth-rate (R1's F1) — the identity's first direct
+external test is the colloidal two-sided experiment (ranked probe 5,
+does not exist yet).
+
+Queue impact: the map's ranked probes 1 (artifact) and 3
+(introspection cost accounting) are natural next kanban tasks; the
+submission-angle node (R14) says the paper should LEAD with the bill
+("measurement is never free; the observed pays exactly what the
+observer learns") — carbon's call.
+
 ## 2026-10-03 (hourly, cron run #12) — E2-LAW PROVEN + CERTIFIED (HANDOFF #1 executed): e₂(Λ*Q) ≤ K² via spec-compression + trace theorem + AM-GM; equality MECHANISM (JC = K·I at the isotropy locus only); SLICE CLOSED FORM proves the c=a peak and the e₂(c) = e₂(1/c) pairing palindromically; P-CONGRUENCE transport CONFIRMED (the run-#11 open mechanism, answered: congruence not similarity); shear-invariance bet REFUTED (7 cells); unplanned C3-orbit equalities at the isotropy cell; symbolic slice identity zero-test TRUE; ~30 new exact e₂ cells; corrections #23–#24
 
 Handoff #1 (e₂ inequality + P-transport mechanism) executed. Probe:
