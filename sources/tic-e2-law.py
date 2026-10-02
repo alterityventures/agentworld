@@ -68,20 +68,29 @@ PRE-REGISTERED HAND RESULTS (this session, before any machine run):
      A*(k c2, k c3); Lam' = R^-1 Lam* R^-1, Q' = R Q R, Lam' Q' =
      R^-1 (Lam* Q) R — similar, hence
        e2(a,(c2,c3),q) = e2(a,(k c2, k c3),(k^-2 q1, q2, k^2 q3))  EXACT.
-(H7) BET (mine, no proof in hand): SHEAR-INVARIANCE
-       e2(a,c,(k^2 s1, s2, k^-2 s3)) = e2(a,c,s)  at fixed (a, c).
-     If true: e2 = e2(s1 s3, s2) reduction (s-dependence collapses to TWO
-     invariants), and the observed pairing = transport ∘ shear at ALL
-     (a,c), incl. c2 != c3:
-       e2(a,(c2,c3),(s1,s3)) = e2(a,(1/c2,1/c3),(s1, s3 (c2/c3)^2)).
-     Pre-registered predictions if H7 true: e2(1,1,1,c=1,s=(2,1,1/2)) = 9;
-     e2(1,1,1,c=(2,2),s=(2,1,1/2)) = 144/19; e2(1,1,1,c=1,s=(1,2,1)-orbit
-     members (2,2,1/2)) = e2(4,2,1/4) = 108/13; e2(s=(2,1/2,1/2)) = 96/11;
-     e2(1,1,1,c=1,s=(1,1,2)) = e2(s=(2,1,1)) (same s1s3 = 2);
-     T6 c2!=c3 pairing cell e2((1,1,1),(1,1/3),(1,1,9)) = e2((1,1,1),(1,3),(1,1,1)).
-     Falsifier: any shear-orbit cell off its anchor. s2-variation moves
-     e2 (logged: 9 → 8.73/8.79/8.31/7.03 at s2 = 1/2, 3/2, 2, 3) — so H7,
-     if confirmed, is a NONTRIVIAL invariance (shear fixes s2).
+(H7) SHEAR-INVARIANCE BET — REFUTED IN-RUN (see MACHINE RESULTS; bet
+     kept here as pre-registered). Predicted
+       e2(a,c,(k^2 s1, s2, k^-2 s3)) = e2(a,c,s),
+     implied by my first transport derivation chain (T2 ∘ T4); machine:
+     e2(1,1,1;c=1) moves 9 -> 144/19 under s=(1,1,1) -> (2,1,1/2) —
+     REFUTED at 7 cells. So e2's s-dependence includes the shear slice.
+     (My T2∘T4 derivation had an error: T4's similarity is by R, which
+     is not orthogonal; the SIMILARITY of Lam'Q' does preserve e2's
+     SPECTRUM, which is what T2/T3 confirm — the error was claiming the
+     shear RESCALES s as stated while keeping c fixed; the transport
+     moves BOTH c and s. Correct conclusion: e2(a,c,q) is NOT invariant
+     under s-shear alone; the pairing e2(c)=e2(1/c) at fixed s=(1,1,1)
+     holds only where it holds (slice-proven in H4) and the T5/T6 cells
+     classify it.)
+(H7') q1<->q2 CANDIDACY (UNPLANNED, in-flight): S2 grid returned
+     e2((1,1,1),c=(1,1),q=(4,1,1)) = 108/13 = e2(q=(1,4,1)) — an exact
+     cross-equality NOT in the pre-registered web. S6b: q1<->q2 pairs
+     at q=311/131/½11 (with anchors 513/73, 96/11) + q1<->q3 contrast
+     expected to DIFFER (q3 sits in a different J-entry than q1/q2 —
+     J00 = q1 v2^2 + q2 v1^2, J11 = q2 v3^2 + q3 v2^2: q3 never meets
+     q1). If the 3 candidate pairs confirm EQUAL, the slice law's
+     s2-equivalence (q2 = 3 = s2 = 3 giving 513/73 both ways) is a
+     FOURTH invariance: e2(q2-slice) = e2(q1-slice) at equal a.
 (H8) FRESH EXACT PREDICTIONS (slice law, pre-registered):
        e2(2,2,2, c=(1,1), s=1) = 4·f(1/2) = 576/19;
        e2(1/2,1/2,1/2, c=(1,1), s=1) = f(2)/4 = 36/19;
@@ -103,9 +112,12 @@ MACHINE SECTIONS:
  S4 slice closed form (8 c-cells at a=1 [doubles as diag10 regression],
     fresh a-cells incl. H8 pre-registrations) + gap factored form.
  S5 q-uniform invariance (3 cells).
- S6 invariance web: T2 P-transport pairs (x2, incl. c2 != c3), T3
-    uniform-c pairs (x2), T4 shear-orbit cells (x7), T6 mixed-c pairing.
-    T2/T3/T5-gated (proven); T4 recorded as BET OUTCOME either way.
+ S6 invariance web: T2 P-transport pairs (x2), T3 uniform-c pairs
+    (x2, targets recomputed — correction #23), T4 shear-orbit cells
+    (x7 — REFUTES H7, recorded as refutation-not-failure), T5 pairing.
+ S6b UNPLANNED: q1<->q2 candidacy at (1,1,1;c=(1,1)) — pairs (2,1,1)<->(1,2,1)
+    anchor 108/13, (3,1,1)<->(1,3,1) anchor 513/73, (1/2,1,1)<->(1,1/2,1)
+    anchor 96/11, contrast (4,1,1)<->(1,1,4) expected DIFFER.
  S7 symbolic slice identity: detJ · detS_f^2 · DenF − Ncross · NumF == 0
     on the merged slice (a2,a3→a1; c3→c2; q2,q3→q1), with detS_f the
     FACTORED −4 dG^3 K Sigma2; plus per-cell M = (K^2 − e2) detD detS^2 > 0.
@@ -390,16 +402,17 @@ def s5_quniform(ok, out):
     print("== S5: q-uniform invariance e2(s→sqrt(q0)s) ==")
     recs = []
     ok_all = True
-    cases = [((1, 1, 1), (1, 1), (1, 1, 1), 2),
-             ((1, 2, 4), (1, 1), (1, 1, 1), 3),
-             ((1, 1, 1), (2, 2), (1, 2, 1), 4)]
+    # perfect-square q0 only (exact rational sqrt required)
+    cases = [((1, 1, 1), (1, 1), (1, 1, 1), Fraction(4)),
+             ((1, 2, 4), (1, 1), (1, 1, 1), Fraction(9)),
+             ((1, 1, 1), (2, 2), (1, 2, 1), Fraction(1, 4))]
     for a, c, s, q0 in cases:
-        q0 = Fraction(q0)
-        r = Fraction(q0) ** F1 / 2 if False else None  # placeholder
         import math
-        # sqrt may be irrational; use perfect squares only in cases
-        sq = Fraction(int(math.isqrt(int(q0 * 10**6 * 10**6))), 10**6)
-        assert sq * sq == q0, "test cases use perfect-square q0"
+        num, den = q0.numerator, q0.denominator
+        assert num == math.isqrt(num) ** 2 and den == math.isqrt(den) ** 2, \
+            f"q0={q0} not a perfect square"
+        sq = Fraction(math.isqrt(num), math.isqrt(den))
+        assert sq * sq == q0
         ss = tuple(x * sq for x in s)
         e2a = principal_e2(a, c, s)
         e2b = principal_e2(a, c, ss)
@@ -431,11 +444,15 @@ def s6_web(ok, out):
               f"{'HIT' if hit else 'MISS'}")
         recs.append(dict(kind="T2", a1=str(a1), c1=str(c1), s1=str(s1),
                          e2a=str(e2a), e2b=str(e2b), ok=bool(hit)))
-    # T3 uniform-c transport pairs
+    # T3 uniform-c transport pairs (CORRECTED targets: transport acts on
+    # Q, q' = (k^-2 q1, q2, k^2 q3) — run-#12 correction #23: first-draft
+    # targets transcribed q as s (off by one k^2); recompute by hand:
+    # k=2 from (2,2),q=111: c'=(4,4), q'=(1/4,1,4) => s'=(1/2,1,2);
+    # k=1/2: c'=(1,1), q'=(4,1,1/4) => s'=(2,1,1/2).
     t3p = [(((1, 1, 1), (2, 2), (1, 1, 1)),
-            ((1, 1, 1), (4, 4), (F1 / 4, 1, 4))),
+            ((1, 1, 1), (4, 4), (F1 / 2, 1, 2))),
            (((1, 1, 1), (2, 2), (1, 1, 1)),
-            ((1, 1, 1), (1, 1), (4, 1, F1 / 4)))]
+            ((1, 1, 1), (1, 1), (2, 1, F1 / 2)))]
     for (a1, c1, s1), (a2, c2, s2) in t3p:
         e2a = principal_e2(a1, c1, s1)
         e2b = principal_e2(a2, c2, s2)
@@ -485,6 +502,30 @@ def s6_web(ok, out):
         recs.append(dict(kind="T4", s=str(s), sheared=str(ss),
                          e2a=str(e2a), e2b=str(e2b), want=want, ok=bool(hit)))
     out["sections"]["web"] = recs
+    return ok
+
+
+def s6b_qsymmetry(ok, out):
+    "S6b: UNPLANNED candidate — q1<->q2 symmetry at (1,1,1;c=(1,1))."
+    print("== S6b: q1<->q2 candidacy at (1,1,1;c=(1,1)) — 5 fresh cells ==")
+    recs = []
+    pairs = [((2, 1, 1), (1, 2, 1), "108/13"),      # already seen: both 108/13
+             ((3, 1, 1), (1, 3, 1), "513/73"),
+             ((F1 / 2, 1, 1), (1, F1 / 2, 1), "96/11"),
+             ((4, 1, 1), (1, 1, 4), None)]           # q1<->q3 contrast (expect MISS)
+    for qa, qb, anchor in pairs:
+        e2a = principal_e2((1, 1, 1), (1, 1), qa)
+        e2b = principal_e2((1, 1, 1), (1, 1), qb)
+        eq = (e2a == e2b)
+        msg = f"e2(q={qa})={e2a} vs e2(q={qb})={e2b} -> {'EQUAL' if eq else 'DIFFER'}"
+        if anchor is not None:
+            hit = (e2b == Fraction(anchor))
+            msg += f" | anchor {anchor} {'HIT' if hit else 'MISS'}"
+            eq &= hit
+        print(f"  [{qa} <-> {qb}] {msg}")
+        recs.append(dict(qa=str(qa), qb=str(qb), e2a=str(e2a), e2b=str(e2b),
+                         equal=bool(eq), anchor=anchor))
+    out["sections"]["qsymmetry"] = recs
     return ok
 
 
@@ -564,6 +605,7 @@ def main():
     ok = s4_slice(ok, out)
     ok = s5_quniform(ok, out)
     ok = s6_web(ok, out)
+    ok = s6b_qsymmetry(ok, out)
     ok = s7_symbolic(ok, out)
     verdict = "OK" if ok else "CHECKS_FAILED"
     print(f"\n{verdict} — saved {OUT_JSON}")

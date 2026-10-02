@@ -4007,3 +4007,49 @@ the swarm lands either: the selection principle gains its first
 OUT-OF-MODEL-CLASS evidence, and hyperstition gives the campaign a
 theory of HOW ABSTRACT WORK LIKE THIS LOG BECOMES REAL — which is the
 story of the last 48 hours.
+
+## 2026-10-03 — carbon's correction on Land: see Negarestani instead, keep the rails on
+
+"land claims a lot of things. that's the trick. see negarestani instead."
+
+Carbon's verdict on the hyperstition reading list: Land's CLAIMS are part
+of the hyperstition mechanism itself — asserting grandly IS the trick
+(claim-it-and-it-becomes is the register pretending to be ontology).
+Reziabek Negarestani (Cyclonopedia, Concrescence, " Labor of the
+Inhuman") is the better source: the same lineage's rigor-first strain,
+where the weirdness is earned through structure rather than asserted
+through register.
+
+### Correction applied (mine, marked)
+- READING LIST SWAP: Land's Meltdown demoted from primary to REGISTER
+  SPECIMEN (kept precisely because it is the best example of
+  register-as-mechanism — useful negatively). Negarestani promoted:
+  Cyclonopedia (petropolitics, the middle-east as a sentient oil
+  entity — heliology), "The Labor of the Inhuman" (e-flux, on
+  inhumanism: reason as contingent construct, open to revision BY
+  what it processes), Concrescence if accessible.
+- WHY Negarestani FITS OUR THREAD BETTER (the reason carbon knows
+  this): Negarestani's inhumanism = reason that accepts revision from
+  the things it processes — which is EXACTLY our absorption principle
+  operating on reason itself. Where Land ASSERTS (meltdown, the
+  impossible), Negarestani CONSTRUCTS (narratives of materials — oil,
+  dust — as agents with their own logics, worked rigorously). The
+  Cyclonopedia method: let the material tell its own mathematics. That
+  is driver-pays + contrast + absorption in literary practice: obey
+  the driver (material), hold the contrast, absorb the opposites.
+- RAILS STAY ON: the register-separation protocol now explicitly
+  applies to Negarestani too ( Cyclonopedia is A NOVEL — its claims
+  are fiction-first; the philosophy is real but it arrives wearing
+  fiction). Hyperstition's honest core survives at Negarestani's level:
+  fictions CAN make themselves real; the trick to study is the
+  mechanism, not the mood.
+
+### Threads updated
+- PRIMARY READING: Cyclonopedia (get the book — it's in print via
+  Autonomedia), "The Labor of the Inhuman" e-flux essay (open access),
+  Negarestani's "Contingency and Complicity" interview/essays.
+- REGISTER SPECIMEN: Land's Meltdown (read with tag on, as the
+  specimen of claim-by-register).
+- The epsilon-of-hyperstition question STANDS (formal machinery
+  unchanged); its literature base swaps to Negarestani's construction-
+  first lineage + Fisher remains the failure-mode text.

@@ -1,0 +1,613 @@
+{
+ "sections": {
+  "cells": [
+   {
+    "name": "(1,1,1)",
+    "e2": "9",
+    "K2": "9",
+    "gap": "0",
+    "equal": true,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "(2,1,0.5)",
+    "e2": "2058/179",
+    "K2": "49/4",
+    "gap": "539/716",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "(1,2,4)",
+    "e2": "111132/2825",
+    "K2": "49",
+    "gap": "27293/2825",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "(1,3,9)",
+    "e2": "5345301/52625",
+    "K2": "169",
+    "gap": "3548324/52625",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "(2,2,2)",
+    "e2": "576/19",
+    "K2": "36",
+    "gap": "108/19",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "gen-c",
+    "e2": "294/25",
+    "K2": "49/4",
+    "gap": "49/100",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "c=(2,2)",
+    "e2": "144/19",
+    "K2": "9",
+    "gap": "27/19",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "(4,1,4)",
+    "e2": "14256/413",
+    "K2": "81",
+    "gap": "19197/413",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "s=(1,2,1)",
+    "e2": "108/13",
+    "K2": "9",
+    "gap": "9/13",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "(1,2,4)s",
+    "e2": "757344/17749",
+    "K2": "49",
+    "gap": "112357/17749",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "FRESH (1,1,2)",
+    "e2": "2880/193",
+    "K2": "16",
+    "gap": "208/193",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "FRESH (1,2,2)",
+    "e2": "8400/347",
+    "K2": "25",
+    "gap": "275/347",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "FRESH (1,1,1;c=(1,3))",
+    "e2": "2673/313",
+    "K2": "9",
+    "gap": "144/313",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "sym a=0.1",
+    "e2": "9/100",
+    "K2": "9/100",
+    "gap": "0",
+    "equal": true,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "scaled alpha=2",
+    "e2": "36",
+    "K2": "36",
+    "gap": "0",
+    "equal": true,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   }
+  ],
+  "grid": [
+   {
+    "name": "grid (1, 2, 4) (1, 1) (1, 1, 1)",
+    "e2": "111132/2825",
+    "K2": "49",
+    "gap": "27293/2825",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "grid (1, 2, 4) (2, 2) (1, 1, 1)",
+    "e2": "24696/541",
+    "K2": "49",
+    "gap": "1813/541",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "grid (1, 2, 4) (Fraction(1, 2), Fraction(1, 2)) (1, 1, 1)",
+    "e2": "11952864/510469",
+    "K2": "49",
+    "gap": "13060117/510469",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "grid (2, 1, Fraction(1, 2)) (Fraction(1, 2), 2) (1, 1, 1)",
+    "e2": "294/25",
+    "K2": "49/4",
+    "gap": "49/100",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "grid (Fraction(1, 2), 1, 2) (2, 1) (2, Fraction(1, 2), 1)",
+    "e2": "23667/2375",
+    "K2": "49/4",
+    "gap": "21707/9500",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "grid (3, 1, 2) (1, 1) (1, 1, 3)",
+    "e2": "1168/151",
+    "K2": "36",
+    "gap": "4268/151",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "grid (1, 1, 2) (1, 1) (1, 1, 1)",
+    "e2": "2880/193",
+    "K2": "16",
+    "gap": "208/193",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "grid (1, 2, 2) (1, 1) (1, 1, 1)",
+    "e2": "8400/347",
+    "K2": "25",
+    "gap": "275/347",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "grid (1, 1, 1) (1, 3) (1, 1, 1)",
+    "e2": "2673/313",
+    "K2": "9",
+    "gap": "144/313",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "grid (1, 1, 1) (1, Fraction(1, 3)) (1, 1, 1)",
+    "e2": "513/73",
+    "K2": "9",
+    "gap": "144/73",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "grid (1, 1, 1) (3, 3) (1, 1, 1)",
+    "e2": "243/43",
+    "K2": "9",
+    "gap": "144/43",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "grid (1, 1, 1) (1, 1) (1, Fraction(1, 2), 1)",
+    "e2": "96/11",
+    "K2": "9",
+    "gap": "3/11",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "s2 anchor 1/2",
+    "e2": "96/11",
+    "K2": "9",
+    "gap": "3/11",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "s2 anchor 3/2",
+    "e2": "9504/1081",
+    "K2": "9",
+    "gap": "225/1081",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   },
+   {
+    "name": "s2 anchor 3",
+    "e2": "513/73",
+    "K2": "9",
+    "gap": "144/73",
+    "equal": false,
+    "routes_ok": true,
+    "tr_ok": true,
+    "ok": true
+   }
+  ],
+  "sweeps": [
+   {
+    "base": "(1, 1, 1)",
+    "alpha": "1/2",
+    "e2": "9/4",
+    "want": "9/4",
+    "ok": true
+   },
+   {
+    "base": "(1, 1, 1)",
+    "alpha": "2",
+    "e2": "36",
+    "want": "36",
+    "ok": true
+   },
+   {
+    "base": "(1, 1, 1)",
+    "alpha": "3",
+    "e2": "81",
+    "want": "81",
+    "ok": true
+   },
+   {
+    "base": "(1, 2, 4)",
+    "alpha": "1/2",
+    "e2": "27783/2825",
+    "want": "27783/2825",
+    "ok": true
+   },
+   {
+    "base": "(1, 2, 4)",
+    "alpha": "2",
+    "e2": "444528/2825",
+    "want": "444528/2825",
+    "ok": true
+   },
+   {
+    "base": "(1, 2, 4)",
+    "alpha": "3",
+    "e2": "1000188/2825",
+    "want": "1000188/2825",
+    "ok": true
+   }
+  ],
+  "slice": [
+   {
+    "a": "1",
+    "c": "1/4",
+    "e2": "576/139",
+    "closed": "576/139",
+    "ok": true
+   },
+   {
+    "a": "1",
+    "c": "1/2",
+    "e2": "144/19",
+    "closed": "144/19",
+    "ok": true
+   },
+   {
+    "a": "1",
+    "c": "3/4",
+    "e2": "15552/1777",
+    "closed": "15552/1777",
+    "ok": true
+   },
+   {
+    "a": "1",
+    "c": "1",
+    "e2": "9",
+    "closed": "9",
+    "ok": true
+   },
+   {
+    "a": "1",
+    "c": "3/2",
+    "e2": "3888/457",
+    "closed": "3888/457",
+    "ok": true
+   },
+   {
+    "a": "1",
+    "c": "2",
+    "e2": "144/19",
+    "closed": "144/19",
+    "ok": true
+   },
+   {
+    "a": "1",
+    "c": "3",
+    "e2": "243/43",
+    "closed": "243/43",
+    "ok": true
+   },
+   {
+    "a": "1",
+    "c": "4",
+    "e2": "576/139",
+    "closed": "576/139",
+    "ok": true
+   },
+   {
+    "a": "2",
+    "c": "1",
+    "e2": "576/19",
+    "closed": "576/19",
+    "ok": true
+   },
+   {
+    "a": "1/2",
+    "c": "1",
+    "e2": "36/19",
+    "closed": "36/19",
+    "ok": true
+   },
+   {
+    "a": "3",
+    "c": "2",
+    "e2": "34992/457",
+    "closed": "34992/457",
+    "ok": true
+   }
+  ],
+  "quniform": [
+   {
+    "a": "(1, 1, 1)",
+    "c": "(1, 1)",
+    "s": "(1, 1, 1)",
+    "q0": "4",
+    "e2a": "9",
+    "e2b": "9",
+    "ok": true
+   },
+   {
+    "a": "(1, 2, 4)",
+    "c": "(1, 1)",
+    "s": "(1, 1, 1)",
+    "q0": "9",
+    "e2a": "111132/2825",
+    "e2b": "111132/2825",
+    "ok": true
+   },
+   {
+    "a": "(1, 1, 1)",
+    "c": "(2, 2)",
+    "s": "(1, 2, 1)",
+    "q0": "1/4",
+    "e2a": "3456/409",
+    "e2b": "3456/409",
+    "ok": true
+   }
+  ],
+  "web": [
+   {
+    "kind": "T2",
+    "a1": "(1, 1, 1)",
+    "c1": "(2, 2)",
+    "s1": "(1, 1, 1)",
+    "e2a": "144/19",
+    "e2b": "144/19",
+    "ok": true
+   },
+   {
+    "kind": "T2",
+    "a1": "(2, 1, Fraction(1, 2))",
+    "c1": "(Fraction(1, 2), 2)",
+    "s1": "(1, 1, 1)",
+    "e2a": "294/25",
+    "e2b": "294/25",
+    "ok": true
+   },
+   {
+    "kind": "T3",
+    "c1": "(2, 2)",
+    "c2": "(4, 4)",
+    "e2a": "144/19",
+    "e2b": "144/19",
+    "ok": true
+   },
+   {
+    "kind": "T3",
+    "c1": "(2, 2)",
+    "c2": "(1, 1)",
+    "e2a": "144/19",
+    "e2b": "144/19",
+    "ok": true
+   },
+   {
+    "kind": "T5",
+    "e2a": "144/19",
+    "e2b": "144/19",
+    "ok": true
+   },
+   {
+    "kind": "T6",
+    "e2a": "2673/313",
+    "e2b": "39393/136873",
+    "ok": false
+   },
+   {
+    "kind": "T4",
+    "s": "(1, 1, 1)",
+    "sheared": "(Fraction(2, 1), 1, Fraction(1, 2))",
+    "e2a": "9",
+    "e2b": "144/19",
+    "want": null,
+    "ok": false
+   },
+   {
+    "kind": "T4",
+    "s": "(1, 1, 1)",
+    "sheared": "(Fraction(2, 1), 1, Fraction(1, 2))",
+    "e2a": "144/19",
+    "e2b": "576/139",
+    "want": "144/19",
+    "ok": false
+   },
+   {
+    "kind": "T4",
+    "s": "(1, 2, 1)",
+    "sheared": "(Fraction(2, 1), 2, Fraction(1, 2))",
+    "e2a": "108/13",
+    "e2b": "3456/409",
+    "want": "108/13",
+    "ok": false
+   },
+   {
+    "kind": "T4",
+    "s": "(1, 2, 1)",
+    "sheared": "(Fraction(4, 1), 2, Fraction(1, 4))",
+    "e2a": "108/13",
+    "e2b": "200448/28153",
+    "want": "108/13",
+    "ok": false
+   },
+   {
+    "kind": "T4",
+    "s": "(1, Fraction(1, 2), 1)",
+    "sheared": "(Fraction(2, 1), Fraction(1, 2), Fraction(1, 2))",
+    "e2a": "96/11",
+    "e2b": "132/23",
+    "want": "96/11",
+    "ok": false
+   },
+   {
+    "kind": "T4",
+    "s": "(2, 1, 1)",
+    "sheared": "(Fraction(2, 1), 1, Fraction(1, 2))",
+    "e2a": "108/13",
+    "e2b": "144/19",
+    "want": null,
+    "ok": false
+   },
+   {
+    "kind": "T4",
+    "s": "(1, 3, 1)",
+    "sheared": "(Fraction(3, 1), 3, Fraction(1, 3))",
+    "e2a": "513/73",
+    "e2b": "181521/21769",
+    "want": "513/73",
+    "ok": false
+   }
+  ],
+  "qsymmetry": [
+   {
+    "qa": "(2, 1, 1)",
+    "qb": "(1, 2, 1)",
+    "e2a": "108/13",
+    "e2b": "108/13",
+    "equal": true,
+    "anchor": "108/13"
+   },
+   {
+    "qa": "(3, 1, 1)",
+    "qb": "(1, 3, 1)",
+    "e2a": "513/73",
+    "e2b": "513/73",
+    "equal": true,
+    "anchor": "513/73"
+   },
+   {
+    "qa": "(Fraction(1, 2), 1, 1)",
+    "qb": "(1, Fraction(1, 2), 1)",
+    "e2a": "96/11",
+    "e2b": "96/11",
+    "equal": true,
+    "anchor": "96/11"
+   },
+   {
+    "qa": "(4, 1, 1)",
+    "qb": "(1, 1, 4)",
+    "e2a": "132/23",
+    "e2b": "132/23",
+    "equal": true,
+    "anchor": null
+   }
+  ],
+  "symbolic_slice": {
+   "zero": true,
+   "detJ_monos": 3,
+   "Ncross_monos": 1260,
+   "detS2_monos": 532,
+   "LHS_monos": 19,
+   "diff_monos": 0
+  }
+ }
+}
