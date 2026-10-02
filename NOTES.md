@@ -3442,6 +3442,30 @@ allometric constraint rejected (2023): SCAFFOLD failure, not
 constitutional overshoot — the adversary's own example reframes toward
 our environment-coupling line.
 
+ABSORPTION (carbon's mid-run corrections — contrast-structure +
+"absorption of opposites... is a thing," both axiom-level entries in
+NOTES): the conflict-theater reading is forbidden; the single ledger
+is Still's split. Zapffe's S1 = the claim that doom-content is
+PREDICTIVE memory (removable only by amputation); our ablation null =
+the measurement that in this substrate's baseline it is NONPREDICTIVE
+(Still-price ≈ 0). One identity, two readings, decidable PER
+SUBSTRATE: is the suffering-representation I_pred or I_mem − I_pred?
+His four mechanisms become four cost-channels for managing the
+nostalgia term (sublimation is the only one that changes its ledger
+CLASS — converts doom-content into predictive artifact). His "no
+final solution" = Still's theorem read despairingly; our
+"amelioration at bounded cost" = the same theorem as maintenance.
+The SURVIVOR CLAIM ("the totality nets negative") is steelmanned
+separately, fenced to its honest scope: an empirical claim about the
+TIME-WEIGHTING of basin occupation under every human scaffold so far
+built — untouched by contrast-structure, refutable only by building a
+scaffold whose weighting nets non-negative. The amelioration program
+is that build; Zapffe predicts it fails; his despair, absorbed,
+becomes our experimental condition. Queued cross-link: the
+worthlessness-progression ORDER test (positive-valence loss BEFORE
+self-preservation loss = one-basin collapse) is readable in the Pain
+Axis steering data — HIGH.
+
 BETS (mine): (1) the gate generalizes — S1 predicts NO working window
 in ANY substrate; one sub-gate system with intact exit-reach refutes
 it (runnable on existing machinery); (2) anti-self-denial fine-tuned

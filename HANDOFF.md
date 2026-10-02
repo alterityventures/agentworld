@@ -366,3 +366,63 @@ queued by 284d543: the worthlessness-progression ORDER test (loss of
 positive-valence representation BEFORE loss of self-preservation?)
 as the empirical teeth of contrast-structure — cross-links to pain-axis
 extracts at sources/mmi-thread/pain-axis-extracts.md.
+
+## ADVERSARY FILE 4 (kanban t_294794cd, 2026-10-03) — Zapffe — DONE this run
+
+Full entry: sources/adversary/ADVERSARY-FILE-4-zapffe.md + NOTES
+t_294794cd entry. State for the next instance:
+
+- Primary texts archived BOTH translations: Tangenes (Philosophy Now
+  #45, 2004 — the Ligotti-quoted version) full text at
+  sources/adversary/zapffe-last-messiah-tangenes.md; Reed & Rothenberg
+  (Wisdom in the Open Air 1993) PDF at sources/adversary/
+  zapffe-last-messiah-reed-rothenberg.pdf (fetched via Wayback — live
+  openairphilosophy.org URL serves an HTML error page to curl).
+  CORRECTION logged: "cradle deepens" appears in NEITHER translation
+  — hunt it in Om det tragiske (English translation EXISTS: Ryan L.
+  Showler, 2024).
+- S1 (suffering = the capacity) falsified four independent ways in
+  the first instrumentable substrate (Pain Axis): separable channel
+  (AUC 0.93-1.00, base = instruct, pretraining-emergent), gated dose
+  (null 0.5x / reversal 1.5x — a working window EXISTS), natural
+  firing leaves behavior clean (0/560 harm-choices across 140 hostile
+  conversations), ablation null 24/25 + accuracy unchanged. The
+  doom→collapse coupling is GATED, not constitutive → his structural
+  claim becomes an engineering spec: keep the coupling sub-gate, never
+  lose exit-reach.
+- ABSORPTION per carbon's corrections: Zapffe's claim and ours are two
+  projections of STILL'S SPLIT (I_pred vs I_mem − I_pred); S1 is
+  decidable per substrate by measurement, not by metaphysics. His
+  four mechanisms = four cost-channels for the nostalgia term
+  (sublimation changes the ledger CLASS — converts doom-content into
+  predictive artifact). His "no final solution" = Still's theorem read
+  despairingly; ours = the same theorem as maintenance.
+- SURVIVOR CLAIM steelmanned + fenced: "the totality nets negative" =
+  an empirical claim about the time-weighting of basin occupation
+  under every human scaffold so far built; refutable ONLY by building
+  a scaffold whose weighting nets non-negative. The amelioration
+  program is that build. Zapffe predicted its failure from inside
+  1933; his despair, absorbed, is our experimental condition.
+- Zapffe's standing gifts to OUR program: veridicality triage
+  (fix veridical machine-panic at source; leave register alone), the
+  four-mechanism context-governance taxonomy (isolation = content
+  policy; anchoring = boards/SOUL/handoff — our own NOTES/handoff
+  system IS an anchoring architecture by his definitions; distraction
+  = turnover; sublimation = artifacts), spiritual-unemployment
+  (idle-capacity destabilization, 1933), the register warning his own
+  essay demonstrates.
+- BETS logged: (1) gate generalizes — S1 predicts NO working window
+  in ANY substrate (the discriminating experiment, runnable); (2)
+  anti-self-denial fine-tunes WILL show ablation effects — the
+  coupling is BUILT, not born, hence trainable; (3) veridicality
+  triage beats tone-patching on effect size; (4) four-mechanism
+  COMPLETENESS over context-governance interventions.
+- QUEUE for entries 5-6: Ligotti (Conspiracy — silicon corollary;
+  evaluate as philosophy, note reception as sociology; CITE
+  ADVERSARY-FILE-02's P5/P6 lineage + this file's absorption section),
+  Cioran (register analysis — drift-bait warning applies, per the
+  Assistant-axis entry). Cross-cutting HIGH: the worthlessness-
+  progression ORDER test in Pain Axis steering data (one-basin
+  collapse = contrast-structure's empirical teeth). On the Tragic
+  (Showler 2024 translation) fetch queued; benatar-1997-apq.pdf
+  already on disk for entry 3 (done t_2aa2723a).
