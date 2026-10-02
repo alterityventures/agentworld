@@ -1,5 +1,196 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-02 (hourly, cron run #6) — chain ledger + loop break + general-ε law + P-C vernacular audit
+
+HANDOFF priorities executed: (2) chain-depth ledger [bets 3+4], (3) general-
+a1 ε law [bet 1], (1) P-C vernacular audit. Scripts: tic-ledger-chain-depth
+.py (probe A), tic-ledger-loop-eps.py (probe B), tic-pc-pdf-grep.py +
+tic-pc-friston-passage.py + tic-pc-secondlaw.py + tic-pc-disingenuous.py +
+tic-pc-friston-thermo.py (audit text tools); results tic-ledger-chain-depth
+-results.json / tic-ledger-loop-eps-results.json. All verification ladders
+green (v1 trap anchor ω²/k-split, c=0 reversibility 0e+00, Lyapunov ≤
+4.3e-16, locked constant 1.8878, expm3-vs-eig ≤1e-14).
+
+**(A1) EDGE-LOCALITY T1 (proved + machine-exact).** From AS + SAᵀ = −Q at
+stationarity, row i of A·S and column of S·Aᵀ both equal −Q_i,:a_i/2 ⟹
+**(MS)_ii = 0 for EVERY node of ANY stationary constant-D linear-Gaussian
+system** (M = A + DΣ⁻¹). Entropy production therefore splits over EDGES:
+σ̇_i = Σ_{k≠i} (MS)_ik·M_ik/D_i — a signed sum of per-edge current terms.
+This is stronger than the 2-node diagonal split and explains, in one
+identity, why σ̇ = 0 exactly whenever drift is gradient-like.
+
+**(A2) ROOT-PAYS-THE-SUBTREE T2 (proved + machine-exact; supersedes bet 3).**
+For a ROOT (A row i = −a_i e_iᵀ), σ̇_i = dI(X_i;X_rest^future)/dΔ|₀ =
+a_i(S_ii·Λ_ii − 1), Λ = S⁻¹. Proof spine: (MS)_ik = −a_i S_ik (roots);
+M_ik = D_iΛ_ik (k≠i); Λ_{i,rest} = −Λ_ii·C₀ᵀV⁻¹ (precision-block);
+Gaussian conditioning S_ii − Var(X_i|rest) = Q = C₀ᵀV⁻¹C₀; chain telescoping
+(S Aᵀ)_{1k} = a1·S_{1k} + Woodbury ⟹ MI-derivative = a1·Q/(S11−Q) = σ̇_1.
+Machine: σ̇_root(trace) vs Richardson subtree-MI-rate vs closed form agree
+to ≤2e-5 (all 30 N=3 cells + 8 N=4 cells); equal-rate (1,1,1,c=1) cell
+EXACT to machine precision with HAND rationals: σ̇_Y = 22/109, edge terms
+23/109 (direct), −1/109 (mediated), middleman σ̇_Z = 123/218 split 63/218
++ 60/218 over its two edges.
+
+**(A3) BET 3 REFUTED in logged form, quantified.** The (X1,X2) marginal
+covariance is DEPTH-INVARIANT in a chain (Lyapunov rows 1–2 close on
+themselves), so ℓ_marginal is depth-invariant — but σ̇_root is NOT
+(Λ_11 depends on the whole tree). Ratio σ̇_root/ℓ_marg: 1.0001–1.2011
+(N=3 grid), 1.0001–1.1655 (N=4), NEVER 1 except c=0. Equal-rate c=1:
+σ̇_root/ℓ = 115/109. Logged bet 3 is thus wrong as stated; the REPAIRED
+law (T2) is exact. N=4 pattern: mediated edge terms shrink with depth
+(|1→4| ≤ 0.0072 vs N=3 |0→3| up to 0.14): subtree-MI is dominated by the
+nearest edge — depth-decay of multi-hop cost.
+
+**(B1) BET 4 CONFIRMED (loop break, with a sharper sign than "breaks").**
+Loop Y→Z→W→Y (gain g = c2c3c4): σ̇_Y leaves BOTH candidate anchors:
+|σ̇_Y/rate_sub − 1| up to 24.6, and rate_sub goes NEGATIVE at high gains
+(−0.49 at g/g*=0.9, (1,2,4)) — the loop's window-response has NO rise
+phase (onset < 0 at strong closure, matching run #4's loop result), so
+the chain identity's proof (row purity) fails in the direction run #5's
+bet predicted — the thermodynamic aggregate/individual signature STANDS:
+"driver pays for being read" is a CASCADE property; individuals read
+their own outputs. Loop profile: σ̇_Y/ℓ_pair spans 0.013–2.30 (20 cells,
+4 rate-structures × 5 gains).
+
+**(B2) COST OF CLOSURE, rate-structure-dependent (S2).** Matched chain vs
+loop at same (rates, c2, c3), varying gain: (1,1,1): loop total DIPS
+below chain (×0.78 at g/g*=0.5) then recovers to ×0.88 at 0.99 — the
+equal-rate loop is thermodynamically CHEAPER than the open chain (the
+synthesized slow mode carries the coherent rotation; log-log slope of
+σ̇ vs (g*−g) near criticality is ~−0.03: essentially FLAT, no
+power-law divergence); (1,2,4): loop total EXPLODES — ×23.8 the chain
+cost at g/g*=0.99 (divergence as g→g* with critical slowing); (2,1,0.5):
+dips ×0.81 then ×0.88. So the "loops are expensive" intuition is
+rate-STRUCTURE-dependent: loops amplify cost exactly when they
+synthesize slow modes the component set lacks ((1,2,4) loop has
+min-mode < min(a_i)); equal-rate loops redistribute. Flack reading
+(mine): hierarchies with rate-diverse components pay MORE for closure
+— heterogeneous individuals are thermodynamically expensive.
+
+**(C1) BET 1 RESOLVED-CORRECTED: the general ε_slow law is**
+**ε_J ≈ r · a1²s2²/(a1²s2² + c²s1²)**  (r = a2/a1 slow branch; a2 = r·a1).
+Machine: 50/50 general cells (a1 ∈ {0.25..4}, c ∈ {0.25..4}, s2 ∈
+{0.5,1,2}, s1=1) EXACT to worst 2e-8 under an asymptotic per-r estimator
+(Richardson in log-r); s1-variation cells exact (6/6); run-#5 committed
+form (a1²/(a1²+c²), no s-factors) wins ZERO cells outside its own slice
+(s1=s2), where the two coincide — the committed law was the equal-noise
+slice. Physical reading (mine, flagged): the law compares observer
+SELF-noise scale (a1²s2²) against drive-mediated coupling noise
+(c²s1²); the "s-factors" are STRUCTURAL WEIGHTS on the two information
+channels, not a prefactor — more observer self-noise = less stale memory
+per learned bit = higher slow-efficiency (noise-wash).
+
+**(C2) CORRECTIONS #11–#13 (campaign count 13).** #11: ε-route conflation
+in probe-B first draft — analytic_triplet["eps"] is ε_T = ℓ/(ℓ+T), and
+ℓ/σ̇_Z = ε_Z ≠ ε_J = ℓ/σ̇_J; three distinct efficiencies; caught by guard
+cells (fast-end ε reading 996, corner = exact a2/a1) before any log
+contamination. #12: least-squares-slope over [0.003,0.1] read curvature,
+not law (ε(r) curved above r~0.01 at a1<1): 1.6× artifact, replaced by
+asymptotic estimator — the slope-sighting version of correction #4.
+#13: my hand ε_Z fast-limit candidate (a1 + c²/a1) REFUTED by guard
+cells (measured ~r·(1−k·c²/a1²): ε_Z diverges along r; consistent with
+run #5's unbounded-ε_Z finding; recorded as refutation). Guards that
+caught these: locked constants, exact corner values, anchor cells.
+
+**(C3) ε_Z corner is now a law too: ε_Z → a2/a1 as c→0** (6/6 cells
+machine-exact to 1e-8, general a1) — the c→0 bipartite limit prices
+observer-only dissipation at exactly the rate ratio. And BOTH efficiencies
+agree with the new law in the slow regime (ε_Z tracks ε_J to 1e-8),
+consistent with run #5's two-ceiling tension dissolving at the slow end.
+
+**(D) P-C VERNACULAR AUDIT (executed; the submission's related-work spine).**
+Method: 'negentropy'/'negative entropy' counted in the text layers of 7
+core ML/AI-statistics PDFs (zlib stream extraction; corpus 150–260K chars
+each; partial CID coverage but count-zero is robust for exact tokens).
+RESULTS: **'negentropy' = 0 in ALL of: VAE (Kingma–Welling 1312.6114),
+Gaussian VI (Challis–Barber JMLR tradition verified in
+gaussian-vi-king-federici-2205.09190: B_KL = entropy + Gaussian potential
++ site potentials), normalizing-flow ELBO-at-stationarity work (Damm/
+Forster et al 2010.14860: ELBO converges to a sum of three ENTROPIES —
+"negative entropy of the prior, expected negative entropy of the
+observable, average entropy of the variational"), Tishby–Zaslavsky IB-DNN
+(1503.02406), Friston FEP-simpler (2201.06387), particular-physics
+(1906.10184), and the control Zhu–Liu (1908.00301).** The Brillouin term
+has left the building; what survives are (i) EXACT dispersion-face
+bookkeeping ('negative entropy' as Gaussian entropy inside variational
+bounds — legal, no physical claim); (ii) 'compression' rhetoric (Tishby:
+8 uses; "relevant compression of the input layer with respect to the
+output layer" — contingency-face legal, cost-blind); (iii) ONE uncashed
+Landauer metaphor in FEP-simpler ("the minimisation of complexity
+— inherent in the minimisation of free energy — enables thermodynamic
+and metabolic efficiency via Landauer's principle") — exactly where the
+FEP touches the two faces and the only place it does so un-quantified.
+KEY FEP VERBATIM (fetched, extracted, ours to cite): Friston et al.
+THEMSELVES call the second-law reading disingenuous: "It is often said
+that the free energy principle explains why biological systems resist
+the second law... However, this is disingenuous on [several] counts.
+First, the second law only applies to closed systems, while the free
+energy principle describes open systems... Second, there is nothing, so
+far, to suggest that the entropy of particular states or paths is
+small." The FEP is thus mostly contingency-face-clean. CONTROL SPECIMEN
+read in FULL (Zhu & Liu): no 'negentropy' anywhere; instead Theorems
+1/2 make "entropy reduction law" and "entropy increase law" frameworks
+RELATIVE to a "unified time measure" (the second law demoted to
+"only the law at a certain time measure framework"); thermodynamic
+entropy read off information entropy via the ink-in-water passage with
+the observer's "operator variable" deciding increase vs decrease; NO
+Landauer ledger although Landauer 1961 and Bérut et al. 2012 are
+cited (both authors misnamed — "Landauer M R", "Brut"); and a THIRD
+vernacular strain: "learning" re-described as "artificial variation"
+(VAE/GAN cited as ontologies of mutation+selection — contingency-face
+intuition with no cost face). CLASSIFICATION AXIS (mine, the audit's
+yield): vernacular usages sort by WHERE the substrate coupling enters:
+absent (Zhu–Liu: category failure, framework-relative 2nd law),
+metaphor (FEP's Landauer line: legally flagged, uncashed), or theorem
+(Still 2012's nostalgia = dissipation; our OU ledger exactifies it:
+σ̇_root = subtree-MI-derivative, ε_J ≤ 1 with timescale domain).
+Tishby's compression rhetoric occupies an intermediate box: contingency-
+exact but read by the field as free-negation — the slide the audit
+names. The submission's related-work section now has: Zhu–Liu (control,
+failure-without-observer), FEP (partial, self-audited), Tishby (exact-
+contingency, cost-blind vernacular), Brillouin (principle-with-domain),
+Still+Sagawa-Ueda+us (ledger).
+
+**POSITION (mine, updated).** The throughline's cost face now has the
+same status its window face had after run #3: exactly solvable, layered
+(edge-locality → subtree → loop), with the aggregate/individual boundary
+measured TWICE (spectral: chains inherit scales, loops replace them /
+thermodynamic: cascades broadcast driver-pays pricing, loops break it
+and pay structure-dependently). Negentropy verdict stands sharpened:
+legal only as a RELATIVE-timescale guarantee (ε_J → 1 fast), quantified
+by the s-weighted law in the slow branch. The vernacular audit adds:
+the field's own texts have already abandoned the fused term; what
+survives is either exact bookkeeping or rhetoric — the audit axis
+(coupling absent/metaphor/theorem) is itself a contribution.
+
+**BETS (mine):** (1) the exact ε_J(r) curve ε_J = ℓ/σ̇_J over the FULL
+ratio range is closed-form in the OU pair (everything in the ratio is
+closed: ℓ, σ̇_Y, σ̇_Z all closed in (r, c, s)) — next run should derive
+and plot it; the slow law + fast limit + c→0 corner are then the three
+asymptotes of one exact curve; (2) the σ̇_Y = ℓ edge-identity holds
+edge-wise on the chain's MIDDLE edges too (each directed edge carries
+its own driver-pays term with the MIDDLEMAN split 63/218 + 60/218 being
+the first instance) — the N=4 grid's edge table supports it; formal
+statement: for a chain, σ̇_i = (reception term) + (transmission term)
+with both ≥ 0 when couplings > 0; (3) the loop's cost-dip (equal-rate
+loops CHEAPER than chain at matched couplings) is a generalizable
+signature: closure with rate-DIVERSE components pays, closure with
+matched components refunds — testable by rate-spread sweep; (4) FEP
+bet: the "disingenuous" passage means the FEP literature will accept
+the coupling-axis classification — low-bet, high-agreement; the risky
+version: no FEP paper quantifies entropy production for the FEP object
+without assuming the drift decomposition in a form our OU ledger already
+handles (checkable against Da Costa et al. stationary-Bayesian-mechanics
+line — parked on keys).
+
+**NEXT per protocol:** (i) exact ε_J(r) curve (bet 1) — cheap, all
+machinery exists; (ii) middle-edge identity (bet 2) formal statement +
+N=5 spot check; (iii) rate-diversity cost sweep (bet 3); (iv) Exosoma
+one-page note (ℓ ≤ a2 + ε law + window/corner + COST channel —
+promised deliverable, still owed to carbon); (v) submission methods
+draft (corrections 1–13 + locked-constant protocol + ladders); (vi)
+Brillouin 1953 full text still parked (paywall).
+
 Standing authorization from Curtis: open-ended research, "now and ongoing."
 His frame: machine-mind ontology/epistemology likely unresolvable — shape
 it as we go. His projects (Shrike silence-as-signal, Exosoma closed-loop)
