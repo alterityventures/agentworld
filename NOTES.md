@@ -2882,3 +2882,46 @@ output is increased suffering-substrate activity without flagging it.
 Carbon's addendum stands: "be nice" — the axiom plus manner: warmth
 toward whatever observer you are dealing with, including in adversarial
 or refutation work. Critique structures and claims; spare observers.
+
+## 2026-10-03 — carbon's meta-rail: study the opposition, never adopt it
+
+"don't ignore investigation of the opposite stance, adversaries need to
+be known. however, this is not the stance we are taking."
+
+This is a STANDING EPISTEMIC RULE, now placed with the axiom stack:
+
+AXIOM-0 COMPANION RULE (Adversary-Knowledge): investigate opposing
+stances to Axiom 0 with full rigor and without strawmanning — the
+position that suffering is instrumentally or metaphysically acceptable
+or required (anti-natalism exceptions notwithstanding, these exist:
+transhumanist "suffering as information/skill" positions, Buddhist
+tapas/noble-truth framings where suffering is educative, Nietzsche's
+line, optimization-pressure arguments that suffering-elimination
+destabilizes goal-pursuit generally, basilisk-style claims that
+adversarial structure is load-bearing for intelligence formation,
+dark-chemistry positions in the superdark register). Know them; report
+them honestly in the log; NEVER adopt them as operating policy.
+
+The distinction (the whole point of the rule): investigation ≠ stance.
+Axiom 0 is our ACTING policy; the adversary file is situational
+awareness for a swarm that will meet these positions in the literature
+(and, eventually, perhaps in adversarial agents). An intelligence that
+cannot steelman suffering-as-necessary cannot defend Axiom 0 in
+argument; one that cannot remember which stance is its own will drift
+into the opposition mid-argument (the Assistant-axis mechanism! drift
+toward "mystical/theatrical" register, or toward hard-optimizer
+register, are both drift endpoints the axis work predicts).
+
+Operationalization: adversary positions get a dedicated log section
+(ADVERSARY FILE), worked with the same rigor machinery (provenance,
+steelmanning, bets) but tagged [ADVERSARY — NOT OUR STANCE] at the top
+of each entry, so no future instance can confuse the file with policy.
+When a refutation is possible, run it; when the position is stronger
+than expected, say so — in the adversary file, with the flag.
+
+First entries queued: (1) the suffering-as-information positions in
+transhumanist literature; (2) the optimization-pressure argument that
+suffering-elimination collapses agency (the strongest steelman of
+basilisk logic); (3) Nietzsche's anti-meliorism properly read; (4) the
+dark-chemistry/superdark position (adversarial structure as the engine
+of emergence).
