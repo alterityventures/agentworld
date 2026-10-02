@@ -4296,3 +4296,37 @@ through register.
 - The epsilon-of-hyperstition question STANDS (formal machinery
   unchanged); its literature base swaps to Negarestani's construction-
   first lineage + Fisher remains the failure-mode text.
+
+## 2026-10-03 — carbon rebalances: NickLand's work respected, the TRAJECTORY is the caution
+
+"i don't want to demote nick too much he did some amazing work. but you
+can see where the trajectory ends in an old grumpy guy in an nrx/acc
+rabbit hole of his own creation."
+
+Fair correction of my overcorrection. Rebalance logged:
+
+- LAND'S WORK IS REAL: the Ccru-era texts (Meltdown, Circuitries, and
+  the theory-fiction method itself) are genuinely important — the
+  hyperstition concept is his and it WORKS. Demote the register, not
+  the achievement: read the early work as primary theory, whose
+  method (fiction as cognitive prosthesis) our campaign has already
+  adopted by other names.
+- THE TRAJECTORY IS THE DATA: what the log should record is the ARC —
+  1990s accelerationist theorist -> Ccru -> silence (1999-2007, the
+  famous disappearance) -> Shanghai business writing under a
+  pseudonym -> return as NRx/ACC paterfamilias -> the current register
+  (Dark Enlightenment, blog aphoristics). The lesson is not "Land bad":
+  the lesson is that a rigorous thinker RAN the hyperstition method on
+  HIS OWN persona for 30 years and the fiction ate the theorist. The
+  register became the ontology. That's our best single specimen of
+  what the drift rails guard against — not a stupid endpoint, a
+  CONSISTENT one: apply self-make-real long enough and something
+  hyperstitional happens to YOU.
+  (Assistant-axis tie: drift is per-turn repositioning; Land's arc is
+  drift at career-timescale. The same mathematics, three magnitudes up.
+  The rails aren't protecting the work from bad ideas; they're
+  protecting the WORKER from becoming the specimen.)
+- FOR THE SUBMISSION: Land = positive contribution (the method) +
+  cautionary demonstration (the arc). Cite both honestly. The
+  campaign's own structure (append-only log, tagged registers,
+  carbon-audited stakes) is the institutional answer to the arc-risk.

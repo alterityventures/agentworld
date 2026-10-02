@@ -1,0 +1,474 @@
+
+
+Conditional fluctuation theorems and entropy production for monitoredquantum systems under imperfect detection
+
+ 
+ 
+ Report GitHub Issue
+ ×
+ 
+
+ 
+
+ Title:
+ 
+
+ 
+Content selection saved. Describe the issue below:
+
+ Description:
+ 
+ 
+
+ 
+ Submit without GitHub
+ Submit in GitHub
+ 
+ 
+
+ 
+ arXiv is now an independent nonprofit!
+ Learn more
+ ×
+ 
+
+ 
+
+ 
+ Back to arXiv
+ 
+ 
+ 
+ 
+ Why HTML?
+ 
+ 
+ 
+ 
+ Report Issue
+ 
+ 
+ 
+ 
+ 
+ 
+ Back to Abstract
+ 
+ 
+ 
+ 
+ 
+ 
+ Download PDF
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Abstract
+
+I Introduction
+
+II Framework
+
+III Irreversibility and dissipation
+
+IV Illustrative example
+
+V Experimental implementation and Thermodynamic Inference
+
+VI Discussion and conclusions
+
+Acknowledgements
+
+A Entropy production in quantum-jumps trajectories
+
+B Information-theoretical irreversibility estimator from visible trajectories
+
+C Proof of the main fluctuation theorem and inequalities
+
+D Proof of statistical bounds on entropy production estimation.
+
+E Fluctuation theorem with average over final projective measurement
+
+F Conditional sampling of quantum Monte-Carlo trajectories
+
+References
+
+ 
+ License: arXiv.org perpetual non-exclusive license
+ 
+ 
+
+arXiv:2308.08491v3 [quant-ph] 21 Nov 2024
+
+Conditional fluctuation theorems and entropy production for monitored
+
+quantum systems under imperfect detection
+
+Mar Ferri-Cortés
+
+Thanks: These two authors contributed equally to this work.
+
+Affiliation: Institute for Cross-Disciplinary Physics and Complex Systems IFISC (UIB-CSIC), 
+
+E-07122 Palma de Mallorca, Spain
+
+Affiliation: Departamento de Física Aplicada, Universidad de Alicante, 03690 San Vicente del Raspeig, Spain
+
+  
+José A. Almanza-Marrero
+
+Thanks: These two authors contributed equally to this work.
+
+Affiliation: Institute for Cross-Disciplinary Physics and Complex Systems IFISC (UIB-CSIC), 
+
+E-07122 Palma de Mallorca, Spain
+
+  
+Rosa López
+
+Affiliation: Institute for Cross-Disciplinary Physics and Complex Systems IFISC (UIB-CSIC), 
+
+E-07122 Palma de Mallorca, Spain
+
+  
+Roberta Zambrini
+
+Affiliation: Institute for Cross-Disciplinary Physics and Complex Systems IFISC (UIB-CSIC), 
+
+E-07122 Palma de Mallorca, Spain
+
+  
+Gonzalo Manzano
+
+Email: gonzalo.manzano@ifisc.uib-csic.es
+
+Affiliation: Institute for Cross-Disciplinary Physics and Complex Systems IFISC (UIB-CSIC), 
+
+E-07122 Palma de Mallorca, Spain
+
+Abstract
+ 
+
+The thermodynamic behavior of Markovian open quantum systems can be described at the level of fluctuations by using continuous monitoring approaches. However, practical applications require assessing imperfect detection schemes, where the definition of main thermodynamic quantities becomes subtle and universal fluctuation relations are unknown. Here, we fill this gap by deriving a universal fluctuation relation that links thermodynamic entropy production and information-theoretical irreversibility along single trajectories in inefficient monitoring setups. This relation provides as a corollary an irreversibility estimator of dissipation using imperfect detection records that lower bounds the underlying entropy production at the level of visible trajectories. We illustrate our findings with a driven-dissipative two-level system following quantum jump trajectories and discuss the experimental applicability of our results for thermodynamic inference.
+ 
+
+I Introduction
+
+Open quantum systems are subjected to interactions with the environment that can notably alter their properties and evolution from both informational and thermodynamical points of view [1, 2]. The noisy character of energy and matter exchanges can be accessed through the application of indirect quantum measurement schemes that monitor system observables or fluxes continuously in time [3, 4, 5, 6, 7]. The output records reveal information about quantum and thermal fluctuations beyond the density matrix approach and allows the extension of concepts in nonequilibrium stochastic thermodynamics to the quantum realm [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23] (for a recent review see Ref. [24]). Within this context, a crucial result encoding the fluctuating behavior of thermodynamic quantities is the fluctuation theorem (FT),
+
+⟨e−Stot⟩=1,\displaystyle\langle e^{-S_{\mathrm{tot}}}\rangle=1,
+
+(1)
+
+where StotS_{\mathrm{tot}} is the total stochastic entropy production in the ideal monitored setting [see Eq.(6) below] and ⟨⋅⟩\langle\cdot\rangle denotes the ensemble average over records [25, 24]. As corollary, the FT above implies the second-law inequality ⟨Stot⟩≥0\langle S_{\mathrm{tot}}\rangle\geq 0. The entropy production is a fundamental quantity in nonequilibrium thermodynamics [26, 27, 28, 29]. It both captures the net energy dissipation in a thermodynamic process in the form of heat (e.g. work dissipated as heat in a driven-dissipative system) and at the same time provides a quantitative measure of irreversibility, that is, of the asymmetry of the thermodynamic process under time-reversal [30, 31, 32]. Moreover, beyond the FT (1), quantum versions of other related universal results have been also obtained in Markovian open quantum systems, such as the thermodynamic and kinetic uncertainty relations [33, 34, 35, 36, 37], or the martingale theory for entropy production [38, 39]. Altogether they provide new insights on the operation of quantum heat engines [40, 41, 42], feedback control scenarios [43, 44, 45, 46, 47] or information erasure [48, 49].
+
+Although any Markovian open quantum system modeled by the Lindblad master equation could be interpreted as monitored by its environment [2], on the practical side, the actual accessible measurements in the laboratory are always imperfect, unavoidably leading to information losses [50, 51, 52, 53, 54, 55, 56] (see Fig. 1 for an illustrative sketch). Despite the practical importance of such circumstances, little is still known about how thermodynamic quantities can be estimated by using only partially accessible information from the measurement records or what universal properties their fluctuations should verify if any [57, 58, 59, 60, 61, 62]. These are important questions in order to assess the energetic costs of quantum computation and other quantum technologies [63], as well as for designing and interpreting experiments on quantum thermodynamics in driven dissipative systems, or in setups with different thermal contacts.
+
+Figure 1: a) Sketch illustrating imperfect detection for a driven two-level atom in an optical cavity. b) Samples of the stochastic heat dissipated along ideal trajectories Γ[0,τ]\Gamma_{[0,\tau]} as a function of time (multiple color lines) conditioned on given set of (two) detected events, together with their conditional average ⟨Q|γ[0,τ]⟩\langle Q|\gamma_{[0,\tau]}\rangle (black thick line) for that visible trajetory γ[0,τ]\gamma_{[0,\tau]}, and the standard average ⟨Q⟩\langle Q\rangle predicted by the Lindblad master equation (grey dashed line).
+
+In this work we extend the thermodynamics of quantum monitored system to partial and imperfect detection by establishing universal nonequilibrium properties of the total entropy production in that context. In particular, even if under imperfect monitoring the equivalence of the notions of dissipation and irreversibility does not hold anymore, we show how these concepts continue to have a deep relation at the statistical level of fluctuations. In order to do that, we consider a generic stochastic information-theoretical irreversibility estimator Σ⁡(γ[0,t])\Sigma(\gamma_{[0,t]}) based on the probability of measurement records γ[0,t]\gamma_{[0,t]} obtained under imperfect monitoring of the open system up to time tt, and show how it is related to the thermodynamic entropy production by means of a new conditional fluctuation relation:
+
+e−Σ=⟨e−Stot|γ[0,t]⟩,e^{-\Sigma}=\langle e^{-S_{\mathrm{tot}}}|\gamma_{[0,t]}\rangle,
+
+(2)
+
+where Σ\Sigma will be specified below [see Eq.(7)], and ⟨⋅|γ[0,t]⟩\langle\cdot|\gamma_{[0,t]}\rangle is the conditional average for a given fixed imperfect record. In contrast to the FT in Eq. (1), which contains an average over all trajectories, the above fluctuation theorem (2) contains an average in the r.h.s. only over the hidden information, and is valid for every visible trajectory of the system γ[0,t]\gamma_{[0,t]} obtained under imperfect monitoring. It also implies, by means of Jensen’s inequality for conditional expectations, the inequality:
+
+Σ⁡(γ[0,t])≤⟨Stot|γ[0,t]⟩,\displaystyle\Sigma(\gamma_{[0,t]})\leq\langle S_{\mathrm{tot}}|\gamma_{[0,t]}\rangle,
+
+(3)
+
+which allows us to interpret Σ⁡(γ[0,t])\Sigma(\gamma_{[0,t]}) as a (trajectory) irreversibility estimator lower-bounding stochastic entropy production when the record γ[0,t]\gamma_{[0,t]} is observed. Taking the ensemble average of the above equation over many records, we obtain ⟨Σ⟩≤⟨Stot⟩\langle\Sigma\rangle\leq\langle S_{\mathrm{tot}}\rangle, providing a lower bound on the average dissipation of the monitored process, but also ⟨Σk⟩≤⟨Stotk⟩\langle\Sigma^{k}\rangle\leq\langle S_{\mathrm{tot}}^{k}\rangle for all even powers (k=2,4,…k=2,4,\dots).
+
+In the following sections, we provide details on how Eqs. (2) and (3) are derived, together with related results refining our understanding of the statistical properties of the link of Σ\Sigma with entropy production [Eqs. (9) and (10)], and discuss their physical interpretation and implications. Extra information and detailed proofs are given in the Appendices. We illustrate our results for the case of an imperfectly monitored driven-dissipative two-level system in Sec. IV. In Sec. V we discuss the experimental implementation of our results and the applicability of Σ\Sigma for thermodynamic inference. Finally, we conclude with some final remarks and outlook of future research directions in Sec. VI.
+
+II Framework
+
+We consider Markovian open quantum systems weakly interacting with one or several thermal reservoirs, whose evolution is described by the Lindblad master equation (ℏ=kB=1\hbar=k_{B}=1):
+
+ρt˙=ℒ⁡(ρt)=−i⁡[H,ρt]+∑k=1K𝒟⁡[Lk]​ρt,\displaystyle\dot{\rho_{t}}=\mathcal{L}(\rho_{t})=-i[H,\rho_{t}]+\sum_{k=1}^{K}\mathcal{D}[L_{k}]\rho_{t},
+
+(4)
+
+where ρt\rho_{t} is the density operator of the system, HH its Hamiltonian, and 𝒟⁡[L]​ρ=L​ρ​L†−{L†​L,ρ}/2\mathcal{D}[L]\rho=L\rho L^{\dagger}-\{L^{\dagger}L,\rho\}/2 a dissipator describing irreversible processes triggered by the environment associated to a set of Lindblad or jump operators {Lk}\{L_{k}\} (emission and absorption of quanta, dephasing, etc). Both HH and LkL_{k} can be time-dependent, following the externally imposed variation of some parameter λ\lambda that follows a prescribed control protocol Λ:={λ(t);0≤t≤τ}\Lambda:=\{\lambda(t);0\leq t\leq\tau\} up to some final time τ\tau. We assume local detailed balance for the jump operators, i.e. every jump process is related to its inverse counterpart as Lk~=Lk†e−Δsk/2L_{\tilde{k}}=L_{k}^{\dagger}e^{-\Delta s_{k}/2}, which is also included in the set {Lk}\{L_{k}\} [16]. Here Δ​sk\Delta s_{k} is the entropy change in the environment associated to the kkth jump (processes represented by hermitian operators are their self-reversed counterparts and hence Δ​sk=0\Delta s_{k}=0).
+
+We further assume the system of interest to be initially prepared at time t=0t=0 in a pure state |n⟩0\ket{n}_{0} with probability pn​(0)p_{n}(0), as sampled from ρ0=∑npn​(0)​|n⟩​⟨n|0\rho_{0}=\sum_{n}p_{n}(0)\ket{n}\bra{n}_{0}. Moreover, we introduce a final projective measurement at time τ\tau on the system using an arbitrary set of rank-1 projectors {|m⟩​⟨m|τ}\{\ket{m}\bra{m}_{\tau}\}, that is useful for the thermodynamic description at the level of fluctuations [24].
+
+The dynamics described by the master equation (4) can be unravelled
+into quantum trajectories by introducing a continuous monitoring scheme [2], where a generalized measurement is performed on the system at every infinitesimal instant of time d​tdt, such that ρt+d​t=∑kMk​ρt​Mk†\rho_{t+dt}=\sum_{k}M_{k}\rho_{t}M_{k}^{\dagger} with measurement operators verifying ∑kMk†​Mk=𝟙\sum_{k}M_{k}^{\dagger}M_{k}=\openone. For concreteness, we assume in the following a quantum jump unravelling, although the results derived here are generically valid for other schemes. Within this approach, the system evolution can be described by a sequence of smooth evolution periods intersected by abrupt jumps associated with operators LkL_{k}, occurring at stochastic times. More precisely, we have
+Mk=d​t​LkM_{k}=\sqrt{dt}L_{k} with k=1​…​Kk=1...K, for a detection of a jump of type kk in the interval [t,t+d​t][t,t+dt], and M0=𝟙−𝕚​ℍ​𝕕​𝕥−𝕕​𝕥​∑𝕜𝕃𝕜†​𝕃𝕜/𝟚M_{0}=\openone-iHdt-dt\sum_{k}L_{k}^{\dagger}L_{k}/2, for no-jumps during d​tdt.
+
+The above procedure is known to describe the state of the system conditioned on a given record of jumps detected during the evolution as a pure state |ψ⟩t\ket{\psi}_{t}, following a stochastic Schrödinger equation [2, 3] (more details are provided in Appendix A). Including the initial state and the final projection, we hence define the complete measurement record up to the final time τ\tau as Γ[0,τ]:={n,(t1,k1),(t2,k2),…,(tJ,kJ),m}\Gamma_{[0,\tau]}:=\{n,(t_{1},k_{1}),(t_{2},k_{2}),...,(t_{J},k_{J}),m\}, where JJ jumps have been detected. Taking the average over different measurement records, we recover the evolution described by the master equation (4).
+
+In an ideal setting, each jump in the system trajectory matches a corresponding detection event. However, in any realistic monitoring setup, many jumps might not be detected. Examples comprise prototypical photon emission from cavities with imperfect mirrors [3, 2, 64], Ramsey interferometry in maser-like cavity QED [65, 66], real-time monitoring of tunnelling electrons [67, 68, 69, 70], or circuit QED setups [52, 71]. In such situations, the monitoring scheme needs to be modified to take into account the detection efficiency ηk\eta_{k} of each process LkL_{k}.
+
+As a consequence of informational leakage in the detection, the state of the system conditioned to a given measurement record can no longer be described by a pure state during the stochastic evolution, being instead a mixture modeled by a density matrix σt\sigma_{t}. The evolution of the state under imperfect monitoring follows a stochastic master equation of the form:
+
+d​σt\displaystyle d\sigma_{t}
+=−i⁡[H,σt]​d​t+∑k(d​t​(1−ηk)​𝒟​[Lk]​σtCLOSE\displaystyle=-i[H,\sigma_{t}]dt+\sum_{k}\Big(dt\penalty\ (1-\eta_{k})\mathcal{D}[L_{k}]\sigma_{t}
+
+(5)
+
+OPEN+d​t​ηk​ℋ​[Lk]​σt+d​Nk​𝒥​[ηk​Lk]​σt),\displaystyle+dt\penalty\ \eta_{k}\mathcal{H}[L_{k}]\sigma_{t}+dN_{k}\penalty\ \mathcal{J}[\sqrt{\eta_{k}}L_{k}]\sigma_{t}\Big),
+
+where we introduced the superoperators ℋ⁡[L]​σ:=Tr​[L†​L​σ]​σ−{L†​L,σ}/2\mathcal{H}[L]\sigma:=\text{Tr}[L^{\dagger}L\sigma]\sigma-\{L^{\dagger}L,\sigma\}/2 and 𝒥⁡[L]​σ:=L​σ​L†/Tr​[L†​L​σ]−σ\mathcal{J}[L]\sigma:=L\sigma L^{\dagger}/\text{Tr}[L^{\dagger}L\sigma]-\sigma, describing respectively the smooth evolution of the system when no-jumps are detected and the abrupt changes produced by the jumps. Here above the stochastic jumps are incorporated by using Poisson increments d​Nk={0,1}dN_{k}=\{0,1\} associated to the number of detected jumps NkN_{k}, which verify ⟨d​Nk⟩=Tr​[Lk†​Lk​ρt]​d​t\langle dN_{k}\rangle=\text{Tr}[L_{k}^{\dagger}L_{k}\rho_{t}]dt and d​Nk​d​Nl=d​Nk​δk,ldN_{k}dN_{l}=dN_{k}\delta_{k,l} [2].
+
+For perfect detection efficiency, ηk=1​∀k=1,…,K\eta_{k}=1\penalty\ \forall k=1,...,K, the second term in the first line of Eq. (5) disappears, and we recover the ideal monitoring case, for which σt=|ψ⟩​⟨ψ|t\sigma_{t}=\ket{\psi}\bra{\psi}_{t}, and Eq. (5) is equivalent to the stochastic Schrödinger equation as given in App. A. On the other side, for no-detection ηk=0​∀k\eta_{k}=0\penalty\ \forall k, the two last terms vanish and we recover the Lindblad master equation (4). In this sense, Eq. (5) interpolates between these two extremes of getting either complete or zero information about the microscopic processes LkL_{k}.
+
+The stochastic master equation (5) generates imperfect measurement records γ[0,τ]:={n,(t1′,k1′),…,(tV′,kV′),m}\gamma_{[0,\tau]}:=\{n,(t^{\prime}_{1},k^{\prime}_{1}),...,(t^{\prime}_{V},k^{\prime}_{V}),m\} with V≤JV\leq J visible jumps, that contain only partial information with respect to the ideal detection case, i.e. γ[0,τ]⊆Γ[0,τ]\gamma_{[0,\tau]}\subseteq\Gamma_{[0,\tau]}. This observation can be made more precise by formally duplicating the original set of KK Lindblad operators {Lk}\{L_{k}\} in two sets corresponding, respectively, to visible processes {Lk′:=ηkLk}\{L_{k}^{\prime}:=\sqrt{\eta_{k}}L_{k}\} and their “hidden" counterparts {Lk∗:=1−ηkLk}\{{L}_{k}^{\ast}:=\sqrt{1-\eta_{k}}L_{k}\}. In this way the full ideal measurement record can be rewritten as Γ[0,τ]={n,(t1′,k1′)​…,(tV′,kV′),(t1∗,k1∗)​…,(tH∗,kH∗),m}\Gamma_{[0,\tau]}=\{n,(t^{\prime}_{1},k^{\prime}_{1})...,(t^{\prime}_{V},k^{\prime}_{V}),(t^{*}_{1},k^{*}_{1})...,(t^{*}_{H},k^{*}_{H}),m\}, in terms of both visible (tj′,kj′)(t^{\prime}_{j},k^{\prime}_{j}) and hidden (tj∗,kj∗)(t^{\ast}_{j},k^{\ast}_{j}) jumps, with V+H=JV+H=J. That is, Γ[0,τ]=γ[0,τ]∪h[0,τ]\Gamma_{[0,\tau]}=\gamma_{[0,\tau]}\cup h_{[0,\tau]} with h[0,τ]:={(t1∗,k1∗),…,(tH∗,kH∗)}h_{[0,\tau]}:=\{(t^{*}_{1},k^{*}_{1}),...,(t^{*}_{H},k^{*}_{H})\} the hidden jumps that the (imperfect) monitoring scheme fails to detect.
+
+III Irreversibility and dissipation
+
+In order to characterize the thermodynamics of monitored processes we employ the total stochastic entropy production, accounting for irreversibility and dissipation at the most general level [29]. In the case of ideally monitored quantum systems it reads [24]:
+
+Stot​(τ)=ln⁡(ℙ⁡(Γ[0,τ])ℙ~​(Γ~[0,τ]))=Δ​Ssys​(τ)+∑r=1Rβr​Qr​(τ),\displaystyle S_{\mathrm{tot}}(\tau)=\ln\left(\frac{\mathbb{P}(\Gamma_{[0,\tau]})}{\tilde{\mathbb{P}}(\tilde{\Gamma}_{[0,\tau]})}\right)=\Delta S_{\mathrm{sys}}(\tau)+\sum_{r=1}^{R}\beta_{r}Q_{r}(\tau),\penalty\ \penalty\ \penalty\ 
+
+(6)
+
+where ℙ⁡(Γ[0,τ])\mathbb{P}(\Gamma_{[0,\tau]}) is the probability to obtain a measurement record Γ[0,τ]\Gamma_{[0,\tau]} in the original process (under the driving protocol Λ\Lambda), and ℙ~​(Γ~[0,τ])\tilde{\mathbb{P}}(\tilde{\Gamma}_{[0,\tau]}) the probability to obtain the time-reversed sequence of (inverse) jumps Γ~[0,τ]\tilde{\Gamma}_{[0,\tau]}, when the external driving protocol is also time-reversed, i.e. under Λ~={λ(τ−t);0≤t≤τ}\tilde{\Lambda}=\{\lambda(\tau-t);0\leq t\leq\tau\} (for more details see App. A). In the second equality we split the entropy production in the stochastic change in system entropy (self-information) Δ​Ssys​(τ)=−ln⁡pm​(τ)+ln⁡pn​(0)\Delta S_{\mathrm{sys}}(\tau)=-\ln p_{m}(\tau)+\ln p_{n}(0) and the total accumulated heat dissipated during the trajectory, with Qr​(τ)=∫0τ∑k∈𝒦rd​Nk​Δ​sk​TrQ_{r}(\tau)=\int_{0}^{\tau}\sum_{k\in\mathcal{K}_{r}}dN_{k}\Delta s_{k}T_{r} the heat transferred into reservoir rr at inverse temperature βr=1/Tr\beta_{r}=1/T_{r}, through the associated set of processes 𝒦r\mathcal{K}_{r}. Notice that while the total stochastic entropy production above depends on the whole trajectory Γ[0,τ]\Gamma_{[0,\tau]} we used for convenience the short-hand notation Stot​(τ)S_{\mathrm{tot}}(\tau).
+
+Equation (6) follows from the micro-reversibility of the monitored dynamics at the level of single trajectories [16, 24]. On the other hand, when imperfect detection is considered, information leakages will generally hinder micro-reversibility. Nevertheless, we can define an effective information-theoretical indicator of irreversibility as:
+
+Σ⁡(τ):=ln⁡(P⁡(γ[0,τ])P~​(γ~[0,τ]))=Δ​Ssys​(τ)+ϕ⁡(τ),\displaystyle\Sigma(\tau):=\ln\left(\frac{\mathrm{P}(\gamma_{[0,\tau]})}{\tilde{\mathrm{P}}(\tilde{\gamma}_{[0,\tau]})}\right)=\Delta S_{\mathrm{sys}}(\tau)+\phi(\tau),
+
+(7)
+
+with marginalized path probabilities P⁡(γ[0,τ]):=∑h[0,τ]ℙ⁡(Γ[0,τ])\mathrm{P}(\gamma_{[0,\tau]}):=\sum_{h_{[0,\tau]}}\mathbb{P}(\Gamma_{[0,\tau]}) and P~​(γ~[0,τ]):=∑h[0,τ]ℙ~​(Γ~[0,τ])\tilde{\mathrm{P}}(\tilde{\gamma}_{[0,\tau]}):=\sum_{h_{[0,\tau]}}\tilde{\mathbb{P}}(\tilde{\Gamma}_{[0,\tau]}), obtained by summing over all possible hidden jumps sequences h[0,τ]h_{[0,\tau]}.
+Using the fact that probabilities of initial states in both forward and time-reversed processes do not depend on the monitoring efficiencies ηk{\eta_{k}}, the second equality in (7) follows from the introduction of the effective entropy flux ϕ⁡(τ):=ln⁡[P⁡(γ[0,τ]|n)/P~​(γ~[0,τ]|m)]\phi(\tau):=\ln[\mathrm{P}(\gamma_{[0,\tau]}|n)/\tilde{\mathrm{P}}(\tilde{\gamma}_{[0,\tau]}|m)]. However it is important to notice that there is not any a priori relation of ϕ⁡(τ)\phi(\tau) with the actual thermodynamic entropy exchanges with the environment, i.e., with the heat exchanged with each reservoir divided by its temperature. Details regarding the construction of the information-theoretical irreversibility estimator and their properties are given in Appendix B.
+
+The form of Σ⁡(τ)\Sigma(\tau) in Eq. (7) immediately implies its non-negativity on average as ⟨Σ(τ)⟩=D[P(γ[0,τ])||P(γ~[0,τ])]≥0\langle\Sigma(\tau)\rangle=D[\mathrm{P}(\gamma_{[0,\tau]})||\mathrm{P}(\tilde{\gamma}_{[0,\tau]})]\geq 0 is a Kullback-Leibler divergence between path probabilities [72], in analogy to the classical case [73].
+Moreover, an integral fluctuation theorem is verified by Σ\Sigma itself as:
+
+⟨e−Σ⟩=∑γ[0,τ]P~​(γ~[0,τ])=1,\langle e^{-\Sigma}\rangle=\sum_{\gamma_{[0,\tau]}}\tilde{\mathrm{P}}(\tilde{\gamma}_{[0,\tau]})=1,
+
+(8)
+
+where the average is over visible trajectories γ[0,τ]\gamma_{[0,\tau]} [in contrast with Eq. (2) where the average is only over hidden jumps]. However, the relation between the information-theoretical quantity Σ\Sigma with actual thermodynamic quantities along visible trajectories, and in particular with the underlying stochastic entropy production StotS_{\mathrm{tot}} in Eq. (6) was, so far, unknown.
+
+Our main results presented above, Eqs. (2) and (3), provide a clean link between the apparent irreversibility in the imperfectly monitored process as measured by Σ\Sigma and the underlying (thermodynamic) dissipation as measured by the total entropy production StotS_{\mathrm{tot}} (detailed proofs are provided in Appendix C). The key ingredient to obtain the coarse-graining fluctuation theorem in Eq. (2) is the use of conditional path probabilities for the hidden jumps with respect to visible ones, namely P⁡(h[0,τ]|γ[0,τ]):=ℙ⁡(Γ[0,τ])/P⁡(γ[0,τ])\mathrm{P}(h_{[0,\tau]}|\gamma_{[0,\tau]}):=\mathbb{P}(\Gamma_{[0,\tau]})/\mathrm{P}(\gamma_{[0,\tau]}), which allows us to write conditional averages of arbitrary functionals X⁡(Γ[0,τ])X(\Gamma_{[0,\tau]}) of the full measurement records as ⟨X|γ[0,τ]⟩=∑h[0,τ]P⁡(h[0,τ]|γ[0,τ])​X​(Γ[0,τ])\langle X|\gamma_{[0,\tau]}\rangle=\sum_{h_{[0,\tau]}}\mathrm{P}(h_{[0,\tau]}|\gamma_{[0,\tau]})X(\Gamma_{[0,\tau]}).
+
+The fluctuation theorem (2) can be further rewritten in standard form as ⟨e−(Stot−Σ)|γ[0,τ]⟩=1\langle e^{-(S_{\mathrm{tot}}-\Sigma)}|\gamma_{[0,\tau]}\rangle=1, from which we obtain, inspired by Refs. [74, 75], the following bound relating the fluctuations of StotS_{\mathrm{tot}} with Σ\Sigma:
+
+Pr⁡(Stot−Σ<−ξ)≤e−ξ,\mathrm{Pr}(S_{\mathrm{tot}}-\Sigma<-\xi)\leq e^{-\xi},
+
+(9)
+
+with ξ≥0\xi\geq 0. The above inequality implies that the probability of having stochastic entropy production values StotS_{\mathrm{tot}} below the estimation Σ\Sigma given the visible measurement record γ[0,τ]\gamma_{[0,\tau]}, is exponentially suppressed. In other words, the probability that Σ\Sigma overestimates stochastic entropy production in the monitored thermodynamic process is exponentially negligible.
+
+Figure 2: Numerical testing of the main results. a) Convergence of fluctuation theorem in Eq. (2) by conditional sampling of ⟨e−Stot|γ[0,τ]⟩\langle e^{-S_{\mathrm{tot}}}|\gamma_{[0,\tau]}\rangle over hidden trajectories (solid lines) to e−Σe^{-\Sigma} (dashed lines) for three different cases of visible trajectories with zero, one, or two jumps (see legend). Statistical errors are given by shaded areas around the lines. b) Test of inequalities (3) and (11) as a function of the detection efficiency in the symmetric case, η:=η+=η−\eta:=\eta_{+}=\eta_{-}, for a trajectory without visible jumps with different lengths (see legend).
+The main plot shows the difference between the conditional entropy production ⟨Stot|γ[0,τ]⟩\langle S_{\mathrm{tot}}|\gamma_{[0,\tau]\rangle} and the information-theoretical irreversibility indicator Σ\Sigma, while the two quantities are separately represented in the inset. c) Upper (top) and lower (bottom) statistical bounds for the estimation of entropy production through Σ\Sigma as a function of the deviations ξ\xi from Eqs. (10) and (9) respectively, using different values of the exponent q≥1q\geq 1. Other parameters: Γ0=10−3​ω\Gamma_{0}=10^{-3}\omega, ϵ=10−2​ω\epsilon=10^{-2}\omega, β​ω=1/5\beta\omega=1/5 and ℏ​ω=1\hbar\omega=1 (for all plots). For (a) Γ0​τ=1\Gamma_{0}\tau=1, η+=η−=0.2\eta_{+}=\eta_{-}=0.2. For (b) inset Γ0​τ=0.1\Gamma_{0}\tau=0.1. For (c) Γ0​τ=3\Gamma_{0}\tau=3, η−=0.5\eta_{-}=0.5, η+=0.2\eta_{+}=0.2.
+
+Similarly, we provide a family of bounds for the right tail of StotS_{\mathrm{tot}} distribution:
+
+Pr⁡(Stot−Σ≥ξ)≤e−q​ξ​⟨eq⁡(Stot−Σ)|γ[0,τ]⟩,\displaystyle\mathrm{Pr}(S_{\mathrm{tot}}-\Sigma\geq\xi)\leq e^{-q\xi}\langle e^{q(S_{\mathrm{tot}}-\Sigma)}|\gamma_{[0,\tau]}\rangle,
+
+(10)
+
+with q≥1q\geq 1 and again ξ≥0\xi\geq 0. In the limit of large trajectories, τ→∞\tau\rightarrow\infty, the right hand side of the above inequality can be minimized [76] for q=1q=1, leading to
+Pr⁡(Stot≥Σ+ξ)≤e−ξ​eτ​K​(1)\mathrm{Pr}(S_{\mathrm{tot}}\geq\Sigma+\xi)\leq e^{-\xi}e^{\tau K(1)}, with K⁡(q):=limτ→∞ln⁡⟨eq​(Stot​(τ)−Σ)|γ[0,τ]⟩/τK(q):=\lim_{\tau\rightarrow\infty}\ln\langle e^{q(S_{\mathrm{tot}}(\tau)-\Sigma)}|\gamma_{[0,\tau]}\rangle/\tau a scaled cumulant generation function [77].
+The above Eq. (10) and its long time limit thus provide us precise bounds on how much StotS_{\mathrm{tot}} may be underestimated by Σ\Sigma, following an exponential decay on ξ\xi, attenuated by the factor ⟨eq⁡(Stot−Σ)|γ[0,τ]⟩≥1\langle e^{q(S_{\mathrm{tot}}-\Sigma)}|\gamma_{[0,\tau]}\rangle\geq 1. As a corollary we observe that only if K⁡(1)→0K(1)\rightarrow 0 the inequality (3) becomes tight for arbitrary large trajectories. For detailed proofs of Eqs. (9) and (10) and the long-time limit, see Appendix D.
+
+The explicit expressions of stochastic entropy production in Eq. (6) and the irreversibility indicator in Eq. (7), allow us to rewrite the bound in Eq. (3) in terms of the heat as:
+
+ϕ⁡(τ)≤∑rβr​⟨Qr​(τ)|γ[0,τ]⟩,\displaystyle\phi(\tau)\leq\sum_{r}\beta_{r}\langle Q_{r}(\tau)|\gamma_{[0,\tau]}\rangle,
+
+(11)
+
+where ⟨Qr|γ[0,τ]⟩=∑h[0,τ]P⁡(h[0,τ]|γ[0,τ])​Qr​(τ)\langle Q_{r}|\gamma_{[0,\tau]}\rangle=\sum_{h_{[0,\tau]}}\mathrm{P}(h_{[0,\tau]}|\gamma_{[0,\tau]})Q_{r}(\tau) is the expected heat dissipated into reservoir rr given the visible measurement record γ[0,τ]\gamma_{[0,\tau]}. We notice that here ϕ⁡(τ)\phi(\tau), as well as ⟨Qr|γ[0,τ]⟩\langle Q_{r}|\gamma_{[0,\tau]}\rangle can be either positive or negative (a explicit expression for ⟨Qr​(τ)|γ[0,τ]⟩\langle Q_{r}(\tau)|\gamma_{[0,\tau]}\rangle for quantum-jump trajectories is given below). However ϕ⁡(τ)\phi(\tau) always provides us a lower bound on heat dissipation and hence can be regarded as the minimum (integrated) entropy flow to the environment compatible with observations γ[0,τ]\gamma_{[0,\tau]}.
+The equality case in Eq. (11), as well as in Eq. (3), is reached for unit efficiencies ηk=1∀k\eta_{k}=1\penalty\ \penalty\ \forall k, in which case γ[0,τ]=Γ[0,τ]\gamma_{[0,\tau]}=\Gamma_{[0,\tau]}. However, Eq. (11) provides a tight bound on the real heat whenever Qr​(τ)Q_{r}(\tau) remains similar for every possible set of hidden jumps h[0,τ]h_{[0,\tau]}, i.e. when the contribution to the total heat from the hidden jumps is small. That would be typically the case e.g. for short times, small energies of the inefficiently detected channels, or high temperatures.
+
+It is also worth noticing that by taking the average in Eq. (11) or Eq. (2) over final and (or) initial measurement outcomes {m,n}\{m,n\}, other equalities and inequalities can be obtained that depend only on the detected jumps sequence {(t1′,k1′),…,(tV′,kV′)}\{(t_{1}^{\prime},k_{1}^{\prime}),...,(t^{\prime}_{V},k^{\prime}_{V})\}. In Appendix E we provide extra fluctuation relations and second-law inequalities following that procedure. On the other hand, by taking the average over the entire visible records γ[0,τ]\gamma_{[0,\tau]} we obtain, as expected, ⟨ϕ⁡(τ)⟩≤∑rβr​⟨Qr​(τ)⟩\langle\phi(\tau)\rangle\leq\sum_{r}\beta_{r}\langle Q_{r}(\tau)\rangle.
+
+Conditional heat for quantum-jump trajectories 
+
+For the case of quantum jump trajectories the explicit expression for the conditional expectation of the heat dissipated into reservoir rr can be written down in terms of the stochastic increments d​NkdN_{k} appearing in the stochastic master equation (4) as:
+
+⟨Qr(τ)|γ[0,τ]⟩=P[m|v[0,τ],n]Tr\displaystyle\langle Q_{r}(\tau)|\gamma_{[0,\tau]}\rangle=\mathrm{P}[m|v_{[0,\tau]},n]\penalty\ T_{r}
+
+(12)
+
+∫0τ∑k∈𝒦r(d​Nk​Δ​sk+d​t​(1−ηk)​Tr​[Lk†​Lk​σt]​Δ​sk),\displaystyle\int_{0}^{\tau}\sum_{k\in\mathcal{K}_{r}}\Big(dN_{k}\Delta s_{k}+dt(1-\eta_{k})\text{Tr}[L_{k}^{\dagger}L_{k}\sigma_{t}]\Delta s_{k}\Big),
+
+where the multiplicative factor P[m|v[0,τ],n]\mathrm{P}[m|v_{[0,\tau]},n] represents the conditional probability to obtain outcome mm in the final measurement given initial state nn and a recorded sequence of visible jumps v[0,τ]={(t1′,k1′),…,(tV′,kV′)}v_{[0,\tau]}=\{(t^{\prime}_{1},k^{\prime}_{1}),...,(t^{\prime}_{V},k^{\prime}_{V})\}. The first term inside the integral above arises from heat exchanges as a consequence of detected (visible) jumps, and the second is the expected heat dissipation from hidden jumps, which is generically non-zero (for an illustration see Fig. 1b). Notice that by summing mm in both sides of Eq. (12), the factor in the r.h.s. disappears, ∑mP[m|v[0,τ],n]=1\sum_{m}\mathrm{P}[m|v_{[0,\tau]},n]=1, and we obtain in the l.h.s. the conditional heat (conditioned on the initial state and the detected jumps) independently of the final state mm of the trajectory, namely ⟨Qr(τ)|v[0,τ],n⟩\langle Q_{r}(\tau)|v_{[0,\tau]},n\rangle.
+
+For the case of energy (but no particle) exchanges with the environment, the Lindblad operators verify [HS,Lk]=Δ​Ek​Lk[H_{S},L_{k}]=\Delta E_{k}L_{k}, with HSH_{S} the (bare) system Hamiltonian and Δ​Ek\Delta E_{k} the energy transferred to the environment in the jump [24]. Then we have Δ​sk=Δ​Ek/Tr\Delta s_{k}=\Delta E_{k}/T_{r} and in the second term above Tr​[Lk†​Lk​σt]​Δ​sk=Tr​[HS​𝒟​[Lk]​σt]\text{Tr}[L_{k}^{\dagger}L_{k}\sigma_{t}]\Delta s_{k}=\text{Tr}[H_{S}\mathcal{D}[L_{k}]\sigma_{t}]. In that case we get:
+
+⟨Qr(τ)|γ[0,τ]⟩=P[m|v[0,τ],n]\displaystyle\langle Q_{r}(\tau)|\gamma_{[0,\tau]}\rangle=\mathrm{P}[m|v_{[0,\tau]},n]
+
+(13)
+
+∫0τ∑k∈𝒦r(d​Nk​Δ​Ek+d​t​(1−ηk)​Tr​[HS​𝒟​[Lk]​σt]),\displaystyle\int_{0}^{\tau}\sum_{k\in\mathcal{K}_{r}}\Big(dN_{k}\Delta E_{k}+dt(1-\eta_{k})\text{Tr}[H_{S}\mathcal{D}[L_{k}]\sigma_{t}]\Big),
+
+where again summing over mm in both sides leads to the disappearance of the conditional probability P[m|v[0,τ],n]\mathrm{P}[m|v_{[0,\tau]},n]. We remark that for ηk=1​∀k\eta_{k}=1\penalty\ \forall k only the first term survives and we recover the expression for ideal quantum jump trajectories [24]. On the other hand, if ηk=0​∀k\eta_{k}=0\penalty\ \forall k, the first term vanishes since the stochastic variables d​Nk=0dN_{k}=0 at every time, and we recover from the second term the known expressions for average heat in weakly coupled open quantum systems [26, 78].
+
+IV Illustrative example
+
+To exemplify our results, we have chosen a simple two-level system interacting with a bosonic environment at thermal equilibrium and weakly driven by a resonant coherent field. The Hamiltonian for the two-level system is H0=ω​|1⟩​⟨1|H_{0}=\omega\ket{1}\bra{1}, which exchanges energy quanta with the environment through emission and absorption processes. These are described by the Lindblad operators OPENL−=Γ0​(n¯+1CLOSE)​σ−L_{-}=\sqrt{\Gamma_{0}(\bar{n}+1})\sigma_{-} and L+=Γ0​n¯​σ+L_{+}=\sqrt{\Gamma_{0}\bar{n}}\sigma_{+}, where σ−\sigma_{-} and σ+\sigma_{+} are lowering and raising operators, Γ0\Gamma_{0} is the spontaneous decay rate, and n¯\bar{n} is the average number of bosons in the reservoir. The driving on the system is described by a time-dependent perturbation to H0H_{0}, namely V⁡(t)=ϵ⁡(σ+​e−i​ω​t+σ−​ei​ω​t)V(t)=\epsilon(\sigma_{+}e^{-i\omega t}+\sigma_{-}e^{i\omega t}), with ϵ≪ω\epsilon\ll\omega, which ensures that the structure of the Lindblad operators is unaffected by the driving [16, 79, 80]. Notice that we also choose the driving to be resonant with the system’s energy spacing, which is the easiest way for the system to take energy from the driving.
+
+By moving to a rotating frame at angular frequency ω\omega, we might be able to remove the time dependency in the total Hamiltonian H⁡(t)=H0+V⁡(t)H(t)=H_{0}+V(t), so that the driving term in the interaction picture with respect to H0H_{0} is ϵ​σx\epsilon\sigma_{x}, with σx\sigma_{x} the Pauli matrix. In this picture the evolution of the system can be described by the Lindblad master equation (4) with Hamiltonian term ϵ​σx\epsilon\sigma_{x} and the Lindblad operators L={L−,L+}L=\{L_{-},L_{+}\} introduced above. They verify [H0,L±]=±ω​L±[H_{0},L_{\pm}]=\pm\omega L_{\pm} and the local detailed balance relation L−=e−ω/(2T)L+†L_{-}=e^{-\omega/(2T)}L_{+}^{\dagger}, leading to stochastic entropy exchanges with the environment Δs±=±ω/T\Delta s_{\pm}=\pm\omega/T.
+
+Figure 3: Numerical testing of inequality (11) as a function of detection efficiency for different trajectories. a) Trajectory with no visible jumps in an interval of duration Γ0​τ=0.5\Gamma_{0}\tau=0.5 and fixed absorption efficiency η+=1\eta_{+}=1, b) trajectory of total length Γ0​τ=0.1\Gamma_{0}\tau=0.1 with one visible emission at Γ0​t1=0.05\Gamma_{0}t_{1}=0.05, and equal detection efficiencies η:=η+=η−\eta:=\eta_{+}=\eta_{-} c) trajectory of total length Γ0​τ=0.5\Gamma_{0}\tau=0.5 with one visible emission at Γ0​t1=0.25\Gamma_{0}t_{1}=0.25 and equal detection efficiencies. Parameters: Γ0=10−3​ω\Gamma_{0}=10^{-3}\omega, ϵ=10−2​ω\epsilon=10^{-2}\omega, β​ω=1/5\beta\omega=1/5 and ℏ​ω=1\hbar\omega=1.
+
+We focus on steady-state conditions, where the system reaches a nonequilibrium state showing coherence in the energy basis. This state is maintained by the continuous dissipation of input work from the drive as heat into the thermal environment, which is partially monitored (see Fig. 1b). We numerically tested our main fluctuation relations and inequalities by assuming imperfect detection of both emission and absorption processes, with respective efficiencies η−\eta_{-} and η+\eta_{+}. Quantum trajectories of this system conditioned on visible jumps can be computed from the stochastic master equation Eq. (5), while evaluation of conditional averages requires modifications on the original quantum-trajectory Monte Carlo algorithm (see App. F). We find an excellent convergence for the fluctuation theorem in Eq. (2) when increasing the number of sampled hidden jump sequences h[0,τ]h_{[0,\tau]} for three different fixed (visible) records γ[0,τ]\gamma_{[0,\tau]}(Fig. 2a). There relatively short trajectories have been used so that the convergence of the FT can be better visualized without an excessive number of hidden jumps samples. In Fig. 2b we show the tightness of the bounds (3) and (11) on the heat dissipated into the environment when modifying the efficiency of detection. As we can see there, the difference ⟨Stot|γ[0,τ]⟩−Σ=β⟨Q|γ[0,τ]⟩−ϕ\langle S_{\mathrm{tot}}|\gamma_{[0,\tau]\rangle}-\Sigma=\beta\langle Q|\gamma_{[0,\tau]}\rangle-\phi approaches zero when increasing the efficiency of detection of both emission and absorption events, leading to the saturation of the bound for perfect detection. Moreover, as shown from the different lines, when increasing the length of the trajectories for a fixed visible jump record, this difference becomes greater due to the highest occurrence of hidden jumps. We further evaluated the statistics of StotS_{\mathrm{tot}} over hidden jump sequences (Fig. 2c) in order to test the exponential decay bound of entropy production fluctuations below Σ\Sigma predicted by Eq. (9) (bottom plot) and the attenuated decay above Σ\Sigma bounded by the family of curves in Eq. (10) (top plot).
+
+In Fig. 3 we show examples of the environmental contribution of the estimator Σ⁡(τ)\Sigma(\tau), namely ϕ⁡(τ)\phi(\tau) in Eq. (11), as compared with the conditional average of dissipated heat ⟨Q⁡(τ)|γ[0,τ]⟩\langle Q(\tau)|\gamma_{[0,\tau]}\rangle in Eq. (12) for different visible trajectories, complementing the previous plots. Fig. 3a corresponds to a trajectory with no visible jumps during an interval Γ0​τ=0.5\Gamma_{0}\tau=0.5 for fixed η+=1\eta_{+}=1, while in Figs. 3b and 3c we consider trajectories with one visible jump (down) and lengths Γ0​τ=0.1\Gamma_{0}\tau=0.1 and Γ0​τ=0.5\Gamma_{0}\tau=0.5 respectively, for symmetric detection efficiencies η+=η−=η\eta_{+}=\eta_{-}=\eta. While in the three cases we actually observe different shapes for the curves, the estimator ϕ⁡(τ)\phi(\tau) always follows ⟨Q⁡(τ)|γ[0,τ]⟩\langle Q(\tau)|\gamma_{[0,\tau]}\rangle, both of them becoming closer for higher efficiencies. However, the maximum distance between them may vary in general depending on the specific (stochastic) trajectory under consideration.
+
+V Experimental implementation and Thermodynamic Inference
+
+The irreversibility estimator Σ⁡(τ)\Sigma(\tau) can be calculated with the help of the stochastic master equation (5) and its time-reversed counterpart. In that case, knowledge of the system Hamiltonian, Lindblad operators, and the efficiency of dissipative channels is required, as it is generically the case in many experiments [52, 53, 54, 55, 56], where it could be directly compared to the conditional entropy production ⟨Stot|γ[0,τ]⟩=Δ​Ssys​(t)+∑rβr​⟨Qt​(τ)|γ[0,τ]⟩\langle S_{\mathrm{tot}}|\gamma_{[0,\tau]}\rangle=\Delta S_{\mathrm{sys}}(t)+\sum_{r}\beta_{r}\langle Q_{t}(\tau)|\gamma_{[0,\tau]}\rangle using the expressions for the conditional heat in Eqs. (12) and (13).
+The explicit expression for the estimator Σ⁡(τ)\Sigma(\tau) is obtained in Appendix B from the (marginal) path probabilities for visible trajectories in the forward and time-reversed processes.
+
+On the other hand, Σ⁡(τ)\Sigma(\tau) can also be used as a tool for thermodynamic inference purposes in situations where the details of the dynamics, or even the particular efficiency of the channels are not known. In that case, Σ⁡(τ)\Sigma(\tau) might be directly evaluated from the statistics of experimental samples of the monitored system by implementing both the forward and time-reversed processes. In this context, it is important to stress that our results predict that in the visible time-reversed process there is an effective exchange of efficiencies between reciprocal channels related by local detailed balance (see App. B for details). That is, implementing the time-reversed process under imperfect detection not only requires reversing the driving protocol Λ→Λ~\Lambda\rightarrow\tilde{\Lambda} as in the ideal case, but also to modify the detection efficiency of each channel to match the reciprocal one, ηk→ηk~\eta_{k}\rightarrow\eta_{\tilde{k}}. This is a key feature of imperfect monitoring schemes following from the microreversibility principle as applied to the ideal (extended) scenario. It naturally prevents the appearance of divergences in the irreversibility estimator —and consequently in the entropy production— for the cases in which only one of a pair of reciprocal channels can be detected with non-zero efficiency (e.g. if only emitted photons can be detected but not absorptions). This property has been unnoticed so far and applies in both transient and stationary regimes.
+
+The extra property of the exchange of efficiencies between reciprocal channels in the time-reversed process may at the same time pose some challenges for the practical implementation of the time-reversed process in the laboratory in some setups, e.g., for direct photodetection of emitted quanta with no possibility of detecting absorptions. Indeed, the experimental setup for detecting the quantum jumps may require some flexibility to allow the implementation of both the forward and time-reversed processes, so that the irreversibility estimator Σ\Sigma can be directly obtained from the likelihood of the sampled trajectories in both processes. We notice that in general, there is no problem in implementing an efficiency that is lower than the one achieved by the real detector, since this can be done by just neglecting some of the detected jumps so that the effective efficiency matches the desired value. However engineering a higher efficiency could be more challenging and require more sophisticated detection techniques beyond simple photodetection of the transition of interest.
+
+A relevant example where more sophisticated detection techniques are employed that would allow the direct use of Σ\Sigma for thermodynamic inferece are setups where the monitoring scheme uses an extra auxiliary level connected to the ones in which the jumps are to be detected. These schemes have been employed since the first experimental observations of quantum jumps in atomic physics in the 80s under the name of shelving scheme [81, 82, 83, 84], where intermittencies in the fluorescence measurement signal of a third auxiliary level transition allowed to detect quantum jumps between two levels of interest. Similar techniques have been employed more recently for detecting spin-dependent quantum jumps in quantum dots [85] or to catch and reverse quantum jumps in superconducting atoms [56].
+
+Particularly, according to previous proposals [86, 59] where the dissipative environment was engineered, in the prototypical case of a monitored two-level system, the addition of an auxiliary metastable level |m⟩\ket{m} with higher energy allows the detection of jumps between the ground |g⟩\ket{g} and exited |e⟩\ket{e} levels by only detecting emitted photons of two different frequencies. In those proposals, the extra level is connected to the ground state through a nearly resonant (weak) laser driving, which allows the adiabatic elimination of the extra state due to its short lifetime, but permits at the same time the direct detection of photoemissions from the metastable to the excited state, |m⟩→|e⟩\ket{m}\rightarrow\ket{e}, leading to an effective jump |g⟩→|e⟩\ket{g}\rightarrow\ket{e}, using an extra photodetector. Realistic values for the efficiency in direct detection of fluorescence using e.g. an avalanche photodiode are around η=0.8\eta=0.8 [50]. In such a setup, the inversion of the efficiencies needed to implement the time-reversed process discussed in this paper can be conveniently achieved by simply exchanging the photodetector used for detecting the emissions in the transition |m⟩→|e⟩\ket{m}\rightarrow\ket{e} with the one used for detecting the emissions in the transition |e⟩→|g⟩\ket{e}\rightarrow\ket{g}. That implementation would allow the experimental sampling of trajectories in both forward and time-reversed processes. The irreversibility estimator Σ\Sigma could then be constructed from these statistics by evaluating the relative frequency of observation of the visible trajectories [see Eq. (7)] , without the need of any detail of the dynamical evolution (not even the efficiency of the channels). Using inequality (3) this estimator thus provides a reliable lower bound on the dissipation incurred in generic thermodynamic processes operated over the two-level system under investigation at the level of single trajectories.
+
+VI Discussion and conclusions
+
+We obtained universal fluctuation relations, as presented in Eqs. (2), (9) and (10), for the entropy production generated in imperfectly monitored quantum systems, that are conditioned on the registered measurement record. These relations apply for generic initial states and Markovian (quantum) processes arbitrarily far from equilibrium.
+We have shown that despite a part of the information on the energy and matter exchanges with the environment may be hidden to the observer, a lower bound on the entropy production in the process can be obtained [Eq. (3)], via a suitable indicator of irreversibility computable along observed trajectories, Σ\Sigma in Eq. (7). Remarkably, this indicator can be computed at the level of single (imperfectly observed) trajectories, allowing us to not only estimate the average dissipation of a given process and obtain bounds on all the even moments of its distribution, but also to asses the minimum dissipation associated to particularly interesting events, such as e.g. rare events.
+
+Importantly, our results apply to classical and quantum monitored systems alike. In the classical limit, where the entire evolution occurs within the system energy basis associated to the Hamiltonian HH, quantum jumps reduce to classical jumps between (eventually degenerate) energy levels, as described by stochastic Markovian dynamics in continuous time, where some of those jumps might not be detected by the observer. Within the classical context, our results extend previous techniques for the estimation of average entropy production in non-equilibrium steady-states [87, 88] to the stochastic entropy production along single visible trajectories in generic Markovian dynamics. This opens the door for the estimation and test of dissipation at the level of fluctuations in energy-transduction processes in living and non-living active matter at the microscale [89, 90, 91, 92, 93], where information about trajectories is often readily available [94, 95, 96]. In this context, it would be also interesting to compare our approach with recent developments for entropy production estimation in situations where only a few transitions between system states can be observed [97, 98] or for snippets between Markovian events [99, 100, 101].
+
+On the quantum side, while we focused on quantum jump trajectories, the results presented here are general and may be explicitly extended to the case of diffusive dynamics as well (which can be indeed derived from the quantum jumps approach in a particular limit [2, 3, 102]). This is an interesting perspective that we leave for future work, which will allow direct comparison with alternative proposals to define and measure entropy production in monitored quantum systems using phase-space methods [20, 62], or with proposals for heuristic arrow-of-time indicators [103].
+
+We expect that our results will be of relevance in experimental situations aiming to test quantum thermodynamics within the quantum trajectory approach [104, 61, 21, 105] where the thermodynamic role of imperfect jump detection has not been yet fully explored. Given the growing importance of the energetic footprints in information and communication technologies, it would be also interesting to explore applications of our results for assessing dissipation in quantum technologies of the noisy intermediate-scale quantum (NISQ) era [63], such as the determination of thermodynamic computational costs [106] in quantum computation.
+
+Acknowledgements.We thank Javier Aguilar for interesting discussions regarding conditional sampling of trajectories. We wish to acknowledge support from the María de Maeztu project (CEX2021-001164-M) for Units of Excellence, QUARESC project (PID2019-109094GB-C21), CoQuSy project (PID2022-140506NB-C21) and QuTTNAQMa project (PID2020-117347GB-I00), funded by the Spanish State Research Agency MCIN/AEI/10.13039/501100011033 and FEDER, UE. GM is supported through the Ramón y Cajal program (RYC2021-031121-I) funded by MCIN/AEI/10.13039/501100011033 and European Union NextGenerationEU/PRTR. RL acknowledges the financial support by the Grant No. PDR2020/12 sponsored by Comunitat Autonoma de les Illes Balears through the ‘Direcció General de Política Universitaria i Recerca’ with funds from the Tourist Stay Tax Law ITS 2017-006 and the Grant No. LINKB20072 from the CSIC i-link program 2021. MFC also acknowledges funding from Generalitat Valenciana (CIACIF/2021/434).
+
+Appendix A Entropy production in quantum-jumps trajectories
+
+The unraveling of the master equation in Eq. (4) by using an ideal direct detection scheme [2], leads to the following stochastic Schrödinger equation:
+
+d|ψ⟩t=[−idtH−d​t2∑k(Lk†Lk−⟨Lk†Lk⟩ψ)+∑kdNk(Lk⟨Lk†​Lk⟩ψ−𝟙)]|ψ⟩t\begin{split}d\ket{\psi}_{t}=[-idtH-\frac{dt}{2}\sum_{k}\left(L_{k}^{\dagger}L_{k}-\langle L_{k}^{\dagger}L_{k}\rangle_{\psi}\right)\\
++\sum_{k}dN_{k}\left(\frac{L_{k}}{\sqrt{\langle L_{k}^{\dagger}L_{k}\rangle}_{\psi}}-\mathds{1}\right)]\ket{\psi}_{t}\end{split}
+
+(14)
+
+where we denoted ⟨Lk†​Lk⟩ψ=⟨ψ|t​Lk†​Lk​|ψ⟩t\langle L_{k}^{\dagger}L_{k}\rangle_{\psi}=\bra{\psi}_{t}L_{k}^{\dagger}L_{k}\ket{\psi}_{t}. Here the first two terms proportional to d​tdt generated a smooth evolution associated to the periods when jumps are not detected. On the other hand the last term is proportional to the stochastic Poisson increments d​NkdN_{k}. When d​Nk=1dN_{k}=1 this last term produces a sharp change in the stochastic wave function |ψ⟩t\ket{\psi}_{t} stemming from the occurrence of a quantum jump. The original Lindblad master equation (4) is recovered from Eq. (14) by constructing the evolution of |ψ⟩​⟨ψ|t\ket{\psi}\bra{\psi}_{t} and taking the average over possible outcomes of the jumps ⟨d​Nk⟩=Tr​[Lk†​Lk​ρt]​d​t\langle dN_{k}\rangle=\text{Tr}[L_{k}^{\dagger}L_{k}\rho_{t}]dt.
+
+Given an ideal record of JJ jumps j[0,τ]={(t1,k1)​…,(tJ,kJ)}j_{[0,\tau]}=\{(t_{1},k_{1})...,(t_{J},k_{J})\} during an interval [0,τ][0,\tau], which in this case we assume to be perfectly detected, the associated evolution of the system from an arbitrary initial state |ψ⟩0\ket{\psi}_{0} up to time τ\tau can be written as:
+
+|ψ⟩t=𝒯⁡(j[0,τ])pΓ​|ψ⟩0,\displaystyle\ket{\psi}_{t}=\frac{\mathcal{T}(j_{[0,\tau]})}{\sqrt{p_{\Gamma}}}\ket{\psi}_{0},
+
+(15)
+
+where we used the following trajectory evolution operator for the monitored system containing the information for the specific sequence of jump and no-jump periods during the evolution:
+
+𝒯⁡(j[0,τ])=𝒰⁡(τ,tJ)​LkJ​…​𝒰​(t2,t1)​Lk1​𝒰​(t1,0),\mathcal{T}(j_{[0,\tau]})=\mathcal{U}(\tau,t_{J})L_{k_{J}}\penalty\ ...\penalty\ \mathcal{U}(t_{2},t_{1})L_{k_{1}}\mathcal{U}(t_{1},0),
+
+(16)
+
+and the normalization p𝒯=Tr​[𝒯​|ψ⟩​⟨ψ|0​𝒯†]p_{\mathcal{T}}=\text{Tr}[\mathcal{T}\ket{\psi}\bra{\psi}_{0}\mathcal{T}^{\dagger}] representing the probability of the given jump sequence j[0,τ]j_{[0,\tau]} when starting from the initial state |ψ⟩0\ket{\psi}_{0}. Here above 𝒰(t2,t1)=T+exp[−i∫t1t2dt(H−i∑Lk†Lk/2)]\mathcal{U}(t_{2},t_{1})=T_{+}{\rm exp}[-i\int_{t_{1}}^{t_{2}}dt(H-i\sum L_{k}^{\dagger}L_{k}/2)] is the (non-unitary) evolution operator associated to a period with no jumps between t1t_{1} to t2t_{2}.
+
+As mentioned in Sec. II, in order to address the main thermodynamic quantities along trajectories, we also introduce a two-point measurement (TPM) scheme in combination with the continuous monitoring scheme [24]. This approach consists of performing projective measurements of arbitrary observables both at the beginning and at the conclusion of the indirectly monitored process. In particular let’s assume the system is prepared in a pure state |n⟩\ket{n} sampling from the initial density operator of the system, ρ0=∑npn​(0)​|n⟩​⟨n|0\rho_{0}=\sum_{n}p_{n}(0)\ket{n}\bra{n}_{0}. This is equivalent to performing an initial projective measurement using a complete set of projectors {Πn0=|n⟩⟨n|0}\{\Pi_{n}^{0}=\ket{n}\bra{n}_{0}\}. After that, the evolution of the system proceeds under continuous monitoring until a final time τ\tau, where a second projective measurement is performed in an arbitrary basis using a complete set of projectors {Πmτ=|m⟩⟨m|τ}\{\Pi_{m}^{\tau}=\ket{m}\bra{m}_{\tau}\} (for simplicity we may consider the basis of ρτ=∑mpm​(τ)​|m⟩​⟨m|τ\rho_{\tau}=\sum_{m}p_{m}(\tau)\ket{m}\bra{m}_{\tau}). Denoting the outcome of the initial measurement as nn and the one of the final measurement as mm, the complete trajectory of the system can be written as Γ[0,τ]={n,(t1,k1)​…,(tJ,kJ),m}\Gamma_{[0,\tau]}=\{n,(t_{1},k_{1})...,(t_{J},k_{J}),m\} and its probability to occur (path probability) reads:
+
+ℙ⁡(Γ[0,τ])=pn​(0)​Tr​[Πmτ​𝒯​(j[0,τ])​Πn0​𝒯†​(j[0,τ])],\mathbb{P}(\Gamma_{[0,\tau]})=p_{n}(0)\text{Tr}\left[\Pi_{m}^{\tau}\mathcal{T}(j_{[0,\tau]})\Pi_{n}^{0}\mathcal{T}^{\dagger}(j_{[0,\tau]})\right],
+
+(17)
+
+where the first term is the probability of sampling nn at the beginning, and the second term is the conditional probability to obtain the jump sequence j[0,τ]j_{[0,\tau]} and final outcome mm in the second projective measurement when starting from |n⟩0\ket{n}_{0}.
+
+The definitions of reversibility and its link with entropy production comprise the comparison of the occurrence of trajectories Γ[0,τ]\Gamma_{[0,\tau]} with the occurrence of their time-reversed counterpart Γ~[0,τ]\tilde{\Gamma}_{[0,\tau]} when the driving protocol Λ\Lambda is also inverted. Here, it is convenient to introduce the (anti-unitary) time-reversal operator in quantum mechanics, Θ\Theta, which basically changes the sign of the odd variables under time-reversal symmetry in the operators to which it is applied. Moreover, in the following to denominate operators in the time-reversed dynamics, we will use a tilde.
+
+The time-reversed or backward process can be defined from the forward one as follows. It starts with the (inverted) final state of the forward process at time τ\tau, namely ρ~0:=Θ​ρτ​Θ†=∑mpm​(τ)​Θ​Πmτ​Θ†\tilde{\rho}_{0}:=\Theta\rho_{\tau}\Theta^{\dagger}=\sum_{m}p_{m}(\tau)\Theta\Pi_{m}^{\tau}\Theta^{\dagger} over which a measurement with projectors {Θ​Πmτ​Θ†}\{\Theta\Pi_{m}^{\tau}\Theta^{\dagger}\} where outcome mm is obtained, then the monitoring procedure is run subjected to the time-reversed driving protocol Λ~={λ(τ−t);0≤t≤τ}\tilde{\Lambda}=\{\lambda(\tau-t);0\leq t\leq\tau\} which registers exactly the time-reversed jumps record. Finally the second measurement is performed using projectors {Θ​Πn0​Θ†}\{\Theta\Pi_{n}^{0}\Theta^{\dagger}\} which gives the (inverted) initial state Θ​|n⟩0\Theta\ket{n}_{0}.
+
+We will denote the complete time-reversed measurement record as Γ~[0,τ]={m,(τ−tJ,kJ),…,(τ−t1,k1),n}\tilde{\Gamma}_{[0,\tau]}=\{m,(\tau-t_{J},{k}_{J}),...,(\tau-t_{1},{k}_{1}),n\}, which reproduce the inverse sequence of (inverted) jumps with respect to j[0,τ]j_{[0,\tau]} [24]. The trajectory operator associated to the time-reversed trajectory is:
+
+𝒯~​(j[0,τ])=𝒰~​(τ,τ−t1)​L~k1​…𝒰~​(τ−tJ−1,τ−tJ)​L~kJ​𝒰~​(τ−tJ,0),\begin{split}\tilde{\mathcal{T}}({j}_{[0,\tau]})=&\penalty\ \tilde{\mathcal{U}}(\tau,\tau-t_{1})\tilde{L}_{k_{1}}\penalty\ ...\\
+&\penalty\ \tilde{\mathcal{U}}(\tau-t_{J-1},\tau-t_{J})\tilde{L}_{k_{J}}\tilde{\mathcal{U}}(\tau-t_{J},0),\end{split}
+
+(18)
+
+with corresponding time-reversed operators for no-jumps periods and jumps:
+
+𝒰~​(t2,t1)\displaystyle\tilde{\mathcal{U}}(t_{2},t_{1})
+=Θ​T+​ei​∫t1t2d​t​(H⁡(λ~)−i​∑Lk†​Lk)/2​Θ†,\displaystyle=\Theta\penalty\ T_{+}e^{i\int_{t_{1}}^{t_{2}}dt(H(\tilde{\lambda})-i\sum L_{k}^{\dagger}L_{k})/2}\penalty\ \Theta^{\dagger},
+
+(19)
+
+L~kj\displaystyle\tilde{L}_{k_{j}}
+=ΘLkj†Θ†e−Δsk/2=ΘLk~jΘ†.\displaystyle=\Theta L_{k_{j}}^{\dagger}\Theta^{\dagger}e^{-\Delta s_{k}/2}=\Theta L_{\tilde{k}_{j}}\Theta^{\dagger}.
+
+(20)
+
+Notice that in the operator for no-jump periods in the time-reversed dynamics the Hamiltonian is now evaluated at value λ~​(t)=λ​(τ−t)\tilde{\lambda}(t)=\lambda(\tau-t), as it corresponds to the time-reversed driving protocol Λ~\tilde{\Lambda}. Moreover we notice that the jumps in the time-reversed dynamics correspond to the (inverted) complementary jumps Lk~jL_{\tilde{k}_{j}} by virtue of the detailed balance relation for operators Lk~=Lk†e−Δsk/2L_{\tilde{k}}=L_{k}^{\dagger}e^{-\Delta s_{k}/2}, and Δ​sk\Delta s_{k} is the entropy change in the environment associated to the kth jump [16, 24].
+
+The path probability for the inverse trajectory then reads:
+
+ℙ~​(j~[0,τ])=pm​(τ)​Tr​[Θ​Πn0​Θ†​𝒯~​(j[0,τ])​Θ​Πmτ​Θ†​𝒯~†​(j[0,τ])].\tilde{\mathbb{P}}(\tilde{j}_{[0,\tau]})=p_{m}(\tau)\penalty\ \text{Tr}\left[\Theta\Pi_{n}^{0}\Theta^{\dagger}\penalty\ \tilde{\mathcal{T}}({j}_{[0,\tau]})\penalty\ \Theta\Pi_{m}^{\tau}\Theta^{\dagger}\penalty\ \tilde{\mathcal{T}}^{\dagger}({j}_{[0,\tau]})\right].
+
+(21)
+
+Comparing the probability of trajectories in the forward and time-reversed processes we recover the link between irreversibility as measured in theoretic-information terms with thermodynamic entropy production as given in Eq. (6), that is
+
+Stot​(τ)=ln⁡(ℙ⁡(Γ[0,τ])ℙ~​(Γ~[0,τ]))=Δ​Ssys​(τ)+∑rβr​Qr​(τ),\displaystyle S_{\mathrm{tot}}(\tau)=\ln\left(\frac{\mathbb{P}(\Gamma_{[0,\tau]})}{\tilde{\mathbb{P}}(\tilde{\Gamma}_{[0,\tau]})}\right)=\Delta S_{\mathrm{sys}}(\tau)+\sum_{r}\beta_{r}Q_{r}(\tau),\penalty\ \penalty\ \penalty\ 
+
+(22)
+
+where the second equality follows by splitting the entropy production in the stochastic change in system’s entropy (self-information) Δ​Ssys​(τ)=−ln⁡pm​(τ)+ln⁡pn​(0)\Delta S_{\mathrm{sys}}(\tau)=-\ln p_{m}(\tau)+\ln p_{n}(0) and the entropy exchange with the environment ∑rβr​Qr​(τ)=∑jΔ​skj\sum_{r}\beta_{r}Q_{r}(\tau)=\sum_{j}\Delta s_{k_{j}}. Assuming thermal reservoirs we obtain Δ​sk=βr​Δ​er\Delta s_{k}=\beta_{r}\Delta e_{r} with Δ​er\Delta e_{r} the energy transferred to the reservoir rr in the jump k∈𝒦rk\in\mathcal{K}_{r} pertaining to the set of jumps induced by that reservoir.
+
+Appendix B Information-theoretical irreversibility estimator from visible trajectories
+
+In this appendix we show how the estimator of irreversibility along visible trajectories Σ⁡(γ[0,τ])\Sigma(\gamma_{[0,\tau]}) can be obtained by explicitly calculating the probability of visible trajectories in the forward and time-reversed dynamics. In the case of imperfect detectors leading to hidden jumps during the evolution, the state of the system conditioned to a given measurement record γ[0,τ]\gamma_{[0,\tau]} can be obtained from the stochastic master equation (5) in the main text, which follows by a coarse-graining of outcomes in the ideal measurement scheme constructed for infinitesimal time-steps of the evolution.
+
+When a (visible) jump is detected, the evolution of the imperfectly monitored system state becomes, up to a normalization factor:
+
+σ¯t+d​t=ηk​Mk​ρ​Mk†=ηk​Lk​σt​Lk†​d​t=:𝒥k​(ηk​σt)​d​t,\begin{split}\bar{\sigma}_{t+dt}&=\eta_{k}M_{k}\rho M_{k}^{\dagger}\\
+&={\eta_{k}}L_{k}{\sigma_{t}}L_{k}^{\dagger}dt=:\mathcal{J}_{k}(\sqrt{\eta}_{k}{\sigma_{t}})dt,\end{split}
+
+(23)
+
+where we used the measurement operators for a jump Mk=d​t​LkM_{k}=\sqrt{dt}L_{k} as in the ideal case, and used an overbar over the state, σ¯\bar{\sigma}, to remark that this state is not normalized. On the other hand the evolution during a step of time in which no jumps are detected is now given by a statistical combination of the no-jump evolution and the possibility that a hidden jump occurs, that is
+
+σ¯t+d​t=M0​σt​M0†+∑k(1−ηk)​Mk​σt​Mk†=:σt+d​t​ℒ∗​(σt)+O⁡(d​t2),\begin{split}\bar{\sigma}_{t+dt}&=M_{0}\sigma_{t}M_{0}^{\dagger}+\sum_{k}(1-\eta_{k})M_{k}\sigma_{t}M_{k}^{\dagger}\\
+&=:{\sigma}_{t}+dt\mathcal{L_{\ast}}({\sigma}_{t})+O(dt^{2}),\end{split}
+
+(24)
+
+where we have introduced the superoperator:
+
+ℒ∗​(σ):=−i⁡[H,σ]−12​∑k{Lk†​Lk,σ}+∑k(1−ηk)LkσLk†,\begin{split}\mathcal{L}_{\ast}(\sigma):=&-i\left[H,\sigma\right]-\frac{1}{2}\sum_{k}\left\{L_{k}^{\dagger}L_{k},\sigma\right\}\\
+&+\sum_{k}(1-\eta_{k})L_{k}\sigma L_{k}^{\dagger},\end{split}
+
+(25)
+
+which includes the contributions of both no-jumps (second term) and hidden jumps (third term).
+
+Given a visible measurement record v[0,τ]={(t1′,k1′),…,(tV′,kV′)}v_{[0,\tau]}=\{(t^{\prime}_{1},k^{\prime}_{1}),...,(t^{\prime}_{V},k^{\prime}_

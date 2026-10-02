@@ -1,0 +1,970 @@
+
+
+[1305.7154] Colloquium: Understanding Quantum Weak Values: Basics and Applications
+
+Colloquium: Understanding Quantum Weak Values: Basics and Applications
+
+Justin Dressel
+
+Affiliation: Department of Physics and Astronomy and Center for Coherence and Quantum Optics, University of Rochester, Rochester, New York 14627, USA
+
+Affiliation: Department of Electrical Engineering, University of California, Riverside, California 92521, USA
+
+  
+Mehul Malik
+
+Affiliation: The Institute of Optics, University of Rochester, Rochester, New York 14627, USA
+
+Affiliation: Institute for Quantum Optics and Quantum Information (IQOQI), Austrian Academy of Sciences, Boltzmanngasse 3, A-1090 Vienna, Austria
+
+  
+Filippo M. Miatto
+
+Affiliation: Department of Physics, University of Ottawa, Ottawa, Ontario, Canada
+
+  
+Andrew N. Jordan
+
+Affiliation: Department of Physics and Astronomy and Center for Coherence and Quantum Optics, University of Rochester, Rochester, New York 14627, USA
+
+  
+Robert W. Boyd
+
+Affiliation: The Institute of Optics, University of Rochester, Rochester, New York 14627, USA
+
+Affiliation: Department of Physics, University of Ottawa, Ottawa, Ontario, Canada
+
+August 9, 2026
+
+Abstract
+ 
+
+Since its introduction 25 years ago, the quantum weak value has gradually transitioned from a theoretical curiosity to a practical laboratory tool. While its utility is apparent in the recent explosion of weak value experiments, its interpretation has historically been a subject of confusion. Here, a pragmatic introduction to the weak value in terms of measurable quantities is presented, along with an explanation of how it can be determined in the laboratory. Further, its application to three distinct experimental techniques is reviewed. First, as a large interaction parameter it can amplify small signals above technical background noise. Second, as a measurable complex value it enables novel techniques for direct quantum state and geometric phase determination. Third, as a conditioned average of generalized observable eigenvalues it provides a measurable window into nonclassical features of quantum mechanics. In this selective review, a single experimental configuration is used to discuss and clarify each of these applications.
+ 
+
+Contents
+
+I Introduction
+
+II What is a weak value?
+
+III How does one measure a weak value?
+
+IV How can weak values be useful?
+
+IV.1 Weak value amplification
+
+IV.2 Measurable complex value
+
+IV.3 Conditioned average
+
+V Conclusions
+
+References
+
+I Introduction
+
+Derived in 1988 by Aharonov, Albert, and Vaidman Aharonov et al. 1988; Duck et al. 1989; Ritchie et al. 1991 as a “new kind of value for a quantum variable” that appears when averaging preselected and postselected weak measurements, the quantum weak value has had an extensive and colorful theoretical history Aharonov and Vaidman 2008; Aharonov et al. 2010; Kofman et al. 2012; Shikano 2012. Recently, however, the weak value has stepped into a more public spotlight due to three types of experimental applications. It is our aim in this brief and selective review to clarify these three pragmatic roles of the weak value in experiments.
+
+First, in its role as an evolution parameter, a large weak value can help to amplify a detector signal and enable the sensitive estimation of unknown small evolution parameters, such as beam deflection Hosten and Kwiat 2008; Dixon et al. 2009; Starling et al. 2009; Turner et al. 2011; Hogan et al. 2011; Pfeifer and Fischer 2011; Zhou et al. 2012; Zhou et al. 2013; Jayaswal et al. 2014, frequency shifts Starling et al. 2010a, phase shifts Starling et al. 2010b, angular shifts Magana-Loaiza et al. 2013, temporal shifts Brunner and Simon 2010; Strübi and Bruder 2013, velocity shifts Viza et al. 2013, and even temperature shifts Egan and Stone 2012. Paradigmatic optical experiments that have used this technique include the measurement of 1Å resolution beam displacements due to the quantum spin Hall effect of light “without the need for vibration or air-fluctuation isolation” Hosten and Kwiat 2008, an angular mirror rotation of 400frad due to linear piezo motion of 14fm using only 63μ\muW of power postselected from 3.5mW total beam power Dixon et al. 2009, and a frequency sensitivity of 129kHz/Hz\sqrt{\textrm{Hz}} obtained with 85μ\muW of power postselected from 2mW total beam power Starling et al. 2010a. All these results were obtained in modest tabletop laboratory conditions, which was possible since the technique amplifies the signal above certain types of technical noise backgrounds (e.g., electronic 1/f1/f noise or vibration noise) Starling et al. 2009; Feizpour et al. 2011; Jordan et al. 2014; Knee and Gauger 2014.
+
+Second, in its role as a complex number whose real and imaginary parts can both be measured, the weak value has encouraged new methods for the direct measurement of quantum states Lundeen et al. 2011; Lundeen and Bamber 2012; Salvail et al. 2013; Lundeen and Bamber 2014; Malik et al. 2014 and geometric phases Sjöqvist 2006; Kobayashi et al. 2010; Kobayashi et al. 2011. These methods express abstract theoretical quantities such as a quantum state in terms of complex weak values, which can then be measured experimentally. Notably, the real and imaginary components of a quantum state in a particular basis can be directly determined with minimal postprocessing using this technique.
+
+Third, in its role as a conditioned average of generalized observable eigenvalues, the real part of the weak value has provided a measurable window into nonclassical features of quantum mechanics. Conditioned averages outside the normal eigenvalue range have been linked to paradoxes such as Hardy’s paradox Aharonov et al. 2002; Lundeen and Steinberg 2009; Yokota et al. 2009 and the three-box paradox Resch et al. 2004, as well as the violation of generalized Leggett-Garg inequalities that indicate nonclassical behavior Palacios-Laloy et al. 2010; Goggin et al. 2011; Dressel et al. 2011; Suzuki et al. 2012; Emary et al. 2014; Groen et al. 2013. Conditioned averages have also been used to experimentally measure physically meaningful quantities including superluminal group velocities in optical fiber Brunner et al. 2004, momentum-disturbance relationships in a two-slit interferometer Mir et al. 2007, and locally averaged momentum streamlines passing through a two-slit interferometer Kocsis et al. 2011 [i.e., along the energy-momentum tensor field Hiley and Callaghan 2012, or Poynting vector field Bliokh et al. 2013; Dressel et al. 2014].
+
+This Colloquium is structured as follows. In the next two sections we explain what a weak value is and how it appears in the theory quite generally. We then explain how it is possible to measure both its real and imaginary parts and explore the three classes of experiments outlined above that make use of weak values. This approach allows us to address the importance and utility of weak values in a clear and direct way without stumbling over interpretations that have historically tended to obscure these points. Throughout this Colloqium, we make use of one simple notation for expressing theoretical notions, and one experimental setup — a polarized beam passing through a birefringent crystal.
+
+II What is a weak value?
+
+First introduced by Aharonov et al. 1988, weak values are complex numbers that one can assign to the powers of a quantum observable operator A^\hat{A} using two states: an initial state |i⟩\lvert i\rangle, called the preparation or preselection, and a final state |f⟩\lvert f\rangle, called the postselection. The nnth order weak value of A^\hat{A} has the form
+
+Awn\displaystyle A^{n}_{w}
+=⟨f|A^n|i⟩⟨f|i⟩,\displaystyle=\frac{\langle f\rvert\hat{A}^{n}\lvert i\rangle}{\langle f|i\rangle},
+
+(1)
+
+where the order nn corresponds to the power of A^\hat{A} that appears in the expression. In this Colloquium, we clarify how these peculiar complex expressions appear naturally in laboratory measurements. To accomplish this goal, we derive them in terms of measurable detection probabilities. Weak values of every order appear when we characterize how an intermediate interaction affects these detection probabilities.
+
+Consider a standard prepare-and-measure experiment. If a quantum system is prepared in an initial state |i⟩\lvert i\rangle, the probability of detecting an event corresponding to the final state |f⟩\lvert f\rangle is given by the squared modulus of their overlap P=|⟨f|i⟩|2P=\lvert\langle f|i\rangle\rvert^{2}. If, however, the initial state is modified by an intermediate unitary interaction U^​(ϵ)\hat{U}(\epsilon), the detection probability also changes to Pϵ=|⟨f|i′⟩|2=|⟨f|U^(ϵ)|i⟩|2P_{\epsilon}=\lvert\langle f|i^{\prime}\rangle\rvert^{2}=\lvert\langle f\rvert\hat{U}(\epsilon)\lvert i\rangle\rvert^{2}.
+
+In order to calculate the relative change between the original and the modified probability, we must examine the unitary operator U^​(ϵ)\hat{U}(\epsilon) carefully. In quantum mechanics, any observable quantity is represented by a Hermitian operator. Stone’s theorem states that any such Hermitian operator A^\hat{A} can generate a continuous transformation along a complementary parameter ϵ\epsilon via the unitary operator U^​(ϵ)=exp⁡(−i​ϵ​A^)\hat{U}(\epsilon)=\exp(-i\epsilon\hat{A}). For instance, if A^\hat{A} is an angular momentum operator, the unitary transformation generates rotations through an angle ϵ\epsilon, or if A^\hat{A} is a Hamiltonian, the unitary operator generates translations along a time interval ϵ\epsilon, and so on. In Aharonov et al. 1988 (and most subsequent appearances of the weak value) A^\hat{A} is chosen to be an impulsive interaction Hamiltonian of product form; we return to this special case in Section III.
+
+If ϵ\epsilon is small enough, or in other words if U^​(ϵ)\hat{U}(\epsilon) is “weak,” we can consider its Taylor series expansion. The detection probability introduced above can then be written as (shown here to first order)
+
+Pϵ\displaystyle P_{\epsilon}
+=|⟨f|U^(ϵ)|i⟩|2=|⟨f|(1−iϵA^+…)|i⟩|2\displaystyle=|\langle f\rvert\hat{U}(\epsilon)\lvert i\rangle|^{2}=|\langle f\rvert(1-i\epsilon\hat{A}+\dots)\lvert i\rangle|^{2}
+
+=P+2ϵIm⟨i|f⟩⟨f|A^|i⟩+O(ϵ2).\displaystyle=P+2\epsilon\,\text{Im}\langle i|f\rangle\langle f\rvert\hat{A}\lvert i\rangle+O(\epsilon^{2}).
+
+(2)
+
+As long as |i⟩\lvert i\rangle and |f⟩\lvert f\rangle are not orthogonal (i.e. P≠0P\neq 0), we can divide both sides of Eq. (2) by PP to obtain the relative correction (shown here to second order):
+
+PϵP\displaystyle\frac{P_{\epsilon}}{P}
+=1+2​ϵ​Im​Aw−ϵ2​[Re​Aw2−|Aw|2]+O⁡(ϵ3),\displaystyle=1+2\epsilon\,\text{Im}A_{w}-\epsilon^{2}\left[\text{Re}A^{2}_{w}-|A_{w}|^{2}\right]+O(\epsilon^{3}),
+
+(3)
+
+where AwA_{w} is the first order weak value and Aw2A^{2}_{w} is the second order weak value as defined in Eq. (1). Here we arrive at our operational definition: weak values characterize the relative correction to a detection probability |⟨f|i⟩|2\lvert\langle f|i\rangle\rvert^{2} due to a small intermediate perturbation U^​(ϵ)\hat{U}(\epsilon) that results in a modified detection probability |⟨f|U^(ϵ)|i⟩|2\lvert\langle f\rvert\hat{U}(\epsilon)\lvert i\rangle\rvert^{2}. Although we show the expansion only to second order here, we emphasize that the full Taylor series expansion for Pϵ/PP_{\epsilon}/P is completely characterized by complex weak values AwnA^{n}_{w} of all orders nn Di Lorenzo 2012; Kofman et al. 2012; Dressel and Jordan 2012d.
+
+When the higher order terms in the expansion (3) can be neglected, one has a linear relationship between the probability correction and the first order weak value, which we call the weak interaction regime. These terms can be neglected under two conditions: (a) the relative correction Pϵ/P−1P_{\epsilon}/P-1 is itself sufficiently small, and (b) ϵ​Im​Aw\epsilon\text{Im}A_{w} is sufficiently large compared to the sum of higher order corrections Duck et al. 1989. When these conditions do not hold (such as when P→0P\to 0), the terms involving higher order weak values AwnA^{n}_{w} become significant and can no longer be neglected Di Lorenzo 2012. Most experimental work involving weak values has been done in the weak interaction regime characterized by the first order weak value, so we will limit our discussion to that regime as well. In Section III, we put these ideas in the context of a real optics experiment and discuss how one measures weak values in the laboratory.
+
+III How does one measure a weak value?
+
+Figure 1: An experiment for illustrating how one can measure weak values. (a) A Gaussian beam from a single mode fiber is collimated by a lens and prepared in an initial polarization state by a quarter-wave plate (QWP) and half-wave plate (HWP). A polarizer postselects the beam on a final polarization state. A CCD then measures the position-dependent beam intensity. (b) A birefringent crystal is inserted between the wave plates and polarizer to displace different polarizations by a small amount. A lens images the transverse position on the output face of the crystal onto the CCD in order to measure the real part of the polarization weak value as a linear shift in the postselected intensity. (c) The lens is changed to imaging the far-field of the crystal face onto the CCD as the transverse momentum in order to determine the imaginary part of the polarization weak value (details in the text).
+
+In general, weak values are complex quantities. In order to determine a weak value, one must be able to measure both its real and imaginary parts. Here, we use an optical experimental example to show how one can measure a complex weak value associated with a polarization observable. Although this particular example can also be understood using classical wave mechanics Howell et al. 2010; Brunner et al. 2003, the quantum mechanical analysis we provide here has wider applicability.
+
+Consider the setup shown in Fig. 1(a). A collimated laser beam is prepared in an initial state |i⟩|ψi⟩\lvert i\rangle\lvert\psi_{i}\rangle, where |i⟩\lvert i\rangle is an initial polarization state and |ψi⟩\lvert\psi_{i}\rangle is the state of the transverse beam profile. The polarization is prepared through the use of a quarter-wave plate (QWP) and a half-wave plate (HWP). The beam then passes through a linear polarizer aligned to a final polarization state |f⟩\lvert f\rangle before impacting a charge coupled device (CCD) image sensor for a camera. Each pixel of the CCD measures a photon of this beam with a detection probability given by
+
+P=|⟨f|i⟩|2​|⟨ψf|ψi⟩|2,\displaystyle P=\lvert\langle f|i\rangle\rvert^{2}\lvert\langle\psi_{f}|\psi_{i}\rangle\rvert^{2},
+
+(4)
+
+where |ψf⟩\lvert\psi_{f}\rangle is the final transverse state postselected by each pixel. For our purposes, this state corresponds to either a specific transverse position |ψf⟩=|x⟩\lvert\psi_{f}\rangle=\lvert x\rangle or transverse momentum |ψf⟩=|p⟩\lvert\psi_{f}\rangle=\lvert p\rangle, depending on whether we image the position or the momentum space onto the CCD [e.g., using a Fourier lens as shown in Fig. 1(c)]. We will refer to this detection probability PP as the “unperturbed” probability.
+
+We now introduce a birefringent crystal between the preparation wave plates and the postselection polarizer, as shown in Fig. 1(b). The crystal separates the beam into two beams with horizontal and vertical polarizations. The transverse displacements depend on the birefringence properties of the crystal and on the crystal length. We assume that the crystal is tilted with respect to the incident beam so that each polarization component is displaced by an equal amount ϵ=τ​v\epsilon=\tau v where τ\tau is the time spent inside the crystal and vv is the displacement speed.
+
+The effect of the birefringent crystal can be expressed by a time evolution operator U^(τ)=e−iτH^/ℏ\hat{U}(\tau)=e^{-i\,\tau\hat{H}/\hbar} with an effective interaction Hamiltonian
+
+H^=v​S^⊗p^.\displaystyle\hat{H}=v\hat{S}\otimes\hat{p}.
+
+(5)
+
+Here, S^=|H⟩⟨H|−|V⟩⟨V|\hat{S}=\lvert H\rangle\langle H\rvert-\lvert V\rangle\langle V\rvert is the Stokes polarization operator that assigns eigenvalues +1+1 and −1-1 to the |H⟩\lvert H\rangle and |V⟩\lvert V\rangle polarizations, respectively, and p^\hat{p} is the transverse momentum operator that generates translations in the transverse position xx. This time evolution operator U^​(τ)\hat{U}(\tau) correlates the polarization components of the beam with their transverse position by translating them in opposite directions. Each pixel of the CCD then collects a photon with a “perturbed” probability given by
+
+Pϵ=|⟨f|⟨ψf|e−iϵS^⊗p^/ℏ|i⟩|ψi⟩|2,\displaystyle P_{\epsilon}=|\langle f\rvert\langle\psi_{f}\rvert e^{-i\epsilon\hat{S}\otimes\hat{p}/\hbar}\lvert i\rangle\lvert\psi_{i}\rangle|^{2},
+
+(6)
+
+which has the form of Eq. (II) with the generic operator A^\hat{A} replaced by the product operator S^⊗p^\hat{S}\otimes\hat{p}.
+
+Figure 2: A band around the equator of the Poincaré sphere showing the initial polarization |i⟩\lvert i\rangle (dot, back of sphere) from Eq. (8) and postselection polarization |f⟩\lvert f\rangle (dot, front of sphere) from Eq. (9). We also indicate the small angles that make |f⟩\lvert f\rangle almost orthogonal to |i⟩\lvert i\rangle.
+
+As a visual example, consider a Gaussian beam
+
+⟨x|ψi⟩\displaystyle\langle x|\psi_{i}\rangle
+=(2πσ2)−1/4exp(−x24​σ2),\displaystyle=(2\pi\sigma^{2})^{-1/4}\,\exp\left(-\frac{x^{2}}{4\sigma^{2}}\right),
+
+(7)
+
+with an initial antidiagonal polarization preparation with a slight ellipticity:
+
+|i⟩\displaystyle\lvert i\rangle
+=|H⟩−ei​ϕ|V⟩2,ϕ=0.1,\displaystyle=\frac{\lvert H\rangle-e^{i\phi}\lvert V\rangle}{\sqrt{2}},\qquad\phi=0.1,
+
+(8)
+
+that passes through a linear postselection polarizer that is oriented at a small angle (0.20.2 rad in this example) from the diagonal state:
+
+|f⟩\displaystyle\lvert f\rangle
+=cosθ2|H⟩+sinθ2|V⟩,\displaystyle=\cos\frac{\theta}{2}\lvert H\rangle+\sin\frac{\theta}{2}\lvert V\rangle,
+θ\displaystyle\theta
+=π2−0.2.\displaystyle=\frac{\pi}{2}-0.2.
+
+(9)
+
+These two nearly orthogonal polarization states are shown on a band around the equator of the Poincaré sphere in Fig. 2. Without the crystal present [Fig. 1(a)], the CCD measures the initial Gaussian intensity profile shown as a dashed line in Fig. 3(a) with a total postselection probability given by |⟨f|i⟩|2=0.012\lvert\langle f|i\rangle\rvert^{2}=0.012. When the crystal is present [Fig. 1(b)], the orthogonal polarization components become spatially separated by a displacement ϵ\epsilon before passing through the postselection polarizer. The measured profiles for different crystal lengths are shown as the solid line distributions in Fig. 3(a). The dotted line distributions show the unperturbed (but still postselected) profiles for comparison.
+
+In the weak interaction regime, the crystal is short, ϵ\epsilon is small, and the two orthogonally polarized beams are displaced by a small amount before they interfere at the postselection polarizer. As shown in Section II, we can expand the ratio between the perturbed and unperturbed probabilities to first order in ϵ\epsilon and isolate the linear probability correction term:
+
+PϵP−1\displaystyle\frac{P_{\epsilon}}{P}-1
+≈2​τℏ​Im​Hw\displaystyle\approx\frac{2\tau}{\hbar}\,\text{Im}H_{w}
+
+(10)
+
+=2​ϵℏ​[Re​Sw​Im​pw+Im​Sw​Re​pw].\displaystyle=\frac{2\epsilon}{\hbar}\left[\text{Re}S_{w}\text{Im}p_{w}+\text{Im}S_{w}\text{Re}p_{w}\right].
+
+Since the Hamiltonian from Eq. (5) is of product form, its first order weak value contribution Im​Hw\text{Im}H_{w} expands to a symmetric combination of the real and imaginary parts of the weak values of polarization Sw=⟨f|S^|i⟩/⟨f|i⟩S_{w}=\langle f\rvert\hat{S}\lvert i\rangle/\langle f|i\rangle and momentum pw=⟨ψf|p^|ψi⟩/⟨ψf|ψi⟩p_{w}=\langle\psi_{f}\rvert\hat{p}\lvert\psi_{i}\rangle/\langle\psi_{f}|\psi_{i}\rangle. A clever choice of preselection and postselection states therefore allows an experimenter to isolate each of these quantities using different experimental setups Aharonov et al. 1988; Jozsa 2007; Shpitalnik et al. 2008.
+
+To illustrate this idea for the polarization weak value, the procedure for measuring the real part Re​Sw\text{Re}S_{w} is shown in Fig. 1(b). We image the output face of the crystal onto the CCD so that each pixel corresponds to a postselection of the transverse position |ψf⟩=|x⟩\lvert\psi_{f}\rangle=\lvert x\rangle. As a result, the momentum weak value for each pixel becomes
+
+pw\displaystyle p_{w}
+=⟨x|p^|ψi⟩⟨x|ψi⟩=−iℏ∂xψi(x)ψi​(x)=i​ℏ​x2​σ2,\displaystyle=\frac{\langle x\rvert\hat{p}\lvert\psi_{i}\rangle}{\langle x|\psi_{i}\rangle}=\frac{-i\hbar\partial_{x}\psi_{i}(x)}{\psi_{i}(x)}=i\hbar\frac{x}{2\sigma^{2}},
+
+(11)
+
+using the Gaussian profile in Eq. (7).
+
+Since this expression is purely imaginary, Eq. (10) simplifies to
+
+PϵP≈1+ϵ​xσ2​Re​Sw,\displaystyle\frac{P_{\epsilon}}{P}\approx 1+\epsilon\frac{x}{\sigma^{2}}\,\text{Re}S_{w},
+
+(12)
+
+effectively isolating the quantity Re​Sw\text{Re}S_{w} to first order in ϵ\epsilon. The solid curves in Fig. 3(b) illustrate the ratio Pϵ/PP_{\epsilon}/P as a function of xx for different values of ϵ\epsilon. When ϵ\epsilon is sufficiently small, the expansion of Pϵ/PP_{\epsilon}/P to first order in Eq. (12) [dashed lines in Fig. 3(b)] is a good approximation over most of the beam profile. Pragmatically, this means that one can average the whole beam profile and still retain a linear correction that is proportional to Re​Sw\text{Re}S_{w}, as done originally by Aharonov et al. 1988.
+
+The analogous procedure for measuring the imaginary part Im​Sw\text{Im}S_{w} is shown in Fig. 1(c). We image the Fourier plane of the crystal onto the CCD so that each pixel corresponds to a postselection of the transverse momentum |ψf⟩=|p⟩\lvert\psi_{f}\rangle=\lvert p\rangle. As a result, the momentum weak value for each pixel becomes simply
+
+pw\displaystyle p_{w}
+=⟨p|p^|ψi⟩⟨p|ψi⟩=p​⟨p|ψi⟩⟨p|ψi⟩=p.\displaystyle=\frac{\langle p\rvert\hat{p}\lvert\psi_{i}\rangle}{\langle p|\psi_{i}\rangle}=\frac{p\langle p|\psi_{i}\rangle}{\langle p|\psi_{i}\rangle}=p.
+
+(13)
+
+Since this expression is now purely real, Eq. (10) simplifies to
+
+PϵP≈1+ϵ​2​pℏ​Im​Sw,\displaystyle\frac{P_{\epsilon}}{P}\approx 1+\epsilon\frac{2p}{\hbar}\,\text{Im}S_{w},
+
+(14)
+
+effectively isolating the quantity Im​Sw\text{Im}S_{w} to first order in ϵ\epsilon. As with Eq. (12), this first order expansion is a good approximation over most of the Fourier profile when ϵ\epsilon is sufficiently small. Hence, the profile may be similarly averaged and retain the linear correction proportional to Im​Sw\text{Im}S_{w}, as done originally in Aharonov et al. 1988.
+
+Figure 3: (a) Comparisons between perturbed profiles (solid, for various values of beam displacement ϵ\epsilon) and a fixed unperturbed profile (dashed, corresponding to PP). Note that both curves represent postselected measurements. (b) The exact ratio of the two curves (solid) is compared to the first order approximation (dashed). When ϵ\epsilon is sufficiently small, the first order approximation adequately models the quantity Pϵ/PP_{\epsilon}/P over most of the profile.
+
+Note that we could also isolate the real and imaginary parts of pwp_{w} in a similar manner through a judicious choice of polarization postselection states. More generally, one can use this technique to isolate weak values of any desired observable by constructing Hamiltonians in a product form such as Eq. (5) and cleverly choosing the preselection and postselection of the auxiliary degree of freedom.
+
+IV How can weak values be useful?
+
+In Section III, we showed how the relative change in postselection probability can be completely described by complex weak value parameters. We also elucidated how the real and imaginary parts of the first order weak value can be isolated and therefore measured in the weak interaction regime.
+
+In this section we focus on three main applications of the first order weak value. First, we show how clever choices of the initial and final postselected states can result in large weak values that can be used to sensitively determine unknown parameters affecting the state evolution. Second, we show how the complex character of the weak value may be used to directly determine a quantum state. Third, we show how the real part of the weak value can be interpreted as a form of conditioned average pertaining to an observable.
+
+IV.1 Weak value amplification
+
+In precision metrology an experimenter is interested in estimating a small interaction parameter, such as the transverse beam displacement ϵ=τ​v\epsilon=\tau v due to the crystal in Section III. As the first order approximation of P/PϵP/P_{\epsilon} holds in the weak interaction regime, the value of ϵ\epsilon can be directly determined. We briefly note that the appearance of the joint weak value of Eq. (10) in a parameter estimation experiment is no accident: as pointed out by Hofmann 2011, this quantity is the score used to calculate the Fisher information that determines the Cramer-Rao bound for the estimation of an unknown parameter such as ϵ\epsilon Helstrom 1976; Hofmann et al. 2012; Viza et al. 2013; Jordan et al. 2014; Pang et al. 2014; Knee and Gauger 2014.
+
+Being able to resolve a small ϵ\epsilon in the presence of background noise requires the joint weak value factor in Eq. (10) to be sufficiently large. When this weak value factor is large it will amplify the linear response. Critically, the initial and final states for the weak values SwS_{w} and pwp_{w} can be strategically chosen to produce a large amplification factor. This is the essence of the technique used in weak value amplification Hosten and Kwiat 2008; Dixon et al. 2009; Starling et al. 2010a; Starling et al. 2010b; Turner et al. 2011; Hogan et al. 2011; Pfeifer and Fischer 2011; Zilberberg et al. 2011; Kedem 2012; Puentes et al. 2012; Zhou et al. 2012; Egan and Stone 2012; Gorodetski et al. 2012; Shomroni et al. 2013; Strübi and Bruder 2013; Xu et al. 2013; Viza et al. 2013; Zhou et al. 2013; Hayat et al. 2013; Magana-Loaiza et al. 2013; Jayaswal et al. 2014.
+
+For a tangible example of how this amplification works for estimating ϵ\epsilon, consider the measurement in Fig. 1(b). Averaging the position recorded at every pixel produces the centroid
+
+∫x​Pϵ​(x|θ)​d​x\displaystyle\int\!x\,P_{\epsilon}(x|\theta)\,\textrm{d}x
+≈⟨x⟩+ϵ⁡(⟨x2⟩/σ2)​Re​Sw1+ϵ⁡(⟨x⟩/σ2)​Re​Sw,\displaystyle\approx\frac{\left\langle x\right\rangle+\epsilon(\left\langle x^{2}\right\rangle/\sigma^{2})\text{Re}S_{w}}{1+\epsilon(\left\langle x\right\rangle/\sigma^{2})\text{Re}S_{w}},
+
+(15)
+
+=ϵ​Re​Sw.\displaystyle=\epsilon\,\text{Re}S_{w}.
+
+To compute Eq. (15) we used the perturbed conditional probability Pϵ​(x|θ)=Pϵ​(x,θ)/∫Pϵ​(x,θ)​d​xP_{\epsilon}(x|\theta)=P_{\epsilon}(x,\theta)/\int\!P_{\epsilon}(x,\theta)\textrm{d}x computed from Eq. (12) as a function of the pixel position xx, and a given postselection polarization angle θ\theta, as well as the Gaussian moments ⟨x⟩=0\left\langle x\right\rangle=0 and ⟨x2⟩=σ2\left\langle x^{2}\right\rangle=\sigma^{2} of the unperturbed beam profile. Dividing the measured centroid by the (known) quantity Re​Sw\text{Re}S_{w} allows us to determine the small parameter ϵ\epsilon.
+
+Alternatively, if the CCD measures the Fourier plane as in Fig. 1(c), then each pixel corresponds to a transverse momentum. Finding the centroid in this case produces
+
+∫p​Pϵ​(p|θ)​d​p\displaystyle\int p\,P_{\epsilon}(p|\theta)\,\textrm{d}p
+≈⟨p⟩+2​ϵ​⟨p2⟩​Im​Sw/ℏ1+2​ϵ​⟨p⟩​Im​Sw/ℏ\displaystyle\approx\frac{\left\langle p\right\rangle+2\epsilon\left\langle p^{2}\right\rangle\text{Im}S_{w}/\hbar}{1+2\epsilon\left\langle p\right\rangle\text{Im}S_{w}/\hbar}
+
+(16)
+
+=ϵ​ℏ2​σ2​Im​Sw,\displaystyle=\epsilon\frac{\hbar}{2\sigma^{2}}\text{Im}S_{w},
+
+where we used Eq. (14) and the Gaussian moments ⟨p⟩=0\left\langle p\right\rangle=0 and ⟨p2⟩=(ℏ/2​σ)2\left\langle p^{2}\right\rangle=(\hbar/2\sigma)^{2} of the unperturbed beam profile.
+
+The amplification occurs in each case because the factor Re​Sw\text{Re}S_{w} in Eq. (15) or 2​⟨p2⟩​Im​Sw2\left\langle p^{2}\right\rangle\text{Im}S_{w} in Eq. (16) can be made large by clever choices of polarization postselection. For our example states [Eqs. (8) and (9)], the polarization weak value is Sw=⟨f|S^|i⟩/⟨f|i⟩≈7.5+3.2iS_{w}=\langle f\rvert\hat{S}\lvert i\rangle/\langle f|i\rangle\approx 7.5+3.2i. Notably, both the real and imaginary parts of the weak value in this case are larger than 11, which is the maximum eigenvalue of S^\hat{S}. The plot in Fig. 4(a) shows how the real and imaginary parts of the weak value vary with the choice of postselection angle θ\theta.
+
+Figure 4: (a) Real (dashed) and imaginary (solid) parts of the polarization weak value Sw=⟨f|S^|i⟩/⟨f|i⟩S_{w}=\langle f\rvert\hat{S}\lvert i\rangle/\langle f|i\rangle, with initial state |i⟩\lvert i\rangle given in Eq. (8) and shown in Fig. 2, and final state |f⟩\lvert f\rangle that depends on a varying angle θ\theta. The eigenvalue bounds of ±1\pm 1 are shown as dotted lines for reference, while the dots indicate the final state chosen in Eq. (9). (b) The postselection probability P⁡(θ)=|⟨f|i⟩|2P(\theta)=\lvert\langle f|i\rangle\rvert^{2} as a function of θ\theta, showing how a large weak value corresponds to a small detection probability. The inset shows the small probability region enlarged for clarity, while the dots similarly indicate the final state in Eq. (9). 
+
+One cannot obtain such amplification to the sensitivity for free, however. As the weak value factor SwS_{w} becomes large, the detection probability necessarily decreases, as shown in Fig. 4(b). Hence, the weak interaction approximation that assumes 2​ϵ​Im​(S⊗p)w≪|⟨f|i⟩|2​|⟨ψf|ψi⟩|22\epsilon\text{Im}(S\otimes p)_{w}\ll\lvert\langle f|i\rangle\rvert^{2}\lvert\langle\psi_{f}|\psi_{i}\rangle\rvert^{2} for each pixel will eventually break down and it will be necessary to include higher-order terms in ϵ\epsilon that have been neglected, spoiling the linear response Geszti 2010; Shikano and Hosoya 2010; Cho et al. 2010; Shikano and Hosoya 2011; Wu and Li 2011; Parks and Gray 2011; Zhu et al. 2011; Koike and Tanaka 2011; Di Lorenzo 2012; Dressel and Jordan 2012b; Nakamura et al. 2012; Susa et al. 2012; Pan and Matzkin 2012; Dressel and Jordan 2012d; Wu and Żukowski 2012; Kofman et al. 2012. Moreover, the resulting low detection rate (i.e., collected beam intensity) make it difficult to detect the signal, leading to longer collection times in order to overcome the noise floor. Indeed, a careful analysis shows that the signal-to-noise ratio for determining ϵ\epsilon within a fixed time duration remains constant as the amplification increases Starling et al. 2009; Feizpour et al. 2011; Jordan et al. 2014; Ferrie and Combes 2014; Knee and Gauger 2014—the signal gained by increasing the amplification factors in Eq. (15) or (16) will exactly cancel the uncorrelated shot noise gained by decreasing the detection rate. The scheme can also be sensitive to decoherence during the measurement Knee et al. 2013.
+
+Nevertheless, there are two distinct advantages to using this amplification technique: (1) the detector collects a fraction of the total beam power due to the postselection polarizer yet still shows similar sensitivity to optimal estimation methods Jordan et al. 2014; Knee and Gauger 2014; Pang et al. 2014, and (2) the weakness of the measurement itself makes the amplification robust against certain types of additional technical noise (such as 1/f1/f noise) Starling et al. 2009; Feizpour et al. 2011; Jordan et al. 2014; Ferrie and Combes 2014; Knee and Gauger 2014. The former advantage allows less expensive equipment to be used, while simultaneously enabling the uncollected beam power to be redirected elsewhere for other purposes Starling et al. 2010a; Dressel et al. 2013. The latter advantage allows one to amplify the signal without also amplifying certain types of unrelated (but common) technical noise backgrounds. These two advantages combined are precisely what has permitted experiments such as Hosten and Kwiat 2008; Dixon et al. 2009; Starling et al. 2010a; Starling et al. 2010b; Turner et al. 2011; Hogan et al. 2011; Pfeifer and Fischer 2011; Zhou et al. 2012; Egan and Stone 2012; Xu et al. 2013; Magana-Loaiza et al. 2013; Zhou et al. 2013; Jayaswal et al. 2014 to achieve such phenomenal precision with relatively modest laboratory equipment.
+
+IV.2 Measurable complex value
+
+Since weak values are measurable complex quantities, they can be used to directly measure other normally inaccessible complex quantities in the quantum theory that can be expanded into sums and products of complex weak values, such as the geometric phase Sjöqvist 2006; Kobayashi et al. 2010; Kobayashi et al. 2011. Most notably, one can “directly” measure the quantum state itself using this technique Lundeen et al. 2011; Massar and Popescu 2011; Zilberberg et al. 2011; Lundeen and Bamber 2012; Salvail et al. 2013; Wu 2013; Fischbach and Freyberger 2012; Kobayashi et al. 2013; Malik et al. 2014. Conventionally, a quantum state is determined through the indirect process of quantum tomography Altepeter et al. 2005. Like its classical counterpart, quantum tomography involves making a series of projective measurements in different bases of a quantum state. This process is indirect in that it involves a time consuming postprocessing step where the density matrix of the state must be globally reconstructed through a numerical search over the alternatives consistent with the measured projective slices. Propagating experimental error through this reconstruction step can be problematic, and the computation time can be prohibitive for determining high-dimensional quantum states, such as those of orbital angular momentum.
+
+We can bypass the need for such a global reconstruction step by expanding individual components of a quantum state directly in terms of measurable weak values. For a simple example, we determine the complex components of the initial polarization state |i⟩\lvert i\rangle from Section III, as expanded in the weak measurement basis {|H⟩,|V⟩}\{\lvert H\rangle,\lvert V\rangle\}. This is accomplished by the insertion of the identity and multiplication by a strategically chosen constant factor c=⟨D|H⟩/⟨D|i⟩=⟨D|V⟩/⟨D|i⟩c=\langle D|H\rangle/\langle D|i\rangle=\langle D|V\rangle/\langle D|i\rangle, where the postselection state |D⟩\lvert D\rangle is unbiased with respect to both |H⟩\lvert H\rangle and |V⟩\lvert V\rangle. With this clever choice the scaled state has the form
+
+c|i⟩=⟨D|H⟩​⟨H|i⟩⟨D|i⟩⏟Hw|H⟩+⟨D|V⟩​⟨V|i⟩⟨D|i⟩⏟Vw|V⟩.\displaystyle c\lvert i\rangle=\underbrace{\frac{\langle D|H\rangle\langle H|i\rangle}{\langle D|i\rangle}}_{H_{w}}\lvert H\rangle+\underbrace{\frac{\langle D|V\rangle\langle V|i\rangle}{\langle D|i\rangle}}_{V_{w}}\lvert V\rangle.
+
+(17)
+
+That is, each complex component of the scaled state c|i⟩c\lvert i\rangle can be directly measured as a complex first order weak value. After determining these complex components experimentally, the state can be subsequently renormalized to eliminate the constant cc up to a global phase.
+
+Furthermore, we can write the projections as |H⟩⟨H|=(1^+S^)/2\lvert H\rangle\langle H\rvert=(\hat{1}+\hat{S})/2 and |V⟩⟨V|=(1^−S^)/2\lvert V\rangle\langle V\rvert=(\hat{1}-\hat{S})/2, so we can rewrite the required weak values Hw=(1+Sw)/2H_{w}=(1+S_{w})/2 and Vw=(1−Sw)/2V_{w}=(1-S_{w})/2 in terms of the single polarization weak value SwS_{w}. We showed earlier how to isolate and measure both the real and imaginary parts of this polarization weak value. Thus, we can completely determine the state |i⟩\lvert i\rangle after the polarization weak value SwS_{w} has been measured using the special postselection |D⟩\lvert D\rangle.
+
+The primary benefit of this direct state estimation approach is that minimal postprocessing (and thus minimal experimental error propagation) is required to reconstruct individual state components from the experimental data. The real and imaginary parts of each pure state component in a desired basis directly appear in the linear response of a measurement device up to appropriate scaling factors. Mixed states can also be measured in a similar way by scanning the postselection across a mutually unbiased basis, which will determine the Dirac distribution for the state instead Lundeen and Bamber 2012; Salvail et al. 2013; Lundeen and Bamber 2014; this distribution is related to the density matrix via a Fourier transform.
+
+The downside of this approach is that the denominator ⟨D|i⟩\langle D|i\rangle in the constant cc cannot become too small or the linear approximation used to measure SwS_{w} will break down Haapasalo et al. 2011, causing estimation errors Maccone and Rusconi 2014. This restriction limits the generality of the technique for faithfully estimating a truly unknown state. Furthermore, improperly calibrating the weak interaction can introduce unitary errors or produce additional decoherence that does not appear in projective tomography techniques. Nevertheless, the direct measurement technique can be useful for determining the components of most states.
+
+IV.3 Conditioned average
+
+Figure 5: Conditioned average (22) of generalized polarization eigenvalues x/ϵx/\epsilon for various values of the crystal length ϵ\epsilon, using the beam profile illustrated in Figure 2. For large ϵ\epsilon the average is a classical conditioned average constrained to the eigenvalue range (dotted lines). For sufficiently small ϵ\epsilon, however, the conditioned average (solid lines) approximates the real part (dashed lines) of the polarization weak value in Fig. 4.
+
+As our final example of the utility of weak values, we show that the real part of a weak value can be interpreted as a form of conditioned average associated with an observable. To show this we first consider how each pixel records polarization information in the absence of postselection. After summing over all complementary postselections |f⟩\lvert f\rangle in the perturbed probability Pϵ​(x,f)P_{\epsilon}(x,f) in Eq. (6), we can express the total perturbed pixel probability as
+
+Pϵ​(x)\displaystyle P_{\epsilon}(x)
+=∑f|⟨f|⟨x|e−iϵS^⊗p^/ℏ|i⟩|ψi⟩|2=⟨i|P^x|i⟩,\displaystyle=\sum_{f}\lvert\langle f\rvert\langle x\rvert e^{-i\epsilon\hat{S}\otimes\hat{p}/\hbar}\lvert i\rangle\lvert\psi_{i}\rangle\rvert^{2}=\langle i\rvert\hat{P}_{x}\lvert i\rangle,
+
+(18)
+
+in terms of a probability operator
+
+P^x\displaystyle\hat{P}_{x}
+=|⟨x−ϵ|ψi⟩|2|H⟩⟨H|+|⟨x+ϵ|ψi⟩|2|V⟩⟨V|,\displaystyle=\lvert\langle x-\epsilon|\psi_{i}\rangle\rvert^{2}\,\lvert H\rangle\langle H\rvert+\lvert\langle x+\epsilon|\psi_{i}\rangle\rvert^{2}\,\lvert V\rangle\langle V\rvert,
+
+=|⟨x−ϵ​S^|ψi⟩|2.\displaystyle=\lvert\langle x-\epsilon\hat{S}|\psi_{i}\rangle\rvert^{2}.
+
+(19)
+
+The second line is a formal way of writing the probability operator more compactly in terms of the spectral representation of S^\hat{S}. This formal expression also supports the intuition that P^x\hat{P}_{x} indicates that the crystal interaction shifts the initial profile |⟨x|ψi⟩|2\lvert\langle x|\psi_{i}\rangle\rvert^{2} of the beam by an amount that depends on the polarization.
+
+An experimenter can then assign a value of (x/ϵ)(x/\epsilon) to each pixel xx and average those values over the perturbed profile in Eq. (18) to obtain the average polarization
+
+∫xϵ​Pϵ​(x)​𝑑x\displaystyle\int\frac{x}{\epsilon}\,P_{\epsilon}(x)\,\mathrm{d}x
+=⟨i|S^|i⟩\displaystyle=\langle i\rvert\hat{S}\lvert i\rangle
+
+(20)
+
+for any preparation state |i⟩\lvert i\rangle. The values (x/ϵ)(x/\epsilon) assigned to each pixel act as generalized eigenvalues for the polarization operator S^\hat{S} Dressel et al. 2010; Dressel and Jordan 2012c; Dressel and Jordan 2012a. An experimenter must assign these values in place of the standard polarization eigenvalues of ±1\pm 1 because the pixels are only weakly correlated with the polarization. Although the values (x/ϵ)(x/\epsilon) generally lie well outside the eigenvalue range of S^\hat{S}, their experimental average in Eq. (20) always produces a sensible average polarization.
+
+The state independence of this procedure can be emphasized by noting that the assignment of the generalized eigenvalues (x/ϵ)(x/\epsilon) formally produces an operator identity,
+
+∫xϵ​P^x​𝑑x\displaystyle\int\frac{x}{\epsilon}\,\hat{P}_{x}\,\mathrm{d}x
+=S^\displaystyle=\hat{S}
+
+(21)
+
+in terms of the probability operators P^x\hat{P}_{x} in (IV.3) that correspond to each measured pixel. This identity guarantees that the experimenter can faithfully reconstruct information about the observable S^\hat{S} for any unknown state by properly weighting the probabilities for measuring each CCD pixel. In the special case of a projective measurement, the probability operators will be the spectral projections for S^\hat{S} and the assigned values will be the eigenvalues of S^\hat{S}, which makes Eq. (21) a natural generalization of the spectral expansion of S^\hat{S} to a generalized measuring apparatus.
+
+It is worth noting that since there are more pixels than polarization eigenvalues, one can form an operator identity such as Eq. (21) in many different ways by assigning different values α⁡(x)\alpha(x) to the pixel probabilities. In such a case, the information redundancy in the pixel probabilities gives the freedom to choose appropriate values that statistically converge more rapidly to the desired mean Dressel et al. 2010; Dressel and Jordan 2012c; Dressel and Jordan 2012a. For our purposes here, however, we use the simplest generic choice α⁡(x)=x/ϵ\alpha(x)=x/\epsilon.
+
+Including the effect of the postselection polarizer |f⟩\lvert f\rangle changes this general result. The added polarizer conditions the total pixel probability of Eq. (18). After assigning the same generalized polarization eigenvalues x/ϵx/\epsilon to each pixel and averaging these values over the conditioned profile, an experimenter will find the conditioned average
+
+∫xϵ​Pϵ​(x|f)​𝑑x=Re​⟨f|S^|i⟩⟨f|i⟩+O⁡(ϵ2).\displaystyle\int\frac{x}{\epsilon}\,P_{\epsilon}(x|f)\,\mathrm{d}x=\text{Re}\frac{\langle f\rvert\hat{S}\lvert i\rangle}{\langle f|i\rangle}+O(\epsilon^{2}).
+
+(22)
+
+As shown in Eq. (15) this conditioned average of generalized polarization eigenvalues approximates the real part of a weak value for small ϵ\epsilon in an experimentally meaningful way.
+
+Importantly, even when ϵ\epsilon is not small the full conditioned average of generalized eigenvalues (22) will smoothly interpolate between the weak value approximation and a classical conditioned average of polarization. In Fig. 5 we illustrate this interpolation for different values of ϵ\epsilon. This smooth correspondence is essential for associating the experimental average Eq. (22) to the polarization S^\hat{S} in any meaningful way. Indeed, we have shown Dressel and Jordan 2012b; Dressel and Jordan 2012d that this interpolation exactly describes how the initial polarization state decoheres into a classical polarization state with increasing measurement strength. Moreover, this technique of constructing conditioned averages of generalized eigenvalues works quite generally for other detectors Pryde et al. 2005; Romito et al. 2008; Kedem and Vaidman 2010; Dressel et al. 2011; Goggin et al. 2011; Dressel et al. 2012; Weston et al. 2013; Zilberberg et al. 2013; Silva et al. 2014 and produces similar interpolations between a classical conditioned average and the real part of a weak value.
+
+The link between weak values and conditioned averages has been used to address several quantum paradoxes, such as Hardy’s paradox Aharonov et al. 2002; Lundeen and Steinberg 2009; Yokota et al. 2009 and the three-box paradox Resch et al. 2004. Anomalously large weak values provide a measurable window into the inner workings of these paradoxes by indicating when quantum observables cannot be understood in any classical way as properties related to their eigenvalues. Similarly, anomalously large weak values have been linked to violations of generalized Leggett-Garg inequalities Williams and Jordan 2008; Palacios-Laloy et al. 2010; Goggin et al. 2011; Dressel et al. 2011; Suzuki et al. 2012; Emary et al. 2014; Groen et al. 2013 that indicate nonclassical (or invasive) behavior in measurement sequences. This link has also been exploited to provide an experimental method for determining physically meaningful conditioned quantities, such as group velocities in optical fibers Brunner et al. 2004, or the momentum-disturbance relationships for a two-slit interferometer Mir et al. 2007.
+
+A particularly notable experimental demonstration of the connection between weak values and physically meaningful conditioned averages is the measurement of the locally averaged momentum streamlines pB​(x)p_{B}(x) passing through a two-slit interferometer performed by Kocsis et al. 2011 using the weak value identity
+
+Re​⟨x|p^|ψi⟩⟨x|ψi⟩=∂xΦ⁡(x)=pB​(x),\displaystyle\text{Re}\frac{\langle x\rvert\hat{p}\lvert\psi_{i}\rangle}{\langle x|\psi_{i}\rangle}=\partial_{x}\Phi(x)=p_{B}(x),
+
+(23)
+
+where ⟨x|ψi⟩=|⟨x|ψi⟩|​exp⁡[i​Φ​(x)/ℏ]\langle x|\psi_{i}\rangle=|\langle x|\psi_{i}\rangle|\exp[i\Phi(x)/\hbar] is the polar decomposition of the initial transverse profile. This phase gradient has appeared historically in Madelung’s hydrodynamic approach to quantum mechanics Madelung 1926; Madelung 1927, Bohm’s causal model Bohm 1952a; Bohm 1952b; Wiseman 2007; Traversa et al. 2013, the momentum part of the local energy-momentum tensor Hiley and Callaghan 2012, and even the Poynting vector field of classical electrodynamics Bliokh et al. 2013; Dressel et al. 2014. Importantly, the weak value connection provides this quantity with an experimentally meaningful definition as a weakly measured conditioned average.
+
+V Conclusions
+
+In this Colloquium we explored how the quantum weak value naturally appears in laboratory situations. We operationally defined weak values as complex parameters that completely characterize the relative corrections to detection probabilities that are caused by an intermediate interaction. When the interaction is sufficiently weak, these relative corrections can be well approximated by first order weak values.
+
+Using an optical example of a polarized beam passing through a birefringent crystal, we showed how to use a product interaction to isolate and measure both the real and imaginary parts of first order weak values. This example allowed us to discuss three distinct roles that the first order weak value has played in recent experiments.
+
+First, we showed how a large weak value can be used to amplify a signal used to sensitively estimate an unknown interaction parameter in the (linear) weak interaction regime. Although the signal-to-noise ratio remains constant from this amplification due to a corresponding reduction in detection probability, the technique allows one to amplify the signal above other technical noise backgrounds using fairly modest laboratory equipment.
+
+Second, we showed that since the first order weak value is a measurable complex parameter, it can be used to experimentally determine other complex theoretical quantities. Notably, we showed how the components of a pure quantum state may be directly determined up to a global phase by measuring carefully chosen weak values.
+
+Third, we discussed the relationship between the real part of a first order weak value and a conditioned average for an observable. By conditionally averaging generalized eigenvalues for the observable, we showed that one obtains an average that smoothly interpolates between a classical conditioned average and a weak value as the interaction strength changes.
+
+We have emphasized the generality of the quantum weak value as a tool for describing experiments. Because of this generality, we anticipate that many more applications of the weak value will be found in time. We hope this Colloquium will encourage further exploration along these lines.
+
+Acknowledgements.
+Acknowledgments.—JD and ANJ acknowledge support from the National Science Foundation under Grant No. DMR-0844899, and the US Army Research Office under Grant No. W911NF-09-0-01417. MM, FMM, and RWB acknowledge support from the US DARPA InPho program. FMM and RWB acknowledge support from the Canada Excellence Research Chairs Program. MM acknowledges support from the European Commission through a Marie Curie fellowship. The authors thank Jonathan Leach for helpful discussions.
+
+References
+
+ 
+
+Aharonov et al. (1988)
+Aharonov,
+Y., D. Z. Albert, and L. Vaidman (1988), Phys. Rev. Lett. 60 (14), 1351 . 
+
+ 
+
+Aharonov et al. (2002)
+Aharonov,
+Y., A. Botero, S. Popescu,
+B. Reznik, and J. Tollaksen (2002), Phys.
+Lett. A 301, 130. 
+
+ 
+
+Aharonov et al. (2010)
+Aharonov,
+Y., S. Popescu, and J. Tollaksen (2010), Physics Today 63 (11), 27. 
+
+ 
+
+Aharonov and Vaidman (2008)
+Aharonov,
+Y., and L. Vaidman (2008), Lect. Notes Phys. 734, 399. 
+
+ 
+
+Altepeter et al. (2005)
+Altepeter,
+J. B., E. R. Jeffrey, and P. G. Kwiat (2005), Adv. Atom. Mol. Opt. Phy. 52, 105. 
+
+ 
+
+Bliokh et al. (2013)
+Bliokh, K. Y., A. Y. Bekshaev,
+A. G. Kofman, and F. Nori (2013), New J.
+Phys. 15, 073022. 
+
+ 
+
+Bohm (1952a)
+Bohm, D. (1952a), Phys. Rev. 85, 166. 
+
+ 
+
+Bohm (1952b)
+Bohm, D. (1952b), Phys. Rev. 85, 180. 
+
+ 
+
+Brunner et al. (2003)
+Brunner, N., A. Acin, D. Collins, N. Gisin, and V. Scarani (2003), Phys. Rev. Lett. 91 (18), 180402. 
+
+ 
+
+Brunner et al. (2004)
+Brunner, N., V. Scarani,
+M. Wegmuller, M. Legre, and N. Gisin (2004), Phys. Rev. Lett. 93 (20), 203902. 
+
+ 
+
+Brunner and Simon (2010)
+Brunner, N., and C. Simon
+(2010), Phys. Rev. Lett. 105, 010405. 
+
+ 
+
+Cho et al. (2010)
+Cho, Y.-W., H.-T. Lim,
+Y.-S. Ra, and Y.-H. Kim (2010), New J.
+Phys. 12, 023036. 
+
+ 
+
+Di Lorenzo (2012)
+Di Lorenzo,
+A. (2012), Phys. Rev. A 85 (3), 032106. 
+
+ 
+
+Dixon et al. (2009)
+Dixon, P. B., D. J. Starling,
+A. N. Jordan, and J. C. Howell (2009), Phys. Rev. Lett. 102, 173601. 
+
+ 
+
+Dressel et al. (2010)
+Dressel, J., S. Agarwal, and A. N. Jordan (2010), Phys. Rev. Lett. 104 (24), 240401. 
+
+ 
+
+Dressel et al. (2014)
+Dressel, J., K. Bliokh, and F. Nori (2014), Phys.
+Rev. Lett. 112, 110407. 
+
+ 
+
+Dressel et al. (2011)
+Dressel, J., C. J. Broadbent,
+J. C. Howell, and A. N. Jordan (2011), Phys. Rev. Lett. 106 (4), 040402. 
+
+ 
+
+Dressel et al. (2012)
+Dressel, J., Y. Choi, and A. N. Jordan (2012), Phys. Rev. B 85, 045320. 
+
+ 
+
+Dressel and Jordan (2012a)
+Dressel, J., and A. N. Jordan (2012a), Phys. Rev. A 85, 022123. 
+
+ 
+
+Dressel and Jordan (2012b)
+Dressel, J., and A. N. Jordan (2012b), Phys. Rev. A 85, 012107. 
+
+ 
+
+Dressel and Jordan (2012c)
+Dressel, J., and A. N. Jordan (2012c), J. Phys. A: Math. Theor. 45, 015304. 
+
+ 
+
+Dressel and Jordan (2012d)
+Dressel, J., and A. N. Jordan (2012d), Phys. Rev. Lett. 109, 230402. 
+
+ 
+
+Dressel et al. (2013)
+Dressel, J., K. Lyons, A. N. Jordan, T. M. Graham, and P. G. Kwiat (2013), Phys. Rev. A 88, 023821. 
+
+ 
+
+Duck et al. (1989)
+Duck, I. M., P. M. Stevenson, and E. C. G. Sudarshan (1989), Phys. Rev. D 40 (6), 2112. 
+
+ 
+
+Egan and Stone (2012)
+Egan, P., and J. A. Stone (2012), Opt. Lett. 37, 4991. 
+
+ 
+
+Emary et al. (2014)
+Emary, C., N. Lambert, and F. Nori (2014), Rep.
+Prog. Phys. 77, 016001. 
+
+ 
+
+Feizpour et al. (2011)
+Feizpour,
+A., X. Xingxing, and A. M. Steinberg (2011), Phys. Rev. Lett. 107, 133603. 
+
+ 
+
+Ferrie and Combes (2014)
+Ferrie, C., and J. Combes
+(2014), Phys. Rev. Lett. 112, 040406. 
+
+ 
+
+Fischbach and Freyberger (2012)
+Fischbach,
+J., and M. Freyberger (2012), Phys.
+Rev. A 86, 052110. 
+
+ 
+
+Geszti (2010)
+Geszti, T. (2010), Phys. Rev. A 81 (4), 044102. 
+
+ 
+
+Goggin et al. (2011)
+Goggin, M. E., M. P. Almeida,
+M. Barbieri, B. P. Lanyon, J. L. O’Brien, A. G. White, and G. J. Pryde (2011), Proc. Natl. Acad.
+Sci. U. S. A. 108, 1256. 
+
+ 
+
+Gorodetski et al. (2012)
+Gorodetski,
+Y., K. Y. Bliokh, B. Stein,
+C. Genet, N. Shitrit, V. Kleiner, E. Hasman, and T. W. Ebbesen (2012), Phys. Rev. Lett. 109, 013901. 
+
+ 
+
+Groen et al. (2013)
+Groen, J. P., D. Ristè,
+L. Tornberg, J. Cramer, P. C. de Groot, T. Picot, G. Johansson, and L. DiCarlo (2013), Phys. Rev. Lett. 111, 090506. 
+
+ 
+
+Haapasalo et al. (2011)
+Haapasalo,
+E., P. Lahti, and J. Schultz (2011), Phys. Rev. A 84, 052107. 
+
+ 
+
+Hayat et al. (2013)
+Hayat, A., A. Feizpour, and A. M. Steinberg
+(2013), “Enhanced Probing of Fermion Interaction Using Weak Value Amplification,” arXiv:1311.7438
+. 
+
+ 
+
+Helstrom (1976)
+Helstrom,
+C. W. (1976), Quantum Detection and Estimation Theory (Academic, New York). 
+
+ 
+
+Hiley and Callaghan (2012)
+Hiley, B. J., and R. Callaghan (2012), Found. Phys. 42 (1), 192. 
+
+ 
+
+Hofmann (2011)
+Hofmann, H. (2011), Phys. Rev. A 83, 022106. 
+
+ 
+
+Hofmann et al. (2012)
+Hofmann, H., M. E. Goggin,
+M. P. Almeida, and M. Barbieri (2012), Phys. Rev. A 86, 040102(R). 
+
+ 
+
+Hogan et al. (2011)
+Hogan, J. M., J. Hammer,
+S.-W. Chiow, S. Dickerson, D. M. S. Johnson, T. Kovachy, A. Sugarbaker, and M. A. Kasevich (2011), Opt. Lett. 36, 1698. 
+
+ 
+
+Hosten and Kwiat (2008)
+Hosten, O., and P. Kwiat
+(2008), Science 319, 787. 
+
+ 
+
+Howell et al. (2010)
+Howell, J. C., D. J. Starling,
+P. B. Dixon, P. K. Vudyasetu, and A. N. Jordan (2010), Phys.
+Rev. A 81, 033813. 
+
+ 
+
+Jayaswal et al. (2014)
+Jayaswal,
+G., G. Mistura, and M. Merano (2014), “Observation of the Imbert-Fedorov effect via weak value
+amplification,” arXiv:1401.0450 . 
+
+ 
+
+Jordan et al. (2014)
+Jordan, A. N., J. Martínez-Rincón, and J. C. Howell (2014), Phys. Rev. X 4, 011031. 
+
+ 
+
+Jozsa (2007)
+Jozsa, R. (2007), Phys. Rev. A 76 (4), 044103. 
+
+ 
+
+Kedem (2012)
+Kedem, Y. (2012), Phys. Rev. A 85, 060102. 
+
+ 
+
+Kedem and Vaidman (2010)
+Kedem, Y., and L. Vaidman
+(2010), Phys. Rev. Lett. 105 (23), 230401. 
+
+ 
+
+Knee and Gauger (2014)
+Knee, G. C., and E. M. Gauger (2014), Phys. Rev. X 4, 011032. 
+
+ 
+
+Knee et al. (2013)
+Knee, G. C. G., A. D. Briggs, S. C. Benjamin, and E. M. Gauger (2013), Phys. Rev. A 87, 012115. 
+
+ 
+
+Kobayashi et al. (2013)
+Kobayashi,
+H., K. Nonaka, and Y. Shikano (2013), “Stereographical Tomography of Polarization State using Weak
+Measurement with Optical Vortex Beam,” arXiv:1311.3357 . 
+
+ 
+
+Kobayashi et al. (2010)
+Kobayashi,
+H., S. Tomate, T. Nakanishi,
+K. Sugiyama, and M. Kitano (2010), Phys. Rev. A 81, 012104. 
+
+ 
+
+Kobayashi et al. (2011)
+Kobayashi,
+H., S. Tomate, T. Nakanishi,
+K. Sugiyama, and M. Kitano (2011), J.
+Phys. Soc. Jpn. 80, 034401. 
+
+ 
+
+Kocsis et al. (2011)
+Kocsis, S., B. Braverman,
+S. Ravets, M. J. Stevens, R. P. Mirin, L. K. Shalm, and A. M. Steinberg (2011), Science 332 (6034), 1170. 
+
+ 
+
+Kofman et al. (2012)
+Kofman, A. G., S. Ashhab, and F. Nori (2012), Phys. Rep. 520, 43. 
+
+ 
+
+Koike and Tanaka (2011)
+Koike, T., and S. Tanaka
+(2011), Phys. Rev. A 84 (6), 062106. 
+
+ 
+
+Lundeen and Bamber (2012)
+Lundeen, J. S., and C. Bamber (2012), Phys. Rev. Lett. 108 (7), 070402. 
+
+ 
+
+Lundeen and Bamber (2014)
+Lundeen, J. S., and C. Bamber (2014), Phys. Rev. Lett. 112, 070405. 
+
+ 
+
+Lundeen and Steinberg (2009)
+Lundeen, J. S., and A. M. Steinberg (2009), Phys. Rev. Lett. 102, 020404. 
+
+ 
+
+Lundeen et al. (2011)
+Lundeen, J. S., B. Sutherland,
+A. Patel, C. Stewart, and C. Bamber (2011), Nature 474, 188. 
+
+ 
+
+Maccone and Rusconi (2014)
+Maccone, L., and C. C. Rusconi (2014), Phys. Rev. A 89, 022122. 
+
+ 
+
+Madelung (1926)
+Madelung,
+E. (1926), Naturwissenshaften 14 (45), 1004. 
+
+ 
+
+Madelung (1927)
+Madelung,
+E. (1927), Z. Phys. 40 (3–4), 322. 
+
+ 
+
+Magana-Loaiza et al. (2013)
+Magana-Loaiza,
+O. S., M. Mirhosseini, B. Rodenburg, and R. W. Boyd (2013), “Amplification of Angular Rotations Using Weak Measurements,” arXiv:1312.2981 . 
+
+ 
+
+Malik et al. (2014)
+Malik, M., M. Mirhosseini,
+M. P. J. Lavery, J. Leach, M. J. Padgett, and R. W. Boyd (2014), Nat. Commun. 5:3115. 
+
+ 
+
+Massar and Popescu (2011)
+Massar, S., and S. Popescu
+(2011), Phys. Rev. A 84, 052106. 
+
+ 
+
+Mir et al. (2007)
+Mir, R., J. S. Lundeen,
+M. W. Mitchell, A. M. Steinberg, J. L. Garretson, and H. M. Wiseman (2007), New J. Phys. 9 (8), 287. 
+
+ 
+
+Nakamura et al. (2012)
+Nakamura,
+K., A. Nishizawa, and M.-K. Fujimoto (2012), Phys. Rev. A 85 (1), 012113. 
+
+ 
+
+Palacios-Laloy et al. (2010)
+Palacios-Laloy,
+A., F. Mallet, F. Nguyen,
+P. Bertet, D. Vion, D. Esteve, and A. N. Korotkov (2010), Nature Phys. 6 (6), 442. 
+
+ 
+
+Pan and Matzkin (2012)
+Pan, A. K., and A. Matzkin (2012), Phys. Rev. A 85 (2), 022122. 
+
+ 
+
+Pang et al. (2014)
+Pang, S., J. Dressel, and T. A. Brun (2014), “Entanglement-assisted weak value amplification,” arXiv:1401.5887 . 
+
+ 
+
+Parks and Gray (2011)
+Parks, A. D., and J. E. Gray (2011), Phys. Rev. A 84, 012116. 
+
+ 
+
+Pfeifer and Fischer (2011)
+Pfeifer, M., and P. Fischer
+(2011), Opt. Express 19, 16508. 
+
+ 
+
+Pryde et al. (2005)
+Pryde, G. J., J. L. O’Brien,
+A. G. White, T. C. Ralph, and H. M. Wiseman (2005), Phys.
+Rev. Lett. 94 (22), 220405. 
+
+ 
+
+Puentes et al. (2012)
+Puentes, G., N. Hermosa, and J. P. Torres (2012), Phys. Rev. Lett. 109, 040401. 
+
+ 
+
+Resch et al. (2004)
+Resch, K. J., J. S. Lundeen,
+ and A. M. Steinberg
+(2004), Phys. Lett. A 324, 125. 
+
+ 
+
+Ritchie et al. (1991)
+Ritchie, N. W. M., J. G. Story,
+ and R. G. Hulet
+(1991), Phys. Rev. Lett. 66 (9), 1107 . 
+
+ 
+
+Romito et al. (2008)
+Romito, A., Y. Gefen, and Y. M. Blanter (2008), Phys. Rev. Lett. 100, 056801. 
+
+ 
+
+Salvail et al. (2013)
+Salvail, J. Z., M. Agnew,
+A. S. Johnson, E. Bolduc, J. Leach, and R. W. Boyd (2013), Nat. Phot. 7, 316. 
+
+ 
+
+Shikano (2012)
+Shikano, Y. (2012), in Measurements in Quantum Mechanics, edited by M. R. Pahlavani (InTech) Chap. 4, p. 75. 
+
+ 
+
+Shikano and Hosoya (2010)
+Shikano, Y., and A. Hosoya
+(2010), J. Phys. A 43 (2), 025304. 
+
+ 
+
+Shikano and Hosoya (2011)
+Shikano, Y., and A. Hosoya
+(2011), Physica E 43 (3), 776. 
+
+ 
+
+Shomroni et al. (2013)
+Shomroni,
+I., O. Bechler, S. Rosenblum,
+ and B. Dayan (2013), Phys. Rev. Lett. 111, 023604. 
+
+ 
+
+Shpitalnik et al. (2008)
+Shpitalnik,
+V., Y. Gefen, and A. Romito (2008), Phys. Rev. Lett. 101, 226802. 
+
+ 
+
+Silva et al. (2014)
+Silva, R., Y. Guryanova,
+N. Brunner, N. Linden, A. J. Short, and S. Popescu (2014), Phys. Rev. A 89, 012121. 
+
+ 
+
+Sjöqvist (2006)
+Sjöqvist,
+E. (2006), Phys. Lett. A 359, 187. 
+
+ 
+
+Starling et al. (2009)
+Starling,
+D. J., P. B. Dixon, A. N. Jordan, and J. C. Howell (2009), Phys. Rev. A 80, 041803. 
+
+ 
+
+Starling et al. (2010a)
+Starling,
+D. J., P. B. Dixon, A. N. Jordan, and J. C. Howell (2010a), Phys. Rev. A 82, 063822. 
+
+ 
+
+Starling et al. (2010b)
+Starling,
+D. J., P. B. Dixon, N. S. Williams, A. N. Jordan, and J. C. Howell (2010b), Phys. Rev. A 82, 011802(R). 
+
+ 
+
+Strübi and Bruder (2013)
+Strübi,
+G., and C. Bruder (2013), Phys. Rev. Lett. 110, 083605. 
+
+ 
+
+Susa et al. (2012)
+Susa, Y., Y. Shikano, and A. Hosoya (2012), Phys. Rev. A 85 (5), 052110. 
+
+ 
+
+Suzuki et al. (2012)
+Suzuki, Y., M. Iinuma, and H. F. Hofmann (2012), New J. Phys. 14, 103022. 
+
+ 
+
+Traversa et al. (2013)
+Traversa,
+F. L., G. Albareda, M. Di Ventra,
+ and X. Oriols
+(2013), Phys. Rev. A 87, 052104. 
+
+ 
+
+Turner et al. (2011)
+Turner, M. D., C. A. Hagedorn,
+S. Schlamminger, and J. H. Gundlach (2011), Opt. Lett. 36, 1479. 
+
+ 
+
+Viza et al. (2013)
+Viza, G. I., J. Martínez-Rincón, G. A. Howland, H. Frostig, I. Shromroni,
+B. Dayan, and J. C. Howell (2013), Opt.
+Lett. 38 (16), 2949. 
+
+ 
+
+Weston et al. (2013)
+Weston, M. M., M. J. W. Hall,
+M. S. Palsson, H. M. Wiseman, and G. J. Pryde (2013), Phys.
+Rev. Lett. 110 (22), 220402. 
+
+ 
+
+Williams and Jordan (2008)
+Williams,
+N. S., and A. N. Jordan (2008), Phys. Rev. Lett. 100, 026804. 
+
+ 
+
+Wiseman (2007)
+Wiseman, H. M. (2007), New J. Phys. 9, 165. 
+
+ 
+
+Wu (2013)
+Wu, S. (2013), Sci. Rep. 3, 1193. 
+
+ 
+
+Wu and Li (2011)
+Wu, S., and Y. Li
+(2011), Phys. Rev. A 83 (5), 052106. 
+
+ 
+
+Wu and Żukowski (2012)
+Wu, S., and M. Żukowski (2012), Phys. Rev. Lett. 108, 080403. 
+
+ 
+
+Xu et al. (2013)
+Xu, X.-Y., Y. Kedem,
+K. Sun, L. Vaidman, C.-F. Li, and G.-C. Guo (2013), Phys. Rev. Lett. 111, 033604. 
+
+ 
+
+Yokota et al. (2009)
+Yokota, K., T. Yamamoto,
+M. Koashi, and N. Imoto (2009), New J.
+Phys. 11, 033011. 
+
+ 
+
+Zhou et al. (2013)
+Zhou, L., Y. Turek, C. Sun, and F. Nori (2013), Phys. Rev. A 88, 053815. 
+
+ 
+
+Zhou et al. (2012)
+Zhou, X., Z. Xiao, H. Luo, and S. Wen (2012), Phys. Rev. A 85, 043809. 
+
+ 
+
+Zhu et al. (2011)
+Zhu, X., Y. Zhang, S. Pang, C. Qiao, Q.

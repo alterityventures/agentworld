@@ -1,0 +1,1271 @@
+
+
+Fluctuation Theorems with Retrodiction rather than Reverse Processes
+
+ 
+ 
+ Report GitHub Issue
+ ×
+ 
+
+ 
+
+ Title:
+ 
+
+ 
+Content selection saved. Describe the issue below:
+
+ Description:
+ 
+ 
+
+ 
+ Submit without GitHub
+ Submit in GitHub
+ 
+ 
+
+ 
+ arXiv is now an independent nonprofit!
+ Learn more
+ ×
+ 
+
+ 
+
+ 
+ Back to arXiv
+ 
+ 
+ 
+ 
+ Why HTML?
+ 
+ 
+ 
+ 
+ Report Issue
+ 
+ 
+ 
+ 
+ 
+ 
+ Back to Abstract
+ 
+ 
+ 
+ 
+ 
+ 
+ Download PDF
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Abstract
+
+I Processes versus inferences
+
+II Retrodiction: generalities
+
+II.1 Bayesian retrodiction on classical information
+
+II.2 Two remarks
+
+II.3 Retrodiction on “quantum-inside” classical channels
+
+III Retrodiction: Two case studies
+
+III.1 Case study: Hamiltonian channels
+
+III.2 Classical one-bit channels
+
+IV Fluctuation relations from retrodiction
+
+IV.1 The process and its statistics
+
+IV.2 Derivation of the fluctuation relations
+
+IV.3 Comparison between retrodiction and reverse process
+
+IV.4 Fluctuation relations and Bayesian retrodiction
+
+V On the choice of the reference prior
+
+VI Final considerations: Do we need a reverse physical process?
+
+A The reference prior that minimizes the average Kullback-Leibler distance
+
+References
+
+ 
+ License: CC BY 4.0
+ 
+ 
+
+arXiv:2106.08589v3 [cond-mat.stat-mech] 06 Sep 2021
+
+Fluctuation Theorems with Retrodiction rather than Reverse Processes
+
+Clive Cenxin Aw
+
+Affiliation: Centre for Quantum Technologies, National University of Singapore, 3 Science Drive 2, Singapore 117543, Singapore
+
+  
+Francesco Buscemi
+
+Affiliation: Graduate School of Informatics, Nagoya University, Chikusa-ku, 464-8601 Nagoya, Japan
+
+  
+Valerio Scarani
+
+Affiliation: Centre for Quantum Technologies, National University of Singapore, 3 Science Drive 2, Singapore 117543, Singapore
+
+Affiliation: Department of Physics, National University of Singapore, 2 Science Drive 3, Singapore 117542, Singapore
+
+August 24, 2026
+
+Abstract
+ 
+
+Irreversibility is usually captured by a comparison between the process that happens and a corresponding “reverse process”. In the last decades, this comparison has been extensively studied through fluctuation relations. Here we revisit fluctuation relations from the standpoint, suggested decades ago by Watanabe, that the comparison should involve the prediction and the retrodiction on the unique process, rather than two processes. We identify a necessary and sufficient condition for a retrodictive reading of a fluctuation relation. The retrodictive narrative also brings to the fore the possibility of deriving fluctuation relations based on various statistical divergences, and clarifies some of the traditional assumptions as arising from the choice of a reference prior.
+ 
+
+I Processes versus inferences
+
+Quantitative approaches to irreversibility traditionally involve a comparison between the process physically happening, usually called forward process, and a corresponding reverse (or backward) process. The definition of the latter is intuitive only for some processes: somewhat ironically, not for those that are paradigmatic of irreversibility. Indeed, consider the erasure channel, which sends every possible input state to a unique, fixed output state: what should one take as its reverse process?
+
+In a previous paper [1], two of us proposed to look at irreversibility as arising out of our logical inference, rather than out of physical processes. Specifically, we proposed to define the reverse process in terms of Bayesian retrodiction. This is a universal recipe. This retrodictive element can be identified a posteriori in all previously reported fluctuation relations that we checked, including the most famous ones, both classical [2, 3, 4, 5] and quantum [6], that are highlighted in the many available reviews [7, 8, 9, 10]. Besides recovering “intuitive” reverse processes, retrodiction provides a definition for the non-intuitive ones, which smoothly removes anomalies that were reported with other tentative definitions. Thus it seems plausible that all fluctuation relations can be understood in terms of retrodiction (though the literature is too vast and sparse to make a definitive call, we shall strengthen the evidence with Result 3 below).
+
+In the pursuit of this line of research, we recognize that our previous paper was not radical enough. If the retrodictive origin of irreversibility is assumed, the narrative of the two processes becomes superfluous: using retrodiction to define a reverse process is an unnecessary step. There is only one process, the one that happens; what is being compared are our forward and backward inferences on it: prediction and retrodiction.
+
+The replacement of irreversibility with irretrodictability was pioneered by Watanabe [11, 12], though prior to our previous work no connection had been drawn with the fluctuation theorems derived in the last twenty years. Under this change of viewpoint, it is the same physics that is being described, freed from an excess baggage in the narrative (and thus, possibly, on the interpretation). Besides epistemological economy, we are going to show that this viewpoint is fruitful as it opens previously unnoticed vistas.
+
+The plan of the paper is as follows. In Section II we present a self-contained introduction to retrodiction, both classical and quantum; and Section III describes two case studies in detail. Section IV deals with fluctuation relations: we show that these relations are intimately related with statistical distances (“divergences”) and that Bayesian retrodiction arises from the requirement that the fluctuating variable can be computed locally. We also compare the fluctuation relations obtained in the retrodictive narrative with those obtained in the reverse-process narrative. Section V reflects back on the structure of retrodiction, elaborating on the role of the unavoidable reference prior.
+
+A word on the presentation. This paper covers topics from statistics, thermodynamics, and quantum information. We have tried to keep the presentation self-contained. We have also adopted a compact approach to references: besides those that prove specific results, we shall cite mostly reference books and reviews, and occasionally a few works that we consider clear and exemplary, useful as entry points for the reader, without any expectation of being exhaustive.
+
+II Retrodiction: generalities
+
+In this paper, we consider processes with discrete alphabets. The input of the channel is denoted x∈{1,2,…,dx}x\in\{1,2,...,d_{x}\} and the output y∈{1,2,…,dy}y\in\{1,2,...,d_{y}\}. We shall always have in mind dx=dy=dd_{x}=d_{y}=d, keeping the notation different only when clarity demands it.
+
+Also, throughout the paper, we assume that all probability vectors have strictly positive elements; and also all channels have only strictly positive entries (with the exception of the permutation channels studied in subsection III.1). Arbitrarily small entries would be indistinguishable from an exact zero, certainly in practice, and perhaps also in principle depending on one’s understanding of probabilities.
+
+II.1 Bayesian retrodiction on classical information
+
+As basic setting of retrodiction, consider the most elementary form of statistical inference: at the output of a known channel φ⁡(y|x)\varphi(y|x), one observes the outcome y=y∗y=y^{*}, and wants to infer something about the input xx. In this paper, we focus on Bayesian retrodiction, whose goal is to update one’s belief on the distribution of xx. This requires a prior belief, the reference prior, denoted ξ⁡(x)\xi(x). The total prior knowledge is therefore captured by the joint probability distribution Pξ​(x,y)=ξ⁡(x)​φ​(y|x)P_{\xi}(x,y)=\xi(x)\varphi(y|x); in particular, the prior knowledge about yy is ξ^​(y)=∑xξ⁡(x)​φ​(y|x)\hat{\xi}(y)=\sum_{x}\xi(x)\varphi(y|x). When the knowledge on yy is updated to y=y∗y=y^{*}, one performs the Bayes’ update
+
+Pξ​(x,y)\displaystyle P_{\xi}(x,y)
+⟶y=y∗\displaystyle\stackrel{{\scriptstyle y=y^{*}}}{{\longrightarrow}}
+Pξ′​(x,y)=Pξ​(x|y∗)​δy,y∗\displaystyle P_{\xi}^{\prime}(x,y)=P_{\xi}(x|y^{*})\delta_{y,y^{*}}
+
+(1)
+
+on the total knowledge, whence the updated knowledge on xx follows as Pξ​(x|y∗)=ξ⁡(x)​φ​(y∗|x)/ξ^​(y∗)P_{\xi}(x|y^{*})=\xi(x)\varphi(y^{*}|x)/\hat{\xi}(y^{*}). This is the most elementary example of retrodiction.
+
+Slightly less basic, though also widely discussed in the statistical literature, is the retrodiction on xx based on “soft evidence” on yy. This refers to the situation, in which the update on yy is not a sharp value y=y∗y=y^{*}, but a distribution u⁡(y)u(y). In real life, soft evidence may arise by sheer uncertainty (e.g. reading the outcome yy in very dim light) or by virtual evidence (e.g. the doctor told me a definite result z=z∗z=z^{*} for my test, but I saw that he was tired and fear that he may have misread the actual result yy written on the sheet). The translation of such uncertainties into a quantitative u⁡(y)u(y) is not trivial [13, 14], but we take it for granted. For such situations, Bayes’ update (1) is generalised to Jeffrey’s update [15]
+
+Pξ​(x,y)\displaystyle P_{\xi}(x,y)
+⟶u⁡(y)\displaystyle\,\stackrel{{\scriptstyle u(y)}}{{\longrightarrow}}\,
+Pξ′​(x,y)=Pξ​(x|y)​u​(y).\displaystyle P_{\xi}^{\prime}(x,y)=P_{\xi}(x|y)\,u(y)\,.
+
+(2)
+
+In the case of virtual evidence, Jeffrey’s update is a direct consequence [16, 17] of Bayes’ update starting from z=z∗z=z^{*}, under the assumption that the variable zz influences directly only yy and not xx (c.f. the example above: the tiredness of the doctor has no direct influence on whether I am actually sick). In other cases, it may be considered as an actual addition to the rules of Bayesian inference (this was Jeffrey’s own view).
+
+Thus, the conditional probability Pξ​(x|y)P_{\xi}(x|y) plays the role of channel for the retrodiction, in short retrodiction channel. For the remainder of the paper, we change the notation to
+
+φ^ξ​(x|y)\displaystyle\hat{\varphi}_{\xi}(x|y)
+=\displaystyle=
+ξ⁡(x)ξ^​(y)​φ​(y|x).\displaystyle\frac{\xi(x)}{\hat{\xi}(y)}\,\varphi(y|x)\,.
+
+(3)
+
+We shall make use at our convenience of a matrix representation. The channel φ⁡(y|x)\varphi(y|x) is represented by the column-stochastic matrix
+
+Mφ=(φ⁡(0|0)⋯φ⁡(0|dx)⋱φ⁡(y|x)⋱φ⁡(dy|0)⋯φ⁡(dy|dx))\displaystyle M^{\varphi}=\begin{pmatrix}\varphi(0|0)&&\cdots&&\varphi(0|d_{x})\\
+&\ddots&&&\\
+\vdots&&\varphi(y|x)&&\vdots\\
+&&&\ddots&\\
+\varphi(d_{y}|0)&&\cdots&&\varphi(d_{y}|d_{x})\\
+\end{pmatrix}
+
+Similarly, the retrodiction channel φ^ξ​(x|y)\hat{\varphi}_{\xi}(x|y) is represented by the column stochastic matrix
+
+Mφ^ξ=(φ^ξ​(0|0)⋯φ^ξ​(0|dy)⋱φ^ξ​(x|y)⋱φ^ξ​(dx|0)⋯φ^ξ​(dx|dy)).\displaystyle M^{\hat{\varphi}_{\xi}}=\begin{pmatrix}\hat{\varphi}_{\xi}(0|0)&&\cdots&&\hat{\varphi}_{\xi}(0|d_{y})\\
+&\ddots&&&\\
+\vdots&&\hat{\varphi}_{\xi}(x|y)&&\vdots\\
+&&&\ddots&\\
+\hat{\varphi}_{\xi}(d_{x}|0)&&\cdots&&\hat{\varphi}_{\xi}(d_{x}|d_{y})\\
+\end{pmatrix}\,.
+
+In this notation, we similarly define inputs and outputs distributions p⁡(x)p(x) as column vectors vpv^{p}. For instance, the relations that define the reference prior can be written as
+
+Mφ​vξ=vξ^\displaystyle M^{\varphi}v^{\xi}=v^{\hat{\xi}}
+\displaystyle\;,\;
+Mφ^ξ​vξ^=vξ.\displaystyle M^{\hat{\varphi}_{\xi}}v^{\hat{\xi}}=v^{\xi}\,.
+
+(4)
+
+II.2 Two remarks
+
+Before continuing, we bring up two crucial remarks. The first is about the reference prior. It is well known [11, 12, 17], and our presentation above leaves it clear once again, that this element of subjectivity is an unavoidable feature of Bayesian retrodiction for a generic channel. The question of the choice of the prior is a recurring topic in Bayesian statistics. The literature on fluctuation relations does not mention it as such, the assumption being stated in more physical language. We shall get back to this point in Section V. Here, for the sake of definiteness we just mention two possible choices. One is the uniform prior ξ⁡(x)=1d\xi(x)=\frac{1}{d} for all xx. Another is the steady state of φ\varphi, defined by γ=γ^\gamma=\hat{\gamma}. Every stochastic map has at least one steady state, and exactly one if all its entries are strictly positive. It follows immediately from φ^γ​(x|y)=γ⁡(x)γ⁡(y)​φ​(y|x)\hat{\varphi}_{\gamma}(x|y)=\frac{\gamma(x)}{\gamma(y)}\,\varphi(y|x) that the uniform prior is a steady state if and only if φ\varphi is bistochastic.
+
+The second remark, that also others felt the need to highlight [18], is that retrodiction is not inversion. A channel has a linear inverse if there exists MM such that M​Mφ=𝟙MM^{\varphi}=\mathbb{1}. In the case of an invertible channel, given a valid output distribution p^​(y)=∑xφ⁡(y|x)​p​(x)\hat{p}(y)=\sum_{x}\varphi(y|x)p(x), one is able to recover the input distribution p⁡(x)p(x). But for most invertible channels, MM is not a channel itself: there exist u⁡(y)u(y) such that vu≠Mφ​vpv^{u}\neq M^{\varphi}v^{p}. In particular, since the image of the probability simplex by MφM^{\varphi} is convex, there exists y∗y^{*} such that no input distribution p⁡(x)p(x) is mapped by MφM^{\varphi} to δy,y∗\delta_{y,y^{*}} – while retrodicting from δy,y∗\delta_{y,y^{*}} is the most basic example of Bayesian inference. Ultimately of course the difference is in the task: retrodiction does not aim at reconstructing the prior through repeated sampling, but at updating one’s belief after a single run of the process 11
+ 1
+ 
+ 
+ 
+ This is particularly clear in the example of the test for a sickness given above. We can also refer the reader to the studies of retrodiction of quantum temporal dynamics [44, 45]..
+
+In subsection III.1, we shall see a remarkable coincidence: the channels for which the retrodiction channel coincides with the inverse, and those for which the retrodiction channel is independent of the reference prior, are exactly the same.
+
+II.3 Retrodiction on “quantum-inside” classical channels
+
+According to our current knowledge, the most general description of the inner working of any classical input-output channel is given by quantum theory. The “quantum-inside” description of a classical channel is as follows (Fig.1). The classical input xx prepares a system in a state ρx\rho_{x}. The system is then sent through a quantum channel (a completely positive, trace-preserving, CPTP map) ℰ\mathcal{E}, and eventually measured with the positive operator-valued measure (POVM) {Πy}\{\Pi_{y}\}, leading to the classical outcome yy. All in all:
+
+φ⁡(y|x)\displaystyle\varphi(y|x)
+=\displaystyle=
+Tr​(Πy​ℰ​[ρx]).\displaystyle\textrm{Tr}(\Pi_{y}\ \mathcal{E}[\rho_{x}])\,.
+
+(5)
+
+We want to derive the quantum description of the associated classical retrodiction channel (3): that is, finding states ρ^y\hat{\rho}_{y}, a CPTP map ℰ^\hat{\mathcal{E}}, and a POVM {Π^x}x\{\hat{\Pi}_{x}\}_{x}, such that
+
+φξ​(x|y)\displaystyle\varphi_{\xi}(x|y)
+=\displaystyle=
+Tr​(Π^x​ℰ^​[ρ^y]).\displaystyle\textrm{Tr}(\hat{\Pi}_{x}\ \hat{\mathcal{E}}[\hat{\rho}_{y}])\,.
+
+(6)
+
+For this, we first need to define the adjoint ℰ†\mathcal{E}^{\dagger} of the channel, that is the operator such that Tr​(Y​ℰ​[X])=Tr​(ℰ†​[Y]​X)\textrm{Tr}(Y\mathcal{E}[X])=\textrm{Tr}(\mathcal{E}^{\dagger}[Y]X) for all operators X,YX,Y. Inserting this definition in (3), one finds
+
+φξ​(x|y)\displaystyle\varphi_{\xi}(x|y)
+=\displaystyle=
+Tr​((ξ⁡(x)​ρx)​ℰ†​[Πy/ξ^​(y)]).\displaystyle\textrm{Tr}\left((\xi(x)\rho_{x})\ \mathcal{E}^{\dagger}[\Pi_{y}/\hat{\xi}(y)]\right)\,.
+
+This looks like (3), but in general one has Tr​(Πy/ξ^​(y))≠1\textrm{Tr}(\Pi_{y}/\hat{\xi}(y))\neq 1, ∑xξ⁡(x)​ρx≠𝟙\sum_{x}\xi(x)\rho_{x}\neq\mathbb{1}, and ℰ†\mathcal{E}^{\dagger} is a CPTP map only if ℰ\mathcal{E} is unital. In order to identify proper states, channel and measurement, one has to introduce a reference state
+
+Ξ\displaystyle\Xi
+=\displaystyle=
+∑xξ⁡(x)​ρx.\displaystyle\sum_{x}\xi(x)\rho_{x}\,.
+
+(7)
+
+As in the classical case, we assume that Ξ\Xi and Ξ^=ℰ⁡[Ξ]\hat{\Xi}=\mathcal{E}[\Xi] have full rank, to skip caveats for situations of measure zero. Then one possible construction of the quantum elements of (6) uses
+
+ρ^y\displaystyle\hat{\rho}_{y}
+=\displaystyle=
+1ξ^​(y)​𝒮​(ℰ⁡[Ξ])​[Πy],\displaystyle\frac{1}{\hat{\xi}(y)}\mathcal{S}(\mathcal{E}[\Xi])[\Pi_{y}]\,,
+
+(8)
+
+ℰ^≡ℰ^Ξ\displaystyle\hat{\mathcal{E}}\equiv\hat{\mathcal{E}}_{\Xi}
+=\displaystyle=
+𝒮⁡(Ξ)∘ℰ†∘𝒮−1​(ℰ⁡[Ξ]),\displaystyle\mathcal{S}(\Xi)\circ\mathcal{E}^{\dagger}\circ\mathcal{S}^{-1}(\mathcal{E}[\Xi])\,,
+
+(9)
+
+Π^x\displaystyle\hat{\Pi}_{x}
+=\displaystyle=
+ξ⁡(x)​𝒮−1​(Ξ)​[ρx],\displaystyle\xi(x)\mathcal{S}^{-1}(\Xi)[\rho_{x}]\,,
+
+(10)
+
+where we have introduced the notation 𝒮​(A)​[B]=A​B​A\mathcal{S}(A)[B]=\sqrt{A}\,B\,\sqrt{A} for a positive operator AA. Starting from this basic constructions, one can obtain others:
+
+ρ^y\displaystyle\hat{\rho}_{y}
+⟶\displaystyle\longrightarrow
+𝒰s​[ρ^y],\displaystyle\mathcal{U}_{s}[\hat{\rho}_{y}]\,,
+
+(11)
+
+ℰ^Ξ\displaystyle\hat{\mathcal{E}}_{\Xi}
+⟶\displaystyle\longrightarrow
+𝒰m∘ℰ^Ξ∘𝒰s−1,\displaystyle\mathcal{U}_{m}\circ\hat{\mathcal{E}}_{\Xi}\circ\mathcal{U}_{s}^{-1}\,,
+
+(12)
+
+Π^x\displaystyle\hat{\Pi}_{x}
+⟶\displaystyle\longrightarrow
+Π^x∘𝒰m−1\displaystyle\hat{\Pi}_{x}\circ\mathcal{U}_{m}^{-1}
+
+(13)
+
+also lead to (6) for any pair of unitary channels (𝒰s,𝒰m)(\mathcal{U}_{s},\mathcal{U}_{m}).
+
+The key observation is that the retrodiction channel ℰ^\hat{\mathcal{E}} turns out to be the Petz recovery or Petz transpose map [20, 21] of ℰ\mathcal{E} for the reference state Ξ\Xi [Eq. (9)], or a rotated version thereof [Eq. (12)].
+
+The Petz map, a widely used tool in quantum information [22, 23, 24], was previously identified on formal grounds as the generalisation of retrodiction within the quantum formalism [25, 26, 27, 28]. First of all, in the case where all the states and the channels are diagonal in the same basis, (9) reduces to (3). Furthermore, just as the Bayesian retrodiction φ^ξ\hat{\varphi}_{\xi} depends on a reference prior ξ\xi, the Petz map ℰ^α\hat{\mathcal{E}}_{\alpha} depends on a reference state α\alpha 22
+ 2
+ 
+ 
+ 
+ Petz discovered this map in the context of the monotonicity property of the quantum relative entropy D(ρ||α)=Tr⁡(ρ​ln⁡ρ−ρ​ln⁡α)D(\rho||\alpha)=\Tr{\rho\ln\rho-\rho\ln\alpha} [46]. For any CPTP linear map ℰ\mathcal{E}, one has D(ρ||α)−D(ℰ[ρ]||ℰ[α])≥0D(\rho||\alpha)-D(\mathcal{E}[\rho]||\mathcal{E}[\alpha])\geq 0. Petz showed that D(ρ||α)=D(ℰ[ρ]||ℰ[α])D(\rho||\alpha)=D(\mathcal{E}[\rho]||\mathcal{E}[\alpha]) if and only if ℰ^α∘ℰ⁡[ρ]=ρ\hat{\mathcal{E}}_{\alpha}\circ\mathcal{E}[\rho]=\rho. In other words, ℰ^α\hat{\mathcal{E}}_{\alpha} reconstructs not only α\alpha after the channel, but every state whose relative entropy with respect to α\alpha has not changed.. Interestingly, the Petz map was also used for quantum fluctuation relations [30], but the connection with retrodiction was not noticed.
+
+Figure 1: A “quantum-inside” classical channel and the corresponding retrodiction channel. The construction, described in Eqs. (7)-(10), is valid for every set of states {ρx}\{\rho_{x}\}, every CPTP map ℰ\mathcal{E} and every POVM {Πy}\{\Pi_{y}\}.
+
+III Retrodiction: Two case studies
+
+In this Section, we present first retrodiction on Hamiltonian channels (both classical and quantum), which are provably the only ones for which the retrodictive map is independent of the reference prior and is identical to the inverse. Then we discuss retrodiction for all classical bit channels (d=2d=2): precisely because it is elementary, this case study is useful to clarify features and dissipate possible confusions about retrodiction.
+
+III.1 Case study: Hamiltonian channels
+
+We call Hamiltonian channels, both classical and quantum, channels that are both deterministic and invertible (Watanabe [12] referred to these channels as “bilaterally deterministic”). The flows do not cross, and each state belongs to one and only one trajectory.
+
+For classical information, we have y=f⁡(x)y=f(x) with ff a bijection (in the discrete case, a permutation), and so x=f−1​(y)x=f^{-1}(y) is uniquely defined. In this case, it is absolutely natural to expect
+
+φ⁡(y|x)=δy,f⁡(x)\displaystyle\varphi(y|x)=\delta_{y,f(x)}
+⟹\displaystyle\,\Longrightarrow\,
+φ^ξ​(x|y)=δx,f−1​(y)\displaystyle\hat{\varphi}_{\xi}(x|y)=\delta_{x,f^{-1}(y)}
+
+(14)
+
+independent of the reference prior. It is readily verified that this is indeed the case from Eq. (3), since for a bijection we have ξ^​(y)=ξ⁡(x)​δy,f⁡(x)\hat{\xi}(y)=\xi(x)\delta_{y,f(x)}.
+
+This result has very appealing features: the retrodiction channel coincides with the inverse and is independent of the arbitrary choice of reference prior. Appealing as they are, these features cannot be taken as paradigmatic, because they are actually unique to this case.
+
+Result 1.
+
+The following three statements are equivalent:
+
+(I) 
+
+The channel φ\varphi is a permutation.
+
+(II) 
+
+The retrodiction channel φ^\hat{\varphi} is independent of the reference prior.
+
+(III) 
+
+There exists a reference prior ξ\xi, for which the retrodiction channel φ^ξ\hat{\varphi}_{\xi} is the inverse channel φ−1\varphi^{-1}.
+
+Proof. We present a full proof here, putting on record that the equivalence of (I) and (II) was already proved in Watanabe’s pioneering study [12].
+
+Eq. (14) proves (I) →\to (II,III). The implication (II) →\to (III) goes as follows: Eq. (4) implies
+Mφ^ξ​Mφ​vξ=vξM^{\hat{\varphi}_{\xi}}M^{\varphi}v^{\xi}=v^{\xi}. If Mφ^ξ=Mφ^M^{\hat{\varphi}_{\xi}}=M^{\hat{\varphi}} for all ξ\xi, then Mφ^​Mφ​vξ=vξM^{\hat{\varphi}}M^{\varphi}v^{\xi}=v^{\xi} for all vectors: then Mφ^​Mφ=𝟙M^{\hat{\varphi}}M^{\varphi}=\mathbb{1}, that is φ^=φ−1\hat{\varphi}=\varphi^{-1}.
+
+We are left to prove (III) →\to (I). Let’s assume that there is a reference prior such that φ^ξ=φ−1\hat{\varphi}_{\xi}=\varphi^{-1} i.e. Mφ^ξ​Mφ=𝟙M^{\hat{\varphi}_{\xi}}M^{\varphi}=\mathbb{1}. Let us spell out this condition:
+
+Mφ^ξ​Mφ=𝟙\displaystyle\quad M^{\hat{\varphi}_{\xi}}M^{\varphi}=\mathbb{1}
+⇔\displaystyle\Leftrightarrow
+∑yMx′​yφ^ξ​My​xφ=δx′​x∀x′​x\displaystyle\quad\sum_{y}M^{\hat{\varphi}_{\xi}}_{x^{\prime}y}M^{\varphi}_{yx}=\delta_{x^{\prime}x}\quad\forall_{x^{\prime}x}
+
+⇔\displaystyle\Leftrightarrow
+∑yφ^ξ​(x′|y)​φ​(y|x)=δx′​x∀x′​x\displaystyle\quad\sum_{y}\hat{\varphi}_{\xi}(x^{\prime}|y)\varphi(y|x)=\delta_{x^{\prime}x}\quad\forall_{x^{\prime}x}
+
+⇔\displaystyle\Leftrightarrow
+∑yξ⁡(x′)ξ^​(y)​φ​(y|x′)​φ​(y|x)=δx′​x∀x′​x.\displaystyle\quad\sum_{y}\frac{\xi(x^{\prime})}{\hat{\xi}(y)}\varphi(y|x^{\prime})\varphi(y|x)=\delta_{x^{\prime}x}\quad\forall_{x^{\prime}x}\,.
+
+All the terms are products of non-negative numbers, ξ⁡(x)>0\xi(x)>0 for all xx by assumption, and 1/ξ^​(y)≠01/\hat{\xi}(y)\neq 0 for 0≤ξ^​(y)≤10\leq\hat{\xi}(y)\leq 1. Thus, for all the off-diagonal terms to be zero we need
+
+φ⁡(y|x′)​φ​(y|x)=0∀x′≠x,y.\displaystyle\varphi(y|x^{\prime})\varphi(y|x)=0\quad\forall_{x^{\prime}\neq x,\,y}\,.
+
+(15)
+
+This means the product of any two entries of a given yy-row will always be zero. Hence, there can be at most one non-zero entry for that row, which means that the matrix MφM^{\varphi} can have at most dd non-zero entries. But there are dd columns, and the sum of all the elements of each column must be 1. Thus, the only possibility is that each row and each column have exactly one non-zero entry, and the value of the entry is 1. This defines a permutation matrix and concludes the proof. ∎
+
+Incidentally, condition (15) shows that Mφ^ξ​Mφ=𝟙M^{\hat{\varphi}_{\xi}}M^{\varphi}=\mathbb{1} is not determined by the reference prior; so at that point we had proved directly (III) →\to (II).
+
+The same result holds for retrodiction on quantum information – in fact, Result 1 was presented first for reasons of clarity, but can be seen as a special case of the following:
+
+Result 2.
+
+The following three statements are equivalent:
+
+(I) 
+
+The channel ℰ\mathcal{E} is unitary.
+
+(II) 
+
+The retrodiction channel ℰ^\hat{\mathcal{E}} is independent of the reference prior.
+
+(III) 
+
+There exists a reference state α\alpha, for which the retrodiction channel ℰ^α\hat{\mathcal{E}}_{\alpha} is the inverse channel ℰ−1\mathcal{E}^{-1}.
+
+Proof. The implications (I) →\to (II,III) follow from the direct calculation of (9) for a unitary channel:
+
+𝒰^α\displaystyle\hat{\mathcal{U}}_{\alpha}
+=\displaystyle=
+𝒮⁡(α)∘𝒰†∘𝒮−1​(𝒰⁡[α])\displaystyle\mathcal{S}(\alpha)\circ\mathcal{U}^{\dagger}\circ\mathcal{S}^{-1}(\mathcal{U}[\alpha])
+
+=\displaystyle=
+(𝒰†∘𝒰)∘𝒮⁡(α)∘𝒰†∘𝒮−1​(𝒰⁡[α])\displaystyle(\mathcal{U}^{\dagger}\circ\mathcal{U})\circ\mathcal{S}(\alpha)\circ\mathcal{U}^{\dagger}\circ\mathcal{S}^{-1}(\mathcal{U}[\alpha])
+
+=\displaystyle=
+𝒰†=𝒰−1\displaystyle\mathcal{U}^{\dagger}=\mathcal{U}^{-1}
+
+where we have used 𝒰†∘𝒰=ℐ\mathcal{U}^{\dagger}\circ\mathcal{U}=\mathcal{I} the identity channel, and 𝒰∘𝒮⁡(α)∘𝒰†=𝒮⁡(𝒰⁡[α])\mathcal{U}\circ\mathcal{S}(\alpha)\circ\mathcal{U}^{\dagger}=\mathcal{S}(\mathcal{U}[\alpha]) that is U​α​U†=U​α​U†U\sqrt{\alpha}U^{\dagger}=\sqrt{U\alpha U^{\dagger}}.
+
+The proof of (II) →\to (III) is analog to that for classical information. Trivially, ℰ^α∘ℰ⁡[α]=α\hat{\mathcal{E}}_{\alpha}\circ\mathcal{E}[\alpha]=\alpha holds by definition of ℰ^α\hat{\mathcal{E}}_{\alpha}. Therefore, if ℰ^α=ℰ^\hat{\mathcal{E}}_{\alpha}=\hat{\mathcal{E}} for all α\alpha, then ℰ^​[ℰ​[ρ]]=ρ\hat{\mathcal{E}}[\mathcal{E}[\rho]]=\rho for all ρ\rho; whence ℰ^=ℰ−1\hat{\mathcal{E}}=\mathcal{E}^{-1}.
+
+Finally, for the proof of (III) →\to (I): since any Petz map is CPTP, the starting assumption ℰ^α=ℰ−1\hat{\mathcal{E}}_{\alpha}=\mathcal{E}^{-1} implies that ℰ−1\mathcal{E}^{-1} is a CPTP map. But it is known that a CPTP map ℰ\mathcal{E} with the same input and output space has a CPTP inverse (that is, it is invertible, and the inverse is itself a channel) if and only if it is unitary [31]33
+ 3
+ 
+ 
+ 
+ If the input and output spaces are allowed to differ, a very similar results hold with an obvious generalisation [47]: one has to append a system to match the dimensions before performing the unitary; and the inverse consists in undoing the unitary and tracing the additional system..
+∎
+
+III.2 Classical one-bit channels
+
+As a second case study, we consider classical stochastic processes for d=2d=2 (Fig. 2). We write a generic channel as
+
+Mφ=(φ⁡(0|0)φ⁡(0|1)φ⁡(1|0)φ⁡(1|1))≡(1−aba1−b)\displaystyle M^{\varphi}=\begin{pmatrix}\varphi(0|0)&\varphi(0|1)\\
+\varphi(1|0)&\varphi(1|1)\end{pmatrix}\,\equiv\,\begin{pmatrix}1-a&b\\
+a&1-b\end{pmatrix}
+
+(16)
+
+with 0≤a,b≤10\leq a,b\leq 1. Its steady state is
+
+γ⁡(0)=ba+b\displaystyle\gamma(0)=\frac{b}{a+b}\,
+,
+γ⁡(1)=aa+b,\displaystyle\;\gamma(1)=\frac{a}{a+b}\,,
+
+unique unless a=b=0a=b=0 (this being expected, since every state is a steady state for the identity channel).
+
+The corresponding retrodiction channel with generic reference prior is
+
+Mφ^ξ\displaystyle M^{\hat{\varphi}_{\xi}}
+=\displaystyle=
+(φ^ξ​(0|0)φ^ξ​(0|1)φ^ξ​(1|0)φ^ξ​(1|1))\displaystyle\begin{pmatrix}\hat{\varphi}_{\xi}(0|0)&\hat{\varphi}_{\xi}(0|1)\\
+\hat{\varphi}_{\xi}(1|0)&\hat{\varphi}_{\xi}(1|1)\end{pmatrix}
+
+(17)
+
+=\displaystyle=
+((1−a)​ξ⁡(0)ξ^​(0)a​ξ⁡(0)ξ^​(1)b​ξ⁡(1)ξ^​(0)(1−b)​ξ⁡(1)ξ^​(1))\displaystyle\begin{pmatrix}(1-a)\frac{\xi(0)}{\hat{\xi}(0)}&a\frac{\xi(0)}{\hat{\xi}(1)}\\
+b\frac{\xi(1)}{\hat{\xi}(0)}&(1-b)\frac{\xi(1)}{\hat{\xi}(1)}\end{pmatrix}
+
+with ξ^​(0)=(1−a)​ξ​(0)+b​ξ​(1)\hat{\xi}(0)\,=\,(1-a)\xi(0)+b\xi(1) and ξ^​(1)=1−ξ^​(0)\hat{\xi}(1)=1-\hat{\xi}(0). Interestingly, the retrodiction channel built on the steady state has the same stochastic matrix as the channel itself:
+
+Mφ^γ=Mφ\displaystyle M^{\hat{\varphi}_{\gamma}}=M^{\varphi}
+
+[d=2].\displaystyle[d=2]\,.
+
+(18)
+
+This can be verified without calculation, noticing that φ^γ​(x|x)=φ⁡(x|x)\hat{\varphi}_{\gamma}(x|x)=\varphi(x|x) and that Mφ^γM^{\hat{\varphi}_{\gamma}} must also be column-stochastic.
+
+(a) 0in10out1φ⁡(0|0)\varphi(0|0)φ⁡(0|1)\varphi(0|1)φ⁡(1|0)\varphi(1|0)φ⁡(1|1)\varphi(1|1)
+
+(b) 0in10out1φ^ξ​(0|0)\hat{\varphi}_{\xi}(0|0)φ^ξ​(1|0)\hat{\varphi}_{\xi}(1|0)φ^ξ​(0|1)\hat{\varphi}_{\xi}(0|1)φ^ξ​(1|1)\hat{\varphi}_{\xi}(1|1)
+
+Figure 2: Bit channels (a) and their retrodiction (b) can be depicted as the respective maps above.
+
+The channel (16) is invertible if and only if a+b≠1a+b\neq 1. Result 1 of course holds: the retrodiction channel will be the inverse if and only if a=b=0a=b=0 (identity channel) or a=b=1a=b=1 (bit-flip channel). For all the other invertible channels, retrodiction and inversion do not coincide, whatever the choice of the reference prior.
+
+The non-invertible channels, a+b=1a+b=1, make for an interesting case study; we change the notation a→ϵa\rightarrow\epsilon, so that
+
+Mφ=(1−ϵ1−ϵϵϵ).\displaystyle M^{\varphi}=\begin{pmatrix}1-\epsilon&1-\epsilon\\
+\epsilon&\epsilon\end{pmatrix}\,.
+
+(19)
+
+First notice that
+
+Mφ​vp=(1−ϵϵ)\displaystyle M^{\varphi}v^{p}=\begin{pmatrix}1-\epsilon\\
+\epsilon\end{pmatrix}
+
+(20)
+
+for all input pp. In other words, these channels erase whatever information is present in the input, and produce a fixed output distribution (which, of course, coincides with their steady state). In this sense, they could all be called erasure channels, though the name is usually given to the case ϵ=0\epsilon=0.
+
+Because at the output all information on the input has been destroyed, one may naively expect the retrodiction channel to produce a completely random outcome. But this forgetting the importance of the reference prior in retrodiction. Plugging the expressions in the equations, one readily finds
+
+Mφ^ξ\displaystyle M^{\hat{\varphi}_{\xi}}
+=\displaystyle=
+(ξ⁡(0)ξ⁡(0)ξ⁡(1)ξ⁡(1)).\displaystyle\begin{pmatrix}\xi(0)&\xi(0)\\
+\xi(1)&\xi(1)\end{pmatrix}\,.
+
+(21)
+
+The retrodiction channel of an erasure channel is the erasure channel that returns the reference prior -- a result that can be easily extended to any alphabet dimension 44
+ 4
+ 
+ 
+ 
+ Consider a generic erasure channel φ⁡(y|x)=β⁡(y)\varphi(y|x)=\beta(y) for all x,y∈[1,…,d]x,y\in[1,...,d],
+that sends any input state to the state β\beta. This will be the fate of any reference prior too: ξ^​(y)=β​(y)\hat{\xi}(y)=\beta(y). Thus Eq. (3) yields
+φ^​(x|y)=ξ​(x)\hat{\varphi}(x|y)=\xi(x).. In agreement with (18), if the reference prior is the steady state, the retrodiction channel is the same erasure channel55
+ 5
+ 
+ 
+ 
+ The fact that one can associate a thermodynamically reversible process to a logically irreversible channel like the erasure channel was noted for instance by Sagawa [48]. The identity between the forward and the reverse erasure channels was noticed by Riechers and coworkers [49] for a specific toy model of physical erasure. We see here that it is an unavoidable feature, having defined the reverse process from the steady state.. These observations are summarized in Fig. 3.
+
+(a) 0in10out11−ϵ1-\epsilon1−ϵ1-\epsilonϵ\epsilonϵ\epsilon
+
+(b) 0in10out11−ϵ1-\epsilonϵ\epsilon1−ϵ1-\epsilonϵ\epsilon
+
+(c) 0in10out1ξ⁡(0)\xi(0)ξ⁡(1)\xi(1)ξ⁡(0)\xi(0)ξ⁡(1)\xi(1)
+
+Figure 3: (a) An ϵ\epsilon-erasure channel, (b) the retrodiction channel with steady state as reference prior, (c) the retrodiction channel for a generic reference prior.
+
+IV Fluctuation relations from retrodiction
+
+The topic of this section, fluctuation relations, originated in statistical thermodynamics. As we shall see, the formal structure of these relations can be derived without any reference to that branch of physics. As it happens, we shall mention thermodynamics only in the very last paragraph of the section. The explicit application of these formulas to important situations in thermodynamics was discussed in our previous paper [1].
+
+IV.1 The process and its statistics
+
+As we noted in the introduction, it customary in studies of irreversibility to define the physical process as the forward process, and to compare it to its corresponding reverse process. Here we adopt a different narrative:
+
+• 
+
+There is only one process, the one that is happening.
+
+• 
+
+A (forward) prediction on the process starts with a prior p⁡(x)p(x) on the input, and infers the predicted distribution
+
+PF​(x,y)\displaystyle P_{F}(x,y)
+=\displaystyle=
+p⁡(x)​φ​(y|x).\displaystyle p(x)\varphi(y|x)\,.
+
+(22)
+
+• 
+
+A retrodiction on the process starts with a prior q⁡(y)q(y) on the output, and infers the retrodicted distribution
+
+PR​[ξ]​(x,y)\displaystyle P_{R}[\xi](x,y)
+=\displaystyle=
+q⁡(y)​φ^ξ​(x|y).\displaystyle q(y)\hat{\varphi}_{\xi}(x|y)\,.
+
+(23)
+
+The explicit mention of ξ\xi will be dropped for simplicity in the remainder of this Section and resumed in Section V.
+
+We proceed to derive fluctuation relations with our narrative, and later we show the comparison with the reverse-process narrative.
+
+IV.2 Derivation of the fluctuation relations
+
+Consider a variable Ω⁡(x,y)\Omega(x,y) that depends on the initial and final states, and may be determined by the process. Its predicted distribution is
+
+μF​(ω)\displaystyle\mu_{F}(\omega)
+=\displaystyle=
+∑x,yδ⁡(ω−Ω⁡(x,y))​PF​(x,y),\displaystyle\sum_{x,y}\delta(\omega-\Omega(x,y))\,P_{F}(x,y)\,,
+
+(24)
+
+while its retrodicted distribution is
+
+μR​(ω)\displaystyle\mu_{R}(\omega)
+=\displaystyle=
+∑x,yδ⁡(ω−Ω⁡(x,y))​PR​(x,y)\displaystyle\sum_{x,y}\delta(\omega-\Omega(x,y))\,P_{R}(x,y)
+
+(25)
+
+=\displaystyle=
+∑x,yδ⁡(ω−Ω⁡(x,y))​R​(x,y)​PF​(x,y)\displaystyle\sum_{x,y}\delta(\omega-\Omega(x,y))\,R(x,y)\,P_{F}(x,y)
+
+where
+
+R⁡(x,y)\displaystyle R(x,y)
+=\displaystyle=
+PR​(x,y)PF​(x,y).\displaystyle\frac{P_{R}(x,y)}{P_{F}(x,y)}\,.
+
+(26)
+
+So, the difference between μF​(ω)\mu_{F}(\omega) and μR​(ω)\mu_{R}(\omega) is encoded this ratio of probabilities, which is exactly the quantity that appears in the statistical ff-divergence [35, 36]
+
+Df(PR||PF)\displaystyle D_{f}(P_{R}||P_{F})
+=\displaystyle=
+∑x,yPF​(x,y)​f​(R⁡(x,y))\displaystyle\sum_{x,y}P_{F}(x,y)\,f(R(x,y))
+
+(27)
+
+where the function f⁡(r)f(r) must be convex for r∈ℝ+r\in\mathbb{R}^{+} and satisfy f⁡(1)=0f(1)=0. The “entropy production”, on which the thermodynamical literature bases fluctuation relations, uses f⁡(r)=−ln⁡(r)f(r)=-\ln(r), which generates the reverse Kullback-Leibler distance DK​L(PF||PR)D_{KL}(P_{F}||P_{R}). But we don’t need to choose that particular function at this stage: for any function f⁡(r)f(r) invertible66
+ 6
+ 
+ 
+ 
+ Not all ff that are used for f−f-divergences are invertible. For instance, f⁡(r)=r​ln⁡(r)f(r)=r\ln(r) for the Kullback-Leibler distance, or f⁡(r)=12​|r−1|f(r)=\frac{1}{2}|r-1| for the total variation distance. For such choices, one can still study the comparison between μR​(ω)\mu_{R}(\omega) and μR​(ω)\mu_{R}(\omega); it just won’t take the compact form (30). for r∈ℝ+r\in\mathbb{R}^{+}, if we set
+
+Ω⁡(x,y)\displaystyle\Omega(x,y)
+=\displaystyle=
+f⁡(R⁡(x,y))\displaystyle f(R(x,y))
+
+(28)
+
+we have by definition
+
+⟨ω⟩F\displaystyle\left\langle\omega\right\rangle_{F}
+=\displaystyle=
+Df(PR||PF).\displaystyle D_{f}(P_{R}||P_{F})\,.
+
+(29)
+
+Besides, there immediately follows from (24) and (25) the fluctuation relation
+
+μR​(ω)\displaystyle\mu_{R}(\omega)
+=\displaystyle=
+f−1​(ω)​μF​(ω)\displaystyle f^{-1}(\omega)\mu_{F}(\omega)
+
+(30)
+
+that is the generalisation of Crooks’ theorem [4]. By integrating over ω\omega, one obtains the integral fluctuation relation
+
+⟨f−1​(ω)⟩F\displaystyle\left\langle f^{-1}(\omega)\right\rangle_{F}
+=\displaystyle=
+∑x,yPR​(x,y)= 1\displaystyle\sum_{x,y}P_{R}(x,y)\,=\,1
+
+(31)
+
+that depends only on the process. This is the generalisation of Jarzynski’s equality [3].
+
+IV.3 Comparison between retrodiction and reverse process
+
+In all the literature we are aware of, fluctuation relations are presented as a measure of the statistical difference between the forward and the reverse process, not between the predicted and retrodicted distributions of a single process. The difference between the two narratives has mathematical manifestations that we are going to discuss now.
+
+For the sake of definiteness, let us start with a canonical example. Suppose that the variable of interest is entropy, and that in the process under study it changes by Δ​S\Delta S. In a retrodictive approach, (23) defines the retrodicted distribution for that same process. But if one looks at (23) as defining a reverse process, for that process the change of entropy will be rather −Δ​S-\Delta S.
+
+Generalising this observation, the distribution of the variable ω\omega in the reverse process reads
+
+μ~R​(ω)\displaystyle\tilde{\mu}_{R}(\omega)
+=\displaystyle=
+∑x,yδ⁡(ω−Ω~​(x,y))​PR​(x,y),\displaystyle\sum_{x,y}\delta(\omega-\tilde{\Omega}(x,y))\,P_{R}(x,y)\,,
+
+(32)
+
+where, under assumption (28),
+
+Ω~​(x,y)\displaystyle\tilde{\Omega}(x,y)
+=\displaystyle=
+f⁡(1R⁡(x,y))≡g⁡(Ω⁡(x,y))\displaystyle f\left(\frac{1}{R(x,y)}\right)\,\equiv\,g(\Omega(x,y))
+
+(33)
+
+because the roles of PFP_{F} and PRP_{R} are exchanged between the forward and the reverse process [for the choice f⁡(r)=−ln⁡(r)f(r)=-\ln(r), there follows the expected minus sign g⁡(ω)=f⁡(1/r)=−f⁡(r)=−ωg(\omega)=f(1/r)=-f(r)=-\omega]. The resulting fluctuation relation then reads [1]
+
+μ~R​(g⁡(ω))​|g′​(ω)|\displaystyle\tilde{\mu}_{R}(g(\omega))|g^{\prime}(\omega)|
+=\displaystyle=
+f−1​(ω)​μF​(ω).\displaystyle f^{-1}(\omega)\mu_{F}(\omega)\,.
+
+(34)
+
+As expected, μF\mu_{F} evaluated at ω\omega is now related to μ~R\tilde{\mu}_{R} evaluated at g⁡(ω)g(\omega). The Jacobian factor, which comes from the change of variable in the δ\delta-function, ensures that the integral fluctuation relation takes exactly the same form as (31).
+
+A comparison of (30) and (34) for various choices of ff is given in Table 1. For the thermodynamical case f⁡(r)=−ln⁡(r)f(r)=-\ln(r), we have |g′​(ω)|=1|g^{\prime}(\omega)|=1, and therefore the only difference between (30) and (34) is that μR\mu_{R} is evaluated at ω\omega while μ~R\tilde{\mu}_{R} is evaluated at −ω-\omega. Thus in thermodynamics not only the Jarzynski equality, but also the Crooks fluctuation theorem is the same in both narratives (up to that sign change). Interestingly, even when reporting experiments in which the reverse process was actually implemented, it is the retrodictive version that is usually plotted for its visual convenience: see for instance the pioneering verification of Crooks’ fluctuation theorem with folding and unfolding of RNA [38].
+
+ω=f⁡(r)\omega=f(r)
+ff-divergence
+FR for retrodiction (30)
+FR for reverse process (34)
+Integral FR (31)
+
+−ln⁡(r)-\ln(r)
+Reverse Kullback-Leibler
+μR​(ω)=e−ω​μF​(ω){\mu}_{R}(\omega)=e^{-\omega}\mu_{F}(\omega)
+μ~R​(−ω)=e−ω​μF​(ω)\tilde{\mu}_{R}(-\omega)=e^{-\omega}\mu_{F}(\omega)
+⟨e−ω⟩F=1\left\langle e^{-\omega}\right\rangle_{F}=1
+
+(1−r)2(1-\sqrt{r})^{2}
+Squared Hellinger
+μR​(ω)=(1−ω)2​μF​(ω)\mu_{R}(\omega)=(1-\sqrt{\omega})^{2}\mu_{F}(\omega)
+μ~R​(ω(1−ω)2)​1+ω(1−ω)2=(1−ω)2​μF​(ω)\tilde{\mu}_{R}\left(\frac{\omega}{(1-\sqrt{\omega})^{2}}\right)\frac{1+\sqrt{\omega}}{(1-\sqrt{\omega})^{2}}=(1-\sqrt{\omega})^{2}\mu_{F}(\omega)
+⟨(1−ω)2⟩F=1\left\langle(1-\sqrt{\omega})^{2}\right\rangle_{F}=1
+
+1/r−11/r-1
+Neyman χ2\chi^{2}
+μR​(ω)=11+ω​μF​(ω)\mu_{R}(\omega)=\frac{1}{1+\omega}\mu_{F}(\omega)
+μ~R​(ω1+ω)​1(1+ω)2=11+ω​μF​(ω)\tilde{\mu}_{R}\left(\frac{\omega}{1+\omega}\right)\frac{1}{(1+{\omega})^{2}}=\frac{1}{1+\omega}\mu_{F}(\omega)
+⟨11+ω⟩F=1\left\langle\frac{1}{1+\omega}\right\rangle_{F}=1
+
+Table 1: Fluctuation relations obtained in the retrodictive and in the reverse-process narratives, for a few choices of ω\omega satisfying (29) for the corresponding f−f-divergence. The fourth column is kept in the form (34) without possible algebraic simplifications, to facilitate the identification of g⁡(ω)g(\omega) and |g′​(ω)||g^{\prime}(\omega)|.
+
+IV.4 Fluctuation relations and Bayesian retrodiction
+
+In the retrodictive narrative, the fluctuation relation (30) and its derivate (31) are statistical properties of the random variable ω\omega defined by (29). They are formally valid for the statistical comparison between arbitrary PFP_{F} and PRP_{R}, with no reference to the notion of retrodiction, let alone to its mathematical expression (3). In the reverse process narratives, one studies the distribution of the values of the variable when the roles of PFP_{F} and PRP_{R} are swapped [Eq. (33)]; but even then, the fluctuation relations follow without having specified any mathematical relation between PFP_{F} and PRP_{R}. So, what is the role of Bayesian retrodiction, or that of a proper definition of the reverse process? We are going to prove that it singles out a specific structure for R⁡(x,y)R(x,y), and that this simple result has far-reaching consequences in the context of thermodynamics.
+
+Result 3.
+
+The ratio R⁡(x,y)R(x,y) [Eq. (26)] is of the form F⁡(x)​G​(y)F(x)G(y), for some functions FF and GG, if and only if PFP_{F} and PRP_{R} are related as (22) and (23), with the latter constructed from Bayesian retrodiction [Eq. (3)]. In this case,
+
+R⁡(x,y)\displaystyle R(x,y)
+=\displaystyle=
+ξ⁡(x)p⁡(x)​q⁡(y)ξ^​(y).\displaystyle\frac{\xi(x)}{p(x)}\frac{q(y)}{\hat{\xi}(y)}\,.
+
+(35)
+
+Proof. If PFP_{F} and PRP_{R} are given by (22) and (23), using (3) it is trivial to derive (35). In the other direction: without loss of generality we keep the form (22) for PFP_{F} and, using the product rule of joint probabilities, we write PR​(x,y)=q⁡(y)​η​(x|y)P_{R}(x,y)=q(y)\eta(x|y) for the conditional distribution (channel) η\eta and marginal qq. The assumption reads
+
+η⁡(x|y)φ⁡(y|x)=F~​(x)​G~​(y)\displaystyle\frac{\eta(x|y)}{\varphi(y|x)}\,=\,\tilde{F}(x)\tilde{G}(y)
+
+∀x,y\displaystyle\forall_{x,y}
+
+with F~​(x)=p​(x)​F​(x)\tilde{F}(x)=p(x)F(x) and G~​(y)=G​(y)/q​(y)\tilde{G}(y)=G(y)/q(y). Since the l.h.s. is strictly positive77
+ 7
+ 
+ 
+ 
+ Recall our assumption that all the entries of the channel are positive; they could be as small as desired., sign​(F~​(x))=sign​(G~​(y))\textrm{sign}(\tilde{F}(x))=\textrm{sign}(\tilde{G}(y)) must hold for all (x,y)(x,y). Now, being a channel, η\eta must satisfy ∑xη⁡(x|y)=1\sum_{x}\eta(x|y)=1, that is 1/G~​(y)=∑xF~​(x)​φ​(y|x)1/\tilde{G}(y)=\sum_{x}\tilde{F}(x)\varphi(y|x). So finally
+
+η⁡(x|y)\displaystyle\eta(x|y)
+=\displaystyle=
+F~​(x)∑xF~​(x)​φ​(y|x)​φ​(y|x)≡φ^ξ​(x|y)\displaystyle\frac{\tilde{F}(x)}{\sum_{x}\tilde{F}(x)\varphi(y|x)}\varphi(y|x)\,\equiv\,\hat{\varphi}_{\xi}(x|y)
+
+where ξ⁡(x)=F~​(x)/∑xF~​(x)\xi(x)=\tilde{F}(x)/\sum_{x}\tilde{F}(x) is a valid probability distribution because all the F~​(x)\tilde{F}(x) have the same sign. ∎
+
+While this result may look purely anecdotal or formal, let us recall that in the usual thermodynamical interpretation
+Ω⁡(x,y)=−ln⁡(R⁡(x,y))\Omega(x,y)=-\ln(R(x,y)) is the (non-adiabatic) stochastic entropy production [40]. Thus, whenever the stochastic entropy production can be computed locally (that is, independently of the correlations between microstates xx and yy), a structure of Bayesian retrodiction is unavoidable (in the reverse process narrative: the reverse process must be defined through Bayesian retrodiction).
+
+V On the choice of the reference prior
+
+In the literature on fluctuation relations, based on thermodynamics, the wording “reference prior” is absent. Its role is usually taken by an assumption of “detailed-balance”. In all the examples that we have looked into [1], this corresponds to the choice of the steady state as reference prior. The operational interpretation of this choice is very physical: one takes as reference the process in which nothing changes. It has also a very neat consequence when it comes to fluctuation relations: the ratio R⁡(x,y)R(x,y) given in (35), and thus the variable that enters the fluctuation relations, depends on the channel φ\varphi only through its steady state γ\gamma. With this choice, one is clearly studying fluctuations around equilibrium88
+ 8
+ 
+ 
+ 
+ We used the wording “steady state” instead of “equilibrium” because the latter has become almost synonymous of thermal equilibrium. Our channels have nothing thermal a priori, and even for channels involving contact with a thermal bath, the thermal state may not be the steady state (e.g. if the Hamiltonian changes during the process).
+
+Inspired by statistical comparisons, one may opt for a different definition of the reference prior. One possibility is trying to keep prediction and retrodiction as close as possible. With such goals, let us take as a figure of merit
+
+DK​L(PF||PR[ξ])\displaystyle D_{KL}(P_{F}||P_{R}[\xi])
+=\displaystyle=
+∑x,yPF​(x,y)​ln⁡(PF​(x,y)PR​[ξ]​(x,y))\displaystyle\sum_{x,y}P_{F}(x,y)\ln\left(\frac{P_{F}(x,y)}{P_{R}[\xi](x,y)}\right)
+
+=\displaystyle=
+∑x,yPF​(x,y)​ln⁡p⁡(x)q⁡(y)+∑x,yPF​(x,y)​ln⁡ξ^​(y)ξ⁡(x),\displaystyle\sum_{x,y}P_{F}(x,y)\ln\frac{p(x)}{q(y)}+\sum_{x,y}P_{F}(x,y)\ln\frac{\hat{\xi}(y)}{\xi(x)}\,,
+
+which we called the reverse Kullback-Leibler distance in the previous Section. Only the second term depends on the reference prior; besides, it does not depend on q⁡(y)q(y), but does depend on p⁡(x)p(x) that may be arbitrary. We may then choose ξ\xi as to minimize the average of DK​L(PF||PR[ξ])D_{KL}(P_{F}||P_{R}[\xi]) over all possible choices of pp. Upon such averaging, p⁡(x)→1dp(x)\rightarrow\frac{1}{d}. Thus we want to find ξD=argmin​F​[ξ]\xi_{D}=\text{argmin}F[\xi]
+with
+
+F⁡[ξ]\displaystyle F[\xi]
+=\displaystyle=
+∑x,yφ⁡(y|x)​ln⁡ξ^​(y)ξ⁡(x).\displaystyle\sum_{x,y}\varphi(y|x)\ln\frac{\hat{\xi}(y)}{\xi(x)}\,.
+
+(36)
+
+Interestingly, we have:
+
+Result 4.
+
+The reference prior that minimises (36) is ξD​(x)=1d\xi_{D}(x)=\frac{1}{d} the uniform prior, for every φ\varphi.
+
+We present the proof in Appendix A.
+
+In the same spirit, one can study the reference priors that minimize other figures of merit averaged over the possible priors p⁡(x)p(x) and q⁡(y)q(y). We run some simple numerical checks at d=2d=2 for two other figures of merit. For the Kullback-Leibler distance DK​L(PR[ξ]||PF)D_{KL}(P_{R}[\xi]||P_{F}), the steady state is generically not optimal, while the uniform prior seems to be optimal again, even though the dependence on ξ\xi is different from (36). For the guessing probability, i.e. the probability that argmax​PF​(x,y)=argmax​PR​[ξ]​(x,y)\textrm{argmax}P_{F}(x,y)=\textrm{argmax}P_{R}[\xi](x,y), neither the steady state nor the uniform prior are generically optimal.
+
+VI Final considerations: Do we need a reverse physical process?
+
+The everyday meaning of (ir)reversibility in nature is captured by the perceived “arrow of time”: if the video of the evolution played backward makes sense, the process is reversible; if it doesn’t make sense, it is irreversible.
+
+Science has gone very far in bringing this intuition on quantitative ground. The standard underlying narrative still involves two processes: the one that we observe, and the associated reverse process (not deemed to be strictly impossible, but very unlikely). This reverse process is generically not the video played backward: to cite an extreme example, nobody conceives bombs that fly upward to their airplanes while cities are being built from rabble [42, 43]. In the case of controlled protocols in the presence of an unchanging environment, the reverse process is implemented by reversing the protocol. If the environment were to change (in an uncontrolled way, by definition of environment), the connection between the physical process and the associated reverse one becomes thinner.
+
+With our line of research, we are exploring the possibility that the narrative of the reverse process may not be needed at all. In the wording pioneered by Watanabe, irreversibility may be rather irretrodictability. So far, this program has found no obstacle, and has even clarified situations that were deemed puzzling in the case of some quantum channels [1]. The vistas opened by this approach also allow to expand the scope of fluctuation relations (Section IV) and discuss the choice of a reference prior (Section V).
+
+Barring surprises à la John Bell, this conflict of narratives won’t be discriminated by experiments. Indeed, on the one hand, the retrodiction channels (both classical and quantum) are by construction valid channels: nothing forbids the physical implementation of the corresponding processes, as indeed was done in the experimental verifications of Crooks’ theorem [38]. On the other hand, to falsify the retrodictive narrative, one would have to find a reverse process related to its original process in a way that cannot be expressed by (or worse, contradicts) logical reasoning: it is hard to see how such a claim could ever be made. So, one’s narrative of choice will depend on the fruitfulness of the intuition, the economy of concepts, the elegance of the formulas… In this paper, we have hinted at the superiority of the retrodictive narrative in all these respects.
+
+Acknowledgments
+
+We acknowledge the help of Eugene Koh in completing the proof of Result 4. F.B. acknowledges support from the Japan Society for the Promotion of Science (JSPS) KAKENHI, Grants Nos.19H04066 and 20K03746, and from MEXT Quantum Leap Flagship Program (MEXT Q-LEAP), Grant Number JPMXS0120319794. V.S. acknowledges support from the National Research Foundation and the Ministry of Education, Singapore, under the Research Centres of Excellence programme.
+
+Data sharing is not applicable to this article as no new data were created or analyzed in this study.
+
+Appendix A The reference prior that minimizes the average Kullback-Leibler distance
+
+Consider a generic classical channel φ\varphi with dd-dimensional input and output alphabets. Denote the reference prior as ξ⁡(x)=1d​(1+ux)\xi(x)=\frac{1}{d}(1+u_{x}) with −1≤ux≤d−1-1\leq u_{x}\leq d-1 and ∑xux=0\sum_{x}u_{x}=0. With this parametrisation, F⁡[ξ]≡F⁡(u¯)F[\xi]\equiv F(\underline{u}) with
+
+F⁡(u¯)\displaystyle F(\underline{u})
+=\displaystyle=
+∑x​yφ⁡(y|x)​ln⁡(∑x′φ⁡(y|x′)​(1+ux′)1+ux).\displaystyle\sum_{xy}\varphi(y|x)\ln\left(\frac{\sum_{x^{\prime}}\varphi(y|x^{\prime})(1+u_{x^{\prime}})}{1+u_{x}}\right)\,.
+
+On the uniform prior (ux=0u_{x}=0 for all xx), this takes the value
+
+F⁡(0¯)\displaystyle F(\underline{0})
+=\displaystyle=
+∑x​yφ⁡(y|x)​ln⁡(∑x′φ⁡(y|x′)).\displaystyle\sum_{xy}\varphi(y|x)\ln\left(\sum_{x^{\prime}}\varphi(y|x^{\prime})\right)\,.
+
+Thus, Δ≡F⁡(u¯)−F⁡(0¯)\Delta\equiv F(\underline{u})-F(\underline{0}) is equal to
+
+Δ\displaystyle\Delta
+=\displaystyle=
+∑x​yφ⁡(y|x)​ln⁡(∑x′φ⁡(y|x′)​(1+ux′)∑x′φ⁡(y|x′))−∑xln⁡(1+ux)\displaystyle\sum_{xy}\varphi(y|x)\ln\left(\frac{\sum_{x^{\prime}}\varphi(y|x^{\prime})(1+u_{x^{\prime}})}{\sum_{x^{\prime}}\varphi(y|x^{\prime})}\right)-\sum_{x}\ln(1+u_x)
+
+≥\displaystyle\geq
+∑x​yφ⁡(y|x)​∑x′φ⁡(y|x′)​ln⁡(1+ux′)∑x′φ⁡(y|x′)−∑xln⁡(1+ux)\displaystyle\sum_{xy}\varphi(y|x)\frac{\sum_{x^{\prime}}\varphi(y|x^{\prime})\ln(1+u_{x'})}{\sum_{x^{\prime}}\varphi(y|x^{\prime})}-\sum_{x}\ln(1+u_x)
+
+=\displaystyle=
+∑x,yφ⁡(y|x)​ln⁡(1+ux)−∑xln⁡(1+ux)= 0\displaystyle\sum_{x,y}\varphi(y|x)\ln(1+u_{x})-\sum_{x}\ln(1+u_x)\,=\,0
+
+where the inequality is Jensen’s inequality on the first term. Thus we have proved that
+
+F⁡(u¯)−F⁡(0¯)≥0\displaystyle F(\underline{u})-F(\underline{0})\geq 0\;
+
+for all ​u¯.\displaystyle\;\textrm{for all }\underline{u}\,.
+
+(37)
+
+References
+
+References
+
+ 
+
+[1]
+F. Buscemi and V. Scarani, “Fluctuation
+theorems from bayesian retrodiction,” Phys. Rev. E 103, 052111 (2021). 
+
+ 
+
+[2]
+G. N. Bochkov and Y. E. Kuzovlev, “General theory
+of thermal fluctuations in nonlinear systems,” Sov. Phys. JETP 45, 125–130 (1977). 
+
+ 
+
+[3]
+C. Jarzynski, “Nonequilibrium equality for free energy differences,” Phys. Rev. Lett. 78, 2690–2693 (1997). 
+
+ 
+
+[4]
+G. E. Crooks, “Nonequilibrium
+Measurements of Free Energy Differences for Microscopically Reversible
+Markovian Systems,” Journal of Statistical Physics 90, 1481–1487 (1998). 
+
+ 
+
+[5]
+C. Jarzynski, “Hamiltonian
+derivation of a detailed fluctuation theorem,” Journal
+of Statistical Physics 98, 77–102 (2000). 
+
+ 
+
+[6]
+H. Tasaki, “Jarzynski relations
+for quantum systems and some applications,” (2000), arXiv:cond-mat/0009244
+[cond-mat.stat-mech] . 
+
+ 
+
+[7]
+M. Campisi, P. Hänggi, and P. Talkner, “Colloquium: Quantum
+fluctuation relations: Foundations and applications,” Rev.
+Mod. Phys. 83, 771–791
+(2011). 
+
+ 
+
+[8]
+C. Jarzynski, “Equalities
+and inequalities: Irreversibility and the second law of thermodynamics at the
+nanoscale,” Annual Review of Condensed Matter
+Physics 2, 329–351
+(2011). 
+
+ 
+
+[9]
+U. Seifert, “Stochastic
+thermodynamics, fluctuation theorems and molecular machines,” Reports on Progress in Physics 75, 126001 (2012). 
+
+ 
+
+[10]
+K. Gawedzki, “Fluctuation
+relations in stochastic thermodynamics,” (2013), arXiv:1308.1518 [math-ph]
+. 
+
+ 
+
+[11]
+S. Watanabe, “Symmetry of
+physical laws. part iii. prediction and retrodiction,” Rev.
+Mod. Phys. 27, 179–186
+(1955). 
+
+ 
+
+[12]
+S. Watanabe, “Conditional
+probabilities in physics,” Progr. Theor. Phys. Suppl. E65, 135–160 (1965). 
+
+ 
+
+[13]
+H. Chan and A. Darwiche, “On the
+revision of probabilistic beliefs using uncertain evidence,” Artificial Intelligence 163, 67 – 90 (2005). 
+
+ 
+
+[14]
+B. Jacobs, “The mathematics
+of changing one’s mind, via Jeffrey’s or via Pearl’s update
+rule,” Journal of Artificial Intelligence Research 65, 783–806 (2019). 
+
+ 
+
+[15]
+R. Jeffrey, The logic of
+decision (McGraw-Hill, 1965). 
+
+ 
+
+[16]
+J. Pearl, Probabilistic reasoning
+in intelligent systems: networks of plausible inference (Morgan Kaufmann, 1988). 
+
+ 
+
+[17]
+E. T. Jaynes, Probability Theory: The Logic of Science, edited by G. L. Bretthorst (Cambridge University Press, 2003). 
+
+ 
+
+[18]
+S. M. Barnett, J. Jeffers, and D. T. Pegg, “Quantum retrodiction:
+Foundations and controversies,” Symmetry 13 (2021), 10.3390/sym13040586. 
+
+ 
+
+[19]
+This is particularly clear in the example of the test for a
+sickness given above. We can also refer the reader to the studies of
+retrodiction of quantum temporal dynamics [44, 45].
+
+ 
+
+[20]
+D. Petz, “Sufficient
+subalgebras and the relative entropy of states of a von neumann algebra,” Comm. Math. Phys. 105, 123–131 (1986). 
+
+ 
+
+[21]
+D. Petz, “Sufficiency of
+channels over von Neumann algebras,” The
+Quarterly Journal of Mathematics 39, 97–108 (1988). 
+
+ 
+
+[22]
+M. M. Wilde, Quantum Information Theory (Cambridge
+University Press, 2013). 
+
+ 
+
+[23]
+D. Sutter, O. Fawzi, and R. Renner, “Universal recovery map for
+approximate markov chains,” Proceedings of the Royal Society
+A: Mathematical, Physical and Engineering Sciences 472, 20150623 (2016). 
+
+ 
+
+[24]
+A. M. Alhambra and M. P. Woods, “Dynamical maps,
+quantum detailed balance, and the petz recovery map,” Physical Review A 96 (2017), 10.1103/physreva.96.022118. 
+
+ 
+
+[25]
+C. A. Fuchs, “Quantum mechanics as
+quantum information (and only a little more),” (2002), arXiv:quant-ph/0205039
+[quant-ph] . 
+
+ 
+
+[26]
+M. S. Leifer and R. W. Spekkens, “Towards a
+formulation of quantum theory as a causally neutral theory of bayesian
+inference,” Phys. Rev. A 88, 052130 (2013). 
+
+ 
+
+[27]
+G. E. Crooks, “Quantum
+operation time reversal,” Phys. Rev. A 77, 034101 (2008). 
+
+ 
+
+[28]
+D. Fields, A. Sajia, and J. A. Bergou, “Quantum retrodiction made fully
+symmetric,” (2020), arXiv:2006.15692 [quant-ph] . 
+
+ 
+
+[29]
+Petz discovered this map in the context of the monotonicity
+property of the quantum relative entropy D(ρ||α)=Tr⁡(ρ​ln⁡ρ−ρ​ln⁡α)D(\rho||\alpha)=\Tr{\rho\ln\rho-\rho\ln\alpha} [46]. For any CPTP linear map ℰ\mathcal{E}, one has D(ρ||α)−D(ℰ[ρ]||ℰ[α])≥0D(\rho||\alpha)-D(\mathcal{E}[\rho]||\mathcal{E}[\alpha])\geq 0. Petz showed that D(ρ||α)=D(ℰ[ρ]||ℰ[α])D(\rho||\alpha)=D(\mathcal{E}[\rho]||\mathcal{E}[\alpha]) if and
+only if \mathaccentV​h​a​t​05​E​ℰα∘ℰ⁡[ρ]=ρ\mathaccentV{hat}05E{\mathcal{E}}_{\alpha}\circ\mathcal{E}[\rho]=\rho. In other words, \mathaccentV​h​a​t​05​E​ℰα\mathaccentV{hat}05E{\mathcal{E}}_{\alpha} reconstructs not only α\alpha
+after the channel, but every state whose relative entropy with respect to
+α\alpha has not changed.
+
+ 
+
+[30]
+H. Kwon and M. S. Kim, “Fluctuation theorems for a
+quantum channel,” Phys. Rev. X 9, 031029 (2019). 
+
+ 
+
+[31]
+F. Buscemi, G. M. D’Ariano, M. Keyl,
+P. Perinotti, and R. Werner, “Clean positive operator valued
+measures,” J. Math. Phys. 46, 082109 (2005). 
+
+ 
+
+[32]
+If the input and output spaces are allowed to differ, a very
+similar results hold with an obvious generalisation [47]: one
+has to append a system to match the dimensions before performing the unitary;
+and the inverse consists in undoing the unitary and tracing the additional
+system.
+
+ 
+
+[33]
+ Consider a generic erasure channel
+φ⁡(y|x)=β⁡(y)\varphi(y|x)=\beta(y) for all x,y∈[1,…,d]x,y\in[1,...,d], that sends any input
+state to the state β\beta. This will be the fate of any reference prior
+too: \mathaccentV​h​a​t​05​E​ξ​(y)=β⁡(y)\mathaccentV{hat}05E{\xi}(y)=\beta(y). Thus Eq. (3) yields \mathaccentV​h​a​t​05​E​φ​(x|y)=ξ⁡(x)\mathaccentV{hat}05E{\varphi}(x|y)=\xi(x).
+
+ 
+
+[34]
+The fact that one can associate a thermodynamically
+reversible process to a logically irreversible channel like the erasure
+channel was noted for instance by Sagawa [48]. The identity
+between the forward and the reverse erasure channels was noticed by Riechers
+and coworkers [49] for a specific toy model of physical
+erasure. We see here that it is an unavoidable feature, having defined the
+reverse process from the steady state.
+
+ 
+
+[35]
+I. Csiszár, “Information type measures of difference of probability distribution and
+indirect observations,” Studia Scient. Math. Hungar. 2, 299–381 (1967). 
+
+ 
+
+[36]
+F. Liese and K.-J. Miescke, Statistical Decision
+Theory (Springer, 2008). 
+
+ 
+
+[37]
+Not all ff that are used for f−f-divergences are
+invertible. For instance, f⁡(r)=r​ln⁡(r)f(r)=r\ln(r) for the Kullback-Leibler distance,
+or f⁡(r)=12​|r−1|f(r)=\frac{1}{2}|r-1| for the total variation distance. For
+such choices, one can still study the comparison between μR​(ω)\mu_{R}(\omega)
+and μR​(ω)\mu_{R}(\omega); it just won’t take the compact form (30).
+
+ 
+
+[38]
+D. Collin, F. Ritort,
+C. Jarzynski, S. B. Smith, I. Tinoco, and C. Bustamante, “Verification of the crooks fluctuation theorem
+and recovery of rna folding free energies,” Nature 437, 231–234 (2005). 
+
+ 
+
+[39]
+Recall our assumption that all the entries of the channel
+are positive; they could be as small as desired.
+
+ 
+
+[40]
+M. Esposito and C. Van den
+Broeck, “Three detailed
+fluctuation theorems,” Phys. Rev. Lett. 104, 090601 (2010). 
+
+ 
+
+[41]
+We used the wording “steady state” instead of
+“equilibrium” because the latter has become almost synonymous of thermal equilibrium. Our channels have nothing thermal a priori, and even for channels involving contact with a thermal
+bath, the thermal state may not be the steady state (e.g. if the Hamiltonian
+changes during the process).
+
+ 
+
+[42]
+J. Earman, “An attempt to
+add a little direction to "the problem of the direction of time",” Philosophy of Science 41, 15–47 (1974). 
+
+ 
+
+[43]
+M. Barrett and E. Sober, “Is entropy
+relevant to the asymmetry between retrodiction and prediction?” The British Journal for the
+Philosophy of Science 43, 141 – 160 (1992). 
+
+ 
+
+[44]
+S. Gammelmark, B. Julsgaard, and K. Mølmer, “Past quantum
+states of a monitored system,” Phys. Rev. Lett. 111, 160401 (2013). 
+
+ 
+
+[45]
+H. Bao, S. Jin, J. Duan, S. Jia, K. Mølmer, H. Shen, and Y. Xiao, “Retrodiction beyond the Heisenberg uncertainty relation,” Nature Communications 11, 5658 (2020). 
+
+ 
+
+[46]
+H. Umegaki, “On information
+in operator algebras,” Proc. Japan Acad. 37, 459–461 (1961). 
+
+ 
+
+[47]
+A. Nayak and P. Sen, “Invertible quantum operations and
+perfect encryption of quantum states,” (2006), arXiv:quant-ph/0605041 . 
+
+ 
+
+[48]
+T. Sagawa, “Thermodynamic
+and logical reversibilities revisited,” Journal of Statistical Mechanics: Theory and Experiment 2014, P03025 (2014). 
+
+ 
+
+[49]
+P. M. Riechers, A. B. Boyd,
+G. W. Wimsatt, and J. P. Crutchfield, “Balancing error and
+dissipation in computing,” Phys. Rev. Research 2, 033524 (2020). 
+
+ 
+
+ 
+
+ Experimental support, please
+ view the build logs
+ for errors. Generated by
+ 
+ 
+ L
+ A
+ T
+ E
+ 
+ xml
+ 
+ .
+ 
+ 
+
+ 
+Instructions for reporting errors
+ 
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+ support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+ methods listed below:
+ 
+ 
+Click the "Report Issue" (
+ 
+ ) button, located in the page header.
+ 
+ 
+Tip: You can select the relevant text first, to include it in your report.
+ 
+Our team has already identified the following issues. We appreciate your time reviewing and reporting rendering errors we
+ may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+ should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+ all.
+ 
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion, and welcome developer contributions.
+ 
+
+ 
+
+ 
+
+ 
+
+ We gratefully acknowledge support from
+ our major funders,
+ member institutions, ,
+ and all contributors.
+ 
+ 
+ About
+ ·
+ Help
+ ·
+ Contact
+ ·
+ Subscribe
+ ·
+ Copyright
+ ·
+ Privacy
+ ·
+ Accessibility
+ ·
+ Operational Status (opens in new tab)
+ 
+ 
+
+ 
+
+ 
+Major funding support from
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+

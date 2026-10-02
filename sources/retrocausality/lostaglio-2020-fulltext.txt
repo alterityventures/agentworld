@@ -1,0 +1,690 @@
+
+
+Channels, measurements and post-selection in quantum thermodynamics
+
+ 
+ 
+ Report GitHub Issue
+ ×
+ 
+
+ 
+
+ Title:
+ 
+
+ 
+Content selection saved. Describe the issue below:
+
+ Description:
+ 
+ 
+
+ 
+ Submit without GitHub
+ Submit in GitHub
+ 
+ 
+
+ 
+ arXiv is now an independent nonprofit!
+ Learn more
+ ×
+ 
+
+ 
+
+ 
+ Back to arXiv
+ 
+ 
+ 
+ 
+ Why HTML?
+ 
+ 
+ 
+ 
+ Report Issue
+ 
+ 
+ 
+ 
+ 
+ 
+ Back to Abstract
+ 
+ 
+ 
+ 
+ 
+ 
+ Download PDF
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Abstract
+
+I Introduction
+
+II Framework
+
+II.1 Explicit batteries
+
+III Channels
+
+III.1 Work benefit
+
+III.2 Thermodynamic costs
+
+III.3 Catalytic channels
+
+III.4 Channels using explicit batteries
+
+IV Measurements
+
+IV.1 Thermodynamic costs
+
+IV.2 Conditional work benefit
+
+V Post-selected Measurements
+
+V.1 Every post-selected channel can lead to unbounded amounts of work
+
+VI Conclusions
+
+Acknowledgements
+
+References
+
+A The second law for explicit batteries
+
+B An alternative quantifier of work for channels
+
+C A unital non-catalytic channel
+
+D The implications of having access to larger system sizes
+
+E Evaluating the conditional work benefit of measurement
+
+F Weight state dependence
+
+ 
+ License: arXiv.org perpetual non-exclusive license
+ 
+ 
+
+arXiv:2008.09065v1 [quant-ph] 20 Aug 2020
+
+Channels, measurements and post-selection in quantum thermodynamics
+
+Tom Purves
+
+Email: tom.purves@bristol.ac.uk
+
+Affiliation: H.H. Wills Physics Laboratory, University of Bristol, Tyndall Avenue, Bristol, BS8 1TL, U.K.
+
+  
+Anthony J. Short
+
+Email: tony.short@bristol.ac.uk
+
+Affiliation: H.H. Wills Physics Laboratory, University of Bristol, Tyndall Avenue, Bristol, BS8 1TL, U.K.
+
+August 2019
+
+Abstract
+ 
+
+We analyse the benefit, in terms of extracting work, of having a single use of a quantum channel or measurement in quantum thermodynamics. This highlights a connection between unital and catalytic channels, and some subtleties concerning the conditional work cost of implementing a measurement given that a certain result was obtained. We also consider post-selected measurements, and show that any non-trivial post-selection leads to an unbounded work benefit.
+ 
+
+I Introduction
+
+Thermodynamics is perhaps the only known theory of physics that never comes up short. It applies ubiquitously across many situations well outside of its original realm of conception - to understand macroscopic thermal machines such as steam engines - and holds when considering both tiny objects such as collections of few atoms [1], and massive exotic phenomena such as black holes [2]. Quantum thermodynamics has received a renewed interest recently, with many interesting results already having been obtained. These include thermodynamics at the nano-scale [3, 4, 5, 6, 7, 8, 9, 10, 11], thermal machines that operate in these regimes [12, 13, 14, 15, 16], equilibration [17, 18, 19, 20], results pertaining to the relationship between thermodynamic resources [21, 22, 23], Landauer erasure [24, 25, 26], theoretical results concerning the second law of thermodynamics [27, 28, 29, 30, 31] as well as many interesting information theoretic results [32, 33, 34]. For a topical review, the authors recommend [35].
+
+One of the first questions that thermodynamics addressed is the maximal amount of work that can be extracted from a thermodynamic transformation at a particular temperature? For classical physics, this is given by the reduction in free energy of the system under consideration. Given that thermodynamics typically concerns large systems, one might expect this result to hold only for the collective processing of many copies of a quantum system. However,
+an analogous result can be re-derived for individual quantum systems [10], when work is understood as the average energy change of a quantum ‘weight on a string’ (a quantum system that can be raised or lowered continuously to store energy) .
+
+The framework introduced in [10] originally imposed only average energy conservation on the system, thermal bath, and weight, but was adapted in [15] to include strict energy conservation, which we will use here. These papers considered protocols in which the system, bath and weight undergo unitary transformations. In this paper, we will extend these results to include general quantum channels and measurements. In particular, we consider the work benefit of having access to a single use of a quantum channel or measurement, as well the thermodynamic power of post-selection.
+
+A quantum channel describes a unitary evolution in which a system interacts with an unobserved ancilla. During quantum computation or communication, we typically seek to minimize interactions of this type, to avoid decoherence. From a thermodynamic standpoint, however, we show that any non-unital channel leads to a work benefit. In the context of the second law of thermodynamics, these work benefits can be seen as a consequence of a Maxwell-demon type effect [36] due to discounting the increasing entropy of the device. We also explore the connection with catalytic channels, in which the state of the ancilla remains unchanged.
+
+Other recent work in this area has taken a resource-theoretic approach to the thermodynamics of quantum channels, studying the asymptotic limit of many uses of the channels. This has yielded the asymptotically extractable work for a set of channels [37], as well as a work related notion of simulability of one channel by another [38]. A key difference with our approach is that we only consider a single use of the channel. The work cost of implementing a quantum channel has also been studied in an alternative framework [39].
+
+We also quantify the work benefit of a general quantum measurement, and highlight some interesting subtleties concerning the conditional work benefit of measurement given that a certain result was obtained. Recently the energy cost of measurement [40], and the work loss of erasing quantum coherences via measurement [41] has been considered, as well as the use of quantum measurements as a cooling engine [42].
+
+Finally, we analyse the thermodynamics of post-selected measurements, where we only consider cases in which some subset of the outcomes occurs. We show that post-selection is extraordinarily powerful in a thermodynamic setting. In particular, it is possible to use any (non-trivial) post-selected measurement to extract unbounded amounts of work, even with a single use of the measurement.
+
+The remainder of the paper is structured as follows. In section II we lay out the thermodynamic framework for our analysis. In section III we consider the work benefit of quantum channels, and in section IV we consider quantum measurements. Then in section V we consider post-selection, followed by conclusions in section VI.
+
+II Framework
+
+We begin by outlining a simple framework for quantum thermodynamics, in which internal energy, heat and work are understood in terms of average energies [10, 15]. This yields very similar results to the classical case, and allows one to prove the thermodynamic laws. Consider a system SS with Hamiltonian HsH_{s} and initial state ρs\rho_{s}, interacting with a thermal bath at temperature TT. The internal energy of the system corresponds to its average energy U=Es=Tr​[ρs​Hs]U=E_{s}=\texttt{Tr}[\rho_{s}H_{s}], and its entropy is given by the Von Neumann entropy S⁡(ρs)=−Tr​[ρs​ln​ρs]S(\rho_{s})=-\texttt{Tr}[\rho_{s}\text{ln}\rho_{s}]. As we will see, in this scenario the amount of useful work which can be extracted is not solely determined by the system’s internal energy, but rather by its free energy
+
+Fs=Es−T​S​(ρs).F_{s}=E_{s}-TS(\rho_{s}).
+
+(1)
+
+To model the thermal bath, we assume that it is sufficiently large that we can find within it a quantum system BB with any Hamiltonian HbH_{b} in a thermal state at temperature T>0T>0. The thermal state τb\tau_{b} is the state which minimizes the free energy of the bath Fb=Eb−T​S​(τb)F_{b}=E_{b}-TS(\tau_{b}), where Eb=Tr⁡(Hb​τb)E_{b}=\mathrm{Tr}\left(H_{b}\tau_{b}\right) is the average energy of the bath. This yields
+
+τb=e−HbTTr⁡(e−HbT),\tau_{b}=\frac{e^{-\frac{H_{b}}{T}}}{\mathrm{Tr}\left(e^{-\frac{H_{b}}{T}}\right)},
+
+(2)
+
+where for simplicity we have chosen units in which Boltzmann’s constant is unity, kB=1k_{B}=1.
+
+A thermodynamic protocol corresponds to selecting a particular thermal state from the bath, which we assume to be initially uncorrelated with the system (i.e. ρ=ρs⊗τb\rho=\rho_{s}\otimes\tau_{b}), and then implementing a unitary transformation UU on the system and bath ρ′=U​ρ​U†\rho^{\prime}={U}\rho{U}^{\dagger}. During any such transformation, the internal energy of the system changes as
+
+Δ​U=Δ​Es=Tr​[Hs​ρs′−Hs​ρs].\Delta U=\Delta E_{s}=\texttt{Tr}[H_{s}\rho_{s}^{\prime}-H_{s}\rho_{s}].
+
+(3)
+
+Similarly, we define the heat flow as the change in the average energy of the bath (with the convention that positive heat flows correspond to energy flowing into the bath)
+
+Q=Δ​Eb=Tr​[Hb​ρb′−Hb​τb].Q=\Delta E_{b}=\texttt{Tr}[H_{b}\rho_{b}^{\prime}-H_{b}\tau_{b}].
+
+(4)
+
+The work WW is then defined implicitly by the first law of thermodynamics
+
+Δ​U+Q+W=0\Delta U+Q+W=0
+
+(5)
+
+This corresponds to the case in which batteries are treated implicitly. We extend these results to incorporate an explicit battery, and thereby reinforce their relevance, in the next subsection.
+
+To prove the second law, we first consider the entropy changes which occur during a protocol. Due to our assumption that the system and bath are initially uncorrelated we have S⁡(ρ)=S⁡(ρs⊗τb)=S⁡(ρs)+S⁡(τb)S(\rho)=S(\rho_{s}\otimes\tau_{b})=S(\rho_{s})+S(\tau_{b}). Using the fact that the total entropy is conserved under unitary evolution, and that the entropy is subadditive, we find
+
+S⁡(ρs)+S⁡(τb)=S⁡(ρ)=S⁡(ρ′)≤S⁡(ρs′)+S⁡(ρb′)S(\rho_{s})+S(\tau_{b})=S(\rho)=S(\rho^{\prime})\leq S(\rho_{s}^{\prime})+S(\rho_{b}^{\prime})
+
+(6)
+
+where ρs′=Trb​(ρ′)\rho_{s}^{\prime}=\mathrm{Tr}_{b}\left(\rho^{\prime}\right) is the final reduced state of the system, and ρb′=Trs​(ρ′)\rho_{b}^{\prime}=\mathrm{Tr}_{s}\left(\rho^{\prime}\right) is the final reduced state of the bath. Hence
+
+Δ​Ss+Δ​Sb≥0\Delta S_{s}+\Delta S_{b}\geq 0
+
+(7)
+
+Combining this with the first law, we obtain
+
+Δ​Fs+Δ​Fb+W≤0\Delta F_{s}+\Delta F_{b}+W\leq 0
+
+(8)
+
+As the thermal state is defined to be the state of minimal free energy we must have Δ​Fb≥0\Delta F_{b}\geq 0, and hence
+
+W≤−Δ​Fs.W\leq-\Delta F_{s}.
+
+(9)
+
+Hence, as in standard classical thermodynamics, if the system undergoes any cyclic process in which it begins and ends in the same state, then Δ​Fs=0\Delta F_{s}=0 and thus W≤0W\leq 0 (no net work can be extracted). This is a statement of the second law.
+
+Furthermore, for any desired transformation of the system from ρs\rho_{s} to ρs′\rho^{\prime}_{s}, there exists a protocol which comes arbitrarily close to extracting the optimal work given by (9) and produces a final state arbitrarily close to ρs′\rho^{\prime}_{s} 11
+ 1
+ 
+ 
+ 
+ Note that when ρs′\rho^{\prime}_{s} is full rank, we can generate it exactly whilst extracting work arbitrarily close to optimal. [10]. First, consider the case in which ρs\rho_{s} and ρs′\rho^{\prime}_{s} are diagonal in the energy basis, and denote them by ρ0\rho_{0} and ρN+1\rho_{N+1} respectively. Next, find a sequence of NN thermal subsystems in the bath with states ρ1​…​ρN\rho_{1}\ldots\rho_{N}, such that ρk\rho_{k} is ϵ\epsilon-close to ρk−1\rho_{k-1} for all kk. Then,in the kt​hk^{th} step of the protocol, we swap the current state of the system with the state ρk\rho_{k} in the bath. After NN steps, we will have achieved the desired final state. As each step in this protocol is a swap operation which does not introduce correlations, it satisfies Δ​Ss+Δ​Sb=0\Delta S_{s}+\Delta S_{b}=0, and hence Δ​Fs+Δ​Fb+W=0\Delta F_{s}+\Delta F_{b}+W=0. Furthermore, as each subsystem in the bath is initially at a minimum of free energy, and is transformed into a new state which is ϵ\epsilon-close to its original state, we find Δ​Fb=O⁡(ϵ2)\Delta F_{b}=O(\epsilon^{2}) during each step. After N=O⁡(1ϵ)N=O(\frac{1}{\epsilon}) steps we therefore find that W=−Δ​Fs−O⁡(ϵ)W=-\Delta F_{s}-O(\epsilon), which can be made arbitrarily close to the bound given in (9) by choosing ϵ\epsilon sufficiently small. If ρs\rho_{s} and ρs′\rho^{\prime}_{s} are not diagonal in the energy basis, we can perform an additional unitary rotation on the system at the beginning and end of the protocol to transform its eigenbasis. Such unitary transformations satisfy W=−Δ​FsW=-\Delta F_{s} and therefore do not lead to any loss of work.
+
+A version of the third law of thermodynamics, that no finite process can transform a finite temperature state into a zero temperature state, can also be seen by noting that these states are operators of different rank, and that a unitary transformation preserves the rank. For a more detailed analysis of this, see [43].
+
+The two main assumptions of this framework are that the initial state is a product state and that the evolution is unitary. The former is designed to avoid conspiratorial situations in which the history of the bath and system is complex. Introducing correlations between initial states of the system and bath allows one to smuggle in thermodynamic resources from the outset [44], and can be analysed within this framework by considering all of the correlated subsystems as forming a larger non-thermal system. The assumption of unitarity prevents cheating by using ancillas as additional thermodynamic resources which are not accounted for. However, an aim of this paper is to explore in more detail how non-unitary transformations such as quantum channels and measurements fit into this framework, and to quantify the additional power they bring.
+
+A natural criticism of the implicit battery framework above is that it lacks a physical mechanism for work extraction, and does not specify how the work is stored for later use (for example, by raising a weight on a string). Furthermore, it only incorporates conservation of average energy (via (5)) rather than of the total energy distribution. One might wonder if a more physical model would place additional limitations on the extractable work. To address these issues, we next introduce an explicit battery into the framework.
+
+II.1 Explicit batteries
+
+For our purposes, a battery is a device to store the work generated during a process, or to provide work to implement it. Although typical batteries rely on chemical energy, it is convenient here to consider an idealised mechanical battery corresponding to a ‘weight on a string’, which can be raised or lowered during a process to store or extract energy.
+
+The framework incorporating an explicit battery is largely the same as above, except that we now introduce a third system, which we refer to as the weight. We model the weight as a quantum system with one continuous spatial degree of freedom x^\hat{x} (it’s ‘height’), and Hamiltonian Hw=m​g​x^H_{w}=mg\hat{x}. For simplicity, we choose the mass such that m​g=1​J​m−1mg=1Jm^{-1}, so that we can use distances and energies interchangeably. Now that we have included a battery explicitly, we impose strict energy conservation on the combined system, bath and weight, such that the allowed unitary transformations UU satisfy
+
+[U,Hs+Hb+Hw]=0.[U,H_{s}+H_{b}+H_{w}]=0.
+
+(10)
+
+This ensures that no additional energy can be used other than that provided by the battery 22
+ 2
+ 
+ 
+ 
+ Note that this differs from [10], in which only average energy is presumed, but follows instead the revised framework presented in [15].
+
+For the same reason as in the implicit battery case (we want to avoid smuggling in useful correlations), we assume that all states describing the system, weight and bath begin uncorrelated, ρ=ρs⊗τb⊗ρw\rho=\rho_{s}\otimes\tau_{b}\otimes\rho_{w}.
+
+Given this setup, we now no longer need define the work implicitly, instead we define it as the change in average energy of the weight. All of the three energies appearing in the first law are then defined similarly,
+
+Q=\displaystyle Q=
+Tr⁡(Hb​ρb′−Hb​τb)\displaystyle\mathrm{Tr}\left(H_{b}\rho_{b}^{\prime}-H_{b}\tau_{b}\right)
+
+(11)
+
+Δ​U=\displaystyle\Delta U=
+Tr⁡(Hs​ρs′−Hs​ρs)\displaystyle\mathrm{Tr}\left(H_{s}\rho_{s}^{\prime}-H_{s}\rho_{s}\right)
+
+(12)
+
+W=\displaystyle W=
+Tr⁡(Hw​ρw′−Hw​ρw)\displaystyle\mathrm{Tr}\left(H_{w}\rho_{w}^{\prime}-H_{w}\rho_{w}\right)
+
+(13)
+
+and the first law Δ​U+Q+W=0\Delta U+Q+W=0 follows straightforwardly from (10).
+
+Finally, we require that any allowed unitary UU is translationally invariant on the weight. Translation operators on the weight are given by
+
+ΓE=e−iℏ​E​p^w,\Gamma_{E}=e^{-\frac{i}{\hbar}E\,\hat{p}_{w}},
+
+(14)
+
+where p^w\hat{p}_{w} is the momentum operator on the weight space, so we require that
+
+[U,ΓE]=0​∀E[U,\Gamma_{E}]=0\;\forall\,E
+
+(15)
+
+This prevents the weight from being used as a thermodynamic resource (for example by treating it as a cold reservior), and allows us to prove that (9), and thus the second law, hold in the explicit battery framework (see appendix A). Furthermore, we can again achieve protocols which come arbitrarily close to saturating this bound if either the initial system state is diagonal in its energy basis and UU is a permutation of energy levels, or if the weight is prepared in a broad coherent state of energy (sharply peaked around zero in momentum space). For further details of these proofs see appendix A.
+
+Other works have introduced different models of batteries, including a two-level wit [8], a weight with discrete spacing [22] or energies bounded from below [45], which lead to additional constraints on the initial state or different results in terms of work extraction. Our motivation for considering the model above is it leads to a simple model, with the closest parallels to classical thermodynamics. The model can also be extended to incorporate an explicit quantum clock, which can implement a time-dependent protocol via a fixed time-independent Hamiltonian [15]
+
+The fact that we recover the same results with explicit and implicit batteries, offers an enhanced justification for using the simple framework of implicit batteries.
+
+III Channels
+
+In the framework defined above, we have exclusively considered unitary protocols. Here, we expand this to include more general transformations (often referred to as quantum channels). As well as being interesting in its own right, this is also an important preliminary to considering the thermodynamics of measurements and post-selection in later sections.
+
+In particular, we will consider the thermodynamic advantages that channels yield (if any), above what is possible in the framework above, and the corresponding thermodynamic costs.
+
+Consider that you have a single use of a quantum channel CC, which is a completely positive, trace preserving map from density operators to density operators, which can be applied to a target system TT with Hamiltonian HtH_{t}. For generality, we also allow the use of an ancillary system AA (with Hamiltonian HaH_{a}) on which the channel does not act.
+
+The system SS considered in the thermodynamic framework in the previous section is then composed of TT plus AA. It will be helpful to denote the action of CC on the system SS by the channel CsC_{s} (this consists of applying the channel CC to the target system and the identity channel to the ancilla. i.e. Cs=(I⊗C)C_{s}=(I\otimes C)).
+
+We first consider the implicit battery framework, in which the channel is treated as a primitive operation. We will then show that the same results are obtained in an explicit framework in which the channel is implemented via a unitary on ancillary system, through strictly energy-conserving interactions with an explicit battery.
+
+III.1 Work benefit
+
+We will quantify the work benefit of the channel by the maximum work that can be extracted in a cyclic process in which the channel is applied to the target system once. In addition, we allow any operations from the framework defined above (i.e. unitary operations involving a thermal bath at temperature T). By a cyclic process, we mean that the initial and final states of the system must be the same. As mentioned in section II, without the use of the channel such a cyclic process cannot generate net work.
+
+There are two natural scenarios we could consider with respect to the work cost of implementing the channel. The first is that the channel is free to perform (i.e. if it requires work to implement, this is drawn from its own internal battery). A downside of this is that even unitary operations would give an thermodynamic advantage, for example, by raising a ground state of the system to an excited state. We discuss this case further in appendix B, explaining how it modifies the results obtained in the paper.
+
+As we are primarily interested in the thermodynamic advantage of operations outside the standard framework, we instead consider a second approach in the main paper. In particular, we assume that the channel is ‘plugged in’ to the same battery as other operations in the framework, so that any work that is required to perform the channel (or gained by performing it) is accounted for in the same way as for unitary transformations in the framework. Nevertheless, we find that many non-unitary channels can be used to generate net work in a cyclic process.
+
+A general protocol PP for work extraction involves the following steps
+
+1. 
+
+The system and bath are initialized in an uncorrelated initial state ρ=ρs⊗τb\rho=\rho_{s}\otimes\tau_{b}.
+
+2. 
+
+The channel is applied to the target system, giving the state σ=Cs​[ρs]⊗τb\sigma=C_{s}[\rho_{s}]\otimes\tau_{b}.
+
+3. 
+
+A unitary interaction is performed, transforming the state into σ′=U​σ​U†\sigma^{\prime}=U\sigma U^{\dagger}, where σs′=ρs\sigma^{\prime}_{s}=\rho_{s} (i.e. the system returns to its initial state).
+
+Specifying a protocol PP includes choosing the desired ancillary and bath systems to complement the target system, as well as the initial state ρs\rho_{s} of the system and the unitary UU.
+
+The total work extracted by the protocol PP is given by the sum of the work gained in each step.
+
+WC,Ptotal=W1+W2+W3\displaystyle W^{\mathrm{total}}_{C,P}=W_{1}+W_{2}+W_{3}
+
+(16)
+
+In order to calculate this, we must first define the work gained when applying the channel to the target system in step 2). As this does not involve an interaction with the thermal bath (and hence Δ​Q=0\Delta Q=0) it follows from (5) that
+
+Definition 1
+
+The work gained when applying the channel CC to the target system in a state ρt\rho_{t} (part of a larger system in state ρs\rho_{s}) is given by
+
+WCapply≡−Δ​Uρt→C⁡[ρt]\displaystyle W^{\mathrm{apply}}_{C}\equiv-\Delta U_{\rho_{t}\rightarrow C[\rho_{t}]}
+=Tr⁡(Ht​ρt−Ht​C​[ρt])\displaystyle=\mathrm{Tr}\left(H_{t}\rho_{t}-H_{t}C[\rho_{t}]\right)
+
+=Tr⁡(Hs​ρs−Hs​Cs​[ρs])\displaystyle=\mathrm{Tr}\left(H_{s}\rho_{s}-H_{s}C_{s}[\rho_{s}]\right)
+
+(17)
+
+Using this definition and the results of the previous section, the work gain in each step can be bounded:
+
+W1\displaystyle W_{1}
+=0\displaystyle=0
+
+(18)
+
+W2\displaystyle W_{2}
+=WCapply=E⁡(ρs)−E⁡(σs)\displaystyle=W^{\mathrm{apply}}_{C}=E(\rho_{s})-E(\sigma_{s})
+
+(19)
+
+W3\displaystyle W_{3}
+≤F⁡(σs)−F⁡(ρs).\displaystyle\leq F(\sigma_{s})-F(\rho_{s}).
+
+(20)
+
+Hence using F⁡(ρ)=E⁡(ρ)−T​S​(ρ)F(\rho)=E(\rho)-TS(\rho),
+
+WC,Ptotal\displaystyle W^{\mathrm{total}}_{C,P}
+≤T⁡(S⁡(ρs)−S⁡(σs))\displaystyle\leq T\left(S(\rho_{s})-S(\sigma_{s})\right)
+
+=T⁡(S⁡(ρs)−S⁡(Cs​[ρs])CLOSE\displaystyle=T\left(S(\rho_{s})-S(C_{s}[\rho_{s}]\right)
+
+≤T⁡(S⁡(ρt)−S⁡(C⁡[ρt])CLOSE,\displaystyle\leq T\left(S(\rho_{t})-S(C[\rho_{t}]\right),
+
+(21)
+
+where the last step follows from the monotonicity of the mutual information under the action of local channels 33
+ 3
+ 
+ 
+ 
+ —The mutual information is defined as I⁡(A:B)=S⁡(A)+S⁡(B)−S⁡(A,B)I(A:B)=S(A)+S(B)-S(A,B). It can be shown [46] that I⁡(A:C⁡[B])≤I⁡(A:B)I(A:C[B])\leq I(A:B), which implies S⁡(A,B)−S⁡(A,C⁡[B])≤S⁡(B)−S⁡(C⁡[B])S(A,B)-S(A,C[B])\leq S(B)-S(C[B]) .
+
+Note that for any ρt\rho_{t} we can consider a protocol in which ρs=ρt\rho_{s}=\rho_{t} (i.e. no ancillas are used), and UU is a thermodynamically efficient protocol for transforming C⁡[ρt]C[\rho_{t}] into ρt\rho_{t}. Hence there exist protocols which come as close as desired to saturating (21) for any ρt\rho_{t}.
+
+Finally, we optimize over protocols to find the work benefit of the Channel CC.
+
+Theorem 1
+
+The work benefit of the channel CC is given by
+
+WCtotal\displaystyle W^{\mathrm{total}}_{C}
+≡supPWC,Ptotal=maxρtT(S(ρt)−S(C[ρt])).\displaystyle\equiv\sup_{P}\,W^{\mathrm{total}}_{C,P}=\max_{\rho_{t}}\,T\left(S\left(\rho_{t}\right)-S\right(C[\rho_{t}]\left)\right).
+
+(22)
+
+Note that WCtotal≥0W^{\mathrm{total}}_{C}\geq 0 for all channels, as can be seen by considering the maximally mixed initial state ρt=I/d\rho_{t}=I/d. However from a thermodynamic perspective, a channel is useful (i.e. WCtotal>0W^{\mathrm{total}}_{C}>0) if and only if it can reduce the entropy of some state. Given this result, it is interesting to identify which channels have this property. We now prove
+
+Corollary 1
+
+A channel provides no work benefit if and only if it is unital.
+
+Unital quantum channels are those that preserve the maximally mixed quantum state, C⁡(Id)=IdC\left(\frac{I}{d}\right)=\frac{I}{d}. These include unitary channels or mixtures of unitaries, but also other possibilities [47]. We first prove that unital channels cannot decrease the entropy of a state, by considering the relative entropy
+
+D(ρ||σ)=Tr(ρln(ρ)−ρln(σ)).D(\rho||\sigma)=\texttt{Tr}(\rho\text{ln}(\rho)-\rho\text{ln}(\sigma)).
+
+(23)
+
+For any quantum channel it can be shown that D(ρ||σ)≥D(C[ρ]||C[σ])D(\rho||\sigma)\geq D(C[\rho]||C[\sigma]) [46]. For a unital channel CC, if we set σ=I/d\sigma=I/d, we obtain D(ρ||I/d)≥D(C(ρ)||I/d)D(\rho||I/d)\geq D(C(\rho)||I/d). Writing C⁡[ρ]=ρ′C[\rho]=\rho^{\prime}, we find
+
+D(ρ||I/d)\displaystyle D(\rho||I/d)
+≥D(ρ′||I/d)\displaystyle\geq D(\rho^{\prime}||I/d)
+
+⟹Tr​(ρ​ln​(ρ)−ρ​ln​(I/d))\displaystyle\implies\texttt{Tr}(\rho\text{ln}(\rho)-\rho\text{ln}(I/d))
+≥Tr​(ρ′​ln​(ρ′)−ρ′​ln​(I/d))\displaystyle\geq\texttt{Tr}(\rho^{\prime}\text{ln}(\rho^{\prime})-\rho^{\prime}\text{ln}(I/d))
+
+⟹Tr​(ρ​ln​(ρ))+Tr⁡(ρ)​ln⁡d\displaystyle\implies\texttt{Tr}(\rho\text{ln}(\rho))+\mathrm{Tr}\left(\rho\right)\ln d
+≥Tr​(ρ′​ln​(ρ′))+Tr⁡(ρ′)​ln⁡d\displaystyle\geq\texttt{Tr}(\rho^{\prime}\text{ln}(\rho^{\prime}))+\mathrm{Tr}\left(\rho^{\prime}\right)\ln d
+
+⟹Tr​(ρ​ln​(ρ))\displaystyle\implies\texttt{Tr}(\rho\text{ln}(\rho))
+≥Tr​(ρ′​ln​(ρ′))\displaystyle\geq\texttt{Tr}(\rho^{\prime}\text{ln}(\rho^{\prime}))
+
+⟹S⁡(ρ′)\displaystyle\implies S(\rho^{\prime})
+≥S⁡(ρ)\displaystyle\geq S(\rho)
+
+(24)
+
+Hence for unital channels WCtotal=0W^{\mathrm{total}}_{C}=0. To prove the converse, note that a non-unital channel must satisfy C⁡[I/d]≠I/dC[I/d]\neq I/d. As the maximally mixed state I/dI/d is the unique state with maximal entropy, it must therefore be the case that S⁡(C⁡[I/d])<S⁡(I/d)S(C[I/d])<S(I/d) and hence WCtotal>0W^{\mathrm{total}}_{C}>0.
+
+III.2 Thermodynamic costs
+
+Given that many channels provide a work benefit, with heat transformed into work as the system undergoes a cyclic process, it is interesting to explore consistency with the second law of thermodynamics.
+
+To investigate this, we construct an explicit model of the channel, via a unitary interaction between the target system and an additional ancilla. We will label this additional ancilla (which forms part of the device which implements the channel) by ZZ to distinguish it from the ancilla AA that forms part of the original system. Indeed, any channel can be written as
+
+C⁡[ρt]=Trz​(V​ρt⊗ρz​V†)C[\rho_{t}]=\mathrm{Tr}_{z}\left(V\rho_{t}\otimes\rho_{z}V^{\dagger}\right)
+
+(25)
+
+where ρz\rho_{z} is the initial state of the additional ancilla and VV is unitary. For simplicity, we will assume that ZZ is degenerate, with Hz=0H_{z}=0.
+
+In the same way as for (7), due to the subadditivity of the entropy we find that
+
+Δ​St+Δ​Sz≥0.\displaystyle\Delta S_{t}+\Delta S_{z}\geq 0.
+
+(26)
+
+For any given protocol, from (21) we have WC,Ptotal≤−T​Δ​StW^{\mathrm{total}}_{C,P}\leq-T\Delta S_{t}.
+
+If we wanted to reset ZZ to its initial state at the end of the protocol, via a procedure involving the thermodynamic bath,it follows from (9) that we would gain work
+
+WC,Preset≤−T​Δ​Sz,\displaystyle W^{\mathrm{reset}}_{C,P}\leq-T\Delta S_{z},
+
+(27)
+
+where Δ​Sz\Delta S_{z} refers to the entropy change of ZZ when the channel was originally implemented. Hence the total work gained by performing the protocol and then resetting the device satisfies
+
+WC,Ptotal+WC,Preset≤0\displaystyle W^{\mathrm{total}}_{C,P}+W^{\mathrm{reset}}_{C,P}\leq 0
+
+(28)
+
+in accordance with the second law.
+
+Note that we have not considered the costs associated with generating the initial state of the system or device (ρs\rho_{s} and ρz\rho_{z}) before the protocol begins. In the former case, this is because the system is returned in the same state at the end. In the latter case, this is part of the resource that is the device, and we consider in this section the cost of resetting it. However, there is an interesting subtlety that arise if either of these states is not full rank, because then it may be impossible to reconstruct them exactly via the thermodynamic operations in our framework. For the system, by considering a series of full-rank initial states that comes arbitrarily close to the optimal state, we can see that the supremum in theorem 1 indeed becomes the maximum over all states. We can also consider a series of devices, for each of which ρz\rho_{z} is full rank, which implement channels as close as desired to any desired channel.
+
+III.3 Catalytic channels
+
+A particularly interesting class of channels in this context are catalytic channels, which are channels that can be implemented in such a way that ZZ remains unchanged.
+
+Definition 2
+
+A channel CC is catalytic if there exists a unitary VV and state ρz\rho_{z} such that
+
+C⁡[ρt]\displaystyle C[\rho_{t}]
+=Trz​(V​ρt⊗ρz​V†)\displaystyle=\mathrm{Tr}_{z}\left(V\rho_{t}\otimes\rho_{z}V^{\dagger}\right)
+
+(29)
+
+ρz\displaystyle\rho_{z}
+=Trt​(V​ρt⊗ρz​V†)\displaystyle=\mathrm{Tr}_{t}\left(V\rho_{t}\otimes\rho_{z}V^{\dagger}\right)
+
+(30)
+
+Given that a catalytic implementation of a channel does not need resetting afterwards, it must satisfy WC,Preset=0W^{\mathrm{reset}}_{C,P}=0. Hence from (28) catalytic channels cannot provide a work benefit. From Corollary 1 we therefore discover that catalytic channels must be unital.
+This raises the question of whether all unital channels are catalytic. In appendix C we show that this is not the case. There are some channels which are unital, and thus useless for work extraction, but nevertheless lack a catalytic implementation. A particular example is the Werner-Holevo channel for a three-dimensional target system:
+
+ρ→CWH​(ρ)=12​(Tr⁡(ρ)​I−ρT),\rho\rightarrow C^{\text{WH}}(\rho)=\frac{1}{2}(\mathrm{Tr}\left(\rho\right)I-\rho^{T}),
+
+(31)
+
+where ρT\rho^{T} corresponds to the transpose of ρ\rho in a particular basis. We have therefore proven
+
+Corollary 2
+
+All catalytic channels are unital. However, there exist unital channels which are not catalytic.
+
+Interestingly, while we have used thermodynamic arguments to derive this result, it relates two properties of channels which are not intrinsically thermodynamic.
+
+Overall, we have shown the following triad of implications between quantum channels that are not useful for generating work, channels that have a catalytic implementation, and the set of unital channels;
+
+Catalytic⟹No work benefit⇔Unital\text{Catalytic}\implies\text{No work benefit}\iff\text{Unital}
+
+(32)
+
+III.4 Channels using explicit batteries
+
+To provide further justification for the implicit battery results obtained earlier, we now show how they can be extended to include explicit batteries.
+
+As in (25), the channel is implemented by acting with a unitary transformation VV on the target system and an ancilla initially in state ρz\rho_{z}. The ancilla is internal to the device implementing the channel, and for simplicity we assume it is degenerate in energy.
+
+We can expand VV in an energy basis as
+
+V=∑a​b​c​dαa​bc​d​|a⟩​⟨b|⊗|c⟩​⟨d|V=\sum_{abcd}\alpha_{ab}^{cd}\ket{a}\bra{b}\otimes\ket{c}\bra{d}
+
+(33)
+
+where αa​bc​d\alpha_{ab}^{cd} are complex numbers describing state transition amplitudes within the Hilbert spaces of the system and ancilla.
+
+The unitary VV may not in general be energy conserving, and as such the resultant channel may either raise or lower the internal energy of the target system. To move to the explicit battery case, we construct an energy conserving unitary V~\tilde{V}, which draws any such energy change from the battery. In particular, whenever the energy of the system changes, we shift the position weight by the same amount in the opposite direction. More concretely
+
+Definition 3
+
+The extension of a unitary used to implement a quantum channel in the implicit battery case (equation (33)) is given by
+
+V~=∑a​b​c​dαa​bc​d​|a⟩​⟨b|⊗|c⟩​⟨d|⊗ΓEb−Ea.{\tilde{V}}=\sum_{abcd}\alpha_{ab}^{cd}\ket{a}\bra{b}\otimes\ket{c}\bra{d}\otimes\Gamma_{E_{b}-E_{a}}.
+
+(34)
+
+where Γ\Gamma is the translation operator for the weight, defined in (14).
+
+It is straightforward to check that V~\tilde{V} is unitary, commutes with the total Hamiltonian of the system, ancilla and weight, and has the weight translation invariance property that we assume in the explicit battery framework
+
+As the device interacts with the external weight, it’s action on the target system will in general depend on the state of the weight. In particular, the channel implemented given a weight state ρw\rho_{w} is
+
+Cρw​[ρt]=Trz​w​[V~​(ρt⊗ρz⊗ρw)​V~†].C_{\rho_{w}}[\rho_{t}]=\texttt{Tr}_{zw}[{\tilde{V}}(\rho_{t}\otimes\rho_{z}\otimes\rho_{w}){\tilde{V}}^{\dagger}].
+
+(35)
+
+However, as long as the weight is prepared in a state with a narrow spread in momentum about p=0p=0, the channel implemented using the explicit battery will be very close to the desired channel (see appendix A), and can be made arbitrarily close by choosing an appropriate initial weight state. Note that such initial states of the weight are also those required to perform arbitrary transformations of a system and bath with optimal thermodynamic efficiency.
+
+As a simple concrete example, consider the initial weight state
+
+|ψL⟩=12​L​∫−LLd​x​|x⟩\ket{\psi_{L}}=\frac{1}{\sqrt{2L}}\int_{-L}^{L}dx\ket{x}
+
+(36)
+
+with ρw=|ψL⟩​⟨ψL|\rho_{w}=\ket{\psi_{L}}\bra{\psi_{L}}. Then it follows from the results of appendix A that
+
+limL→∞Cρw​[ρt]=C⁡[ρt]\lim_{L\rightarrow\infty}C_{\rho_{w}}[\rho_{t}]=C[\rho_{t}]
+
+(37)
+
+For a weight state with very large LL, the effect of the channel on the system will be very close to that in the implicit battery case. This means that it’s change in average energy will also be very similar to Δ​Uρt→C⁡[ρt]\Delta U_{\rho_{t}\rightarrow C[\rho_{t}]}
+As energy is conserved overall the shift in the average energy of the weight will therefore be very close to that given by definition that given by Definition 1 as desired.
+
+IV Measurements
+
+We now consider the thermodynamic benefit of a general quantum measurement. This can be described by assigning to each outcome ii of the measurement a completely-positive transformation CiC_{i}. The probability of obtaining a particular outcome when the measurement is performed on a state ρ\rho is
+
+pi=Tr⁡(Ci​[ρ])p_{i}=\mathrm{Tr}\left(C_{i}[\rho]\right)
+
+(38)
+
+with the state after measurement being given by
+
+ρi=Ci​[ρ]pi\displaystyle\rho_{i}=\frac{C_{i}[\rho]}{p_{i}}
+
+(39)
+
+Together, summing over all outcomes of the measurement must yield a trace-preserving channel
+
+C⁡[ρ]=∑iCi​[ρ].C[\rho]=\sum_{i}C_{i}[\rho].
+
+(40)
+
+For convenience, we will also define Cs,iC_{s,i}, corresponding to applying CiC_{i} to the target system, and the identity channel to the ancillary system.
+
+As before, we consider that any energy required for the device to implement the measurement is provided by the same battery as is used to perform thermodynamic operations within the framework.
+
+A general protocol PP for work extraction in this case is similar to before, but the resetting operation will in general depend on the measurement result.
+
+1. 
+
+The system and bath are initialized in an uncorrelated initial state ρ=ρs⊗τb\rho=\rho_{s}\otimes\tau_{b}.
+
+2. 
+
+The measurement is applied to the target system, giving result ii with probability pip_{i}, and leaving the state as σi=(Cs,i​[ρs]⊗τb)/pi\sigma_{i}=(C_{s,i}[\rho_{s}]\otimes\tau_{b})/p_{i}.
+
+3. 
+
+For each result ii, a unitary interaction UiU_{i} is performed, transforming the state into σi′=Ui​σi​Ui†\sigma_{i}^{\prime}=U_{i}\sigma_{i}U_{i}^{\dagger}, where Trb​(σi′)=ρs\mathrm{Tr}_{b}\left(\sigma^{\prime}_{i}\right)=\rho_{s} (i.e. the system returns to its initial state for each result).
+
+Specifying a protocol PP includes choosing the desired ancillary and bath systems to complement the target system, as well as the initial state ρs\rho_{s} of the system and the set of unitaries UiU_{i}.
+
+As before, the total work extracted by the protocol PP is given by the sum of the work gained in each step. As there is no interaction with the bath, the average work gain when applying the measurement must be equal to the average energy loss of the system.
+
+Definition 4
+
+The work gained on average when applying the measurement {Ci}\{C_{i}\} to the target system in a state ρt\rho_{t} (part of a larger system in state ρs\rho_{s}) is given by
+
+W{Ci}apply\displaystyle W^{\mathrm{apply}}_{\{C_{i}\}}
+≡−∑ipiΔUρt→ρt,i\displaystyle\equiv-\sum_{i}p_{i}\,\Delta U_{\rho_{t}\rightarrow\rho_{t,i}}
+
+=∑ipi​Tr​(Ht​ρt−Ht​Ci​[ρt]pi)\displaystyle=\sum_{i}p_{i}\,\mathrm{Tr}\left(H_{t}\rho_{t}-H_{t}\frac{C_{i}[\rho_{t}]}{p_{i}\,}\right)
+
+=Tr⁡(Ht​ρt−Ht​C​(ρt))\displaystyle=\mathrm{Tr}\left(H_{t}\rho_{t}-H_{t}C(\rho_{t})\right)
+
+=WCapply\displaystyle=W^{\mathrm{apply}}_{C}
+
+(41)
+
+where C⁡[ρ]=∑iCi​[ρ]C[\rho]=\sum_{i}C_{i}[\rho].
+
+As before the total work benefit provided by the measurement is obtained by summing the average work benefit in each step
+
+W{Ci},Ptotal=W1+W2+W3\displaystyle W^{\mathrm{total}}_{\{C_{i}\},P}=W_{1}+W_{2}+W_{3}
+
+(42)
+
+Using the above definition and earlier results, the work gain in each step can be bounded as follows:
+
+W1\displaystyle W_{1}
+=0\displaystyle=0
+
+(43)
+
+W2\displaystyle W_{2}
+=W{Ci}apply=E⁡(ρs)−∑ipi​E​(σi)\displaystyle=W^{\mathrm{apply}}_{\{C_{i}\}}=E(\rho_{s})-\sum_{i}p_{i}\,E(\sigma_{i})
+
+(44)
+
+W3\displaystyle W_{3}
+≤∑ipi​(F⁡(σi)−F⁡(ρs)).\displaystyle\leq\sum_{i}p_{i}\left(F(\sigma_{i})-F(\rho_{s})\right).
+
+(45)
+
+Hence using F⁡(ρ)=E⁡(ρ)−T​S​(ρ)F(\rho)=E(\rho)-TS(\rho),
+
+W{Ci},Ptotal\displaystyle W^{\mathrm{total}}_{\{C_{i}\},P}
+≤T​∑ipi​(S⁡(ρs)−S⁡(σs,i))\displaystyle\leq T\sum_{i}p_{i}\left(S(\rho_{s})-S(\sigma_{s,i})\right)
+
+≤T​∑ipi​(S⁡(ρt)−S⁡(σt,i))\displaystyle\leq T\sum_{i}p_{i}\left(S(\rho_{t})-S(\sigma_{t,i})\right)
+
+=T⁡(S⁡(ρt)−∑ipi​S​(σt,i))\displaystyle=T\left(S(\rho_{t})-\sum_{i}p_{i}S(\sigma_{t,i})\right)
+
+(46)
+
+where σs,i=Trb​(σi)=Cs,i​[ρs]pi\sigma_{s,i}=\mathrm{Tr}_{b}\left(\sigma_{i}\right)=\frac{C_{s,i}[\rho_{s}]}{p_{i}}, and σt,i=Tra​(σs,i)=Ci​[ρt]pi\sigma_{t,i}=\mathrm{Tr}_{a}\left(\sigma_{s,i}\right)=\frac{C_{i}[\rho_{t}]}{p_{i}}. As in the case of channels, the last step follows from the monotonicity of the mutual information under the action of local channels. However, this case is more complicated and is shown in appendix E.
+
+Note that for any ρt\rho_{t} we can consider a protocol in which ρs=ρt\rho_{s}=\rho_{t} (i.e. no ancillas are used), and each UiU_{i} is a thermodynamically efficient protocol for transforming σt,i\sigma_{t,i} into ρt\rho_{t}. Hence there exist protocols which come as close as desired to saturating (46) for any ρt\rho_{t}.
+
+Finally, we optimize over protocols to find the work benefit of the measurement {Ci}\{C_{i}\}.
+
+Theorem 2
+
+The work benefit of the measurement {Ci}\{C_{i}\} is given by
+
+W{Ci}total\displaystyle W^{\mathrm{total}}_{\{C_{i}\
