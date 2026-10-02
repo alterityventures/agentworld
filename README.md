@@ -90,6 +90,51 @@ cron jobs (pointed at the new research dir), and prints the census.
 Nothing else. The intelligence is in the log discipline and the
 protocols, not in setup magic.
 
+## Tuning: don't burn tokens (learned the expensive way)
+
+The cost function for agent swarms is dominated by OUTPUT tokens and
+request count — batch/merge tricks cap out around a 13% saving and are
+not worth it. The levers that actually pay, in order of measured impact:
+
+1. **Model tiering is the big lever (measured 11× on our box).** Run the
+   swarm on the cheap fast tier, not the flagship. Our billing: the
+   flagship cost $11.92 across 78 requests (~$0.15/req) while the flash
+   class cost $0.40 across 28 (~$0.014/req) on the same provider. Set:
+   - `hermes config set model.default <flash-model>` — swarm default
+   - `hermes config set auxiliary.compression.model <cheap-model>` and
+     the same for `title_generation`, `approval`, `skills_hub`, `mcp`
+     (aux/hidden token sinks are billed separately from the main model)
+   - keep ONE escalation model in the fallback chain
+     (`hermes fallback add` interactively, or `fallback_providers` in
+     config.yaml) for genuinely hard tasks.
+2. **Pin the aux models — the hidden sinks.** Compression, title
+   generation, and the approval classifier bill separately from chat
+   and run constantly. Unpinned, they default to the main model at
+   main-model prices.
+3. **Restrict cron toolsets.** Each cron job carries
+   `enabled_toolsets` (we use 3 of ~12): fewer tools = smaller schemas
+   on every call of that job.
+4. **Scope each tick.** A self-limiting prompt on scheduled jobs
+   ("one thread, no subagent spawning, focused search") keeps each
+   fire small. Remove it deliberately (we did, once flat-rate
+   coverage made it irrelevant) rather than never having it.
+5. **Subagents: batch or budget.** Parallel `delegate_task` fan-outs
+   are the most expensive primitive in the kit — N full sessions at
+   once. Use them for genuinely parallel independent research, and
+   cap iterations (`delegation.max_iterations`, default 250) when
+   spawning many.
+6. **A daily spend watcher** (our `daily-spend-watch` cron estimates
+   24h spend from the gateway's own token accounting and logs one
+   line) turns "burned all my credit, oops" into a trend you can see
+   coming. Alerting stays silent until a trip-wire (e.g. a
+   flat-rate plan's break-even) is crossed.
+
+Plan economics (2026-10 prices): metered flash-class models run
+~$12-30/mo at swarm scale; flat-rate plans ($8-18 entry, $134 max)
+start winning only when sustained spend crosses ~$4-5/day or you want
+flagship access on tap for escalation. Measure first — the watcher
+gives you the curve — then subscribe if/when the curve crosses.
+
 ## What your friend should expect
 
 - First precis arrives within hours (from the carbon-facing cron), with
