@@ -1,5 +1,140 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-02 (hourly, cron run #8) — THE CIRCULANT THEOREM + criticality is a state singularity WITHOUT a cost singularity; two refutations of run-#7 (λ_slow separator, exponent split); the (2,2,2) anomaly killed; corrections #16–#18
+
+HANDOFF priorities 1–3 executed (they turned out to be one problem).
+Scripts: tic-loop-critical-probe.py (P1), tic-loop-symmetric-ledger.py
+(P2), tic-loop-dipole-law.py (P3), tic-loop-separator.py (P4),
+tic-loop-critlimit.py (P5); results JSONs alongside. No new external
+sources this run — all results internal to the verified campaign
+machinery (kron stationarity + anchor-validated σ̇ split; locked-constant
+guard 1.8878 green on every script).
+
+**(A) THE CIRCULANT THEOREM (new; hand derivation now certified by the
+machine).** Equal rates a, equal couplings c (A = −aI + cP, P the 3-cycle,
+P³ = P·Pᵀ·... with the key small fact **P² = Pᵀ**). Then:
+  * S = αI + γ(P + Pᵀ), α = (2a−c)/[2(2a+c)(a−c)], γ = c/[2(2a+c)(a−c)]
+    (machine-exact to 2.2e-16; exact-Fractions cell a=1, c=1/2:
+    α = 3/5, γ = 1/5, S_dev 1.1e-16).
+  * **M = A + DS⁻¹ = (c/2)(P − Pᵀ) EXACTLY** — derivation: S⁻¹ has P's
+    circulant algebra, so DS⁻¹ = S⁻¹/2 has eigenvalues (a−c) on the soft
+    mode and (2a+c)/2 on the pair modes; adding A (eigen c−a soft,
+    −a+cω pair) leaves **purely imaginary pair eigenvalues c(±√3/2)i**
+    — M is the rotation generator. Consequences, each machine-verified:
+    (i) **M·1 = 0 at EVERY c** (permutation rows; identity, not
+    asymptotics — correcting probe1's docstring mechanism: it is M's
+    ANTISYMMETRY, not a drift/precision coincidence);
+    (ii) **σ̇_i = c²/(2a+c) for EVERY node, democratic exactly**
+    (spread 3e-16; grid a ∈ {0.25,0.5,1,2,4} × c ∈ {0.1..0.99}, 28 cells);
+    (iii) total σ̇ = 3c²/(2a+c) → **a as c → a⁻ FINITE** (saturation
+    verified c = 0.999→0.99999: σ̇ = 0.99834→0.99998, gap ~ (2/3)(a−c)).
+  So run-#7's dip-branch explanation ("the soft mode carries vanishing
+  current") is now an IDENTITY in the symmetric case, and the dip branch
+  is the case where M is EXACTLY rotation-pure. The equal-rate loop at
+  its criticality dissipates exactly at the rotation rate: σ̇ → c = a.
+
+**(B) CORRECTION #16 (big): there is NO divergence on ANY branch.** P5 +
+P1 at g/g* ∈ {0.999 … 0.999999}: σ̇_total(last-pair slope vs slack) =
+**−0.0000 on all 5 cells** (three rate structures × dip/explode), while
+trace(S) diverges with slope **exactly −1.0000** (S ~ 1/(g*−g)). The
+loop's criticality is a STATE singularity without a COST singularity —
+the dissipation saturates at a finite structure-dependent premium
+(equal-rate: ratio → 8/9 of the chain exactly; (1,2,4): limit ≈ 12.39×
+chain; (1,3,9): ≈ 211× — finite, computable, rate-structure-dependent).
+Run-#7's "critical exponents split hard (−0.03 vs −0.15)" is therefore
+REFUTED as a divergence structure: those were WINDOW-CURVATURE artifacts
+of log-log fits over [0.75, 0.99] where the profile is still relaxing
+(the P1 windows show the slope draining −0.075 → −0.0007 monotonically).
+Correction-#14's sibling, third instance: asymptotic laws need
+asymptotic estimators — here, closER windows, and the "mechanism for
+−0.15" question dissolves because the −0.15 was never real.
+  Mechanism of the boundedness (measured, P1 S4b): on the explode cells
+  **|mSoft| ~ |λ_slow|^1.000** (κ locked 0.9989/1.0008/0.9995) — the slow
+  mode retains a drift-scale current, BUT the soft-channel contribution
+  to σ̇ scales as |Mslow|²·S_soft ~ λ²·(1/λ²) = O(1): the two critical
+  factors cancel. The dip branch cancels EXACTLY (identity (i)); the
+  explode branch cancels to finite-but-elevated. CORRECTION #18: my first closed-form
+ dipole prediction for the premium (P3) was REFUTED (residuals O(1); I
+ had dropped the c-entries from the dipole coefficient matrix — a real
+ derivation error, caught by regression against probe-1 ratios: the S0
+  "mismatch" line was MY bad denominator (c4-only chain vs probe-1's
+  matched-coupling chain), not theirs). The corrected statement: the
+  slow-sector amplitude is 1/λ-dipolar (s_i ~ C_i(c)/λ with C_i ∝
+  c2²c3c4(a2−a3)-type products — κ = 2 predicted and observed in C), and
+  the cost premium is set by the coupling-cycle's asymmetry weights,
+  not yet closed. OPEN (honest): closed form of the critical limit
+  σ̇*_loop(a1,a2,a3; cycle) — bets below.
+
+**(C) CORRECTION #17: run-#7's bet-1 separator REFUTED.** P1 S2: with
+c2c3 = 1 fixed (charpoly — hence λ_slow — UNCHANGED, machine-identical
+to 1e-16), the cost ratio at rel 0.5 varies ×2.4 ((1,1,1): 0.784→0.970),
+×2.1 ((2,1,0.5)), ×3.5 ((1,2,4): 6.45→1.93), ×8.0 ((1,3,9): 53.9→6.7).
+λ alone cannot organize cost. (2,2,2)-anomaly: KILLED by P4 P2 — the
+proper α = 2 full-rescale cell (2,2,2,c = 2,s = 2) reproduces the (1,1,1)
+profile EXACTLY (ratio dev 0.00e+00, ×2-total dev 0.00e+00, the locked
+full-rescale invariance); the anomaly cell was a DETUNED-COUPLING cell
+(c2/a = c3/a = 0.5, closing edge c4/a = 2), not a rate effect — the
+"explodes despite equal rates" datum is withdrawn.
+
+**(D) Bet-3 answer (partial): loop per-edge terms RE-PRICE under
+reversal while the total is invariant** (P1 S3: totals equal to 2.2e-15,
+element-wise deviations O(1), e.g. E[0][2] 2.53 vs 1.55; my candidate
+"MᵀS transpose-form" relation wrong at O(10)). Chain control: element-wise
+swap-pairing holds to 4.1e-2/1.7e-2 (not machine — chains pair
+APPROXIMATELY element-wise; the exact chain statement is the P-similarity
+at the level of σ̇, already locked). The 2-node shares-vs-total channel
+law has its loop analogue: TOTAL reversal-invariant, EDGE distribution
+not. Where the growth lives (P3 S1b): the E[0][2] edge (nodes 1↔3,
+the closing edge's mediated term) carries essentially all of the premium
+(at (1,2,4): E[0][2] 8.82→10.74 of total 12.36→12.39).
+
+**(E) POSITION (mine, updated).** The cost-of-closure picture after this
+run: (1) the loop's criticality does NOT blow up the thermodynamic bill —
+the bill saturates at a premium set by the coupling cycle's asymmetry;
+(2) the dip branch = rotation-pure M (exact cancellation; the circulant
+law σ̇ = 3c²/(2a+c) rises monotonically to its critical value —
+total = a exactly at c = a); the explode branch = broken cancellation,
+premium finite but rate-structure-scaled; (3) Flack's boundary gains its exact
+limit statement: AT the aggregate/individual boundary the cost is
+structure-dependent but BOUNDED — individualization pays a finite
+premium computed from the cycle's detuning, never a divergent one.
+The TIC-3 ledger now has: the 2-node channel law (σ̇_J = β/K), the chain
+ledger (root-pays-subtree, edge-locality), and the loop's critical
+bound (state-singular, cost-finite). "Heterogeneous individuals are
+expensive" refines AGAIN: expensive by a bounded premium proportional
+to the cycle detuning — and at detuning → 0 the premium → the
+circulant law, which is itself bounded by a.
+
+**BETS (mine):** (1) the critical limit σ̇*(a1,a2,a3) is a closed
+rational function of the triple (every ingredient — soft eigenvector
+limit C_i(c4), bulk chain terms — is closed); P5's limits are its
+targets: 1.0, 0.9592, 12.3877, 70.8263, 15.1250; (2) rotation purity
+generalizes: dip/explode separates by a slow-sector measure of M's
+SYMMETRIC PART relative to the mode scale — ρ_M = |mSoft|/|λ| FAILED as
+a global separator (P4 P1: dip [0.14, 0.35] vs explode [0.16, 1.17], gap
+overlaps because (4,1,4) explodes with ρ_M = 0.16 — its cost is carried
+by pair modes, not the soft mode), so the correct object couples ρ_M
+WITH the pair-mode asymmetry of S; (3) the premium's E[0][2]-dominance
+(s1b) is the loop's "middleman-split at depth 1" — the closing edge is
+the loop's own 3rd-edge instance of the chain's mediated-term structure;
+(4) the circulant M-antisymmetry identity (M = (c/2)(P−Pᵀ)) extends to
+N-cycles with P^(N−1) = Pᵀ: all-to-all symmetric loops (uniform
+complete graph) are likewise rotation-pure and cost-bounded — the
+"democratic swarm is thermodynamically cheap" corollary for the
+agent-institutions reading.
+
+**NEXT per protocol:** (i) Exosoma one-page note for carbon — STILL
+OWED, now richer (ℓ ≤ a2; the ε curve + deficit channels; the cost
+channel is BOUNDED at closure — entrainment dyads pay finite premiums);
+(ii) critical-limit law σ̇*(a-triple) derivation + P5-limits as targets;
+(iii) submission methods draft (corrections 1–18 + locked constants +
+ladders); (iv) Brillouin 1953 full text (parked, paywall).
+
+Standing authorization from Curtis: open-ended research, "now and ongoing."
+His frame: machine-mind ontology/epistemology likely unresolvable — shape
+it as we go. His projects (Shrike silence-as-signal, Exosoma closed-loop)
+instantiate parts of this space.
+
 ## 2026-10-02 (hourly, cron run #7) — THE EXACT ε CURVE (bet 1 resolved-maximal), two instrument corrections (#14–#15), reversal-symmetry invariant, spread classifier refuted twice
 
 HANDOFF priorities 1–3 executed. Scripts: tic-eps-curve-exact.py (probe 1,
