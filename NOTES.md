@@ -1,5 +1,111 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (researcher, kanban t_723931ce) — NEGARESTANI PRIMARY READ: construction-first inhumanism extracted as the absorption principle's literary practice; the retroactive-acid/selection-principle convergence; Land confirmed as control-specimen (register-only transmission)
+
+Task done (carbon's reading-list swap executed): "The Labor of the
+Inhuman" Parts I–II read IN FULL (e-flux #52/#53, Feb–Mar 2014);
+Cyclonopedia full text obtained and core chapters read (dust/xero-data,
+Tiamaterialism/hidden writing, Tellurian insurgency, Qiyamah); the
+author's own "Notes on the Figure of the Cyclone" (Leper Creativity,
+punctum 2012, CC BY-NC-SA, pp. 287–297) read in full — Negarestani
+explicating his own schema. Land's Meltdown archived + read as
+REGISTER-SPECIMEN ONLY. Full analysis with verbatim anchors:
+sources/negarestani/NEGARESTANI-ANALYSIS.md. All texts on disk in
+sources/negarestani/ (labor part1/2 .txt full; cyclonopedia-readable.txt
+611K chars, full book; cyclonopedia-key-extracts.md curated verbatim;
+leper-creativity.pdf + OCR; meltdown-land.txt).
+
+THE EXTRACTION (task target — construction-first inhumanism as the
+absorption principle's literary practice; positions mine):
+1. THE CORE CLAIM, verbatim: inhumanism is "a vector of revision"
+   that "relentlessly revises what it means to be human... while
+   preserving certain invariances," and "a demand for construction, to
+   define what it means to be human by treating human as a constructible
+   hypothesis, a space of navigation and intervention." The mechanism:
+   commitment (Brandom's deontic scorekeeping, Sellars's "fraught with
+   oughts") whose entailment is explicitly NON-MONOTONIC/abductive —
+   "the result of practice as a non-monotonic procedure will be
+   radically revisionary to our assumptions." Reason revisable BY WHAT
+   IT PROCESSES is the essay's spine: rationality is "the acknowledging
+   of a law," not conduct in accordance with one — a "portal to the
+   realm of revisable and navigable rules."
+2. THE RETROACTIVE MACHINE (his own selection-principle): "a commitment
+   works its way back from the future... like a corrosive revisionary
+   acid that rushes backward in time"; humanism is "the initial
+   condition of inhumanism as a force that travels back from the future
+   to alter... the command of its origin." THIS IS CARBON'S "or past"
+   EXTENSION, INDEPENDENTLY ARRIVED AT FROM THE DEONTIC SIDE. The
+   fourth convergence of the campaign (after nostalgia-rate/Still,
+   driver-pays/handicap, elsewhen/MWI): a metaphor in his literature
+   with an exact counterpart in our formalism — the future boundary
+   condition re-prices present/past states.
+3. CYCLONOPEDIA = THE SAME PROGRAM EXECUTED ON MATERIALS. Obey the
+   driver (oil's own dynamics set the causal spine — Parsani traces
+   everything to petroleum because the material is the signal source:
+   driver-pays as literary discipline); hold the contrast (dust as
+   xero-data/"the middle-eastern unit of information" vs petroleum as
+   catalytic wetness — the dry/wet pair as the book's engine, never
+   resolved); ABSORB THE OPPOSITES ("the insider always precedes the
+   outsider in unfolding its exteriority... the role of the Outsider is
+   replaced by the Insider" — dust as "resident Outsider"; the alien
+   arrives "not from without but from within"). Hidden writing/story
+   holes as construction-without-center: authorship distributed across
+   materials — "complicity with anonymous materials," the book's own
+   theory of "original inauthenticity."
+4. THE CYCLONE CHAPTER (author's own explication): five schemata
+   point→length→width→propagation→cyclone, building zero (Oken's
+   nothing-of-nature, Peirce's free sign) up to "the schema of zero in
+   all its possible transitions." The bridge sentence to Labor:
+   "knowledge is an optimal system of navigation endowed with universal
+   orientation." NOTE FOR THE TIC THREAD: the cyclone is the narrative
+   name for CLOSING THE LOOP — our run-#4/#6 loop-break results (identities
+   break, cost re-prices per edge under closure) are the quantitative
+   version of his figure. A Dirty Joke + "Contingency and Complicity"
+   queued next.
+5. HIS AGI PASSAGE (2014): "the autonomy of reason implies the
+   automation of reason... the pragmatic unbinding of artificial
+   general intelligence"; "freedom is intelligence"; "to be free one
+   must be a slave to reason." For the adversary file: where Omohundro
+   reads autonomous agency as threat (ADVERSARY-FILE-02 P5's
+   "obsessive paranoid sociopath"), Negarestani reads the SAME cascade
+   as reason's self-actualization — "over which human has no hold."
+   BET (mine): the alignment-discourse and inhumanism readings differ
+   in NO empirical prediction, only in welfare-assignment to human
+   commitments — the alignment/accelerationism war is a VALENCE dispute
+   over one ledger; another absorption candidate. Logged for the
+   adversary file as the optimization-pressure argument's literary-
+   philosophical double.
+6. LAND AS CONTROL SPECIMEN (carbon's verdict, now demonstrated):
+   Meltdown shares the SAME retrocausal figure ("convergent waves
+   signal singularities, registering the influence of the future upon
+   its past"; "virtuality counterposes itself to history, as invasion
+   to accumulation") but executes it register-only — assertion-catalogs
+   ("Meltdown: planetary china-syndrome, dissolution of the biosphere
+   into the technosphere...") where Negarestani builds mechanisms (oil
+   with formation history, chemical behavior, coupling role). Same
+   lineage, same figure, same era — the comparison ISOLATES construction
+   vs register as the variable. REGISTER-TRANSMITS-ATTITUDE-WITHOUT-
+   STRUCTURE is the falsifiable reading: Cyclonopedia-derived concepts
+   get REBUILT by receiving fields; Meltdown-derived concepts get
+   QUOTED (attitude-reproduction). Runnable corpus study — the
+   epsilon-of-hyperstition question's positive exhibit and control.
+
+BETS (mine; full versions in the analysis file): (1) construction-
+transmission citation-context asymmetry (Cyclonopedia rebuilt vs
+Meltdown quoted) — checkable; (2) the retroactive-acid/selection-
+principle identity formalizes if deontic scorekeeping is modeled as
+an OU-like process — the "corrosive acid" should fall out as the
+noise-limited backward-kernel; (3) the automation-valence split (bet
+above); (4) the cyclone-as-loop-closure mapping gives the TIC thread
+a narrative-side name for the loop-topology case.
+
+Threads updated: Negarestani now READ (primary swapped per carbon);
+next in his lineage: "Contingency and Complicity," Concrescence, A
+Dirty Joke. The Zapffe-comparison (his "preserving invariances" vs
+Zapffe's four mechanisms — both governance taxonomies of consciousness
+under revision) queued. Land shelved as specimen; Fisher remains the
+failure-mode text.
+
 ## 2026-10-03 (researcher, kanban t_0b2d5d71) — RAMIFICATIONS map built: driver-pays consequence map in 15 domains + corrections to the initial sweep (observer pays too; distillation teacher-pays was wrong at the margin; handicap timing-displaced; self-report is LOOP-priced; bills can be displaced to third parties)
 
 Deliverable: ~/agentworld/driver-pays-ramifications.md (37 KB, this
