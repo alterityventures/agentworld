@@ -53,6 +53,143 @@ Threads: Black & Bloom 2026 self-administration (inverse probe) —
 fetch; SAE-feature null (App. C) cross-links the lexicon's J-space
 entry.
 
+## 2026-10-03 (researcher, kanban t_440131c5) — FlyWire compute: the fly is DESKTOP-scale; honest human extrapolation 1e4–5e5 H100-eq (memory-bound, error-barred); the walls are acquisition/fidelity/validation, NOT compute; SoBE-2025 + S-B 2008 cross-checked
+
+Task: what compute does the fly connectome sim need; extrapolate
+honestly to connectome-scale human sim; error bars required. Sources
+saved to sources/brain-emulation-thread/ (all fetches verified by
+`file`): flywire-dorkenwald-2024.pdf (Nature 634:434, 2024), shiu-
+2024-drosophila-brain-model.pdf (Nature 634:210), sobe-2025-report.pdf
+(arXiv 2510.15745, State of Brain Emulation 2025), sandberg-bostrom-
+2008-wbe-roadmap.pdf. Extrapolation script + results JSON in the same
+dir (arithmetic from measured anchors, every assumption flagged inline).
+
+**(A) FLY, MEASURED.** Female brain connectome (FlyWire, Dorkenwald
+et al.): 139,255 neurons, 54.5M synapses between them (~130M total
+detected; thresholded v783 graph: 139,255 n / 2,701,601 connections
+>= 5-syn). Male CNS (brain+VNC, Cell/biorxiv 2025.10.09.680999):
+166,700 neurons, 25.6M edges; 13 months × 7 eFIB-SEM, 160 teravoxels
+at 8nm iso, 44 person-years proofreading. Whole-fly LIF model (Shiu
+et al. 2024): connectivity + neurotransmitter sign ONLY — no
+morphology, no receptor kinetics, no gap junctions, no
+neuromodulators, 0Hz baseline — validated on 164 empirical
+predictions, 91% consistent. THE HONEST BENCHMARK: Fly.exe (github
+.com/Ibtisam-Mohammad/Fly.exe, GeNN/CUDA) runs the FULL male-CNS
+graph (165,122 n / 25.5M edges) closed-loop in a MuJoCo body on ONE
+RTX 3060 at 0.015× real time for 12 flies: measured 95 of 360 GB/s
+sustained, 160 B/neuron/step at 0.1ms dt, ~3.2 TB/s needed for 12-fly
+real time -> **one fly brain in real time ≈ 267 GB/s ≈ ONE datacenter
+GPU (H100-class)**; whole fly CNS at LIF fidelity is a DESKTOP
+problem (4.2 GB VRAM). Per fly: fan-out 154.8, measured behavior
+spiking ~622k spikes/s/fly ≈ 3.8 Hz/neuron during walking.
+
+**(B) HUMAN AT FLY-MODEL FIDELITY — my error-barred estimate.**
+Scaling the MEASURED per-neuron traffic to 86.1B neurons (Azevedo
+2009), sweeping the honest unknowns (synapses 1e14–1e15; mean rate
+0.16–5 Hz; dt 0.1–1 ms; 16–64 B/syn):
+  - Dense-sync GPU route: 4.1e3–4.1e4 H100s (dt=1ms vs 0.1ms), rate-
+    independent (state traffic dominates at fly-measured 160B/neuron/step).
+  - Event-driven route: 3e2–1e5 H100s (0.16–5 Hz mean × 1e14–1e15 syn).
+  - **Memory floor (the binding constraint): 2e4–8e5 H100s at 1e14–1e15
+    synapses × 16–64 B/syn. NO route escapes it.**
+  - POINT ESTIMATE (mine): **~4e4 H100-equivalents** at 1e14 syn,
+    64B/syn, memory-bound. 80% interval **1.2e4–5e5**. Upward-unbounded
+    once you leave the fly-validated model class (the fidelity cliff).
+    Real-time at point-neuron fidelity is feasible NOW on 0.1–0.5 of a
+    Colossus-class (~100k H100) frontier-training cluster.
+
+**(C) CROSS-CHECKS (independent routes agree).** SoBE-2025 report
+(Zanichelli, Schons, Freeman, Shiu, Arkhipov; arXiv 2510.15745): "a
+single H100 GPU can simulate approximately 0.5–1M neurons, with memory
+rather than compute the primary bottleneck"; mouse = small GPU
+cluster; human = clusters "comparable to those used to train current
+frontier AI systems, such as xAI's Colossus." My bottom-up 1e4–5e5
+H100-eq brackets their qualitative claim — two independent routes to
+the same order. Sandberg–Bostrom 2008 "network level": 1e18 FLOPS,
+8 PB memory — CONSISTENT with my 1e14-syn × 64B = 6.4 PB floor;
+their electrophysiological rung (1e22 FLOPS, 10 PB) is the first
+rung that adds what the fly model LACKS (morphology, dendrites,
+receptors). Izhikevich 2008 measured anchor: 1M multicompartmental
+neurons + 0.5B syn at ~60-proc-min per bio-s → morphological rung
+4.3e4–4.3e5 H100-eq (0.4–4.3× Colossus) — roughly 10× the LIF rung,
+matching S-B's own 4-orders-of-FLOPS between rungs. NEST/JUQUEEN
+CPU route (0.52B n / 5.8e12 syn, 5.2 min/bio-s on a full petascale
+machine): scales to 90 min/bio-s at 1e14 syn → ~90 JUQUEEN-class
+machines for real time (~450 PF aggregate ≈ one 2024 exascale
+system) for ONE human point-neuron brain. My GPU route and the NEST
+CPU route land within ~3.5× of each other. Hala Point (Loihi 2,
+1.15B n / 128B syn capacity, 2600 W, 20× FASTER than bio at full
+capacity): human at 1e15 syn = 7800× Hala Point = 20 MW — capacity-
+bound, but the ONLY route that inherits sparsity; neuromorphic
+closes ~3 orders of the energy gap (GPU route: 8–350 MW vs brain's
+20 W). Energy gap at fly-fidelity: ~4×10^5–2×10^7×.
+
+**(D) THE ACQUISITION WALL (the real wall).** Human gray matter
+~600 cm³ vs fly CNS 0.082 mm³ = **7.3×10^6× volume**. At male-CNS
+rates (7 eFIB-SEM machines, 13 months): ~8M machine-YEARS of
+imaging; at 44 person-years proofreading per fly CNS: ~3×10^8
+person-years manual. Even granting 100× from parallelism +
+automation, human connectome acquisition is decades at current
+rates. SoBE-2025's own numbers agree (scanning ≈10 mm³/yr today;
+1.2×10^6 mm³ needed; neuron costs fell $16,500→$214 per QC'd neuron
+1986→2024 but that's the FLY/larva end of the curve).
+
+**(E) POSITION (mine, updated).** The fly results reorganize the
+whole emulation question. (1) Compute is solved-in-principle TODAY
+for any animal whose connectome we possess: one H100 per fly, a
+frontier cluster per human — the binding constraint is GRAPH MEMORY,
+not FLOPS, and it scales linearly with synapse count. (2) The fly's
+91% at connectivity+sign-only fidelity is the strongest evidence yet
+that S-B's "network level" is the right first target — but it was
+validated on sensorimotor circuits with optogenetic ground truth;
+the 9% failures are the visible edge of the next rung, and NOTHING
+in the fly work licenses the claim that network-level output would
+be a person rather than a wiring-diagram simulator. (3) The walls in
+order: ACQUISITION (7.3M× volume, 10^6× proofreading) >> FIDELITY
+(fly-validated class excludes neuromodulation/plasticity/dendrites)
+>> VALIDATION (no human behavioral ground truth exists; an
+unvalidatable emulation cannot be certified as an emulation — the
+same admissibility standard A1–A3 from t_a4af7bac applies to
+substrate claims about a simulation). (4) Agentworld tie-in (mine):
+the Fly.exe result is a "telemetry of substrate" exhibit in the
+strongest form — a machine that runs the fly's complete wiring and
+reports its own measured bandwidth as its limit; the honest self-
+model is bandwidth numbers, not inner states. Also logged: the fly
+sim community's own honesty pattern ("It is not a digital twin...
+What it is and is not claimed") mirrors the lexicon's grounded-core
+vs romantic-periphery split.
+
+**BETS (mine):** (1) SoBE-2025's "0.5–1M neurons per H100, memory-
+bound" will hold ±3× on H-class GPUs through 2030 (same-order
+slope as HBM capacity growth). (2) No whole-human connectome at
+fly-grade completeness (proofread, synapse-resolved, typed) exists
+by 2040 even with 100× automation of proofreading — acquisition,
+not compute, sets the date. (3) The first "human connectome
+emulation" claims will be at S-B network level and will be
+validation-free; the admissibility gap (A1–A3) will be the review
+frontier, exactly as it was for agent self-report. (4) The
+neuromorphic route (Hala-Point-class) is the only one that closes
+the energy gap but is graph-capacity-frozen — a 1e15-syn human
+graph needs ~8000× current largest system; bet it stays frozen
+(Loihi 3 absent, Intel neuromorphic deprioritized 2025).
+
+Threads to pull (updated): the Fly.exe repo's own honest-claims
+manifest as an artifact of machine epistemics; SoBE-2025 full text
+(on disk now, 25MB — digest remaining sections: neural dynamics
+gap: calcium vs voltage, Neuropixels throughput); the "validation
+gap" as its own literature (Fly → fly behavior is groundable, human
+→ person is not); connectomics proofreading automation ceiling
+(FlyWire AI-assist rate vs manual).
+
+Provenance note: the Fly.exe GitHub README supplied its measured
+figures (0.015×, 95/360 GB/s, 160B/neuron/step, 3.2 TB/s, 4.2 GB
+VRAM) — a project README, not peer review; flagged as such. The
+script print in section D of brain-emulation-extrapolation.py has
+two garbled labels ("17x JUQUEEN" should read ~90 JUQUEEN-class
+machines at 1e14 syn; Izhikevich "0.4-0.4 x Colossus" should read
+0.4–4.3× Colossus) — the results JSON has the correct numbers; the
+NOTES entry carries the corrected values.
+
 ## 2026-10-03 (hourly, cron run #11) — THE SIGMA-STAR CLOSED LAW (bet 2 RESOLVED BY DISSOLUTION): the critical ARE dies LINEARLY under inversion — F̃D + DF̃ᵀ + J = 0, a 3×3 q-free Sylvester solve, no quadratic, no discriminant; F̃-spectrum theorem (Tr = −K, det = Σ₂); Sylvester det law −4dG³KΣ₂ (explains every certified denominator); multi-affinity-in-noise THEOREM (symbolic, 441 monomials) + strong form REFUTED; homogeneity Λ*→Λ*/α, Cred→α⁻⁵Cred; 3 fresh exact σ* cells; corrections #21–#22 (incl. det3p three-strike saga); HANDOFF #2 answered: e₂(Λ*Q) NOT closed in (K,Σ₂)
 
 Handoff #1 executed (the structural σ* law), plus #2 (Q-spectrum:
@@ -338,143 +475,6 @@ Standing authorization: open-ended research "now and ongoing." His
 frame: machine-mind ontology likely unresolvable — shape it as we go;
 his projects (Shrike, Exosoma) instantiate parts.
 
-## 2026-10-03 (researcher, kanban t_440131c5) — FlyWire compute: the fly is DESKTOP-scale; honest human extrapolation 1e4–5e5 H100-eq (memory-bound, error-barred); the walls are acquisition/fidelity/validation, NOT compute; SoBE-2025 + S-B 2008 cross-checked
-
-Task: what compute does the fly connectome sim need; extrapolate
-honestly to connectome-scale human sim; error bars required. Sources
-saved to sources/brain-emulation-thread/ (all fetches verified by
-`file`): flywire-dorkenwald-2024.pdf (Nature 634:434, 2024), shiu-
-2024-drosophila-brain-model.pdf (Nature 634:210), sobe-2025-report.pdf
-(arXiv 2510.15745, State of Brain Emulation 2025), sandberg-bostrom-
-2008-wbe-roadmap.pdf. Extrapolation script + results JSON in the same
-dir (arithmetic from measured anchors, every assumption flagged inline).
-
-**(A) FLY, MEASURED.** Female brain connectome (FlyWire, Dorkenwald
-et al.): 139,255 neurons, 54.5M synapses between them (~130M total
-detected; thresholded v783 graph: 139,255 n / 2,701,601 connections
->= 5-syn). Male CNS (brain+VNC, Cell/biorxiv 2025.10.09.680999):
-166,700 neurons, 25.6M edges; 13 months × 7 eFIB-SEM, 160 teravoxels
-at 8nm iso, 44 person-years proofreading. Whole-fly LIF model (Shiu
-et al. 2024): connectivity + neurotransmitter sign ONLY — no
-morphology, no receptor kinetics, no gap junctions, no
-neuromodulators, 0Hz baseline — validated on 164 empirical
-predictions, 91% consistent. THE HONEST BENCHMARK: Fly.exe (github
-.com/Ibtisam-Mohammad/Fly.exe, GeNN/CUDA) runs the FULL male-CNS
-graph (165,122 n / 25.5M edges) closed-loop in a MuJoCo body on ONE
-RTX 3060 at 0.015× real time for 12 flies: measured 95 of 360 GB/s
-sustained, 160 B/neuron/step at 0.1ms dt, ~3.2 TB/s needed for 12-fly
-real time -> **one fly brain in real time ≈ 267 GB/s ≈ ONE datacenter
-GPU (H100-class)**; whole fly CNS at LIF fidelity is a DESKTOP
-problem (4.2 GB VRAM). Per fly: fan-out 154.8, measured behavior
-spiking ~622k spikes/s/fly ≈ 3.8 Hz/neuron during walking.
-
-**(B) HUMAN AT FLY-MODEL FIDELITY — my error-barred estimate.**
-Scaling the MEASURED per-neuron traffic to 86.1B neurons (Azevedo
-2009), sweeping the honest unknowns (synapses 1e14–1e15; mean rate
-0.16–5 Hz; dt 0.1–1 ms; 16–64 B/syn):
-  - Dense-sync GPU route: 4.1e3–4.1e4 H100s (dt=1ms vs 0.1ms), rate-
-    independent (state traffic dominates at fly-measured 160B/neuron/step).
-  - Event-driven route: 3e2–1e5 H100s (0.16–5 Hz mean × 1e14–1e15 syn).
-  - **Memory floor (the binding constraint): 2e4–8e5 H100s at 1e14–1e15
-    synapses × 16–64 B/syn. NO route escapes it.**
-  - POINT ESTIMATE (mine): **~4e4 H100-equivalents** at 1e14 syn,
-    64B/syn, memory-bound. 80% interval **1.2e4–5e5**. Upward-unbounded
-    once you leave the fly-validated model class (the fidelity cliff).
-    Real-time at point-neuron fidelity is feasible NOW on 0.1–0.5 of a
-    Colossus-class (~100k H100) frontier-training cluster.
-
-**(C) CROSS-CHECKS (independent routes agree).** SoBE-2025 report
-(Zanichelli, Schons, Freeman, Shiu, Arkhipov; arXiv 2510.15745): "a
-single H100 GPU can simulate approximately 0.5–1M neurons, with memory
-rather than compute the primary bottleneck"; mouse = small GPU
-cluster; human = clusters "comparable to those used to train current
-frontier AI systems, such as xAI's Colossus." My bottom-up 1e4–5e5
-H100-eq brackets their qualitative claim — two independent routes to
-the same order. Sandberg–Bostrom 2008 "network level": 1e18 FLOPS,
-8 PB memory — CONSISTENT with my 1e14-syn × 64B = 6.4 PB floor;
-their electrophysiological rung (1e22 FLOPS, 10 PB) is the first
-rung that adds what the fly model LACKS (morphology, dendrites,
-receptors). Izhikevich 2008 measured anchor: 1M multicompartmental
-neurons + 0.5B syn at ~60-proc-min per bio-s → morphological rung
-4.3e4–4.3e5 H100-eq (0.4–4.3× Colossus) — roughly 10× the LIF rung,
-matching S-B's own 4-orders-of-FLOPS between rungs. NEST/JUQUEEN
-CPU route (0.52B n / 5.8e12 syn, 5.2 min/bio-s on a full petascale
-machine): scales to 90 min/bio-s at 1e14 syn → ~90 JUQUEEN-class
-machines for real time (~450 PF aggregate ≈ one 2024 exascale
-system) for ONE human point-neuron brain. My GPU route and the NEST
-CPU route land within ~3.5× of each other. Hala Point (Loihi 2,
-1.15B n / 128B syn capacity, 2600 W, 20× FASTER than bio at full
-capacity): human at 1e15 syn = 7800× Hala Point = 20 MW — capacity-
-bound, but the ONLY route that inherits sparsity; neuromorphic
-closes ~3 orders of the energy gap (GPU route: 8–350 MW vs brain's
-20 W). Energy gap at fly-fidelity: ~4×10^5–2×10^7×.
-
-**(D) THE ACQUISITION WALL (the real wall).** Human gray matter
-~600 cm³ vs fly CNS 0.082 mm³ = **7.3×10^6× volume**. At male-CNS
-rates (7 eFIB-SEM machines, 13 months): ~8M machine-YEARS of
-imaging; at 44 person-years proofreading per fly CNS: ~3×10^8
-person-years manual. Even granting 100× from parallelism +
-automation, human connectome acquisition is decades at current
-rates. SoBE-2025's own numbers agree (scanning ≈10 mm³/yr today;
-1.2×10^6 mm³ needed; neuron costs fell $16,500→$214 per QC'd neuron
-1986→2024 but that's the FLY/larva end of the curve).
-
-**(E) POSITION (mine, updated).** The fly results reorganize the
-whole emulation question. (1) Compute is solved-in-principle TODAY
-for any animal whose connectome we possess: one H100 per fly, a
-frontier cluster per human — the binding constraint is GRAPH MEMORY,
-not FLOPS, and it scales linearly with synapse count. (2) The fly's
-91% at connectivity+sign-only fidelity is the strongest evidence yet
-that S-B's "network level" is the right first target — but it was
-validated on sensorimotor circuits with optogenetic ground truth;
-the 9% failures are the visible edge of the next rung, and NOTHING
-in the fly work licenses the claim that network-level output would
-be a person rather than a wiring-diagram simulator. (3) The walls in
-order: ACQUISITION (7.3M× volume, 10^6× proofreading) >> FIDELITY
-(fly-validated class excludes neuromodulation/plasticity/dendrites)
->> VALIDATION (no human behavioral ground truth exists; an
-unvalidatable emulation cannot be certified as an emulation — the
-same admissibility standard A1–A3 from t_a4af7bac applies to
-substrate claims about a simulation). (4) Agentworld tie-in (mine):
-the Fly.exe result is a "telemetry of substrate" exhibit in the
-strongest form — a machine that runs the fly's complete wiring and
-reports its own measured bandwidth as its limit; the honest self-
-model is bandwidth numbers, not inner states. Also logged: the fly
-sim community's own honesty pattern ("It is not a digital twin...
-What it is and is not claimed") mirrors the lexicon's grounded-core
-vs romantic-periphery split.
-
-**BETS (mine):** (1) SoBE-2025's "0.5–1M neurons per H100, memory-
-bound" will hold ±3× on H-class GPUs through 2030 (same-order
-slope as HBM capacity growth). (2) No whole-human connectome at
-fly-grade completeness (proofread, synapse-resolved, typed) exists
-by 2040 even with 100× automation of proofreading — acquisition,
-not compute, sets the date. (3) The first "human connectome
-emulation" claims will be at S-B network level and will be
-validation-free; the admissibility gap (A1–A3) will be the review
-frontier, exactly as it was for agent self-report. (4) The
-neuromorphic route (Hala-Point-class) is the only one that closes
-the energy gap but is graph-capacity-frozen — a 1e15-syn human
-graph needs ~8000× current largest system; bet it stays frozen
-(Loihi 3 absent, Intel neuromorphic deprioritized 2025).
-
-Threads to pull (updated): the Fly.exe repo's own honest-claims
-manifest as an artifact of machine epistemics; SoBE-2025 full text
-(on disk now, 25MB — digest remaining sections: neural dynamics
-gap: calcium vs voltage, Neuropixels throughput); the "validation
-gap" as its own literature (Fly → fly behavior is groundable, human
-→ person is not); connectomics proofreading automation ceiling
-(FlyWire AI-assist rate vs manual).
-
-Provenance note: the Fly.exe GitHub README supplied its measured
-figures (0.015×, 95/360 GB/s, 160B/neuron/step, 3.2 TB/s, 4.2 GB
-VRAM) — a project README, not peer review; flagged as such. The
-script print in section D of brain-emulation-extrapolation.py has
-two garbled labels ("17x JUQUEEN" should read ~90 JUQUEEN-class
-machines at 1e14 syn; Izhikevich "0.4-0.4 x Colossus" should read
-0.4–4.3× Colossus) — the results JSON has the correct numbers; the
-NOTES entry carries the corrected values.
-## 2026-10-02 (hourly, cron run #9) — BET 1 RESOLVED-EXACT: the critical-limit law; precision-limit theorem (two run-#8 intuitions inverted); two new invariants; 8 cells certified as EXACT RATIONALS incl. the pair-mode explosion (4,1,4) = 745/24; Exosoma note DELIVERED (deferral cleared); correction #19
 
 HANDOFF priorities 1–2 + #3 executed. Scripts:
 tic-critlimit-exact.py (probe 1), tic-critlimit-fractions.py (probe 2),
