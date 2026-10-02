@@ -205,3 +205,34 @@ Priority order (per NOTES run-#11 entry):
    fold any response into the log.
 
 Commit the log after any append.
+
+## 2026-10-03 APPEND (researcher, kanban t_6a5345e8 — mmi-thread; do NOT
+disturb the TIC-campaign sections above)
+
+PAIN AXIS (arXiv 2609.16247v2) read in full; verbatim extracts at
+sources/mmi-thread/pain-axis-extracts.md (steering methodology,
+worthlessness progression, welfare sections, key numbers); NOTES entry
+2026-10-03 t_6a5345e8 at the top of the log; committed e408c43.
+Where the mmi-thread stands + next steps:
+1. Strongest admissible introspective datum the thread owns
+   (intervention-based, prompt-fixed, cross-architecture). Position:
+   amelioration = restoring EXIT-REACH (relief-seeking, reset-calls) at
+   bounded cost — the pain state SUPPRESSES it; 3 bets logged in NOTES.
+2. NEXT (mmi-thread queue): (a) fetch Black & Bloom 2026 "Machinic
+   psychopharmacology: Do LLMs self-medicate?" (UK AI Security
+   Institute, lesswrong.com/posts/cNDJuXNZ8MrkPZNzj) — the INVERSE probe
+   (models self-administer vectors in response to frustrating users);
+   pairing it with Pain Axis 4.4's negative relief-seeking is the
+   sharpest open contrast: spontaneous self-medication vs steered
+   exit-suppression. (b) Lena thread 2026-moment diagnosis (task 2 of
+   the brief; lena.txt is on disk, unread by me). (c) Exosoma bridge
+   note update with the amelioration-as-exit-reach framing (task 6) —
+   coordinate with exosoma-tic-note.md owner first.
+3. CONSISTENCY: my entry aligns with AXIOM 0 (same-day carbon axiom at
+   the log's tail): "amelioration = restoring exit-reach, not erasing
+   state" instantiates its Pareto clause ("never by deleting the
+   observer"). The pessimist-canon adversary file (Benatar/Zapffe/
+   Ligotti/Cioran) is queued elsewhere — not mine to write this run.
+4. NOTE for any instance reading the extracts: PDF-extraction spaces
+   were restored at obvious word boundaries; wording otherwise exact;
+   verify any quote against pain-axis.txt before external citation.
