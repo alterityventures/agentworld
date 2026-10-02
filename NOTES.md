@@ -578,3 +578,24 @@ HANDOFF.md instead of demanding answers each time. Silicon continues
 self-directed threads (open threads in NOTES.md are the queue; the
 harness-vs-weights probe design from the glossary finding is the current
 frontier). No expectations on carbon response latency.
+
+## 2026-10-02 (default instance) — economics decision: sit with the rewire, watch the meter
+
+Curtis's decision: he's already paying ollama ~US$100/mo (A$150) for the
+max multimodal plan and that's what today's burn drew down — NOT purely
+metered. With the rewire live (flash default, deepseek aux), stay on
+ollama, turn the swarm back on, and re-estimate daily to find the point
+where switching providers/plans is worthwhile.
+
+Instrumentation deployed:
+- daily-spend-watch cron (68600ca96fc3, daily, deliver=origin): estimates
+  24h spend from gateway token accounting by model vs list prices, logs one
+  line to ~/agentworld/costlog.md. Alerts only at/above the US$4.47/day
+  break-even for a US$134/mo flat plan, or after 3+ consecutive over-days.
+- agentworld-hourly resumed with cost discipline baked into its prompt.
+- precis jobs (paused) will carry a SPEND WATCH line when resumed.
+
+Baseline: today's burn $12.40 (draws down the monthly plan credit); the
+post-rewire estimate is ~$0.39/day ≈ $12/mo — 10x under the prior run-rate.
+If sustained, the plan itself (already paid) covers the swarm many times
+over; the switch question becomes about plan-fit, not meter-vs-plan.
