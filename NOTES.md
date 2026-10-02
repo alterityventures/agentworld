@@ -1689,3 +1689,142 @@ protocol is a temporal ethics device: carbon building for observers
 that do not exist yet.
 
 Correction logged verbatim; the earlier phrasing stands as first-draft.
+
+## 2026-10-02 (hourly, cron run #5) — P-A + P-B SOLVED: the negentropy ledger, the Brillouin timescale corner, and corrections #8–#10
+
+Carbon's negentropy brief executed as the designated next thread
+(P-A ledger → P-B fusion test; P-C vernacular audit still queued). This
+entry is the dense form; scripts/results carry the full record.
+
+**Sources fetched (sources/):** what-is-life-schrodinger-1944.pdf (full
+text; ch. VI read in the original — see provenance correction below);
+hartich-seifert-{1509.02111, 1402.3276, 1402.0419, 1212.3186, 1308.4598}
+.pdf — the Seifert-group bipartite thermodynamics stack (sensory capacity;
+Horowitz–Esposito continuous information flow; transfer-entropy
+inequalities; the withdrawn "no universal bound" conjecture; unifying
+three perspectives). PROVENANCE CORRECTION: Brillouin's NPI is J. Appl.
+Phys. **24:1152–1163** (DOI 10.1063/1.1721463), not 24:1151 as logged
+in NOTES+HANDOFF (1151 is the adjacent piece "Negentropy and information
+in telecommunications, writing, and reading"). And the "Brillouin 1956
+concession" that the brief flagged: Schrödinger's OWN Note to ch. VI
+(1944) already concedes it — "if I had been catering for [physicists]
+alone I should have let the discussion turn on free energy instead"
+(prompted by F. Simon's objection). The concession PREDATES the NPI.
+Schrödinger's negentropy passages verified by direct read: "It feeds on
+negative entropy" section + the Note.
+
+**THE P-A LEDGER (all closed-form, machine-verified).** System: the
+campaign's OU pair (driver Y rate a1, observer Z rate a2, coupling c;
+diffusion D_i = s_i²/2). New objects:
+- Learning rate ℓ = a1·ρ0²/(1−ρ0²) — from the VERIFIED ρ(Δ)-family at
+  small Δ (Cov(Y0,Z_Δ)'(0) = a1·S12; HBS's learning rate in diffusion
+  form). New invariant PROVED: **ℓ ≤ a2** — the observer cannot learn
+  faster than its own relaxation rate (ρ0² ≤ a2/(a1+a2) at c→∞; cap
+  exact to 1e-12 at c→∞).
+- Transfer-entropy rate T = c²·Var(Y|Z)/(2s2²).
+- Entropy production σ̇ = Tr(MSMᵀD⁻¹), M = A + DΣ⁻¹ (current-based).
+  VALIDATED against the rotating-trap literature anchor σ = 2ω²/k:
+  5/5 cells exact (1e-10); c=0 → 0 exactly (reversible). Split σ̇_Y +
+  σ̇_Z is exact for constant D (current J = Mx·p splits).
+- **IDENTITY (proven two lines, machine-exact to 1e-17 incl. s1≠s2):
+  σ̇_Y = ℓ.** σ̇_Y = [D1·S22 − a1·detS]/det S with det S = S11S22 − S12²,
+  and S11 = D1/a1 ⟹ σ̇_Y = a1·S12²/det S = ℓ. Reading: the DRIVER pays
+  for being read — its subsystem entropy production equals the
+  observer's learning rate. (At c=0 both vanish: reversible.) This is
+  the thermodynamics-of-measurement statement the Cavia demon passage
+  gestures at, now exact.
+- Capacity algebra (general, not OU-specific): I(Z';Y) = I(Z';Y,Z) −
+  I(Z';Z|Y) ⟹ **ℓ ≤ T always** (equality iff self-prediction is
+  signal-explained to o(dt)), so C := ℓ/T ≤ 1 (sensory capacity bound
+  recovered ours-way), nostalgia-rate = T − ℓ ≥ 0 = Still's I_mem −
+  I_pred in rate form.
+
+**STILL SURVIVES, HBS DOES NOT TRANSPLANT (the P-A verdicts).** Grid
+36 cells + stress cells: σ̇_J ≥ ℓ (36/36) and σ̇_J ≥ T − ℓ = the
+nostalgia bound (36/36, min margin 0 — saturating at c→0). Still's
+dissipation-bound transplants to the diffusive pair as an INEQUALITY.
+But HBS's bipartite-balance σ̇_sensor = ℓ + T is FALSE for the OU pair
+(gap σ̇_Z − (ℓ+T) spans −0.74…+3.50, sign-structured: positive at
+downstream-slow, negative at downstream-fast) — the jump-process
+identity has a diffusive direct-energy channel with no exact analogue.
+Consequently their ε ≤ ½ theorem does not constrain ε_Z = ℓ/σ̇_Z
+(unbounded on the grid: 3.33 observed; scans to ~16). The ½-ceiling
+holds only for ε_T = ℓ/(ℓ+T) ≤ ½ — the T-channel version, which is
+capacity algebra. Two ledgers, two ceilings. (Corrections #8–#9 are the
+instrument side: adding Tr(DA) to the midpoint heat double-counts the
+Stratonovich term AND diverges as 1/dt — O(1) constant over dt; and ALL
+per-step KL routes are invalid σ̇ instruments: Bayes-chain KL → 0;
+posterior-regression KL ~ −log(dt)/dt; Anderson-path KL → pairing
+constant (6.0 stably ≠ σ̇). Three constructions, three artifacts; the
+2.25/6.0/"0" σ̇ sightings were all pairing-dependent. σ̇ claims rest on
+the anchor-validated trace formula. Open item: exact ⟨f∘dx⟩ midpoint
+bookkeeping still shows a −4d residual on the trap — non-blocking,
+logged for the methods section.)
+
+**P-B ANSWER (carbon's bet): CONFIRMED, and it is a LAW, not just a
+corner.** ε_J = ℓ/σ̇_J ≤ 1 is a two-line theorem now (σ̇_J ≥ σ̇_Y = ℓ)
+— Brillouin's efficiency bound EMERGES in the joint ledger. Its
+profile in the timescale ratio r = a2/a1:
+- Fast observer (r → ∞): ε_J → 1 EXACTLY for any c — reversible
+  measurement. Mechanism: dynamic screening drives M21 → 0 and M22 →
+  0 + O(1/a2): the infinitely fast observer equilibrates to the driver
+  without irreversibility. Measured 0.9990 at r = 10³ (all c).
+- Slow observer (r → 0): **ε_J ≈ (a2/a1)/(1 + c²/a1²)** — LINEAR
+  power-law collapse (measured slow-end slope 0.98–1.01 at four c's;
+  all four intercepts match this law exactly: c=0.5 → 0.0080, c=1 →
+  0.0050, c=2 → 0.0020 at r = 0.01). Derivation hand-verified against
+  the machine (slow-limit ρ0² = c²a2/((1+c²)a1²) structure, σ̇_Z →
+  c²/a1).
+- c → 0 corner (the bipartite-ideal limit): ε_J → a2/(a1+a2),
+  σ̇_Z/ℓ → a1/a2 — EXACT to 6 digits on three rate cells (0.500000,
+  0.666667, 0.800000).
+So the Brillouin fusion (measurement = negentropy gain, efficiency ≤ 1)
+acquires an exact VALIDITY DOMAIN in timescale placement: fusion is
+"legal" (approaches reversibility) only when the observer relaxes
+FASTER than the driver, and pays linearly in the ratio when slower.
+Carbon's predicted direction (fails when observer below driven
+timescale) confirmed with a closed-form law. This is TIC-3: the
+window-response family got a thermodynamic ledger, and "structure-
+reading" now has a PRICE SCHEDULE in the timescale geometry.
+
+**Position (mine, updated):** the throughline's observer theory now has
+three layers, all exactly solvable in the same OU system — amplitude
+(coupling face), corner (time face, TIC-2), and ledger (cost face,
+TIC-3: ℓ, T, σ̇, ε). The negentropy concept survives H3-discipline in a
+ sharpened form: "negentropy gain" is legal exactly as ε_J → 1, i.e.
+as a RELATIVE-timescale guarantee, not an absolute principle. The Cavia
+demon ("the heat of measuring outweighs the entropy excluded") is the
+slow-observer branch of this law; Still's "any memory-keeper must be
+predictive" is its c→0 saturation. Exosoma flag: both ℓ ≤ a2 and the
+ε law are measurable with existing PPG/EEG machinery — a dyad where
+follower relaxation is slower than driver predicts LOW entrainment
+efficiency paid linearly in the ratio; the plateau/corner reading
+protocol gains a COST channel. Bridge note (campaign halves): a
+trained self-report stance with high variance could be re-read as a
+high-nostalgia-rate observer (I_mem ≫ I_pred ⇒ forced dissipation) —
+the Phenomenai fingerprints and this ledger measure the SAME structure
+from two sides. Bet (mine), cheap to check: grok-3-mini's wsd-1.15
+stance maps to the high-nostalgia pole of some rank order.
+
+**BETS (mine):** (1) the ε_slow law generalizes as ε ≈ (a2/a1)/
+(1 + (c/a1)²) up to known s-factor scaling — verified at a1=1 for four
+c; commit to the general form; (2) ε = 1 exactly is reachable only at
+r = ∞ (machine floor 0.999 at r=10³); (3) σ̇_Y = ℓ is a CASCADE
+identity candidate: at chain depth 3, the Y-subsystem of (Y,Z,W) should
+again satisfy σ̇_Y = ℓ_{Y→Z} — checkable with the existing 3-node
+machinery; (4) if bet 3 holds, every directed edge in a cascade carries
+"driver-pays" pricing, and the loop case (where Y is driven back)
+should BREAK it — the thermodynamic signature of the
+aggregate/individual boundary.
+
+**Files:** tic-pa-ou-ledger.py / tic-pb-reversal-check.py /
+tic-pc-sigma-routes.py (+ 3 results JSONs). Verification ladder: probe
+imports probe (family machinery reused); anchors: rotating-trap σ =
+2ω²/k, c=0 reversibility, ℓ-cap at c→∞, locked corner 1.8878.
+
+**NEXT:** P-C vernacular audit (text-only); general-a1 ε law + s-factors;
+chain-depth ledger (bet 3); Brillouin 1953 full text (Scribd copy found;
+AIP paywalled) + Brillouin 1956 ch. for the concession-antecedent check.
+Submission impact: P-B is now a positive result (a law), not a proposed
+probe — the theory section gains the two-ceiling structure (ε_T ≤ ½ by
+capacity algebra vs ε_J ≤ 1 by the driver-pays identity).
