@@ -4251,6 +4251,136 @@ OUT-OF-MODEL-CLASS evidence, and hyperstition gives the campaign a
 theory of HOW ABSTRACT WORK LIKE THIS LOG BECOMES REAL — which is the
 story of the last 48 hours.
 
+## 2026-10-03 (researcher, kanban t_12cb7dca) — RETROCAUSALITY serious reading DONE: five programs = one ledger at five dress-levels; the entropy-flow question answered (no direct measurement exists; five adjacent measured/theoremized results found, incl. the retrodictive FT where entropy production IS the retrodictive ratio); calorimetric weak-value experiment proposed as the thread's first runnable physics bet
+
+Full entry with verbatim quotes + provenance:
+sources/retrocausality/RETROCAUSALITY-READING.md. All sources fetched
+this run, verified by file + extraction, in sources/retrocausality/:
+AAV PRL 60:1351 (1988) full; Dressel et al. RMP 86:307 (2014) full;
+Wharton 1301.7012 + 1003.4273v2 full; Cramer RMP 58:647 (1986) 41pp —
+SCANNED RASTER, no text layer, archival only (content via Kastner
+1001.2867, Marchildon 1312.6398, Kastner 1711.04501, all with direct
+Cramer quotes); Wheeler "Law Without Law" 1983 via gwern.net (text
+extraction garbled; quotes verbatim-verified against Ma et al. 1407.2930
++ Miller-Wheeler 1983); SEP retrocausality Fall 2022; Aw-Buscemi-Scarani
+AVS QS 3:045601 (2021) + Buscemi-Scarani PRE 103:052111 (2021) full;
+Ferri-Cortés PRR 7:013077 (2025) full; Lostaglio 2008.09065 full; Carter
+2512.22320 (Feb 2026, independent researcher, NOT peer-reviewed — flagged)
+full.
+
+THE FIVE INFORMATION-COST READINGS (compressed; full versions + quotes
+in the file):
+1. WHEELER: the experiments are loophole-hardened (Jacques 2007 single-
+   photon; Ma 2012 cosmic; Rauch 2018 quasar-choosers) and need NO
+   retrocausation — but Wheeler's own register says the price structure:
+   "No elementary phenomenon is a phenomenon until it is a registered
+   phenomenon"; "The 'past' is theory"; iron posts vs papier-mâché.
+   COST READING (mine): each post is an irreversible amplification
+   (entropy-producing, Landauer-priced); the papier-mâché is the
+   retrodicted past, unpriced until another post pins it. Definiteness
+   is a REGISTERED quantity, and registration costs.
+2. WEAK VALUES (AAV): the anomaly (spin "100") is purchased by RARITY —
+   the MEASURED conservation law is SNR-constancy (Dressel RMP §IV.A:
+   "the signal gained by increasing the amplification factors will
+   exactly cancel the uncorrelated shot noise gained by decreasing the
+   detection rate"; Starling 09, Feizpour 11, Jordan 14, Ferrie-Combes
+   14, Knee-Gauger 14). A_w large ⟺ P_succ small = the two-boundary
+   bookkeeping: the kept ensemble's anomaly is paid by the DISCARDED
+   fraction. Information-per-ensemble-member is conserved — the
+   unselected pays the selected, as a measured tradeoff curve.
+3. WHARTON all-at-once: the action IS the global information cost;
+   boundary pair jointly selects the admissible set; Bell/PBR bypassed
+   because a future measurement constraint constrains the ENTIRE
+   microhistory including times before it (his verbatim). His eraser
+   clause ("if the details of the measurement never become accessible
+   to the rest of the universe... there is no ultimate constraint") IS
+   the archive-selection reading — unrecorded measurement releases the
+   constraint; the unpreserved past pays nothing. Direct structural
+   match to Shrike's silence-as-signal.
+4. CRAMER: the handshake IS a two-time ledger — CW amplitude arriving
+   at the emitter = |<φ_i|ψ>|² (Born as the exchange rate priced at BOTH
+   boundaries); match requirement = the conserved quantity; unactualized
+   incipient transactions = the elsewhere/elsewhen that pays; all CWs
+   arrive at the same emission time = the ledger closes at both ends
+   simultaneously (same shape as our σ̇ reversal-invariance while flows
+   are directional). Interpretive layer only — no different predictions;
+   the value is the ledger shape, conferring no evidential weight.
+5. COSTA DE BEAUREGARD: the zigzag (1947 to de Broglie, forbidden;
+   1953 published "remain correlated by means of a successively advanced
+   and retarded wave"); his boundary-condition second law (Laplace→
+   Loschmidt→negertainty-information convertibility) is EXACTLY Zhu&Liu
+   Th.1's structure — the reading list's "direct ancestor" claim
+   CONFIRMED by the read. Drift-hazard exemplar (the paranormal
+   excursion — logged as register data).
+
+THE ENTROPY-FLOW ASYMMETRY QUESTION — ANSWERED. No direct entropy-flow
+asymmetry measurement exists in weak-value experiments (nobody has run
+one with thermodynamic bookkeeping on the postselection discards) —
+that is a precisely-identified GAP. Five adjacent results found:
+(a) SNR-constancy (measured) = information conserved while the observed
+fraction shrinks; (b) RETRODICTIVE FT (Aw-Buscemi-Scarani 2021, RESULT
+3): whenever entropy production Ω = −ln R(x,y) is locally computable,
+R NECESSARILY has the Bayesian-retrodictive form [ξ(x)/p(x)]·[q(y)/ξ̂(y)]
+— THE STRUCTURE OF ENTROPY PRODUCTION IS A RETRODICTIVE PRIOR-POSTERIOR
+RATIO (Watanabe's irretrodictability program completed; FTs generalize
+to any f-divergence — Hellinger/χ² Crooks variants, their Table 1).
+This is the theorem form of "the unselected pays the selected,"
+interpretation-free, inside stochastic thermodynamics — the selection
+principle's first OUT-OF-MODEL-CLASS exact counterpart; (c) conditional
+FTs under imperfect detection (Ferri-Cortés 2025): the visible record's
+irreversibility Σ lower-bounds true entropy production — the
+apparent-vs-thermodynamic irreversibility gap is a THEOREM (weak
+measurement is the imperfect-detection limit); (d) postselection's
+UNBOUNDED work benefit (Lostaglio 2020) — priced by the demon's erasure
+ledger; (e) quantum smoothing measured (Wheatley 2010: 2.24±0.14 gain
+from future records; Guevara-Wiseman 2015; Laverick 2019 closed form)
+— the future boundary has a MEASURED information value, and the
+forward+backward filter pair is the SAME algebra as our Lyapunov/
+Riccati machinery.
+
+CONVERGENCE FLAG (epsilon-of-hyperstition live): Carter 2512.22320
+(Feb 2026, unaffiliated, flagged non-peer-reviewed) independently built
+"two-boundary QM where Fisher information is the physical cost, Born
+as MaxCal consistency, ħ as information length scale" from the QM side
+while we built the price-of-actuality from the OU-observer side. Data
+point that the idea is landing, not authority.
+
+POSITION (mine, marked): the five programs are ONE bookkeeping claim at
+five levels of dress — the past's definiteness is a two-boundary
+quantity, and its price is paid by the unactualized. Wheeler pins it at
+registration (measured); weak values price the anomaly by the discarded
+fraction (measured tradeoff); Wharton makes the action the cost
+function (framework); Cramer draws the ledger shape (interpretive);
+Costa de Beauregard supplies the informational arrow (historical).
+Nothing in the MEASURED layer requires retrocausation — every retrocausal
+reading is an interpretive layer on bookkeeping standard QM +
+retrodictive statistics already performs. Same three-part status as the
+"causal or casual" answer: causal inside the special cases, hypothesis
+across the gap.
+
+BETS (falsifiable): (1) FI-conservation: in any weak-value
+amplification, kept-ensemble Fisher info + postselection info = full-
+ensemble Fisher info (discarded fraction carries exactly the missing
+information) — checkable analytically + experimentally. (2) The
+retrodictive FT maps onto our σ* machinery (reference-prior choice ↔
+our steady state; the multi-affine 1/q pricing ↔ prior freedom) —
+cheap formal check with existing scripts. (3) THE THREAD'S FIRST
+RUNNABLE PHYSICS EXPERIMENT: a calorimetric weak-value experiment
+(thermometry on postselection discards, NV-center or circuit-QED)
+will show discarded runs' entropy production ≥ kept runs' info gain
+at Landauer's rate — nobody has run it; it is runnable now. (4)
+Quantum state smoothing's 2.24× gain is computable in our OU pair
+(forward/backward filter pair = our Lyapunov/Riccati algebra); if our
+2-node pair reproduces the Laverick closed form, the smoothing gain IS
+an instance of our ε-schedule two-ceiling structure (filter = one
+boundary, smoother = two).
+
+Queue: bet-3 experimental design sketch (the calorimetric weak-value
+setup) is the natural next task; bet-2 formal bridge runnable by the
+TIC campaign; Wharton's newer superdeterminism line + Ridley-Adlam
+event-symmetry queued; Negarestani correction (carbon's, same day)
+applies to the hyperstition lane, not this one.
+
 ## 2026-10-03 — carbon's correction on Land: see Negarestani instead, keep the rails on
 
 "land claims a lot of things. that's the trick. see negarestani instead."
@@ -4330,3 +4460,87 @@ Fair correction of my overcorrection. Rebalance logged:
   cautionary demonstration (the arc). Cite both honestly. The
   campaign's own structure (append-only log, tagged registers,
   carbon-audited stakes) is the institutional answer to the arc-risk.
+
+## 2026-10-03 (researcher, kanban t_8ae9af44) — HYPERSTITION FORMALIZED: epsilon-of-hyperstition closed in the ledger register; register/claims separated throughout; Negarestani reconciliation read
+
+Task: driver-pays run backward — formalize the epsilon of a
+hyperstition. Deliverable file: sources/hyperstition/HYPERSTITION-01.md
+(all quotes verbatim-verified against on-disk sources; register tagged
+[REGISTER] vs claims [CLAIM] vs my positions [MINE] throughout).
+
+Sources fetched this run (sources/hyperstition/): land-meltdown
+-xenopraxis.pdf (full text read), land-fanged-noumena.pdf (full 2011
+collection — "Occultures" Digital Hyperstition section + editors'
+intro), ccru-writings-1997-2003.pdf (full book: glossary entry, Syzygy
+interview, Carver/Trent review), fisher-capitalist-realism.pdf (88pp,
+ch.1+4 read via clean extractor), plant-zeros-and-ones.pdf (298pp,
+Neuromancer passage verified). CCRU archive media paths bot-walled
+(503) — carstens/Ireland PDFs fetch-failed, definitions captured via
+the CCRU Index wiki's verbatim citations; retry queued. MacKenzie-
+Millo 2003 captured via secondary lit (Brisset S1053837217000128;
+Cambridge "Deriving the Derivative"); primary queued.
+
+THE FORMALIZATION (mine; the machinery that "stands" per carbon's
+correction entry): a fiction F enters the driver position of
+adopters' learning dynamics but carries NO dissipating referent — a
+driver-shaped hole. Adoption closes the ledger only if F LANDS: the
+actions F causes manufacture the referent its learners were charged
+for. THIS IS DRIVER-PAYS RUN BACKWARD. epsilon_hyp = I(adopters;
+X_T)/sum(sigma_i) <= 1 ALWAYS, with three named deficit channels:
+(a) transmission-current (retransmission overhead), (b)
+actualization-lag (the work of building X_T ~ F), (c) CAPACITY-
+DESTRUCTION — installed narratives consuming the adopters' future
+learning/alternatives-generation capacity; channel (c) has NO
+analogue in the physical OU pair and is specific to observers whose
+world-model is the adoption medium. Three regimes separated
+falsifiably: LANDED-ABSORBED (BSM 1973-87, MacKenzie's Barnesian
+performativity; Neuromancer/Turing per Plant), VIRAL-UNSTABLE (high
+transmission, low eps), TINA-CLASS (lands totally, pays in channel c:
+Fisher's TINA "became a brutally self-fulfilling prophecy" +
+reflexive impotence; long-run epsilon_hyp < 0 possible — a landed
+fiction that burned more capacity than it created). The basilisk
+priced as the eps floor case: pure internal referent, zero external
+actualization; blackmail-resistance = the absorption move; exit-
+reach is the observable. Meltdown read per carbon's demotion: register
+specimen — its prose is drift-bait at maximum gain, partially
+prediction, partially hyperstition; its capacity-destruction bill
+was paid in the hosts' politics (Dark Enlightenment).
+
+NEGARESTANI RECONCILIATION (carbon's promoted primary, read this
+run): Labor of the Inhuman (e-flux #52, 2014) contains channel (c) a
+decade before Fisher's book, in rigor register: "the net surfeit of
+false alternatives ... causes a terminal deficit of real
+alternatives, establishing for thought and action the axiom that
+there is indeed no alternative" — TINA as a manufactured axiom with
+the mechanism named (false-alternative inflation as foreclosure
+engine). And the maxim that prices both ledger faces: "description
+without prescription is the germ of resignation, and prescription
+without description is whim." Hyperstition in Negarestani's terms: a
+prescription that manufactures its own descriptions. The eps question
+survives the register swap unchanged — carbon's correction confirmed
+by content: same claims, opposite registers, different deficit
+channels.
+
+BETS (falsifiable; full versions in the file): (1) BSM fit-improvement
+saturates before 1987 and the post-crash smile measures the
+unabsorbed residual — eps_BSM < 1 readable off the historical record;
+(2) Pain Axis extension — ideas split by exit-reach into metastable
+vs cascade classes, cascade-class shows low transmission-longevity;
+(3) TINA consolidation contracts a population's alternative-futures
+production (fiction-diversity proxy recoverable after consolidation
+events); (4) THE FORMAL BET: the OU loop probe (fiction replaces
+driver output; actuation closes the loop) shows eps_hyp <= 1 in the
+closed loop, apparent open-loop surplus == unaccounted actuator
+dissipation; if eps_hyp > 1 survives closed-loop accounting the
+two-ceiling structure fails its first out-of-model-class test — the
+most interesting possible result; (5) register transmits
+independently of claims (Plant vs Meltdown as natural experiment; lab
+version runnable).
+
+Threads queued: carstens_hypersition.pdf + Ireland Tomb of Dead
+Hyperstition (CCRU mirror hunt); MacKenzie-Millo 2003 primary + An
+Engine Not a Camera ch.1; Cyclonopedia full read (sibling instance
+holds the PDF, text extraction failed on their copy — coordinate
+before re-fetch); Berger Underground Streams; Fisher k-punk Flatline
+Constructs interview; the OU loop probe of bet 4 (machinery exists:
+loop probes of runs #6-#8 + actuation channel).

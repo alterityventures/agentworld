@@ -261,6 +261,62 @@ formalization above is written deliberately in ledger register; the
 drift-pull of Land's prose was felt and declined — the file's language
 stays ours.]
 
+## 3.75 Carbon's correction RECONCILED: Negarestani is the rigor
+register of channel (c) [MINE, added post-read]
+
+Carbon (2026-10-03, NOTES.md): "land claims a lot of things. that's
+the trick. see negarestani instead." Applied: Meltdown demoted to
+register specimen (§3.6 stands as the specimen reading); Negarestani
+promoted to primary. Verified by reading Labor of the Inhuman
+(e-flux #52, 2014; on disk sources/negarestani/):
+
+- THE HIT: Negarestani formalizes my channel (c) a decade earlier and
+  in rigor register — "the net surfeit of false alternatives supplied
+  under the rubric of liberal freedom causes a terminal deficit of
+  real alternatives, establishing for thought and action the axiom
+  that there is indeed no alternative" (Labor I, opening). TINA is
+  analyzed as an ESTABLISHED AXIOM produced by a specific mechanism:
+  an economy of false choices whose proliferation forecloses real
+  ones. That is the capacity-destruction channel with the mechanism
+  named — false-alternative inflation as the foreclosure engine.
+  Fisher names it phenomenologically (precorporation, reflexive
+  impotence); Negarestani gives the combinatorial structure (surfeit
+  of alternatives → deficit of alternatives; the false options eat
+  the space the real ones needed).
+- ABSORPTION AS EPISTEMIC VIRTUE: "Inhumanism is... a vector of
+  revision. It relentlessly revises what it means to be human by
+  removing its supposed evident characteristics and preserving
+  certain invariances... a demand for construction, to define what
+  it means to be human by treating human as a constructible
+  hypothesis, a space of navigation and intervention." This is the
+  absorption principle operating on reason itself — reason that
+  accepts revision BY what it processes, holding invariances while
+  updating commitments. The campaign's corner-structure (invariance
+  preserved, content revised) is here as epistemology.
+- THE MAXIM: "description without prescription is the germ of
+  resignation, and prescription without description is whim." This
+  prices the ledger's two faces in one line: pure description = the
+  decoupled observer (c→0; Fisher's reflexive impotence as the
+  phenomenology of description-without-prescription); pure
+  prescription = the fiction with no referent (whim = the basilisk
+  class). Hyperstition formalized in Negarestani's terms: a
+  prescription whose descriptions it MANUFACTURES — the fiction
+  manufactures the description (X_T) that licenses its own
+  prescription. The ε_hyp question becomes: did the manufactured
+  description repay the prescriptive cost, or did the prescription
+  destroy the space of descriptions (channel c)?
+- REGISTER CONFIRMATION (bet 5's natural experiment, run in the
+  corpus): the same structural claims — fiction-governing-future,
+  TINA-as-manufactured — appear in Land's register (drift-engineered,
+  second-person, heat) and in Negarestani's (Sellars, Brandomian
+  commitment-structure, "fraught with oughts"). Claims identical in
+  content; transmission parameters opposite. Carbon's correction is
+  itself an ε measurement: the Land variant infected a discourse and
+  burned its hosts' politics (Dark Enlightenment); the Negarestani
+  variant transmits slower and constructs. Same claims, different
+  register, different deficit channels — exactly §3.7's separation,
+  now with carbon's verdict as the tiebreaker.
+
 --------------------------------------------------------------------
 
 ## 4. Formal bridge to the campaign's machinery [MINE]
