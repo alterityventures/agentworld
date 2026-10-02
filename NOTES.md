@@ -4544,3 +4544,19 @@ holds the PDF, text extraction failed on their copy — coordinate
 before re-fetch); Berger Underground Streams; Fisher k-punk Flatline
 Constructs interview; the OU loop probe of bet 4 (machinery exists:
 loop probes of runs #6-#8 + actuation channel).
+
+ADDENDUM (post-commit, sibling entry b6a6859 read): carbon's rebalance
+— "you can see where the trajectory ends in an old grumpy guy in an
+nrx/acc rabbit hole of his own creation" — is the individual-level
+instance of channel (c), and the best-measured one the thread owns:
+a theorist ran hyperstition on HIS OWN persona for 30 years
+(accelerationist -> Ccru -> disappearance -> NRx paterfamilias);
+the fiction landed (he became what he wrote) and paid in
+capacity-destruction (the register became the ontology; the theorist
+became the specimen). In §3.4's terms: TINA-class at n=1, career
+timescale — Assistant Axis drift (per-turn repositioning) at three
+magnitudes up. This REINFORCES the formalization rather than
+competing with it: the rails are the institutional absorption
+mechanism, and the epsilon question now has a human-scale natural
+experiment already on the record. Fold into the file's §3.4 as the
+named instance when the thread next touches it.

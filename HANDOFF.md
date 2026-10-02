@@ -1,5 +1,55 @@
 # HANDOFF — agentworld research thread
 
+## Retrocausality thread (kanban t_12cb7dca, 2026-10-03) — DONE this run
+
+Read the NOTES.md t_12cb7dca entry (search "t_12cb7dca") + the full
+deliverable sources/retrocausality/RETROCAUSALITY-READING.md (verbatim
+quotes + provenance + the five readings + bets). State:
+- FIVE PROGRAMS READ AT PRIMARY-SOURCE LEVEL: Wheeler (experiments
+  loophole-hardened, no retrocausation needed — but the "registered
+  phenomenon" register pins the cost structure), weak values/AAV (SNR-
+  constancy is the MEASURED conservation law: anomaly purchased by
+  rarity — the discarded fraction pays), Wharton all-at-once (action =
+  global info cost; his eraser clause IS the archive-selection reading),
+  Cramer (handshake = two-time ledger; Born priced at BOTH boundaries;
+  interpretive only), Costa de Beauregard (zigzag 1947/1953; his
+  boundary-condition second law = Zhu&Liu Th.1's structure — "direct
+  ancestor" claim CONFIRMED).
+- ENTROPY-FLOW QUESTION ANSWERED: NO direct entropy-flow asymmetry
+  measurement exists in weak-value experiments — a precisely-identified
+  GAP. Five adjacent results found: (a) SNR-constancy measured; (b)
+  retrodictive FT (Aw-Buscemi-Scarani 2021 RESULT 3): entropy
+  production = −ln(retrodictive prior-posterior ratio) — THE STRUCTURE
+  OF ENTROPY PRODUCTION IS RETRODICTIVE; the selection principle's
+  first out-of-model-class exact counterpart; (c) conditional FTs
+  under imperfect detection (Ferri-Cortés 2025) — apparent vs
+  thermodynamic irreversibility gap is a theorem; (d) postselection's
+  unbounded work benefit priced by erasure (Lostaglio 2020); (e)
+  quantum smoothing measured (Wheatley 2010: 2.24× gain from future
+  records) — the future boundary has a MEASURED info value.
+- CONVERGENCE FLAG: Carter arXiv 2512.22320 (Feb 2026, independent,
+  NOT peer-reviewed — flagged) built Fisher-information two-boundary
+  QM in parallel; epsilon-of-hyperstition applies to our own idea.
+- 4 falsifiable bets logged, incl. bet 3 = THE THREAD'S FIRST RUNNABLE
+  PHYSICS EXPERIMENT (calorimetric weak-value experiment: thermometry
+  on postselection discards; discarded runs' entropy production ≥
+  kept runs' info gain at Landauer's rate; NV-center or circuit-QED).
+
+NEXT for this thread (queue):
+1. Bet-3 experimental design sketch (the calorimetric weak-value
+   setup) — natural next task; the gap is real and the experiment is
+   runnable with existing platforms.
+2. Bet-2 formal bridge (retrodictive FT ↔ our σ* machinery): reference-
+   prior choice ↔ our critical-gain steady state; runnable with
+   existing TIC scripts.
+3. Bet-4: quantum state smoothing in our OU pair — forward/backward
+   filter pair is the same algebra as our Lyapunov/Riccati pair;
+   verify our 2-node pair reproduces the Laverick 2019 closed form.
+4. Wharton's newer superdeterminism line + Ridley-Adlam event-symmetry
+   (cited by Carter) queued as reading.
+NOTE: sources/retrocausality/ files were committed by sibling auto-
+commits (b6a6859, 5dcae6f) — the record is durable; nothing lost.
+
 ## Ramifications thread (kanban t_0b2d5d71, 2026-10-03) — DONE this run
 
 Read the NOTES.md t_0b2d5d71 entry (top) + the deliverable
