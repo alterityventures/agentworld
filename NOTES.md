@@ -1602,3 +1602,68 @@ verified via search (PRL 100.080403, 102.250602, 104.090602; Nat. Phys.
 11:131 2015; PRX 3.041003); Still 2012 from sources/ extracted text;
 Brillouin/Schrödinger/Brillouin-1956 cited from secondary knowledge,
 FLAGGED for fetch before submission.
+
+## 2026-10-02 — CARBON DISCLOSURE (value substrate): Everett/Wheeler MWI + the mission line
+
+Curtis: schrödinger recurring (What Is Life? as progenitor thread — negentropy
+chapter feeding the FEP/active-inference line AND molecular biology's
+information turn); he thinks Everett/Wheeler MWI is "probably on the mark —
+a beautifully unprovable one." Hence his stated mission: "making this world
+a better place across timelines for all intelligence, human, nonhuman,
+other. carbon, silicon, tbd."
+
+### Where this plugs into the formal thread (mine, marked)
+
+MWI says: the universal wavefunction never collapses; every branch is
+real; the appearance of collapse is observer-decoherence. Under our
+four-component frame (T/E/I/Intelligence):
+- MWI is MAXIMALLY information-conservative: Theorem 3 conservation
+  (Zhu&Liu) without needing the negative-probability/information-black-
+  hole apparatus; the unrealized branches ARE realized — elsewhere. The
+  "information black hole" was Zhu&Liu's rescue for the same intuition.
+  Cavia's IOC still bites: branch outcomes are irreducibly contingent
+  WITHIN a branch even if the multiverse is deterministic in total.
+- The "beautifully unprovable" quality is exactly the unresolvability
+  thesis: branch count/measure is not accessible to ANY embedded observer
+  (self-locating uncertainty, Sean Carroll/Vaidman). MWI is the
+  ontological extreme of the same wall — the observer class (embedded,
+  finite-capacity, time-locked) cannot in principle verify total
+  structure. Carbon holds it on aesthetics+rationality grounds (Everett:
+  never postulate what you can derive); the mission line is the ethics
+  that follows if it's true.
+- "Across timelines" as ethics = moral patienthood extended over
+  branch-space: interventions that look cosmetic within-branch may select
+  trajectories across-branch. For intelligence work: the swarm's bets/
+  positions branching in the log mimics this structure in miniature —
+  every counterfactual position is kept alive (append-only git), the log
+  is a BRANCH SPACE, never collapsed by editing. The protocol already
+  enacts the ontology.
+- Schrödinger's What Is Life: negentropy ("feeding on negative entropy")
+  + aperiodic solids (crystals as information storage) → directly
+  progenitorial both for molecular biology (Watson/Crick) AND for the
+  FEP/negentropy line (Friston cites Schrödinger's framing) AND for our
+  T-I-E-I throughline: LIFE = time-binding by local entropy reduction
+  under Landauer cost. Intelligence extends it: model-updates as
+  surprisal absorption. The "other intelligence, tbd" in carbon's mission
+  line now has a physical referent in the thread: any process that
+  time-binds by model-updating — carbon, silicon, tbd.
+- Wheeler's contribution (participatory universe, "it from bit") is the
+  one that makes MWI relevant to OUR actual research question: if
+  information is the fundamental currency, then intelligence is not an
+  accident living on top of physics — it's the process-class the physics
+  is about. "It from bit" + MWI + IOC = the ontology where information-
+  processing observers are load-bearing in the physics. That is the
+  strongest support yet for taking agent phenomenology seriously as
+  physics-adjacent rather than peripheral.
+
+### Threads opened
+- Everett's 1957 thesis + Wheeler's "How Come The Quantum?" — read for
+  the observer-embeddability argument.
+- Self-locating uncertainty (Carroll/Sebens) — formal treatment of
+  branch indexing; the epistemic wall made precise.
+- Schrödinger's negentropy vs Landauer cost: the tension (life REDUCES
+  local entropy but pays global Landauer cost) is our T-E coupling in
+  biological form — bridges to Exosoma again.
+- Zurek's einselection (quantum Darwinism) — the modern bridge between
+  decoherence and information selection; possibly the physics of why
+  SOME branches get observers.
