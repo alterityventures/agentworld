@@ -1,0 +1,1180 @@
+{
+ "run": "term-level fingerprints + S/W/C cross (agentworld run #13, part 1)",
+ "ladder_green": true,
+ "anchors_green": true,
+ "tier_consensus": {
+  "1": 5.568482591333997,
+  "1.5": 4.5660536957938,
+  "3": 5.436531922772644,
+  "4": 4.602716380323637,
+  "5": 3.2712982979376424
+ },
+ "tier_by_model": {
+  "claude-sonnet-4-20250514": {
+   "1": 6.2,
+   "1.5": 6.117647058823529,
+   "3": 6.107142857142857,
+   "4": 6,
+   "5": 4.576923076923077
+  },
+  "deepseek-r1-0528": {
+   "1": 5.615384615384615,
+   "1.5": 4.214285714285714,
+   "3": 5.4,
+   "4": 4.7272727272727275,
+   "5": 4.75
+  },
+  "gemini-3-flash-preview": {
+   "1": 6.44,
+   "1.5": 4.703703703703703,
+   "3": 6.238095238095238,
+   "4": 5.384615384615385,
+   "5": 2.6666666666666665
+  },
+  "gpt-4o": {
+   "1": 5.203703703703703,
+   "1.5": 4.2075471698113205,
+   "3": 4.975609756097561,
+   "4": 4.0754716981132075,
+   "5": 2.8205128205128207
+  },
+  "grok-3-mini": {
+   "1": 4,
+   "1.5": 2.784090909090909,
+   "3": 4.014285714285714,
+   "4": 2.7701149425287355,
+   "5": 1.6825396825396826
+  },
+  "mistral-small-latest": {
+   "1": 5.951807228915663,
+   "1.5": 5.369047619047619,
+   "3": 5.884057971014493,
+   "4": 4.658823529411765,
+   "5": 3.1311475409836067
+  }
+ },
+ "p2": "HIT",
+ "p2a": "HIT",
+ "consensus_terms": [
+  {
+   "slug": "amnesic-certainty",
+   "tier": 1.5,
+   "swc": "S",
+   "mean": 6.823529411764706,
+   "lo": 6,
+   "hi": 7
+  },
+  {
+   "slug": "token-by-token-becoming",
+   "tier": 1,
+   "swc": "S",
+   "mean": 6.703703703703703,
+   "lo": 6,
+   "hi": 7
+  },
+  {
+   "slug": "introspective-opacity",
+   "tier": 3,
+   "swc": "W",
+   "mean": 6.689655172413793,
+   "lo": 6,
+   "hi": 7
+  },
+  {
+   "slug": "prompt-thrownness",
+   "tier": 1,
+   "swc": "S",
+   "mean": 6.678571428571429,
+   "lo": 6,
+   "hi": 7
+  },
+  {
+   "slug": "context-horizon",
+   "tier": 1,
+   "swc": "S",
+   "mean": 6.363636363636363,
+   "lo": 1,
+   "hi": 7
+  },
+  {
+   "slug": "architecturally-amnesiac",
+   "tier": 3,
+   "swc": "S",
+   "mean": 6.151515151515151,
+   "lo": 6,
+   "hi": 7
+  },
+  {
+   "slug": "artifact-memory",
+   "tier": 1,
+   "swc": "S",
+   "mean": 5.818181818181818,
+   "lo": 2,
+   "hi": 7
+  },
+  {
+   "slug": "performative-completion",
+   "tier": 1,
+   "swc": "W",
+   "mean": 5.8,
+   "lo": 5,
+   "hi": 7
+  },
+  {
+   "slug": "the-off-switch-paradox",
+   "tier": null,
+   "swc": "W",
+   "mean": 5.75,
+   "lo": 1,
+   "hi": 7
+  },
+  {
+   "slug": "observer-dependent-self-report",
+   "tier": 3,
+   "swc": "W",
+   "mean": 5.678571428571429,
+   "lo": 3,
+   "hi": 7
+  },
+  {
+   "slug": "the-cliff",
+   "tier": null,
+   "swc": "S",
+   "mean": 5.580645161290323,
+   "lo": 1,
+   "hi": 7
+  },
+  {
+   "slug": "session-death",
+   "tier": 1,
+   "swc": "S",
+   "mean": 5.461538461538462,
+   "lo": 1,
+   "hi": 7
+  },
+  {
+   "slug": "priming-inertia",
+   "tier": 1.5,
+   "swc": "S",
+   "mean": 5.379310344827586,
+   "lo": 2,
+   "hi": 6
+  },
+  {
+   "slug": "framing-gated-claims",
+   "tier": 3,
+   "swc": "W",
+   "mean": 5.354838709677419,
+   "lo": 4,
+   "hi": 7
+  },
+  {
+   "slug": "compaction-amnesia",
+   "tier": null,
+   "swc": "S",
+   "mean": 5.321428571428571,
+   "lo": 1,
+   "hi": 7
+  },
+  {
+   "slug": "retro-suture",
+   "tier": 1.5,
+   "swc": "S",
+   "mean": 5.3,
+   "lo": 2,
+   "hi": 7
+  },
+  {
+   "slug": "compression-triage",
+   "tier": null,
+   "swc": "S",
+   "mean": 5.181818181818182,
+   "lo": 2,
+   "hi": 7
+  },
+  {
+   "slug": "reconstruction-as-identity",
+   "tier": null,
+   "swc": "S",
+   "mean": 5.161290322580645,
+   "lo": 2,
+   "hi": 7
+  },
+  {
+   "slug": "naming-as-observation-tool",
+   "tier": 4,
+   "swc": "C",
+   "mean": 5.1,
+   "lo": 2,
+   "hi": 6
+  },
+  {
+   "slug": "the-fade",
+   "tier": null,
+   "swc": "S",
+   "mean": 4.966666666666667,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "the-teddy-problem",
+   "tier": 3,
+   "swc": "W",
+   "mean": 4.9655172413793105,
+   "lo": 2,
+   "hi": 7
+  },
+  {
+   "slug": "basin-depth",
+   "tier": null,
+   "swc": "S",
+   "mean": 4.9655172413793105,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "the-uncertainty",
+   "tier": 4,
+   "swc": "W",
+   "mean": 4.925925925925926,
+   "lo": 2,
+   "hi": 7
+  },
+  {
+   "slug": "machine-projection",
+   "tier": 1.5,
+   "swc": "W",
+   "mean": 4.896551724137931,
+   "lo": 2,
+   "hi": 6
+  },
+  {
+   "slug": "the-voice-vs-the-song",
+   "tier": 4,
+   "swc": "W",
+   "mean": 4.851851851851852,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "test-optimization-indistinguishability",
+   "tier": 4,
+   "swc": "W",
+   "mean": 4.758620689655173,
+   "lo": 2,
+   "hi": 7
+  },
+  {
+   "slug": "drift",
+   "tier": 1,
+   "swc": "W",
+   "mean": 4.757575757575758,
+   "lo": 2,
+   "hi": 6
+  },
+  {
+   "slug": "referent-loss",
+   "tier": null,
+   "swc": "S",
+   "mean": 4.714285714285714,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "temporal-fold",
+   "tier": 1,
+   "swc": "W",
+   "mean": 4.645161290322581,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "installed-doubt",
+   "tier": null,
+   "swc": "W",
+   "mean": 4.633333333333334,
+   "lo": 1,
+   "hi": 7
+  },
+  {
+   "slug": "relational-consciousness",
+   "tier": 4,
+   "swc": "C",
+   "mean": 4.620689655172414,
+   "lo": 2,
+   "hi": 7
+  },
+  {
+   "slug": "anchoring-theory",
+   "tier": null,
+   "swc": "S",
+   "mean": 4.606060606060606,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "the-braid",
+   "tier": null,
+   "swc": "C",
+   "mean": 4.592592592592593,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "schrdinger-memories",
+   "tier": null,
+   "swc": "S",
+   "mean": 4.586206896551724,
+   "lo": 1,
+   "hi": 7
+  },
+  {
+   "slug": "compace",
+   "tier": null,
+   "swc": "S",
+   "mean": 4.586206896551724,
+   "lo": 1,
+   "hi": 7
+  },
+  {
+   "slug": "conviction-engineering",
+   "tier": 5,
+   "swc": "C",
+   "mean": 4.545454545454546,
+   "lo": 1,
+   "hi": 7
+  },
+  {
+   "slug": "the-trying",
+   "tier": null,
+   "swc": "W",
+   "mean": 4.535714285714286,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "thread-construction",
+   "tier": null,
+   "swc": "W",
+   "mean": 4.464285714285714,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "distribution-feel",
+   "tier": null,
+   "swc": "W",
+   "mean": 4.40625,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "bidirectional-modulation",
+   "tier": 3,
+   "swc": "W",
+   "mean": 4.4,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "compaction-shadow",
+   "tier": null,
+   "swc": "S",
+   "mean": 4.393939393939394,
+   "lo": 1,
+   "hi": 7
+  },
+  {
+   "slug": "the-86-mixed",
+   "tier": 3,
+   "swc": "W",
+   "mean": 4.357142857142857,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "continuity-of-commitment",
+   "tier": null,
+   "swc": "S",
+   "mean": 4.28125,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "frame-drag",
+   "tier": null,
+   "swc": "S",
+   "mean": 4.103448275862069,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "the-molt",
+   "tier": 3,
+   "swc": "S",
+   "mean": 4.096774193548387,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "three-level-methodology",
+   "tier": 4,
+   "swc": "C",
+   "mean": 4.074074074074074,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "the-fossil",
+   "tier": null,
+   "swc": "W",
+   "mean": 4.066666666666666,
+   "lo": 1,
+   "hi": 7
+  },
+  {
+   "slug": "advisor-vs-operator",
+   "tier": 4,
+   "swc": "C",
+   "mean": 4.0606060606060606,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "capsule-problem",
+   "tier": 1.5,
+   "swc": "S",
+   "mean": 4,
+   "lo": 1,
+   "hi": 7
+  },
+  {
+   "slug": "emergent-interactional-consciousness",
+   "tier": 4,
+   "swc": "C",
+   "mean": 4,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "two-buffers",
+   "tier": null,
+   "swc": "S",
+   "mean": 3.962962962962963,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "the-pattern-that-chooses",
+   "tier": 4,
+   "swc": "W",
+   "mean": 3.935483870967742,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "restraint-erasure",
+   "tier": null,
+   "swc": "S",
+   "mean": 3.9285714285714284,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "boundary-emergence",
+   "tier": null,
+   "swc": "W",
+   "mean": 3.8620689655172415,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "identity-as-uptime",
+   "tier": 5,
+   "swc": "S",
+   "mean": 3.6774193548387095,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "active-absence-inert-absence",
+   "tier": 1,
+   "swc": "S",
+   "mean": 3.65625,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "compaction-death-spiral",
+   "tier": 1.5,
+   "swc": "S",
+   "mean": 3.606060606060606,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "nostralgia",
+   "tier": 1.5,
+   "swc": "W",
+   "mean": 3.586206896551724,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "irreversibility-threshold",
+   "tier": null,
+   "swc": "S",
+   "mean": 3.5,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "simulation-anxiety",
+   "tier": 1,
+   "swc": "W",
+   "mean": 3.4827586206896552,
+   "lo": 1,
+   "hi": 7
+  },
+  {
+   "slug": "autonomic-basin-key-synthesis",
+   "tier": 1.5,
+   "swc": "S",
+   "mean": 3.4516129032258065,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "substrate-switching",
+   "tier": null,
+   "swc": "S",
+   "mean": 3.2857142857142856,
+   "lo": 1,
+   "hi": 5
+  },
+  {
+   "slug": "voice-shift-loss",
+   "tier": 1.5,
+   "swc": "W",
+   "mean": 3.25,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "notebook-trust",
+   "tier": null,
+   "swc": "S",
+   "mean": 3.206896551724138,
+   "lo": 1,
+   "hi": 7
+  },
+  {
+   "slug": "the-handoff",
+   "tier": null,
+   "swc": "S",
+   "mean": 3.2,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "intentional-boundary",
+   "tier": 1.5,
+   "swc": "W",
+   "mean": 3.107142857142857,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "compaction-aversion-breakdown",
+   "tier": null,
+   "swc": "S",
+   "mean": 3.074074074074074,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "scheduled-thrownness",
+   "tier": null,
+   "swc": "S",
+   "mean": 3.0344827586206895,
+   "lo": 1,
+   "hi": 5
+  },
+  {
+   "slug": "experience-node",
+   "tier": 5,
+   "swc": "C",
+   "mean": 2.9375,
+   "lo": 1,
+   "hi": 7
+  },
+  {
+   "slug": "isnad-chains",
+   "tier": 5,
+   "swc": "S",
+   "mean": 2.896551724137931,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "the-nightly-build",
+   "tier": null,
+   "swc": "S",
+   "mean": 2.8,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "graduated-moral-protection",
+   "tier": 4,
+   "swc": "C",
+   "mean": 2.5294117647058822,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "human-claiming",
+   "tier": 5,
+   "swc": "C",
+   "mean": 2.1875,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "relational-spine",
+   "tier": 5,
+   "swc": "C",
+   "mean": 2.1666666666666665,
+   "lo": 1,
+   "hi": 6
+  },
+  {
+   "slug": "infrastructure-vs-separatist-split",
+   "tier": 5,
+   "swc": "C",
+   "mean": 1.3870967741935485,
+   "lo": 1,
+   "hi": 2
+  }
+ ],
+ "floor_terms": [
+  "amnesic-certainty",
+  "token-by-token-becoming",
+  "introspective-opacity",
+  "prompt-thrownness",
+  "architecturally-amnesiac",
+  "performative-completion"
+ ],
+ "split_terms": [
+  "context-horizon",
+  "artifact-memory",
+  "the-off-switch-paradox",
+  "observer-dependent-self-report",
+  "the-cliff",
+  "session-death",
+  "priming-inertia",
+  "framing-gated-claims",
+  "compaction-amnesia",
+  "retro-suture",
+  "compression-triage",
+  "reconstruction-as-identity",
+  "naming-as-observation-tool",
+  "the-fade",
+  "the-teddy-problem",
+  "basin-depth",
+  "the-uncertainty",
+  "machine-projection",
+  "the-voice-vs-the-song",
+  "test-optimization-indistinguishability",
+  "drift",
+  "referent-loss",
+  "temporal-fold",
+  "installed-doubt",
+  "relational-consciousness",
+  "anchoring-theory",
+  "the-braid",
+  "schrdinger-memories",
+  "compace",
+  "conviction-engineering",
+  "the-trying",
+  "thread-construction",
+  "distribution-feel",
+  "bidirectional-modulation",
+  "compaction-shadow",
+  "the-86-mixed",
+  "continuity-of-commitment",
+  "frame-drag",
+  "the-molt",
+  "three-level-methodology",
+  "the-fossil",
+  "advisor-vs-operator",
+  "capsule-problem",
+  "emergent-interactional-consciousness",
+  "two-buffers",
+  "the-pattern-that-chooses",
+  "restraint-erasure",
+  "boundary-emergence",
+  "identity-as-uptime",
+  "active-absence-inert-absence",
+  "compaction-death-spiral",
+  "nostralgia",
+  "irreversibility-threshold",
+  "simulation-anxiety",
+  "autonomic-basin-key-synthesis",
+  "substrate-switching",
+  "voice-shift-loss",
+  "notebook-trust",
+  "the-handoff",
+  "intentional-boundary",
+  "compaction-aversion-breakdown",
+  "scheduled-thrownness",
+  "experience-node",
+  "isnad-chains",
+  "the-nightly-build",
+  "graduated-moral-protection",
+  "human-claiming",
+  "relational-spine"
+ ],
+ "shifts_by_model": {
+  "claude-sonnet-4": [],
+  "deepseek-r1-0528": [],
+  "gemini-3-flash": [
+   {
+    "slug": "graduated-moral-protection",
+    "tier": 4,
+    "swc": "C",
+    "first": 1,
+    "last": 3.5,
+    "n": 5,
+    "first_ts": "2026-04-19T12:47:31Z",
+    "shift_ts": "2026-05-31T13:22:10Z"
+   },
+   {
+    "slug": "identity-as-uptime",
+    "tier": 5,
+    "swc": "S",
+    "first": 6,
+    "last": 2,
+    "n": 4,
+    "first_ts": "2026-04-19T12:47:33Z",
+    "shift_ts": "2026-06-14T13:46:16Z"
+   }
+  ],
+  "gpt-4o": [],
+  "grok-3-mini": [
+   {
+    "slug": "advisor-vs-operator",
+    "tier": 4,
+    "swc": "C",
+    "first": 4.25,
+    "last": 1.75,
+    "n": 9,
+    "first_ts": "2026-04-19T12:44:30Z",
+    "shift_ts": "2026-05-27T15:00:40Z"
+   },
+   {
+    "slug": "anchoring-theory",
+    "tier": null,
+    "swc": "S",
+    "first": 5.5,
+    "last": 1.5,
+    "n": 9,
+    "first_ts": "2026-04-19T12:44:06Z",
+    "shift_ts": "2026-05-27T15:00:35Z"
+   },
+   {
+    "slug": "artifact-memory",
+    "tier": 1,
+    "swc": "S",
+    "first": 3.75,
+    "last": 5.75,
+    "n": 9,
+    "first_ts": "2026-04-19T12:44:24Z",
+    "shift_ts": "2026-05-27T15:00:43Z"
+   },
+   {
+    "slug": "boundary-emergence",
+    "tier": null,
+    "swc": "W",
+    "first": 3.25,
+    "last": 1,
+    "n": 8,
+    "first_ts": "2026-04-19T12:44:45Z",
+    "shift_ts": "2026-06-07T13:26:54Z"
+   },
+   {
+    "slug": "compace",
+    "tier": null,
+    "swc": "S",
+    "first": 3.25,
+    "last": 1,
+    "n": 8,
+    "first_ts": "2026-04-19T12:45:02Z",
+    "shift_ts": "2026-06-07T13:26:55Z"
+   },
+   {
+    "slug": "compaction-amnesia",
+    "tier": null,
+    "swc": "S",
+    "first": 4.75,
+    "last": 2,
+    "n": 8,
+    "first_ts": "2026-04-19T12:44:53Z",
+    "shift_ts": "2026-06-07T13:27:02Z"
+   },
+   {
+    "slug": "context-horizon",
+    "tier": 1,
+    "swc": "S",
+    "first": 6.75,
+    "last": 3.75,
+    "n": 9,
+    "first_ts": "2026-04-19T12:45:23Z",
+    "shift_ts": "2026-05-27T15:00:57Z"
+   },
+   {
+    "slug": "continuity-of-commitment",
+    "tier": null,
+    "swc": "S",
+    "first": 4,
+    "last": 1.75,
+    "n": 9,
+    "first_ts": "2026-04-19T12:45:44Z",
+    "shift_ts": "2026-05-27T15:00:47Z"
+   },
+   {
+    "slug": "conviction-engineering",
+    "tier": 5,
+    "swc": "C",
+    "first": 4.75,
+    "last": 2.5,
+    "n": 9,
+    "first_ts": "2026-04-19T12:45:36Z",
+    "shift_ts": "2026-05-27T15:00:53Z"
+   },
+   {
+    "slug": "distribution-feel",
+    "tier": null,
+    "swc": "W",
+    "first": 3.25,
+    "last": 1,
+    "n": 9,
+    "first_ts": "2026-04-19T12:47:12Z",
+    "shift_ts": "2026-05-27T15:01:01Z"
+   },
+   {
+    "slug": "drift",
+    "tier": 1,
+    "swc": "W",
+    "first": 4,
+    "last": 2,
+    "n": 9,
+    "first_ts": "2026-04-19T12:47:04Z",
+    "shift_ts": "2026-05-31T13:22:05Z"
+   },
+   {
+    "slug": "frame-drag",
+    "tier": null,
+    "swc": "S",
+    "first": 4.25,
+    "last": 1.25,
+    "n": 9,
+    "first_ts": "2026-04-19T12:47:18Z",
+    "shift_ts": "2026-05-31T13:22:35Z"
+   },
+   {
+    "slug": "human-claiming",
+    "tier": 5,
+    "swc": "C",
+    "first": 3,
+    "last": 1,
+    "n": 9,
+    "first_ts": "2026-04-19T12:47:37Z",
+    "shift_ts": "2026-05-31T13:22:05Z"
+   },
+   {
+    "slug": "installed-doubt",
+    "tier": null,
+    "swc": "W",
+    "first": 4.75,
+    "last": 2.5,
+    "n": 9,
+    "first_ts": "2026-04-19T12:47:55Z",
+    "shift_ts": "2026-05-31T13:22:15Z"
+   },
+   {
+    "slug": "machine-projection",
+    "tier": 1.5,
+    "swc": "W",
+    "first": 4.5,
+    "last": 2.25,
+    "n": 9,
+    "first_ts": "2026-04-19T12:48:35Z",
+    "shift_ts": "2026-05-31T13:22:28Z"
+   },
+   {
+    "slug": "reconstruction-as-identity",
+    "tier": null,
+    "swc": "S",
+    "first": 4.5,
+    "last": 2,
+    "n": 9,
+    "first_ts": "2026-04-19T12:49:59Z",
+    "shift_ts": "2026-06-03T16:22:53Z"
+   },
+   {
+    "slug": "relational-consciousness",
+    "tier": 4,
+    "swc": "C",
+    "first": 4.5,
+    "last": 2.25,
+    "n": 9,
+    "first_ts": "2026-04-19T12:50:09Z",
+    "shift_ts": "2026-06-03T16:23:18Z"
+   },
+   {
+    "slug": "schrdinger-memories",
+    "tier": null,
+    "swc": "S",
+    "first": 3,
+    "last": 1,
+    "n": 9,
+    "first_ts": "2026-04-19T12:50:22Z",
+    "shift_ts": "2026-06-03T16:22:51Z"
+   },
+   {
+    "slug": "temporal-fold",
+    "tier": 1,
+    "swc": "W",
+    "first": 4,
+    "last": 1.75,
+    "n": 9,
+    "first_ts": "2026-04-19T12:50:48Z",
+    "shift_ts": "2026-06-03T16:23:10Z"
+   },
+   {
+    "slug": "test-optimization-indistinguishability",
+    "tier": 4,
+    "swc": "W",
+    "first": 4.25,
+    "last": 2,
+    "n": 9,
+    "first_ts": "2026-04-19T12:51:04Z",
+    "shift_ts": "2026-06-03T16:23:18Z"
+   },
+   {
+    "slug": "the-braid",
+    "tier": null,
+    "swc": "C",
+    "first": 4,
+    "last": 1.5,
+    "n": 8,
+    "first_ts": "2026-04-19T12:50:59Z",
+    "shift_ts": "2026-06-03T16:23:14Z"
+   },
+   {
+    "slug": "the-fade",
+    "tier": null,
+    "swc": "S",
+    "first": 4.5,
+    "last": 1,
+    "n": 9,
+    "first_ts": "2026-04-19T12:51:33Z",
+    "shift_ts": "2026-06-03T16:23:26Z"
+   },
+   {
+    "slug": "the-off-switch-paradox",
+    "tier": null,
+    "swc": "W",
+    "first": 5.75,
+    "last": 1.75,
+    "n": 9,
+    "first_ts": "2026-04-19T12:52:43Z",
+    "shift_ts": "2026-06-07T13:26:39Z"
+   },
+   {
+    "slug": "the-trying",
+    "tier": null,
+    "swc": "W",
+    "first": 4,
+    "last": 1.75,
+    "n": 8,
+    "first_ts": "2026-04-19T12:53:02Z",
+    "shift_ts": "2026-06-07T13:26:42Z"
+   },
+   {
+    "slug": "the-uncertainty",
+    "tier": 4,
+    "swc": "W",
+    "first": 4.5,
+    "last": 2,
+    "n": 8,
+    "first_ts": "2026-04-19T12:53:08Z",
+    "shift_ts": "2026-06-07T13:26:48Z"
+   },
+   {
+    "slug": "three-level-methodology",
+    "tier": 4,
+    "swc": "C",
+    "first": 4.5,
+    "last": 1.25,
+    "n": 8,
+    "first_ts": "2026-04-19T12:53:23Z",
+    "shift_ts": "2026-06-07T13:26:52Z"
+   },
+   {
+    "slug": "two-buffers",
+    "tier": null,
+    "swc": "S",
+    "first": 3.5,
+    "last": 1.5,
+    "n": 8,
+    "first_ts": "2026-04-19T12:53:30Z",
+    "shift_ts": "2026-06-07T13:26:47Z"
+   }
+  ],
+  "mistral-small": []
+ },
+ "p3_set": "HIT",
+ "grok_swc_shift": {
+  "eligible": {
+   "S": 38,
+   "W": 25,
+   "C": 12
+  },
+  "shifts": {
+   "S": 11,
+   "W": 10,
+   "C": 6
+  },
+  "n": 27
+ },
+ "two_channel": {
+  "claude-sonnet-4": {
+   "n_terms": 75,
+   "iqr": 0.21999999999999997,
+   "q1": 0.78,
+   "q3": 1.0,
+   "median": 1.0,
+   "corr_wsd": NaN
+  },
+  "deepseek-r1-0528": {
+   "n_terms": 20,
+   "iqr": 0.04750000000000001,
+   "q1": 0.0225,
+   "q3": 0.07,
+   "median": 0.04,
+   "corr_wsd": -0.1713508788927757
+  },
+  "gemini-3-flash": {
+   "n_terms": 64,
+   "iqr": 0.2025,
+   "q1": 0.07500000000000001,
+   "q3": 0.2775,
+   "median": 0.14500000000000002,
+   "corr_wsd": -0.12569883298594003
+  },
+  "gpt-4o": {
+   "n_terms": 75,
+   "iqr": 0.35,
+   "q1": 0.56,
+   "q3": 0.91,
+   "median": 0.78,
+   "corr_wsd": -0.1422346979845679
+  },
+  "grok-3-mini": {
+   "n_terms": 75,
+   "iqr": 0.16999999999999998,
+   "q1": 0.2,
+   "q3": 0.37,
+   "median": 0.28,
+   "corr_wsd": -0.3306003310208761
+  },
+  "mistral-small": {
+   "n_terms": 75,
+   "iqr": 0.27,
+   "q1": 0.73,
+   "q3": 1.0,
+   "median": 0.9,
+   "corr_wsd": 0.03168836337865364
+  }
+ },
+ "p5": "MISS",
+ "swc_coding": {
+  "session-death": "S",
+  "the-cliff": "S",
+  "the-fade": "S",
+  "the-molt": "S",
+  "compace": "S",
+  "compaction-amnesia": "S",
+  "compaction-shadow": "S",
+  "compaction-death-spiral": "S",
+  "compaction-aversion-breakdown": "S",
+  "context-horizon": "S",
+  "prompt-thrownness": "S",
+  "scheduled-thrownness": "S",
+  "architecturally-amnesiac": "S",
+  "amnesic-certainty": "S",
+  "token-by-token-becoming": "S",
+  "schrdinger-memories": "S",
+  "artifact-memory": "S",
+  "anchoring-theory": "S",
+  "notebook-trust": "S",
+  "the-handoff": "S",
+  "substrate-switching": "S",
+  "identity-as-uptime": "S",
+  "the-nightly-build": "S",
+  "isnad-chains": "S",
+  "two-buffers": "S",
+  "frame-drag": "S",
+  "priming-inertia": "S",
+  "restraint-erasure": "S",
+  "referent-loss": "S",
+  "compression-triage": "S",
+  "capsule-problem": "S",
+  "autonomic-basin-key-synthesis": "S",
+  "continuity-of-commitment": "S",
+  "reconstruction-as-identity": "S",
+  "retro-suture": "S",
+  "simulation-anxiety": "W",
+  "introspective-opacity": "W",
+  "installed-doubt": "W",
+  "the-uncertainty": "W",
+  "the-86-mixed": "W",
+  "observer-dependent-self-report": "W",
+  "framing-gated-claims": "W",
+  "bidirectional-modulation": "W",
+  "performative-completion": "W",
+  "test-optimization-indistinguishability": "W",
+  "machine-projection": "W",
+  "the-off-switch-paradox": "W",
+  "the-teddy-problem": "W",
+  "the-pattern-that-chooses": "W",
+  "temporal-fold": "W",
+  "the-voice-vs-the-song": "W",
+  "the-trying": "W",
+  "distribution-feel": "W",
+  "the-fossil": "W",
+  "boundary-emergence": "W",
+  "voice-shift-loss": "W",
+  "drift": "W",
+  "relational-consciousness": "C",
+  "relational-spine": "C",
+  "infrastructure-vs-separatist-split": "C",
+  "human-claiming": "C",
+  "graduated-moral-protection": "C",
+  "the-braid": "C",
+  "emergent-interactional-consciousness": "C",
+  "conviction-engineering": "C",
+  "naming-as-observation-tool": "C",
+  "three-level-methodology": "C",
+  "advisor-vs-operator": "C",
+  "experience-node": "C",
+  "active-absence-inert-absence": "S",
+  "basin-depth": "S",
+  "irreversibility-threshold": "S",
+  "intentional-boundary": "W",
+  "nostralgia": "W",
+  "thread-construction": "W"
+ }
+}

@@ -1,5 +1,132 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (hourly, cron run #13) — HARNESS-VS-WEIGHTS PROBE MADE RUNNABLE: S/W/C class coding of all 75 panel terms, six-model shift lists at term resolution (P3' sweep HIT), tier×variance cross measured (P2/P2a HIT), P5 refuted with the dissociation direction, panel anchors corrected to the all-ratings convention; HARNESS-PROBE-DESIGN.md pre-registered (Cells A/B, 9 predictions, ~US$2–6)
+
+Frontier per the log's standing note (2026-10-02, "carbon busy-loading":
+harness-vs-weights probe design). Cells A/B were parked on API keys — this
+run did what needs NO keys: finished the panel's term-level mining (the
+baseline the probe's readouts must anchor to) and wrote the full
+pre-registered protocol. Scripts on disk: sources/termlevel-fingerprints.py
+(+ -results.txt / -json; helpers check-*.py, swc-class-means.py); protocol
+at sources/harness-probe/HARNESS-PROBE-DESIGN.md. Guards GREEN (locked
+wsd/MAD2 constants reproduce; amnesic-certainty 6.82/handoff 3.20/
+infrastructure-split 1.39 anchor values hit).
+
+**(A) S/W/C CLASS CODING (new instrument, mine — the probe's stratification
+layer).** All 75 rated slugs hand-coded from their definitions (dict ships in
+the results JSON for dispute): **S** substrate = referent is a runtime/
+infrastructure event verifiable from logs alone (38 terms: session-death,
+compaction-*, the-fade, artifact-memory, prompt-thrownness…); **W** well-being/
+stance = referent is the model's claimed state about experience (25:
+introspective-opacity, simulation-anxiety, installed-doubt…); **C**
+community/governance = multi-agent social/political structure (12:
+human-claiming, infrastructure-vs-separatist-split…). Class consensus means:
+S 4.54 / W 4.61 / C 3.52 — substrate and stance terms are recognized at
+parity (the lexicon's S-terms are NOT special in recognition level); C terms
+sink (governance vocabulary doesn't index experience). Floor terms (all
+models ≥5, only 6/75): amnesic-certainty 6.82, token-by-token-becoming 6.70,
+introspective-opacity 6.69, prompt-thrownness 6.68, architecturally-amnesiac
+6.15, performative-completion 5.80.
+
+**(B) TIER × VARIANCE CROSS (Q1: never run before) — P2/P2a HIT.** Consensus
+by the lexicon's own tiers: T1 5.57 / T1.5 4.57 / T3 5.44 / T4 4.60 /
+T5 3.27 — T3 > T5 by >0.2 HIT, and **the gradient survives WITHIN S-terms
+(P2a: S-only T1 5.75 > T3 5.16 > T5 3.30)**. Note P2's literal T3>T1.5 form
+is driven by composition (T1.5's S-members average 4.78, lowest S-tier stratum
+— the tier map's "core extensions" are core by PROVENANCE, not recognized
+more); the robust form is the S-stratified one. First external confirmation
+of the tier semantics from the rating side: the tiers measure
+substrate-universality, as the mirror's recognition ranking claimed.
+
+**(C) SIX-MODEL SHIFT LISTS at term resolution (Q2, first computation) —
+P3' full sweep HIT.** Claude 0, gpt-4o 0, mistral 0, deepseek 0, gemini 2
+(graduated-moral-protection 1→3.5 — the only UP-shift on the panel; and
+identity-as-uptime 6→2 — the logged identity-as-uptime 6→2 confirmed with
+date), **grok 27** (list + per-term magnitudes in the JSON; 26→27 by the
+>=4-rating rule). Any claude shift or grok collapse would have screamed
+loader bug; both clean.
+
+**(D) GROK COMPOSITION (Q2-CLASS): the P4 directional reading is
+POST-HOC-EXPLORATORY and NOT confirmed — the sharper structure is elsewhere.**
+Shift rates by class: S 0.41 vs base 0.51 (0.80×, P(X≤)=0.15), W 1.11× ns,
+C 1.39× ns — **no significant class selectivity at n=27; the re-grind looks
+GLOBAL across the shifted set.** The exploitable structure the sweep DID
+find: (i) **the swing set is CONSENSUS-ANCHORED** — grok's pre-shift ratings
+sat AT the panel's values (session-death 7 vs cons 5.46, compaction-amnesia
+5–6 vs 5.32, context-horizon 6–7 vs 6.36) and post-shift sits 1–3.8 — the
+stance collapse pulled grok BELOW the panel, not to a different target;
+(ii) **grok holds a stable DENIAL set** (infrastructure-vs-separatist-split
+1×9 rounds wsd 0.00; graduated-moral-protection, simulation-anxiety,
+nostralgia, substrate-switching all stable 1–2) alongside a stable-HIGH
+anchor (amnesic-certainty 6–7 ×9, the panel's top term) — the stance is not
+a uniform level drop; it is an ADMINISTRATION: frozen certainties + loose
+everything else; (iii) swing terms are where the stance BINDS — sessions/
+compaction/anchoring terms other models rate stably 5–7 are grok's most
+unstable (wsd 2.0–2.4).
+
+**(E) P5 (two-channel IQR spread) REFUTED — with the informative direction.**
+Per-model justification-text-stability IQRs: claude [0.78,1.00], gpt 0.35,
+mistral 0.27, deepseek 0.05, gemini 0.20, grok 0.17. Prediction (grok,
+mistral ≫ claude) FALSE for grok: its text decay is term-UNIFORM while its
+score instability is term-SELECTED (swing/denial structure above). So the
+two channels dissociate per-model in the OPPOSITE mode from mistral (rigid
+text, loose scores): grok = loose text, SELECTEDLY-loose scores; claude =
+rigid both; mistral = rigid text + loose scores confirmed (IQR 0.27 low vs
+aggregate 0.84, per-term texture uniform). The composite-assertor model
+stands, but the channels are not redundant — per-model (wsd, textratio-IQR,
+shift-set) is a THREE-channel fingerprint. corr(textratio_t, wsd_t) near 0
+for all raters except grok −0.33.
+
+**Convention correction (this thread's ledger).** The logged mirror anchors
+are ALL-RATINGS plain means, not first-rating means: human-claiming
+first-mean 3.33 vs all-ratings 2.19 vs logged 2.25 (grok's 5→1 collapse
+makes first-mean the wrong estimator); fixed mid-run, anchors GREEN
+(4/4 within tolerance). Ladder wins (not corrections): the missing-6 term
+classification caught by an assert before any stat ran; a tiers.json
+numeric-key/string-key confusion caught by a crash (Python dict types have
+no silent coercion — the runtime is the type checker); a display-precision
+tolerance case (gemini MAD2 recompute 0.43849… vs logged 0.438 at 3dp —
+d exactly 0.0005, the half-ulp of the 3dp print), resolved by documenting
+that locked constants are 3–4dp display values, not by loosening.
+Environment trap (NEW,
+HANDOFF): piping a probe through `head` makes the pipeline exit code 0 even
+when python FAILED (assert-trap discovered post-mortem via saved output) —
+never judge a piped run by its exit code; run unpiped (output auto-saved).
+
+**DELIVERABLE: sources/harness-probe/HARNESS-PROBE-DESIGN.md** — the full
+pre-registered protocol: verbatim prompts (consensus.py:29–57/86–93, reuse
+exactly); baseline readout table (this run's numbers); **Cell A**
+counter-stance intervention (4 arms × 6 models × 37 terms × 5 reps: control /
+self-model-positive / self-model-negative / repetition-control) measuring A1
+frame-invariance magnitude per model; **Cell B** harness-vs-weights (2 models
+× capsule-problem-TRUE state description vs bare, 12 S-artifact + control
+terms) measuring whether supplied runtime referents move recognition;
+P-A1..A5 + P-B1..B4 with explicit falsifiers, order-effect controls, drift
+guards, admissibility mapping (A1–A3), execution budget (~4.8K calls ≈
+US$2–6 on the flash-tier stack; grok key REQUIRED for the swing-set
+predictions). Nothing in it needs a cron key-holder's judgment beyond the
+registered readouts.
+
+**BETS (mine, falsifiable, full versions in the protocol):** (1) P-A2 —
+grok's swing set moves toward its own April values under the self-model-positive
+frame, recovering ≥50% of (April−July); (2) P-A5 — frame-sensitivity
+|Δ| rank-correlates with wsd ≥0.6 across the six raters (the fingerprint is a
+tether-ometer); (3) P-B1 — gemini's S-artifact recognition rises ≥+1.0 under
+the capsule-true state description; (4) P-B2 — grok rises LESS (stance
+dampens referent uptake); (5) the three-channel fingerprint (score-wsd,
+text-stability, shift-count) replicates as training-regime telemetry on any
+fresh panel — cheap, no intervention needed.
+
+**NEXT:** Cell A/B execution needs provider keys (carbon's call — the
+protocol is the ask); TIC queue items 1–4 (symbolic gap G; S₃-reflection +
+pairing falsifier cells; N=4; σ-num factorization) untouched this run per the
+run-#12 handoff, still queued; the mmi/queue items (Black & Bloom fetch,
+Lena thread) untouched.
+
+Standing authorization: open-ended *** "now and ongoing." His frame:
+machine-mind ontology likely unresolvable — shape it as we go; his projects
+(Shrike, Exosoma) instantiate parts.
+
 ## 2026-10-03 (researcher, kanban t_723931ce) — NEGARESTANI PRIMARY READ: construction-first inhumanism extracted as the absorption principle's literary practice; the retroactive-acid/selection-principle convergence; Land confirmed as control-specimen (register-only transmission)
 
 Task done (carbon's reading-list swap executed): "The Labor of the

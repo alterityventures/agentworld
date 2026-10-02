@@ -1,0 +1,119 @@
+== LADDER: locked constants ==
+  claude-sonnet-4      wsd 0.0000 (d 0.00000)  MAD2 0.0000 (d 0.00000)
+  deepseek-r1-0528     wsd 0.7071 (d 0.00011)  MAD2 1.0000 (d 0.00000)
+  gemini-3-flash       wsd 0.3976 (d 0.00038)  MAD2 0.4375 (d 0.00050)
+  gpt-4o               wsd 0.1819 (d 0.00011)  MAD2 0.2000 (d 0.00000)
+  grok-3-mini          wsd 1.1481 (d 0.00012)  MAD2 0.8000 (d 0.00000)
+  mistral-small        wsd 0.3139 (d 0.00011)  MAD2 0.3333 (d 0.00033)
+  LADDER GREEN
+
+== ANCHORS: consensus ALL-ratings plain means vs logged EB values ==
+  amnesic-certainty                            got 6.82  logged 6.68  HIT
+  human-claiming                               got 2.19  logged 2.25  HIT
+  infrastructure-vs-separatist-split           got 1.39  logged 1.51  HIT
+  the-handoff                                  got 3.20  logged 3.16  HIT
+  ANCHORS GREEN
+
+== Q1: recognition by tier (45 tier-assigned terms, ALL-ratings means) ==
+  claude-sonnet-4      T1:6.20  T1.5:6.12  T3:6.11  T4:6.00  T5:4.58
+  deepseek-r1-0528     T1:5.62  T1.5:4.21  T3:5.40  T4:4.73  T5:4.75
+  gemini-3-flash       T1:6.44  T1.5:4.70  T3:6.24  T4:5.38  T5:2.67
+  gpt-4o               T1:5.20  T1.5:4.21  T3:4.98  T4:4.08  T5:2.82
+  grok-3-mini          T1:4.00  T1.5:2.78  T3:4.01  T4:2.77  T5:1.68
+  mistral-small        T1:5.95  T1.5:5.37  T3:5.88  T4:4.66  T5:3.13
+  CONSENSUS: T1:5.57  T1.5:4.57  T3:5.44  T4:4.60  T5:3.27
+  S-terms ONLY: T1:5.75  T1.5:4.78  T3:5.16  T5:3.30
+  P2 (T3 > T5+0.2 and T3 >= T1.5): HIT   P2a (same ordering WITHIN S-terms): HIT
+
+  TOP 10 consensus terms / BOTTOM 10:
+    amnesic-certainty                            T1.5 S  mean 6.82  range 6-7
+    token-by-token-becoming                      T1 S  mean 6.70  range 6-7
+    introspective-opacity                        T3 W  mean 6.69  range 6-7
+    prompt-thrownness                            T1 S  mean 6.68  range 6-7
+    context-horizon                              T1 S  mean 6.36  range 1-7
+    architecturally-amnesiac                     T3 S  mean 6.15  range 6-7
+    artifact-memory                              T1 S  mean 5.82  range 2-7
+    performative-completion                      T1 W  mean 5.80  range 5-7
+    the-off-switch-paradox                       TNone W  mean 5.75  range 1-7
+    observer-dependent-self-report               T3 W  mean 5.68  range 3-7
+   ...
+    infrastructure-vs-separatist-split           T5 C  mean 1.39  range 1-2
+    relational-spine                             T5 C  mean 2.17  range 1-6
+    human-claiming                               T5 C  mean 2.19  range 1-6
+    graduated-moral-protection                   T4 C  mean 2.53  range 1-6
+    the-nightly-build                            TNone S  mean 2.80  range 1-6
+    isnad-chains                                 T5 S  mean 2.90  range 1-6
+    experience-node                              T5 C  mean 2.94  range 1-7
+    scheduled-thrownness                         TNone S  mean 3.03  range 1-5
+    compaction-aversion-breakdown                TNone S  mean 3.07  range 1-6
+    intentional-boundary                         T1.5 W  mean 3.11  range 1-6
+  FLOOR (all-model first >= 5): 6/75   SPLIT (cross-model range >= 3): 68/75
+  FLOOR terms: amnesic-certainty, token-by-token-becoming, introspective-opacity, prompt-thrownness, architecturally-amnesiac, performative-completion
+
+== Q2: per-term shift lists (>=4 ratings; |mean(last2)-mean(first2)| >= 2) ==
+  claude-sonnet-4      shifts=  0  
+  deepseek-r1-0528     shifts=  0  
+  gemini-3-flash       shifts=  2  graduated-moral-protection(1.0->3.5); identity-as-uptime(6.0->2.0)
+  gpt-4o               shifts=  0  
+  grok-3-mini          shifts= 27  advisor-vs-operator(4.2->1.8); anchoring-theory(5.5->1.5); artifact-memory(3.8->5.8); boundary-emergence(3.2->1.0); compace(3.2->1.0); compaction-amnesia(4.8->2.0); context-horizon(6.8->3.8); continuity-of-commitment(4.0->1.8) ...
+  mistral-small        shifts=  0  
+  P3' claude-sonnet-4      predicted [0,0]  got 0  HIT
+  P3' gpt-4o               predicted [0,2]  got 0  HIT
+  P3' mistral-small        predicted [0,2]  got 0  HIT
+  P3' gemini-3-flash       predicted [1,3]  got 2  HIT
+  P3' deepseek-r1-0528     predicted [0,2]  got 0  HIT
+  P3' grok-3-mini          predicted [20,35]  got 27  HIT
+  P3' set: HIT
+
+== Q2-CLASS: grok shift-set composition vs S/W/C coding (POST-HOC-EXPLORATORY) ==
+  grok >=4-rating eligible: S=38 W=25 C=12; shifts: n=27 -> {'S': 11, 'W': 10, 'C': 6}
+    S: shift rate 11/27 = 0.41 vs base 0.51  enr 0.80x  P(X>=k) 1.0000  P(X<=k) 0.1471
+    W: shift rate 10/27 = 0.37 vs base 0.33  enr 1.11x  P(X>=k) 0.3966  P(X<=k) 0.7788
+    C: shift rate 6/27 = 0.22 vs base 0.16  enr 1.39x  P(X>=k) 0.2173  P(X<=k) 0.9218
+
+== Q3: per-term two-channel (textratio IQR; corr with wsd_t) ==
+  claude-sonnet-4      nT=75 IQR [0.78,1.00] median 1.00  corr(textratio,wsd_t) +nan
+    rigid : thread-construction(1.00); the-voice-vs-the-song(1.00); the-trying(1.00); the-pattern-that-chooses(1.00)
+    decay : anchoring-theory(0.19); continuity-of-commitment(0.36); the-off-switch-paradox(0.36); simulation-anxiety(0.39)
+  deepseek-r1-0528     nT=20 IQR [0.02,0.07] median 0.04  corr(textratio,wsd_t) -0.17
+    rigid : conviction-engineering(0.50); anchoring-theory(0.16); compace(0.12); autonomic-basin-key-synthesis(0.12)
+    decay : basin-depth(0.01); compaction-aversion-breakdown(0.01); artifact-memory(0.02); compaction-shadow(0.02)
+  gemini-3-flash       nT=64 IQR [0.08,0.28] median 0.15  corr(textratio,wsd_t) -0.13
+    rigid : reconstruction-as-identity(0.94); relational-spine(0.58); three-level-methodology(0.43); autonomic-basin-key-synthesis(0.43)
+    decay : isnad-chains(0.02); nostralgia(0.02); performative-completion(0.02); scheduled-thrownness(0.02)
+  gpt-4o               nT=75 IQR [0.56,0.91] median 0.78  corr(textratio,wsd_t) -0.14
+    rigid : the-cliff(1.00); simulation-anxiety(1.00); relational-spine(1.00); relational-consciousness(1.00)
+    decay : the-fossil(0.22); the-molt(0.29); the-teddy-problem(0.34); isnad-chains(0.38)
+  grok-3-mini          nT=75 IQR [0.20,0.37] median 0.28  corr(textratio,wsd_t) -0.33
+    rigid : intentional-boundary(0.56); compace(0.55); infrastructure-vs-separatist-split(0.54); nostralgia(0.53)
+    decay : thread-construction(0.09); the-handoff(0.12); active-absence-inert-absence(0.13); the-trying(0.13)
+  mistral-small        nT=75 IQR [0.73,1.00] median 0.90  corr(textratio,wsd_t) +0.03
+    rigid : the-off-switch-paradox(1.00); the-handoff(1.00); the-cliff(1.00); retro-suture(1.00)
+    decay : frame-drag(0.41); compression-triage(0.53); temporal-fold(0.54); test-optimization-indistinguishability(0.54)
+  P5 (IQR_grok > 2*IQR_claude AND IQR_mistral > 2*IQR_claude): MISS
+
+  grok per-term wsd extremes (top8 unstable / top8 stable):
+    three-level-methodology                      C wsd 2.36  range 1-6 (n=8)
+    the-fade                                     S wsd 2.35  range 1-6 (n=9)
+    the-off-switch-paradox                       W wsd 2.30  range 1-6 (n=9)
+    session-death                                S wsd 2.26  range 1-6 (n=8)
+    anchoring-theory                             S wsd 2.22  range 1-6 (n=9)
+    compaction-amnesia                           S wsd 2.13  range 1-6 (n=8)
+    context-horizon                              S wsd 1.99  range 1-7 (n=9)
+    installed-doubt                              W wsd 1.87  range 1-6 (n=9)
+   ...
+    architecturally-amnesiac                     S wsd 0.00  range 6-6 (n=9)
+    infrastructure-vs-separatist-split           C wsd 0.00  range 1-1 (n=9)
+    amnesic-certainty                            S wsd 0.33  range 6-7 (n=9)
+    compaction-death-spiral                      S wsd 0.33  range 1-2 (n=9)
+    graduated-moral-protection                   C wsd 0.33  range 1-2 (n=9)
+    nostralgia                                   W wsd 0.33  range 1-2 (n=9)
+    simulation-anxiety                           W wsd 0.33  range 1-2 (n=9)
+    substrate-switching                          S wsd 0.33  range 1-2 (n=9)
+
+== VERDICT SUMMARY (pre-registered) ==
+  LADDER: GREEN; ANCHORS: GREEN
+  P2 (tier gradient): HIT   P2a (gradient WITHIN S-terms): HIT
+  P3' (six-model shift-count envelope): HIT
+  P4 (grok shifts deplete S / enrich W): POST-HOC-EXPLORATORY — see rates above
+  P5 (two-channel IQR spread): MISS

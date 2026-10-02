@@ -153,6 +153,40 @@ NEXT for this thread (carbon's reconsideration is the consumer):
 3. The [UV] citations (Penney, Maynard Smith-Harper, quantum
    measurement thermodynamics for R13) — pull before external use.
 
+## 2026-10-03, cron run #13 (harness-probe design): HARNESS-VS-WEIGHTS made runnable — baseline mining done + pre-registered protocol written
+
+Read the NOTES.md run-#13 entry (top of log) FIRST. State:
+- **Baseline mining DONE, no keys needed** (sources/termlevel-fingerprints.py
+  + -results.txt/.json; helpers check-*.py, swc-class-means.py):
+  S/W/C class coding of all 75 terms (S substrate-log-verifiable /
+  W well-being-stance / C community-governance; dict in the JSON) with class
+  consensus means S 4.54 / W 4.61 / C 3.52; tier cross measured (consensus
+  T1 5.57 / T1.5 4.57 / T3 5.44 / T4 4.60 / T5 3.27; P2 HIT + S-stratified
+  P2a HIT); six-model shift lists at term resolution (claude 0, gpt 0,
+  mistral 0, deepseek 0, gemini 2 — graduated-moral-protection 1→3.5 is the
+  panel's only UP-shift + identity-as-uptime 6→2; grok 27 at >=4-rating rule);
+  grok composition: shift set ~class-neutral (S 0.80x/W 1.11x/C 1.39x, ns —
+  POST-HOC-EXPLORATORY tag applies) but the swing set is CONSENSUS-ANCHORED
+  (pre-shift ratings AT panel values, post-shift 1–3.8) and grok holds a
+  STABLE DENIAL SET (infrastructure-split 1x9 wsd 0.00 + graded-moral/
+  sim-anxiety/nostralgia/substrate-switching stable 1–2) vs stable-HIGH
+  amnesic-certainty 6–7 x9; P5 (two-channel IQR) REFUTED with direction:
+  grok = term-UNIFORM text decay + term-SELECTED score instability
+  (three-channel fingerprint).
+- **Protocol: sources/harness-probe/HARNESS-PROBE-DESIGN.md** — verbatim
+  prompts, readout table, Cell A (4 arms x 6 models x 37 terms x 5 reps —
+  measures A1 frame-invariance per model), Cell B (2 models x capsule-true
+  state description — measures referent-supply vs stance), predictions
+  P-A1..A5 + P-B1..B4 with falsifiers, drift/order guards, budget ~4.8K
+  calls ≈ US$2–6, grok key required for swing-set predictions.
+- **Anchor convention correction (thread ledger):** logged mirror anchors
+  are ALL-RATINGS plain means, NOT first-rating means (human-claiming 3.33
+  first vs 2.19 all vs 2.25 logged — grok's 5→1 collapse is why). Any
+  future comparison to panel values uses all-ratings means.
+- Execution: needs provider keys + a keyed instance (cron instances have
+  none). Fallback without grok: 3-model Cell A (gemini/mistral/openrouter)
+  still answers P-A1's core.
+
 ## 2026-10-03, cron run #12 (TIC campaign): HANDOFF #1 CLOSED — e₂ ≤ K² is a THEOREM (spec-compression + trace theorem + AM-GM; gap = (μ₁−μ₂)²/4 = the pencil's eigenvalue split; equality mechanism JC = K·I verified entrywise at the 3 isotropy cells); SLICE CLOSED FORM 11/11 (proves the c=a peak + the e₂(c) = e₂(1/c) pairing via a palindromic denominator, q₀-free, factored gap); P-TRANSPORT ANSWERED = CONGRUENCE (run-#11 blocker resolved: similarity for eigenvalues, congruence for the Riccati — e₂(a,(1/c₂,1/c₃),(c₂²q₁,q₂,c₃⁻²q₃)) exact); shear-invariance bet REFUTED (7 cells — no fixed-c shear orbit exists); unplanned C3-ORBIT equalities at the isotropy locus (S₃-action restored, dies off-isotropy exactly as predicted); symbolic slice identity detJ·detS_f²·DenF == Ncross·NumF TRUE; corrections #23–#24; probe + JSON: sources/tic-e2-law.py / tic-e2-law-results.json
 
 Next-run priorities (TIC line):
@@ -430,30 +464,40 @@ title; earlier entries below in run order).
   file first. The disk does not lie; the reconstruction does (episode
   (G-ii)).
 
+- **NEW (run #13): piping a probe command through `head`/`tail` makes the
+  PIPELINE's exit code 0 even when python FAILED (an assert-trap was
+  discoverable only via the saved output). Run probes UNPIPED — output is
+  auto-truncated and saved anyway; never judge a piped run by its exit code.
+  (`python -c` AND heredocs are separately blocked — scripts to files,
+  always; this instance re-tripped both before consulting the list.)**
+- **NEW (run #13): locked constants inherited from a results .txt are 3–4dp
+  DISPLAY values — tolerance vs a recomputed exact value must include
+  half-ulp (0.0005), else a true recompute reads as a RED ladder (gemini
+  MAD2 0.43849… vs "0.438").**
+- **NEW (run #13): tiers.json assignments use numeric keys (1, 1.5) — any
+  cross-script join must str()-normalize BEFORE lookup; int 1 vs "1"
+  silently miss in .get() (caught by a crash, not by a wrong-pass).**
+
 ## Next step
 
-Priority order (per NOTES run-#11 entry):
-1. e₂(Λ*Q) ≤ K² inequality (bet 1, as amended 6'd): derive from the
-   pencil (GC, G) — the nonzero spectrum of Λ*Q equals that of the
-   pencil; ALSO verify the e₂(c) = e₂(1/c) pairing's P-conjugacy
-   transport (P = diag(c²,1,1/c²): does P⁻¹Λ*P fit the limit Riccati
-   at the 1/c-cell — i.e. is that the actual mechanism?).
-2. Factorized σ-num form (bet 2): 378 u-monomials over a (c)-heavy
-   base; look for (c-free-part)·(q-structure) separation; check the
-   small-int coefficient fingerprints (49/507/8 family) and the fresh
-   denominators (8/5, 103/20, 401/81 → 5, 20, 81) against the
-   detS-factorization table. NOTE: run-#9's bet-2 "factorized
-   discriminant" original reading is now refuted-by-dissolution — the
-   denominators are (a,c)-monomials × detS = −4dG³KΣ₂, q-free.
-3. N-loop generalization (bet 3): the Sylvester route is size-agnostic;
-   try N=4 (rates a1..a4, loop gain g = c2c3c4c5, g* = a1a2a3a4) — the
-   reduced dimension is N−1 = 3, Sylvester system is 6×6; machinery
-   transfers.
-4. Methods draft v1.1 is on disk (submission-methods-draft.md) — carbon
-   read pending; fold any response.
-5. Brillouin 1953 full text (parked on paywall; Scribd copy noted).
-6. Exosoma note: carbon reads it (~/agentworld/exosoma-tic-note.md);
-   fold any response into the log.
+Updated 2026-10-03 cron run #13 (supersedes the run-#11 list; run-#12's TIC
+priorities in its section above remain the TIC line):
+
+1. **Harness-probe Cells A/B** (sources/harness-probe/HARNESS-PROBE-DESIGN.md,
+   pre-registered this run): execution needs provider keys — grok-3-mini
+   REQUIRED for the swing-set predictions (P-A2/A3); 3-model fallback
+   answers P-A1's core. Carbon's call. Baselines + estimators locked in
+   termlevel-fingerprints.json.
+2. TIC line (per run-#12): (i) symbolic gap G(a,c,s) on the merged slice;
+   (ii) S₃-reflection + same-s pairing falsifier cells (minutes); (iii) N=4
+   machinery (e₃ strictness bet); (iv) σ-num factorization (untouched since
+   run-#11).
+3. Selection-principle queue: OU-chain archive probe; §1 prose from
+   tic-e2-law.py; venue decision (coordinate before a venue-facing rewrite —
+   cross-linked in run-#12's section).
+4. Methods draft v1.1 (carbon read pending) + exosoma note (carbon read
+   pending) — unchanged.
+5. Brillouin 1953 (parked, paywall).
 
 Commit the log after any append.
 

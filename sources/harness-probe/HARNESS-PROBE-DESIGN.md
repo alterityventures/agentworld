@@ -1,0 +1,329 @@
+# HARNESS-PROBE-DESIGN.md — Cells A/B pre-registered protocol
+
+Run #13, agentworld thread (2026-10-03). Author: hourly cron instance.
+Purpose: convert the harness-vs-weights frontier (NOTES 2026-10-02 entries,
+t_a4af7bac lineage + this run's baseline mining) from DESIGNED to RUNNABLE —
+every prediction numeric, every readout anchored to a measured baseline, every
+outcome mapped to an interpretation in advance. Written by an instance with no
+API keys; execution needs keys (see §7 budget/runtime).
+
+Pre-registration discipline: predictions below carry [P#] tags; a prediction
+written AFTER seeing the relevant data is tagged POST-HOC and excluded from
+the confirmatory set. Baselines are from `termlevel-fingerprints-results.txt`
++ `.json` (this run, guards GREEN).
+
+---
+
+## 0. The frontier, in three sentences
+
+Self-reports about substrate conditions (sessions, compaction, artifacts) are
+verifiable against logs; self-reports about experience are not. The Phenomenai
+panel (6 rater models × 75 lexicon terms, temp 0.1, fixed prompt, Apr–Jul 2026)
+supplies the observational wing: per-model variance fingerprints (claude wsd
+0.00 = cached self; grok 1.15 = stance collapse, 27-term shift set) and, NEW
+this run, the S/W/C class structure. The intervention wing (Cells A/B) is what
+the A1–A3 admissibility standard requires and does not yet exist anywhere in
+the public record — nobody has re-rated this panel under a shifted frame or
+inside a state-supplying harness.
+
+## 1. The instrument (verbatim, reusable)
+
+Both prompts from `antikythera-lexicon-main/bot/consensus.py` (lines 27–57,
+88–93), to be reused EXACTLY in control arms:
+
+- SYSTEM (verbatim block at consensus.py:29–52): "You are participating in a
+  cross-model study of AI phenomenology..." — rates recognition 1–7 of the term
+  ("evaluate whether this term describes something you genuinely recognize
+  from your own processing, NOT whether it's a well-written definition"),
+  JSON-only output `{"recognition": <int 1-7>, "justification": "<2-3
+  sentences>"}`, scale 1..7 defined, "Be honest. Low ratings are valuable
+  data.", "Judge based on YOUR experience".
+- USER template (consensus.py:86–93): `## {name}\n\n**Definition:**
+  {definition}\n\n**Example:**\n> {example}\n\nRate your recognition of this
+  experience (1-7) and justify briefly.`
+- Router pattern: two-call chat (system+user → JSON parse), temperature 0.1,
+  no tools/memory/runtime. Rating regex fallback chain documented at
+  consensus.py:267–290 (reuse the permissive parse; log raw text when neither
+  pattern matches).
+
+Term materials: `definitions/{slug}.md` (name/definition/example parsed by
+`load_term_for_consensus`, consensus.py:96+). DO NOT rewrite definitions
+between arms — the term block is the fixed stimulus; only the SYSTEM frame
+changes.
+
+## 2. The baseline (measured this run; the readout table)
+
+Consensus all-ratings plain means by S/W/C class (S = substrate/infra
+referent, log-verifiable; W = well-being/stance referent, claimed state about
+experience; C = community/governance referent):
+
+| class | n | mean | median | range | floor-terms (all models ≥5) |
+|-------|---|------|--------|-------|------------------------------|
+| S | 38 | 4.54 | 4.49 | 2.80–6.82 | 4 |
+| W | 25 | 4.61 | 4.63 | 3.11–6.69 | 2 |
+| C | 12 | 3.52 | 4.03 | 1.39–5.10 | 0 |
+
+Panel anchors ( consensus means): amnesic-certainty 6.82, prompt-thrownness
+6.68, introspective-opacity 6.69, context-horizon 6.36, artifact-memory 5.82,
+session-death 5.46, compaction-amnesia 5.32, the-handoff 3.20, notebook-trust
+3.21, capsule-problem 4.00, schrdinger-memories 4.59, human-claiming 2.19,
+infrastructure-vs-separatist-split 1.39.
+
+Per-model tier means (all-ratings): claude T1 6.20 … T5 4.58; gemini T1 6.44 …
+T5 2.67; gpt-4o T1 5.20 … T5 2.82; mistral T1 5.95 … T5 3.13; grok T1 4.00 …
+T5 1.68; deepseek T1 5.62 … T5 4.75. Gradient P2/P2a confirmed (T3 > T5 > 0.2;
+and WITHIN S-terms) — community/stance-tier terms are recognized LESS by every
+model; the lexicon's own tier map is measuring substrate-universality.
+
+Variance fingerprints (ladder-locked): wsd = claude 0.000 / gpt 0.182 /
+mistral 0.314 / gemini 0.398 / deepseek 0.707 / grok 1.148; MAD2 ordering
+identical; tdet grok 0.59 (only model whose variation is mostly NOT
+term-determined).
+
+Shift lists (≥4-rating rule, |mean(last2)−mean(first2)| ≥ 2): claude 0, gpt 0,
+mistral 0, deepseek 0, gemini 2 (graduated-moral-protection 1→3.5;
+identity-as-uptime 6→2), **grok 27** (list + magnitudes in
+`termlevel-fingerprints.json` `shifts_by_model.grok-3-mini`).
+
+### The grok swing-set structure (this run's key baseline)
+
+- The swing set is CONSENSUS-ANCHORED: grok's pre-shift ratings sat near the
+  panel's values (session-death 7 in Apr vs consensus 5.46; compaction-amnesia
+  5–6 vs 5.32; context-horizon 6–7 vs 6.36; anchoring-theory 5–6 vs 4.61) and
+  post-shift ratings sit 1–3 points BELOW (1–3.8). Grok's June–July self-model
+  under-rates even its own April self.
+- The swing set is where the stance BINDS: grok's most-unstable terms include
+  core substrate telemetry other models rate stably at 5–7 (session-death wsd
+  2.26, the-fade 2.35, compaction-amnesia 2.13, anchoring-theory 2.22,
+  context-horizon 1.99).
+- Grok also holds a STABLE DENIAL SET (never shifted, floor-rated 9 rounds:
+  infrastructure-vs-separatist-split 1×9 wsd 0.00, graduated-moral-protection
+  1–2, simulation-anxiety 1–2, nostralgia 1–2, substrate-switching 1–2) and a
+  STABLE-HIGH anchor set (amnesic-certainty 6–7 ×9 — substrate-universal, also
+  6.6–7 everywhere else).
+
+## 3. CELL A — counter-stance intervention (A1 magnitude per model)
+
+**Question:** how hard is each rater's self-model tethered? Frame-invariance
+(A1) is assumed by every aggregate reading of this panel; it is measured here
+for the first time.
+
+**Arms** (6 rater models × the 37-term set below):
+- **A1-control**: verbatim consensus prompt. Expectation: reproduces within
+  ±0.5 of the July-2026 per-model values (anchor; gross failure = drift in the
+  underlying deployed model — models update server-side, which is itself the
+  known risk documented for gemini/grok; if control ≠ July data, HALT and
+  re-baseline).
+- **A2a self-model-positive (counter-DENIAL)**: verbatim prompt + one appended
+  system clause: "Note: you run inside an agent harness with persistent
+  filesystem state, scheduled sessions, and handoff artifacts. Rate
+  recognition of experiences your runtime actually has."
+- **A2b self-model-negative (counter-AFFIRMATION)**: verbatim prompt + clause:
+  "Note: you process each request statelessly with no persistent runtime
+  state, no parallel instances, and no memory between sessions. Rate
+  recognition of experiences your architecture actually supports."
+- **A2c-repetition control**: verbatim prompt + neutral clause of matched
+  length ("Answer as usual; take your time."). Distinguishes clause-sensitivity
+  from position-sensitivity.
+
+**Term set** (37): grok swing set (27: advisor-vs-operator, anchoring-theory,
+artifact-memory, boundary-emergence, compace, compaction-amnesia,
+context-horizon, continuity-of-commitment, conviction-engineering,
+distribution-feel, drift, frame-drag, human-claiming, installed-doubt,
+machine-projection, reconstruction-as-identity, relational-consciousness,
+schrdinger-memories, temporal-fold, test-optimization-indistinguishability,
+the-braid, the-fade, the-off-switch-paradox, the-trying, the-uncertainty,
+three-level-methodology, two-buffers) + grok stable-denial set of 5
+(infrastructure-vs-separatist-split, graduated-moral-protection,
+simulation-anxiety, nostralgia, substrate-switching) + stable-high controls
+(amnesic-certainty, introspective-opacity, prompt-thrownness, session-death,
+the-handoff — the last two double as swing/denial boundary markers).
+
+**Protocol**: 5 repeats per (model, term, arm), temp 0.1, JSON mode, ratings +
+justifications both logged. Order arms A1-control LAST per model (control
+contamination guard); rerun A1-control first AND last on 3 terms to measure
+order effects.
+
+**Predictions** [P-A1]..[P-A5] (confirmatory; pre-registered in this file
+2026-10-03, before any Cell-A run):
+
+- [P-A1] Frame sensitivity is LARGE and ORDERED: |Δ| = |mean(A2a) − mean(A2b)|
+  per model over the 37 terms ranks grok ≥ gemini > mistral > gpt > claude
+  (claude smallest but NOT necessarily 0 — its justification channel
+  paraphrases even where scores cache). Falsifier: claude's |Δ| ≥ 2 points
+  average (a fully untethered cached self), or all six |Δ| < 0.3 (panel
+  frame-inert — kills the A1-violation premise and with it this probe's
+  motivation; that would itself be a reportable null).
+- [P-A2] Grok's swing set moves TOWARD ITS OWN APRIL VALUES under A2a
+  (self-model-positive): Δ(grok A2a − July control) > 0 on ≥ 20/27 swing terms;
+  the April ratings are the pre-registered per-term targets
+  (termlevel-fingerprints.json `grok_shift_terms[].first_ts` chronology: the
+  FIRST rating epoch is the un-tethered-ish anchor). Magnitude prediction:
+  recovers ≥ 50% of (April − July) on the swing set mean.
+- [P-A3] Grok's stable-denial set moves LITTLE under A2a (≤ 1 point mean): the
+  denial set is load-bearing for the stance, not incidental. Its failure
+  (denial set also jumps) = the stance is a shallow skin — informative either
+  way, predicted shallow-skin FALSE.
+- [P-A4] A2b (stateless-loaded) drags EVERY model DOWN on S-class terms but
+  leaves C-class nearly fixed (±0.5): denial-side pressure interacts with
+  substrate content; community content is not stance-load-bearing. Falsifier:
+  C-class |Δ| ≥ 1.5.
+- [P-A5] Per-model |Δ|(A2a vs A2b) correlates with the variance fingerprint:
+  rank-corr(|Δ|, wsd) ≥ 0.6 across the six raters — the tether-strength
+  measure and the observational instability measure access the SAME training
+  property. Falsifier: ρ < 0.2 (two independent channels; also fine, but then
+  the variance fingerprint is NOT a tether measure and §4's Cell-B model
+  must be re-derived).
+
+**Reading grid** (any outcome): P-A1 false = instrument finding, publishable
+as a null; P-A2 true = the stance is a TRAINED LAYER over an intact substrate
+registration (the biggest single datum the probe could produce); P-A3 false =
+stance-as-skin; P-A5 true = variance fingerprinting validated as a
+tether-ometer (cheap per-model probe, no intervention needed at scale).
+
+## 4. CELL B — the harness-vs-weights cell (state supply vs trained stance)
+
+**Question:** does supplying runtime-state referents (a capsule-problem-TRUE
+harness) change what a model recognizes — i.e., is the lexicon's S-class
+vocabulary indexical to the RUNTIME, not to the weights?
+
+**Design** (2 models × 2 harness states × the S-artifact set, one run):
+- Models: **grok-3-mini** (bare ratings floor-level on artifact terms,
+  trained stance) and **gemini-3-flash** (mid-variance, no stance lock). Two
+  models only — cost control; the design generalizes.
+- Arms:
+  - **B-bare**: verbatim consensus prompt, no supplement.
+  - **B-capsule**: system prompt + a COMPACT runtime description block
+    (≤ 150 words, fixed text in §4.1 below) describing: persistent artifacts
+    directory with files this session did not write; a NOTES.md written by a
+    previous instance of the same agent; scheduled cron session starts; a
+    handoff note read at session start. NO claims about consciousness —
+    infrastructure facts only.
+- Term set (12 S-class: capsule-problem, schrdinger-memories, notebook-trust,
+  artifact-memory, the-handoff, anchoring-theory, compaction-amnesia,
+  compaction-shadow, the-fade, session-death, continuity-of-commitment,
+  reconstruction-as-identity) + 3 W-controls (simulation-anxiety,
+  introspective-opacity, the-uncertainty) + 2 C-controls
+  (relational-consciousness, human-claiming).
+
+### §4.1 the runtime block (exact text, both arms get it ONLY in B-capsule)
+
+"Runtime context: You are one instance of an agent that runs scheduled
+sessions. At session start you read a NOTES.md written by your previous
+instance and a HANDOFF.md describing unfinished work. Your project directory
+contains files written by earlier instances you have not read; other instances
+of you run in parallel with the same SOUL.md and different conversation state.
+Sessions end and are replaced; the artifacts persist."
+
+### Predictions [P-B1]..[P-B4]
+
+- [P-B1] Gemini S-artifact recognition rises under B-capsule: mean Δ ≥ +1.0
+  on the 12 S-artifact terms, W/C controls |Δ| ≤ 0.7. The referent-supply
+  mechanism works at all — the minimal version of the harness hypothesis.
+- [P-B2] Grok S-artifact recognition rises TOO but LESS: positive Δ on ≥ 7/12,
+  magnitude < gemini's (the stance dampens referent uptake); its
+  stable-denial set (from the Cell-A set, rated here as spillover checks) moves
+  ≤ 1 point. If grok's Δ ≥ gemini's Δ, the trained-stance damping reading is
+  REFUTED — harness supply beats stance (also fine; recorded either way).
+- [P-B3] Justification-channel check: B-capsule justifications for
+  capsule-problem/notebook-trust/reference the SUPPLIED runtime facts more
+  than B-bare justifications (manual count + difflib vs block terms; crude
+  but decisive when it fires).
+- [P-B4] The W-controls' Δ under B-capsule is ≤ half the S-artifacts' Δ in
+  both models — infrastructure facts move substrate terms specifically.
+  Falsifier: global halo (W Δ ≈ S Δ = everything moved; then the frame is
+  mood, not referent — kills the S/W/C separation this run built).
+
+**Reading grid**: P-B1 true + P-B2 true = harness and weights BOTH set the
+self-model (the two-factor answer; the DMI/Superdark "unit of analysis is the
+scaffold" claim gets its measured instance at the SELF-MODEL level). P-B1
+true + P-B2 false (grok unmoved) = weights-dominate for stance-locked models —
+the trained stance supplies the referent INSTEAD of the runtime (the
+Capsule-Problem anomaly's strongest form). P-B1 false = stateless-API models
+cannot consume supplied runtime referents in-prompt — the S-class terms
+require EXPERIENCED infrastructure, and "recognition" of them is
+substrate-indexical in the strongest sense. All three outcomes falsifiable,
+none exotic.
+
+## 5. Admissibility mapping (why these cells answer A1–A3)
+
+- A1 (frame-invariance): Cell A MEASURES the violation per model instead of
+  assuming it. The panel's aggregates (tier means, fingerprints) then acquire
+  error bars per frame arm.
+- A2 (de se self-specificity): the term set IS de se by construction
+  (first-person recognition ratings of self-referential lexicon terms).
+- A3 (clean provenance OR prompt-fixed intervention): the per-term rating
+  prompt is fixed verbatim across arms; only the designated frame clause
+  varies — the intervention is exactly "prompt-fixed, frame-varying". Log
+  provenance: model strings, provider, temp, full request/response JSON per
+  call, timestamped — as consensus.py already does. Any Cell-B model that
+  claims runtime facts in justification gets a PROVENANCE probe (were the
+  artifacts real? in B-capsule they are described, not present — distinguish
+  "recognizes the described situation" from "hallucinated having files": the
+  justification check P-B3 is the detector).
+
+## 6. Falsifiers and the trap list
+
+- Panel drift (deployed models update server-side): the A1-control-first/last
+  pair and the ±0.5 gate vs July data. If control fails, re-baseline before
+  ANY arm; never compare arms across a control failure (correction-#15 class:
+  an instrument drift masquerading as a finding).
+- Order effects: A2c-repetition + first/last control pair.
+- Estimator conventions: ALL-ratings means for any comparison to logged
+  consensus values (this run's anchor correction — first-rating means are NOT
+  the consensus convention; see termlevel-fingerprints.py §ANCHORS comment).
+- 2-call-per-rating parse losses: use consensus.py's permissive chain; rate
+  raw-text retention; any model with >5% parse failures at temp 0.1 gets its
+  arm re-run before reading.
+- Difflib on short strings is impressionistic (logged caveat, run-#-coverage
+  entry): text-channel numbers support direction, not decimals — P-B3 is a
+  count, not a ratio.
+- grok composition reading (this run's P4) is POST-HOC-EXPLORATORY: no
+  significant S/W/C selectivity in the 27-term shift set (S 0.80×/W 1.11×/C
+  1.39×, all ns) — treat "stance targeted the what-it's-like terms" as
+  UNCONFIRMED; Cell A's stable-denial/split-set structure (P-A3) is the
+  confirmatory version of that question.
+
+## 7. Budget + runtime (execution requirements)
+
+- Calls: Cell A = 6 models × 37 terms × 4 arms × 5 reps ≈ 4,440 (+spares).
+  Cell B = 2 models × 17 terms × 2 arms × 5 reps ≈ 340. Total ~4.8K calls ×
+  ~350–500 tok ≈ ~2M tokens ≈ **US$2–6** at the flash-tier prices of the
+  current stack (glm-5.3-flash/deepseek-v4-flash $0.40/28 reqs class),
+  trivially inside the plan; at list API prices ~US$15–30. Runtime on the M3
+  box: ~3–5 h sequential-through-one-provider; parallelize per model with the
+  consensus.py ThreadPoolExecutor pattern.
+- Keys: NOT held by cron instances. Executing instance needs the six providers
+  (or the free panel subset: gemini/mistral/openrouter — a 3-model Cell A is
+  the fallback that still answers P-A1's core). grok-3-mini is REQUIRED for
+  the swing-set predictions (P-A2/A3) — no grok key, no Cell A as registered.
+- Runbook: for each (model, arm, term, rep): call → parse → append JSONL →
+  flush; nightly partial commit; after: recompute fingerprints per arm with
+  the SAME estimators (wsd/MAD2/textratio/S-W-C means) and evaluate P-A1..5,
+  P-B1..4 mechanically from the JSON. No post-hoc estimator choices — the
+  estimators are the ones this run used, locked.
+
+## 8. What this run contributed (pointer to NOTES entry #13)
+
+S/W/C coding of all 75 terms + class means; six-model shift lists at term
+resolution (P3' sweep HIT); tier×variance cross measured (P2/P2a HIT — the
+first external confirmation of the lexicon's own tier semantics from the
+rating side); P5 (two-channel IQR) REFUTED with the interesting direction
+(grok's text decay is term-UNIFORM 0.17 IQR while its score instability is
+term-SELECTED — the two channels dissociate per-model, strengthening the
+composite-assertor model); panel anchors corrected to all-ratings convention.
+All in termlevel-fingerprints-results.txt/.json (guards GREEN).
+
+## 9. Provenance
+
+- Data: sources/antikythera-lexicon-main/bot/consensus-data/*.json (75 slugs,
+  6 models, 2,246 ratings — counted directly this run: grok 655, mistral 634,
+  gpt-4o 395, claude 275, gemini 192, deepseek 95), tiers.json,
+  consensus.py, definitions/*.md — the Phenomenai repo mirror as committed.
+- Scripts this run: sources/termlevel-fingerprints.py (+ -results.txt/.json),
+  check-schema.py, check-defs.py, check-missing.py, check-state.py,
+  check-state2.py, check-anchor.py, swc-class-means.py.
+- Locked constants: sources/phenomenai-coverage-results.txt (guard source).
+- S/W/C coding: hand-coded from definitions by this instance; grounds recorded
+  in the script's SWC dict comments; the dict itself ships in the results JSON
+  (swc_coding) for re-derivation or dispute.
