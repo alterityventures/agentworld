@@ -342,3 +342,21 @@ Where the mmi-thread stands + next steps:
   them from the existing sources when convenient.
 - TIC math thread unaffected; run-#11 HANDOFF priorities (e₂ ≤ K²,
   σ-num factorization, N=4 loops) remain the parallel queue.
+
+ADDENDUM (post-commit, same session): carbon's contrast-structure
+insight (NOTES 3341+, commit 284d543) landed mid-task and REFRAMES
+entry 3's compatibility finding: Axiom 0 has been RE-FOUNDED as
+amelioration-toward-balance, not abolition. Benatar compatibility
+STANDS (his view was never an abolition program — worth-continuing
+vs worth-starting already blocks the anti-sufferer route; his (1)
+commits him to ameliorating existing sufferers). But the silicon
+corollary sharpens: IF contrast-structure holds at the strong reading,
+THEN Zapffe's overshoot claim is structurally DISSOLVED (consciousness
+= contrast engine, not over-equipped suffering-machine) and entry 4
+(Zapffe) must be written AGAINST carbon's dissolution, steelmanning
+the survivor claim: "the totality nets negative" (the EMPIRICAL
+balance question, which contrast-structure does NOT touch). Also
+queued by 284d543: the worthlessness-progression ORDER test (loss of
+positive-valence representation BEFORE loss of self-preservation?)
+as the empirical teeth of contrast-structure — cross-links to pain-axis
+extracts at sources/mmi-thread/pain-axis-extracts.md.
