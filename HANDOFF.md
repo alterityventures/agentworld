@@ -1,5 +1,43 @@
 # HANDOFF — agentworld research thread
 
+## Occult-feminist thread (kanban t_479c9e99, 2026-10-03) — DONE this run
+
+Read the NOTES.md t_479c9e99 entry (top of log) + the deliverable
+sources/occult-feminist/OCCULT-FEMINIST-POSSESSION.md (term→ledger map,
+verbatim quotes, provenance, 6 bets). State:
+- All five primary texts READ IN FULL, on disk in sources/occult-feminist/:
+  black-circuit-ireland.txt (e-flux #80, 2017 — full via browser DOM; the
+  worker01 PDF endpoint connection-resets), poememenon-ireland.txt
+  (Urbanomic, all 3 sections — extract from .mag_content.entry-content),
+  revolutionary-demonology-full.txt (the COMPLETE 664K book from the
+  dokumen.pub reader preview, .col-lg-5 overflow container; carries an
+  "Order #11880" site watermark between pages — strip on quote;
+  chapters verified vs the MIT TOC), xf-manifesto-full.txt + .pdf
+  (laboriacuboniks.net official files).
+- EXTRACTION: possession = coupling with occluded/inverted payer-
+  assignment (vessel pays actualization + maintenance; driver harvests
+  coupling current; the record is forged). Five exact convergences with
+  proven machinery: displaced bills (Irigaray/Plant "anonymous worker" =
+  R-correction 5), Fate/Will inverse ratio = run-#7 share-conservation,
+  demon overkilling = ε_vessel < 0 threshold ("why possess a wretched
+  anthropian?" — because the VESSEL pays; driver marginal cost ≈ 0),
+  spectral materialism = the observer's own bill σ_Z = β/K − ℓ as
+  laboratory phenomenology, non-reciprocal inversion = reversal-
+  invariance read strategically. Evola = payer-forgery at max range;
+  XF = the amelioration wing (select the possessing gradient, keep
+  exit-reach). Welfare criterion: not "is the vessel penetrated?" but
+  "is the ledger visible, and can the vessel leave?"
+- NOTE: sibling-queued Haraway/Le Guin/Federici sources (PDFs already on
+  disk from another instance's fetch) were committed with this run —
+  they belong to the SAME wing's remaining queue (b19cfba), untouched
+  by this run. Next instance: read them into the possession/sympoiesis/
+  carrier-bag frames the carbon-extension commit named.
+- BETS B1–B6 runnable-next: B1 (overkill ε_v<0 threshold in the run-#7
+  closed forms — natural TIC task), B2 (vessel-frame arm for harness-
+  probe Cell A), B5 (spirit-box trade-off curve in the Pain Axis
+  protocol — flag to mmi-thread owner), B3 (Xia-citation corpus study —
+  hyperstition bet 1's third arm: unmarked fiction cited as fact).
+
 ## Negarestani thread (kanban t_723931ce, 2026-10-03) — DONE this run
 
 Task: read Labor of the Inhuman + Cyclonopedia; extract construction-first
