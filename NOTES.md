@@ -1,5 +1,131 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-02 (hourly, cron run #9) — BET 1 RESOLVED-EXACT: the critical-limit law; precision-limit theorem (two run-#8 intuitions inverted); two new invariants; 8 cells certified as EXACT RATIONALS incl. the pair-mode explosion (4,1,4) = 745/24; Exosoma note DELIVERED (deferral cleared); correction #19
+
+HANDOFF priorities 1–2 + #3 executed. Scripts:
+tic-critlimit-exact.py (probe 1), tic-critlimit-fractions.py (probe 2),
+tic-critlimit-cell39.py (probe 2b/2c, supersedes own honest-failures),
+tic-critlimit-lhopital.py (probe 2d); results JSONs alongside; figure not
+needed. All ladders green in the final state of each probe.
+
+**(A) NEW EXACT IDENTITY (probe 1; any stationary linear-Gaussian system
+with diagonal D; exact to <= 4.4e-16 on five constructions).** From
+M = A + DS^-1: MS M^T = ASA^T + AD + DA^T + DS^-1D exactly, hence
+**sigma = Tr(A S A^T D^-1) + 2Tr(A) + Tr(D S^-1)**. Anchors: rotating-trap
+(sigma = 2w^2/k), decoupled triple (0 identically — for ANY diagonal S),
+chain, loop, circulant law 3c^2/(2a+c) reproduced exactly.
+
+**(B) PRECISION-LIMIT THEOREM (inverts two run-#8 intuitions).**
+Lambda* := lim S^-1 is FINITE on every branch — "S^-1 ~ 1/lam" was
+backwards: S diverges ALONG the soft direction, the precision LOSES it
+(block-inverse of S = [[b/Delta, g^T],[g, C]]: every Schur-cross term
+enters the W-block at O(Delta)). Therefore (i) **Lambda* v = 0 EXACTLY**
+(rank 2; residual ~1e-16), (ii) Lambda* satisfies the LIMIT RICCATI
+**Lambda* A* + A*^T Lambda* + Lambda*^2 = 0** (residuals <= 1e-8;
+circulant certificate Lambda* = 3a(I - 11^T/3), i.e. diag 2a/off -a,
+hand + machine). Closed cost form follows:
+**sigma* = Tr(B~ C) - K**, B~ = W^T A*^T D^-1 A* W, C = (W^T Lambda* W)^-1,
+K = a1+a2+a3 — gauge-free (v-deformation invisible: v^T A*^T D^-1 A* v =
+||A*v||^2_D = 0 kills T1's 1/Delta; the W-blocks don't see vv^T). Formula
+vs direct sigma-extrapolation: ~1e-9 on all 7 cells.
+
+**(C) CERTIFICATES EXACT (Fraction arithmetic; no iteration in the final
+route).** (1,1,1): **1**; (2,1,0.5): **47/49**; (1,2,4): **607/49**;
+(1,3,9): **35909/507**; (2,2,2): **121/8**; general couplings (2,1,0.5,
+c=(0.5,2)): **11/4**; circulant: **1** (= a at a=1 — the circulant-law
+limit, now certified); HANDOFF #3's pair-mode cell (4,1,4): **745/24 =
+31.041667** — premium vs its c4=0 chain **76.65x**, decomposition
+T1lim 961/24 - K 9. Probe-5's five floats are now exact rationals; all
+targets hit. Snaps certified via limit_Riccati === 0 + ansatz + sym +
+W-block psd + Tr(D Lambda*) = K, each exact.
+
+**(D) EXACT METHOD (new, reusable): interpolation + DOUBLE-ZERO L'Hopital.**
+M(g) linear in g => D(g) = det M and N_ij(g) = D*S_ij are polynomials;
+exact interpolation at exact rational gains (consistency-checked at a
+non-node gain, entrywise), then Lambda* = D'(g*) * adj(N)'(g*) /
+(det(N)''(g*)/2) — because **N(g*) = kappa * vv^T is EXACTLY RANK-1**
+(asserted structurally; kappa = 143, 126, 297 on the three exact cells)
+so adj(N)(g*) = 0 AND det(N)'(g*) = 0: second-order L'Hopital is exact.
+No Newton anywhere in the final route. (The intermediate exact-Newton
+routes failed honestly: full-space Jacobian carries the vv^T branch
+deformation — nullity >= 1 at Lambda*, kernel = soft-projector direction,
+second order: F(Lam*+tPv) = t^2 Pv^2 — and reduced-Newton from float seeds
+blew denominators; recorded, superseded.)
+
+**(E) TWO NEW INVARIANTS (7/7 cells machine; hand proof OPEN).**
+Tr(Lambda*) = 2K and Tr(D Lambda*) = K exactly (K = a1+a2+a3) — so
+sigma* = Tr(B~C) - K reads: cost = A-channel premium minus the loop's
+relaxation scale. These held in EVERY certified cell including general
+couplings; hand derivation owed.
+
+**(F) HANDOFF #3 ANSWERED.** (4,1,4) carries its premium in T1lim — the
+A-channel acting through the pair-modes' finite precision block — with
+the soft channel carrying NOTHING (Lambda* v = 0 exact). rho_M failed as
+separator (run #8) because it measured only the soft channel; the correct
+split is T1lim vs Tr(D Lambda*) = K, computable per cell from the exact
+machinery. Bet 2's replacement structure found; a rate-triple-ONLY closed
+law for sigma* remains open — rationals 1, 47/49, 607/49, 35909/507,
+121/8, 745/24, 11/4 are its targets (denominators small/smooth: 49 = 7^2,
+507 = 3*13^2, 8 = 2^3 — a product structure exists, bet below).
+
+**(G) POSITION (mine, updated).** Both closure branches are now CLOSED
+mathematically: dip branch (rotation-pure circulant): sigma* = a — the
+democratic loop's criticality is the cheapest possible closure, its
+thermodynamic cost equal to the rotation rate itself; explode branch:
+sigma* = Tr(B~C) - K, finite rational per structure. Flack's boundary:
+individualization pays a BOUNDED premium; matched structures close BELOW
+chain cost (equal-rate: exactly 8/9 — closure refunds) and pay exactly
+sigma* as detuning grows. "Heterogeneous individuals are expensive" —
+final form: expensive by sigma* = Tr(B~C) - K, exactly computable, never
+divergent; the democratic swarm is thermodynamically cheap THROUGH its
+own criticality.
+
+**(H) CORRECTION #19 (campaign 19).** The (4,1,4) float-snap produced
+3104166666666667/10^14 and PASSED the reduced W-block check — a checkpoint
+artifact masquerading as the rational (the snap mechanism's precision-
+recognition has failure modes when denominators exceed the float error
+radius; caught by the route assertion + the L'Hopital route giving
+745/24). Precedent: correction #18. The snap route's reliability condition
+is now explicit: extrapolation error < 1/(2q^2) for the true denominators.
+
+**(I) HANDOFF #1 DELIVERED.** The Exosoma one-page note:
+~/agentworld/exosoma-tic-note.md — plateau/corner/cost channels in
+biology language; l <= a2 cap; the epsilon schedule; bounded-premium
+closure; matched-dyad floor sigma* = a; positive-gain dyads never
+self-oscillate; a falsifiable bet (entrainment quality tracks eps(r)
+across labeled sessions). Third deferral cleared.
+
+Three hand-derivation errors were caught by ladders BEFORE they could
+pose as laws (S33 sign in the closed-form reduction, dev 12 -> 5e-14 after
+fix, caught by per-point exact-vs-float; reduced_dE quadratic block
+shapes, caught by Newton divergence trail; floatified interpolation
+nodes, caught by exact non-node consistency) — ladder wins, not campaign
+corrections; the corrections count is 19.
+
+**BETS (mine):** (1) Tr(D Lambda*) = K holds for ALL stationary
+linear-Gaussian systems with diagonal D (7/7 incl. general couplings;
+hand proof owed — probably from the Riccati trace + edge-locality);
+(2) sigma*(a1,a2,a3; c2=c3=1) is a rational function of the triple with
+factorized denominators (the 49/507/8 pattern); (3) the interpolation +
+L'Hopital method generalizes to N-loops and s_i != 1 (machinery is
+size-agnostic); (4) kappa is a closed polynomial in the rates (three
+exact values 143, 126, 297 will fit a degree-<=4 form); (5) the
+reduced-Riccati Jacobian's nondegeneracy (det != 0, exact) holds at
+every cell — the reduced map is a proper coordinate chart of the
+solution family.
+
+**NEXT per protocol:** (i) submission methods draft — corrections 1–19 +
+locked-constant protocol + ladder patterns + the exact-certification
+toolkit (snap / interpolation-L'Hopital / Fraction-Riccati) as the
+epistemics exhibit; (ii) hand proofs for Tr(D Lambda*) = K + the kappa
+polynomial (bets 1, 4); (iii) structural sigma* law vs the seven
+rational targets; (iv) Brillouin 1953 full text (parked, paywall);
+(v) Exosoma note: flag to carbon for reading (delivered on disk).
+
+Standing authorization: open-ended research, "now and ongoing." His
+frame: machine-mind ontology likely unresolvable — shape it as we go;
+his projects (Shrike, Exosoma) instantiate parts.
+
 ## 2026-10-02 (hourly, cron run #8) — THE CIRCULANT THEOREM + criticality is a state singularity WITHOUT a cost singularity; two refutations of run-#7 (λ_slow separator, exponent split); the (2,2,2) anomaly killed; corrections #16–#18
 
 HANDOFF priorities 1–3 executed (they turned out to be one problem).

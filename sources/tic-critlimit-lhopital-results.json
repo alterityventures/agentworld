@@ -1,0 +1,108 @@
+{
+ "sections": {
+  "cells": [
+   {
+    "name": "(1,3,9)",
+    "sigma_star": "35909/507",
+    "sigma_float": 70.82642998027613,
+    "float_dev": 3.233515286638067e-07,
+    "float_direct": 70.82643030362766,
+    "ric_exact": true,
+    "ansatz_exact": true,
+    "sym_exact": true,
+    "psd": true,
+    "trDL_eq_K": true,
+    "reduced_jac_det": "4650180747945992556457443291325873225875348/2769390625",
+    "full_nullity": 1,
+    "kappa_rank1": "143",
+    "Lambda_star": [
+     [
+      "29224/52625",
+      "-80457/52625",
+      "-12987/10525"
+     ],
+     [
+      "-80457/52625",
+      "233376/52625",
+      "14391/10525"
+     ],
+     [
+      "-12987/10525",
+      "14391/10525",
+      "44226/2105"
+     ]
+    ],
+    "refit_ric_resid": 1.953883213445806e-06,
+    "method": "poly_interpolation_lhopital"
+   },
+   {
+    "name": "(2,2,2)",
+    "sigma_star": "121/8",
+    "sigma_float": 15.125,
+    "float_dev": 9.989710392233064e-09,
+    "float_direct": 15.12500000998971,
+    "ric_exact": true,
+    "ansatz_exact": true,
+    "sym_exact": true,
+    "psd": true,
+    "trDL_eq_K": true,
+    "reduced_jac_det": "313315695094929408/361",
+    "full_nullity": 1,
+    "kappa_rank1": "126",
+    "Lambda_star": [
+     [
+      "172/133",
+      "-208/133",
+      "-272/133"
+     ],
+     [
+      "-208/133",
+      "400/133",
+      "32/133"
+     ],
+     [
+      "-272/133",
+      "32/133",
+      "1024/133"
+     ]
+    ],
+    "refit_ric_resid": 9.904627047419012e-07,
+    "method": "poly_interpolation_lhopital"
+   },
+   {
+    "name": "(4,1,4)",
+    "sigma_star": "745/24",
+    "sigma_float": 31.041666666666668,
+    "float_dev": 3.7098444138905506e-07,
+    "float_direct": 31.04166703765111,
+    "ric_exact": true,
+    "ansatz_exact": true,
+    "sym_exact": true,
+    "psd": true,
+    "trDL_eq_K": true,
+    "reduced_jac_det": "126321215346779065417728/3481",
+    "full_nullity": 1,
+    "kappa_rank1": "297",
+    "Lambda_star": [
+     [
+      "825/413",
+      "-453/413",
+      "-1488/413"
+     ],
+     [
+      "-453/413",
+      "465/413",
+      "-48/413"
+     ],
+     [
+      "-1488/413",
+      "-48/413",
+      "6144/413"
+     ]
+    ],
+    "refit_ric_resid": 1.2748550375363266e-06,
+    "method": "poly_interpolation_lhopital"
+   }
+  ]
+ }
+}

@@ -1,0 +1,384 @@
+{
+ "sections": {
+  "certs": [
+   {
+    "name": "(1,1,1) slice",
+    "Lam": [
+     [
+      "2",
+      "-1",
+      "-1"
+     ],
+     [
+      "-1",
+      "2",
+      "-1"
+     ],
+     [
+      "-1",
+      "-1",
+      "2"
+     ]
+    ],
+    "Lam_float": [
+     [
+      2.0,
+      -1.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      2.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      -1.0,
+      2.0
+     ]
+    ],
+    "snaps_tried": 2,
+    "denom": "1",
+    "used_source": 0,
+    "route": "snap",
+    "riccati_exact": true,
+    "ansatz_exact": true,
+    "sym_exact": true,
+    "trC": "12",
+    "detC": "27",
+    "nullity": 1,
+    "trD_Lam": "3",
+    "K": "3",
+    "trDL_eq_K": true,
+    "sigma_star": "1",
+    "sigma_star_float": 1.0,
+    "parts": {
+     "T1lim": 4.0,
+     "K": 3.0,
+     "TrDLam": 3.0
+    },
+    "psd": true,
+    "want": "1",
+    "exact_match": true,
+    "ric_resid_refit": 1.4831000161308339e-07,
+    "float_dev": 5.771303634993785e-08,
+    "float_direct": 1.0000000577130363
+   },
+   {
+    "name": "(2,1,0.5) slice",
+    "Lam": [
+     [
+      "651/179",
+      "-119/179",
+      "-266/179"
+     ],
+     [
+      "-119/179",
+      "399/179",
+      "-140/179"
+     ],
+     [
+      "-266/179",
+      "-140/179",
+      "203/179"
+     ]
+    ],
+    "Lam_float": [
+     [
+      3.636871508379888,
+      -0.664804469273743,
+      -1.4860335195530727
+     ],
+     [
+      -0.664804469273743,
+      2.2290502793296088,
+      -0.7821229050279329
+     ],
+     [
+      -1.4860335195530727,
+      -0.7821229050279329,
+      1.1340782122905029
+     ]
+    ],
+    "snaps_tried": 3,
+    "denom": "179",
+    "used_source": 0,
+    "route": "snap",
+    "riccati_exact": true,
+    "ansatz_exact": true,
+    "sym_exact": true,
+    "trC": "3647/716",
+    "detC": "3087/716",
+    "nullity": 1,
+    "trD_Lam": "7/2",
+    "K": "7/2",
+    "trDL_eq_K": true,
+    "sigma_star": "47/49",
+    "sigma_star_float": 0.9591836734693877,
+    "parts": {
+     "T1lim": 4.459183673469388,
+     "K": 3.5,
+     "TrDLam": 3.5
+    },
+    "psd": true,
+    "want": "47/49",
+    "exact_match": true,
+    "ric_resid_refit": 2.0055288052489573e-07,
+    "float_dev": 5.205827298036389e-08,
+    "float_direct": 0.9591837255276607
+   },
+   {
+    "name": "(1,2,4) slice",
+    "Lam": [
+     [
+      "2688/2825",
+      "-4466/2825",
+      "-728/565"
+     ],
+     [
+      "-4466/2825",
+      "8862/2825",
+      "56/565"
+     ],
+     [
+      "-728/565",
+      "56/565",
+      "1120/113"
+     ]
+    ],
+    "Lam_float": [
+     [
+      0.9515044247787611,
+      -1.5808849557522124,
+      -1.288495575221239
+     ],
+     [
+      -1.5808849557522124,
+      3.1369911504424777,
+      0.09911504424778761
+     ],
+     [
+      -1.288495575221239,
+      0.09911504424778761,
+      9.91150442477876
+     ]
+    ],
+    "snaps_tried": 7,
+    "denom": "2825",
+    "used_source": 1,
+    "route": "snap",
+    "riccati_exact": true,
+    "ansatz_exact": true,
+    "sym_exact": true,
+    "trC": "1350622/2825",
+    "detC": "144027072/2825",
+    "nullity": 1,
+    "trD_Lam": "7",
+    "K": "7",
+    "trDL_eq_K": true,
+    "sigma_star": "607/49",
+    "sigma_star_float": 12.387755102040817,
+    "parts": {
+     "T1lim": 19.387755102040817,
+     "K": 7.0,
+     "TrDLam": 7.0
+    },
+    "psd": true,
+    "want": "607/49",
+    "exact_match": true,
+    "ric_resid_refit": 6.808419019677103e-07,
+    "float_dev": 8.930990459648501e-08,
+    "float_direct": 12.387755012730912
+   },
+   {
+    "name": "(2,2,2) slice",
+    "Lam": [
+     [
+      "172/133",
+      "-208/133",
+      "-272/133"
+     ],
+     [
+      "-208/133",
+      "400/133",
+      "32/133"
+     ],
+     [
+      "-272/133",
+      "32/133",
+      "1024/133"
+     ]
+    ],
+    "Lam_float": [
+     [
+      1.2932330827067668,
+      -1.5639097744360901,
+      -2.045112781954887
+     ],
+     [
+      -1.5639097744360901,
+      3.007518796992481,
+      0.24060150375939848
+     ],
+     [
+      -2.045112781954887,
+      0.24060150375939848,
+      7.6992481203007515
+     ]
+    ],
+    "snaps_tried": 3,
+    "denom": "133",
+    "used_source": 0,
+    "route": "snap",
+    "riccati_exact": true,
+    "ansatz_exact": true,
+    "sym_exact": true,
+    "trC": "2112/19",
+    "detC": "48384/19",
+    "nullity": 1,
+    "trD_Lam": "6",
+    "K": "6",
+    "trDL_eq_K": true,
+    "sigma_star": "121/8",
+    "sigma_star_float": 15.125,
+    "parts": {
+     "T1lim": 21.125,
+     "K": 6.0,
+     "TrDLam": 6.0
+    },
+    "psd": true,
+    "want": "121/8",
+    "exact_match": true,
+    "ric_resid_refit": 9.904627047419012e-07,
+    "float_dev": 9.989710392233064e-09,
+    "float_direct": 15.12500000998971
+   },
+   {
+    "name": "(2,1,0.5) gen c",
+    "Lam": [
+     [
+      "78/25",
+      "4/25",
+      "-8/5"
+     ],
+     [
+      "4/25",
+      "72/25",
+      "-4/5"
+     ],
+     [
+      "-8/5",
+      "-4/5",
+      "1"
+     ]
+    ],
+    "Lam_float": [
+     [
+      3.12,
+      0.16,
+      -1.6
+     ],
+     [
+      0.16,
+      2.88,
+      -0.8
+     ],
+     [
+      -1.6,
+      -0.8,
+      1.0
+     ]
+    ],
+    "snaps_tried": 2,
+    "denom": "25",
+    "used_source": 0,
+    "route": "snap",
+    "riccati_exact": true,
+    "ansatz_exact": true,
+    "sym_exact": true,
+    "trC": "1687/400",
+    "detC": "3087/3200",
+    "nullity": 1,
+    "trD_Lam": "7/2",
+    "K": "7/2",
+    "trDL_eq_K": true,
+    "sigma_star": "11/4",
+    "sigma_star_float": 2.75,
+    "parts": {
+     "T1lim": 6.25,
+     "K": 3.5,
+     "TrDLam": 3.5
+    },
+    "psd": true,
+    "want": "11/4",
+    "exact_match": true,
+    "ric_resid_refit": 4.799549380152257e-07,
+    "float_dev": 4.617335491730046e-08,
+    "float_direct": 2.749999953826645
+   },
+   {
+    "name": "circulant a=1 (c_i=a)",
+    "Lam": [
+     [
+      "2",
+      "-1",
+      "-1"
+     ],
+     [
+      "-1",
+      "2",
+      "-1"
+     ],
+     [
+      "-1",
+      "-1",
+      "2"
+     ]
+    ],
+    "Lam_float": [
+     [
+      2.0,
+      -1.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      2.0,
+      -1.0
+     ],
+     [
+      -1.0,
+      -1.0,
+      2.0
+     ]
+    ],
+    "snaps_tried": 2,
+    "denom": "1",
+    "used_source": 0,
+    "route": "snap",
+    "riccati_exact": true,
+    "ansatz_exact": true,
+    "sym_exact": true,
+    "trC": "12",
+    "detC": "27",
+    "nullity": 1,
+    "trD_Lam": "3",
+    "K": "3",
+    "trDL_eq_K": true,
+    "sigma_star": "1",
+    "sigma_star_float": 1.0,
+    "parts": {
+     "T1lim": 4.0,
+     "K": 3.0,
+     "TrDLam": 3.0
+    },
+    "psd": true,
+    "want": "1",
+    "exact_match": true,
+    "ric_resid_refit": 5.036385347434447e-06,
+    "float_dev": 5.204349506904293e-09,
+    "float_direct": 0.9999999947956505
+   }
+  ]
+ }
+}

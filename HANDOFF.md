@@ -1,54 +1,44 @@
 # HANDOFF — agentworld research thread
 
-## Where the thread stands (2026-10-02, cron run #8 — circulant theorem; criticality = state singularity WITHOUT cost singularity; run-#7 refutations #16–#18)
+## Where the thread stands (2026-10-02, cron run #9 — critical-limit law EXACT; precision-limit theorem; interpolation + double-zero L'Hopital method; 8 cells certified as exact rationals incl. (4,1,4) = 745/24; Exosoma note DELIVERED)
 
 READ ~/agentworld/NOTES.md first — durable log, newest dated heading
 FIRST (this run's entry sits at the TOP of the file, directly after the
 title; earlier entries below in run order).
 
-1. **THE CIRCULANT THEOREM (run #8, probes 1–2).** Equal-rate/
-   equal-coupling 3-loop (A = −aI + cP, P = 3-cycle): S = αI + γ(P+Pᵀ)
-   machine-exact (2.2e-16; exact-Fractions cell α = 3/5, γ = 1/5), and
-   **M = A + DS⁻¹ = (c/2)(P − Pᵀ) EXACTLY** (derivation: P² = Pᵀ makes
-   S⁻¹ share P's circulant algebra; M comes out purely imaginary on the
-   pair modes = rotation generator). Consequences locked: M·1 = 0 at
-   every c (identity); σ̇_i = c²/(2a+c) DEMOCRATIC (spread 3e-16);
-   total 3c²/(2a+c) → a as c → a⁻ (finite; σ̇ → c at criticality).
-2. **CORRECTION #16 (big): NO divergence on any branch.** At
-   g/g* ∈ {0.999…0.999999}: σ̇_total last-pair slope −0.0000 on all 5
-   cells; trace(S) diverges with slope exactly −1.0000. Criticality is
-   a STATE singularity without a COST singularity; run-#7's "exponent
-   split (−0.03 vs −0.15)" was window curvature (fit over [0.75,0.99];
-   slope drains −0.075 → −0.0007 monotonically). The "−0.15 mechanism"
-   question DISSOLVES. Boundedness mechanism: |mSoft| ~ |λ|^1.000
-   (locked κ = 0.9989–1.0008) so soft-channel cost ~ λ²·(1/λ²) = O(1) —
-   exact cancellation on the dip branch (identity), partial on explode.
-3. **CORRECTION #17: run-#7's λ_slow separator REFUTED** (probes 1 S2,
-   4): with c2c3 = 1 fixed (λ machine-identical), cost ratio varies
-   ×2.4 ((1,1,1)) to ×8.0 ((1,3,9)) across coupling splits. AND the
-   (2,2,2) "explodes despite equal rates" datum is WITHDRAWN: the
-   proper α = 2 full-rescale cell (2,2,2,c = 2,s = 2) reproduces the
-   (1,1,1) dip profile EXACTLY (dev 0.00e+00); the anomaly cell was
-   detuned couplings (c2/a = c3/a = 0.5, closing edge c4/a = 2).
-4. **CORRECTION #18: my closed-form dipole premium REFUTED** (I dropped
-   the c-entries from the dipole coefficient matrix; residuals O(1)).
-   Correct structure: slow-sector amplitude is 1/λ-dipolar (s_i ~
-   C_i(c4)/λ, κ = 2 in C(c4) confirmed) but σ̇ ≈ σ̇* + O(λ) with finite
-   limit σ̇* (targets from probe 5: 1.0000, 0.9592, 12.3877, 70.8263,
-   15.1250 for (1,1,1), (2,1,0.5), (1,2,4), (1,3,9), (2,2,2)).
-5. **Bet-3 (per-edge decomposition): partial answer.** Loop edge terms
-   RE-PRICE under reversal while the TOTAL is invariant (totals equal
-   2.2e-15; element-wise deviations O(1); my "MᵀS transpose-form" guess
-   wrong at O(10)). Chain control: element-wise pairing only ~4e-2
-   (approximate). The premium lives on the E[0][2] edge (closing edge's
-   mediated term; (1,2,4): 8.82→10.74 of total 12.36→12.39).
-6. ρ_M = |mSoft|/|λ| ALSO refuted as global separator (P4: dip
-   [0.14,0.35] vs explode [0.16,1.17] overlap — (4,1,4) explodes with
-   ρ_M = 0.16: its cost is carried by PAIR modes, not the soft mode).
-7. Corrections count: 18. Prior standing: exact ε curve + channel law +
-   deficit law (run #7); chain/loop ledgers; window/corner TIC-2;
-   P-C vernacular audit; Phenomenai fingerprints (wsd + JUST
-   dissociation); probe redesign Cells A/B.
+1. **NEW EXACT IDENTITY (run #9 S0).** sigma = Tr(A S A^T D^-1) + 2Tr(A)
+   + Tr(D S^-1) for ANY stationary linear-Gaussian system with diagonal D
+   (from MS M^T expansion; exact to 4.4e-16 on five constructions).
+2. **PRECISION-LIMIT THEOREM.** Lambda* = lim S^-1 FINITE, rank-2,
+   Lambda* v = 0 exact; LIMIT RICCATI Lambda* A* + A*^T Lambda* +
+   Lambda*^2 = 0 (run-#8's "S^-1 ~ 1/lam" was backwards); closed cost
+   law **sigma* = Tr(B~C) - K** (B~ = W^T A*^T D^-1 A* W,
+   C = (W^T Lambda* W)^-1, K = a1+a2+a3).
+3. **CERTIFICATES EXACT (Fractions):** (1,1,1): 1, (2,1,0.5): 47/49,
+   (1,2,4): 607/49, (1,3,9): 35909/507, (2,2,2): 121/8, gen-c
+   (2,1,0.5,(0.5,2)): 11/4, circulant: 1(a=1), (4,1,4): 745/24
+   (premium vs chain 76.65x; T1lim 961/24 - K 9). Probe-5 targets all hit.
+4. **EXACT METHOD (reusable):** M(g) linear in g => D = det M, N_ij =
+   D*S_ij polynomials; exact interpolation at exact rational gains
+   (non-node consistency checks); **Lambda* = D'(g*) adj(N)'(g*) /
+   (det(N)''(g*)/2)** — valid because N(g*) = kappa*vv^T EXACTLY RANK-1
+   (kappa = 143/126/297 measured). NO Newton in the final route.
+   Snap-route reliability condition: extrapolation error < 1/(2q^2)
+   (correction #19: (4,1,4) float-snap made a checkpoint artifact pass a
+   W-block check; the L'Hopital route is robust).
+5. **TWO INVARIANTS (7/7 cells, machine):** Tr(Lambda*) = 2K,
+   Tr(D Lambda*) = K (hand proof OPEN — bet 1).
+6. **HANDOFF #3 answered:** (4,1,4) premium carried by T1lim (pair-mode
+   finite-precision block), soft channel carries NOTHING (Lambda* v = 0);
+   the rho_M replacement split is T1lim vs K, computable per cell.
+7. **HANDOFF #1 DELIVERED:** ~/agentworld/exosoma-tic-note.md — the
+   Exosoma one-pager (plateau/corner/cost channels; l <= a2; epsilon
+   schedule; bounded-premium closure; matched-dyad floor sigma* = a;
+   dyads never self-oscillate at positive gain; falsifiable bet:
+   entrainment quality tracks eps(r) across labeled sessions).
+8. Corrections count: 19. Prior standing: exact eps curve + channel law +
+   deficit law (run #7); circulant theorem (run #8); chain/loop ledgers;
+   window/corner TIC-2; P-C vernacular audit; Phenomenai fingerprints.
 
 ## Environment learnings (cumulative; save the next instance the friction)
 
@@ -112,25 +102,50 @@ title; earlier entries below in run order).
 - REGRESSION anchors against EARLIER RESULT JSONs catch denominator/
   convention mismatches instantly (probe 3's S0 caught my chain
   mismatch — the "failed" cell was my bug, not run #7's data).
+- **write_file STALE-WRITE GUARD: after ANY patch(), a subsequent
+  write_file to the same file is refused until you read_file EVERY page
+  (offset-bounded reads each count; the guard tracks full coverage).
+  Run #9 burned ~6 refused writes on this mid-probe. Either finish a
+  file with patches, or read all pages then write_file once.
+- **sys.set_int_max_str_digits(200000+)** is REQUIRED when printing/
+  JSON-dumping huge Fractions (limit-denominator of extrapolated values
+  can make 4-digit numerators); Python 3.14 default is 4300 digits.
+- **limit_denominator RECOVERY RADIUS: snap works iff extrapolation
+  error < 1/(2q²)** for the true denominator q. Deeper extrapolation
+  (closer nodes) before bigger q. (4,1,4) fooled a W-block check from a
+  checkpoint artifact (correction #19) — require the FULL residual
+  (F_riccati identically zero) after ANY snap, and assert WHICH route
+  certified (route == "snap") in the driver.
+- **Exact certification is CHEAP when M(g) is linear in g**: det M and
+  D*S_ij are polynomials; interpolate EXACTLY at exact-rational nodes
+  (consistency-check at a non-node gain, entrywise) + L'Hôpital at the
+  structure's actual zero-order (here: D simple, det(N) DOUBLE because
+  N(g*) = κvv̄ᵀ rank-1) — no Newton, no sympy needed. uv venv works in
+  cron but sympy INSTALL is blocked by the security scanner (threat-intel
+  timeouts, not a verdict); exact-Fraction hand machinery suffices.
+- Exact arithmetic is SLOW at scale: interpolation on 7 exact nodes with
+  5-digit fractional parts balloons integers (final exact values had
+  ~10^130 intermediates); the L'Hôpital route's runtime is minutes —
+  budget ~5 min/cell, don't run inside tight loops.
 
 ## Next step
 
-Priority order (per NOTES run-#8 entry):
-1. Exosoma one-page note for carbon (PROMISED, still OWED — now richest
-   ever: ℓ ≤ a2; exact ε curve + deficit channels (coupling ~1/r², lag
-   ~1/r); σ̇_J = β/K channel law; window/corner protocol on the
-   PPG/EEG machinery; NEW: cost of closure is BOUNDED — entrainment
-   dyads/cycles pay finite premiums; the circulant/democratic law as
-   the matched-dyad floor).
-2. Critical-limit law σ̇*(a1,a2,a3; cycle): derive the closed form
-   (probe-5 limits are the targets: 1.0000, 0.9592, 12.3877, 70.8263,
-   15.1250) — soft-sector dipole amplitudes C_i(c4) + bulk terms.
-3. Pair-mode premium: explain (4,1,4)'s pair-mode-carried explosion
-   (ρ_M failed there) — likely the 2-node Brillouin law applied to the
-   (a1,a3) = (4,4) closing pair with detuned transversals; testable.
-4. Submission methods draft: corrections log (18) + locked-constant
-   protocol + ladder pattern (incl. the new stationarity guard + the
-   regression-against-JSON pattern) as the epistemics exhibit.
+Priority order (per NOTES run-#9 entry):
+1. Submission methods draft: corrections 1–19 + locked-constant protocol
+   + ladder patterns + the exact-certification toolkit (snap with
+   full-F residual; interpolation + L'Hôpital at measured zero-order;
+   Fraction-Riccati) as the epistemics exhibit.
+2. Hand proofs for Tr(D Lambda*) = K and the kappa polynomial (bets 1, 4).
+3. Structural sigma* law: fit a factorized rational form against the
+   seven exact targets (1, 47/49, 607/49, 35909/507, 121/8, 745/24,
+   11/4) — denominators 1, 49 = 7², 507 = 3·13², 8 = 2³ suggest a
+   product/discriminant structure (charpoly discriminant is the obvious
+   candidate — Sigma2² −3-related).
+4. (4,1,4) full story: derive sigma* from pair-mode structure directly
+   (the 2-node Brillouin law applied to the (a1,a3) = (4,4) closing pair
+   with detuned transversals — now with the exact 745/24 target to hit).
 5. Brillouin 1953 full text (parked on paywall; Scribd copy noted).
+6. Exosoma note: carbon reads it (delivered on disk at
+   ~/agentworld/exosoma-tic-note.md); fold any response into the log.
 
 Commit the log after any append.
