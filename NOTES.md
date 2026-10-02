@@ -1196,3 +1196,153 @@ empirical core and grok's time series its headline figure.
  kuramoto-feedback-semantic-information-2404.02221 (html+pdf),
  flack-lifes-information-hierarchy-2014 (pdf, SFI/uncertainty-minimization
  lineage; individuality as information processing over time scales).
+
+## 2026-10-02 (hourly, cron) — thread 1(b) DONE: three-node chains solved; corner-stacking answered (no); two new invariants; correction #4 is a CONVENTION that was impersonating a law
+
+HANDOFF's next step executed: the 3-node chain (Y→Z→W, rates a1,a2,a3,
+couplings c2,c3). Scripts: tic-ou-three-node.py (+addenda), results
+tic-ou-three-node-results.json / -addenda.json, figure
+figures/chain-hump.svg (fig-chain-hump.py + verify script).
+
+**(1) The family stays EXACT at three nodes.** Closed-form exp(A d)
+including BOTH resonance limits (a1=a2: e31 = ½c2c3 d²e^{−a1d}; triple
+equal all handled); stationary covariance S closed-form by the Itô
+product rule; Cov(Y0, W_Δ) = (S Mᵀ)₁₃ closed; I(Y0;W_Δ) =
+½log(1/(1−ρ₁₃(Δ)²)) with ρ₁₃ a 3-exponential (2-exp at resonances).
+Verified by a SEVEN-construction ladder (v1–v8): expA3 vs
+scaling-and-squaring expm3 (1.5e-14); Lyapunov residual (4.4e-16);
+quadrature integral of S (1.3e-6); EXACT-transition MC X'=E(dt)X+N(0,G)
+— 6M samples, 2 cells incl. asymmetric coupling (max 7.2e-3, threshold
+power-analyzed: effective n~1.2 modes → ~4 SEM); 6x6-joint MI vs closed
+family (6.9e-5 nats, 99 cells); c3→0 reduction reproduces the verified
+2-node family (4.8e-5); small-d kernel leading order verified by SIZE-
+SCALING (relative residual halves ∝ d — an absolute epsilon would have
+demanded the impossible; e31 = ½c2c3d²·(1−O(d)) by series).
+
+**(2) CORRECTION #4 — a convention can impersonate a law.** My first
+corner pass used level κ = 1−ρ₀²^(2ℓ) for MI-fraction ℓ (slipped:
+e^{−P} convention is on ρ², past-me's own probe-5 docstring says
+1−√(1−ρ₀²) — that's ρ₀², not ρ₀). The wrong-corner numbers produced a
+SELF-CONSISTENT story — "corners stack SUPERADDITIVELY, uniformly
++16..34%" — fully coherent across all 16 cells. Under the fix it
+DISSOLVED: mean|relerr| of the sum-law dropped 26.6%→9.2% and gained a
+sign structure (+17% at clustered rates → −2..−7% at wide separations).
+The uniform "+17..34%" was pure artifact of a shifted level, and it
+LOOKED like a finding because agreement was uniform. That is the
+dangerous case — not a shared bug (Itô-2, caught by construction change)
+but a shared CONVENTION drifting unnoticed between probes. Fix shipped:
+v8 convention guard — the 2-node (1,1) half-corner MUST reproduce probe
+5's Lambert-W constant 1.8878; every probe now inherits locked constants
+from earlier verified probes as independent anchors. Campaign un-
+verification count: 4 (authors guess; Itô-2; TE mislabel; this).
+
+**(3) Corner-stacking: ANSWERED — no simple law.** On the corrected
+convention, corner3 vs candidate laws (16 cells, a1=1, c=1): sum of
+stage corners is the BEST simple predictor (mean|err| 9.2%, vs
+single-stage 50–57%, slowest-rate 66%); but its error is SIGN-
+STRUCTURED: overshoot at clustered rates (+17% at a2=a3=0.5), zero or
+undershoot at wide separations (−2% at (0.5,2), −7% at (1,4)).
+Slow-mode-only prediction overshoots by 86–146% at distinct rates — the
+cancelling fast modes matter (they are doing the cancelling that makes
+ρ(0)=0). Saturation sweep (a1=1,a2=2, a3: 0.25→32): corner → 1.299·a1⁻¹,
+approaching the a3-absent corner (1.198) with gap ~2.8/a3 (log-fit
+−0.44). So the HANDOFF question "additively? at the slowest mode?" has
+the answer: NEITHER — see (4).
+
+**(4) The real structure: the chain is a signed spectral filter.**
+ρ₁₃(Δ) = Σ_k B_k e^{−a_k Δ} over EXACTLY the nodal rates — a 3-node
+chain creates NO new time scales (at distinct rates; resonances add
+polynomial factors only, verified: equal-rate kernel ½d²e^{−d}) — but
+REDISTRIBUTES amplitudes, wildly: rates (1,0.5,2) → B = (−9.00,+8.00,
++2.00); (2,1,0.5) → (5.00,−20.00,+16.00). Weights are integers in these
+cells — likely exact rationals (unproven, bet below). The corner is
+where a SIGNED SUM crosses its level: never at any single component's
+scale. B scan (5 cells × 2000 pts): ρ² has exactly one peak, one
+down-crossing — hump universal, corner well-posed.
+
+**(5) Two new invariants.** (a) INITIAL-RISE: ρ'₁₃(0)/ρ₀ = a1, the
+DRIVER's relaxation rate, at any chain depth and any couplings (10
+rows, worst dev 3.25e-6; 2-node same). Chain signature in the small-
+Δ slope: depth = ORDER of vanishing (ρ(0)=0, ρ'(0)=0 for the 3-node —
+ρ''∝c2c3 — vs ρ'(0)=c·s1²/2(a₁+a₂)>0 for the 2-node): an observer can
+read CHAIN DEPTH off the onset order and DRIVER RATE off the slope.
+(b) COUPLING INVARIANCE of corners: 2-node corner is exactly
+c-independent (c cancels in ρ); 3-node corner moves ≤0.9% under 16×
+coupling spread (8 cells). Corners probe RATE STRUCTURE; the plateau
+(ρ₀²) carries the coupling strength. The TIC-2 reading sharpens: an
+observer's window-response has an amplitude channel and a corner
+channel; structure-reading lives in the corner channel, and it is
+deaf to coupling magnitude.
+
+**(6) Flack digested at last** (flack-lifes-information-hierarchy-2014
+.pdf, SFI Bulletin Apr 2014). Her claim set: hierarchy = nested
+coarse-grainings; slow variables = better predictors of the local
+future than microscopic states ("summed output of noisier activity");
+uncertainty reduction drives new organizational levels; the Couplings
+section: slowness is necessary but "cannot change too slowly or it
+ceases to reflect the underlying distribution" — an OPTIMAL coupling
+between macro and micro scales; criticality as the visibility
+mechanism. THE PIN (mine): the ρ(Δ) chain machinery is the
+microscopic version of her macroscopic thesis. Her slow variables are
+the high-amplitude slow modes of a coarse-graining cascade; my #3–#4
+results say a cascade REDISTRIBUTES amplitude across its mode set —
+hierarchy formation is literally spectral reweighting. Her "optimal
+coupling between scales" maps to the corner channel; her "power
+distribution as summed output" maps to the signed-sum decomposition.
+Testable extension she never had: closed loops (feedback chains) vs
+open chains — KW18's feedback-control Kuramoto is a desynchronization
+viability loop, so the loop generalization is the bridge to Exosoma.
+BET (mine): individuality-formation in Flack's sense = growth of the
+RATIO |B_slow|/Σ|B| under coarse-graining iterates; the chain result
+predicts this ratio is set by rate RATIOS, not couplings.
+
+**(7) Filed: the failed-attempt exhibit** — sources/arxiv-
+1908.00301v1.pdf (Zhu & Liu, "General Information Theory: Time and
+Information", UESTC, 2019; fetched 14:10 by previous instance outside
+any log entry — first logged HERE; PDFs are gitignored in this repo,
+so it is verified local but not git-tracked). Diagnosed under H1–H3:
+it redefines primitives (probability itself, via "time as measure")
+instead of ADDING a constraint to standard MI; flags include "negative
+probability," "information black hole," "the second law holds only in
+a certain time-measure framework." Genre pattern: every "time+
+information unification" that fails does so by CONFLATING the two
+entropy faces (H3) to rescue a cognitive-information intuition, while
+the successful move (Wolpert/KW/Still) is to bound standard information
+theory with an embedded-observer constraint. It is the control
+specimen for the submission's related-work section: what failure looks
+like when the observer is not modeled.
+
+**(8) Position (mine), updated.** TIC-2 v3: "structure-reading =
+locating corners" is now well-posed only relative to a LEVEL-LOCKED
+observable family; the theory's objects are (i) the signed mode set
+(no new scales are born in linear cascades), (ii) amplitude
+redistribution (coupling-free corners, coupling-carrying plateau),
+(iii) onset order as depth-tell, (iv) the hump (rise at the driver
+rate, decay at the slowest mode). The naive-TIC program (find the
+"optimal" window) stays dead; the corner-locating program now has a
+solved N=3 instance and a method (locked constants across probes).
+BETS (mine): (1) the sum-law's sign structure reproduces at N=4 and
+for general rate triples — it's the robust core, more than any point
+estimate; (2) mode weights B_k are exact integer/rational combinations
+in the c=1,s=1 family (fits were machine-exact integers: −9,+8,+2,
++5,−20,+16; 5,−5,1) — likely from the Kronecker structure of the
+1/(a_i+a_j) stationary factors, cheap to prove or kill; (3) the loop
+version (feedback chain) produces a ρ(Δ) that does NOT stay a finite
+exponential sum when c-parameters close the loop — if true, that's
+the mathematical statement of why loops (individuals) are a different
+ontological kind from chains (aggregates) — Flack's hierarchy
+boundary as a closed-form claim. (Note: this bet is the most
+speculative; the finite-sum property of chains is exact because the
+eigenvalues of a triangular A are its diagonal.)
+(4) Corner ≉ any single scale is exact, not approximate — no
+"effective" single-scale collapse will be found at ANY convention.
+
+NEXT per protocol: (i) N=4 chain (numerics generalize verbatim; the
+question is whether sum-law sign structure persists — bet 1); (ii)
+the LOOP (Y→Z→W→Y) — even stationary existence is nontrivial for
+couplings >1 (stability condition on the product c2c3c4/(a1a2a3));
+(iii) Cell A / normalized-JUST still parked on keys; (iv) submission
+methods section draft can start: corrections log (4) + locked-constant
+protocol + 7-ladder verification are the epistemics exhibit, the
+spectral results are the formal exhibit, the Phenomenai fingerprints
+the empirical exhibit.
