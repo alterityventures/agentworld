@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>FlyWire</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="preload" href="/assets/fly-brain-grad.jpg" as="image">
+
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+    integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+
+  <style>
+    body,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-family: "Roboto", sans-serif
+    }
+
+    body,
+    html {
+      line-height: 1.8;
+      height: 100%;
+    }
+
+    .w3-bar .w3-button {
+      padding: 16px;
+    }
+
+    .w3-top {
+      z-index: 3 !important;
+    }
+  </style>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CQFQDNDHNZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-CQFQDNDHNZ');
+  </script>
+  
+</head>
+
+<body>
+
+  <!-- Navbar (sit on top) -->
+  <div class="w3-top">
+    <div class="w3-bar w3-white w3-card" id="myNavbar">
+      <a href="/" class="w3-bar-item w3-button w3-wide"><img src="/assets/flywire-icon-blue-100px.png" width="20px;">
+        HOME</a>
+      <!-- Right-sided navbar links -->
+      <div class="w3-right w3-hide-small">
+        <a href="/about" class="w3-bar-item w3-button"> ABOUT</a>
+        <a href="/apps" class="w3-bar-item w3-button"> APPS</a>
+        <a href="/consortium" class="w3-bar-item w3-button"> CONSORTIUM</a>
+        <a href="/brain_access" class="w3-bar-item w3-button"> BRAIN</a>
+        <a href="/banc_access" class="w3-bar-item w3-button"> BRAIN & NERVE CORD</a>
+        <a href="/academy" class="w3-bar-item w3-button"> ACADEMY</a>
+        <a href="/gallery" class="w3-bar-item w3-button"> GALLERY</a>
+        <a href="/for_media" class="w3-bar-item w3-button"> MEDIA</a>
+        <a href="https://princeton.edu" class="w3-bar-item w3-button"> <img height=30px; src="/assets/princeton-logo.png"></a>
+
+      </div>
+      <!-- Hide right-floated links on small screens and replace them with a menu icon -->
+
+      <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium"
+        onclick="w3_open()">
+        <i class="fa fa-bars"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Sidebar on small screens when clicking the menu icon -->
+  <nav class="w3-sidebar w3-bar-block w3-black w3-card w3-animate-left w3-hide-medium w3-hide-large"
+    style="display:none" id="mySidebar">
+    <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button w3-large w3-padding-16">Close ×</a>
+    <a href="/" class="w3-bar-item w3-button"> HOME</a>
+    <a href="/about" class="w3-bar-item w3-button"> ABOUT</a>
+    <a href="/apps" class="w3-bar-item w3-button"> APPS</a>
+    <a href="/consortium" class="w3-bar-item w3-button"> CONSORTIUM</a>
+    <a href="/brain_access" class="w3-bar-item w3-button"> BRAIN</a>
+    <a href="/banc_access" class="w3-bar-item w3-button"> BRAIN & NERVE CORD</a>
+    <a href="/academy" class="w3-bar-item w3-button"> ACADEMY</a>
+    <a href="/gallery" class="w3-bar-item w3-button"> GALLERY</a>
+    <a href="/for_media" class="w3-bar-item w3-button"> MEDIA</a>
+    <a href="https://princeton.edu" class="w3-bar-item w3-button" style="background: #fafafa;"> <img height=30px; src="/assets/princeton-logo.png"></a>
+  </nav>
+
+
+  
+
+<script>
+  // Forwarding rule for hashtags to keep legacy site logic working
+  if (window.location.hash) {
+    var hash = window.location.hash.substring(1); //Puts hash in variable, and removes the # character
+    if (hash.startsWith('links/')) {
+      // redirect to Proofreading FlyWire site for legacy link management logic
+      window.location.href = "https://edit.flywire.ai/#" + hash;
+    }
+  }
+</script>
+<!-- BANNER HEADER -->
+<style>
+  @keyframes animatedBackground {
+    from {
+      background-position: 0% 0;
+    }
+    to {
+      background-position: 100% 0;
+    }
+  }
+  /* Full height image header */
+  .bgimg-1 {
+    min-width: 100%;
+    min-height: 100%;
+    background-color: black;
+    background-image: url("/assets/flywire-landing-page-banner-2024.jpg");
+    background-size: cover;
+    background-position: 0px 0px;
+    background-repeat: repeat-x;
+    animation: animatedBackground 30s linear infinite alternate;
+  }
+
+  .signpost-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+</style>
+
+<header class="bgimg-1 w3-display-container" id="home">
+  <div class="w3-display-left w3-text-white" style="padding:18px; margin-left: 5%;" >
+    <span class="w3-jumbo w3-hide-small">FlyWire Brain</span><br>
+    <span class="w3-xxlarge w3-hide-large w3-hide-medium">FlyWire Brain</span><br>
+    <div class="w3-large" style="max-width: 4.8in; font-size: 20px; text-shadow: 2px 2px 4px #020307;">
+      Whole-Brain Connectome of an adult female Drosophila. AI-segmented, expert-proofread
+      neurons with millions of connections, crowdsourced labels, and neurotransmitters.
+    </div>
+    <br>
+    <div>
+      <a href="https://codex.flywire.ai/" target="_blank"
+        class="w3-button w3-blue w3-padding-large w3-large w3-margin-top w3-hover-opacity-off" style="margin-right: 15px;">Explore the Connectome in Codex</a>
+      <br>
+      <br>
+      <a href="guidelines" >Citation Guidelines</a>
+      <br>
+      <a href="tos">Terms & Privacy</a>
+
+
+    </div>
+    <!---->
+    <!--
+    <p>
+      <a href="https://blog.flywire.ai/2022/10/12/how-to-use-flywire/" >Learn How to Use FlyWire</a>
+    </p>
+    -->
+
+  </div>
+  <div class="w3-display-bottomleft w3-text-grey w3-large" style="padding:24px 48px">
+    <a href="https://blog.flywire.ai/"><i class="fa fa-blog w3-hover-opacity"></i></a>
+    <a href="https://twitter.com/flywirenews"><i class="fa-brands fa-twitter w3-hover-opacity"></i></a>
+    <a href="mailto:flywire@princeton.edu"><i class="fa fa-envelope w3-hover-opacity"></i></a>
+  </div>
+</header>
+
+<!-- At A Glance -->
+<div class="w3-container w3-light-grey" style="padding:68px 16px; align-content: center;" id="about">
+  <h2 class="w3-center" style="align-content: center; color: #7086a0;">AT A GLANCE</h2>
+
+  <div class="w3-container w3-row w3-center w3-padding-32">
+    <div class="w3-third">
+      <span class="w3-xxlarge">140K Neurons</span>
+      <br>Central brain and optic lobes proofread by experts
+    </div>
+    <div class="w3-third">
+      <span class="w3-xxlarge">50M+ Synapses</span>
+      <br>Including Neurotransmitter Information
+    </div>
+    <div class="w3-third">
+      <span class="w3-xxlarge">100K+ Annotations</span>
+      <br>Cell labels from the FlyWire community
+    </div>
+  </div>
+
+</div>
+
+<!-- FW OVERVIEW -->
+<div class="w3-container w3-light-grey" style="padding:18px 18px">
+    <hr>
+  <br><br>
+  <div class="w3-row-padding">
+    <div class="w3-col m6" align="center">
+      <img class="w3-image w3-round-large" src="/assets/bgd5.png" alt="Buildings" width="550" height="auto" style="margin-left: -25px;">
+    </div>
+
+    <div class="w3-col m6">
+      <h3>Overview</h3>
+      <p>
+        Since 2019, scientists and experienced proofreaders have utilized FlyWire to proofread AI segmentation of a
+        full fly brain (<a href="https://www.nature.com/articles/s41592-021-01330-0.pdf?proof=t"
+          target="_blank">Dorkenwald et al.</a>, <a href="https://www.cell.com/cell/pdf/S0092-8674(18)30787-6.pdf"
+          target="_blank">Zheng et al.</a>). As of October 2024, the flagship FlyWire paper, Neuronal wiring diagram of
+        an adult brain, has been published in <i>Nature</i>, which includes 139,255 proofread neurons
+        (<a href="https://doi.org/10.1038/s41586-024-07558-y" target="_blank">Dorkenwald et al.</a>).
+        The companion papers include hierarchical annotation of all proofread neurons
+        (<a href="https://doi.org/10.1038/s41586-024-07686-5" target="_blank">Schlegel et al.</a>)
+        and a comprehensive cell type catalog of the visual system
+        (<a href="https://doi.org/10.1038/s41586-024-07981-1" target="_blank">Matsliah, Yu et al.</a>).
+      </p>
+      <p>Automatically extracted presynaptic and postsynaptic tags have been applied to all putative connections in the
+        brain (<a href="https://www.nature.com/articles/s41592-021-01183-7" target="_blank">Buhmann et al.</a>), and the
+        dominant neurotransmitter assigned for most neurons (<a
+          href="https://doi.org/10.1016/j.cell.2024.03.016" target="_blank">Eckstein et al.</a>).
+      </p>
+      <p>Explore the connectome and its annotations in <a target="_blank" href="https://codex.flywire.ai">Codex</a>.
+      </p>
+
+    </div>
+  </div>
+</div>
+
+<!-- Consortium -->
+<div class="w3-container w3-light-grey" style="padding:18px 18px">
+  <div class="w3-row-padding">
+    <div class="w3-col m6" align="center">
+      <img class="w3-image w3-round-large" src="/assets/bgd4.png" alt="Drosophila Melanogaster, connectome"
+        width="450" height="auto">
+    </div>
+    <div class="w3-col m6">
+      <h3>Consortium</h3>
+      <p>Community of neurobiologists, computer scientists, and proofreaders who build and curate the first whole brain
+        connectome for Drosophila in FlyWire. Join FlyWire and contribute community data for your lab to appear.</p>
+      <p><a href="/consortium" class="w3-button"><i class="fa fa-users"></i> Meet the Consortium</a></p>
+    </div>
+  </div>
+</div>
+
+<!-- Funders and Founders -->
+<div class="w3-container w3-light-grey" style="padding:18px 18px; ">
+  <div class="w3-row-padding">
+    <div class="w3-col m6" align="center">
+      <img class="w3-image w3-round-large" align="center" src="/assets/braini-logo.png" alt="Brain Initiative"
+        width="275" height="auto">
+    </div>
+    <div class="w3-col m6">
+      <br>
+      <h3>Funders</h3>
+      <p>Core support for FlyWire came from the National Institutes of Health (NIH), Wellcome Trust, Medical Research Council (MRC),
+        National Science Foundation (NSF), Princeton Neuroscience Institute (PNI), Intelligence Advanced Research Projects
+        Activity (IARPA), Google, and Amazon. The Murthy and Seung labs were supported by the NIH BRAIN Initiative
+        (RF1 MH117815, RF1 MH129268, U24 NS126935) and PNI. The Jefferis and Bock labs were supported by
+        the NIH BRAIN Initiative (RF1 MH120679), Wellcome Trust (203261/Z/16/Z, 220343/Z/20/Z) and NSF Neuronex2
+        (NSF 2014862, MRC MC_EX_MR/T046279/1). The Jefferis lab was supported by the MRC (MC-U105188491). The Seung lab
+        and the Allen Institute for Brain Science were supported by the IARPA MICrONS project (D16PC0005). The Seung lab
+        received support with compute resources from Amazon and Google.
+      </p>
+    </div>
+  </div>
+<br>
+<br>
+
+</div>
+
+
+<!-- History -->
+<div class="w3-container w3-light-grey w3-padding-64">
+  <hr>
+  <br>
+  <div class="w3-row-padding">
+    <h1 class="w3-center" style="align-content: center; color: #7086a0;">Creating the FlyWire Brain Connectome</h1>
+    <br>
+    <div>
+      <p>
+        FlyWire’s brain connectome was created through contributions of hundreds of scientists at numerous institutions
+        who make up the FlyWire Consortium. The high-resolution image data was acquired in the Bock lab at Janelia Research
+        Campus and aligned by the Bock and Saalfeld labs at Janelia Research Campus. The Murthy and Seung labs at Princeton
+        University then re-aligned and automatically reconstructed all the cells. The Murthy and Seung labs made the reconstructions
+        openly available for large-scale proofreading by creating the FlyWire platform and establishing the FlyWire Consortium;
+        the Murthy and Seung labs led the Consortium effort. The FlyWire platform was built on a proofreading and annotation
+        infrastructure developed in collaboration between Princeton University and the Allen Institute for Brain Science, who
+        continue to manage the platform jointly. The main 3D data viewer of FlyWire was developed by Google Research. At this
+        stage, FlyWire incorporated synapse predictions from the Funke and Saalfeld labs at Janelia and neurotransmitter
+        information provided by the Funke lab at Janelia and the Jefferis Lab at MRC Laboratory of Molecular Biology. Proofreading
+        and annotation was carried out by hundreds of members of the FlyWire Consortium, including citizen scientists. The majority
+        of the proofreading was carried out and orchestrated by the Murthy and Seung labs at Princeton University, the Jefferis
+        Lab at MRC Laboratory of Molecular Biology and the Bock lab at University of Vermont who worked with SixEleven and
+        ariadne.ai for proofreading services. The Jefferis and Bock labs curated hierarchical annotations for all neurons in
+        the brain and detailed cell typings for all neurons in the central brain. The Murthy and Seung labs created cell type
+        annotations for all intrinsic neurons of the optic lobes. The Murthy and Seung labs developed Codex (Connectome Data Explorer)
+        for sharing and exploring the connectome. Groups at Princeton University, MRC Laboratory of Molecular Biology,
+        the Allen Institute for Brain Science, Harvard Medical School, and the Larner College of Medicine at the University of
+        Vermont built additional programmatic and interactive tools for accessing the resource.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+<!-- Publications -->
+<div class="w3-container" style="padding:18px 18px">
+  <div class="w3-row-padding">
+    <div>
+      <br>
+      <h3>Publications Utilizing FlyWire (see <a href="guidelines">citation guidelines</a>)</h3>
+      <ul>
+        
+        <li>
+          Neuronal wiring diagram of an adult brain. Dorkenwald et. al.
+          <a href="https://doi.org/10.1038/s41586-024-07558-y" target="_blank">Nature 2024</a>
+        </li>
+        
+        <li>
+          Whole-brain annotation and multi-connectome cell typing quantifies circuit stereotypy in Drosophila. Schlegel et. al.
+          <a href="https://doi.org/10.1038/s41586-024-07686-5" target="_blank">Nature 2024</a>
+        </li>
+        
+        <li>
+          Neuronal &#34;parts list&#34; and wiring diagram for a visual system. Matsliah, Yu et. al
+          <a href="https://doi.org/10.1038/s41586-024-07981-1" target="_blank">Nature 2024</a>
+        </li>
+        
+        <li>
+          Dynamical Interrogation of Serpentine Medulla Circuits in the Drosophila Optic Lobe. Dhiman et. al.
+          <a href="https://doi.org/10.64898/2026.01.08.698345" target="_blank">bioRxiv 2026</a>
+        </li>
+        
+        <li>
+          Modular presynaptic assemblages scale to postsynaptic partner number. Puñal et. al.
+          <a href="https://doi.org/10.64898/2026.01.07.698224" target="_blank">bioRxiv 2026</a>
+        </li>
+        
+        <li>
+          Structural basis of CO2 valence coding in Drosophila. Dominik et. al.
+          <a href="https://doi.org/10.64898/2026.01.05.697655" target="_blank">bioRxiv 2026</a>
+        </li>
+        
+        <li>
+          A dedicated brain circuit controls forward walking in Drosophila. Dallmann et. al.
+          <a href="https://doi.org/10.64898/2026.01.04.697356" target="_blank">bioRxiv 2026</a>
+        </li>
+        
+        <li>
+          Transcriptomic and functional characterization indicate sexual dimorphism of discrete circadian neuron subtypes. Torres et. al.
+          <a href="https://doi.org/10.64898/2025.12.26.696620" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Vector coordinate transformation in the Drosophila navigation system. Gorko et. al.
+          <a href="https://doi.org/10.64898/2025.12.20.695733" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          A new system for studying neuronal remodeling and its relation to behavior in Drosophila. Israel et. al.
+          <a href="https://doi.org/10.1038/s42003-025-09344-6" target="_blank">Communications Biology 2025</a>
+        </li>
+        
+        <li>
+          Connectomic mapping of pharyngeal and gut sensory circuits in adult Drosophila. Giakoumas et. al.
+          <a href="https://doi.org/10.64898/2025.12.14.694216" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Differential modulation of feedforward inhibition reflects topographic organization in the olfactory system. Jonaitis et. al.
+          <a href="https://doi.org/10.1038/s41467-025-66107-x" target="_blank">Nature Communications 2025</a>
+        </li>
+        
+        <li>
+          The Drosophila escape motor circuit shows differential vulnerability to aging linked to functional decay. Gaitanidis et. al.
+          <a href="https://doi.org/10.1371/journal.pbio.3003553" target="_blank">PLOS Biology 2025</a>
+        </li>
+        
+        <li>
+          Whole-brain connectomics of Drosophila reveals a robust, distributed architecture for the suppression of feeding during escape. Chen et. al.
+          <a href="https://doi.org/10.64898/2025.12.14.694122" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Parallel neuronal ensembles control behavior across sensorimotor levels in Drosophila. Liessem et. al.
+          <a href="https://doi.org/10.64898/2025.12.13.693955" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Hierarchical Community Structure of the Adult Drosophila Connectome Reveals Conserved Circuit Archetypes. Betzel et. al.
+          <a href="https://doi.org/10.64898/2025.12.10.689094" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Linking structure and function: biological insights from fly connectomes. Lin et. al.
+          <a href="https://doi.org/10.1038/s41592-025-02949-z" target="_blank">Nature Methods 2025</a>
+        </li>
+        
+        <li>
+          Glia-to-glia serotonin signaling directs MMP-dependent infiltration for experience-dependent synapse pruning. Miller et. al.
+          <a href="https://doi.org/10.1371/journal.pbio.3003524" target="_blank">PLOS Biology 2025</a>
+        </li>
+        
+        <li>
+          Population Morphology Implies a Common Developmental Blueprint for Drosophila Motion Detectors. Drummond et. al.
+          <a href="https://doi.org/10.1101/2025.11.15.688637" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Differential dopaminergic modulation of the antennal lobe of Drosophila melanogaster. Avishai et. al.
+          <a href="https://doi.org/10.1038/s42003-025-08922-y" target="_blank">Communications Biology 2025</a>
+        </li>
+        
+        <li>
+          Anti-diuretic hormone ITP signals via a guanylate cyclase receptor to modulate systemic homeostasis in Drosophila. Gera et. al.
+          <a href="https://doi.org/10.7554/eLife.97043" target="_blank">eLife 2025</a>
+        </li>
+        
+        <li>
+          A switch in arousal circuit architecture shapes sleep across the lifespan. Szuperak et. al.
+          <a href="https://doi.org/10.1101/2025.11.05.686742" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          CeDNe: A multi-scale computational framework for modeling structure-function relationships in the C. Moza et. al.
+          <a href="https://doi.org/10.1101/2025.11.03.683805" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          From perception to valence: a pair of interneurons that assign positive valence to sweet sensation in Drosophila. Christie et. al.
+          <a href="https://doi.org/10.1101/2025.10.31.685871" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Connectivity biases generate a learning hierarchy in the Drosophila mushroom body. MacKenzie et. al.
+          <a href="https://doi.org/10.1101/2025.10.29.684686" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Ascending nociceptive pathways drive rapid escape and sustained avoidance in adult Drosophila. Jones et. al.
+          <a href="https://doi.org/10.1101/2025.10.28.684868" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          A neural circuit for context-dependent multimodal signaling in Drosophila. Steinfath et. al.
+          <a href="https://doi.org/10.1038/s41467-025-64907-9" target="_blank">Nature Communications 2025</a>
+        </li>
+        
+        <li>
+          Polyadic synapses introduce unique wiring architectures in T5 cells of Drosophila. Samara et. al.
+          <a href="https://doi.org/10.1371/journal.pone.0334925" target="_blank">PLOS One 2025</a>
+        </li>
+        
+        <li>
+          Flexible Steering and Conflict Resolution: Pro-Goal/Anti-Goal Gating in Drosophila Lateral Accessory Lobes. Liao et. al.
+          <a href="https://doi.org/10.1101/2025.10.19.683286" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Synapse Detection Efficiency in EM Drosophila Connectomics. Scheffer et. al.
+          <a href="https://doi.org/10.1101/2025.10.16.682869" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Presynaptic Release Probability Determines the Need for Sleep. Wu et. al.
+          <a href="https://doi.org/10.1101/2025.10.16.682770" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Hunger Recruits a Parallel Circuit Encoding Alcohol Reward. Nunez et. al.
+          <a href="https://doi.org/10.1101/2025.10.14.682140" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Electrical synapses mediate visual approach behavior. Frighetto et. al.
+          <a href="https://doi.org/10.1101/2025.10.14.682373" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Sexual dimorphism in the complete connectome of the Drosophila male central nervous system. Berg et. al.
+          <a href="https://doi.org/10.1101/2025.10.09.680999" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          MACS: Multi Domain Adaptation Enables Accurate Connectomics Segmentation. Abir et. al.
+          <a href="https://doi.org/10.1101/2025.09.30.679580" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          A Single NPFR Neuropeptide F Receptor Neuron That Regulates Thirst Behaviors in Drosophila. Orozco Ramirez et. al.
+          <a href="https://doi.org/10.1523/ENEURO.0259-25.2025" target="_blank">eNeuro 2025</a>
+        </li>
+        
+        <li>
+          A gut-brain axis for aversive interoception drives innate and anticipatory emesis in Drosophila. Karunakaran et. al.
+          <a href="https://doi.org/10.1101/2025.10.01.679515" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          The Connectome Interpreter Toolkit. Yin et. al.
+          <a href="https://doi.org/10.1101/2025.09.29.679410" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Selective presynaptic inhibition of leg proprioception in behaving Drosophila. Dallmann et. al.
+          <a href="https://doi.org/10.1038/s41586-025-09554-2" target="_blank">Nature 2025</a>
+        </li>
+        
+        <li>
+          CLOCK-dependent pathway in a single pair of LNd neurons instruct circadian-independent interval timing behavior. Miao et. al.
+          <a href="https://doi.org/10.1101/2025.09.17.676708" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Synaptic targets of circadian clock neurons influence core clock parameters. Scholz-Carlson et. al.
+          <a href="https://doi.org/10.1126/sciadv.adw4666" target="_blank">Science Advances 2025</a>
+        </li>
+        
+        <li>
+          Regulatory logic of neuronal identity specification in Drosophila. Coyne et. al.
+          <a href="https://doi.org/10.1101/2025.09.01.673531" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Mating status-dependent dopaminergic modulation of auditory sensory neurons in Drosophila. Yamakoshi et. al.
+          <a href="https://doi.org/10.1016/j.isci.2025.113232" target="_blank">iScience 2025</a>
+        </li>
+        
+        <li>
+          Serotonin selectively modulates visual responses of object motion detectors in Drosophila. Bertsch et. al.
+          <a href="https://doi.org/10.1152/jn.00154.2025" target="_blank">Journal of Neurophysiology 2025</a>
+        </li>
+        
+        <li>
+          dArc1 controls sugar reward valuation in Drosophila melanogaster. Bervoets et. al.
+          <a href="https://doi.org/10.1016/j.cub.2025.07.048" target="_blank">Current Biology 2025</a>
+        </li>
+        
+        <li>
+          Type-specific molecular signaling architectures and synaptic plasticity of Drosophila olfactory sensory neurons. Acharya et. al.
+          <a href="https://doi.org/10.3389/fncel.2025.1579821" target="_blank">Frontiers in Cellular Neuroscience 2025</a>
+        </li>
+        
+        <li>
+          Connectomics Reveals a Feed-Forward Swallowing Circuit Driving Protein Appetite. Tastekin et. al.
+          <a href="https://doi.org/10.1101/2025.08.25.671815" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Ectopic sodium channel expression decreases excitability of Drosophila Kenyon cells. Greenin-Whitehead et. al.
+          <a href="https://doi.org/10.1113/JP288790" target="_blank">The Journal of Physiology 2025</a>
+        </li>
+        
+        <li>
+          From Sensory Detection to Motor Action: The Comprehensive Drosophila Taste-Feeding Connectome. Tastekin et. al.
+          <a href="https://doi.org/10.1101/2025.08.25.671814" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Connectivity of serotonin neurons reveals a constrained inhibitory subnetwork within the olfactory system. Salman et. al.
+          <a href="https://doi.org/10.1101/2025.08.19.671125" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          SynAnno: Interactive Guided Proofreading of Synaptic Annotations. Lauenburg et. al.
+          <a href="https://ieeexplore.ieee.org/document/11300971" target="_blank">IEEE Transactions on Visualization and Computer Graphics 2025</a>
+        </li>
+        
+        <li>
+          Investigation of the molecular-genetic basis for courtship differences between Drosophila melanogaster, Drosophila simulans and their hybrids. Palmateer et. al.
+          <a href="https://doi.org/10.1101/2025.08.05.668758" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Distributed control circuits across a brain-and-cord connectome. Bates et. al.
+          <a href="https://doi.org/10.1101/2025.07.31.667571" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Infrequent strong connections constrain connectomic predictions of neuronal function. Currier et. al.
+          <a href="http://dx.doi.org/10.1016/j.cell.2025.05.007" target="_blank">Cell 2025</a>
+        </li>
+        
+        <li>
+          Recurrent connectivity supports carbon dioxide sensitivity in Aedes aegypti mosquitoes. Bao et. al.
+          <a href="https://doi.org/10.1101/2025.07.29.667487" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          The exponential distance rule-based network model predicts topology and reveals functionally relevant properties of the Drosophila projectome. Péntek et. al.
+          <a href="https://doi.org/10.1162/netn_a_00455" target="_blank">Network Neuroscience 2025</a>
+        </li>
+        
+        <li>
+          Control of walking direction by descending and dopaminergic neurons in Drosophila. Dahlhoff et. al.
+          <a href="https://doi.org/10.1101/2025.07.22.666129" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Neural circuit mechanisms for steering control in walking Drosophila. Rayshubskiy et. al.
+          <a href="https://doi.org/10.7554/eLife.102230" target="_blank">eLife 2025</a>
+        </li>
+        
+        <li>
+          Selective life-long suppression of an odor processing channel in response to critical period experience. Leier et. al.
+          <a href="https://doi.org/10.1101/2025.07.18.665601" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          New Synapse Detection in the Whole-Brain Connectome of Drosophila. Yu et. al.
+          <a href="https://doi.org/10.1101/2025.07.11.664377" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          A Developmental Atlas of the Drosophila Nerve Cord Uncovers a Global Temporal Code for Neuronal Identity. Cachero et. al.
+          <a href="https://doi.org/10.1101/2025.07.16.664682" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Neuron-to-glia signaling drives critical period experience-dependent synapse pruning. Nelson et. al.
+          <a href="https://doi.org/10.1038/s41598-025-11528-3" target="_blank">Scientific Reports 2025</a>
+        </li>
+        
+        <li>
+          Neuron-Microenvironments Associated with Specific Long-Range Connectivity Reveal Functional Modules in the Adult Drosophila Brain. Yuan et. al.
+          <a href="https://doi.org/10.1101/2025.07.10.664244" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Avoidance engages dopaminergic punishment in Drosophila. Amin et. al.
+          <a href="https://doi.org/10.1101/2025.07.07.663268" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Molecular characterization of gustatory second-order neurons reveals integrative mechanisms of gustatory and metabolic information. Mollá-Albaladejo et. al.
+          <a href="https://doi.org/10.7554/eLife.100947" target="_blank">eLife 2025</a>
+        </li>
+        
+        <li>
+          Functional connectivity, structural connectivity, and inter-individual variability in Drosophila melanogaster. Okuno et. al.
+          <a href="https://doi.org/10.1101/2025.07.01.662601" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Clock-dependent regulation of a homeostatic sleep center maintains daytime sleep and evening activity. Hsu et. al.
+          <a href="https://doi.org/10.1016/j.cub.2025.06.003" target="_blank">Current Biology 2025</a>
+        </li>
+        
+        <li>
+          Sexually- dimorphic neurons in the Drosophila whole-brain connectome. Deutsch et. al.
+          <a href="https://doi.org/10.21203/rs.3.rs-6881911/v1" target="_blank">Research Square 2025</a>
+        </li>
+        
+        <li>
+          Connectivity Is All You Need: Inferring Neuronal Types with NTAC. Schwartzman et. al.
+          <a href="https://doi.org/10.1101/2025.06.11.659184" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          A High-Resolution Atlas of the Brain Predicts Lineage and Birth Order Underly Neuronal Identity. Allen et. al.
+          <a href="https://doi.org/10.1101/2025.06.04.657818" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Molecular gradients shape synaptic specificity of a visuomotor transformation. Dombrovski et. al.
+          <a href="https://doi.org/10.1038/s41586-025-09037-4" target="_blank">Nature 2025</a>
+        </li>
+        
+        <li>
+          Hierarchical diversification of instinctual behavior neurons by lineage, birth order, and sex. Elkahlah et. al.
+          <a href="https://doi.org/10.1101/2025.06.03.657692" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          A parallelly distributed microscope and software system for scalable high-throughput multispectral 3D imaging. Jiang et. al.
+          <a href="https://doi.org/10.1101/2025.05.31.657163" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Sequential formation of Drosophila circuit asymmetry via prolonged structural plasticity. Markovitsch et. al.
+          <a href="https://doi.org/10.1101/2025.05.27.656373" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          A comprehensive mechanosensory connectome reveals a somatotopically organized neural circuit architecture controlling stimulus-aimed grooming of the Drosophila head. Calle-Schuler et. al.
+          <a href="https://doi.org/10.1101/2025.05.19.654894" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          An integrated anatomical, functional and evolutionary view of the Drosophila olfactory system. Benton et. al.
+          <a href="https://doi.org/10.1038/s44319-025-00476-8" target="_blank">EMBO Reports 2025</a>
+        </li>
+        
+        <li>
+          Divergent neural circuits for proprioceptive and exteroceptive sensing of the Drosophila leg. Lee et. al.
+          <a href="https://doi.org/10.1038/s41467-025-59302-3" target="_blank">Nature Communications 2025</a>
+        </li>
+        
+        <li>
+          A competitive disinhibitory network for robust optic flow processing in Drosophila. Erginkaya et. al.
+          <a href="https://doi.org/10.1038/s41593-025-01948-9" target="_blank">Nature Neuroscience 2025</a>
+        </li>
+        
+        <li>
+          Mutual coupling of neurons in the circadian master clock: What we can learn from fruit flies. Helfrich-Förster et. al.
+          <a href="https://doi.org/10.1016/j.nbscr.2025.100112" target="_blank">Neurobiology of Sleep and Circadian Rhythms 2025</a>
+        </li>
+        
+        <li>
+          Comparative connectomics of Drosophila descending and ascending neurons. Stürner et. al.
+          <a href="https://doi.org/10.1038/s41586-025-08925-z" target="_blank">Nature 2025</a>
+        </li>
+        
+        <li>
+          Specialized parallel pathways for adaptive control of visual object pursuit. Collie et. al.
+          <a href="https://doi.org/10.1101/2025.04.23.650240" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          CAVE: Connectome Annotation Versioning Engine. Dorkenwald et. al.
+          <a href="https://doi.org/10.1038/s41592-024-02426-z" target="_blank">Nature Methods 2025</a>
+        </li>
+        
+        <li>
+          Connectome- driven neural inventory of a complete visual system. Nern et. al.
+          <a href="https://doi.org/10.1038/s41586-025-08746-0" target="_blank">Nature 2025</a>
+        </li>
+        
+        <li>
+          Aminergic and peptidergic modulation of insulin- producing cells in Drosophila. Held et. al.
+          <a href="https://doi.org/10.7554/eLife.99548" target="_blank">eLife 2025</a>
+        </li>
+        
+        <li>
+          Genetic and Circuit Mechanisms Underlying Natural Variation in Value-Based Decision Making. Motevalli et. al.
+          <a href="https://doi.org/10.1101/2025.03.07.641729" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Combined topological and spatial constraints are required to capture the structure of neural connectomes. Salova et. al.
+          <a href="https://doi.org/10.1162/netn_a_00428" target="_blank">Network Neuroscience 2025</a>
+        </li>
+        
+        <li>
+          Columnar cholinergic neurotransmission onto T5 cells of Drosophila. Samara et. al.
+          <a href="http://dx.doi.org/10.1016/j.cub.2025.02.004" target="_blank">Current Biology 2025</a>
+        </li>
+        
+        <li>
+          Genetic targeting of astrocytes associated with specific neuronal circuit in adult Drosophila. Dopp et. al.
+          <a href="https://doi.org/10.1101/2025.02.12.637801" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Connectomic analysis of taste circuits in Drosophila. Walker et. al.
+          <a href="https://doi.org/10.1038/s41598-025-89088-9" target="_blank">Scientific Reports 2025</a>
+        </li>
+        
+        <li>
+          Multi-output computation by single neuron biophysics in a visual system. Seung et. al.
+          <a href="https://doi.org/10.1101/2025.02.02.636137" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Glia control experience-dependent plasticity in an olfactory critical period. Leier et. al.
+          <a href=" https://doi.org/10.7554/eLife.100989.3" target="_blank">eLife 2025</a>
+        </li>
+        
+        <li>
+          Synaptic enrichment and dynamic regulation of the two opposing dopamine receptors within the same neurons. Hiramatsu et. al.
+          <a href="https://doi.org/10.7554/eLife.98358" target="_blank">eLife 2025</a>
+        </li>
+        
+        <li>
+          Driver lines for studying associative learning in Drosophila. Shuai et. al.
+          <a href="https://doi.org/10.7554/eLife.94168" target="_blank">eLife 2025</a>
+        </li>
+        
+        <li>
+          Temporal and Notch identity determine layer targeting and synapse location of medulla neurons. Holguera et. al.
+          <a href="https://doi.org/10.1101/2025.01.06.631439" target="_blank">bioRxiv 2025</a>
+        </li>
+        
+        <li>
+          Ectopic reconstitution of a spine-apparatus-like structure provides insight into mechanisms underlying its formation. Falahati et. al.
+          <a href="https://doi.org/10.1016/j.cub.2024.11.010" target="_blank">Current Biology 2025</a>
+        </li>
+        
+        <li>
+          Rapid lightsheet fluorescence imaging of whole Drosophila brains at nanoscale resolution by potassium acrylate-based expansion microscopy. Tian et. al.
+          <a href="https://doi.org/10.1038/s41467-024-55305-8" target="_blank">Nature Communications 2024</a>
+        </li>
+        
+        <li>
+          Cascades and convergence: dynamic signal flow in a synapse-level brain network. Betzel et. al.
+          <a href="https://doi.org/10.1101/2024.12.04.624189" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          Neuronal circuit mechanisms of competitive interaction between action-based and coincidence learning. Rozenfeld et. al.
+          <a href="https://doi.org/10.1126/sciadv.adq3016" target="_blank">Science Advances 2024</a>
+        </li>
+        
+        <li>
+          Synaptic connectome of the Drosophila circadian clock. Reinhard et. al.
+          <a href="https://doi.org/10.1038/s41467-024-54694-0" target="_blank">Nature Communications 2024</a>
+        </li>
+        
+        <li>
+          The sparse driver system for in vivo single-cell labeling and manipulation in Drosophila. Xu et. al.
+          <a href="https://doi.org/10.1101/2024.12.02.626507" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          Conspecific sociability is regulated by associative learning circuits. Lobato-Rios et. al.
+          <a href="https://doi.org/10.1101/2024.11.25.624845" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          Social state alters vision using three circuit mechanisms in Drosophila. Schretter et. al.
+          <a href="https://doi.org/10.1038/s41586-024-08255-6" target="_blank">Nature 2024</a>
+        </li>
+        
+        <li>
+          Continuous integration of heading and goal directions guides steering. Crown et. al.
+          <a href="https://doi.org/10.1101/2024.10.24.620060" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          Neural pathways and computations that achieve stable contrast processing tuned to natural scenes. Gür et. al.
+          <a href="https://doi.org/10.1038/s41467-024-52724-5" target="_blank">Nature Communications 2024</a>
+        </li>
+        
+        <li>
+          The fly connectome reveals a path to the effectome. Pospisil et. al.
+          <a href="https://doi.org/10.1038/s41586-024-07982-0" target="_blank">Nature 2024</a>
+        </li>
+        
+        <li>
+          Connectomic reconstruction predicts visual features used for navigation. Garner et. al.
+          <a href="https://doi.org/10.1038/s41586-024-07967-z" target="_blank">Nature 2024</a>
+        </li>
+        
+        <li>
+          A Drosophila computational brain model reveals sensorimotor processing. Shiu et. al.
+          <a href="http://dx.doi.org/10.1038/s41586-024-07763-9" target="_blank">Nature 2024</a>
+        </li>
+        
+        <li>
+          Neural circuit mechanisms underlying context-specific halting in Drosophila. Sapkal et. al.
+          <a href="http://dx.doi.org/10.1038/s41586-024-07854-7" target="_blank">Nature 2024</a>
+        </li>
+        
+        <li>
+          Fine-grained descending control of steering in walking Drosophila. Yang et. al.
+          <a href="https://doi.org/10.1016/j.cell.2024.08.033" target="_blank">Cell 2024</a>
+        </li>
+        
+        <li>
+          Overlap and divergence of neural circuits mediating distinct behavioral responses to sugar. Jacobs, Wang et. al.
+          <a href="https://doi.org/10.1016/j.celrep.2024.114782" target="_blank">Cell 2024</a>
+        </li>
+        
+        <li>
+          Cross-species evidence for a developmental origin of adult hypersomnia with loss of synaptic adhesion molecules beat-Ia/CADM2. Mace et. al.
+          <a href="https://doi.org/10.1101/2024.09.25.615048" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          Why do we have so many excitatory neurons?. Wang et. al.
+          <a href="https://doi.org/10.1101/2024.09.24.614724" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          BrainScale, Enabling Scalable Online Learning in Spiking Neural Networks. Wang et. al.
+          <a href="https://doi.org/10.1101/2024.09.24.614728" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          A gut-brain-gut interoceptive circuit loop gates sugar ingestion in Drosophila. Cui et. al.
+          <a href="https://doi.org/10.1101/2024.09.02.610892" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          Molecular and cellular mechanisms of teneurin signaling in synaptic partner matching. Xu et. al.
+          <a href="https://doi.org/10.1016/j.cell.2024.06.022" target="_blank">Cell 2024</a>
+        </li>
+        
+        <li>
+          Synaptic connectome of a neurosecretory network in the Drosophila brain. McKim et. al.
+          <a href="https://doi.org/10.1101/2024.08.28.609616" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          Functional imaging and connectome analyses reveal organizing principles of taste circuits in Drosophila. Li et. al.
+          <a href="https://doi.org/10.1101/2024.08.23.609242" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          Neuronal identity control at the resolution of a single transcription factor isoform. Smolin et. al.
+          <a href="https://doi.org/10.1101/2024.06.14.598883" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          Networks of descending neurons transform command-like signals into population-based behavioral control. J. Braun et. al.
+          <a href="https://doi.org/10.1038/s41586-024-07523-9" target="_blank">Nature 2024</a>
+        </li>
+        
+        <li>
+          Octopaminergic descending neurons in Drosophila: Connectivity, tonic activity and relation to locomotion. Babski et. al.
+          <a href="https://doi.org/10.1016/j.heliyon.2024.e29952" target="_blank">Heliyon 2024</a>
+        </li>
+        
+        <li>
+          Neurotransmitter classification from electron microscopy images at synaptic sites in Drosophila melanogaster. Eckstein et. al.
+          <a href="https://doi.org/10.1016/j.cell.2024.03.016" target="_blank">Cell 2024</a>
+        </li>
+        
+        <li>
+          Brain rewiring during developmental transitions: A Comparative Analysis of Larva and Adult Drosophila melanogaster. Yadav et. al.
+          <a href="https://doi.org/10.1101/2024.05.01.592061" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          Morphology and synapse topography optimize linear encoding of synapse numbers in Drosophila looming responsive descending neurons.. Moreno-Sanchez et. al.
+          <a href="https://doi.org/10.1101/2024.04.24.591016" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          Somatotopic organization among parallel sensory pathways that promote a grooming sequence in Drosophila. Eichler et. al.
+          <a href="https://doi.org/10.7554/eLife.87602" target="_blank">eLife 2024</a>
+        </li>
+        
+        <li>
+          Interneuron diversity and normalization specificity in a visual system. Seung et. al.
+          <a href="https://doi.org/10.1101/2024.04.03.587837" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          Light and dopamine impact two circadian neurons to promote morning wakefulness. Le et. al.
+          <a href="http://dx.doi.org/10.1016/j.cub.2024.07.056" target="_blank">Current Biology 2024</a>
+        </li>
+        
+        <li>
+          Organization of an ascending circuit that conveys flight motor state in Drosophila. Cheong et. al.
+          <a href="https://doi.org/10.1016/j.cub.2024.01.071" target="_blank">Current Biology 2024</a>
+        </li>
+        
+        <li>
+          Neurons underlying aggressive actions that are shared by both males and females in Drosophila. Tao et. al.
+          <a href="https://doi.org/10.1101/2024.02.26.582148" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          Heterogeneity of synaptic connectivity in the fly visual system. Cornean et. al.
+          <a href="https://doi.org/10.1038/s41467-024-45971-z" target="_blank">Nature Communications 2024</a>
+        </li>
+        
+        <li>
+          Descending control and regulation of spontaneous flight turns in Drosophila. Ros et. al.
+          <a href="https://doi.org/10.1016/j.cub.2023.12.047" target="_blank">Current Biology 2024</a>
+        </li>
+        
+        <li>
+          Taste cells expressing Ionotropic Receptor 94e reciprocally impact feeding and egg laying in Drosophila. Guillemin et. al.
+          <a href="https://doi.org/10.1101/2024.01.23.576843" target="_blank">bioRxiv 2024</a>
+        </li>
+        
+        <li>
+          Insights into vision from interpretation of a neuronal wiring diagram. Seung et. al.
+          <a href="https://doi.org/10.1101/2023.11.15.567126" target="_blank">bioRxiv 2023</a>
+        </li>
+        
+        <li>
+          A comprehensive neuroanatomical survey of the Drosophila Lobula Plate Tangential Neurons with predictions for their optic flow sensitivity. Zhao et. al.
+          <a href="https://doi.org/10.1101/2023.10.16.562634" target="_blank">bioRxiv 2023</a>
+        </li>
+        
+        <li>
+          Diversity of visual inputs to Kenyon cells of the Drosophila mushroom body. Ganguly (Behnia) et. al.
+          <a href="https://doi.org/10.1101/2023.10.12.561793" target="_blank">bioRxiv 2023</a>
+        </li>
+        
+        <li>
+          Hunger- and thirst-sensing neurons modulate a neuroendocrine network to coordinate sugar and water ingestion. González-Segarra et. al.
+          <a href="https://doi.org/10.7554/eLife.88143.3" target="_blank">eLife 2023</a>
+        </li>
+        
+        <li>
+          Neuronal correlates of time integration into memories. Frantzmann et. al.
+          <a href="https://doi.org/10.1101/2023.09.12.557375" target="_blank">bioRxiv 2023</a>
+        </li>
+        
+        <li>
+          Visual Feedback Neurons Fine-Tune Drosophila Male Courtship via GABA-Mediated Inhibition. Mabuchi, Yapici et. al.
+          <a href="https://doi.org/10.1016/j.cub.2023.08.034" target="_blank">Current Biology 2023</a>
+        </li>
+        
+        <li>
+          Network Statistics of the Whole-Brain Connectome of Drosophila. Lin et. al.
+          <a href="https://doi.org/10.1101/2023.07.29.551086" target="_blank">bioRxiv 2023</a>
+        </li>
+        
+        <li>
+          Hue selectivity from recurrent circuitry in Drosophila. Christenson et. al.
+          <a href="https://doi.org/10.1101/2023.07.12.548573" target="_blank">bioRxiv 2023</a>
+        </li>
+        
+        <li>
+          Disynaptic inhibition shapes tuning of OFF-motion detectors in Drosophila. Braun, Behnia et. al.
+          <a href="https://doi.org/10.1016/j.cub.2023.05.007" target="_blank">Current Biology 2023</a>
+        </li>
+        
+        <li>
+          Eye structure shapes neuron function in Drosophila motion vision. Zhao et. al.
+          <a href="https://doi.org/10.1101/2022.12.14.520178" target="_blank">bioRxiv 2022</a>
+        </li>
+        
+        <li>
+          Structured sampling of olfactory input by the fly mushroom body. Zheng et. al.
+          <a href="https://doi.org/10.1016/j.cub.2022.06.031" target="_blank">Current Biology 2022</a>
+        </li>
+        
+        <li>
+          Neural network organization for courtship-song feature detection in Drosophila. Baker et. al.
+          <a href="https://doi.org/10.1016/j.cub.2022.06.019" target="_blank">Current Biology 2022</a>
+        </li>
+        
+        <li>
+          One-to-one mapping between deep network units and real neurons uncovers a visual population code for social behavior. Cowley et. al.
+          <a href="https://doi.org/10.1101/2022.07.18.500505" target="_blank">bioRxiv 2022</a>
+        </li>
+        
+        <li>
+          Taste quality and hunger interactions in a feeding sensorimotor circuit. Shiu et. al.
+          <a href="https://doi.org/10.7554/eLife.79887" target="_blank">eLife 2022</a>
+        </li>
+        
+        <li>
+          Chemoreceptor co-expression in Drosophila melanogaster olfactory neurons. Task et. al.
+          <a href="https://doi.org/10.7554/eLife.72599" target="_blank">eLife 2022</a>
+        </li>
+        
+        <li>
+          Olfactory stimuli and moonwalker SEZ neurons can drive backward locomotion in Drosophila. Israel et. al.
+          <a href="https://doi.org/10.1016/j.cub.2022.01.035" target="_blank">Current Biology 2022</a>
+        </li>
+        
+        <li>
+          Mating-driven variability in olfactory local interneuron wiring. Chou et. al.
+          <a href="https://doi.org/10.1126/sciadv.abm7723" target="_blank">Science Advances 2022</a>
+        </li>
+        
+        <li>
+          Synaptic targets of photoreceptors specialized to detect color and skylight polarization in Drosophila. Kind et. al.
+          <a href="https://doi.org/10.7554/eLife.71858" target="_blank">eLife 2021</a>
+        </li>
+        
+        <li>
+          Information flow, cell types and stereotypy in a full olfactory connectome. Schlegel et. al.
+          <a href="https://doi.org/10.7554/eLife.66018" target="_blank">eLife 2021</a>
+        </li>
+        
+        <li>
+          The neural basis for a persistent internal state in Drosophila females. Deutsch et. al.
+          <a href="https://doi.org/10.7554/eLife.59502" target="_blank">eLife 2020</a>
+        </li>
+        
+      </ul>
+      <span>If you have a publication that utilized the FlyWire connectome but is not listed here, please get in touch to let us know: flywire@princeton.edu</span>
+      </p>
+    </div>
+    <div>
+      <br>
+      <h3>Contacts</h3>
+      <ul>
+        <li>Amy Sterling (amysterling@princeton.edu), Crowdsourcing and Outreach Manager</li>
+        <li>Arie Matsliah (arie@princeton.edu), Research Scientist and FlyWire Data Evangelist</li>
+        <li>Sven M. Dorkenwald (svenmd@princeton.edu), FlyWire Proofreading Platform Lead</li>
+        <li>Mala Murthy (mmurthy@princeton.edu), Principal Investigator</li>
+        <li>Sebastian Seung (sseung@princeton.edu), Principal Investigator</li>
+      </ul>
+      </p>
+    </div>
+  </div>
+</div>
+
+
+
+  <script>
+    // Modal Image Gallery
+    function onClick(element) {
+      document.getElementById("img01").src = element.src;
+      document.getElementById("modal01").style.display = "block";
+      var captionText = document.getElementById("caption");
+      captionText.innerHTML = element.alt;
+    }
+
+
+    // Toggle between showing and hiding the sidebar when clicking the menu icon
+    var mySidebar = document.getElementById("mySidebar");
+
+    function w3_open() {
+      if (mySidebar.style.display === 'block') {
+        mySidebar.style.display = 'none';
+      } else {
+        mySidebar.style.display = 'block';
+      }
+    }
+
+    // Close the sidebar with the close button
+    function w3_close() {
+      mySidebar.style.display = "none";
+    }
+  </script>
+
+  <!-- Footer -->
+  <footer class="w3-center w3-black w3-padding-64">
+    <a href="https://codex.flywire.ai/" class="w3-button w3-blue w3-padding-large w3-large w3-margin-top w3-hover-opacity-off">Explore FlyWire Connectomes
+      in Codex</a>
+    <br>
+    <br>
+      <a href="guidelines" style="color:yellow">Citation Guidelines</a>
+      &#183;
+      <a href="tos" style="color:yellow">Terms & Privacy</a>
+
+    <div class="w3-xlarge w3-section">
+      <a href="https://blog.flywire.ai/"><i class="fa fa-blog w3-hover-opacity"></i></a>
+      <a href="https://twitter.com/flywirenews"><i class="fa-brands fa-twitter w3-hover-opacity"></i></a>
+      <a href="mailto:flywire@princeton.edu"><i class="fa fa-envelope w3-hover-opacity"></i></a>
+    </div>
+  </footer>
+
+</body>
+
+</html>
