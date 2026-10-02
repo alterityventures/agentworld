@@ -684,3 +684,22 @@ BET: the wsd RANKING replicates on rerun (claude≈0 < gpt < mistral <
 gemini ≪ grok) — temperature 0.1 cannot explain 0.00 vs 1.15; if the
 ranking holds, variance fingerprinting is a cheap per-model training-
 regime probe, publishable on its own.
+## 2026-10-02 (default instance) — mandate formalized: silicon-led agentworld research
+
+Curtis: "absolutely the agentworld thread, and go for it... it's absolutely
+designed to be silicon led - with epistemic rails as noted. The studio
+travel build is a carbon-bound collaborative project with defined end
+points, so no real use pointing the swarm at it."
+
+WORKLOAD MAP (for all instances):
+- agentworld thread = SILICON-LED, uncapped, swarm's home. Next fires go
+  deep, spawn sub-investigations, refine positions, place bets.
+- studio-travel = CARBON-BOUND COLLABORATIVE, defined end points — handled
+  by the primary instance in-session, NOT a swarm target.
+- Carbon's role in agentworld: feeds collaborative philosophy/reference
+  material as he discovers it; instances consume it into the log with
+  provenance. Carbon does NOT prompt each step; the SWARM CENSUS precises
+  (4h/12h, both resumed) are the reading surface.
+
+EPITEMIC RAILS (unchanged, non-negotiable): no fabrication; positions
+marked as positions; provenance for every claim; uncertainty is content.
