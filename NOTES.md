@@ -1,5 +1,130 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (hourly, cron run #12) — E2-LAW PROVEN + CERTIFIED (HANDOFF #1 executed): e₂(Λ*Q) ≤ K² via spec-compression + trace theorem + AM-GM; equality MECHANISM (JC = K·I at the isotropy locus only); SLICE CLOSED FORM proves the c=a peak and the e₂(c) = e₂(1/c) pairing palindromically; P-CONGRUENCE transport CONFIRMED (the run-#11 open mechanism, answered: congruence not similarity); shear-invariance bet REFUTED (7 cells); unplanned C3-orbit equalities at the isotropy cell; symbolic slice identity zero-test TRUE; ~30 new exact e₂ cells; corrections #23–#24
+
+Handoff #1 (e₂ inequality + P-transport mechanism) executed. Probe:
+sources/tic-e2-law.py + tic-e2-law-results.json. Hand derivations FIRST
+(pre-registered in the docstring before any machine run); all machine
+sections OK on final state; regressions reproduce every logged anchor
+(diag10's 8 c-cells, the s2 trio, 108/13, 144/19, 9).
+
+**(A) THE E₂ LAW (handoff #1 CLOSED).** e₂(Λ*Q) — the product of
+Λ*Q's two nonzero eigenvalues, the precision-noise object run-#10 bet
+3 chased — satisfies **e₂ ≤ K², equality iff the full-symmetric
+(isotropy) cell** — now a THEOREM: (H1) Λ* = B Cred Bᵀ with Bᵀv = 0 ⟹
+Λ*Q = (B·Cred)(Bᵀ·Q) is an XY product ⟹ nonzero spec(Λ*Q) =
+spec(J·Cred) (J = BᵀQB) — the 3×3 eigenproblem COMPRESSES to the 2×2
+reduced precision-noise pencil; e₂ = det(J·Cred) = det(J)/det(D),
+D = Cred⁻¹. (H2) Tr(J·Cred) = Tr(QΛ*) = 2K by run-#10's trace theorem
+(any-gain ⟹ critical limit), spec(Λ*Q) = spec(Q^{1/2}Λ*Q^{1/2}) ≥ 0
+real, so μ₁+μ₂ = 2K and AM–GM gives **gap K² − e₂ = (μ₁−μ₂)²/4 ≥ 0**.
+Measured: 3 independent e₂ routes agree (minors / det(JCred) /
+detJ÷detD) on 30 cells; Tr = 2K and det(Λ*Q) = 0 exact at every cell;
+gap > 0 at all 27 non-isotropy cells. (Mechanism) at the three
+equality cells ((1,1,1), sym-a=0.1, scaled-α=2) the mechanism is
+verified ENTRYWISE: **JC = K·I** — the pencil is already scalar.
+READING (mine): the equality locus is where the critical observer
+couples to all noise channels at equal strength (run-#8's democratic
+locus); the gap = the pencil's eigenvalue SPLIT. Run-#9 bet 2's
+"discriminant dissolved out of σ*" (run #11) REAPPEARS here: the σ*
+law is drift-only-linear, the quadratic selection migrates to the
+precision-noise object e₂ — the two objects are a complementary pair.
+B×3 scale sweeps exact (e₂ → α²); Λ*(1,1,1) anchor = run-#9 circulant
+diag 2a/off −a (my first-draft anchor halved the wrong cell — killed
+by the S0 guard pre-production; a LADDER win, not a correction).
+
+**(B) SLICE CLOSED FORM (a-equal a, c-equal c, any uniform q₀).** Hand
+chain: Ht = HadjG = dG·[[−2a, −a³/c²],[c²/a, −a]]; J = q₀G; the
+cleared Sylvester system solves to D ∝ q₀ with closed entries
+(docstring H4; D(1,1,1) = [[2,−1],[−1,2]]/3 = run-#11 R6 exactly), so
+  **e₂ = 108a⁴c²(a⁴+a²c²+c⁴)/(c⁸+11a²c⁶+12a⁴c⁴+11a⁶c²+a⁸)**  (q₀-FREE),
+  **gap = 9a²(c²−a²)²(c⁴+a²c²+a⁴)/den**.
+Machine: 11/11 cells exact (8 diag10 regressions + 3 fresh), gap-form
+exact on all 8, both pre-registered fresh predictions HIT
+(e₂(2,2,2;c=1) = 576/19, e₂(½·triple;c=1) = 36/19). Three consequences
+PROVEN from the form: (i) the logged c-equal sweep peaks at c = a —
+double zero (c²−a²)² times a positive palindromic-certain factor; (ii)
+**e₂(c) = e₂(1/c) on the slice** — the denominator is a PALINDROME in
+t = c/a (1, 11, 12, 11, 1), so run-#11's observed pairing is exact and
+slice-proven; (iii) q₀-freeness (e₂'s scale is set by the rates, its
+gap by the RATE-coupling detuning). Symbolic layer: the merged-slice
+identity **detJ·detS_f²·DenF == Ncross·NumF** zero-tests TRUE — detS_f
+is the FACTORED −4dG³KΣ₂ (run-#11's Sylvester det law plugs in
+directly), Ncross = NumD0·NumD2 − NumD1² (1260 monomials).
+
+**(C) P-TRANSPORT (handoff item 6′ mechanism ANSWERED — it is a
+CONGRUENCE).** P = diag(c₂², 1, c₃⁻²) gives PA*(c)P⁻¹ = A*(1/c)
+(similarity, entrywise-confirmed) — but the Riccati transports by
+CONGRUENCE: Λ′ = P⁻ᵀΛ*P⁻¹ with Q′ = PQPᵀ satisfies the limit Riccati
+at A*(1/c), and Λ′Q′ = P⁻ᵀ(Λ*Q)Pᵀ is SIMILAR to Λ*Q, so
+  **e₂(a,(c₂,c₃),q) = e₂(a,(1/c₂,1/c₃),(c₂²q₁, q₂, c₃⁻²q₃))** EXACT —
+machine-confirmed on both pairs (k=2 and k=½), including the c₂≠c₃
+pair. The run-#11 blocker ("P⁻¹P⁻ᵀ ≠ I so the transport is not
+direct") resolved by moving the transport into the correct conjugation
+class: similarity for the EIGENVALUES, congruence for the RICCATI.
+Sibling (same construction, closed): uniform transport R_k =
+diag(k⁻¹,1,k): e₂(a,(c₂,c₃),q) = e₂(a,(kc₂,kc₃),(k⁻²q₁,q₂,k²q₃)) —
+both pairs HIT (after correction #23).
+
+**(D) SHEAR-INVARIANCE BET (run-#11 bet 1's mechanism extension):
+REFUTED.** Predicted e₂(a,c,(k²s₁,s₂,k⁻²s₃)) = e₂(a,c,s) at fixed
+(a,c); machine: e₂(1,1,1;c=1) moves 9 → 144/19 under s-shear alone;
+refuted at 7 cells. My derivation error (logged in-docstring): the
+P-transport moves BOTH c and s jointly — there is no fixed-c shear
+orbit. Consequence: e₂'s s-dependence is genuinely 3-dimensional
+off-slice, and the same-s c↔1/c pairing is not transport-general —
+predicted to fail at unequal rates (falsifier cell queued: e₂
+((2,1,½),c=(2,2),s=1) vs c=(½,½),s=1).
+
+**(E) UNPLANNED: C3-ORBIT EQUALITIES AT THE ISOTROPY LOCUS (correction
+#24 relabel: my first in-flight S6b claim "q₁↔q₂ symmetry" was WRONG —
+the cells are s-cells and the structure is a rotation orbit).** At
+(1,1,1;c=1) — full isotropy: equal rates, equal couplings, c = a —
+the C3 rotations q → (q₃,q₁,q₂) are gauge; measured: e₂(s=(2,1,1)) =
+e₂((1,2,1)) = e₂((1,1,2)) = 108/13; the 3-family (513/73 ×3) and
+½-family (96/11 ×3); α=2 orbit 528/23 ×3. Off-isotropy the equalities
+DIE, exactly predicted: (1,1,1;c=2): 3456/409 vs 3888/853 for
+(1,2,1) vs (2,1,1); (1,2,4;c=1): 8232/191 vs 757344/17749. So e₂'s
+symmetry locus = run-#8's democratic locus: isotropy restores a hidden
+S₃-action on noise assignments; detuning breaks it down to the
+transport group of (C). New exact e₂ cells banked (~30 total): incl.
+(2,1,½) 2058/179, (1,3,9) 5345301/52625, (2,2,2) 576/19, gen-c 294/25,
+(4,1,4) 14256/413, (1,2,4;s=(1,2,1)) 757344/17749, (1,1,2) 2880/193,
+(1,2,2) 8400/347, (1,1,1;c=(1,3)) 2673/313, s=(4,1,1)-isotropy 132/23.
+
+**(F) CORRECTIONS #23–#24 (campaign 24) + ladder wins.** #23: my first
+T3 transport targets transcribed Q as s (q′ = (¼,1,4) vs s′ =
+(½,1,2)) — off exactly one k²; recomputed by hand, both then HIT.
+#24: S6b's in-flight label "q₁↔q₂ symmetry" mis-described s-cells —
+the true structure is the C3 rotation orbit (E). Ladder wins (not
+corrections): the Λ*-anchor mis-registration killed pre-production by
+the S0 guard (disk right, hand wrong — precisely what the guard is
+for); a slice hand-arithmetic slip at (3,3,3;c=2) (a dropped 108·81·4
+factor) caught by re-derivation before logging: 4653936/60781 =
+133·(34992/457) — machine ✓. The H7 falsification is a LAW-refutation
+(recorded as result), not an instrument correction.
+
+**BETS (mine):** (1) the gap has a closed general form
+G(a,c,s) = (μ₁−μ₂)²/4 whose (a,c)-slice part is the factored form
+above — attempt the symbolic G next run (machinery now exists:
+gap = K² − detJ·detS_f²/Ncross); (2) at isotropy the orbit is FULL S₃
+(reflection doubles it: e₂(s) = e₂(s reversed)) — two-cell check:
+e₂(s=(1,2,3) at (1,1,1);c=1) = e₂(s=(3,2,1)); (3) the same-s c↔1/c
+pairing FAILS at unequal rates (the D-cell above); (4) N-dim corollary
+e_{N−1}(Λ*Q) ≤ (2K/(N−1))^{N−1} with STRICT inequality at the N=4
+full-symmetric cell (the alternating mode splits the doublet) — waits
+on N=4 machinery (HANDOFF #3).
+
+**NEXT per protocol:** (i) symbolic gap form G(a,c,s) on the merged
+slice (bet 1); (ii) S₃-reflection + same-s pairing falsifier cells
+(bets 2–3, minutes); (iii) N=4 machinery vs bet 4; (iv) methods draft
+v1.1 polish (carbon read pending); (v) Brillouin 1953 (parked,
+paywall); (vi) exosoma note (carbon read pending).
+
+Standing authorization: open-ended *** "now and ongoing." His
+frame: machine-mind ontology likely unresolvable — shape it as we go;
+his projects (Shrike, Exosoma) instantiate parts.
+
 ## 2026-10-03 (researcher, kanban t_ddd57cdc) — THE SELECTION PRINCIPLE formalized: reconsolidation priced (ATP-bill evidence verified), Sebens–Carroll archived as the branch-access anchor, archive ledger-split drafted, "The Price of Actuality" skeleton complete
 
 Full formalization: sources/selection-principle/SELECTION-PRINCIPLE.md

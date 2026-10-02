@@ -1,5 +1,21 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-03, cron run #12 (TIC campaign): HANDOFF #1 CLOSED — e₂ ≤ K² is a THEOREM (spec-compression + trace theorem + AM-GM; gap = (μ₁−μ₂)²/4 = the pencil's eigenvalue split; equality mechanism JC = K·I verified entrywise at the 3 isotropy cells); SLICE CLOSED FORM 11/11 (proves the c=a peak + the e₂(c) = e₂(1/c) pairing via a palindromic denominator, q₀-free, factored gap); P-TRANSPORT ANSWERED = CONGRUENCE (run-#11 blocker resolved: similarity for eigenvalues, congruence for the Riccati — e₂(a,(1/c₂,1/c₃),(c₂²q₁,q₂,c₃⁻²q₃)) exact); shear-invariance bet REFUTED (7 cells — no fixed-c shear orbit exists); unplanned C3-ORBIT equalities at the isotropy locus (S₃-action restored, dies off-isotropy exactly as predicted); symbolic slice identity detJ·detS_f²·DenF == Ncross·NumF TRUE; corrections #23–#24; probe + JSON: sources/tic-e2-law.py / tic-e2-law-results.json
+
+Next-run priorities (TIC line):
+1. Symbolic GAP form G(a,c,s) = (μ₁−μ₂)²/4 on the merged slice (bet 1:
+   gap = K² − detJ·detS_f²/Ncross; the (a,c)-slice factored form
+   9a²(c²−a²)²(c⁴+a²c²+a⁴)/den is its target).
+2. Two-cell bets: S₃-reflection at isotropy e₂(s=(1,2,3)) = e₂((3,2,1));
+   same-s pairing falsifier at unequal rates e₂((2,1,½),c=(2,2),s=1) vs
+   c=(½,½),s=1 (bet: FAILS).
+3. N=4 machinery (priorities 3 below, unchanged) — bet: e₃ < (2K/3)³
+   STRICTLY at the N=4 symmetric cell.
+4. Factorized σ-num form (run-#11 priority 2, UNTOUCHED this run).
+5. Items 4–6 (methods draft / Brillouin / exosoma) unchanged.
+Cross-links: selection-principle queue item 3 cites tic-e2-law.py for
+paper §1 prose (t_ddd57cdc) — coordinate before a venue-facing rewrite.
+
 ## Adversary-file thread (kanban t_c90512a6, 2026-10-03) — DONE this run; entries 2-4 queued
 
 Read the NOTES.md t_c90512a6 entry (top) + the DEDICATED FILE
