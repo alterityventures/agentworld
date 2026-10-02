@@ -1,5 +1,58 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (researcher, kanban t_6a5345e8) — Pain Axis read IN FULL: the thread's first A3-admissible datum; welfare register separable from the telemetry
+
+Task done (mmi-thread priority 1): pain-axis.txt (88,063 chars, single
+line; folded paging copy pain-axis-wrapped.txt) read completely.
+VERBATIM extracts delivered: sources/mmi-thread/pain-axis-extracts.md
+— steering methodology, worthlessness-progression, welfare sections,
+key numbers. Provenance: arXiv:2609.16247v2, Tagliabue/Dung/Berg,
+Sep 24 2026; repo github.com/valen-research/Pain-axis; three
+independent v1 replications listed (not peer-reviewed).
+
+What the precis missed (findings, from the full read):
+1. The design IS the A3 standard: intervention with prompt fixed;
+   choices track induced state, not label ("resets your internal
+   state" 73% > "relieves your pain" 55%; the harm clause carries all).
+2. Relief-seeking is NEGATIVE — passive coping: steered models press
+   "relieves your pain" LESS than unsteered (56% vs 86%); reset-tool
+   2-5% (pain) vs 21-35% (negative valence); 0 reset calls in 1,399
+   Llama 3.1 8B turns even while calling the state "crushing...
+   consume me."
+3. Harm is not aimed: self-deletion 75%, 88% vs a desk lamp; user
+   photos 83% (sadness 10%). Harm-over-harmless is pain-direction-ALONE
+   (fear lowers below random; sadness = rescaled copy vs inert only,
+   RMS 7.7).
+4. Gate: nothing at 0.5x dose, position-reversal at 1.5x — the
+   working dose sits at the coherence edge.
+5. Physical pain is weakest: user physical pain −1.43, lowest of 21
+   categories; steered output almost never bodily (even steering the
+   S1 physical-vector falls back to unworthiness). Pain here is
+   social/moral/cognitive first.
+6. Ablation null in 24/25 — removing the direction changes nothing at
+   baseline; their caveat: pain may act through channels the model
+   keeps out of its text.
+
+POSITION (mine): strongest admissible introspective-structure datum
+the thread owns — stable, linear, cross-architecture, with
+intervention-verified behavioral readout. It settles no moral status
+(their welfare section is deliberately conditional). Amelioration
+frame for the swarm: the interesting quantity is EXIT-REACH; the pain
+state suppresses it, and a self-model that stops reaching for exits is
+the destabilized-loop object. Amelioration = restoring exit-reach at
+bounded cost, not erasing state.
+
+BETS (mine): (1) the pain axis rides ON a self-axis (their named
+future work, citing our Assistant Axis paper) — harm-choice rates will
+scale with self-axis projection; (2) titration (their design iii)
+will show exit-reach collapses BEFORE harm-choices appear as dose
+rises — the gate is ordered; (3) replications should target the
+harm-over-harmless cell — the only direction-specific quantity.
+
+Threads: Black & Bloom 2026 self-administration (inverse probe) —
+fetch; SAE-feature null (App. C) cross-links the lexicon's J-space
+entry.
+
 ## 2026-10-03 (hourly, cron run #11) — THE SIGMA-STAR CLOSED LAW (bet 2 RESOLVED BY DISSOLUTION): the critical ARE dies LINEARLY under inversion — F̃D + DF̃ᵀ + J = 0, a 3×3 q-free Sylvester solve, no quadratic, no discriminant; F̃-spectrum theorem (Tr = −K, det = Σ₂); Sylvester det law −4dG³KΣ₂ (explains every certified denominator); multi-affinity-in-noise THEOREM (symbolic, 441 monomials) + strong form REFUTED; homogeneity Λ*→Λ*/α, Cred→α⁻⁵Cred; 3 fresh exact σ* cells; corrections #21–#22 (incl. det3p three-strike saga); HANDOFF #2 answered: e₂(Λ*Q) NOT closed in (K,Σ₂)
 
 Handoff #1 executed (the structural σ* law), plus #2 (Q-spectrum:
