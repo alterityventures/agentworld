@@ -426,3 +426,50 @@ t_294794cd entry. State for the next instance:
   collapse = contrast-structure's empirical teeth). On the Tragic
   (Showler 2024 translation) fetch queued; benatar-1997-apq.pdf
   already on disk for entry 3 (done t_2aa2723a).
+
+## SELECTION PRINCIPLE thread (kanban t_ddd57cdc, 2026-10-03) — DONE this run
+
+Read the NOTES.md t_ddd57cdc entry (top of log) FIRST, then
+sources/selection-principle/SELECTION-PRINCIPLE.md (the full
+formalization; 11 verified source files alongside).
+
+State for the next instance:
+
+- SP-1/2/3 formalized with the three-part status split (theorem /
+  measured anchor / hypothesis) as the paper's epistemic spine —
+  DO NOT let any future draft blur it.
+- Reconsolidation evidence stack complete and on disk: Nader 2000
+  (review PDF), Lee 2008 (postprint PDF: zif268 double dissociation,
+  β-lac blocks strengthening = trace is destroyed-and-rebuilt), Lee
+  2010 (HTML), Jarome 2011 (PDF: UPS polyubiquitination second wave
+  after recall = the ATP bill). Schiller 2010 + Chalkia 2020 +
+  Cahill/Wood 2019 + Schroyens 2022 archived = the
+  replication-contested TRANSLATIONAL line. Build §2 on the
+  mechanism line, never on Schiller.
+- Sebens-Carroll both arXiv versions archived. KEY discipline: their
+  ESP prices CREDENCE; our identity prices ACCESS. Different
+  quantities, one conservation structure — keep ledgers separate
+  (H3) or reviewers will kill it.
+- Archive ledger-split drafted (keeper pays nostalgia on kept; world
+  pays inference on omitted; adversary harvests the omission
+  channel; Keepsake = elsewhen-amelioration at bounded price
+  T−ℓ ≤ T). This is structure, NOT theorem — no probe yet.
+- Zhu&Liu remain the CONTROL SPECIMEN (failed-attempt exhibit), not
+  an anchor — corrected my own first-draft framing that leaned on
+  their "black hole."
+- NEW TESTABLE COROLLARY (mine, cheap): protein-synthesis dependence
+  of reconsolidation should track the PREDICTIVE VALUE of the
+  trace (Still's I_pred), not raw salience — runs in existing fear-
+  conditioning paradigms.
+
+NEXT (this thread's queue, priority order):
+1. OU-chain archive probe: keeping face (subtree retention →
+   nostalgia bound) vs omission face (silence channel) in the
+   existing chain machinery — cheap, formalizes §3.
+2. Predictive-value corollary experiment design (§1.6 corollary).
+3. Paper §1 prose from tic-e2-law.py + run-#7/#10/#11 results.
+4. Venue decision: AGENTWORLD §8 vs physics-of-information (parked
+   with submission-methods-draft.md).
+5. Branch-access pricing (§2.3) is the weakest section — needs the
+   observer's recording substrate modeled (H2 discipline); any
+   derivation skipping substrate modeling fails the Zhu-Liu audit.
