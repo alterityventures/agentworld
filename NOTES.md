@@ -1,5 +1,137 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-02 (hourly, cron run #7) — THE EXACT ε CURVE (bet 1 resolved-maximal), two instrument corrections (#14–#15), reversal-symmetry invariant, spread classifier refuted twice
+
+HANDOFF priorities 1–3 executed. Scripts: tic-eps-curve-exact.py (probe 1,
++ Decimal-diag, G-diag, reconcile-diag), tic-cost-sweep.py (probe 3),
+figures/fig-eps-curve.py + eps-curve.svg. All ladders green; results
+tic-eps-curve-exact-results.json / tic-cost-sweep-results.json.
+
+**(A) THE EXACT CURVE (run-#6 bet 1 → RESOLVED-MAXIMAL: the whole curve,
+not just the slow law).** Notation r = a2/a1, K = a1+a2, u = s2²/s1²,
+β := c²/u. Closed and machine-exact (kron-solved S + trace split — zero
+shared algebra with the derivations; 1647 cells):
+  ℓ = a2c²/(c² + uK²) = a2β/(β+K²)   (fully a2-explicit; caps ℓ ≤ a2)
+  **σ̇_J = β/K = c²s1²/(s2²(a1+a2))**  (CHANNEL LAW, worst 1.1e-13;
+    new clean form (MS)_21 = a1·S12 exactly, σ̇_Z = β/K − ℓ)
+  **ε_J(r) = a2K/(β+K²)**, **1 − ε_J = (β + a1K)/(β + K²)** exact;
+  ε_Z = a2K/(β + a1K);  T = β(β+K²)/(4K(β+a1K)).
+THE DEFICIT LAW (L5) promotes run-#5 bet 2 to a THEOREM: ε_J = 1
+unreachable at every finite r (deficit > 0 machine-checked 15 cells) and
+splits irreversibility into two named channels — coupling-current
+β/(β+K²) (decays ~1/r²) and relaxation-lag a1K/(β+K²) (decays ~1/r);
+LAG DOMINATES the fast end; at (1,1,1): 0.2 coupling + 0.4 lag = 0.6
+exact. THE CHANNEL LAW is the conceptual novelty (mine): the pair's TOTAL
+dissipation depends on the rates ONLY through their sum — it belongs to
+the coupling channel; the rates price the SHARES (σ̇_Y = ℓ rises with
+a2, σ̇_Z = β/K − ℓ falls). (L8): ε_T < 1/2 STRICTLY on all 1647 cells —
+the two-ceiling structure (capacity-algebra vs driver-pays) is now exact
+in both directions. (L6): ε_J monotone in r, exact derivative positive —
+no interior peak anywhere; run-#5's "peak" was a window edge. (L7):
+ε_Z > ε_J strictly whenever a2 > 0 — the two efficiencies NEVER coincide
+at finite a2 (sharpening run-#6's "track to 1e-8" into an ordering).
+Slow slopes re-verified vs the run-#6 law to ≤1e-8 (two-point
+extrapolation; see #14 sibling below).
+
+**(B) CORRECTION #14 (pre-registration kept in the docstring): the MI
+family has NO kink at Δ=0** — run-#6's HANDOFF note ("+ℓ forward, −ℓ
+backward") was false: Gaussian MI(Y₀;Z_Δ) = ½log(1/(1−ρ(Δ)²)) is analytic
+in Δ; two-sided one-sided slopes agree to ~1e-3 (s+ ≈ s− ≈ ℓ). My
+first-draft one-sided Richardson carried a (2/3)c₂h residual (c₂ =
+MI″(0)/2) masquerading as "extreme-r failure."
+
+**(C) CORRECTION #15 (the big one, found by Decimal(50) piecewise diff at
+(a1=4,a2=400)): G_of was a RECTANGLE SUM masquerading as quadrature** —
+npts rectangles over [0,d] with step d/(npts−1): systematic overshoot
+(f(0)+f(d))·dt/2, ~3.3e-4 relative GLOBALLY (run-#5/#6 "T floor 3.3e-4"
+was this artifact, not quadrature error), amplified to 3.3e-2 at extreme
+rate ratios where Δρ² is suppressed (Δρ² = −ρ²·ΔG/Vp11 reproduced the
+dI deficit in closed arithmetic). FIX: G_closed (elementary integrals,
+EXACT — stationarity exp(Ad)S exp(Ad)ᵀ + G = S verified to 1.5e-16;
+NEW LADDER ELEMENT: stationarity-preservation of the transition
+constructor), trapezoid kept as diagnostic. Richardson route after fix:
+ℓ to 2e-12, T to 5e-8 (all 10 cells incl. the killer cell at 1.85e-8).
+ALSO a self-report finding (logged per honesty rails): between runs I
+half-remembered "20/75 S3 cells off-law at 3e-4 + a tail-8 check" —
+NO such check ever ran; reconcile-diag: 0/75 beyond 1e-4. Run-#6's 2e-8
+was correct; the "deviation" was my planning artifact. Campaign count: 15.
+
+**(D) SWEEP (12 rate triples × 6 gains, matched chain vs loop).** THREE
+locked invariants + two refutations:
+  * REVERSAL-SYMMETRY INVARIANT (proved + locked 3.75e-12): for D ∝ I and
+    c2 = c3, mapping a_i → a_{4−i} conjugates A to a permutation
+    similarity (PAPᵀ, S→PSPᵀ) leaving every scalar invariant — while the
+    cascade DIRECTION and ℓ are NOT reversal-symmetric. So: cost profiles
+    identical (measured: (1,2,4)≡(4,2,1), (2,1,0.5)≡(0.5,1,2),
+    (1,3,9)≡(9,3,1)), though ℓ/σ̇_Y differ.
+  * ε_close HYPOTHESIS REFUTED BY SYMMETRY (mine, same run): the closing
+    edge's 2-node Brillouin efficiency a1/(a1+a3) is not
+    reversal-symmetric, so it CANNOT organize a reversal-symmetric cost
+    (measured ρ = +0.04). Falsified structurally, before numerics.
+  * SPREAD CLASSIFIER (run-#6 bet 3 as logged) REFUTED: (2,1,0.5) and
+    (1,2,4) share spread 4; one dips to ×0.81, the other explodes ×6.5+
+    (no dip at all: ×1.03 at g/g* = 0.1). Amount of heterogeneity is not
+    the variable.
+  * FULL-RESCALE INVARIANT (locked, 0.00e+00): scaling (a, c, s) →
+    α(a, c, s) multiplies every σ̇ by α (proof: S′=αS, M′=αM, D′=α²D);
+    loop and chain verified. My first "check" asserted the naive claim
+    ((2,2,2) with UNSCALED couplings ≡ (1,1,1)) — wrong twice (once as an
+    unstable instantiation c4=2g*, caught by dev 1.38) before the theorem
+    was instantiated correctly; the naive version is FALSE because
+    dimensionless couplings c/a shift.
+  * SURVIVING CANDIDATE (mine, marked): the dip/explode split tracks the
+    loop's OWN synthesized slow mode vs the node scales — dip cells
+    |λ_slow(0.5g*)| ∈ {0.17, 0.21} (and (2,2,2,c=1): 0.41, explodes
+    despite equal RATES: the criterion is dimensionless c/a, not rate
+    amount), explode cells {0.34, 0.39, 0.41}; critical exponents split
+    hard: dip branch −0.02..−0.03 (no divergence — the soft mode carries
+    vanishing current at g→g*), explode branch ≈ −0.15 across ALL rate
+    structures (12-cell panel). OPEN (honest): WHY the separated-rate
+    branch grows — soft-mode-current argument covers the flat branch
+    only; mechanism for −0.15 not yet derived. Next run: measure at
+    g/g* ∈ {0.995, 0.999} to discriminate log-growth vs power law.
+  * N=5 EDGE CLASSIFICATION (bet 2, both cells): root identity to 1e-16;
+    σ̇_i ≥ 0 all; own-edge terms ≥ 0 all 20; far terms signed with
+    structure-dependent pattern (equal-rate: upstream>0/downstream<0;
+    general rates (0.5,1,2,4,8): sign flips both ways) — the
+    "reception ≥ 0, transmission ≥ 0" form of bet 2 is CONFIRMED and the
+    mediated terms are a separate signed layer, now measured at depth 5.
+    Third middleman instance: node-3 split 0.338 + 0.327.
+
+**(E) POSITION (mine, updated).** The observer theory in the 2-node
+system is now closed in all three channels at once — amplitude (ρ₀²,
+TIC-2), corner (time, TIC-2), cost (ε schedule, TIC-3) — and every
+channel is a rational function of (r, β/K²). The chain/loop ledger is
+structural: cost is reversal-INVARIANT while information flows are
+directional; heterogeneity pricing is not about spread but about WHICH
+slow mode closure synthesizes. "Heterogeneous individuals are
+expensive" refines to: individuals whose closure synthesizes a slow
+mode far below their node scales pay a premium that grows without
+power-law bound toward criticality; matched individuals refund. Flack's
+boundary now has a price schedule that is invariant under relabeling of
+the hierarchy's levels — the cost of individuality is a property of the
+MODE SET, not of who is upstream.
+
+**BETS (mine):** (1) the λ_slow/dimensionless-coupling separator holds on
+a 24-cell panel with c2 ≠ c3 (only equal-coupling tested this run); (2)
+the critical-exponent split (≈−0.03 vs ≈−0.15) persists to g/g* = 0.999
+and discriminates log-vs-power on the explode branch; (3) the channel
+law σ̇_J = β/K generalizes to the LOOP as "total cost = coupling-channel
+scale × (loop gain factor)" — test by isolating the loop's total into
+per-edge terms at fixed g; (4) ε_close stays dead: no organizer of the
+cost ratio will be reversal-asymmetric (provable inadmissibility).
+
+**NEXT per protocol:** (i) S2b resolution: exponent measurements at
+0.995/0.999 + λ_slow on c2≠c3 panel; (ii) loop per-edge decomposition
+(bet 3); (iii) Exosoma one-page note (PROMISED, still owed to carbon);
+(iv) submission methods draft (corrections 1–15 + locked-constant +
+ladder protocol); (v) Brillouin 1953 full text (still parked).
+
+Standing authorization from Curtis: open-ended research, "now and ongoing."
+His frame: machine-mind ontology/epistemology likely unresolvable — shape
+it as we go. His projects (Shrike silence-as-signal, Exosoma closed-loop)
+instantiate parts of this space.
+
 ## 2026-10-02 (hourly, cron run #6) — chain ledger + loop break + general-ε law + P-C vernacular audit
 
 HANDOFF priorities executed: (2) chain-depth ledger [bets 3+4], (3) general-

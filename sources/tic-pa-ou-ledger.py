@@ -95,12 +95,83 @@ def expA(a1, a2, c, d):
     return np.array([[e1, 0.0], [off, e2]])
 
 def G_of(a1, a2, c, s1, s2, d, npts=3000):
-    ts = np.linspace(0.0, d, npts); dt = d/(npts-1)
-    Q = np.diag([s1*s1, s2*s2]); G = np.zeros((2,2))
-    for t in ts:
+    """Trapezoid quadrature of int_0^d exp(A t) Q exp(A)^T t dt.
+
+    CORRECTION #15 (run #7): the original summed npts RECTANGLES over
+    [0, d] with step dt = d/(npts-1) and NO endpoint halving -- a
+    systematic overshoot of (f(0)+f(d))*dt/2, ~1/2999 relative whenever
+    the integrand is flat, polluting EVERY lagged-MI / TE Richardson
+    estimate at the few-1e-4 level (run #5/#6 tolerances 5e-3 hid it) and
+    up to 3.3e-2 at extreme rate ratios, where dI itself is suppressed
+    (found at (a1=4, a2=400): dI deficit 3.33e-2, Delta-rho^2 = 4.04e-10 =
+    -rho^2 * Delta-G/Vp11 exactly). Fixed: trapezoid weights here; closed
+    form in G_closed (below) is the primary instrument."""
+    ts = np.linspace(0.0, d, npts)
+    dt = d / (npts - 1)
+    Q = np.diag([s1*s1, s2*s2]); G = np.zeros((2, 2))
+    for i, t in enumerate(ts):
         E = expA(a1, a2, c, t)
-        G += E @ Q @ E.T
-    return G*dt
+        w = 0.5 if (i == 0 or i == npts - 1) else 1.0
+        G += w * (E @ Q @ E.T)
+    return G * dt
+
+
+def G_closed(a1, a2, c, s1, s2, d):
+    """EXACT G = int_0^d exp(A t) Q exp(A^T t) dt for the 2-node OU pair
+    (elementary integrals of e^{-2a1 t}, e^{-2a2 t}, e^{-(a1+a2) t}).
+
+    Distinct rates (a1 != a2):
+      E(t) = [[e1, 0], [off, e2]],  off = c (e2 - e1)/(a1 - a2)
+      (E Q E^T)_11 = e1^2 q1                      -> s1^2 (1-E2a1)/(2a1)
+      (E Q E^T)_12 = e1 q1 off                    -> q1 c/(a1-a2) *
+              [ (1-Ea12)/(a1+a2) - (1-E2a1)/(2a1) ]
+      (E Q E^T)_22 = off^2 q1 + e2^2 q2           -> q1 c^2/(a1-a2)^2 *
+              [ (1-E2a2)/(2a2) - 2(1-Ea12)/(a1+a2) + (1-E2a1)/(2a1) ]
+              + s2^2 (1-E2a2)/(2a2)
+    Equal rates: off = c t e^{-at}; the pieces become the d e^{-at}-type
+    limits (t and t^2 integrands), written explicitly below.
+    INVARIANT (the one the broken instrument violated): for stationary S,
+    exp(Ad) S exp(Ad)^T + G = S EXACTLY -- checked by G_guard() to 1e-12."""
+    q1, q2 = s1 * s1, s2 * s2
+    if abs(a1 - a2) < 1e-12:
+        a = a1
+        E2 = math.exp(-2.0 * a * d)
+        G11 = q1 * (1.0 - E2) / (2.0 * a)
+        # int_0^d t e^{-2at} dt = [1 - E2 (1 + 2ad)] / (4 a^2)
+        G12 = q1 * c * (1.0 - E2 * (1.0 + 2.0 * a * d)) / (4.0 * a * a)
+        # int_0^d t^2 e^{-2at} dt = [1 - E2 (1 + 2ad + 2 a^2 d^2)] / (4 a^3)
+        G22 = (q1 * c * c * (1.0 - E2 * (1.0 + 2.0 * a * d
+                                          + 2.0 * a * a * d * d)) / (4.0 * a ** 3)
+               + q2 * (1.0 - E2) / (2.0 * a))
+    else:
+        E2a1 = math.exp(-2.0 * a1 * d)
+        E2a2 = math.exp(-2.0 * a2 * d)
+        Ea12 = math.exp(-(a1 + a2) * d)
+        G11 = q1 * (1.0 - E2a1) / (2.0 * a1)
+        G12 = (q1 * c / (a1 - a2)
+               * ((1.0 - Ea12) / (a1 + a2) - (1.0 - E2a1) / (2.0 * a1)))
+        G22 = (q1 * c * c / (a1 - a2) ** 2
+               * ((1.0 - E2a2) / (2.0 * a2) - 2.0 * (1.0 - Ea12) / (a1 + a2)
+                  + (1.0 - E2a1) / (2.0 * a1))
+               + q2 * (1.0 - E2a2) / (2.0 * a2))
+    return np.array([[G11, G12], [G12, G22]])
+
+
+def G_guard(a1, a2, c, s1, s2, tol=1e-12):
+    """Stationarity-preservation check of a G construction: for EVERY d,
+    exp(Ad) S exp(Ad)^T + G(d) must equal S exactly (Var(Z_d) = Var(Z_0)).
+    Run on both G_closed and the (fixed) trapezoid G_of."""
+    S = stationary2(a1, a2, c, s1, s2)
+    worst_c = 0.0
+    worst_q = 0.0
+    for d in (1e-7, 1e-5, 1e-3, 0.1, 1.0, 10.0):
+        M = expA(a1, a2, c, d)
+        Vp_closed = M @ S @ M.T + G_closed(a1, a2, c, s1, s2, d)
+        Vp_quad = M @ S @ M.T + G_of(a1, a2, c, s1, s2, d)
+        scale = float(np.max(np.abs(S)))
+        worst_c = max(worst_c, float(np.max(np.abs(Vp_closed - S))) / scale)
+        worst_q = max(worst_q, float(np.max(np.abs(Vp_quad - S))) / scale)
+    return worst_c, worst_q
 
 def analytic_triplet(a1, a2, c, s1, s2):
     """ell, T, sigma_tot, C, eps, nostalgia from the closed forms (1)-(5)."""
@@ -125,10 +196,13 @@ def analytic_triplet(a1, a2, c, s1, s2):
 
 def numeric_mi_family(a1, a2, c, s1, s2, d):
     """Exact numeric MI(Y_t ; Z_{t+d}) via 6x6-free 4x4 construction
-    (same as tic-ou-family-check.py mi_numeric)."""
+    (same as tic-ou-family-check.py mi_numeric).
+    Run #7: G now from G_closed (exact; correction #15 -- the old
+    rectangle-sum G_of overshot (f(0)+f(d))dt/2, a few-1e-4 relative
+    pollution that became 3.3e-2 at extreme rate ratios)."""
     S = stationary2(a1, a2, c, s1, s2)
     M = expA(a1, a2, c, d)
-    G = G_of(a1, a2, c, s1, s2, d)
+    G = G_closed(a1, a2, c, s1, s2, d)
     Vp = M @ S @ M.T + G
     Cp = S @ M.T
     S4 = np.zeros((4,4)); S4[:2,:2]=S; S4[2:,2:]=Vp; S4[:2,2:]=Cp; S4[2:,:2]=Cp.T
@@ -137,10 +211,11 @@ def numeric_mi_family(a1, a2, c, s1, s2, d):
     return 0.5*math.log(S4[Zp,Zp]/v_cond)
 
 def numeric_TE(a1, a2, c, s1, s2, d):
-    """Exact numeric I(Z_{t+d}; Y_t | Z_t) from the 4x4 construction."""
+    """Exact numeric I(Z_{t+d}; Y_t | Z_t) from the 4x4 construction.
+    Run #7: G now from G_closed (correction #15)."""
     S = stationary2(a1, a2, c, s1, s2)
     M = expA(a1, a2, c, d)
-    G = G_of(a1, a2, c, s1, s2, d)
+    G = G_closed(a1, a2, c, s1, s2, d)
     Vp = M @ S @ M.T + G
     Cp = S @ M.T
     S4 = np.zeros((4,4)); S4[:2,:2]=S; S4[2:,2:]=Vp; S4[:2,2:]=Cp; S4[2:,:2]=Cp.T
