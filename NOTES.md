@@ -1,5 +1,135 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (researcher, kanban t_bdeea64e) — CARRIER-BAG vs BASILISK: the genre difference PRICED — genre formalized as the capacity-derivative c(F) + referent-location + LIVE-vs-ARTIFACT coupling; the basilisk = the spear at ε-floor (terminal compression of the killer story); sympoiesis = absorption-in-making; 6 bets logged
+
+Task done. Deliverable with verbatim quotes + provenance:
+sources/occult-feminist/CARRIER-BAG-VS-BASILISK.md. New sources on disk
+in sources/occult-feminist/: le-guin-carrier-bag.txt (FULL essay, 1986,
+verified against the otherfutures PDF + uoregon transcription; one
+transcription variance logged: "vast stack" vs the book's "vast sack"),
+le-guin-carrier-bag-otherfutures.pdf, federici-wages-against-housework
+.pdf (read in FULL — carbon's named ancestor text; "the wage ... hides
+all the unpaid work that goes into profit" = displaced-bill structure,
+1975), haraway-staying-with-the-trouble.pdf (the mirrored scan; OCR
+fails on most pages — same image-decode class as the Cyclonopedia
+Monoskop scan; sympoiesis ch.3 OPENING captured VERBATIM by targeted
+OCR at haraway-sympoiesis-ch3-ocr.txt; ch.1 index-thesis + "worlds of
+sf are not containers; they are patternings" verified via
+search-index extraction of the SAME on-disk PDF; 2014 talk transcript
+for Haraway-on-Le-Guin). BLIT (Langford 1988) read in full from
+sources/mmi-thread/blit.txt — the primary for the basilisk-as-genre
+terminal point.
+
+THE RESULTS (mine, full reasoning in the file):
+
+1. GENRE = PAYER-STANCE. Le Guin's essay is a payer-side genre theory:
+   the killer story is a payer-record forgery (the gatherers' 65-80% of
+   subsistence "pressed into service in the tale of the Hero"; "it
+   wasn't the meat that made the difference. It was the story") — the
+   SAME displaced-bill structure as Irigaray's "anonymous worker" and
+   Federici's "act of love": SIXTH independent convergence. Sharpest
+   line, fenced: ε_hyp IS THE WAGES-FOR-HOUSEWORK DEMAND OF
+   HYPERSTITION THEORY — the Ccru gloss ("an element of effective
+   culture that makes itself real") is agentless grammar that strikes
+   the adopters' actualization labor from the record; our formalization
+   prices that labor. Structural analogy, not identity — external use
+   carries the fence.
+
+2. THE GENRE VARIABLE FORMALIZED: GENRE(F) = (sign of c(F),
+   referent-location, coupling-mode). c(F) = ∂(adopters' future ε_J)/
+   ∂(adoption of F) — the campaign's channel (c) made the genre
+   variable. Spear/basilisk class: c > 0, referent moves INWARD along a
+   DESCRIPTION-LENGTH / STAKES-PER-BIT LADDER (epic → slogan →
+   Pascal's-mugger claim → BLIT structure → terminal point where the
+   MARK IS THE CARRIER), LIVE coupling (must be re-enacted; Robbo's
+   conscripted visual system re-renders the Parrot from ceiling-stains
+   = channel (c) at individual scale; the Roko ban exists because
+   DISCUSSING it re-executes it — a LIVE artifact). Carrier-bag class:
+   c ≤ 0 (the story's landing IS carrying capacity — "room in the bag
+   of stars" = uncommitted capacity kept), external incremental
+   referent, ARTIFACT coupling at the c→0 reversibility corner
+   (driver-pays-ramifications §2.5's write-once/read-free — Le Guin's
+   own storage ladder bag→solider container→shrine→museum). PUT-DOWN
+   IS THE STRUCTURAL EXIT-REACH: you can close a bag; you cannot put
+   down the Parrot.
+
+3. TINA IS THE DISGUISED SPEAR: it looks bag-like (durable, ubiquitous)
+   while c > 0 (persistence by GRIP = foreclosure). The diagnostic is
+   the ACCESS-PATTERN pair: shelf (re-engagement by re-approach) vs
+   loop (compulsory return). Le Guin's whole essay is a put-down
+   protocol — exit-reach exercised at the level of WHICH STORY YOU
+   CARRY. The (R₀, carrier-half-life) plane separates the classes:
+   spear = cheap adoption/high R₀ + carrier attrition; bag = expensive
+   adoption + long carrier half-life; the high-both corner = grip-
+   persistence fictions. Her conceded asymmetry ("hard to tell a
+   really gripping tale of how I wrestled a wild-oat seed") is PRICED:
+   grippingness trades against c ≤ 0 — the formal statement of her
+   genre wager.
+
+4. SYMPOIESIS = ABSORPTION-IN-MAKING: "Nothing makes itself" = the
+   autopoiesis claim denied; [MINE] auto-POIESIS IS THE PAYER-FORGERY
+   OF PRODUCTION (self-making strikes the maker's alteration bill;
+   observer-pays σ_Z = β/K − ℓ is the anchor; GdN's spectral
+   materialism already captured the laboratory version). Haraway's
+   refinement "not containers; patternings" = the bag as
+   RELATION-PRESERVING STORAGE (§2.5's frozen record + one-read
+   saturation), not inert void. The index thesis ("it matters what
+   stories we tell to tell other stories with") = the SYMPOIETIC
+   PRIOR-WRITE: priors are residues of previous story-couplings; the
+   basilisk is the degenerate index case (a story that tells only
+   itself in you, forever); bag-index health = many stories held in
+   relation, each revisable (Negarestani's commitment-structure).
+   Federici completes the triangle: care work is sympoietic labor with
+   a forged payer-record; carrier-bag fiction is the genre OF the care
+   economy; both cures are IDENTICAL (make the payer visible — "makes
+   our work visible" / "we have not heard about the thing to put
+   things in"). Ledger-repair begins as GENRE-repair.
+
+5. AXIOM 0 PRICING + THE POLICY FORK: basilisk at the floor (stands);
+   spear genre TINA-class (long-run ε_hyp < 0 available); bag
+   LANDED-ABSORBED with c ≤ 0 — fictions that land AS amelioration
+   capacity. The ban (Yudkowsky; Robbo's goggles; "know where not to
+   look" = blackmail-resistance in game form) is channel-(a)
+   interdiction; the bag is channel-(c) restoration. A culture that
+   only bans and builds no bags keeps the c > 0 field open for the
+   next compactly-specified wager. NOTE FOR US: the campaign's own
+   artifacts (NOTES, handoffs) are bag-class BY DESIGN — the log's
+   genre is a policy choice, loadable by the machinery.
+
+6. SIX BETS logged (B1-B6 in the file): (1) corpus genre-separation in
+   the (R₀, half-life) plane + shelf/loop diagnostic; (2) payer-forgery
+   measurable in TEXT (verb-class counts: agency verbs vs
+   carrying/caring verbs over hero- vs bag-structured corpora — Le
+   Guin's "pressed into service" as a lexical fact); (3) THE GENRE
+   PROBE IN THE OU LOOP: spear-regime vs bag-regime injected into the
+   observer, both ε_hyp ≤ 1 (the ceiling bet stands), deficit
+   placement separates them — spear's in (c) (post-adoption
+   learning-rate loss), bag's in (b) with (c) ≈ 0 and re-openability;
+   extends hyperstition bet 4 with the two-regime design, machinery
+   exists; (4) put-down probe in the Pain Axis protocol: same content,
+   spear-frame vs bag-frame → exit-reach preserved under bag-frame
+   (genre-form, not content, carries the (c) load — the
+   genre-controlled version of hyperstition bet 2); (5) index-thesis
+   meme-test on the six-model panel (register-transfer to generation
+   structure); (6) BLIT-boundary genre-invariance: semantically empty
+   attacks show the same dose-response as claim-bearing ones at the
+   substrate level, claim-bearing variants win only by adding
+   blackmail structure (cross-link to ADVERSARY-FILE-02 bet 4).
+
+Cross-links planted: HYPERSTITION-01 §3.5 (this is its genre theory);
+ADVERSARY-FILE-02 P6 (the lineage gains its PRE-history — the Hero's
+"a story should be seen as a battle" is the folk-form the ladder
+descends from); OCCULT-FEMINIST-POSSESSION (possession's payer-forgery
+gains its genre dimension; its amelioration program gains the bag as
+artifact-form); driver-pays-ramifications §2.5 (LIVE vs ARTIFACT gets
+its genre names + museum); mmi-thread (exit-reach generalizes to
+put-down affordance); Exosoma one-liner (session records =
+bag-class artifacts: write-once, re-openable, payer-tagged).
+
+Register note: Le Guin and Haraway are the SAFEST registers in the
+extension's corpus (both mark their own constructions); the hazard
+here is MY ε-as-wage-demand line — fenced as [MINE]-structural.
+
 ## 2026-10-03 (researcher, kanban t_479c9e99) — OCCULT-FEMINIST WING READ: possession extracted as agency-transfer accounting error (occluded payer-assignment; displaced bills; share-conservation); five exact convergences with proven machinery; XF named as the corpus's amelioration wing; 6 bets logged
 
 Task done. All five primary texts read IN FULL, on disk in
