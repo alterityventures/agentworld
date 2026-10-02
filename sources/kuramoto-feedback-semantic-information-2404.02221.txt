@@ -1,0 +1,1059 @@
+ 
+
+ [2404.02221] Information-theoretic description of a feedback-control Kuramoto model 
+
+ Information-theoretic description of a feedback-control Kuramoto model 
+
+ Damian R Sowinski
+
+ Email:  Damian.Sowinski@Rochester.EDU 
+
+ Affiliation:  Department of Physics and Astronomy, University of Rochester
+
+ Adam Frank
+
+ Email:  afrank@pas.rochester.edu 
+
+ Affiliation:  Department of Physics and Astronomy, University of Rochester
+
+ Gourab Ghoshal
+
+ Email:  gghoshal@pas.rochester.edu 
+
+ Affiliation:  Department of Physics and Astronomy, University of Rochester
+
+ Abstract 
+
+ Semantic Information Theory (SIT) offers a new approach to evaluating the information architecture of complex systems.
+In this study we describe the steps required to operationalize SIT via its application to dynamical problems.
+Our road map has four steps:
+(1) separating the dynamical system into agent-environment sub-systems;
+(2) choosing an appropriate coarse graining and quantifying correlations;
+(3) identifying a measure of viability;
+(4) implementing a scrambling protocol and measuring the semantic content.
+We apply the road map to a model inspired by the neural dynamics of epileptic seizures whereby an agent (a control process) attempts to maintain an environment (a base process) in a desynchronized state.
+The synchronization dynamics is studied through the well-known Kuramoto model of phase synchronization.
+Our application of SIT to this problem reveals new features of both semantic information and the Kuramoto model.
+For the latter we find articulating the correlational structure for agent and environment (the oscillators), allows us to cast the model from a computational (information theoretic) perspective, where the agent-environment dynamics form a communication channel.
+For the former we find a topological dependence of whether information can be considered semantic or not. 
+
+ I Introduction 
+
+ It is generally accepted that information plays an important role in complex-adaptive, and living systems in particular  Schrodinger 1944 .
+From DNA transcription to signal transduction, information flows and information processing appear to be an essential aspect of living systems  Watson and Crick 1953 ; Godfrey-Smith 2007 ; Mattingly et al. 2021 ; Küppers 1990 ; Adami 2004 ; Uda 2020 ; Gohari et al. 2016 ; Rhee et al. 2012 ; Tkačik and Bialek 2016 ; Donaldson-Matasci et al. 2010 ; Rivoire and Leibler 2011 ; Hazen et al. 2007 .
+Indeed, the capacity to use information, rather than just be described in terms of it, may be the characteristic which separates life from other physical systems  Sowinski et al. 2022 ; Oh et al. 2020 ; Bowen et al. 2022 . 
+
+ There is, however, an important caveat in making information a central component in developing a physics of life .
+Information theory, tracing its roots back to Shannon’s famous paper  Shannon 1948 , is constructed using purely syntactic measures.
+Information, in this formalism, is defined in terms of the combinatorics of strings composed of letters drawn from an alphabet.
+Such a definition purposely ignores the question of the semantic content of information.
+While highly useful for engineering issues like the design of computational technologies, when it comes to questions associated with the emergence and dynamics of living systems, ignoring issues of meaning filters out the most important ways life uses information  Schlosser 1998 ; Mossio et al. 2009 .
+For example, understanding the emergence of agency and autonomy revolve around the capacity of a system to parse streams of information in terms of their valence for the system i.e. their meaning.
+Indeed, such valence, defined as Viability has been identified as a critical feature defining the boundary between living and non-living systems  Barandiaran and Egbert 2014 ; Egbert et al. 2023 . 
+
+ While extensive discussions of, and definitions for, semantic information exist, they have mostly focused on issues in philosophy or applications within computer science  D Polani 2001 ; Thompson and Stapleton 2009 ; Nehaniv et al. 2002 ; Barham 1996 ; Deacon 2007 ; Corning 2007 ; Gleiser and Sowinski 2018 ; Gleiser and Sowinski 2018 ; Sowinski 2016 .
+What has been lacking for a physics of life is a mathematically precise and scientific applicable theory of semantic information that can inform a wide range of domains ranging from neuroscience, collective microbial behavior, social physics and Origin of Life studies  Acebrón et al. 2005 ; García-Selfa et al. 2021 ; Cooper et al. 2013 ; Mimar et al. 2019 ; COHEN 1977 ; Rooney et al. 2006 ; Xavier et al. 2020 ; Blain and Szostak 2014 ; Mimar et al. 2021 . 
+
+ In  Kolchinsky and Wolpert 2018 (KW18) such a semantic theory of information (SIT) was proposed.
+Their formulation uses the state spaces and probability distributions for an agent A A and its environment E E to characterize the mutual information between the two, while the persistence of A A (its ability to maintain a desired state) is measured through a real-valued viability function 𝒱 \mathcal{V} .
+The concept of meaning here is thus taken in the most basic sense of being related to an agent’s continued existence.
+By running intervened versions of the system dynamics in which some fraction of the mutual information between agent and environment is scrambled, a formal working definition of the semantic information was characterized in terms of the response of the viability function to such interventions.
+Importantly, the viability is determined by the inherent coupled dynamics of the system and the environment  Kolchinsky and Wolpert 2018 ; Rovelli 2018 , rather than through exogenous utility, cost, error, or loss functions (as is sometimes done when studying the value of information in statistics or in engineering applications  Sowinski et al. 2021 ; Stratonovich 2020 ; Shannon et al. 1959 ; Hazen et al. 2007 ; Sowinski et al. 2021 ). 
+
+ The KW18 formalism appears to offer an attractive path forward for the development of a working theory of semantic information.
+The difficulty, however, lies in the computational cost of applying the formalism to real world applications.
+Calculating the information theoretic measures require a precise elucidation of the state spaces, and the computation of the joint probability distributions between the agent and the environment.
+Unfortunately such state spaces are often of such high dimensionality that the formalism is computationally intractable.
+Thus if SIT is to live up to its promise, work must be done to find effective measures for the quantities required in its formalism  Pemartín et al. 2024 .
+This includes best practices for definitions of viability, proper mechanisms for scrambling shared information in the intervened trajectories and, finally, practical methods of dimensional reduction (i.e. coarse-graining) for calculations of information theoretic metrics. 
+
+ Recently, an attempt to develop such effective versions of the KW18 formalism was presented in  Sowinski et al. 2023 .
+The authors studied a forager model, a minimal model that captures attributes of living systems, namely exploration and resource consumption  Bénichou and Redner 2014 ; Bhat et al. 2017 ; Bénichou et al. 2016 ; Bhat and Redner 2022 .
+The viability was defined as the expected lifetime of the forager and the scrambling was done by noising a sensor that the forager used to detect resources.
+They applied and extended the work of KW18 and demonstrated how semantic information measures provide new insights into forager dynamics.
+More importantly, they provided a first cut at developing effective measures for application of the SIT formalism to real problems. 
+
+ An important result from  Sowinski et al. 2023 was the identification of a plateau in the viability curve as a function of scrambling correlations between agent and environment.
+This plateau occurs at a viability threshold that is well below channel capacity.
+In other words a subset of correlations between agent and environment has no effect on the forager’s lifetime (the information was not semantic).
+Once the threshold is breached the ability for the forager to survive decreases monotonically with increased scrambling (noise in the sensor).
+Thus applying the ideas of SIT results in an identification of features in the viability curve that independent of the particular foraging strategy used.
+Whether such semantic saturation is a generic feature of living systems is far from settled, but the results make it clear that finding ways to apply the fundamental principle of SIT results in novel ways to analyze systems from an informational perspective. 
+
+ In this paper we report on the next step in efforts to operationalize SIT and explore effective versions of the theory.
+To carry out that task we explore the biophysically motivated problem of a control process (CP) acting on a base process (BP) to maintain overall system viability.
+We analyze a model of a network of coupled oscillators which tend towards synchronization (the base process) and an intervening agent (the control process) which uses the information on the network to limit synchronization.
+Our setting is loosely inspired by the neurodynamics of epileptic attacks  Zheng et al. 2014 ; Uhlhaas and Singer 2006 ; Siegel et al. 2012 ; Ghoshal et al. 2016 where brain pathologies occur due to large scale synchronization of neurons  Penfield and Jasper 1954 .
+We study the synchronization dynamics through the well-known Kuramoto model of phase synchronization  Kuramoto 1975 , which while applicable to a wide range of settings, has also been used to describe complex brain wave activity: resting state functional connectivity  Cabral et al. 2011 , synchronization due to time-delayed signal transmission  Petkoski and Jirsa 2019 and the effects of myelination  Petkoski et al. 2023 . 
+
+ Additionally, in versions of the Kuramoto model with non-local coupling  Abrams and Strogatz 2004 or symmetry-breaking  Zhang and Motter 2021 there exist chimera states, where identically coupled oscillators coexist in synchronized and desynchronized states.
+Such states have been observed in both brain networks and the resuscitation of cardiac cells  Omel’chenko 2018 .
+Thus desynchronization is important in many biological contexts.
+Consequently, the intervening agent here acts as preventing the system from reaching (a potentially) pathological synchronized state.
+Our goal in this paper, as in  Sowinski et al. 2023 , is to both explore the application of the KW18 formalism and use SIT to shed new light on a previously well-studied problem, phase-(de)synchronization. 
+
+ In what is to follow, in Sec.  II we explicitly unpack the general steps required for the use of the SIT formalism.
+In Sec.  III.1 we introduce the feedback-control model on the coupled oscillators.
+We demonstrate that introducing the agent leads to a stochastic version of the original Kuramoto model, with oscillators coupled to a heat-bath mediated by their degree k i k_{i} , and a deformed distribution of frequencies g A ​ ( ω ) g^{A}(\omega) .
+Following this in Sec.  III.2 we recast the model in information theoretic terms in which we show that the base process is a stochastic computation, and the control process is akin to analysing a communication channel between the agent and its environment.
+The viability function is defined in Sec.  III.3 and in Sec.  III.4 we analyze the semantic content of the correlations between agent/environment demonstrating that for a certain topology, there exists a semantic threshold, whereas for other connectivity patterns, there is no threshold, indicating that every bit of information in the communication channel is crucial to the viability of the system.
+Finally in Sec.  IV we end with a discussion of the implications of our findings. Three Appendixes clarify technical aspects of our model and the approximations used. 
+
+ II Preliminaries 
+
+ Here we provide a set of general set of steps for applying semantic information theory to any framework. 
+
+ • 
+
+ Dynamical System Decomposition. 
+Construct a dynamical system ( S , 𝒟 ) (S,\mathcal{D}) , where S S is the system state space and 𝒟 : S × T → S \mathcal{D}:S\times T\rightarrow S is the dynamics on the state space for all times t ∈ T t\in T .
+The dynamics can be deterministic, stochastic, or a combination of the two; if they are continuous then T ≃ ℝ T\simeq\mathds{R} or some subinterval of the reals, and if they are discrete then T ≃ ℤ T\simeq\mathds{Z} , or some subset of the integers.
+The system must be decomposable into an agent and environment , S = A × E S=A\times E , meaning that any state of the system can be written s = ( a , e ) s=(a,e) where a = ( a 1 , a 2 , … ) ∈ A a=(a_{1},a_{2},\dots)\in A and e = ( e 1 , e 2 , … ) ∈ E e=(e_{1},e_{2},\dots)\in E are, respectively, the agent and environment dynamical degrees of freedom (DoF).
+We write s ⁡ ( t ) = ( e ⁡ ( t ) , a ⁡ ( t ) ) s(t)=(e(t),a(t)) to represent the system evolution through state space, and refer to the specific form of 𝒟 \mathcal{D} responsible for a ⁡ ( t ) a(t) as the agent’s behavior .
+ S S needs to accommodate a (not necessarily unique) ground state for the agent which acts as an attractor for the system dynamics and represents a dead agent and an evolving agent-free environment. 
+
+ • 
+
+ Coarse Grain and Quantify Correlations. 
+Correlations between agent and environment DoF are manifest in the information architecture of the system.
+Information is quantified by a corpus of measures including mutual information, I ⁡ ( A : E ) I(A:E)   Cover and Thomas 2006 , cross entropy H ⁡ ( A : E ) H(A:E)   Chen et al. 2022 , and transfer entropy 𝒯 E → A \mathcal{T}_{E\rightarrow A}   Schreiber 2000 .
+In practice these quantities may not be calculable or efficiently computable in full, so a bit of finesse is required at this step to find the right information measure to do the job Ibánez et al. 2024 ; Tejero et al. 2024 .
+A combination of prior knowledge and intuition must be used to coarse grain the system into DoF that lend themselves to the desired analytical or computational techniques, while capturing the minimal dynamics of S S required to describe an agent attempting to survive in and co-evolve with its environment.
+In particular, the agent-free attractor must be preserved by the coarse-graining.
+For example, it would be intractable to describe a bacterium’s environment by listing the position and momentum of every atom surrounding it; a simpler description using a coarse-grained glucose density field might suffice.
+Describing the full biochemistry of the bacterium using every molecular DoF is intractable, but a coarse grained smaller set of DoF such as center of mass position , orientation , stored ATP density , and locomotive modality may not be.
+Note how this coarse-graining preserves the ground state: in the limit when the bacterium’s stored ATP supply vanishes it is effectively dead. 
+
+ • 
+
+ Identify Viability Measure 𝒱 \mathcal{V} . 
+Since the ground state remains an attractor for the system dynamics under coarse-graining, the distance to it endogenously defines the viability of an agent.
+ Distance here can mean several things:
+If the attractor is stable, then an agent trajectory will eventually end up on it, i.e. the agent will die.
+In this case the expected lifetime of the agent is a proper measure of distance, and hence viability.
+The example of the bacterium falls in this case; the expected first crossing time to reach zero ATP supply is a viability measure.
+If the attractor is unstable, then the coarse-graining from the prior step must be able to identify an order parameter representing the efficacy of the agent at maintaining the agent-free out-of-equilibrium environment.
+The efficacy vanishes in an agent-free environment, and takes some non-zero value once the agent is introduced.
+The expected efficacy is then a proper measure of distance, and hence viability.
+The viability of the agent measured in either case is referred to as the actual viability . 
+
+ • 
+
+ Scrambling Protocol and measuring semantic Content. 
+The goal of SIT is to identify how the correlations and viability defined in the last two steps relate to one another.
+Specifically, to find which correlations matter to the agent.
+This is done by implementing a scrambling protocol on the correlations, and examining the resultant change in viability due to the impact the scrambled correlations have on the dynamics of the system.
+This was expounded on in KW18 using interventions to generate counterfactual histories, and requires a search over all possible partitions of the system degrees of freedom.
+Though rigorously defined, the procedure becomes unmanageable for systems with more than several hundred states.
+Rather than going through all partitions, the coarse-graining, if done correctly, identifies which coarse-grained DoF should be investigated and scrambled.
+In the example mentioned earlier, the bacterium’s orientation and whether it is tumbling or rolling are correlated to gradients and magnitudes of the glucose density.
+A scrambling protocol could be introduced at the level of the dynamics by intervening on the bacterium’s ability to sense either a magnitude or a gradient, or on the conditions that determine when the bacterium should switch it’s locomotive modality.
+The protocol should be tunable, in the sense that the actual viability is a limiting case.
+To contrast with the actual viability, the scrambled viability is measured as the protocol is tuned higher.
+The point at which the scrambled viability diverges from the actual viability is the semantic threshold   Sowinski et al. 2023 . 
+
+ III Kuramoto Model with Feedback-Control 
+
+ Kuramoto’s famous coupled oscillator model has been well-studied since it’s introduction nearly half a century ago Kuramoto 1975 .
+From the synchronization of fireflies, cardiac pacemakers, laser, power transmission relay networks among others, it has proven a rich starting point for modelling systems in which synchronization is prominent  Mirollo and Strogatz 1990 ; Strogatz et al. 2005 ; Moiseff and Copeland 2010 ; Li and Wong 2017 .
+Above a critical coupling strength, an extensive fraction of oscillators achieve an equilibrium synchronized state, while the desynchronized states are non-equilibrium transients in the dynamics.
+As mentioned in the introduction, the phenomenon of desynchronization has biological relevance in terms of pathological states in the human brain and in cardiac arrhythmia.
+Inspired by this, we develop a feedback-control model of an agent acting on a population of coupled oscillators that attempts to prevent synchronization .
+We then apply the SIT framework to this idealized model and develop a new information theoretic perspective on coupled oscillators.
+In our formulation, the control process (an agent) seeks to drive the base process (the Kuramoto model) to a desired far-from-equilibrium set of states.
+Remaining far-from-equilibrium provides a definition of viability i.e. it motivates the teleological dynamics of the agent (the control process) seeking to keep the system from complete synchronization.
+Viewing the system through the lens of semantic information the agent can be interpreted as a repair process acting on a malfunctioning background. 
+
+ III.1 Dynamical System Decomposition 
+
+ III.1.1 Environment Description 
+
+ The environment is a population of N N oscillators ( θ 1 ​ … ​ θ N ) (\theta_{1}\dots\theta_{N}) , ∀ i , θ i ∈ ( − π , π ] \forall i,\theta_{i}\in(-\pi,\pi] placed on the nodes of an undirected graph G G with connections parameterized by the adjacency matrix 𝑨 {{\boldsymbol{A}}} whose elements are A i ​ j = 1 A_{ij}=1 if nodes i i and j j are connected, and 0 0 otherwise.
+In what is to follow, we consider the fully-connected, Poisson and scale-free degree distributions generated via the configuration model  Newman 2018 .
+The oscillators are coupled to one another with a coupling σ \sigma , which we take to be a function of time.
+Each oscillator has a natural frequency, ω i \omega_{i} , drawn from a distribution g ⁡ ( ω ) g(\omega) .
+Without loss of generality we set ⟨ ω ⟩ = 0 \langle\omega\rangle=0 .
+The variance, or more precisely the root mean square frequency ω rms = ⟨ ω 2 ⟩ 1 / 2 \omega_{\text{rms}}=\langle\omega^{2}\rangle^{1/2} , is used to rescale time, t ~ = ω rms ​ t \tilde{t}=\omega_{\text{rms}}t . Dropping the tildes, the dynamics of the dimensionless environment are the Kuramoto equations of motion, thus, 
+
+ d ​ θ i d ​ t = ω i + σ ​ ∑ j = 1 N A i ​ j ​ sin ⁡ ( θ j − θ i ) , \frac{d\theta_{i}}{dt}=\omega_{i}+\sigma\sum_{j=1}^{N}A_{ij}\sin(\theta_{j}-\theta_{i}), 
+
+ (1) 
+
+ with g ⁡ ( ω ) g(\omega) now having vanishing mean and unit variance.
+Note, that the original variant of the model can be recovered by setting A i ​ j = 1 A_{ij}=1 (resulting in a fully-connected graph), and identifying σ = K / N \sigma=K/N , with K K being the unscaled coupling strength. 
+
+ III.1.2 Agent Description 
+
+ The agent is a localized, mobile perturbation whose purpose is to maintain a global desynchronized state.
+The agent’s degrees of freedom are a = ( i , κ i ) a=(i,\kappa_{i}) , where i i is the index of the node it is at, and κ i ∈ { ± 1 } \kappa_{i}\in\{\pm 1\} is the direction of a perturbation of strength α \alpha it applies to the oscillator at i i .
+After perturbing, the agent jumps to an adjacent node uniformly at random; the entire jump-perturbation action takes a time much shorter than the oscillator timescale, τ J ≪ 1 \tau_{J}\ll 1 , but not so fast that it can perturb more than a small fraction of the network on that same timescale, τ J ≫ 1 / N \tau_{J}\gg 1/N .
+This gives a natural way to parameterize the speed of the agent as β = ( N ​ τ J ) − 1 ≪ 1 \beta=(N\tau_{J})^{-1}\ll 1 .
+As we will show, the single parameter α ​ β \alpha\beta , fully describes the behavior of an agent.
+A schematic of the process is shown in Fig.  1 . 
+
+ Figure 1: 
+Oscillators { θ i } \{\theta_{i}\} with natural frequencies { ω i } \{\omega_{i}\} are placed on the nodes of different types of networks; shown here power law (upper left) and Poisson graphs (upper right).
+Kuramoto dynamics are imposed resulting in Kuramoto environments.
+At each node (lower left) there is a local order parameter and local mean field, { r i , ϕ i } \{r_{i},\phi_{i}\} .
+Together, these dynamical quantities define the local mean field coupling for each oscillator.
+Control agents are placed in the Kuramoto environments, moving uniformly at random along edges, and perturbing the nodes based off whether the local mean field estimate is running ahead or behind the oscillator, κ ^ i = sign ​ ( ϕ i − θ i ) \hat{\kappa}_{i}=\text{sign}(\phi_{i}-\theta_{i}) .
+Here α \alpha describes the strength of the perturbation that the agent applies, and β \beta the time-scale or speed of the perturbation. 
+
+ III.1.3 Dynamics 
+
+ We begin with the dynamics of the environment. A global order parameter defined in terms of the synchronization r r , and mean field ϕ \phi is constructed thus, 
+
+ r ​ e i ​ ϕ = 1 N ​ ∑ j = 1 N e i ​ θ j . \displaystyle re^{i\phi}=\frac{1}{N}\sum_{j=1}^{N}e^{i\theta_{j}}. 
+
+ (2) 
+
+ Analogously, local order parameters and mean fields are introduced via 
+
+ r i ​ e i ​ ϕ i = 1 k i ​ ∑ j = 1 N A i ​ j ​ e i ​ θ j , \displaystyle r_{i}e^{i\phi_{i}}=\frac{1}{k_{i}}\sum_{j=1}^{N}A_{ij}e^{i\theta_{j}}, 
+
+ (3) 
+
+ where k i = ∑ j A i ​ j k_{i}=\sum_{j}A_{ij} is the degree of node i i .
+In the fully-connected Kuramoto model Eq.( 1 ) describes a set of oscillators that interact solely through their mutual coupling to the mean field, 
+
+ d ​ θ i d ​ t = ω i − K ​ r ​ sin ⁡ ( θ i − ϕ ) , \displaystyle\frac{d\theta_{i}}{dt}=\omega_{i}-Kr\sin(\theta_{i}-\phi), 
+
+ (4) 
+
+ with K K described earlier.
+For arbitrary network topologies
+Eq.( 1 ) can be written in an analogous way using the local order parameters  Rodrigues et al. 2016 , 
+
+ d ​ θ i d ​ t = ω i − σ ​ k i ​ r i ​ sin ⁡ ( θ i − ϕ i ) . \displaystyle\frac{d\theta_{i}}{dt}=\omega_{i}-\sigma k_{i}r_{i}\sin(\theta_{i}-\phi_{i}). 
+
+ (5) 
+
+ In the thermodynamic limit, N → ∞ N\rightarrow\infty , of the fully-connected model, above a critical coupling ( K c = 2 / π ​ g ​ ( 0 ) K_{c}=2/\pi g(0) ) oscillators begin to synchronize, r > 0 r>0 .
+Analysis of mean field formulations for more complex topologies suggest that σ c = K c ​ ⟨ k ⟩ / ⟨ k 2 ⟩ \sigma_{c}=K_{c}\langle k\rangle/\langle k^{2}\rangle , where ⟨ k n ⟩ \langle k^{n}\rangle is the n th n^{\text{th}} moment of the degree distribution of G G .
+Numerical results suggest a more complicated relationship with topology, while confirming that σ c ∝ K c \sigma_{c}\propto K_{c} .
+In our model the coupling is driven exogenously, that is perturbations to the system from outside of itself can drive σ \sigma to values above and below σ c \sigma_{c} (for instance exposure to stroboscopic lights triggering an epileptic fit, or magnetic fields altering cardiac rhythm).
+Of interest to us will be when the system transitions through the critical coupling from below, shifting the system equilibrium to synchronized states.
+As the environment slides towards its new equilibrium, the agent as a control process, seeks to maintain a desynchronized state.
+Thus it must tune its actions towards that goal, while only using local information, that is knowledge gained only at the location i i (the node) and its immediate neighborhood. 
+
+ The agent at node i i has access to the phase of the oscillator θ i \theta_{i} .
+It estimates the mean field due to the neighboring oscillators, ϕ ^ i \hat{\phi}_{i} , and compares it to θ i \theta_{i} .
+If θ i > ϕ ^ i \theta_{i}>\hat{\phi}_{i} , the agent perturbs the oscillator by changing its phase positively, whereas if θ i ≤ ϕ ^ i \theta_{i}\leq\hat{\phi}_{i} it perturbs it in the opposite direction.
+More precisely we have θ i ↦ θ i + α ​ κ i \theta_{i}\mapsto\theta_{i}+\alpha\kappa_{i} , where α \alpha is the strength of the agent’s perturbation and 
+
+ κ i = { + 1 if  ​ θ i > ϕ ^ i − 1 otherwise \kappa_{i}=\begin{cases}+1&\text{if }\theta_{i}>\hat{\phi}_{i}\\
+-1&\text{otherwise}\end{cases} 
+
+ (6) 
+
+ III.1.4 Agent-effect on synchronization dynamics 
+
+ We simulate an ensemble of agents with α = 0.5 \alpha=0.5 and β = 0.16 \beta=0.16 , first on the fully-connected version of the model, and then on two types of graphs, with the same average degree ⟨ k ⟩ \langle k\rangle but increasing degree-variance ⟨ k 2 ⟩ − ⟨ k ⟩ 2 \langle k^{2}\rangle-\langle k\rangle^{2} .
+(See Appendix A for details of the simulation.)
+In Figure   2 we plot the global order parameter 𝔼 ⁡ [ r ] \mathds{E}[r] , as a function of the coupling strength σ \sigma .
+The dashed curves represent the Kuramoto environment without the agent, whereas the solid curves represent agent incorporation.
+In all cases, we see the effect of the agent is to delay the onset of synchronization, with the most dramatic suppression seen in fully-connected and scale-free graphs.
+Simulations varying α , β \alpha,\beta exhibit identical behavior between an ( α , β ) (\alpha,\beta) agent and a ( α ′ , β ′ ) (\alpha^{\prime},\beta^{\prime}) agent if α ​ β = α ′ ​ β ′ \alpha\beta=\alpha^{\prime}\beta^{\prime} . 
+
+ Figure 2: The expected global order parameter for fully-connected (top), Poisson (middle), and scale-free (bottom) graphs ( N = 10 3 N=10^{3} ) as a function of the coupling strength.
+For the fully connected version, shown as a vertical dashed blue line is the critical coupling K c K_{c} in the absence of an agent, and in dashed vertical pink line, the the approximation of the critical coupling in the presence of an agent, K c A K^{A}_{c} .
+All other networks have an average degree ⟨ k ⟩ = 4 \langle k\rangle=4 . The dashed black curves represent a pure Kuramoto environment, while the solid black curves represent incorporation of the intervening agent.
+In both cases the shaded regions represents one standard deviation fluctuations from an ensemble computation.
+Note that the vertical axis scales linearly in the top plot, and logarithmically in the bottom two plots, while the horizontal axis is linear for the top two plots and logarithmic on the bottom one. 
+
+ To get an analytical handle on why this degeneracy occurs, we incorporate the discrete agent dynamics, Eq. ( 6 ), into the continuous dynamics of the environment, Eq.( 1 ).
+The specifics are in Appendix B , but the end result is the stochastic differential equation, 
+
+ d ​ θ i d ​ t = ω i \displaystyle\frac{d\theta_{i}}{dt}=\omega_{i} 
+ − σ ​ k i ​ r i ​ sin ⁡ ( θ i − ϕ i ) \displaystyle-\sigma k_{i}r_{i}\sin(\theta_{i}-\phi_{i}) 
+
+ + α ​ β ​ k i ⟨ k ⟩ ​ κ i + α ​ β ​ k i ⟨ k ⟩ ​ d ​ W i d ​ t , \displaystyle+\alpha\beta\frac{k_{i}}{\langle k\rangle}\kappa_{i}+\sqrt{\alpha\beta\frac{k_{i}}{\langle k\rangle}}\frac{dW_{i}}{dt}, 
+
+ (7) 
+
+ where W i W_{i} is a Wiener process.
+Incorporation of an agent leads to the addition of two dynamical terms in Eq. ( 1 ) parameterized by the perturbation strength and timescale α \alpha and β \beta , respectively.
+Both parameters enter in solely through their product, providing an explanation for the observed degeneracy. 
+
+ The two additional terms in Eq. ( III.1.4 ) have interesting physical interpretations.
+The second one plays the role of a heat bath as in other variants of the Stochastic Kuramoto model  Sonnenschein et al. 2013 ; Sonnenschein and Schimansky-Geier 2013 ; Sakaguchi and Kuramoto 1986 ; Sakaguchi et al. 1988 .
+The key difference here is that the strength of the fluctuations at location i i is modulated by the degree of the node k i k_{i} .
+Instead of a single heat bath, there are several at temperatures quantized in units of 1 / ⟨ k ⟩ 1/\langle k\rangle .
+Nodes with higher degree are coupled to hotter baths, while those with lesser degree to colder ones. 
+
+ What about the first additional term?
+For an oscillator to synchronize, Eq. ( 5 ) implies it’s natural frequency satisfies | ω i | ≤ σ ​ k i ​ r i |\omega_{i}|\leq\sigma k_{i}r_{i} .
+When ω i \omega_{i} is positive, the oscillator will do so ahead of the mean phase, while for negative ω i \omega_{i} it will do so behind the mean phase; put simply ω i \omega_{i} has the same sign as κ i \kappa_{i} .
+Therefore the term effectively shifts the natural frequencies of synced oscillators to larger values, 
+
+ ω i ↦ ω ~ i = { ω i + α ​ β ​ k i ⟨ k ⟩ ω i > 0 , ω i − α ​ β ​ k i ⟨ k ⟩ ω i < 0 . \displaystyle\omega_{i}\mapsto\tilde{\omega}_{i}=\begin{cases}\omega_{i}+\alpha\beta\frac{k_{i}}{\langle k\rangle}&\omega_{i}>0,\\
+\omega_{i}-\alpha\beta\frac{k_{i}}{\langle k\rangle}&\omega_{i}<0.\\
+\end{cases} 
+
+ (8) 
+
+ This shift changes the synchronization criterion to | ω i | < σ ​ k i ​ r i − α ​ β ​ k i / ⟨ k ⟩ |\omega_{i}|<\sigma k_{i}r_{i}-\alpha\beta k_{i}/\langle k\rangle .
+Oscillators with positive natural frequencies between σ ​ k i ​ r i − α ​ β ​ k i / ⟨ k ⟩ < ω i < σ ​ k i ​ r i \sigma k_{i}r_{i}-\alpha\beta k_{i}/\langle k\rangle<\omega_{i}<\sigma k_{i}r_{i} or negative natural frequencies between − σ ​ k i ​ r i < ω i < − σ ​ k i ​ r i + α ​ β ​ k i / ⟨ k ⟩ -\sigma k_{i}r_{i}<\omega_{i}<-\sigma k_{i}r_{i}+\alpha\beta k_{i}/\langle k\rangle that were synchronized in the absence of an agent will desynchronize in the presence of one.
+Consequently the local order parameters, r i r_{i} , decreases, causing a cascade of oscillators inside the old synchronization range to follow suit until a new equilibrium is reached. 
+
+ The combined effect of the two agent terms in Eq.  ( III.1.4 ) can best be understood qualitatively via their effect on the frequency distribution, g ⁡ ( ω ) g(\omega) .
+The shift produces a new distribution g ~ ​ ( ω ~ ) = g ​ ( ω ) \tilde{g}(\tilde{\omega})=g(\omega) , which vanishes for | ω ~ i | < α ​ β ​ k i / ⟨ k ⟩ |\tilde{\omega}_{i}|<\alpha\beta k_{i}/\langle k\rangle 
+In the thermodynamic limit, for a random node in the network ω \omega is a random variable drawn from this distribution.
+The heat bath introduces a fluctuation to the frequency, another random variable, δ ​ ω \delta\omega .
+The distribution of ω + δ ​ ω \omega+\delta\omega , the sum of two random variables, is the convolution of their distributions, so the end result is the effective distribution g A ​ ( ω ) = ( g ~ ∗ h α ​ β ) ​ ( ω ) g^{A}(\omega)=(\tilde{g}*h_{\alpha\beta})(\omega) , where h α ​ β ​ ( δ ​ ω ) h_{\alpha\beta}(\delta\omega) is a Gaussian with vanishing mean and variance α ​ β \alpha\beta   Widder and Hirschman 2015 .
+Both operations increase the variance, so g A g^{A} is a stretched version of g g with a suppressed peak.
+Since the critical point depends inversely on this value, this will necessarily increase the critical coupling. 
+
+ III.2 Coarse-graining and quantifying correlations. 
+
+ The full state space of our system is S = ( − π , π ] N × { 1 , 2 , … , N } × { ± 1 } S=(-\pi,\pi]^{N}\times\{1,2,\dots,N\}\times\{\pm 1\} .
+The last of these describe the agent’s action κ i \kappa_{i} , based on their observation of the local mean field ϕ ^ i \hat{\phi}_{i} .
+Combining this with θ i \theta_{i} , the agent determines whether oscillator i i is running ahead or behind the mean field of its neighbors.
+For the agent, the state space of the environment is coarse grained to a string of bits 𝒃 {\boldsymbol{b}} .
+The i th i^{\text{th}} bit b i b_{i} is 1 1 if the oscillator at the i t ​ h i^{th} node is running ahead of its mean field, or 0 0 otherwise.
+The action of the agent depends on the outcome of its measurement, and the maximal mutual information between the environment and the agent’s action degree of freedom is one bit per jump. 
+
+ As the oscillators evolve, the bits corresponding to synchronized oscillators remain fixed, whereas bits corresponding to unsynchronized oscillators flip pseudo-randomly.
+In this light, the Kuramoto model with feedback control can be reduced to two coupled stochastic computations.
+The timescale between flips of the computing bits from Eq.( 5 ), under a steady state assumption on both r i r_{i} and ϕ i \phi_{i} , is half an oscillators period 
+
+ τ f \displaystyle\tau_{f} 
+ = 1 2 ​ ∫ 0 T 𝑑 t = 1 2 ​ ∫ − π π d ​ θ ​ 1 θ ˙ \displaystyle=\frac{1}{2}\int_{0}^{T}\!\!\!\!dt=\frac{1}{2}\int_{-\pi}^{\pi}\!\!\!d\theta\ \frac{1}{\dot{\theta}} 
+
+ = π ω i 2 − σ 2 ​ k i 2 ​ r i 2 . \displaystyle=\frac{\pi}{\sqrt{\omega_{i}^{2}-\sigma^{2}k^{2}_{i}r_{i}^{2}}}. 
+
+ (9) 
+
+ As σ \sigma approaches the critical coupling σ c \sigma_{c} , there is a slowing down of the computation due to the divergence of the time-scale τ f ∼ ( σ c − σ ) − 1 / 2 \tau_{f}\sim(\sigma_{c}-\sigma)^{-1/2} .
+As the equation indicates, nodes with high connectivity (i.e hubs) have the longest bit-flip timescales, whereas lower-degree nodes compute on a faster time-scale. 
+
+ Given this view of the environment as a base computational process, 𝒃 ↦ 𝒃 ′ {\boldsymbol{b}}\mapsto{\boldsymbol{b}}^{\prime} , the agent is a control process, and the estimation of the mean field at each node maps to the problem of analyzing a communication channel.
+The channel’s operational rate is β ​ N \beta N , achieved if the environment has a uniform, i.e. maximum entropy input distribution.
+Synchronization changes the input distribution by lowering its entropy—synchronized bits decrease the corpus of words being sent.
+If the agent decodes with high fidelity, then its actions’ feedback on the environment is to prevent changes in the input distribution.
+Thus the control process serves to prevent the reduction of the channel’s transmission rate. 
+
+ Putting it together, the background process (environment) transmits at a rate of close to β ​ N \beta N (bits/s) to the control process (agent).
+Synchronization reduces the transmission rate, to which the control process responds in a manner that counteracts this change.
+To address what portion of this information is semantic, we next identify precisely what we mean by viability in this context. 
+
+ III.3 Viability Measure 𝒱 \mathcal{V} 
+
+ As indicated by Fig.  2 the agent-free equilibrium has an expected synchronization greater than the agent-present equilibrium. The effectiveness of the agent at keeping the environment asynchronous, defines its ability to keep the system viable. This provides us with a natural choice within the system dynamics for defining viability in terms of efficacy. 
+
+ Figure 3: The efficacy, Eq. ( 10 ) (solid black lines), for agents on fully-connected (top), Poisson (middle), and scale-free graphs (bottom) graphs with α = 0.5 \alpha=0.5 and β = 0.16 \beta=0.16 .
+The fully connected curves are averaged over ensembles of 1024 1024 different graphs; the other two have ensemble sizes of 128 128 .
+The noised efficacies, Eq. ( 18 ), are shown as colored curves with blue corresponding to low noise and pink to high noise.
+For fully-connected graphs the ensemble is of size 1024 1024 again, while the Poisson and scale-free graphs have smaller ensembles of 32 32 .
+The dashed black line in the top panel is our analytical approximation   III.3 of the agent efficacy. 
+
+ The efficacy is the relative difference between the expected value of the synchronicity of the environment including the agent, 𝔼 [ r | α , β ] \mathds{E}[r|\alpha,\beta] , and without it, 𝔼 ⁡ [ r ] \mathds{E}[r] , thus, 
+
+ ℰ = 1 − 𝔼 ⁡ [ r | α ​ β ] 𝔼 ⁡ [ r ] . \displaystyle\mathcal{E}=1-\frac{\mathds{E}[r|\alpha\beta]}{\mathds{E}[r]}. 
+
+ (10) 
+
+ Given that r r is a function of σ \sigma , this necessarily implies that the efficacy is also a function of the coupling.
+The more the agent’s actions decrease the expected synchronization, the closer the efficacy is to 1 1 whereas if the agent is completely ineffectual, the efficacy is 0 0 .
+The viability , then, is the expected efficacy given the distribution of possible coupling strengths, ρ ⁡ ( σ ) \rho(\sigma) , 
+
+ 𝒱 \displaystyle\mathcal{V} 
+ = 𝔼 σ ​ [ ℰ ] \displaystyle=\mathds{E}_{\sigma}[\mathcal{E}] 
+
+ = ∫ 0 ∞ d ​ σ ​ ℰ ​ ( σ ) ​ ρ ​ ( σ ) . \displaystyle=\int_{0}^{\infty}\!\!\!d\sigma\ \mathcal{E}(\sigma)\rho(\sigma). 
+
+ (11) 
+
+ In Fig. ( 3 ), we plot the efficacy (Eq. ( 10 ) as solid black lines in function of σ \sigma for the three types of networks.
+In all cases we see a non-monotonic behavior, with a peak in ℰ \mathcal{E} at intermediate values of σ \sigma .
+Qualitatively speaking, for low values of the coupling ( σ ≪ σ c \sigma\ll\sigma_{c} ) the effect of the agent is minimal given that the system is in an asynchronous state and therefore there is no need to act.
+On the other hand in the strong coupling regime σ ≫ σ c \sigma\gg\sigma_{c} , the agent also has low efficacy—given that β ≪ 1 \beta\ll 1 , a large fraction of nodes synchronize at a timescale faster than its ability to influence these nodes.
+Thus there is a peak in viability at intermediate values of σ \sigma where the agent can exert its strongest influence in preventing the synchronization of a non-negligible fraction of oscillators. 
+
+ It is instructive to check the fully-connected model, where σ = K / N \sigma=K/N , to see if we can make further progress.
+In the thermodynamic limit, an exact calculation for the critical coupling for the agent-free environment leads to K c = 1.595 K_{c}=1.595 , plotted as a blue dashed line in the upper panel of Fig.  2 .
+For the agent-based environment, through a sequence of manipulations, one can arrive at a numerical estimate for the shifted critical coupling K c A ≈ 1.988 K^{A}_{c}\approx 1.988 , plotted as a pink dashed line in the same figure.
+(See Appendices   C and   D for details of the calculation, including analytically tractable estimates for K c A K^{A}_{c} .) 
+
+ To estimate the efficacy, we note that in environments with coupling below K c K_{c} , we expect the agent to be ineffective given the environmental dynamics are driven towards asynchronous states.
+Above K c K_{c} but below K c A K^{A}_{c} , the efficacy should jump to 1 1 since one expects 𝔼 α ​ β ​ [ r ] \mathds{E}_{\alpha\beta}[r] to vanish while 𝔼 ⁡ [ r ] \mathds{E}[r] does not.
+At couplings larger than K c A K_{c}^{A} the agent+environment synchronization.
+To first order in α ​ β \alpha\beta , the efficacy can be approximated as 
+
+ ℰ ≈ { 0 K < K c 1 K c ≤ K < K c A α ​ β 4 ​ K c K − K c K > K c A . \displaystyle\mathcal{E}\approx\left\{\begin{array}[]{cc}0&K<K_{c}\\
+1&K_{c}\leq K<K^{A}_{c}\\
+\frac{\alpha\beta}{4}\frac{K_{c}}{K-K_{c}}&K>K^{A}_{c}.\end{array}\right. 
+
+ This is plotted in the top panel of figure 3 , where it captures many of the features of the actual efficacy.
+We note that our estimate differs in the K < K c K<K_{c} regime.
+This is unexpected because as K → 0 K\rightarrow 0 the distribution of phases should approach a Rayleigh distribution describing the magnitude of the sum of a set of randomly directed unit vectors.
+In hindsight, this is not hard to understand.
+The Rayleigh distribution takes into account even those configurations where the random vectors all point in similar directions.
+The agent disrupts these types of arrangements, shifting probability from the tail of the Rayleigh distribution, thereby lowering the expected value of the magnitude i.e. the global order parameter. 
+
+ With the the fully connected model as reference, similar features are found in the simulations of more complex topologies in Fig.  3 ; the efficacy is peaked above the critical coupling of the agent-free environment σ c \sigma_{c} , and decreases beyond the critical coupling of the agent-inclusive environment σ c A \sigma^{A}_{c} .
+Based on these results we are now able to both define viability and characterize how it responds to agent dynamics.
+To derive semantic information content in the system we now explore the architecture of correlations in the agent/environment coupling. 
+
+ III.4 Scrambling protocol and semantic content. 
+
+ With the computational description in mind, a natural way of scrambling presents itself.
+A noisy channel reduces the information transmission rate, and therefore, the control process will not be able to modulate its behavior in a way that reduces synchronization in the background process, thus affecting its viability.
+Consequently, scrambling the correlations between agent and environment can be implemented by introducing noise in the agent’s information about the phase of the neighborhood of node i i that it visits.
+We interpret this scrambling as a decrease in the fidelity of the sensor used by the agent to probe the mean field. 
+
+ Let this noise be parameterized by η ∈ [ 0 , 1 ] \eta\in[0,1] , where η = 0 \eta=0 corresponds to the agent with ϕ ^ i = ϕ i \hat{\phi}_{i}=\phi_{i} , and η = 1 \eta=1 an agent for whom ϕ ^ i \hat{\phi}_{i} is drawn uniform randomly between − π -\pi and π \pi .
+Accordingly, the fidelity of the agents mean field sensor, 1 − η 1-\eta , is perfect in the former and is broken in the latter case.
+In the range x 0 < η < 1 0<\eta<1 , the estimator is a random variable ϕ ^ i ∼ 𝒰 ⁡ ( ϕ i − η ​ π , ϕ i + η ​ π ) \hat{\phi}_{i}\sim\mathcal{U}(\phi_{i}-\eta\pi,\phi_{i}+\eta\pi) .
+Then for node i i , defining η c = min ⁡ ( | θ i − ϕ i | / π , 1 − | θ i − ϕ i | / π ) \eta_{c}=\min(|\theta_{i}-\phi_{i}|/\pi,1-|\theta_{i}-\phi_{i}|/\pi) , the probability that the agent’s kick is in the wrong direction is 
+
+ p ⁡ ( κ ^ i ≠ κ i | ϕ i , θ i ) = { 0 if  ​ η ≤ η c 1 2 ​ ( 1 − η c η ) if  ​ η c < η < 1 − η c 1 − 1 2 ​ η otherwise. \displaystyle p(\hat{\kappa}_{i}\neq\kappa_{i}|\phi_{i},\theta_{i})=\left\{\begin{array}[]{ll}0&\text{if }\eta\leq\eta_{c}\\
+\frac{1}{2}(1-\frac{\eta_{c}}{\eta})&\text{if }\eta_{c}<\eta<1-\eta_{c}\\
+1-\frac{1}{2\eta}&\text{otherwise.}\end{array}\right. 
+
+ For unsynchronized oscillators | θ i − ϕ i | |\theta_{i}-\phi_{i}| takes on all values between ± π \pm\pi , so η c \eta_{c} will take on values throughout [ 0 , 0.5 ] [0,0.5] .
+There will be intervals in each period of these oscillators where the agent may make mistakes.
+For synchronized oscillators, η c = | sin − 1 ⁡ ω i / σ ​ k i | / π \eta_{c}=|\sin^{\mathchar 45\relax 1}\omega_{i}/\sigma k_{i}|/\pi .
+On these, neglecting the back reaction on the network, the agent will continue functioning until η = η c \eta=\eta_{c} , at which point, there will be errors in its ability to judge which action to take. 
+
+ Averaged over all nodes visited by the agent per unit time, the contribution due to noising from both synchronized and unsynchronized oscillators further reduces the information transmission rate from environment to agent.
+To quantify the effect of scrambling on the viability we modify Eq. ( 10 ) by defining the noised efficacy 
+
+ ℰ η = 1 − 𝔼 [ r | α , β , η ] 𝔼 ⁡ [ r ] , \displaystyle\mathcal{E}_{\eta}=1-\frac{\mathds{E}[r|\alpha,\beta,\eta]}{\mathds{E}[r]}, 
+
+ (18) 
+
+ where the expectation in the numerator of the second term is still taken over an ensemble of α ​ β \alpha\beta -agents but ones whose mean field estimators have a degree of noise, η \eta .
+Note that 𝔼 [ r | α , β , η = 0 ] = 𝔼 [ r | α , β ] \mathds{E}[r|\alpha,\beta,\eta=0]=\mathds{E}[r|\alpha,\beta] , so ℰ 0 = ℰ \mathcal{E}_{0}=\mathcal{E} . 
+
+ We plot the results of introducing noise in Fig. ( 3 ) which shows the change in efficacy (colored solid lines) in the range 0 ≤ η ≤ 1 0\leq\eta\leq 1 . For both networks, the peak efficacy is reduced by an order of magnitude for maximal noising; while the overall shape of the curve is preserved with increased noise the curve is increasingly flattened.
+Note that even at maximal noising, where the agent has no correlations with the environment, the efficacy is still non-zero.
+This is easy to understand in terms of the agent acting as a heat bath—even though it is no longer making an informed choice in the way it kicks its local oscillator, the net effect is still to deform the frequency distribution enough to increase the critical coupling to σ c A > σ c \sigma^{A}_{c}>\sigma_{c} , and thus delay the onset of synchronization. 
+
+ Figure 4: The noised efficacy Eq. ( 18 ) (top panels) as a function of sensor fidelity (horizontal axis) and coupling strength, K K , (vertical axis) for fully-connected graphs (left) and σ \sigma for Poisson graphs (middle), and scale-free graphs (right).
+For the fully-connected the horizontal dashed pink line is the analytical value of K c K_{c} .
+In all three panels the dashed black line traces the maximal efficacy at each value of sensor fidelity.
+The noised viability Eq. ( 19 ), scaled to the actual viability is plotted in the lower two rows of panels as a function of unscrambled information.
+The middle row assumes coupling strengths are drawn from a uniform distribution, while the bottom row has them drawn from three different exponential distributions.
+The pink dashed lines in these are the best fit linear models, with further details in the text. 
+
+ As before, the noised efficacy is a function of the coupling strength σ \sigma , so the scrambled viability is the expected noised efficacy over the distribution of possible couplings, 
+
+ 𝒱 η = ∫ 0 ∞ d ​ σ ​ ℰ η ​ ( σ ) ​ ρ ​ ( σ ) . \displaystyle\mathcal{V}_{\eta}=\int_{0}^{\infty}\!\!\!\!d\sigma\ \mathcal{E}_{\eta}(\sigma)\rho(\sigma). 
+
+ (19) 
+
+ In principle, there is no restriction on the distribution ρ ⁡ ( σ ) \rho(\sigma) .
+For illustrative purposes, we use the uniform and exponential distributions. 
+
+ The efficacy as a function of sensor fidelity (x-axis) and the coupling (y-axis) is shown in the top panels of Fig.  4 , with the light blue regions corresponding to those of high efficacy.
+The fully-connected graph is shown in the left-panel, while the Poisson and scale-free graphs are shown in the middle and right panels respectively.
+The width of the regions correlates with sensor fidelity, tapering as the amount of scrambled information increases.
+In the fully-connected case we see a strikingly different behavior in the low coupling regime, with the efficacy remaining high up until η ≈ 0.5 \eta\approx 0.5 , as discussed in the last section.
+Both Poisson and scale-free graphs do not exhibit this high efficacy at low coupling, which we return to later.
+In all cases there is only a slight decrease in peak efficacy (dashed black curves in the top panels) with decreasing sensor fidelity.
+The high-efficacy region occurs for lower coupling strength in the scale-free case, but this is to be expected since σ c scale-free < σ c Poisson \sigma_{c}^{\textrm{scale-free}}<\sigma_{c}^{\textrm{Poisson}} as ⟨ k 2 ⟩ scale-free > ⟨ k 2 ⟩ Poisson \langle k^{2}\rangle^{\textrm{scale-free}}>\langle k^{2}\rangle^{\textrm{Poisson}} . 
+
+ Integrating over all coupling strengths, the viability (scaled to the actual viability), is shown in the middle and bottom panels of Fig.  4 .
+In the middle panels a uniform distribution of couplings is used, while in the lower panels three exponential distributions are used.
+These differ in their means, chosen as 0.5 ​ σ c A 0.5\sigma_{c}^{A} , σ c A \sigma_{c}^{A} , and 2 ​ σ c A 2\sigma^{A}_{c} with σ c A ≈ 0.5 \sigma_{c}^{A}\approx 0.5 .
+The solid lines represent simulations, and the dashed lines are linear fits.
+The figure indicates that the viability curves are not particularly sensitive to the choice of ρ ⁡ ( σ ) \rho(\sigma) . 
+
+ The curves for the fully connected graph are best approximated by piece-wise linear fits indicating a transition in the viability per bit (VpB) from 1.5 ± 0.05 1.5\pm 0.05 at low fidelity to 0.25 ± 0.02 0.25\pm 0.02 at high fidelity.
+At poor sensor performance each bit of information is meaningful, significantly increasing system viability. This crossover indicates the presence of a semantic threshold.
+Once one crosses the threshold, the fidelity of the sensor becomes less important.
+This is analogous to prior work Sowinski et al. 2023 , albeit with a steeper viability plateau. 
+
+ In both Poisson and scale-free graphs, we no longer see the emergence of a semantic threshold, with a smooth linear dependence of the viability curves with sensor fidelity.
+The best linear fits to the curves (plotted as pink dashed lines), imply a constant viability per bit (VpB) in the agent/environment communication channel.
+For Poisson graphs VpB is found to be 0.886 ± 0.01 0.886\pm 0.01 , while for scale-free graphs 0.841 ± 0.01 0.841\pm 0.01 .
+Note that in the absence of noise, the presence of an agent that can accurately estimate the local mean field, has a net effect of lowering the global synchronization ≈ 20 % \approx 20\% across the given range of coupling parameters.
+This appears to be independent of the topology, although the decrease in viability with noise is more pronounced in the scale-free case.
+This is likely due to the fact that the agent spends most of its time located in the hubs (given that the probability to visit a node i i in a random walk, is p i ∝ k i p_{i}\propto k_{i} ), and according to Eq. ( III.2 ) the computational timescale for hubs is much longer than lower-degree nodes. 
+
+ The absence of any plateau, and a constant VpB in the latter two graphs is in stark contrast with the results seen in the fully-connected one and in prior models  Sowinski et al. 2023 .
+There, the viability plateau—marked by a peak in the VpB—differentiated the region of semantic and syntactic information.
+Correlations above the threshold were irrelevant to the forager’s viability.
+In these cases, however, every bit of syntactic information is semantic. All correlations the agent has with the environment are essential to the viability of the combined agent-environment system. The fact that the threshold appears in the fully connected case, whereas the qualitative behavior of the viability is indistinguishable in the two sparser graphs, suggests that the key parameter in determining the presence/absence of the threshold is not ⟨ k 2 ⟩ \langle k^{2}\rangle , but the density of the graph ⟨ k ⟩ / N \langle k\rangle/N . 
+
+ IV Discussion 
+
+ The goals of this paper have been twofold.
+First we propose a general road map towards applying semantic information theory (SIT) theory to dynamical systems.
+Building on  Kolchinsky and Wolpert 2018 ; Sowinski et al. 2023 we articulate the steps required to cast a system into a form in which one can go beyond syntactic measures of information and consider instead how much of that information contributes to a systems self-maintenance (i.e. viability).
+Broadly, the procedure involves separating the system into agent-environment sub-systems; coarse-graining the DoF and identifying which correlations to follow; identifying an intrinsic viability measure; intervening with a scrambling protocol on the correlations, and measuring the change in viability.
+In this way a system and its dynamics can be analyzed as agent-environment correlations directly responsible for an agent’s effectiveness at maintaining itself, the environment, or both, far-from-equilibrium.
+As we have noted it is the equilibrium state in question that provides the basis for a semantic interpretation of this information.
+Thus determination of such equilibria becomes an essential step in the applying SIT to a system.
+In some cases such equilibria may be obvious, such as the death of an agent  Sowinski et al. 2023 , however, as we have shown in this paper it is possible that the equilibria of interest, and hence proper viability functions, may require more effort to determine. 
+
+ Our second goal was to operationalize the road map by exploring a specific model to demonstrate how SIT can bring new insights to previously studied problems.
+Loosely motivated by biological models such as the neurodynamics of epilepsy and other biologically pathological states, we introduced an agent-based variant of the well-known Kuramoto model.
+Treating the original model on an arbitrary network as an environment, with an exogenously dependent coupling, an agent is introduced tasked with preventing/delaying the onset of synchronization when the environmental coupling exceeds the critical value.
+The modified system is a stochastic version of the original model where the effect of the agent is to function as a heat bath that deforms the distribution of frequencies for the oscillators, thus delaying the onset of synchronization.
+Articulating the resulting correlational structure for agent and environment (the oscillators), allows us to cast the model from a computational (information theoretic) perspective, where the agent-environment dynamics can be analyzed as a communication channel.
+Adding noise to this channel enables the computation of the system’s viability as a function of the level of scrambling of the channel and the viability per bit.
+As in previous explorations of semantic information  Sowinski et al. 2023 , our results showed a semantic threshold in fully-connected graphs.
+Both Poisson and scale-free graphs, however, lacked this feature.
+The results indicate that semantic information is affected by network topology, with the relevant parameter being the density of the graph as opposed to the degree distribution.
+For sparser graphs, every bit of information in the communication channel between the agent and environment is essential for the system’s viability, whereas dense graphs display a semantic threshold. 
+
+ In order for an agent to act on information about its environment, it must be able measure this information via some kind of a sensor.
+The presence or absence of a semantic threshold in a system is then related to the fidelity of the sensor and how it is optimized with respect to the environment.
+The difference between the forager model and the control-feedback Kuramoto model may well be due to the fact that the sensor in the former case is over-optimized with respect to its environment, whereas in the latter case it senses only the information it needs to maintain viability.
+In biological systems, evolutionary adaptations have led to sensors in organisms with varying amounts of fidelity  Orr 2005 .
+For instance, mice, which are nocturnal creatures, cannot see particularly well at night, but have evolved to adopt large ears that give them excellent hearing  Morsli et al. 1998 .
+Therefore, explorations of SIT on real biological systems may or may not display a semantic threshold depending on the organism, its evolutionary history, and the context in which a viability function is defined.
+The connection between sensor fidelity and semantic information will be the subject of future explorations. 
+
+ V Acknowledgements 
+
+ The authors thank Artemy Kolchinsky for his comments on the manuscript, and the Center for Integrated Research Computing (CIRC) at the University of Rochester for providing computational resources and technical support.
+A heartfelt thanks to the thorough readings and comments made by the anonymous reviewers for which we credit our discovery of the semantic threshold in the fully-connected model.
+This project was partly made possible through the support of Grant 62417 from the John Templeton Foundation.
+The opinions expressed in this publication are those of the author(s) and do not necessarily reflect the views of the John Templeton Foundation. 
+
+ References 
+
+ Schrodinger [1944] 
+ E. Schrodinger, What is life (Cambridge: Cambridge University Press, 1944). 
+
+ Watson and Crick [1953] 
+ J. D. Watson and F. H. Crick, Nature 171 , 737
+(1953). 
+
+ Godfrey-Smith [2007] 
+ P. Godfrey-Smith, “Information in biology,” in The Cambridge Companion to the Philosophy of Biology , Cambridge Companions to Philosophy, edited by D. L. Hull and M. Ruse (Cambridge University Press, Cambridge, 2007) pp. 103–119. 
+
+ Mattingly et al. [2021] 
+ H. Mattingly, K. Kamino,
+B. Machta, and T. Emonet, 
+Nature physics 17 , 1426 (2021). 
+
+ Küppers [1990] 
+ B.-O. Küppers, Information and the
+Origin of Life (Mit Press, 1990). 
+
+ Adami [2004] 
+ C. Adami, Physics
+of Life Reviews 1 , 3
+(2004). 
+
+ Uda [2020] 
+ S. Uda, Biophysical reviews 12 , 377 (2020). 
+
+ Gohari et al. [2016] 
+ A. Gohari, M. Mirmohseni,
+ and M. Nasiri-Kenari, IEEE Transactions
+on Molecular, Biological and Multi-Scale Communications 2 , 120 (2016). 
+
+ Rhee et al. [2012] 
+ A. Rhee, R. Cheong, and A. Levchenko, Physical biology 9 , 045011 (2012). 
+
+ Tkačik and Bialek [2016] 
+ G. Tkačik and W. Bialek, Annual
+Review of Condensed Matter Physics 7 , 89 (2016). 
+
+ Donaldson-Matasci et al. [2010] 
+ M. C. Donaldson-Matasci, C. T. Bergstrom, and M. Lachmann, Oikos 119 , 219
+(2010). 
+
+ Rivoire and Leibler [2011] 
+ O. Rivoire and S. Leibler, Journal of Statistical Physics 142 , 1124 (2011). 
+
+ Hazen et al. [2007] 
+ R. M. Hazen, P. L. Griffin,
+J. M. Carothers, and J. W. Szostak, Proceedings of the
+National Academy of Sciences 104 , 8574 (2007). 
+
+ Sowinski et al. [2022] 
+ D. R. Sowinski, J. Carroll-Nellenback, J. DeSilva, A. Frank,
+G. Ghoshal, and M. Gleiser, Entropy 24 , 1378 (2022). 
+
+ Oh et al. [2020] 
+ S. Oh, E. F. Bowen,
+A. Rodriguez, D. Sowinski, E. Childers, A. Brown, L. Ray, and R. Granger, arXiv preprint arXiv:2011.00088 (2020). 
+
+ Bowen et al. [2022] 
+ E. F. Bowen, A. M. Rodriguez, D. R. Sowinski, and R. Granger, Journal of Vision 22 , 4
+(2022). 
+
+ Shannon [1948] 
+ C. E. Shannon, The
+Bell system technical journal 27 , 379 (1948). 
+
+ Schlosser [1998] 
+ G. Schlosser, Synthese 116 , 303 (1998) . 
+
+ Mossio et al. [2009] 
+ M. Mossio, C. Saborido, and A. Moreno, The British Journal for the Philosophy of Science 60 , 813 (2009) . 
+
+ Barandiaran and Egbert [2014] 
+ X. E. Barandiaran and M. D. Egbert, Artificial Life 20 , 5
+(2014). 
+
+ Egbert et al. [2023] 
+ M. Egbert, M. M. Hanczyc,
+I. Harvey, N. Virgo, E. C. Parke, T. Froese, H. Sayama, A. S. Penn, and S. Bartlett, Origins of Life and Evolution of Biospheres , 1 (2023). 
+
+ D Polani [2001] 
+ J. K. D Polani, T Martinez, An information-theoretic approach for the quantification of
+relevance (Springer, Berlin,
+Germany, 2001). 
+
+ Thompson and Stapleton [2009] 
+ E. Thompson and M. Stapleton, Topoi 28 , 23 (2009) . 
+
+ Nehaniv et al. [2002] 
+ C. L. Nehaniv, D. Polani,
+K. Dautenhahn, R. te Beokhorst, and L. Cañamero, in Proceedings of the Eighth International
+Conference on Artificial Life , ICAL 2003 (MIT Press, Cambridge, MA,
+USA, 2002) pp. 345–349. 
+
+ Barham [1996] 
+ J. Barham, Biosystems 38 , 235
+(1996). 
+
+ Deacon [2007] 
+ T. W. Deacon, Cognitive Semiotics 1 , 123 (2007). 
+
+ Corning [2007] 
+ P. A. Corning, Systems Research and Behavioral Science: The Official Journal of the
+International Federation for Systems Research 24 , 297 (2007). 
+
+ Gleiser and Sowinski [2018] 
+ M. Gleiser and D. Sowinski, The
+Map and the Territory: Exploring the Foundations of Science, Thought and
+Reality , 141 (2018). 
+
+ Sowinski [2016] 
+ D. R. Sowinski, Complexity and
+stability for epistemic agents: the foundations and phenomenology of
+configurational entropy (Dartmouth College, 2016). 
+
+ Acebrón et al. [2005] 
+ J. A. Acebrón, L. L. Bonilla, C. J. Pérez Vicente, F. Ritort, and R. Spigler, Reviews of Modern Physics 77 , 137 (2005) . 
+
+ García-Selfa et al. [2021] 
+ D. García-Selfa, G. Ghoshal, C. Bick,
+J. Pérez-Mercader, and A. P. Muñuzuri, Chaos, Solitons & Fractals 145 , 110809 (2021) . 
+
+ Cooper et al. [2013] 
+ F. Cooper, G. Ghoshal,
+A. Pawling, and J. Pérez-Mercader, Physical Review Letters 111 , 044101 (2013) . 
+
+ Mimar et al. [2019] 
+ S. Mimar, M. M. Juane,
+J. Park, A. P. Muñuzuri, and G. Ghoshal, Physical Review E 99 , 062303 (2019) . 
+
+ COHEN [1977] 
+ J. E. COHEN, Nature 270 , 165 (1977) . 
+
+ Rooney et al. [2006] 
+ N. Rooney, K. McCann,
+G. Gellner, and J. C. Moore, Nature 442 , 265
+(2006) . 
+
+ Xavier et al. [2020] 
+ J. C. Xavier, W. Hordijk,
+S. Kauffman, M. Steel, and W. F. Martin, Proceedings of the Royal Society B: Biological Sciences 287 , 20192377 (2020) . 
+
+ Blain and Szostak [2014] 
+ J. C. Blain and J. W. Szostak, Annual Review of Biochemistry 83 , 615 (2014) , pMID: 24606140, https://doi.org/10.1146/annurev-biochem-080411-124036 . 
+
+ Mimar et al. [2021] 
+ S. Mimar, M. M. Juane,
+J. Mira, J. Park, A. P. Muñuzuri, and G. Ghoshal, Physical Review Research 3 , 023241 (2021) . 
+
+ Kolchinsky and Wolpert [2018] 
+ A. Kolchinsky and D. H. Wolpert, Interface focus 8 , 20180041 (2018). 
+
+ Rovelli [2018] 
+ C. Rovelli, in Wandering Towards a Goal , The Frontiers Collection (Springer,
+Cham, 2018) pp. 17–27. 
+
+ Sowinski et al. [2021] 
+ D. R. Sowinski, M. D. McGarry, E. E. Van Houten, S. Gordon-Wylie, J. B. Weaver, and K. D. Paulsen, Frontiers in physics 8 , 617582 (2021). 
+
+ Stratonovich [2020] 
+ R. L. Stratonovich, Theory of Information and its Value , edited by R. V. Belavkin, P. M. Pardalos, and J. C. Principe (Springer International Publishing, Cham, 2020). 
+
+ Shannon et al. [1959] 
+ C. E. Shannon et al. , IRE Nat. Conv. Rec 4 , 1 (1959). 
+
+ Pemartín et al. [2024] 
+ I. G.-A. Pemartín, E. Mompó, A. Lasanta, V. Martín-Mayor, and J. Salas, Physical Review Letters 132 , 117102 (2024). 
+
+ Sowinski et al. [2023] 
+ D. R. Sowinski, J. Carroll-Nellenback, R. N. Markwick, J. Piñero, M. Gleiser,
+A. Kolchinsky, G. Ghoshal, and A. Frank, PRX
+Life 1 , 023003 (2023) . 
+
+ Bénichou and Redner [2014] 
+ O. Bénichou and S. Redner, Physical review letters 113 , 238101 (2014). 
+
+ Bhat et al. [2017] 
+ U. Bhat, S. Redner, and O. Bénichou, Physical Review
+E 95 , 062119 (2017). 
+
+ Bénichou et al. [2016] 
+ O. Bénichou, M. Chupeau, and S. Redner, Journal of Physics A: Mathematical and Theoretical 49 , 394003 (2016). 
+
+ Bhat and Redner [2022] 
+ U. Bhat and S. Redner, Journal of
+Statistical Mechanics: Theory and Experiment 2022 , 033402 (2022). 
+
+ Zheng et al. [2014] 
+ Y. Zheng, G. Wang,
+K. Li, G. Bao, and J. Wang, Clinical Neurophysiology 125 , 1104 (2014) . 
+
+ Uhlhaas and Singer [2006] 
+ P. Uhlhaas and W. Singer, Neuron 52 , 155
+(2006). 
+
+ Siegel et al. [2012] 
+ M. Siegel, T. H. Donner,
+ and A. K. Engel, Nature Reviews Neuroscience 13 , 121 (2012) . 
+
+ Ghoshal et al. [2016] 
+ G. Ghoshal, A. P. Muñuzuri, and J. Pérez-Mercader, Scientific Reports 6 , 19186 (2016) . 
+
+ Penfield and Jasper [1954] 
+ W. Penfield and H. Jasper, Epilepsy and the
+Functional Anatomy of the Human Brain (Little,
+Brown and co., Boston, U.S.A, 1954). 
+
+ Kuramoto [1975] 
+ Y. Kuramoto, in International
+Symposium on Mathematical Problems in Theoretical Physics: January 23–29,
+1975, Kyoto University, Kyoto/Japan (Springer, 1975) pp. 420–422. 
+
+ Cabral et al. [2011] 
+ J. Cabral, E. Hugues,
+O. Sporns, and G. Deco, Neuroimage 57 , 130 (2011). 
+
+ Petkoski and Jirsa [2019] 
+ S. Petkoski and V. K. Jirsa, Philosophical Transactions of the Royal Society A 377 , 20180132 (2019). 
+
+ Petkoski et al. [2023] 
+ S. Petkoski, P. Ritter, and V. K. Jirsa, Cerebral Cortex 33 , 6241 (2023). 
+
+ Abrams and Strogatz [2004] 
+ D. M. Abrams and S. H. Strogatz, Physical Review Letters 93 , 174102 (2004) . 
+
+ Zhang and Motter [2021] 
+ Y. Zhang and A. E. Motter, Physical Review Letters 126 , 094101 (2021) . 
+
+ Omel’chenko [2018] 
+ O. E. Omel’chenko, Nonlinearity 31 , R121
+(2018). 
+
+ Cover and Thomas [2006] 
+ T. M. Cover and J. A. Thomas, Elements of Information
+Theory (Wiley Series in Telecommunications and Signal Processing) (Wiley-Interscience, USA, 2006). 
+
+ Chen et al. [2022] 
+ Z. Chen, S. Kelty,
+A. G. Evsukoff, B. F. Welles, J. Bagrow, R. Menezes, and G. Ghoshal, Nature Communications 13 , 1922 (2022) . 
+
+ Schreiber [2000] 
+ T. Schreiber, Phys. Rev. Lett. 85 , 461 (2000) . 
+
+ Ibánez et al. [2024] 
+ M. Ibánez, C. Dieball,
+A. Lasanta, A. Godec, and R. A. Rica, Nature Physics 20 , 135 (2024). 
+
+ Tejero et al. [2024] 
+ Á. Tejero, R. Sánchez,
+L. E. Kaoutit, D. Manzano, and A. Lasanta, 
+arXiv preprint arXiv:2406.19829 (2024). 
+
+ Mirollo and Strogatz [1990] 
+ R. E. Mirollo and S. H. Strogatz, SIAM
+Journal on Applied Mathematics 50 , 1645 (1990). 
+
+ Strogatz et al. [2005] 
+ S. H. Strogatz, D. M. Abrams, A. McRobie,
+B. Eckhardt, and E. Ott, 
+Nature 438 , 43 (2005). 
+
+ Moiseff and Copeland [2010] 
+ A. Moiseff and J. Copeland, Science 329 , 181
+(2010). 
+
+ Li and Wong [2017] 
+ B. Li and K. M. Wong, Physical Review
+E 95 , 012207 (2017). 
+
+ Newman [2018] 
+ M. Newman, Networks (Oxford University
+Press, Oxford, United Kingdom, 2018). 
+
+ Rodrigues et al. [2016] 
+ F. A. Rodrigues, T. K. D. Peron, P. Ji, and J. Kurths, Physics Reports 610 , 1 (2016) . 
+
+ Sonnenschein et al. [2013] 
+ B. Sonnenschein, M. A. Zaks, A. B. Neiman, and L. Schimansky-Geier, The European Physical Journal Special Topics 222 , 2517 (2013) . 
+
+ Sonnenschein and Schimansky-Geier [2013] 
+ B. Sonnenschein and L. Schimansky-Geier, Physical Review E 88 , 052111 (2013) . 
+
+ Sakaguchi and Kuramoto [1986] 
+ H. Sakaguchi and Y. Kuramoto, Progress of Theoretical Physics 76 , 576 (1986). 
+
+ Sakaguchi et al. [1988] 
+ H. Sakaguchi, S. Shinomoto, and Y. Kuramoto, Progress of Theoretical Physics 79 , 600 (1988). 
+
+ Widder and Hirschman [2015] 
+ D. V. Widder and I. I. Hirschman, Convolution
+Transform , Vol. 2153 (Princeton University Press, 2015). 
+
+ Orr [2005] 
+ H. A. Orr, Nature Reviews Genetics 6 , 119 (2005) . 
+
+ Morsli et al. [1998] 
+ H. Morsli, D. Choo,
+A. Ryan, R. Johnson, and D. K. Wu, The Journal of Neuroscience 18 , 3327 (1998). 
+
+ Appendix A Simulation methodology 
+
+ To acquire the data discussed in this paper we performed simulations written in MATLAB and run on the Bluehive cluster at the University of Rochester.
+For simulations with and without agents, the underlying graphs were either fully-connected, Poisson, or scale-free.
+The latter were constructed via the configuration model  Newman 2018 , resulting in graphs with N ≈ 1000 N\approx 1000 nodes and average degree of ⟨ k ⟩ ≈ 4 \langle k\rangle\approx 4 . 
+
+ For the Poisson and scale-free environments we constructed 1024 1024 distinct graphs for each of the 256 256 values of the coupling, σ ∈ [ 0 , 1 ] \sigma\in[0,1] .
+The same was done for the full-connected environments, except that the coupling was in the range K ∈ [ 0 , 4 ] K\in[0,4] .
+The environments were initialized with random phases drawn uniformly, and random natural frequencies drawn from a Gaussian distribution with unit standard deviation.
+Using Δ ​ t = 1 / 16 \Delta t=1/16 , each environment was run for 1500 1500 timesteps to ensure the decay of any transients; data was then collected for the following 512 512 timesteps and averaged to give the synchronization of each environment. 
+
+ With the introduction of the agent, α = 0.5 \alpha=0.5 β = 0.16 \beta=0.16 , the number of distinct Poisson and scale-free graphs was reduced to 32 32 , leaving the other numbers mentioned above the same.
+Furthermore, the experiments were now done for an additional 128 128 values of the scrambling parameter, η \eta , equally spaced in the range [ 0 , 1 ] [0,1] . 
+
+ Appendix B Derivation of Continuum Dynamics 
+
+ The agent moves between nodes on a timescale τ \tau .
+During a time interval Δ ​ t \Delta t , the agent makes J = Δ ​ t / τ = β ​ N ​ Δ ​ t J=\Delta t/\tau=\beta N\Delta t jumps between nodes.
+Due to the topology of the environment the agent visits nodes with higher degree more often than those with lesser degree.
+The probability of visiting a node i i is proportional to its degree, p i ∝ k i p_{i}\propto k_{i} (with normalization N ​ ⟨ k ⟩ N\langle k\rangle ).
+Each visit results in a perturbation of strength α \alpha , so the expected perturbation to that node is Δ ​ θ i = α ​ p i ​ J = α ​ κ i ​ β ​ k i ​ Δ ​ t / ⟨ k ⟩ \Delta\theta_{i}=\alpha p_{i}J=\alpha\kappa_{i}\beta k_{i}\Delta t/\langle k\rangle ,
+Since visits are rare, the perturbations are a Poisson arrival process.
+On timescales much larger than a single jump, the expected number of visits is high enough to model the Poisson process as a fixed rate with Gaussian fluctuations.
+Taken together, this means that we can think of the agent’s actions on each oscillator as approximated by a continuous perturbation of strength 
+
+ d ​ θ i d ​ t | cont. = α ​ β ​ κ i ​ k i ⟨ k ⟩ \displaystyle\left.\frac{d\theta_{i}}{dt}\right|_{\text{cont.}}=\alpha\beta\kappa_{i}\frac{k_{i}}{\langle k\rangle} 
+
+ (20) 
+
+ modulated by, heuristically, a stochastic fluctuation of size 
+
+ d ​ θ i d ​ t | stoch. = α ​ β ​ k i ⟨ k ⟩ ​ 1 Δ ​ t \displaystyle\left.\frac{d\theta_{i}}{dt}\right|_{\text{stoch.}}=\sqrt{\alpha\beta\frac{k_{i}}{\langle k\rangle}}\frac{1}{\sqrt{\Delta t}} 
+
+ (21) 
+
+ Note the presence of the Δ ​ t \sqrt{\Delta t} above, which motivates our quantification of this heuristic by the replacement of this term with a Wiener process.
+To see how well the continuum model works we plot it against the agent based model in figure 5 . 
+
+ Figure 5: In the top panel we have a comparison of the order parameter in the the agent-based model (solid curve) and the stochastic differential equation eq. III.1.4 (dashed curve). The bottom panel shows the absolute error between the two. Note that the y-axis is logarithmic in order to exaggerate the underestimation of the SDE. 
+
+ Appendix C Review of Fully Connected Model 
+
+ In this appendix we review the calculation of the critical coupling in the original fully connected model.
+There we have that σ = K / N \sigma=K/N ; the coupling needs to scale inversely with the number of nodes because in a fully-connected graph the number of connections, by definition, scales with N N .
+Our starting point is therefore Eq.  ( 4 ), the mean field equation of motion.
+We work under the simplifying assumption of the long-time, thermodynamic limit, t → ∞ , N → ∞ t\rightarrow\infty,N\rightarrow\infty , so that fluctuations in the synchronization order parameter, r r , vanish, allowing us to treat it as constant.
+In what follows we will derive a self-consistency constraint on the synchronization, from which everything else will follow. 
+
+ Consider an oscillator with natural frequency ω \omega .
+If | ω | > K ​ r |\omega|>Kr , then θ ˙ \dot{\theta} never vanishes, and the oscillator is unsynchronized.
+On the other hand if | ω | ≤ K ​ r |\omega|\leq Kr , the oscillator synchronizes, approaching a phase of θ → ϕ + sin − 1 ⁡ ω / K ​ r \theta\rightarrow\phi+\sin^{-1}\omega/Kr .
+We use these facts to divide the set of oscillator indices, ℐ \mathcal{I} , into synchronized, ℐ s = { i : | ω i | < K ​ r } \mathcal{I}_{s}=\{i:|\omega_{i}|<Kr\} , and unsynchronized, ℐ u = ℐ \ ℐ s \mathcal{I}_{u}=\mathcal{I}\backslash\mathcal{I}_{s} , subsets.
+The sum in the definition of the order parameter becomes 
+
+ r ​ e i ​ ϕ \displaystyle re^{i\phi} 
+ = 1 N ​ ∑ i ∈ ℐ e i ​ θ i \displaystyle=\frac{1}{N}\sum_{i\in\mathcal{I}}e^{i\theta_{i}} 
+
+ = 1 N ​ ∑ i ∈ ℐ u e i ​ θ i + 1 N ​ ∑ i ∈ ℐ s e i ​ θ i \displaystyle=\frac{1}{N}\sum_{i\in\mathcal{I}_{u}}e^{i\theta_{i}}+\frac{1}{N}\sum_{i\in\mathcal{I}_{s}}e^{i\theta_{i}} 
+
+ The thermodynamic limit assumption allows us to disregard the first term - the unsynchronized oscillators will be distributed uniformly across phases, cancelling.
+For the second term, we use the long-time assumption to set the phases to their synchronized values noted above, getting 
+
+ r = 1 N ​ ∑ i ∈ ℐ s e i ​ sin − 1 ⁡ ω i K ​ r \displaystyle r=\frac{1}{N}\sum_{i\in\mathcal{I}_{s}}e^{i\sin^{-1}\frac{\omega_{i}}{Kr}} 
+
+ Then we insert an integral over frequencies containing the delta function δ ⁡ ( ω − ω i ) \delta(\omega-\omega_{i}) .
+The sum gives a density of states, which in this case is the frequency distribution and a Jacobian factor in going from oscillator index to oscillator frequency, resulting in 
+
+ r = ∫ − K ​ r K ​ r d ​ ω ​ g ​ ( ω ) ​ ( 1 − ω 2 K 2 ​ r 2 + i ​ ω K ​ r ) . \displaystyle r=\int_{-Kr}^{Kr}\!\!\!d\omega\ g(\omega)\left(\sqrt{1-\frac{\omega^{2}}{K^{2}r^{2}}}+i\frac{\omega}{Kr}\right). 
+
+ Since we work with symmetric frequency distributions, the imaginary piece of the above vanishes.
+In what remains, we perform the substitution ω = K ​ r ​ x \omega=Krx , to get the self-consistency constraint 
+
+ 1 K = 2 ​ ∫ 0 1 d ​ x ​ 1 − x 2 ​ g ​ ( K ​ r ​ x ) \displaystyle\frac{1}{K}=2\int_{0}^{1}\!\!\!\!\!dx\ \sqrt{1-x^{2}}g(Krx) 
+
+ (22) 
+
+ In the case of a standardized Gaussian, the integral can be performed leading to an algebraic self-consistency constraint, 
+
+ 1 K = π 8 ​ e − K 2 ​ r 2 4 ​ ( I 0 ​ ( K 2 ​ r 2 4 ) + I 1 ​ ( K 2 ​ r 2 4 ) ) , \displaystyle\frac{1}{K}=\sqrt{\frac{\pi}{8}}e^{-\frac{K^{2}r^{2}}{4}}(I_{0}(\frac{K^{2}r^{2}}{4})+I_{1}(\frac{K^{2}r^{2}}{4})), 
+
+ (23) 
+
+ where the I ν I_{\nu} are modified Bessel functions.
+This transcendental equation is plotted on the ( K , r ) (K,r) plane, showing the well-known synchronization phase transition in figure 6 . 
+
+ Figure 6: Synchronization in the fully connected Kuramoto model with a Gaussian distribution of natural frequencies. The vertical dashed-dot line is at the critical coupling, K c = 2 ​ 2 / π K_{c}=2\sqrt{2/\pi} . The dashed horizontal line is the Rayleigh distribution mean. The light grey region is data from our simulations, with the mean a solid curve going through it. The black curve is the analytical solution eq.  23 . The dashed blue curve is the second order approximation to that solution. 
+
+ For more general symmetric distributions, proximity to the critical point is still amenable to analysis.
+When K > K c K>K_{c} , r > 0 r>0 , and as K → K c K\rightarrow K_{c} from above, r → 0 r\rightarrow 0 .
+This observation motivates an expansion in K ​ r Kr for the frequency distribution 
+
+ g ⁡ ( K ​ r ​ x ) = ∑ n = 0 ∞ 1 2 ​ n ! ​ g ( 2 ​ n ) ​ ( 0 ) ​ ( K ​ r ) 2 ​ n ​ x 2 ​ n , \displaystyle g(Krx)=\sum_{n=0}^{\infty}\frac{1}{2n!}g^{(2n)}(0)(Kr)^{2n}x^{2n}, 
+
+ (24) 
+
+ where the even symmetry of g g has been used.
+Plugging into the self-consistency constraint results in integrals easily recognizable as Euler beta functions. Rewriting this in terms of Euler gamma function identities results in 
+
+ 1 K = π 2 ​ ∑ n = 0 ∞ g ( 2 ​ n ) ​ ( 0 ) ​ K 2 ​ n ​ r 2 ​ n 4 n ​ n ! ​ ( n + 1 ) ! . \displaystyle\frac{1}{K}=\frac{\pi}{2}\sum_{n=0}^{\infty}\frac{g^{(2n)}(0)K^{2n}r^{2n}}{4^{n}n!(n+1)!}. 
+
+ (25) 
+
+ Setting K = K c K=K_{c} so that r = 0 r=0 gives the critical coupling in terms of the center of the frequency distribution, 
+
+ 1 K c = π 2 ​ g ​ ( 0 ) . \displaystyle\frac{1}{K_{c}}=\frac{\pi}{2}g(0). 
+
+ (26) 
+
+ If the distribution is monotonically decreasing for ω > 0 \omega>0 , and does not have vanishing curvature at ω = 0 \omega=0 , then we can go to second order to extract the behavior near the critical coupling.
+Analysis of 
+
+ 1 K \displaystyle\frac{1}{K} 
+ = 1 K c − π 16 ​ | g ′′ ​ ( 0 ) | ​ K 2 ​ r 2 \displaystyle=\frac{1}{K_{c}}-\frac{\pi}{16}|g^{\prime\prime}(0)|K^{2}r^{2} 
+
+ ⇓ \displaystyle\Downarrow 
+
+ r 2 \displaystyle r^{2} 
+ = 8 ​ g ⁡ ( 0 ) | g ′′ ​ ( 0 ) | ​ K − K c K 3 \displaystyle=8\frac{g(0)}{|g^{\prime\prime}(0)|}\frac{K-K_{c}}{K^{3}} 
+
+ (27) 
+
+ gives a critical exponent of 1 / 2 1/2 . 
+
+ Appendix D Critical Coupling with an Agent 
+
+ Here we present several methods for estimating the critical coupling in the presence of an agent.
+The first of utilizes a Gaussian approximation for the shape of the effective distribution, whereas the next two use a parameterized ansatz for the effective distribution. 
+
+ D.1 Gaussian Approximation 
+
+ Here we approximate the effective distribution as a Gaussian, showing that the increase in variance when g ⁡ ( 0 ) g(0) is replaced with g A ​ ( 0 ) g^{A}(0) in equation  26 results in a K c A > K c K_{c}^{A}>K_{c} .
+As described at the end of section III.1.4 , the frequency distribution is first cut at ω = 0 \omega=0 , and the positive (negative) half shifted by positive (negative) α ​ β \alpha\beta .
+When this is done for a standardized Gaussian, a quick calculation finds the mean unchanged, and the variance now 1 + 2 ​ 2 / π ​ α ​ β + α 2 ​ β 2 1+2\sqrt{2/\pi}\alpha\beta+\alpha^{2}\beta^{2} .
+Next, the convolution with a heat kernel of variance α ​ β \alpha\beta , results in the variance of the effective distribution, 
+
+ ⟨ ω 2 ⟩ A \displaystyle\langle\omega^{2}\rangle_{A} 
+ = 1 + ( 1 + 2 ​ 2 π ) ​ α ​ β + α 2 ​ β 2 \displaystyle=1+(1+2\sqrt{\frac{2}{\pi}})\alpha\beta+\alpha^{2}\beta^{2} 
+
+ (28) 
+
+ ≥ 1 . \displaystyle\geq 1. 
+
+ We next assume the effective distribution is also a Gaussian, with the above variance.
+The peak of the effective distribution related to the original is 
+
+ g A ​ ( 0 ) = g ⁡ ( 0 ) ⟨ ω 2 ⟩ A 1 / 2 \displaystyle g^{A}(0)=\frac{g(0)}{\langle\omega^{2}\rangle_{A}^{1/2}} 
+
+ (29) 
+
+ The critical coupling is consequently shifted according to, 
+
+ K c → K c A \displaystyle K_{c}\rightarrow K^{A}_{c} 
+ = ⟨ ω 2 ⟩ A 1 / 2 ​ K c . \displaystyle=\langle\omega^{2}\rangle_{A}^{1/2}K_{c}. 
+
+ (30) 
+
+ In our simulations, α ​ β = 0.08 \alpha\beta=0.08 , this corresponds to K c A ≈ 1.75829 K^{A}_{c}\approx 1.75829 . This however is an
+underestimate of the true critical coupling. 
+
+ D.2 Parameterized Effective Distribution 
+
+ In order for an improved estimate, we next calculate the critical coupling from the parameterized effective distribution rather than approximating it as a Gaussian.
+The initial cut in the distribution and shift of frequencies results in 
+
+ g ​ ( ω ) ↦ g ~ ​ ( ω ) \displaystyle g(\omega)\mapsto\tilde{g}(\omega) 
+ = Θ ⁡ ( − α ​ β − ω ) ​ g ​ ( ω + α ​ β ) \displaystyle=\Theta(-\alpha\beta-\omega)g(\omega+\alpha\beta) 
+
+ + Θ ⁡ ( ω − α ​ β ) ​ g ​ ( ω − α ​ β ) , \displaystyle\hskip 10.0pt+\Theta(\omega-\alpha\beta)g(\omega-\alpha\beta), 
+
+ (31) 
+
+ where Θ \Theta is the Heaviside step function.
+It is easily seen that the first term is the negative part of the distribution shifted to the left, and the second is the positive part shifted to the right.
+Convolving with the heat kernel, h α ​ β h_{\alpha\beta} , results in 
+
+ g A ​ ( ω ) \displaystyle g^{A}(\omega) 
+ = 1 2 ​ π ​ α ​ β ​ ∫ − ∞ ∞ d ​ ω ′ ​ g ~ ​ ( ω − ω ′ ) ​ e − ω ′ 2 2 ​ α ​ β \displaystyle=\frac{1}{\sqrt{2\pi\alpha\beta}}\int_{-\infty}^{\infty}\!\!\!d\omega^{\prime}\ \tilde{g}(\omega-\omega^{\prime})e^{-\frac{\omega^{\prime 2}}{2\alpha\beta}} 
+
+ (32) 
+
+ = 1 2 ​ π ​ α ​ β ​ [ ∫ ω + α ​ β ∞ d ​ ω ′ ​ exp ⁡ ( − 1 2 ​ ( ω ′ − ( ω + α ​ β ) ) 2 − 1 2 ​ ω ′ 2 α ​ β ) + ∫ − ∞ ω − α ​ β d ​ ω ′ ​ exp ⁡ ( − 1 2 ​ ( ω ′ − ( ω − α ​ β ) ) 2 − 1 2 ​ ω ′ 2 α ​ β ) ] \displaystyle=\frac{1}{2\pi\sqrt{\alpha\beta}}\left[\int_{\omega\!+\!\alpha\beta}^{\infty}\hskip-20.0ptd\omega^{\prime}\exp\left(-\frac{1}{2}(\omega^{\prime}\!-\!(\omega\!+\!\alpha\beta))^{2}\!-\!\frac{1}{2}\frac{\omega^{\prime 2}}{\alpha\beta}\right)\!+\!\int^{\omega-\alpha\beta}_{-\infty}\hskip-23.0ptd\omega^{\prime}\exp\left(-\frac{1}{2}(\omega^{\prime}\!-\!(\omega\!-\!\alpha\beta))^{2}\!-\!\frac{1}{2}\frac{\omega^{\prime 2}}{\alpha\beta}\right)\right] 
+
+ (33) 
+
+ = 1 2 ​ 2 ​ π ​ 1 + α ​ β ​ ( e − 1 2 ​ ( ω + α ​ β ) 2 1 + α ​ β ​ erfc ​ [ ω + α ​ β 2 ​ α ​ β ​ ( 1 + α ​ β ) ] + e − 1 2 ​ ( ω − α ​ β ) 2 1 + α ​ β ​ erfc ​ [ − ω + α ​ β 2 ​ α ​ β ​ ( 1 + α ​ β ) ] ) , \displaystyle=\frac{1}{2\sqrt{2\pi}\sqrt{1+\alpha\beta}}\left(e^{-\frac{1}{2}\frac{(\omega+\alpha\beta)^{2}}{1+\alpha\beta}}\text{erfc}\left[\frac{\omega+\alpha\beta}{\sqrt{2\alpha\beta(1+\alpha\beta)}}\right]+e^{-\frac{1}{2}\frac{(\omega-\alpha\beta)^{2}}{1+\alpha\beta}}\text{erfc}\left[\frac{-\omega+\alpha\beta}{\sqrt{2\alpha\beta(1+\alpha\beta)}}\right]\right), 
+
+ (34) 
+
+ where erfc ( x ) (x) is the complementary error function. This suggests a bimodal form for
+ g A ​ ( ω ) g^{A}(\omega) constructed of two overlapping Gaussian distributions; the smaller α ​ β \alpha\beta is, the greater the overlap, giving the appearance of a Gaussian with a dimple at its center.
+Several of these effective distributions are plotted in the upper left panel of figure  7 .
+The solid black curve represents simulation data ( α ​ β = 0.08 \alpha\beta=0.08 ), and the thin blue curves are shown for a range α ​ β \alpha\beta above and below 0.08.
+For comparison the original Gaussian distribution, g ⁡ ( ω ) g(\omega) , is plotted as a dashed line. 
+
+ Figure 7: In the top left panel we have the original Gaussian frequency distribution, g ⁡ ( ω ) g(\omega) , plotted with a dashed line. The thick black curve is the effective distribution, g A ​ ( ω ) g^{A}(\omega) , while the thin blue lines are representative of smaller and higher α ​ β \alpha\beta .
+The top right panel is the behavior of the critical coupling as a function of α ​ β \alpha\beta ; the full non-linear form shown in black, and the linearized form in pink. The dashed line is the corresponding estimate for K c A K_{c}^{A} .
+The bottom panel shows the full analysis of the consistency constraint. Details are in the text. 
+
+ Plugging in ω = 0 \omega=0 into the effective distribution, and then inserting the result into equation  26 , shows how α ​ β \alpha\beta parameterizes the change in the critical coupling 
+
+ K c A \displaystyle K_{c}^{A} 
+ = 1 + α ​ β ​ e 1 2 ​ ( α ​ β ) 2 1 + α ​ β erfc ​ [ α ​ β 2 ​ ( 1 + α ​ β ) ] ​ K c \displaystyle=\sqrt{1+\alpha\beta}\frac{e^{\frac{1}{2}\frac{(\alpha\beta)^{2}}{1+\alpha\beta}}}{\text{erfc}\left[\sqrt{\frac{\alpha\beta}{2(1+\alpha\beta)}}\right]}K_{c} 
+
+ (35) 
+
+ ≈ ( 1 + 2 π ​ α ​ β + π + 4 2 ​ π ​ α ​ β + ⋯ ) ​ K c . \displaystyle\approx(1+\sqrt{\frac{2}{\pi}\alpha\beta}+\frac{\pi+4}{2\pi}\alpha\beta+\cdots)K_{c}. 
+
+ (36) 
+
+ In the second line we have expanded for α ​ β ≪ 1 \alpha\beta\ll 1 ; we see that the critical coupling is a Taylor series in α ​ β \sqrt{\alpha\beta} .
+Furthermore, computing the second derivative of the effective potential gives a critical exponent of 1 / 2 1/2 for the behavior of the new critical coupling; in the Gaussian approximation this critical exponent is 1 1 .
+This behavior of K c A / K c K_{c}^{A}/K_{c} is plotted in the upper right panel of figure  7 .
+The solid black is the full non-linear behavior, while the straight pink line is the linearized behavior (quadratic in α ​ β \sqrt{\alpha\beta} ).
+The dashed line is at α ​ β = 0.08 \alpha\beta=0.08 giving us a second estimate for the critical coupling, K c A ≈ 2.11751 K_{c}^{A}\approx 2.11751 . 
+
+ This estimate turns out to be a bit high.
+Getting an even better estimate of the critical point is difficult analytically, as the consistency constraint, to the best of our knowledge, cannot be integrated by hand.
+Numerical integration, on the other hand, can be quickly implemented to find r = r ⁡ ( K ) r=r(K) , which is plotted in the bottom panel of figure  7 with the solid black curve.
+The order parameter is multi-valued in the range K ∈ [ 1.9887 , 2.118 ] K\in[1.9887,2.118] , where the right boundary coincides with the previous estimate.
+Plotting this alongside the simulation data (the grey region) shows us the estimate is high and that the left end of the range is a better estimate of the critical coupling.
+Both of these are plotted as the vertical dashed lines in the panel.
+The dashed pink curve is the expected value of the synchronization, which matches very well with numerical simulations. In the thermodynamic limit the synchronization curve has a discontinuity at K c A ≈ 1.9887 K_{c}^{A}\approx 1.9887 , and drops to 0 0 at smaller values of the coupling. 
+
+ The plot of the consistency constraint of the effective distribution in figure  7 matches the major features of the data.
+This gives us reasonable confidence that the above analysis using the method of an effective distribution is a valid way of describing the agent-environment system.
+That said, the match is not perfect, as one can see from the slight underestimation of the data in the figure.
+Since the ensemble size is large, N = 1024 N=1024 , we do not think that this is due to not being at the thermodynamic limit, allowing us to conjecture that there is yet some refinement to this method which we leave for future work. 
+
+ ◄ 
+
+ Feeling lucky? 
+
+ Conversion report 
+ Report an issue 
+ View original on arXiv ► 
+
+ Copyright 
+ Privacy Policy 
+
+ Generated by L a T e XML oxide 
+

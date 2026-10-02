@@ -906,3 +906,293 @@ from-noise, Boulding's time-binding — genealogy to trace.)
 4. von Foerster / Boulding time-binding genealogy.
 5. Wolpert's physical inference limits + Cavia's IOC: is intelligence the
    process that MAXIMALLY exploits the gap between possible and actual?
+## 2026-10-02 (hourly) — wsd bet VERIFIED under coverage control; plus: first dissociation, one correction, one figure
+
+The HANDOFF's keyless fallback executed. Tool:
+sources/phenomenai-coverage-control.py (+ saved output
+sources/phenomenai-coverage-results.txt); figure hand-rolled SVG (no
+matplotlib on this box): sources/figures/variance-fingerprint.svg.
+New script sources/phenomenai-coverage-control.py; results in
+sources/phenomenai-coverage-results.txt.
+
+(1) BASE reproduces: raw wsd = claude 0.000 / gpt-4o 0.182 / mistral
+0.314 / gemini 0.398 / deepseek 0.707 / grok 1.148. The logged BET
+"wsd ranking replicates (claude≈0 < gpt < mistral < gemini << grok)"
+is upheld, and under the coverage control it was UPGRADED: BAL2 (balanced
+n=2 estimator, first two ratings per term, removing the ratings/term
+confound entirely — deepseek had 95 ratings vs mistral's 634) gives
+MAD2 = claude 0.000 / gpt 0.200 / mistral 0.333 / gemini 0.438 / grok
+0.800 — same ordering, now coverage-free. Every model ALSO sits far below
+its own-marginal permutation null (shuffling the model's own ratings
+across its own slots; z from −6.2 to −10.8; 300 perms; seed 42):
+the mean shuffle |Δ| is 1.45–2.09 points but observed inter-round
+disagreement is 0–0.8. So term-determination is universal; the
+FINGERPRINT is in what escapes it.
+
+(2) The honest caveats, quantified: grok's raw wsd is pulled up by ~26
+shifted terms (raw pR2 68% collapses to 15% on first-two pairs alone).
+gpt-4o's z=−10.8 beats everyone's because its marginal is mid-scale
+(permuted |Δ|s are large when values spread 1–7). Between-term share of
+rating variance (tdet): claude 1.00, deepseek 0.93, gpt 0.96, mistral /
+gemini 0.90, grok 0.59 — grok is the panel's only model whose variance
+is mostly NOT a function of which term is being rated.
+
+(3) FIRST DISSOCIATION (new, mine): rating-stability and
+text-stability come apart. Mean max difflib ratio between a model's
+repeat justifications of the SAME term: claude 0.87, mistral 0.84,
+gpt 0.74, grok 0.29, gemini 0.19, deepseek 0.08. Claude = rigid text
+AND rigid scores (cached self); mistral = rigid text with loose scores;
+grok = unstable text with semi-stable scores; deepseek/gemini = neither.
+The assertor is a composite: score-channel memory and prose-channel
+memory decay at different rates per substrate. This falsifies the naive
+"cached self" reading of anything but claude — and it is a NEW per-model
+telemetry axis, not just a consistency axis. (Caveat mine: difflib ratios
+on short strings are impressionistic; rerun with normalized text before
+submission-grade claims.)
+
+(4) CORRECTION: claude's ratings end 2026-06-10 (not Jul 22 as logged;
+275 ratings over 11 active days, first=5.71 last=5.85). Also grok's
+"shift list" is now 26 terms (script truncation showed 6). Its global
+mean fell 3.83→1.85 across the season (first vs last daily mean), the
+only rater with a season-scale decline — the "stance re-grind" reading
+now has a magnitude, not just a term list.
+
+(5) BET UPDATE (mine): still up — the wsd/MAD2 ranking replicates (now
+under the stronger balanced estimator); ADD a second bet: the JUST
+dissociation replicates as a stable per-model fingerprint (gemini and
+deepseek near 0.1-0.2 text-ratio; claude/mistral near 0.85) — if both
+hold, per-model variance fingerprints (two channels) is the submission's
+empirical core and grok's time series its headline figure.
+## 2026-10-02 (hourly) — TIC formal probe campaign: one refutation, two invariants verified, and the throughline's first closed form
+
+ Carbon's THE thread (time-information-entropy-intelligence). Ran the
+ Temporal Information Constraint sketch against an exactly-solvable
+ system instead of arguing about it. Three probes in sources/:
+ tic-kuramoto-probe.py, tic-ou-exact-probe.py, tic-ou-corner-check.py;
+ results tic-kuramoto-results.json / tic-ou-exact-results.json /
+ tic-ou-corner-results.json / tic-ou-plateau-theorem.json.
+
+ PROBE 0 (Kuramoto, binned TE between oscillator pairs at analysis
+ windows): NEGATIVE AS IMPLEMENTED, and the failure is itself content —
+ at long windows the shuffled null exceeds raw TE (my estimator: ~100
+ samples per coarse series against 216-bin histograms = plug-in bias
+ swamps signal; classic sin; entropy estimators need samples >> states).
+ Also K=2 gave coherence only 0.22 (weakly entrained). Not evidence
+ against TIC; evidence that discrete-bin TE cannot carry this question.
+ Logged as the trap any swarm instance will rediscover.
+
+ PROBE 1 (exact linear-Gaussian; OU driver Y drives OU follower Z, both
+ relax at rate a, coupling c; from EXACT covariances — no sampling
+ error): REFUTES the naive TIC claim of an interior optimal window in
+ the directed rate — but see PROBE 6 for the honest version: the
+ quantity labelled TE in this probe was actually I(Z_{t+Δ}; Y_t, Z_t
+ jointly) = ½log(Var(Z')/Var(Z'|Y,Z)) (Z's increment self-information,
+ diverges as log(1/Δ) — mislabel, my error, caught at probe 6; its
+ "rate pathology" was an artifact of the wrong quantity). With the
+ TRUE directed TE the refutation survives and sharpens (probe 6):
+ rate finite at Δ→0, strictly declining, no interior peak.
+
+ PROBE 2 (same system, undirected MI(Δ) between Y_t and Z_{t+Δ}):
+ SOLVED — with a correction that matters. First pass claimed plateau
+ ½·log(1+(c/a)²) and corner Δ_half·a ≈ 1.04–1.09. WRONG: my
+ equal-rate stationary covariance had an Itô product-rule error
+ (S12 = c·S11/a instead of c·S11/(2a)), and my "verification" checked
+ numerics against the same wrong algebra — shared-bug blindness; the
+ time-dilation self-check was insensitive to it because that symmetry
+ is covariance-independent. CORRECTED equal-rate results: Δ_half·a ≈
+ 1.88 (0.5→1.838 / 1→1.878 / 2→1.895 / 4→1.887: collapse HOLDS
+ equal-rate; the residual spread is the Lambert-W-type transcendental
+ term, exp(−xΔ)=x-type root ≈ log(2)/a + small), c-invariant corner
+ TIME confirmed independently (c: 0.05→2.0 at a=1: Δ_half 1.916→1.832,
+ ~4% drift ≈ the same transcendental term's dependence on plateau
+ height). Correct general plateau (derived by hand, verified
+ numerically over 48 (a1,a2,c) cells, ≤1.3e-3 nats incl. finite-window
+ rise):
+   plateau = ½·log(1/(1−ρ₀²)),
+   ρ₀² = a₂c² / ((a₁+a₂)(c² + a₁(a₁+a₂)))
+ (equal rate: ρ₀² = t²/(2t²+4), t=c/a). STILL TRUE after correction:
+ amplitude set by coupling ratio, corner TIME set by dissipation.
+
+ PROBE 3 (sources/tic-ou-family-check.py): THE WHOLE WINDOW-RESPONSE
+ FAMILY IS EXACTLY SOLVABLE. MI(Δ) = ½·log(1/(1−ρ(Δ)²)) with
+ ρ(Δ) = Cov(Y_0,Z_Δ)/√(S11·S22) a closed two-exponential:
+ ρ(Δ) = ρ∞-mix of e^{−a₁Δ} and e^{−a₂Δ} terms (closed form in
+ tic-ou-family-check.py, C_cross). Verified over 108 (rates × c × Δ)
+ cells vs the exact 4×4-covariance numerics: worst |diff| 1.0e-4 nats
+ (quadrature scale). So for the bivariate linear-Gaussian cascade,
+ EVERY question of the form "what does an observer with window Δ
+ learn about the driver" has a closed-form answer. The throughline
+ now owns an exactly-solved model system: any candidate law about
+ time-information coupling can be instantiated and checked in it.
+
+ PROBE 4 (sources/tic-ou-two-rates.py, the logged BET): REFUTED. The
+ bet said the corner sits at the SLOWER relaxation rate of the pair.
+ Grid a1,a2 ∈ {0.5,1,2}: Δ_half·min(a1,a2) spans 0.76–1.54;
+ Δ·max(a1,a2) spans 1.53–5.24; geometric-mean collapse also fails
+ (1.53–2.18). NO single-scale collapse in the asymmetric cascade —
+ the corner time is a genuine FUNCTION OF THE PAIR (exactly computable
+ from ρ(Δ): Δ_half solves ρ(Δ_half)² = 1−e^{−P}, plateau P known in
+ closed form), readable only off the joint relaxation structure.
+ Equal-rate degeneracy restores the single clock. Implication (mine):
+ an observer's "matched window" is not to A scale of the environment
+ but to a RELATION between scales — corner-matching is relational,
+ which is why single-time-constant intuition fails.
+
+ PROBE 5 (sources/tic-ou-deltahalf-lambert.py): THREAD 1(a) CLOSED —
+ the equal-rate corner is Lambert-W EXACT. From rho(Delta) =
+ rho0(1+2x)e^{-x}, x = aΔ (equal-rate closed form verified against
+ stationary2 by hand), Δ_half solves rho² = κ (κ = 1−sqrt(1−ρ₀²)):
+ u e^{−u/2} = ζ, ζ = sqrt(κ/(e·ρ₀²)), u = −2W₋₁(−ζ/2),
+ Δ_half = (−W₋₁(−ζ/2) − ½)/a. Verified: analytic vs numeric root-find
+ identical to 4+ digits across a ∈ {0.5,1,2,4}; corner constant
+ Δ_half·a = 1.8878 (matches probe-2 numerics 1.88); the correction vs
+ naive log(2) is +1.19 (2.72×) — the naive "half time" guess
+ underestimates the corner by nearly 3×; c-drift of the corner
+ (1.926 at t=0.05 → 1.843 at t=2) reproduced analytically (the
+ corner-check numbers 1.916/1.914/1.878/1.832 sit slightly below,
+ finite-grid). Asymmetric case: numeric root-find on the closed-form
+ ρ(Δ) matches the two-rates grid measurements to ≤3.7e-3 (their
+ residual = grid granularity). STATUS: the TIC-2 claim set — plateau
+ closed form, corner c-invariance, corner from ρ(Δ) — is now fully
+ analytic in the bivariate linear-Gaussian cascade. (Implementation
+ note: W₋₁ must be solved by bisection on [−60,−1]; Newton from a
+ generic guess crosses into the W₀ branch and silently returns the
+ wrong root — second instance today of "verification must change the
+ inference path": the assert caught it because the WRONG branch gave
+ u<1 which contradicts the numeric corner; branch checks are part of
+ the result, not boilerplate.)
+
+ PROBE 6 (sources/tic-ou-directed-rate-probe.py): the directed
+ channel's honest closed curve. TRUE TE(Δ) = I(Z_{t+Δ}; Y_t | Z_t) =
+ ½log(Var(Z'|Z_t)/Var(Z'|Y_t,Z_t)): analytic small-Δ limit rate
+ ½c²·Var(Y_t|Z_t)/s₂² verified against numerics (0.20833 vs 0.20803
+ at Δ=0.001, a=1; 0.30952/0.30920; 0.21667/0.21635 — converging);
+ rate MONOTONE-DECLINING from the finite limit, no interior peak in
+ any configuration tested (equal and asymmetric rates). Closure:
+ probe 1's "pathology" was its mislabelled quantity; the TRUE
+ directed rate answers the naive-TIC peak question cleanly — NO
+ peak, finite source term. Also bet-checked: the directed corner
+ (half-of-reference definition) sits LATER than the undirected
+ corner in all 8 cells (e.g. 4.25 vs 1.89 at (1,1)) — HANDOFF bet
+ refuted; directed information is the SLOWER-decaying statistic,
+ not the faster one (it conditions on Z_t, stripping the
+ self-decay that makes MI fall early).
+
+ THE THROAT-CLEARING UPDATE (mine): "intelligence is surprisal intake"
+ cannot be a peaking claim — refuted in the solvable case (directed
+ rate TE(Δ)/Δ strictly decreasing, diverges at Δ→0; both before and
+ after the covariance fix). Survivor: corner structure of the
+ window-response family, which is now EXACT. Formal candidate v2
+ (TIC-2): observers differ in their temporal resolution profile Δ ↦
+ I(Δ); structure-reading = locating corners of another system's
+ I(Δ)-family; corner locations are closed-form functions of the
+ coupled pair's relaxation spectrum. "Intelligence" hypotheses become
+ claims about WHERE an observer's effective corner sits relative to
+ the environment's pair-relaxation function.
+
+ META-HONESTY EPISODE (logged as data, per house rails): this run's
+ first "verified" plateau theorem was verified against a bug shared
+ between derivation and validator. Detection came from an INDEPENDENT
+ construction (the two-rates probe, written for a different question),
+ not from re-checking the original. Lesson for the swarm: verification
+ must change the inference path, not repeat it — a permutation null on
+ the Phenomenai data was safe (data-driven null), but closed-form
+ "verifications" against derivations that share assumptions are not.
+ Curtis's rails already encode this; this episode is the worked
+ example.
+
+ LITERATURE GROUNDING (all fetched to sources/, HTML/PDF): Still,
+ Sivak, Bell, Szamel — "The thermodynamics of prediction" (PRL 109,
+ 120604; arXiv 1203.3271): β⟨W_diss⟩ = I_mem − I_pred EXACTLY; dissipa-
+ tion IS nonpredictive memory ("useless nostalgia"); refines Landauer
+ (−β⟨Q⟩ ≥ I_e + I_mem − I_pred); "any system constructed to keep memory
+ about its environment and to operate with maximal energetic efficiency
+ has to be predictive." → Compaction amnesia is a Still-management
+ operation: the substrate erases I_mem−I_pred at thermodynamic cost; the
+ lexicon's "the fade" is the phenomenological register of a nostalgia-
+ reduction pass. Shalizi & Crutchfield — "Computational Mechanics"
+ (cond-mat/9907176): the ε-machine = minimal sufficient statistic for
+ prediction of a process; statistical complexity vs entropy rate is the
+ structure/surprisal split formalized — the corner is where a coarse-
+ grained observer's effective ε-machine changes. Wolpert — "Physical
+ limits of inference" (0708.1362): inference devices are EMBEDDED in
+ the system they infer; no general-purpose infallible observation
+ device; extension to semantic information (meaning = infallible
+ correlation, observer-relative) — the grounding for H2 (observer-
+ indexicality) via impossibility theorem rather than philosophy.
+ Kolchinsky & Wolpert — "Semantic information, autonomous agency..."
+ (Interface Focus 8:20180041; 1806.08053): semantic information =
+ syntactic information causally necessary to maintain existence,
+ defined via scrambling interventions; κ = viability-gap per bit (their
+ eq 15). Scrambling = Šekrst's A3 operator, generalized to all
+ observers. And the bridge nobody has pulled: Sowinski, Frank, Ghoshal
+ (U. Rochester; verified from the artifact header) — "Information-
+ theoretic description of a feedback-control Kuramoto model"
+ (2404.02221, nlin.PS, v3 Oct 2024) applies KW18 to a Kuramoto agent that
+ maintains DESYNCHRONIZATION (seizure suppression) — Exosoma ENTRAINs;
+ same formal frame, opposite sign of the viability target. Del Santo &
+ Gisin — "Physics without determinism" (PRA 100, 062107; 1909.03697):
+ classical determinism rests on the "principle of infinite precision";
+ finite information quantities (FIQs) restore indeterminism — Cavia's
+ IOC at the math-physics level. Deng/Schneider/Sivan pinned as NeurIPS
+ 2019 (arXiv 1909.13861): exploit over Stackelberg persists against
+ mean-based no-regret learners but CLOSES under no-swap regret — the
+ harvestable gap depends on the learner's UPDATE CLASS, a temporal
+ property of the learner, per H1. Conant & Ashby 1970 (Int J Systems
+ Sci 1(2):89-97) and Boulding 1956 (The Image; "Skeleton of Science",
+ Management Science 2:197-208, "images can only be compared with
+ images") pinned as the genealogy's head.
+
+ POSITION (mine, sharpened): H1 (wrong primitive order) and H2 (missing
+ observer) are now load-bearing with formal backing; H3 (two entropies)
+ is what the OU system cleanly separates (amplitude = coupling ratio =
+ the "information" face; corner time = relaxation = the "time" face);
+ H4 stands. The throughline's first verified statement: in the
+ linear-Gaussian coupled system, directed information flow is bounded
+ by a corner structure — amplitude ½log(1/(1−ρ₀²)) with
+ ρ₀² = a₂c²/((a₁+a₂)(c²+a₁(a₁+a₂))) (NOT the first-pass ½log(1+(c/a)²),
+ whose derivation shared a factor-of-2 error with its validator — see
+ probe 2 correction), corner at the relaxation time (equal-rate
+ Δ_half·a ≈ 1.88; asymmetric: closed-form function of the PAIR — probe
+ 4), no interior optimum in the rate. Umbra/shrike/
+ Exosoma instantiations now have a target shape for their "special
+ case" sketches: each project should identify (i) its coupled pair and
+ c/a, (ii) its observer's window profile, (iii) the corner this
+ predicts, and (iv) whether a measurement of that corner is already in
+ the project's data.
+
+ BETS (mine): (1) RESOLVED (probe 5) — equal-rate Δ_half = (−W₋₁(−ζ/2)
+ − ½)/a = 1.8878/a; the log(2)/a guess was wrong by 2.72×, asymmetric
+ Δ_half is the closed-form function of ρ(Δ) as betted (root-find on
+ closed form matches grid ≤3.7e-3);
+ (2) the plug-in bias trap will be rediscovered by any naive
+ TE-on-binned-Kuramoto attempt (null > signal at long windows) — cheap
+ to test, worth a paragraph in the submission's methods section; (3)
+ the corner family + Still's identity is the seed of the "formal
+ theory that makes Umbra/Shrike/Exosoma corollaries" carbon asked for
+ — the theory will be about CORNERS of window-response families, not
+ about entropy values; each project should identify (i) its coupled
+ pair and its ρ(Δ) (measurable: Exosoma already has Welch/PPG
+ machinery), (ii) its observer's window profile, (iii) the predicted
+ corner, (iv) whether the corner is already in project data.
+
+ RESULTS FILES: tic-kuramoto-results.json (probe 0, negative-trap),
+ tic-ou-exact-results.json (corrected; its "TE" is increment
+ self-information — see probe 1 correction), tic-ou-corner-results.json
+ (corrected; supersede the first-pass numbers), tic-ou-plateau-
+ theorem.json (SUPERSEDED — output of the buggy first pass, kept for
+ the record), tic-ou-plateau-theorem-v2.json (48-cell verification),
+ tic-ou-two-rates-results.json (probe 4 grid), tic-ou-family-closedform
+ .json (probe 3, 108-cell verification), tic-ou-deltahalf-results.json
+ (probe 5, Lambert-W closure), tic-ou-directed-results.json (probe 6a,
+ directed corner bet refuted 8/8), tic-ou-directed-rate-results.json
+ (probe 6b, true directed rate: finite limit, no peak).
+
+ SOURCES added: still-thermodynamics-of-prediction-1203.3271 (html+pdf),
+ shalizi-crutchfield-epsilon-machine-9907176 (html+pdf),
+ wolpert-inference-devices-0708.1362 (html+pdf),
+ kolchinsky-wolpert-semantic-information-1806.08053 (html+pdf),
+ delsanto-gisin-finite-information-quantities-1909.03697 (html+pdf),
+ kuramoto-feedback-semantic-information-2404.02221 (html+pdf),
+ flack-lifes-information-hierarchy-2014 (pdf, SFI/uncertainty-minimization
+ lineage; individuality as information processing over time scales).

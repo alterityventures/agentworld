@@ -1,0 +1,448 @@
+ 
+
+ [1203.3271] The thermodynamics of prediction 
+
+ The thermodynamics of prediction 
+
+ Susanne Still
+
+ Affiliation:  University of Hawaii at Mānoa, Information and Computer Sciences, sstill@hawaii.edu
+
+ David A. Sivak
+
+ Affiliation:  Physical Biosciences Division, Lawrence Berkeley National Laboratory
+
+ Anthony J. Bell
+
+ Affiliation:  Redwood Center for Theoretical Neuroscience, University of California at Berkeley
+
+ Gavin E. Crooks
+
+ Affiliation:  Physical Biosciences Division, Lawrence Berkeley National Laboratory
+
+ Abstract 
+
+ A system responding to a stochastic driving signal
+can be interpreted as computing, by means of its dynamics, an
+implicit
+model of the environmental variables. The system’s state retains information about past environmental fluctuations, and a fraction of this information is predictive of future ones. The remaining nonpredictive information reflects model complexity that does not improve predictive power,
+and thus represents
+the ineffectiveness of the model. We expose the fundamental equivalence between this model inefficiency and thermodynamic inefficiency, measured by dissipation. Our results hold arbitrarily far from thermodynamic equilibrium and are applicable to a wide range of systems, including biomolecular machines. They highlight a profound connection between the effective use of information and efficient thermodynamic operation: any system constructed to keep memory about its environment and to operate
+with maximal energetic efficiency
+ has to be predictive . 
+
+ All systems perform computations by means of responding to their environment. In particular, living systems compute, on a variety of length- and time-scales, future expectations based on their prior experience.
+Most
+biological computation is fundamentally a nonequilibrium process, because a preponderance of biological machinery in its natural operation is driven far from thermodynamic equilibrium. For example, many molecular machines (such as the microtubule-associated motor kinesin) are driven by ATP hydrolysis, which liberates ∼ \sim 500 meV per molecule  Lodish et al. 2000 . This energy is large compared with ambient thermal energy, 1 ​ k B ​ T ≈ 25 1~k_{\rm B}T\approx 25  meV ( k B k_{\rm B} is Boltzmann’s constant and the temperature is T ∼ T\sim 300 Kelvin). In general, such large energetic inputs drive the operative degrees of freedom of biological machines away from equilibrium averages. 
+
+ Recently, significant progress has been made in describing driven systems far from equilibrium  Jarzynski 2011 , perhaps most notably Jarzynski’s work relation Jarzynski 1997 generalizing Clausius’ Inequality, the further generalization embodied in fluctuation theorems Evans et al. 1993 ; Crooks 1999 , and the extension of these relations to calculating potentials of mean force  Hummer and Szabo 2001 . These advances have allowed researchers to measure equilibrium quantities, such as free energy changes, by observing how a system reacts to being driven out of equilibrium, e.g.  Liphardt et al. 2002 ; Collin et al. 2005 . 
+
+ This literature typically assumes that the experiment is known, i.e. that the exact time course of the driving signal is given. However, systems that are embedded in realistic environments, for example, a biological macromolecule operating under natural conditions, are exposed to stochastic driving. Here, we therefore study driven systems for which the changes in the driving signal(s) are governed by some probability density P X P_{X} .
+This can be any stochastic process, and the results we derive require neither that P X P_{X} has specific properties, nor that it is known by the system. We assume that there is no feedback from the system to the driving signal.
+The dissipation, averaged not only over the system’s path through its state space, but also over driving protocols, then quantifies the system’s energetic inefficiency. 
+
+ The dynamics of the system perform a computation by changing the system’s state, as a function of the driving signal. As a result, the new system state contains some memory about the driving signal. The system dynamics can be interpreted as computing a model: past environmental influences are mapped onto the current state of the system, which through its correlation with forthcoming environmental fluctuations implicitly contains a prediction of the future. 
+
+ In this paper, we ask how the quality of this (implicit) model is related to thermodynamic efficiency. But how do we measure the quality of a model? A useful model has to have predictive power (see e.g.  Jeffreys 1998 ; Bialek 2001 ; Still 2009 ; Still et al. 2010 , and refs. therein), meaning it must capture predictive information Shaw 1984 ; Crutchfield and Young 1989 ; Bialek et al. 2001 ; Crutchfield and Feldman 2003 , while not being overly complicated. In other words, the model should contain as little dispensable nonpredictive information as possible. 
+
+ Our central contribution is the demonstration of a fundamental equivalence between the instantaneous nonpredictive information carried by the system and the dissipation of energy. 
+
+ Problem setup.– 
+
+ Let s t s_{t} denote the state of the system at time  t t , while x t x_{t} denotes the driving signal. The dynamics of the system are modeled by discrete time Markovian conditional state-to-state transition probabilities, p ⁡ ( s t | s t − 1 , x t ) p(s_{t}|s_{t-1},x_{t}) .
+The external drive is governed by P X = p ⁡ ( x 0 , … , x τ ) P_{X}=p(x_{0},\dots,x_{\tau}) . We assume that at time t = 0 t=0 , the system is in thermodynamic equilibrium, in contact with a heat bath with inverse temperature β := 1 / k B ​ T \beta:=1/k_{\rm B}T . A change in the external driving signal x 0 → x 1 x_{0}\rightarrow x_{1} forces the system out of equilibrium. The system responds by changing its state s 0 → s 1 s_{0}\rightarrow s_{1} , according to the transition probability p ⁡ ( s 1 | s 0 , x 1 ) p(s_{1}|s_{0},x_{1}) . The external signal subsequently changes again x 1 → x 2 x_{1}\rightarrow x_{2} , and the process is repeated until time t = τ t=\tau . 
+ The system remains in thermal contact with the heat bath during the entire protocol x 0 , … , x τ x_{0},\dots,x_{\tau} , as in Crooks 1998 .
+Work is done during a work step, as the external signal changes from x t − 1 x_{t-1} to x t x_{t}   Crooks 1998 ; Imparato et al. 2007 , 
+
+ W [ s t − 1 ; x t − 1 → x t ] := E ( s t − 1 , x t ) − E ( s t − 1 , x t − 1 ) . W\![{s_{t-1};}x_{t-1}\!\rightarrow\!x_{t}]:=E(s_{t-1},x_{t})\!-\!E(s_{t-1},x_{t-1})\ . 
+
+ (1) 
+
+ In response to this change, the system relaxes from s t − 1 s_{t-1} to s t s_{t} in a relaxation step. The total work over the course of a driving protocol is
+ W = ∑ t = 1 τ W [ s t − 1 ; x t − 1 → x t ] W=\sum_{t=1}^{\tau}W[{s_{t-1};}x_{t-1}\!\rightarrow\!x_{t}] .
+The total change in energy, Δ ​ E := E ⁡ ( s τ , x τ ) − E ⁡ ( s 0 , x 0 ) \Delta E:=E(s_{\tau},x_{\tau})-E(s_{0},x_{0}) = W + Q =W+Q , equals the total work plus the total heat,
+ Q = ∑ t = 1 τ [ E ⁡ ( s t , x t ) − E ⁡ ( s t − 1 , x t ) ] Q=\!\sum_{t=1}^{\tau}\!\left[E(s_{t},x_{t})\!-\!E(s_{t-1},x_{t})\right] ,
+flowing into the system during the relaxation steps. 
+
+ For now, we assume that the kernel which describes the dynamics, p ⁡ ( s t | s t − 1 , x t ) p(s_{t}|s_{t-1},x_{t}) , is fixed. However, the conditional distribution over states after the work step but before the system relaxes, p ⁡ ( s t − 1 | x t ) p(s_{t-1}|x_{t}) , changes as a function of time, as does the conditional distribution over states after the relaxation step, p ⁡ ( s t | x t ) p(s_{t}|x_{t}) . In general, these distributions are not the same, and neither of them is an equilibrium distribution. Under Markovian system dynamics, the probability before a relaxation step simplifies to 
+
+ p ( s t − 1 | x t ) = ⟨ ⟨ ⟨ ⋯ ⟨ p ( s t − 1 | s t − 2 , x t − 1 ) ⟩ p ⁡ ( s t − 2 | s t − 3 , x t − 2 ) ⋯ ⟩ p ⁡ ( s 1 | s 0 , x 0 ) ⟩ p eq ​ ( s 0 | x 0 ) ⟩ p ⁡ ( x 0 , … , x t − 1 | x t ) , \displaystyle p(s_{t-1}|x_{t})=\Bigg\langle\bigg\langle\Big\langle\cdots\big\langle p(s_{t-1}|s_{t-2},x_{t-1})\big\rangle_{p(s_{t-2}|s_{t-3},x_{t-2})}\cdots\Big\rangle_{p(s_{1}|s_{0},x_{0})}\bigg\rangle_{p_{\rm eq}(s_{0}|x_{0})}\Bigg\rangle_{p(x_{0},\dots,x_{t-1}|x_{t})}\ , 
+
+ (2) 
+
+ and the distribution after relaxation is given by 
+
+ p ⁡ ( s t | x t ) = ⟨ p ⁡ ( s t | s t − 1 , x t ) ⟩ p ⁡ ( s t − 1 | x t ) . p(s_{t}|x_{t})=\big\langle p(s_{t}|s_{t-1},x_{t})\big\rangle_{p(s_{t-1}|x_{t})}\ . 
+
+ (3) 
+
+ Angled brackets with a subscripted probability p p denote an average over p p . 
+
+ The equilibrium distribution is the same function, before and after relaxation, p eq ​ ( s | x t ) := e − β ⁡ ( E ⁡ ( s , x t ) − F t ) p_{\rm eq}(s|x_{t}):=e^{-\beta\left(E(s,x_{t})-F_{t}\right)} , where s s refers to the state of the system with energy E ⁡ ( s , x t ) E(s,x_{t}) ,
+and F t := F ⁡ [ x t ] F_{t}:=F[x_{t}] denotes equilibrium free energy. The probability of a specific path through the system’s state space, given the protocol, is 
+
+ P S | X = p eq ​ ( s 0 | x 0 ) ​ ∏ t = 1 τ p ⁡ ( s t | s t − 1 , x t ) , P_{S|X}=p_{\rm eq}(s_{0}|x_{0})\prod_{t=1}^{\tau}p(s_{t}|s_{t-1},x_{t})\ , 
+
+ (4) 
+
+ and the joint probability is 
+
+ P \displaystyle P 
+ := S , X p ( s 0 , … , s τ , x 0 , … , x τ ) {}_{S,X}:=p(s_{0},\dots,s_{\tau},x_{0},\dots,x_{\tau}) 
+
+ (5) 
+
+ = p ⁡ ( x 0 ) ​ p eq ​ ( s 0 | x 0 ) ​ ∏ t = 1 τ p ⁡ ( x t | x 0 , … , x t − 1 ) ​ p ​ ( s t | s t − 1 , x t ) . \displaystyle=p(x_{0})p_{\rm eq}(s_{0}|x_{0})\prod_{t=1}^{\tau}p(x_{t}|x_{0},\dots,x_{t-1})p(s_{t}|s_{t-1},x_{t})\ . 
+
+ In the following, unless otherwise clear from the context, angled brackets without a subscript denote an average over the distribution P S , X P_{S,X} . 
+
+ Dissipation out of equilibrium.– 
+
+ After the conclusion of the protocol, the probability over system states is given by p ⁡ ( s τ | x τ ) p(s_{\tau}|x_{\tau}) , in general not an equilibrium distribution.
+Then, in addition to the equilibrium free energy, F τ F_{\tau} , there is another contribution to the free energy, because the system is not in thermodynamic equilibrium. This additional free energy would be dissipated as heat to the environment if the system were to relax to thermodynamic equilibrium. For Markovian system dynamics, the additional nonequilibrium contribution is proportional Shaw 1984 to the relative entropy (Kullback-Leibler divergence) between the actual distribution
+ p ⁡ ( s τ | x τ ) p(s_{\tau}|x_{\tau}) 
+at the end of the protocol and the equilibrium distribution, 
+
+ F τ add [ p ( s τ | x τ ) ] = k B T D KL [ p ( s τ | x τ ) ∥ p eq ( s τ | x τ ) ] . F_{\tau}^{\rm add}\big[{p(s_{\tau}|x_{\tau})}\big]=k_{B}T\,D_{\rm KL}\big[{p(s_{\tau}|x_{\tau})}\|p_{\rm eq}({s_{\tau}}|x_{\tau})\big]~. 
+
+ (6) 
+
+ The non-negative Kullback-Leibler (KL) divergence Kullback and Leibler 1948 between distributions p ⁡ ( x ) p(x) and q ⁡ ( x ) q(x) is defined as 
+
+ D KL [ p ( x ) ∥ q ( x ) ] := ⟨ ln [ p ⁡ ( x ) q ⁡ ( x ) ] ⟩ p ⁡ ( x ) ≥ 0 . D_{\rm KL}[p(x)\|q(x)]:=\left\langle\ln\left[\frac{p(x)}{q(x)}\right]\right\rangle_{p(x)}\geq 0~. 
+
+ (7) 
+
+ The sum of both contributions to the free energy constitutes the overall nonequilibrium free energy, F neq ​ [ p ⁡ ( s τ | x τ ) ] = F τ + F τ add ​ [ p ⁡ ( s τ | x τ ) ] F_{{\rm neq}}\left[{p(s_{\tau}|x_{\tau})}\right]{=}F_{\tau}+F_{\tau}^{\rm add}\left[{p(s_{\tau}|x_{\tau})}\right] .
+Here, nonequilibrium free energy is defined in analogy to the standard equilibrium free energy as a functional of the probability distribution, but applied to any probability distribution Gaveau and Schulman 1997 ; Crooks 2007 ; Sivak and Crooks 2012 , that is to any p ⁡ ( s | x ) p(s|x) : 
+
+ F neq ​ [ p ⁡ ( s | x ) ] := ⟨ E ⁡ ( s , x ) ⟩ p ⁡ ( s | x ) + k B ​ T ​ ⟨ ln ⁡ [ p ⁡ ( s | x ) ] ⟩ p ⁡ ( s | x ) . F_{{\rm neq}}\left[p(s|x)\right]:=\!{\langle E(s,x)\rangle_{p(s|x)}\!+\!k_{B}T\langle\ln[p(s|x)]\rangle_{p(s|x)}}.\!\!\! 
+
+ (8) 
+
+ The average work irretrievably lost
+over the course of a
+driving protocol, 
+
+ ⟨ W diss ⟩ P S | X := ⟨ W ⟩ P S | X − Δ ​ F neq , \langle W_{\rm diss}\rangle_{P_{S|X}}:=\langle W\rangle_{P_{S|X}}-\Delta F_{{\rm neq}}~, 
+
+ (9) 
+
+ equals the average work performed on the system minus the nonequilibrium free energy change Δ ​ F neq := F neq ​ [ p ⁡ ( s τ | x τ ) ] − F neq ​ [ p ⁡ ( s 0 | x 0 ) ] \Delta F_{{\rm neq}}:=F_{{\rm neq}}\left[{p(s_{\tau}|x_{\tau})}\right]-F_{{\rm neq}}\left[{p(s_{0}|x_{0})}\right] . We can compare this to the average excess work for a given protocol,
+ ⟨ W ex ⟩ P S | X := ⟨ W ⟩ P S | X − Δ ​ F \langle W_{\rm ex}\rangle_{P_{S|X}}:=\langle W\rangle_{P_{S|X}}-\Delta F , the total work done on the system in excess of the equilibrium free energy change Δ ​ F := F τ − F 0 \Delta F\!:=\!F_{\tau}\!-\!F_{0} which would be the work done if the driving signal changed quasistatically (infinitely slowly), and hence the system remained in thermodynamic equilibrium throughout the protocol. This excess work equals the dissipated work only when the protocol includes a final equilibration of the system. 
+
+ Since the system starts in equilibrium, the total change in nonequilibrium free energy is the equilibrium free energy change plus the abovementioned additional contribution to the free energy, Δ ​ F neq = Δ ​ F + F τ add ​ [ p ⁡ ( s τ | x τ ) ] \Delta F_{{\rm neq}}=\Delta F+F_{\tau}^{\rm add}\left[{p(s_{\tau}|x_{\tau})}\right] . The dissipation is then the excess work minus this additional nonequilibrium contribution, 
+
+ ⟨ W diss ⟩ P S | X = ⟨ W ex ⟩ P S | X − F τ add ​ [ p ⁡ ( s τ | x τ ) ] ≤ ⟨ W ex ⟩ P S | X . \langle W_{\rm diss}\rangle_{\!P_{S|X}}\!\!=\!\langle W_{\rm ex}\rangle_{\!P_{S|X}}\!-\!F_{\tau}^{\rm add}\!\left[{p(s_{\tau}|x_{\tau})}\right]\!\leq\!\langle W_{\rm ex}\rangle_{\!P_{S|X}}.\!\!\! 
+
+ (10) 
+
+ Later, we derive a lower bound on the dissipation and excess work averaged over all protocols, denoted by ⟨ W diss ⟩ \langle W_{\rm diss}\rangle , and ⟨ W ex ⟩ \left\langle W_{\rm ex}\right\rangle , respectively. 
+
+ Each of the incremental work steps, x t → x t + 1 x_{t}\!\rightarrow\!x_{t+1} , is accompanied by a nonequilibrium free energy change given by
+ Δ F neq [ x t → x t + 1 ] := F neq [ p ( s t | x t + 1 ) ] − F neq [ p ( s t | x t ) ] \Delta F_{{\rm neq}}[x_{t}\!\rightarrow\!x_{t+1}]\!:={\!F_{{\rm neq}}[p(s_{t}|x_{t+1})]\!-\!F_{{\rm neq}}[p(s_{t}|x_{t})]} ,
+so that the average dissipation during each work step is 
+
+ ⟨ W diss [ x t → x t + 1 ] ⟩ \displaystyle\big\langle W_{\rm diss}[x_{t}\!\rightarrow\!x_{t+1}]\big\rangle 
+ : = ⟨ W [ s t ; x t → x t + 1 ] ⟩ p ⁡ ( s t , x t , x t + 1 ) \displaystyle:=\big\langle W[s_{t};x_{t}\!\rightarrow\!x_{t+1}]\big\rangle_{p(s_{t},x_{t},x_{t+1})}\! 
+
+ − ⟨ Δ F neq [ x t → x t + 1 ] ⟩ p ⁡ ( x t , x t + 1 ) . \displaystyle\,\,-\big\langle\Delta F_{{\rm neq}}[x_{t}\!\rightarrow\!x_{t+1}]\big\rangle_{p(x_{t},x_{t+1})}. 
+
+ (11) 
+
+ The nonequilibrium free energy change during each relaxation step is 
+
+ Δ F neq [ x t ; s t − 1 → s t ] = F t add [ p ( s t | x t ) ] − F t add [ p ( s t − 1 | x t ) ] , \displaystyle\!\!\!\Delta F_{{\rm neq}}[x_{t};s_{t-1}\!\rightarrow\!s_{t}]\!=\!F_{t}^{\rm add}[p(s_{t}|x_{t})]\!-\!F_{t}^{\rm add}[p(s_{t-1}|x_{t})],\! 
+
+ (12) 
+
+ which
+equals
+the change in KL divergence from the equilibrium distribution. 
+
+ Predictive power, memory, and dissipation.– 
+
+ The system state and the external signal are random variables that potentially share information,
+ I ⁡ [ s t , x t ] := ⟨ ln ⁡ [ p ⁡ ( s t , x t ) / p ⁡ ( s t ) ​ p ​ ( x t ) ] ⟩ p ⁡ ( s t , x t ) I[s_{t},x_{t}]:=\left\langle\ln\left[p(s_{t},x_{t})/p(s_{t})p(x_{t})\right]\right\rangle_{p(s_{t},x_{t})} , where p ⁡ ( s t ) = ⟨ p ⁡ ( s t | x t ) ⟩ p ⁡ ( x t ) p(s_{t})=\langle p(s_{t}|x_{t})\rangle_{p(x_{t})} . Mutual information Shannon 1948 measures the reduction in uncertainty about the outcome of a random variable upon learning the identity of another variable, and it is symmetric: I ⁡ [ s t , x t ] = H ⁡ [ s t ] − H ⁡ [ s t | x t ] = H ⁡ [ x t ] − H ⁡ [ x t | s t ] I[s_{t},x_{t}]=H[s_{t}]-H[s_{t}|x_{t}]=H[x_{t}]-H[x_{t}|s_{t}] . Uncertainty is quantified by the entropy, H ⁡ [ s t ] := − ⟨ ln ⁡ p ⁡ ( s t ) ⟩ p ⁡ ( s t ) H[s_{t}]:=-\langle\ln p(s_{t})\rangle_{p(s_{t})} , and the conditional entropy, H ⁡ [ s t | x t ] := − ⟨ ln ⁡ p ⁡ ( s t | x t ) ⟩ p ⁡ ( s t , x t ) H[s_{t}|x_{t}]:=-\langle\ln p(s_{t}|x_{t})\rangle_{p(s_{t},x_{t})} , respectively. 
+
+ The system transition probability, p ⁡ ( s t | s t − 1 , x t ) p(s_{t}|s_{t-1},x_{t}) , is assumed to depend on the current signal value x t x_{t} and system state s t − 1 s_{t-1} . These two dependencies are sufficient to induce correlations between the system’s current state and previous signal values. The memory the system keeps about the external signal can then be quantified by the information that the system state
+ s t s_{t} 
+retains about a trajectory { x t − τ m , … , x t } \{x_{t-\tau_{m}},\dots,x_{t}\} . In general, there are temporal correlations in the input signal, and hence, there can be correlations between
+ s t s_{t} 
+and future signal values. That is, some of the memory retained in the system’s state is information about the future trajectory { x t + 1 , … , x t + τ f } \{x_{t+1},\dots,x_{t+\tau_{f}}\} .
+Here we focus on the instantaneous memory, I mem ​ ( t ) := I ⁡ [ s t , x t ] I_{\rm mem}(t):=I[s_{t},x_{t}] , and the instantaneous predictive power Still 2009 , 
+ I pred ​ ( t ) := I ⁡ [ s t , x t + 1 ] = H ⁡ [ x t + 1 ] − H ⁡ [ x t + 1 | s t ] I_{\rm pred}(t):=I[s_{t},x_{t+1}]=H[x_{t+1}]-H[x_{t+1}|s_{t}] . 
+
+ The implicit model computed by the system’s dynamics which map signal x t x_{t} onto state s t s_{t} , given the current state s t − 1 s_{t-1} , contains the probabilistic map p ⁡ ( x t + 1 | s t ) p(x_{t+1}|s_{t}) ,
+which represents the prediction of x t + 1 x_{t+1} , given the value of s t s_{t} . 
+
+ The instantaneous nonpredictive information is defined as the difference between instantaneous memory and predictive power, I mem ​ ( t ) − I pred ​ ( t ) I_{{\rm mem}}(t)-I_{{\rm pred}}(t) . It represents useless nostalgia and provides a measure for the ineffectiveness of the model. 
+
+ Averaging the nonequilibrium free energy over protocols allows us to write 
+
+ β ​ ⟨ F neq ​ [ p ⁡ ( s | x ) ] ⟩ p ⁡ ( x ) = β ​ ⟨ E ⁡ ( s , x ) ⟩ p ⁡ ( s , x ) − H ⁡ [ s | x ] . \beta\big\langle F_{{\rm neq}}[p(s|x)]\big\rangle_{p(x)}=\beta\big\langle E(s,x)\big\rangle_{p(s,x)}-{H[s|x]}\ . 
+
+ (13) 
+
+ Combining this with Eqs. ( 1 ) and ( 11 )
+ 1 1 
+ 1 
+
+ β ⟨ W diss [ x t → x t + 1 ] ⟩ = β ( ⟨ E ( s t , x t + 1 ) ⟩ p ⁡ ( s t , x t + 1 ) − ⟨ E ( s t , x t ) ⟩ p ⁡ ( s t , x t ) ) − β ( ⟨ F neq [ p ( s | x t + 1 ) ] ⟩ p ⁡ ( x t + 1 ) + ⟨ F neq [ p ( s | x t ) ] ⟩ p ⁡ ( x t ) ) = H [ s t | x t + 1 ] − H [ s t | x t ] = I mem ( t ) − I pred ( t ) \beta\left<W_{\rm diss}[x_{t}\shortrightarrow x_{t+1}]\right>\\
+=\beta\left(\big\langle E(s_{t},x_{t+1})\big\rangle_{p(s_{t},x_{t+1})}-\big\langle E(s_{t},x_{t})\big\rangle_{p(s_{t},x_{t})}\right)\\
+-\beta\left(\big\langle F_{{\rm neq}}[p(s|x_{t+1})]\big\rangle_{p(x_{t+1})}+\big\langle F_{{\rm neq}}[p(s|x_{t})]\big\rangle_{p(x_{t})}\right)\\
+=H[s_{t}|x_{t+1}]-H[s_{t}|x_{t}]=I_{{\rm mem}}(t)-I_{{\rm pred}}(t) . ,
+we arrive at our first result: the instantaneous nonpredictive information is proportional to the average work dissipated while the signal changes from x t x_{t} to x t + 1 x_{t+1} , 
+
+ β ⟨ W diss [ x t → x t + 1 ] ⟩ = I mem ( t ) − I pred ( t ) . \beta\big\langle W_{\rm diss}[x_{t}\shortrightarrow x_{t+1}]\big\rangle=I_{{\rm mem}}(t)-I_{{\rm pred}}(t)\ . 
+
+ (14) 
+
+ In summary, the unwarranted retention of past information is fundamentally equivalent to energetic inefficiency. 
+
+ Lower bound on total dissipation.– 
+
+ We now relate the total average dissipated work during the entire protocol, averaged over all protocols, ⟨ W diss ⟩ \langle W_{\rm diss}\rangle , to the total nostalgia, I mem − I pred I_{\rm mem}-I_{\rm pred} , given by the difference between the total instantaneous memory, I mem := ∑ t = 0 τ − 1 I mem ​ ( t ) I_{\rm mem}:=\sum_{t=0}^{\tau-1}I_{{\rm mem}}(t) , and the total instantaneous predictive power, I pred := ∑ t = 0 τ − 1 I pred ​ ( t ) I_{\rm pred}:=\sum_{t=0}^{\tau-1}I_{{\rm pred}}(t) .
+To that end we
+need to combine Eqs. ( 11 ) and ( 14 ), and
+sum over all time steps. This sum includes a sum over changes in nonequilibrium free energy, which can be expressed as 
+
+ ⟨ ∑ t = 0 τ − 1 Δ F neq [ x t → x t + 1 ] ⟩ = ⟨ Δ F neq − Δ F neq relax ⟩ \left\langle\sum_{t=0}^{\tau-1}\Delta F_{{\rm neq}}[x_{t}\!\rightarrow\!x_{t+1}]\right\rangle={\big\langle}\Delta F_{{\rm neq}}-\Delta F^{\rm relax}_{\rm neq}\big\rangle 
+
+ (15) 
+
+ in terms of the total nonequilibrium free energy change, ⟨ Δ ​ F neq ⟩ {\langle\Delta F_{{\rm neq}}\rangle} , and the sum of nonequilibrium free energy changes during relaxation steps: 
+
+ ⟨ Δ F neq relax ⟩ := ⟨ ∑ t = 0 τ − 1 Δ F neq [ x t ; s t → s t + 1 ] ⟩ ≤ 0 . \big\langle\Delta F^{\rm relax}_{\rm neq}\big\rangle:=\left\langle\sum_{t=0}^{\tau-1}\Delta F_{{\rm neq}}[x_{t};s_{t}\rightarrow s_{t+1}]\right\rangle\leq 0~. 
+
+ (16) 
+
+ This quantity is nonpositive because, on average, during relaxation steps the system evolves toward equilibrium.
+The total dissipation then becomes, using Eq. ( 14 ), 
+
+ β ⁡ ⟨ W diss ⟩ = I mem − I pred − β ⁡ ⟨ Δ ​ F neq relax ⟩ . \beta\langle W_{\rm diss}\rangle=I_{\rm mem}-I_{\rm pred}-\beta\big\langle\Delta F^{\rm relax}_{\rm neq}\big\rangle. 
+
+ (17) 
+
+ The total nostalgia therefore provides a lower bound on the total average dissipation, and also, due to Eq. ( 10 ), on the total average excess work, 
+
+ I mem − I pred ≤ β ⁡ ⟨ W diss ⟩ ≤ β ⁡ ⟨ W ex ⟩ . \displaystyle I_{\rm mem}-I_{\rm pred}\leq\beta\langle W_{\rm diss}\rangle\leq\beta\langle W_{\rm ex}\rangle~. 
+
+ (18) 
+
+ We can use this result to refine Landauer’s principle  Landauer 1961 , which states that any erasure of information must be balanced by an increase in entropy elsewhere. The information erased during a protocol, such as the reset protocol of Landauer  Landauer 1961 , is the entropy change ℐ e := H ⁡ [ s 0 | x 0 ] − H ⁡ [ s τ | x τ ] {\cal I}_{\rm\hskip 0.3014pte}:=H[s_{0}|x_{0}]-H[s_{\tau}|x_{\tau}] . Note that the information erased here is not mutual information about the driving signal, but rather information that could have potentially been extracted from the system by some measurement process. Landauer pointed out that the erasure of information requires heat to flow out of the system, which obeys (using the first and second laws of thermodynamics, and Eqs. ( 8 ) and ( 9 )) 
+
+ − β ​ ⟨ Q ⟩ \displaystyle-\beta\langle Q\rangle 
+ = ℐ e + β ⁡ ⟨ W diss ⟩ ≥ ℐ e . \displaystyle={\cal I}_{\rm\hskip 0.3014pte}+\beta\langle W_{\rm diss}\rangle\geq{\cal I}_{\rm\hskip 0.3014pte}~. 
+
+ (19) 
+
+ Substituting our result from Eq. ( 17 ) into Eq. ( 19 ) yields the new relation 
+
+ − β ​ ⟨ Q ⟩ \displaystyle-\beta\langle Q\rangle 
+ = ℐ e + I mem − I pred − β ⁡ ⟨ Δ ​ F neq relax ⟩ . \displaystyle={\cal I}_{\rm\hskip 0.3014pte}+\ I_{\rm mem}-I_{\rm pred}-\beta\big\langle\Delta F^{\rm relax}_{\rm neq}\big\rangle\ . 
+
+ (20) 
+
+ Thus (using Eq. ( 16 )) we obtain a refinement of Landauer’s principle, 
+
+ − β ⁡ ⟨ Q ⟩ ≥ ℐ e + I mem − I pred , -\beta\langle Q\rangle\geq{\cal I}_{\rm\hskip 0.3014pte}+I_{\rm mem}-I_{\rm pred}\ , 
+
+ (21) 
+
+ where the bound is augmented by the total nostalgia. The system dynamics of a computing device that retains memory therefore must be maximally predictive to approach Landauer’s limit. 
+
+ Discussion.– 
+
+ The dynamics, p ⁡ ( s t | s t − 1 , x t ) p(s_{t}|s_{t-1},x_{t}) , have been assumed fixed for any given system. However, biological systems are typically adapted to their environment. One can then ask if there is a simple principle underlying the process producing this adaptation. If such a principle exists, then it may reflect the importance of energetic efficiency, because of the resulting competitive advantage for reproducing organisms. While other criteria play a role, such as robustness and sensitivity, energetic efficiency is of fundamental
+relevance.
+This is exemplified by biological molecules that harness environmental fluctuations to accomplish energetically-costly downstream tasks. The more efficiently such a molecule can operate, the more it can accomplish through coupling to endergonic chemical reactions or mechanical actions. For example, with more efficient coupling to the environment, the molecular motor kinesin can carry larger cargos. Likewise, with greater efficiency cytochrome c oxidase complex, an enzyme that pumps protons across a membrane, can create stronger electrochemical gradients. Evidence for the importance of energetic efficiency is furthermore found in biomolecular machines that approach 100% efficiency when driven in a natural fashion: the stall torque for the F 1 -ATPase  Kinosita et al. 2000 and the stall force for Myosin V  Cappello et al. 2007 are near the maximal values possible given the free energy liberated by ATP hydrolysis and the sizes of their respective rotations and steps. 
+
+ These and many other biological functions require some correspondence between the environment and the systems that implement them. Therefore the memory of their instantiating systems must be nonzero. We have shown that any such system with nonzero memory
+must conduct predictive inference, at least implicitly, to approach maximal energetic efficiency. 
+
+ A substantial amount of work has sought to relate emerging biological functions and behaviors to efficient energy usage. Examples range from animal behavior (e.g. Alexander 1982 ; *Alexander_81 ) to single neurons, where recently researchers have proposed that the minimization of energy expenditure, subject to constraints given by the desired function, may be “a unifying principle governing neuronal biophysics”  Hasenstaub et al. 2010 . On the other hand, there is much research on
+optimal information processing in neurons. For a recent review see e.g. Bialek , which proposes that the extraction of predictive information in biological signal processing may constitute, or at least lead to, a general principle.
+By directly relating memory and predictive power to dissipation out of equilibrium, the results we have derived here indicate that these two important paradigms are deeply connected. 
+
+ While it is perhaps intuitive that neurons and organisms should have to implement predictive inference to function well, our results have the striking implication that on all scales energetic efficiency calls for predictive inference. This includes the smallest biological units, such as molecular machines. 
+
+ Our results also specify the required kind of predictive inference: maximization of predictive power at a desired level of system memory, as in Still 2009 . This connects with work on optimal predictive inference algorithms discussed in Crutchfield and Young 1989 ; Still 2009 ; Still et al. 2010 ; Still and Precup 2011 , and references therein.
+We envision implementing these algorithms in fast and efficient hardware. The results we have derived here could then be used to choose the energetically most efficient implementation among the many possible choices. 
+
+ Conclusion.– 
+
+ We argued that dissipation far from thermodynamic equilibrium is given by average work minus nonequilibrium free energy change. We also argued that the nonpredictive part of a system’s memory provides a natural measure for the inefficiency of a system’s implicit model of its environment. 
+
+ We showed that instantaneous nonpredictive information
+is proportional to the energy dissipated when an external driving signal changes by an incremental amount, thereby doing work on the system. This result demonstrates the intimate connection between prediction and energetic efficiency. Summed over the entire protocol, the total nonpredictive information
+provides a lower bound on the total dissipation. 
+
+ These results imply that any system which is built to have nonzero memory has to be predictive in order to allow for minimal possible dissipation, i.e. to operate at maximal energetic efficiency. 
+Our results furthermore
+allow for
+a refinement of Landauer’s principle, applied to systems away from thermodynamic equilibrium. 
+
+ We have provided a connection between nonequilibrium thermodynamics and learning theory, by making precise how two important aspects of life are fundamentally related: making a predictive model of the environment and using available energy efficiently. 
+
+ Acknowledgements.– 
+
+ SS thanks William Bialek and Robert S. Shaw for many inspiring discussions, and Matteo Marsili for helpful technical comments. SS and AJB are thankful for conversations with James P. Crutchfield and Michael R. DeWeese. DAS and GEC were funded by the Office of Basic Energy Sciences of the U.S. Department of Energy under Contract No. DE-AC02-05CH11231. AJB was funded by NSF grants SBE 0542013 and SMA 1041755 to the Temporal Dynamics of Learning Center, an NSF Science of Learning Center. 
+
+ References 
+
+ Lodish et al. (2000) 
+ H. Lodish, A. Berk,
+S. Zipursky, P. Matsudaira, D. Baltimore, and J. Darnell, Molecular Cell Biology (W.H. Freeman, San Francisco, 2000). 
+
+ Jarzynski (2011) 
+ C. Jarzynski, Annu. Rev. Condens. Matter Phys., 2 , 329 (2011). 
+
+ Jarzynski (1997) 
+ C. Jarzynski, Phys. Rev. Lett., 78 , 2690 (1997). 
+
+ Evans et al. (1993) 
+ D. J. Evans, E. G. D. Cohen,
+ and G. P. Morriss, Phys. Rev.
+Lett., 71 , 2401
+(1993). 
+
+ Crooks (1999) 
+ G. E. Crooks, Phys.
+Rev. E, 60 , 2721
+(1999). 
+
+ Hummer and Szabo (2001) 
+ G. Hummer and A. Szabo, P. Natl. Acad.
+Sci. USA, 98 , 3658
+(2001). 
+
+ Liphardt et al. (2002) 
+ J. T. Liphardt, S. Dumont,
+S. B. Smith, I. Tinoco, and C. Bustamante, Science, 296 , 1832 (2002). 
+
+ Collin et al. (2005) 
+ D. Collin, F. Ritort,
+C. Jarzynski, S. B. Smith, I. Tinoco, and C. Bustamante, Nature, 437 , 231 (2005). 
+
+ Jeffreys (1998) 
+ H. Jeffreys, Theory of
+Probability , 3rd ed. (Oxford University Press, 1998). 
+
+ Bialek (2001) 
+ W. Bialek, in Physics of
+bio-molecules and cells, Proceedings of the Les Houches Summer
+School, Session LXXV (Springer Verlag, 2001) pp. 485–577. 
+
+ Still (2009) 
+ S. Still, EPL, 85 , 28005 (2009). 
+
+ Still et al. (2010) 
+ S. Still, J. P. Crutchfield, and C. Ellison, Chaos, 20 , 037111
+(2010). 
+
+ Shaw (1984) 
+ R. Shaw, The dripping faucet as a
+model chaotic system (Aerial Press, Santa Cruz, 1984). 
+
+ Crutchfield and Young (1989) 
+ J. P. Crutchfield and K. Young, Phys.
+Rev. Lett., 63 , 105
+(1989). 
+
+ Bialek et al. (2001) 
+ W. Bialek, I. Nemenman, and N. Tishby, Neural Comput., 13 , 2409 (2001). 
+
+ Crutchfield and Feldman (2003) 
+ J. P. Crutchfield and D. P. Feldman, Chaos, 13 , 25 
+(2003). 
+
+ Crooks (1998) 
+ G. E. Crooks, J.
+Stat. Phys., 90 , 1481
+(1998). 
+
+ Imparato et al. (2007) 
+ A. Imparato, L. Peliti,
+G. Pesce, G. Rusciano, and A. Sasso, Phys. Rev. E, 76 , 050101 (2007). 
+
+ Kullback and Leibler (1948) 
+ S. Kullback and R. A. Leibler, Ann.
+Math. Stat., 22 , 79
+(1951). 
+
+ Gaveau and Schulman (1997) 
+ B. Gaveau and L. S. Schulman, Phys. Lett. A, 229 , 347
+(1997). 
+
+ Crooks (2007) 
+ G. E. Crooks, Phys.
+Rev. E, 75 , 041119
+(2007). 
+
+ Sivak and Crooks (2012) 
+ D. A. Sivak and G. E. Crooks, Phys.
+Rev. Lett., 108 , 150601
+(2012). 
+
+ Shannon (1948) 
+ C. E. Shannon, Bell
+Syst. Tech. J., 27 , 379
+(1948). 
+
+ (24) 
+ β ⟨ W diss [ x t → x t + 1 ] ⟩ = β ( ⟨ E ( s t , x t + 1 ) ⟩ p ⁡ ( s t , x t + 1 ) − ⟨ E ( s t , x t ) ⟩ p ⁡ ( s t , x t ) ) − β ( ⟨ F neq [ p ( s t | x t + 1 ) ] ⟩ p ⁡ ( x t + 1 ) − ⟨ F neq [ p ( s t | x t ) ] ⟩ p ⁡ ( x t ) ) = H [ s t | x t + 1 ] − H [ s t | x t ] = I mem ( t ) − I pred ( t ) \beta\left<W_{\rm diss}[x_{t}\shortrightarrow x_{t+1}]\right>\\
+=\beta\left({\hbox{$\left⟨\vbox to1.0pt{}\right.$}}E(s_{t},x_{t+1}){\hbox{$\left⟩\vbox to1.0pt{}\right.$}}_{p(s_{t},x_{t+1})}-{\hbox{$\left⟨\vbox to1.0pt{}\right.$}}E(s_{t},x_{t}){\hbox{$\left⟩\vbox to1.0pt{}\right.$}}_{p(s_{t},x_{t})}\right)\\
+-\beta\left({\hbox{$\left⟨\vbox to1.0pt{}\right.$}}F_{{\rm neq}}[p(s_{t}|x_{t+1})]{\hbox{$\left⟩\vbox to1.0pt{}\right.$}}_{p(x_{t+1})}-{\hbox{$\left⟨\vbox to1.0pt{}\right.$}}F_{{\rm neq}}[p(s_{t}|x_{t})]{\hbox{$\left⟩\vbox to1.0pt{}\right.$}}_{p(x_{t})}\right)\\
+=H[s_{t}|x_{t+1}]-H[s_{t}|x_{t}]=I_{{\rm mem}}(t)-I_{{\rm pred}}(t) .
+
+ Landauer (1961) 
+ R. Landauer, IBM
+J. Res. Develop., 5 , 183
+(1961). 
+
+ Kinosita et al. (2000) 
+ K. Kinosita, R. Yasuda,
+H. Noji, and K. Adachi, Philos. T. Roy. Soc. B, 355 , 473 (2000). 
+
+ Cappello et al. (2007) 
+ G. Cappello, P. Pierobon,
+C. Symonds, L. Busoni, J. C. M. Gebhardt, M. Rief, and J. Prost, P. Natl. Acad. Sci. USA, 104 , 15328 (2007). 
+
+ Alexander (1982) 
+ R. M. Alexander, Locomotion of
+Animals (Blackie, Glasgow and London, 1982). 
+
+ Alexander (1981) 
+ R. M. Alexander, Optima for
+Animals (Edward Arnold, London, 1981). 
+
+ Hasenstaub et al. (2010) 
+ A. Hasenstaub, S. Otte,
+E. Callaway, and T. J. Sejnowski, P. Natl. Acad.
+Sci. USA, 107 , 12329
+(2010). 
+
+ (31) 
+ W. Bialek, “Biophysics: Searching
+for principles,” (Princeton University, Princeton, NJ, to be published)
+. 
+
+ Still and Precup (2011) 
+ S. Still and D. Precup, GSO 2009 Proc.; in Theory Biosci.
+ 131 , 139 (2012) 
+. 
+
+ ◄ 
+
+ Feeling lucky? 
+
+ Conversion report 
+ Report an issue 
+ View original on arXiv ► 
+
+ Copyright 
+ Privacy Policy 
+
+ Generated by L a T e XML oxide 
+
