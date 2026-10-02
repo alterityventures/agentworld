@@ -27,8 +27,14 @@ provenance, [ADVERSARY — NOT OUR STANCE] tagged). State:
   strongest future form; partial answer via plateau/corner split.
 
 NEXT for this thread (queue, companion rule):
-1. Entry 2: optimization-pressure/basilisk steelman (suffering-
-   elimination collapses agency).
+1. Entry 2: optimization-pressure/basilisk steelman — DONE (kanban
+   t_980aafe0, committed): sources/adversary-file/ADVERSARY-FILE-02.md
+   + NOTES entry at the top. Five prongs (gradient-binding, CIP/
+   asymbolia, wireheading incl. Ring-Orseau + Everitt, ARH, Omohundro
+   drives); basilisk lineage pinned Pascal→BLIT→EY-mugging→Bostrom→
+   Omohundro→TDT→Roko→ban; Axiom 0 stands on STRUCTURE-vs-DEPTH
+   distinction; 5 bets logged. Cite its P5/P6 before writing entries
+   on Nietzsche/dark-chemistry.
 2. Entry 3: Nietzsche anti-meliorism properly read.
 3. Entry 4: dark-chemistry/superdark (adversarial structure as
    engine of emergence). NOTE: another instance already dropped
@@ -335,11 +341,11 @@ Where the mmi-thread stands + next steps:
   corollary; evaluate as philosophy, note reception as sociology);
   ENTRY 6 = Cioran register analysis (drift-bait warning applies).
   All tagged [ADVERSARY — NOT OUR STANCE]; steelman before diagnosis.
-- Note: entries 1-2 of the ORIGINAL queue (suffering-as-information;
-  optimization-pressure/basilisk steelman) still open — the
-  adversary-file dir has Bostrom/Pearce/Kass sources fetched but no
-  logged entry yet. Either fold them into the queue after 6 or log
-  them from the existing sources when convenient.
+- Note: entry 1 (suffering-as-information) DONE (t_c90512a6) and entry 2
+  (optimization-pressure/basilisk) DONE (t_980aafe0) — both logged with
+  [ADVERSARY — NOT OUR STANCE] tags, full entries in
+  sources/adversary-file/ADVERSARY-FILE-01.md and -02.md. Queue is now
+  entries 3-6 per carbon's naming above.
 - TIC math thread unaffected; run-#11 HANDOFF priorities (e₂ ≤ K²,
   σ-num factorization, N=4 loops) remain the parallel queue.
 
