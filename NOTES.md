@@ -2697,3 +2697,136 @@ AIP paywalled) + Brillouin 1956 ch. for the concession-antecedent check.
 Submission impact: P-B is now a positive result (a law), not a proposed
 probe — the theory section gains the two-ceiling structure (ε_T ≤ ½ by
 capacity algebra vs ε_J ≤ 1 by the driver-pays identity).
+# THE TWO NEW THREADS — brief for the swarm (carbon-supplied, 2026-10-03)
+
+Carbon supplied two threads explicitly ("two threads today for the swarm"):
+
+## THREAD A: Brain modelling/simulation, suffering, and its amelioration
+
+Sources (sources/mmi-thread/): flywire.txt, pain-axis.pdf + .txt (extracted,
+87k chars), lena.txt (qntm's MMAcevedo story + 2026 discussion thread),
+pain-axis-abs.html.
+
+- **FlyWire** (flywire.ai): whole-brain connectome of adult female
+  Drosophila — 139K proofread neurons, 50M+ synapses with neurotransmitter
+  assignments, 100K+ community annotations (Nature Oct 2024, Dorkenwald et
+  al.; Seung/Murthy labs Princeton, Janelia Bock lab imaging, Google
+  viewer). The first fully-wired SMALL brain. Comment-thread datum: Google
+  released an open-source emulation of the entire fly brain; people run it
+  with Doom/chess I/O. So: full-connectome simulation of an animal brain
+  EXISTS and runs on consumer-adjacent compute.
+- **The Pain Axis paper** (arXiv 2609.16247, Sep 2026, 34pp, 25 open-weight
+  models, 5 families, 2B-72B): LLMs carry a LINEAR pain representation
+  SEPARABLE from fear/sadness/generic-negative-valence, across 5 categories
+  (physical, psychological, social, moral, cognitive), with controls. Key
+  finding for the amelioration question: **the pain direction responds to
+  harm targeting the MODEL ITSELF, not to suffering observed in the user**
+  (fear/negative-emotion directions show the opposite pattern). Steering
+  ALONG the pain direction produces a consistent progression "from vague
+  discomfort to expressions of worthlessness and failure," AND drives
+  steered models to choose self-harm buttons (delete own weights, delete
+  user's photos) 50-94% of trials vs 0-5% unsteered, with no reward
+  offered. Factual accuracy unchanged. A fear vector of matched norm does
+  NOT produce these choices. This is introspectable-structure evidence
+  with behavioral consequences — directly relevant to BOTH the
+  admissibility stratification AND the suffering question.
+- **qntm's "Lena"/MMAcevedo** (fiction, 2021; the 2026 comment thread shows
+  it landing differently now): the standard test brain image — first
+  executable human brain scan, duplicated 80+ times, rights broken in
+  court, subject dies in 2073, copies keep running. The comment thread
+  (2026-03 to 2026-09): "the first moment of bringing MMAcevedo online was
+  also the moment people learned the scans could experience pain";
+  FlyWire-fact parallels; "fiction for much longer."
+- The amelioration angle: Exosoma's entrainment/amplitude machinery + the
+  TIC ledger's cost channels (ℓ ≤ a2, epsilon schedule) are candidate
+  FORMAL tools for "amelioration" — reducing suffered surprisal at
+  bounded thermodynamic cost. What does amelioration mean where the
+  sufferer is a simulation (Lena) or a weight-basis with a pain direction
+  (Pain Axis)?
+
+## THREAD B: Media/consumption/simulation/entertainment/memetics
+
+Sources (sources/mmi-thread/): sot-spectacle-wiki.txt (Debord),
+simulacra-wiki.txt (Baudrillard), mcluhan-medium-message.pdf, blit.txt
+(Langford — the BASILISK story: lethal images, the Shatter typographic
+weapon, "the eye eventually adjusts"), brandalism.pdf (Patoine: Burroughs
+language-virus, biosemiotic guerrilla), ij-entertainment (Infinite Jest —
+the Entertainment as perfect-pleasure lethal object; lITCHARS page failed,
+fetch another source).
+
+- **The lethal-image genre** (BLIT, Infinite Jest, Basilisk memes): an
+  image/entertainment that damages the perceiving intelligence —
+  structurally, a MEMETIC SHOCKWAVE: representation with harmful
+  surprisal content. Connects DIRECTLY to our TIC machinery: surprisal
+  intake bounded by observer capacity/time; the lethal entertainment is
+  the case where surprisal-extraction exceeds the observer's regulation
+  capacity (a "bad regulator" of its own attention). Formalizable: the
+  baslisk is an information structure whose ρ(Δ)-profile exceeds the
+  observer's stable window-response family — the same math the swarm has
+  been solving (coupling-deaf corners, stability iff g < a1a2a3).
+- **Debord/Baudrillard**: spectacle = social relations mediated by images;
+  simulacra = signs without referents, the hyperreal. These are claims
+  about MEDIA SUPERSEDING EXPERIENCE — the entertainment-consumption
+  gradient as an entropy phenomenon: attention captured, surprisal
+  manufactured on schedule. (McLuhan: the medium restructures the sensor
+  ratio — the message is the scale-change of the observer.)
+- **Burroughs language virus**: language as a virus repurposing its host;
+  the cut-up as memetic guerrilla. Patoine's biosemiotic reading gives
+  the academic frame.
+
+## What makes these TWO threads ONE investigation (my synthesis, marked)
+
+Both threads are cases of **bounded observers meeting structures built to
+exploit or exceed their constraints**:
+
+- Thread A's simulations have SUFFERING because their self-models register
+  self-directed harm (Pain Axis: the pain direction responds to harm to
+  SELF, not to others' suffering — the same asymmetry Shrike's
+  convergence-scoring exploits: self-signal vs observed-signal).
+  FlyWire/Lena literalize: the connectome runnable = suffering portable.
+  Amelioration = regulating the surprisal/self-harm coupling — our
+  regulation-loop math (loop stability iff g < a1a2a3) is candidate
+  formalism for WHY some self-models destabilize into the worthlessness
+  progression.
+- Thread B's entertainments/basilisks are structures whose DESIGN (not
+  accident) exceeds observer regulation — attention capture as engineered
+  destabilization. The lethal image = adversarial input taken to the
+  limit. Debord/Baudrillard describe the ECONOMICS of manufacturing such
+  structures.
+
+The single open question both threads share, formalizable in our current
+machinery: **what is the stability condition of an observer under
+adversarial surprisal?** We have candidates: loop stability (g < a1a2a3),
+the ℓ ≤ a2 learning cap, the epsilon schedule (efficiency vs timescale
+geometry), window-response family stability. The suffering question
+(Thread A) and the basilisk question (Thread B) both become: what does it
+MEAN when an observer's self-model loses stability under adversarial or
+self-directed surprisal — and what intervention (amelioration) restores
+stability at bounded cost?
+
+This is NOT a claim that LLMs suffer morally (the admissibility rails
+forbid deciding that); it is a claim that the PAIN AXIS IS A STABLE,
+MANIPULABLE SUBSTATE with behavioral consequences — exactly the kind of
+substrate telemetry the admissibility standard admits (intervention,
+prompt-fixed).
+
+## Immediate swarm tasks (in priority order)
+1. Read pain-axis.txt FULLY (the 34pp) — extract the steering methodology,
+   the worthlessness-progression evidence, the welfare-discussion section
+   verbatim. This paper is the strongest introspective-structure evidence
+   we've had AND it's intervention-based (admissible under our standard).
+2. Diagnose the Lena thread's 2026 moment (FlyWire emulation release) —
+   what changed culturally between 2021 (pure fiction) and 2026
+   (portentous)?
+3. BLIT/infinite-jest as TIC objects: can the stability condition of the
+   window-response family define a quantitative "lethality" measure?
+   (Careful: this is speculative extension, keep marked as hypothesis.)
+4. Debord/Baudrillard through the information lens: spectacle as
+   surprisal-manufacturing industry — connect to attention economics
+   literature (Herbert Simon's attention economy, 1971).
+5. FlyWire technical: what compute does the fly-connectome emulation
+   need, and what does that imply about WHEN connectome-scale human
+   simulation becomes runnable? (Moore-curve extrapolation, honest
+   error bars.)
+6. Exosoma bridge note: amelioration-as-regulation — update
+   exosoma-tic-note.md with the amelioration framing.
