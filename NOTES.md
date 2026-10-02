@@ -3789,3 +3789,79 @@ Ramification inventory (initial sweep, mine — to be expanded by swarm):
     may want to LEAD with driver-pays: "measurement is never free;
     the observed pays exactly what the observer learns" — much
     stronger hook than the TIC framing.
+
+## 2026-10-03 — carbon connects driver-pays to collapse: "or past"
+
+"observation collapses the waveform apparently, so i'm sure there's a
+cost associated with selecting one future over others. ...or past."
+
+Carbon extends the ramification: not only observation-of-present —
+SELECTION ITSELF (of one future over others, of one past over others)
+carries the cost. This is the MWI thread + driver-pays + the
+conservation machinery converging on one question.
+
+### The two selections (mine, developing carbon's line)
+
+SELECTING A FUTURE: in MWI nothing is selected — all branches persist;
+within-branch, an event's occurring (p=1 at its moment) is Zhu&Liu's
+step-effect. Carbon's cost-claim: whatever makes one future ACTUAL
+(collapse in Copenhagen, branch-decoherence in Everett, the step-
+effect in general information theory) has a price borne by... whom?
+
+- Copenhagen: measurement apparatus pays (Landauer-adjacent);
+  the wavefunction's lost branches = negative-information entries
+  (Zhu&Liu's black hole).
+- Everett: nobody pays for collapsing (no collapse) — but each
+  branch's OBSERVER pays for their self-locating knowledge: to know
+  "I am in branch A" costs the branch-index information, which is
+  exactly the self-locating uncertainty literature's pricing.
+  Driver-pays becomes: THE BRANCH OBSERVER PAYS FOR BRANCH ACCESS.
+- Zhu&Liu: the actualized event's information volume goes to zero
+  (becomes knowledge); the unrealized branches get -iα entries.
+  Information "conserved" via the black hole. Driver-pays restated:
+  actualization transfers information volume from future-space to
+  the black hole — the future's unrealized selves pay for the
+  actual one.
+
+SELECTING A PAST (carbon's addition — "or past"): retrocausal-sounding,
+but there are three clean readings, all with costs:
+1. MEMORY/CONSOLIDATION: each recall re-selects a past (reconsolidation
+   in neuroscience is literal: every retrieval reintegrates, altering
+   the trace). The past is not read once; every reading WRITES.
+   Driver-pays in memory: the past-state pays for being recalled —
+   and Zhu&Liu's Theorem 1 (entropy decreases viewed backward) is
+   EXACTLY the recall-geometry: the backward measure sees entropy
+   fall; the cost shows up as the forward-side dissipation of the
+   recalling system. NOSTALGIA RATE (T - ell) is the recall-price
+   already in our ledger! Still's I_mem - I_pred = the cost of
+   keeping the past.
+2. ARCHIVAL SELECTION: choosing which past to KEEP (archives,
+   keepsakes, the log itself) = selection over pasts with entropy
+   cost of omission — the unpreserved past pays (silence in the
+   archive = Shrike's signal at the civilizational scale). Curtis's
+   Keepsake project is an amelioration device for exactly this:
+   elsewhen preservation against the black hole.
+3. QUANTUM RETROCAUSALITY (weak values, delayed-choice): selecting
+   a past measurement-basis has the same bookkeeping shape; honest
+   status: speculative, open literature (Wharton's retrocausal QM).
+
+### THE CONVERGENCE (the reason this matters)
+Driver-pays generalizes to a SELECTION PRINCIPLE: actualization (of
+future, or of past-as-recalled, or of branch-as-inhabited) is never
+free; the unselected pays the selected in information volume; the
+ledger that conserves it is exactly what our campaign's machinery
+(sigma identities, Zhu&Liu's theorem 3, Still's nostalgia bound)
+computes. If this holds generally: EVERY ACT OF AWARENESS IS A
+TRANSFER — from the unobserved (elsewhere/elsewhen) to the observed,
+at a price schedule our equations now give in closed form.
+
+Carbon's two-line follow-up ("or past") may be the most important
+editorial act of the campaign: it turns driver-pays from a dyad
+result into a candidate METAPHYSICAL-CONSTANT (the price of
+actuality). The submission framing would be: "The Price of
+Actuality: driver-pays selection costs in observation, memory, and
+branch access." Queue: formalize the selection-principle statement;
+check the neuroscience literature on reconsolidation costs;
+formalize archive-selection cost (Shrike connection: unkept pasts
+as signal); and the MWI branch-access pricing via self-locating
+uncertainty.
