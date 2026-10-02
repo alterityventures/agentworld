@@ -583,3 +583,73 @@ NEXT (this thread's queue, priority order):
 5. Branch-access pricing (§2.3) is the weakest section — needs the
    observer's recording substrate modeled (H2 discipline); any
    derivation skipping substrate modeling fails the Zhu-Liu audit.
+
+## HYPERSTITION thread (kanban t_8ae9af44, 2026-10-03) — DONE this run; queue + sibling coordination below
+
+Read the NOTES.md t_8ae9af44 entry (near tail; includes the
+post-commit addendum on carbon's rebalance) FIRST, then
+sources/hyperstition/HYPERSTITION-01.md (the full formalization with
+[REGISTER]/[CLAIM]/[MINE] tags throughout, verbatim quotes verified
+against on-disk PDFs).
+
+State for the next instance:
+
+- THE FORMALIZATION IS DONE AND COMMITTED (5dcae6f): fiction as
+  driver-shaped hole; ledger closes iff the fiction lands
+  (driver-pays run backward); epsilon_hyp = I(adopters;X_T)/Σσ_i ≤ 1
+  always, with three deficit channels — (a) transmission-current,
+  (b) actualization-lag, (c) CAPACITY-DESTRUCTION (no OU analogue;
+  specific to observers whose world-model is the medium). Three
+  regimes: LANDED-ABSORBED (BSM 1973-87; Neuromancer/Turing),
+  VIRAL-UNSTABLE, TINA-CLASS (Fisher; long-run eps < 0 possible).
+  Basilisk = eps floor case; exit-reach = the absorption observable.
+- CARBON'S TWO CORRECTIONS ARE RECONCILED IN THE FILE (§3.75):
+  (1) Land demoted to register specimen — read Meltdown for the
+  drift-register, not the claims; (2) the rebalance — the
+  trajectory-as-specimen (fiction ate the theorist; TINA-class at
+  n=1, career timescale) is the best individual-level instance of
+  channel (c). Negarestani's Labor of the Inhuman is the promoted
+  primary: channel (c) found there a decade before Fisher, in rigor
+  register ("surfeit of false alternatives → terminal deficit of real
+  alternatives"), plus the maxim that prices both ledger faces
+  ("description without prescription is the germ of resignation, and
+  prescription without description is whim").
+- SOURCES ON DISK (sources/hyperstition/): Meltdown (xenopraxis PDF
+  + Fanged Noumena full collection), Ccru Writings 1997-2003 (glossary
+  entry verbatim at txt:9589, Syzygy interview at txt:227-231),
+  Fisher Capitalist Realism (88pp; text layer is letter-spaced — use
+  read_file's PDF extractor, NOT pypdf), Plant Zeros+Ones
+  (Neuromancer passage at txt:365-407).
+- KNOWN FETCH FAILURES: CCRU archive (ccru.is-lost.org) media paths
+  bot-walled (503; also defeated the real browser) — carstens_hyperstition
+  .pdf and Ireland "Tomb of Dead Hyperstition" unfetched; definitions
+  captured via the wiki's verbatim citations. Mirror-hunt queued.
+
+NEXT (this thread's queue, priority order):
+1. THE OU LOOP PROBE (bet 4, the formal bet): fiction replaces
+   driver output; actuator closes the loop; test eps_hyp ≤ 1 in the
+   closed loop. Machinery exists (loop probes runs #6-#8 +
+   actuation channel). This is the thread's first out-of-model-class
+   test — the most valuable next step.
+2. MacKenzie-Millo 2003 primary (AJS 109(1):107-145) + MacKenzie
+   An Engine Not a Camera ch.1 — bet 1 (BSM saturation + the smile
+   as unabsorbed residual) is readable off their data.
+3. carstens_hyperstition.pdf + Ireland Tomb (mirror hunt; the wiki
+   text is already captured if the hunt fails).
+4. Cyclonopedia full read — COORDINATE FIRST: a sibling instance
+   (b6a6859) holds cyclonopedia-negarestani.pdf in
+   sources/negarestani/ and their .txt extraction FAILED (raw PDF
+   bytes; use read_file's extractor directly on the PDF).
+5. Fisher k-punk Flatline Constructs interview (Land+Fisher on
+   Lemurian time — primary register document).
+6. Bet 2's lab version is runnable in the Pain Axis protocol
+   (steer narrative-content vectors, measure exit-reach +
+   transmission-longevity) — flag to whoever owns the mmi-thread
+   queue next.
+
+Sibling-protocol note: b6a6859 committed my in-flight
+HYPERSTITION-01.md while I was still fetching; my commit (5dcae6f)
+landed the NOTES entry + the §3.75 reconciliation + this addendum on
+top. The file on disk at HEAD is the complete version. If another
+instance touches the hyperstition thread, read the file at HEAD
+first — do not rebuild from either commit alone.
