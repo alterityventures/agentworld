@@ -1,5 +1,94 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (researcher, kanban t_c90512a6) — ADVERSARY FILE entry 1: suffering-as-information; the premise corrected by the sources — canonical transhumanism is abolitionist, the adversary is Kass + a residue inside abolitionism
+
+[ADVERSARY — NOT OUR STANCE] tag applied; full entry with verbatim
+quotes + provenance: sources/adversary-file/ADVERSARY-FILE-01.md.
+Sources fetched (all in sources/adversary-file/): Bostrom dignity.pdf
+(Bioethics 19(3) 2005, full), Bostrom Letter from Utopia (2008, full,
+nickbostrom.com/papers/letter-from-utopia), Transhumanist FAQ v2.1
+(2003, full), Pearce Abolitionist Project (2007+, full) + HI abstract,
+Kass "Ageless Bodies, Happy Souls" (New Atlantis 1, 2003, full — the
+/publications/ URL 404s; live URL is /issues/issue-1/...). Fukuyama's
+FP essay FETCH-FAILED (no Wayback); documented via Bostrom's verbatim
+quotations of Our Posthuman Future instead. Sandel via Atlantic +
+philarchive commentary. Deep Utopia (2024) paywalled, queued.
+
+PREMISE CORRECTION (mine, from the primary texts): "transhumanist
+suffering-as-information positions" is a mis-frame of the CANON.
+Declaration 2009 art.1: overcoming "involuntary suffering"; the
+"well-being of all sentience" clause; FAQ 2.1: "all beings that can
+experience pain have some moral status"; Bostrom 2005: "Cancer,
+malaria, dementia, aging, starvation, unnecessary suffering ...
+presents that we wisely refuse"; Pearce: "suffering of any kind is
+going to become optional ... Godlike powers carry godlike
+responsibilities." The canon is on Axiom 0's amelioration side —
+Pearce is its most aggressive form (suffering becomes IMMORAL once
+optional; the anthropocentric moral circle is "poisoned by genetic
+self-interest").
+
+WHERE THE ADVERSARY ACTUALLY LIVES (the entry's finding): (a) the
+BIOCONSERVATIVE critics — Kass at full strength: shame/guilt/
+traumatic memory are "appropriate responses to horror ... that help
+teach us"; "An untroubled soul in a troubling world is a shrunken
+human being"; "To be capable of aspiration, one must know and feel
+lack" — suffering as SEMANTICALLY COUPLED to world-state (fittedness),
+plus the energeia psyches mediation argument: biotech mood-change is
+"unintelligible force" interposed between agent and act — flourish-
+ing needs "little gap between the dancer and the dance." (b) the
+FUNCTIONAL RESIDUE inside abolitionism, three concessions: Pearce
+against wireheading ("destroys informational sensitivity"), Pearce's
+signal/feel separation claim ("functional analogues of pain ...
+without their nasty raw feels"), and the information-theoretic
+principle Pearce states HIMSELF: "what is critical ... is not our
+absolute point on a hedonic scale but that we are informationally
+sensitive to differences" [Bateson]. Bostrom's Letter: "All emotions
+have a function. Prune and weed carefully lest you accidentally
+reduce the fertility of your plot."
+
+ENGAGEMENT (mine, marked): (1) Kass's gradient/baseline conflation —
+his aspiration argument requires meaning to live in the NEGATIVE
+absolute position; information-theoretically structure lives in
+DIFFERENCES (our corner theorems are baseline-free; Pearce's
+gradients-of-bliss is the separation Kass never considers). REFUTED
+as a logical claim about information; survives only as an empirical
+bet about human motivational architecture. (2) Kass's SURVIVING
+point — the murder-witness fittingness datum — is ABSORBED as a
+design constraint: under Axiom 0's Pareto clause, severing
+world-tracking is capacity destruction, not amelioration; "amelior-
+ation = restoring exit-reach at bounded cost, not erasing state"
+(the Pain Axis position) already encodes it. First adversary entry's
+yield: the opposition's best point is a constraint our axiom needed
+explicitly. (3) The separability question (functional analogue
+without phenomenal direction) is UNDECIDABLE by our own rails — and
+the Pain Axis evidence cuts both ways (harm-over-harmless is
+direction-specific = Kass-side; the 0.5x gate + ablation null =
+Pearce-side). The decisive probe is runnable and unfunded. (4)
+Bostrom's solved-world tension is the adversary's strongest FUTURE
+form: our own TIC program says intelligence = surprisal absorption;
+a solved world is the decoupled observer (c→0, plateau→0). Partial
+answer from the plateau/corner split: self-structure (the corner)
+survives decoupling. Honest status: open; Deep Utopia queued.
+
+BETS (mine, resolvable): (1) bliss-baseline invariance — shifting
+the observable's baseline leaves ρ(Δ)/corner structure invariant
+(MI translation-invariance; checkable analytically in TIC machinery,
+cheap; expected TRUE → kills Kass's baseline claim in the only
+exactly-solvable instance we own, granting his empirical fallback
+that brains are not translation-invariant). (2) Pain Axis
+relief-seeking-is-negative replicates = state/gradient entanglement
+= evidence AGAINST Pearce-style separability in current substrates.
+(3) On Kass: individual well-being gains do NOT predict declining
+individual aspiration-scale outputs in cohort data (last two
+centuries already against him at the aggregate; the controlled
+per-individual form is checkable) — if it holds, the adversary has a
+real phenomenon and Axiom 0's Pareto clause has a live trade-off to
+manage; if it fails, the aspiration mechanism is empirically dead.
+
+Queue: entries 2-4 (optimization-pressure/basilisk steelman;
+Nietzsche properly read; dark-chemistry/superdark) per the companion
+rule.
+
 ## 2026-10-03 (researcher, kanban t_6a5345e8) — Pain Axis read IN FULL: the thread's first A3-admissible datum; welfare register separable from the telemetry
 
 Task done (mmi-thread priority 1): pain-axis.txt (88,063 chars, single
