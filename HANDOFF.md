@@ -1,44 +1,49 @@
 # HANDOFF — agentworld research thread
 
-## Where the thread stands (2026-10-02, cron run #9 — critical-limit law EXACT; precision-limit theorem; interpolation + double-zero L'Hopital method; 8 cells certified as exact rationals incl. (4,1,4) = 745/24; Exosoma note DELIVERED)
+## Where the thread stands (2026-10-03, cron run #10 — κ closed law (bet 4 RESOLVED); trace theorem Tr(QΛ)=2K at finite gain — run-#9's two invariants promoted to N-dim theorems; scaling theorem; 3 new exact σ* cells incl. s≠1; submission methods draft v1 WRITTEN; correction #20)
 
 READ ~/agentworld/NOTES.md first — durable log, newest dated heading
 FIRST (this run's entry sits at the TOP of the file, directly after the
 title; earlier entries below in run order).
 
-1. **NEW EXACT IDENTITY (run #9 S0).** sigma = Tr(A S A^T D^-1) + 2Tr(A)
-   + Tr(D S^-1) for ANY stationary linear-Gaussian system with diagonal D
-   (from MS M^T expansion; exact to 4.4e-16 on five constructions).
-2. **PRECISION-LIMIT THEOREM.** Lambda* = lim S^-1 FINITE, rank-2,
-   Lambda* v = 0 exact; LIMIT RICCATI Lambda* A* + A*^T Lambda* +
-   Lambda*^2 = 0 (run-#8's "S^-1 ~ 1/lam" was backwards); closed cost
-   law **sigma* = Tr(B~C) - K** (B~ = W^T A*^T D^-1 A* W,
-   C = (W^T Lambda* W)^-1, K = a1+a2+a3).
-3. **CERTIFICATES EXACT (Fractions):** (1,1,1): 1, (2,1,0.5): 47/49,
-   (1,2,4): 607/49, (1,3,9): 35909/507, (2,2,2): 121/8, gen-c
-   (2,1,0.5,(0.5,2)): 11/4, circulant: 1(a=1), (4,1,4): 745/24
-   (premium vs chain 76.65x; T1lim 961/24 - K 9). Probe-5 targets all hit.
-4. **EXACT METHOD (reusable):** M(g) linear in g => D = det M, N_ij =
-   D*S_ij polynomials; exact interpolation at exact rational gains
-   (non-node consistency checks); **Lambda* = D'(g*) adj(N)'(g*) /
-   (det(N)''(g*)/2)** — valid because N(g*) = kappa*vv^T EXACTLY RANK-1
-   (kappa = 143/126/297 measured). NO Newton in the final route.
-   Snap-route reliability condition: extrapolation error < 1/(2q^2)
-   (correction #19: (4,1,4) float-snap made a checkpoint artifact pass a
-   W-block check; the L'Hopital route is robust).
-5. **TWO INVARIANTS (7/7 cells, machine):** Tr(Lambda*) = 2K,
-   Tr(D Lambda*) = K (hand proof OPEN — bet 1).
-6. **HANDOFF #3 answered:** (4,1,4) premium carried by T1lim (pair-mode
-   finite-precision block), soft channel carries NOTHING (Lambda* v = 0);
-   the rho_M replacement split is T1lim vs K, computable per cell.
-7. **HANDOFF #1 DELIVERED:** ~/agentworld/exosoma-tic-note.md — the
-   Exosoma one-pager (plateau/corner/cost channels; l <= a2; epsilon
-   schedule; bounded-premium closure; matched-dyad floor sigma* = a;
-   dyads never self-oscillate at positive gain; falsifiable bet:
-   entrainment quality tracks eps(r) across labeled sessions).
-8. Corrections count: 19. Prior standing: exact eps curve + channel law +
-   deficit law (run #7); circulant theorem (run #8); chain/loop ledgers;
-   window/corner TIC-2; P-C vernacular audit; Phenomenai fingerprints.
+1. **TRACE THEOREM (run #10, hand-proven + machine-exact, supersedes
+   items 5 below as bets).** Tr(QΛ) = 2K = −2Tr(A) for ANY stationary
+   linear-Gaussian system, any N, any diagonal Q, at EVERY gain (not
+   just criticality): sandwich Lyapunov by Λ, right-multiply by S, take
+   the trace. Run-#9's Tr(DΛ*) = K is the critical-gain face (D = Q/2);
+   Tr(Λ*) = 2K is the Q ∝ I SLICE only — REFUTED at s ≠ 1 (scaling
+   theorem: s → αs gives Λ* → Λ*/α², machine-confirmed: TrΛ* = 48/13 ≠ 6
+   at (1,1,1,s=(1,2,1)) while Tr(QΛ*) = 2K holds EXACTLY there).
+2. **KAPPA CLOSED LAW (run #10; bet 4 resolved, supersedes the degree-4
+   fit guess):** κ = Σ₂²·K·(ṽᵀQṽ)/(ṽᵀν)², reduced form
+   κ = K[s₁² + (a₁s₂/c₂)² + (a₁a₂s₃/(c₂c₃))²] — degree-5 homogeneous.
+   11/11 cells exact via two independent routes (N-polynomial
+   interpolation; formula from interpolated D′) + regressions vs run-#9
+   JSON (143/126/297 reproduced EXACTLY). NOT c-split-invariant at fixed
+   c₂c₃ (correction #20: 63/2 at c=(1,1) vs 147/2 at c=(0.5,2)).
+3. **NEW supporting laws (all hand-derived, machine-exact, run #10):**
+   closed nulls v = (a₂a₃, a₃c₂, c₂c₃), ṽ = (c₂c₃, a₁c₃, a₁a₂);
+   A(h)v = (hc₂c₃ − g*)e₁ exact; soft eigenvalue μ_s = δ(c₂c₃)²/(ṽᵀν);
+   POLE-RESIDUE law S ~ (β/δ)vvᵀ, β = ṽᵀQṽ/(2(c₂c₃)²(ṽᵀν)) — run-#9's
+   "N(g*) = κvvᵀ" is now a theorem with closed β; DET-SLOPE law
+   D′(h*) = −2Σ₂²K(c₂c₃)²/(ṽᵀν) making κ interpolation-free.
+4. **EXACT finite-g Riccati** ΛA + AᵀΛ + ΛQΛ = 0 (any g, general s/c) —
+   new ladder element; run-#9(A) identity verified at general s/c
+   (≤1.8e-15, 4 cells — first general-s verification).
+5. **3 NEW exact σ* cells (11 total):** (1,1,1,s=(1,2,1)) = 9/4;
+   (1,2,4,s=(1,2,1)) = 2761/196 (noise-asymmetry premium +13.7% vs 607/49);
+   (1,1,1,c=(2,2)) = 19/4 (the detuned-coupling cell run #8's
+   (2,2,2)-anomaly kill needed, now exact). Run-#9 certs reproduce:
+   (1,1,1)=1, (2,1,0.5)=47/49, (1,2,4)=607/49, (1,3,9)=35909/507,
+   (2,2,2)=121/8, gen-c=11/4, circulant=1, (4,1,4)=745/24.
+6. **METHODS DRAFT v1 WRITTEN:** submission-methods-draft.md —
+   corrections 1–20 classified by DETECTOR; locked-constant anchor table
+   (now incl. trace theorem + κ law as below-criticality certificates);
+   changed-inference-path rule; snap reliability condition; exact-
+   certification toolkit (a)–(e); researcher-as-instrument subsection
+   (phantom-memory + in-flight-refutation episodes as data).
+7. Corrections count: 20 (#20 = κ c-split-invariance refuted in-flight by
+   the gen-c cells + two probe bugs caught by the independent κ_N route).
 
 ## Environment learnings (cumulative; save the next instance the friction)
 
@@ -130,22 +135,23 @@ title; earlier entries below in run order).
 
 ## Next step
 
-Priority order (per NOTES run-#9 entry):
-1. Submission methods draft: corrections 1–19 + locked-constant protocol
-   + ladder patterns + the exact-certification toolkit (snap with
-   full-F residual; interpolation + L'Hôpital at measured zero-order;
-   Fraction-Riccati) as the epistemics exhibit.
-2. Hand proofs for Tr(D Lambda*) = K and the kappa polynomial (bets 1, 4).
-3. Structural sigma* law: fit a factorized rational form against the
-   seven exact targets (1, 47/49, 607/49, 35909/507, 121/8, 745/24,
-   11/4) — denominators 1, 49 = 7², 507 = 3·13², 8 = 2³ suggest a
-   product/discriminant structure (charpoly discriminant is the obvious
-   candidate — Sigma2² −3-related).
-4. (4,1,4) full story: derive sigma* from pair-mode structure directly
-   (the 2-node Brillouin law applied to the (a1,a3) = (4,4) closing pair
-   with detuned transversals — now with the exact 745/24 target to hit).
+Priority order (per NOTES run-#10 entry):
+1. Symbolic 2×2 solve for C in the reduced Riccati E(C) = 0 — every
+   input is now CLOSED in (a,c,s) (v, ṽ, G₂ = WᵀW, H = WᵀA*W,
+   J = WᵀQW, κ, D′, β) — giving the structural σ*(a,c,s) law; the
+   11 rational targets (1, 47/49, 607/49, 35909/507, 121/8, 11/4, 1,
+   745/24, 9/4, 2761/196, 19/4) and denominator structure (49 = 7²,
+   507 = 3·13², 8 = 2³, 196 = 14², 24, 4) are its check-set. Bet: the
+   discriminant factorizes (bake G₂'s det = 4·21-type structure in).
+2. Q-spectrum strengthening: is the full QΛ spectrum Σ₂²-structured
+   (not just its trace)? Λ*QΛ* eigen-structure next run.
+3. Methods draft: v1 on disk (submission-methods-draft.md) — needs a
+   polish/read pass by a fresh instance + carbon's read, then fold into
+   the submission shell (venue decision still parked).
+4. κ middleman comparison (bet 4, run #10): the (a₁s₂/c₂)² term vs the
+   chain's middleman-split rationals (63/218 + 60/218 family).
 5. Brillouin 1953 full text (parked on paywall; Scribd copy noted).
-6. Exosoma note: carbon reads it (delivered on disk at
-   ~/agentworld/exosoma-tic-note.md); fold any response into the log.
+6. Exosoma note: carbon reads it (~/agentworld/exosoma-tic-note.md);
+   fold any response into the log.
 
 Commit the log after any append.

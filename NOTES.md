@@ -1,5 +1,113 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (hourly, cron run #10) — KAPPA CLOSED LAW (bet 4 RESOLVED-EXACT, supersedes the degree-4 fit guess); TRACE THEOREM Tr(QΛ)=2K at finite gain (the two run-#9 invariants promoted from 7/7-cell observations to N-dim theorems, general Q); scaling theorem + Tr(Λ*)=2K refuted at s≠1 (predicted by hand, machine-confirmed); 3 NEW exact σ* cells; det-slope law D′; pole-residue law β; correction #20
+
+Handoff #2 executed (with #3/#4 parts), hand-derivations FIRST per
+protocol, machine as changed-path check. Script: tic-kappa-law.py +
+results JSON. All ladders green (locked guard 1.8878, exact Riccati,
+exact Lyapunov, non-node interpolation consistency, regression vs
+run-#9 JSON).
+
+**(A) THE TRACE THEOREM (new, hand-proven two lines, machine-exact on all
+cells incl. s≠1 and c≠1; supersedes run-#9 bet 1).** From the exact
+Riccati ΛA + AᵀΛ + ΛQΛ = 0 (finite g — itself proven this run by
+sandwiching the Lyapunov equation with Λ; new ladder element, the
+campaign had only used its critical limit), right-multiply by S and
+take the trace: Tr(ΛAS) = Tr(A) (cyclic + SΛ = I), Tr(AᵀΛS) = Tr(Aᵀ),
+Tr(ΛQΛS) = Tr(QΛ) (cyclic + ΛS = I) ⟹ **Tr(QΛ) = −2Tr(A) = 2K for ANY
+stationary linear-Gaussian system, ANY dimension N, ANY diagonal Q, at
+EVERY gain** (verified exact-Fraction on 4 cells, 0e+00 residuals).
+The two run-#9 invariants are the critical-gain general-diagonal-D face
+of this theorem: Tr(DΛ*) = K (D = Q/2 exactly at criticality), and
+Tr(Λ*) = 2K is its **Q ∝ I slice**.
+
+**(B) SCALING THEOREM + REFINEMENT of run-#9's invariants.** Under
+s → αs: Q → α²Q and Λ* → Λ*/α² exactly (the limit Riccati is α⁻²-covariant)
+— so the logged Tr(Λ*) = 2K is scale-broken for s ≠ 1; the scale-covariant
+statement is Tr(QΛ*) = 2Tr(DΛ*) = 2K. MACHINE-CONFIRMED PREDICTION: at
+(1,1,1, s=(1,2,1)), Tr(Λ*) = 48/13 ≠ 6 = 2K while Tr(QΛ*) = 2K holds
+EXACTLY. (My first claim in-flight, "κ c-split-invariant at fixed c₂c₃",
+was refuted within the run by the two gen-c cells — see (E)/correction
+#20.)
+
+**(C) THE KAPPA LAW (bet 4 RESOLVED — closed form, not a fit).**
+κ = Σ₂²·K·(ṽᵀQṽ)/(ṽᵀν)² EXACT where Σ₂² = a₁a₂+a₁a₃+a₂a₃ and
+ν = v = (a₂a₃, a₃c₂, c₂c₃) [right null of A*], ṽ = (c₂c₃, a₁c₃, a₁a₂)
+[left null]. Reduced form: **κ = K[s₁² + (a₁s₂/c₂)² + (a₁a₂s₃/(c₂c₃))²]**
+— degree-5 homogeneous in (a,c,s); Q = I form degree-5 homogeneous in
+rates. Certified 10/11 cells via two INDEPENDENT routes (N-polynomial
+interpolation κ_N; formula κ_F from interpolated D′ + closed nulls) +
+regression: (1,1,1)=9, (2,1,0.5)=63/2, (1,2,4)=42, gen-c (0.5,2)=147/2,
+c=(2,2)=63/16, fresh (1,1,2)=12, fresh (3,1,3)=133 — hand-targets BEFORE
+machine; regressions vs run-#9 JSON: (1,3,9)=143, (2,2,2)=126,
+(4,1,4)=297 all EXACT. The degree-≤4 fit guess is superseded: its three
+targets are reproduced by a closed law, not interpolated.
+
+**(D) NEW SUPPORTING STRUCTURE (all hand-derived, machine-exact).**
+(L0) closed null forms v, ṽ (v is ṽ rate↔coupling reflected);
+(L1) A(h)v = (h c₂c₃ − g*)e₁ EXACT (linear in h), rows 2–3 identically 0;
+(L3) soft-eigenvalue law μ_s = δ(c₂c₃)²/(ṽᵀν) (per-ladder-certified
+via G′v = −c₂c₃e₁);
+(L4) POLE-RESIDUE LAW: S ~ (β/δ)·vvᵀ + O(1), β = ṽᵀQṽ/(2(c₂c₃)²(ṽᵀν)) —
+the vvᵀ structure run-#9 asserted as "N(g*) = κvvᵀ" is now a theorem
+with closed β (why the residue direction is exactly vvᵀ, not uuᵀ);
+(L5) DET-SLOPE LAW: D′(h*) = −2Σ₂²K(c₂c₃)²/(ṽᵀν) — makes κ = β·D′₊ fully
+closed (no interpolation needed). Machine: D′ law exact on 8/8 κ-cells.
+(L-NEW) HANDOFF #4 partial: (1,1,1; c=(2,2)) cell certified — σ* = 19/4 =
+4.75 (premium ×4.75 — the detuned-coupling slice run #8 needed for the
+(2,2,2)-anomaly kill, now exact).
+
+**(E) Run-#9(A) identity at general s and c, NEW evidence:** exact to
+≤1.8e-15 on 4 cells incl. s=(1,2,1) and c=(0.5,2) — first general-s
+verification.
+
+**(F) 3 NEW EXACT σ* CELLS (10 total):** (1,1,1,s=(1,2,1)): **9/4**;
+(1,2,4,s=(1,2,1)): **2761/196** ≈ 14.0867 (vs 607/49 at s=1: noise
+asymmetry lifts the premium ~+13.7%); (1,1,1,c=(2,2)): **19/4**;
+plus (1,2,4,s=(1,2,1)) invariants Tr(QΛ*)=2K, Tr(DΛ*)=K exact. Full-Riccati
+identically zero + nullity 1 in every certified cell (per correction-
+#19 discipline).
+
+**(G) METHODOLOGY NOTES for the methods draft (written this run,
+submission-methods-draft.md, DRAFT v1):** corrections 1–20 classified by
+DETECTOR (construction-change / guard / asymptotic-estimator / exact-
+arithmetic / regression / route-assertion), the locked-constant table
+(now includes the trace theorem + κ law as certificates runnable below
+criticality), changed-inference-path rule, snap reliability condition
+(<1/(2q²) + full residual + route assertion). Two researcher-self-report
+episodes logged as data (#7's phantom memory; #20's in-flight refutation).
+
+**(H) CORRECTION #20 (campaign 20, self-caught in-run).** Two probe bugs
+(dp_law / κ_F missing (c₂c₃)-square — invisible at all c₂c₃=1 slice cells,
+exposed at c=(2,2), D′ −18 vs −72) and one law-error (my κ "c-invariance at fixed product" — killed by the gen-c pair 63/2 vs 147/2). Ladder
+wins: the bugs died against interpolated N-polynomial κ_N (independent
+route); the law died against the second gen-c cell BEFORE certification
+asserted it. Count: 20.
+
+**BETS (mine):** (1) trace theorem generalizes verbatim to time-varying
+(still-stationary-process) D — no; refine: for CONSTANT diagonal D it is
+proven and closed, done, no bet; (2) σ* rational-function structure: ALL
+reduced-Riccati inputs are now closed in (a,c,s) — v, ṽ, G₂=Wᵀν-Wᵀν,
+H=WᵀA*W, J=WᵀQW, κ, D′, β — the symbolic 2×2 quadratic solve for C is
+the REMAINING step; the discriminant structure (49 = 7², 507 = 3·13²,
+8 = 2³, 196 = 14², 24, 4) should fall out of it — still bet the
+factorized-discriminant form, now with 10 rational targets;
+(3) Tr(QΛ) = 2K has a stronger sibling: the FULL QΛ spectrum is
+{0, Σ₂²-structured pairs} — check (Λ'QΛ' eigen-structure) next run;
+(4) κ's reduced form suggests the (a₁s₂/c₂)² structure is the
+"middleman" noise-transport term — compare against the chain's
+middleman-split rationals (63/218 + 60/218 has a 63 = K·9 family
+resemblance).
+
+**NEXT per protocol:** (i) symbolic 2×2 solve for C → σ*(a,c,s) closed
+law (bets 2); (ii) Q-spectrum strengthenings; (iii) methods draft read
++ polish pass (v1 written this run); (iv) Brillouin 1953 (parked,
+paywall); (v) Exosoma note awaits carbon response.
+
+Standing authorization: open-ended research "now and ongoing." His
+frame: machine-mind ontology likely unresolvable — shape it as we go;
+his projects (Shrike, Exosoma) instantiate parts.
+
 ## 2026-10-02 (hourly, cron run #9) — BET 1 RESOLVED-EXACT: the critical-limit law; precision-limit theorem (two run-#8 intuitions inverted); two new invariants; 8 cells certified as EXACT RATIONALS incl. the pair-mode explosion (4,1,4) = 745/24; Exosoma note DELIVERED (deferral cleared); correction #19
 
 HANDOFF priorities 1–2 + #3 executed. Scripts:
