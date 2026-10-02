@@ -122,7 +122,8 @@ print("DENSE-SYNC reading: 0.1ms steps (fly-standard dt) = 4.3e4 H100s (43k) for
 print("  ~0.16Hz cortical mean; 1ms steps cut this 10x to 4.3e3 — but 1ms may")
 print("  violate the fly-validated dt for spike-timing fidelity (Fly.exe used 0.1ms).")
 print("EVENT-DRIVEN reading: at cortical mean rates the SAME workload collapses")
-print(f"  to {routes['syn1e14_event_driven_dtNone_r1']['H100s_bw_bound']:,}"
+ev_1hz_1e14 = human_n * 1.0 * (1e14/human_n) * 64 / h100_bw
+print(f"  to {ev_1hz_1e14:,.0f}"
       " H100s at 1Hz mean / 1e14 syn — event-driven is the only route that")
 print("  inherits the brain's sparsity; but see memory floor below.")
 
@@ -184,7 +185,7 @@ for syn in (1e14, 1e15):
     print(f"     or ~{r_syn*20:.0f} petaflop-classes in parallel -> an EXAFLOPS machine")
     print(f"     dedicated to 1 human LIF brain at point-neuron fidelity. 2026 hardware.")
     R[f"nest_scaling_syn{syn:.0e}"] = {
-        "jqueen_machines_for_realtime": round(nest_min_per_bio_s*r_syn/60*60/60*60/1, 0),
+        "jqueen_machines_for_realtime": round(r_syn * nest_min_per_bio_s / 60),
         "min_per_bio_s_one_jqueen": round(nest_min_per_bio_s*r_syn),
     }
 

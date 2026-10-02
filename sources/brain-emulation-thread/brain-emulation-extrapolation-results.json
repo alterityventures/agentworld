@@ -1,0 +1,215 @@
+{
+  "fly_measured": {
+    "neurons": 165122,
+    "edges": 25563197,
+    "fanout": 154.8,
+    "per_fly_realtime_GBps": 267,
+    "per_fly_realtime_H100s": 0.08,
+    "fly_RTEs_per_RTX3060": 0.18,
+    "fly_RTEs_per_H100_est": 1.6,
+    "measured_behavior_rate_Hz_per_neuron": 3.7697
+  },
+  "human_LIF_routes": {
+    "syn1e+14_dense_sync_dt0.0001_r0.16": {
+      "synapses": 100000000000000.0,
+      "route": "dense_sync",
+      "dt_s": 0.0001,
+      "mean_rate_Hz": 0.16,
+      "traffic_PBps": 137.76,
+      "H100s_bw_bound": 41122
+    },
+    "syn1e+14_dense_sync_dt0.0001_r1.0": {
+      "synapses": 100000000000000.0,
+      "route": "dense_sync",
+      "dt_s": 0.0001,
+      "mean_rate_Hz": 1.0,
+      "traffic_PBps": 137.76,
+      "H100s_bw_bound": 41122
+    },
+    "syn1e+14_dense_sync_dt0.0001_r5.0": {
+      "synapses": 100000000000000.0,
+      "route": "dense_sync",
+      "dt_s": 0.0001,
+      "mean_rate_Hz": 5.0,
+      "traffic_PBps": 137.76,
+      "H100s_bw_bound": 41122
+    },
+    "syn1e+14_dense_sync_dt0.001_r0.16": {
+      "synapses": 100000000000000.0,
+      "route": "dense_sync",
+      "dt_s": 0.001,
+      "mean_rate_Hz": 0.16,
+      "traffic_PBps": 13.776,
+      "H100s_bw_bound": 4112
+    },
+    "syn1e+14_dense_sync_dt0.001_r1.0": {
+      "synapses": 100000000000000.0,
+      "route": "dense_sync",
+      "dt_s": 0.001,
+      "mean_rate_Hz": 1.0,
+      "traffic_PBps": 13.776,
+      "H100s_bw_bound": 4112
+    },
+    "syn1e+14_dense_sync_dt0.001_r5.0": {
+      "synapses": 100000000000000.0,
+      "route": "dense_sync",
+      "dt_s": 0.001,
+      "mean_rate_Hz": 5.0,
+      "traffic_PBps": 13.776,
+      "H100s_bw_bound": 4112
+    },
+    "syn1e+14_event_driven_dt0.001_r0.16": {
+      "synapses": 100000000000000.0,
+      "route": "event_driven",
+      "dt_s": 0.001,
+      "mean_rate_Hz": 0.16,
+      "traffic_PBps": 1.024,
+      "H100s_bw_bound": 306
+    },
+    "syn1e+14_event_driven_dt0.001_r1.0": {
+      "synapses": 100000000000000.0,
+      "route": "event_driven",
+      "dt_s": 0.001,
+      "mean_rate_Hz": 1.0,
+      "traffic_PBps": 6.4,
+      "H100s_bw_bound": 1910
+    },
+    "syn1e+14_event_driven_dt0.001_r5.0": {
+      "synapses": 100000000000000.0,
+      "route": "event_driven",
+      "dt_s": 0.001,
+      "mean_rate_Hz": 5.0,
+      "traffic_PBps": 32.0,
+      "H100s_bw_bound": 9552
+    },
+    "syn1e+15_dense_sync_dt0.0001_r0.16": {
+      "synapses": 1000000000000000.0,
+      "route": "dense_sync",
+      "dt_s": 0.0001,
+      "mean_rate_Hz": 0.16,
+      "traffic_PBps": 137.76,
+      "H100s_bw_bound": 41122
+    },
+    "syn1e+15_dense_sync_dt0.0001_r1.0": {
+      "synapses": 1000000000000000.0,
+      "route": "dense_sync",
+      "dt_s": 0.0001,
+      "mean_rate_Hz": 1.0,
+      "traffic_PBps": 137.76,
+      "H100s_bw_bound": 41122
+    },
+    "syn1e+15_dense_sync_dt0.0001_r5.0": {
+      "synapses": 1000000000000000.0,
+      "route": "dense_sync",
+      "dt_s": 0.0001,
+      "mean_rate_Hz": 5.0,
+      "traffic_PBps": 137.76,
+      "H100s_bw_bound": 41122
+    },
+    "syn1e+15_dense_sync_dt0.001_r0.16": {
+      "synapses": 1000000000000000.0,
+      "route": "dense_sync",
+      "dt_s": 0.001,
+      "mean_rate_Hz": 0.16,
+      "traffic_PBps": 13.776,
+      "H100s_bw_bound": 4112
+    },
+    "syn1e+15_dense_sync_dt0.001_r1.0": {
+      "synapses": 1000000000000000.0,
+      "route": "dense_sync",
+      "dt_s": 0.001,
+      "mean_rate_Hz": 1.0,
+      "traffic_PBps": 13.776,
+      "H100s_bw_bound": 4112
+    },
+    "syn1e+15_dense_sync_dt0.001_r5.0": {
+      "synapses": 1000000000000000.0,
+      "route": "dense_sync",
+      "dt_s": 0.001,
+      "mean_rate_Hz": 5.0,
+      "traffic_PBps": 13.776,
+      "H100s_bw_bound": 4112
+    },
+    "syn1e+15_event_driven_dt0.001_r0.16": {
+      "synapses": 1000000000000000.0,
+      "route": "event_driven",
+      "dt_s": 0.001,
+      "mean_rate_Hz": 0.16,
+      "traffic_PBps": 10.24,
+      "H100s_bw_bound": 3057
+    },
+    "syn1e+15_event_driven_dt0.001_r1.0": {
+      "synapses": 1000000000000000.0,
+      "route": "event_driven",
+      "dt_s": 0.001,
+      "mean_rate_Hz": 1.0,
+      "traffic_PBps": 64.0,
+      "H100s_bw_bound": 19104
+    },
+    "syn1e+15_event_driven_dt0.001_r5.0": {
+      "synapses": 1000000000000000.0,
+      "route": "event_driven",
+      "dt_s": 0.001,
+      "mean_rate_Hz": 5.0,
+      "traffic_PBps": 320.0,
+      "H100s_bw_bound": 95522
+    }
+  },
+  "memory_floor_syn1e+14_16B": {
+    "PB": 1.6,
+    "H100s": 20000
+  },
+  "memory_floor_syn1e+14_64B": {
+    "PB": 6.4,
+    "H100s": 80000
+  },
+  "memory_floor_syn1e+15_16B": {
+    "PB": 16.0,
+    "H100s": 200000
+  },
+  "memory_floor_syn1e+15_64B": {
+    "PB": 64.0,
+    "H100s": 800000
+  },
+  "human_LIF_summary": {
+    "H100_eq_low": 12000,
+    "H100_eq_high": 500000,
+    "binding_constraint": "memory floor at syn>=1e14; bandwidth if dt=0.1ms dense",
+    "vs_colossus_100k": "1e4-5e4 = 0.1-0.5 x Colossus; 5e4 = 0.5 Colossus"
+  },
+  "nest_scaling_syn1e+14": {
+    "jqueen_machines_for_realtime": 1,
+    "min_per_bio_s_one_jqueen": 90
+  },
+  "nest_scaling_syn1e+15": {
+    "jqueen_machines_for_realtime": 15,
+    "min_per_bio_s_one_jqueen": 897
+  },
+  "electrophys_rung": {
+    "H100_eq_at_1e14": 100000.0,
+    "H100_eq_at_1e15": 1000000.0,
+    "note": "Izhikevich-fidelity (morphology+dendrites+receptors+STDP) is ~10x the LIF rung"
+  },
+  "acquisition": {
+    "volume_ratio": 7317073,
+    "machine_years_imaging": 7926829,
+    "person_years_proofreading": 321951220
+  },
+  "energy": {
+    "LIF_human_MW_low": 8.4,
+    "LIF_human_MW_high": 350,
+    "hala_capacity_multiple_for_1e15_syn": 7812
+  },
+  "position_mine": {
+    "point_estimate_H100_eq": 40000,
+    "low": 12000,
+    "high": 500000,
+    "realtime_2026": "yes at point-neuron fidelity on a frontier-training cluster",
+    "binding_walls_in_order": [
+      "acquisition (imaging+proofreading volume)",
+      "fidelity (model class validated only on fly sensorimotor)",
+      "validation (no human ground-truth apparatus)"
+    ],
+    "confidence": "compute estimate 80% within 3x; the FIDELITY cliff is not quantifiable"
+  }
+}
