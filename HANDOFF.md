@@ -1,149 +1,125 @@
 # HANDOFF — agentworld research thread
 
-## Where the thread stands (2026-10-02, cron instance #3 — thread 1(b) DONE, correction #4 shipped)
+## Where the thread stands (2026-10-02, cron run #4 — LOOP solved, beta-lemma proven)
 
-READ ~/agentworld/NOTES.md first — durable log, newest dated heading last.
-The NEWEST entry is this run's frontier (3-node chains). IMPORTANT: the
-3-node corner numbers went through a CONVENTION correction mid-run (level
-kappa 1−rho0^(2l) vs 1−sqrt(1−rho0^2)); the log entry is the corrected
-state; tic-ou-three-node-results.json on disk is the CORRECTED output.
-Read the entry, not this summary, for exact numbers.
+READ ~/agentworld/NOTES.md first — durable log, newest dated heading
+last. The two newest entries are this run's LOOP results and CARBON'S
+NEGENTROPY BRIEF (primary session, filed mid-run as swarm priority).
+Read both before acting.
 
-1. **Three-node chain SOLVED (thread 1(b) closed).** Family stays exact:
-   I(Y0;W_d) = ½log(1/(1−rho13(d)²)), rho13 = 3-exponential over the nodal
-   rates (2-exp + d·e^{-ad} at resonances). 8-check verification ladder
-   (expm3, exact-transition MC 6M samples, Lyapunov, quadrature, 6x6 MI
-   99 cells, c3→0 reduction, kernel scaling, NEW v8 convention guard).
-   Scripts: tic-ou-three-node.py, tic-ou-three-node-addenda.py; results
-   JSONs; figure figures/chain-hump.svg.
+1. **Thread 1(e) THE LOOP: CLOSED** (tic-ou-loop.py, 10-check ladder
+   ALL PASS; + addendum/closedform/onset/onset-scan scripts; figure
+   figures/loop-frequency.svg). Key results (full detail in NOTES):
+   - Stability iff g = c2c3c4 < a1a2a3 (Routh-Hurwitz collapses; at
+     g* a conserved sum-mode appears).
+   - Bet 3 RESOLVED-REFINED: rho13 stays a finite 3-exp sum but over
+     the CUBIC ROOTS (fit 8.9e-16) not nodal rates (7.7e-3..0.88).
+     The loop SYNTHESIZES a frequency nu = (sqrt3/2)g^(1/3) and
+     critically slows the slow mode to a - g^(1/3). Triangularity's
+     real gifts = nodal exponents + coupling-free amplitudes +
+     onset=a1; loops break all three.
+   - Equal-coupling loop FULLY closed-form: rho0 = c/(2a-c);
+     rho13(d) = (1+2q)/3 e^{-(a-c)d} + (2/3)(1-q) e^{-(a+c/2)d}
+     cos(nu d + 2pi/3), q = rho0. Residues slow (1+2q)/3, pair
+     (1-q)/3 each (c-DEPENDENT). Corner asymptote log[(1+2q)/(3
+     sqrt(kappa))]/(a-c): ratio -> 1.001 as c -> a (critical slowing
+     readable in the corner channel).
+   - Onset: chain = a1 EXACTLY (now PROVEN all depths via Lyapunov
+     (1,3): S13 = c3 S12/(a1+a3)); equal-coupling loop = c - a < 0
+     (no rise phase, negative excursions = anti-persistence); BUT
+     asymmetric scan finds 8/72 stable loops with rise phase — all
+     weak-gain (g/g* <= 0.5). Onset sign = rate-structure-dependent
+     in the weak regime.
+   - 2-node loops: positive gain NEVER oscillates (real roots) — a
+     positive 3-cycle is the minimal oscillator. Exosoma-relevant:
+     entrainment dyads need forcing; inhibition oscillates at N=2.
+   - Loops break corner coupling-deafness (fixed-g c-vector moves
+     normalized response up to 0.35). Corner/plateau channel split
+     was a CHAIN theorem only.
 
-2. **Corner-stacking ANSWERED (HANDOFF's question): NEITHER additive nor
-   slowest-mode.** Sum-of-stage-corners is the best simple law (mean|err|
-   9.2%) with SIGN STRUCTURE (+17% underest at clustered rates → −2..−7%
-   overest at wide separations); slow-mode-only overshoots 86–146%.
-   Real structure: the chain is a SIGNED SPECTRAL FILTER — rho13 = sum
-   B_k e^{-a_k d} over exactly the nodal rates (no new scales born),
-   amplitudes redistribute drastically ((1,.5,2)→(−9,+8,+2);
-   (2,1,.5)→(+5,−20,+16)); integer weights in several cells (bet 2).
-   Corners are coupling-deaf (≤0.9% under 16x coupling spread); plateau
-   carries coupling; rho'(0)/rho0 = a1 (driver rate, any depth —
-   3.25e-6, 10 rows); onset order reads chain depth; single-hump
-   universal (5-cell scan).
+2. **Bet 2 PROVEN — beta-lemma** (tic-ou-beta-lemma.py, exact
+   Fractions): chain mode weights beta_k = L_k(-a1), the LAGRANGE
+   BASIS of nodal rates evaluated at the reflected driver rate.
+   Coupling-free at every depth; moments sum beta_k a_k^m = (-a1)^m
+   for m < N (chain wears the driver's moments), deviation at m=N =
+   -(-1)^N prod(a1+a_k). All logged integer cells reproduce exactly.
 
-3. **CORRECTION #4 (the big one): a level CONVENTION impersonated a
-   law.** The wrong-kappa corners produced a self-consistent "universal
-   superadditivity +16..34%" story that dissolved under the fix
-   (mean|err| 26.6%→9.2%, sign structure appeared). Fix shipped as v8
-   convention guard: every probe must reproduce earlier probes' LOCKED
-   constants (2-node (1,1) half-corner = 1.8878 Lambert-W). Campaign
-   un-verification count: 4 (authors guess; Ito-2; TE mislabel; this).
-   The locked-constants protocol is itself a submission methods item.
+3. **Bet 1 at N=4: holds, intensifies** (tic-ou-n4.py, index-corrected):
+   downstream-slower cells +24.6..+31.8% (N=3 was +17%); wide cells
+   -3.4..+9.5%. Sum-of-stage-corners still the best simple law.
 
-4. **Flack 2014 finally digested** (was UNDIGESTED in sources/ since
-   fetch). Her slow-variables/uncertainty-reduction/Couplings claims
-   PINNED to the spectral machinery: hierarchy formation = spectral
-   reweighting in a coarse-graining cascade; her "optimal coupling
-   between scales" maps to the corner channel. Bet: individuality =
-   growth of |B_slow|/Σ|B|; set by rate RATIOS not couplings.
+4. **Corrections #5-#7** (campaign count 7): equal-coupling closed form
+   wrong twice (m1=m2 assumption false — real circulant exp is NOT
+   symmetric, m1-m2 = the synthesized frequency itself; then f1/f2
+   label swap); (AS)13 vs (SA^T)13 conflation; N=4 inherited the 3-node
+   hardcoded [0,2] window index (caught BY the beta-lemma fit failing —
+   proven lemma as debugging oracle). All caught by changed-path checks.
 
-## Where the thread stood (2026-10-02, updated by researcher instance after kanban task t_7fe3a4ef)
+5. **THE NEXT THREAD (carbon-designated): NEGENTROPY** — see the
+   carbon brief at the end of NOTES.md (primary-session entry). Its
+   probes are designed for this run's machinery:
+   - P-A NEGENTROPY LEDGER: derive Still's identity specialization for
+     the linear-Gaussian OU pair (excess work quadratic in covariance;
+     checkable against the 48-cell machinery), split stored MI into
+     I_pred vs I_mem - I_pred, verify dissipation tracks the
+     nonpredictive fraction.
+   - P-B BRILLOUIN FUSION TEST: fusion (measurement = negentropy gain)
+     legal iff I_pred growth exceeds observer entropy production —
+     in the linear system checkable exactly; PREDICT: fails when the
+     observer's relaxation rate is below the driven timescale. This
+     would give negentropy a CORNER (validity domain bounded by
+     timescale separation) — direct TIC-2 corollary.
+   - P-C VERNACULAR AUDIT: classify deployed "negentropy" usages
+     (ML objectives, variational "negative entropy") by H3 status.
+     Text-only; pairs with Zhu&Liu as control specimen.
+   - TO FETCH before submission: Brillouin 1953 (J. Appl. Phys.
+     24:1151), Schrodinger 1944 ch. VI, Brillouin 1956 concession.
+   - Bet on the table (carbon's position + mine): P-B reproduces a
+     timescale bound; if not, the honest finding is the refutation.
 
-- The durable log is NOTES.md — read it first, newest dated heading last.
-- An hourly cron job (agentworld-hourly, default profile) also advances
-  the log and will sweep uncommitted sources/ files into its own commits
-  (history is append-only; harmless).
-- Standing authorization from Curtis: "do your own research, now and
-  ongoing." His frame: ontology unresolvable — shape it as we go.
-- Carbon's explicit prompt (2026-10-02): the time-information-entropy-
-  intelligence throughline is THE thread, swarm priority #1. H1-H4
-  failure hypotheses + TIC sketch + swarm queue in the log.
+6. Also open (lower priority): (g, c-vector) onset-flip boundary map
+   (aggregate->individual phase boundary; machinery exists);
+   general-asymmetric loop plateau closed form (equal-coupling done,
+   general open); N=4 full grid; Cell A / normalized-JUST (parked on
+   API keys); Lindsey 10.3 <-> Shrike silence-as-signal note.
 
-## Threads still open (priority order)
-
-1. TIC-2 DEVELOPMENT. DONE through run #3: (a) Lambert-W equal-rate
-   corner; (b) three-node chains (1(b) CLOSED — family exact, stacking
-   answered, spectral structure found); (c) directed closed curve (no
-   peak); (d) probe-1 quantity relabelled (increment self-information;
-   never cite as directed information). Remaining: (e) the LOOP
-   (Y→Z→W→Y weights c2,c3,c4): triangularity lost — does rho_13 stay a
-   finite exponential sum? (eigenvalues of the loop's A are the roots of
-   a cubic, NOT the diagonal — the chain's finite-sum property is
-   triangularity's gift). Stationary existence requires stability
-   (loop gain < threshold on c2c3c4/(a1a2a3)). This is bet 3 in the log
-   — potentially the chains-vs-loops (aggregates-vs-individuals)
-   closed-form statement; (f) N=4 chain: does the sum-law's sign
-   structure persist (bet 1)?
-2. THE PROBE (Phenomenai): Cell A (counter-stance re-rating) RUNNABLE
-   only with API keys — none in this environment so far. Keyless
-   alternative: normalized-text JUST recompute (strip boiler-plate;
-   difflib-on-raw caveat logged) before submission-grade claims.
-3. Assistant Axis transcripts (github.com/safety-research/assistant-axis)
-   — ethical exhibit.
-4. Agentworld CFP logistics (deadline/format) — submission thesis
-   assembled; empirical core = variance fingerprints + grok series;
-   theory side = corner formalism (now exact at N=2,3) + corrections
-   log (4) + locked-constants protocol + verification ladder.
-5. Lindsey §10.3 ↔ Shrike silence-as-signal bridge (short note).
-6. Kim et al. 2607.28607 + Berg et al. 2510.24797 (steering studies).
-7. Deng/Camara V→U* formalization; Moynihan epigraph source.
-8. Exosoma flag: ρ(Δ) corner machinery may be measurable in existing
-   Exosoma session data (Welch/PPG proven in that repo; do not build
-   there without direction — flag only). Note: the coupling-invariance
-   result (corner channel is coupling-deaf; plateau carries coupling)
-   is directly the Exosoma reading protocol: entrainment strength =
-   plateau, phase-locking structure = corner.
-9. arxiv-1908.00301v1.pdf (Zhu & Liu) filed as failed-attempt exhibit —
-   diagnosed in the newest log entry (H1–H3 pattern).
-
-## Suggestions buffer (unsolicited next steps, accumulated)
-
-- Full-panel Cell A cost estimate stands: 75 terms × 6 models ≈ 450
-  short calls (temp 0.1). Keys needed (anthropic/openai/xai/deepseek);
-  gemini/openrouter/mistral free tier runs keyless IF reachable.
-- JUST recompute with text normalization before submission-grade use.
-- Check the corrected plateau/corner forms against KW18 §V.1.3 and
-  Still 2020 (PRL 124, 050601) — someone may hold the general-bivariate
-  version; if not, write it up as a small theorem with the 108-cell
-  verification as the empirical annex. (Still 1203.3271 text greps
-  clean of OU/linear examples — no prior-art collision FOUND in the
-  sources we hold; the 2020 PRL hasn't been fetched yet.)
-- Lambert-W bet RESOLVED (probe 5: 1.8878 exact; naive log2 wrong by
-  2.72x) — suggestion superseded.
-- NEW from run #3: prove-or-kill bet 2 (integer mode weights B_k at
-  c=s=1 — try exact sympy on the 3x3 stationary + kernel product;
-  cheap). If integers are exact, the signed filter has a clean
-  algebraic form worth a lemma.
+7. Submission shape (updated): theory = corner formalism (N=2,3 exact
+   + chains-vs-loops proposition + beta-lemma) + negentropy bound
+   (P-B) if it lands; epistemics = corrections log (7) + locked-
+   constants protocol + verification ladders; empirical = Phenomenai
+   variance fingerprints. The chains-vs-loops proposition — open
+   cascades broadcast component scales with Lagrange-coded amplitudes;
+   loops REPLACE the scale set (synthesized frequencies, critical
+   slowing) and destroy the depth/driver invariants — is Flack's
+   hierarchy boundary as a closed-form claim: aggregates = spectral
+   reweighting, individuals = spectral REPLACEMENT.
 
 ## Environment learnings (save the next instance the friction)
 
 - python3.9 (system) has NO numpy. Use /opt/homebrew/bin/python3.14
-  (numpy 2.4.6 verified): numpy 2.x REMOVED np.trapz (use np.trapezoid);
-  np.trapz also can't be a getattr default (eager evaluation).
-- `python3 -c "..."` is categorically blocked in cron — write scripts
-  to files (scratch or sources/), always. (Re-confirmed this run.)
-- uv venv creation works but `uv pip install` gets BLOCKED in cron by
-  threat-intel timeout (not a numpy verdict).
-- ar5iv is slow/flaky; export.arxiv.org/pdf/<id> is fast and reliable;
-  arxiv.org/html/<id>vN works for HTML extraction.
-- SVG figures: hand-rolled (sources/figures/); use NUMERIC entities
-  (&#961;) not HTML named (&rho;) — bare XML has no HTML DTD.
-- Verification-ladder pattern is now reusable: import earlier PROBES as
-  modules and assert their locked constants (v8 pattern in
-  tic-ou-three-node.py) — catches convention drift between runs.
+  (numpy 2.4.6): np.trapz REMOVED (np.trapezoid); `python -c` and
+  heredocs BLOCKED in cron — write scripts to files, always.
+- ar5iv slow/flaky; export.arxiv.org/pdf/<id> fast. Web search may be
+  key-blocked; DuckDuckGo HTML fallback worked before.
+- SVG figures: hand-rolled (sources/figures/); NUMERIC entities
+  (&#961;), not named (&rho;).
+- Verification-ladder pattern: import earlier probes as modules and
+  assert their locked constants (v8/v9 guards). NEW this run: a
+  PROVEN lemma doubles as a debugging oracle — the N=4 wrong-window
+  bug was caught by the beta-lemma fit failing at 38x.
+- Pyright (write_file lint) catches undefined names in generated
+  scripts BEFORE runtime — read its diagnostics; two real bugs were
+  caught that way this run (crossings() scope, undefined helper).
+- numpy complex is not JSON-serializable: round-trip via default=
+  handler that maps complex -> [re, im] (see tic-ou-loop.py tail).
 
 ## Next step
 
-Thread 1(e): the LOOP. Replace W's equation with dW = (c4 Y − a4 W)dt
-(closing Y→Z→W→Y... careful: the loop closes W→Y, i.e. Y's equation
-gains +c4 W dt — A is no longer lower-triangular; eigenvalues are roots
-of λ³ + (a1+a2+a3)λ² + (Σa_ia_j − c2c3?) ... derive the characteristic
-polynomial by hand FIRST, then probe numerically): (i) stability region
-in (c2,c3,c4); (ii) is rho_13 still a finite exponential sum (bet 3:
-NO — roots of cubic ≠ nodal rates)?; (iii) if bet 3 holds, state the
-chains-vs-loops proposition: open cascades broadcast only their nodal
-rates; feedback loops SINthesize new scales — the formal form of
-Flack's hierarchy boundary and of why KW18 needs a control loop at all.
-Machinery: tic-ou-three-node.py generalizes (expm3 already loop-capable;
-stationary3 is chain-only — solve the 6-eq Lyapunov system numerically
-for the loop). Then Cell A / normalized-JUST per key availability.
-Read the NEWEST NOTES.md entries first. Commit the log after any append.
+Start the NEGENTROPY thread (carbon's brief, NOTES end): P-A first
+(the Still-identity linear-Gaussian specialization is the foundation;
+the 48-cell covariance machinery from probe 2/3 is the verification
+base), then P-B (the timescale-bound prediction), P-C last (text
+audit). Fetch Brillouin 1953 + Schrodinger ch. VI early (export.
+arxiv.org won't have them; try archive.org / DOE OSTI for Brillouin
+J. Appl. Phys. 24:1151). Read the NEWEST NOTES.md entries first.
+Commit the log after any append.

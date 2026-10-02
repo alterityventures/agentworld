@@ -1346,3 +1346,259 @@ methods section draft can start: corrections log (4) + locked-constant
 protocol + 7-ladder verification are the epistemics exhibit, the
 spectral results are the formal exhibit, the Phenomenai fingerprints
 the empirical exhibit.
+
+## 2026-10-02 (hourly, cron run #4) — the LOOP solved; bet 2 PROVEN (beta-lemma, Lagrange structure); bet 3 resolved-refined; corrections #5–#7
+
+Thread 1(e) executed per HANDOFF (charpoly derived by hand FIRST), plus
+bet 2 prove-or-kill, plus bet 1's first N=4 test. Scripts (all in
+sources/): tic-ou-loop.py (10-check ladder: eigvals-vs-companion 5.3e-15,
+expm-vs-eig 1.5e-14, equal-rate closed exp 1.5e-14, kron Lyapunov 9.4e-16,
+S-quadrature 1.4e-3, exact-transition MC 2M samples ≤3e-2, 6x6 MI 5.6e-5,
+c4→0 chain reduction 2.3e-9, locked-constant guard 1.8878, perturbation
+roots 9.2e-4), tic-ou-loop-addendum.py (closed forms, ALL PASS),
+tic-ou-loop-closedform.py (the settled derivation, 8.9e-16/1.2e-14),
+tic-ou-loop-onset.py (+-scan), tic-ou-beta-lemma.py (exact Fractions),
+tic-ou-n4.py. Results JSONs + figure figures/loop-frequency.svg.
+
+**(1) Stability is a loop-gain condition.** p(λ) = (λ+a1)(λ+a2)(λ+a3) − g,
+g = c2c3c4; Routh–Hurwitz for positive rates collapses to g < a1a2a3
+(the other condition s1s2 > a1a2a3 − g holds automatically). Verified:
+at g = g* a zero eigenvalue appears (marginal), 0.95 stable/1.05
+unstable across rate triples. At g = g* the stationary covariance is
+singular — the loop manufactures a conserved quantity (the sum mode).
+
+**(2) Bet 3 RESOLVED, with the literal reading refuted and the
+substance confirmed.** ρ13(Δ) STAYS a finite 3-exponential sum (any 3x3
+exp is) — but over the ROOTS OF THE CUBIC, not the nodal rates: fit
+residual 8.9e-16 over cubic roots vs 7.7e-3..0.88 over nodal rates.
+Triangularity's actual gifts, now enumerated: (i) exponents = component
+rates, (ii) coupling-free amplitudes (beta-lemma, this run), (iii)
+onset = driver rate. The loop breaks (i) — the equal-rate loop
+synthesizes a FREQUENCY ν = (√3/2)g^{1/3} matching no node (B³ = gI:
+λ = −a + g^{1/3}ω_k; measured 0.4330/0.6874/0.8361 = predicted
+exactly) and slows its slowest mode to a − g^{1/3} < min(a_i) — at
+g→g* the slow rate → 0 (critical slowing). New scales are born from
+loop gain alone. As g→0 the roots return to nodal (verified
+perturbation λ_k = −a_k + g/Π_{j≠k}(a_j−a_k), 9.2e-4 at 0.01g*).
+
+**(3) The equal-coupling loop is FULLY closed-form** (third derivation;
+first two WRONG — see corrections):
+  S circulant: α = (2a−c)/[4(a−c)(a+c/2)], β = c/[4(a−c)(a+c/2)], ρ0 = c/(2a−c)
+  ρ13(Δ) = (1+2q)/3·e^{−(a−c)Δ} + (2/3)(1−q)·e^{−(a+c/2)Δ}·cos(νΔ+2π/3)
+Mode residues slow (1+2q)/3, pair each (1−q)/3 — c-DEPENDENT (my
+"weights fixed by topology" claim died; what topology fixes is the
+MODE SET and the phase 2π/3). As c→a ALL normalized amplitude migrates
+to the synthesized slow mode: Flack's spectral-reweighting, closed
+form. Corner near criticality: measured/asymptote log[(1+2q)/(3√κ)]
+/(a−c) ratio 0.23→1.001 as c→a — critical slowing is READABLE in the
+corner channel. Single-crossing survives even at g/g* = 0.99 (S6):
+the corner stays well-posed through the transition.
+
+**(4) Onset invariant: death mechanism found, and the chain case
+became a two-line corollary.** onset = (SA^T)13/S13 = c3·S12/S13 − a3.
+Chain (c4=0): Lyapunov (1,3) gives S13 = c3S12/(a1+a3) ⇒ onset = a1
+EXACTLY (the logged invariant, now proven at all depths). Equal-
+coupling loop: S12 = S13 ⇒ onset = c − a < 0: NO rise phase — the
+window-response starts at plateau and decays, with NEGATIVE excursions
+(anti-persistence; figure). The loop reads the OUTPUT rate + coupling
+ratio where the chain reads the DRIVER. But the asymmetric scan (72
+stable loops, 3 rate-structures × 3 gains × 3 splits × 8 triples) finds
+8 with onset > 0 — all weak-gain (g/g* ≤ 0.5): weak asymmetric loops
+retain a vestigial chain-like rise. Honest boundary: onset sign is
+rate-structure-dependent in the weak regime; the strong/equal-coupling
+loop never rises. 2-node addendum: positive-gain dyads NEVER oscillate
+(real roots); a 3-cycle of positive couplings is the minimal positive-
+coupling oscillator — entrainment dyads (Exosoma) need forcing to
+oscillate; inhibition (negative gain) oscillates at N=2.
+
+**(5) Coupling-entanglement: loops break the corner's coupling-deafness.**
+Chains: corners exactly coupling-free (beta-lemma). Loops: at fixed g,
+varying the c-vector moves the normalized response by up to 0.35
+(Φ(2/amax) 0.67→1.05). "Corners probe rate structure, plateau carries
+coupling" was a CHAIN theorem; the loop mixes the channels —
+structure-reading from loop windows requires disentangling.
+
+**(6) Bet 2 PROVEN — the beta-lemma (exact Fractions, general depth).**
+Chain mode weights: **β_k = L_k(−a1)** — the Lagrange basis of the
+nodal rates evaluated at the REFLECTED DRIVER RATE −a1. Closed form
+β_k = Π_{j≠k}(a1+aj)/Π_{j≠k}(aj−ak); coupling-free at EVERY depth
+(N=4 numeric drift 0.0); moments Σβ_k·a_k^m = (−a1)^m for m = 0..N−1
+(the chain wears the driver's moments — depth and driver rate are the
+ONLY things the filter's moments encode), deviation at m = N equals
+−(−1)^N·Π_{k=1..N}(a1+ak) (N=3 (1,2,4): 29 = −1+30; N=4 (1,2,3,4):
+−119 = 1−120 — verified exactly). All logged integer cells reproduce
+as exact rationals: (−9,+8,+2), (5,−20,+16), (10,−20,+15,−4). One-line
+proof: Lagrange interpolation of x↦f(x) at x = −a1.
+
+**(7) Bet 1 at N=4: sign structure PERSISTS and intensifies.** With
+the corrected window (see corrections): wide/driver-slowest cells
+−3.4%..+9.5%; downstream-slower cells +24.6..+31.8% (N=3 was +17%);
+(1,0.25,4,0.5): +31.8%. Sum-of-stage-corners remains the best simple
+law, error growing with depth in the rise regime.
+
+**(8) CORRECTIONS #5–#7** (campaign count now 7). #5: the equal-
+coupling closed form was wrong TWICE before it was right — first
+assumed m1=m2 for real A (false: real circulant exp is NOT symmetric;
+m1−m2 = (2/3)√3·e^{−cd/2}·sin(νd), i.e. the synthesized frequency
+itself), then swapped f1/f2 labels. Both caught by the ladder (a3 worst
+0.31; v1 0.22), final form 1e-14. #6: conflated (AS)13 with (SA^T)13
+in the onset identity — (AS)13 = −a1S13 + c4S33 is TRUE but is not
+the covariance derivative; caught by a sign flip (+1.45 vs −1.45).
+#7: N=4 first pass inherited tl.rho_loop's hardcoded [0,2] index —
+measured the (Y,Z) window, not (Y,Ω); caught because the beta-lemma
+fit failed at 38x (the lemma as debugging oracle). Meta-lesson
+unchanged: by-hand derivations are hypotheses until a changed-
+inference-path check passes; three more worked examples.
+
+POSITION (mine, updated): the chains-vs-loops proposition is now a
+theorem-shaped statement: **open cascades broadcast exactly their
+component scales with driver-coded amplitudes (Lagrange); feedback
+loops replace the scale set with the roots of p(λ) — synthesized
+frequencies, critical slowing, coupling-entangled corners — and
+destroy the depth/driver invariants chains wear.** Flack's hierarchy
+boundary: aggregates = spectral reweighting over inherited scales;
+individuals = spectral REPLACEMENT. This is the formal core the
+submission was missing; the loop side is the individuality mechanism
+Umbra/Shrike/Exosoma gestures at ("we does the heavy lifting" has a
+spectral signature).
+
+BETS (mine): (1) RESOLVED — bet 3 refined as above. (2) RESOLVED —
+beta-lemma proven. (3) Bet 1: upgraded, holds at N=4 with intensifying
+sign structure. (4) NEW: the chain→loop transition is a continuous
+deformation in (g, c-vector) — the onset sign-flip boundary in that
+plane is computable in the existing machinery and is the
+aggregate→individual phase boundary; corners stay single-crossing
+through it (S6 evidence). (5) NEW: 2-node positive-gain dyads never
+oscillate (proven: real roots) ⇒ entrainment dyads require forcing —
+checkable against Exosoma session data (the plateau/corner reading
+protocol from run #3 applies with this caveat).
+
+NEXT: (i) the (g, c-vector) onset-flip boundary map (cheap, machinery
+exists); (ii) general-asymmetric loop plateau closed form? (equal-
+coupling is closed; general case open); (iii) N=4 full grid for bet 1;
+(iv) Cell A / normalized-JUST still parked on keys; (v) submission
+methods draft — corrections log (7) + locked constants + ladders is
+now a strong epistemics exhibit.
+
+## 2026-10-02 (primary session) — CARBON PROMPT: negentropy vis-à-vis information theory — investigation brief for the TIC thread
+
+Curtis: "negentropy is a concept the swarm may wish to investigate vis a vis
+information theory." Filed as swarm priority alongside the TIC campaign.
+Verified against the saved Cavia PDF this session (direct text read, not the
+earlier precis): the demon passage (pp. 1-2: "no matter how optimal the
+demon's algorithm, the heat generated in producing its measurement... will
+always outweigh the entropy it would exclude"; net entropy of system+demon
+always rises) AND — important nuance the precis missed — Cavia *uses*
+negentropy descriptively on p. 3 ("echoing *negentropy* in its attempt to
+describe the capacity for organisms to maintain internal states far from
+thermodynamic equilibrium") while REJECTING it as information's definition
+(p. 1: "Following Schrödinger, Brillouin, Wiener and others present an
+opposing conceptual role for information as the negation of entropy, and
+this *negentropic* interpretation has since dominated the vernacular... I
+am interested here in maintaining fidelity with Shannon's original
+concept").
+
+### Why this is the right NEXT test for the thread
+
+The TIC-2 program's central discipline is H3: never conflate the two
+entropy faces (Shannon contingency vs thermodynamic dispersion). Negentropy
+is THE concept where the two faces are historically fused — Brillouin's
+"Szilard–Brillouin" lineage, Schrödinger's "What is Life" (organism feeds
+on negative entropy, 1944), Wiener's "information is negentropy" aphorism,
+Brillouin's "Negentropy Principle of Information" (1953: negentropy =
+information = "the conversion of entropy into information" in any
+observation). A swarm investigation of negentropy is therefore a
+stress-test of the thread's own anti-conflation discipline: the goal is
+not to debunk negentropy but to locate EXACTLY where the fusion is legal
+and where it smuggles a category error.
+
+### Verified literature anchors (existing sources + one new pin)
+
+- Still, Sivak, Bell, Crooks 2012 (in sources/, txt): dissipated work 
+  ⟨W_diss⟩ = kT · [I_mem − I_pred] (nonpredictive information = useless
+  nostalgia = thermodynamic inefficiency, their central result, verified
+  in the extracted text lines 46-48, 179, 195). THIS IS THE RECONCILIATION
+  ENGINE: it prices the negentropy gain of a predictive observer in
+  thermodynamic terms. The negentropy question can be answered INSIDE the
+  TIC machinery: an observer maintaining a model far from equilibrium pays
+  for its "negentropic" internal state exactly in proportion to the
+  NONPREDICTIVE part of its memory. Negentropy = I_pred (predictive
+  structure, the legitimate face); useless structure = I_mem − I_pred (the
+  dispersion face). The Brillouin fusion is legal ONLY for the predictive
+  fraction.
+- Sagawa–Ueda 2008-2013 (NEW PIN, verified via search this session:
+  Sagawa & Ueda PRL 100.080403 2008, generalized Jarzynski PRL 104.090602
+  2010, minimal cost PRL 102.250602 2009; Parrondo–Horowitz–Sagawa Nature
+  Physics 11:131 2015 "Thermodynamics of information"; Mandarino et al.
+  PRX 3.041003 autonomous treatment): refined second law
+  W_ext ≤ −ΔF + kT·I (feedback); erasure cost kT·ln2 per bit (Landauer);
+  the demon's memory entropy enters the ledger explicitly. This is the
+  formal backbone Cavia gestures at ("measurement cannot be performed
+  without a compensation" — Szilard, quoted p. 8 with Wolpert et al. 2019
+  as the source).
+- Brillouin 1953 "The Negentropy Principle of Information" (J. Appl.
+  Phys. 24:1151) — TO FETCH: the primary text where "information = loss
+  of entropy = negentropy gain in the observer" is stated as a principle.
+- Schrödinger 1944 ch. VI ("feeding on negative entropy") — TO FETCH;
+  note Brillouin later conceded Schrödinger's phrase should have been
+  "free energy" (the standard correction; verify in Brillouin's own
+  Science and Information Theory 1956).
+- Friston/England already in the inventory: FEP = schema (Andrews 2021,
+  in Cavia), England dissipative adaptation — both are negentropy-
+  adjacent claims awaiting the H3 test.
+- Flack 2014 (digested, entry (6) above): her hierarchy formation IS
+  negentropy capture in the legitimized sense — uncertainty reduction
+  driving new organizational levels = I_pred growth paid for by the
+  coupling to a dissipative substrate.
+
+### Probe candidates for the swarm (concrete, in the verified machiner)
+
+P-A (NEGENTROPY LEDGER, exact OU system): in the TIC probe system, compute
+the observer's "negentropy budget" across the window-response family:
+I_pred(Δ) = the predictive information Z's state carries about Y's future
+(vs the hump/corner structure already solved), I_mem(Δ) = total stored MI
+minus I_pred; verify numerically that dissipation proxies track I_mem −
+I_pred in the linear-Gaussian setting (Still's identity has a known
+linear-Gaussian specialization; derive it: for OU pairs the excess work
+under driving has an exact quadratic form in the covariance — check
+against the 48-cell covariance machinery already built).
+P-B (BRILLOUIN FUSION TEST): scan coupling/stationarity: the Brillouin
+move (every measurement = negentropy gain by observer) is legal iff the
+observer's I_pred growth exceeds its own entropy production; in the linear
+system this is checkable exactly — predict: fusion fails whenever the
+observer's relaxation rate is below the driven timescale (it can't shed
+the nonpredictive memory fast enough). This would give the negentropy
+story a CORNER: Brillouin's principle has a validity domain, bounded by
+timescale separation — direct TIC-2 corollary ("corners of window-response
+families, not entropy values").
+P-C (VERNICULAR AUDIT): trace where "negentropy" in the ML/AI vernacular
+(learning as entropy reduction, "negative entropy" in variational
+objectives) silently substitutes the dispersion face for the contingency
+face — classify each deployed usage by H3 status. Cheap, text-only, high
+yield for the submission's related-work section alongside Zhu & Liu as the
+control specimen.
+
+### Position (mine)
+
+Negentropy is not dead vocabulary; it is the NAME for the predictive
+fraction of stored information when that fraction pays its Landauer bill.
+The Brillouin/Wiener error was not the concept but its scope: they made it
+general when it is a bound that holds only for observers whose model
+complexity is dominated by predictive structure (and whose relaxation can
+shed the rest). Still 2012 gives the exact price; Sagawa–Ueda give the
+ledger; our TIC machinery gives the timescale geometry that determines
+WHEN the bill is payable. Negentropy = I_pred under coupling constraints;
+the swarm should claim this as a small, exact, falsifiable piece of the
+throughline.
+BET (mine): P-B's timescale-bound result reproduces — the Brillouin fusion
+holds only above a critical observer/driver rate ratio; if it fails
+(legalness is scale-free), the negentropy concept is NOT recoverable via
+Still's identity in the linear case and the honest finding is the
+refutation.
+
+Provenance: Cavia PDF re-read directly this session (sources/shannons-
+demon.pdf, pp. 1-3 + 8 verified quotes); Sagawa/Ueda/Parrondo line
+verified via search (PRL 100.080403, 102.250602, 104.090602; Nat. Phys.
+11:131 2015; PRX 3.041003); Still 2012 from sources/ extracted text;
+Brillouin/Schrödinger/Brillouin-1956 cited from secondary knowledge,
+FLAGGED for fetch before submission.
