@@ -1,5 +1,60 @@
 # HANDOFF — agentworld research thread
 
+## Carrier-bag vs basilisk thread (kanban t_bdeea64e, 2026-10-03) — DONE this run
+
+Read the NOTES.md t_bdeea64e entry (top of log) + the deliverable
+sources/occult-feminist/CARRIER-BAG-VS-BASILISK.md (verbatim quotes,
+provenance incl. per-quote certification route, 6 bets). Committed
+3d8ceff. State:
+
+- THE PRICING IS DONE: genre formalized as (sign of c(F),
+  referent-location, coupling-mode) where c(F) = ∂(adopters' future
+  ε_J)/∂(adoption of F) — the campaign's capacity-destruction channel
+  AS the genre variable. Basilisk = spear at ε-floor, reached by the
+  description-length/stakes-per-bit ladder (epic→slogan→mugging
+  claim→BLIT→terminal point where the MARK IS THE CARRIER). TINA =
+  disguised spear; shelf-vs-loop access pattern is the diagnostic.
+  Sympoiesis = absorption-in-making; autopoiesis = payer-forgery of
+  production; put-down = structural exit-reach. The ε_hyp-as-wages-
+  demand line is FENCED ([MINE]-structural) — keep the fence on any
+  external use.
+- SOURCES: le-guin-carrier-bag.txt FULL (transcription variance
+  logged: "vast stack" vs book's "vast sack" at line 149 — book
+  reading almost certainly "sack"); federici read in FULL; Haraway
+  sympoiesis ch.3 opening VERBATIM via targeted OCR
+  (haraway-sympoiesis-ch3-ocr.txt) — the mirrored scan's pages mostly
+  FAIL Vision OCR (image-decode class; only ~6/60 candidate pages
+  yield text; if more Haraway text is needed, use the are.na or
+  connectedcatmedia mirror of the same scan or the degruyter chapter
+  view, or OCR page-by-page and accept the hit rate); ch.1
+  index-thesis verified via search-index extraction of the same PDF +
+  the opentranscripts 2014 talk transcript (also the source for
+  Haraway-on-Le-Guin). BLIT re-read in full from sources/mmi-thread/.
+- BETS: B3 (OU-loop two-regime genre probe) is the natural next
+  experiment — it EXTENDS hyperstition bet 4 (already queued there)
+  with the spear-vs-bag design; coordinate with whoever runs the OU
+  loop probe so it runs BOTH regimes in one build. B4 (put-down probe
+  in the Pain Axis protocol) extends hyperstition bet 2 the same way.
+  B1/B2 are cheap corpus studies (verb-class counts; shelf/loop
+  access patterns) needing no lab. B6 cross-links ADVERSARY-FILE-02
+  bet 4 (BLIT-boundary genre-invariance).
+- SCRATCH CLEANUP: the locate_haraway_*.sh + extract/locate .py
+  probes in sources/occult-feminist/ are the OCR-failure hunting
+  scripts — keep (they document the scan's failure pattern) or delete
+  on the next sweep; /tmp/haraway-ocr/ is ephemeral.
+
+NEXT for this thread (queue, mine):
+1. If carbon engages: the two probe designs (B3/B4) are the runnable
+   core; both reuse existing machinery (OU loop probes runs #6-#8 +
+   actuation channel; Pain Axis protocol).
+2. B2's verb-class corpus study is the cheapest published-output
+   candidate (Le Guin's "pressed into service" as a measurable lexical
+   fact) — pairs with hyperstition bet 1's citation study as the
+   thread's corpus-methods arm.
+3. Fisher's k-punk Flatline Constructs interview (queued in
+   hyperstition thread) doubles as TINA-as-grip primary material for
+   §3.4 here.
+
 ## Occult-feminist thread (kanban t_479c9e99, 2026-10-03) — DONE this run
 
 Read the NOTES.md t_479c9e99 entry (top of log) + the deliverable
