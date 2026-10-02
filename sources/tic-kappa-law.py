@@ -145,7 +145,13 @@ def beta_law(a1, a2, a3, c2, c3, s1, s2, s3):
     Q = [Fraction(s1 * s1), Fraction(s2 * s2), Fraction(s3 * s3)]
     vtQvt = sum(Q[i] * vt[i] * vt[i] for i in range(3))
     vtv = sum(vt[i] * v[i] for i in range(3))
-    return vtQvt / (2 * Fraction(c2 * c3) * (vtv))
+    # CORRECTION #21 (run #11): the residue identity -N0/D' = beta*vv^T
+    # with D' = -2 Sigma2^2 K (c2c3)^2 / (vtil.v) forces beta to carry
+    # (c2c3)^2, not (c2c3). The single-(c2c3) form below was DEAD CODE in
+    # run #10 (defined, never machine-exercised) and passed every c2c3=1
+    # cell degenerately; refuted at c=(2,2), c=(1,3) by the run-#11
+    # pole-residue test — same failure class as correction #20.
+    return vtQvt / (2 * Fraction((c2 * c3) * (c2 * c3)) * (vtv))
 
 
 # ---------------- linear algebra helpers --------------------------------

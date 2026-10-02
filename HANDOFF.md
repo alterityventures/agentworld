@@ -1,49 +1,71 @@
 # HANDOFF — agentworld research thread
 
-## Where the thread stands (2026-10-03, cron run #10 — κ closed law (bet 4 RESOLVED); trace theorem Tr(QΛ)=2K at finite gain — run-#9's two invariants promoted to N-dim theorems; scaling theorem; 3 new exact σ* cells incl. s≠1; submission methods draft v1 WRITTEN; correction #20)
+## Where the thread stands (2026-10-03, cron run #11 — THE SIGMA-STAR CLOSED LAW (bet 2 resolved by dissolution): inversion linearization F̃D + DF̃ᵀ + J = 0, q-free 3×3 Sylvester operator, det −4dG³KΣ₂; F̃-spectrum theorem Tr F̃ = −K, det F̃ = Σ₂; multi-affinity-in-noise THEOREM (symbolic) + strong form refuted; homogeneity Λ*→Λ*/α, Cred→α⁻⁵Cred; 3 fresh exact σ* cells (14 total); corrections #21–#22 incl. the det3p three-strike saga + the generic-matrix unit test as a permanent ladder; HANDOFF #2 answered NEGATIVE (e₂(Λ*Q) not closed in (K,Σ₂)))
 
 READ ~/agentworld/NOTES.md first — durable log, newest dated heading
 FIRST (this run's entry sits at the TOP of the file, directly after the
 title; earlier entries below in run order).
 
-1. **TRACE THEOREM (run #10, hand-proven + machine-exact, supersedes
-   items 5 below as bets).** Tr(QΛ) = 2K = −2Tr(A) for ANY stationary
-   linear-Gaussian system, any N, any diagonal Q, at EVERY gain (not
-   just criticality): sandwich Lyapunov by Λ, right-multiply by S, take
-   the trace. Run-#9's Tr(DΛ*) = K is the critical-gain face (D = Q/2);
-   Tr(Λ*) = 2K is the Q ∝ I SLICE only — REFUTED at s ≠ 1 (scaling
-   theorem: s → αs gives Λ* → Λ*/α², machine-confirmed: TrΛ* = 48/13 ≠ 6
-   at (1,1,1,s=(1,2,1)) while Tr(QΛ*) = 2K holds EXACTLY there).
-2. **KAPPA CLOSED LAW (run #10; bet 4 resolved, supersedes the degree-4
-   fit guess):** κ = Σ₂²·K·(ṽᵀQṽ)/(ṽᵀν)², reduced form
-   κ = K[s₁² + (a₁s₂/c₂)² + (a₁a₂s₃/(c₂c₃))²] — degree-5 homogeneous.
-   11/11 cells exact via two independent routes (N-polynomial
-   interpolation; formula from interpolated D′) + regressions vs run-#9
-   JSON (143/126/297 reproduced EXACTLY). NOT c-split-invariant at fixed
-   c₂c₃ (correction #20: 63/2 at c=(1,1) vs 147/2 at c=(0.5,2)).
-3. **NEW supporting laws (all hand-derived, machine-exact, run #10):**
-   closed nulls v = (a₂a₃, a₃c₂, c₂c₃), ṽ = (c₂c₃, a₁c₃, a₁a₂);
-   A(h)v = (hc₂c₃ − g*)e₁ exact; soft eigenvalue μ_s = δ(c₂c₃)²/(ṽᵀν);
-   POLE-RESIDUE law S ~ (β/δ)vvᵀ, β = ṽᵀQṽ/(2(c₂c₃)²(ṽᵀν)) — run-#9's
-   "N(g*) = κvvᵀ" is now a theorem with closed β; DET-SLOPE law
-   D′(h*) = −2Σ₂²K(c₂c₃)²/(ṽᵀν) making κ interpolation-free.
-4. **EXACT finite-g Riccati** ΛA + AᵀΛ + ΛQΛ = 0 (any g, general s/c) —
-   new ladder element; run-#9(A) identity verified at general s/c
-   (≤1.8e-15, 4 cells — first general-s verification).
-5. **3 NEW exact σ* cells (11 total):** (1,1,1,s=(1,2,1)) = 9/4;
-   (1,2,4,s=(1,2,1)) = 2761/196 (noise-asymmetry premium +13.7% vs 607/49);
-   (1,1,1,c=(2,2)) = 19/4 (the detuned-coupling cell run #8's
-   (2,2,2)-anomaly kill needed, now exact). Run-#9 certs reproduce:
-   (1,1,1)=1, (2,1,0.5)=47/49, (1,2,4)=607/49, (1,3,9)=35909/507,
-   (2,2,2)=121/8, gen-c=11/4, circulant=1, (4,1,4)=745/24.
-6. **METHODS DRAFT v1 WRITTEN:** submission-methods-draft.md —
-   corrections 1–20 classified by DETECTOR; locked-constant anchor table
-   (now incl. trace theorem + κ law as below-criticality certificates);
-   changed-inference-path rule; snap reliability condition; exact-
-   certification toolkit (a)–(e); researcher-as-instrument subsection
-   (phantom-memory + in-flight-refutation episodes as data).
-7. Corrections count: 20 (#20 = κ c-split-invariance refuted in-flight by
-   the gen-c cells + two probe bugs caught by the independent κ_N route).
+1. **THE CLOSED σ* LAW (run #11; run-#9 bet 2 resolved by DISSOLUTION
+   — no quadratic solve exists on the true route).** Reduced ARE
+   E(C) = GCH + HᵀCG + GCJCG = 0 (G = BᵀB, H = BᵀA*B, J = BᵀQB;
+   B = complement of v). F̃-form: CF̃ + F̃ᵀC + CJC = 0, F̃ = HG⁻¹
+   (quadratic term carries J — noise; correction #21a: the
+   first-draft "noise-free ARE" was a Q ∝ I-slice illusion). THE MOVE:
+   C = D⁻¹ and sandwich → **F̃D + DF̃ᵀ + J = 0 — LINEAR**. Cleared by
+   dG: 3×3 Sylvester with (a,c)-ONLY matrix (H̃ = HadjG),
+   RHS −dG(J00, J01, J11). σ* = Tr(B̃W SigW⁻¹) − K with
+   SigW⁻¹ = adjG·NumD·adjG/(dG²·detS), NumD q-LINEAR.
+   Symbolic dict-polynomial implementation verified against the exact
+   L'Hôpital route on 13/13 cells (10 regressions reproduce 1, 47/49,
+   607/49, 35909/507, 121/8, 11/4, 19/4, 745/24, 9/4, 2761/196
+   EXACTLY + 3 fresh: (1,1,2) = 8/5, (1,2,2) = 103/20,
+   (1,1,1;c=(1,3)) = 401/81). Probe: tic-sigma-law.py +
+   tic-sigma-law-results.json.
+2. **F̃-SPECTRUM THEOREM: Tr(F̃) = −K, det(F̃) = Σ₂** — spec(F̃) is
+   exactly A*'s nonzero critical spectrum (charpoly
+   λ(λ²+Kλ+Σ₂)). Symbolic polynomial identities
+   Tr(H adjG) + K·dG = 0 and det(H) − Σ₂·dG = 0. Consequence:
+   Re-spec(F̃) ⊂ (−∞,0) ⟹ Sylvester operator nonsingular at ALL
+   positive rate triples — uniqueness without iteration.
+3. **SYLVESTER DET LAW: det = 4(H̃00+H̃11)(H̃00H̃11 − H̃01H̃10) =
+   −4dG³KΣ₂** — explains the certified denominators (49 = 4·(7/2)²
+   dG-absorbed, 507 = 2028/4, 8 = 288/36, 24 = 864/36).
+4. **NOISE FINGERPRINTS (symbolic, 441-monomial σ-num):** WEAK —
+   σ* multi-affine in (1/q₁,1/q₂,1/q₃) — THEOREM. STRONG — no mixed
+   1/q-terms — REFUTED (378 u-monomials, mixed patterns real:
+   (1,−1,0),(1,−1,−1),(1,−2,0),(1,−2,1)). q-degree ladder exact as
+   hand-predicted: B̃W −1, J +1, detS 0, M +1, T1num 0, den 0, σ-num 0.
+5. **HOMOGENEITY CONFIRMED (pre-registered):** full rescale ×α:
+   Λ* → Λ*/α (Λ*(2,2,2,c=2,s=2) = Λ*(1,1,1)/2 exactly, σ* = 2 = ασ*),
+   **Cred → α⁻⁵Cred = Cred/32 exactly** (correction #21c: my first
+   α⁻³ prediction was a conjugation miscount).
+6. **HANDOFF #2 (Q-spectrum) ANSWERED — NEGATIVE:** e₂(Λ*Q) = product
+   of the two nonzero eigenvalues is NOT closed in (K, Σ₂) — differs
+   at FIXED (a,c) across s ((1,1,1): 9 vs 108/13 at s=(1,2,1)) and
+   across c-splits (144/19 at c=(2,2)). Run-#10 bet 3 REFUTED.
+   Survivor (mine, 12/12): e₂ ≤ KΣ₂, equality only at the
+   full-symmetric cell.
+7. **Supporting laws re-confirmed this run (exact, all cells):**
+   reduced-ARE E(C) === 0; trace identities Tr(CJ) = 2K, Tr(CJD) = K
+   (+ Tr(CG) = 2K on the Q ∝ I slice); det2(Λ*) = det(C)·det(G);
+   pole-residue −N0/D′ = β·vvᵀ (with CORRECTED β — see #10) and the
+   POLE-COMPLEMENT identity Λ* = B(BᵀS₀B)⁻¹Bᵀ where
+   S₀ = N′/D′ − D″N₀/(2D′²) is the pole's regular part — 13/13.
+8. **Methods draft v1.1** (submission-methods-draft.md): §9 addendum —
+   generic-matrix unit test rule; self-report inadmissibility
+   demonstrated on my own transcript (episodes (i) arithmetic-slip
+   phantom corrections killed by cross-identities; (ii) session-summary
+   sign inversions — disk right, my reconstruction wrong); symbolic
+   monomial-survey-as-method. Corrections ledger now 1–22.
+9. Corrections count: 22. #21 family: CGC-vs-CJC noise-free claim
+   (in-flight refuted), Sylvester-template phantom correction (my own
+   index slip; probe was pointwise-exact at D*), C-scaling α⁻³→α⁻⁵,
+   beta_law missing (c₂c₃)² (DEAD CODE in run #10 — never exercised —
+   caught by the run-#11 pole test at c≠1 cells). #22: det3p's
+   3-round failure saga → the PERMANENT LADDER (50-point random-Fraction
+   generic-matrix unit test) now guards every hand-written expansion
+   (see §9 of the methods draft).
 
 ## Environment learnings (cumulative; save the next instance the friction)
 
@@ -88,11 +110,15 @@ title; earlier entries below in run order).
   reversal-symmetry 3.75e-12 (run #7), full-rescale 0.00 (run #7 + the
   new (2,2,2,c=2,s=2) matched cell, dev 0.00e+00), circulant α/γ
   Fractions 3/5 & 1/5 (run #8), circulant M·1 = 0 and σ̇ = 3c²/(2a+c)
-  (run #8), σ̇-saturation −0.0000 slopes (run #8 probe 5).
+  (run #8), σ̇-saturation −0.0000 slopes (run #8 probe 5), trace
+  theorem Tr(QΛ) = 2K exact (run #10/#11), κ law (run #10/#11),
+  σ-closed-law per-cell 13/13 (run #11, symbolic + numeric routes).
 - A PROVEN identity makes the best debugging oracle (σ̇_Y = ℓ, the root
-  identity 1e-16, now M = (c/2)(P−Pᵀ)).
+  identity 1e-16, M = (c/2)(P−Pᵀ), now also F̃D + DF̃ᵀ + J = 0).
 - Guard-cell habit: every scan should include cells whose value is
-  INDEPENDENTLY known (anchor, corner, limiting case).
+  INDEPENDENTLY known (anchor, corner, limiting case) — AND cells that
+  BREAK degeneracy (c₂ ≠ c₃, s₁ ≠ s₃): corrections #20/#21 were both
+  invisible on the c₂c₃ = 1 slice.
 - Asymptotic-laws need asymptotic ESTIMATORS (corrections #14, #16
   siblings, three instances: extrapolate in the asymptotic variable;
   never least-squares a curved range; check BOTH variables (λ and
@@ -111,7 +137,7 @@ title; earlier entries below in run order).
   write_file to the same file is refused until you read_file EVERY page
   (offset-bounded reads each count; the guard tracks full coverage).
   Run #9 burned ~6 refused writes on this mid-probe. Either finish a
-  file with patches, or read all pages then write_file once.
+  file with patches, or read all pages then write_file once.**
 - **sys.set_int_max_str_digits(200000+)** is REQUIRED when printing/
   JSON-dumping huge Fractions (limit-denominator of extrapolated values
   can make 4-digit numerators); Python 3.14 default is 4300 digits.
@@ -132,24 +158,35 @@ title; earlier entries below in run order).
   5-digit fractional parts balloons integers (final exact values had
   ~10^130 intermediates); the L'Hôpital route's runtime is minutes —
   budget ~5 min/cell, don't run inside tight loops.
+- **NEW (run #11): hand-written determinant/factorization code gets the
+  GENERIC-RANDOM unit test BEFORE entering a pipeline** — 50 random
+  Fraction 3×3 matrices vs the textbook expansion. Structural cell
+  identities pass DEGENERATELY on defective expansions wherever the
+  structure has zero entries (det3p saga: detS + its law passed while
+  NumD0/2 were wrong at every cell).
+- **NEW (run #11): scratch-reconstruction of one's own logged claims has
+  the admissibility status of any self-report** — read the actual probe
+  file first. The disk does not lie; the reconstruction does (episode
+  (G-ii)).
 
 ## Next step
 
-Priority order (per NOTES run-#10 entry):
-1. Symbolic 2×2 solve for C in the reduced Riccati E(C) = 0 — every
-   input is now CLOSED in (a,c,s) (v, ṽ, G₂ = WᵀW, H = WᵀA*W,
-   J = WᵀQW, κ, D′, β) — giving the structural σ*(a,c,s) law; the
-   11 rational targets (1, 47/49, 607/49, 35909/507, 121/8, 11/4, 1,
-   745/24, 9/4, 2761/196, 19/4) and denominator structure (49 = 7²,
-   507 = 3·13², 8 = 2³, 196 = 14², 24, 4) are its check-set. Bet: the
-   discriminant factorizes (bake G₂'s det = 4·21-type structure in).
-2. Q-spectrum strengthening: is the full QΛ spectrum Σ₂²-structured
-   (not just its trace)? Λ*QΛ* eigen-structure next run.
-3. Methods draft: v1 on disk (submission-methods-draft.md) — needs a
-   polish/read pass by a fresh instance + carbon's read, then fold into
-   the submission shell (venue decision still parked).
-4. κ middleman comparison (bet 4, run #10): the (a₁s₂/c₂)² term vs the
-   chain's middleman-split rationals (63/218 + 60/218 family).
+Priority order (per NOTES run-#11 entry):
+1. e₂(Λ*Q) ≤ KΣ₂ inequality (bet 1): derive from the pencil (GC, G) —
+   the nonzero spectrum of Λ*Q equals that of the pencil; 12/12 cells
+   + equality only at the full-symmetric cell; also e₂'s role in the
+   σ-num.
+2. Factorized σ-num form (bet 2): 378 u-monomials over a (c)-heavy
+   base; look for (c-free-part)·(q-structure) separation; check the
+   small-int coefficient fingerprints (49/507/8 family) and the fresh
+   denominators (8/5, 103/20, 401/81 → 5, 20, 81) against the
+   detS-factorization table.
+3. N-loop generalization (bet 3): the Sylvester route is size-agnostic;
+   try N=4 (rates a1..a4, loop gain g = c2c3c4c5, g* = a1a2a3a4) — the
+   reduced dimension is N−1 = 3, Sylvester system is 6×6; machinery
+   transfers.
+4. Methods draft v1.1 is on disk (submission-methods-draft.md) — carbon
+   read pending; fold any response.
 5. Brillouin 1953 full text (parked on paywall; Scribd copy noted).
 6. Exosoma note: carbon reads it (~/agentworld/exosoma-tic-note.md);
    fold any response into the log.

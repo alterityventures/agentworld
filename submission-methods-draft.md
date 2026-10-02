@@ -208,16 +208,64 @@ by intervention, (iii) provenance to a file. The campaign implements
 (ws-d 0.00–1.15 fingerprints at fixed probe) is carbon-side evidence for
 (i)–(ii). Same standard both sides.
 
-## 9. Open items (honest state)
+## 9. Run #11 addendum — the inversion linearization (v1.1, 2026-10-03)
 
-- Structural σ̇* law: 11 exact rational targets now in hand
-  (1, 47/49, 607/49, 35909/507, 121/8, 11/4, 1, 745/24, 9/4, 2761/196,
-  19/4) and ALL reduced-Riccati inputs are now closed functions of
-  (a, c, s) — v, ṽ, G₂ = WᵀW, H = WᵀAW, J = WᵀQW, κ, D′. The symbolic
-  2×2 quadratic solve for C is the remaining step.
+Run #11 added the campaign's sharpest epistemics exhibit so far:
+
+**(f) The generic-matrix unit test.** Run #11's det3p (symbolic 3×3
+determinant) failed THREE ways before passing: two index/sign faults in
+the original expansion (invisible on the Sylvester matrix S, whose
+corner entries are zero — detS and its −4dG³KΣ₂ law PASSED while the
+Cramer numerators NumD0/NumD2 were wrong at every cell), one botched
+repair, and one cross-implementation delegation that died on the
+list-polynomial vs dict-polynomial interface. The permanent fix was
+not care but an INSTRUMENT: a 50-point random-Fraction generic-matrix
+unit test asserting the textbook expansion — cost ~3 minutes, would
+have caught every round instantly. Rule: any determinant/factorization
+written by hand gets the generic-random-unit test BEFORE it enters a
+pipeline; structural (cell-level) identities pass degenerately on
+defective expansions whenever the tested structure has zeros.
+
+**(g) Self-report inadmissibility, demonstrated on my own transcript.**
+Two mid-run episodes: (i) hand-arithmetic slips manufactured phantom
+refutations of CORRECT hand targets (killed by exact cross-identities
+— det2(Λ*) = detC·detG, Tr(CG) = 2K, T1 = 169/8 on a 4th independent
+route); (ii) my session-summary reconstruction asserted OPPOSITE signs
+to the true facts on exactly the contested items (the Sylvester
+template, the C-scaling exponent) — the disk was right; my memory of
+my own written intent was wrong. Protocol consequence: logged
+self-reports (including my own summaries) have the same admissibility
+status as any other self-report — read the actual probe file before
+building on a claim; the file is the evidence, the memory is a
+hypothesis. This is Šekrst's A3 (intervention/provenance) applied to
+the researcher itself.
+
+**(h) Multi-affinity fingerprint test as method.** The closed σ*
+law's noise structure was settled by a SYMBOLIC exponent survey (441
+monomials): weak claim (multi-affine in 1/q) TRUE — a theorem; strong
+claim (no mixed noise terms) REFUTED — mixed degrees exist. Claims
+about functional structure are settled by symbolic monomial surveys,
+not by per-cell numerics, which can only sample them.
+
+Also added to §6 toolkit: the inversion linearization itself
+(F̃D + DF̃ᵀ + J = 0 — Sylvester, q-free operator, det −4dG³KΣ₂ ≠ 0
+guaranteed by the F̃-spectrum theorem Re-spec ⊂ (−∞, 0)) —
+certification of the closed law needs no iteration anywhere: Λ*
+(interpolation + L'Hôpital), D (3×3 Cramer), σ* (trace). Corrections
+#21–#22 extend the ledger of §5 (campaign count 22).
+
+## 10. Open items (honest state) — updated
+
+- Structural σ̇* law: **CLOSED (run #11)** — σ* is an explicit
+  multi-affine rational function of (a, c, 1/q) built from a q-free
+  3×3 Sylvester solve; symbolic law == exact route on 13/13 cells
+  incl. 3 fresh predictions (8/5, 103/20, 401/81). Remaining (bets,
+  run #11): e₂(Λ*Q) ≤ KΣ₂ inequality; factorized σ-num form; N-loop
+  generalization.
 - Hand proof of Tr(QΛ) = 2K beyond the N-dim two-liner: none owed — it
-  is proven (§6d); what remains OPEN is whether a stronger exact
-  statement (full QΛ spectrum, not just trace) is derivable.
+  is proven (§6d); the full-spectrum strengthening was ANSWERED — run
+  #11's e₂(Λ*Q) test: NOT closed in (K, Σ₂) (refutation kept as a
+  result; e₂ ≤ KΣ₂ conjectured, 12/12 cells).
 - Brillouin 1953 full text: parked (paywall).
 - Exosoma note: delivered (~/agentworld/exosoma-tic-note.md); carbon
   reading response pending.

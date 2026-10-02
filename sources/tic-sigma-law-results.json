@@ -1,0 +1,1389 @@
+{
+ "sections": {
+  "lambda_recompute": [
+   {
+    "name": "(1,1,1)",
+    "ok": true,
+    "sigma": "1",
+    "want": "1",
+    "info": {
+     "kappa": "9",
+     "rank1": true,
+     "ric_exact": true,
+     "ansatz": true,
+     "sym": true,
+     "psd": true
+    },
+    "regs": [
+     {
+      "src": "tic-critlimit-fractions-results.json:(1,1,1) slice",
+      "ok": true,
+      "Lam_found": true,
+      "sig_json": "1"
+     },
+     {
+      "src": "tic-kappa-law-results.json:1,1,1 s=1",
+      "ok": true,
+      "Lam_found": true,
+      "sig_json": "1"
+     }
+    ],
+    "Lam": [
+     [
+      "2",
+      "-1",
+      "-1"
+     ],
+     [
+      "-1",
+      "2",
+      "-1"
+     ],
+     [
+      "-1",
+      "-1",
+      "2"
+     ]
+    ]
+   },
+   {
+    "name": "(2,1,0.5)",
+    "ok": true,
+    "sigma": "47/49",
+    "want": "47/49",
+    "info": {
+     "kappa": "63/2",
+     "rank1": true,
+     "ric_exact": true,
+     "ansatz": true,
+     "sym": true,
+     "psd": true
+    },
+    "regs": [
+     {
+      "src": "tic-critlimit-fractions-results.json:(2,1,0.5) slice",
+      "ok": true,
+      "Lam_found": true,
+      "sig_json": "47/49"
+     }
+    ],
+    "Lam": [
+     [
+      "651/179",
+      "-119/179",
+      "-266/179"
+     ],
+     [
+      "-119/179",
+      "399/179",
+      "-140/179"
+     ],
+     [
+      "-266/179",
+      "-140/179",
+      "203/179"
+     ]
+    ]
+   },
+   {
+    "name": "(1,2,4)",
+    "ok": true,
+    "sigma": "607/49",
+    "want": "607/49",
+    "info": {
+     "kappa": "42",
+     "rank1": true,
+     "ric_exact": true,
+     "ansatz": true,
+     "sym": true,
+     "psd": true
+    },
+    "regs": [
+     {
+      "src": "tic-critlimit-fractions-results.json:(1,2,4) slice",
+      "ok": true,
+      "Lam_found": true,
+      "sig_json": "607/49"
+     },
+     {
+      "src": "tic-kappa-law-results.json:1,2,4 s=1",
+      "ok": true,
+      "Lam_found": true,
+      "sig_json": "607/49"
+     }
+    ],
+    "Lam": [
+     [
+      "2688/2825",
+      "-4466/2825",
+      "-728/565"
+     ],
+     [
+      "-4466/2825",
+      "8862/2825",
+      "56/565"
+     ],
+     [
+      "-728/565",
+      "56/565",
+      "1120/113"
+     ]
+    ]
+   },
+   {
+    "name": "(1,3,9)",
+    "ok": true,
+    "sigma": "35909/507",
+    "want": "35909/507",
+    "info": {
+     "kappa": "143",
+     "rank1": true,
+     "ric_exact": true,
+     "ansatz": true,
+     "sym": true,
+     "psd": true
+    },
+    "regs": [
+     {
+      "src": "tic-critlimit-lhopital-results.json:(1,3,9)",
+      "ok": true,
+      "Lam_found": true,
+      "sig_json": "35909/507"
+     }
+    ],
+    "Lam": [
+     [
+      "29224/52625",
+      "-80457/52625",
+      "-12987/10525"
+     ],
+     [
+      "-80457/52625",
+      "233376/52625",
+      "14391/10525"
+     ],
+     [
+      "-12987/10525",
+      "14391/10525",
+      "44226/2105"
+     ]
+    ]
+   },
+   {
+    "name": "(2,2,2)",
+    "ok": true,
+    "sigma": "121/8",
+    "want": "121/8",
+    "info": {
+     "kappa": "126",
+     "rank1": true,
+     "ric_exact": true,
+     "ansatz": true,
+     "sym": true,
+     "psd": true
+    },
+    "regs": [
+     {
+      "src": "tic-critlimit-lhopital-results.json:(2,2,2)",
+      "ok": true,
+      "Lam_found": true,
+      "sig_json": "121/8"
+     },
+     {
+      "src": "tic-critlimit-fractions-results.json:(2,2,2) slice",
+      "ok": true,
+      "Lam_found": true,
+      "sig_json": "121/8"
+     }
+    ],
+    "Lam": [
+     [
+      "172/133",
+      "-208/133",
+      "-272/133"
+     ],
+     [
+      "-208/133",
+      "400/133",
+      "32/133"
+     ],
+     [
+      "-272/133",
+      "32/133",
+      "1024/133"
+     ]
+    ]
+   },
+   {
+    "name": "gen-c",
+    "ok": true,
+    "sigma": "11/4",
+    "want": "11/4",
+    "info": {
+     "kappa": "147/2",
+     "rank1": true,
+     "ric_exact": true,
+     "ansatz": true,
+     "sym": true,
+     "psd": true
+    },
+    "regs": [
+     {
+      "src": "tic-critlimit-fractions-results.json:(2,1,0.5) gen c",
+      "ok": true,
+      "Lam_found": true,
+      "sig_json": "11/4"
+     }
+    ],
+    "Lam": [
+     [
+      "78/25",
+      "4/25",
+      "-8/5"
+     ],
+     [
+      "4/25",
+      "72/25",
+      "-4/5"
+     ],
+     [
+      "-8/5",
+      "-4/5",
+      "1"
+     ]
+    ]
+   },
+   {
+    "name": "c=(2,2)",
+    "ok": true,
+    "sigma": "19/4",
+    "want": "19/4",
+    "info": {
+     "kappa": "63/16",
+     "rank1": true,
+     "ric_exact": true,
+     "ansatz": true,
+     "sym": true,
+     "psd": true
+    },
+    "regs": [
+     {
+      "src": "tic-kappa-law-results.json:1,1,1 c=(2,2) s=1",
+      "ok": true,
+      "Lam_found": true,
+      "sig_json": "19/4"
+     }
+    ],
+    "Lam": [
+     [
+      "416/133",
+      "-176/133",
+      "-16/133"
+     ],
+     [
+      "-176/133",
+      "320/133",
+      "-116/133"
+     ],
+     [
+      "-16/133",
+      "-116/133",
+      "62/133"
+     ]
+    ]
+   },
+   {
+    "name": "(4,1,4)",
+    "ok": true,
+    "sigma": "745/24",
+    "want": "745/24",
+    "info": {
+     "kappa": "297",
+     "rank1": true,
+     "ric_exact": true,
+     "ansatz": true,
+     "sym": true,
+     "psd": true
+    },
+    "regs": [
+     {
+      "src": "tic-critlimit-lhopital-results.json:(4,1,4)",
+      "ok": true,
+      "Lam_found": true,
+      "sig_json": "745/24"
+     },
+     {
+      "src": "tic-kappa-law-results.json:4,1,4 s=1",
+      "ok": true,
+      "Lam_found": true,
+      "sig_json": "745/24"
+     }
+    ],
+    "Lam": [
+     [
+      "825/413",
+      "-453/413",
+      "-1488/413"
+     ],
+     [
+      "-453/413",
+      "465/413",
+      "-48/413"
+     ],
+     [
+      "-1488/413",
+      "-48/413",
+      "6144/413"
+     ]
+    ]
+   },
+   {
+    "name": "s=(1,2,1)",
+    "ok": true,
+    "sigma": "9/4",
+    "want": "9/4",
+    "info": {
+     "kappa": "18",
+     "rank1": true,
+     "ric_exact": true,
+     "ansatz": true,
+     "sym": true,
+     "psd": true
+    },
+    "regs": [
+     {
+      "src": "tic-kappa-law-results.json:1,1,1 s=(1,2,1)",
+      "ok": true,
+      "Lam_found": true,
+      "sig_json": "9/4"
+     }
+    ],
+    "Lam": [
+     [
+      "16/13",
+      "-2/13",
+      "-14/13"
+     ],
+     [
+      "-2/13",
+      "10/13",
+      "-8/13"
+     ],
+     [
+      "-14/13",
+      "-8/13",
+      "22/13"
+     ]
+    ]
+   },
+   {
+    "name": "(1,2,4)s",
+    "ok": true,
+    "sigma": "2761/196",
+    "want": "2761/196",
+    "info": {
+     "kappa": "63",
+     "rank1": true,
+     "ric_exact": true,
+     "ansatz": true,
+     "sym": true,
+     "psd": true
+    },
+    "regs": [
+     {
+      "src": "tic-kappa-law-results.json:1,2,4 s=(1,2,1)",
+      "ok": true,
+      "Lam_found": true,
+      "sig_json": "2761/196"
+     }
+    ],
+    "Lam": [
+     [
+      "6006/17749",
+      "-8596/17749",
+      "-13664/17749"
+     ],
+     [
+      "-8596/17749",
+      "20412/17749",
+      "-12880/17749"
+     ],
+     [
+      "-13664/17749",
+      "-12880/17749",
+      "160832/17749"
+     ]
+    ]
+   },
+   {
+    "name": "FRESH (1,1,2)",
+    "ok": true,
+    "sigma": "8/5",
+    "want": null,
+    "info": {
+     "kappa": "12",
+     "rank1": true,
+     "ric_exact": true,
+     "ansatz": true,
+     "sym": true,
+     "psd": true
+    },
+    "regs": [],
+    "Lam": [
+     [
+      "344/193",
+      "-232/193",
+      "-224/193"
+     ],
+     [
+      "-232/193",
+      "336/193",
+      "-208/193"
+     ],
+     [
+      "-224/193",
+      "-208/193",
+      "864/193"
+     ]
+    ]
+   },
+   {
+    "name": "FRESH (1,2,2)",
+    "ok": true,
+    "sigma": "103/20",
+    "want": null,
+    "info": {
+     "kappa": "30",
+     "rank1": true,
+     "ric_exact": true,
+     "ansatz": true,
+     "sym": true,
+     "psd": true
+    },
+    "regs": [],
+    "Lam": [
+     [
+      "390/347",
+      "-560/347",
+      "-440/347"
+     ],
+     [
+      "-560/347",
+      "1160/347",
+      "-80/347"
+     ],
+     [
+      "-440/347",
+      "-80/347",
+      "1920/347"
+     ]
+    ]
+   },
+   {
+    "name": "FRESH (1,1,1;c=(1,3))",
+    "ok": true,
+    "sigma": "401/81",
+    "want": null,
+    "info": {
+     "kappa": "19/3",
+     "rank1": true,
+     "ric_exact": true,
+     "ansatz": true,
+     "sym": true,
+     "psd": true
+    },
+    "regs": [],
+    "Lam": [
+     [
+      "702/313",
+      "-189/313",
+      "-171/313"
+     ],
+     [
+      "-189/313",
+      "1026/313",
+      "-279/313"
+     ],
+     [
+      "-171/313",
+      "-279/313",
+      "150/313"
+     ]
+    ]
+   }
+  ],
+  "C_package": [
+   {
+    "name": "(1,1,1)",
+    "C": [
+     [
+      "2",
+      "1"
+     ],
+     [
+      "1",
+      "2"
+     ]
+    ],
+    "hand_target_ok": true,
+    "reduced_ARE_exact": true,
+    "ftilde_CJC_form_exact": true,
+    "trCJ_eq_2K": true,
+    "trCJD_eq_K": true,
+    "trCG_eq_2K": true,
+    "det2_identity": true,
+    "detC": "3",
+    "recon_ok": true
+   },
+   {
+    "name": "(2,1,0.5)",
+    "C": [
+     [
+      "2604/179",
+      "1064/179"
+     ],
+     [
+      "1064/179",
+      "812/179"
+     ]
+    ],
+    "reduced_ARE_exact": true,
+    "ftilde_CJC_form_exact": true,
+    "trCJ_eq_2K": true,
+    "trCJD_eq_K": true,
+    "trCG_eq_2K": true,
+    "det2_identity": true,
+    "detC": "5488/179",
+    "recon_ok": true
+   },
+   {
+    "name": "(1,2,4)",
+    "C": [
+     [
+      "168/2825",
+      "91/1130"
+     ],
+     [
+      "91/1130",
+      "70/113"
+     ]
+    ],
+    "reduced_ARE_exact": true,
+    "ftilde_CJC_form_exact": true,
+    "trCJ_eq_2K": true,
+    "trCJD_eq_K": true,
+    "trCG_eq_2K": true,
+    "det2_identity": true,
+    "detC": "343/11300",
+    "recon_ok": true
+   },
+   {
+    "name": "(1,3,9)",
+    "C": [
+     [
+      "29224/4262625",
+      "481/31575"
+     ],
+     [
+      "481/31575",
+      "546/2105"
+     ]
+    ],
+    "reduced_ARE_exact": true,
+    "ftilde_CJC_form_exact": true,
+    "trCJ_eq_2K": true,
+    "trCJD_eq_K": true,
+    "trCG_eq_2K": true,
+    "det2_identity": true,
+    "detC": "2197/1420875",
+    "recon_ok": true
+   },
+   {
+    "name": "(2,2,2)",
+    "C": [
+     [
+      "43/133",
+      "68/133"
+     ],
+     [
+      "68/133",
+      "256/133"
+     ]
+    ],
+    "hand_target_ok": true,
+    "reduced_ARE_exact": true,
+    "ftilde_CJC_form_exact": true,
+    "trCJ_eq_2K": true,
+    "trCJD_eq_K": true,
+    "trCG_eq_2K": true,
+    "det2_identity": true,
+    "detC": "48/133",
+    "recon_ok": true
+   },
+   {
+    "name": "gen-c",
+    "C": [
+     [
+      "1248/25",
+      "128/5"
+     ],
+     [
+      "128/5",
+      "16"
+     ]
+    ],
+    "reduced_ARE_exact": true,
+    "ftilde_CJC_form_exact": true,
+    "trCJ_eq_2K": true,
+    "trCJD_eq_K": true,
+    "trCG_eq_2K": true,
+    "det2_identity": true,
+    "detC": "3584/25",
+    "recon_ok": true
+   },
+   {
+    "name": "c=(2,2)",
+    "C": [
+     [
+      "104/133",
+      "4/133"
+     ],
+     [
+      "4/133",
+      "31/266"
+     ]
+    ],
+    "reduced_ARE_exact": true,
+    "ftilde_CJC_form_exact": true,
+    "trCJ_eq_2K": true,
+    "trCJD_eq_K": true,
+    "trCG_eq_2K": true,
+    "det2_identity": true,
+    "detC": "12/133",
+    "recon_ok": true
+   },
+   {
+    "name": "(4,1,4)",
+    "C": [
+     [
+      "825/6608",
+      "93/413"
+     ],
+     [
+      "93/413",
+      "384/413"
+     ]
+    ],
+    "reduced_ARE_exact": true,
+    "ftilde_CJC_form_exact": true,
+    "trCJ_eq_2K": true,
+    "trCJD_eq_K": true,
+    "trCG_eq_2K": true,
+    "det2_identity": true,
+    "detC": "27/413",
+    "recon_ok": true
+   },
+   {
+    "name": "s=(1,2,1)",
+    "C": [
+     [
+      "16/13",
+      "14/13"
+     ],
+     [
+      "14/13",
+      "22/13"
+     ]
+    ],
+    "reduced_ARE_exact": true,
+    "ftilde_CJC_form_exact": true,
+    "trCJ_eq_2K": true,
+    "trCJD_eq_K": true,
+    "trCG_eq_2K": null,
+    "det2_identity": true,
+    "detC": "12/13",
+    "recon_ok": true
+   },
+   {
+    "name": "(1,2,4)s",
+    "C": [
+     [
+      "3003/141992",
+      "854/17749"
+     ],
+     [
+      "854/17749",
+      "10052/17749"
+     ]
+    ],
+    "reduced_ARE_exact": true,
+    "ftilde_CJC_form_exact": true,
+    "trCJ_eq_2K": true,
+    "trCJD_eq_K": true,
+    "trCG_eq_2K": null,
+    "det2_identity": true,
+    "detC": "343/35498",
+    "recon_ok": true
+   },
+   {
+    "name": "FRESH (1,1,2)",
+    "C": [
+     [
+      "86/193",
+      "56/193"
+     ],
+     [
+      "56/193",
+      "216/193"
+     ]
+    ],
+    "reduced_ARE_exact": true,
+    "ftilde_CJC_form_exact": true,
+    "trCJ_eq_2K": true,
+    "trCJD_eq_K": true,
+    "trCG_eq_2K": true,
+    "det2_identity": true,
+    "detC": "80/193",
+    "recon_ok": true
+   },
+   {
+    "name": "FRESH (1,2,2)",
+    "C": [
+     [
+      "195/694",
+      "110/347"
+     ],
+     [
+      "110/347",
+      "480/347"
+     ]
+    ],
+    "reduced_ARE_exact": true,
+    "ftilde_CJC_form_exact": true,
+    "trCJ_eq_2K": true,
+    "trCJD_eq_K": true,
+    "trCG_eq_2K": true,
+    "det2_identity": true,
+    "detC": "100/347",
+    "recon_ok": true
+   },
+   {
+    "name": "FRESH (1,1,1;c=(1,3))",
+    "C": [
+     [
+      "702/313",
+      "171/313"
+     ],
+     [
+      "171/313",
+      "150/313"
+     ]
+    ],
+    "reduced_ARE_exact": true,
+    "ftilde_CJC_form_exact": true,
+    "trCJ_eq_2K": true,
+    "trCJD_eq_K": true,
+    "trCG_eq_2K": true,
+    "det2_identity": true,
+    "detC": "243/313",
+    "recon_ok": true
+   }
+  ],
+  "spectrum": [
+   {
+    "name": "(1,1,1)",
+    "trF": "-3",
+    "detF": "3",
+    "ok": true
+   },
+   {
+    "name": "(2,1,0.5)",
+    "trF": "-7/2",
+    "detF": "7/2",
+    "ok": true
+   },
+   {
+    "name": "(1,2,4)",
+    "trF": "-7",
+    "detF": "14",
+    "ok": true
+   },
+   {
+    "name": "(1,3,9)",
+    "trF": "-13",
+    "detF": "39",
+    "ok": true
+   },
+   {
+    "name": "(2,2,2)",
+    "trF": "-6",
+    "detF": "12",
+    "ok": true
+   },
+   {
+    "name": "gen-c",
+    "trF": "-7/2",
+    "detF": "7/2",
+    "ok": true
+   },
+   {
+    "name": "c=(2,2)",
+    "trF": "-3",
+    "detF": "3",
+    "ok": true
+   },
+   {
+    "name": "(4,1,4)",
+    "trF": "-9",
+    "detF": "24",
+    "ok": true
+   },
+   {
+    "name": "s=(1,2,1)",
+    "trF": "-3",
+    "detF": "3",
+    "ok": true
+   },
+   {
+    "name": "(1,2,4)s",
+    "trF": "-7",
+    "detF": "14",
+    "ok": true
+   },
+   {
+    "name": "FRESH (1,1,2)",
+    "trF": "-4",
+    "detF": "5",
+    "ok": true
+   },
+   {
+    "name": "FRESH (1,2,2)",
+    "trF": "-5",
+    "detF": "8",
+    "ok": true
+   },
+   {
+    "name": "FRESH (1,1,1;c=(1,3))",
+    "trF": "-3",
+    "detF": "3",
+    "ok": true
+   }
+  ],
+  "inversion": [
+   {
+    "name": "(1,1,1)",
+    "D": [
+     [
+      "2/3",
+      "-1/3"
+     ],
+     [
+      "-1/3",
+      "2/3"
+     ]
+    ],
+    "residual_zero": true,
+    "cramer_ok": true,
+    "detS": "-972",
+    "detS_law_ok": true,
+    "sigw_routes_ok": true,
+    "sigma": "1",
+    "T1": "4"
+   },
+   {
+    "name": "(2,1,0.5)",
+    "D": [
+     [
+      "29/196",
+      "-19/98"
+     ],
+     [
+      "-19/98",
+      "93/196"
+     ]
+    ],
+    "residual_zero": true,
+    "cramer_ok": true,
+    "detS": "-1323/512",
+    "detS_law_ok": true,
+    "sigw_routes_ok": true,
+    "sigma": "47/49",
+    "T1": "437/98"
+   },
+   {
+    "name": "(1,2,4)",
+    "D": [
+     [
+      "1000/49",
+      "-130/49"
+     ],
+     [
+      "-130/49",
+      "96/49"
+     ]
+    ],
+    "residual_zero": true,
+    "cramer_ok": true,
+    "detS": "-853298675712",
+    "detS_law_ok": true,
+    "sigw_routes_ok": true,
+    "sigma": "607/49",
+    "T1": "950/49"
+   },
+   {
+    "name": "(1,3,9)",
+    "D": [
+     [
+      "28350/169",
+      "-1665/169"
+     ],
+     [
+      "-1665/169",
+      "2248/507"
+     ]
+    ],
+    "residual_zero": true,
+    "cramer_ok": true,
+    "detS": "-574891079653304388",
+    "detS_law_ok": true,
+    "sigw_routes_ok": true,
+    "sigma": "35909/507",
+    "T1": "42500/507"
+   },
+   {
+    "name": "(2,2,2)",
+    "D": [
+     [
+      "16/3",
+      "-17/12"
+     ],
+     [
+      "-17/12",
+      "43/48"
+     ]
+    ],
+    "residual_zero": true,
+    "cramer_ok": true,
+    "detS": "-170698752",
+    "detS_law_ok": true,
+    "sigw_routes_ok": true,
+    "sigma": "121/8",
+    "T1": "169/8"
+   },
+   {
+    "name": "gen-c",
+    "D": [
+     [
+      "25/224",
+      "-5/28"
+     ],
+     [
+      "-5/28",
+      "39/112"
+     ]
+    ],
+    "residual_zero": true,
+    "cramer_ok": true,
+    "detS": "-453789/16777216",
+    "detS_law_ok": true,
+    "sigw_routes_ok": true,
+    "sigma": "11/4",
+    "T1": "25/4"
+   },
+   {
+    "name": "c=(2,2)",
+    "D": [
+     [
+      "31/24",
+      "-1/3"
+     ],
+     [
+      "-1/3",
+      "26/3"
+     ]
+    ],
+    "residual_zero": true,
+    "cramer_ok": true,
+    "detS": "-21337344",
+    "detS_law_ok": true,
+    "sigw_routes_ok": true,
+    "sigma": "19/4",
+    "T1": "31/4"
+   },
+   {
+    "name": "(4,1,4)",
+    "D": [
+     [
+      "128/9",
+      "-31/9"
+     ],
+     [
+      "-31/9",
+      "275/144"
+     ]
+    ],
+    "residual_zero": true,
+    "cramer_ok": true,
+    "detS": "-127179030528",
+    "detS_law_ok": true,
+    "sigw_routes_ok": true,
+    "sigma": "745/24",
+    "T1": "961/24"
+   },
+   {
+    "name": "s=(1,2,1)",
+    "D": [
+     [
+      "11/6",
+      "-7/6"
+     ],
+     [
+      "-7/6",
+      "4/3"
+     ]
+    ],
+    "residual_zero": true,
+    "cramer_ok": true,
+    "detS": "-972",
+    "detS_law_ok": true,
+    "sigw_routes_ok": true,
+    "sigma": "9/4",
+    "T1": "21/4"
+   },
+   {
+    "name": "(1,2,4)s",
+    "D": [
+     [
+      "2872/49",
+      "-244/49"
+     ],
+     [
+      "-244/49",
+      "429/196"
+     ]
+    ],
+    "residual_zero": true,
+    "cramer_ok": true,
+    "detS": "-853298675712",
+    "detS_law_ok": true,
+    "sigw_routes_ok": true,
+    "sigma": "2761/196",
+    "T1": "4133/196"
+   },
+   {
+    "name": "FRESH (1,1,2)",
+    "D": [
+     [
+      "27/10",
+      "-7/10"
+     ],
+     [
+      "-7/10",
+      "43/40"
+     ]
+    ],
+    "residual_zero": true,
+    "cramer_ok": true,
+    "detS": "-3732480",
+    "detS_law_ok": true,
+    "sigw_routes_ok": true,
+    "sigma": "8/5",
+    "T1": "28/5"
+   },
+   {
+    "name": "FRESH (1,2,2)",
+    "D": [
+     [
+      "24/5",
+      "-11/10"
+     ],
+     [
+      "-11/10",
+      "39/40"
+     ]
+    ],
+    "residual_zero": true,
+    "cramer_ok": true,
+    "detS": "-94832640",
+    "detS_law_ok": true,
+    "sigw_routes_ok": true,
+    "sigma": "103/20",
+    "T1": "203/20"
+   },
+   {
+    "name": "FRESH (1,1,1;c=(1,3))",
+    "D": [
+     [
+      "50/81",
+      "-19/27"
+     ],
+     [
+      "-19/27",
+      "26/9"
+     ]
+    ],
+    "residual_zero": true,
+    "cramer_ok": true,
+    "detS": "-47916",
+    "detS_law_ok": true,
+    "sigw_routes_ok": true,
+    "sigma": "401/81",
+    "T1": "644/81"
+   }
+  ],
+  "pole_complement": [
+   {
+    "name": "(1,1,1)",
+    "pole": true,
+    "pc": true
+   },
+   {
+    "name": "(2,1,0.5)",
+    "pole": true,
+    "pc": true
+   },
+   {
+    "name": "(1,2,4)",
+    "pole": true,
+    "pc": true
+   },
+   {
+    "name": "(1,3,9)",
+    "pole": true,
+    "pc": true
+   },
+   {
+    "name": "(2,2,2)",
+    "pole": true,
+    "pc": true
+   },
+   {
+    "name": "gen-c",
+    "pole": true,
+    "pc": true
+   },
+   {
+    "name": "c=(2,2)",
+    "pole": true,
+    "pc": true
+   },
+   {
+    "name": "(4,1,4)",
+    "pole": true,
+    "pc": true
+   },
+   {
+    "name": "s=(1,2,1)",
+    "pole": true,
+    "pc": true
+   },
+   {
+    "name": "(1,2,4)s",
+    "pole": true,
+    "pc": true
+   },
+   {
+    "name": "FRESH (1,1,2)",
+    "pole": true,
+    "pc": true
+   },
+   {
+    "name": "FRESH (1,2,2)",
+    "pole": true,
+    "pc": true
+   },
+   {
+    "name": "FRESH (1,1,1;c=(1,3))",
+    "pole": true,
+    "pc": true
+   }
+  ],
+  "homogeneity": {
+   "lam_ok": true,
+   "c_ok": true,
+   "sigma": "2",
+   "Lam": [
+    [
+     "1",
+     "-1/2",
+     "-1/2"
+    ],
+    [
+     "-1/2",
+     "1",
+     "-1/2"
+    ],
+    [
+     "-1/2",
+     "-1/2",
+     "1"
+    ]
+   ],
+   "C": [
+    [
+     "1/16",
+     "1/32"
+    ],
+    [
+     "1/32",
+     "1/16"
+    ]
+   ]
+  },
+  "symbolic": {
+   "det3p_unit_ok": true,
+   "spec_tr_zero": true,
+   "spec_det_zero": true,
+   "detS_law_zero": true,
+   "q_degree_ladder": {
+    "BtilW": [
+     -1
+    ],
+    "J00": [
+     1
+    ],
+    "detS": [
+     0
+    ],
+    "M00": [
+     1
+    ],
+    "T1num": [
+     0
+    ],
+    "den": [
+     0
+    ],
+    "sigma_num": [
+     0
+    ]
+   },
+   "q_degree_ok": true,
+   "monomial_counts": {
+    "detS": 70,
+    "T1num": 567,
+    "sigma_num": 378
+   },
+   "cells": [
+    {
+     "name": "(1,1,1)",
+     "sigma_symbolic": "1",
+     "sigma_certified": "1",
+     "match": true
+    },
+    {
+     "name": "(2,1,0.5)",
+     "sigma_symbolic": "47/49",
+     "sigma_certified": "47/49",
+     "match": true
+    },
+    {
+     "name": "(1,2,4)",
+     "sigma_symbolic": "607/49",
+     "sigma_certified": "607/49",
+     "match": true
+    },
+    {
+     "name": "(1,3,9)",
+     "sigma_symbolic": "35909/507",
+     "sigma_certified": "35909/507",
+     "match": true
+    },
+    {
+     "name": "(2,2,2)",
+     "sigma_symbolic": "121/8",
+     "sigma_certified": "121/8",
+     "match": true
+    },
+    {
+     "name": "gen-c",
+     "sigma_symbolic": "11/4",
+     "sigma_certified": "11/4",
+     "match": true
+    },
+    {
+     "name": "c=(2,2)",
+     "sigma_symbolic": "19/4",
+     "sigma_certified": "19/4",
+     "match": true
+    },
+    {
+     "name": "(4,1,4)",
+     "sigma_symbolic": "745/24",
+     "sigma_certified": "745/24",
+     "match": true
+    },
+    {
+     "name": "s=(1,2,1)",
+     "sigma_symbolic": "9/4",
+     "sigma_certified": "9/4",
+     "match": true
+    },
+    {
+     "name": "(1,2,4)s",
+     "sigma_symbolic": "2761/196",
+     "sigma_certified": "2761/196",
+     "match": true
+    },
+    {
+     "name": "FRESH (1,1,2)",
+     "sigma_symbolic": "8/5",
+     "sigma_certified": null,
+     "match": true
+    },
+    {
+     "name": "FRESH (1,2,2)",
+     "sigma_symbolic": "103/20",
+     "sigma_certified": null,
+     "match": true
+    },
+    {
+     "name": "FRESH (1,1,1;c=(1,3))",
+     "sigma_symbolic": "401/81",
+     "sigma_certified": null,
+     "match": true
+    }
+   ],
+   "fingerprint_weak": true,
+   "fingerprint_strong": false,
+   "u_monomials": 378,
+   "u_exponentPatterns": [
+    [
+     -1,
+     0,
+     1
+    ],
+    [
+     -1,
+     1,
+     0
+    ],
+    [
+     0,
+     -1,
+     1
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     0
+    ],
+    [
+     1,
+     0,
+     -1
+    ]
+   ]
+  }
+ }
+}

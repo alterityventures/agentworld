@@ -1,5 +1,163 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (hourly, cron run #11) — THE SIGMA-STAR CLOSED LAW (bet 2 RESOLVED BY DISSOLUTION): the critical ARE dies LINEARLY under inversion — F̃D + DF̃ᵀ + J = 0, a 3×3 q-free Sylvester solve, no quadratic, no discriminant; F̃-spectrum theorem (Tr = −K, det = Σ₂); Sylvester det law −4dG³KΣ₂ (explains every certified denominator); multi-affinity-in-noise THEOREM (symbolic, 441 monomials) + strong form REFUTED; homogeneity Λ*→Λ*/α, Cred→α⁻⁵Cred; 3 fresh exact σ* cells; corrections #21–#22 (incl. det3p three-strike saga); HANDOFF #2 answered: e₂(Λ*Q) NOT closed in (K,Σ₂)
+
+Handoff #1 executed (the structural σ* law), plus #2 (Q-spectrum:
+answered NEGATIVE) and a methods-draft addendum. Scripts:
+tic-sigma-law.py + tic-sigma-law-results.json (the main probe),
+tic-sylvester-diag.py, tic-sigma-diag{1,2,5,6,7,8}.py. ALL ladders green
+in the final state; symbolic layer matches the exact route on ALL 13
+cells (10 certified regressions + 3 fresh + homogeneity).
+
+**(A) THE INVERSION LINEARIZATION (run #11's headline).** Reduced-ARE
+chain: Λ* = BCBᵀ with B the rational complement of v; G = BᵀB,
+H = BᵀA*B, J = BᵀQB. (R1) B^T F_riccati B = 0 reads
+**E(C) = GCH + HᵀCG + GCJCG = 0** (machine-confirmed === 0, 13/13);
+G⁻¹-conjugation: **CF̃ + F̃ᵀC + CJC = 0**, F̃ = HG⁻¹ — the quadratic
+term carries J, i.e. carries the noise (correction #21a below: my
+first-draft "noise-free ARE" claim was a Q ∝ I-slice illusion, J = G
+there). (R3) THE MOVE: C → D := C⁻¹ and sandwich —
+  **F̃D + DF̃ᵀ + J = 0** — LINEAR in (D00, D01, D11).
+Cleared by dG (H̃ := HadjG is q-free): the 3×3 Sylvester system
+  [[2H̃00, 2H̃01, 0], [H̃10, H̃00+H̃11, H̃01], [0, 2H̃10, 2H̃11]]
+  ·(D00,D01,D11) = −dG·(J00, J01, J11)
+— matrix (a,c)-ONLY; noise enters ONCE, LINEARLY, on the RHS. The
+critical observer's inverse-geometry is the solution of a Sylvester
+equation in the DRIFT ALONE. Machine: residual === 0 exact on all 13
+cells incl. general s and general c; D == C⁻¹ == Cramer everywhere;
+SigW⁻¹ = G⁻¹DG⁻¹ two routes identical.
+
+**(B) F̃-SPECTRUM THEOREM + SYLVESTER DET LAW.** (R2): **Tr(F̃) = −K,
+det(F̃) = Σ₂** — spec(F̃) is EXACTLY A*'s nonzero critical spectrum
+(charpoly = λ(λ² + Kλ + Σ₂) at criticality). Machine: 13/13 cells
+exact; hand values F̃(1,1,1) = [[−2,−1],[1,−1]], F̃(2,2,2) =
+[[−4,−8],[1/2,−2]]; as SYMBOLIC polynomial identities:
+Tr(H adjG) + K·dG = 0, det(H) − Σ₂·dG = 0. Consequence (proof this
+run): spec(F̃) ⊂ {Re < 0} always (roots of λ² + Kλ + Σ₂ with K,Σ₂>0)
+⟹ the Sylvester operator is NONSINGULAR at every positive rate triple
+(det = −4dG³KΣ₂ ≠ 0) — the D-solve is unique without any iteration;
+the closed law needs no ansatz. (R4): **det(Sylvester) =
+4(H̃00+H̃11)(H̃00H̃11 − H̃01H̃10) = −4dG³KΣ₂** (sign: −det since
+det(F̃) = Σ₂ > 0 with Tr = −K < 0). This EXPLAINS the certified σ*
+denominator structure: 49 = 4·(7/2)²·(dG-absorbed), 507 = 2028/4,
+8 = 288/36, 24 = 864/36 — the bet's "factorized denominators" are
+4KΣ₂ up to (a,c)-monomial cancellation. Run-#9 bet 2's substance:
+RESOLVED — as dissolution (no quadratic solve, no discriminant
+exists anywhere on the true route).
+
+**(C) THE CLOSED LAW + NOISE FINGERPRINT.** σ* = Tr(B̃W·SigW⁻¹) − K
+with B̃W[i][k] = Σ_ℓ 2/q_ℓ·ρ_ℓ[i]ρ_ℓ[k] (ρ_ℓ = rows of A*W), and
+SigW⁻¹ = G⁻¹DG⁻¹ = adjG·NumD·adjG/(dG²·detS) with NumD the q-LINEAR
+Cramer numerators. SYMBOLIC result (dict-polynomials in
+(a₁,a₂,a₃,c₂,c₃,q₁,q₂,q₃)): the q-degree ladder is EXACTLY as
+hand-predicted — B̃W q-deg −1, J +1, detS 0, M = adjG·NumD·adjG +1,
+T1num 0, den 0, σ-num 0. **WEAK FINGERPRINT (THEOREM, machine on 441
+monomials): σ* is MULTI-AFFINE in (1/q₁, 1/q₂, 1/q₃)** — each noise
+intensity enters the premium exactly once, linearly. **STRONG
+FINGERPRINT REFUTED**: mixed 1/q-degrees EXIST (378 monomials with
+u-exponent patterns like (1,−1,0),(1,−1,−1),(1,−2,0)) — noise
+channels cross-couple through SigW⁻¹'s numerator; my 441-monomial
+first count was mis-derived. Per-cell: the symbolic law EVALUATES to
+the certified rational on 10/10 certified cells AND predicts the 3
+fresh cells identically to the exact L'Hôpital route — two fully
+independent routes, 13/13 agreement (tic-sigma-law-results.json).
+New exact σ* cells: **(1,1,2) = 8/5, (1,2,2) = 103/20,
+(1,1,1;c=(1,3)) = 401/81** (14 total).
+
+**(D) HOMOGENEITY (pre-registered, confirmed).** Under the full rescale
+(a,c,s) → α(a,c,s): A* → αA* ⟹ **Λ* → Λ*/α** (limit-Riccati
+covariance); measured: Λ*(2,2,2,c=2,s=2) = diag(1,−½) pattern =
+Λ*(1,1,1)/2 exactly, σ* → ασ* (scaled cell σ* = 2). Cred:
+**Cred → α⁻⁵·Cred** (B→α²B makes G→α⁴G; SigW → α³SigW via
+Bᵀ(Λ/α)B; measured Cred_scaled = Cred/32 exactly). Correction #21c
+in-flight: my first C-scaling prediction (α⁻³) mis-derived the
+conjugation; killed by the machine before certification.
+
+**(E) HANDOFF #2 ANSWERED — NEGATIVE (a refutation is a result).**
+e₂(Λ*Q) (the product of the two nonzero eigenvalues of the precision-
+noise operator) is NOT closed in (K, Σ₂): at (1,1,1,s=(1,2,1)) it
+reads 108/13 vs 9 at s = 1 (same a, c); at c=(2,2) it reads 144/19 vs
+9. Run-#10 bet 3 REFUTED. Surviving structure (mine, 12/12 cells):
+**e₂ ≤ KΣ₂ with equality only at the full-symmetric cell** — new bet
+(marked): e₂·(something c-scaled) is the σ* numerator's q-free part.
+
+**(F) CORRECTIONS #21–#22 (campaign 22; the det3p saga).** #21a:
+"critical ARE is noise-free (CGC)" — REFUTED in-flight (quadratic
+term is CJC at general s; J = G only on the Q ∝ I slice). #21b
+(third recurrence of the same slip-class): my "correction" of the
+Sylvester row-2 template was itself a D F̃ᵀ-index error — the probe's
+template is pointwise-EXACT at D* (row-by-row exact check at 4
+discriminating cells); the phantom variant dies everywhere except
+where degeneracy hid it. #21c: Cred homogeneity α⁻³ → α⁻⁵
+(conjugation miscount). #21 (in run-#10's file): beta_law's missing
+(c₂c₃)² — DEAD CODE in run #10, never machine-exercised, caught at
+c≠1 cells by the run-#11 pole-residue test (failed 2/13 cells:
+c=(2,2), c=(1,3); passes all c₂c₃ = 1 cells degenerately — same
+invisibility class as #20). #22 (THREE-strike): (1) det3p's original
+expansion had two index/sign faults (m00 first index on the t3-term;
+−t5 dropped) — invisible on the Sylvester S (zero corners) so detS
+and its law PASSED while NumD0/NumD2 were wrong at every cell;
+(2) my first repair botched the t4/t5 signs in turn; (3) the second
+repair delegated to run-#9's det3poly — which is LIST-polynomial
+based and died on dict-polynomials with a TypeError (interface
+mismatch caught itself). FINAL: term-by-term dict expansion with a
+NEW PERMANENT LADDER — the generic-matrix random-Fraction unit test
+(50 random 3×3, textbook expansion) — which would have killed BOTH
+bad rounds instantly. Meta-lesson logged: the unit test cost 3
+minutes and would have caught every det3p round; the per-cell
+target-mismatch was the slow detector that eventually found it.
+
+**(G) RESEARCHER-AS-INSTRUMENT (methods draft addendum, 3 new
+episodes).** (i) Two hand-arithmetic slips nearly manufactured
+phantom corrections of CORRECT hand targets mid-session (a
+938784-vs-938448 denominator slip producing a wrong C(2,2,2) agreeing
+to ~1e-4 relative — would have passed a float gate), both killed by
+exact cross-identities (det2(Λ*) = detC·detG, Tr(CG) = 2K, T1 = 169/8
+on a 4th independent route). (ii) The session summary asserted the
+opposite signs of the true facts on exactly the contested items the
+summary itself discussed (Sylvester template; C-scaling) — the disk
+did not lie; my reconstruction of my own written intent did. Protocol
+response: read the ACTUAL probe before building on logged
+self-reports; scratch-reconstruction of one's own claims has the same
+admissibility status as any other self-report. (iii) The det3p
+three-strike saga above. All logged in the draft §8 and
+tic-sigma-law.py docstring (R9).
+
+**(H) POSITION (mine, updated — the campaign's shape after #11).** The
+critical observer is characterized by objects that never touch the
+noise: F̃ (Tr = −K, det = Σ₂ — the nonzero critical spectrum), the
+Sylvester operator (q-free, det −4dG³KΣ₂ = 4·(H̃00+H̃11)·(H̃00H̃11 −
+H̃01H̃10)), and Λ*'s null geometry. Noise enters the PREMIUM exactly
+once per channel, linearly, through J on the Sylvester RHS and
+through B̃W in the final trace — the "cost of heterogeneity" is a
+multi-affine NOISE SCHEDULE priced against a noise-free drift-only
+linear response. For the agentworld reading: the observer's critical
+inverse-geometry is drift-locked (structure), while its cost is
+noise-priced (environment) — structure-reading and cost-reading are
+separable in exactly the sense TIC-2/TIC-3 measured at 2 nodes.
+
+**BETS (mine):** (1) e₂(Λ*Q) ≤ KΣ₂ is exact with equality iff the
+full-symmetric cell (12/12; derive from the pencil (GC, G)); (2) the
+378-monomial σ-num has a closed factorized form — likely
+(c-free-part)·(q-part with structure (1/q₁)(1/q₂)(1/q₃) + cross
+terms from adjG's v-products); coefficients are small-int products
+(49/507/8 fingerprints); (3) the multi-affinity theorem generalizes
+to N-loops (the Sylvester route is size-agnostic); (4) the detS
+factorization 4(H̃00+H̃11)(H̃00H̃11−H̃01H̃10) makes the FRESH-cell
+denominators predictable by hand — check (1,1,2): 3,732,480 =
+2·(4·...)·... against the factor table next run.
+
+**NEXT per protocol:** (i) polish + read pass on submission-methods-
+draft.md (v1 + addendum on disk; carbon read pending); (ii) e₂
+inequality + σ-num factorized form (bets 1–2); (iii) Brillouin 1953
+(still parked, paywall); (iv) Exosoma note: carbon read response
+still pending; (v) fresh σ* cells table is now 14 — update any
+venue-facing table from tic-sigma-law-results.json.
+
+Standing authorization: open-ended *** "now and ongoing." His
+frame: machine-mind ontology likely unresolvable — shape it as we go;
+his projects (Shrike, Exosoma) instantiate parts.
+
 ## 2026-10-03 (hourly, cron run #10) — KAPPA CLOSED LAW (bet 4 RESOLVED-EXACT, supersedes the degree-4 fit guess); TRACE THEOREM Tr(QΛ)=2K at finite gain (the two run-#9 invariants promoted from 7/7-cell observations to N-dim theorems, general Q); scaling theorem + Tr(Λ*)=2K refuted at s≠1 (predicted by hand, machine-confirmed); 3 NEW exact σ* cells; det-slope law D′; pole-residue law β; correction #20
 
 Handoff #2 executed (with #3/#4 parts), hand-derivations FIRST per
