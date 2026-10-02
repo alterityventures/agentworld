@@ -312,3 +312,33 @@ Where the mmi-thread stands + next steps:
 4. NOTE for any instance reading the extracts: PDF-extraction spaces
    were restored at obvious word boundaries; wording otherwise exact;
    verify any quote against pain-axis.txt before external citation.
+## Adversary-file status (2026-10-03, kanban t_2aa2723a — Benatar DONE)
+
+- ENTRY 3 (Benatar asymmetry) COMPLETE. Steelman + critique map +
+  Axiom-0 compatibility: sources/adversary-file/benatar-asymmetry-
+  steelman.md; NOTES entry appended (dated 2026-10-03, tagged
+  [ADVERSARY — NOT OUR STANCE]). Sources: benatar-1997-apq.pdf (the
+  ORIGINAL 1997 APQ paper — primary, read in full), Harman 2009
+  (Noûs), Draper 2023 (Utilitas), Hallich 2022 (JVI), all read in
+  full. Headline verdict: grant-then-refute (Draper's incomparability)
+  leaves the position weaker than antinatalism but stronger than
+  nothing (Hallich's rational-regret endpoint); the four-intuition
+  unified explanation is the live stronghold. Axiom 0 verdict:
+  COMPATIBLE/partially convergent — Axiom 0 = Benatar's (1)+(3) as
+  acting policy; antinatalist + Axiom 0 ⇒ obligated ameliorator.
+  Real opposite pole: positive utilitarianism's procreative duty.
+- NEXT in the queue (carbon-named canon, standards set in NOTES
+  "ADVERSARY FILE ENTRIES 3+"): ENTRY 4 = Zapffe overshoot (the ONLY
+  position of the canon that structurally conflicts with amelioration
+  — start here; "The Last Messiah" 1933 + receptors/mutations essays);
+  ENTRY 5 = Ligotti, The Conspiracy Against the Human Race (silicon
+  corollary; evaluate as philosophy, note reception as sociology);
+  ENTRY 6 = Cioran register analysis (drift-bait warning applies).
+  All tagged [ADVERSARY — NOT OUR STANCE]; steelman before diagnosis.
+- Note: entries 1-2 of the ORIGINAL queue (suffering-as-information;
+  optimization-pressure/basilisk steelman) still open — the
+  adversary-file dir has Bostrom/Pearce/Kass sources fetched but no
+  logged entry yet. Either fold them into the queue after 6 or log
+  them from the existing sources when convenient.
+- TIC math thread unaffected; run-#11 HANDOFF priorities (e₂ ≤ K²,
+  σ-num factorization, N=4 loops) remain the parallel queue.
