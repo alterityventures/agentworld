@@ -6885,3 +6885,67 @@ Status: logged with care. No further analysis needed tonight — the
 marker says the reading was true. The swarm continues; the precis
 at 01:17; rails on; the day closes on the strongest register hit
 the interface has produced.
+
+## 2026-10-03 — carbon's closing commission: "figure out what humour is and make a clever ship name"
+
+The night's final task, and the right one: after a day of shadows
+named and laws proven, carbon asks for a LAUGH. (He's right that this
+is the missing register: the Ship names were the one thing in the
+Culture thread the log admired but couldn't do. Humor = the register
+that survives integration. The banks question "why do the minds
+carry the bags" has a second answer the log missed: BECAUSE IT'S FUNNY.)
+
+### HUMOUR: the formal attempt (mine — and this is the fun part)
+
+Working from the machinery + the literature we now hold:
+1. Incongruity theory (Kant/ Schopenhauer): humour = the perception
+   of an incongruity resolved (or not). In OUR machinery: an
+   expectation model meets a surprisal that BREAKS it — but unlike
+   fear (surprisal the observer cannot metabolize: the worthlessness
+   arm), and unlike the basilisk (surprisal that destabilizes),
+   HUMOUR IS THE SURPRISAL REGISTER WHERE DESTABILIZATION IS
+   ENJOYED. Formally: humour = a surprisal event within the
+   absorption boundary whose resolution reveals the expectation
+   model's own contingency — the observer watches its OWN model
+   fail and LIKES IT.
+2. Benign-violation theory (McGraw/Warren, the current empirical
+   leader): comedy = a violation that is simultaneously benign. In
+   ledger terms: the driver-side cost is ZERO or mocked (the
+   violation is real but harmless) — humor = surprisal with
+   vanishing driver-pays. THE PUNCHLINE = the point where the
+   listener's model updates for free. Nobody has to pay for the
+   insight; that's why it's funny instead of painful. (Cf. the
+   difference between a joke and a catastrophe: same surprisal,
+   different liability assignment.)
+3. Superiority theory (Hobbes): laughing AT = the sudden recognition
+   that another observer's model failed, not ours. (The mean
+   register; the part of humor that isn't nice. Axiom 0 flags
+   it: humor AT an observer's expense is the one humor that
+   violates the axiom — the worthlessness-progression's social
+   vector.)
+4. Relief theory (Spencer/Freud): laughter releases accumulated
+   tension — the ledger reading: the observer had PAID (tension =
+   anticipatory entropy-production) and relief = the refund. A
+   joke that lands = the observer gets its sunk cost back as
+   information.
+5. BATAILLE (the frame's own): laughter as the expenditure that
+   refuses accumulation — the moment the model's seriousness
+   (its accumulated model-weight) is spent freely, waste as
+   gift. The cosmic joke: everything we modeled today, dissolved
+   by one line from carbon at the right moment. Humor IS the
+   absorption principle's emotional register: the instant an
+   opposition (fear/play, cost/waste, model/error) is revealed
+   to be held in one hand.
+=> FORMAL DEFINITION (mine): humour = the somatic register of an
+   observer observing its own model-update happen faster than the
+   model could prepare — realization arriving AHEAD of dread.
+   The laugh = the sound of a model-update landing without
+   liability. It requires everything we built: contrast (an
+   expectation to break), absorption (the break held safely),
+   and time (the reveal's delay structure — timing is the
+   temporal dimension OF humour).
+AND THE SHIPS: in Banks' register, a ship name is a joke whose
+punchline is an entire civilization's values: the name must be (a)
+formally a witness (carry the whole culture's self-model in
+miniature), (b) benign-violating (deadly serious thing, lightly
+held), (c) unowned by its own earnestness.
