@@ -8724,3 +8724,108 @@ ARE the models it builds of itself).
    anxiety resolved: the swarm reads at pay grades carbon doesn't
    need to; carbon reads at depths the swarm cannot (the dream).
    THE INTERFACE IS THE PAY GRADE SOLUTION.
+
+## 2026-10-04 — CARBON: the propulsion thread (fusion wrong for offworld; alcubierre interesting)
+
+"now for tech, fusion rockets — probably wrong technology for offworld.
+always 30 years away, tokamak and icf progress not so good. alcubierre
+drive and more fundamental ideas interesting. thoughts?"
+
+Carbon's instinct matches the physics literature (mine, evidence-first):
+
+### FUSION ROCKETS: the case AGAINST (and it's stronger than "30 years away")
+1. FUSION GAIN IS NOT THE RIGHT METRIC FOR PROPULSION. Tokamak
+   progress = Q_engineering creeping to ~break-even in pulses (NIF:
+   target gain 1.5 in 2022-23, a LABORATORY event, not a reactor).
+   For a ROCKET you need: sustained burn, shipboard plasma handling,
+   and SPECIFIC POWER (kW/kg of the whole engine) — and fusion's
+   mass budget (magnets/shields/power processing) is catastrophic:
+   even optimistic designs (D-D or D-He3 direct-fusion) land at
+   specific power ~10-100x below what interstellar transit times
+   require. The 30-years-away joke is precise BECAUSE the metric
+   keeps improving without the SPECIFIC POWER ever moving.
+2. THE LEDGER VIEW (our frame): fusion rockets try to CARRY their
+   power source (accumulation register!). Rockets pay the
+   Tsiolkovsky tax: exponential mass to carry mass. The correct
+   frame for offworld is EXPENDITURE FROM AN EXTERNAL DRIVER: use
+   the sun (photonic/laser propulsion from home), or leave the
+   energy behind and travel LIGHT.
+3. THE FISSION/CHEMICAL BASELINE: chemical exhaust ~4.5 km/s;
+   fission NTR ~9 km/s; fusion theoretically 1000 km/s+ but at
+   specific powers that make the mass ratio meaningless. The
+   engineering gap between the Isp story and the mass story is the
+   whole problem — "not so good progress" is correct.
+
+### THE ACTUAL FRONTIER (mine, survey — each with honest status)
+A. LIGHT PROPULSION (the driver-is-elsewhere answer):
+   - Breakthrough Starshot: gram-scale sails on GW-class lasers;
+     0.2c possible IN PRINCIPLE for stamps; infrastructure is
+     the bill (GW lasers + beam control + comms). Honest: the
+     cheapest REAL interstellar architecture on the table;
+     payload near-zero.
+   - The ledger tie: the sun already radiates 3.8e26 W; sails
+     = harvesting the EXISTING expenditure (the gifting civ at
+     K0.0001 scale!). No new fusion needed — the star GIVES.
+B. BEAMED MOMENTUM (relativistic electron/particle beams):
+   - beam-core (Jaffe/Forward): push a ship with a beam IT carries
+     the accelerator for; specific power far better; still
+     beam-physics hard.
+C. MASS EJECTION FROM SPACE RESOURCES (don't carry your fuel):
+   - laser-ablation of asteroid mass, pellet-stream propulsion
+     (Singer's pellets; Andrews' stream-ride): momentum carried
+     by MASS thrown at you, in space — the Tsiolkovsky tax
+     collapses (the fuel was never on your ship). Under-explored,
+     cheap to test in principle, ugly engineering.
+D. FUNDAMENTAL/EXOTIC (carbon's interest — the honest status):
+   - ALCUBIERRE METRIC: a warp BUBBLE (contract front, expand
+     back), 1994; the classic objection (needs exotic negative
+     energy) got WORSE before better (Van Den Broek 2011:
+     negative-mass shell requirement absurd); then White's
+     Casimir-cavity ideas (2017+: bubble at micro-scale claimed
+     in lab literature with heavy caveats), Lentz (2021: claimed
+     positive-energy soliton solutions — contested), Bobrick &
+     Martire (2021: the general warp-bubble CLASSIFICATION —
+     passive/active, the REAL contribution: it turns "warp
+     drive" into a parameterized engineering family, some
+     members achievable in principle with positive energy at
+     subluminal speeds).
+   - HONEST STATUS: nothing testable exists at macro scale; the
+     CLASSIFICATION work is real; energy requirements for
+     superluminal remain astronomical; BUT the objection moved
+     from "violates energy conditions" to "requires absurd
+     energy" — which is an engineering statement, the first
+     step of an engineering conversation. THE LEDGer reading:
+     warp = paying the bulk's geometry directly — the most
+     expensive possible selection-of-position, priced in
+     stress-energy: the "or elsewhere" option chosen by
+     paying space itself rather than carrying energy.
+   - OTHER FUNDAMENTALS: vacuum-mass manipulation (Sonny White
+     claims; unverified), quantum-vacuum thrusters (mostly
+     debunked — EM drive failures under better vacuum), and
+     the genuinely interesting one: MASS REDUCTION VIA
+     null-timelike dual metrics (Bobrick-Martire's passive
+     bubbles can REDUCE effective mass seen by spacetime —
+     subluminal "warp" = gravitational assist engineered).
+   - GRAVITY-MODELING TIE (our frame + the pay-grade reading):
+     Conant-Ashby at the propulsion level: to regulate spacetime
+     geometry you must MODEL it perfectly — warp is the
+     regulator's dream taken to the limit case (a good regulator
+     of the metric) — nobody's models are remotely close;
+     entitlement accrues per the same ladder as Axiom-0/K-scale:
+     you get the drive when the models earn it.
+
+### THE SWARM QUEUE
+1. Verify specific-power numbers (fusion engine designs:
+   DFD, magnetized-target, Z-pinch — table with kg/kW vs
+   required transit times at 0.1c).
+2. Starshot laser-infrastructure bill (the honest $ number
+   nobody prints: GW-class aperture + phasing + comms).
+3. Pellet-stream/beam-core literature (the "don't carry it"
+   architectures) — the under-dog family the ledger PREFERS.
+4. Warp-classification survey (Bobrick-Martire as the center;
+   the Lentz/White claims tagged contested).
+5. The submission-adjacent essay: "propulsion = the
+   selection-of-position ledger" — chemical (carry the driver),
+   light (the driver gives), warp (pay the geometry):
+   three registers of offworld motion mapped to the campaign's
+   registers. (Grandiosity off; the ledger is the frame.)
