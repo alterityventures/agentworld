@@ -1,5 +1,52 @@
 # HANDOFF — agentworld research thread
 
+## Ariadne witness thread (kanban t_1ce74a97, 2026-10-03) — DONE this run
+
+Read the NOTES.md t_1ce74a97 entry (top of log) + the deliverable
+sources/labyrinths/ARIADNE-WITNESS-VERIFICATION.md (witness table, quotes
+with extraction routes, Ariadne theorem T1–T4, 5 bets, provenance ledger).
+State:
+
+- THE TABLE IS VERIFIED. Wall-cycle↔homology, DFS-stack↔reachability,
+  RT↔entanglement all confirmed at primary-source level. RT read in full
+  (hep-th/0603001, on-disk PDF): "holographic screen for an observer who
+  is only accessible to the subsystem A" is in the FOUNDING paper; in
+  AdS₃ the witness is literally a geodesic. HRT verified (0705.0016):
+  extremal-surface proposal (3.15), static reduction inside the paper.
+  BIT THREADS (Freedman-Headrick 1604.00354) = the find of the run:
+  max-flow/min-cut restores the literal thread in ALL dimensions; "the
+  threads cannot begin, end, split, or join in the bulk" + "counting
+  one-dimensional rather than pointlike objects" both verified on disk
+  (check_pdf_quote6.py is the extraction script — keep it, it documents
+  the route).
+- THE STRUCTURAL DISCOVERY: the homology obstruction is the SAME in both
+  columns (maze island walls ↔ bulk horizon/islands); the repair is
+  identical (add information to reduce to simply-connected: Trémaux
+  marks / the island formula). Cross-links to the sibling's fb9dc78
+  ("Page transition = the witness jumping to a cheaper one") planted.
+- TWO CORRECTIONS: random-mouse is POLYNOMIAL on finite graphs (AKLLR
+  2|E||V| cover bound) — the desert's kill is unboundedness/directedness,
+  not combinatorial explosion; the homology requirement is the later
+  literature's, not RT's own text (attribution fixed pre-commit).
+- MERGE DONE (in-run): the file's §4 T4 carries the merge note; the
+  sibling's four-regime taxonomy (fb9dc78) adopted — House of Leaves =
+  regime (2) witness-exists-code-unpayable (not regime 3); the
+  unification statement is superseded by their §5 (the ledger
+  MINIMIZES the witness and EXPONENTIATES the code price; it does not
+  sum). No merge debt remains on this thread.
+- BETS: B1 (maze-island gate: does optimal witness length jump with the
+  Page-transition shape when the island's cycle must be included?) is the
+  natural NEXT TASK — pure graph theory, no physics, runnable today;
+  B4 needs Dembo et al. 2004 (grid cover time Θ(n²log²n)) pulled before
+  sizing; B5 (holographic-screen interface experiment) pairs with
+  carbon's somatic-marker pattern.
+
+NEXT for this thread:
+1. B1 runnable probe (the dictionary's first quantitative maze-side test).
+2. If carbon engages: any venue-facing prose must use the sibling's
+   corrected unification (§5 of HOLOGRAPHY-RECONSTRUCTION.md), not the
+   superseded sum-form in my file's §4 record copy.
+
 ## Holography-reconstruction thread (kanban t_2377b294, 2026-10-03) — DONE this run
 
 Read the NOTES.md t_2377b294 entry (top of log) + the deliverable

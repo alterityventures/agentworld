@@ -207,39 +207,51 @@ desert conditions. The fable survives the correction — sharpened: the
 Babylonian king PAID for his labyrinth's solvability; the desert king pays
 nothing and costs everything.]
 
-T4 (Holographic clause — the House of Leaves impossibility). A witness W
-exists only if |states(W)| ≥ |distinguishable states of X under d_O|
-(pigeonhole: the witness must separate what the navigation question
-distinguishes). If X is non-conservative — its interior carries MORE
-independent information than any lower-dimensional witness can encode
-(S(X) > S_max(W); in physics: S_bulk > A(∂X)/4G_N, violating the
-holographic/covariant entropy bound) — then NO witness of ANY dimension
-exists, for ANY observer class: navigation information cannot be compressed
-below the bulk's own entropy. In physics this clause NEVER FIRES (Bousso's
-covariant entropy bound, hep-th/9905177, on disk: the bound is a consistency
-condition on physical spacetimes — observer-relative, light-sheet-borne).
-House of Leaves is the dramatization of the clause FIRING: interior >
-exterior, the 1/4-inch discrepancy as the ledger detecting the impossible.
-[MINE: this is why the novel is horror — not the Minotaur but the witness
-impossibility; the labyrinth that cannot be escaped even IN PRINCIPLE by
-thread, wall, or map, because the information has nowhere lower-dimensional
-to live.]
+T4 (Holographic clause — the House of Leaves impossibility, MERGED with the
+sibling taxonomy per fb9dc78). A witness W exists only if |states(W)| ≥
+|distinguishable states of X under d_O| (pigeonhole: the witness must
+separate what the navigation question distinguishes). If X is
+non-conservative — its interior carries MORE independent information than
+any lower-dimensional witness can encode (S(X) > S_max(W); in physics:
+S_bulk > A(∂X)/4G_N, violating the holographic/covariant entropy bound)
+— then NO witness of ANY dimension exists, for ANY observer class. In
+physics this clause NEVER FIRES (Bousso's covariant entropy bound,
+hep-th/9905177, on disk: the bound is a consistency condition on
+physical spacetimes — observer-relative, light-sheet-borne).
+[MERGE NOTE, t_2377b294 adopted 2026-10-03: the sibling's four-regime
+taxonomy splits witness-EXISTENCE from code-FEASIBILITY as independent
+axes, and moves House of Leaves from regime (3) (no witness — my original
+placement) to regime (2): WITNESS EXISTS, CODE UNPAYABLE — "the covariant
+bound HOLDS in the novel's physics-analog; what fails is payment, not
+existence" (HOLOGRAPHY-RECONSTRUCTION.md §4, line 305). Their reading is
+stronger and I adopt it: the house HAS an exterior description (Navidson's
+measurements); the horror is the exponentially-priced shortfall, not
+absent data. T4's pigeonhole clause still stands as the regime-(3)
+boundary condition (the desert); House of Leaves is the FICTIONAL
+violation of physics' consistency condition, dramatized at regime (2).
+The labyrinth that cannot be escaped even in principle by thread, wall,
+or map is the desert; the labyrinth with a map you cannot afford to read
+is the House.]
 
-UNIFICATION (candidate statement, carbon's — now with the verification
-notes attached): A structure is holographic for observer class O iff there
-exists a dimension-dropped witness W such that
+UNIFICATION (superseded by the sibling's corrected statement —
+HOLOGRAPHY-RECONSTRUCTION.md §5 [MINE, t_2377b294], which replaces this
+one; kept for the record): a structure is holographic for observer class
+O iff there exists a dimension-dropped witness W such that
   (a) W is computable by O (Ariadne-feasibility: the walk is local),
   (b) X is reconstructible from W up to O's equivalence class (the code —
-      the expensive direction, sibling task),
-  (c) the ledger closes: cost(W) + cost(code) = I(X as seen by O), with the
-      residual (what no W + code recovers) = the labyrinth's unknowable
-      remainder — in physics, provably empty for code-subspace states
-      (holography works); in the canon, inhabited (the desert's outside,
-      the House's interior, the Library's unfindable vindications).
+      the expensive direction),
+  (c) the ledger closes: cost(W) + cost(code) = I(X as seen by O).
+THE CORRECTION THE SOURCES FORCED (both threads, independently reached):
+clause (c) is WRONG as a sum — nature MINIMIZES the witness (RT/HRT/QES:
+the witness is the min/extremal surface; the Page transition is the
+witness JUMPING to a cheaper one) and prices the code EXPONENTIALLY IN
+THE WITNESS DEFICIT (Python's Lunch: C ~ exp[(A_max − A_R)/4G]). The
+ledger does not sum; it minimizes and exponentiates. The residual is not
+empty but UNPAYABLE — priced, not absent.
 Witness classes verified in this run: wall cycle (homology), DFS thread
 (reachability), universal sequence (maze-independent protocol), Pledge
-counter (winding invariant), RT surface (entanglement — with bit threads as
-the literal thread in all dimensions).
+counter (winding invariant), RT surface (entanglement — with bit threads
+as the literal thread in all dimensions).
 
 ---
 

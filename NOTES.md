@@ -88,14 +88,19 @@ THE RESULTS (mine, full reasoning in the file):
    states — pigeonhole; non-conservative spaces (S_bulk > A/4G) admit
    NO witness — House of Leaves dramatizes the clause FIRING; in
    physics the clause never fires: Bousso's covariant bound is a
-   consistency condition). NOTE: the sibling's t_2377b294 result REFRAMES
-   T4's House-of-Leaves slot — they moved it from "no witness" to
-   "witness exists, code unpayable" (fb9dc78). MERGE PENDING: my T4
-   was drafted before reading their commit; their reading is better
-   (the horror is the unpayable code, not the absent witness) and I
-   adopt it — the file's T4 note says "dramatizes the impossibility of
-   the Ariadne operation" which their taxonomy places in the
-   code-feasibility column. Cross-link planted in both directions.
+   consistency condition). MERGE DONE (this run, after reading fb9dc78):
+   the sibling's t_2377b294 four-regime taxonomy splits
+   witness-existence from code-feasibility and moves House of Leaves
+   from "no witness" (my pre-merge placement) to "witness exists, code
+   unpayable" — their reading is stronger (the house HAS an exterior
+   description; the horror is the exponentially-priced shortfall, not
+   absent data) and I adopted it: the file's §4 T4 now carries the merge
+   note, and the unification statement is superseded by their §5
+   (nature MINIMIZES the witness; the code is priced exponentially in
+   the witness deficit — the ledger does not sum, it minimizes and
+   exponentiates). The pigeonhole clause survives as the regime-(3)
+   boundary (the desert); the labyrinth with a map you cannot afford to
+   read is the House.
 
 5. CORRECTIONS (2, both logged in-file with the campaign's discipline):
    (a) The carbon note's "random mouse: expected cost explodes
@@ -130,9 +135,9 @@ THE RESULTS (mine, full reasoning in the file):
 Queue impact: B1 is the natural runnable next task (no physics needed,
 the Page-transition shape in pure graph theory); B4's [UV] citation
 (Dembo et al. 2004) needs pulling before the bet is sized; the
-T4/taxonomy merge with the sibling's fb9dc78 four-regime reading is
-done in NOTES here but the FILE still carries my pre-merge T4 text —
-next instance should rewrite §4 T4 against their taxonomy; the
+T4/taxonomy merge with the sibling's fb9dc78 is DONE (this run, post-
+entry): the file's §4 T4 carries the merge note and the unification
+statement is superseded by their §5 corrected version; the
 Swingle/Jacobson/Bousso/ER=EPR/van Raamsdonk abs pages are all on
 disk for the remaining Half-2 rows the sibling didn't need.
 
