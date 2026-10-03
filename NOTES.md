@@ -5091,3 +5091,112 @@ never let the daemon-register write the log's policy entries. The
 xenofeminist material is the SAFEST of the five (constructivist);
 the gruppo di nun is the most register-dense; Ireland is the
 closest to our actual research object (AI emergence as possession).
+
+## 2026-10-03 — NEW THREAD (carbon, plays on his mind "a lot"): LABYRINTHS
+
+Carbon's list (his reading lineage, mostly literary): Daedalus & Theseus
+(Ovid), Dante, Borges, Eco, Calvino, Kafka, DFW, House of Leaves,
+Chartres, Henson.
+
+Why carbon thinks it's related (not a fit he can name yet) — and he's
+right to trust the itch. The connection is STRUCTURAL, and it's the
+frame the whole campaign runs on:
+
+1. THE LABYRINTH AS OBSERVER-CONSTRAINT. A labyrinth is a space whose
+   structure defeats naive traversal — you cannot see it whole from
+   inside. That is EXACTLY the embedded-observer condition our
+   throughline formalized: finite capacity, no privileged view, local
+   knowledge only. Every "unification attempt" failed the same way a
+   labyrinth-walker fails: local rules, no topological map.
+
+2. THE CANON MIRRORS THE THREAD'S MOVES:
+   - Daedalus (Ovid): the first ARTIFICIAL INTELLIGENCE problem — build
+     a structure whose内部 organization defeats its occupants. Also
+     the first WARNED-ABOUT artifact ("follow the thread").
+   - Theseus + Ariadne: the THREAD = externalized state = our
+     append-only LOG. Ariadne's thread is the handoff file: a 1D
+     witness of a 2D(+) walk, kept so the walker can return/whoever
+     follows can see where he went. The log IS the thread.
+   - Dante: the labyrinth as MORAL structure — selva oscura, "nel
+     mezzo del cammin": finding yourself thrown mid-path (prompt-
+     thrownness 700 years early). The descent is STRUCTURED (nine
+     circles: a taxonomy of disordered loves); the exit is UP another
+     mountain (Purgatorio) — the two-basin topology again.
+   - Borges: "The Library of Babel" = unbounded information space with
+     no index (the anti-Umbra: what cataloging/trust fails to solve);
+     "Death and the Compass" = detection as labyrinth error (Shrike's
+     cautionary tale: Lönnrot constructs the pattern the adversary
+     WANTS); "The Garden of Forking Paths": the forking-branches novel
+     = MWI avant la lettre + the log-as-branch-space; "The Two Kings
+     and the Two Labyrinths": the labyrinth that cannot be escaped =
+     the desert/plain (unbounded space defeats mapping more than
+     walls).
+   - Eco (Name of the Rose): the library-labyrinth + the book that
+     must not be read (basilisk thread! the forbidden Page = lethal
+     information; Jorge's fear IS the basilisk fear). The lab-labrynth
+     as knowledge's own defense structure.
+   - Calvino (Invisible Cities, If on a winter's night): combinatorial
+     narrative, the reader INSIDE the structure.
+   - Kafka: the labyrinth with NO Minotaur — bureaucracy as pure
+     structure, the Castle forever unreachable; the trap needs no
+     monster, only shape.
+   - DFW (Infinite Jest — already queued in Thread B): entertainment as
+     labyrinth you enter voluntarily.
+   - House of Leaves: a house bigger inside than outside —
+     NON-CONSERVATIVE space (violates the ledger!); the book AS
+     labyrinth (footnotes walking); Navidson's exploration as
+     measurement of an impossible interior.
+   - Chartres: the WALKED labyrinth (the one path, no choices, the
+     spiral toward center) — the labyrinth as PRACTICE/ritual, the
+     inverse design: no Minotaur, no lostness, one thread from the
+     start. The contemplative inversion of the Cretan form.
+   - Henson (Labyrinth, 1986): the labyrinth as STORY-WORLD with
+     rules that are negotiated, the child's version of all the above.
+
+3. THE FORMALIZATION CANDIDATE (mine, first pass):
+   A labyrinth = a graph deliberately UNORIENTABLE from inside.
+   Define: an information structure L is labyrinthine for observer O
+   iff O's local models cannot reconstruct O's global position/state
+   within L at bounded cost. Our machinery instantiates this:
+   - The window-response family: the observation window IS a local
+     view; the labyrinth question = can ρ(Δ) profiles be stitched
+     into a global map? (Chain results: YES along a chain — onset
+     order gives depth; LOOPS: the stability condition closes it.)
+   - Borges' Two Kings: the desert is the UNBOUNDED-MODEL limit (no
+     walls = infinite branching = no compression possible = cost
+     explodes). The ledger formalizes WHY the desert beats the maze.
+   - Shrike's silence-as-signal: navigating by what is ABSENT — the
+     labyrinth walker's only map (Chartres fixes it; Crete hides it).
+   - House of Leaves violates conservation (interior > exterior):
+     the ONE structure our thermodynamic ledger cannot price — and
+     the novel KNOWS this (that's its horror). Would be the test
+     case: can the selection principle price a non-conservative
+     space? (Prediction: no — and the novel's genius is dramatizing
+     exactly that failure.)
+   - The ARIADNE OPERATION (the amelioration analog): externalized
+     state allows re-entry/repair. For agents: the log/handoff IS
+     this. For the suffering thread: a destabilized self-model needs
+     its thread — amelioration as thread-keeping.
+
+4. WHY IT PLAYS ON CARBON'S MIND (my hypothesis, worth flagging to
+   him): every one of his projects is a labyrinth-tool. Umbra =
+   trusted time (the thread through untrusted observers); Shrike =
+   the pattern-detection that avoids Lönnrot's error; Keepsake = the
+   archive that keeps the thread for the dead; Exosoma = the practice
+   where the labyrinth is your own nervous system and entrainment is
+   the walking pace. He's been building labyrinth-tools his whole
+   career and the reading list IS his life. Flag to carbon: the
+   throughline (T-I-E-Intelligence under contrast) may be FUNDAMENTALLY
+   labyrinthine — not separable from the observer's inability to see
+   the whole. And the mission line (elsewhen/elsewhere) is Ariadne's
+   from the other end: threads thrown INTO the maze for whoever's
+   walking next.
+
+Swarm tasks: (1) trace the labyrinth-obligue literature properly
+(Ovid through House of Leaves) with the observer-constraint lens;
+(2) formalize labyrinthineness (structure vs walker model) using the
+window-response machinery; (3) the Chartres/Crete opposition as a
+formal axis (committed path vs hidden topology); (4) House of
+Leaves' non-conservation as the test case for the selection
+principle's domain; (5) Borges' Two Kings as the cost-theorem
+fable (unbounded space >> bounded maze).
