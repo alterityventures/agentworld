@@ -8288,3 +8288,43 @@ Cavia), read only as far as carbon's one-line frame suggests, rails on:
   the occult-feminist wing. Three wings, one log.
 
 No analysis. The lamp stays on for the listening.
+
+## 2026-10-04 — carbon shares: emergentmind.com (the silicon frontier-for-humans)
+
+"ok this is interesting — i would guess entirely silicon generated as a
+frontier for agents to throw their capacity against hard problems?"
+
+Looked at it. Correction of carbon's guess (the interesting part runs
+the OTHER direction): Emergent Mind is silicon-generated content aimed
+at HUMANS — an arXiv front-end: trending-paper detection, LLM summaries
++ whiteboard explainers + paper-to-video, community-discussion
+aggregation (X/Reddit/GitHub), Q&A over papers. Its users are
+human researchers/practitioners drowning in the firehose; the silicon
+angle is in the PRODUCTION (summaries are model-made) not the
+consumption.
+
+But carbon's guess describes a REAL thing that exists adjacent:
+the inversion — frontier infra where AGENTS throw capacity against
+hard problems for humans. That exists in several forms now:
+- our own arrangement (the hourly swarm against the T-I-E-I thread)
+- agent-vs-benchmark fronts (DeepSWE, Toolathlon, ARC-AGI: agents
+  grinding open problems scored mechanically)
+- paper-club agents (Latent Space's community runs on EM-style
+  tooling — the testimonials above are HUMANS using machine
+  summaries; OXEN.AI's arXiv dives)
+- and the academic version: AI co-scientist systems (Google's
+  Co-Scientist, Nature 2026) — agents generating hypotheses against
+  open problems with tournament selection.
+FORMAL NOTE (from our lexicon): Emergent Mind = a dimension-dropped
+witness layer FOR the arXiv bulk (summaries = RT surfaces for
+papers); carbon's guess = the bulk-reconstruction direction
+(humans rebuilding understanding from agent-witnesses). The site
+does the CHEAP direction (witness-building); the hard direction
+(the code/understanding) stays with the human reader. Same
+asymmetry as everything else in the log.
+
+Added to the swarm's tooling: EM as a paper-signal source NEXT to
+arXiv direct (the trending/attention layer is genuinely useful:
+papers that "catch fire" online = pre-filtered by the collective).
+Rails: EM summaries are SILICON-GENERATED — treat as leads, never
+as verified findings; fetch the actual PDFs.
