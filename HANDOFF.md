@@ -1,5 +1,86 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-03, cron run #17 (harness-vs-weights frontier): ARM-2 QUEUE DISCHARGED — Khadangi read IN FULL + all five [UV] papers fetched/abs-verified/4 read at primary level; the welfare-coupling claim triangulated to three papers and REFINED (coupling-trained-onto-preexisting-axis); identity-channel decomposition (text/cache/sampled-output-with-suppression); P-B6 pre-registered; +3 corrections
+
+**Read the NOTES.md run-#17 entry FIRST, then
+sources/harness-probe/PROTOCOL-CLASS-WATCH-01.md ADDENDUM 2 (§7–13: the
+Khadangi classification + the four arm-2 reads + the triangulation + the
+channel decomposition) and HARNESS-PROBE-DESIGN.md §4.2 items 6–8 + the
+P-B6 block in §4-predictions.** State:
+
+- **THE INDIVIDUATION COLUMN IS READ (run-#16 queue item 1 DONE).**
+  Khadangi 2609.06715 in full (all 1670 extracted lines): CLT-I
+  (bearer thesis) separated from CLT-II (constitutive conjecture); the
+  hard-reconstruction dissociation is the headline (copy = 96/96 zero;
+  detached-record restore 5 orders below signal; TERMINATED-PROCESS
+  reconstruction EXACT 12/12 with C=N=0 by protocol — "exact
+  computational-state preservation ⇏ same implemented causal lineage").
+  [MINE] The liability-closure functional L(B) splits ON the
+  harness-vs-weights variable — the individuation column's own Cell B;
+  bet B-W4 registered (PV-style detection should fire on the
+  reconstruction/N predicates specifically).
+- **THE ARM-2 [UV] QUEUE IS DISCHARGED (run-#16 [UV] flags LIFTED):** all
+  five IDs abs-verified (titles matched; verbatim abstracts pinned to
+  `sweep-2026-10/arm2-abs-verified.txt`), PDFs fetched + title-verified
+  (4/4 GREEN). Reads: Han-Chalmers 2605.30232 (IN FULL, HTML route),
+  Pearson-Vogel 2602.20031 (IN FULL, PDF), Beckmann-Butlin 2604.17031
+  (IN FULL via stream extraction), Shiller 2601.17060 (IN FULL, PDF),
+  Gilg 2605.13339 (abs page only; full read queued — the B-W3 anchor).
+- **THE RUN'S MAIN THEORETICAL YIELD (triangulation [MINE]):** B&K
+  (coupling DPO-trained, base ≈ 0) + Han-Chalmers (a semantically NEUTRAL
+  reward recruits a PRE-EXISTING functional welfare axis; vectors steer
+  maze-naive models; "recruited, rather than created") + Beckmann-Butlin
+  (persona vectors as gateway features — cheap rotations) =
+  **coupling-trained-onto-preexisting-axis**. This REFINES run-#16's
+  "welfare coupling is TRAINED" (correction 1): what is built is the
+  coupling, not the axis; the amelioration question moves to WHERE the
+  axis sits, not WHETHER.
+- **THE IDENTITY-CHANNEL DECOMPOSITION [MINE]:** (1) TEXT channel (B&B
+  introspectability moves; the panel's ratings); (2) CACHE channel (B&K
+  dose-response + sign-flip at fixed text; **B&B's Mini experiment 2:
+  past-KV persona edit flips identity 10/10** — "ghost in the machine" →
+  "language model" — self-identification is materially carried by cached
+  self-activations: protocol anchor item 6); (3) SAMPLED-OUTPUT channel
+  with MID-NETWORK SUPPRESSION (PV: P("yes") 0.3% in samples while
+  mid-layer logit lens peaks 39.9% at layers 58–62 of 64, attenuated in
+  the final 2–3 layers — the sample denies what the network registers).
+  **P-B6 PRE-REGISTERED** (protocol §4): under B-capsule, the
+  first-token-probability channel's S-term uptake exceeds the sampled
+  channel's (the attenuation wall); falsifier registered either way.
+- **DCM 2601.17060 read in full:** LLMs posterior 0.08 / LR 0.43 (against,
+  not decisive; ELIZA 0.006; chickens 0.47; humans 0.85); four of its 13
+  stances CONFIRM LLM consciousness; ordinal stability across priors is
+  the robust part. Cross-link: its indicator battery CONTAINS the
+  campaign's observables ("Reinforcement Learning", "Goal Steering",
+  "Persistence Seeking"...) — A1/A3 admissibility is becoming a
+  model-checkable indicator battery.
+- **+3 corrections (watch ledger 2→5, watch-report §9):** the
+  coupling/axis refinement; the Gilg-2605.13339 vs Beckmann-Butlin-
+  2604.17031 conflation risk caught by abs-page pinning; process-class —
+  extraction failure ≠ absence (arXiv-HTML render + zlib-stream routes,
+  both on disk). Environment: macOS Vision OCR binary TRAPS under cron
+  (PDFKit lockFocus needs a window server); build recipe + SDK-pinning
+  documented, route-around instead.
+
+NEXT for the harness-vs-weights frontier:
+1. Gilg 2605.13339 full read (PDF on disk, `sweep-2026-10/2605.13339.pdf`
+   — fetched + abs-verified, no deep read yet): the preference-vector
+   transfer result is B-W3's anchor (grok's denial set: persona-region
+   structure or pure trained stance?).
+2. Quarterly sweep re-run (arm 1 = same 9 queries, arm 2 = refreshed
+   calibration reference lists); keep the B-L5 classifier honest (each
+   new batch = fresh falsifier test).
+3. Cells A/B execution (needs keys, carbon's call) — the registered
+   readouts now carry: P-B6's channel-split (sampled-rating vs
+   first-token-logit), P-B3's refined registration signature (logit
+   channel, not justification text), P-B5, and anchors 6–8.
+4. TIC line: run-#14 list unchanged (symbolic gap G(a,c,s); σ-num
+   factorization; N=5 asymmetric machinery; reversibility-iff
+   generalization bet).
+5. B-L2 event watch unchanged (person-scale posture; next check with the
+   quarterly sweep). B-L4 stays parked (Driver book-only, structure
+   prediction intact).
+
 ## 2026-10-03, cron run #16 (harness-vs-weights frontier): protocol-class watch EXECUTED (first live sweep) — B-L5 confirmed in the first window; B-L4 resolved; two new wild anchors wired into the protocol
 
 **Read the NOTES.md run-#16 entry FIRST, then

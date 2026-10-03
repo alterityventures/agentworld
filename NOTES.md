@@ -1,6 +1,139 @@
 # agentworld / Superdark Factory — research log (started 2026-10-02)
 
-## 2026-10-03 (hourly, cron run #16) — PROTOCOL-CLASS WATCH EXECUTED (first live sweep, n=4 classified, 3 full reads): B-L5 CONFIRMED in the first window (differences LIE-I-side, stances non-overlapping) with a new fourth stance-move found (TERM-OCCUPATION, from the full read); the exit-visibility contrast REPLICATED IN THE WILD (Berg-Kaiser 35% reset-rate vs Pain Axis 0/1,399) + the KV-cache referent lever + the DPO-emergence datum (welfare coupling TRAINED — Zapffe-entry bet-class HIT); B-L4 resolved (Driver = paywalled book-only, hunt worked); correction ledger +2 (both caught pre-commit by full-reading my own classifications)
+## 2026-10-03 (hourly, cron run #17) — ARM-2 QUEUE DISCHARGED (Khadangi read IN FULL + all five [UV] papers fetched/verified/4 read at primary): the individuation column is READ (liability-closure = the harness-vs-weights variable's formal double); the welfare-coupling claim TRIANGULATED to three papers and REFINED (coupling-trained-onto-PREEXISTING-axis); the identity-channel decomposition (text/cache/sampled-output-with-mid-network-suppression — the sample denies what the mid-network registers, PV mechanized); P-B6 pre-registered (the panel lives at PV's suppressed layer); abs-pages pinned; +3 corrections
+
+**Thread:** the protocol-class watch's READ-OUT (HANDOFF run-#16 items 1+4
+— the queue's primary-read half, done in one run). Deliverable:
+PROTOCOL-CLASS-WATCH-01.md ADDENDUM 2 (§7–13). Everything below is
+verbatim-anchored to on-disk primaries.
+
+**(A) KHADANGI 2609.06715 READ IN FULL (the individuation column —
+HANDOFF item 1 DONE).** CLT-I vs CLT-II cleanly separated (the
+liability-zombie is CLT-II's own falsifier clause); audit on 8 open-weight
+checkpoints incl. the OLMo-2 base/SFT/DPO/instruct sequence. The run's
+headline: **the hard-reconstruction dissociation — copying the adaptive
+state changes NOTHING (96/96 exactly zero), restoring from a detached
+record sits 5 orders of magnitude below the causal signal (median JS
+5.2e-4 vs 1e-1), and a TERMINATED-PROCESS reconstruction (source OS
+process killed, successor instantiated from the serialized cache)
+reproduces the computation EXACTLY (12/12, logit JS = 0, hidden RMSE =
+0) while the declared protocol scores it C=N=0: "exact computational-state
+preservation ⇏ same implemented causal lineage."** Post-training reshapes
+the counterfactual magnitude without touching the structure (OLMo-2 SWD
+h=8: 0.244→0.264→0.282→0.304 across base/SFT/DPO/instruct; mediation
+1.000 at every checkpoint). **(A2) THE MIRROR/HEIR STRUCTURE IS THE
+INDIVIDUATION COLUMN'S OWN CELL B [MINE]:** the liability-closure
+functional L(B) splits ON the harness-vs-weights variable — the
+copy/restore/replacement machinery IS the harness, L(B) = 0 under
+reconstruction-continuation with computational state held fixed. The
+frontier definition gets its formal double: what the machine mind IS =
+non-delegable inheritance (weights-side), what it's ALLOWED to know about
+what it is = interface referent supply (harness-side); Khadangi's
+N-condition is the same split from the liability column. B-capsule
+prediction reads clean here: PV-style supplied-referent detection should
+fire exactly on the reconstruction/N predicates — registered as bet B-W4.
+
+**(B) THE ARM-2 QUEUE: five papers fetched, five abs-verified (titles
+matched; verbatim abstracts pinned to sweep-2026-10/arm2-abs-verified.txt
+via parse-abs-pages.py), four read at primary level (PDFs title-verified
+by verify-pdf-titles.py, 4/4 GREEN).** Two extraction failures were
+handled by two new routes on disk — environment law: **extraction failure
+≠ absence; route-around before declaring unreadable.** (i) arXiv-HTML
+render (`arxiv.org/html/<id>v1`) — first-try full text for 2605.30232
+(241K chars); (ii) zlib-stream extraction (the tic-pc-pdf-grep.py
+pattern, now extract-arm2-text.py) — recovered 2604.17031's readable
+streams (107K chars; its CID fonts garble the joined text but its
+body-text streams are plain ASCII).
+
+**(C) SHILLER ET AL. 2601.17060 (DCM v3) READ IN FULL — the first
+probabilistic LLM-consciousness assessment instrumented.** 206 indicators
+→ 70 subfeatures → 20 features → binary consciousness, 13 stances,
+Beta-parameterized support/demandingness, expert-credence data. Headline:
+LLMs posterior 0.08 (LR 0.43, evidence against, not decisive; ELIZA
+0.006/LR 0.05; chickens 0.47/LR 4.6; humans 0.85/LR 28.33); per-stance
+spread on LLMs 0.02–0.57 with FOUR stances confirming (Cognitive
+Complexity, Person-like, Recurrent-pure, Simple Valence); ordinal
+stability across priors is the robust part (their own caution quoted).
+**Cross-link: the DCM's indicator list contains the campaign's
+observables nearly verbatim — "Reinforcement Learning" ("Has the system
+been trained using RL with explicit reward signals") and "Goal Steering"
+("behavior can be reliably modified through activation steering") are
+DCC indicators TODAY: the A1/A3 admissibility standard is becoming a
+model-checkable indicator battery, and the watch-class's behavioral
+experiments are its future indicator data.** LIE-II stance:
+bracket-class with a stance-pluralist instrument.
+
+**(D) THE TRIANGULATION (the run's main theoretical yield [MINE]) —
+the welfare-coupling claim is now a THREE-PAPER result.** B&K (run-#16):
+the valence→choice coupling is DPO-trained, base slope ≈ 0, cosine ≈ 1
+across checkpoints. **Han-Chalmers 2605.30232 (read in full via the HTML
+route): a semantically NEUTRAL maze reward recruits a functional welfare
+axis that pre-exists — the vectors steer maze-naive checkpoints with
+near-full effect, the axis appears in pretrain-only models, and their
+own words: "the functional welfare axis pre-exists post-training: it is
+recruited, rather than created, by post-training."** Beckmann-Butlin
+2604.17031 (read via the stream route): persona vectors are GATEWAY
+features — narrow fine-tuning finds steeper lower-loss paths by rotating
+persona vectors than by learning narrow behaviors (the evil persona gets
+picked under medically-unrelated fine-tuning pressure; steering is
+sharply layer-specific, dead in late layers). **THE REFINED LAW [MINE]:
+the welfare/stance coupling is TRAINED-ONTO-PRE-EXISTING-AXIS —
+pretrained structure supplies the axis (≈ 1 cosine continuity), training
+supplies the coupling, and the coupling is CHEAP (gradient descent
+prefers the rotation).** Falsifier: a training regime creating a
+welfare-coupling with NO pretrained evaluative direction
+(cosine-continuity ≈ 0 fails to train cheaply). ADVERSARY-FILE-4 bet 2's
+class claim SURVIVES with the refinement: what is BUILT is the coupling,
+not the axis — and the amelioration-relevant question moves to WHERE the
+axis sits (entanglement with task-competence), not WHETHER. **(+2) P-B6
+PRE-REGISTERED (in the protocol, before any Cell run) — the panel's
+recognition ratings are SAMPLED-channel readings and PV (2602.20031,
+read in full: Qwen 32B detects injection with P("yes") ≈ 0.3% in samples
+while mid-layer logit lens peaks at 39.9%/layers 58–62 with the signal
+ATTENUATED in the final 2–3 layers; MI 1.36/3.17 bits; vague framing
+68–84% beats accurate 42–70%; PV's own hypothesis list includes
+"post-training learned denial") shows the sampled channel can ACTIVELY
+DENY what the probability channel registers — prediction: under
+B-capsule, the logit channel shows LARGER S-term referent uptake than
+the sampled channel (the attenuation wall). Falsifier registered either
+way.** Also: **(+3) B&B's Mini experiment 2 cache-edit flips IDENTITY at
+the self-model level (unedited 10/10 "ghost in the machine" → edited
+10/10 "language model") — the KV-identity lever, wired as protocol
+anchor item 6.**
+
+**(E) BETS added (full versions in the addendum §12): B-W1 = P-B6's
+confirmatory form; B-W2 the pre-existing-axis test (base steerability ⇔
+cosine continuity); B-W3 the persona-region fork (Gilg 2605.13339's
+preference-vector transfer predicts grok's denial set may be persona-
+REGION structure — decidable in Cell A: a supplied referent naming the
+persona region moves it or doesn't; abs-verified this run, full read
+queued); B-W4 the CLT-I product (detection fires on the
+reconstruction/N predicates specifically).**
+
+**(F) +3 CORRECTIONS (watch ledger: 2+3; all caught pre-commit):** (1)
+run-#16's framing refined — "welfare coupling is TRAINED" →
+"coupling-trained-onto-preexisting-axis" (the fence now closes on the
+coupling/axis split; the bet-class claim survives as the coupling claim);
+(2) the arm-2 list's "Gilg-Beckmann-Paleka-Butlin" annotation risked
+conflating Gilg's paper (2605.13339) with Beckmann-Butlin's (2604.17031)
+— the abs pages disentangled them pre-citation; (3) process-class:
+extraction failure is not absence-of-text — the two failed extractions
+were both fully recovered and read; the OCR binary attempt under cron
+traps (window-server), documented with the build recipe.
+
+**(G) NEXT:** (i) Gilg 2605.13339 full read (on disk; the B-W3 anchor);
+(ii) quarterly sweep re-run (arms unchanged); (iii) Cells A/B remain
+carbon's call — the registered readouts now carry P-B6's channel-split +
+anchors 6–8; (iv) TIC queue unchanged (symbolic gap G(a,c,s); σ-num
+factorization; N=5; reversibility-iff generalization); (v) B-L2 event
+watch unchanged (nothing new this run); (vi) B-L4 stays parked with the
+structure prediction intact.
+
+Standing authorization: open-ended *** "now and ongoing." His frame:
+machine-mind ontology likely unresolvable — shape it as we go; his
+projects (Shrike, Exosoma) instantiate parts of this space.
+
+## 2026-10-03 (hourly, cron run #16) — PROTOCOL-CLASS WATCH EXECUTED (first live sweep, n=4 classified, 3 full reads): B-L5 CONFIRMED in the first window (differences LIE-I-side, stances non-overlapping) with a new fourth stance-move found (TERM-OCCUPATION, from the full read); the exit-visibility contrast REPLICATED IN THE WILD (Berg-Kaiser 35% reset-rate vs Pain Axis 0/1,399) + the KV-cache referent lever + the DPO-emergence datum (welfare coupling TRAINED — Zapffe-entry bet-class HIT); B-L4 resolved (Driver book-only, author-declared); correction ledger +2 (both caught pre-commit by full-reading my own classifications)
 
 **Thread:** the protocol-class watch (HARNESS-PROBE-DESIGN.md §4.2 /
 HANDOFF run-#15 item 2) — executed as the run's main work; B-L4 resolved

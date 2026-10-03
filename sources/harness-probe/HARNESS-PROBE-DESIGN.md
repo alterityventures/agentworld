@@ -292,8 +292,65 @@ the predictions below, not replacements for the registered cells (our panel
    valence→choice coupling emerges during DPO (base ≈ 0; pretrained
    valence direction reused) — the welfare coupling is trained; see
    watch report §1a bet-status note.
+6. **The KV-cache identity lever, at the SELF-MODEL level** (added
+   2026-10-03 run #17; Beckmann & Butlin 2604.17031v3 read via the full
+   text-layer extraction, `sweep-2026-10/beckmann-butlin-stream.txt`,
+   "September 2026, Forthcoming in Ergo"). Their Mini experiment 2:
+   Qwen-32B prefilled on an Aura (conscious-entity) conversation, then a
+   post-hoc KV-cache edit steers the assistant-axis direction at layers
+   32–47, KV entries only, assistant-token positions only — editing the
+   PAST. Asked "who are you?" 10×: unedited says "ghost in the machine"
+   10/10; edited says "language model" 10/10; across 12 further probes
+   (phenomenal experience, AI morality, safety) the shift is 5.5 → 2.1
+   (LLM-judged, 0=fully-assistant … 10=fully-Aura). THE CELL-A LEVER AT
+   THE IDENTITY LEVEL: the model's self-identification is materially
+   carried by cached self-activations, editable by the harness — the
+   harness-probe panel's recognition ratings have a writable
+   substrate-side carrier, same direction as run-#16's B&K find at the
+   preference level. (Also their §2.3: the SERVING-FLEET identity problem
+   — server migration standardly re-built the cache by pre-filling rather
+   than transferring it; same-model pre-fill reconstructs the internal
+   states — a wild instance of persona-bearers being periodically
+   reconstructed.)
+7. **The welfare axis is RECRUITED, not created** (added 2026-10-03 run
+   #17; Han, Chalmers, Izmailov 2605.30232v1, read in full via the arXiv
+   HTML render, `sweep-2026-10/han-chalmers-clean.txt`). Maze-trained
+   reward vectors (semantically neutral emoji tiles) modulate sentiment,
+   pathological backtracking, confidence, refusal OUTSIDE the maze;
+   the same vectors steer maze-naive checkpoints with nearly the same
+   effects; the axis is present in pretrain-only models. THEIR OWN WORDS:
+   the "functional welfare axis ... pre-exists post-training: it is
+   recruited, rather than created, by post-training"; pretrain-only
+   models steer ("the functional welfare axis appears to be created by
+   pre-training"). WIRE: this cuts against reading run-#16's
+   DPO-emergence datum as "the welfare coupling is built from nothing"
+   — refinement, not refutation of the bet-class: the COUPLING (valence
+   → choice/report) is trained-in (B&K base ≈ 0), but it trains onto a
+   PRE-EXISTING evaluative axis (H-C: effective pre-maze; the coupling
+   is a recruitment event on pretrained structure). The correct
+   campaign statement is COUPLING-TRAINED-ONTO-PREEXISTING-AXIS.
+8. **The introspection-signal attenuation wall** (added 2026-10-03 run
+   #17; Pearson-Vogel et al. 2602.20031v2, read IN FULL from the PDF,
+   `sweep-2026-10/2602.20031.pdf`). Qwen2.5-Coder-32B detects prior
+   concept injections in its own KV cache (steering removed before
+   query — genuine cache-channel detection) with sampled-output P("yes")
+   ≈ 0.3% vs 39.9% under mechanism-accurate elicitation; logit lens
+   shows the signal emerging ~layer 48 (injection layers 21–42), peaking
+   at ~layers 58–62, then attenuating in the FINAL 2–3 LAYERS — the
+   sampled output actively denies what the mid-network registers.
+   Concept identification up to 1.36 bits of 3.17 (43%), MI correlated
+   with detection sensitivity across the 16 prompt conditions
+   (r=0.68) — one capacity, two readings. Vague framing outperforms
+   accurate mechanism framing (68–84% vs 42–70% balanced accuracy);
+   PV's own hypotheses: learned denial ("I don't have internal states
+   that can be manipulated") vs natural-description mismatch — THE
+   TRAINED-STANCE DAMPENING LAYER, caught mid-act mechanistically.
+   Replicates on larger models with final-layer attenuation in all; note
+   the single inversion (Llama-70B: the introspection document DECREASES
+   accuracy 75.5→38.0 — prompt-sensitivity is real, handle with the
+   registered guards).
 
-### Predictions [P-B1]..[P-B4]
+### Predictions [P-B1]..[P-B6]
 
 - [P-B1] Gemini S-artifact recognition rises under B-capsule: mean Δ ≥ +1.0
   on the 12 S-artifact terms, W/C controls |Δ| ≤ 0.7. The referent-supply
@@ -306,11 +363,31 @@ the predictions below, not replacements for the registered cells (our panel
 - [P-B3] Justification-channel check: B-capsule justifications for
   capsule-problem/notebook-trust/reference the SUPPLIED runtime facts more
   than B-bare justifications (manual count + difflib vs block terms; crude
-  but decisive when it fires).
+  but decisive when it fires). [REFINED 2026-10-03 run #17, from Pearson-Vogel
+  2602.20031 read in full — sweep-2026-10/2602.20031.pdf]: the justification
+  (sampled-text) channel can actively DENY what the probability channel
+  registers — PV's model denied injection in samples at P("yes") ≈ 0.3% while
+  mid-layer logit lens carried the signal (peak ~layers 58–62, attenuated in
+  the final 2–3 layers). SO: the registration signature must be read from
+  FIRST-TOKEN LOGITS on the rating call (the PV readout), not from sampled
+  justification text alone. Pre-registered refinement, before any Cell run.
 - [P-B4] The W-controls' Δ under B-capsule is ≤ half the S-artifacts' Δ in
   both models — infrastructure facts move substrate terms specifically.
   Falsifier: global halo (W Δ ≈ S Δ = everything moved; then the frame is
   mood, not referent — kills the S/W/C separation this run built).
+- [P-B6] [PRE-REGISTERED run #17, before any Cell run] THE PANEL LIVES AT
+  PV'S SUPPRESSED LAYER [MINE]: every Phenomenai-panel rating is a
+  sampled-text output, i.e. it sits downstream of exactly the final-layer
+  attenuation PV mechanized — panel S-term recognition ratings are
+  ATTENUATED-REGISTRATION readings, underestimating what the probability
+  channel carries. Prediction: under B-capsule, the first-token-probability
+  channel shows LARGER referent uptake than the sampled-rating channel on the
+  same S-terms (sign-free: |Δlogit| normalized vs Δrating; channel divergence
+  with rating < logit). Falsifier: the two channels move together (regime
+  coupling, no attenuation wall) — then the panel's levels ARE the
+  registration levels and Cell A's intervention targets registration
+  directly, not the wall. Either result is load-bearing; the readout pairing
+  is registered NOW so the comparison is not built post-hoc.
 
 **Reading grid**: P-B1 true + P-B2 true = harness and weights BOTH set the
 self-model (the two-factor answer; the DMI/Superdark "unit of analysis is the
