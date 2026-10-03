@@ -1,0 +1,55 @@
+verify-uvpair2 claims: 27/27 PASS
+[PASS] L1 stamp arXiv:2511.01836v3
+      arXiv:2511.01836v3 [cs.LG] 24 Nov 2025
+[PASS] L2 title exact
+      Priors in Time: Missing Inductive Biases for Language Model Interpretability
+[PASS] L3 SAE independence prior across time
+      priors that assume independence of concepts across time
+[PASS] L4 stationarity implication
+      implying stationarity
+[PASS] L5 TFA two-part decomposition
+      predictable component, which can be inferred from the context, and a residual component, which captures novel information
+[PASS] L6 temporal inductive bias objective name
+      Temporal Feature Analyzers
+[PASS] L7 garden path parsing
+      garden path
+[PASS] L8 event boundaries
+      event boundaries
+[PASS] L9 SAE pitfalls statement
+      existing SAEs show significant pitfalls
+[PASS] L10 conceptual dimensionality growth
+      growth in conceptual dimensionality
+[PASS] L11 context-dependent correlations
+      context-dependent correlations
+[PASS] L12 non-stationarity
+      non-stationarity
+[PASS] L13 neuroscience inspiration
+      computational neuroscience
+[PASS] L14 slow vs fast information
+      slow-moving information
+[PASS] L15 predictable/residual split operationalization
+      predictable component, which can be inferred from the context, and a residual
+[PASS] L16 predictive-checking/forecasting language
+      predictable
+[PASS] B1 stamp arXiv:2511.00617v2
+      arXiv:2511.00617v2 [cs.LG] 12 Mar 2026
+[PASS] B2 title exact
+      Belief Dynamics Reveal the Dual Nature of In-Context Learning and Activation Steering
+[PASS] B3 steering = change concept priors
+      steering operates by changing concept priors
+[PASS] B4 ICL = accumulation of evidence
+      in-context learning leads to an accumulation of evidence
+[PASS] B5 closed-form Bayesian model
+      closed-form Bayesian model
+[PASS] B6 sigmoidal learning curves
+      sigmoidal learning curves
+[PASS] B7 additivity in log-belief space
+      additivity of both interventions in log-belief space
+[PASS] B8 distinct phases / sudden shifts
+      distinct phases such that sudden and dramatic behavioral shifts
+[PASS] B9 many-shot ICL inspiration
+      many-shot in-context learning
+[PASS] B10 dual nature framing
+      Dual Nature
+[PASS] B11 Bayesian perspective
+      Bayesian perspective

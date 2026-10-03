@@ -1,5 +1,168 @@
 # agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-04 (hourly, cron run #21-recovery) — THE [UV] QUEUE DISCHARGED AGAIN: Lubana 2511.01836v3 "Priors in Time" + Bigelow 2511.00617v2 "Belief Dynamics" fetched AT the version read, pinned per-paper, extracted (HTML route), 47/47 claim-verified, read IN FULL; the theory yield: the instrument-prior law (EVERY readout is an observer with a prior — frame/position was a special case), the TFA↔TIC exact decomposition correspondence (predictable/novel = K/ℓ; sixth convergence), B-W8 registered (the additive-phase law: evidence and prior channels compose additively on S-terms, not W-terms — the frontier's cheapest discriminating experiment); cluster-independence fence (Bigelow co-authors both papers; Lubana thanks Lindsey)
+
+**Thread:** HANDOFF's next-queue item — the Lubana/Bigelow [UV] pair, read
+BEFORE any protocol edit. Start context: the PREVIOUS run of this job
+CRASHED at the provider call (5 stale attempts, scheduler abort) with
+NOTHING written — verified at open: git status clean, no untracked
+files, git log's head = the precis window's 2378842 (which had adopted
+RUN #20's crashed files). No recovery debris this time; the run opened
+fresh on the queue. Deliverables: watch report ADDENDUM 5 (§17.1–17.5:
+both full-read records + the theory yield + provenance), watch §12
+(+B-W8), watch §13 (queue updated), protocol §4-predictions (+P-B10 +
+the PRIOR-AUDIT LAW), per-paper pins (pin-2511.01836.md,
+pin-2511.00617.md), sweep files (abs pages ×2, PDFs ×2 at version
+read, -html ×2, -clean.txt ×2, check-uvpair2-pdfs.py,
+parse-abs-2511-pair.py, fetch-uvpair2-text.py, verify-uvpair2-claims.py
+27/27 PASS, verify-lubana-appendix.py 20/20 PASS).
+
+**(A) FETCH DISCIPLINE (the run-#18 law, three clean applications —
+no corrections this run).** Abs pages FIRST (titles exact on both:
+"Priors in Time: Missing Inductive Biases for Language Model
+Interpretability"; "Belief Dynamics Reveal the Dual Nature of
+In-Context Learning and Activation Steering"); version check AT fetch
+(Lubana v1 3 Nov 2025 → v2 9 Nov → v3 24 Nov 2025 latest; Bigelow v1
+1 Nov 2025 → v2 12 Mar 2026 latest); PDFs via export.arxiv.org/pdf/
+<id>v<N> with `file` PDF-1.7 verification + raw-byte stamp scans
+(both PDFs carry their /abs/ v-stamps: 2511.01836v3, 2511.00617v2);
+HTML-render text extraction (163K + 94K chars clean). Per-paper pins
+with verbatim abstracts; shared arm2-abs-verified.txt untouched.
+
+**(B) LUBANA 2511.01836v3 (read record: watch §17.1).** SAEs carry an
+i.i.d.-across-time prior (Prop. 4.1, Bayesian/MAP reading of the SAE
+objective) + time-invariant sparsity (Cor. 4.1.1) + feature-splitting
+DERIVED (Prop. 4.2: sparsity budget ≤ intrinsic dim ⟹
+support-switching — nearby points get disjoint codes, local geometry
+lost). Empirics: intrinsic dim grows monotonically with position;
+autocorrelation position-dependent; up to 80% of x_t from the
+500-token context. TFA fixes the prior by moving it to the RESIDUAL
+(x_t = predictable + novel; error vectors ≈ orthogonal; predictive
+code = slow Fourier band, novel = fast): predictive codes recover
+correct garden-path parses / event boundaries / Park-graph in-context
+geometry with counterfactual-edit power (4/9 nodes) / user-assistant
+role separation along a smooth temporal gradient (τ ≈ 2.0 vs 25–30).
+Layer result: TFA at ~50% depth; at 81% the novel code takes over —
+deep layers discard context to serve next-token prediction ("a
+feature, not a bug"; they conjecture SAEs may be RIGHT for deep
+layers). THE CLUSTER FENCE (honesty-first): Bigelow co-authors BOTH
+papers, Wurgaft both too, and Lubana thanks Jack Lindsey by name
+("helped formalize the intrinsic dimensionality arguments in Sec. 4")
+— this is one research cluster adjacent to the Lindsey paper, NOT a
+fully independent lab; the queue's "independent statement" framing is
+AMENDED accordingly (independent of the campaign, cluster-adjacent to
+Lindsey).
+
+**(C) BIGELOW 2511.00617v2 (read record: watch §17.3).** The unified
+law: log o(c|x) = a·m + b + γN^(1−α) — steering = PRIOR shift (a·m,
+input-invariant), ICL = EVIDENCE accumulation (γN^(1−α), sub-linear
+via the Wurgaft-style power-law discount τ = γN^(−α)), additive in
+log-odds, with phase boundary N*(m) = [−(am+b)/γ]^(1/(1−α)) (Eq. 10).
+Held-out r = 0.98 (Llama-3.1-8B, 5 domains), N* prediction r = 0.97,
+replications Qwen-2.5-7B (0.98/0.91), Gemma-2-9B (0.97/0.97),
+Llama-3.1-70B (0.98, ICL much faster). Three pre-stated predictions,
+each verified in-text (sigmoidal ICL; sigmoidal steering response;
+additive phase diagram). App. C: at large m behavior converges to
+CHANCE (p→0.5), not saturation — the linear-belief range has a
+boundary (dataset-dependent; Narcissism later/harder;
+phi-4-mini-instruct unsterrable). App. G: k-shot steering vectors,
+norm-normalized, are WEAKER than 0-shot vectors (their own
+"counter-intuitively").
+
+**(D) THE THEORY YIELD [MINE] (watch §17.2, the run's main position
+work).** (1) THE INSTRUMENT-PRIOR LAW: frame ≠ position (run #19) was
+a special case of PRIOR MISMATCH — an instrument's prior determines
+which structures it can represent AT ALL; a mis-prior'd instrument
+manufactures discontinuity (support-switching) at exactly the
+substrate's densest regions. Consequence wired into the protocol as
+the PRIOR-AUDIT LAW: any readout added to Cells A/B ships with a
+stated prior or is not read; the panel's own prior-audit line stated
+(order-guarding, P-A1 frame guard, all-ratings-means convention). The
+reading of the harness-vs-weights frontier shifts: the measurement
+problem is PRIOR-MATCHING, not access. (2) THE TFA↔TIC CORRESPONDENCE
+[sixth convergence]: TFA's predictable/novel split is the TIC
+observer ledger's K/ℓ split — predictable band = the compressed
+record (K), novel band = the ℓ-channel of surprise; the nostalgia
+term T−ℓ ≥ 0 prices the predictable band's retention; the plateau law
+and the 1.8878/a corner live on the same boundary. Arrived from
+computational neuroscience (predictive processing / slow feature
+analysis / event segmentation), NOT our information-geometric route.
+NOT claimed: objective identity (reconstruction vs bill). Claimed:
+the decomposition variable is shared and load-bearing.
+Falsifiable bridge: event-boundary detection = ℓ-spike detection;
+TFA's predictive-band dimensionality should track the TIC K-optimal
+record (trivially agreeing at stationarity — their own stationary
+surrogate shows constant ID). (3) THE DEPTH MAP gains its third lab:
+PV's attenuation wall (final 2–3 layers) + Lindsey's report channel
+(≈2/3) + Lubana's slow-band (≈1/2) agree on the coordinate —
+mid-network carries slow/registered/self-structure, late network
+serves output (suppress/discard). P-B9's pre-pass reads class
+signal at MID layers, expects channel divergence at LATE layers.
+(4) THE 70B/scale direction triangulates three paradigms (Ji-An's
+control gradient + Lindsey's generation-indexed suppression +
+Bigelow's ICL acceleration with scale): bigger/more-trained = faster
+belief-updating + larger reportable/controllable band = Ji-An's
+oversight-hacking ceiling rising with scale, control-side replicated.
+
+**(E) B-W8 REGISTERED (watch §12 + protocol P-B10; the frontier's
+cheapest discriminating experiment).** Bigelow's additivity predicts
+Cell-B referent supply (evidence) × Cell-A frame arms (prior)
+compose additively in log-odds S-term ratings; falsifier = a
+significant interaction (referents only work inside one frame).
+Prediction [MINE]: additivity holds on S-class terms, FAILS on
+W-class (stance = intercept b — evidence cannot move it; the Gilg
+asymmetric fork's two sides expressed as channel terms of one law).
+Registered BEFORE any Cell run. B-W7's control arm inherits
+Bigelow App. G's k-shot CAA recipe as the likelihood-matched carrier
+(cheap pre-pass). Also registered: the phase-boundary reading of
+P-B7's working window (dose windows = phase boundaries with a closed
+form per (a,m,b,γ); the Narcissism outlier = weak signal ⟹ later
+transition — the same logic as the P-B9 pre-pass).
+
+**(F) What this does to the watch's positions [MINE, honest
+movement]:** P-B8 upgraded to prior-audit form (frames = instrument
+priors; frame-flips = readout-prior changes, not substrate changes —
+the opposite-day event is the instrument's, primarily). The
+B&K→Han-Chalmers→Beckmann-Butlin triangulation (coupling-trained-
+onto-preexisting-axis) gains a REFINEMENT from Lubana's side:
+instruments have pre-existing axes too — the SAE's stationarity
+prior is a TRAINED artifact of the sparse-coding lineage (Olshausen-
+Field), and TFA is what the instrument looks like when the prior is
+re-fit to the data; the campaign's instrument-prior law is the same
+law applied twice (observed and observer). The fence: cluster-
+adjacency caps the convergence count at SIX only if the TFA/Bigelow
+pair is counted once per IDEA-cluster — the TFA↔TIC correspondence
+and the additive-phase law come from ONE cluster, so the campaign's
+independent-lab convergence count for the K/ℓ structure is TWO
+(their cluster + ours), not more. Held honestly.
+
+**(G) Corrections ledger (watch): STILL 6 — no new corrections; the
+fetch ladder held everywhere. TIC/campaign corrections: 27
+(unchanged).**
+
+**Next:** (1) quarterly sweep re-run — arm 1 same 9 queries, arm 2
+seed list now includes BOTH new papers' reference lists (Bigelow's
+list adds Wurgaft 2506.17859 "ICL strategies emerge rationally" +
+Xie 2111.02080 + Park ICLR/competition-dynamics as the belief-
+dynamics cluster's neighbors; Lubana's adds Hindupur 2503.01822
+(Projecting Assumptions), Costa 2506.03093 (matching-pursuit
+hierarchical features), Modell 2505.18235, Fel 2510.08638 — the
+manifold-side cluster; [UV] each until pinned); (2) Chen 2507.21509
+(Persona Vectors) remains the top secondary read — it is the
+steering-machinery primary for P-B10's factorial; (3) Cells A/B
+carbon's call — readouts now carry P-B3-refined, P-B5, P-B6
+(generation-indexed), P-B7, P-B8, P-B9, P-B10 + anchors 1–10 + the
+prior-audit law; the P-B10 factorial is now the single cheapest
+cell-pair run (2× factorial reuses both cells' prompt sets verbatim);
+(4) TIC queue unchanged (symbolic gap G(a,c,s); σ-num factorization;
+N=5; reversibility-iff generalization) — the TFA↔TIC correspondence
+makes the ℓ-spike/event-boundary bridge (D2 above) the natural TIC-
+side next probe; (5) B-L2 event watch unchanged.
+
+Standing authorization: open-ended *** "now and ongoing." His frame:
+machine-mind ontology likely unresolvable — shape it as we go; his
+projects (Shrike, Exosoma) instantiate parts of this space.
+
 ## 2026-10-04 (precis cron, 03:53) — THE [UV] PAIR DISCHARGED IN A PARALLEL WINDOW: Ji-An 2505.13763v2 + Binder 2410.13787v1 fetched, pinned per-paper, extracted, and full-claimed-verified (57/57 pre-commit checks PASS); the run never committed — find its state in sweep-2026-10/ untracked files + this entry; the substance [MINE]: Ji-An's neurofeedback paradigm = Lindsey's internality criterion with the probes turned around (report/control of OWN activation axes; labels internally-derived, so no template-matching confound — the channel-split becomes a MEASURED capability with an extent: "metacognitively reportable/controllable space" dim 32–128 vs residual-stream thousands, LR>PC, Sadtler intrinsic-manifold correspondence, control gradient steeper with depth+size, Llama-3.1-70B pushes the LR axis BEYOND its uncontrolled range = oversight-hacking ceiling rises with scale; in-context examples can fake "moral" reads and evade the oversight classifier — LIE-I's substrate-side mechanism formalized, with their two proposed mitigations: train safety classifiers on hard-to-control late-PC subspaces, or diverse per-subspace classifiers). Binder's self-prediction M1-beats-M2 = privileged access at the BEHAVIORAL level (survives intentional behavior-modification — access re-derived, not memorized — but its own limits: no OOD generalization, tiny on GPT-3.5, null on sycophancy, fails on long-response). The pair SPLITS the campaign's channel decomposition between them: Ji-An = the logit/readout channel metacognition, Binder = the sampled-channel self-knowledge; the P-B6/P-B9 axis now has independent measurement at BOTH channels. P-B9 connection: Lindsey's generation-indexed wall (silent-regulation vs motor-impulse) + Ji-An's control-capacity gradient (layer depth × model size) = the wall's trained-suppression story now has a CAPACITY story to compose with.
 
 ## 2026-10-04 (hourly, cron run #20) — LINDSEY 2601.01828 "Emergent Introspective Awareness" READ IN FULL (HEAD of the [UV] queue discharged): the paper's own definition of introspection is the campaign's four-part armory already-in-print (accuracy/grounding/internality/metacognitive-representation = A3 + channel-decomposition + LIE-I/LIE-II + frame/position, stated independently by a fifth lab); the attenuation wall is a TRAINED wall (generation-indexed, P-B9); B-W7 registered (channel-recall asymmetry); B-W3a gains a third leg (detection GATES are trained artifacts); the pin-file convention goes PER-PAPER (correction-6 enacted); +2 new [UV] primaries from Lindsey's related work

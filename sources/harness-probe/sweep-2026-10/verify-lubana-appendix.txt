@@ -1,0 +1,42 @@
+lubana appendix verify: 20/20 PASS
+
+[PASS] H1 iid prior for ReLU SAE (sparsity constraint factorizes)
+      Independence prior
+[PASS] H2 JumpReLU in prior family
+      JumpReLU
+[PASS] H3 temporal correlations between concepts allowed under TFA prior
+      correlations between the total codes
+[PASS] H4 residual iid assumption acknowledged as assumption
+      residuals need not be i.i.d.
+[PASS] H5 support-switching proposition name
+      Support Switching
+[PASS] H6 feature splitting named as SAE pathology
+      feature splitting
+[PASS] H7 U-statistic estimator
+      U-statistic
+[PASS] H8 intrinsic dimension expected to grow monotonically
+      monotonic manner with time
+[PASS] H9 80% variance from context
+      80 %
+[PASS] H10 attention maps low-rank
+      low-rank
+[PASS] H11 middle-layer claim (SAEs right for deeper layers?)
+      SAEs have the right inductive biases for interpreting deeper layers
+[PASS] H12 temporal straightening named
+      temporal straightening
+[PASS] H13 Henaff/perceptual straightening cited
+      Hénaff
+[PASS] H14 event segmentation neuro lineage (Baldassano)
+      Baldassano
+[PASS] H15 Kalman filter parallel
+      Kalman filters
+[PASS] H16 slow feature analysis lineage (Wiskott)
+      Wiskott
+[PASS] H17 Bigelow co-author (same cluster as 2511.00617)
+      Eric J. Bigelow
+[PASS] H18 Goodfire acknowledgments
+      Goodfire
+[PASS] H19 Lindsey thanks (his comments on this paper)
+      thanks Jack Lindsey for useful comments
+[PASS] H20 Wattenberg/Mueller group (Harvard SEAS)
+      Wattenberg

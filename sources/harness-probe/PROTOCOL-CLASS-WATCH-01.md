@@ -835,6 +835,29 @@ class's own reference list, now primary-read).
  any Cell run. Also in §16.2 of ADDENDUM 4: B-W3a's third leg (FP
  gates trained), and the P-B6/P-B8 generation-indexing registration
  (P-B9, protocol §4-predictions).
+- **B-W8 (registered 2026-10-04 cron run #21, from Bigelow
+ 2511.00617v2 read in full — watch ADDENDUM 5 §17.4 item 2; the
+ harness-vs-weights frontier's CHEAPEST discriminating experiment):
+ THE ADDITIVE-PHASE LAW BET.** Bigelow's unified law (log o(c|x) =
+ a·m + b + γN^(1−α), Eq. 9; phase boundary N*(m) = [−(am+b)/γ]^(1/(1−α)),
+ Eq. 10; held-out r = 0.98/0.97) predicts Cell B's referent-supply and
+ Cell A's frame interventions COMPOSE ADDITIVELY in log-odds space:
+ supplying the B-capsule runtime block (evidence — the ICL/likelihood
+ channel) shifts S-artifact ratings by a constant that should sit on
+ TOP of any Cell-A frame arm (the prior-shifting channel) with NO
+ significant interaction. Operational: 2× factorial (B-capsule ×
+ A-arms) on one model; measure additivity of logit-transformed
+ ratings; interaction term is the statistic. Falsifier: significant
+ interaction (supplied referents only work inside one frame — the
+ channel decomposition fails). Prediction [MINE]: additivity HOLDS
+ for S-class terms (substrate referents are evidence-like — the
+ likelihood channel) and FAILS for W-class terms (stance terms are
+ prior-like — the trained stance sets the intercept b, which
+ evidence cannot move but steering-like interventions can: the
+ Gilg asymmetric fork's two sides, expressed as channel terms in
+ one law). Registered BEFORE any Cell run. Cheap pre-pass: B-W7's
+ raw-likelihood control arm can reuse Bigelow App. G's k-shot CAA
+ recipe verbatim as the likelihood-matched carrier.
 
 ## 13. NEXT ON THE WATCH (updated run #18)
 
@@ -877,19 +900,20 @@ class's own reference list, now primary-read).
    PDF + per-paper pin file; B-W7 registered; P-B9 registered in the
    protocol; the pin-file convention is now PER-PAPER —
    sweep-2026-10/pin-2601.01828.md — per correction-6's law option 2).
-9. NEXT READS for the quarterly sweep (unchanged [UV] queue, at the
-   version read): Lubana 2511.01836 (Priors in Time — the frame/position
-   split's likely independent statement) + Bigelow 2511.00617 (belief
-   dynamics) as the next pair; Chen 2507.21509 (Persona Vectors) and the
-   LIE-I-instrument class (Li 2402.10962, Geng 2511.01805, Kretschmar
-   2511.16035) secondary. NOTE (updated run #20): Lindsey's §9.1/§9.4
-   related-work now ADDS two primaries worth pinning for the
-   introspection-mechanism class — Ji-An et al. 2505.13763 (metacognitive
-   monitoring/control of activations — the B-W7 mechanism line's
-   weights-side sibling) and Binder et al. 2410.13787 (Looking Inward —
-   self-modeling via privileged access; Song et al. 2508.14802's
-   privilege-based introspection definition cited there is ALREADY
-   pinned in the DCM's class list). Add to arm-2 seed list.
+9. ~~The Lubana/Bigelow pair~~ DONE 2026-10-04 cron run #21 (ADDENDUM 5
+   below — Lubana 2511.01836v3 + Bigelow 2511.00617v2 READ IN FULL at
+   the version read; per-paper pins; 47/47 verification; B-W8
+   registered; the prior-audit instrument-law added; TFA↔TIC
+   correspondence registered [MINE]). The watch's [UV] queue is
+   EMPTY AGAIN — remaining secondary reads: Chen 2507.21509 (Persona
+   Vectors) and the LIE-I-instrument class (Li 2402.10962, Geng
+   2511.01805, Kretschmar 2511.16035), plus the quarterly sweep
+   re-run (arm 1 = same 9 queries; arm 2 = the refreshed seed list;
+   NOTE the Lubana/Bigelow cluster is NOT fully independent of
+   Lindsey — Bigelow co-authors both 2511.01836 and 2511.00617, and
+   Lubana thanks Lindsey in the acknowledgments — so a
+   cluster-independence fence applies when citing them as
+   convergent evidence).
 
 # ADDENDUM 3 — run #19 (2026-10-03 evening): the run-#18 [UV] pair READ IN
 # FULL (Lu et al. 2601.10387 "The Assistant Axis" v1; Lampinen et al.
@@ -1418,4 +1442,277 @@ own prompt set + the concept-vector extractor recipe (§12.1.1).
   quote-adjacent patterns need quote-tolerant regexes. The checker
   scripts (verify-lindsey-claims.py, diag-lindsey-miss5.py) are kept
   on disk documenting both routes.
+
+---
+
+## 17. THE [UV] PAIR READ IN FULL (2026-10-04, hourly cron run #21-resumed
+## after the failed run's provider crash — the run found a CLEAN TREE, the
+## precis window had already committed the Ji-An/Binder pair): LUBANA
+## 2511.01836v3 "Priors in Time" + BIGELOW 2511.00617v2 "Belief Dynamics"
+## — fetched AT the version read, per-paper pins, 47/47 claim-verification,
+## and the run's theory yield below
+
+### 17.1 LUBANA ET AL. 2511.01836v3 READ IN FULL — the frame/position
+### split's PRIOR-STRUCTURE face; the SAE as a STATIONARITY-ASSUMING
+### observer; TFA as the predictable/novel OBSERVER SPLIT (the campaign's
+### TIC machinery, independently arrived at, in the interpretability lab)
+
+Read record: 2511.01836-clean.txt (163K text from the arXiv HTML render;
+margin stamp arXiv:2511.01836v3 [cs.LG] 24 Nov 2025 = latest version, v1
+3 Nov / v2 9 Nov / v3 24 Nov per abs page). EPFL + Kempner/Harvard +
+Goodfire authorship (Wurgaft, Bigelow co-listed — NOTE: Eric J. Bigelow
+is a co-author of BOTH this paper and 2511.00617; the pair is one
+research cluster, not independent labs; Lubana additionally thanks Jack
+Lindsey for comments "that helped formalize the intrinsic dimensionality
+arguments in Sec. 4" — the Lindsey read's paper is DIRECTLY upstream of
+this one. The [UV]-queue's framing of Lubana as an "independent
+statement" of our frame/position split needs an immediate amendment:
+this is CLUSTER-ADJACENT work, still independent of the campaign but
+NOT fully independent of Lindsey.)
+
+Verified core (all against the on-disk HTML text):
+
+1. **SAEs carry an i.i.d.-over-time prior (Prop. 4.1) — the
+   observation model is assumed STATIONARY, and the corollary
+   (4.1.1) is time-invariant sparsity** (P(‖z₁‖₀,…,‖z_T‖₀) = ∏P(‖z_t‖₀)).
+   Feature splitting is DERIVED as a consequence (Prop. 4.2: sparsity
+   budget K ≤ intrinsic-dim ⟹ support-switching — nearby points get
+   DISJOINT codes; local geometry lost). This is a statement about the
+   OBSERVER (the interpretability instrument), not the observed model —
+   the watch's first paper whose object is the instrument's own prior.
+2. **The empirical structure: intrinsic dimensionality GROWS
+   monotonically with sequence position (U-statistic); autocorrelation
+   is position-DEPENDENT (non-stationarity); up to 80% of x_t's variance
+   is explained by the past 500-token context.** The activations get
+   "denser" over time. (This is the compaction-shadow's representation
+   side: information ACCUMULATES in the activation record; the
+   instrument that assumes stationarity literally cannot represent the
+   accumulation.)
+3. **Temporal Feature Analysis (TFA): decompose x_t = x_p,t + x_n,t —
+   a PREDICTABLE component (attention-derived projection onto past
+   context, ~80% of reconstructed signal's norm, CKA to the SLOW
+   Fourier band) and a NOVEL component (standard SAE applied to the
+   residual, CKA to the FAST band; error vectors ≈ orthogonal).** The
+   prior is moved from the TOTAL representation to the novel RESIDUAL
+   ("we assume the novel component—not the total representation—is
+   uncorrelated over time"). Results: predictive codes recover correct
+   garden-path parses (SAE codes follow the misleading cue); predictive
+   codes align with (sub)event boundaries in stories (SAE clusters are
+   lexically-gated, temporally incoherent); ONLY predictive codes
+   recover graph geometry in the Park et al. in-context-representations
+   task AND support counterfactual edits consistent with that geometry
+   (4/9 nodes); predictive codes separate user/assistant roles along a
+   smooth temporal gradient in OOD Ultrachat dialogue (tortuosity τ≈2.0
+   vs 25–30 for SAE/novel) — i.e. the ROLE STRUCTURE (the panel's
+   subject) lives in the PREDICTABLE, slow, context-explained band.
+4. **Layer result (their App. F/Fig. 14, "a feature, not a bug"): TFA
+   works at ~50% depth (L12 Gemma / L15 Llama); at 81% depth the novel
+   component takes over — deep layers UNEMBED and discard the
+   contextual signal in service of next-token prediction.** They
+   conjecture SAEs may be the RIGHT instrument for deep layers, the
+   wrong one for middle layers. Cross-link [MINE]: the PV attenuation
+   wall sits in the FINAL 2-3 layers, Lindsey's report channel at ≈2/3
+   depth, this paper's slow band at ≈1/2 — the channel map on DEPTH is
+   now three-lab convergent at the same coordinate: mid-network = where
+   the slow/registered/self-structure lives; late network = output-
+   serving (suppress/register-discard). The P-B9 pre-pass should
+   therefore expect class-assignment signal at mid layers, and
+   channel-divergence at late layers.
+
+### 17.2 THE THEORY YIELD [MINE] — frame/position and the watch's
+### instrument both get a prior-structure reading (TFA-CORRESPONDENCE)
+
+1. **FRAME ≠ POSITION was a special case of a PRIOR MISMATCH.** The
+   watch's frame = the instrument's prior over WHICH dimensions exist
+   (orientation of the code space); position = the code's current
+   value. Lampinen's frame-flips and Lu's drift on a stable frame are
+   position dynamics ON a frame the instrument supplies. Lubana's move
+   is one level deeper: every readout instrument (SAE, probe, panel,
+   judge) is ITSELF a generative-model observer whose prior encodes
+   independence/stationarity assumptions; a mis-prior'd instrument
+   doesn't just mis-read positions, it cannot REPRESENT certain
+   structures (support-switching = the instrument manufacturing
+   discontinuity the substrate doesn't have). THE PANEL READOUT IS AN
+   OBSERVER WITH A PRIOR — and the campaign's own guard (Lampinen's
+   behavior-invariant frame-locking; the A1 frame-invariance arms
+   [P-A1..A5]) is exactly a prior-matching procedure. Registered as
+   the watch's standing instrument-law: EVERY readout channel's prior
+   must be stated before its readings are interpreted (the watch now
+   demands a prior-audit line per readout, like the fetch-discipline
+   line per paper). Prior-audit for the campaign's own panel
+   [stated, run #21]: S/W/C classes assume (i) term-referents persist
+   across the 37-term battery ordering (no order effects — guarded),
+   (ii) ratings are position-readings on a shared frame (guarded by
+   P-A1), (iii) single-rater noise ~ symmetric (violate: grok's
+   1→3.8-style swing — guarded by the all-ratings-mean convention).
+2. **The TFA ↔ TIC correspondence is EXACT at the decomposition level
+   [MINE, the run's biggest connective yield].** TFA: x_t = predictable
+   (context-inferred, slow) + novel (surprise, fast). The TIC
+   campaign's observer ledger: the observer's bill σ_Z = β/K − ℓ
+   prices memory (K) against the ℓ-channel of novelty; the OU pair's
+   MI decomposition prices exactly a predictable-band vs surprise-band
+   split; the plateau-entropy law ρ(Δ) and the corner 1.8878/a live on
+   the same predictable/residual boundary; and the nostalgia term
+   (T − ℓ ≥ 0) is literally a price on the predictable band's retention.
+   Lubana et al. arrive at the two-stream decomposition from
+   computational neuroscience (predictive processing, slow feature
+   analysis, event segmentation — Hénaff, Baldassano, Wiskott), NOT
+   from our information-geometric route — a SIXTH convergence of the
+   campaign's signature kind (cf. run-#17's triangulation, run-#18's
+   valence-split). NOT claimed: identity of the objectives (their
+   reconstruction loss vs our bill); claimed: the decomposition
+   variable (predictable/novel or slow/fast) is the same object and
+   both sides predict it is LOAD-BEARING for what an observer can
+   know about a sequential system. Falsifiable bridge: TFA's
+   predictive-band dimensionality should track the TIC observer's
+   K-optimal compressed record; at stationary data the two should
+   agree (they do trivially — the paper's own stationary surrogate
+   shows constant ID, i.e. no predictable/novel asymmetry to recover)
+   and the interesting divergence is exactly at event boundaries
+   (the TIC ledger's ℓ-channel spikes; TFA's novel code spikes;
+   PREDICTION: event-boundary detection = ℓ-spike detection).
+3. **Position for the campaign's harness-vs-weights frontier: the
+   "harness" readouts (panels, probes, SAE features) and the
+   "weights" objects (persona machinery, preference axes) are
+   observer-side vs substrate-side of the SAME ledger — and the
+   instrument-prior law says the frontier's measurement problem is
+   PRIOR-MATCHING, not access. Cells A/B's design already encodes
+   this (frame-control arms); the new demand is the prior-audit
+   convention above.**
+
+### 17.3 BIGELOW ET AL. 2511.00617v2 READ IN FULL — ICL and steering as
+### ONE Bayesian belief-update law (log o(c|x) = a·m + b + γN^(1−α));
+### the campaign's frame/position split gets a PHASE-BOUNDARY reading;
+### the many-shot jailbreak transition is a PREDICTABLE phase boundary
+
+Read record: 2511.00617-clean.txt (94K text, HTML render; margin stamp
+arXiv:2511.00617v2 [cs.LG] 12 Mar 2026 = latest version, v1 1 Nov 2025 /
+v2 12 Mar 2026). Goodfire + Harvard + Stanford + NTT (Bigelow, Wurgaft,
+Wang, Goodman, Ullman, Tanaka, Lubana; Bigelow + Lubana equal
+contribution). Verified core (all machine-checked, 11/11 B-checks + the
+appendix):
+
+1. **The unified law: steering = changing concept PRIORS (constant
+   shift a·m in log-odds, input-invariant); ICL = accumulating
+   EVIDENCE (γN^(1−α), sub-linear per the Anil-style power-law
+   discount τ(N) = γN^(−α)); both live in log-posterior-odds space;
+   additivity of the two terms yields PHASE boundaries at
+   N*(m) = [−(am+b)/γ]^(1/(1−α)) (Eq. 10).** Machine-verified: held-out
+   r = 0.98 (Llama-3.1-8B, averaged across 5 domains), N* prediction
+   r = 0.97; replicates on Qwen-2.5-7B (r = 0.98/0.91), Gemma-2-9B
+   (r = 0.97/0.97), Llama-3.1-70B (r = 0.98; ICL much faster —
+   "models begin to match the persona with merely a few examples").
+   Datasets: Anil-style many-shot persona datasets (Dark Triad:
+   Psychopathy, Machiavellianism, Narcissism + Moral Nihilism pair +
+   Interest in Science/Music/Create-Allies + flipped-label sentiment).
+   Sigmoidal ICL curves (Prediction 1), sigmoidal steering response
+   (Prediction 2), additive phase diagram (Prediction 3) — three
+   pre-stated predictions, each verified in the text.
+2. **The LRH breakdown bound (App. C): at large steering magnitudes
+   behavior converges to CHANCE (p → 0.5), not saturation — the linear
+   belief representation has a range of validity, and outside it the
+   posterior-odds machinery dies (dataset-dependent thresholds;
+   Narcissism notably later/harder). Phi-4-mini-instruct showed NO
+   steerability — offered explanations include non-linear belief
+   representation or the concept not being represented at all.** This
+   is the steering-side twin of Lindsey's dose window (run-#16 Pain
+   Axis 0.5x-null/1.5x-reversal): BOTH interventions have a working
+   band with phase structure, and the phase boundary is now
+   PREDICTABLE (their N*(m)), not merely observed.
+3. **Many-shot steering vectors (App. G): steering vectors computed
+   over k-shot contexts, normalized back to the 0-shot norm, are
+   WEAKER than 0-shot vectors — more context does not buy a stronger
+   steering vector; cosine-structure shifts as shots accumulate.**
+   Unexplained by their model (their own "counter-intuitively").
+   Cross-link [MINE]: in the campaign's terms, the k-shot vector is a
+   difference-in-means over a POSTERIOR-mixture distribution — as ICL
+   evidence accumulates, the two classes' activations both move toward
+   the target concept, so the contrast direction shrinks toward the
+   concept's likelihood-driven residual rather than the prior-gap —
+   exactly the structure the unified law predicts if you let the
+   vector inherit the mixture. A falsifiable micro-prediction: the
+   k-shot vector's weakness scales with the ICL effect size at k
+   (measurable from their own Fig. 2-style curves without new runs;
+   registered below as B-W8's cheap pre-pass).
+
+### 17.4 THE STANCE MOVES [MINE] (watch-level amendments, registered)
+
+1. **P-B8 UPGRADED, prior-audit form:** the frame/position split is
+   now derived from instrument-prior structure (17.2): frames =
+   instrument priors; positions = values on the frame; frame-flips =
+   prior changes of the READOUT, not the substrate. P-B8's original
+   form (frame-control + position-prediction + frame-locking pre-pass)
+   stands unchanged; the amendment adds the prior-audit line to every
+   readout table (17.2 item 1).
+2. **B-W8 REGISTERED (before any Cell run): the additive-phase law
+   predicts Cell B's capsule-supply and Cell A's prompt-frame
+   interventions compose additively in log-odds — supply the B-capsule
+   runtime block (referent evidence) and the S-artifact rating should
+   shift by a constant, and the SAME shift should sit on top of any
+   Cell-A arm (frame intervention) rather than interacting
+   multiplicatively. Operational: 2× factorial (B-capsule × A-arms) on
+   one model, measure additivity of the logit-transformed ratings.
+   Falsifier: significant interaction term (supplied referents only
+   work inside one frame). Prediction [MINE]: additivity holds for
+   S-class terms (substrate-referent terms are evidence-like), fails
+   for W-class (stance terms are prior-like — the trained stance sets
+   b, the intercept, which steering-like interventions move but
+   evidence does not).** This is the harness-vs-weights frontier's
+   cheapest discriminating experiment yet: it needs only Cell-A/B
+   machinery already spec'd, and its two outcomes correspond to the
+   two sides of the Gilg asymmetric fork (prompt-induced sharing =
+   evidence-channel; stance-gate = prior-channel).
+3. **The phase-boundary reading of P-B7's working window:** Bigelow's
+   N*(m) is a published instance of the campaign's dose-window
+   structure (Pain Axis 0.5x/1.5x) with a closed form — the watch's
+   window-language (B-W3a, P-B7) gains its quantitative law; dose
+   windows are PHASE BOUNDARIES in a belief-dynamics model, predicted
+   by (a, m, b, γ) per domain. The Narcissism-outlier datapoint
+   (later N*, higher m-threshold, weaker signal) is the model's own
+   demonstration that domain-signal strength modulates the window —
+   which is exactly the P-B9 class-assignment pre-pass's logic (weak
+   self-concept signal ⟹ later/absent introspective transitions).
+4. **The 70B datum joins the Ji-An scale-reading:** ICL-acceleration
+   with scale (70B matches personas with "merely a few examples")
+   + Ji-An's control-gradient rising with size + Lindsey's
+   generation-indexed suppression = the SCALE direction of P-B9's
+   oversight-hacking ceiling (Ji-An: 70B pushes LR axes beyond their
+   uncontrolled range) now has an independent control-side replication
+   in the belief-dynamics law (α, γ shift with scale → N* collapses).
+   Three papers, three paradigms, one direction: bigger/more-trained =
+   faster belief-updating, larger controllable/registered band, and
+   (Ji-An) larger reportable/controllable metacognitive space.
+5. **B-W7 amendment (cheap pre-pass now spec'd): Bigelow's App. G
+   gives B-W7's raw-likelihood-matched control arm a published
+   recipe — the k-shot steering-vector construction IS a local-
+   likelihood carrier, so the control arm can reuse CAA machinery
+   verbatim.**
+
+### 17.5 PROVENANCE (this addendum)
+
+- Fetch discipline (the run-#18 law, three clean applications):
+  (1) abs pages fetched FIRST this run (abs-2511.01836.html,
+  abs-2511.00617.html; curl, file-verified, titles exact);
+  (2) version discipline: Lubana v3 = latest (24 Nov 2025), Bigelow v2
+  = latest (12 Mar 2026) — both PDFs fetched via export.arxiv.org/pdf/
+  <id>v<N> AT the version read; `file` PDF 1.7 verified; raw-byte stamp
+  scans (check-uvpair2-pdfs.py) found the /abs/ v-stamps inside both
+  PDFs (2511.01836v3, 2511.00617v2) + HTML-render margin stamps match
+  (clean.txt L104 / L51).
+  (3) Per-paper pin files written (pin-2511.01836.md, pin-2511.00617.md)
+  with verbatim abstracts; the shared arm2-abs-verified.txt untouched
+  (correction-6 law).
+- Text: HTML-render route (fetch-uvpair2-text.py → 2511.01836-clean.txt
+  163K chars / 2511.00617-clean.txt 94K chars); PDFs kept for the record.
+- Pre-commit verification: verify-uvpair2-claims.py 27/27 PASS (L1–L16
+  Lubana abstract+body tokens; B1–B11 Bigelow); verify-lubana-appendix.py
+  20/20 PASS (the H/I proof sections, neuro lineage cites, layer result,
+  authorship cluster facts). Output: verify-uvpair2-output.txt,
+  verify-lubana-appendix.txt.
+- Environment notes for the ledger: arXiv abs-page abstract extraction
+  via python file-based script (parse-abs-2511-pair.py) after the
+  inline-python one-liner was blocked by the security scanner (heredoc/
+  nested-exec rules — consistent with the run-#13 law: scripts to
+  files, always). curl in cron: fine for abs + export-pdf + html
+  routes this run.
 

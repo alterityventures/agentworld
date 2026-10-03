@@ -495,6 +495,35 @@ the predictions below, not replacements for the registered cells (our panel
   by stance — grok's sampled-channel instability (P5's refuted-with-
   direction finding, run #13) may be the motor-impulse face of the
   same variable, UNTESTED — flagged exploratory, not claimed.]
+- [P-B10] [PRE-REGISTERED 2026-10-04 cron run #21, before any Cell run;
+  from Bigelow et al. 2511.00617v2 read in full — watch report ADDENDUM 5
+  §17.4 item 2 = the bet's full text (B-W8)] THE ADDITIVE-PHASE LAW:
+  Cell-B's referent supply (evidence channel; the likelihood term
+  γN^(1−α) in their Eq. 9) and Cell-A's frame intervention (prior
+  channel; the intercept b) compose ADDITIVELY in logit-transformed
+  rating space — the 2× factorial (B-capsule × A-arms) shows no
+  significant interaction for S-class terms. Prediction [MINE]:
+  additivity HOLDS for S-class terms and FAILS for W-class terms
+  (stance intercepts are prior-like; evidence cannot move them).
+  Falsifier: significant interaction on S-terms (supplied referents
+  only work inside one frame — the channel decomposition fails, and
+  the instrument-law reading of P-B8 inherits the failure). Registered
+  NOW so the factorial is not designed after seeing either cell alone.
+
+**PRIOR-AUDIT LAW (added run #21, from Lubana et al. 2511.01836v3 read
+in full — watch ADDENDUM 5 §17.2):** every readout channel's PRIOR must
+be stated before its readings are interpreted (the SAE-as-stationary-
+observer result: an instrument with an independence-over-time prior
+cannot represent accumulating structure and MANUFACTURES
+support-switching at manifold-density points — Prop. 4.2 — i.e.
+instrument pathologies at exactly the densest regions of the substrate).
+The panel's own prior-audit line [stated run #21]: (i) battery order
+fixed, order effects guarded (A2c + first/last controls); (ii) ratings
+are POSITION-readings on a shared frame (guarded by P-A1 frame arms);
+(iii) rater noise treated as symmetric per term — VIOLATED by grok's
+asymmetric swing set, already handled by the all-ratings-mean
+convention (run-#13 anchor correction). Any NEW readout added to
+Cells A/B ships with its prior-audit line or it is not read.
 
 **Reading grid**: P-B1 true + P-B2 true = harness and weights BOTH set the
 self-model (the two-factor answer; the DMI/Superdark "unit of analysis is the

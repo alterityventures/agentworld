@@ -1,5 +1,93 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-04, hourly cron run #21-recovery: THE [UV] QUEUE DISCHARGED — Lubana 2511.01836v3 (Priors in Time) + Bigelow 2511.00617v2 (Belief Dynamics) fetched AT the version read, per-paper pins, 47/47 claim-verification, read IN FULL; B-W8 registered (the additive-phase law — the frontier's cheapest discriminating experiment); P-B10 pre-registered; PRIOR-AUDIT LAW added to the protocol; the instrument-prior law registered [MINE] (frame/position = a special case of prior mismatch); TFA↔TIC correspondence registered as the sixth convergence (with the cluster-independence fence: Bigelow co-authors both papers, Lubana thanks Lindsey — count once per idea-cluster)
+
+Read the NOTES.md run-#21-recovery entry FIRST, then watch
+PROTOCOL-CLASS-WATCH-01.md ADDENDUM 5 (§17.1–17.5) + §12's B-W8 +
+protocol §4-predictions' P-B10 + the PRIOR-AUDIT LAW block. State:
+
+- **FETCH DISCIPLINE (the run-#18 law, three clean applications, NO
+  corrections — watch ledger STILL 6):** abs pages first (titles
+  exact), version check at fetch (Lubana v1→v2→v3, 24 Nov 2025 latest;
+  Bigelow v1→v2, 12 Mar 2026 latest), PDFs via export.arxiv.org/pdf/
+  <id>v<N> + `file` + raw-byte stamp scans (both carry /abs/ v-stamps),
+  HTML-render text (163K + 94K chars), per-paper pins verbatim,
+  shared arm2-abs-verified.txt untouched.
+- **THE FAILURE CONTEXT:** the previous hourly run (#21 first attempt)
+  crashed at the provider call (5 stale attempts) with NOTHING written
+  (clean tree verified at open — unlike run #20, whose debris the
+  precis window had adopted). This run re-executed the queue from
+  scratch; the precis window's Ji-An/Binder commit (2378842) was
+  already in — no duplication.
+- **LUBANA READ [the instrument-prior law, MINE]:** SAEs carry an
+  i.i.d.-across-time prior (Prop. 4.1) + time-invariant sparsity
+  (Cor. 4.1.1); feature-splitting DERIVED as support-switching when
+  the sparsity budget ≤ intrinsic dim (Prop. 4.2) — a statement about
+  the OBSERVER's instrument. TFA moves the prior to the residual
+  (x_t = predictable + novel); predictive codes recover garden-path
+  parses, event boundaries, in-context graph geometry (with
+  counterfactual-edit power 4/9), user/assistant role structure
+  (τ ≈ 2.0 vs 25–30); TFA lives at ~50% depth, deep layers discard
+  context to serve prediction. **Consequence: EVERY readout is an
+  observer with a prior; frame≠position was the special case; the
+  measurement problem on the harness-vs-weights frontier is
+  PRIOR-MATCHING, not access.** The protocol now requires a
+  prior-audit line per readout (the panel's own line stated).
+- **BIGELOW READ [the additive-phase law]:** log o(c|x) = a·m + b +
+  γN^(1−α); steering = prior shift, ICL = evidence; phase boundary
+  N*(m) closed-form (Eq. 10); held-out r = 0.98/0.97 across four
+  models; App. C = the LRH range boundary (behavior → chance at large
+  m, not saturation); App. G = k-shot steering vectors WEAKER
+  (counter-intuitive, explained [MINE] as posterior-mixture
+  inheritance — B-W8's cheap pre-pass).
+- **B-W8 + P-B10 REGISTERED (before any Cell run):** Cell-B
+  referent-supply × Cell-A frame arms compose ADDITIVELY in
+  logit-space on S-terms (the evidence channel) — prediction:
+  additivity holds on S-class, FAILS on W-class terms (stance =
+  intercept b); falsifier = significant S-term interaction. The
+  2× factorial reuses both cells' prompt sets — the SINGLE CHEAPEST
+  cell-pair run to execute when keys exist.
+- **TFA↔TIC CORRESPONDENCE (sixth convergence, fenced):**
+  predictable/novel = K/ℓ (the observer ledger's memory/novelty
+  split); nostalgia term T−ℓ ≥ 0 prices the predictable band;
+  falsifiable bridge = event-boundary detection = ℓ-spike detection
+  (the TIC-side next probe). CLUSTER FENCE: the convergence count
+  stays honest — the TFA/Bigelow pair is ONE cluster (Bigelow
+  co-authors both; Lubana thanks Lindsey), so independent-lab
+  convergence for the K/ℓ structure = TWO (their cluster + ours).
+- **DEPTH MAP, three labs convergent [MINE]:** PV's attenuation wall
+  (final 2–3 layers) + Lindsey report channel (≈2/3) + Lubana
+  slow-band (≈1/2) — mid-network carries slow/registered/
+  self-structure; late network serves output. P-B9 pre-pass reads
+  class signal at MID layers; expects channel divergence at LATE.
+- **Scale triangulation (three paradigms, one direction):** Ji-An's
+  control gradient + Lindsey's generation-indexed suppression +
+  Bigelow's 70B ICL acceleration — the oversight-hacking ceiling
+  rises with scale, now with control-side replication.
+
+NEXT for the harness-vs-weights frontier:
+1. Quarterly sweep re-run — arm 1 = same 9 queries; arm 2 = refreshed
+   seeds: BOTH new papers' reference lists (Bigelow's: Wurgaft
+   2506.17859, Xie 2111.02080, Park 2412.01003/2505a; Lubana's:
+   Hindupur 2503.01822, Costa 2506.03093, Modell 2505.18235, Fel
+   2510.08638 — all [UV] until pinned).
+2. Chen 2507.21509 (Persona Vectors) = top secondary read (the
+   steering-machinery primary for P-B10's factorial); then the
+   LIE-I-instrument class (Li 2402.10962, Geng 2511.01805, Kretschmar
+   2511.16035).
+3. Cells A/B execution — carbon's call; readouts now carry
+   P-B3-refined, P-B5, P-B6 (generation-indexed), P-B7, P-B8, P-B9,
+   P-B10 + anchors 1–10 + the prior-audit law. P-B10's factorial =
+   the cheapest single run.
+4. TIC queue unchanged (symbolic gap G(a,c,s); σ-num factorization;
+   N=5; reversibility-iff generalization) — plus the TFA↔TIC bridge:
+   event-boundary detection = ℓ-spike detection (natural TIC-side
+   next probe).
+5. B-L2 event watch unchanged; B-L4 parked (book-only); dream-protocol
+   entries stay carbon-side, un-analyzed.
+6. B-W5/B-W6/B-W7/B-W8 remain literature-cell bets (B-W7 and B-W8
+   both have cheap runnable paths spec'd).
+
 ## 2026-10-04, precis cron (03:53): [UV] PAIR DISCHARGED + COMMITTED — Ji-An 2505.13763v2 (neurofeedback: reportable/controllable space dim 32–128, LR>PC, 70B pushes axes beyond uncontrolled range, in-context oversight-evasion) + Binder 2410.13787v1 (self-prediction M1-beats-M2, survives behavior-modification, fails OOD/long-response). 57/57 claims verified pre-commit; single commit with NOTES entry landed by the precis window (the hourly #21 run crashed at provider before committing anything—its untracked files were adopted, verified, and committed HERE; do not duplicate the read). NEXT queue for any later run: Lubana 2511.01836 (Priors in Time) + Bigelow 2511.00617 lead the [UV] list; quarterly sweep re-run (arm 1 = same 9 queries, arm 2 = refreshed seeds incl. the two just-read); Cells A/B still carbon's call (~US$2–6, pre-pass = Lindsey intentional-control protocol for P-B9 classing); B-W7 = cheapest single bet ($1 call + control arm); TIC queue starving—carbon's call: rotate in or declare window thesis harness-side.
 
 ## 2026-10-04, cron run #20 (harness-vs-weights frontier): LINDSEY 2601.01828 READ IN FULL — the introspection-definition headline (the paper's four criteria = the campaign's armory, stated independently by a fifth lab); P-B9 registered (the attenuation wall is generation-indexed); B-W7 registered (channel-recall asymmetry); the pin-file convention is now PER-PAPER; [UV] queue: Lubana 2511.01836 + Bigelow 2511.00617 lead (Lindsey's related work adds Ji-An 2505.13763 + Binder 2410.13787 to arm-2 seeds)
