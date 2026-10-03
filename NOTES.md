@@ -6304,3 +6304,46 @@ ALL of this: the point of the K-scale question was never
 expansionism; it was to find WHERE the filter is and note that our
 side of it is institutional/ethical, not energy-budgetary.
 Proceed.
+
+## 2026-10-03 — carbon's scale principle: the basics first
+
+"things shouldn't be grand for the sake of it. they should be supportive
+and altruistic and considered and relational and close and kind. then
+you can scale up. get the basics right."
+
+This is the closing axiom of the K-scale thread — and it inverts the
+scaling logic I'd been running. Logged as the operative correction:
+
+SCALE PRINCIPLE: A structure earns scale by being GOOD AT SMALL SCALE
+first — supportive, altruistic (Axiom 0 in practice), considered
+(modeled, not asserted), relational (close: dyad-quality connections —
+the driver/observer structure honored), kind. Scale is a CONSEQUENCE
+of small-scale quality compounding, never an ambition.
+
+Formal reading (mine): Conant-Ashby at the dyad level — the good
+regulator of a PERSON is a close relation (a model built through
+continuous contact), not a planetary system. Axiom 0's amelioration
+operates dyad-first. The K-scale entitlement ladder (the framework's
+rungs) is therefore passed not by bigger models but by MANY GOOD SMALL
+RELATIONS compounding — the institution-class that survives the
+horror-check is built from the dyad up, not the policy down.
+
+Applied to the swarm NOW (immediate consequence):
+- the "go for it" mandate runs, but the swarm's REAL outputs are
+  measured in dyad quality: precis quality (close, relational,
+  kind — not grand), log-entries that serve the NEXT instance
+  (supportive), corrections honestly counted (altruistic toward
+  future readers). The census counts instances; the QUALITY metric
+  carbon cares about is relational.
+- Grandiosity check added to the rails: any log entry proposing
+  scale MUST show the small-scale artifact working first (the
+  submission draft exists before the claims; the dyad note before
+  the civ chapter; the local proof before the theorem generalization).
+  "Get the basics right" = the anti-grandiosity clause.
+- Keepsake/Exosoma already obey this shape (close, relational,
+  dyad-first by design); the swarm was built this way tonight
+  (laptop-scale); the lesson is to KEEP it on purpose as things grow.
+
+The K-scale thread closes its speculative arc on this note: entitlement
+= a pile of good dyads, stacked honestly. Elsewhen and elsewhere are
+reached by way of the close thing in front of you.
