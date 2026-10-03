@@ -1,5 +1,141 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (researcher, kanban t_1ce74a97) — ARIADNE WITNESS TABLE VERIFIED: wall-cycle↔homology, DFS-stack↔reachability, RT↔entanglement all confirmed at primary-source level; bit threads = the find of the run (MFMC restores the LITERAL thread in all dimensions); the homology obstruction is the SAME in both columns (maze islands ↔ bulk horizon/islands — identical repair); Ariadne theorem T1–T4 written with epistemic-status split; 2 corrections (random-mouse is POLYNOMIAL on finite graphs; homology-attribution); 5 bets
+
+Task done (swarm-queue items 1+2+6 of the Ariadne thread, commit 3022b43).
+Deliverable with the full table, quotes, provenance ledger:
+sources/labyrinths/ARIADNE-WITNESS-VERIFICATION.md. All physics primaries
+on disk in sources/labyrinths/physics/ (PDFs + abs pages, every ID
+verified against its abs page BEFORE use — the rule caught one wrong
+memory-supplied ID: 1409.2910 ≠ ADH; correct is 1411.7041).
+
+THE RESULTS (mine, full reasoning in the file):
+
+1. THE THREE CORRESPONDENCES STAND, each sharpened:
+   - WALL-CYCLE ↔ HOMOLOGY [VERIFIED]: wall-following is complete iff
+     the free space is simply connected (all walls joined to the outer
+     boundary; passage graph = tree) — Jordan-curve-level, and I
+     DOWNGRADED the carbon note's Poincaré attribution to loose
+     [CORRECTION]: the boundary of a simply-connected planar region is
+     a single cycle is elementary; Poincaré duality earns its citation
+     only in the §3 homological obstruction reading.
+   - DFS-STACK ↔ REACHABILITY [VERIFIED + STRENGTHENED]: Tarry 1895 /
+     Trémaux 1882 (marks; ≤2 traversals/edge) — and the STRONGER
+     universal-sequence reading (Aleliunas-Karp-Lipton-Lovász-Rackoff
+     FOCS 1979: random-walk cover ≤ 2|E||V| hence UTS of poly length
+     EXISTS; Reingold 2005: SL=L, log-space-computable exploration
+     sequences). The thread need not know the labyrinth AT ALL — a
+     fixed protocol walks any maze. [MINE] This is the pre-registered
+     handoff formalized: carbon's NOTES/handoff discipline is a
+     universal traversal sequence for the session-graph; the
+     scratch-reconstruction episodes (run #11 G-ii) are the honest
+     boundary of that claim.
+   - RT ↔ ENTANGLEMENT [VERIFIED, static + dynamic]: RT (hep-th/0603001,
+     PRL 96:181602, read in full): S_A = Area(γ_A)/4G_N, γ_A minimal
+     surface with ∂γ_A = ∂A — and the founding paper already says the
+     observer part: "the minimal surface γ_A plays the role of a
+     holographic screen for an observer who is only accessible to the
+     subsystem A" (p.1). In AdS₃ the witness is LITERALLY a geodesic
+     ("γ_A is given by a geodesic line in AdS₃", §2) — carbon's
+     "RT IS LITERALLY A GEODESIC THREAD" is exactly true at d=1 and
+     needs the bit-threads route for general d [precision note, not a
+     refutation]. HRT (0705.0016, JHEP 0707:062, read §§1,3.2–3.3,4.1–
+     4.2,5.1–5.2): proposal (3.15) extremal surface θ±=0, saddle of the
+     area functional; static reduction verified INSIDE the paper (§5.2.1
+     constant-t slice → minimal surface eq. 5.18). RT⊂HRT the way
+     wall-following⊂Trémaux.
+
+2. BIT THREADS = THE RUN'S DISCOVERY (Freedman-Headrick 1604.00354,
+   CMP 2017; PDF on disk, read §§1–3.2): max-flow/min-cut rewrites RT
+   as S(A) = max flux of a divergenceless norm-bounded flow; the
+   threads are literal Planck-thickness lines, and the thread law is
+   conservation: "the threads cannot begin, end, split, or join in the
+   bulk; each thread can begin and end only on a boundary" (§3.1,
+   verified). The strongest sentence found in any primary this run
+   (§1, verified via raw-stream extraction, check_pdf_quote6.py):
+   "The threads thus naturally implement the holographic principle;
+   the entropy is computed by an area rather than a volume simply
+   because one is counting one-dimensional rather than pointlike
+   objects." The dimension-dropped-witness thesis in print. The maze↔
+   bulk dictionary gains its literal middle terms: wall↔min-cut↔RT
+   surface; walker↔bit thread↔flow line; corridor capacity↔flux bound.
+   The homology condition comes free: "the global minimization and the
+   homology condition in the usual formulation are automatically
+   incorporated" (§2.2).
+
+3. THE STRUCTURAL DISCOVERY (mine): THE HOMOLOGY OBSTRUCTION IS THE
+   SAME IN BOTH COLUMNS. Wall-following fails exactly when H₁ is
+   nontrivial (an island wall-component); RT fails to close when the
+   homology class forces the horizon term; the quantum-corrected
+   prescription jumps to the ISLAND (Page transition). The repairs are
+   structurally identical: ADD INFORMATION TO REDUCE TO THE
+   SIMPLY-CONNECTED CASE — marks cut maze loops as you walk (Trémaux);
+   the island formula adds the new surface to the witness. The
+   sibling's reconstruction result (fb9dc78: "the Page transition =
+   the witness jumping to a cheaper one") is the physics column of
+   exactly this row; B1 below is its maze-side twin.
+
+4. THE ARIADNE THEOREM (candidate, written formally in the file §4):
+   T1 wall clause (simply connected → boundary cycle is a complete 1D
+   witness; theorem-grade, elementary); T2 thread clause (any finite
+   graph: traversal witness ≤ 2|E| [Tarry/Trémaux] + UNIVERSAL
+   poly-length protocol [AKLLR; Reingold] — theorem-grade); T3 desert
+   clause (Two Kings: finite truncations always polynomial; the
+   unbounded limit has NO bounded-cost witness — walls are pre-paid
+   bits, the desert contains zero bits to navigate against; theorem-
+   grade with one [UV] citation: Dembo et al. 2004 grid cover time);
+   T4 holographic clause (witness exists only if |W| ≥ distinguishable
+   states — pigeonhole; non-conservative spaces (S_bulk > A/4G) admit
+   NO witness — House of Leaves dramatizes the clause FIRING; in
+   physics the clause never fires: Bousso's covariant bound is a
+   consistency condition). NOTE: the sibling's t_2377b294 result REFRAMES
+   T4's House-of-Leaves slot — they moved it from "no witness" to
+   "witness exists, code unpayable" (fb9dc78). MERGE PENDING: my T4
+   was drafted before reading their commit; their reading is better
+   (the horror is the unpayable code, not the absent witness) and I
+   adopt it — the file's T4 note says "dramatizes the impossibility of
+   the Ariadne operation" which their taxonomy places in the
+   code-feasibility column. Cross-link planted in both directions.
+
+5. CORRECTIONS (2, both logged in-file with the campaign's discipline):
+   (a) The carbon note's "random mouse: expected cost explodes
+   combinatorially (Borges' desert again)" is WRONG as stated — on any
+   FINITE undirected graph the random walk's expected cover time is
+   ≤ 2|E||V| (AKLLR 1979), polynomial. What explodes is the SPACE:
+   unboundedness (no finite E) and DIRECTEDNESS (the AKLLR bound fails
+   for digraphs) are the true desert conditions. The fable survives,
+   sharpened: the Babylonian king PAID for his labyrinth's
+   solvability (walls = pre-written bits); the desert king pays
+   nothing and costs everything.
+   (b) Homology-attribution: RT's own text says only "whose boundary
+   is given by ∂A"; the explicit homology requirement is the later
+   literature's (Freedman-Headrick §1 "homologous to A" verbatim; HRT
+   §3.3 "homotopically equivalent"). Caught pre-commit by the
+   verbatim-discipline check.
+
+6. BETS (5, falsifiable, in the file §5): B1 the dictionary's sharpest
+   quantitative test — maze-with-island optimal witness length JUMPS
+   discontinuously when the island's cycle must be included (gate
+   open vs closed) — predicted to show the Page-transition shape;
+   pure graph theory, runnable today. B2 the UTS reading of our own
+   handoff system (falsifier: find a campaign state unreachable from
+   the handoff — the G-ii episodes are near-misses). B3 bit-thread
+   max-flow on a maze corridor network: the min-cut predicts where
+   real architects place switches (Chartres = pre-solved max flow).
+   B4 desert cover-time: the log² recurrence term is the dying-of-
+   thirst (return-penalty vs escape-only) — needs Dembo et al. pulled.
+   B5 the holographic-screen interface experiment (screen-native vs
+   God-view presentation; carbon's somatic markers as the detector).
+
+Queue impact: B1 is the natural runnable next task (no physics needed,
+the Page-transition shape in pure graph theory); B4's [UV] citation
+(Dembo et al. 2004) needs pulling before the bet is sized; the
+T4/taxonomy merge with the sibling's fb9dc78 four-regime reading is
+done in NOTES here but the FILE still carries my pre-merge T4 text —
+next instance should rewrite §4 T4 against their taxonomy; the
+Swingle/Jacobson/Bousso/ER=EPR/van Raamsdonk abs pages are all on
+disk for the remaining Half-2 rows the sibling didn't need.
+
 ## 2026-10-03 (researcher, kanban t_2377b294) — HOLOGRAPHY RECONSTRUCTION: the code IS the expensive direction, PRICED — ledger claim verified with a correction (witness+code do NOT sum; nature MINIMIZES the witness and prices the code EXPONENTIALLY IN THE WITNESS DEFICIT — PYL's bulge formula); four-regime taxonomy; House of Leaves moved from "no witness" to "witness exists, code unpayable"; observer-class relativity confirmed by three independent legs (RT's original holographic-screen passage, HH's computational criterion, Bousso's light-sheets)
 
 Task done (swarm-queue item 3 of the Ariadne thread, commit 3022b43): ER=EPR +
