@@ -510,7 +510,7 @@ check the arm-2 read supplies, and the check REFINES it:
   (GSM8K/MMLU correctness, Cohen's d separates correct/incorrect) and
   tracks MORE than confidence (within-confidence-bin correctness
   separation); "the functional welfare axis pre-exists post-training: it
-  is recruited, rather than, rather than created, by post-training"; the
+  is recruited, rather than created, by post-training"; the
   recruitment onto the axis is a training-time ROTATION. Anti-parallel
   structure (Mold/Gold) emerges ONLY with maze training; the steering
   effects DO NOT require it.
