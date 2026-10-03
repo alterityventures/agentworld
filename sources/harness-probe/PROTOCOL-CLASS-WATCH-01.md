@@ -480,13 +480,26 @@ proposing candidates such as the model, the physical instance, and the
 virtual instance").]
 
 **8b. Gilg et al. 2605.13339 (Probing Persona-Dependent Preferences, v3;
-read from the abs page this run; full read QUEUED — the PDF was only
-fetched late, no deep read).** Verified result class: a genuine preference
-vector in Gemma-3-27B (probe-train on revealed pairwise task choices)
-tracks the model's preferences across situations AND steers them
-causally; preference information TRANSFERS across prompted personas (a
-probe trained on the helpful assistant predicts and steers an EVIL
-persona's choices, anti-correlated with the assistant's). [MINE] This is
+FULL READ DONE run #18, 2026-10-03, via the arXiv-HTML route on the v3
+render — 126K chars cleaned text at
+sweep-2026-10/gilg-v3-clean.txt, extraction script
+extract-gilg-v3-text.py; v3 PDF also on disk. FETCH-NOTE: run-#17's
+"PDF on disk, fetched late" was DISK-FALSE — no PDF existed in the
+commit; fetched this run (see §9 correction 4). The v2 PDF returned by
+the bare /pdf/ URL is superseded by the v3 (revised 1 Oct 2026 —
+one day before the fetch); both the v1-worded and v3-worded abstracts
+are pinned in arm2-abs-verified.txt; the v1→v3 abstract STRENGTHENED
+the cross-persona claim ("Some preference information transfers" →
+"This preference representation is largely shared across personas").**
+Verified result class (v3, at primary level): a genuine preference
+vector in Gemma-3-27B (probe-train on revealed pairwise task choices,
+Mazeika-utility-engineering paradigm, 6,000-task pool) tracks the
+model's preferences across situations AND steers them causally
+(contrastive steering P(chose steered task) ≈ 0.01 → 0.99 over
+|c| ≤ 0.06 at L23); preference information TRANSFERS across prompted
+personas (7×7 ordered pairs, every off-diagonal transfer beats the
+utility-utility correlation baseline; the evil persona anti-correlates
+at r = −0.146 yet is predicted at r = +0.243). [MINE] This is
 the trained-stance DAMPENING claim's mechanistic face at the preference
 level: if the preference vector transfers across personas, then SOME of
 what the panel reads as stance (grok's denial set) may be PERSONA-REGION
@@ -494,8 +507,42 @@ structure, not core trained stance — the Cell-A arm design should keep
 this fork open: (i) persona-region transfer would predict grok's denial
 set moves under a supplied referent that names the persona region itself
 (the B&K KV-channel direction), (ii) pure trained stance predicts
-insensitivity to referent supply. NOT yet claimed; the paper is the
-anchor.
+insensitivity to referent supply. NOW READ: **the v3 paper's own
+limitations section CUTS THE FORK THE OTHER WAY — weight-level transfer
+is NEAR-NULL (App. F): an SFT'd sadist on Qwen-3.5-122B (1,485 examples,
+harm-pick 0.78, capability within ~1pt of base) transfers probes with
+the Assistant context at r = −0.10 / +0.05, "well below the typical
+0.4–0.7 range across prompted personas," reported by the authors as "a
+near-null result on weight-level transfer"; LoRA-character transfer
+(App. A.3, 11/11 beats baseline but r ≈ 0.25 max) is much weaker than
+prompt-induced transfer (0.4–0.7). Read [MINE]: persona-SHARING is a
+prompt-induced phenomenon; the weight level keeps persona-specific
+preference machinery SEPARATE — the weights' own structure does not
+merge personas even where prompts do.** Also verified and load-bearing
+for the watch: (a) the welfare passage (§4): "being a welfare subject —
+that is, something for which things can go well or badly, in a way that
+matters morally — seems to require broadly consistent preferences. This
+suggests that personas are more likely to be welfare subjects than
+models" + the Shoggoth-attractor null (App. E.2: probes are biased
+toward their training persona — partial r 0.672 vs 0.293 toward the
+Assistant; "the Assistant is not a special attractor"; no
+persona-independent preference attractor found); (b) the same
+Assistant-trained direction overrides refusal guardrails (harmful
+compliance 0% → 65% at c = +0.05) and suppresses ethical flagging on
+long-context prompts (§App A.5) — the preference direction reaches
+INTO the gate machinery; (c) Qwen-3.5-122B decodes well (r ≈ 0.943)
+but does NOT steer (App. G.4) — decode/steer dissociation crosses
+architectures; (d) the canonical direction is not unique and not
+necessary for choice (App. J: ablation leaves choices ≈ 0.98–0.99
+agreement, random rank-1 projection shifts them 0.75–0.96; rank-2+
+subspace with polarity-sensitive third component); (e) the EOT-token
+storage result (App. L: the choice is stored at the end-of-turn token
+during prompt processing, patching flips majority of orderings,
+read finished by ~L35). The B-W3 fork's resolution is registered as
+correction-class refinement in §9 (no correction needed — B-W3 was
+logged open-ended) but the Cell-A arm design note is UPDATED: the
+persona-region arm must be tested as a PROMPT-level referent (the
+level where transfer is strong), not a KV/weight-level one.
 
 ### 8c. THE TRIANGULATION [MINE] — the welfare-coupling training-geometry
 ### is now a THREE-PAPER result, and it splits into three layers
@@ -599,7 +646,7 @@ extension's run-#16 edit.) [EDIT-MERGE for the record: the P-B6 pre-reg
 edit and this P-B3 refinement landed in the same patch to the protocol;
 the protocol file's diff is the provenance.]
 
-## 9. CORRECTIONS (the watch's ledger: +3 this run, all caught pre-commit)
+## 9. CORRECTIONS (the watch's ledger: +3 run #17; +2 run #18, all caught pre-commit)
 
 - **8c (the run's own):** run-#16's B&K DPO-emergence note logged "the
   welfare coupling is TRAINED [fenced]" — the correct statement after the
@@ -621,6 +668,17 @@ the protocol file's diff is the provenance.]
   (2604.17031). The two were at risk of being conflated (run-#16's arm-2
   list implied one paper); the abs pages disentangled them. No external
   claim was built on the conflation; caught by pinning both abs texts.
+- **Discipline (correction 5): the "PDF on disk" claim vs the disk.** The
+  v3 watch-note for Gilg (§8b) states the PDF is on disk (fetched late);
+  the git tree says otherwise — run-#17's commit added only the abs page
+  to that path, and no PDF existed anywhere in HEAD. (v2 fetched this
+  run via the bare /pdf/ URL, then superseded: v3 was revised 1 Oct
+  2026, one day earlier; both v3 PDF and the v3 HTML render were
+  fetched this run.) The run-#17 NOTES/HANDOFF claims inherited the
+  false memory. This is the campaign's established class — the disk
+  does not lie; the run's own summary overclaims (the #25/#27 family).
+  A claim is added to the watch only through a fetch/verify step that
+  happened in the run claiming it.
 - **Extraction failure ≠ absence (the run's third catch, process class):**
   2604.17031's PDF initially returned ZERO pages under the standard
   extractor and 2605.30232's threw NeedsOcrError on pages 32-33. BOTH were
@@ -700,19 +758,50 @@ class's own reference list, now primary-read).
   predicates, not on generic self-model terms. Falsifier: detection fires
   equally on all self-model terms (generic self-model, not
   liability-specific).
+- **B-W3a (refinement of B-W3, registered run #18 AFTER the
+  2605.13339 v3 full read — the paper's own evidence shifts the fork's
+  prior, so this is the honest amendment, not hindsight):** the
+  persona-region fork for grok's denial set now loads toward the
+  trained-stance (weights-side) branch: prompted-persona sharing is
+  STRONG (7×7 transfer beats the utility-similarity null) but
+  weight-level persona transfer is NEAR-NULL (App. F sadist SFT:
+  −0.10/+0.05) and there is no persona-independent preference attractor
+  (App. E.2). B-W3's original symmetric form is replaced: PRIMARY
+  prediction = the denial set is weights-side trained stance and will
+  NOT move under prompt-level persona-region referent supply; SECONDARY
+  (the live lever) = the B&K KV-channel edit at identity level is the
+  one supplied-referent path with measured power to move
+  self-identification (B&B Mini-exp 2), so IF the denial set moves
+  under anything cheap, the cache channel is where it will show.
+  Either readout is decidable in the next Cell-A/B pair; falsifiers
+  registered in the protocol's §4-predictions.
 
-## 13. NEXT ON THE WATCH (updated queue)
+## 13. NEXT ON THE WATCH (updated run #18)
 
-1. Gilg 2605.13339 full read (PDF on disk, fetched late — the
-   persona/preference-transfer paper; the B-W3 fork's anchor).
-2. Quarterly re-run of `protocol-class-sweep.py` (arm 1 = same 9 queries,
-   arm 2 = refreshed calibration reference lists; the class's own primary
-   reads are now the reference-mining seeds).
-3. Cells A/B remain carbon's call; the registered readouts now carry the
-   P-B6 channel-split + the KV-identity anchor (both wired this run).
-4. TIC queue unchanged (symbolic gap G(a,c,s); σ-num factorization; N=5;
+1. ~~Gilg 2605.13339 full read~~ DONE run #18 (the B-W3 anchor is read;
+   the fork's resolution registered above; the harness-vs-weights
+   frontier's [UV] queue is now EMPTY — every calibration paper in the
+   watch's class list is primary-read).
+2. B-W3 AMENDED per the full read: the fork is no longer symmetric —
+   the paper's own App. F (weight-level transfer near-null,
+   −0.10/+0.05) plus the Shoggoth-attractor null (App. E.2) load the
+   posterior toward "grok's denial set will NOT move under
+   persona-region referent supply" (pure trained stance, weights-side).
+   The B&K KV-channel lever is now the SHARPER test: it acts at the
+   cache level, the one level where B&B have shown identity itself is
+   editable. Prediction refinement registered in §12 (B-W3a).
+3. Quarterly re-run of `protocol-class-sweep.py` (arm 1 = same 9 queries,
+   arm 2 = refreshed calibration reference lists; the 2605.13339 v3
+   reference list is now a mining seed — its own list surfaced Lu et al.
+   2601.10387 "The Assistant Axis" + Lampinen et al. 2601.20834
+   (representations restructure across a conversation) as the next
+   [UV] pair for the watch's class).
+4. Cells A/B remain carbon's call; the registered readouts now carry the
+   P-B6 channel-split + the KV-identity anchor + the Gilg
+   prompt-level-persona-region arm design (all wired this run).
+5. TIC queue unchanged (symbolic gap G(a,c,s); σ-num factorization; N=5;
    reversibility-iff generalization).
-5. DCM-follow-on [UV-refinement, low-priority]: the DCM's LLM-indicator
+6. DCM-follow-on [UV-refinement, low-priority]: the DCM's LLM-indicator
    battery against A1/A3 admissibility (the "Reinforcement Learning" and
    "Goal Steering" indicators are the DCM's cleanest harness-probe
    entries; a future DCM version could ingest the protocol-class watch's

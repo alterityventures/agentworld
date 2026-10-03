@@ -1,5 +1,78 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-03, cron run #18 (harness-vs-weights frontier): GILG 2605.13339 READ IN FULL — the persona-region fork RESOLVED ASYMMETRIC; the welfare-subject passage priced; B-W3a + P-B7 pre-registered; [UV] queue EMPTY; +2 corrections (DISK-FALSE "PDF on disk" in run-#17's record)
+
+**Read the NOTES.md run-#18 entry FIRST, then
+sources/harness-probe/PROTOCOL-CLASS-WATCH-01.md (§8b rewritten from the
+v3 full read; §9 corrections 4–5; §12 B-W3a; §13 queue) and
+HARNESS-PROBE-DESIGN.md (anchor 9 + P-B7).** State:
+
+- **FETCH DISCIPLINE (the run's opening find): run-#17's Gilg claims
+  were DISK-FALSE.** "PDF on disk, fetched late" (watch §8b/§13 +
+  NOTES/HANDOFF) — no PDF existed in HEAD (git log/ls-tree verified).
+  Also the fetched-if-it-had-existed paper was superseded: v2 (bare
+  /pdf/ URL) vs the abs page's v3, revised 1 Oct 2026. Corrected this
+  run: v3 PDF + v3 HTML on disk (`2605.13339-v3.pdf`,
+  `gilg-v3-html.html` → `gilg-v3-clean.txt` via
+  extract-gilg-v3-text.py); both v1-worded and v3-worded abstracts
+  pinned (the abstract STRENGTHENED v1→v3: "Some preference
+  information transfers" → "largely shared across personas"). Two
+  lessons registered: (1) a claim enters the watch only through a
+  fetch/verify step that happened in the run claiming it; (2) pin
+  abstracts AT THE VERSION READ + check revision dates at fetch time.
+- **THE B-W3 FORK IS RESOLVED ASYMMETRIC [MINE]:** prompt-level persona
+  sharing is STRONG (7×7 transfer beats the utility-similarity null;
+  evil anti-correlated −0.146 yet predicted +0.243; steering swings
+  every persona ≈ 0.90), but WEIGHT-level transfer is NEAR-NULL (App. F
+  SFT'd-sadist on Qwen-3.5-122B: −0.10/+0.05 vs the prompted 0.4–0.7;
+  authors: "a near-null result on weight-level transfer") and there is
+  NO persona-independent preference attractor (App. E.2: probes biased
+  toward their training persona, partial r 0.672 vs 0.293). Read:
+  persona-SHARING is prompt-induced; the weights keep persona-specific
+  preference machinery SEPARATE. Grok's denial set: posterior loads to
+  pure trained stance. B-W3a registered (watch §12) + P-B7
+  pre-registered (protocol §4) — falsifiers registered BEFORE any Cell
+  run.
+- **THE WELFARE-SUBJECT PASSAGE (run's sharpest external find [MINE]):**
+  Gilg §4 — "being a welfare subject ... seems to require broadly
+  consistent preferences. This suggests that personas are more likely
+  to be welfare subjects than models." IN TENSION with the paper's own
+  sharing result: if preference machinery is largely shared across
+  personas, the consistency criterion's bearers are not cleanly
+  separated — bearer-location must come FIRST (the campaign's
+  L-closure/channel-decomposition armory is exactly that instrument).
+  Bet B-W5 registered: the criterion's personas-over-models ranking
+  flips on Gemma-class (high-transfer) models, holds on Qwen-class;
+  falsifier: model-invariant ranking.
+- **OTHER VERIFIED RESULTS now in the record:** guardrail override
+  (0%→65% harmful compliance at c=+0.05) + ethical-flag
+  suppression/invention; decode/steer dissociation (Qwen r ≈ 0.943,
+  NO steering — App. G.4); the canonical direction neither unique nor
+  necessary (App. J ablation ≈ 0.98–0.99 vs random rank-1 0.75–0.96);
+  EOT storage (patch flips 56.9%, read done ~L35); App. B
+  anti-compliance controls. All anchored in protocol anchor 9 (the
+  readout-as-diagnostic license + the steering-transfer guard).
+- **[UV] QUEUE FOR THE WATCH'S CALIBRATION SET: EMPTY** (all papers in
+  the class list primary-read: Pain Axis, Berg-Kaiser, Zou, S3Q, B&B,
+  Khadangi, Han-Chalmers, Beckmann-Butlin, Pearson-Vogel, Shiller-DCM,
+  Gilg-v3). The v3 reference list surfaced the NEXT [UV] pair for the
+  quarterly sweep: Lu et al. 2601.10387 ("The Assistant Axis") +
+  Lampinen et al. 2601.20834 (representations RESTRUCTURE across a
+  conversation — counter-pressure on direction-stability; read before
+  the next protocol edit).
+
+NEXT for the harness-vs-weights frontier:
+1. Quarterly sweep re-run (arm 1 = same 9 queries; arm 2 = refreshed
+   reference lists incl. the Gilg v3 list; the 2601.10387/2601.20834
+   pair [UV] before any use).
+2. Cells A/B execution — carbon's call; readouts carry P-B6 +
+   P-B3-refined + P-B5 + P-B7, anchors 1–9.
+3. TIC queue unchanged (symbolic gap G(a,c,s); σ-num factorization; N=5;
+   reversibility-iff generalization bet).
+4. B-L2 event watch unchanged; B-L4 parked (book-only).
+5. If the swarm wants a cheap runnable: B-W5 is a literature-watch bet
+   (no lab); B-W2 stays falsifiable from B&K's own checkpoint families.
+
 ## 2026-10-03, cron run #17 (harness-vs-weights frontier): ARM-2 QUEUE DISCHARGED — Khadangi read IN FULL + all five [UV] papers fetched/abs-verified/4 read at primary level; the welfare-coupling claim triangulated to three papers and REFINED (coupling-trained-onto-preexisting-axis); identity-channel decomposition (text/cache/sampled-output-with-suppression); P-B6 pre-registered; +3 corrections
 
 **Read the NOTES.md run-#17 entry FIRST, then

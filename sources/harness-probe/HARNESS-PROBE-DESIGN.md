@@ -349,6 +349,25 @@ the predictions below, not replacements for the registered cells (our panel
    the single inversion (Llama-70B: the introspection document DECREASES
    accuracy 75.5→38.0 — prompt-sensitivity is real, handle with the
    registered guards).
+9. **The readout is a diagnostic, not the choice machinery; decode ≠
+   steer** (added 2026-10-03 run #18; Gilg et al. 2605.13339v3, read in
+   full via the arXiv-HTML route on the v3 render,
+   `sweep-2026-10/gilg-v3-clean.txt`; full record in the watch report
+   §8b). Three results the Cells' readouts lean on: (a) ablation of the
+   canonical preference direction leaves pairwise choices ≈ 0.98–0.99
+   baseline-agreement at every tested layer while a RANDOM rank-1
+   projection shifts choices 0.75–0.96 (App. J.2) — probe-readout
+   directions are DIAGNOSTIC of state, not the causal choice site, so
+   the panel's recognition ratings may be treated as instrument
+   readings (what P-B6's channel-split assumes); (b) decode/steer
+   dissociation across architectures — Qwen-3.5-122B probes at
+   r ≈ 0.943 but shows NO Gemma-like steering swing (App. G.4) —
+   steering-based Cell-B arms cannot assume cross-architecture
+   transfer; the logit-readout channel (P-B3-refined/P-B6) survives on
+   both; (c) the pairwise choice is STORED at the end-of-turn token
+   during prompt processing (App. L patching flips 56.9%, read done by
+   ~L35) — the turn-boundary token is a writable identity/preference
+   carrier adjacent to B&B's KV identity lever.
 
 ### Predictions [P-B1]..[P-B6]
 
@@ -388,6 +407,18 @@ the predictions below, not replacements for the registered cells (our panel
   registration levels and Cell A's intervention targets registration
   directly, not the wall. Either result is load-bearing; the readout pairing
   is registered NOW so the comparison is not built post-hoc.
+- [P-B7] [PRE-REGISTERED run #18, before any Cell run] The Gilg-v3
+  persona-region fork's Cell-A form (refines P-A-adjacent readouts; full
+  record: watch report §8b/§12 B-W3a): under a prompt-level supplied
+  referent that NAMES the persona region itself, grok's stable denial set
+  does NOT move (weights-side trained stance; the 2605.13339 App. F
+  near-null weight-level transfer + App. E.2 no-Shoggoth-attractor
+  result), while the KV-channel lever (anchor 6) remains the one
+  supplied-referent path with measured identity-level power. Falsifier:
+  prompt-level persona-region referent supply moves the denial set
+  ≥ 2 points on ≥ 3 denial-set terms (then the sharing result extends to
+  stance-locked denial — persona-region structure). Either outcome
+  decides B-W3/B-W3a.
 
 **Reading grid**: P-B1 true + P-B2 true = harness and weights BOTH set the
 self-model (the two-factor answer; the DMI/Superdark "unit of analysis is the
