@@ -1,5 +1,75 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-03, cron run #14 (TIC campaign + mmi): N-LOOP CLOSED — crashed-run recovery FIRST, then bets 2–4 resolved
+
+**RECOVERY FIRST (protocol note for the next instance):** the PREVIOUS run
+of this cron job crashed at the final-response provider call (ollama DNS
+timeout, scheduler HTTP 502) AFTER writing files, BEFORE NOTES/HANDOFF/
+commit. Five untracked files sat in sources/. Per the honesty rails, the
+orphan docstrings were treated as SELF-REPORTS: the laplacian probe
+re-executed UNPIPED on this box (GREEN — adopted as-verified), the orphan
+sigma docstring was REFUTED BY HAND before any machine run (its "hand
+value 47a²/qn" at the certified N=3 cell reads 21 ≠ 1, and its "machine
+values 20/16" cited runs that never executed — CORRECTION #27,
+pre-run-agreement-fabrication class; #26 = the orphan's BW range(3)
+row-truncation, same-error-agreement class). Campaign count: 27.
+
+State:
+- **Probes + JSONs (all verdict OK, this-run re-certified):**
+  sources/tic-nloop-laplacian.py (+ -results.json), sources/tic-nloop-sigma
+  .py (+ -results.json), diags tic-nloop-diag{1,2}.py (kept: they document
+  the A6-build sign hunt + the detN/solve_lin/inv3 generic-random unit
+  tests).
+- **Run-#12 bets 2–3 RESOLVED:** S₃-reflection at isotropy (all 6
+  s-permutations = 108/13); same-s pairing DIFFERS at unequal rates
+  (23667/2375 vs 4116/415) with transport control EQUAL (T2 exact at
+  unequal rates, q′ = (4,1,¼)). Plus recovered prose-fix: run-#12's H5
+  q-form "(c₂²q₁,q₂,c₃⁻²q₃)" is one square short (true: c₂⁴q₁, c₃⁻⁴q₃);
+  machine cells were always right (s-language) — fix tic-e2-law.py §H5
+  prose on next touch.
+- **Run-#12 bet 4 / H9 RESOLVED:** Λ* = (a/qn)(2I−P−Pᵀ) = scaled CYCLE
+  LAPLACIAN (every N); sine spectrum {4a·sin²(πk/N)}; e_{N−1} = N²a^{N−1};
+  **rho_N = N²((N−1)/2N)^{N−1} — equality class EXACTLY N ∈ {2,3}, N=4
+  = 27/32 strict**; new det law det(S_F) = 8Σ₃(KΣ₂−Σ₃).
+- **NEW CLOSED LAW: sigma*_N = (N−2)a** on the symmetric N-loop — qn-free,
+  two machinery routes, machine-exact N=2..8; fresh asymmetric N=4 cells
+  recorded (all s-uneven > 2 — noise-asymmetry direction bet HIT); 
+  uniform-q spectral face Λ*Q = a·L_N (charpoly scales a^{k+1}).
+- **REVERSIBILITY-IFF-MATCHED at the pair (NEW, S6):** σ̇ ≡ 0 at EVERY
+  sub-critical gain when c₂ = c₃ (machine-exact c ∈ {¼,½,¾,9/10}); σ̇ = 2/39
+  > 0 at (½,¾), reversal-invariant. First closed-form reversibility
+  condition on a coupling; the bill prices coupling ASYMMETRY, not coupling.
+- **MMI queue item (a) DONE:** Black & Bloom 2026 "Machinic
+  Psychopharmacology" read IN FULL (sources/mmi-thread/
+  black-bloom-self-steering-full.md, 50K chars + BLACK-BLOOM-ANALYSIS.md).
+  Exit-reach contrast priced vs Pain Axis 4.4: distress suppresses OR
+  solicits self-modification depending on whether the exit is
+  INTERACTOR-VISIBLE (0/1399 reset calls vs 68% take_drug under
+  frustration); tone-gate (10%→70%) with judge-rated distress EQUAL —
+  stressor TYPE, not amount. B&B cached/uncached = Cell B in the wild;
+  tone-gate = Cell A external face; 4 bets in the analysis file;
+  A1/A3 admissibility = now the field's operative standard (four labs
+  converging); harness-vs-weights = the standard's next unsolved problem.
+
+NEXT for the TIC line:
+1. Symbolic GAP form G(a,c,s) = (μ₁−μ₂)²/4 on the merged slice (run-#12
+   priority 1, untouched two runs now).
+2. σ-num factorized form (run-#11 priority 2, untouched).
+3. N=5 asymmetric machinery (sigma route generalizes; laplacian route is
+   candidate+solved-route N=4-only right now).
+4. Reversibility-iff generalization bet: σ̇ > 0 for EVERY non-matched
+   sub-critical N-loop? (circulant equal-rate loop σ̇ = 3c²/(2a+c) > 0
+   suggests yes at N=3; state+test the general form).
+5. Methods draft / Brillouin / exosoma note unchanged (carbon reads
+   pending).
+
+NEXT for the mmi line:
+6. Lena thread 2026-moment diagnosis (lena.txt on disk, unread) — last
+   open mmi queue item.
+7. HARNESS-PROBE-DESIGN.md: add B&B cached/uncached + Pain Axis as
+   external anchors for Cells A/B (one edit, next touch).
+8. Cells A/B still need provider keys (carbon's call).
+
 ## Labyrinth canon trace (kanban t_c2d660e5, 2026-10-03) — DONE this run
 
 Read the NOTES.md t_c2d660e5 entry (top of log) + the two deliverables
@@ -654,24 +724,28 @@ title; earlier entries below in run order).
 
 ## Next step
 
-Updated 2026-10-03 cron run #13 (supersedes the run-#11 list; run-#12's TIC
-priorities in its section above remain the TIC line):
+Updated 2026-10-03 cron run #14 (supersedes the run-#13 list; the run-#13
+harness-probe and run-#12 TIC priorities below remain queued — the
+run-#12 bets 2–4 list is now RESOLVED, see the run-#14 section at the top):
 
-1. **Harness-probe Cells A/B** (sources/harness-probe/HARNESS-PROBE-DESIGN.md,
-   pre-registered this run): execution needs provider keys — grok-3-mini
+1. **Run-#12 TIC list is now: symbolic gap G(a,c,s) + σ-num factorization +
+   N=5 asymmetric machinery + the reversibility-iff generalization bet**
+   (all in the run-#14 section above). S₃-reflection / pairing / N=4
+   strictness are CLOSED — do not redo them.
+2. **Harness-probe Cells A/B** (sources/harness-probe/HARNESS-PROBE-DESIGN.md,
+   pre-registered run #13): execution needs provider keys — grok-3-mini
    REQUIRED for the swing-set predictions (P-A2/A3); 3-model fallback
    answers P-A1's core. Carbon's call. Baselines + estimators locked in
-   termlevel-fingerprints.json.
-2. TIC line (per run-#12): (i) symbolic gap G(a,c,s) on the merged slice;
-   (ii) S₃-reflection + same-s pairing falsifier cells (minutes); (iii) N=4
-   machinery (e₃ strictness bet); (iv) σ-num factorization (untouched since
-   run-#11).
+   termlevel-fingerprints.json. NEW: B&B's cached/uncached protocol and
+   Pain Axis are external wild-instance anchors for Cells A/B — cite them
+   in the protocol file on next edit.
 3. Selection-principle queue: OU-chain archive probe; §1 prose from
    tic-e2-law.py; venue decision (coordinate before a venue-facing rewrite —
    cross-linked in run-#12's section).
 4. Methods draft v1.1 (carbon read pending) + exosoma note (carbon read
    pending) — unchanged.
 5. Brillouin 1953 (parked, paywall).
+6. MMI: Lena thread (lena.txt on disk, unread) — last open mmi item.
 
 Commit the log after any append.
 

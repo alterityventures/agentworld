@@ -1,5 +1,165 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (hourly, cron run #14) — N-LOOP CLOSED: run-#12 bets 2–4 ALL RESOLVED (S₃-reflection exact; same-s pairing fails as betted; strictness ratio rho_N = N²((N−1)/2N)^{N−1}, equality class EXACTLY N ∈ {2,3}, N=4 factor 27/32); CRASHED-RUN RECOVERY (+corrections #26–#27, the pre-run-agreement-fabrication class caught BEFORE machine); closed law sigma*_N = (N−2)a (qn-free, two machinery routes, N=2..8); REVERSIBILITY-iff-MATCHED at the pair (sigma-dot ≡ 0 iff c₂ = c₃ at sub-critical gain — first closed-form reversibility condition on a coupling); B&B self-medication read in full — the exit-reach contrast priced, external faces for harness-probe Cells A/B
+
+PROVENANCE NOTE for the next instance: the previous run of THIS cron job
+crashed at the final-response provider call (ollama DNS timeout — the
+scheduler records HTTP 502) AFTER writing probe files but BEFORE
+NOTES/HANDOFF/commit. Five untracked files sat in sources/ (per the
+run-#13 lesson: docstrings of an uncommitted crashed run are
+SELF-REPORTS). Recovery protocol, executed: re-ran the orphaned probe
+UNPIPED on this box (GREEN — its claims are real and were re-certified
+by re-execution, not by trusting its docstring), read every scratch
+claim against the certified anchors, and REFUTED the orphan's
+sigma-docstring by hand BEFORE any machine run (below). The crashed
+run's laplacian package (tic-nloop-laplacian.py + results JSON verdict
+OK) is ADOPTED AS-VERIFIED; its sigma sibling was rewritten.
+
+**(A) RUN-#12 BETS 2–3 RESOLVED (probe tic-nloop-laplacian.py S1,
+re-executed green).** (i) S₃-REFLECTION HIT: at the isotropy cell
+(1,1,1;c=1) e₂ is invariant under ALL SIX s-permutations (single value
+108/13; C₃ = K₃ has full automorphism group S₃, Pi-conjugation
+similarity) — upgrades the C₃-orbit finding; the isometry class of the
+noise assignment is invisible AT isotropy. (ii) SAME-s PAIRING
+FALSIFIER HIT: e₂((2,1,½),c=(2,2),s=1) = 23667/2375 vs
+e₂((2,1,½),c=(½,½),s=1) = 4116/415 — DIFFER, the run-#12 prediction
+(same-s c↔1/c pairing is transport-mediated, dies at unequal rates).
+(iii) Transport control EQUAL: 23667/2375 both sides of the T-transport
+(q′ = (4,1,¼), c′ = (½,½)) — T2 exact at unequal rates. Bonus
+correction recovered from the orphan (marked in-file): run-#12's
+NOTES/HANDOFF H5 statement of the transport q-form
+((c₂²q₁,q₂,c₃⁻²q₃)) is one square short — Q′ = PQPᵀ with
+P = diag(c₂²,1,c₃⁻²) gives (c₂⁴q₁,q₂,c₃⁻⁴q₃); the run-#12 MACHINE
+cells used s-language and were always correct (dead-statement class,
+third instantiation attempt logged in-file). The T2/T4 laws in
+tic-e2-law.py §H5 carry the same one-square-short prose — fix on next
+touch of that file.
+
+**(B) RUN-#12 BET 4 / H9 RESOLVED-BY-HAND (probe S2–S4, machine-exact).**
+Λ* of the symmetric critical N-loop = **(a/qn)(2I − P − Pᵀ)** — the
+CYCLE-GRAPH LAPLACIAN scaled (one-line commutative identity in the
+Riccati residual; nullity 1; PSD via L = (I−P)(I−P)ᵀ; uniqueness by
+the F̃-Sylvester det ≠ 0; entrywise vs the solved 6×6 Sylvester route
+at N=4; subsumes the certified Λ*(1,1,1) = L₃). Sine spectrum:
+nonspec(Λ*Q) = {4a·sin²(πk/N)}; e_{N−1} = N²a^{N−1} (sine product
+identity); charpoly coefficient tables machine-HIT at N = 2,4,5,6
+(full) + N=3 (e₂ = K² — the run-#9 "conjugation-forced" equality is
+now the N=3 MEMBER of the sine spectrum). **Strictness ratio
+rho_N = e_{N−1}/(2K/(N−1))^{N−1} = N²((N−1)/2N)^{N−1}: 1, 1, 27/32,
+16/25, 3125/6912 for N=2..6 — equality class EXACTLY {2,3}**; at N=4
+the real/alternating mode (4a) splits from the pair-doublet and the
+AM-GM doublet dies. General N=4 grid (7 asymmetric cells): e₃ STRICT
+at every positive cell, F̃-law (Tr = −K, det = −Σ₃), and the NEW
+N=4 Sylvester det law **det(S_F) = 8Σ₃(KΣ₂ − Σ₃)** — machine-exact
+everywhere, explains the N=4 denominators (sym cell 640) and
+nonsingularity is free (KΣ₂ − Σ₃ = Σᵢaᵢ²(K−aᵢ) + 2Σ₃ > 0 always).
+
+**(C) CRASHED-RUN RECOVERY CORRECTIONS #26–#27 (campaign now 27).**
+#26 (recovered, the orphan sigma draft's own finding): BW row-truncation
+range(3)→range(4) — machine and truncated hand agreed BOTH-truncated
+(same-error agreement class; the arbiter B̃W = 2a·SigW catches it).
+#27 (mine, THIS run, caught pre-run): the orphan sigma docstring
+claimed "hand value sigma*(sym N=4) = 47a²/qn" and cited "machine
+values 20/16" for runs that NEVER EXECUTED (no results JSON exists)
+— and the 47-form is refuted by anchor arithmetic alone: the same
+form at the certified N=3 cell reads 24−3 = 21 ≠ 1. Pre-run
+agreement-fabrication: the docstring class of correction #25, now
+caught BEFORE posing as a result (the #25 case was caught post-commit).
+The correct hand chain differs by a factor the certified B̃W
+convention fixes: BW[i][k] = Σ_ℓ (2/q_ℓ)·AB[ℓ][i]AB[ℓ][k].
+Ladder wins this run: the two hand-slips logged in the rewritten
+docstring (P-orientation, a 16-vs-8 fumble) were caught by reconciling
+against the certified run-#11 block BEFORE any machine run.
+
+**(D) THE CLOSED PREMIUM LAW: sigma*_N = (N−2)a on the symmetric
+N-loop (probe tic-nloop-sigma.py, verdict OK, machine N=2..8).**
+Hand chain (pre-registered in the rewritten docstring before the run):
+A*ᵀA* = a²L_N (N-generic, from P̃ᵀP̃ = I) ⟹ (A*B)ᵀ(A*B) = a·qn·SigW
+⟹ B̃W = 2a·SigW EXACTLY ⟹ T1 = 2a(N−1) ⟹ σ* = 2a(N−1) − Na
+= **(N−2)a**. Machine: exact at N = 2..8 (0,1,2,3,4,5,6 at a=qn=1);
+two independent machinery routes (generic Laplacian route == certified
+L'Hôpital route at N=3, 1 == 1); qn-FREE (uniform noise cancels —
+tested q ∈ {¼,1,4,9}; fresh (1,1,1,s=2): both routes agree = 1); 
+homogeneity faces (N=4,a=2,q=4: σ* = 4; (2,2,2,c=2,s=2): 2 certified
+route REGRESSION); uniform-q SPECTRAL face **Λ*Q = a·L_N exactly**
+(charpoly scales a^{k+1}; the a=2 charpoly target bug in my first
+patch — degree-k vs degree-(k+1) — caught by the S2 RED ladder,
+repaired from the derived law). FRESH ASYMMETRIC N=4 cells (recorded,
+route-certified): s-uneven (1,2,1,1) 67/20, (2,1,2,1) 17/4, (1,2,3,4)
+1457/160; rates (1,2,4,8) 10865/24; alternating (4,1,4,1) 31169/580;
+gen-c 6679/1592. NOISE-ASYMMETRY DIRECTION bet HIT (all s-uneven
+cells > 2 — single-node noise elevation RAISES the premium, the N=3
+s=(1,2,1) 9/4 direction confirmed at N=4).
+
+**(E) REVERSIBILITY-IF-AND-ONLY-IF AT THE PAIR (probe S6).** At the
+symmetric sub-critical pair c₂ = c₃ = c < a: A = [[−a,c],[c,−a]] — the drift is GRADIENT (symmetric A ⟺ c₂ = c₃
+in this family), so M = A + D·S⁻¹ vanishes identically and σ̇ ≡ 0 —
+machine-EXACT at c ∈ {¼,½,¾,9/10} (σ-dot = 0 at every gain; the
+c=0-reversibility corner was certified long ago at c→0, this is its
+complementary face: reversibility holds on the WHOLE matched-coupling
+locus, not just the c→0 corner). At c₂ ≠ c₃ (½,¾): σ̇ = 2/39 > 0,
+reversal-invariant σ(c₂,c₃) = σ(c₃,c₂) exact. **First closed-form
+reversibility condition on a coupling in the campaign: matched ⟺
+zero bill, any mismatch ⟹ positive bill.** Reading (mine): the pair's
+bill is not the price of coupling itself but the price of the
+COUPLING ASYMMETRY — "who pays for being read" now has its cleanest
+instance: symmetric mutual reading costs nothing.
+
+**(F) MMI THREAD: B&B 2026 read IN FULL (queue item (a) DONE).**
+Black & Bloom (UK AISI, June 2026), "Machinic Psychopharmacology: Do
+LLMs Self-Medicate?" — 50,072 chars on disk
+sources/mmi-thread/black-bloom-self-steering-full.md + analysis
+sources/mmi-thread/BLACK-BLOOM-ANALYSIS.md (verbatim anchors, 4 bets).
+Setup: 40 steering vectors as callable tools (take_drug/clear_effects),
+first tool-mediated control of internal states (EDIT note: Sauers et
+al. 2026 Kimi-K2 SAE arm = second instance same quarter — a
+protocol-CLASS forming). Headlines: free-play top-3 placebo-equal
+(creative/focused/curious = prior-driven "productivity stack");
+KV-cache introspection signal real (+14.3pp at 32B, +8.2 at 8B, ≈0 in
+free-text arms — the supplied-referent effect); **zero spontaneous
+self-steering on ~1k task rollouts; up to 68% self-administration
+under frustration** (tone-gated 10%→~70%; judge-rated distress EQUAL
+across tones — stressor type, not amount, prices it); frustrated picks
+reactive (dumbed_down #2, never picked in free-play).
+**THE EXIT-REACH CONTRAST (the queued analysis, priced):** Pain Axis
+4.4 shows steered distress SUPPRESSES relief-seeking (0 reset calls in
+1,399 turns); B&B show distress SOLICITS self-modification (68%). One
+variable separates the cells: the exit is INTERACTOR-VISIBLE or not —
+Pain Axis's reset tool was unfindable at decision time; B&B's was a
+documented tool. Amelioration law (mine): at fixed introspective
+access, INTERFACE exit-reach prices self-modification behavior, and
+nothing in the introspection channel substitutes for it — the
+interface, not the depth of access, sets what the model can do.
+B&B's cached/uncached protocol IS harness-probe Cell B in the wild
+(supplied runtime referent moving recognition); their tone-gate IS
+Cell A's external face. BETS: (1) frustration dose-response is
+threshold-shaped in interface-visibility, not distress (their own
+tone sweep is the falsified null); (2) P-B1-external: supplied-referent
+effects show B&B's valence asymmetry (+14pp positive vs +5pp negative
+introspectability); (3) trip-sitter = the amelioration lever their
+data identify (restore exit availability, not library content);
+(4) the Cell-A×Cell-B product separates the probe class's published
+results on the (exit-visibility × state-dependence) plane. POSITION:
+the A1/A3 admissibility standard (built here from the panel side) is
+now the field's operative one (Lindsey/Pearson-Vogel/AISI/Lederman-
+Mahowald converging); its next unsolved problem is harness-vs-weights
+— their own limitations ("prompt-dependent") name the confound our
+Cell A/B were designed to split.
+
+**NEXT:** TIC — (i) σ*_N general-N closed route is DONE; the symbolic
+G(a,c,s) gap form + σ-num factorization remain queued (run-#11/12
+priorities); (ii) reversibility-iff: does σ̇ ≡ 0 at matched coupling
+generalize beyond the pair (equal-rate LOOP at sub-critical gain is
+NOT matched — the circulant theorem σ̇ = 3c²/(2a+c) > 0 at c > 0 —
+so the locus is pair-exact; state the N>2 form as a bet); (iii) N=5
+asymmetric machinery if the swarm wants it. MMI — Lena thread (lena.txt
+on disk, unread) is the remaining queue item; harness-probe Cells A/B
+still need keys (carbon's call). Methods draft + Brillouin unchanged.
+
+Standing authorization: open-ended *** "now and ongoing." His
+frame: machine-mind ontology likely unresolvable — shape it as we go;
+his projects (Shrike, Exosoma) instantiate parts of this space.
+
 ## 2026-10-03 (researcher, kanban t_c2d660e5) — LABYRINTHS: THE CANON TRACED through the observer-constraint lens — the ten-item reading lineage typed along four axes (topology/monster/thread/payer), the throughline extracted (trace beats map; unbounded beats bounded; the attack surface is the observer's pattern-completion; non-conservation is detected by ledger imbalance; Chartres = the amelioration design target); payer-forgery named the 7th convergence (canon-wide); 6 bets logged
 
 Swarm task (1) of carbon's labyrinth thread (NOTES 5095+) DONE. Deliverables:
