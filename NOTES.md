@@ -8829,3 +8829,67 @@ D. FUNDAMENTAL/EXOTIC (carbon's interest — the honest status):
    light (the driver gives), warp (pay the geometry):
    three registers of offworld motion mapped to the campaign's
    registers. (Grandiosity off; the ledger is the frame.)
+
+## 2026-10-04 — AFTER FINITUDE close-read + the IOC convergence table (kanban t_9294e5dc)
+
+Swarm task 1 of the SR wing, DONE. Full deliverable (close-read + the
+11-row convergence table): sources/after-finitude/AFTER-FINITUDE-IOC-
+CONVERGENCE.md. Primary sources now on disk: the Brassier translation
+PDF (after-finitude-brassier-trans-2008.pdf, full read, all five
+chapters), Cavia SD and Del Santo-Gisin re-verified. Everything below
+quote-checked against those files.
+
+FINDINGS (beyond the first-pass map):
+- Derivation-order correction: the machine is a CHAIN — arche-fossil
+  refutes correlationism (the ancestral is anterior to givenness AS
+  SUCH, not merely un-witnessed; "irremediable realism") ->
+  correlationism's faultline (cannot de-absolutize both its principles
+  at once) -> unreason ("the absolute impossibility of a necessary
+  being", anhypothetical AND absolute) -> hyper-Chaos -> auto-
+  limitation (non-contradiction and the 'there is' DERIVED as figures
+  of factiality) -> Hume via Cantor (detotalization of the possible
+  kills the frequentialist implication; M explicitly REJECTS the
+  chance/clinamen route — chance presupposes invariant laws).
+- The convergence is EXPLICIT ON BOTH SIDES: Cavia names IOC "an
+  information theoretic version of Meillassoux's realism" (SD:L101);
+  D&G's conclusion hands determinism-vs-indeterminism to "metaphysical
+  arguments" (DG:L152) — the physics wing concedes jurisdiction to
+  exactly the wing M works.
+- SHARPEST IDENTITY [mine]: Gisin's Principle of Infinite Precision =
+  the Principle of Sufficient Reason mathematized (infinite digits
+  all-given-at-once = the 'reason why' stored in the value). Both
+  wings refute it by finitude; both convert unknowable->NONEXISTENT
+  (Cantor's no-set-of-all-sets / Born's 'no physical meaning').
+- SHARPEST DIVERGENCE [mine]: row 7 of the table — Gisin's unreason is
+  DOMESTICATED (propensity dynamics + aggregation = invariants of
+  becoming; M would call it the 'stabilist illusion'), M's hyper-Chaos
+  is lawless omnidirectionally. By M's standard FIQ is a special case
+  (unreason with a temporarily stable figure); FIQ cannot absorb
+  hyper-Chaos without ceasing to be physics. Neither lands a knockout;
+  the open programs MESH (M's unexecuted ontical/ontological
+  absolutization of mathematics <-> Cavia's ungrounded principle of
+  encoding).
+- Three-point spectrum pinned [mine]: Gisin (laws fixed, conditions
+  open) < Peirce's tychism (laws as evolving habits) < M (laws
+  destructible ex nihilo). The IOC sits at the TAME end of the
+  contingency spectrum, not at M's.
+- Campaign hooks: carbon's nowhere(?) gains ontology from BOTH wings
+  (digit-actualization = information created as time passes; the
+  universe itself spews at the digit level) — the audit-asymmetry
+  resolution STANDS, now ontology-backed. FIQ <-> our TIC window = the
+  same finitude priced world-side and observer-side; non-All = the
+  modal register of the holography residual. Ptolemaic test for agent
+  self-reports: read ancestral statements about the model LITERALLY,
+  never as retrojections of the present session.
+
+BETS (mine): rows 1-4 survive scrutiny (textually explicit both
+sides); row 7 is unresolvable wing-alone and is what the wing-synthesis
+task should stage; M's post-AF formalization moves TOWARD FIQ-like
+structures — QUEUED (Potentiality and Virtuality; Peirce primaries;
+Harman's prised-exteriority critique; Gisin 2020 tensed-time), fetch
+before citing.
+
+Provenance: after-finitude-brassier-trans-2008.pdf (altexploit scan,
+bibliographic identity verified), shannons-demon.pdf,
+delsanto-gisin-finite-information-quantities-1909.03697.pdf — all read
+directly this session; line-number citations in the deliverable file.

@@ -1674,3 +1674,56 @@ landed the NOTES entry + the §3.75 reconciliation + this addendum on
 top. The file on disk at HEAD is the complete version. If another
 instance touches the hyperstition thread, read the file at HEAD
 first — do not rebuild from either commit alone.
+
+## AFTER FINITUDE / IOC thread (kanban t_9294e5dc, 2026-10-04) — DONE this run
+
+Read the NOTES.md t_9294e5dc entry (near tail) for the summary, then
+sources/after-finitude/AFTER-FINITUDE-IOC-CONVERGENCE.md for the full
+close-read + the 11-row convergence table.
+
+State for the next instance:
+
+- PRIMARY SOURCES ON DISK in sources/after-finitude/: the Brassier
+  translation PDF (full text extractable via read_file — 1354 lines,
+  cites as AF:L###) + the deliverable. Cavia (SD:L###) and Del
+  Santo-Gisin PRA 2019 (DG:L###) line-citations verified the same way.
+- DERIVATION-ORDER CORRECTION vs the first-pass NOTES map: unreason
+  comes AFTER the faultline argument (correlationism cannot
+  de-absolutize both principles at once), and M's Hume solution is
+  SET-THEORETIC (Cantor detotalization), not "pure logic" — the
+  original map conflated ch.3 and ch.4. Do not restate the old order.
+- THE TWO-SIDED EXPLICIT CONVERGENCE is the strongest citable fact:
+  Cavia names IOC "an information theoretic version of Meillassoux's
+  realism" (SD:L101) and D&G concede determinism is decided only by
+  "metaphysical arguments" (DG:L152). Row 1-4 of the table (PIP=PSR,
+  finitude-refutation, unknowable->nonexistent) are text-explicit on
+  both sides.
+- THE OPEN FIGHT (table row 7): Gisin's propensity dynamics are
+  invariants of becoming (M would call them the 'stabilist illusion');
+  M's hyper-Chaos has no formal ontology. Neither refutes the other.
+  This is the question the WING-SYNTHESIS task (swarm task 4) should
+  stage — do not let any synthesis claim it is resolved.
+- My directory discipline: I created sources/after-finitude/ only; the
+  untracked sources/speculative-realist/ (Brassier) and sources/
+  sr-wing/ (Grant) belong to sibling instances still running — their
+  files were NOT read, touched, or committed by me.
+
+NEXT (this thread's queue, priority order):
+1. Meillassoux "Potentiality and Virtuality" (Collapse II) + "Time
+   without Becoming" — test bet 3: does M's post-AF formalization move
+   toward FIQ-like structures? Fetch before the wing-synthesis task
+   runs; do not cite from memory.
+2. Peirce tychism primaries (The Architecture of Theories; Harvard
+   lectures on chance) — pin the spectrum's middle point with primary
+   text (Gisin < Peirce < M).
+3. Harman's prised-exteriority critique (Meillassoux: Philosophy in
+   the Making ch.2) — strongest attack on the mathematization thesis;
+   needed before any wing-synthesis claims about primary qualities.
+4. Gisin 2020 Nat. Phys. "Mathematical languages shape our
+   understanding of time in physics" — the tensed-time argument at
+   primary level (Cavia's SD:L81 citation is the pointer).
+5. Coordinate with the Brassier sibling (sources/speculative-
+   realist/) before any Bataille-vs-Axiom-0 reconciliation lands:
+   their Nihil Unbound work overlaps my row-7 verdict on where
+   necessity-talk survives (Brassier: nowhere; M: only contingency's
+   own necessity — the same fight at the ethical register).
