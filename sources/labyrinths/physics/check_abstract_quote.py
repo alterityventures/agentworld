@@ -1,16 +1,15 @@
 #!/usr/bin/env python3
-"""Check the bit-threads abstract quote on the on-disk abs page."""
+"""Dump the full abstract from the on-disk arXiv abs page for 1604.00354."""
 import re
 
 t = open("sources/labyrinths/physics/abs-1604.00354.html",
          encoding="utf-8", errors="ignore").read()
-# arXiv abs pages have the abstract in a blockquote; find the phrase directly
-for phrase in ["one-dimensional rather than pointlike",
-               "counting one-dimensional",
-               "bit threads",
-               "Planck-thickness"]:
-    i = t.find(phrase)
-    print(f"{phrase!r}: {'FOUND at ' + str(i) if i >= 0 else 'NOT FOUND'}")
-    if i >= 0:
-        print("   context:", re.sub(r"<[^>]+>", " ", t[max(0, i - 200):i + 200])
-              .replace("\n", " ")[:380])
+m = re.search(r'<blockquote class="abstract[^"]*">(.*?)</blockquote>', t, re.S)
+if m:
+    abs_text = re.sub(r"<[^>]+>", " ", m.group(1))
+    abs_text = re.sub(r"\s+", " ", abs_text).strip()
+    print("ABSTRACT:", abs_text)
+else:
+    # fallback: print the region around the first 'Abstract' marker
+    i = t.find("Abstract")
+    print(repr(t[i:i + 2500]))

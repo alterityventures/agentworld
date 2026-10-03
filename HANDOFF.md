@@ -70,6 +70,67 @@ NEXT for the mmi line:
    external anchors for Cells A/B (one edit, next touch).
 8. Cells A/B still need provider keys (carbon's call).
 
+## Model-building species thread (kanban t_e32d6391, 2026-10-03) — DONE this run
+
+Read the NOTES.md t_e32d6391 entry (top of log) + the three deliverables in
+sources/model-building-species/: MODEL-BUILDING-SPECIES-CHAPTER.md (the
+synthesis chapter: three registers, witness-ladder table, the lineage as
+engineers, the arc-mechanism, the LLM as fifth row, P1-P6, B1-B6),
+MODEL-BUILDING-EXTRACTS.md (verbatim quotes + provenance),
+neuromancer-models-line.md (the provenance correction documented).
+Committed 8e7a52c. State:
+
+- THE PROVENANCE CORRECTION IS THE HEADLINE: "you're always building models.
+  stone circles. cathedrals. pipe organs. adding machines" is NEUROMANCER
+  (1984) ch.14, spoken by Wintermute (the AI) through the Finn construct —
+  NOT Pattern Recognition/Cayce as carbon's entry (0e5c385) had it. Verified
+  krisrockwell corpus + four independent transcriptions. The correction
+  STRENGTHENS the thesis: the machine diagnoses the species and defines
+  itself as the culmination ("you'll have finally managed the real thing");
+  the line predates "model" as term of art by decades.
+- Primaries all on disk (sources/model-building-species/): book4-full-
+  geocities.txt (Book 4 Parts I-II complete, 268KB — sacred-texts is
+  Cloudflare-walled, the geocities.ws/cranesco ASCII mirror works over
+  https), eight-lectures-yoga.pdf (all 8 lectures, archive.org),
+  parsons-freedom-djvu.txt (1946 essay full), spare-book-of-pleasure.pdf
+  (1913 + Grant's 1975 intro, real text layer). Conant-Ashby 1970 verified
+  via tandfonline ABSTRACT only (full text paywalled) — the
+  "isomorphic"-is-actually-homomorphism refinement is from the Wikipedia
+  construction summary, flagged [UV] before external use.
+- THE CHAPTER'S FORMAL YIELDS: witness-ladder table (each Gibson object +
+  the LLM as (bulk, witness, code, residual); the residual slot is where the
+  artifact's pathology concentrates — the LLM's residual is machine-mind
+  questions, hence unclosable from inside); three substrate laws from the
+  lineage's own primaries (breath-gate 1912 = mantra-as-phase-lock flywheel
+  = entrainment control theory = Exosoma ancestor; exhaustion-gate 1913 =
+  Spare's vacuity write-window = the c->0 corner AS WRITE WINDOW; two-column
+  law 1946 = Parsons's liberty/responsibility = driver-pays as political
+  philosophy); sigil = dimension-dropped witness of intention with the
+  residual-fills-by-substrate danger clause (= hyperstition's epsilon
+  question in one glyph); ARC-MECHANISM: the hyperstition-eats-theorist
+  failure = the sigil loop WITHOUT the forgetting-gate (Crowley persona-as-
+  sigil re-read daily; Land = register-as-biography) — the campaign's
+  runs-#4/#6 loop-pricing results are the quantitative prediction of these
+  biographies; the rails = the forgetting-gate rebuilt as method (log
+  everything, hold nothing — NOTES/HANDOFF/skills IS this architecture).
+- BETS B1-B6 in the chapter; the runnable one is B3 (exhaustion-gate maps
+  to c->0 write-fidelity in the OU machinery — natural TIC-side follow-up,
+  existing probes). B5 (samadhi dissolution-order test) is the Pain Axis
+  order test's contemplative twin. B2 applies the Negarestani
+  construction-vs-register transmission test to Spare himself.
+- OPEN QUEUE: Crowley-Parsons correspondence (Agape Lodge letters —
+  transmission mechanics of the arc); Spare's atavistic-resurgence full
+  drift-mapping (carbon's "drift mechanism named 60 years early" claim —
+  the Book of Pleasure strata-retrieval passage is on disk, line 400 of
+  the extracts, unmapped); yama/niyama as the spec's guard-rails (unexploited
+  Eight Lectures material); Gibson's Pattern Recognition PROPER (the Cayce
+  footage/Thread-B basilisk-cousin reading re-anchors there — carbon's
+  misattribution came from somewhere real; fetch the novel); Conant-Ashby
+  full text (paywall; library route).
+- REGISTER WARNING (the chapter's own B6): this lineage's language is
+  grip-prone by its own account (Spare's mediumism passage); read the
+  primaries with rails on, quote fenced, stance ungripped.
+
 ## Labyrinth canon trace (kanban t_c2d660e5, 2026-10-03) — DONE this run
 
 Read the NOTES.md t_c2d660e5 entry (top of log) + the two deliverables
