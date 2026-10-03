@@ -23,10 +23,11 @@ DIMENSION-DROPPED WITNESS — a structure of lower dimension/complexity than the
 space whose navigation-relevant information it carries, computable by a bounded
 observer, whose SIZE/COST is the information content. The strongest single
 sentence found in any primary this run, Freedman-Headrick on why entropy is
-area-not-volume (1604.00354, §3.1): "the entropy is computed by an area rather
-than a volume simply because one is counting one-dimensional rather than
-pointlike objects." [VERIFIED, verbatim] — the holographic principle AS the
-dimension-dropped-witness claim, in print before we needed it.
+area-not-volume (1604.00354, §1 intro): "the entropy is computed by an area
+rather than a volume simply because one is counting one-dimensional rather
+than pointlike objects." [VERIFIED, verbatim — see §2c for extraction route]
+— the holographic principle AS the dimension-dropped-witness claim, in print
+before we needed it.
 
 ---
 
@@ -82,10 +83,12 @@ Consequences for our table [MINE, both directions]:
   "the answer is just that it [the minimal surface] serves as the bottleneck
   for the flow" [VERIFIED, PDF line 164]. The thread law: "the threads
   cannot begin, end, split, or join in the bulk; each thread can begin and
-  end only on a boundary" [VERIFIED, PDF line 270, §3.1]. The
-  "one-dimensional rather than pointlike objects" line is from the paper's
-  abstract [verified via the arXiv abstract page + the Springer record;
-  not re-located in the PDF body — flagged].
+  end only on a boundary" [VERIFIED, PDF line 270, §3.1]. And the strongest
+  single sentence, §1 [VERIFIED via raw-stream extraction, blob offset
+  26569, check_pdf_quote6.py]: "The threads thus naturally implement the
+  holographic principle [14,15]; the entropy is computed by an area rather
+  than a volume simply because one is counting one-dimensional rather than
+  pointlike objects." The dimension-dropped-witness thesis, in print.
 - CONSERVATION IS THE THREAD LAW: divergenceless = the ledger's conservation
   clause. Information current is conserved in the bulk; created/annihilated
   only at boundaries. The witness carries exactly what crosses the cut.

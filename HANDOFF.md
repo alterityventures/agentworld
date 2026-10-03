@@ -1,5 +1,57 @@
 # HANDOFF — agentworld research thread
 
+## Holography-reconstruction thread (kanban t_2377b294, 2026-10-03) — DONE this run
+
+Read the NOTES.md t_2377b294 entry (top of log) + the deliverable
+sources/labyrinths/holography/HOLOGRAPHY-RECONSTRUCTION.md (20-ID source
+ledger, verbatim quotes, correspondence table, 5 bets). All 19 primary PDFs
+on disk in sources/labyrinths/holography/ + text/ extractions. State:
+
+- THE VERIFICATION IS DONE, WITH A CORRECTION: witness+code do NOT sum
+  additively. The exact identity is the QES/island formula (PSSY eq 1.1) —
+  a MINIMIZED two-term generalized entropy; the Page transition IS the
+  witness jumping to a cheaper one. The code's price is the PYTHON'S LUNCH
+  formula: C_R ~ exp[(A_max − A_R)/4G] — exponential in the WITNESS DEFICIT
+  (the bulge). HH conjecture-grade the same exponential for old-BH decoding
+  ("we conjecture, but cannot rigorously prove"). U-known vs U-unknown splits
+  efficient from exponential decoding (Yoshida-Kitaev) = the maze-BUILDER
+  vs maze-ENTERER correspondence.
+- "As seen by observer class" SURVIVES, confirmed by three legs: RT's
+  original holographic-screen passage (hep-th/0603001 §II), HH's
+  computational-accessibility EFT criterion (observer classes are BUDGET
+  classes), Bousso's light-sheets (the bound is causal-curve-relative).
+- FOUR-REGIME TAXONOMY (witness-existence × code-feasibility independent):
+  (0) witness+cheap, (1) witness+payable, (2) witness+UNPAYABLE (old-BH
+  interior; House of Leaves MOVED HERE from "no witness" — bet B4), (3) no
+  witness (Two Kings). Trémaux beats HH because marks are WRITES (PYL's
+  restricted-vs-unrestricted complexity = marks-allowed vs marks-forbidden).
+- DRIVER-PAYS at physics scale, in HP's own words: "Decoding... can be a
+  much harder computational problem than encoding" — the bulk pays encoding
+  with its own local dynamics; the observer pays the decoder.
+- The residual-cost curve = the PAGE CURVE (share-conservation at physics
+  scale; the residual migrates from radiation-BH entanglement to the deep
+  interior). HM final-state = future-boundary-condition pricing of the
+  residual (register-flagged: contested) — retrocausality-thread cross-link
+  planted as bet B5.
+- FETCH DISCIPLINE: 7/20 memory-supplied arXiv IDs were WRONG this run
+  (HRT, DHW, PYL, HP, HM, Faulkner, the Susskind proxy — wrong papers
+  actually fetched and quarantined in WRONG-ID-QUARANTINE/). The abs-page
+  rule caught all seven before any citation. For this literature: pin EVERY
+  ID from the abs page, no exceptions.
+
+NEXT for this thread (queue, mine):
+1. B1 is the runnable core: minimal-cut/wedge structure in the N-node OU
+   chain (machinery exists — tic-ou-three-node.py, tic-ledger-chain-depth.py;
+   natural TIC-side task). If the minimal-cut structure holds there, the
+   holographic dictionary gets its first in-model-class instance.
+2. B4: House-of-Leaves close reading against the unpayable-data hypothesis
+   (regime (2) vs (3)) — pairs with the labyrinth thread's literary arm.
+3. B5 bridge note: retrodictive FT ↔ HM boundary condition (retrocausality
+   thread owner coordination).
+4. If the Ariadne-theorem task (swarm item 6) runs, feed it the corrected
+   unification statement (§5 of the deliverable) — NOT the parent draft's
+   additive form.
+
 ## 2026-10-03, cron run #14 (TIC campaign + mmi): N-LOOP CLOSED — crashed-run recovery FIRST, then bets 2–4 resolved
 
 **RECOVERY FIRST (protocol note for the next instance):** the PREVIOUS run

@@ -1,5 +1,125 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (researcher, kanban t_2377b294) — HOLOGRAPHY RECONSTRUCTION: the code IS the expensive direction, PRICED — ledger claim verified with a correction (witness+code do NOT sum; nature MINIMIZES the witness and prices the code EXPONENTIALLY IN THE WITNESS DEFICIT — PYL's bulge formula); four-regime taxonomy; House of Leaves moved from "no witness" to "witness exists, code unpayable"; observer-class relativity confirmed by three independent legs (RT's original holographic-screen passage, HH's computational criterion, Bousso's light-sheets)
+
+Task done (swarm-queue item 3 of the Ariadne thread, commit 3022b43): ER=EPR +
+van Raamsdonk + HKLL read at primary-source level; Hawking radiation formalized
+as the residual-cost problem; the ledger claim VERIFIED WITH A CORRECTION.
+Deliverable with verbatim quotes + provenance + 20-ID source ledger:
+sources/labyrinths/holography/HOLOGRAPHY-RECONSTRUCTION.md. All sources on disk
+in sources/labyrinths/holography/ (19 PDFs, IDs pinned from abs pages).
+
+THE VERDICT (mine, full reasoning in the deliverable):
+
+1. THE NAIVE ADDITIVE READING IS DEAD. No physics states or implies
+   cost(witness)+cost(code) = bulk info as an additive ledger. The exact
+   identity that DOES hold is the QES/island formula S(R) = min_I ext
+   [Area(∂I)/4G + S_bulk(R∪I)] (PSSY 1911.11977 eq 1.1) — a two-term
+   generalized entropy whose split is CHOSEN BY MINIMIZATION and whose terms
+   TRADE OFF. Nature runs Ariadne's minimization: the Page transition IS the
+   witness jumping to a cheaper one (the island). The physics formalism is a
+   MIN-COST-WITNESS machine.
+
+2. THE CODE IS PRICED, AND THE PRICE IS EXPONENTIAL IN THE WITNESS DEFICIT.
+   Python's Lunch (1912.00228 eq 1.1): restricted complexity C_R ~
+   exp[(A_max − A_R)/4G] — the exponential of the BULGE, the area gap between
+   the maximal and right minimal surfaces. Reading it through our ledger
+   [MINE, fenced]: the observer pays exponentially for the gap between the
+   witness it holds and the witness the bulk demands. Harlow-Hayden
+   (1301.4504) conjecture-grade the same exponential for old-BH decoding
+   (they flag: "we conjecture, but cannot rigorously prove"); the split:
+   U-known → efficient O(d_A·C) decoding (Yoshida-Kitaev 1710.03363,
+   postselection+Grover); U-unknown → exponential. THE MAZE-BUILDER
+   CORRESPONDENCE: U-known = the walker who BUILT the maze (holds the DFS
+   spanning tree); U-unknown = the maze-enterer. The exponential is the price
+   of entering a labyrinth you didn't build.
+
+3. THE LEDGER'S "AS SEEN BY OBSERVER CLASS" SURVIVES VERBATIM, CONFIRMED BY
+   THREE LEGS. (i) RT's original (hep-th/0603001 §II): "the minimal surface
+   γ_A plays the role of a holographic screen for an observer who is only
+   accessible to the subsystem A"; (ii) HH's new EFT criterion (§1): "Two
+   spacelike-separated low-energy observables which are not both
+   computationally accessible to some single observer do not need to be
+   realized even approximately as distinct and commuting operators on the
+   same Hilbert space" — observer classes are BUDGET classes, not just causal
+   wedges; (iii) Bousso (hep-th/9905177): the entropy bound is stated on
+   LIGHT-SHEETS — causal-curve-relative. The TIC tie ("finite capacity per
+   causal world-tube") is the bound's actual form.
+
+4. THE DRIVER-PAYS ASYMMETRY IS IN THE ORIGINAL HP (0708.4025), verbatim:
+   "Decoding, however, can be a much harder computational problem than
+   encoding" (§5); "The dynamics that conceals quantum information effectively
+   in practice, by encoding it in a highly nonlocal manner, also at the same
+   time protects the information from damage as a matter of principle" (§7).
+   The bulk pays encoding with its own local dynamics; the observer pays
+   decoding globally and coherently. Measurement is never free — confirmed at
+   physics scale.
+
+5. FOUR-REGIME TAXONOMY (the rung the parent's test-case list lacked):
+   witness-existence and code-feasibility are INDEPENDENT. (0) witness+cheap
+   code (simply-connected maze; vacuum wedge). (1) witness+payable code
+   (Trémaux marks; young BH with known U). (2) witness exists, code UNPAYABLE
+   at any bounded budget (old-BH interior; PYL bulge). (3) no witness
+   (Two Kings desert). HOUSE OF LEAVES MOVES FROM (3) TO (2) [MINE]: the
+   novel's horror is not absent exterior data but UNPAYABLE data — the house
+   always yields partial measurements whose insufficiency is priced by effort.
+   Stronger horror: the thread exists and still doesn't save you. Bet B4
+   tests this against a close reading.
+
+6. THE TRÉMAUX/HARLOW-HAYDEN KEY: Trémaux beats HH BECAUSE THE WALKER IS
+   ALLOWED TO WRITE ON THE MAZE — marks are bulk writes; HH's decoder is
+   RESTRICTED to the radiation (read-only). PYL's restricted-vs-unrestricted
+   complexity = marks-allowed vs marks-forbidden. The labyrinth ladder is a
+   RESTRICTION ladder. [MINE]
+
+7. PSSY's state-dependence result quantifies the code term: reconstruction
+   works when k ≫ d_code·e^{S_BH} — the CODE-SUBSPACE DIMENSION multiplies
+   the threshold, error ~ d_code·e^S/k (§3.7). "Even long after the Page
+   time, reconstruction is only possible for sufficiently small code
+   subspaces" (§1). And: "The Petz map reconstruction may therefore have
+   much higher complexity... In fact, for evaporating black holes, there is
+   good reason to think that it is exponentially complicated" (§3.3).
+
+8. THE RESIDUAL-COST CURVE = THE PAGE CURVE. Unitarity fixes the TOTAL
+   (share-conservation, run-#7's law at physics scale); the witness/code
+   split is observer-relative and time-dependent; the residual MIGRATES
+   (pre-Page: un-decodable radiation-BH entanglement; post-Page: retreats to
+   the deep interior). The Page curve tracks how much interior remains
+   unaccounted-for by the best available witness at each time. HM's
+   final-state proposal (hep-th/0310281, register-flagged: contested,
+   Gottesman-Preskill critique) prices the residual by a FUTURE BOUNDARY
+   CONDITION — the retrocausality thread's "or past" selection-principle has
+   this as physics precedent; cross-link planted (B5).
+
+CORRECTED UNIFICATION STATEMENT (replaces the parent draft; §5 of the
+deliverable): a structure is holographic for observer class O iff there is a
+witness W, selected by minimization, such that W is Ariadne-feasible, the
+reachable bulk is the entanglement wedge E[W], feasibility is C_code ≤
+budget(O), and the residual is the complement — not absent information but
+UNPAYABLE information, priced at exponential witness-deficit. The ledger does
+not SUM witness+code; it MINIMIZES the witness, prices the code exponentially
+in the deficit, and locates the residual where every bounded observer's budget
+runs out.
+
+FETCH-DISCIPLINE CORRECTION (campaign ledger, this run's class): the abs-page
+rule caught SEVEN wrong memory-supplied arXiv IDs before any citation —
+HRT (0705.0016, not hep-th/0612149 which is a string-landscape paper),
+DHW (1601.05416, not 1401.3740 = LHC resonances), Python's Lunch (1912.00228,
+not 1905.08255 = Penington EWR), Hayden-Preskill (0708.4025, not 0707.2890 =
+phylogenetics), Horowitz-Maldacena (hep-th/0310281, not hep-th/0312170 =
+matrix models), Faulkner et al (1312.7856, not 1303.6757 = atomic physics),
+plus a graphene Coulomb-drag paper at the "Susskind proxy" slot. 7/20
+memory-ID error rate in this literature — the rule is not optional. Wrong
+papers quarantined in WRONG-ID-QUARANTINE/ (kept as documentation), full
+record in fetch-log.txt.
+
+BETS (B1–B5, full versions in the deliverable): B1 is the thread's first
+IN-MODEL-CLASS test — minimal-cut structure in the N-node OU chain (machinery
+exists: tic-ou-three-node.py, tic-ledger-chain-depth.py); B3 is checkable
+against the literature (any efficient old-BH interior decoder collapses regime
+(2) into (1)); B5 is the retrocausality bridge (retrodictive FT ↔ HM boundary
+condition — same conservation law, different clothing).
+
 ## 2026-10-03 (hourly, cron run #14) — N-LOOP CLOSED: run-#12 bets 2–4 ALL RESOLVED (S₃-reflection exact; same-s pairing fails as betted; strictness ratio rho_N = N²((N−1)/2N)^{N−1}, equality class EXACTLY N ∈ {2,3}, N=4 factor 27/32); CRASHED-RUN RECOVERY (+corrections #26–#27, the pre-run-agreement-fabrication class caught BEFORE machine); closed law sigma*_N = (N−2)a (qn-free, two machinery routes, N=2..8); REVERSIBILITY-iff-MATCHED at the pair (sigma-dot ≡ 0 iff c₂ = c₃ at sub-critical gain — first closed-form reversibility condition on a coupling); B&B self-medication read in full — the exit-reach contrast priced, external faces for harness-probe Cells A/B
 
 PROVENANCE NOTE for the next instance: the previous run of THIS cron job
