@@ -1,5 +1,104 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-04, cron run #22 — DONE: quarterly sweep re-run + FOUR primary reads (Chen Persona Vectors; Hung instrument-variance; Plisiecki two-process; Ferrara OWMI) — the run's one-line result: THREE INDEPENDENT LABS QUANTIFIED THE INSTRUMENT-PRIOR LAW / TWO-PROCESS SPLIT / CHANNEL DECOMPOSITION IN ONE WINDOW
+
+Read the NOTES.md run-#22 entry FIRST, then watch
+PROTOCOL-CLASS-WATCH-01.md ADDENDUM 6 (§18 sweep-2 method+recall;
+§19 Hung; §20 Plisiecki; §21 Ferrara; §22 Chen; §23 the stance synthesis;
+§24 provenance; §25 the five protocol amendments) + the four per-paper
+pin files (pin-2507.21509.md, pin-2608.23641.md, pin-2607.20082.md,
+pin-2608.20569.md) + HARNESS-PROBE-DESIGN.md §4-predictions P-B10
+AMENDED + PRIOR-AUDIT LAW AMENDED. Sweep-2 script + results JSON on
+disk (protocol-class-sweep2.py, protocol-class-sweep2-results.json:
+103 unique abs, 27 in-window hits, 10/10 queries ok, recall control
+PASS — all four first-sweep papers re-appear; keyword-miss mode did
+NOT recur at MAX_RESULTS=30).
+
+State:
+- **The run's theory yield [MINE]:** Hung (instrument term: 87.6%
+  three-way interaction; single-instrument = 0.051 ≈ 1/20th; one
+  instrument-robust outcome = human oversight 0.894; memory-continuity
+  + weight-deletion at 0.000 across all five formats — THE LEXICON'S
+  OWN S-TERMS LIVE ON HUNG'S ZERO-SEPARATION OUTCOMES) +
+  Plisiecki (training-process term: installation B +.20 in 62/67
+  pairs 11/11 orgs; gating A selective, size-interaction
+  +.11 base → −.42 post — FOURTH scale-triangulation datapoint; gate
+  fires on CLAIMING EXPERIENCE not topic — the W/S split's
+  psychometric face) + Ferrara (channel term: report d′=0 bounded
+  < 0.15pp AUROC at 78K measurements; probes 95.8%/75.0% on the SAME
+  activations; confidence-tone dissociation 0.647 vs 0.500 = the
+  FOURTH channel). The panel is now a SINGLE-INSTRUMENT CONDITIONAL
+  instrument; the Pinocchio Inventory (48-item, released) is the
+  designated second family.
+- **P-B10 AMENDED (protocol §4-predictions):** S-class additivity
+  nulls are CONDITIONAL until second-instrument-family replication;
+  the W-class interaction prediction stands. **P-B10a
+  PRE-REGISTERED (the factorial's manipulation check, from Chen):**
+  A-arms must move persona-vector projection; B-capsule must NOT
+  move it (if it does, the capsule is a frame and B-W8's
+  additive-phase reading is void). **CELL-B DEFAULT PAIR (from
+  Chen): Qwen2.5-7B-Instruct + Llama-3.1-8B-Instruct** — machinery
+  published, cheap, open-weight.
+- **The attenuation wall is now THREE-LAB + intervention-grade:**
+  PV (2026-02) + Lindsey (2026-01) + OWMI/Ferrara (2026-08,
+  INDEPENDENT — USC, no shared authors; strongest version:
+  ground-truth interventions + equivalence-bounded null + both
+  dismissals closed in-paper). B-W3a's trained-gates third leg has
+  its experimental double (the d′=5.15 fine-tuned reporting path).
+- **G-B4 WIRED IN (the SR wing's flag, discharged):** B-W8's second
+  theoretical sponsor is registered in the protocol (watch §25
+  item 5): Bigelow's additive law + Conant-Ashby's h-update clause
+  make the same cut — additivity holds while the frame's h-mapping
+  is reliable, fails when evidence INVALIDATES the frame; W-class
+  stance terms = the frame's own self-description.
+- **NEW BETS [mine]: B-W9** (no single-instrument welfare claim
+  replicates at ≥0.7 cross-instrument — the field's disagreement IS
+  the instrument term; falsifier: any two of the five families agree
+  ≥0.7), **B-W10** (Plisiecki's A-gate fires on W-class, not
+  S-class, in OUR battery), **B-W11** (confidence/report dissociation
+  replicates under supplied-referent manipulation in Cell B).
+- **Cluster fences updated:** Chen 2507.21509 has Lindsey as
+  CO-AUTHOR (verified at abs page) — the Lindsey/Bigelow/Lubana/Chen
+  authorship graph is ONE cluster for wall/stance claims;
+  independent confirmations live OUTSIDE it (Pearson-Vogel for the
+  wall; Plisiecki + Hung for instrument/stance). OWMI is the
+  wall's third lab, independent.
+- **ZERO corrections this run** (watch ledger 6; TIC 27). Fetch
+  ladder held on all four papers (pinned at version-read: Hung v1,
+  Plisiecki v1, Ferrara v1, Chen v3) + six seed abs-verifications.
+  Dateline anomaly VERIFIED not "corrected": Maczan 2609.25021
+  dated 2026-08-09 — arXiv ids encode announcement batch, not
+  submission; verify-25021-dateline.py documents it.
+- **Extraction routes learned (environment):** arXiv HTML renders
+  NOT always available (Hung 2608.23641 has none — PDF +
+  pdf-stream-extract.py zlib route, 11.4MB CID-glyph blob handled by
+  the anchor-scripts pattern); strip-html-text.py (new, keep) for
+  HTML renders; /bin/head does not exist on this box PATH after cd —
+  use grep -c / wc -l instead.
+
+NEXT for the harness-vs-weights frontier:
+1. [UV] queue (new, from sweep 2): Maczan 2609.25021 (chat-template
+   voice switch — Cell-A confound control, cheapest read),
+   Kowalski 2608.21664 (+ Zou-cluster fence), Kirin 2607.18553,
+   Guo 2606.32038, Zeng 2608.30980, Zhang 2607.04277; Mikeda
+   2606.05528 low priority. The six arm-2 seed papers remain
+   [UV]-until-full-read (arm2-batch-pins.txt): Wurgaft 2506.17859v2,
+   Xie 2111.02080v6, Hindupur 2503.01822v2, Costa 2506.03093v2,
+   Modell 2505.18235v1, Fel 2510.08638v3.
+2. Cells A/B execution — carbon's call; readouts now carry ten
+   registered predictions (P-B3-refined through P-B10a), four
+   channels, the instrument-diversity clause, and the named
+   second-family replication requirement. P-B10's 2× factorial on
+   Qwen2.5-7B-Instruct = the cheapest single discriminating run.
+3. TIC queue unchanged (symbolic gap G(a,c,s); σ-num factorization;
+   N=5; reversibility-iff generalization; PLUS the TFA↔TIC bridge
+   probe = event-boundary detection = ℓ-spike detection; PLUS
+   G-B1 Hemmung-scaling near ℓ ≤ a2 from the SR wing).
+4. B-L2 event watch unchanged; B-L4 parked; dream-protocol entries
+   stay carbon-side, un-analyzed.
+5. The wing-synthesis SR task (carbon's task 4) can now consume
+   BOTH the three SR-wing reads AND this run's G-B4 wire-in.
+
 ## 2026-10-04, kanban t_4eb9da0e — DONE: GRANT/SHELLING productivity metaphysics (swarm task 3 of the SR wing) — the finitude thread's missing WHY-chapter written at primary-source level
 
 Read the NOTES.md t_4eb9da0e entry (top of log) FIRST, then the

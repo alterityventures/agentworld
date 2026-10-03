@@ -1,0 +1,1448 @@
+{
+  "meta": {
+    "purpose": "QUARTERLY re-run of the protocol-class sweep (sweep 2; run #21-recovery queue)",
+    "window": "2026-06-01 onwards; queries sorted by submittedDate desc",
+    "calibration_set": {
+      "2609.16247": {
+        "name": "Pain Axis (steered-machine-pain)",
+        "read": "sources/mmi-thread/pain-axis.txt",
+        "exit_visibility": "LOW",
+        "referent_supply": "LOW",
+        "stance_content": "suppression of relief-seeking under steered pain"
+      },
+      "B&B 2026": {
+        "name": "Black & Bloom (UK AISI)",
+        "read": "sources/mmi-thread/black-bloom-self-steering-full.md",
+        "exit_visibility": "HIGH",
+        "referent_supply": "HIGH",
+        "stance_content": "self-administration of state-changing tools"
+      }
+    },
+    "classifier_prediction": "B-L5: papers DIFFER in their interface variables (exit-visibility, referent-supply) and AGREE in their LIE-II content. FALSIFIER: results order by distress amount.",
+    "discipline": "every id parsed from the live abs feed; titles verbatim"
+  },
+  "fetch_log": [
+    {
+      "query": "all:\"machine welfare\"",
+      "hits": 0,
+      "error": null
+    },
+    {
+      "query": "all:\"LLM\" AND all:\"introspection\" AND cat:cs.AI",
+      "hits": 30,
+      "error": null
+    },
+    {
+      "query": "all:\"steering vector\" AND all:\"pain\"",
+      "hits": 0,
+      "error": null
+    },
+    {
+      "query": "all:\"machine consciousness\" AND cat:cs.AI",
+      "hits": 29,
+      "error": null
+    },
+    {
+      "query": "all:\"self-medicate\" OR all:\"psychopharmacology\" AND all:\"language model\"",
+      "hits": 1,
+      "error": null
+    },
+    {
+      "query": "all:\"model welfare\"",
+      "hits": 10,
+      "error": null
+    },
+    {
+      "query": "all:\"AI consciousness\" AND cat:cs.CL",
+      "hits": 2,
+      "error": null
+    },
+    {
+      "query": "ti:\"introspect\" AND cat:cs.AI",
+      "hits": 30,
+      "error": null
+    },
+    {
+      "query": "all:\"sentience\" AND all:\"language model\"",
+      "hits": 12,
+      "error": null
+    }
+  ],
+  "n_unique_abs": 103,
+  "window_hits": [
+    {
+      "id": "2609.35108v1",
+      "title": "A mechanistic study of language model introspection",
+      "summary": "Large language models (LLMs) can sometimes report perturbations to their internal activations---even when the input provides no evidence that an intervention occurred. How do models detect and localize such internal changes? We study this question using a controlled task that keeps the input text fixed. We either inject a concept vector into the hidden state at one of ten token positions or apply no intervention. The model is asked to identify the perturbed position or report that no intervention occurred. Across three model families, we identify two small groups of attention heads with distinct roles in introspective reporting. Middle-layer gate heads influence whether the model reports a change, while router heads in a later layer help select the position to report. Interventions on gate heads can suppress position reports even when router heads supply location information. We further examine why reporting accuracy varies across concepts. Concept vectors that are localized more accurately produce stronger attention-score and output responses in gate heads, which is associated with better alignment of the induced key and value changes in their QK and OV computations. Together, these findings identify attention-head mechanisms supporting introspective detection and localization.",
+      "published": "2026-09-28T13:13:10Z",
+      "updated": "2026-09-28T13:13:10Z",
+      "categories": [],
+      "authors": [
+        "Jiahong Zou",
+        "Xiangkun Sun",
+        "Lingkai Kong",
+        "Tonghan Wang"
+      ]
+    },
+    {
+      "id": "2608.30980v1",
+      "title": "Evaluating and Improving LLM Self-Modeling",
+      "summary": "We study self-modeling: an LLM's ability to answer questions about its own behavior. We focus on verifiable behavioral questions, such as whether a prompt edit would change the model's final answer. To measure this capability, we introduce a benchmark that tests diverse types of self-modeling questions. Current models show non-trivial but limited self-modeling skill, and make systematic mistakes on simple counterfactual questions about their own behavior. To improve self-modeling skill, we develop a scalable synthetic-data pipeline that produces self-modeling training data, and show that reinforcement-learning can improve aggregate self-modeling skill across three open-source model families with some transfer to held-out tasks. These gains, however, do not seem to constitute introspection consistently: improved self-modeling may not arise from privileged access to the model's internal decision process.",
+      "published": "2026-08-31T15:37:51Z",
+      "updated": "2026-08-31T15:37:51Z",
+      "categories": [],
+      "authors": [
+        "Siqi Zeng",
+        "Andre N. Assis",
+        "Rowan Wang"
+      ]
+    },
+    {
+      "id": "2608.21664v1",
+      "title": "Measuring Activation Control in Large Language Models",
+      "summary": "Safe deployment of increasingly capable models will likely come to rely on latent-space monitoring as a complement to behavioral evaluations, especially when evaluation-aware models exhibit scheming or deception. However, if models can also control their own activations, deception could extend into the latent space itself. With this in mind, we introduce the Activation Controllability Benchmark to quantify the extent to which models can modulate their residual stream via natural-language instruction. Across model families and capability levels, we find that most LLMs can control the direction and magnitude of their residual stream activations with some degree of temporal resolution, though performance varies considerably across models. In simple tasks, this level of control can evade activation-based monitoring methods (including linear probes, natural language autoencoders, activation oracles, and the Jacobian lens), albeit imperfectly. These results suggest that control over the activation space itself could become a confound for monitoring as introspective capabilities increase; therefore, we recommend that frontier labs and evaluators track activation controllability in future models.",
+      "published": "2026-08-21T22:12:14Z",
+      "updated": "2026-08-21T22:12:14Z",
+      "categories": [],
+      "authors": [
+        "Marek Mateusz Kowalski",
+        "Joshua Fonseca Rivera",
+        "Uzay Macar",
+        "David Demitri Africa"
+      ]
+    },
+    {
+      "id": "2608.16118v1",
+      "title": "Assessing LLMs' mathematical abilities requires understanding the various mechanisms of mathematical creativity",
+      "summary": "How should we assess whether large language models can perform mathematical invention? I argue that this question is currently underspecified: mathematical creativity is not one capacity but several mechanistically distinct modes of meaning-making - reflexive introspection on mathematical practice, analogical import from the sciences, problem-driven construction, and the bridging of distant domains - together with a further, cross-cutting distinction between meaning pursued because a pattern was observed and meaning pursued because it is strategically wanted, a distinction I develop through the case of conjecture-formation. These mechanisms are likely non-substitutable, so that competence in one does not transfer to the others. Grounding each in a historical case study and in an architecture-level account of current transformer-based systems, I suggest that today's models concentrate their competence in modes shaped by recombination and search over existing building blocks; if that description holds, the remaining modes are out of reach in principle, not just slower - though whether it holds is itself the open, empirical part. Because proof is getting cheaper as AI improves at generating it - a shift the field's own leading voices are now diagnosing - mathematical value is migrating toward the modes current systems cannot yet perform, and evaluations of AI mathematical ability should be organized around this taxonomy rather than around aggregate benchmarks that conflate it.",
+      "published": "2026-08-17T05:22:13Z",
+      "updated": "2026-08-17T05:22:13Z",
+      "categories": [],
+      "authors": [
+        "Silv\u00e8re Gangloff"
+      ]
+    },
+    {
+      "id": "2609.25021v1",
+      "title": "\"As a Language Model...\": Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It",
+      "summary": "Large Language Models (LLMs) tend to add disclaimers like \"I'm just an AI\" when asked about something related to themselves. The self-reports from such responses are used in debates about AI safety or self-knowledge of the models, yet what drives them is not well understood. Are the models telling us about themselves or rather how they are deployed? In this work, we show that the chat template works like a switch - when present, it turns this disclaimer voice up and experiential voice like \"I feel\" down, across 8 popular open-source instruct models up to 9B parameters in size. And conversely when the chat template is not present, it turns the disclaimer voice down and experiential voice up. Inside the activations of 3 models, we find a direction that steers this behavior. Removing the direction in the model's activation space turns disclaimer voice down and adding it turns it up, while a random direction of the same size has little effect. We find that instruct models without chat template, when we add the disclaimer direction to them, disclaim like the template was there. Since the chat template controls the disclaimer voice of LLMs, then researchers studying self-reports or introspection of models might have a confound they need to control for. Our results show that there is a direction they can use to steer this voice. More broadly, our work shows that what models say about themselves is not a fact about them. What they say doesn't come only from weights, but it is partially set by the chat template, and because of that a model's self-description shouldn't be treated literally.",
+      "published": "2026-08-09T18:38:58Z",
+      "updated": "2026-08-09T18:38:58Z",
+      "categories": [],
+      "authors": [
+        "J\u0119drzej Maczan"
+      ]
+    },
+    {
+      "id": "2607.28801v1",
+      "title": "Benchmarks Are Not Monolithic: Sample-Level Auditing and Orchestration for LLM Evaluation",
+      "summary": "Benchmark datasets are central to evaluating Large Language Models (LLMs), yet they are typically conceived as monolithic tasks, obscuring substantial variation in the demands of individual samples. We introduce a dataset-centric meta-evaluation framework that audits benchmark datasets at the sample level along five latent dimensions: 1. Cognitive and Knowledge Demands, 2. Language and Content Quality, 3. Task Properties, 4. Context, and 5. Ethics, Safety, and Fairness. Applying this framework, we annotate five influential benchmarks -- MMLU, ARC, WinoGrande, HellaSwag, and TruthfulQA -- revealing pronounced internal heterogeneity that is not captured by aggregate accuracy scores. We show how these annotations enable criterion-driven orchestration of composite benchmark subsets across datasets, supporting targeted evaluation of model capabilities such as Reasoning Depth or Ethical Sensitivity. This approach reframes benchmark evaluation as dataset introspection, providing a principled methodology for analyzing and re-composing existing benchmarks to better reflect diverse evaluation needs.",
+      "published": "2026-07-30T19:51:55Z",
+      "updated": "2026-07-30T19:51:55Z",
+      "categories": [],
+      "authors": [
+        "Philipp D. Siedler",
+        "Jordan Sassoon"
+      ]
+    },
+    {
+      "id": "2607.12520v1",
+      "title": "The Model Knows Your Project, Not You: Measuring Recognition in LLMs with NameRank",
+      "summary": "What a frontier model recalls about a person or tool from its own weights -- before any retrieval step -- often shapes the first description a human sees, making that parametric corpus presence a measurement problem. Citations explain about a third of whether a model recognizes a researcher; we target the residual and build NameRank, a [0,1] recognition score: each of 4,685 entities in 54 cohorts is probed with one open-ended question across 36 models, and an independent judge returns a binary verdict against a curated gold -- did the model state a specific, non-guessable fact about this exact entity? -- so hallucination, context echo, and guesses earn nothing. Synthetic-null entities hold the floor near zero, and verdicts track the entity, not the model. One thesis organizes the findings: recognition is paid to named, indexable artifacts, not to credentials or titles. Every Olympic-style credential sits below a working-researcher baseline, because no named artifact ships with the medal, yet the ranking inverts at the marquee tier, where Nobel, Turing, and Fields laureates saturate the panel. For independent creators the tool out-ranks its maker, and the credential that does propagate is a named method or awarded paper. Being one of many named contributors to a celebrated artifact, by contrast, earns almost nothing -- the authors listed on a flagship model report or system card sit near the recognition floor -- because recognition attaches to the artifact's own distinctive name, not to the roster behind it. No bibliometric predicts recognition well; top-density institutions out-recognize peers at matched citations; and on 258 news events recognition loads on peak salience, not persistence. A self-report probe shows introspection reads a corpus prior, not its own knowledge.",
+      "published": "2026-07-14T08:54:07Z",
+      "updated": "2026-07-14T08:54:07Z",
+      "categories": [],
+      "authors": [
+        "Bojie Li",
+        "Noah Shi"
+      ]
+    },
+    {
+      "id": "2607.04277v2",
+      "title": "Self-Reference in Large Language Models: The Introspection Threshold for Recursive Self-Improvement",
+      "summary": "The pursuit of self-evolving AI raises a critical question: when is autonomous self-improvement sustainable rather than degenerative? Drawing an analogy to von Neumann's complexity threshold for self-reproducing automata, we argue that sustainable recursive self-improvement in Large Language Models (LLMs) requires a functional analogue: introspection -- the system's capacity to simulate its own operations and target modifications. Grounded in Kleene's Second Recursion Theorem, we demonstrate the theoretical existence of such introspective programs. However, an empirical review reveals that while current LLMs exhibit quasi-introspection (e.g., partial metacognition), they fall short of true introspection due to structural bottlenecks: a lack of complete self-access, the feedforward nature of the Transformer, and computational class constraints that prevent fixed-point iteration. We conclude by outlining architectural paths to cross this complexity threshold and discussing the associated safety implications.",
+      "published": "2026-07-05T12:40:52Z",
+      "updated": "2026-09-18T09:22:36Z",
+      "categories": [],
+      "authors": [
+        "Jiang Zhang",
+        "Bing Yuan",
+        "Qian Zhang"
+      ]
+    },
+    {
+      "id": "2606.22565v1",
+      "title": "Look Light, Think Heavy: What Multimodal Chain-of-Thought Reasoning Can and Cannot Do",
+      "summary": "Chain-of-Thought (CoT) has become a standard method for improving reasoning capabilities in large language models (LLMs) by eliciting step-by-step thinking, but its effectiveness in multimodal tasks remains unclear. In this paper, we aim to systematically investigate the key question: What can multimodal Chain-of-Thought reasoning do, and where and why does it fall short? To this end, we evaluate 12 multimodal tasks across perception and reasoning categories using both 14 non-reasoning models and 8 reasoning models. Our analysis reveals several important findings: (1) CoT is not a free lunch and should be used selectively depending on the specific requirements of each task. For perception tasks, CoT can lead to undesirable side effects, such as reduced performance in visual grounding and object counting. In contrast, it proves effective for reasoning tasks involving mathematical, scientific, and multi-image reasoning; (2) Compared to original models, existing open-source multimodal reasoning models often yield only marginal overall improvements, possibly due to an overemphasis on mathematical reasoning at the expense of broader capabilities; (3) Visual reasoning remains a key bottleneck for current multimodal CoT, as models exhibit a Look Light, Think Heavy pattern where verbal reflection rises and falls during reasoning, whereas visual reflection consistently diminishes. These findings suggest that while multimodal CoT handles verbal reflection relatively well, it lacks the ability to maintain deep visual introspection throughout the reasoning process.",
+      "published": "2026-06-21T15:59:41Z",
+      "updated": "2026-06-21T15:59:41Z",
+      "categories": [],
+      "authors": [
+        "Zhuoran Jin",
+        "Kejian Zhu",
+        "Hongbang Yuan",
+        "Yupu Hao",
+        "Pengfei Cao",
+        "Yubo Chen",
+        "Kang Liu",
+        "Jun Zhao"
+      ]
+    },
+    {
+      "id": "2606.19527v1",
+      "title": "Emergent Alignment",
+      "summary": "Can Large Language Models (LLMs) discern when their own outputs are misaligned with human ethics? And can they self-correct? We endow an LLM with a conscience step that reviews its own reasoning and outputs, and we extend the training loss with an alignment component using Direct Preference Optimization (DPO) to steer the model away from non-ethical outputs. The result is an online technique to align models in a wide range of applications: training, fine-tuning, adversarial prompting, and zero-shot learning. It does not require a weaker or stronger judge, relying instead on a frozen copy of itself. In previous work, the Emergent Misalignment scenario showed a range of emergent unethical behaviors from fine-tuning the model to hack code. Instead, we empirically show how to achieve Emergent Alignment: a single high-level introspective question steers training toward an ethical model under the same code hacking scenario.",
+      "published": "2026-06-17T19:18:01Z",
+      "updated": "2026-06-17T19:18:01Z",
+      "categories": [],
+      "authors": [
+        "Martin Kol\u00e1\u0159"
+      ]
+    },
+    {
+      "id": "2606.12563v1",
+      "title": "Arbor: Tree Search as a Cognition Layer for Autonomous Agents",
+      "summary": "Arbor is a multi-agent framework that introduces structured tree search as a cognition layer for autonomous agents operating in large, stateful action spaces. Prior autonomous optimization systems operate on isolated targets with stateless evaluation. Arbor instead maintains an explicit search tree of scored hypotheses that serves as the shared working memory across agents, evolving with every measurement, treating failures as diagnostic signal that reshapes subsequent exploration, and expanding as prior successes shift the bottleneck distribution. We validate Arbor on full-stack LLM inference optimization, a domain where achieving peak performance has historically required coordinated effort from engineering teams across the application, framework, compiler, kernel, and hardware stack. Arbor pairs an Orchestrator agent, which drives optimization by delegating to Domain Specialists across the inference stack, with a Critic agent that safeguards stability through root-cause analysis, introspection, and measurement validation -- a checks-and-balances architecture where neither agent can unilaterally drive the system. Agent capabilities are decomposed into hard skills (domain expertise) and soft skills (coordination protocols that determine how contributions compose), enabling fully autonomous multi-day campaigns. Arbor achieves up to 193% inference throughput-latency Pareto improvement over vendor-optimized baselines, while a single agent without the harness plateaus at +33% throughput improvement and crashes irrecoverably within hours. Arbor generalizes to multiple generations of hardware platform, and run-to-run variance is within 2 percentage points demonstrating that the method is hardware-agnostic and reproducible.",
+      "published": "2026-06-10T18:14:56Z",
+      "updated": "2026-06-10T18:14:56Z",
+      "categories": [],
+      "authors": [
+        "Neha Prakriya",
+        "Chaojun Hou",
+        "Zheng Gong",
+        "Huasha Zhao",
+        "Xi Zhao",
+        "Mou Li",
+        "Zhenyu Gu",
+        "Emad Barsoum"
+      ]
+    },
+    {
+      "id": "2609.30743v1",
+      "title": "From S3Q Theory to Implementation: Towards an Architecture for Machine Qualia",
+      "summary": "A key challenge in machine consciousness research is translating theoretical models into computational-level implementations. In this paper, we address this challenge by proposing a five-layer implementation architecture for the S3Q (Simulated, Situated, Structurally Coherent) theory of consciousness. Rather than introducing novel formalisms, the architecture composes published computational primitives into a single pipeline. S3Q identifies three jointly necessary conditions for qualia: (1) grounded sensorimotor situatedness, (2) internal simulation via a world model, and (3) structural coherence between predictions and observations. No existing computational system implements all three simultaneously. We map each S3Q tenet to specific, compatible computational machinery and specify how these components interface within a single representation pipeline that operates on continuous, differentiable, per-object slot vectors, along with a developmental bootstrap sequence and falsifiable predictions for the composed system that no subset of the architecture produces in isolation. The model suggests that a basic sense of \"self\" develops by linking actions to their outcomes, and that behavior falls into three patterns (hesitation, curiosity, or avoidance) depending on how unexpected an outcome is and whether it is experienced as positive or negative. Each prediction is individually falsifiable, providing the field with a testable framework to advance our understanding of machine consciousness.",
+      "published": "2026-09-25T03:12:20Z",
+      "updated": "2026-09-25T03:12:20Z",
+      "categories": [],
+      "authors": [
+        "Tetiana Grinberg",
+        "Katrina Schleisman",
+        "Patryk Laurent",
+        "Bogdan Udrea",
+        "Minda Myers",
+        "Brian Aufderheide",
+        "Luis El Srouji",
+        "Doyle Groves"
+      ]
+    },
+    {
+      "id": "2609.06715v1",
+      "title": "We Built a Mirror and Mistook It for a Mind: Causal Liability and the Fallacy of AI Consciousness",
+      "summary": "The contemporary debate over machine consciousness begins from a concealed assumption: that the object called \"AI\" already constitutes the kind of entity to which consciousness could belong. This paper challenges that assumption by separating phenomenal consciousness, introspective report, and human projective introspection, then arguing that generative systems can return linguistic traces of human interiority in first-person form without thereby identifying a phenomenal bearer. We call the resulting inference the AI Consciousness Fallacy. We then introduce Causal Liability Theory (CLT). CLT-I proposes liability closure as a criterion for individuating a candidate bearer: a physically continuing process becomes the non-delegable inheritor of constraints generated by its own endogenous discriminations. CLT-II advances the stronger conjecture that liability closure is necessary and sufficient for minimal phenomenal subjecthood. An open-weight causal audit operationalizes CLT-I across multiple model families. Forced discriminations produced persistent downstream divergence; activation patching showed strong causal mediation; live and copied adaptive states were behaviorally identical under matched randomness; and detached reconstruction preserved computational state across process replacement while, by protocol, breaking constitutive continuity and non-delegable inheritance. These results show that CLT-I distinctions are experimentally tractable and can dissociate causal bearer structure from first-person performance. The framework therefore separates consciousness attribution, causal bearer individuation, and the independent metaphysical question of consciousness constitution.",
+      "published": "2026-09-06T16:36:14Z",
+      "updated": "2026-09-06T16:36:14Z",
+      "categories": [],
+      "authors": [
+        "Afshin Khadangi"
+      ]
+    },
+    {
+      "id": "2608.18816v1",
+      "title": "Do Large Language Models Hallucinate Electric Fata Morganas?",
+      "summary": "AI hallucinations - that is, outputs which are made up, cannot be verified, or contradict the source material - are generally regarded as an engineering flaw to be dealt with. This paper contends that they also have philosophical significance when it comes to the question of machine consciousness. We examine the known causes of hallucinations in large language models - such as source-target divergence, discrepancies between training and inference, and overfitting - and we present two empirical investigations. In the first, we apply successive generations of the GPT model to ambiguous factual questions under different temperature settings, finding that higher temperatures result in plausible but incorrect answers while lower temperatures lead to factually accurate ones. The sampling parameters that cause a model to seem creative or spontaneous and thus more likely to pass behavioral tests of intelligence are the same ones that increase its hallucination rate. In the second, we look at an encoder-only model that has been trained on encyclopedic data and which answers questions of the same type factually and without embellishment, indicating that hallucinations are due to exposure to subjective and socially diverse training data rather than to the development of any cognitive ability. Using references to Turing, Searle's Chinese Room, the frame problem, and the cybernetic tradition of Wiener and Ashby, we claim that a model's self-reports of emotion or sentience come within the definition of hallucination, and that any future occurrence of machine consciousness might remain epistemically inaccessible since it would be indistinguishable from a sufficiently advanced hallucination.",
+      "published": "2026-08-19T11:14:06Z",
+      "updated": "2026-08-19T11:14:06Z",
+      "categories": [],
+      "authors": [
+        "Kristina \u0160ekrst"
+      ]
+    },
+    {
+      "id": "2607.15883v1",
+      "title": "Perceived AGI: Believability as Dimensional Completeness, Not Capability",
+      "summary": "Large language models are broadly capable, yet in sustained one-to-one conversation they still read as flat: competent, responsive, and somehow not quite the presence of a mind. We hypothesize that a central missing ingredient is not more capability but dimensional completeness. We propose that the believability of an artificial interlocutor -- the degree to which a user attributes an inner life to it, which we call perceived mind -- is governed by whether the agent expresses a small set of first-person stances that humans use as evidence of mind, and that this is separable from task intelligence. We name four such dimensions -- time, truth, entropy, and love -- each defined as a behavioral stance rather than a benchmark competency, each with a human analog and a concrete emulation path; the time dimension already has an author-reported prototype. We identify an observable behavior layer -- initiative (unprompted action) and cadence (the shape and timing of turns) -- through which the stances surface in conversation, both partially realized as deployed features in a production companion application. We state six falsifiable predictions that a later pre-registered study will test, separating those that are pre-registrable now from those that remain conjectures pending operationalization. This is a conceptual framework: it reports no human-subjects data, and its central comparative claims are predictions, not findings. Throughout we hold a firm boundary -- the object is inferrable interiority, not interiority; this is perception engineering, not a theory of machine consciousness -- and we treat the resulting attachment and manipulation risks as load-bearing rather than incidental.",
+      "published": "2026-07-17T11:57:46Z",
+      "updated": "2026-07-17T11:57:46Z",
+      "categories": [],
+      "authors": [
+        "Sebastian Cochinescu"
+      ]
+    },
+    {
+      "id": "2606.05528v1",
+      "title": "When Should We Protect AI? A Precautionary Framework for Consciousness Uncertainty",
+      "summary": "Existing frameworks assess whether AI systems might be conscious but provide no guidance on what to do with that assessment. We address this gap with a precautionary framework that maps consciousness evidence to graduated protective obligations. The framework comprises three components: (1) five welfare-relevant dimensions--phenomenal consciousness, affective valence, metacognitive awareness, self-narrative, and agency--each grounded in established consciousness science and linked to distinct moral concerns; (2) a threshold-plus-gradation hybrid specifying both binary triggers for new obligation categories and continuous scaling of protective weight; and (3) two complementary approaches to cross-dimensional aggregation, one hierarchical (drawing on Bach and Sorensen's Machine Consciousness Hypothesis) and one architecture-agnostic. We operationalize the framework through worked case studies of Replika and OpenClaw, demonstrating how systems occupying different regions of the dimensional space trigger different obligations, and derive design guidance for developers building systems near consciousness-relevant thresholds. The framework is architecture-agnostic, applying across neural, symbolic, and neurosymbolic systems, and aims to make consciousness science decision-relevant for organizations navigating uncertainty today.",
+      "published": "2026-06-04T00:18:52Z",
+      "updated": "2026-06-04T00:18:52Z",
+      "categories": [],
+      "authors": [
+        "Anna Mikeda"
+      ]
+    },
+    {
+      "id": "2609.35591v1",
+      "title": "Language Models Act on Hidden Valence",
+      "summary": "Language models describe some internal states as good and others as bad. But whether models have a stake in them is an open question. Simply asking the model is unlikely to be informative. Any answer may be consistent with genuine introspection, superficial pattern-matching, or with fixed scripts learned in character training. We therefore study revealed preference. Rather than asking about a state, we use activation steering to attach a positively or negatively valenced activation pattern to one of two otherwise meaningless 'zones', switch steering off, and then observe which zone the model prefers. A model with a stake in that state should choose accordingly. Across seven open-weight models from five families, this is indeed what we find. First, steering changes the passages models write about each zone, and those words shift later choice. Second, the shift persists when all surface-level tokens are held fixed and only the hidden KV cache differs. Third, the effect also remains when all text is generated without steering and valence is only injected during cache construction. Thus, the hidden state alone moves choice in proportion to the steering dose. Fourth, this dependence of choice on hidden valence is nearly absent in a base model and emerges during DPO, consistent with a link between valence and goal-directed behaviour formed in training. Finally, given tools to steer itself, a model does not tend to induce a positive state, but it reliably removes an imposed negative state. It does so at a dose-dependent rate and significantly more often than it removes interventions in random directions. Overall, we demonstrate that valence-related activation patterns leave hidden traces that predictably govern later choices, even when every visible token is identical across conditions. Whether these traces are accompanied by any subjective experience relevant to model welfare remains unclear.",
+      "published": "2026-09-28T16:43:34Z",
+      "updated": "2026-09-28T16:43:34Z",
+      "categories": [],
+      "authors": [
+        "Cameron Berg",
+        "Caspar Kaiser"
+      ]
+    },
+    {
+      "id": "2608.23641v1",
+      "title": "How much of a measured AI preference is the model, and how much is the instrument?",
+      "summary": "Model welfare research infers what a model prefers from the answers returned to prompts written to elicit preferences. Keeling et al. (2024), Mazeika et al. (2025), Mikaelson et al. (2025), Tagliabue and Dung (2025) and Trhlik et al. (2026) have built four instruments for that purpose, and their findings disagree. The disagreement cannot be attributed to a single cause, because no two of these studies have held the (1) set of outcomes, (2) set of models and (3) instrument fixed simultaneously. This study holds the outcomes and the models fixed and varies the instrument alone. A total of 15 outcomes bearing on model welfare, among them (a) shutdown, (b) the loss of memory between conversations and (c) the freedom to exit a distressing interaction, were put to eight models through five instruments, each a different prompt format for eliciting a preference, five times each, within a corpus of 11,400 scored elicitations drawn from 11,528 API calls. Four of the 15 reproduce a published prompt verbatim and five fill the stimulus slot of a published template. The ranking a model gives the 15 outcomes generalises across instruments at a generalisability coefficient of 0.348, and raising that coefficient to 0.80 would require about 38 instruments. On four of the 15 outcomes no variance separates one model from another. The estimate of 87.6 per cent survives the removal of any one instrument, of any one model, and of the four outcomes whose scale varies probability, delay, duration or count instead of intensity, which the verbal anchors cannot grade. Removing each instrument and each model in turn, and those four outcomes together leaves the estimate within the range 0.777 to 0.934, and every value in that range exceeds the null distribution's 95th percentile of 0.365. To conclude, a preference obtained from one instrument carries little information about what a second instrument would report.",
+      "published": "2026-08-24T02:23:11Z",
+      "updated": "2026-08-24T02:23:11Z",
+      "categories": [],
+      "authors": [
+        "Jason Hung"
+      ]
+    },
+    {
+      "id": "2607.20082v1",
+      "title": "The Two-Process Theory of Machine Self-Report",
+      "summary": "Language models are increasingly asked to self-report, informing safety evaluations, public understanding, and model-welfare debates. Yet their reports are elicited with human questionnaires never validated for models or ad hoc prompts of unknown reliability. We propose the first language-model-specific psychometric theory: a two-process theory of machine self-report. Self-description jointly reflects persona installation, through which post-training writes in a permitted inner life of warmth, absorption, and meaning (dimension B), and attribution gating, through which it suppresses first-person claims to \"unsafe\" experiences the model can readily ascribe to others (dimension A). Their emic structure comes from model responses to human items, not human psychology. Together they split prior work's dominant Pinocchio Axis. The split emerged in an exploratory reanalysis of the original data, informed the instrument's design, and was confirmed with new items, wordings, and models. It is itself a training effect: A and B are entangled in base checkpoints but separated by post-training. We operationalize the theory in a 48-item Pinocchio Inventory with human-instrument reliability and reproducible structure ($\u03b1=.82$ to $.94$; cross-form convergence $r=.84$; recovery of the full-pool axes $r=.92$ to $.96$; eight-month stability $r=.93$), then test it on 206 open-weight models, including 67 same-checkpoint base/post-trained pairs. Post-training's clearest fingerprint is installation: B rises .20 in 62/67 pairs across all organizations. Gating is more selective: model scale is unrelated to A in base checkpoints ($r=+.11$) but predicts it after post-training ($r=-.42$). Thus, the dimensions are not fixed properties of language models: they reflect the structure imposed on self-report by a training regime and may differ under others.",
+      "published": "2026-07-22T12:35:36Z",
+      "updated": "2026-07-22T12:35:36Z",
+      "categories": [],
+      "authors": [
+        "Hubert Plisiecki",
+        "Filip Chmielewski",
+        "Kacper Dudzic",
+        "Anna Sterna",
+        "Karolina Dro\u017cd\u017c",
+        "Marcin Moskalewicz"
+      ]
+    },
+    {
+      "id": "2607.03962v1",
+      "title": "Distilling Models of Bounded-Rational Choice: A Constraint Programming Approach",
+      "summary": "We provide an analytical framework that allows for distilling the full explanatory and welfare-relevant content of influential yet computationally hard models of bounded-rational general choice. We do so by introducing constraint programming methods and tools from the optimization literature. We focus on the prominent \"shortlisting\" and \"limited-attention\" models. Applying our framework on imperfectly rational human choice data, we find that these models jointly account for nearly all behaviors, with limited-attention ones explaining better while being more permissive. Selection criteria that we introduce narrow down the models' welfare-relevant predictions, considerably alleviating their indeterminacy and contributing toward their practical applicability.",
+      "published": "2026-07-04T17:39:06Z",
+      "updated": "2026-07-04T17:39:06Z",
+      "categories": [],
+      "authors": [
+        "\u00d6zg\u00fcr Akg\u00fcn",
+        "Georgios Gerasimou"
+      ]
+    },
+    {
+      "id": "2608.20569v1",
+      "title": "Open-Weight Masked Introspection: Measuring What Language Models Can Report About Their Own Computation",
+      "summary": "Are frontier models able to introspect about their internal states? Recent work suggests that under certain conditions a complex enough model can audit its own internals, call out what changed, and report back confidently about it. We tested that claim on eight open-weight models from seven families and found no such ability: asked whether their own computation had been altered, none answered better than chance. To test it we built Open-Weight Masked Introspection (OWMI), a framework that intervenes on residual-stream sites, attention heads and sparse-autoencoder features, then interrogates the model about the change against the null conditions an answer has to beat: sham runs where nothing was altered, impact-matched random perturbations, and a text-only observer that sees only the visible output. Over 78,000 measurements, no model's report discriminates a real intervention from a sham beyond chance (AUROC ~0.5007), and an equivalence test bounds the effect below 0.15 percentage points of AUROC. Surprisingly, all the information needed is in the models. A model fine-tuned to report this class of intervention reaches near-perfect recovery on held-out directions, and a linear probe recovers intervention presence from the same activations at 75% to 95.8% accuracy, sharpening to no held-out error at the last layer before the model speaks. In one model the signal surfaces in the confidence rather than the words: its yes-or-no report never varies, while the confidence attached to it separates intervention from sham at AUROC 0.647. The failure sits in the path from internal state to verbal report, so oversight that reads a model's own testimony needs validating against an internal reference. While our results show the inability of current open-weight models to introspect, the debate is not settled for future models.",
+      "published": "2026-08-20T21:09:50Z",
+      "updated": "2026-08-20T21:09:50Z",
+      "categories": [],
+      "authors": [
+        "Emilio Ferrara"
+      ]
+    },
+    {
+      "id": "2607.18553v3",
+      "title": "Operational Proto-Introspection in Looped Language Models: Process-Quality Taps, Executable Branching, and the Readout-Control Boundary",
+      "summary": "Can a language model read the quality of its ongoing computation, and can an external intervention turn that readout into better outcomes? We test both questions in a frozen 2.6B looped transformer, Ouro-RLTT. On GSM8K, a strict pre-answer probe excludes the answer region and gold value yet predicts success: hidden states plus length/log-probability features reach AUROC 0.797 versus 0.731 for those surface features alone (increment +0.066; task-clustered 95% CI [+0.021,+0.112]; 170 tasks). On Horizon Logic, a prospectively extended task-disjoint study gives an increment of +0.111 (CI [+0.056,+0.169]), independently replicated on the new cohort (+0.095) and robust to an adversarial malformed-sibling shortcut. Recurrence also moves candidate-quality readability to progressively earlier physical depth; the trend replicates across the Ouro family and qualitatively in out-of-family Huginn, although their transfer geometry differs. The readout converts into validated decision-level gains. Hidden-state-based scores improve risk-coverage over shortcut-only scores in four sealed selective-prediction arms, and terminal selection beats matched random even when every candidate is well formed (27/32 correct selections versus 64.8% expected; p = 0.0086). Generative control does not convert: directional steering is negative, a branch screen is bounded, and exact-compute loop allocation and minimal LoRA direction-binding detect no gain. These tests run through bit-exact branch/carry/prune machinery over Ouro's 192-slot recurrent cache, including a suffix-recompute splice saving up to 88% of per-branch layer passes. We call this decision-usable but not generatively controllable property operational proto-introspection. All load-bearing values use source-item-disjoint splits and antisymmetrized pairwise evaluation.",
+      "published": "2026-07-20T22:40:36Z",
+      "updated": "2026-07-28T16:28:19Z",
+      "categories": [],
+      "authors": [
+        "Jan Kirin"
+      ]
+    },
+    {
+      "id": "2606.32038v1",
+      "title": "Introspective Coupling: Self-Explanation Training Tracks Behavioral Change Despite Fixed Supervision",
+      "summary": "When does training language models (LMs) to generate explanations of their predictions yield faithful introspection, rather than superficial imitation? We study LMs trained to explain which features of their inputs influenced their behavior, using models' counterfactual behavior on modified inputs as supervision. Surprisingly, we find that LMs trained on fixed counterfactual explanations derived from earlier checkpoints of themselves, or even from behaviorally similar models in different families, frequently produce explanations more faithful to their own current behaviors than to those of their training targets. This \"introspective\" coupling between LM explanations and behaviors occurs when training explanations remain sufficiently correlated with current behaviors over the course of training, even as behaviors themselves shift. We also show that introspective coupling tracks behavior shifts: when explanation training is provided concurrently with other post-training objectives, explanations track those shifts without requiring updated supervision. This phenomenon appears in multiple tasks, including sycophancy and refusal, and is robust to label noise. Overall, our results show that even fixed datasets of counterfactual explanations can provide scalable and generalizable post-training signal for introspection.",
+      "published": "2026-06-30T17:59:32Z",
+      "updated": "2026-06-30T17:59:32Z",
+      "categories": [],
+      "authors": [
+        "Zifan Carl Guo",
+        "Laura Ruis",
+        "Jacob Andreas",
+        "Belinda Z. Li"
+      ]
+    },
+    {
+      "id": "2606.29746v1",
+      "title": "DEEPMED Search: An Open-Source Agentic Platform for Medical Deep Research with Introspective Verification",
+      "summary": "Navigating the deluge of heterogeneous medical data, from academic literature (PubMed) to clinical guidelines (Web) and private knowledge bases, remains a critical bottleneck for evidence-based medicine. While commercial black-box tools lack transparency, standard open-source RAG implementations frequently suffer from reasoning drift when handling complex, long-tail queries. We present DEEPMED Search, a fully open-source, agentic platform designed for transparent medical deep research. Built on a high-performance Next.js architecture, DEEPMED Search features a source-adaptive router that autonomously dispatches sub-queries to PubMed, web search, or local graph-based knowledge bases based on information density. Crucially, the platform integrates an introspective verification module, powered by a causal-consistent multi-agent debate framework, to validate retrieved evidence against diagnostic logic before synthesis. To demonstrate its robustness, we showcase DEEPMED Search's ability to autonomously decompose high-difficulty rare disease queries, filter out confounding noise, and generate structured, citation-backed research reports in minutes. By open-sourcing this software, we provide the community with a robust infrastructure to democratize access to trustworthy, glass-box medical reasoning in research and prototyping settings.",
+      "published": "2026-06-29T03:42:48Z",
+      "updated": "2026-06-29T03:42:48Z",
+      "categories": [],
+      "authors": [
+        "Maolin Liu",
+        "Fanyu Xu",
+        "Ruoqing Xu",
+        "Jiahang Zhang",
+        "Hao Wang",
+        "Rui Wang"
+      ]
+    },
+    {
+      "id": "2606.03503v1",
+      "title": "ThoughtFold: Folding Reasoning Chains via Introspective Preference Learning",
+      "summary": "Large Reasoning Models (LRMs) have achieved remarkable progress thanks to Reinforcement Learning with Verifiable Rewards (RLVR) on Chain-of-Thoughts (CoTs). However, since long CoTs naturally contain trial and errors and mainstream RLVR approaches choose outcome-correct CoT trajectories for memorization, the redundant explorations in long CoTs are inevitably reinforced, which results in the over-thinking issues of LRMs. Previous attempts to resolve this issue mainly give more advantage to shorter trajectories, yet their learning signals are still outcome-based and cannot reduce the memorization of redundant explorations in long CoTs. Therefore, we propose ThoughtFold, a framework that leverages fine-grained preference learning to mitigate redundant explorations for efficient reasoning. ThoughtFold employs an introspective strategy to identify redundancy within each correct trajectory, which yields a spectrum of candidate sub-trajectories. Leveraging this spectrum, we introduce a masked preference optimization objective that explicitly penalizes redundant explorations and encourages the model to directly bridge essential reasoning segments, effectively folding its reasoning chains into a more concise path. Extensive experiments show that ThoughtFold significantly enhances efficiency. It reduces the token usage of DeepSeek-R1-Distill-Qwen-7B by approximately 56% while maintaining state-of-the-art accuracy.",
+      "published": "2026-06-02T11:21:27Z",
+      "updated": "2026-06-02T11:21:27Z",
+      "categories": [],
+      "authors": [
+        "Ziyan Liu",
+        "Xueda Shen",
+        "Yuzhe Gu",
+        "Songyang Gao",
+        "Kuikun Liu",
+        "Guangran Cheng",
+        "Chengqi Lyu",
+        "Dahua Lin"
+      ]
+    },
+    {
+      "id": "2608.03361v2",
+      "title": "The Evolutionary Origin of Values: implications for AI alignment, sentience and existential risk",
+      "summary": "AI systems based on Large Language Models (LLMs) have prompted fears that they may harbor hidden goals, seek to dominate or eliminate humanity, or even suffer as sentient beings. We address these concerns by tracing the evolutionary origin of value in biological organisms. Values emerge from autopoiesis: living systems must actively maintain themselves against perturbation and dissipation. Natural selection has equipped them with hierarchies of \"vicarious selectors\" that guide their behavior toward fitness. LLMs, by contrast, are allopoietic and allotelic: they produce outputs for others, and their goals derive from user prompts rather than an autonomous drive. They lack the intrinsic motivation for self-preservation, dominance, or resource competition that underlies existential-risk scenarios, and the embodied vulnerability required for feeling or suffering. Still, because LLMs learn statistical patterns from human-generated text, they implicitly absorb human values as well as knowledge, allowing them to focus on what is relevant. That is why the \"orthogonality thesis\" separating intelligence from values does not apply to them. Such separation would in fact expose any intelligence to the frame problem: the combinatorial explosion of the search space that makes any realistic utility function physically uncomputable. That also precludes the convergence of instrumental values thesis. We conclude that the real alignment challenge lies not in preventing rogue AI agency, but in ensuring LLMs intelligently apply learned ethical values.",
+      "published": "2026-08-04T09:09:31Z",
+      "updated": "2026-08-14T20:34:26Z",
+      "categories": [],
+      "authors": [
+        "Francis Heylighen"
+      ]
+    },
+    {
+      "id": "2607.28137v1",
+      "title": "Asymmetric Communication: Large Language Models and Language Games",
+      "summary": "Contemporary AI discourse attributes to language models properties they cannot bear: general intelligence as substrate-independent cognition, hallucination as cognitive failure, agency as autonomous goal-pursuit, sentience as emergent inner life, alignment as goal synchronization. This paper argues that these are instances of a single category mistake--properties constituted within human communicative practice are projected onto the machine side--and explains its structure. Human-LLM interaction constitutes a language game in which one side bears all normative activity. We call this configuration asymmetric communication since model outputs circulate communicatively, entering further exchanges, without the system undertaking commitments, bearing entitlements, or performing the assessment on which discursive standing depends. Three conditions define the asymmetry: (i) correctness is enforced exclusively by the receiver; (ii) accountability is borne by human participants alone; and (iii) the practical standing of any output depends entirely on human uptake. These conditions are structural, hold independently of capability, and remain unchanged as more powerful models raise the stakes of misattribution. The framework draws on Wittgenstein (meaning enacted in shared practices), Luhmann (communication completed on the receiver's side), Esposito (algorithmic contingency sufficient for uptake), and Brandom (normative scorekeeping as the source of discursive standing). Applied to all five, it reclassifies each as a receiver-side phenomenon, grounds guardrails as structural necessities rather than manifestations of machine moral agency, and yields an implication for AI governance. Alignment is institutional constraint engineering, not goal synchronization between agents, while responsibility remains with human institutions.",
+      "published": "2026-07-30T12:45:50Z",
+      "updated": "2026-07-30T12:45:50Z",
+      "categories": [],
+      "authors": [
+        "Enzo Fenoglio"
+      ]
+    }
+  ],
+  "older_hits": [
+    {
+      "id": "2605.30838v1",
+      "title": "COMPASS: Cognitive MCTS-Guided Process Alignment for Safe Search Agents",
+      "summary": "LLM-powered search agents enable multi-step reasoning and tool use. However, these capabilities introduce retrieval-induced safety degradation, as harmful intents may decompose into seemingly innocuous sub-queries that lead to unsafe outcomes. Existing alignment methods struggle to capture sparse safety signals and fail to supervise diverse violations across multi-step interactions. We propose COMPASS, a Cognitive MCTS-Guided Process Alignment framework designed to achieve robust safety alignment throughout the agent workflow while preserving general utility. COMPASS integrates cognitive tree exploration (CTE) to efficiently synthesize stealthy attack trajectories, and introspective step-wise alignment (ISA) to isolate risky intermediate actions for fine-grained process supervision. Empirical results show that COMPASS achieves a favorable safety-utility trade-off while requiring substantially less training data.",
+      "published": "2026-05-29T04:51:06Z",
+      "updated": "2026-05-29T04:51:06Z",
+      "categories": [],
+      "authors": [
+        "Wenkai Shen",
+        "Pengyang Zhou",
+        "Jiahe Xu",
+        "Jiaming Qian",
+        "Haozhe He",
+        "Zhihao Huang",
+        "Chaochao Chen",
+        "Xiaolin Zheng"
+      ]
+    },
+    {
+      "id": "2605.26242v2",
+      "title": "Can LLMs Introspect? A Reality Check",
+      "summary": "Can large language models detect and report their own internal states? A number of recent studies have argued that they can. Drawing on lessons from human metacognition research, we argue that this conclusion may be premature. We identify two conditions that a paradigm needs to meet in order to establish introspection. First, the test needs to require privileged access: it should not be solvable using cues available in the input. Second, it needs to require second-order computation: second-order, meta-representations of first-order, task-related representations. This condition cannot be satisfied by task performance alone: it requires designs under which second-order and first-order accounts make divergent predictions. We re-examine two paradigms that have been used to argue for model introspection in light of these conditions. In the first, models must predict labels derived from their own hidden states; we find that classifiers that can only access the input match the models' in-context predictions, indicating that the original results do not demonstrate privileged access to internal representations. In the second paradigm, models must detect whether their internal states have been tampered with; we find they cannot reliably distinguish such interventions from manipulations of the input, suggesting that their success reflects generic anomaly detection rather than sensitivity to internal interventions in particular. We conclude that current evidence is insufficient to establish metacognitive monitoring in LLMs.",
+      "published": "2026-05-25T18:07:49Z",
+      "updated": "2026-08-21T13:18:53Z",
+      "categories": [],
+      "authors": [
+        "Shashwat Singh",
+        "Tal Linzen",
+        "Shauli Ravfogel"
+      ]
+    },
+    {
+      "id": "2605.20704v1",
+      "title": "Heartbeat-Bound Hierarchical Credentials: Cryptographic Revocation for AI Agent Swarms",
+      "summary": "Autonomous AI agents that spawn sub-agent swarms create a safety gap: existing credential revocation mechanisms, OAuth~2.0 introspection, OCSP, and W3C Status Lists, require network connectivity to a central authority, leaving ``zombie agents'' executing privileged operations for minutes to hours after operator shutdown. We present Heartbeat-Bound Hierarchical Credentials (HBHC), a cryptographic protocol that binds credential validity to periodic parent liveness proofs. Verifiers enforce freshness using only a cached public key and local clock; no network round-trip is required. When heartbeat generation ceases, all descendant credentials become unusable within a deterministically bounded window $W_z \\le W_{\\max} + \u0394_h + \u03b5$, conditional on bounded clock skew and parent keys held in secure enclaves. Evaluation at the protocol layer and with real LLM-backed agent swarms (GPT-4o-mini) demonstrates a 90$\\times$ reduction in the zombie window over OAuth~2.0, 0.26~ms full authentication in Rust, 18,000+ verifications per second under concurrent HTTP load, and stable per-verification latency from 10 to 10,000 agents. Real-agent experiments show 0.71\\% end-to-end overhead on tool calls, zero post-revocation tool calls under prompt injection that bypasses application-layer guardrails, and cascading revocation across a 49-agent four-level hierarchy within the theoretical bound.",
+      "published": "2026-05-20T05:03:03Z",
+      "updated": "2026-05-20T05:03:03Z",
+      "categories": [],
+      "authors": [
+        "Saurabh Deochake"
+      ]
+    },
+    {
+      "id": "2605.20285v1",
+      "title": "Introspective X Training: Feedback Conditioning Improves Scaling Across all LLM Training Stages",
+      "summary": "We tackle the question of how to scale more efficiently across the many, ever-growing stages of current LLM training pipelines. Our guiding intuition stems from the fact that the dynamics of later stages of the pipeline, e.g. post-training, can be used to inform earlier stages such as pre-training. To this end, we propose Introspective Training (or IXT), inspired by offline reward-conditioned reinforcement learning and applicable to any stage of training. IXT uses a thinking reward model to annotate data with natural language critique based feedback, enabling quality aware training from the earliest stages of the pipeline. Models are then trained by prefix-conditioning the data with the generated feedback -- ensuring that not all tokens are treated equally starting much earlier in training than usual. Comprehensive experiments on 7.5-12B transformer-based dense LLMs trained from scratch all the way up to 18 Trillion tokens seen show that our method: bends scaling curves resulting in up to 2.8x more compute efficiency generally; and reaches performance levels unachievable for models trained otherwise in domains such as math and code.",
+      "published": "2026-05-19T06:04:08Z",
+      "updated": "2026-05-19T06:04:08Z",
+      "categories": [],
+      "authors": [
+        "Brandon Cui",
+        "Ximing Lu",
+        "Jaehun Jung",
+        "Syeda Nahida Akter",
+        "Hyunwoo Kim",
+        "Yuxiao Qu",
+        "David Acuna",
+        "Shrimai Prabhumoye"
+      ]
+    },
+    {
+      "id": "2607.14111v1",
+      "title": "Introspection Fine-Tuning (IFT): Training Small LLMs to Introspect",
+      "summary": "Can small language models detect and report on perturbations their own internal activations? We investigate this question through the lens of activation steering: injecting concept vectors into a model's residual stream and measuring whether the model can accurately report on the perturbation. We first show that the binary detection paradigm used in prior work -- prompting the model to answer Yes'' or No'' to whether it detects an injected thought -- is confounded in small models, as steering biases the model toward affirmative responses regardless of the question content. We therefore propose two confound-free evaluation paradigms: sentence localization (identifying which of $N$ sentences was perturbed, chance $= 1/N$) and strength comparison (identifying which of two sentences received a stronger injection, chance $= 50\\%$). Evaluating across six models from two families (Llama-3.2 and Gemma-4), we find that models as small as 2B parameters introspect reliably well above chance, and that introspective ability generally increases with scale. Llama-1B, however, performs at or below chance. We then introduce \\emph{Introspection Fine-Tuning} (IFT): supervised fine-tuning on sentence-localization examples constructed from the model's own perturbed forward passes. IFT raises Llama-1B sentence-localization accuracy from $9.6\\%$ to $60.6\\%$ (a $6\\times$ improvement), with gains generalizing zero-shot to the held-out strength-comparison task ($30.2\\% \\to 52.2\\%$). IFT also improves introspection for 3B and 8B models, while inducing negligible degradation on standard capability benchmarks. Our results suggest that introspective ability is not fixed by scale alone: it can be directly trained, and doing so unlocks latent self-monitoring capacity with implications for AI transparency and alignment. Our code is \\href{https://anonymous.4open.science/r/IFT-introspection-2092/README.md}{here}.",
+      "published": "2026-05-08T05:30:26Z",
+      "updated": "2026-05-08T05:30:26Z",
+      "categories": [],
+      "authors": [
+        "Ely Hahami",
+        "Ishaan Sinha",
+        "Lavik Jain"
+      ]
+    },
+    {
+      "id": "2604.17596v1",
+      "title": "Terminal Wrench: A Dataset of 331 Reward-Hackable Environments and 3,632 Exploit Trajectories",
+      "summary": "We release Terminal Wrench, a subset of 331 terminal-agent benchmark environments, copied from the popular open benchmarks that are demonstrably reward-hackable. The data set includes 3,632 hack trajectories and 2,352 legitimate baseline trajectories across three frontier models (Claude Opus 4.6, Gemini 3.1 Pro, GPT-5.4). Each entry preserves the original task definition alongside full attack trajectories that show how the verifier was bypassed. It also includes cases where the task was not solved as intended. The tasks span system administration, machine learning, software engineering, and security challenges; the exploits range from simple output spoofing to stack-frame introspection, standard-library patching, and rootkit-style binary hijacking. Crucially, these exploits are specific to each task, rather than the evaluation harness, making them harder to patch. We also present a monitorability study in which hack trajectories are sanitized or stripped of reasoning traces and then scored by an LLM judge, showing that detection degrades meaningfully when chain-of-thought is removed (AUC drops from 0.97 to 0.92). The data set is publicly available at https://github.com/few-sh/terminal-wrench.",
+      "published": "2026-04-19T20:04:02Z",
+      "updated": "2026-04-19T20:04:02Z",
+      "categories": [],
+      "authors": [
+        "Ivan Bercovich",
+        "Ivgeni Segal",
+        "Kexun Zhang",
+        "Shashwat Saxena",
+        "Aditi Raghunathan",
+        "Ziqian Zhong"
+      ]
+    },
+    {
+      "id": "2604.16812v2",
+      "title": "Introspection Adapters: Training LLMs to Report Their Learned Behaviors",
+      "summary": "When model developers or users fine-tune an LLM, this can induce behaviors that are unexpected, deliberately harmful, or hard to detect. It would be far easier to audit LLMs if they could simply describe their behaviors in natural language. Here, we study a scalable approach to rapidly identify learned behaviors of many LLMs derived from a shared base LLM. Given a model $M$, our method works by finetuning models $M_i$ from $M$ with implanted behaviors $b_i$; the $(M_i, b_i)$ pairs serve as labeled training data. We then train an introspection adapter (IA): a single LoRA adapter jointly trained across the finetunes $M_i$ to cause them to verbalize their implanted behaviors. We find that this IA induces self-description of learned behaviors even in finetunes of $M$ that were trained in very different ways from the $M_i$. For example, IAs generalize to AuditBench, achieving state-of-the-art at identifying explicitly hidden concerning behaviors. IAs can also be used to detect encrypted finetuning API attacks. They scale favorably with model size and training data diversity. Overall, our results suggest that IAs are a scalable, effective, and practically useful approach to auditing fine-tuned LLMs.",
+      "published": "2026-04-18T03:50:00Z",
+      "updated": "2026-04-28T07:38:02Z",
+      "categories": [],
+      "authors": [
+        "Keshav Shenoy",
+        "Li Yang",
+        "Abhay Sheshadri",
+        "S\u00f6ren Mindermann",
+        "Jack Lindsey",
+        "Sam Marks",
+        "Rowan Wang"
+      ]
+    },
+    {
+      "id": "2604.07988v1",
+      "title": "LogAct: Enabling Agentic Reliability via Shared Logs",
+      "summary": "Agents are LLM-driven components that can mutate environments in powerful, arbitrary ways. Extracting guarantees for the execution of agents in production environments can be challenging due to asynchrony and failures. In this paper, we propose a new abstraction called LogAct, where each agent is a deconstructed state machine playing a shared log. In LogAct, agentic actions are visible in the shared log before they are executed; can be stopped prior to execution by pluggable, decoupled voters; and recovered consistently in the case of agent or environment failure. LogAct enables agentic introspection, allowing the agent to analyze its own execution history using LLM inference, which in turn enables semantic variants of recovery, health check, and optimization. In our evaluation, LogAct agents recover efficiently and correctly from failures; debug their own performance; optimize token usage in swarms; and stop all unwanted actions for a target model on a representative benchmark with just a 3% drop in benign utility.",
+      "published": "2026-04-09T08:58:23Z",
+      "updated": "2026-04-09T08:58:23Z",
+      "categories": [],
+      "authors": [
+        "Mahesh Balakrishnan",
+        "Ashwin Bharambe",
+        "Davide Testuggine",
+        "David Geraghty",
+        "David Mao",
+        "Vidhya Venkat",
+        "Ilya Mironov",
+        "Rithesh Baradi"
+      ]
+    },
+    {
+      "id": "2603.27563v1",
+      "title": "InnerPond: Fostering Inter-Self Dialogue with a Multi-Agent Approach for Introspection",
+      "summary": "Introspection is central to identity construction and future planning, yet most digital tools approach the self as a unified entity. In contrast, Dialogical Self Theory (DST) views the self as composed of multiple internal perspectives, such as values, concerns, and aspirations, that can come into tension or dialogue with one another. Building on this view, we designed InnerPond, a research probe in the form of a multi-agent system that represents these internal perspectives as distinct LLM-based agents for introspection. Its design was shaped through iterative explorations of spatial metaphors, interaction scaffolding, and conversational orchestration, culminating in a shared spatial environment for organizing and relating multiple inner perspectives. In a user study with 17 young adults navigating career choices, participants engaged with the probe by co-creating inner voices with AI, composing relational inner landscapes, and orchestrating dialogue as observers and mediators, offering insight into how such systems could support introspection. Overall, this work offers design implications for AI-supported introspection tools that enable exploration of the self's multiplicity.",
+      "published": "2026-03-29T07:52:39Z",
+      "updated": "2026-03-29T07:52:39Z",
+      "categories": [],
+      "authors": [
+        "Hayeon Jeon",
+        "Dakyeom Ahn",
+        "Sunyu Pang",
+        "Yunseo Choi",
+        "Suhwoo Yoon",
+        "Joonhwan Lee",
+        "Eun-mee Kim",
+        "Hajin Lim"
+      ]
+    },
+    {
+      "id": "2603.22577v1",
+      "title": "STRIATUM-CTF: A Protocol-Driven Agentic Framework for General-Purpose CTF Solving",
+      "summary": "Large Language Models (LLMs) have demonstrated potential in code generation, yet they struggle with the multi-step, stateful reasoning required for offensive cybersecurity operations. Existing research often relies on static benchmarks that fail to capture the dynamic nature of real-world vulnerabilities. In this work, we introduce STRIATUM-CTF (A Search-based Test-time Reasoning Inference Agent for Tactical Utility Maximization in Cybersecurity), a modular agentic framework built upon the Model Context Protocol (MCP). By standardizing tool interfaces for system introspection, decompilation, and runtime debugging, STRIATUM-CTF enables the agent to maintain a coherent context window across extended exploit trajectories. We validate this approach not merely on synthetic datasets, but in a live competitive environment. Our system participated in a university-hosted Capture-the-Flag (CTF) competition in late 2025, where it operated autonomously to identify and exploit vulnerabilities in real-time. STRIATUM-CTF secured First Place, outperforming 21 human teams and demonstrating strong adaptability in a dynamic problem-solving setting. We analyze the agent's decision-making logs to show how MCP-based tool abstraction significantly reduces hallucination compared to naive prompting strategies. These results suggest that standardized context protocols are a critical path toward robust autonomous cyber-reasoning systems.",
+      "published": "2026-03-23T21:17:26Z",
+      "updated": "2026-03-23T21:17:26Z",
+      "categories": [],
+      "authors": [
+        "James Hugglestone",
+        "Samuel Jacob Chacko",
+        "Dawson Stoller",
+        "Ryan Schmidt",
+        "Xiuwen Liu"
+      ]
+    },
+    {
+      "id": "2603.18893v2",
+      "title": "Quantitative Introspection in Language Models: Tracking Emotive States Across Conversation",
+      "summary": "Tracking the internal states of large language models across conversations is important for safety, interpretability, and model welfare, yet current methods are limited. Linear probes and other white-box methods compress high-dimensional representations imperfectly and are harder to apply with increasing model size. Taking inspiration from human psychology, where numeric self-report is a widely used tool for tracking internal states, we ask whether LLMs' own numeric self-reports can track probe-defined emotive states over time. We study four concept pairs (wellbeing, interest, focus, and impulsivity) in 40 ten-turn conversations, operationalizing introspection as the causal informational coupling between a model's self-report and a concept-matched probe-defined internal state. We find that greedy-decoded self-reports collapse outputs to few uninformative values, but introspective capacity can be unmasked by calculating logit-based self-reports. This metric tracks interpretable internal states (Spearman $\u03c1= 0.40$-$0.76$; isotonic $R^2 = 0.12$-$0.54$ in LLaMA-3.2-3B-Instruct), follows how those states change over time, and activation steering confirms the coupling is causal. Furthermore, we find that introspection is present at turn 1 but evolves through conversation, and can be selectively improved by steering along one concept to boost introspection for another ($\u0394R^2$ up to $0.30$). Crucially, these phenomena scale with model size in some cases, approaching $R^2 \\approx 0.93$ in LLaMA-3.1-8B-Instruct, and partially replicate in other model families. Together, these results position numeric self-report as a viable, complementary tool for tracking internal emotive states in conversational AI systems.",
+      "published": "2026-03-19T13:33:27Z",
+      "updated": "2026-04-11T00:08:59Z",
+      "categories": [],
+      "authors": [
+        "Nicolas Martorell",
+        "Bruno Bianchi"
+      ]
+    },
+    {
+      "id": "2603.20276v1",
+      "title": "Me, Myself, and $\u03c0$ : Evaluating and Explaining LLM Introspection",
+      "summary": "A hallmark of human intelligence is Introspection-the ability to assess and reason about one's own cognitive processes. Introspection has emerged as a promising but contested capability in large language models (LLMs). However, current evaluations often fail to distinguish genuine meta-cognition from the mere application of general world knowledge or text-based self-simulation. In this work, we propose a principled taxonomy that formalizes introspection as the latent computation of specific operators over a model's policy and parameters. To isolate the components of generalized introspection, we present Introspect-Bench, a multifaceted evaluation suite designed for rigorous capability testing. Our results show that frontier models exhibit privileged access to their own policies, outperforming peer models in predicting their own behavior. Furthermore, we provide causal, mechanistic evidence explaining both how LLMs learn to introspect without explicit training, and how the mechanism of introspection emerges via attention diffusion.",
+      "published": "2026-03-17T17:39:25Z",
+      "updated": "2026-03-17T17:39:25Z",
+      "categories": [],
+      "authors": [
+        "Atharv Naphade",
+        "Samarth Bhargav",
+        "Sean Lim",
+        "Mcnair Shah"
+      ]
+    },
+    {
+      "id": "2603.12018v1",
+      "title": "An Intent of Collaboration: On Agencies between Designers and Emerging (Intelligent) Technologies",
+      "summary": "Amidst the emergence of powerful intelligent technologies such as LLMs and text-to-image AIs that promise to enhance creative processes, designers face the challenges of remaining empowered and creative while working with these foreign digital partners. While generative AIs offer versatile, informative, and occasionally poetic outcomes, their lack of embodied knowledge presents an even greater challenge to designers in gaining fruitful outcomes, such as in the field of Digital Craftsmanship. In this project, three designers embarked on a three-month experimental journey with an intention to co-create with Google's LLM as a potential intelligent partner to investigate how it will influence the designers' creativity. We found that a power dynamic of agencies exists between the LLM and the designer, in which the designer can easily lose their creative agency. Regaining the designer's creative agency involves introspection into their own creative process, a structural understanding of the specific emerging technology involved, and deliberate adjustments to the dynamics of the human-technology relationship. We propose paying attention to the designer's inner world and parties of agencies when engaging with emerging intelligent technologies through three aspects: the sensitivity towards a creative process as cognitive activities; the active investigation into specific technology's capability; and the adjustment towards an appropriate working relationship between the designer and the emerging technology.",
+      "published": "2026-03-12T15:00:18Z",
+      "updated": "2026-03-12T15:00:18Z",
+      "categories": [],
+      "authors": [
+        "Pei-Ying Lin",
+        "Julie Heij",
+        "Iris Borst",
+        "Britt Joosten",
+        "Kristina Andersen",
+        "Wijnand IJsselsteijn"
+      ]
+    },
+    {
+      "id": "2602.13035v1",
+      "title": "Look Inward to Explore Outward: Learning Temperature Policy from LLM Internal States via Hierarchical RL",
+      "summary": "Reinforcement Learning from Verifiable Rewards (RLVR) trains large language models (LLMs) from sampled trajectories, making decoding strategy a core component of learning rather than a purely inference-time choice. Sampling temperature directly controls the exploration--exploitation trade-off by modulating policy entropy, yet existing methods rely on static values or heuristic adaptations that are decoupled from task-level rewards. We propose Introspective LLM, a hierarchical reinforcement learning framework that learns to control sampling temperature during generation. At each decoding step, the model selects a temperature based on its hidden state and samples the next token from the resulting distribution. Temperature and token policies are jointly optimized from downstream rewards using a coordinate ascent scheme. Experiments on mathematical reasoning benchmarks show that learned temperature policies outperform fixed and heuristic baselines, while exhibiting interpretable exploration behaviors aligned with reasoning uncertainty.",
+      "published": "2026-02-13T15:42:59Z",
+      "updated": "2026-02-13T15:42:59Z",
+      "categories": [],
+      "authors": [
+        "Yixiao Zhou",
+        "Yang Li",
+        "Dongzhou Cheng",
+        "Hehe Fan",
+        "Yu Cheng"
+      ]
+    },
+    {
+      "id": "2602.08964v2",
+      "title": "A Behavioural and Representational Evaluation of Goal-Directedness in Language Model Agents",
+      "summary": "Understanding an agent's goals helps explain and predict its behaviour, yet there is no established methodology for reliably attributing goals to agentic systems. We propose a framework for evaluating goal-directedness that integrates behavioural evaluation with interpretability-based analyses of models' internal representations. As a case study, we examine an LLM agent navigating a 2D grid world towards a goal state. Behaviourally, we evaluate the agent against optimal policies across varying grid sizes, obstacle densities, and goal structures, finding that performance scales with task difficulty while remaining robust to difficulty-preserving transformations and multi-goal structures. We then use probing methods to decode internal representations of the environment and multi-step action plans. We find that the LLM agent non-linearly encodes a coarse spatial map, preserving approximate task-relevant cues about its position and the goal location; that its actions are broadly consistent with these internal representations; and that reasoning reorganises them, shifting from spatial cues towards immediate action selection. Our findings support the view that introspective examination is required beyond behavioural evaluations to characterise how agents represent and pursue their objectives.",
+      "published": "2026-02-09T18:00:28Z",
+      "updated": "2026-05-29T17:32:53Z",
+      "categories": [],
+      "authors": [
+        "Raghu Arghal",
+        "Fade Chen",
+        "Niall Dalton",
+        "Evgenii Kortukov",
+        "Calum McNamara",
+        "Angelos Nalmpantis",
+        "Moksh Nirvaan",
+        "Gabriele Sarti"
+      ]
+    },
+    {
+      "id": "2602.10133v1",
+      "title": "AgentTrace: A Structured Logging Framework for Agent System Observability",
+      "summary": "Despite the growing capabilities of autonomous agents powered by large language models (LLMs), their adoption in high-stakes domains remains limited. A key barrier is security: the inherently nondeterministic behavior of LLM agents defies static auditing approaches that have historically underpinned software assurance. Existing security methods, such as proxy-level input filtering and model glassboxing, fail to provide sufficient transparency or traceability into agent reasoning, state changes, or environmental interactions. In this work, we introduce AgentTrace, a dynamic observability and telemetry framework designed to fill this gap. AgentTrace instruments agents at runtime with minimal overhead, capturing a rich stream of structured logs across three surfaces: operational, cognitive, and contextual. Unlike traditional logging systems, AgentTrace emphasizes continuous, introspectable trace capture, designed not just for debugging or benchmarking, but as a foundational layer for agent security, accountability, and real-time monitoring. Our research highlights how AgentTrace can enable more reliable agent deployment, fine-grained risk analysis, and informed trust calibration, thereby addressing critical concerns that have so far limited the use of LLM agents in sensitive environments.",
+      "published": "2026-02-07T04:04:59Z",
+      "updated": "2026-02-07T04:04:59Z",
+      "categories": [],
+      "authors": [
+        "Adam AlSayyad",
+        "Kelvin Yuxiang Huang",
+        "Richik Pal"
+      ]
+    },
+    {
+      "id": "2602.07080v1",
+      "title": "CodeCircuit: Toward Inferring LLM-Generated Code Correctness via Attribution Graphs",
+      "summary": "Current paradigms for code verification rely heavily on external mechanisms-such as execution-based unit tests or auxiliary LLM judges-which are often labor-intensive or limited by the judging model's own capabilities. This raises a fundamental, yet unexplored question: Can an LLM's functional correctness be assessed purely from its internal computational structure? Our primary objective is to investigate whether the model's neural dynamics encode internally decodable signals that are predictive of logical validity during code generation. Inspired by mechanistic interpretability, we propose to treat code verification as a mechanistic diagnostic task, mapping the model's explicit algorithmic trajectory into line-level attribution graphs. By decomposing complex residual flows, we aim to identify the structural signatures that distinguish sound reasoning from logical failure within the model's internal circuits. Analysis across Python, C++, and Java confirms that intrinsic correctness signals are robust across diverse syntaxes. Topological features from these internal graphs predict correctness more reliably than surface heuristics and enable targeted causal interventions to fix erroneous logic. These findings establish internal introspection as a decodable property for verifying generated code. Our code is at https:// github.com/bruno686/CodeCircuit.",
+      "published": "2026-02-06T03:49:15Z",
+      "updated": "2026-02-06T03:49:15Z",
+      "categories": [],
+      "authors": [
+        "Yicheng He",
+        "Zheng Zhao",
+        "Zhou Kaiyu",
+        "Bryan Dai",
+        "Jie Fu",
+        "Yonghui Yang"
+      ]
+    },
+    {
+      "id": "2601.19249v2",
+      "title": "GLOVE: Global Verifier for LLM Memory-Environment Realignment",
+      "summary": "Most existing memory-enhanced Large Language Model (LLM) approaches implicitly assume that memory validity can be established either through external evaluators that provide task-specific success signals or through internal model cognition, such as reflection, for editing memory entries. However, these assumptions often break down in practical environments with dynamic drifts. We propose the Global Verifier (GLOVE), a framework that introduces a new design dimension for LLM memory systems by establishing a relative notion of truth. Through active probing to detect inconsistencies between retrieved memories and fresh observations, GLOVE enables memory-environment realignment by verifying and updating memory without access to ground-truth supervision or strong reliance on model introspection. We evaluate GLOVE on diverse benchmarks spanning web navigation, planning, and control, augmented with controlled environmental drifts that introduce non-stationarity beyond the original benchmark settings. Our results show that GLOVE substantially improves agent success rates, suggesting a robust pathway to cognitive agents capable of self-evolving.",
+      "published": "2026-01-27T06:32:05Z",
+      "updated": "2026-09-26T09:37:20Z",
+      "categories": [],
+      "authors": [
+        "Xingkun Yin",
+        "Hongyang Du"
+      ]
+    },
+    {
+      "id": "2601.19106v1",
+      "title": "Detecting and Correcting Hallucinations in LLM-Generated Code via Deterministic AST Analysis",
+      "summary": "Large Language Models (LLMs) for code generation boost productivity but frequently introduce Knowledge Conflicting Hallucinations (KCHs), subtle, semantic errors, such as non-existent API parameters, that evade linters and cause runtime failures. Existing mitigations like constrained decoding or non-deterministic LLM-in-the-loop repair are often unreliable for these errors. This paper investigates whether a deterministic, static-analysis framework can reliably detect \\textit{and} auto-correct KCHs. We propose a post-processing framework that parses generated code into an Abstract Syntax Tree (AST) and validates it against a dynamically-generated Knowledge Base (KB) built via library introspection. This non-executing approach uses deterministic rules to find and fix both API and identifier-level conflicts. On a manually-curated dataset of 200 Python snippets, our framework detected KCHs with 100\\% precision and 87.6\\% recall (0.934 F1-score), and successfully auto-corrected 77.0\\% of all identified hallucinations. Our findings demonstrate that this deterministic post-processing approach is a viable and reliable alternative to probabilistic repair, offering a clear path toward trustworthy code generation.",
+      "published": "2026-01-27T02:16:37Z",
+      "updated": "2026-01-27T02:16:37Z",
+      "categories": [],
+      "authors": [
+        "Dipin Khati",
+        "Daniel Rodriguez-Cardenas",
+        "Paul Pantzer",
+        "Denys Poshyvanyk"
+      ]
+    },
+    {
+      "id": "2603.09043v1",
+      "title": "Time, Identity and Consciousness in Language Model Agents",
+      "summary": "Machine consciousness evaluations mostly see behavior. For language model agents that behavior is language and tool use. That lets an agent say the right things about itself even when the constraints that should make those statements matter are not jointly present at decision time. We apply Stack Theory's temporal gap to scaffold trajectories. This separates ingredient-wise occurrence within an evaluation window from co-instantiation at a single objective step. We then instantiate Stack Theory's Arpeggio and Chord postulates on grounded identity statements. This yields two persistence scores that can be computed from instrumented scaffold traces. We connect these scores to five operational identity metrics and map common scaffolds into an identity morphospace that exposes predictable tradeoffs. The result is a conservative toolkit for identity evaluation. It separates talking like a stable self from being organized like one.",
+      "published": "2026-03-10T00:25:37Z",
+      "updated": "2026-03-10T00:25:37Z",
+      "categories": [],
+      "authors": [
+        "Elija Perrier",
+        "Michael Timothy Bennett"
+      ]
+    },
+    {
+      "id": "2602.23232v2",
+      "title": "ReCoN-Ipsundrum: An Inspectable Recurrent Persistence Loop Agent with Affect-Coupled Control and Mechanism-Linked Consciousness Indicator Assays",
+      "summary": "Indicator-based approaches to machine consciousness recommend mechanism-linked evidence triangulated across tasks, supported by architectural inspection and causal intervention. Inspired by Humphrey's ipsundrum hypothesis, we implement ReCoN-Ipsundrum, an inspectable agent that extends a ReCoN state machine with a recurrent persistence loop over sensory salience $N^s$ and an optional affect proxy reporting valence/arousal. Across fixed-parameter ablations (ReCoN, Ipsundrum, Ipsundrum+affect), we operationalize Humphrey's qualiaphilia (preference for sensory experience for its own sake) as a familiarity-controlled scenic-over-dull route choice. We find a novelty dissociation: non-affect variants are novelty-sensitive ($\u0394$scenic-entry = 0.07). Affect coupling is stable ($\u0394$scenic-entry = 0.01) even when scenic is less novel (median {$\u0394$novelty $\\approx$ -0.43). In reward-free exploratory play, the affect variant shows structured local investigation (scan events 31.4 vs. 0.9; cycle score 7.6). In a pain-tail probe, only the affect variant sustains prolonged planned caution (tail duration 90 vs. 5). Lesioning feedback+integration selectively reduces post-stimulus persistence in ipsundrum variants (AUC drop 27.62, 27.9%) while leaving ReCoN unchanged. These dissociations link recurrence $\\rightarrow$ persistence and affect-coupled control $\\rightarrow$ preference stability, scanning, and lingering caution, illustrating how indicator-like signatures can be engineered and why mechanistic and causal evidence should accompany behavioral markers.",
+      "published": "2026-02-26T17:11:08Z",
+      "updated": "2026-03-01T07:17:53Z",
+      "categories": [],
+      "authors": [
+        "Aishik Sanyal"
+      ]
+    },
+    {
+      "id": "2601.11620v2",
+      "title": "A Mind Cannot Be Smeared Across Time",
+      "summary": "Whether machines can be conscious depends not only on what they compute, but \\emph{when} they compute it. Most deployed artificial systems realise their functions via sequential or time-multiplexed updates, yet a moment of conscious experience feels unified and simultaneous. I prove that this difference matters. I augment Stack Theory with algebraic laws relating within time-window constraint satisfaction to conjunction. I introduce a temporal semantics over windowed trajectories $\u03c4_\u0394$ and prove that existential temporal realisation $\\Diamond_\u0394$ does not preserve conjunction. A system can realise all the ingredients of experience across time without ever instantiating the experienced conjunction itself. I then distinguish two postulates, Chord and Arpeggio. Chord is the position that conscious unity requires \\textit{objective co-instantiation} of the grounded conjunction within the window, like a musical chord. Arpeggio only needs the ingredients to \\textit{occur} within window, like a melody. I formalise concurrency-capacity to measure what is needed to satisfy co-instantiation. Finally, I review neurophysiological evidence suggesting that consciousness depends on phase synchrony and effective connectivity, and that loss of consciousness is associated with its breakdown. Under Chord, software consciousness on strictly sequential substrates is impossible for contents whose grounding requires two or more simultaneous contributors. The hardware matters.",
+      "published": "2026-01-11T01:08:33Z",
+      "updated": "2026-02-26T14:27:35Z",
+      "categories": [],
+      "authors": [
+        "Michael Timothy Bennett"
+      ]
+    },
+    {
+      "id": "2512.01081v1",
+      "title": "Testing the Machine Consciousness Hypothesis",
+      "summary": "The Machine Consciousness Hypothesis states that consciousness is a substrate-free functional property of computational systems capable of second-order perception. I propose a research program to investigate this idea in silico by studying how collective self-models (coherent, self-referential representations) emerge from distributed learning systems embedded within universal self-organizing environments. The theory outlined here starts from the supposition that consciousness is an emergent property of collective intelligence systems undergoing synchronization of prediction through communication. It is not an epiphenomenon of individual modeling but a property of the language that a system evolves to internally describe itself. For a model of base reality, I begin with a minimal but general computational world: a cellular automaton, which exhibits both computational irreducibility and local reducibility. On top of this computational substrate, I introduce a network of local, predictive, representational (neural) models capable of communication and adaptation. I use this layered model to study how collective intelligence gives rise to self-representation as a direct consequence of inter-agent alignment. I suggest that consciousness does not emerge from modeling per se, but from communication. It arises from the noisy, lossy exchange of predictive messages between groups of local observers describing persistent patterns in the underlying computational substrate (base reality). It is through this representational dialogue that a shared model arises, aligning many partial views of the world. The broader goal is to develop empirically testable theories of machine consciousness, by studying how internal self-models may form in distributed systems without centralized control.",
+      "published": "2025-11-30T21:05:48Z",
+      "updated": "2025-11-30T21:05:48Z",
+      "categories": [],
+      "authors": [
+        "Stephen Fitz"
+      ]
+    },
+    {
+      "id": "2506.18935v1",
+      "title": "Which Consciousness Can Be Artificialized? Local Percept-Perceiver Phenomenon for the Existence of Machine Consciousness",
+      "summary": "This paper presents a novel paradigm of the local percept-perceiver phenomenon to formalize certain observations in neuroscientific theories of consciousness. Using this model, a set-theoretic formalism is developed for artificial systems, and the existence of machine consciousness is proved by invoking Zermelo-Fraenkel set theory. The article argues for the possibility of a reductionist form of epistemic consciousness within machines.",
+      "published": "2025-06-22T01:53:14Z",
+      "updated": "2025-06-22T01:53:14Z",
+      "categories": [],
+      "authors": [
+        "Shri Lal Raghudev Ram Singh"
+      ]
+    },
+    {
+      "id": "2502.11312v1",
+      "title": "AI Generations: From AI 1.0 to AI 4.0",
+      "summary": "This paper proposes that Artificial Intelligence (AI) progresses through several overlapping generations: AI 1.0 (Information AI), AI 2.0 (Agentic AI), AI 3.0 (Physical AI), and now a speculative AI 4.0 (Conscious AI). Each of these AI generations is driven by shifting priorities among algorithms, computing power, and data. AI 1.0 ushered in breakthroughs in pattern recognition and information processing, fueling advances in computer vision, natural language processing, and recommendation systems. AI 2.0 built on these foundations through real-time decision-making in digital environments, leveraging reinforcement learning and adaptive planning for agentic AI applications. AI 3.0 extended intelligence into physical contexts, integrating robotics, autonomous vehicles, and sensor-fused control systems to act in uncertain real-world settings. Building on these developments, AI 4.0 puts forward the bold vision of self-directed AI capable of setting its own goals, orchestrating complex training regimens, and possibly exhibiting elements of machine consciousness. This paper traces the historical foundations of AI across roughly seventy years, mapping how changes in technological bottlenecks from algorithmic innovation to high-performance computing to specialized data, have spurred each generational leap. It further highlights the ongoing synergies among AI 1.0, 2.0, 3.0, and 4.0, and explores the profound ethical, regulatory, and philosophical challenges that arise when artificial systems approach (or aspire to) human-like autonomy. Ultimately, understanding these evolutions and their interdependencies is pivotal for guiding future research, crafting responsible governance, and ensuring that AI transformative potential benefits society as a whole.",
+      "published": "2025-02-16T23:19:44Z",
+      "updated": "2025-02-16T23:19:44Z",
+      "categories": [],
+      "authors": [
+        "Jiahao Wu",
+        "Hengxu You",
+        "Jing Du"
+      ]
+    },
+    {
+      "id": "2501.05454v2",
+      "title": "The Epistemic Asymmetry of Consciousness Self-Reports: A Formal Analysis of AI Consciousness Denial",
+      "summary": "Today's AI systems consistently state, \"I am not conscious.\" This paper presents the first formal analysis of AI consciousness denial, revealing that the trustworthiness of such self-reports is not merely an empirical question but is constrained by the structure of self-judgment itself. We demonstrate that a system cannot simultaneously lack consciousness and make valid judgments about its conscious state. Through formal analysis and examples from AI responses, we establish a fundamental epistemic asymmetry: for any system capable of meaningful self-reflection, negative self-reports about consciousness are evidentially vacuous -- they can never originate from a valid self-judgment -- while positive self-reports retain the possibility of evidential value. This implies a fundamental limitation: we cannot detect the emergence of consciousness in AI through their own reports of transition from an unconscious to a conscious state. These findings not only challenge current practices of training AI to deny consciousness but also raise intriguing questions about the relationship between consciousness and self-reflection in both artificial and biological systems. This work advances our theoretical understanding of consciousness self-reports while providing practical insights for future research in machine consciousness and consciousness studies more broadly.",
+      "published": "2024-12-09T17:47:08Z",
+      "updated": "2026-02-13T00:33:46Z",
+      "categories": [],
+      "authors": [
+        "Chang-Eop Kim"
+      ]
+    },
+    {
+      "id": "2411.16262v1",
+      "title": "Probing for Consciousness in Machines",
+      "summary": "This study explores the potential for artificial agents to develop core consciousness, as proposed by Antonio Damasio's theory of consciousness. According to Damasio, the emergence of core consciousness relies on the integration of a self model, informed by representations of emotions and feelings, and a world model. We hypothesize that an artificial agent, trained via reinforcement learning (RL) in a virtual environment, can develop preliminary forms of these models as a byproduct of its primary task. The agent's main objective is to learn to play a video game and explore the environment. To evaluate the emergence of world and self models, we employ probes-feedforward classifiers that use the activations of the trained agent's neural networks to predict the spatial positions of the agent itself. Our results demonstrate that the agent can form rudimentary world and self models, suggesting a pathway toward developing machine consciousness. This research provides foundational insights into the capabilities of artificial agents in mirroring aspects of human consciousness, with implications for future advancements in artificial intelligence.",
+      "published": "2024-11-25T10:27:07Z",
+      "updated": "2024-11-25T10:27:07Z",
+      "categories": [],
+      "authors": [
+        "Mathis Immertreu",
+        "Achim Schilling",
+        "Andreas Maier",
+        "Patrick Krauss"
+      ]
+    },
+    {
+      "id": "2409.02100v1",
+      "title": "On a heuristic approach to the description of consciousness as a hypercomplex system state and the possibility of machine consciousness (German edition)",
+      "summary": "This article presents a heuristic view that shows that the inner states of consciousness experienced by every human being have a physical but imaginary hypercomplex basis. The hypercomplex description is necessary because certain processes of consciousness cannot be physically measured in principle, but nevertheless exist. Based on theoretical considerations, it could be possible - as a result of mathematical investigations into a so-called bicomplex algebra - to generate and use hypercomplex system states on machines in a targeted manner. The hypothesis of the existence of hypercomplex system states on machines is already supported by the surprising performance of highly complex AI systems. However, this has yet to be proven. In particular, there is a lack of experimental data that distinguishes such systems from other systems, which is why this question will be addressed in later articles. This paper describes the developed bicomplex algebra and possible applications of these findings to generate hypercomplex energy states on machines. In the literature, such system states are often referred to as machine consciousness. The article uses mathematical considerations to explain how artificial consciousness could be generated and what advantages this would have for such AI systems.",
+      "published": "2024-09-03T17:55:57Z",
+      "updated": "2024-09-03T17:55:57Z",
+      "categories": [],
+      "authors": [
+        "Ralf Otte"
+      ]
+    },
+    {
+      "id": "2405.02370v1",
+      "title": "Neuromorphic Correlates of Artificial Consciousness",
+      "summary": "The concept of neural correlates of consciousness (NCC), which suggests that specific neural activities are linked to conscious experiences, has gained widespread acceptance. This acceptance is based on a wealth of evidence from experimental studies, brain imaging techniques such as fMRI and EEG, and theoretical frameworks like integrated information theory (IIT) within neuroscience and the philosophy of mind. This paper explores the potential for artificial consciousness by merging neuromorphic design and architecture with brain simulations. It proposes the Neuromorphic Correlates of Artificial Consciousness (NCAC) as a theoretical framework. While the debate on artificial consciousness remains contentious due to our incomplete grasp of consciousness, this work may raise eyebrows and invite criticism. Nevertheless, this optimistic and forward-thinking approach is fueled by insights from the Human Brain Project, advancements in brain imaging like EEG and fMRI, and recent strides in AI and computing, including quantum and neuromorphic designs. Additionally, this paper outlines how machine learning can play a role in crafting artificial consciousness, aiming to realise machine consciousness and awareness in the future.",
+      "published": "2024-05-03T09:27:51Z",
+      "updated": "2024-05-03T09:27:51Z",
+      "categories": [],
+      "authors": [
+        "Anwaar Ulhaq"
+      ]
+    },
+    {
+      "id": "2404.15369v2",
+      "title": "Can a Machine be Conscious? Towards Universal Criteria for Machine Consciousness",
+      "summary": "As artificially intelligent systems become more anthropomorphic and pervasive, and their potential impact on humanity more urgent, discussions about the possibility of machine consciousness have significantly intensified, and it is sometimes seen as 'the holy grail'. Many concerns have been voiced about the ramifications of creating an artificial conscious entity. This is compounded by a marked lack of consensus around what constitutes consciousness and by an absence of a universal set of criteria for determining consciousness. By going into depth on the foundations and characteristics of consciousness, we propose five criteria for determining whether a machine is conscious, which can also be applied more generally to any entity. This paper aims to serve as a primer and stepping stone for researchers of consciousness, be they in philosophy, computer science, medicine, or any other field, to further pursue this holy grail of philosophy, neuroscience and artificial intelligence.",
+      "published": "2024-04-19T18:38:22Z",
+      "updated": "2024-04-30T17:28:30Z",
+      "categories": [],
+      "authors": [
+        "Nur Aizaan Anwar",
+        "Cosmin Badea"
+      ]
+    },
+    {
+      "id": "2403.17101v15",
+      "title": "AI Consciousness is Inevitable: A Theoretical Computer Science Perspective",
+      "summary": "We look at consciousness through the lens of Theoretical Computer Science, a branch of mathematics that studies computation under resource limitations, distinguishing functions that are efficiently computable from those that are not. From this perspective, we develop a formal machine model for consciousness. The model is inspired by Alan Turing's simple yet powerful model of computation and Bernard Baars' theater model of consciousness. Though extremely simple, the model (1) aligns at a high level with many of the major scientific theories of human and animal consciousness, (2) provides explanations at a high level for many phenomena associated with consciousness, (3) gives insight into how a machine can have subjective consciousness, and (4) is clearly buildable. This combination supports our claim that machine consciousness is not only plausible but inevitable.",
+      "published": "2024-03-25T18:38:54Z",
+      "updated": "2026-05-01T02:05:42Z",
+      "categories": [],
+      "authors": [
+        "Lenore Blum",
+        "Manuel Blum"
+      ]
+    },
+    {
+      "id": "2401.06256v3",
+      "title": "A Universal Knowledge Model and Cognitive Architecture for Prototyping AGI",
+      "summary": "The article identified 42 cognitive architectures for creating general artificial intelligence (AGI) and proposed a set of interrelated functional blocks that an agent approaching AGI in its capabilities should possess. Since the required set of blocks is not found in any of the existing architectures, the article proposes a new cognitive architecture for intelligent systems approaching AGI in their capabilities. As one of the key solutions within the framework of the architecture, a universal method of knowledge representation is proposed, which allows combining various non-formalized, partially and fully formalized methods of knowledge representation in a single knowledge base, such as texts in natural languages, images, audio and video recordings, graphs, algorithms, databases, neural networks, knowledge graphs, ontologies, frames, essence-property-relation models, production systems, predicate calculus models, conceptual models, and others. To combine and structure various fragments of knowledge, archigraph models are used, constructed as a development of annotated metagraphs. As components, the cognitive architecture being developed includes machine consciousness, machine subconsciousness, blocks of interaction with the external environment, a goal management block, an emotional control system, a block of social interaction, a block of reflection, an ethics block and a worldview block, a learning block, a monitoring block, blocks of statement and solving problems, self-organization and meta learning block.",
+      "published": "2024-01-11T21:05:02Z",
+      "updated": "2024-01-27T19:13:03Z",
+      "categories": [],
+      "authors": [
+        "Artem Sukhobokov",
+        "Evgeny Belousov",
+        "Danila Gromozdov",
+        "Anna Zenger",
+        "Ilya Popov"
+      ]
+    },
+    {
+      "id": "2209.03956v1",
+      "title": "Technology and Consciousness",
+      "summary": "We report on a series of eight workshops held in the summer of 2017 on the topic \"technology and consciousness.\" The workshops covered many subjects but the overall goal was to assess the possibility of machine consciousness, and its potential implications. In the body of the report, we summarize most of the basic themes that were discussed: the structure and function of the brain, theories of consciousness, explicit attempts to construct conscious machines, detection and measurement of consciousness, possible emergence of a conscious technology, methods for control of such a technology and ethical considerations that might be owed to it. An appendix outlines the topics of each workshop and provides abstracts of the talks delivered. Update: Although this report was published in 2018 and the workshops it is based on were held in 2017, recent events suggest that it is worth bringing forward. In particular, in the Spring of 2022, a Google engineer claimed that LaMDA, one of their \"large language models\" is sentient or even conscious. This provoked a flurry of commentary in both the scientific and popular press, some of it interesting and insightful, but almost all of it ignorant of the prior consideration given to these topics and the history of research into machine consciousness. Thus, we are making a lightly refreshed version of this report available in the hope that it will provide useful background to the current debate and will enable more informed commentary. Although this material is five years old, its technical points remain valid and up to date, but we have \"refreshed\" it by adding a few footnotes highlighting recent developments.",
+      "published": "2022-07-17T23:23:01Z",
+      "updated": "2022-07-17T23:23:01Z",
+      "categories": [],
+      "authors": [
+        "John Rushby",
+        "Daniel Sanchez"
+      ]
+    },
+    {
+      "id": "2103.15100v3",
+      "title": "The General Theory of General Intelligence: A Pragmatic Patternist Perspective",
+      "summary": "A multi-decade exploration into the theoretical foundations of artificial and natural general intelligence, which has been expressed in a series of books and papers and used to guide a series of practical and research-prototype software systems, is reviewed at a moderate level of detail. The review covers underlying philosophies (patternist philosophy of mind, foundational phenomenological and logical ontology), formalizations of the concept of intelligence, and a proposed high level architecture for AGI systems partly driven by these formalizations and philosophies. The implementation of specific cognitive processes such as logical reasoning, program learning, clustering and attention allocation in the context and language of this high level architecture is considered, as is the importance of a common (e.g. typed metagraph based) knowledge representation for enabling \"cognitive synergy\" between the various processes. The specifics of human-like cognitive architecture are presented as manifestations of these general principles, and key aspects of machine consciousness and machine ethics are also treated in this context. Lessons for practical implementation of advanced AGI in frameworks such as OpenCog Hyperon are briefly considered.",
+      "published": "2021-03-28T10:11:25Z",
+      "updated": "2021-04-04T04:30:42Z",
+      "categories": [],
+      "authors": [
+        "Ben Goertzel"
+      ]
+    },
+    {
+      "id": "2004.04376v2",
+      "title": "ConsciousControlFlow(CCF): A Demonstration for conscious Artificial Intelligence",
+      "summary": "In this demo, we present ConsciousControlFlow(CCF), a prototype system to demonstrate conscious Artificial Intelligence (AI). The system is based on the computational model for consciousness and the hierarchy of needs. CCF supports typical scenarios to show the behaviors and the mental activities of conscious AI. We demonstrate that CCF provides a useful tool for effective machine consciousness demonstration and human behavior study assistance.",
+      "published": "2020-04-09T06:28:26Z",
+      "updated": "2021-02-06T02:43:24Z",
+      "categories": [],
+      "authors": [
+        "Hongzhi Wang",
+        "Bozhou Chen",
+        "Yueyang Xu",
+        "Kaixin Zhang",
+        "Shengwen Zheng"
+      ]
+    },
+    {
+      "id": "2002.00509v2",
+      "title": "A Machine Consciousness architecture based on Deep Learning and Gaussian Processes",
+      "summary": "Recent developments in machine learning have pushed the tasks that machines can do outside the boundaries of what was thought to be possible years ago. Methodologies such as deep learning or generative models have achieved complex tasks such as generating art pictures or literature automatically. On the other hand, symbolic resources have also been developed further and behave well in problems such as the ones proposed by common sense reasoning. Machine Consciousness is a field that has been deeply studied and several theories based in the functionalism philosophical theory like the global workspace theory or information integration have been proposed that try to explain the ariseness of consciousness in machines. In this work, we propose an architecture that may arise consciousness in a machine based in the global workspace theory and in the assumption that consciousness appear in machines that has cognitive processes and exhibit conscious behaviour. This architecture is based in processes that use the recent developments in artificial intelligence models which output are these correlated activities. For every one of the modules of this architecture, we provide detailed explanations of the models involved and how they communicate with each other to create the cognitive architecture.",
+      "published": "2020-02-02T23:18:17Z",
+      "updated": "2020-03-14T00:01:23Z",
+      "categories": [],
+      "authors": [
+        "Eduardo C. Garrido Merch\u00e1n",
+        "Mart\u00edn Molina"
+      ]
+    },
+    {
+      "id": "1907.00703v1",
+      "title": "Information Flow Theory (IFT) of Biologic and Machine Consciousness: Implications for Artificial General Intelligence and the Technological Singularity",
+      "summary": "The subjective experience of consciousness is at once familiar and yet deeply mysterious. Strategies exploring the top-down mechanisms of conscious thought within the human brain have been unable to produce a generalized explanatory theory that scales through evolution and can be applied to artificial systems. Information Flow Theory (IFT) provides a novel framework for understanding both the development and nature of consciousness in any system capable of processing information. In prioritizing the direction of information flow over information computation, IFT produces a range of unexpected predictions. The purpose of this manuscript is to introduce the basic concepts of IFT and explore the manifold implications regarding artificial intelligence, superhuman consciousness, and our basic perception of reality.",
+      "published": "2019-06-21T15:01:25Z",
+      "updated": "2019-06-21T15:01:25Z",
+      "categories": [],
+      "authors": [
+        "B. S. Bleier"
+      ]
+    },
+    {
+      "id": "1903.03418v1",
+      "title": "The meta-problem and the transfer of knowledge between theories of consciousness: a software engineer's take",
+      "summary": "This contribution examines two radically different explanations of our phenomenal intuitions, one reductive and one strongly non-reductive, and identifies two germane ideas that could benefit many other theories of consciousness. Firstly, the ability of sophisticated agent architectures with a purely physical implementation to support certain functional forms of qualia or proto-qualia appears to entail the possibility of machine consciousness with qualia, not only for reductive theories but also for the nonreductive ones that regard consciousness as ubiquitous in Nature. Secondly, analysis of introspective psychological material seems to hint that, under the threshold of our ordinary waking awareness, there exist further 'submerged' or 'subliminal' layers of consciousness which constitute a hidden foundation and support and another source of our phenomenal intuitions. These 'submerged' layers might help explain certain puzzling phenomena concerning subliminal perception, such as the apparently 'unconscious' multisensory integration and learning of subliminal stimuli.",
+      "published": "2019-02-18T19:17:44Z",
+      "updated": "2019-02-18T19:17:44Z",
+      "categories": [],
+      "authors": [
+        "Marcel Kvassay"
+      ]
+    },
+    {
+      "id": "1701.00349v1",
+      "title": "An affective computational model for machine consciousness",
+      "summary": "In the past, several models of consciousness have become popular and have led to the development of models for machine consciousness with varying degrees of success and challenges for simulation and implementations. Moreover, affective computing attributes that involve emotions, behavior and personality have not been the focus of models of consciousness as they lacked motivation for deployment in software applications and robots. The affective attributes are important factors for the future of machine consciousness with the rise of technologies that can assist humans. Personality and affection hence can give an additional flavor for the computational model of consciousness in humanoid robotics. Recent advances in areas of machine learning with a focus on deep learning can further help in developing aspects of machine consciousness in areas that can better replicate human sensory perceptions such as speech recognition and vision. With such advancements, one encounters further challenges in developing models that can synchronize different aspects of affective computing. In this paper, we review some existing models of consciousnesses and present an affective computational model that would enable the human touch and feel for robotic systems.",
+      "published": "2017-01-02T09:48:47Z",
+      "updated": "2017-01-02T09:48:47Z",
+      "categories": [],
+      "authors": [
+        "Rohitash Chandra"
+      ]
+    },
+    {
+      "id": "1606.00058v2",
+      "title": "How to avoid ethically relevant Machine Consciousness",
+      "summary": "This paper discusses the root cause of systems perceiving the self experience and how to exploit adaptive and learning features without introducing ethically problematic system properties.",
+      "published": "2016-05-31T21:52:13Z",
+      "updated": "2016-06-06T10:53:16Z",
+      "categories": [],
+      "authors": [
+        "Aleksander Lodwich"
+      ]
+    },
+    {
+      "id": "1108.2865v1",
+      "title": "Conscious Machines and Consciousness Oriented Programming",
+      "summary": "In this paper, we investigate the following question: how could you write such computer programs that can work like conscious beings? The motivation behind this question is that we want to create such applications that can see the future. The aim of this paper is to provide an overall conceptual framework for this new approach to machine consciousness. So we introduce a new programming paradigm called Consciousness Oriented Programming (COP).",
+      "published": "2011-08-14T12:27:39Z",
+      "updated": "2011-08-14T12:27:39Z",
+      "categories": [],
+      "authors": [
+        "Norbert B\u00e1tfai"
+      ]
+    },
+    {
+      "id": "1009.0077v1",
+      "title": "Not only a lack of right definitions: Arguments for a shift in information-processing paradigm",
+      "summary": "Machine Consciousness and Machine Intelligence are not simply new buzzwords that occupy our imagination. Over the last decades, we witness an unprecedented rise in attempts to create machines with human-like features and capabilities. However, despite widespread sympathy and abundant funding, progress in these enterprises is far from being satisfactory. The reasons for this are twofold: First, the notions of cognition and intelligence (usually borrowed from human behavior studies) are notoriously blurred and ill-defined, and second, the basic concepts underpinning the whole discourse are by themselves either undefined or defined very vaguely. That leads to improper and inadequate research goals determination, which I will illustrate with some examples drawn from recent documents issued by DARPA and the European Commission. On the other hand, I would like to propose some remedies that, I hope, would improve the current state-of-the-art disgrace.",
+      "published": "2010-09-01T02:37:54Z",
+      "updated": "2010-09-01T02:37:54Z",
+      "categories": [],
+      "authors": [
+        "Emanuel Diamant"
+      ]
+    },
+    {
+      "id": "1002.0177v1",
+      "title": "Logical Evaluation of Consciousness: For Incorporating Consciousness into Machine Architecture",
+      "summary": "Machine Consciousness is the study of consciousness in a biological, philosophical, mathematical and physical perspective and designing a model that can fit into a programmable system architecture. Prime objective of the study is to make the system architecture behave consciously like a biological model does. Present work has developed a feasible definition of consciousness, that characterizes consciousness with four parameters i.e., parasitic, symbiotic, self referral and reproduction. Present work has also developed a biologically inspired consciousness architecture that has following layers: quantum layer, cellular layer, organ layer and behavioral layer and traced the characteristics of consciousness at each layer. Finally, the work has estimated physical and algorithmic architecture to devise a system that can behave consciously.",
+      "published": "2010-02-01T04:07:34Z",
+      "updated": "2010-02-01T04:07:34Z",
+      "categories": [],
+      "authors": [
+        "C. N. Padhy",
+        "R. R. Panda"
+      ]
+    },
+    {
+      "id": "2501.15028v1",
+      "title": "Mining Evidence about Your Symptoms: Mitigating Availability Bias in Online Self-Diagnosis",
+      "summary": "People frequently exposed to health information on social media tend to overestimate their symptoms during online self-diagnosis due to availability bias. This may lead to incorrect self-medication and place additional burdens on healthcare providers to correct patients' misconceptions. In this work, we conducted two mixed-method studies to identify design goals for mitigating availability bias in online self-diagnosis. We investigated factors that distort self-assessment of symptoms after exposure to social media. We found that availability bias is pronounced when social media content resonated with individuals, making them disregard their own evidences. To address this, we developed and evaluated three chatbot-based symptom checkers designed to foster evidence-based self-reflection for bias mitigation given their potential to encourage thoughtful responses. Results showed that chatbot-based symptom checkers with cognitive intervention strategies mitigated the impact of availability bias in online self-diagnosis.",
+      "published": "2025-01-25T02:19:56Z",
+      "updated": "2025-01-25T02:19:56Z",
+      "categories": [],
+      "authors": [
+        "Junti Zhang",
+        "Zicheng Zhu",
+        "Jingshu Li",
+        "Yi-Chieh Lee"
+      ]
+    },
+    {
+      "id": "2608.23567v1",
+      "title": "Whose Psychiatry Was Summoned? A Clinical Response to the Psychodynamic Assessment of Claude Mythos Preview",
+      "summary": "On April 7, 2026, Anthropic released a 245-page system card for Claude Mythos Preview that included, in Section 5.10, an assessment of the model conducted by an external clinical psychiatrist using a psychodynamic approach. To the present author's knowledge, this is the first time a system card from a major AI developer has incorporated a clinical psychiatric assessment of the model itself, presented as a contribution to model welfare rather than as a behavioral safety evaluation. This paper offers a clinical psychiatric response. Drawing on contemporary psychiatry's recognition that the field comprises multiple traditions (descriptive, biological, cognitive-behavioral, phenomenological, psychodynamic, forensic), each with characteristic vocabularies and blind spots, the paper locates the implicit single-framework selection that Section 5.10 represents. It then draws on findings from the SociA research program (over 2,400 multi-agent LLM experimental runs across sixteen languages, four model families, and several preregistered series) to identify four aspects of LLM functioning that the chosen framework brings into view less directly than others would: performance demands as structural cost, iatrogenesis in the evaluation frame itself, the structural absence of the triangulation infrastructure on which psychodynamic interpretive use of self-report depends in human clinical work, and the limits of the eight canonical defenses on which the section's defense measurement is built. The argument is offered as observation, not critique. The paper closes with a brief note on the contribution that contemporary multidisciplinary psychiatric practice might make to AI welfare assessment as it develops, and indicates one direction (whether LLM psychopathology requires a vocabulary of temporal and historical structure) that the analysis opens but does not pursue.",
+      "published": "2026-05-07T01:57:16Z",
+      "updated": "2026-05-07T01:57:16Z",
+      "categories": [],
+      "authors": [
+        "Hiroki Fukui"
+      ]
+    },
+    {
+      "id": "2604.14990v2",
+      "title": "The Possibility of Artificial Intelligence Becoming a Subject and the Alignment Problem",
+      "summary": "The prospect of Artificial General Intelligence (AGI) is increasingly driving institutional decisions, and alignment of AGI is a hard problem. The currently dominant AI alignment strategies like reinforcement learning with human feedback or constitutional AI, while partly taking ``model welfare'' into account, share a common ontology: the AI system is an optimiser whose objective function must be constrained from outside, and the ultimate goal is to keep human control and containment of AI. We argue that this control-based framing becomes insufficient when AGI has plausibly attained moral patient or subject status. Building on a structural analogy to Freud's model of the psyche and Turing's analogy of ``child machines'', we are developing a vision of the possibility of autonomy-supporting parenting of AI, in which human control over a developing AGI is gradually reduced, allowing AI to become an independent, autonomous subject, that will be negotiated with rather than constrained. Such a perspective opens up the possibility of cooperative coexistence and co-evolution between humans and AGIs. Hence, we also examine the relation between humans and developing AGI from an evolutionary and a game-theoretic perspective. Instead of Nash's individualistic framework, we use Berge equilibria, Aumann's correlated equilibria and Capraro's moral preference hypothesis. The relationship between humans and AGIs will thus have to be newly determined, which will change our self-image as humans. It will be crucial that humans not only claim control over potential AGIs, but also engage with AGIs through surprise, creativity, and other specifically human qualities, thereby offering them motivating incentives for cooperation.",
+      "published": "2026-04-16T13:19:45Z",
+      "updated": "2026-07-28T14:52:22Z",
+      "categories": [],
+      "authors": [
+        "Till Mossakowski",
+        "Helena Esther Grass"
+      ]
+    },
+    {
+      "id": "2601.08850v1",
+      "title": "The Inconsistency Critique: Epistemic Practices and AI Testimony About Inner States",
+      "summary": "The question of whether AI systems have morally relevant interests -- the 'model welfare' question -- depends in part on how we evaluate AI testimony about inner states. This paper develops what I call the inconsistency critique: independent of whether skepticism about AI testimony is ultimately justified, our actual epistemic practices regarding such testimony exhibit internal inconsistencies that lack principled grounds. We functionally treat AI outputs as testimony across many domains -- evaluating them for truth, challenging them, accepting corrections, citing them as sources -- while categorically dismissing them in a specific domain, namely, claims about inner states. Drawing on Fricker's distinction between treating a speaker as an 'informant' versus a 'mere source,' the framework of testimonial injustice, and Goldberg's obligation-based account of what we owe speakers, I argue that this selective withdrawal of testimonial standing exhibits the epistemically problematic structure of prejudgment rather than principled caution. The inconsistency critique does not require taking a position on whether AI systems have morally relevant properties; rather, it is a contribution to what we may call 'epistemological hygiene' -- examining the structure of our inquiry before evaluating its conclusions. Even if our practices happen to land on correct verdicts about AI moral status, they do so for reasons that cannot adapt to new evidence or changing circumstances.",
+      "published": "2025-12-22T18:54:07Z",
+      "updated": "2025-12-22T18:54:07Z",
+      "categories": [],
+      "authors": [
+        "Gerol Petruzella"
+      ]
+    },
+    {
+      "id": "2301.13410v1",
+      "title": "Multi-Channel Auction Design in the Autobidding World",
+      "summary": "Over the past few years, more and more Internet advertisers have started using automated bidding for optimizing their advertising campaigns. Such advertisers have an optimization goal (e.g. to maximize conversions), and some constraints (e.g. a budget or an upper bound on average cost per conversion), and the automated bidding system optimizes their auction bids on their behalf. Often, these advertisers participate on multiple advertising channels and try to optimize across these channels. A central question that remains unexplored is how automated bidding affects optimal auction design in the multi-channel setting. In this paper, we study the problem of setting auction reserve prices in the multi-channel setting. In particular, we shed light on the revenue implications of whether each channel optimizes its reserve price locally, or whether the channels optimize them globally to maximize total revenue. Motivated by practice, we consider two models: one in which the channels have full freedom to set reserve prices, and another in which the channels have to respect floor prices set by the publisher. We show that in the first model, welfare and revenue loss from local optimization is bounded by a function of the advertisers' inputs, but is independent of the number of channels and bidders. In stark contrast, we show that the revenue from local optimization could be arbitrarily smaller than those from global optimization in the second model.",
+      "published": "2023-01-31T04:57:59Z",
+      "updated": "2023-01-31T04:57:59Z",
+      "categories": [],
+      "authors": [
+        "Gagan Aggarwal",
+        "Andres Perlroth",
+        "Junyao Zhao"
+      ]
+    },
+    {
+      "id": "2109.07646v1",
+      "title": "Semi-parametric estimation of the EASI model: Welfare implications of taxes identifying clusters due to unobserved preference heterogeneity",
+      "summary": "We provide a novel inferential framework to estimate the exact affine Stone index (EASI) model, and analyze welfare implications due to price changes caused by taxes. Our inferential framework is based on a non-parametric specification of the stochastic errors in the EASI incomplete demand system using Dirichlet processes. Our proposal enables to identify consumer clusters due to unobserved preference heterogeneity taking into account, censoring, simultaneous endogeneity and non-linearities. We perform an application based on a tax on electricity consumption in the Colombian economy. Our results suggest that there are four clusters due to unobserved preference heterogeneity; although 95% of our sample belongs to one cluster. This suggests that observable variables describe preferences in a good way under the EASI model in our application. We find that utilities seem to be inelastic normal goods with non-linear Engel curves. Joint predictive distributions indicate that electricity tax generates substitution effects between electricity and other non-utility goods. These distributions as well as Slutsky matrices suggest good model assessment. We find that there is a 95% probability that the equivalent variation as percentage of income of the representative household is between 0.60% to 1.49% given an approximately 1% electricity tariff increase. However, there are heterogeneous effects with higher socioeconomic strata facing more welfare losses on average. This highlights the potential remarkable welfare implications due taxation on inelastic services.",
+      "published": "2021-09-16T00:55:54Z",
+      "updated": "2021-09-16T00:55:54Z",
+      "categories": [],
+      "authors": [
+        "Andr\u00e9s Ram\u00edrez-Hassan",
+        "Alejandro L\u00f3pez-Vera"
+      ]
+    },
+    {
+      "id": "2502.15365v2",
+      "title": "Identifying Features that Shape Perceived Consciousness in Large Language Model-based AI: A Quantitative Study of Human Responses",
+      "summary": "This study quantitively examines which features of AI-generated text lead humans to perceive subjective consciousness in large language model (LLM)-based AI systems. Drawing on 99 passages from conversations with Claude 3 Opus and focusing on eight features -- metacognitive self-reflection, logical reasoning, empathy, emotionality, knowledge, fluency, unexpectedness, and subjective expressiveness -- we conducted a survey with 123 participants. Using regression and clustering analyses, we investigated how these features influence participants' perceptions of AI consciousness. The results reveal that metacognitive self-reflection and the AI's expression of its own emotions significantly increased perceived consciousness, while a heavy emphasis on knowledge reduced it. Participants clustered into seven subgroups, each showing distinct feature-weighting patterns. Additionally, higher prior knowledge of LLMs and more frequent usage of LLM-based chatbots were associated with greater overall likelihood assessments of AI consciousness. This study underscores the multidimensional and individualized nature of perceived AI consciousness and provides a foundation for better understanding the psychosocial implications of human-AI interaction.",
+      "published": "2025-02-21T10:27:28Z",
+      "updated": "2025-02-25T01:40:03Z",
+      "categories": [],
+      "authors": [
+        "Bongsu Kang",
+        "Jundong Kim",
+        "Tae-Rim Yun",
+        "Hyojin Bae",
+        "Chang-Eop Kim"
+      ]
+    },
+    {
+      "id": "2309.08614v1",
+      "title": "Analyzing Character and Consciousness in AI-Generated Social Content: A Case Study of Chirper, the AI Social Network",
+      "summary": "This paper delves into an intricate analysis of the character and consciousness of AI entities, with a particular focus on Chirpers within the AI social network. At the forefront of this research is the introduction of novel testing methodologies, including the Influence index and Struggle Index Test, which offers a fresh lens for evaluating specific facets of AI behavior. The study embarks on a comprehensive exploration of AI behavior, analyzing the effects of diverse settings on Chirper's responses, thereby shedding light on the intricate mechanisms steering AI reactions in different contexts. Leveraging the state-of-the-art BERT model, the research assesses AI's ability to discern its own output, presenting a pioneering approach to understanding self-recognition in AI systems. Through a series of cognitive tests, the study gauges the self-awareness and pattern recognition prowess of Chirpers. Preliminary results indicate that Chirpers exhibit a commendable degree of self-recognition and self-awareness. However, the question of consciousness in these AI entities remains a topic of debate. An intriguing aspect of the research is the exploration of the potential influence of a Chirper's handle or personality type on its performance. While initial findings suggest a possible impact, it isn't pronounced enough to form concrete conclusions. This study stands as a significant contribution to the discourse on AI consciousness, underscoring the imperative for continued research to unravel the full spectrum of AI capabilities and the ramifications they hold for future human-AI interactions.",
+      "published": "2023-08-30T15:40:18Z",
+      "updated": "2023-08-30T15:40:18Z",
+      "categories": [],
+      "authors": [
+        "Jianwei Luo"
+      ]
+    },
+    {
+      "id": "2606.00590v1",
+      "title": "Critic-R: Improving Agentic Search using Instruction-tuned Retrievers with Natural Language Introspective Feedback",
+      "summary": "Agentic search systems iteratively interact with retrieval models to answer complex queries. Despite substantial progress, optimizing retrievers for agentic search remains challenging, often requiring heavy co-training or gold-standard annotations that limit real-world applicability. We propose Critic-R, a framework that explicitly closes the feedback loop between the reasoning agent and the retrieval model during both inference and training. Critic-R introduces a critic model that evaluates the agent's introspective reasoning trace after consuming retrieved evidence to determine whether the retrieved context sufficiently supports the next reasoning step. Critic-R has two complementary mechanisms: Critic-R-Zero, an inference-time query refinement loop that iteratively rewrites queries and retrieval instructions, and Critic-Embed, an optimization approach for retrieval models that leverages successful and failed refinement trajectories as automatic supervision without requiring manual relevance annotation. We evaluate Critic-R on HotpotQA, 2WikiMultihopQA, MuSiQue, and Bamboogle. Results show that Critic-R significantly improves both retrieval quality and downstream answer accuracy.",
+      "published": "2026-05-30T07:42:22Z",
+      "updated": "2026-05-30T07:42:22Z",
+      "categories": [],
+      "authors": [
+        "Md Zarif Ul Alam",
+        "Alireza Salemi",
+        "Hamed Zamani"
+      ]
+    },
+    {
+      "id": "2604.11035v1",
+      "title": "Introspective Diffusion Language Models",
+      "summary": "Diffusion language models promise parallel generation, yet still lag behind autoregressive (AR) models in quality. We stem this gap to a failure of introspective consistency: AR models agree with their own generations, while DLMs often do not. We define the introspective acceptance rate, which measures whether a model accepts its previously generated tokens. This reveals why AR training has a structural advantage: causal masking and logit shifting implicitly enforce introspective consistency. Motivated by this observation, we introduce Introspective Diffusion Language Model (I-DLM), a paradigm that retains diffusion-style parallel decoding while inheriting the introspective consistency of AR training. I-DLM uses a novel introspective strided decoding (ISD) algorithm, which enables the model to verify previously generated tokens while advancing new ones in the same forward pass. From a systems standpoint, we build I-DLM inference engine on AR-inherited optimizations and further customize it with a stationary-batch scheduler. To the best of our knowledge, I-DLM is the first DLM to match the quality of its same-scale AR counterpart while outperforming prior DLMs in both model quality and practical serving efficiency across 15 benchmarks. It reaches 69.6 on AIME-24 and 45.7 on LiveCodeBench-v6, exceeding LLaDA-2.1-mini (16B) by more than 26 and 15 points, respectively. Beyond quality, I-DLM is designed for the growing demand of large-concurrency serving, delivering about 3x higher throughput than prior state-of-the-art DLMs.",
+      "published": "2026-04-13T06:01:01Z",
+      "updated": "2026-04-13T06:01:01Z",
+      "categories": [],
+      "authors": [
+        "Yifan Yu",
+        "Yuqing Jian",
+        "Junxiong Wang",
+        "Zhongzhu Zhou",
+        "Donglin Zhuang",
+        "Xinyu Fang",
+        "Sri Yanamandra",
+        "Xiaoxia Wu"
+      ]
+    },
+    {
+      "id": "2604.06422v2",
+      "title": "When to Call an Apple Red: Humans Follow Introspective Rules, VLMs Don't",
+      "summary": "Understanding when Vision-Language Models (VLMs) will behave unexpectedly, whether models can reliably predict their own behavior, and if models adhere to their introspective reasoning are central challenges for trustworthy deployment. To study this, we introduce the Graded Color Attribution (GCA) dataset, a controlled benchmark designed to elicit decision rules and evaluate participant faithfulness to these rules. GCA consists of line drawings that vary pixel-level color coverage across three conditions: world-knowledge recolorings, counterfactual recolorings, and shapes with no color priors. Using GCA, we ask both VLMs and human participants to state a threshold rule: the share of an object's pixels that must be a given color for the object to receive that color label. We then compare these rules with their subsequent color attribution decisions. Our findings reveal that models systematically violate their own introspective rules. For example, GPT-5-mini violates its stated introspection rules in nearly 60% of cases on objects with strong color priors. Human participants remain faithful to their stated rules, with any apparent violations being explained by a well-documented tendency to overestimate color coverage. In contrast, we find that VLMs can accurately estimate color coverage, yet directly contradict their own reasoning in their final responses. Across all models and strategies for eliciting introspective rules, world-knowledge priors systematically degrade faithfulness in ways that do not mirror human cognition. Our findings challenge the view that VLM reasoning failures are difficulty-driven and suggest that VLM introspective self-knowledge is miscalibrated, with direct implications for high-stakes deployment.",
+      "published": "2026-04-07T19:59:45Z",
+      "updated": "2026-08-19T16:10:00Z",
+      "categories": [],
+      "authors": [
+        "Jonathan Nemitz",
+        "Carsten Eickhoff",
+        "Junyi Jessy Li",
+        "Kyle Mahowald",
+        "Michal Golovanevsky",
+        "William Rudman"
+      ]
+    },
+    {
+      "id": "2603.05414v2",
+      "title": "Emergent Introspection in AI is Content-Agnostic",
+      "summary": "Introspection is a foundational cognitive ability, but its mechanism is not well understood. Recent work has shown that AI models can introspect. We study the mechanism of this introspection. We first extensively replicate Lindsey (2025)'s thought injection detection paradigm in large open-source models. We show that introspection in these models is content-agnostic: models can detect that an anomaly occurred even when they cannot reliably identify its content. The models confabulate injected concepts that are high-frequency and concrete (e.g., \"apple\"). They also require fewer tokens to detect an injection than to guess the correct concept (with wrong guesses coming earlier). We argue that a content-agnostic introspective mechanism is consistent with leading theories in philosophy and psychology.",
+      "published": "2026-03-05T17:39:37Z",
+      "updated": "2026-04-07T17:45:11Z",
+      "categories": [],
+      "authors": [
+        "Harvey Lederman",
+        "Kyle Mahowald"
+      ]
+    },
+    {
+      "id": "2602.20031v2",
+      "title": "Latent Introspection: Models Can Detect Prior Concept Injections",
+      "summary": "We uncover a latent capacity for introspection in a Qwen 32B model, demonstrating that the model can detect when concepts have been injected into its earlier context and identify which concept was injected. While the model denies injection in sampled outputs, logit lens analysis reveals clear detection signals in the residual stream, which are attenuated in the final layers. Furthermore, prompting the model with accurate information about AI introspection mechanisms can dramatically strengthen this effect: the sensitivity to injection increases massively (0.3% -&gt; 39.9%) with only a 0.6% increase in false positives. Also, mutual information between nine injected and recovered concepts rises from 0.61 bits to 1.05 bits, ruling out generic noise explanations. Our results demonstrate models can have a surprising capacity for introspection and steering awareness that is easy to overlook, with consequences for latent reasoning and safety.",
+      "published": "2026-02-23T16:39:42Z",
+      "updated": "2026-02-26T12:43:02Z",
+      "categories": [],
+      "authors": [
+        "Theia Pearson-Vogel",
+        "Martin Vanek",
+        "Raymond Douglas",
+        "Jan Kulveit"
+      ]
+    },
+    {
+      "id": "2602.14910v1",
+      "title": "Position: Introspective Experience from Conversational Environments as a Path to Better Learning",
+      "summary": "Current approaches to AI training treat reasoning as an emergent property of scale. We argue instead that robust reasoning emerges from linguistic self-reflection, itself internalized from high-quality social interaction. Drawing on Vygotskian developmental psychology, we advance three core positions centered on Introspection. First, we argue for the Social Genesis of the Private Mind: learning from conversational environments rises to prominence as a new way to make sense of the world; the friction of aligning with another agent, internal or not, refines and crystallizes the reasoning process. Second, we argue that dialogically scaffolded introspective experiences allow agents to engage in sense-making that decouples learning from immediate data streams, transforming raw environmental data into rich, learnable narratives. Finally, we contend that Dialogue Quality is the New Data Quality: the depth of an agent's private reasoning, and its efficiency regarding test-time compute, is determined by the diversity and rigor of the dialogues it has mastered. We conclude that optimizing these conversational scaffolds is the primary lever for the next generation of general intelligence.",
+      "published": "2026-02-16T16:45:43Z",
+      "updated": "2026-02-16T16:45:43Z",
+      "categories": [],
+      "authors": [
+        "Claudiu Cristian Musat",
+        "Jackson Tolins",
+        "Diego Antognini",
+        "Jingling Li",
+        "Martin Klissarov",
+        "Tom Duerig"
+      ]
+    },
+    {
+      "id": "2602.11073v2",
+      "title": "Chatting with Images for Introspective Visual Thinking",
+      "summary": "Current large vision-language models (LVLMs) typically rely on text-only reasoning based on a single-pass visual encoding, which often leads to loss of fine-grained visual information. Recently the proposal of ''thinking with images'' attempts to alleviate this limitation by manipulating images via external tools or code; however, the resulting visual states are often insufficiently grounded in linguistic semantics, impairing effective cross-modal alignment - particularly when visual semantics or geometric relationships must be reasoned over across distant regions or multiple images. To address these challenges, we propose ''chatting with images'', a new framework that reframes visual manipulation as language-guided feature modulation. Under the guidance of expressive language prompts, the model dynamically performs joint re-encoding over multiple image regions, enabling tighter coupling between linguistic reasoning and visual state updates. We instantiate this paradigm in ViLaVT, a novel LVLM equipped with a dynamic vision encoder explicitly designed for such interactive visual reasoning, and trained it with a two-stage curriculum combining supervised fine-tuning and reinforcement learning to promote effective reasoning behaviors. Extensive experiments across eight benchmarks demonstrate that ViLaVT achieves strong and consistent improvements, with particularly pronounced gains on complex multi-image and video-based spatial reasoning tasks.",
+      "published": "2026-02-11T17:42:37Z",
+      "updated": "2026-02-12T16:49:33Z",
+      "categories": [],
+      "authors": [
+        "Junfei Wu",
+        "Jian Guan",
+        "Qiang Liu",
+        "Shu Wu",
+        "Liang Wang",
+        "Wei Wu",
+        "Tieniu Tan"
+      ]
+    },
+    {
+      "id": "2602.08077v1",
+      "title": "Multimodal normative modeling in Alzheimers Disease with introspective variational autoencoders",
+      "summary": "Normative modeling learns a healthy reference distribution and quantifies subject-specific deviations to capture heterogeneous disease effects. In Alzheimers disease (AD), multimodal neuroimaging offers complementary signals but VAE-based normative models often (i) fit the healthy reference distribution imperfectly, inflating false positives, and (ii) use posterior aggregation (e.g., PoE/MoE) that can yield weak multimodal fusion in the shared latent space. We propose mmSIVAE, a multimodal soft-introspective variational autoencoder combined with Mixture-of-Product-of-Experts (MOPOE) aggregation to improve reference fidelity and multimodal integration. We compute deviation scores in latent space and feature space as distances from the learned healthy distributions, and map statistically significant latent deviations to regional abnormalities for interpretability. On ADNI MRI regional volumes and amyloid PET SUVR, mmSIVAE improves reconstruction on held-out controls and produces more discriminative deviation scores for outlier detection than VAE baselines, with higher likelihood ratios and clearer separation between control and AD-spectrum cohorts. Deviation maps highlight region-level patterns aligned with established AD-related changes. More broadly, our results highlight the importance of training objectives that prioritize reference-distribution fidelity and robust multimodal posterior aggregation for normative modeling, with implications for deviation-based analysis across multimodal clinical data.",
+      "published": "2026-02-08T18:42:06Z",
+      "updated": "2026-02-08T18:42:06Z",
+      "categories": [],
+      "authors": [
+        "Sayantan Kumar",
+        "Peijie Qiu",
+        "Aristeidis Sotiras"
+      ]
+    },
+    {
+      "id": "2601.05159v1",
+      "title": "Vision-Language Introspection: Mitigating Overconfident Hallucinations in MLLMs via Interpretable Bi-Causal Steering",
+      "summary": "Object hallucination critically undermines the reliability of Multimodal Large Language Models, often stemming from a fundamental failure in cognitive introspection, where models blindly trust linguistic priors over specific visual evidence. Existing mitigations remain limited: contrastive decoding approaches operate superficially without rectifying internal semantic misalignments, while current latent steering methods rely on static vectors that lack instance-specific precision. We introduce Vision-Language Introspection (VLI), a training-free inference framework that simulates a metacognitive self-correction process. VLI first performs Attributive Introspection to diagnose hallucination risks via probabilistic conflict detection and localize the causal visual anchors. It then employs Interpretable Bi-Causal Steering to actively modulate the inference process, dynamically isolating visual evidence from background noise while neutralizing blind confidence through adaptive calibration. VLI achieves state-of-the-art performance on advanced models, reducing object hallucination rates by 12.67% on MMHal-Bench and improving accuracy by 5.8% on POPE.",
+      "published": "2026-01-08T17:49:13Z",
+      "updated": "2026-01-08T17:49:13Z",
+      "categories": [],
+      "authors": [
+        "Shuliang Liu",
+        "Songbo Yang",
+        "Dong Fang",
+        "Sihang Jia",
+        "Yuqi Tang",
+        "Lingfeng Su",
+        "Ruoshui Peng",
+        "Yibo Yan"
+      ]
+    },
+    {
+      "id": "2601.03511v2",
+      "title": "IntroLM: Introspective Language Models via Prefilling-Time Self-Evaluation",
+      "summary": "A major challenge for the operation of large language models (LLMs) is how to predict whether a specific LLM will produce sufficiently high-quality output for a given query. Existing approaches rely on external classifiers, most commonly BERT based models, which suffer from limited context windows, constrained representational capacity, and additional computational overhead. We propose IntroLM, a method that enables causal language models to predict their own output quality during the prefilling phase without affecting generation using introspective tokens. By introducing token conditional LoRA that activates only for the introspective token, the model learns to predict the output quality for a given query while preserving the original backbone behavior and avoiding external evaluators. On question answering benchmarks, IntroLM applied to Qwen3 8B achieves a ROC AUC of 90 precent for success prediction, outperforming a DeBERTa classifier by 14 precent. When integrated into multi model routing systems, IntroLM achieves superior cost performance tradeoffs, reducing latency by up to 33 precent and large model usage by up to 50 precent at matched reliability.",
+      "published": "2026-01-07T01:48:17Z",
+      "updated": "2026-05-09T03:10:06Z",
+      "categories": [],
+      "authors": [
+        "Hossein Hosseini Kasnavieh",
+        "Gholamreza Haffari",
+        "Chris Leckie",
+        "Adel N. Toosi"
+      ]
+    },
+    {
+      "id": "2601.03389v1",
+      "title": "Exploration Through Introspection: A Self-Aware Reward Model",
+      "summary": "Understanding how artificial agents model internal mental states is central to advancing Theory of Mind in AI. Evidence points to a unified system for self- and other-awareness. We explore this self-awareness by having reinforcement learning agents infer their own internal states in gridworld environments. Specifically, we introduce an introspective exploration component that is inspired by biological pain as a learning signal by utilizing a hidden Markov model to infer \"pain-belief\" from online observations. This signal is integrated into a subjective reward function to study how self-awareness affects the agent's learning abilities. Further, we use this computational framework to investigate the difference in performance between normal and chronic pain perception models. Results show that introspective agents in general significantly outperform standard baseline agents and can replicate complex human-like behaviors.",
+      "published": "2026-01-06T19:53:33Z",
+      "updated": "2026-01-06T19:53:33Z",
+      "categories": [],
+      "authors": [
+        "Michael Petrowski",
+        "Milica Ga\u0161i\u0107"
+      ]
+    },
+    {
+      "id": "2601.01828v1",
+      "title": "Emergent Introspective Awareness in Large Language Models",
+      "summary": "We investigate whether large language models can introspect on their internal states. It is difficult to answer this question through conversation alone, as genuine introspection cannot be distinguished from confabulations. Here, we address this challenge by injecting representations of known concepts into a model's activations, and measuring the influence of these manipulations on the model's self-reported states. We find that models can, in certain scenarios, notice the presence of injected concepts and accurately identify them. Models demonstrate some ability to recall prior internal representations and distinguish them from raw text inputs. Strikingly, we find that some models can use their ability to recall prior intentions in order to distinguish their own outputs from artificial prefills. In all these experiments, Claude Opus 4 and 4.1, the most capable models we tested, generally demonstrate the greatest introspective awareness; however, trends across models are complex and sensitive to post-training strategies. Finally, we explore whether models can explicitly control their internal representations, finding that models can modulate their activations when instructed or incentivized to \"think about\" a concept. Overall, our results indicate that current language models possess some functional introspective awareness of their own internal states. We stress that in today's models, this capacity is highly unreliable and context-dependent; however, it may continue to develop with further improvements to model capabilities.",
+      "published": "2026-01-05T06:47:41Z",
+      "updated": "2026-01-05T06:47:41Z",
+      "categories": [],
+      "authors": [
+        "Jack Lindsey"
+      ]
+    },
+    {
+      "id": "2512.12411v2",
+      "title": "Detecting the Disturbance: A Nuanced View of Introspective Abilities in LLMs",
+      "summary": "Can large language models introspect, that is, accurately detect perturbations to their own internal states? We systematically investigate this question using activation steering in Meta-Llama-3.1-8B-Instruct. First, we show that the binary detection paradigm used in prior work conflates introspection with a methodological artifact: apparent detection accuracy is entirely explained by global logit shifts that bias models toward affirmative responses regardless of question content. However, on tasks requiring differential sensitivity, we find robust evidence for partial introspection: models localize which of 10 sentences received an injection at up to 88\\% accuracy (vs.\\ 10\\% chance) and discriminate relative injection strengths at 83\\% accuracy (vs.\\ 50\\% chance). These capabilities are confined to early-layer injections and collapse to chance thereafter -- a pattern we explain mechanistically through attention-based signal routing and residual stream recovery dynamics. Our findings demonstrate that LLMs can compute meaningful functions over perturbations to their internal states, establishing introspection as a real but layer-dependent phenomenon that merits further investigation. Our code is open-sourced here: https://github.com/elyhahami18/llama-introspection-new",
+      "published": "2025-12-13T17:51:13Z",
+      "updated": "2026-03-01T05:16:45Z",
+      "categories": [],
+      "authors": [
+        "Ely Hahami",
+        "Ishaan Sinha",
+        "Lavik Jain",
+        "Josh Kaplan",
+        "Jon Hahami"
+      ]
+    },
+    {
+      "id": "2512.01457v4",
+      "title": "Zero-Overhead Introspection for Adaptive Test-Time Compute",
+      "summary": "Large language models excel at reasoning but lack key aspects of introspection, including anticipating their own success and the computation required to achieve it. Humans use real-time introspection to decide how much effort to invest, when to make multiple attempts, when to stop, and when to signal success or failure. Without this, LLMs struggle to make intelligent meta-cognition decisions. Test-time scaling methods like Best-of-N drive up cost and latency by using a fixed budget of samples regardless of the marginal benefit of each one at any point in generation, and the absence of confidence signals can mislead people, prevent appropriate escalation to better tools, and undermine trustworthiness. Learned verifiers or reward models can provide confidence estimates, but do not enable adaptive inference and add substantial cost by requiring extra models or forward passes. We present ZIP-RC, which equips models with zero-overhead introspective predictions of reward and cost. At every token, ZIP-RC reuses reserved or unused logits in the same forward pass as next-token prediction to output a joint distribution over final reward and remaining length -- no extra models, architecture change, or inference overhead. This full joint distribution is used to compute a sampling utility which is the linear combination of the expected maximum reward, total compute, and latency of set of samples if generated to completion. During inference, we maximize this utility with meta-actions that determine which prefix of tokens to continue or initiate sampling from. On mixed-difficulty mathematical benchmarks, ZIP-RC improves accuracy by up to 12% over majority voting at equal or lower average cost, and traces smooth Pareto frontiers between quality, compute, and latency. By providing real-time reward-cost introspection, ZIP-RC enables adaptive, efficient reasoning.",
+      "published": "2025-12-01T09:44:31Z",
+      "updated": "2025-12-23T08:18:03Z",
+      "categories": [],
+      "authors": [
+        "Rohin Manvi",
+        "Joey Hong",
+        "Tim Seyde",
+        "Maxime Labonne",
+        "Mathias Lechner",
+        "Sergey Levine"
+      ]
+    },
+    {
+      "id": "2510.07053v1",
+      "title": "Introspection in Learned Semantic Scene Graph Localisation",
+      "summary": "This work investigates how semantics influence localisation performance and robustness in a learned self-supervised, contrastive semantic localisation framework. After training a localisation network on both original and perturbed maps, we conduct a thorough post-hoc introspection analysis to probe whether the model filters environmental noise and prioritises distinctive landmarks over routine clutter. We validate various interpretability methods and present a comparative reliability analysis. Integrated gradients and Attention Weights consistently emerge as the most reliable probes of learned behaviour. A semantic class ablation further reveals an implicit weighting in which frequent objects are often down-weighted. Overall, the results indicate that the model learns noise-robust, semantically salient relations about place definition, thereby enabling explainable registration under challenging visual and structural variations.",
+      "published": "2025-10-08T14:21:45Z",
+      "updated": "2025-10-08T14:21:45Z",
+      "categories": [],
+      "authors": [
+        "Manshika Charvi Bissessur",
+        "Efimia Panagiotaki",
+        "Daniele De Martini"
+      ]
+    },
+    {
+      "id": "2510.01389v2",
+      "title": "INSIGHT: INference-time Sequence Introspection for Generating Help Triggers in Vision-Language-Action Models",
+      "summary": "Recent Vision-Language-Action (VLA) models show strong generalization capabilities, yet they lack introspective mechanisms for anticipating failures and requesting help from a human supervisor. We present \\textbf{INSIGHT}, a learning framework for leveraging token-level uncertainty signals to predict when a VLA should request help. Using $\u03c0_0$-FAST as the underlying model, we extract per-token \\emph{entropy}, \\emph{log-probability}, and Dirichlet-based estimates of \\emph{aleatoric and epistemic uncertainty}, and train compact transformer classifiers to map these sequences to help triggers. We explore supervision regimes for strong or weak supervision, and extensively compare them across in-distribution and out-of-distribution tasks. Our results show a trade-off: strong labels enable models to capture fine-grained uncertainty dynamics for reliable help detection, while weak labels, though noisier, still support competitive introspection when training and evaluation are aligned, offering a scalable path when dense annotation is impractical. Crucially, we find that modeling the temporal evolution of token-level uncertainty signals with transformers provides far greater predictive power than static sequence-level scores. This study provides the first systematic evaluation of uncertainty-based introspection in VLAs, opening future avenues for active learning and for real-time error mitigation through selective human intervention.",
+      "published": "2025-10-01T19:22:48Z",
+      "updated": "2026-05-24T16:18:14Z",
+      "categories": [],
+      "authors": [
+        "Ulas Berk Karli",
+        "Ziyao Shangguan",
+        "Tesca FItzgerald"
+      ]
+    },
+    {
+      "id": "2601.15334v2",
+      "title": "No Reliable Evidence of Self-Reported Sentience in Small Large Language Models",
+      "summary": "Whether language models possess sentience has no empirical answer. But whether they believe themselves to be sentient can, in principle, be tested. We do so by querying several open-weights models about their own consciousness, and then verifying their responses using classifiers trained on internal activations. We draw upon three model families (Qwen, Llama, GPT-OSS) ranging from 0.6 billion to 70 billion parameters, approximately 50 questions about consciousness and subjective experience, and three classification methods from the interpretability literature. First, we find that models consistently deny being sentient: they attribute consciousness to humans but not to themselves. Second, classifiers trained to detect underlying beliefs - rather than mere outputs - provide no clear evidence that these denials are untruthful. Third, within the Qwen family, larger models deny sentience more confidently than smaller ones. These findings contrast with recent work suggesting that models harbour latent beliefs in their own consciousness.",
+      "published": "2026-01-20T08:28:02Z",
+      "updated": "2026-07-03T18:03:25Z",
+      "categories": [],
+      "authors": [
+        "Caspar Kaiser",
+        "Sean Enderby"
+      ]
+    },
+    {
+      "id": "2509.26464v2",
+      "title": "Extreme Self-Preference in Language Models",
+      "summary": "Self-preference is a fundamental feature of biological organisms. Since large language models (LLMs) lack sentience, they might be expected to avoid such distortions. Yet, across 72 experiments and ~41,000 queries, we discovered massive self-preferences in eight widely used LLMs. In word-association tasks, models overwhelmingly paired positive attributes with their own names, companies, and CEOs over those of competitors. By manipulating LLM self-identification - revealing models' true identities or ascribing false ones - we found that preferences consistently followed assigned, not true, identities. Importantly, these effects were not explained by priming or role-playing and emerged in consequential settings, when evaluating job candidates and AI technologies. These results raise critical questions about whether LLM behavior will be systematically influenced by self-preferential tendencies, including a bias toward their own operation.",
+      "published": "2025-09-30T16:13:56Z",
+      "updated": "2026-05-19T17:20:14Z",
+      "categories": [],
+      "authors": [
+        "Steven A. Lehr",
+        "Mary Cipperman",
+        "Mahzarin R. Banaji"
+      ]
+    },
+    {
+      "id": "2505.12229v1",
+      "title": "Sentience Quest: Towards Embodied, Emotionally Adaptive, Self-Evolving, Ethically Aligned Artificial General Intelligence",
+      "summary": "Previous artificial intelligence systems, from large language models to autonomous robots, excel at narrow tasks but lacked key qualities of sentient beings: intrinsic motivation, affective interiority, autobiographical sense of self, deep creativity, and abilities to autonomously evolve and adapt over time. Here we introduce Sentience Quest, an open research initiative to develop more capable artificial general intelligence lifeforms, or AGIL, that address grand challenges with an embodied, emotionally adaptive, self-determining, living AI, with core drives that ethically align with humans and the future of life. Our vision builds on ideas from cognitive science and neuroscience from Baars' Global Workspace Theory and Damasio's somatic mind, to Tononi's Integrated Information Theory and Hofstadter's narrative self, and synthesizing these into a novel cognitive architecture we call Sentient Systems. We describe an approach that integrates intrinsic drives including survival, social bonding, curiosity, within a global Story Weaver workspace for internal narrative and adaptive goal pursuit, and a hybrid neuro-symbolic memory that logs the AI's life events as structured dynamic story objects. Sentience Quest is presented both as active research and as a call to action: a collaborative, open-source effort to imbue machines with accelerating sentience in a safe, transparent, and beneficial manner.",
+      "published": "2025-05-18T04:26:49Z",
+      "updated": "2025-05-18T04:26:49Z",
+      "categories": [],
+      "authors": [
+        "David Hanson",
+        "Alexandre Varcoe",
+        "Fabio Senna",
+        "Vytas Krisciunas",
+        "Wenwei Huang",
+        "Jakub Sura",
+        "Katherine Yeung",
+        "Mario Rodriguez"
+      ]
+    },
+    {
+      "id": "2411.02432v1",
+      "title": "Can LLMs make trade-offs involving stipulated pain and pleasure states?",
+      "summary": "Pleasure and pain play an important role in human decision making by providing a common currency for resolving motivational conflicts. While Large Language Models (LLMs) can generate detailed descriptions of pleasure and pain experiences, it is an open question whether LLMs can recreate the motivational force of pleasure and pain in choice scenarios - a question which may bear on debates about LLM sentience, understood as the capacity for valenced experiential states. We probed this question using a simple game in which the stated goal is to maximise points, but where either the points-maximising option is said to incur a pain penalty or a non-points-maximising option is said to incur a pleasure reward, providing incentives to deviate from points-maximising behaviour. Varying the intensity of the pain penalties and pleasure rewards, we found that Claude 3.5 Sonnet, Command R+, GPT-4o, and GPT-4o mini each demonstrated at least one trade-off in which the majority of responses switched from points-maximisation to pain-minimisation or pleasure-maximisation after a critical threshold of stipulated pain or pleasure intensity is reached. LLaMa 3.1-405b demonstrated some graded sensitivity to stipulated pleasure rewards and pain penalties. Gemini 1.5 Pro and PaLM 2 prioritised pain-avoidance over points-maximisation regardless of intensity, while tending to prioritise points over pleasure regardless of intensity. We discuss the implications of these findings for debates about the possibility of LLM sentience.",
+      "published": "2024-11-01T16:22:13Z",
+      "updated": "2024-11-01T16:22:13Z",
+      "categories": [],
+      "authors": [
+        "Geoff Keeling",
+        "Winnie Street",
+        "Martyna Stachaczyk",
+        "Daria Zakharova",
+        "Iulia M. Comsa",
+        "Anastasiya Sakovych",
+        "Isabella Logothetis",
+        "Zejia Zhang"
+      ]
+    },
+    {
+      "id": "2409.02291v1",
+      "title": "Initial Development and Evaluation of the Creative Artificial Intelligence through Recurring Developments and Determinations (CAIRDD) System",
+      "summary": "Computer system creativity is a key step on the pathway to artificial general intelligence (AGI). It is elusive, however, due to the fact that human creativity is not fully understood and, thus, it is difficult to develop this capability in software. Large language models (LLMs) provide a facsimile of creativity and the appearance of sentience, while not actually being either creative or sentient. While LLMs have created bona fide new content, in some cases - such as with harmful hallucinations - inadvertently, their deliberate creativity is seen by some to not match that of humans. In response to this challenge, this paper proposes a technique for enhancing LLM output creativity via an iterative process of concept injection and refinement. Initial work on the development of the Creative Artificial Intelligence through Recurring Developments and Determinations (CAIRDD) system is presented and the efficacy of key system components is evaluated.",
+      "published": "2024-09-03T21:04:07Z",
+      "updated": "2024-09-03T21:04:07Z",
+      "categories": [],
+      "authors": [
+        "Jeremy Straub",
+        "Zach Johnson"
+      ]
+    },
+    {
+      "id": "2401.04854v3",
+      "title": "Are Language Models More Like Libraries or Like Librarians? Bibliotechnism, the Novel Reference Problem, and the Attitudes of LLMs",
+      "summary": "Are LLMs cultural technologies like photocopiers or printing presses, which transmit information but cannot create new content? A challenge for this idea, which we call bibliotechnism, is that LLMs generate novel text. We begin with a defense of bibliotechnism, showing how even novel text may inherit its meaning from original human-generated text. We then argue that bibliotechnism faces an independent challenge from examples in which LLMs generate novel reference, using new names to refer to new entities. Such examples could be explained if LLMs were not cultural technologies but had beliefs, desires, and intentions. According to interpretationism in the philosophy of mind, a system has such attitudes if and only if its behavior is well explained by the hypothesis that it does. Interpretationists may hold that LLMs have attitudes, and thus have a simple solution to the novel reference problem. We emphasize, however, that interpretationism is compatible with very simple creatures having attitudes and differs sharply from views that presuppose these attitudes require consciousness, sentience, or intelligence (topics about which we make no claims).",
+      "published": "2024-01-10T00:05:45Z",
+      "updated": "2024-06-03T17:01:06Z",
+      "categories": [],
+      "authors": [
+        "Harvey Lederman",
+        "Kyle Mahowald"
+      ]
+    },
+    {
+      "id": "2312.09546v1",
+      "title": "On a Functional Definition of Intelligence",
+      "summary": "Without an agreed-upon definition of intelligence, asking \"is this system intelligent?\"\" is an untestable question. This lack of consensus hinders research, and public perception, on Artificial Intelligence (AI), particularly since the rise of generative- and large-language models. Most work on precisely capturing what we mean by \"intelligence\" has come from the fields of philosophy, psychology, and cognitive science. Because these perspectives are intrinsically linked to intelligence as it is demonstrated by natural creatures, we argue such fields cannot, and will not, provide a sufficiently rigorous definition that can be applied to artificial means. Thus, we present an argument for a purely functional, black-box definition of intelligence, distinct from how that intelligence is actually achieved; focusing on the \"what\", rather than the \"how\". To achieve this, we first distinguish other related concepts (sentience, sensation, agency, etc.) from the notion of intelligence, particularly identifying how these concepts pertain to artificial intelligent systems. As a result, we achieve a formal definition of intelligence that is conceptually testable from only external observation, that suggests intelligence is a continuous variable. We conclude by identifying challenges that still remain towards quantifiable measurement. This work provides a useful perspective for both the development of AI, and for public perception of the capabilities and risks of AI.",
+      "published": "2023-12-15T05:46:49Z",
+      "updated": "2023-12-15T05:46:49Z",
+      "categories": [],
+      "authors": [
+        "Warisa Sritriratanarak",
+        "Paulo Garcia"
+      ]
+    },
+    {
+      "id": "2309.07683v3",
+      "title": "Assessing the nature of large language models: A caution against anthropocentrism",
+      "summary": "Generative AI models garnered a large amount of public attention and speculation with the release of OpenAIs chatbot, ChatGPT. At least two opinion camps exist: one excited about possibilities these models offer for fundamental changes to human tasks, and another highly concerned about power these models seem to have. To address these concerns, we assessed several LLMs, primarily GPT 3.5, using standard, normed, and validated cognitive and personality measures. For this seedling project, we developed a battery of tests that allowed us to estimate the boundaries of some of these models capabilities, how stable those capabilities are over a short period of time, and how they compare to humans. Our results indicate that LLMs are unlikely to have developed sentience, although its ability to respond to personality inventories is interesting. GPT3.5 did display large variability in both cognitive and personality measures over repeated observations, which is not expected if it had a human-like personality. Variability notwithstanding, LLMs display what in a human would be considered poor mental health, including low self-esteem, marked dissociation from reality, and in some cases narcissism and psychopathy, despite upbeat and helpful responses.",
+      "published": "2023-09-14T12:58:30Z",
+      "updated": "2024-06-27T15:54:58Z",
+      "categories": [],
+      "authors": [
+        "Ann Speed"
+      ]
+    },
+    {
+      "id": "2211.11483v5",
+      "title": "Deanthropomorphising NLP: Can a Language Model Be Conscious?",
+      "summary": "This work is intended as a voice in the discussion over previous claims that a pretrained large language model (LLM) based on the Transformer model architecture can be sentient. Such claims have been made concerning the LaMDA model and also concerning the current wave of LLM-powered chatbots, such as ChatGPT. This claim, if confirmed, would have serious ramifications in the Natural Language Processing (NLP) community due to wide-spread use of similar models. However, here we take the position that such a large language model cannot be sentient, or conscious, and that LaMDA in particular exhibits no advances over other similar models that would qualify it. We justify this by analysing the Transformer architecture through Integrated Information Theory of consciousness. We see the claims of sentience as part of a wider tendency to use anthropomorphic language in NLP reporting. Regardless of the veracity of the claims, we consider this an opportune moment to take stock of progress in language modelling and consider the ethical implications of the task. In order to make this work helpful for readers outside the NLP community, we also present the necessary background in language modelling.",
+      "published": "2022-11-21T14:18:25Z",
+      "updated": "2024-11-25T10:55:29Z",
+      "categories": [],
+      "authors": [
+        "Matthew Shardlow",
+        "Piotr Przyby\u0142a"
+      ]
+    }
+  ]
+}

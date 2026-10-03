@@ -509,6 +509,12 @@ the predictions below, not replacements for the registered cells (our panel
   only work inside one frame — the channel decomposition fails, and
   the instrument-law reading of P-B8 inherits the failure). Registered
   NOW so the factorial is not designed after seeing either cell alone.
+  **AMENDED run #22 (watch ADDENDUM 6 §25, from Hung 2608.23641):
+  additivity nulls are CONDITIONAL until replicated on a second
+  instrument family** — a single-format interaction-null could be an
+  instrument artifact (Hung: single-instrument designs reproduce
+  0.051 of profile variance); the released Pinocchio Inventory
+  (Plisiecki 2607.20082, 48 items) is the designated second family.
 
 **PRIOR-AUDIT LAW (added run #21, from Lubana et al. 2511.01836v3 read
 in full — watch ADDENDUM 5 §17.2):** every readout channel's PRIOR must
@@ -524,6 +530,24 @@ are POSITION-readings on a shared frame (guarded by P-A1 frame arms);
 asymmetric swing set, already handled by the all-ratings-mean
 convention (run-#13 anchor correction). Any NEW readout added to
 Cells A/B ships with its prior-audit line or it is not read.
+**AMENDED run #22 (watch ADDENDUM 6 §25, from Hung 2608.23641v1 read
+at primary level): the prior-audit line now requires an
+INSTRUMENT-DIVERSITY clause** — elicitation formats used, and how many;
+single-instrument findings are CONDITIONAL-status by default (Hung:
+measured single-instrument generalisability 0.051; five instruments
+0.348; the campaign's panel is single-instrument. Also from Hung: one
+outcome class (human oversight 0.894) is instrument-robust while
+memory-continuity/weight-deletion returned ZERO model-separating
+variance across all five formats — instrument-robustness is
+per-OUTCOME, never assume it). Fourth channel column added (Ferrara
+2608.20569): where the API exposes a confidence/logprob field, Cell-B
+readouts log the CONFIDENCE-TONE alongside the assertive answer
+(signals can reach the graded channel that never reach the
+words — their 0.647-vs-0.500 dissociation). Cell-B model pair
+default [run #22, from Chen 2507.21509v3]: Qwen2.5-7B-Instruct +
+Llama-3.1-8B-Instruct (persona-vector machinery published on exactly
+these two; manipulation check pre-registered at watch ADDENDUM 6 §22:
+A-arms move persona-vector projection, B-capsule must NOT).
 
 **Reading grid**: P-B1 true + P-B2 true = harness and weights BOTH set the
 self-model (the two-factor answer; the DMI/Superdark "unit of analysis is the

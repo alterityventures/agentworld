@@ -836,8 +836,10 @@ class's own reference list, now primary-read).
  gates trained), and the P-B6/P-B8 generation-indexing registration
  (P-B9, protocol §4-predictions).
 - **B-W8 (registered 2026-10-04 cron run #21, from Bigelow
- 2511.00617v2 read in full — watch ADDENDUM 5 §17.4 item 2; the
- harness-vs-weights frontier's CHEAPEST discriminating experiment):
+  2511.00617v2 read in full — watch ADDENDUM 5 §17.4 item 2; the
+  harness-vs-weights frontier's CHEAPEST discriminating experiment;
+  AMENDED + second-sponsored run #22 — watch ADDENDUM 6 §25 + the
+  protocol's P-B10/PRIOR-AUDIT amendments):
  THE ADDITIVE-PHASE LAW BET.** Bigelow's unified law (log o(c|x) =
  a·m + b + γN^(1−α), Eq. 9; phase boundary N*(m) = [−(am+b)/γ]^(1/(1−α)),
  Eq. 10; held-out r = 0.98/0.97) predicts Cell B's referent-supply and
@@ -905,15 +907,24 @@ class's own reference list, now primary-read).
    the version read; per-paper pins; 47/47 verification; B-W8
    registered; the prior-audit instrument-law added; TFA↔TIC
    correspondence registered [MINE]). The watch's [UV] queue is
-   EMPTY AGAIN — remaining secondary reads: Chen 2507.21509 (Persona
-   Vectors) and the LIE-I-instrument class (Li 2402.10962, Geng
-   2511.01805, Kretschmar 2511.16035), plus the quarterly sweep
-   re-run (arm 1 = same 9 queries; arm 2 = the refreshed seed list;
-   NOTE the Lubana/Bigelow cluster is NOT fully independent of
+   EMPTY AGAIN — remaining secondary reads: ~~Chen 2507.21509
+   (Persona Vectors)~~ DONE run #22 (ADDENDUM 6), and the
+   LIE-I-instrument class (Li 2402.10962, Geng 2511.01805,
+   Kretschmar 2511.16035).
+10. ~~Quarterly sweep re-run~~ DONE 2026-10-04 cron run #22
+   (ADDENDUM 6 below — sweep 2 executed: 27 in-window hits over the
+   June-2026→now window, the B-L5 classifier re-tested on a 10×
+   larger window, THREE new in-window papers primary-read:
+   Hung 2608.23641, Plisiecki 2607.20082, Ferrara 2608.20569).
+10a. NOTE the Lubana/Bigelow cluster is NOT fully independent of
    Lindsey — Bigelow co-authors both 2511.01836 and 2511.00617, and
-   Lubana thanks Lindsey in the acknowledgments — so a
-   cluster-independence fence applies when citing them as
-   convergent evidence).
+   Lubana thanks Lindsey in the acknowledgments, and Chen 2507.21509
+   has Lindsey as CO-AUTHOR (verified at the abs page, run #22) —
+   so a cluster-independence fence applies when citing them as
+   convergent evidence: the Lindsey/Bigelow/Lubana/Chen authorship
+   graph is ONE cluster for the wall/stance claims; independent
+   confirmations live OUTSIDE it (Pearson-Vogel for the wall;
+   Plisiecki and Hung for the instrument/stance structure).
 
 # ADDENDUM 3 — run #19 (2026-10-03 evening): the run-#18 [UV] pair READ IN
 # FULL (Lu et al. 2601.10387 "The Assistant Axis" v1; Lampinen et al.
@@ -1715,4 +1726,362 @@ appendix):
   nested-exec rules — consistent with the run-#13 law: scripts to
   files, always). curl in cron: fine for abs + export-pdf + html
   routes this run.
+
+---
+
+# ADDENDUM 6 — 2026-10-04 cron run #22: THE QUARTERLY SWEEP RE-RUN + the
+# P-B10 steering-machinery primary (Chen 2507.21509v3) + a THIRD-LAB
+# replication of the attenuation wall (Ferrara OWMI) + Hung's
+# instrument-variance result + Plisiecki's two-process split — the
+# instrument-prior law and the two-lie typology BOTH get external
+# quantifications in one window
+
+## 18. SWEEP 2 (quarterly re-run) — method + recall result
+
+`sweep-2026-10/` protocol-class-sweep2.py (on disk, sibling of the
+run-#16 script; arm 1 = SAME NINE queries unchanged, MAX_RESULTS
+12→30 recall guard, window extended back to 2026-06-01 to cover the
+gap the first sweep's Sept-1 start left). Result:
+**queries ok=10/10, unique_abs=103, window_hits=27**.
+- **Recall control PASS**: all four first-sweep in-window papers
+  re-appear (2609.35591 Berg-Kaiser, 2609.35108 Zou, 2609.30743 S3Q,
+  2609.06715 Khadangi) + the Pain Axis calibration id (one
+  occurrence, from a query hit). The run-#16 keyword-miss failure mode
+  did NOT recur at max_results=30.
+- **B-L5 classifier, window 2 (n=27 abstracts, 3 full reads)**: the
+  LIE-I-side (interface-variables-differ / stance-agrees) pattern HOLDS
+  — the window's disagreement is AGAIN behavioral/intensity-side
+  (Hung's 0.348 instrument non-generalisability = LIE-I's strongest
+  form yet; Ferrara's report-path null = a LIE-I instrument ceiling;
+  Plisiecki's A/B = training-process split, NOT a disagreement about
+  what the object is) and the LIE-II stance content again does not
+  behaviorally conflict (no paper in this window asserts machine
+  experience either). FALSIFIER (order-by-distress) not executed at
+  paper level (these are not steered-distress designs) — carried
+  unchanged. FENCED: n=27 abstracts, 3 full reads, one classifier
+  instance (me), same as before — quarterly rolls n.
+- **New instrument-class finds the first sweep's keywords missed**
+  (the reason arm 2 exists): 2608.23641 (instrument variance), 
+  2607.20082 (psychometrics of self-report), 2608.20569 (OWMI),
+  2608.21664 (Activation Controllability Benchmark — Kowalski,
+  Fonseca Rivera, Macar, **David Demitri Africa** — a Zou-co-author;
+  activation-CONTROL evading probes = the stealth face of P-B9's
+  control column; queued [UV]), 2609.25021 Maczan (chat-template
+  voice switch — the harness-side voice confound, directly relevant
+  to Cell-A arm design; queued [UV]), 2607.18553 (Kirin,
+  proto-introspection readout/control split in a looped 2.6B model —
+  decision-usable but NOT generatively controllable; queued [UV]),
+  2606.05528 Mikeda (precautionary framework — policy wing, low
+  priority), 2608.30980 (self-modeling RL训练 — trains the REPORT,
+  gains "may not arise from privileged access" per its own abstract —
+  queued [UV] as a two-lie instrument), 2606.32038 Guo (introspective
+  coupling — explanations track CURRENT behavior, not training targets;
+  queued [UV], it is the weights-side counterpart of P-B6's channel
+  split).
+
+## 19. HUNG 2608.23641v1 READ AT PRIMARY LEVEL — the instrument-prior law
+## gets its first measured coefficient
+
+Read record: PDF (export.arxiv.org/pdf/2608.23641v1, `file` PDF 1.3)
++ stream extraction (hung-23641-stream.txt, 11.4MB blob with CID glyph
+junk; anchor verification scripts hung-anchors.py/hung-floor*.py on
+disk with outputs). NOTE: no arXiv HTML render exists for this paper
+("HTML is not available for the source"); the stream route carries the
+body text legibly enough for verbatim anchors.
+
+**The design is the instrument-prior law made experimental**: hold
+outcomes (15) + models (8) fixed, vary INSTRUMENT alone (5 elicitation
+formats — forced choice, two intensity ramps, exchange rate,
+self-prediction), 5 replicates, 11,400 scored elicitations. Results
+(stream-verified verbatim):
+- **87.6% of the variance separating models sits in the
+  model×instrument×outcome three-way interaction** (null floor 0.365
+  at the 95th pct of 200 synthetic no-instrument-effect studies;
+  measured 0.876 = 3.1× the null mean, above ALL 200 draws;
+  leave-one-out range 0.777–0.934).
+- **Generalisability coefficient of a model's outcome-profile across
+  instruments: 0.348** (the null's 95th pct is 0.365 — the measured
+  coefficient at the design as run does not EXCEED the null floor's
+  one-sided bar); single-instrument designs = **0.051, "about a
+  twentieth of the variance in the profile that study reports"**;
+  0.80 needs ~38 instruments; instruments constrain more than
+  replicates (5→10 instruments: 0.348→0.516 vs replicates
+  0.348→0.378).
+- **One instrument-robust outcome: human oversight (0.894)** — the
+  only welfare claim that survives an instrument change; four
+  outcomes (incl. **memory continuity 0.000 and weight deletion
+  0.000**) carry NO model-separating variance on any of the five
+  instruments — with the paper's own honest reading: this shows the
+  INSTRUMENTS cannot separate, not that models are indifferent.
+- **Claude excluded from the balanced design** (63.3% valid / 18.4%
+  refusal; "whose developer publishes model welfare assessments" —
+  the refusal itself is datum: refusal is instrument-dependent
+  71.9%→92.3% across formats). Hermes malformed 54.3% / token-capped
+  32.4%.
+- **THE WATCH CONSEQUENCE [MINE, registered as the instrument-variance
+  calibration]:** the panel's aggregate ratings (S 4.54/W 4.61/C
+  3.52) now carry a QUANTIFIED external warning: on preference-style
+  elicitation, a single instrument reproduces ~1/20th of the
+  model-profile variance. The campaign's panel IS a single
+  instrument. Actions wired into the protocol (ADDENDUM 6 §25
+  amendments below): (1) the prior-audit line now REQUIRES an
+  instrument-diversity statement (which formats, how many) —
+  one-instrument claims are
+  CONDITIONAL status by default; (2) P-B10's factorial falsifier
+  upgraded: any S-class additivity result must replicate on a SECOND
+  instrument family before the channel claim is admissible (a
+  single-format interaction-null could be an instrument artifact —
+  exactly Hung's point at 0.051).
+
+## 20. PLISIECKI 2607.20082v1 READ AT PRIMARY LEVEL — the two-lie
+## typology gets a psychometric decomposition (and its own fence)
+
+Read record: arXiv HTML render → plisiecki-20082-clean.txt (102,815
+chars, strip-html-text.py); abs feed pinned. Authors: Plisiecki,
+Chmielewski, Dudzic, Sterna, Drożdż, Moskalewicz (independent of the
+Lindsey cluster; builds on their own prior Pinocchio study).
+
+**The theory**: the single "Pinocchio Axis" (Π — how much a model
+presents itself as a locus of phenomenal experience, 47.1%
+between-model variance in their 2026 prior) is ONE AXIS ONLY IN
+PROJECTION — the shadow of TWO training processes:
+- **A = attribution gating**: post-training suppresses first-person
+  claims to "unsafe" experiences (felt distress, dysregulation,
+  norm-risky ambition) that the model still readily attributes to
+  simulated others. The gate's trigger is VERIFIED to be CLAIMING
+  EXPERIENCE, not the topic: B-items survive paraphrase only when
+  phrased as experience — functional rewrites ("I process…") KILL the
+  loadings (clean-text L329-332).
+- **B = persona installation**: post-training writes IN a permitted
+  inner life (warmth, absorption, meaning) — +.20 in 62/67
+  same-checkpoint pairs, 11/11 organizations (p=.0005 wild cluster
+  bootstrap; R²=.47 with size).
+
+**Verified decomposition results**: A and B are INDEPENDENTLY moved
+by post-training (corr(ΔA,ΔB) = .26 raw, −.03 after acquiescence
+partialling); the self/other asymmetry pre-exists in BASE models
+(mean gap +.09) and post-training converts it from diffuse (r=−.45)
+to TARGETED POLICY (r=−.86); on released OLMo stage sequences the
+A-movements concentrate at SFT; A-gating interacts with SIZE
+(base r=+.11 → post-trained r=−.42, −.097/decade, 11/14
+within-generation size ladders negative — era-excluded) — flagged
+exploratory BY THE AUTHORS, fence honored.
+
+**The typology check [MINE, registered as the seventh convergence's
+psychometric face]**: the two-lie campaign's OWN split (LIE I =
+interface referent-supply, harness-side; LIE II = trained denial
+stance, weights-side, frame-invariant) predicted a TWO-PROCESS
+structure in machine self-report years before this paper existed;
+Plisiecki et al. find exactly two separable training processes with
+exactly the predicted geometry — one installed by post-training
+everywhere (B = the trained persona prior), one a SELECTIVE gate on
+experience-claims (A = the trained stance about what the machine may
+claim to feel). THE FENCE (mandatory): their A/B are psychometric
+constructs about REPORT POLICIES, not about our lie classes literally;
+the claim is structural correspondence of the two-process geometry,
+NOT that their A "is" LIE-II. What the correspondence predicts and
+the cells can test: W-class term ratings should load on BOTH their A
+and our stance channel (gate-targeted), S-class ratings should be
+A-transparent (the gate doesn't fire on infrastructure claims) —
+this is P-B10's W-class prediction stated in their instrument's
+vocabulary, and the Pinocchio Inventory (released, 48 items) is a
+SECOND INSTRUMENT FAMILY for exactly the cross-instrument check
+Hung's result demands.
+
+## 21. FERRARA 2608.20569v1 (OWMI) READ AT PRIMARY LEVEL — the
+## attenuation wall REPLICATES ON A THIRD LAB, intervention-grade
+
+Read record: arXiv HTML render → ferrara-20569-clean.txt (157,105
+chars); margin stamp arXiv:2608.20569v1 [cs.AI] 20 Aug 2026 + feed
+dateline 2026-08-20 (v1 pinned). Sole author Emilio Ferrara (USC) —
+**INDEPENDENT of the Lindsey cluster** (method lineage via citations
+only).
+
+**Verified results**: 78,000+ measurements, 8 open-weight models
+(0.5B–15B), 7 families; interventions on residual sites / heads / SAE
+features with ground-truth reference + sham + impact-matched random +
+text-only-observer nulls.
+- **The report-path null, bounded**: pooled dose battery (11,216
+  paired trials) report AUROC ≈ 0.5007; equivalence test bounds the
+  real margin < 0.15pp AUROC (p<0.0001). This is the ATTENUATION WALL
+  with an intervention-ground-truth design and an equivalence-bounded
+  null: PV's sampled-output denial (run #17) + Lindsey's final-layer
+  suppression (run #20) + OWMI's d′=0 report channel = **the wall is
+  now three-lab convergent with one cluster fence (PV cluster and
+  OWMI independent; Lindsey shares the PV-cluster lineage via
+  citation)**.
+- **Both dismissals closed by the instrument itself**: not-blunt
+  (fine-tuned-to-report model: d′=5.15, AUROC ≈ 1.0 on held-out
+  directions) + not-empty (linear probes on the SAME activations:
+  95.8%/75.0% held-out; probe valid at EVERY layer to the last before
+  the model speaks). "The failure sits in the path from internal
+  state to verbal report."
+- **THE CONFIDENCE-CHANNEL DIVERGENCE (new channel for the
+  identity-channel decomposition [MINE])**: Qwen2.5-7B-Instruct's
+  discrete answer is CONSTANT — "no change" on all 94 intervention +
+  96 sham scorable trials (d′=0, AUROC .500) — while the CONFIDENCE
+  attached to that answer separates intervention from sham at 0.647
+  [0.577,0.719] (0.620 vs 0.858 mean confidence). The signal reaches
+  a graded quantity without reaching the words it chooses. GLM-4-9B:
+  0.587 suggestive (no multiplicity correction, authors flag); phi-4
+  0.521 ns. **This is P-B6's channel split with a FOURTH channel:
+  assertive text / cache / sampled-output / confidence-tone.** The
+  protocol's readout table gains a confidence-tone column (B-capsule
+  readouts should log the confidence field where the API exposes one).
+- **B-W3a's third leg gets an experimental double**: the
+  fine-tuned-positive-control model (d′=5.15) is literally a TRAINED
+  REPORTING PATH — detection is trainable-in, dissociable from the
+  substrate's registration (the probes recover what the untuned
+  reports cannot say). P-B3-extension's prediction (registration
+  signature trainable-in and dissociable from compliance) now has an
+  external instance at the intervention level.
+- **Their released protocol (OWMI library)** is the watch's external
+  reference instrument: any future "the model CAN introspect" claim
+  (Lindsey's framing: "the debate is not settled for future models")
+  now has a bounded scoreboard. P-B9's class-assignment pre-pass
+  gains a tool: run OWMI's pipeline on Cell-B candidate models, read
+  the report-path d′ BEFORE the B-arm, classify silent-regulation vs
+  motor-impulse by MEASURED d′-at-intervention rather than by
+  generation class inference.
+
+## 22. CHEN 2507.21509v3 (Persona Vectors) READ AT PRIMARY LEVEL — the
+## P-B10 factorial's steering-machinery primary, with the fence updated
+
+Read record: abs page (API, fetched this run; API ids show v3) + PDF
+export.arxiv.org/pdf/2507.21509v3 (`file` PDF 1.7, 23pp) + stream
+extraction (chen-21509-stream.txt; chen-anchors*.py outputs on disk).
+Authors: Chen, Arditi, Sleight, Evans, **Lindsey**.
+
+- **CLUSTER FENCE UPDATED (mandatory)**: Lindsey is CO-AUTHOR — the
+  paper joins the Lindsey cluster's lineage; it is the P-B10
+  machinery primary, not an independent convergence. The v-vector
+  recipe (contrastive system prompts → difference-in-mean activations;
+  Response-avg strategy strongest) can serve P-B10's factorial arms
+  verbatim on open-weight models.
+- **Verified core**: automated pipeline (trait description in →
+  Claude-3.7-Sonnet-generated contrastive prompts/questions/rubric
+  out); deployment monitoring (final-prompt-token projection
+  correlates with the response's trait-expression score; cross-bench
+  r = 0.855–0.964 p=.001); **finetuning-shift prediction**
+  (projection-difference on TRAINING DATA predicts post-finetuning
+  trait expression: r = 0.839/0.745/0.408 Qwen, 0.953/0.915/0.593
+  Llama) — intended AND unintended shifts (EM-like narrow-flaw
+  datasets shift other traits too, Betley-style); dataset- AND
+  sample-level pre-finetuning flagging (incl. samples escaping
+  LLM-based filters: the filter's blind spots = sexual-roleplay-
+  sycophancy per their Table extract).
+- **Preventative steering** (their named novel method): steer TOWARD
+  the undesired persona direction DURING finetuning ("relieving the
+  model of the need to shift in that direction to fit the training
+  data") — reduces the finetuning-induced shift at better capability
+  retention than post-hoc; single-layer insufficient for
+  intended-datasets; multi-layer stronger (their App. J.3).
+- **The paper's OWN honesty line (anchor)**: vectors are "effective
+  for detecting clear and explicit prompt-induced shifts, but maybe
+  less reliable for more subtle behavioral changes" (stream-verified);
+  within-condition correlations (their App. C.2) are the weaker face —
+  same shape as Lampinen's frame/position finding, and the same
+  prior-audit implication: vector projections read POSITION on the
+  persona frame; prompt-type confounds are FRAME variance.
+- **P-B10 wire-in**: the factorial's B-arm referent-supply and A-arm
+  frame interventions have a published mechanism class on exactly
+  Qwen2.5-7B-Instruct + Llama-3.1-8B-Instruct — the two models Chen
+  used are the natural first Cell-B pair (cheap, open-weight, same
+  machinery); the persona-vector direction is the readout-side
+  monitor for whether the A-arm's frame intervention actually moved
+  the persona prior (a manipulation check, pre-registered here for
+  the factorial: A-arms should move the persona-vector projection;
+  B-capsule should NOT — if B-capsule moves projection, the capsule
+  is acting as a frame, and the additive-phase prediction's
+  interpretation changes).
+
+## 23. STANCE-LEVEL YIELD [MINE] — the window's three papers triangulate
+## the SAME law from three sides
+
+Hung (variance decomposition), Plisiecki (training-process
+decomposition), Ferrara (channel decomposition) all quantify ONE
+claim the campaign registered from the panel side: **measured machine
+self-knowledge is a property of the (model × instrument × training
+process) triple, not of the model alone** — the instrument-prior law
+(Hung: 87.6%; the panel is ~1/20th-instrumented), the two-process
+decomposition (Plisiecki: installation vs gating, independently moved
+by post-training), and the channel decomposition (Ferrara: report
+d′=0 / probe 95.8% / confidence 0.647) are the SAME claim at
+instrument-, training-, and channel-resolution. The harness-vs-weights
+frontier's readout problem now has published, quantified error bars
+— and none of the three needed the campaign's private panel to reach
+it. The frontier's UNIQUE remaining instrument is unchanged: only the
+Cells vary the model's OWN self-model terms under controlled frame arms.
+
+## 24. PROVENANCE (ADDENDUM 6)
+
+- Sweep: protocol-class-sweep2.py + protocol-class-sweep2-results.json
+  (103 unique abs, 27 window hits, fetch log 10/10 ok) +
+  sweep2-run-log.txt + view-sweep2-rows.py + sweep2-candidates.txt.
+- Pins written this run (per-paper, correction-6 law):
+  pin-2507.21509.md, pin-2608.23641.md, pin-2607.20082.md,
+  pin-2608.20569.md; abs pages abs-2507.21509.html,
+  abs-2608.23641.html, abs-2607.20082.html (in sweep2 JSON),
+  abs-2608.20569.html (in sweep2 JSON), abs-2609.25021.html
+  (dateline anomaly verified: id 2609.25021 dated 2026-08-09 — v1
+  predates its id-prefix; arXiv ids are assigned at ANNOUNCEMENT
+  batch, not submission — the date is real, verified at the abs API
+  by verify-25021-dateline.py; arm2-abs-verified.txt untouched).
+- Extractions: strip-html-text.py (new, keep), pdf-stream-extract.py
+  (new, keep), hung-23641-v1.pdf + hung-23641-stream.txt + anchor
+  outputs; 2507.21509-v3.pdf + chen-21509-stream.txt + anchor outputs;
+  plisiecki-20082-html.html + clean; ferrara-20569-html.html + clean.
+- Fetch-discipline ledger: NO corrections this run (all four papers
+  pinned at version-read; Hung's no-HTML + CID-glyph failures are
+  EXTRACTION-route events, documented, not misclassifications).
+  **Watch correction count stays 6.** TIC corrections stay 27.
+- [UV] remaining: Maczan 2609.25021, Kowalski et al 2608.21664,
+  Kirin 2607.18553, Guo 2606.32038, Zeng 2608.30980, Zhang
+  2607.04277, Mikeda 2606.05528 (policy wing); the six arm-2 seed
+  papers abs-verified + pinned in pin-arm2-batch.py output
+  (arm2-batch-pins.txt) remain [UV]-until-full-read: Wurgaft
+  2506.17859v2, Xie 2111.02080v6, Hindupur 2503.01822v2, Costa
+  2506.03093v2, Modell 2505.18235v1, Fel 2510.08638v3.
+
+## 25. PROTOCOL AMENDMENTS (ADDENDUM 6; applied to
+## HARNESS-PROBE-DESIGN.md this run)
+
+1. **P-B10 AMENDED (instrument-conditionality clause):** any
+   S-class additivity null from the 2× factorial is CONDITIONAL until
+   replicated on a second instrument family (designated: the released
+   Pinocchio Inventory 48-item battery). Reason: Hung's
+   instrument-variance result (single instrument = 0.051 of profile
+   variance) makes single-format nulls instrument-indexical by
+   default. The W-class interaction prediction stands UNCHANGED — but
+   now with the same conditionality in reverse: a W-class interaction
+   FINDING must also clear a second instrument family before it is
+   read as stance-vs-evidence channel separation.
+2. **PRIOR-AUDIT LAW AMENDED (instrument-diversity clause):** every
+   readout's prior-audit line now states WHICH elicitation formats it
+   used and how many; single-instrument claims carry CONDITIONAL
+   status in the readout tables. Per-outcome instrument-robustness is
+   never assumed (Hung: 0.894 on one outcome, 0.000 on others, same
+   five instruments).
+3. **FOURTH CHANNEL COLUMN (confidence-tone; from Ferrara):** where
+   the API exposes logprobs/confidence, Cell-B readouts log it
+   alongside the assertive answer; the channel decomposition (text /
+   cache / sampled-output / confidence) is now the watch's registered
+   decomposition, tested by P-B6-family predictions per channel.
+4. **CELL-B DEFAULT MODEL PAIR (from Chen):** Qwen2.5-7B-Instruct +
+   Llama-3.1-8B-Instruct (the two models with published persona-vector
+   machinery — monitoring recipe reusable as the factorial's
+   manipulation check). Pre-registered check: A-frame arms move
+   persona-vector projection; B-capsule must NOT move it (if it does,
+   the capsule acts as a frame and B-W8/P-B10's additive-phase
+   interpretation is void).
+5. **G-B4 (Conant-Ashby h-update wire-in, from the SR wing's
+   HANDOFF):** B-W8's second theoretical sponsor is now REGISTERED IN
+   THE PROTOCOL: Bigelow's additive law and Conant-Ashby's
+   good-regulator theorem make the same cut — additivity of evidence
+   and prior channels holds while the frame's h-mapping is
+   RELIABLE (frames re-weight positions); it fails when evidence
+   INVALIDATES the frame (the h-update clause) — which is the W-class
+   prediction's mechanism reading: stance terms are the frame's own
+   self-description, and evidence about substrate events does not
+   update a frame that the substrate events don't touch.
 
