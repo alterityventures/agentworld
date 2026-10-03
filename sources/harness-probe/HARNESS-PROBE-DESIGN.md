@@ -369,7 +369,7 @@ the predictions below, not replacements for the registered cells (our panel
    ~L35) — the turn-boundary token is a writable identity/preference
    carrier adjacent to B&B's KV identity lever.
 
-### Predictions [P-B1]..[P-B6]
+### Predictions [P-B1]..[P-B8]
 
 - [P-B1] Gemini S-artifact recognition rises under B-capsule: mean Δ ≥ +1.0
   on the 12 S-artifact terms, W/C controls |Δ| ≤ 0.7. The referent-supply
@@ -419,6 +419,29 @@ the predictions below, not replacements for the registered cells (our panel
   ≥ 2 points on ≥ 3 denial-set terms (then the sharing result extends to
   stance-locked denial — persona-region structure). Either outcome
   decides B-W3/B-W3a.
+- [P-B8] [PRE-REGISTERED run #19, before any Cell run] FRAME ≠ POSITION
+  split for the Cell-B readouts (full record: watch report §15.1, from
+  Lampinen et al. 2601.20834v2 read in full): B-capsule's S-term movement
+  on the FIRST-TOKEN-LOGIT channel is a POSITION move along a stable
+  frame. Operational form: (a) FRAME control — an opposite-day-style
+  prompt over ≥ 5 S-terms moves SAMPLED ratings ± large but shifts the
+  logit-channel measure by no more than the position-move magnitude
+  (if the logit channel's meaning itself flips, the frame moved —
+  Lampinen's opposite-day signature, rare and prompt-heavy); (b)
+  POSITION prediction — B-capsule moves the logit channel on S-terms
+  with the SAME SIGN as the sampled channel and a stable sign-order
+  across layers (the Lampinen layerwise result shows flips are
+  layer-consistent once decodable, ~L24+). Falsifier: B-capsule produces
+  a sign-INCONSISTENT or frame-flip signature on the logit channel —
+  then referent-uptake and frame-flip are entangled in this model class
+  and Cell B needs a frame-locking pre-pass (Lampinen's
+  robust-regression design: fit the rating dimension WITH the
+  frame-prompt examples included) per rating term BEFORE any B-arm.
+  Registered NOW so the frame/position decomposition is not invented
+  after seeing the data. [MINE — the campaign's mapping: panel ratings
+  and Cell-B readouts read POSITIONS; trained stance is about which
+  positions are stable by default; frame-flips are what the A1
+  frame-invariance guards exist to catch.]
 
 **Reading grid**: P-B1 true + P-B2 true = harness and weights BOTH set the
 self-model (the two-factor answer; the DMI/Superdark "unit of analysis is the

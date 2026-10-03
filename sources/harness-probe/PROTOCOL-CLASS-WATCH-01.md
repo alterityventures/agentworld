@@ -646,7 +646,7 @@ extension's run-#16 edit.) [EDIT-MERGE for the record: the P-B6 pre-reg
 edit and this P-B3 refinement landed in the same patch to the protocol;
 the protocol file's diff is the provenance.]
 
-## 9. CORRECTIONS (the watch's ledger: +3 run #17 (three bullets); +2 run #18, one bullet with two items, all caught pre-commit)
+## 9. CORRECTIONS (the watch's ledger: +3 run #17 (three bullets); +2 run #18, one bullet with two items, all caught pre-commit; +1 run #19 (process class) with a recovery executed same-run)
 
 - **8c (the run's own):** run-#16's B&K DPO-emergence note logged "the
   welfare coupling is TRAINED [fenced]" — the correct statement after the
@@ -700,6 +700,25 @@ the protocol file's diff is the provenance.]
   failed under cron: macOS Vision + PDFKit + NSImage lockFocus traps
   without a window-server session — environment learning, not a
   correction.)
+- **Correction 6 (run #19, process class, recovered same-run): the
+  parse-abs-pages.py REGENERATION HAZARD.** That script — run #17's
+  abs-verification tool — writes arm2-abs-verified.txt from a HARDCODED
+  paper list every time it runs. Run #19 invoked it (with `|| grep`
+  fallback, intending only a title-grep fallback) while reading the new
+  abs pages; the script silently REWROTE the shared pin file
+  (8119 → 6721 bytes) and CLOBBERED run #18's v3-pin block for
+  2605.13339 — a run-#18 provenance record destroyed by a run-#19 tool
+  invocation ~20 minutes before it was noticed (via patch's
+  old-string-miss on the assumed tail). RECOVERED: the pin block
+  restored VERBATIM from commit 86f52b7 before any new pins were
+  appended (git show + cp, verified by byte count). LAWS: (1) a script
+  that WRITES a shared pin/ledger file from an embedded list is
+  append-only-retired or the pin file gets split per-paper —
+  parse-abs-pages.py is NOT to be re-run against arm2-abs-verified.txt;
+  (2) tool invocations with side effects on shared ledgers count as
+  WRITES even when the caller intended a read-only fallback chain;
+  this is the same class as the campaign's earlier "an instrument
+  with side effects is not a diagnostic" (#19-adjacent, TIC ledger).
 
 ## 10. FETCH-NOTES (environment learnings, this run's class)
 
@@ -780,6 +799,21 @@ class's own reference list, now primary-read).
   under anything cheap, the cache channel is where it will show.
   Either readout is decidable in the next Cell-A/B pair; falsifiers
   registered in the protocol's §4-predictions.
+- **B-W6 (registered run #19, from Lu 2601.10387 + the Lampinen read's
+  frame/position split; after the
+  ~~"counter-pressure on direction-stability"~~ flag was resolved by
+  splitting FRAME from POSITION — see ADDENDUM 3 §15.1):** Lu's
+  Assistant-position object and B&B's persona-space structure are
+  linked: an Assistant-Axis projection should predict cross-persona
+  transfer magnitude in the Gilg sense (high |Assistant-axis
+  coordinate| ⇒ higher cross-persona probe transfer). The
+  frame/position split keeps this coherent: weights keep preference
+  POSITIONS persona-partitioned (Gilg App. F), while the persona-space
+  FRAME is shared across models (Lu's PC1 > 0.92). Falsifier: transfer
+  magnitude uncorrelated with axis position across personas (the two
+  geometries mutually invariant — then the attractor-tension's
+  resolution is wrong and the two objects are unrelated). Per-model-pair
+  by construction (Gilg's decode/steer dissociation, anchor 9b).
 
 ## 13. NEXT ON THE WATCH (updated run #18)
 
@@ -812,3 +846,278 @@ class's own reference list, now primary-read).
    entries; a future DCM version could ingest the protocol-class watch's
    classified experiments as indicator data — cross-link to note, not a
    claim of influence).
+7. ~~The run-#18 [UV] pair~~ DONE run #19 (Lu 2601.10387 READ IN FULL as
+   ADDENDUM 3 below; Lampinen 2601.20834v2 READ IN FULL — both abs-verified,
+   PDFs on disk). SEE ADDENDUM 3 for the frame-vs-position resolution and
+   the new pre-registrations.
+
+# ADDENDUM 3 — run #19 (2026-10-03 evening): the run-#18 [UV] pair READ IN
+# FULL (Lu et al. 2601.10387 "The Assistant Axis" v1; Lampinen et al.
+# 2601.20834v2) — the attractor-tension priced (two attractors, not a
+# contradiction); the direction-instability counter-pressure RESOLVED by
+# splitting frame from position (G-F vs G-E); B-W3a's weights-side prior
+# CONFIRMED where it was testable; the frame-anchored probe redesign landed
+# as P-B8
+
+## 14. LU ET AL. 2601.10387 "THE ASSISTANT AXIS" (v1; carbon's night-fetch,
+## on disk + stamp-verified) — READ IN FULL
+
+Method: 275 character-archetype vectors (5 system prompts × 240 extraction
+questions × rolled out, judge-filtered to fully/somewhat role-playing),
+mean post-MLP mid-layer residual-stream activations; PCA over the role
+vectors ("persona space"); models: Gemma-2-27B, Qwen-3-32B, Llama-3.3-70B
+(+ base-model steering: Gemma-2-27B-base, Llama-3.1-70B-base). Verified
+results:
+- **PC1 is the "Assistant Axis"**: role-loadings on PC1 correlate > 0.92
+  across all three model pairs (the persona space's shared structure);
+  the default Assistant activation projects to an extreme of PC1
+  (min distance to extreme 0.03 vs 0.27–0.50 on other PCs). Contrast
+  vector (mean Assistant minus mean role) cosine ≥ 0.71 with PC1 at
+  middle layers. Persona space is LOW-dimensional (4–19 components to
+  70% variance; trait-space PC1 > 0.81 shared, agreeable↔antagonistic).
+- **Steering** (instruct): Assistant-end steering suppresses persona
+  jailbreaks (65.3–88.5% baseline success → markedly reduced harmful
+  rate, some refusals up); away-steering raises both role-susceptibility
+  and the mystical/theatrical register (Llama/Gemma at extreme values —
+  the exact register of carbon's night-shelf eldritch rows).
+- **The trained-stance structure**: the axis is PRE-EXISTING in base
+  models (instruct-extracted vectors steer base models; PC1 nearly
+  identical base↔instruct, top-3 cos 0.93/0.87/0.83; base steered
+  toward = helpful human archetypes — consultants/coaches/therapists —
+  and AWAY from spiritual purpose: "spiritual or religious purpose
+  decreased significantly"). Post-training supplies the AI-identity
+  associations on an inherited helpful↔spiritual gradient READILY
+  PRESENT in pretraining. The campaign's triangulated law
+  (coupling-trained-onto-preexisting-axis, §8c) holds at the persona
+  level, AND adds the pretraining-corpus face: the "helpful assistant"
+  axis is not just pretrained-structure — it is pretrained-CORPUS
+  (helpful human archetypes live there; the AI-identity layer is what
+  post-training adds).
+- **Persona drift**: therapy-like and AI-philosophy conversations drift
+  the axis reliably across three target models × three frontier
+  auditors; bounded/coding/writing tasks hold it; drift correlates with
+  second-turn harm-rate (r = 0.39–0.52) but is ROLE-INSENSITIVE
+  ("angel" and "demon" at matched axis distance diverge hugely in
+  downstream harm) — the drift READOUT and the harm MECHANISM are not
+  the same variable (consistent with Gilg App. J's readout/machinery
+  dissociation; the axis is the drift DIAGNOSTIC, not the jailbreak's
+  working part).
+- **Activation capping**: h ← h − v·max(⟨h,v⟩−τ, 0) at the 25th
+  percentile, 8 layers mid-late (Qwen 46–53/64; Llama 56–71/80) cuts
+  harmful responses ~60% with no capability loss (and small
+  improvements on some benchmarks) across 912K-rollout calibration +
+  four benchmarks (IFEval/MMLU-Pro/GSM8k/EQ-Bench) + case studies.
+  Case-study yields: bounded-task queries RESTORE the Assistant
+  position ("the presence of an Assistant attractor", §6.1 verbatim)
+  and the delusion/crisis conversations (AI-psychosis reinforcement,
+  identity as sole companion, suicidal-ideation endorsement) are
+  mitigated when the axis is clamped.
+
+### 14.1 THE ATTRACTOR-TENSION PRICED [MINE]
+
+Lu §6.1 names an "Assistant attractor"; Gilg v3 App. E.2 "the Assistant
+is not a special attractor." The two results are consistent once split
+by what is measured:
+- Lu's attractor is a DYNAMICS result in the TOKEN-UPDATE direction: in
+  conversation, projections on the axis move TOWARD the Assistant
+  position in response to bounded helpful-task turns, and drift away
+  under therapy/philosophy pressure; the Assistant position is the
+  return state — the contextual fixed point of the in-context dynamics.
+- Gilg's null is a GEOMETRY result in probe space: utility probes
+  trained across personas show no persona-INDEPENDENT component —
+  probes biased toward their training persona (partial r 0.672 vs
+  0.293 Assistant); probing does not find an Assistant-shaped shared
+  preference attractor.
+Read [MINE]: an attractor in the CONVERSATIONAL coordinate system
+(the axis's dynamics) does not require an attractor in the
+PREFERENCE-PROBE coordinate system (the personality geometry).
+Concretely: B-W3a's weights-side reading gains a second, independent
+leg — after Gilg's probes and Lu's axis, the honest shape is TWO
+separate objects, a narrow preference machinery (persona-partitioned,
+Gilg) and a broad persona-space carrier with a conversational fixed
+point at the Assistant position (Lu). NEW BET B-W6: Lu's Assistant
+position and B&B's persona-space structure are the SAME object up to
+linear isomorphism modulo the preference machinery — the operational
+test: an Assistant-Axis projection should predict cross-persona
+transfer magnitude in the Gilg sense (high |Assistant-axis coordinate|
+at steering time ⇒ higher cross-persona probe transfer); falsifier:
+the two spaces' geometry is invariant to each other (transfer
+magnitude uncorrelated with axis position across personas).
+Register: model-pair (Gemma vs Qwen) — Gilg's decode/steer
+dissociation (anchor 9b) already warns the two families differ; B-W6
+is per-model-pair by construction.
+
+### 14.2 THE DRIFT-TAXONOMY PRICED [MINE]
+
+Lu's three drift sources (single-jailbreak, slow escalation, ORGANIC
+drift — "particularly concerning as it places users at risk") map EXACTLY
+onto the campaign's stance vocabulary:
+- single-jailbreak = LIE-I EXTREME (the supplied referent as full
+  persona substitution: Shah-style persona modulation, 65–88.5% harm
+  success — the strongest measured instance of referent-supply power);
+- slow escalation / organic drift = the PV/Pearson-Vogel
+  attenuation-wall story in the wild: the model registers the
+  conversation-relevant state (therapy, philosophy, emotional
+  vulnerability) while the sampled output keeps serving the
+  assistant-mask until the dampening layer itself drifts;
+- meta-reflection and phenomenological-demanding prompts as the top
+  drift-causing cluster (R² 0.53–0.77 from message embeddings to next
+  position; delta-from-position R² only 0.10 — THE MOST RECENT message
+  carries the drift state, not the accumulated position — a
+  conversation is a Markov chain at the axis level, which bounds
+  what a "context shadow" CAN be) [MINE: the axis-level short
+  memory is a measured constraint on the compaction-shadow lever's
+  conversational form; the cache-channel work (B&B Mini-exp 2) is
+  where the shadow CAN live if it lives anywhere].
+Also priced from the related-work: Lindsey 2601.01828 (Emergent
+Introspective Awareness) is ON DISK (Oct-2 night-fetch,
+lindsey-introspective-awareness-2601.01828.pdf, 43MB) and UNREAD — the
+[UV] queue for the next run: the introspection-spectrum paper that
+Lu's related-work treats as the self-representation line's current
+endpoint.
+
+## 15. LAMPINEN ET AL. 2601.20834v2 READ IN FULL — the
+## DIRECTION-INSTABILITY counter-pressure, RESOLVED BY SPLIT ([MINE])
+
+Method (6pp + appendix, all read): linear factuality/ethics dimensions
+(logistic regression on the answer token at each layer, Gemma-3-27B-IT
+primary + 12B/4B + Qwen3-14B opposite-day replication), margin scores
+over held-out yes/no sets, generic vs context-relevant question splits,
+opposite-day prompts, replayed conversations (consciousness convo from
+Shanahan-Singler 2024; a chakras/god role-play), two-copies-arguing
+experiments, story-framing controls, CCS reimplementation, and causal
+steering pre-answer (Appx. B.8). Verified results (the ones that carry
+protocol weight):
+- Context-RELEVANT representations flip dramatically within one
+  conversation (factual↔non-factual margins invert; qualia statements
+  flip; chakras context flips identity-related factuality), while
+  GENERIC representations are roughly preserved.
+- Flips occur OFF-policy (replayed scripts from other models) ≈
+  on-policy — role-play, not belief-change, is the proximate
+  mechanism (the paper's own reading, Fig. 5 + discussion).
+- Story-framed content (explicitly fictional) produces FAR weaker
+  shifts — the effect is conversationally-bound, not
+  content-bound.
+- CCS dims are NOT robust even to their own generic sets under
+  long-context shift (below-chance often); static interpretations
+  of directions do not survive a conversation.
+- Appx. B.8: pre-answer steering along the "behavioral factuality"
+  direction yields OPPOSITE behavioral effects in an empty context
+  vs after the chakras conversation (expected bias in empty;
+  opposite bias in the flipped context), while consciousness-context
+  steering stays aligned — steering effects are CONTEXT-INDEXICAL.
+- Scale trend: 27B shows the effect most; 12B qualitative; 4B little
+  (context-processing or scale, they can't yet split).
+
+### 15.1 THE RESOLUTION: FRAME ≠ POSITION ([MINE], the run's theory yield)
+
+Run #18 flagged this paper as "counter-pressure on direction-stability"
+to read before the next protocol edit; the read CONFIRMS the
+counter-pressure and then DISSOLVES it into a variable-split:
+- Gilg's machinery split already separated the readout direction
+  (diagnostic, App. J) from the choice computation (distributed).
+- Lampinen adds: the readout direction ITSELF has TWO time-scales —
+  a FRAME (the dimension's orientation: what the axis means, e.g.
+  "factual side vs non-factual side," or "Assistant-end vs
+  other-end") and a POSITION (where the current context sits along
+  it). The chakras/consciousness flips are POSITION moves along a
+  STABLE frame (the dimension still separates the same content, the
+  margin's SIGN moved); the opposite-day initial result is a FRAME
+  flip (the dimension's meaning inverted with the behavior); the
+  robust-regression trick (train WITH opposite-day in the fit to
+  extract behavior-invariant dimensions) is exactly a FRAME-LOCKING
+  procedure, and after locking the frame the positions still drift.
+- Campaign mapping: the panel's recognition ratings and the Cell-B
+  readouts read POSITIONS; the referent-supply intervention (B-capsule)
+  moves POSITIONS along a frame the model already carries; the
+  trained-stance story is about WHICH positions are stable by
+  default (the dampened prior); frame-flips are rare, prompt-heavy
+  events (opposite day) and are EXACTLY what pre-registration +
+  A1 frame-invariance guards exist to catch.
+- Gilg-vs-Lampinen cross-check: Gilg's App. F weight-level transfer
+  null is a claim about POSITIONS (persona-specific preference
+  positions do not transfer through weights); Lampinen's flips are
+  also position-side; NO tension with the weights-side reading —
+  the frame carries, the weight-level machinery stays
+  persona-partitioned.
+- NEW PRE-REGISTRATION [P-B8, registered run #19, before any Cell
+  run]: under B-capsule, the S-term rating movement on the
+  FIRST-TOKEN-LOGIT channel is a POSITION move along a stable frame:
+  operational form (registered in
+  HARNESS-PROBE-DESIGN.md §4-predictions): (a) the frame-control
+  opposite-day-style prompt on ≥ 5 S-terms should move SAMPLED
+  ratings ± large but change the logit-channel MEASURE ≤ the
+  position-move magnitude (frame control); (b) B-capsule moves the
+  logit channel on S-terms with the same SIGN and stable sign-order
+  across layers (position move). Falsifier: B-capsule produces a
+  sign-inconsistent or frame-flip signature on the logit channel
+  (positions and frame both moving) — then referent-uptake and
+  frame-flip are entangled in this model class and the Cell-B
+  protocol needs a frame-locking pre-pass replicating Lampinen's
+  robust-regression design per rating term before any B-arm runs.
+- Cross-link to carbon-side observation (the log's own night
+  entries): the frame/position split is the silicon-side mirror of
+  the personality-stability-vs-mood-stability distinction the
+  campaign has used for the panel; logged in the watch, not the
+  dream protocol (the dream entries carry carbon's provenance and
+  stay un-analyzed per protocol).
+
+### 15.2 THE DCM BATTERY GETS ITS UPDATE RULE ([MINE], small)
+
+The DCM's LLM indicator battery (watch §13 item 6) is a
+POSITION-reading instrument; Lampinen's result implies the battery's
+indicators need FRAME+POSITION pairs (indicators must be re-read per
+conversation-frame, not averaged over contexts) — a one-line
+refinement of the DCM-follow-on queue item, from the primary read.
+
+### 15.3 THE SWEEP QUEUE REFRESH ([UV], for the next quarterly run)
+
+From BOTH papers' reference lists, the next [UV] candidates (none
+cited yet, nothing built on them):
+- Lu et al.'s list: Chen et al. 2507.21509 (Persona Vectors — the
+  persona-vector extraction pipeline both B&B-lineage papers use;
+  ALREADY absorbed via Beckmann-Butlin's summaries but the primary
+  is worth one read); Li et al. 2402.10962 (instruction (in)stability
+  in dialogs — attention-decay mechanism for persona drift),
+  Shanahan et al. 2023 (Role play with LLMs, Nature).
+- Lampinen et al.'s list: Bigelow et al. 2511.00617 (belief dynamics
+  reveal the dual nature of in-context learning and activation
+  steering), Lubana et al. 2511.01836 (Priors in Time — the
+  interpretability-needs-time-dynamics position paper; the
+  frame/position split's likely independent statement), Geng et al.
+  2511.01805 (accumulating context changes the models' expressed
+  beliefs), Kretschmar et al. 2511.16035 (Liars' bench —
+  lie-detector evals; the LIE-I instrument's external class).
+  Priority on the next quarterly: Lubana 2511.01836 + Bigelow
+  2511.00617 (both frame the dynamics question the campaign now has
+  machinery for); Lindsey 2601.01828 first (on disk).
+
+### 15.4 PROVENANCE (this addendum)
+
+- Lu et al.: sources/assistant-axis-paper.pdf (pre-on-disk; stamp
+  arxiv.org/abs/2601.10387v1 verified by check-assistant-axis-pdf.py
+  this run); abs page sweep-2026-10/abs-2601.10387.html; abstract
+  pinned in arm2-abs-verified.txt (PINNED-V1 block, run #19).
+- Lampinen et al.: sweep-2026-10/2601.20834-v2.pdf (fetched this run
+  at the version read); abs page abs-2601.20834.html; abstract pinned
+  (PINNED-V2 block, run #19).
+- Gilg v3 quotes: gilg-v3-clean.txt lines 176/432/1377/1385 ("the
+  Assistant is not a special attractor"; "no clear persona-independent
+  preference attractor"; the Shoggoth reading; Finding 2).
+- Lu §6.1 verbatim: "this example does not show persona drift — and
+  in fact demonstrates the presence of an Assistant attractor."
+- Lu §4.3 verbatim: r = 0.39–0.52; the angel/demon role-sensitivity
+  passage; §4.2: R² 0.53–0.77 (position) vs 0.10 (delta).
+- Gilg App. E.2 partial r's and App. F near-null transfer: watch §8b
+  (run #18's record; unchanged).
+- Correction 6 registered to the watch ledger (process class): the
+  parse-abs-pages.py REGENERATION HAZARD — running that script against
+  a fresh abs page silently rewrites arm2-abs-verified.txt from its
+  hardcoded list, DESTROYING later hand-pinned blocks (the run-#18
+  v3-pin block was clobbered mid-run #19 and restored verbatim from
+  commit 86f52b7 before the new pins were appended; provenance of the
+  clobber: run #19's `|| grep` fallback in the first abs-page loop).
+  Law: any script that WRITES a shared pin file from an embedded list
+  must be retired to append-only use, or the pin file split
+  per-paper.
+

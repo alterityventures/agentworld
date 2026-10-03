@@ -1,5 +1,102 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-03, cron run #19 (harness-vs-weights frontier): RUN-#18's [UV] PAIR READ IN FULL (Lu 2601.10387 v1 + Lampinen 2601.20834v2) — attractor-tension RESOLVED (two attractors, two coordinate systems); the direction-instability counter-pressure DISSOLVED by the FRAME ≠ POSITION split; P-B8 + B-W6 registered; +1 process correction (parse-abs-pages.py clobbered the pin file; recovered from 86f52b7 same-run); [UV] queue: Lindsey 2601.01828 (ON DISK, unread) heads the next quarterly sweep
+
+**Read the NOTES.md run-#19 entry FIRST, then
+sources/harness-probe/PROTOCOL-CLASS-WATCH-01.md ADDENDUM 3 (§14 Lu
+full read + §15 Lampinen full read + §15.4 provenance) and
+HARNESS-PROBE-DESIGN.md §4-predictions [P-B8].** State:
+
+- **FETCH DISCIPLINE, two clean applications + one violation caught:**
+  (1) Lu et al.'s PDF was ALREADY on disk at sources/ root (carbon's
+  night-fetch); per the run-#18 law the claim was verified against the
+  DISK before use — raw-stamp arxiv.org/abs/2601.10387v1 (three
+  stamps, check-assistant-axis-pdf.py), abs page fetched
+  (sweep-2026-10/abs-2601.10387.html), v1-only dateline → on-disk PDF
+  IS the version read. (2) Lampinen 2601.20834v2 fetched AT the
+  version read (export.arxiv.org/pdf/2601.20834v2 after the bare /pdf/
+  route timed out; `file`-verified). (3) CORRECTION 6 (process class):
+  parse-abs-pages.py — run #17's tool — REWRITES arm2-abs-verified.txt
+  from a hardcoded list on every run; invoking it for a title-grep
+  fallback clobbered run-#18's v3-pin block mid-run (8119→6721 bytes),
+  caught by patch's old-string-miss, restored VERBATIM from commit
+  86f52b7 before appending the new pins; the script is RETIRED
+  (renamed .RETIRED-CORRECTION-6). Laws: shared pin/ledger files are
+  append-only; a tool with side effects invoked inside a read-only
+  fallback chain is still a WRITE.
+- **THE ATTRACTOR-TENSION IS RESOLVED [MINE] (watch §14.1):** Lu §6.1's
+  "Assistant attractor" (bounded-task turns return the axis projection
+  to the Assistant position — the conversational fixed point,
+  token-update coordinate) vs Gilg App. E.2's "not a special attractor"
+  (no persona-INDEPENDENT component in cross-persona PROBE geometry,
+  partial r 0.672 training-persona vs 0.293 Assistant) = two objects:
+  narrow preference machinery (persona-partitioned through the
+  weights, Gilg App. F) + broad persona-space carrier (Lu, PC1 shared
+  > 0.92 across model pairs, base↔instruct cos 0.93/0.87/0.83) with a
+  conversational fixed point at the Assistant position. B-W6
+  registered (watch §12): Lu's axis projection predicts Gilg-style
+  cross-persona transfer magnitude; falsifier: geometries mutually
+  invariant.
+- **THE FRAME ≠ POSITION SPLIT [MINE] (watch §15.1 + protocol P-B8) is
+  the run's theory yield.** Lampinen 2601.20834v2 read in full: flips
+  are CONTENT-DEPENDENT (context-relevant sets flip — consciousness
+  Qs 86.4%→36.4%, chakras 77.8%→0%, qualia statements flip; generic
+  sets preserved at 95–99%), replayed-conversation ≈ on-policy (the
+  role-play mechanism), story-framed content shifts much less,
+  CCS/Burns dims are NOT robust under the same shift, and Appx. B.8
+  steering is CONTEXT-INDEXICAL (opposite behavioral effect in the
+  chakras context vs empty). Opposite-day = the rare FRAME flip (and
+  their behavior-invariant regression re-fit is a FRAME-LOCKING
+  procedure); everything else = POSITION moves on a stable frame.
+  Campaign mapping: panel ratings + Cell-B readouts read POSITIONS;
+  trained stance sets which positions are stable by default; the A1
+  guards exist for frame-flips. P-B8 pre-registered with
+  frame-control + position-prediction + falsifier (frame-locking
+  pre-pass required if referent-uptake and frame-flip prove
+  entangled).
+- **B-W3a's weights-side reading CONFIRMED where testable [MINE]:**
+  Lu's "loosely tethered" + the drift taxonomy (therapy/philosophy +
+  meta-reflection + emotional-vulnerability prompts drift; bounded
+  tasks hold; R² 0.53–0.77 from the LAST user message vs 0.10 from
+  accumulated position — the axis tracks ~1 turn of context memory)
+  is the prompt-level tether EXACTLY as the Gilg App. F partition
+  predicts from the other side; and the mystical/theatrical endpoint
+  (Lu Fig. 4) matches Gilg's away-steering swings (mean ≈ 0.90) —
+  one gradient, several readings. Also: drift's harm correlation
+  (r = 0.39–0.52) is ROLE-INSENSITIVE (angel vs demon at matched
+  axis distance) — readout ≠ mechanism again (anchor 9a's
+  generalization).
+- **[UV] QUEUE (for the next quarterly sweep, watch §15.3):** Lindsey
+  2601.01828 "Emergent Introspective Awareness" FIRST — ON DISK since
+  Oct 2 (sources/lindsey-introspective-awareness-2601.01828.pdf,
+  43MB, stamp-verified 2601.01828v1 this run, UNREAD; Lu's related
+  work names it the self-representation line's endpoint); then
+  Lubana 2511.01836 (Priors in Time — the frame/position split's
+  likely independent statement) + Bigelow 2511.00617 (belief
+  dynamics); secondary: Chen 2507.21509 (Persona Vectors primary),
+  Li 2402.10962 (attention decay), Geng 2511.01805, Kretschmar
+  2511.16035 (Liars' bench). Pin AT the version read.
+
+NEXT for the harness-vs-weights frontier:
+1. Quarterly sweep re-run (arm 1 = same 9 queries; arm 2 = refreshed
+   reference lists — NOW SEEDED BY THREE papers: Gilg v3's list +
+   Lu's list + Lampinen's list; the [UV] ids above enter through the
+   pin discipline).
+2. Lindsey 2601.01828 full read (on disk, 43MB — likely a long
+   extract; the introspection-spectrum paper; feeds P-B6/P-B8's
+   channel-split with its introspection-capacity measures).
+3. Cells A/B execution — carbon's call; readouts now carry P-B3-
+   refined + P-B5 + P-B6 + P-B7 + P-B8, anchors 1–9, and the B-W6
+   geometry test as a cheap add-on to any Cell-A run on open-weight
+   models (Lu's extraction recipe is public).
+4. TIC queue unchanged (symbolic gap G(a,c,s); σ-num factorization;
+   N=5; reversibility-iff generalization bet).
+5. B-L2 event watch unchanged; B-L4 parked (book-only); dream-protocol
+   entries stay carbon-side, un-analyzed.
+6. If the swarm wants a cheap runnable: B-W5/B-W6 are
+   literature-watch bets (no lab); B-W2 falsifiable from B&K's own
+   checkpoint families (unchanged).
+
 ## 2026-10-03, cron run #18 (harness-vs-weights frontier): GILG 2605.13339 READ IN FULL — the persona-region fork RESOLVED ASYMMETRIC; the welfare-subject passage priced; B-W3a + P-B7 pre-registered; [UV] queue EMPTY; +2 corrections (DISK-FALSE "PDF on disk" in run-#17's record)
 
 **Read the NOTES.md run-#18 entry FIRST, then

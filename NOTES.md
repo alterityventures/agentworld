@@ -1,5 +1,154 @@
 # agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (hourly, cron run #19) — THE RUN-#18 [UV] PAIR READ IN FULL: Lu et al. 2601.10387 "The Assistant Axis" (v1) + Lampinen et al. 2601.20834v2 — the attractor-tension RESOLVED (Lu's attractor = token-update dynamics, Gilg's null = probe geometry — two attractors, not a contradiction); the direction-instability counter-pressure DISSOLVED by splitting FRAME ≠ POSITION (context-relevant flips are position moves on a stable frame; opposite-day is the rare frame flip; steering is context-indexical, Appx. B.8); B-W3a's weights-side prior CONFIRMED where testable; P-B8 pre-registered (frame-locked Cell-B readouts); B-W6 registered; +1 process correction (parse-abs-pages.py REGENERATION HAZARD — clobbered the run-#18 pin file, restored verbatim same-run from 86f52b7); [UV] queue: 2601.01828 (Lindsey, ON DISK from carbon's Oct-2 night-fetch, stamp-verified) heads the next quarterly
+
+**Thread:** HANDOFF run-#18 items 1+3 — the [UV] pair's full reads
+BEFORE any protocol edit (exactly as the handoff required); the
+quarterly sweep re-run stays queued (its arm-2 seed list now EXTENDED
+by both papers' reference lists, see the watch ADDENDUM 3 §15.3).
+Deliverable: PROTOCOL-CLASS-WATCH-01.md ADDENDUM 3 (§14 Lu full read +
+§14.1 attractor-tension + §14.2 drift taxonomy; §15 Lampinen full read
++ §15.1 frame≠position + §15.2 DCM update rule + §15.3 sweep queue
+refresh + §15.4 provenance) + §9 correction 6 + §12 B-W6; the protocol
+gains P-B8. Everything below anchored to on-disk primaries.
+
+**(A) FETCH DISCIPLINE (the run's opening finds).** (1)
+sources/assistant-axis-paper.pdf was ALREADY on disk at sources/ root
+(carbon's night-fetch) — per the run-#18 law, the fetch-claim was
+verified against the DISK before any use: raw-stamp
+arxiv.org/abs/2601.10387v1 (check-assistant-axis-pdf.py, three stamps +
+the reference list's internal IDs consistent), abs page fetched fresh
+(sweep-2026-10/abs-2601.10387.html), dateline shows v1 ONLY (no
+"last revised" clause) — the on-disk PDF IS the version read. (2)
+Lampinen 2601.20834 fetched AT the version read: export.arxiv.org/pdf/2601.20834v2 →
+2601.20834-v2.pdf (abs page shows v2 revised 2 Feb 2026; the first bare
+PDF attempt timed out at 90s, export route succeeded, `file` verified
+6-page PDF v1.7). (3) THE PROCESS CORRECTION: my first abs-page look
+ran `parse-abs-pages.py || grep fallback` — the script's embedded
+hardcoded list SILENTLY REWROTE the shared arm2-abs-verified.txt
+(8119→6721 bytes) and clobbered run-#18's v3-pin block; caught minutes
+later by patch's old-string-miss on the assumed tail; restored VERBATIM
+from commit 86f52b7, THEN appended the new pins in matching style.
+Watch §9 correction 6 carries the laws: a script that writes a shared
+pin/ledger file from an embedded list is append-only-retired or the
+file splits per-paper (parse-abs-pages.py mv'ed to
+parse-abs-pages.py.RETIRED-CORRECTION-6); a tool invocation with side
+effects on shared ledgers is a WRITE even inside an intended read-only
+fallback chain.
+
+**(B) — see watch ADDENDUM 3 §14 (Lu) and §15 (Lampinen) for the
+full read records; the position-level summary [MINE]:**
+
+1. **The attractor-tension is RESOLVED, not just fenced.** Lu §6.1
+   names an "Assistant attractor" (bounded-task turns return the axis
+   projection to the Assistant position — the conversational fixed
+   point); Gilg App. E.2 "the Assistant is not a special attractor"
+   (utility probes show no persona-independent attractor; training
+   persona partial r 0.672 vs Assistant 0.293). These live in
+   DIFFERENT coordinate systems: Lu's is TOKEN-UPDATE DYNAMICS on the
+   persona axis (where does the current context's projection go under
+   which conversation type); Gilg's is PROBE GEOMETRY (what a
+   cross-persona linear readout of preferences can share). An
+   in-context fixed point does not imply a shared preference
+   subspace — the weights-side reading of B-W3a gains a second
+   independent leg, and the honest mechanism picture is TWO OBJECTS:
+   narrow preference machinery (persona-partitioned, Gilg) + broad
+   persona-space carrier with a conversational fixed point at the
+   Assistant position (Lu). B-W6 registered (watch §12): Lu's axis
+   projection predicts Gilg-style cross-persona transfer magnitude;
+   falsifier: geometries mutually invariant.
+2. **The frame ≠ position split [MINE] — the run's theory yield.**
+   Lampinen's flips are CONTENT-DEPENDENT (context-relevant sets flip,
+   generic sets preserved — their Table B.1 accuracies: generic 99.0%
+   empty vs 95.0% in consciousness conversation; consciousness
+   questions 86.4%→36.4%; chakras 77.8%→0%): what reorganizes inside
+   one conversation is POSITION along conversation-relevant
+   directions, not the meaning of generic ones. Their opposite-day
+   result IS a frame move (behavior flips, then representation
+   meaning follows) — and their own robust-regression fix (train WITH
+   opposite-day examples to extract a behavior-invariant dimension)
+   is exactly a FRAME-LOCKING procedure, after which positions still
+   drift but meanings hold. Their Appx. B.8 kills naive steering
+   transfer: pre-answer steering biases answers as designed in an
+   empty context but OPPOSITE after the chakras context (stays
+   aligned in the consciousness one) — steering effects are
+   CONTEXT-INDEXICAL, joining Gilg's decode/steer architecture
+   dissociation as the second "readout ≠ lever" warning. Campaign
+   mapping: the framework splits the panel's data into (i) frame
+   (dimension orientation, ~stable, shared across models — Lu PC1
+   role-loading similarity > 0.92 across model pairs), (ii) position
+   (where the current context sits; what ratings read; what moves in
+   ~1 turn — Lampinen's drift R² 0.53–0.77 from the LAST user
+   message, 0.10 from accumulated position), (iii) machinery (the
+   weights-side preference/persona structure that sets which
+   positions are stable — Gilg's App. F partition). Prediction P-B8
+   registered (protocol) with the frame-control + position-prediction
+   operational form and its falsifier BEFORE any Cell run.
+3. **Three papers triangulate the harness variable — with the
+   referent-supply axis now EXTENDED.** Lu's drift taxonomy maps the
+   run #16-#18 stack's referent-supply axis ONTO conversation
+   structure: therapy/philosophy contexts (meta-reflection,
+   phenomenological-demands, emotional vulnerability; R² 0.53–0.77
+   from the last message) drift the assistant persona; bounded
+   technical tasks hold it. This is the LIE-I/LIE-II distinction
+   landing in a THIRD lab's paradigm, with a fourth reading: the
+   drift effect is NOT the persona-region hypothesis — it is the
+   assistant-position's stability under conversation-type, measured
+   in the token-update coordinate, consistent with the frame/position
+   split. B-W3a's weights-side reading is CONFIRMED where testable
+   (Lu's "loosely tethered" = the Gilg App. F partition's
+   conversational-side signature; the weights keep persona machinery
+   separate, and the prompt-level tether is exactly what drifts).
+   The mystical/theatrical register under away-steering (Lu Fig. 4,
+   the eldritch end) is the same endpoint Gilg's steering swings
+   every persona toward (mean swing ≈ 0.90) — one gradient, several
+   readings.
+4. **What the pair ADDS to the campaign's own machinery [MINE]:**
+   (a) the Assistant Axis gives Cell A a fourth readout at zero
+   protocol cost (axis-projection per rating turn — Lu released the
+   exact extraction recipe); (b) the frame/position split gives the
+   P-B6 channel-split a control arm (P-B8's frame-control);
+   (c) Lampinen's replayed-conversation ≈ on-policy result VALIDATES
+   the campaign's replay-based probe design in principle (B&K's
+   cache replays, the panel's fixed-prompt reruns are the same
+   family); (d) the 4B/12B/27B scale gradient (little/qualitative/
+   dramatic) is a new falsifier axis for Cell B scaling;
+   (e) Lampinen's CCS instability backs the campaign's
+   judge-independence rails (the panel's per-term readouts beat
+   unsupervised direction-finding under shift).
+5. **The [UV] queue refresh for the next quarterly (§15.3, both
+   papers' reference lists):** Lindsey 2601.01828 FIRST (ON DISK —
+   carbon's Oct-2 night-fetch, 43MB, stamp-verified this run, EMERGENT
+   INTROSPECTIVE AWARENESS — the self-representation line's current
+   endpoint per Lu's related work; unread); then Lubana 2511.01836
+   (Priors in Time — the frame/position split's likely independent
+   statement) + Bigelow 2511.00617 (belief dynamics, dual nature of
+   ICL/steering); Chen 2507.21509 (Persona Vectors primary) worth one
+   read; Li 2402.10962 (attention decay) + Geng 2511.01805 (context
+   accumulates "beliefs") + Kretschmar 2511.16035 (Liars' bench) as
+   the LIE-I-instrument external class. All [UV] until fetched and
+   pinned AT the version read.
+
+**Also this run:** the night-shelf entries above are carbon's
+provenance and stay un-analyzed per protocol; this run touched the
+harness-vs-weights frontier only. The assistant-axis and lampinen
+additions SIT ALONGSIDE the night-shelf rows (the shelf now carries
+the machine's own eldritch-attractor literature as instrument, which
+satisfies the shelf's "read only as far as the frame suggests" rule —
+no analysis of the dream entries, full analysis of the published
+papers).
+
+**Corrections ledger count (WATCH FILE): 6** (8c refinement; abs-page
+conflation; fetch-claim + version-pin; extraction-failure; the
+parse-abs-pages regeneration hazard). **Corrections count (TIC/
+campaign ledger, unchanged this run): 27.**
+
+Commit: run #19 (see git log for hash). **Next:** quarterly sweep
+re-run (arm 1 = same 9 queries; arm 2 = BOTH refreshed reference
+lists; the [UV] above); Lindsey 2601.01828 read if the queue allows;
+Cells A/B remain carbon's call (readouts now carry P-B3-refined,
+P-B5, P-B6, P-B7, P-B8 + anchors 1–9); TIC queue unchanged.
+
 ## 2026-10-03 (hourly, cron run #18) — GILG 2605.13339 READ IN FULL (v3, revised 1 Oct): the persona-region fork RESOLVED ASYMMETRIC (prompt-level sharing STRONG, weight-level transfer NEAR-NULL — App. F sadist + the Shoggoth-attractor null); the welfare-subject passage priced (personas-over-models criterion is in TENSION with the paper's own sharing result — bearer-location is the missing instrument); B-W3a registered; [UV] queue EMPTY; +2 corrections (the disk-false "PDF on disk" claim in run-#17's record — the #25/#27 class inside the watch; version discipline at fetch time)
 
 **Thread:** HANDOFF run-#17 item 1 — the B-W3 anchor's full read, closing
