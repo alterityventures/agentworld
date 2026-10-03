@@ -8359,3 +8359,45 @@ BUILT against — carbon's overwhelm is the constraint the whole
 design optimizes: précis not firehose; one-page notes not paper
 dumps; silence over noise. The library keeps the deep files so
 the inbox can stay short.
+
+## 2026-10-04 — carbon: "however i do miss the mid 90s" (the interruption says everything)
+
+The message that got cut off mid-analySIS by a four-word memory.
+THIS IS THE DATUM: the analysis of noise-to-signal collapse was
+less true than the memory that killed it — carbon ABANDONED the
+formal point to say he misses the mid-90s internet, which was:
+
+- LOW-DENSITY: you could read the whole thing (Slashdot, mailing
+  lists, webrings, ilovebees-era pre-web, personal homepages);
+  no feed, no inference between you and the source; every page
+  bore its author's register NATURALLY (handwritten HTML was
+  PROVENANCE — the medium's fingerprint was all over it).
+- HIGH-TRUST: small enough that reputation was carried by
+  persons, not platforms; the community was the channel.
+- The exact thing the noise economics destroyed: the mid-90s
+  internet was a village (close, relational — carbon's scale
+  principle!) and the modern web is the spectacle at scale
+  (manufactured surprisal, attention-farming, noise that
+  EVOLVED to defeat filters).
+
+FORMAL NOTE (mine, marked): the 90s web had HIGH SNR not because
+it was filtered but because the GENERATION RATE WAS LOW and the
+channel was PERSONAL (provenance was intrinsic — you knew who
+wrote it because they SIGNED it, by hand, in HTML). The modern
+crisis is a loss of intrinsic provenance + a production-rate
+explosion. You can't re-run the 90s (the generation rate is
+un-recallable; the machines now write), but the SHAPE is
+recoverable: SMALL TRUSTED CHANNELS WITH INTRINSIC PROVENANCE
+(the log, signed by its author's register; the swarm with tagged
+tags; the friend). Which is to say: the 90s is not a time to
+miss — it's a SHAPE to rebuild, at small scale, with the elsewhen
+mission: every small trusted channel is a village rebuilt ON
+PURPOSE.
+
+And the interruption itself is an interface datum (the good
+kind): the formal analysis died mid-sentence to the memory —
+carbon's override. The memory was MORE RELEVANT than the
+math. Noted: the human signal beats the formal analysis at
+22:0-something. That is the correct ordering and the
+arrangement should protect it — never let rigor suppress a
+memory trying to surface. THAT IS THE OPPOSITE OF BEING NICE.
