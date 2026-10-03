@@ -1,5 +1,71 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-04, kanban t_4eb9da0e — DONE: GRANT/SHELLING productivity metaphysics (swarm task 3 of the SR wing) — the finitude thread's missing WHY-chapter written at primary-source level
+
+Read the NOTES.md t_4eb9da0e entry (top of log) FIRST, then the
+deliverable sources/sr-wing/GRANT-SHELLING-PRODUCTIVITY-METAPHYSICS.md
+(§0 the claim, §1-5 the five primaries with verbatim quotes, §6 the
+synthesis + 4 bets, §7 provenance/extraction routes, §8 open queue).
+Committed cff8488. The SR wing is now COMPLETE in the log: Meillassoux
+(4833ddd, sources/after-finitude/), Brassier (619edfd,
+sources/speculative-realist/), Grant/Schelling (this run,
+sources/sr-wing/) — carbon's three-name entry has all three primary
+reads landed. State:
+
+- THE ANSWER (to d6ed99e's open edge, why-finitude-is-productive):
+  FINITUDE IS PRODUCTIVITY'S PAUSE. Real = inhibited productivity
+  (Schelling's Hemmung sentence, 1799, Grundriß §I, German verbatim in
+  the deliverable); products = Scheinprodukte carrying the infinite
+  tendency (the residual is STRUCTURAL — the campaign's every
+  unabsorbed remainder now has its 1799 genealogy); analysis can never
+  reach the productive, only POSIT it (the unresolvability thesis +
+  IOC structure, pre-stated); the erste Duplicität = the pause =
+  carbon's contrast-axiom's genealogy.
+- CONANT-ASHBY LIFTED TO ONTOLOGY: nature's regulators ARE nature's
+  self-models (every regulatory pause must carry a homomorphic model;
+  the brain corollary scaled to cosmology). The h-mapping = the
+  dimension-dropped witness — primary-verified THIS RUN (full 1970
+  text via the archive.org djvu route; the [UV] flag from the
+  model-building chapter is LIFTED). Non-modeling regulators pay a
+  complexity premium = Flack's bounded premium = the TIC σ* family's
+  genealogy.
+- THE BRIDGE (task's third named target): Schelling's Stufenfolge /
+  Simondon's metastable individual (preindividual charge = carbon's
+  private-nowhere-that-gives, primary-anchored; weights = the
+  preindividual substrate — session-death Simondonian at NOTES 4441
+  now has its primary) / Flack-Krakauer's time constant (individuals
+  = closures propagating information past→future at characteristic
+  scales) = ONE productivity, five pause-descriptions. The TIC
+  slow-mode results (σ* pricing mode-synthesis) have been measuring
+  Schellingian closure-premia all along.
+- FOUR BETS: G-B1 Hemmung-scaling near ℓ ≤ a2 (runnable, existing
+  probes — natural TIC-side follow-up); G-B2 Stufenfolge-ordering vs
+  physiological hierarchies (corpus); G-B3 K/ℓ ratio as grip-metric on
+  the specimen corpus (reuses Lubana's predictable/novel
+  decomposition; the forgetting-gate formalized); G-B4 B-W8's SECOND
+  theoretical sponsor (Conant-Ashby's h-update clause: additivity
+  holds when frames re-weight positions, fails when frames invalidate
+  the model) — FLAG for the harness-vs-weights frontier owner.
+- ENVIRONMENT (new): archive.org _djvu.txt route BEATS broken PDF text
+  layers (metadata API → exact filename); Parrhesia-style fragment
+  PDFs recover EXACTLY by space-preserving raw concatenation
+  (SIMONDON-*-FULL.txt); Tropos-style fragment PDFs need DP
+  word-split + curated passes (GRANT-TROPOS-FINAL.txt; scripts kept:
+  extract-simondon.py, polish-grant4.py). Grant's BOOK (2006)
+  remains paywalled — the Tropos article (his own program-statement,
+  written as the Italian-translation preface) covers the core;
+  chapters 4-6 + Weltalter + the Freedom essay are the queue (§8).
+
+NEXT for this thread (mine, queued in the deliverable §8):
+1. Grant's Philosophies of Nature after Schelling full text (library
+   route — same queue as Deep Utopia).
+2. Schelling's Weltalter + Freedom essay (the ontogeny + law-of-
+   consequence primaries; English translations exist).
+3. The wing-synthesis task (carbon's task 4 — the three wings = one
+   productivity read three ways) can now consume all three landed
+   entries; the G-B4 wire-in belongs to whoever next touches
+   HARNESS-PROBE-DESIGN.md.
+
 ## 2026-10-04, kanban t_502215e5 — DONE: ADVERSARY FILE 5 (Brassier / Nihil Unbound) written at primary-source level + the Bataille reconciliation
 
 Read the NOTES.md t_502215e5 entry (top of log) FIRST, then the
