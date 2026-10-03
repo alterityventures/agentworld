@@ -485,7 +485,7 @@ render — 126K chars cleaned text at
 sweep-2026-10/gilg-v3-clean.txt, extraction script
 extract-gilg-v3-text.py; v3 PDF also on disk. FETCH-NOTE: run-#17's
 "PDF on disk, fetched late" was DISK-FALSE — no PDF existed in the
-commit; fetched this run (see §9 correction 4). The v2 PDF returned by
+commit; fetched this run (see §9 corrections 4–5). The v2 PDF returned by
 the bare /pdf/ URL is superseded by the v3 (revised 1 Oct 2026 —
 one day before the fetch); both the v1-worded and v3-worded abstracts
 are pinned in arm2-abs-verified.txt; the v1→v3 abstract STRENGTHENED
@@ -646,7 +646,7 @@ extension's run-#16 edit.) [EDIT-MERGE for the record: the P-B6 pre-reg
 edit and this P-B3 refinement landed in the same patch to the protocol;
 the protocol file's diff is the provenance.]
 
-## 9. CORRECTIONS (the watch's ledger: +3 run #17; +2 run #18, all caught pre-commit)
+## 9. CORRECTIONS (the watch's ledger: +3 run #17 (three bullets); +2 run #18, one bullet with two items, all caught pre-commit)
 
 - **8c (the run's own):** run-#16's B&K DPO-emergence note logged "the
   welfare coupling is TRAINED [fenced]" — the correct statement after the
@@ -668,8 +668,9 @@ the protocol file's diff is the provenance.]
   (2604.17031). The two were at risk of being conflated (run-#16's arm-2
   list implied one paper); the abs pages disentangled them. No external
   claim was built on the conflation; caught by pinning both abs texts.
-- **Discipline (correction 5): the "PDF on disk" claim vs the disk.** The
-  v3 watch-note for Gilg (§8b) states the PDF is on disk (fetched late);
+- **Discipline (corrections 4 [the fetch claim] + 5 [version-pin], run
+  #18, one finding in two halves):** the v3 watch-note for Gilg (§8b)
+  states the PDF is on disk (fetched late);
   the git tree says otherwise — run-#17's commit added only the abs page
   to that path, and no PDF existed anywhere in HEAD. (v2 fetched this
   run via the bare /pdf/ URL, then superseded: v3 was revised 1 Oct
@@ -678,7 +679,11 @@ the protocol file's diff is the provenance.]
   false memory. This is the campaign's established class — the disk
   does not lie; the run's own summary overclaims (the #25/#27 family).
   A claim is added to the watch only through a fetch/verify step that
-  happened in the run claiming it.
+  happened in the run claiming it. (5, the version-pin half: the v1-worded abstract
+  was pinned in arm2-abs-verified.txt while the paper had revised to v3
+  with a STRENGTHENED abstract — both versions now pinned; the lesson:
+  pin the abstract AT THE VERSION READ, check revision dates at fetch
+  time.)
 - **Extraction failure ≠ absence (the run's third catch, process class):**
   2604.17031's PDF initially returned ZERO pages under the standard
   extractor and 2605.30232's threw NeedsOcrError on pages 32-33. BOTH were
