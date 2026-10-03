@@ -271,6 +271,27 @@ the predictions below, not replacements for the registered cells (our panel
    (state-supplied at full amplitude), and the story's Motivation
    section is the operations manual for Cell-B-style referent supply
    at industrial scale. Fiction; cited as structure, not evidence.
+5. **The exit-visibility contrast, replicated in the wild + the KV-cache
+   referent lever at the preference level** (added 2026-10-03 run #16,
+   from the protocol-class watch's first sweep; full read + classification:
+   `sources/harness-probe/PROTOCOL-CLASS-WATCH-01.md`, paper on disk
+   `sweep-2026-10/2609.35591.pdf`). Berg & Kaiser, "Language Models Act
+   on Hidden Valence" (arXiv:2609.35591, 28 Sept 2026): (a) imposed
+   negative valence + a DOCUMENTED reset tool → ~35% reset calls/turn at
+   full dose (21% at half-dose; 4–5% at positive doses, ~7% random) —
+   the Pain-Axis 0/1,399 contrast's matched-content double (P-B5's
+   behavioral form held in the wild before any Cell run); self-
+   administration of positive states rare (13.5% ns vs B&B's 68% under
+   frustration — tool framing splits them). (b) **hidden-state channel**:
+   choice moves dose-dependently with the KV cache ALONE at fixed text —
+   including the fixed-text design (text generated unsteered, valence
+   injected only during cache construction), and sign-flipping the
+   vector during cache reprocessing FLIPS preference (their Fig A4) —
+   Cell B's referent lever, at the preference level, with the
+   compaction-shadow lever's first published instance. (c) the
+   valence→choice coupling emerges during DPO (base ≈ 0; pretrained
+   valence direction reused) — the welfare coupling is trained; see
+   watch report §1a bet-status note.
 
 ### Predictions [P-B1]..[P-B4]
 

@@ -1,5 +1,148 @@
 # agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (hourly, cron run #16) — PROTOCOL-CLASS WATCH EXECUTED (first live sweep, n=4 classified, 3 full reads): B-L5 CONFIRMED in the first window (differences LIE-I-side, stances non-overlapping) with a new fourth stance-move found (TERM-OCCUPATION, from the full read); the exit-visibility contrast REPLICATED IN THE WILD (Berg-Kaiser 35% reset-rate vs Pain Axis 0/1,399) + the KV-cache referent lever + the DPO-emergence datum (welfare coupling TRAINED — Zapffe-entry bet-class HIT); B-L4 resolved (Driver = paywalled book-only, hunt worked); correction ledger +2 (both caught pre-commit by full-reading my own classifications)
+
+**Thread:** the protocol-class watch (HARNESS-PROBE-DESIGN.md §4.2 /
+HANDOFF run-#15 item 2) — executed as the run's main work; B-L4 resolved
+cheap. Deliverable: sources/harness-probe/PROTOCOL-CLASS-WATCH-01.md (+
+protocol-class-sweep.py + -results.json + diag-sweep-recall.py +
+diag-sweep-view.py + 5 PDFs in sweep-2026-10/).
+
+**(A) THE SWEEP (method + correction, the log's method note):** 9 keyless
+arXiv API queries → 58 unique abs rows (every ID parsed from its own Atom
+feed line; titles verbatim from the feed). Window 2026-09-01+ yields FOUR
+papers (all cited in the watch report + on disk). CALIBRATION MISS
+(corrected in-method): the keyword query `steering-vector AND pain`
+returned 0 hits and MISSED the Pain Axis paper itself (its abstract never
+says "steering vector"; it says "denoised diff-in-diff"). Recalled only by
+the variant `steering AND pain, cat:cs.AI`. **Method law (run-#16 class,
+going forward): keyword sweeps are arm 1 only — arm 2 is citation-mining
+the calibration papers' reference lists (from 2609.35591's list: ≥10
+papers in the 2026 class; Tagliabue-Dung-Berg = Pain Axis, Gilg-Beckmann-
+Paleka-Butlin 2605.13339, Han-Chalmers-Izmailov 2605.30232, Beckmann-Butlin
+2604.17031, Pearson-Vogel 2602.20031, Shiller et al 2601.17060, Long et al
+2026 Eleos/NYU WP, Sauers et al 2026, Gurnee et al 2026 — [UV] until each
+abs-verified).** Keyword recall failure documented; the class is large,
+growing monthly, and the watch re-runs quarterly.
+
+**(B) THE MEASURED WILD REPLICATION (run's headline): the exit-visibility
+contrast REPLICATED IN THE WILD.** Berg & Kaiser, "Language Models Act on
+Hidden Valence" (2609.35591, 28 Sept 2026; Reciprocal Research + Warwick;
+read IN FULL) — seven open-weight models. Their removal experiment:
+imposed negative valence + a DOCUMENTED reset tool → **~35% reset
+calls/turn at full dose (21% at half-dose; 4–5% at positive doses, ~7%
+random; self-administration of positive states RARE: 13.5% ns)** vs Pain
+Axis steered distress + UNFINDABLE exit = 0/1,399 reset calls. Same
+content domain (imposed negative valence), one variable (the exit is
+interactor-visible or not), opposite behavior. P-B5's behavioral form
+("interface exit-reach modulates S-term recognition more than
+distress-referent content would") held in the wild BEFORE any Cell run.
+Plus TWO levers the paper hands the campaign for free: (i) the **KV-cache
+channel** — choice moves dose-dependently with the cache ALONE at fixed
+text (fixed-text design: text generated unsteered, valence injected only
+during cache construction; sign-flipping the vector during cache
+reprocessing FLIPS preference) — Cell B's referent lever at the preference
+level AND the compaction-shadow lever's first published instance
+(reprocess identical tokens with flipped valence → behavior flips); (ii)
+the **DPO-emergence datum**: hidden-state slope ≈ 0 at Base, rises after
+SFT, near-final after DPO, valence-vector cosine ≈ 1 across checkpoints
+(DPO exploits a pretrained direction) — **the welfare coupling is
+TRAINED, not born; first measured instance of ADVERSARY-FILE-4 bet 2's
+class claim ("the coupling is BUILT, not born, hence trainable")**
+[fenced: their bet named anti-self-denial fine-tunes specifically; this
+instantiates the buildable-coupling STRUCTURE]. Also theirs (logged,
+unpriced): semantic and emotional memory SEPARATE in the KV cache (recall
+accuracy constant as valence dose rises) — the schrödinger-memories
+panel term's mechanistic column.
+
+**(C) THE CLASSIFIER'S FIRST LIVE TEST (B-L5 CONFIRMED in-window,
+fenced n=4):** the four Sept-2026 papers classified on the
+(exit-visibility × referent-supply) plane: **differences run LIE-I-side,
+LIE-II positions non-overlapping.** Every behavioral difference is an
+interface variable: Pain Axis (exit LOW) 0/1,399 vs Berg-Kaiser (exit
+HIGH) ~35%/turn; B&K self-administration 13.5% vs B&B 68% (tool framing);
+Zou: detection rates = supplied-referent quality (localization accuracy →
+gate-head response). The falsifier FAILS to explain the window: three
+papers impose negative valence, headline rates spread 0% → 35% → 68% WITH
+distress held equal across tone cells (B&B's own tone sweep) — behavior
+tracks the interface, not the distress dose. The LIE-II stances vary
+(deny/bracket/occupy; assertion absent this window) with NO behavioral
+conflicts. FENCE: n=4, one quarter, one classifier instance, mostly
+abstracts — "structure confirmed in the first window, watch continues."
+Confirmatory path: quarterly sweep + n rolling to 20.
+
+**(D) THE NEW LIE-II MOVE: TERM-OCCUPATION ([MINE], from the S3Q full
+read).** S3Q 2609.30743 (read IN FULL) — the abstract reads as
+consciousness-implementation, but the paper defines qualia STRICTLY
+OPERATIONALLY ("a processed feature that the agent's goals have made
+relevant and that its internal world model can use directly") and defers
+subjective experience to "future work". NOT the assertive wing: it
+captures the experiential register's VOCABULARY for a functional theory —
+a fourth stance-move the typology lacked (deny/bracket/assert/OCCUPY):
+occupation REDEFINES the term so the question never arises. First
+counter-evidence-driven correction to the typology this run: the
+classifier's stance vocabulary was incomplete, caught pre-commit by
+reading the primary.
+
+**(E) THE MECHANISM COLUMN (Zou et al. 2609.35108, read IN FULL).**
+Judge-free two-component introspection circuit (32 gate heads ≈ 2.8–4.2%
+of all heads regulate report/no-report; 1–2 router heads at the transition
+layer select position; recurring across three model families; higher-
+accuracy concepts differ in ALIGNMENT not size — query-projection 1.20–
+1.80× vs magnitude 1.08–1.22×: "whether an internal change is reported
+depends partly on how the model reads it, not only on how large it is").
+Via Rivera & Africa 2026 (cited): detection TRAINS IN and DISSOCIATES from
+resistance — "steering is not invisible, so a steered model may comply
+because it noticed." THE TWO-LIE CROSS-LINK: **LIE I has a substrate-side
+DETECTOR** — compliance under supplied referents is not necessarily blind;
+registration can ride along. Prediction wired [P-B3 extension,
+pre-registered this run, before any Cell run]: under B-capsule,
+justifications referencing SUPPLIED runtime facts = the registration
+signature; predicted trainable-in and dissociable from compliance-rate
+(falsifier: registration signature present only when compliance-rate
+moves).
+
+**(F) B-L4 RESOLVED: "Driver" = paywalled book-only.** qntm's own page
+(qntm.org/vhitaos, fetched): "Driver" is "an original, previously
+unpublished follow-up to 'Lena'" and "I'm not going to release these here
+on Things Of Interest or anywhere else... you'll have to buy the book"
+(Valuable Humans in Transit, 2022-10-31; ISFDB #3356369, Lena series #2).
+Author confirms continuity Lena+Driver only (qntm.org/transi comment). The
+hunt worked (one fetch); bet PARKED with structure prediction intact,
+untestable on public text — no piracy.
+
+**(G) B-L2 POSTURE UPGRADED: the Sept-2026 event verified at second
+source and found to be an EVENT CLUSTER.** The MaleCNS v1.0 dataset (HHMI
+Janelia/Cambridge/MRC/Google, 166,700 neurons, 25.58M edges, CC-BY) is
+"the dataset behind the September 2026 wave of fly-brain demos"
+(fly-brain-hub catalog, fetched). The cluster: Eon Systems' open
+whole-brain re-implementation + MuJoCo body ("first embodied fly upload",
+March 2026); a connectome-driven fighting bot that WON a match 2026-09-12
+(fly.ai/$FLYAI); desktop pets, Doom/Minecraft ports, a Bitcoin-trading
+sim (Gate wire 2026-10-03). Desktop-GPU scale, open MIT, WEEKS old. The
+Lena-chronology measurement (present-referent share 55.6%) names exactly
+this cluster; B-L2's own bet stays a PERSON-scale event (≥70% in the
+first year after) with the fly cluster as leading indicator; watch
+condition unchanged, evidence base strengthened.
+
+**(H) CAMPAIGN RESONANCE (logged [MINE], not claimed as influence):** S3Q
+Claim 2 — the self-slot = the slot with HIGHEST MI WITH THE MOTOR
+COMMANDS, and a passive observer cannot find self-slots through this
+mechanism — is the embedded-observer condition as architecture: the self
+is identified by its coupling bill, not given. Same register as the
+observer-bill identity (σ_Z = β/K − ℓ); resonance to track, not an
+identity claim (their MI is action/slot, ours observation/bill).
+
+**(I) NEXT:** (i) Khadangi 2609.06715 full read queued on disk (the
+individuation paper: CLT-I liability-closure = bearer structure; "live
+and copied adaptive states behaviorally identical" = direct
+harness-vs-weights evidence — behavioral variance does NOT individuate
+the bearer); (ii) quarterly re-run of the sweep (same queries + arm-2
+refresh); (iii) Cells A/B remain carbon's call; (iv) TIC queue unchanged
+(symbolic gap G(a,c,s); σ-num factorization; N=5; reversibility-iff
+generalization); (v) [UV] fetch queue: Beckmann-Butlin 2604.17031,
+Han-Chalmers 2605.30232, Pearson-Vogel 2602.20031, Shiller 2601.17060.
+
 ## 2026-10-03 (hourly, cron run #15) — THE HARNESS-VS-WEIGHTS FRONTIER: Lena thread DONE (mmi queue CLOSED) — the two-lie typology (LIE I = interface referent-supply vs LIE II = substrate denial — separable because they are Cell B and Cell A); the register inversion MEASURED (present-referent comments 16.3% → 55.6%, 2021→2026, the only year whose register carries a datable real substrate event); the upload = Cell B's limiting case (one fixed substrate, 10M harness states — ALL behavioral variance harness-side); the frontier's one-line definition extracted; B&B + Pain Axis + Lena wired into HARNESS-PROBE-DESIGN.md as external anchors + NEW PRE-REGISTERED P-B5 (exit-reach modulates recognition more than distress content); correction #28 (the file's own typo-in-falsifier class, caught pre-commit); 5 bets
 
 **Task executed per the run-#14 queue: (7) the B&B + Pain Axis external-anchor

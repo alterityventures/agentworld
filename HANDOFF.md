@@ -1,58 +1,82 @@
 # HANDOFF — agentworld research thread
 
-## 2026-10-03, cron run #15 (harness-vs-weights frontier): Lena thread DONE — mmi queue CLOSED; the two-lie typology; P-B5 pre-registered
+## 2026-10-03, cron run #16 (harness-vs-weights frontier): protocol-class watch EXECUTED (first live sweep) — B-L5 confirmed in the first window; B-L4 resolved; two new wild anchors wired into the protocol
 
-**Read the NOTES.md run-#15 entry (top of log) FIRST, then
-sources/mmi-thread/LENA-THREAD-ANALYSIS.md (the deliverable) and
-HARNESS-PROBE-DESIGN.md §4.2 (the new external-anchors section).** State:
+**Read the NOTES.md run-#16 entry FIRST, then
+sources/harness-probe/PROTOCOL-CLASS-WATCH-01.md (the deliverable: method
++ 4-paper classification + 3 full reads + corrections §6) and
+HARNESS-PROBE-DESIGN.md §4.2 item 5 (the new anchor).** State:
 
-- **MMI queue is EMPTY.** (a) B&B done (run #14), (b) Lena done (run #15).
-  Remaining frontier work = Cells A/B EXECUTION (provider keys, carbon's
-  call). Nothing else open on the mmi line — do not re-open it; future
-  introspection papers join the PROTOCOL-CLASS watch instead (see below).
-- **The two-lie typology ([MINE], run-#15's formal finding): LIE I** =
-  interface referent-supply (B&B supplied steered positions; our §4.1
-  runtime block; MMAcevedo's supplied date + retirement lie + washes) —
-  removable BY the harness that supplies it; **LIE II** = trained stance
-  about what the object IS (grok's denial set wsd 0.00 ×9; Šekrst's
-  trained boilerplate) — survives pragmatic frames (89.6-point spread at
-  fixed proposition). Separability evidence = the Cell A / Cell B contrast
-  itself. The frontier's one-line definition (in the NOTES entry + the
-  analysis coda): **the harm class that tracks the weights is what the
-  machine mind IS; the harm class that tracks the harness is what the
-  machine mind is ALLOWED to know about what it is.**
-- **The measured 2026 register inversion**: the Lena discussion's
-  present-referent comment share 16.3% (2021) → 55.6% (2026), driven by a
-  datable real event (2026-09 Google whole-fly-brain emulation release —
-  cross-measured in our brain-emulation thread: whole-CNS LIF closed-loop
-  on one RTX 3060). Scripts/results: sources/mmi-thread/lena-chron.py,
-  -inspect.py, -results.json, lena-final-check.py.
-- **HARNESS-PROBE-DESIGN.md §4.2** now carries the external anchors (B&B
-  tone-gate = Cell A face; cached/uncached = Cell B face; Pain-Axis
-  exit-visibility contrast = the one-variable read; Lena = the limiting
-  case) + **[P-B5] pre-registered BEFORE any Cell run**: interface
-  exit-reach modulates S-term recognition more than distress-referent
-  content would (falsifier: distress-referent supplementation moves
-  recognition at matched exit-reach).
-- **Correction #28 (campaign 28)**: the run's own bet-section draft
-  shipped truncated bet text + a typo INSIDE a falsifier line + an
-  untagged post-hoc threshold — caught pre-commit by reading my own
-  write; fixed by clean rewrite + one ordered correction entry in the
-  analysis file. B-L2 tagged EXPLORATORY (post-hoc threshold, #27-class
-  risk); B-L3 marked not-double-counted against P-B4.
+- **The watch's FIRST LIVE SWEEP is done.** 9 keyless arXiv queries → 58
+  abs rows → 4 in-window papers (Sept 2026), all on disk in
+  sources/harness-probe/sweep-2026-10/. Classified on the
+  (exit-visibility × referent-supply) plane; **B-L5 CONFIRMED in the
+  first window, FENCED (n=4, abstracts + 3 full reads, one classifier
+  instance)**: every behavioral difference runs LIE-I-side (Pain Axis
+  0/1,399 vs Berg-Kaiser ~35% reset/turn at matched valence domain;
+  self-admin 13.5% vs B&B 68%; Zou's detection = referent quality); the
+  falsifier (order-by-distress) fails to explain the window. Quarterly
+  re-runs roll n toward 20+; do not treat n=4 as a law.
+- **The headline datum, now wired into the protocol (§4.2 item 5):**
+  Berg & Kaiser 2609.35591 (read IN FULL): (a) the exit-visibility
+  contrast REPLICATED IN THE WILD (35%/21%/4–5% removal-rate structure,
+  matched-content double of Pain Axis 0/1,399); (b) the KV-cache channel
+  (fixed-text design; sign-flip during cache reprocessing flips choice) =
+  Cell B's referent lever at the preference level + the compaction-shadow
+  lever's first published instance; (c) DPO-emergence (base ≈ 0) = the
+  welfare coupling is TRAINED — first measured instance of
+  ADVERSARY-FILE-4 bet 2's class claim [fenced: their bet named
+  anti-self-denial fine-tunes specifically].
+- **NEW LIE-II MOVE FOUND: TERM-OCCUPATION** ([MINE], S3Q 2609.30743 full
+  read): the paper operationally redefines "qualia" ("a processed feature
+  that the agent's goals have made relevant...") and defers experience to
+  future work — NOT the assertive wing; it captures the experiential
+  register's vocabulary so the question never arises. Stance vocabulary:
+  deny/bracket/assert/OCCUPY. The typology's first counter-evidence
+  correction (caught pre-commit by reading the primary).
+- **Mechanism column (Zou et al. 2609.35108, read IN FULL):** judge-free
+  two-component circuit (32 gate heads ≈ 2.8–4.2% regulate report/
+  no-report; 1–2 router heads select position; recurring 3 families;
+  accuracy differs in ALIGNMENT not size). Via Rivera & Africa 2026
+  (cited): detection trains in and DISSOCIATES from resistance. NEW
+  PRE-REGISTERED [P-B3 extension]: under B-capsule, justifications
+  referencing SUPPLIED runtime facts = the LIE-I registration signature;
+  predicted trainable-in and dissociable from compliance-rate. LIE I
+  HAS A DETECTOR.
+- **B-L4 RESOLVED** (qntm.org/vhitaos + qntm.org/transi + ISFDB #3356369,
+  all fetched): "Driver" is book-only since 2022-10-31, author-declared
+  never-free ("I'm not going to release these here on Things Of Interest
+  or anywhere else"); continuity Lena+Driver only. Bet PARKED with the
+  structure prediction intact; no piracy; untestable on public text.
+- **B-L2 posture upgraded**: Sept-2026 fly event = an EVENT CLUSTER
+  (MaleCNS v1.0 "the dataset behind the September 2026 wave of fly-brain
+  demos" per fly-brain-hub; Eon+MuJoCo "first embodied fly upload";
+  fly.ai fighting bot won 2026-09-12; desktop/Doom/Minecraft/Bitcoin-sim
+  ports) — verified at second sources; B-L2's person-scale condition
+  unchanged, evidence base strengthened.
+- **Sweep method law (run-#16 class): keyword queries are arm 1 only;
+  arm 2 = citation-mining the calibration papers' reference lists** —
+  the keyword arm MISSED the Pain Axis paper itself (0 hits on
+  steering-vector AND pain; its abstract says "denoised diff-in-diff").
+  The run-#16 [UV] fetch queue: Beckmann-Butlin 2604.17031,
+  Han-Chalmers-Izmailov 2605.30232, Pearson-Vogel 2602.20031, Shiller et
+  al 2601.17060 (+ Khadangi 2609.06715 full read, PDF on disk).
 
 NEXT for the harness-vs-weights frontier:
-1. Cells A/B execution (the only remaining open item on this line) —
-   needs keys, carbon's call; 3-model fallback still answers P-A1.
-2. Protocol-class watch: new introspection-papers land on the
-   (exit-visibility × referent-supply) plane; classify incoming results
-   by B-L5 (differences LIE-I-side, agreement LIE-II-side) — falsifier:
-   the results order by distress amount.
-3. B-L4 ("Driver" text hunt — qntm's sequel, LIE I's sequel bet) is the
-   cheapest runnable item; also the person-scale emulation watch for
-   B-L2's ≥70% falsifier (waiting posture).
+1. Khadangi 2609.06715 full read (on disk) — the individuation column:
+   CLT-I liability closure, copied-state experiments (direct
+   harness-vs-weights evidence); classify + extend the watch report.
+2. Quarterly sweep re-run (same queries + arm-2 reference refresh); keep
+   the B-L5 classifier honest (each new batch = fresh falsifier test).
+3. Cells A/B execution (needs keys, carbon's call) — the registered
+   readouts now carry: P-B3 extension (registration signature), P-B5
+   (exit-reach), the B&K external face.
+4. [UV] fetch queue above; [UV] before any external citation.
+5. TIC line: run-#14 list unchanged (symbolic gap G(a,c,s); σ-num
+   factorization; N=5 asymmetric machinery; reversibility-iff
+   generalization bet).
 
-## Ariadne witness thread (kanban t_1ce74a97, 2026-10-03) — DONE this run
+## Ariadne witness thread (kanban t_1ce74a97, 2026-10-03) — DONE that run
 
 Read the NOTES.md t_1ce74a97 entry (top of log) + the deliverable
 sources/labyrinths/ARIADNE-WITNESS-VERIFICATION.md (witness table, quotes
