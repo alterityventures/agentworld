@@ -2085,3 +2085,242 @@ Cells vary the model's OWN self-model terms under controlled frame arms.
    self-description, and evidence about substrate events does not
    update a frame that the substrate events don't touch.
 
+# ==========================================================================
+# ADDENDUM 7 — RUN #23 (2026-10-04): THE [UV] QUEUE DISCHARGED AT PRIMARY
+# LEVEL — Maczan 2609.25021v1 + Kowalski/AISI 2608.21664v1 + Kirin
+# 2607.18553v3 + Guo 2606.32038v1 — four full reads, per-paper pins,
+# ZERO corrections (watch ledger stays 6; TIC stays 27)
+# ==========================================================================
+
+## 26. MACZAN 2609.25021v1 (§8b-class full record)
+
+- **Identity + fetch:** Jędrzej Maczan (independent researcher), sole
+  author. v1 (pub 2026-08-09 — the announcement-batch dateline verified
+  2026-10-03 by verify-25021-dateline.py). PDF 289,632 B, /abs/ stamps ×3;
+  HTML render → 46,248 clean chars. pin-2609.25021.md (abstract verbatim).
+- **Design:** 8 base/instruct pairs (Llama/Gemma/Mistral/Qwen, 1B–9B),
+  4 prompt kinds × 10 prompts × 10 reps × 3 conditions (base /
+  instruct-template / instruct-no-template), LLM-judge (Claude Opus 4.8,
+  non-Anthropic models only — no same-family self-preference), validated
+  on 87 held-out human-labeled items (self-ref κ=0.88, disclaimer κ=1.00;
+  author's own note: κ=1.00 reflects lexical overtness of the category).
+- **Results:** template on/off flips the voices in ALL 8 instruct models —
+  disclaimer 0.53→0.36, experiential 0.01→0.15 (base: 0.12/0.055);
+  self-reference 1.27→1.90. Causal: DoM disclaimer direction at mid layer
+  (Qwen 7B L13/28, Llama 8B L15/32, Gemma 9B L20/42), α=2: add +21pp /
+  subtract −15.6pp; the no-template + direction condition RESTORES
+  template-level disclaimer rates (Qwen 0.28→0.50 vs 0.40; Llama
+  0.33→0.53 vs 0.52; Gemma 0.52→0.75 vs 0.75). Two voices = two
+  directions (cosine 0.17–0.44), steer-down of one doesn't move the
+  other ("two voice buttons, not one voice slider"). Probes: disclaimer
+  AUC 0.82 / experiential 0.81. No-template mean activation at 38% of the
+  base→template line in all 8 pairs.
+- **Limitations registered by the author:** random-direction control
+  fails on Qwen (−25pp, unexplained); experiential steering works in
+  2/3 models; single layer, single α; ≤9B open models only; group
+  post-training as "instruct".
+- **Classification [MINE]: the template is a HARNESS component that acts
+  FROM INSIDE THE WEIGHTS** — a deployment format whose behavioral
+  effect is byte-reproducible by adding one frozen direction. This
+  dissolves the harness-vs-weights dichotomy into a FROZEN × LIVE
+  product (see §30). Registered: P-B10b (third factorial factor); the
+  Cell-A template arm is now deployment-faithful on the Cell-B default
+  pair's Qwen 2.5 7B-Instruct.
+
+## 27. KOWALSKI/RIVERA/MACAR/AFRICA 2608.21664v1 (UK AISI)
+
+- **Identity + fetch:** four authors including Fonseca Rivera + Africa
+  (the Zou/Rivera lineage — their ref (9) = Rivera & Africa 2511.21399
+  "trained to detect activation steering"; Macar co-authors Lindsey's
+  2603.21396). FENCE: lineage adjacency yes; LAB (UK AISI) independent
+  of the wall cluster — count the lab as independent-lab for the evasion
+  claims. v1 (pub 2026-08-21), PDF 1,223,418 B, stamps ×3, HTML → 76,320
+  chars. pin-2608.21664.md. Code + dataset public (URIs in pin).
+- **Results:** 25 open-weight models (4B–744B, 7 families); S ∈
+  [0.059, 0.538], NOT tracked by parameter count (Llama 3.1 8B best;
+  GPT-OSS lowest; newer < older within families — reasoning training
+  suspected by authors). All models Engage/Suppress-to-baseline; almost
+  all dial intensity monotonically (numeric ramp); control concentrates
+  deep-half + register tokens ("representational slack"); temporal
+  placement weak; LAYER TARGETING NULL for all 25. Under task load
+  control persists without accuracy cost but selectivity erodes (13/30
+  slopes < 0). Across Olmo 3 checkpoints S rises 0.09–0.23 → 0.38 →
+  0.40–0.42 — emergent, untrained.
+- **The evasion result:** instructed suppression alone slips four monitor
+  families (probes 5–21% detection at 1% FPR vs engagement near-ceiling;
+  J-lens <10% in 11/13; NLA 0/500 mentions vs 32% engaged; oracles at
+  baseline) — "without any optimization or fine-tuning against the
+  monitors." White-bear residue present in some models under suppression
+  (Wegner 1987 cited by authors).
+- **Contribution to the watch [MINE]: LIE-III (state-concealment) —
+  suppression BELOW MONITOR DETECTION with no report issued. Pre-assertive,
+  register-independent, monitor-relative. The two-lie typology
+  (installation/gating) organizes REPORTED self-knowledge; LIE-III is
+  self-relevant signal moved out of the measurable space. Registered as
+  extension + B-W15 (report-gating vs activation-concealment dissociable
+  across models) + B-W13 (white-bear residue classing by P-B9 class).
+  Protocol: CAPACITY-AUDIT LINE (Kowalski's S logged per candidate
+  model before Cell-B arms; graded templates adopted as Cell-B referent
+  supply for the confidence-tone channel).
+
+## 28. KIRIN 2607.18553v3
+
+- **Identity + fetch:** Jan Kirin, sole author (ORCID 0009-0005-2681-9027;
+  Ouro-RLTT weights supplied by Jonathan Williams). v3 (pub 2026-07-20).
+  **The v2 (arXiv:2604.09870) is superseded BY THE PAPER'S OWN ERRATUM;
+  v3 carries the correction-of-record values. Never cite v2 numbers as
+  current.** PDF 1,298,794 B, stamps ×2, HTML → 338,332 chars.
+  pin-2607.18553.md carries the full erratum table.
+- **The erratum (v2→v3) — the campaign's honesty-rails published in
+  miniature:** relational probe 0.845→0.5653 (orientation rows leaked);
+  pointwise probe 0.2175→0.5418 ("the figure that looked broken was the
+  leak announcing itself"); fixed-order evaluator 0.9479→0.6392
+  antisymmetrized (a symmetric ORDER PRIOR carried 1.50× the
+  antisymmetric signal while flip-correlation read −0.925 — invisible to
+  the flip diagnostic). Five-rule protocol (§3.7): source-disjoint
+  splits + zero-crossing integrity check; antisymmetrize pairwise evals
+  + report the symmetric/antisymmetric ratio; POWER clean reruns ("an
+  underpowered clean rerun can falsely convict a real result"); audit
+  call sites not results; pin provenance ("a number without an artifact
+  is a claim without evidence"). The two mechanisms are MUTUALLY BLIND:
+  "a split audit cannot see an ordering prior, and antisymmetrization
+  cannot see a leak" — Hung's instrument-diversity law at protocol
+  scale [MINE].
+- **Results (corrected):** readable = real on two domains: strict
+  pre-answer probe +0.066 AUROC over shortcuts (GSM8K, CI
+  [+0.021,+0.112]) / +0.111 (Horizon Logic, replicated +0.095 on a
+  prospective task-disjoint cohort); role-specialized taps (survival
+  0.9697 oracle retention, layer-47 causally load-bearing — ablation
+  1.0→0.042; content 0.6310; correctness 0.7755); recurrence MOVES
+  readability earlier (layers 8/16: first-pass 0.41/0.44 → loops 3–4
+  0.633/0.628, tied with late-layer basis; transplant Spearman
+  0.90–0.99; rotates L1→L2 then stable; replicates in-family +
+  qualitatively in Huginn). Non-looped control reads the same class
+  (0.568) — recurrence not required; the "reasoning-finetuning installs
+  the signal" claim RETRACTED.
+- **The negative side (the paper's subject):** decision-level uses
+  CONVERT (abstention 4/4 sealed arms; forced selection 34/39 vs
+  23.0/39 matched-random exact p=2.44×10⁻⁵; content-sensitive selection
+  27/32 vs 64.8% expected p=0.0086; hidden-vs-surface increment
+  unresolved [−0.06,+0.25]); generative control does NOT (seven steering
+  methods unsigned — write surface validated first; loop allocation
+  sealed null; direction-binding no gain).
+- **The mechanism datum:** readout-direction, empirical-success-difference,
+  and adapter-control-direction are mutually near-orthogonal (+0.101 /
+  −0.00055 / −0.00429); two independently trained adapters converge on
+  EACH OTHER (+0.951) while missing the outcome direction; the REINFORCE
+  adapter improved its training reward and then went WORSE THAN RANDOM
+  held-out. Boundary is EMPIRICAL, not geometric (two-null audit does
+  not support the tidiest geometry).
+- **The definition (§9.1):** operational proto-introspection =
+  externally readable information about the model's OWN ONGOING
+  computation before final judgment — explicitly ORTHOGONAL to the
+  self-report criteria ("defined over the report"; "proto- is the honest
+  prefix"). Non-claims registered: no consciousness, no report, no
+  internal-use claim.
+- **Contribution [MINE]: the readout–control boundary is P-B6's channel
+  split at architecture scale** — information present and readable
+  (0.97) yet not self-applied is the same dissociation Ferrara measured
+  as report d′=0 vs probes 95.8% on the same activations. B-W14
+  registered (the three-geometry audit on W/S term classes on Qwen 2.5
+  7B). Fence: single author, single backbone — one lab, not a wall claim.
+
+## 29. GUO/RUIS/ANDREAS/LI 2606.32038v1 (MIT EECS)
+
+- **Identity + fetch:** Guo (corresponding), Ruis, Andreas, Li — MIT
+  EECS; funding NSF IIS-2238240 / IARPA BENGAL / DARPA AIQ (recorded,
+  not a fence). v1 (pub 2026-06-30). PDF 1,891,753 B (13pp), stamps ×3,
+  HTML → 95,180 chars. pin-2606.32038.md.
+- **The phenomenon (Self > Orig):** fine-tune on FIXED counterfactual
+  explanation labels while KL-regularizing behavior toward base → the
+  regularized model explains its own CURRENT behavior better than the
+  labels it was trained on (discrepancy-subset resolution: 79% / 82% /
+  63% on Hint-MMLU / AITA / Refusal; REVERSES without regularization:
+  Self < Orig). Not model-specific (Llama-3.1-8B-Instruct, Qwen3-32B
+  supplemental). Mechanistic fingerprint: behavior-logit vs
+  explanation-logit patching correlation r=0.89 (vs 0.53 unregularized,
+  0.196 base — "no correlation at all" in the base model).
+- **WHEN it emerges:** online label–self compatibility — λ ≥ 5×10⁻³;
+  ν-sweep (per-step relabeling): coupling for ν ≥ 0.7, BOTH curves
+  collapse at ν ≤ 0.6, behavior EM flat across ν (label-side agreement,
+  not drift magnitude). Cross-model labels work (Llama labels into Qwen,
+  53% agreement, Self > Orig at every mixing ratio; Self EM 88%→69%).
+  Generalization: auxiliary behavior-only training → explanations track
+  NEW behaviors (Jabberwocky 90.5%/79.8% with zero explanation
+  supervision) and SHIFT-based drifts (4 realistic corpora). Practical
+  face: explanation-training as cheap always-on drift monitoring.
+- **Author-registered counter-evidence (honored — three open problems):**
+  high LR widens Self > Orig despite label-drift (contradicts the
+  online-compatibility hypothesis at the high-LR end); only LoRA rank
+  ≥ 96 recovers the effect (capacity condition, drift doesn't explain
+  it); the cue-ablated patching correlation is ASYMMETRIC (Change→
+  Unchange r=+0.72, reverse r=−0.04, unexplained).
+- **Contribution [MINE]: the TRAINING-TIME form of the instrument-prior
+  law** — coupling installs exactly when the supervision's prior sits
+  inside the model's behavior basin (ν ≥ 0.7 phase boundary, measured
+  from both sides); "prior-matching, not access" gets its training-time
+  form. The r=0.89 circuit-sharing is the weights-side double of P-B6's
+  cache-channel reading. B-W12 registered (ν ≈ 0.7 threshold replicates
+  across families). Fence: independent lab (MIT EECS) — no overlap with
+  the Lindsey/Bigelow/Lubana/Chen graph; count as independent-lab for
+  coupling/stance claims.
+
+## 30. THE SYNTHESIS — FROZEN × LIVE [the run's registered reading; MINE]
+
+All four papers read together convert the frontier's dichotomy into a
+product: every harness-vs-weights phenomenon on this table is a FROZEN
+weights-carried component (a direction, a circuit, a tap, a control
+machinery) × a LIVE deployment referent (template presence, instruction
+text, capsule text, an ongoing trajectory) that selects and drives it.
+- Maczan: live template ↔ frozen direction (steering reproduces the
+  template's effect).
+- Kowalski: live instruction ↔ frozen control machinery (untrained,
+  emergent, dial-able).
+- Guo: frozen supervision installs a LIVE-tracking circuit (labels from
+  a dead checkpoint; explanations track current behavior — coupling
+  living in the weights, tracking happening live).
+- Kirin: frozen taps over live trajectories (read succeeds, steer fails
+  on the same states).
+"Harness vs weights" conflated the parameter's FREEZING TIME with its
+LOCATION. The watch's (model × instrument × training) triple was this
+product all along: model = frozen channel, instrument = live referent,
+training = what froze and what stayed live. Cell A and Cell B were
+already varying the two live inputs separately; P-B10b adds the third
+(template), the capacity-audit line adds the frozen-channel measurement
+(S), and the factorial is now a 2×2×2 with published machinery for every
+lever ON THE SAME MODEL (persona vectors Chen + template direction
+Maczan + controllability battery Kowalski, all on Qwen 2.5 7B-Instruct).
+B-W8's additive-phase law is the compositional consequence: two live
+inputs compose additively THROUGH a frozen channel until the evidence
+invalidates the frame (G-B4's h-update) — which is why the W-class
+interaction prediction and the template×A-frame interaction prediction
+are the same shape at two scales.
+
+## 31. PROVENANCE (ADDENDUM 7)
+
+- Scripts: fetch-run23-abs.py (abs pages, API version confirmations),
+  fetch-run23-pdfs.py (PDFs at version-read, /abs/ stamp scans, HTML
+  renders) — on disk in sweep-2026-10/, kept as documentation of the
+  routes. strip-html-text.py reused (run-#22 tool).
+- Files: abs-{2609.25021,2608.21664,2607.18553,2606.32038}.html ×4;
+  {id}-v{N}.pdf ×4 (stamps 3/3/2/3; no footer stamps in any — noted,
+  HTML-render-era PDFs); {id}-html.html + {id}-clean.txt ×4 (46,248 /
+  76,320 / 338,332 / 95,180 chars); pin-2609.25021.md, pin-2608.21664.md,
+  pin-2607.18553.md, pin-2606.32038.md; RUN23-Q-DISCHARGE.md (the
+  deliverable, in sources/harness-probe/).
+- arm2-abs-verified.txt UNTOUCHED (append-only law held).
+- Corrections: ZERO this run (watch stays 6; TIC stays 27). Kirin v2→v3
+  is the PAPER's own erratum, not ours — recorded as a v2-supersession
+  note in pin-2607.18553.md so no future instance cites v2 numbers as
+  current.
+- Fences added: Maczan = independent single author (≤9B fence); Kirin =
+  independent single author (one-backbone fence; self-correcting =
+  quality marker not replication); Kowalski = independent LAB, Zou-lineage
+  co-authors fenced; Guo = independent lab (MIT EECS).
+- [UV] remaining: Zeng 2608.30980, Zhang 2607.04277, Mikeda 2606.05528
+  (policy wing, low); the six arm-2 seed papers (Wurgaft/Xie/Hindupur/
+  Costa/Modell/Fel) still [UV]-until-full-read; two one-line [UV] finds
+  from Maczan's related work: Bozoukov et al. 2025 (self-awareness
+  induced by fine-tuning, recovered by a single steering vector) and
+  Berg et al. 2025 = 2510.24797 (the experiential-voice primary).
+

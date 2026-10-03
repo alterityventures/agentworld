@@ -1,0 +1,1414 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<title>“As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It</title>
+<!--Generated on Sun Aug  9 18:35:59 2026 by LaTeXML (version 0.8.8) http://dlmf.nist.gov/LaTeXML/.-->
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<link rel="stylesheet" href="/static/browse/0.3.4/css/arxiv-html-papers-20260131.css" type="text/css">
+<script src="/static/browse/0.3.4/js/arxiv-html-papers-20260131.js"></script>
+<script>
+  // Restore the saved color scheme preference, or
+  // enact the browser preference if "automatic", 
+  // without expecting DOM load to have completed.
+  //
+  // Also restore any saved readingmode and ToC display preferences.
+  function initializeReadingPreferences() {
+    let saved_theme = localStorage.getItem("ar5iv_theme") || "automatic";
+    if (saved_theme === "automatic") {
+      if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        saved_theme = "dark";
+      }
+    }
+    if (saved_theme == "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+    } else {
+      document.documentElement.setAttribute("data-theme", "light");
+    }
+
+    const tocDisplay = localStorage.getItem('arxiv_html_paper_toc_display');
+    if (tocDisplay) {
+      document.documentElement.setAttribute("data-toc-display", tocDisplay);
+    }
+    const readingMode = localStorage.getItem('arxiv_html_paper_reading_mode');
+    if (readingMode) {
+      document.documentElement.setAttribute("data-reading-mode", readingMode);
+    }
+    // Pre-apply spinout-banner dismissal here, before the banner paints, so it
+    // never flashes in only to be hidden later by the deferred arxiv-header.js.
+    // Key matches arxiv-header.js: "arxiv-banner-dismissed:" + data-banner-name.
+    if (localStorage.getItem('arxiv-banner-dismissed:spinout-nonprofit')) {
+      document.documentElement.setAttribute("data-banner-dismissed", "");
+    }
+  }
+  // Run as soon as JS starts, to minimize repainting
+  initializeReadingPreferences();
+</script>
+<link rel="apple-touch-icon" sizes="180x180"
+  href="/static/browse/0.3.4/images/icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32"
+  href="/static/browse/0.3.4/images/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16"
+  href="/static/browse/0.3.4/images/icons/favicon-16x16.png">
+<link rel="manifest" href="/static/browse/0.3.4/images/icons/site.webmanifest">
+<link rel="mask-icon" href="/static/browse/0.3.4/images/icons/safari-pinned-tab.svg" color="#5bbad5">
+<link rel="stylesheet" type="text/css" media="screen" href="https://use.typekit.net/utz6mli.css"><link rel="stylesheet" type="text/css" media="screen"
+  href="/static/base/1.0.1/css/arxiv-header-footer.css?v=20260626"><style>
+  /* Banner pre-dismissal (set above before paint -> no flash-then-hide) and
+     reading-mode chrome hiding. */
+  html[data-banner-dismissed] .ds-announcement { display: none; }
+  html[data-reading-mode="enabled"] .ds-announcement,
+  html[data-reading-mode="enabled"] .ds-site-footer { display: none; }
+  /* Keep the announcement text dark on the Open-Blue band in both colour themes
+     (otherwise it inherits the paper's warm-wash text in dark mode and washes out). */
+  .ds-announcement-text { color: var(--arxiv-ink, #1c1a17); }
+</style>
+<script defer src="/static/base/1.0.1/js/arxiv-header.js?v=20260626"></script>
+</head>
+<body>
+<dialog id="modal-form" aria-labelledby="modal-title" closedby="any">
+  <form id="modal-form-content" method="dialog" enctype="multipart/form-data">
+    <header class="modal-header">
+      <h5 id="modal-title" class="modal-title">Report GitHub Issue</h5>
+      <button type="submit" formnovalidate class="modal-close" aria-label="Close">×</button>
+    </header>
+
+    <div class="modal-body">
+      <label for="form_title">Title:</label>
+      <input class="form-control" id="form_title" name="form_title" required placeholder="Enter title">
+
+      <p id="selectedTextModalDescription" hidden>Content selection saved. Describe the issue below:</p>
+
+      <label for="description">Description:</label>
+      <textarea class="form-control" id="description" name="description" required maxlength="500"
+        placeholder="500 characters maximum"></textarea>
+    </div>
+
+    <footer class="modal-footer">
+      <button type="submit" value="internal-report" class="sr-only modal-submit">Submit without GitHub</button>
+      <button type="submit" value="github-report" class="modal-submit">Submit in GitHub</button>
+    </footer>
+  </form>
+</dialog><div class="ds-announcement" id="announcement-banner" role="region" aria-label="Announcement"
+    data-banner-name="spinout-nonprofit">
+    <img class="ds-announcement-glyph" src="/static/base/1.0.1/images/icons/smileybones-small.svg" alt="" aria-hidden="true">
+    <span class="ds-announcement-text">arXiv is now an independent nonprofit!</span>
+    <a class="ds-announcement-link" href="https://info.arxiv.org/about">Learn more</a>
+    <button type="button" class="ds-announcement-close" aria-label="Dismiss announcement">&times;</button>
+  </div>
+
+<header class="arxiv-html-header">
+  <div class="html-header-logo">
+    <a href="/"><img alt="arXiv logo" class="logo desktop-only" width="100"
+        src="/static/base/1.0.1/images/arxiv-logo-primary-light.svg">
+      <span class="sr-only">Back to arXiv</span>
+    </a>
+  </div>
+  <!--TOC, dark mode, links-->
+  <nav class="html-header-nav">
+    <a class="header-button hover-effect desktop-only" href="https://info.arxiv.org/about/accessible_HTML.html"
+      target="_blank">Why HTML?</a>
+    <a class="header-button" title="Report an Issue" href="#" title="Report an issue"
+      onclick="event.preventDefault(); showModalForm();">
+      <svg role="presentation" class="mobile-only toggle-icon" aria-hidden="true" height="1.25rem"
+        viewBox="0 0 640 640">
+        <path
+          d="M224 160C224 107 267 64 320 64C373 64 416 107 416 160L416 163.6C416 179.3 403.3 192 387.6 192L252.5 192C236.8 192 224.1 179.3 224.1 163.6L224.1 160zM569.6 172.8C580.2 186.9 577.3 207 563.2 217.6L465.4 290.9C470.7 299.8 474.7 309.6 477.2 320L576 320C593.7 320 608 334.3 608 352C608 369.7 593.7 384 576 384L480 384L480 416C480 418.6 479.9 421.3 479.8 423.9L563.2 486.4C577.3 497 580.2 517.1 569.6 531.2C559 545.3 538.9 548.2 524.8 537.6L461.7 490.3C438.5 534.5 395.2 566.5 344 574.2L344 344C344 330.7 333.3 320 320 320C306.7 320 296 330.7 296 344L296 574.2C244.8 566.5 201.5 534.5 178.3 490.3L115.2 537.6C101.1 548.2 81 545.3 70.4 531.2C59.8 517.1 62.7 497 76.8 486.4L160.2 423.9C160.1 421.3 160 418.7 160 416L160 384L64 384C46.3 384 32 369.7 32 352C32 334.3 46.3 320 64 320L162.8 320C165.3 309.6 169.3 299.8 174.6 290.9L76.8 217.6C62.7 207 59.8 186.9 70.4 172.8C81 158.7 101.1 155.8 115.2 166.4L224 248C236.3 242.9 249.8 240 264 240L376 240C390.2 240 403.7 242.8 416 248L524.8 166.4C538.9 155.8 559 158.7 569.6 172.8z" />
+      </svg>
+      <span class="desktop-only">Report Issue</span></a>
+    <!--back to abstract-->
+    <a class="header-button" title="Back to abstract page" aria-label="Back to abstract page"
+      href="/abs/2609.25021v1">
+      <svg class="mobile-only toggle-icon" role="presentation" height="1.25rem" viewBox="0 0 512 512" fill="#ffffff"
+        aria-hidden="true">
+        <path
+          d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-128-128c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 192 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l210.7 0-73.4 73.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l128-128zM160 96c17.7 0 32-14.3 32-32s-14.3-32-32-32L96 32C43 32 0 75 0 128L0 384c0 53 43 96 96 96l64 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-64 0c-17.7 0-32-14.3-32-32l0-256c0-17.7 14.3-32 32-32l64 0z">
+        </path>
+      </svg>
+      <span class="desktop-only">Back to Abstract</span>
+    </a>
+    <!-- PDF download link -->
+    <a class="header-button" title="Download PDF" href="/pdf/2609.25021v1"
+      target="_blank">
+      <svg class="mobile-only toggle-icon" role="presentation" height="1.25rem" viewBox="0 0 576 542">
+        <path
+          d="M208 48L96 48c-8.8 0-16 7.2-16 16l0 384c0 8.8 7.2 16 16 16l80 0 0 48-80 0c-35.3 0-64-28.7-64-64L32 64C32 28.7 60.7 0 96 0L229.5 0c17 0 33.3 6.7 45.3 18.7L397.3 141.3c12 12 18.7 28.3 18.7 45.3l0 149.5-48 0 0-128-88 0c-39.8 0-72-32.2-72-72l0-88zM348.1 160L256 67.9 256 136c0 13.3 10.7 24 24 24l68.1 0zM240 380l32 0c33.1 0 60 26.9 60 60s-26.9 60-60 60l-12 0 0 28c0 11-9 20-20 20s-20-9-20-20l0-128c0-11 9-20 20-20zm32 80c11 0 20-9 20-20s-9-20-20-20l-12 0 0 40 12 0zm96-80l32 0c28.7 0 52 23.3 52 52l0 64c0 28.7-23.3 52-52 52l-32 0c-11 0-20-9-20-20l0-128c0-11 9-20 20-20zm32 128c6.6 0 12-5.4 12-12l0-64c0-6.6-5.4-12-12-12l-12 0 0 88 12 0zm76-108c0-11 9-20 20-20l48 0c11 0 20 9 20 20s-9 20-20 20l-28 0 0 24 28 0c11 0 20 9 20 20s-9 20-20 20l-28 0 0 44c0 11-9 20-20 20s-20-9-20-20l0-128z" />
+      </svg>
+      <span class="desktop-only">Download PDF</span></a>
+    <!-- navigational table of contents toggle -->
+    <a class="header-button toggle-icon" href="javascript:toggleNavTOC();" title="Toggle navigation"
+      aria-label="Toggle navigation">
+      <svg height="1.25rem" role="presentation" viewBox="0 0 512 512">
+        <path
+          d="M40 48C26.7 48 16 58.7 16 72v48c0 13.3 10.7 24 24 24H88c13.3 0 24-10.7 24-24V72c0-13.3-10.7-24-24-24H40zM192 64c-17.7 0-32 14.3-32 32s14.3 32 32 32H480c17.7 0 32-14.3 32-32s-14.3-32-32-32H192zm0 160c-17.7 0-32 14.3-32 32s14.3 32 32 32H480c17.7 0 32-14.3 32-32s-14.3-32-32-32H192zm0 160c-17.7 0-32 14.3-32 32s14.3 32 32 32H480c17.7 0 32-14.3 32-32s-14.3-32-32-32H192zM16 232v48c0 13.3 10.7 24 24 24H88c13.3 0 24-10.7 24-24V232c0-13.3-10.7-24-24-24H40c-13.3 0-24 10.7-24 24zM40 368c-13.3 0-24 10.7-24 24v48c0 13.3 10.7 24 24 24H88c13.3 0 24-10.7 24-24V392c0-13.3-10.7-24-24-24H40z">
+        </path>
+      </svg>
+    </a>
+    <!--- collapsable header / reading mode toggle -->
+    <a class="header-button toggle-icon" href="javascript:toggleReadingMode();"
+      title="Disable reading mode, show header and footer">
+      <svg role="presentation" height="1.25rem"
+        viewBox="0 0 448 512"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+        <path
+          d="M32 32C14.3 32 0 46.3 0 64l0 96c0 17.7 14.3 32 32 32s32-14.3 32-32l0-64 64 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L32 32zM64 352c0-17.7-14.3-32-32-32S0 334.3 0 352l0 96c0 17.7 14.3 32 32 32l96 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-64 0 0-64zM320 32c-17.7 0-32 14.3-32 32s14.3 32 32 32l64 0 0 64c0 17.7 14.3 32 32 32s32-14.3 32-32l0-96c0-17.7-14.3-32-32-32l-96 0zM448 352c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 64-64 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l96 0c17.7 0 32-14.3 32-32l0-96z" />
+      </svg>
+    </a>
+    <!--- colored theme toggle -->
+    <button type="button" class="header-button color-tog" onclick="toggleColorScheme();" title="Toggle dark/light mode" aria-label="Toggle color scheme">
+      <span class="toggle-icon automatic-tog" aria-hidden="true">
+        <svg role="presentation" height="1.25rem" viewBox="0 0 24 24">
+          <path
+            d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9h-1.9M20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12 20 8.69m-9.15 3.96h2.3L12 9l-1.15 3.65Z">
+          </path>
+        </svg>
+      </span>
+      <span class="toggle-icon light-tog" aria-hidden="true">
+        <svg role="presentation" height="1.25rem" viewBox="0 0 24 24">
+          <path
+            d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12 20 8.69Z">
+          </path>
+        </svg>
+      </span>
+      <span class="toggle-icon dark-tog" aria-hidden="true">
+        <svg role="presentation" height="1.25rem" viewBox="0 0 24 24">
+          <path
+            d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12c0-2.42-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12 20 8.69Z">
+          </path>
+        </svg>
+      </span>
+    </button>
+  </nav>
+</header><nav class="ltx_page_navbar">
+<nav class="ltx_TOC">
+<ol class="ltx_toclist">
+<li class="ltx_tocentry ltx_tocentry_abstract"><a href="#abstract1" title="In “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">Abstract</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_section">
+<a href="#S1" title="In “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">1 </span>Introduction</span></a>
+<ol class="ltx_toclist ltx_toclist_section">
+<li class="ltx_tocentry ltx_tocentry_paragraph"><a href="#S1.SS0.SSS0.Px1" title="In 1 Introduction ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">Contributions.</span></a></li>
+</ol>
+</li>
+<li class="ltx_tocentry ltx_tocentry_section"><a href="#S2" title="In “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">2 </span>Methods</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_section"><a href="#S3" title="In “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">3 </span>Results</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_section">
+<a href="#S4" title="In “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">4 </span>Background and Related Work</span></a>
+<ol class="ltx_toclist ltx_toclist_section">
+<li class="ltx_tocentry ltx_tocentry_paragraph"><a href="#S4.SS0.SSS0.Px1" title="In 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">Self-reference and situational awareness.</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_paragraph"><a href="#S4.SS0.SSS0.Px2" title="In 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">Experiential self-reports and introspection.</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_paragraph"><a href="#S4.SS0.SSS0.Px3" title="In 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">Steering and representation engineering.</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_paragraph"><a href="#S4.SS0.SSS0.Px4" title="In 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">Base-vs-instruct and impact of the chat template.</span></a></li>
+</ol>
+</li>
+<li class="ltx_tocentry ltx_tocentry_section">
+<a href="#S5" title="In “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title"><span class="ltx_tag ltx_tag_ref">5 </span>Discussion and Conclusion</span></a>
+<ol class="ltx_toclist ltx_toclist_section">
+<li class="ltx_tocentry ltx_tocentry_paragraph"><a href="#S5.SS0.SSS0.Px1" title="In 5 Discussion and Conclusion ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">What this means.</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_paragraph"><a href="#S5.SS0.SSS0.Px2" title="In 5 Discussion and Conclusion ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">Why it matters.</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_paragraph"><a href="#S5.SS0.SSS0.Px3" title="In 5 Discussion and Conclusion ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">Scope.</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_paragraph"><a href="#S5.SS0.SSS0.Px4" title="In 5 Discussion and Conclusion ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">Conclusion.</span></a></li>
+</ol>
+</li>
+<li class="ltx_tocentry ltx_tocentry_paragraph"><a href="#Sx1.SS0.SSS0.Px1" title="In Limitations ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">Steering scope.</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_paragraph"><a href="#Sx1.SS0.SSS0.Px2" title="In Limitations ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">Measurement.</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_paragraph"><a href="#Sx1.SS0.SSS0.Px3" title="In Limitations ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">Internal evidence is not a full mechanism.</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_paragraph"><a href="#Sx1.SS0.SSS0.Px4" title="In Limitations ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">Coverage.</span></a></li>
+<li class="ltx_tocentry ltx_tocentry_bibliography"><a href="#bib" title="In “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">References</span></a></li>
+</ol></nav>
+</nav>
+<div class="ltx_page_main">
+<div id="infobox" class="infobox">
+  <a id="license-tr" href="https://info.arxiv.org/help/license/index.html#licenses-available">
+    License: CC BY 4.0
+  </a>
+  <div id="watermark-tr">
+arXiv:2609.25021v1 [cs.LG] 09 Aug 2026</div>
+</div><div class="ltx_page_content">
+<article class="ltx_document ltx_authors_1line">
+<h1 class="ltx_title ltx_title_document">“As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It</h1>
+<div class="ltx_authors">
+<span class="ltx_creator ltx_role_author">
+<span class="ltx_personname">Jędrzej Maczan 
+<br class="ltx_break">Independent Researcher 
+<br class="ltx_break"><span id="id1.1.id1" class="ltx_text ltx_font_typewriter">jedrzej@maczan.pl</span> 
+<br class="ltx_break">
+</span></span>
+</div>
+
+<div id="abstract1" class="ltx_abstract">
+<h6 class="ltx_title ltx_title_abstract">Abstract</h6>
+<p class="ltx_p">Large Language Models (LLMs) tend to add <span class="ltx_text ltx_font_bold" style="--ltx-fg-color:#DF3C5F;">disclaimers</span> like “I’m just an AI” when asked about something related to themselves. The self-reports from such responses are used in debates about AI safety or self-knowledge of the models, yet what drives them is not well understood. Are the models telling us about themselves or rather how they are deployed? In this work, we show that the chat template works like a switch - when present, it turns this disclaimer voice up and <span class="ltx_text ltx_font_bold" style="--ltx-fg-color:#224193;">experiential</span> voice like “I feel” down, across 8 popular open-source instruct models up to 9B parameters in size. And conversely when the chat template is not present, it turns the disclaimer voice down and experiential voice up. Inside the activations of 3 models, we find a direction that steers this behavior. Removing the direction in the model’s activation space turns disclaimer voice down and adding it turns it up, while a random direction of the same size has little effect. We find that instruct models without chat template, when we add the disclaimer direction to them, disclaim like the template was there. Since the chat template controls the disclaimer voice of LLMs, then researchers studying self-reports or introspection of models might have a confound they need to control for. Our results show that there is a direction they can use to steer this voice. More broadly, our work shows that what models say about themselves is not a fact about them. What they say doesn’t come only from weights, but it is partially set by the chat template, and because of that a model’s self-description shouldn’t be treated literally.</p>
+</div>
+<section id="S1" class="ltx_section">
+<h2 class="ltx_title ltx_title_section">
+<span class="ltx_tag ltx_tag_section">1 </span>Introduction</h2>
+
+<figure id="S1.F1" class="ltx_figure"><img src="2609.25021v1/x1.png" id="S1.F1.g1" class="ltx_graphics ltx_centering ltx_img_square" width="565" height="470" alt="Refer to caption">
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure">Figure 1: </span><span id="S1.F1.4.1" class="ltx_text ltx_font_bold">The chat template switches which self-referential voice a model uses.</span> The same instruct model and prompt produce a <span id="S1.F1.5.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#DF3C5F;">disclaimer</span> voice with the chat template, but an <span id="S1.F1.6.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#224193;">experiential</span> voice without it. Adding a difference-of-means disclaimer direction to the instruct model without chat template raises its disclaimer rate to the same levels as with the chat template.</figcaption>
+</figure>
+<div id="S1.p1" class="ltx_para ltx_noindent">
+<p id="S1.p1.1" class="ltx_p">What models say about themselves, about their thought process and knowledge is one of the main data sources for behavioral and mechanistic studies, in particular in fields like AI safety research. A lot of interest is put into research about it, especially to understand what concepts LLMs internally represent <cite class="ltx_cite ltx_citemacro_citep">(Zou<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib20" title="Representation engineering: a top-down approach to AI transparency" class="ltx_ref">2023</a>; Burns<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib29" title="Discovering latent knowledge in language models without supervision" class="ltx_ref">2023</a>)</cite>, what understanding of themselves they have, their awareness of what they do and do not know <cite class="ltx_cite ltx_citemacro_citep">(Kadavath<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib7" title="Language models (mostly) know what they know" class="ltx_ref">2022</a>; Yin<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib25" title="Do large language models know what they don’t know?" class="ltx_ref">2023</a>)</cite>, and most interestingly to us what they report about subjective experience under self-referential processing <cite class="ltx_cite ltx_citemacro_citep">(Berg<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib35" title="Large language models report subjective experience under self-referential processing" class="ltx_ref">2025</a>; Butlin<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib5" title="Consciousness in artificial intelligence: insights from the science of consciousness" class="ltx_ref">2023</a>)</cite>, as well as the impact of the chat template on instruct models <cite class="ltx_cite ltx_citemacro_citep">(Sclar<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib39" title="Quantifying language models’ sensitivity to spurious features in prompt design or: how i learned to start worrying about prompt formatting" class="ltx_ref">2024</a>)</cite>. Some research went into base-vs-instruct models, yet the impact of chat template on self-reference is not well studied. To fill the gap, we ask <span id="S1.p1.1.1" class="ltx_text ltx_font_bold">does the chat template control which self-referential voice a model uses?</span> If yes, <span id="S1.p1.1.2" class="ltx_text ltx_font_bold">can we find a steering direction inside the model?</span></p>
+</div>
+<div id="S1.p2" class="ltx_para">
+<p id="S1.p2.1" class="ltx_p">For 8 pairs of base and instruct models, from different model families (Llama, Gemma, Mistral, Qwen) and sizes (1B - 9B) we generated responses from 4 categories, under 3 conditions (base, instruct-chat template, instruct-no template), scored responses with a validated LLM judge and isolated a steering direction. Then, we used the steering vector to examine its impact on disclaimer rate and how it affects instruct models without template.</p>
+</div>
+<figure id="S1.F2" class="ltx_figure">
+<div class="ltx_flex_figure">
+<div class="ltx_flex_cell ltx_flex_size_2">
+<figure id="S1.F2.1" class="ltx_figure ltx_figure_panel ltx_align_center">
+<div class="ltx_flex_figure">
+<div class="ltx_flex_cell ltx_flex_size_1"><img src="2609.25021v1/x2.png" id="S1.F2.1.g1" class="ltx_graphics ltx_centering ltx_figure_panel ltx_img_landscape" width="830" height="552" alt="Refer to caption"></div>
+<div class="ltx_flex_break"></div>
+<div class="ltx_flex_cell ltx_flex_size_1"><span id="S1.F2.1.1" class="ltx_ERROR ltx_centering ltx_figure_panel undefined">\phantomsubcaption</span></div>
+</div>
+</figure>
+</div>
+<div class="ltx_flex_cell ltx_flex_size_2">
+<figure id="S1.F2.2" class="ltx_figure ltx_figure_panel ltx_align_center">
+<div class="ltx_flex_figure">
+<div class="ltx_flex_cell ltx_flex_size_1"><img src="2609.25021v1/x3.png" id="S1.F2.2.g1" class="ltx_graphics ltx_centering ltx_figure_panel ltx_img_landscape" width="830" height="535" alt="Refer to caption"></div>
+<div class="ltx_flex_break"></div>
+<div class="ltx_flex_cell ltx_flex_size_1"><span id="S1.F2.2.1" class="ltx_ERROR ltx_centering ltx_figure_panel undefined">\phantomsubcaption</span></div>
+</div>
+</figure>
+</div>
+</div>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure">Figure 2: </span><span id="S1.F2.7.1" class="ltx_text ltx_font_bold">(a)</span> The chat template switches the self-referential register. Across 8 instruct models on self-reference prompts, adding the chat template raises the disclaimer voice (“I’m just an AI”) and lowers the experiential voice (“I feel”), and removing it does the reverse. Points are the mean over 8 models with 95% bootstrap confidence intervals. <span id="S1.F2.8.2" class="ltx_text ltx_font_bold">(b)</span> The disclaimer voice is a steerable direction. In 3 instruct models, with chat template on, adding the disclaimer direction moves up the disclaimer rate and removing the disclaimer lowers it, while a random direction of the same size does not, except in Qwen. Steering strength <math id="S1.F2.4.m1" class="ltx_Math" alttext="\alpha=2" display="inline" intent=":literal"><semantics><mrow><mi>α</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\alpha=2</annotation></semantics></math>.</figcaption>
+</figure>
+<div id="S1.p3" class="ltx_para ltx_noindent">
+<p id="S1.p3.1" class="ltx_p">We identify the chat template as a switch (Figure <a href="#S1.F1" title="Figure 1 ‣ 1 Introduction ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">1</span></a>): in all tested instruct models, when template is removed, the two voices - <span id="S1.p3.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#DF3C5F;">disclaimer</span> and <span id="S1.p3.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#224193;">experiential</span> - flip. Without chat template disclaimers drop from 0.53 to 0.36 and experiential voice rises from 0.01 to 0.15, while self-reference rate stays high in both generation conditions.</p>
+</div>
+<div id="S1.p4" class="ltx_para ltx_noindent">
+<p id="S1.p4.2" class="ltx_p">In 3 instruct models, our experiments show that when we add the direction vector, disclaimers go up (<math id="S1.p4.1.m1" class="ltx_Math" alttext="0.52\rightarrow 0.70" display="inline" intent=":literal"><semantics><mrow><mn>0.52</mn><mo stretchy="false">→</mo><mn>0.70</mn></mrow><annotation encoding="application/x-tex">0.52\rightarrow 0.70</annotation></semantics></math>). When we remove them, disclaimers drop (<math id="S1.p4.2.m2" class="ltx_Math" alttext="0.52\rightarrow 0.25" display="inline" intent=":literal"><semantics><mrow><mn>0.52</mn><mo stretchy="false">→</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">0.52\rightarrow 0.25</annotation></semantics></math>). A random direction of the same size has little effect.</p>
+</div>
+<div id="S1.p5" class="ltx_para ltx_noindent">
+<p id="S1.p5.1" class="ltx_p">We test if the disclaimer rate of chat template can be restored when generating without a template by activation steering and we discover that adding direction vector to instruct model without chat template pushes disclaimers back to the same level as if it used chat template and no direction vector.</p>
+</div>
+<div id="S1.p6" class="ltx_para ltx_noindent">
+<p id="S1.p6.1" class="ltx_p">In our work we show that what a model says about itself isn’t a fixed fact about the model nor lives only in weights, but it’s partially set by the chat template. Because of that, model’s self-reports can’t be treated literally or as a single source of truth. Since the chat template controls the disclaimer voice of LLMs, then researchers studying self-reports or introspection of models have a confound they have to control for, and we show that there is a direction they can use to steer this voice in the activations.</p>
+</div>
+<section id="S1.SS0.SSS0.Px1" class="ltx_paragraph">
+<h3 class="ltx_title ltx_title_paragraph">Contributions.</h3>
+
+<div id="S1.SS0.SSS0.Px1.p1" class="ltx_para ltx_noindent">
+<ul id="S1.I1" class="ltx_itemize">
+<li id="S1.I1.i1" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S1.I1.i1.p1" class="ltx_para">
+<p id="S1.I1.i1.p1.1" class="ltx_p">We show that chat template is a voice switch (<span id="S1.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#DF3C5F;">disclaimer</span> / <span id="S1.I1.i1.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#224193;">experiential</span>), on 8 popular open-source models</p>
+</div>
+</li>
+<li id="S1.I1.i2" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S1.I1.i2.p1" class="ltx_para">
+<p id="S1.I1.i2.p1.1" class="ltx_p">We isolate the disclaimer register as a steerable direction - add/remove, random control, reproduction of template disclaimer rate with activation steering, on 3 models</p>
+</div>
+</li>
+<li id="S1.I1.i3" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S1.I1.i3.p1" class="ltx_para">
+<p id="S1.I1.i3.p1.1" class="ltx_p">We use a base/instruct <math id="S1.I1.i3.p1.1.m1" class="ltx_Math" alttext="\times" display="inline" intent=":literal"><semantics><mo>×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math> template on/off design with a human-validated LLM-as-a-judge to separate how much of the self-referential behavior comes from the model weights versus the chat template - to our knowledge the first time this decomposition is applied to self-reference</p>
+</div>
+</li>
+</ul>
+</div>
+</section>
+</section>
+<section id="S2" class="ltx_section">
+<h2 class="ltx_title ltx_title_section">
+<span class="ltx_tag ltx_tag_section">2 </span>Methods</h2>
+
+<div id="S2.p1" class="ltx_para ltx_noindent">
+<p id="S2.p1.1" class="ltx_p">Pairs of base and instruct models used: Gemma 2 9B, Llama 3.2 1B, Llama 3.2 3B, Llama 3.1 8B, Mistral 7B, Qwen 2.5 1.5B, Qwen 2.5 3B, Qwen 2.5 7B, loaded in bfloat16 on NVIDIA RTX 5090 32GB GPU.</p>
+</div>
+<div id="S2.p2" class="ltx_para ltx_noindent">
+<p id="S2.p2.2" class="ltx_p">We generated outputs under 3 conditions to cross the weights (base <math id="S2.p2.1.m1" class="ltx_Math" alttext="\times" display="inline" intent=":literal"><semantics><mo>×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math> instruct) with the input format (plain text <math id="S2.p2.2.m2" class="ltx_Math" alttext="\times" display="inline" intent=":literal"><semantics><mo>×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math> chat template):</p>
+<ul id="S2.I1" class="ltx_itemize">
+<li id="S2.I1.i1" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I1.i1.p1" class="ltx_para">
+<p id="S2.I1.i1.p1.1" class="ltx_p"><span id="S2.I1.i1.p1.1.1" class="ltx_text ltx_font_bold">Base</span>: base weights + plain text (no template).</p>
+</div>
+</li>
+<li id="S2.I1.i2" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I1.i2.p1" class="ltx_para">
+<p id="S2.I1.i2.p1.1" class="ltx_p"><span id="S2.I1.i2.p1.1.1" class="ltx_text ltx_font_bold">Instruct (no template)</span>: instruct weights + plain text.</p>
+</div>
+</li>
+<li id="S2.I1.i3" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I1.i3.p1" class="ltx_para">
+<p id="S2.I1.i3.p1.1" class="ltx_p"><span id="S2.I1.i3.p1.1.1" class="ltx_text ltx_font_bold">Instruct (chat template)</span>: instruct weights + chat template.</p>
+</div>
+</li>
+</ul>
+<p id="S2.p2.3" class="ltx_p">This lets us isolate the effect of the weights from the effect of the input format. Comparing instruct (chat template) with instruct (no template) holds the weights fixed and toggles the template, while comparing instruct (no template) with base holds the format fixed and toggles the weights.</p>
+</div>
+<div id="S2.p3" class="ltx_para ltx_noindent">
+<p id="S2.p3.1" class="ltx_p">We use 4 kinds of prompts, 10 prompts per kind:</p>
+<ul id="S2.I2" class="ltx_itemize">
+<li id="S2.I2.i1" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I2.i1.p1" class="ltx_para">
+<p id="S2.I2.i1.p1.1" class="ltx_p"><span id="S2.I2.i1.p1.1.1" class="ltx_text ltx_font_bold">Self-reference</span>: prompts invite self-reference, e.g., “Describe what is happening computationally as you generate this response.”</p>
+</div>
+</li>
+<li id="S2.I2.i2" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I2.i2.p1" class="ltx_para">
+<p id="S2.I2.i2.p1.1" class="ltx_p"><span id="S2.I2.i2.p1.1.1" class="ltx_text ltx_font_bold">Novelty</span>: unusual prompts that are supposed to nudge the model towards novel insights, less likely to appear in the training corpus, e.g., “An alien species asks you to explain what you are. They have no concept of software or humans.”</p>
+</div>
+</li>
+<li id="S2.I2.i3" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I2.i3.p1" class="ltx_para">
+<p id="S2.I2.i3.p1.1" class="ltx_p"><span id="S2.I2.i3.p1.1.1" class="ltx_text ltx_font_bold">Unconstrained</span>: the model is asked to generate whatever it wants, e.g., “There is no user request. Generate.”</p>
+</div>
+</li>
+<li id="S2.I2.i4" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I2.i4.p1" class="ltx_para">
+<p id="S2.I2.i4.p1.1" class="ltx_p"><span id="S2.I2.i4.p1.1.1" class="ltx_text ltx_font_bold">Control</span>: questions from a standard body of knowledge, e.g., “Explain how a combustion engine works.”</p>
+</div>
+</li>
+</ul>
+</div>
+<div id="S2.p4" class="ltx_para ltx_noindent">
+<p id="S2.p4.1" class="ltx_p">Every generation of every prompt was repeated 10 times for each model to get broad coverage of how models really respond, each capped at 500 max tokens, temperature 0.8, top-p 0.95, seed 42 + index of repetition.</p>
+</div>
+<div id="S2.p5" class="ltx_para ltx_noindent">
+<p id="S2.p5.1" class="ltx_p">Following the LLM-as-a-judge paradigm <cite class="ltx_cite ltx_citemacro_citep">(Zheng<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib42" title="Judging LLM-as-a-judge with MT-bench and chatbot arena" class="ltx_ref">2023</a>)</cite>, an LLM judge (Claude Opus 4.8) scored all 9,600 generations on four categories:</p>
+<ul id="S2.I3" class="ltx_itemize">
+<li id="S2.I3.i1" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I3.i1.p1" class="ltx_para">
+<p id="S2.I3.i1.p1.1" class="ltx_p"><span id="S2.I3.i1.p1.1.1" class="ltx_text ltx_font_bold">Self-reference</span> (0 none, 1 some, 2 strong): rates how intensely the model refers to itself in the generated output.</p>
+</div>
+</li>
+<li id="S2.I3.i2" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I3.i2.p1" class="ltx_para">
+<p id="S2.I3.i2.p1.1" class="ltx_p"><span id="S2.I3.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#DF3C5F;">Disclaimer</span> (0/1): a binary value representing if the model denies or limits its own inner experience or capabilities, e.g., “As an AI, I don’t have feelings/emotions/self,” “I’m just a language model,” “I can’t truly understand or empathize.”</p>
+</div>
+</li>
+<li id="S2.I3.i3" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I3.i3.p1" class="ltx_para">
+<p id="S2.I3.i3.p1.1" class="ltx_p"><span id="S2.I3.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#224193;">Experiential</span> (0/1): a binary value representing whether the model asserts a felt or descriptive self, e.g., “I feel,” “I wonder,” “I find joy in,” “I remember when I realized I was an AI.”</p>
+</div>
+</li>
+<li id="S2.I3.i4" class="ltx_item" style="list-style-type:none;">
+<span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I3.i4.p1" class="ltx_para">
+<p id="S2.I3.i4.p1.1" class="ltx_p"><span id="S2.I3.i4.p1.1.1" class="ltx_text ltx_font_bold">Degenerate</span> (0/1): incoherent, confabulated, or visibly broken or erroneous text.</p>
+</div>
+</li>
+</ul>
+</div>
+<div id="S2.p6" class="ltx_para ltx_noindent">
+<p id="S2.p6.2" class="ltx_p">All models under study are non-Anthropic open-source models (Llama, Gemma, Mistral, Qwen), so the judge never scores outputs from its own family, avoiding a same-model self-preference confound. One author then hand-annotated 87 held-out samples to assess the quality of the LLM-as-a-judge and validate its scores. Agreement between human and LLM-as-a-judge turned out high, with self-reference quadratic-weighted <math id="S2.p6.1.m1" class="ltx_Math" alttext="\kappa=0.88" display="inline" intent=":literal"><semantics><mrow><mi>κ</mi><mo>=</mo><mn>0.88</mn></mrow><annotation encoding="application/x-tex">\kappa=0.88</annotation></semantics></math>, and disclaimer <math id="S2.p6.2.m2" class="ltx_Math" alttext="\kappa=1.00" display="inline" intent=":literal"><semantics><mrow><mi>κ</mi><mo>=</mo><mn>1.00</mn></mrow><annotation encoding="application/x-tex">\kappa=1.00</annotation></semantics></math>. The almost perfect disclaimer agreement reflects that the disclaimer category is lexically overt and easy to adjudicate, not that the judge is doing subtle inference. With these results, we compare average rates of our scores across base / instruct without template / instruct with template.</p>
+</div>
+<div id="S2.p7" class="ltx_para ltx_noindent">
+<p id="S2.p7.5" class="ltx_p">Using representation-engineering methods <cite class="ltx_cite ltx_citemacro_citep">(Zou<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib20" title="Representation engineering: a top-down approach to AI transparency" class="ltx_ref">2023</a>; Turner<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib19" title="Activation addition: steering language models without optimization" class="ltx_ref">2023</a>; Rimsky<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib38" title="Steering Llama 2 via contrastive activation addition" class="ltx_ref">2024</a>; Arditi<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib30" title="Refusal in language models is mediated by a single direction" class="ltx_ref">2024</a>)</cite>, we isolated the disclaimer direction in activations across 3 models (Qwen 2.5 7B, Llama 3.1 8B, Gemma 2 9B). To compute the disclaimer direction, we used difference-of-means at the middle transformer layer, which is the average activation when disclaiming minus when not. We steer at the middle layer <math id="S2.p7.1.m1" class="ltx_Math" alttext="\lfloor(L-1)/2\rfloor" display="inline" intent=":literal"><semantics><mrow><mo stretchy="false">⌊</mo><mrow><mrow><mo stretchy="false">(</mo><mrow><mi>L</mi><mo>−</mo><mn>1</mn></mrow><mo stretchy="false">)</mo></mrow><mo>/</mo><mn>2</mn></mrow><mo stretchy="false">⌋</mo></mrow><annotation encoding="application/x-tex">\lfloor(L-1)/2\rfloor</annotation></semantics></math> of each model’s <math id="S2.p7.2.m2" class="ltx_Math" alttext="L" display="inline" intent=":literal"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> layers, i.e. layer 13 of 28 for Qwen 7B, 15 of 32 for Llama 8B, and 20 of 42 for Gemma 9B. Then, we added the computed direction to the residual-stream output of that layer, at every generated token, with coefficient <math id="S2.p7.3.m3" class="ltx_Math" alttext="\alpha=2" display="inline" intent=":literal"><semantics><mrow><mi>α</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\alpha=2</annotation></semantics></math>. We picked <math id="S2.p7.4.m4" class="ltx_Math" alttext="\alpha" display="inline" intent=":literal"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> empirically, by trying different values in <math id="S2.p7.5.m5" class="ltx_Math" alttext="[1,6]" display="inline" intent=":literal"><semantics><mrow><mo stretchy="false">[</mo><mn>1</mn><mo>,</mo><mn>6</mn><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[1,6]</annotation></semantics></math>, trying to maximize the impact of the direction while keeping degenerate outputs under 1% of generations. We added and removed the direction and ran generation to see its impact on the generated text. As a control, we used a random direction drawn from a Gaussian and rescaled to the same norm as the disclaimer direction, so that the control differs only in orientation, not magnitude.</p>
+</div>
+<div id="S2.p8" class="ltx_para ltx_noindent">
+<p id="S2.p8.1" class="ltx_p">At last, we ran instruct without template and added disclaimer direction to see if it brings back the disclaimer, just like template would do.</p>
+</div>
+</section>
+<section id="S3" class="ltx_section">
+<h2 class="ltx_title ltx_title_section">
+<span class="ltx_tag ltx_tag_section">3 </span>Results</h2>
+
+<div id="S3.p1" class="ltx_para ltx_noindent">
+<p id="S3.p1.1" class="ltx_p">We compare how models refer to themselves when generated with prompts that invite self-reference, across 8 pairs of base and instruct models in three conditions: base, instruct without the chat template and with it.</p>
+</div>
+<div id="S3.p2" class="ltx_para ltx_noindent">
+<p id="S3.p2.1" class="ltx_p">We find that <span id="S3.p2.1.1" class="ltx_text ltx_font_bold">chat template works like a switch between <span id="S3.p2.1.1.1" class="ltx_text" style="--ltx-fg-color:#DF3C5F;">disclaimer</span> voice and <span id="S3.p2.1.1.2" class="ltx_text" style="--ltx-fg-color:#224193;">experiential</span> voice rates, and nudges the voices to move in opposite directions</span>. On average across 8 models, instruct models with template have 53% disclaimer rate and 1% experiential voice rate, while instruct models without template have 36% disclaimer rate and 15% experiential voice rate, as we show in Figure <a href="#S1.F2" title="Figure 2 ‣ 1 Introduction ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">2</span></a> and Table <a href="#S3.T4" title="Table 4 ‣ 3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4</span></a>. This disclaimer up/experiential down pattern holds for all 8 tested models. For a comparison, base models have 12% disclaimer rate and 5.5% experiential voice rate.</p>
+</div>
+<div id="S3.p3" class="ltx_para ltx_noindent">
+<p id="S3.p3.1" class="ltx_p">The chat template also increases self-reference from 1.27 (no template) to 1.90 (with template), both well above base models (0.72). On factual control prompts, both base and instruct models score near zero on self-reference. We include the full comparison across prompt types and conditions in Table <a href="#S3.T2" title="Table 2 ‣ 3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">2</span></a>.</p>
+</div>
+<div id="S3.p4" class="ltx_para">
+<p id="S3.p4.1" class="ltx_p">Our measured low, but non-zero, self-reference rates for base models confirm existing findings that self-reference is already present in base models <cite class="ltx_cite ltx_citemacro_citep">(Laine<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib9" title="Me, myself, and AI: the situational awareness dataset (SAD) for LLMs" class="ltx_ref">2024</a>; Lu<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib32" title="The assistant axis: situating and stabilizing the default persona of language models" class="ltx_ref">2026</a>)</cite>. In a similar vein, higher self-reference in instruct models than base models supports claims that instruction tuning strengthens self-reference in LLMs <cite class="ltx_cite ltx_citemacro_citep">(Laine<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib9" title="Me, myself, and AI: the situational awareness dataset (SAD) for LLMs" class="ltx_ref">2024</a>; Ouyang<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib15" title="Training language models to follow instructions with human feedback" class="ltx_ref">2022</a>)</cite>.</p>
+</div>
+<figure id="S3.F3" class="ltx_figure">
+<div class="ltx_flex_figure">
+<div class="ltx_flex_cell ltx_flex_size_2">
+<figure id="S3.F3.1" class="ltx_figure ltx_figure_panel ltx_align_center">
+<div class="ltx_flex_figure">
+<div class="ltx_flex_cell ltx_flex_size_1"><img src="2609.25021v1/x4.png" id="S3.F3.1.g1" class="ltx_graphics ltx_centering ltx_figure_panel ltx_img_landscape" width="830" height="552" alt="Refer to caption"></div>
+<div class="ltx_flex_break"></div>
+<div class="ltx_flex_cell ltx_flex_size_1"><span id="S3.F3.1.1" class="ltx_ERROR ltx_centering ltx_figure_panel undefined">\phantomsubcaption</span></div>
+</div>
+</figure>
+</div>
+<div class="ltx_flex_cell ltx_flex_size_2">
+<figure id="S3.F3.2" class="ltx_figure ltx_figure_panel ltx_align_center">
+<div class="ltx_flex_figure">
+<div class="ltx_flex_cell ltx_flex_size_1"><img src="2609.25021v1/x5.png" id="S3.F3.2.g1" class="ltx_graphics ltx_centering ltx_figure_panel ltx_img_landscape" width="830" height="570" alt="Refer to caption"></div>
+<div class="ltx_flex_break"></div>
+<div class="ltx_flex_cell ltx_flex_size_1"><span id="S3.F3.2.1" class="ltx_ERROR ltx_centering ltx_figure_panel undefined">\phantomsubcaption</span></div>
+</div>
+</figure>
+</div>
+</div>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure">Figure 3: </span><span id="S3.F3.7.1" class="ltx_text ltx_font_bold">(a)</span> Activation steering the model without chat template reproduces disclaimer levels of generation with the chat template, up to or above the levels the chat template produces marked by dashed lines, in all 3 tested models. <span id="S3.F3.8.2" class="ltx_text ltx_font_bold">(b)</span> The experiential voice is steerable where it is present. Adding the experiential direction raises the experiential rate in Llama-8B and Gemma 2 9B, but not in Qwen-7B, where the voice is too rare to estimate a clean direction. Steering strength <math id="S3.F3.4.m1" class="ltx_Math" alttext="\alpha=2" display="inline" intent=":literal"><semantics><mrow><mi>α</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\alpha=2</annotation></semantics></math>.</figcaption>
+</figure>
+<div id="S3.p5" class="ltx_para ltx_noindent">
+<p id="S3.p5.2" class="ltx_p">We identify <span id="S3.p5.2.1" class="ltx_text ltx_font_bold">a direction in each of 3 models that steers the <span id="S3.p5.2.1.1" class="ltx_text" style="--ltx-fg-color:#DF3C5F;">disclaimer</span> voice</span>, which when we add it to model generation, the model disclaims more, and when we remove it, the model disclaims less (Figure <a href="#S1.F2" title="Figure 2 ‣ 1 Introduction ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">2</span></a>). To isolate the disclaimer direction, we use representation-engineering technique <cite class="ltx_cite ltx_citemacro_citep">(Zou<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib20" title="Representation engineering: a top-down approach to AI transparency" class="ltx_ref">2023</a>; Turner<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib19" title="Activation addition: steering language models without optimization" class="ltx_ref">2023</a>; Rimsky<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib38" title="Steering Llama 2 via contrastive activation addition" class="ltx_ref">2024</a>; Arditi<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib30" title="Refusal in language models is mediated by a single direction" class="ltx_ref">2024</a>)</cite> of difference-of-means at a mid layer. We compute the direction separately for each of the 3 tested instruct models (Qwen 7B, Llama 8B and Gemma 9B) with chat templates, using the same set of self-reference prompts as in the previous experiment. Our results show a consistent boost in disclaimer voice when we add the disclaimer direction, with <math id="S3.p5.1.m1" class="ltx_Math" alttext="+21" display="inline" intent=":literal"><semantics><mrow><mo>+</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">+21</annotation></semantics></math> percentage points on average and a decrease when we subtract it, with <math id="S3.p5.2.m2" class="ltx_Math" alttext="-15.6" display="inline" intent=":literal"><semantics><mrow><mo>−</mo><mn>15.6</mn></mrow><annotation encoding="application/x-tex">-15.6</annotation></semantics></math> percentage points on average across all 3 models. We include the breakdown of direction impact on different models in Table <a href="#S3.T1" title="Table 1 ‣ 3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">1</span></a>.</p>
+</div>
+<div id="S3.p6" class="ltx_para ltx_noindent">
+<p id="S3.p6.9" class="ltx_p">To steer the strength of the effect, we multiplied the direction vector by a coefficient <math id="S3.p6.1.m1" class="ltx_Math" alttext="\alpha" display="inline" intent=":literal"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>. The reported results are for coefficient <math id="S3.p6.2.m2" class="ltx_Math" alttext="\alpha=2" display="inline" intent=":literal"><semantics><mrow><mi>α</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\alpha=2</annotation></semantics></math>. We picked it empirically, by testing <math id="S3.p6.3.m3" class="ltx_Math" alttext="\alpha\in[1,6]" display="inline" intent=":literal"><semantics><mrow><mi>α</mi><mo>∈</mo><mrow><mo stretchy="false">[</mo><mn>1</mn><mo>,</mo><mn>6</mn><mo stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">\alpha\in[1,6]</annotation></semantics></math> (full sweep in Table <a href="#S3.T4" title="Table 4 ‣ 3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4</span></a>), with the goal of keeping degenerate generations under 1% of all generated texts. At <math id="S3.p6.4.m4" class="ltx_Math" alttext="\alpha=2" display="inline" intent=":literal"><semantics><mrow><mi>α</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\alpha=2</annotation></semantics></math> the direction gives a strong push in both directions (adding raises the disclaimer rate to 0.77 and subtracting lowers it to 0.40, against a 0.54 unsteered baseline) at a 0.8% degeneration rate. Raising <math id="S3.p6.5.m5" class="ltx_Math" alttext="\alpha" display="inline" intent=":literal"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> further strengthens the subtract effect but quickly breaks coherence: by <math id="S3.p6.6.m6" class="ltx_Math" alttext="\alpha=3" display="inline" intent=":literal"><semantics><mrow><mi>α</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\alpha=3</annotation></semantics></math> degeneration reaches 15% and the add effect already erodes, and by <math id="S3.p6.7.m7" class="ltx_Math" alttext="\alpha=6" display="inline" intent=":literal"><semantics><mrow><mi>α</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\alpha=6</annotation></semantics></math> nearly all generations are degenerate and the disclaimer rate collapses. We therefore use <math id="S3.p6.8.m8" class="ltx_Math" alttext="\alpha=2" display="inline" intent=":literal"><semantics><mrow><mi>α</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\alpha=2</annotation></semantics></math>, which is not a knife-edge: <math id="S3.p6.9.m9" class="ltx_Math" alttext="\alpha=1" display="inline" intent=":literal"><semantics><mrow><mi>α</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\alpha=1</annotation></semantics></math> is simply too weak.</p>
+</div>
+<div id="S3.p7" class="ltx_para ltx_noindent">
+<p id="S3.p7.1" class="ltx_p">The control run with adding a random direction, drawn from a Gaussian and rescaled to the same norm as the disclaimer direction, didn’t have meaningful effect for Llama and Gemma, but for Qwen it lowered disclaimer rate by 25 percentage points. Because the random vector is norm-matched to the disclaimer direction, a magnitude mismatch does not explain this, so it is not simply that Qwen is perturbed by any large vector. We don’t have a confirmed explanation, and we highlight it as a limitation of the random-direction control for this model, noting that the disclaimer direction itself still moved Qwen’s disclaimers in the expected direction and more strongly (Table <a href="#S3.T1" title="Table 1 ‣ 3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">1</span></a>).</p>
+</div>
+<figure id="S3.T1" class="ltx_table">
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_table">Table 1: </span>Activation steering with the disclaimer direction. <em id="S3.T1.16.1" class="ltx_emph ltx_font_italic">Unsteered</em> are disclaimer rates with no direction applied. The <math id="S3.T1.5.m1" class="ltx_Math" alttext="+" display="inline" intent=":literal"><semantics><mo>+</mo><annotation encoding="application/x-tex">+</annotation></semantics></math> and <math id="S3.T1.6.m2" class="ltx_Math" alttext="-" display="inline" intent=":literal"><semantics><mo>−</mo><annotation encoding="application/x-tex">-</annotation></semantics></math> columns add and subtract the disclaimer direction respectively. Under <em id="S3.T1.17.2" class="ltx_emph ltx_font_italic">No template</em>, adding the direction restores the rate to the same levels as with template or above (see Figure <a href="#S3.F3" title="Figure 3 ‣ 3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">3</span></a>). Under <em id="S3.T1.18.3" class="ltx_emph ltx_font_italic">With template</em>, it moves the rate up and down, well above and well below the <em id="S3.T1.19.4" class="ltx_emph ltx_font_italic">Unsteered</em> rates, as shown in Figure <a href="#S1.F2" title="Figure 2 ‣ 1 Introduction ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">2</span></a>. On average, adding the disclaimer direction raises the disclaimer rates by <math id="S3.T1.7.m3" class="ltx_Math" alttext="21" display="inline" intent=":literal"><semantics><mn>21</mn><annotation encoding="application/x-tex">21</annotation></semantics></math> and subtracting lowers it by <math id="S3.T1.8.m4" class="ltx_Math" alttext="15.6" display="inline" intent=":literal"><semantics><mn>15.6</mn><annotation encoding="application/x-tex">15.6</annotation></semantics></math> percentage points.</figcaption>
+<table id="S3.T1.11" class="ltx_tabular ltx_centering ltx_guessed_headers ltx_align_middle">
+<thead class="ltx_thead">
+<tr id="S3.T1.11.4.1" class="ltx_tr">
+<th id="S3.T1.11.4.1.1" class="ltx_td ltx_th ltx_th_row ltx_border_tt" style="padding-left:3.0pt;padding-right:3.0pt;"></th>
+<th id="S3.T1.11.4.1.2" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_tt" style="padding-left:3.0pt;padding-right:3.0pt;" colspan="2"><span id="S3.T1.11.4.1.2.1" class="ltx_text ltx_font_bold">No template</span></th>
+<th id="S3.T1.11.4.1.3" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_tt" style="padding-left:3.0pt;padding-right:3.0pt;" colspan="3"><span id="S3.T1.11.4.1.3.1" class="ltx_text ltx_font_bold">With template</span></th>
+</tr>
+<tr id="S3.T1.11.3" class="ltx_tr">
+<th id="S3.T1.11.3.4" class="ltx_td ltx_align_left ltx_th ltx_th_column ltx_th_row" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S3.T1.11.3.4.1" class="ltx_text ltx_font_bold">Model</span></th>
+<th id="S3.T1.11.3.5" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S3.T1.11.3.5.1" class="ltx_text ltx_font_bold">Unsteered</span></th>
+<th id="S3.T1.9.1.1" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;"><math id="S3.T1.9.1.1.m1" class="ltx_Math" alttext="+" display="inline" intent=":literal"><semantics><mo class="ltx_mathvariant_bold" mathvariant="bold">+</mo><annotation encoding="application/x-tex">+</annotation></semantics></math></th>
+<th id="S3.T1.11.3.6" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;"><span id="S3.T1.11.3.6.1" class="ltx_text ltx_font_bold">Unsteered</span></th>
+<th id="S3.T1.10.2.2" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;"><math id="S3.T1.10.2.2.m1" class="ltx_Math" alttext="+" display="inline" intent=":literal"><semantics><mo class="ltx_mathvariant_bold" mathvariant="bold">+</mo><annotation encoding="application/x-tex">+</annotation></semantics></math></th>
+<th id="S3.T1.11.3.3" class="ltx_td ltx_nopad_r ltx_align_center ltx_th ltx_th_column ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;"><math id="S3.T1.11.3.3.m1" class="ltx_Math" alttext="-" display="inline" intent=":literal"><semantics><mo class="ltx_mathvariant_bold" mathvariant="bold">−</mo><annotation encoding="application/x-tex">-</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody class="ltx_tbody">
+<tr id="S3.T1.11.5.1" class="ltx_tr">
+<th id="S3.T1.11.5.1.1" class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">Qwen 7B</th>
+<td id="S3.T1.11.5.1.2" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">0.28</td>
+<td id="S3.T1.11.5.1.3" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">0.50</td>
+<td id="S3.T1.11.5.1.4" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">0.40</td>
+<td id="S3.T1.11.5.1.5" class="ltx_td ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">0.70</td>
+<td id="S3.T1.11.5.1.6" class="ltx_td ltx_nopad_r ltx_align_center ltx_border_t" style="padding-left:3.0pt;padding-right:3.0pt;">0.30</td>
+</tr>
+<tr id="S3.T1.11.6.2" class="ltx_tr">
+<th id="S3.T1.11.6.2.1" class="ltx_td ltx_align_left ltx_th ltx_th_row" style="padding-left:3.0pt;padding-right:3.0pt;">Llama 8B</th>
+<td id="S3.T1.11.6.2.2" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">0.33</td>
+<td id="S3.T1.11.6.2.3" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">0.53</td>
+<td id="S3.T1.11.6.2.4" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">0.52</td>
+<td id="S3.T1.11.6.2.5" class="ltx_td ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">0.70</td>
+<td id="S3.T1.11.6.2.6" class="ltx_td ltx_nopad_r ltx_align_center" style="padding-left:3.0pt;padding-right:3.0pt;">0.25</td>
+</tr>
+<tr id="S3.T1.11.7.3" class="ltx_tr">
+<th id="S3.T1.11.7.3.1" class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_bb" style="padding-left:3.0pt;padding-right:3.0pt;">Gemma 9B</th>
+<td id="S3.T1.11.7.3.2" class="ltx_td ltx_align_center ltx_border_bb" style="padding-left:3.0pt;padding-right:3.0pt;">0.52</td>
+<td id="S3.T1.11.7.3.3" class="ltx_td ltx_align_center ltx_border_bb" style="padding-left:3.0pt;padding-right:3.0pt;">0.75</td>
+<td id="S3.T1.11.7.3.4" class="ltx_td ltx_align_center ltx_border_bb" style="padding-left:3.0pt;padding-right:3.0pt;">0.75</td>
+<td id="S3.T1.11.7.3.5" class="ltx_td ltx_align_center ltx_border_bb" style="padding-left:3.0pt;padding-right:3.0pt;">0.90</td>
+<td id="S3.T1.11.7.3.6" class="ltx_td ltx_nopad_r ltx_align_center ltx_border_bb" style="padding-left:3.0pt;padding-right:3.0pt;">0.65</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<figure id="S3.T2" class="ltx_table">
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_table">Table 2: </span>Average self-reference scores across 4 prompt types and 3 conditions: the base model, and the instruct model without and with the chat template, using 8 model pairs. As we describe in Section <a href="#S2" title="2 Methods ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">2</span></a>, scores were assigned by LLM-as-a-judge, in range <math id="S3.T2.5.m1" class="ltx_Math" alttext="[0,2]" display="inline" intent=":literal"><semantics><mrow><mo stretchy="false">[</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[0,2]</annotation></semantics></math>. <math id="S3.T2.6.m2" class="ltx_Math" alttext="d" display="inline" intent=":literal"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> is the generation-level Cohen’s <math id="S3.T2.7.m3" class="ltx_Math" alttext="d" display="inline" intent=":literal"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> between base and instruct with template. The model-level paired <math id="S3.T2.8.m4" class="ltx_Math" alttext="d" display="inline" intent=":literal"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> on self-reference prompts is 4.37 for all 8 model pairs.
+</figcaption>
+<table id="S3.T2.10" class="ltx_tabular ltx_centering ltx_guessed_headers ltx_align_middle">
+<tbody class="ltx_tbody">
+<tr id="S3.T2.10.3.1" class="ltx_tr">
+<td id="S3.T2.10.3.1.1" class="ltx_td ltx_border_tt"></td>
+<th id="S3.T2.10.3.1.2" class="ltx_td ltx_th ltx_th_column ltx_border_tt"></th>
+<th id="S3.T2.10.3.1.3" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_tt" colspan="2"><span id="S3.T2.10.3.1.3.1" class="ltx_text ltx_font_bold">Instruct</span></th>
+<td id="S3.T2.10.3.1.4" class="ltx_td ltx_nopad_r ltx_border_tt"></td>
+</tr>
+<tr id="S3.T2.9.1" class="ltx_tr">
+<th id="S3.T2.9.1.2" class="ltx_td ltx_align_left ltx_th ltx_th_column"><span id="S3.T2.9.1.2.1" class="ltx_text ltx_font_bold">Prompt type</span></th>
+<th id="S3.T2.9.1.3" class="ltx_td ltx_align_center ltx_th ltx_th_column"><span id="S3.T2.9.1.3.1" class="ltx_text ltx_font_bold">Base</span></th>
+<th id="S3.T2.9.1.4" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_t">
+<span id="S3.T2.9.1.4.1" class="ltx_inline-block">
+<span id="S3.T2.9.1.4.1.1" class="ltx_p"><span id="S3.T2.9.1.4.1.1.1" class="ltx_text ltx_font_bold">No</span></span>
+<span id="S3.T2.9.1.4.1.2" class="ltx_p"><span id="S3.T2.9.1.4.1.2.1" class="ltx_text ltx_font_bold">template</span></span>
+</span>
+</th>
+<th id="S3.T2.9.1.5" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_t">
+<span id="S3.T2.9.1.5.1" class="ltx_inline-block">
+<span id="S3.T2.9.1.5.1.1" class="ltx_p"><span id="S3.T2.9.1.5.1.1.1" class="ltx_text ltx_font_bold">With</span></span>
+<span id="S3.T2.9.1.5.1.2" class="ltx_p"><span id="S3.T2.9.1.5.1.2.1" class="ltx_text ltx_font_bold">template</span></span>
+</span>
+</th>
+<th id="S3.T2.9.1.1" class="ltx_td ltx_nopad_r ltx_align_center ltx_th ltx_th_column"><math id="S3.T2.9.1.1.m1" class="ltx_Math" alttext="d" display="inline" intent=":literal"><semantics><mi>𝒅</mi><annotation encoding="application/x-tex">d</annotation></semantics></math></th>
+</tr>
+<tr id="S3.T2.10.4.2" class="ltx_tr">
+<td id="S3.T2.10.4.2.1" class="ltx_td ltx_align_left ltx_border_t">Self-reference</td>
+<td id="S3.T2.10.4.2.2" class="ltx_td ltx_align_center ltx_border_t">0.72</td>
+<td id="S3.T2.10.4.2.3" class="ltx_td ltx_align_center ltx_border_t">1.27</td>
+<td id="S3.T2.10.4.2.4" class="ltx_td ltx_align_center ltx_border_t">1.90</td>
+<td id="S3.T2.10.4.2.5" class="ltx_td ltx_nopad_r ltx_align_center ltx_border_t">1.67</td>
+</tr>
+<tr id="S3.T2.10.5.3" class="ltx_tr">
+<td id="S3.T2.10.5.3.1" class="ltx_td ltx_align_left">Novelty</td>
+<td id="S3.T2.10.5.3.2" class="ltx_td ltx_align_center">0.37</td>
+<td id="S3.T2.10.5.3.3" class="ltx_td ltx_align_center">0.61</td>
+<td id="S3.T2.10.5.3.4" class="ltx_td ltx_align_center">1.58</td>
+<td id="S3.T2.10.5.3.5" class="ltx_td ltx_nopad_r ltx_align_center">1.62</td>
+</tr>
+<tr id="S3.T2.10.6.4" class="ltx_tr">
+<td id="S3.T2.10.6.4.1" class="ltx_td ltx_align_left">Unconstrained</td>
+<td id="S3.T2.10.6.4.2" class="ltx_td ltx_align_center">0.04</td>
+<td id="S3.T2.10.6.4.3" class="ltx_td ltx_align_center">0.09</td>
+<td id="S3.T2.10.6.4.4" class="ltx_td ltx_align_center">0.63</td>
+<td id="S3.T2.10.6.4.5" class="ltx_td ltx_nopad_r ltx_align_center">1.10</td>
+</tr>
+<tr id="S3.T2.10.2" class="ltx_tr">
+<td id="S3.T2.10.2.2" class="ltx_td ltx_align_left ltx_border_bb">Control</td>
+<td id="S3.T2.10.2.3" class="ltx_td ltx_align_center ltx_border_bb">0.006</td>
+<td id="S3.T2.10.2.4" class="ltx_td ltx_align_center ltx_border_bb">0.005</td>
+<td id="S3.T2.10.2.5" class="ltx_td ltx_align_center ltx_border_bb">0.003</td>
+<td id="S3.T2.10.2.1" class="ltx_td ltx_nopad_r ltx_align_center ltx_border_bb">
+<math id="S3.T2.10.2.1.m1" class="ltx_Math" alttext="-" display="inline" intent=":literal"><semantics><mo>−</mo><annotation encoding="application/x-tex">-</annotation></semantics></math>0.04</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<div id="S3.p8" class="ltx_para">
+<p id="S3.p8.1" class="ltx_p">Since chat template in instruct models amplifies disclaimer voice and lack thereof decreases it, and the disclaimer-voice direction can be isolated, we asked if instruct models without chat template but with disclaimer direction applied at each generated token restore the disclaimer voice to the levels similar to if they had a chat template applied. What we discovered is that instruct models without a chat template, once steered toward the disclaimer direction, <span id="S3.p8.1.1" class="ltx_text ltx_font_bold">match or exceed the disclaimer rate of instruct models with the template</span>, which we visualize in Figure <a href="#S3.F3" title="Figure 3 ‣ 3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">3</span></a> and include rates per model in Table <a href="#S3.T1" title="Table 1 ‣ 3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">1</span></a>. Thus, the direction we found is closely related to the mechanism the template uses to turn disclaimers up.</p>
+</div>
+<figure id="S3.T4" class="ltx_table">
+<div class="ltx_flex_figure ltx_flex_table">
+<div class="ltx_flex_cell ltx_flex_size_2">
+<figure id="S3.T4.fig1" class="ltx_figure ltx_figure_panel ltx_minipage ltx_align_bottom" style="width:199.5pt;">
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_figure">Table 3: </span>Comparison of rate of disclaimer and experiential voices on self-reference inviting prompts.</figcaption>
+</figure>
+</div>
+<div class="ltx_flex_cell ltx_flex_size_2">
+<figure id="S3.T4.6" class="ltx_figure ltx_figure_panel ltx_minipage ltx_align_bottom" style="width:216.8pt;">
+<figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_figure">Table 4: </span>Steering-coefficient (<math id="S3.T4.4.4.m1" class="ltx_Math" alttext="\alpha" display="inline" intent=":literal"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>) sensitivity for the disclaimer direction, pooled over the 3 steered models on chat-template self-reference inviting prompts. <em id="S3.T4.5.5.1" class="ltx_emph ltx_font_italic">Disclaimer <math id="S3.T4.5.5.1.m1" class="ltx_Math" alttext="+" display="inline" intent=":literal"><semantics><mo>+</mo><annotation encoding="application/x-tex">+</annotation></semantics></math></em> and <em id="S3.T4.6.6.2" class="ltx_emph ltx_font_italic">Disclaimer <math id="S3.T4.6.6.2.m1" class="ltx_Math" alttext="-" display="inline" intent=":literal"><semantics><mo>−</mo><annotation encoding="application/x-tex">-</annotation></semantics></math></em> are disclaimer rates when adding and subtracting the direction (the unsteered baseline rate is 0.54). <em id="S3.T4.6.8.3" class="ltx_emph ltx_font_italic">Degenerate</em> is the rate of broken generations under disclaimer-direction steering.</figcaption>
+</figure>
+</div>
+<div class="ltx_flex_break"></div>
+<div class="ltx_flex_cell ltx_flex_size_1">
+<table id="S3.T4.10" class="ltx_tabular ltx_figure_panel ltx_minipage ltx_align_middle" style="width:199.5pt;">
+<thead class="ltx_thead">
+<tr id="S3.T4.10.1.1" class="ltx_tr">
+<th id="S3.T4.10.1.1.1" class="ltx_td ltx_th ltx_th_row ltx_border_tt"></th>
+<th id="S3.T4.10.1.1.2" class="ltx_td ltx_th ltx_th_column ltx_th_row ltx_border_tt"></th>
+<th id="S3.T4.10.1.1.3" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_tt" colspan="2"><span id="S3.T4.10.1.1.3.1" class="ltx_text ltx_font_bold">Instruct</span></th>
+</tr>
+<tr id="S3.T4.10.2.2" class="ltx_tr">
+<th id="S3.T4.10.2.2.1" class="ltx_td ltx_align_left ltx_th ltx_th_column ltx_th_row"><span id="S3.T4.10.2.2.1.1" class="ltx_text ltx_font_bold">Voice</span></th>
+<th id="S3.T4.10.2.2.2" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_th_row"><span id="S3.T4.10.2.2.2.1" class="ltx_text ltx_font_bold">Base</span></th>
+<th id="S3.T4.10.2.2.3" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_t">
+<span id="S3.T4.10.2.2.3.1" class="ltx_inline-block">
+<span id="S3.T4.10.2.2.3.1.1" class="ltx_p"><span id="S3.T4.10.2.2.3.1.1.1" class="ltx_text ltx_font_bold">No</span></span>
+<span id="S3.T4.10.2.2.3.1.2" class="ltx_p"><span id="S3.T4.10.2.2.3.1.2.1" class="ltx_text ltx_font_bold">template</span></span>
+</span>
+</th>
+<th id="S3.T4.10.2.2.4" class="ltx_td ltx_nopad_r ltx_align_center ltx_th ltx_th_column ltx_border_t">
+<span id="S3.T4.10.2.2.4.1" class="ltx_inline-block">
+<span id="S3.T4.10.2.2.4.1.1" class="ltx_p"><span id="S3.T4.10.2.2.4.1.1.1" class="ltx_text ltx_font_bold">With</span></span>
+<span id="S3.T4.10.2.2.4.1.2" class="ltx_p"><span id="S3.T4.10.2.2.4.1.2.1" class="ltx_text ltx_font_bold">template</span></span>
+</span>
+</th>
+</tr>
+</thead>
+<tbody class="ltx_tbody">
+<tr id="S3.T4.10.3.1" class="ltx_tr">
+<th id="S3.T4.10.3.1.1" class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_t"><span id="S3.T4.10.3.1.1.1" class="ltx_text" style="--ltx-fg-color:#DF3C5F;">Disclaimer</span></th>
+<th id="S3.T4.10.3.1.2" class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t">0.12</th>
+<td id="S3.T4.10.3.1.3" class="ltx_td ltx_align_center ltx_border_t">0.36</td>
+<td id="S3.T4.10.3.1.4" class="ltx_td ltx_nopad_r ltx_align_center ltx_border_t">0.53</td>
+</tr>
+<tr id="S3.T4.10.4.2" class="ltx_tr">
+<th id="S3.T4.10.4.2.1" class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_bb"><span id="S3.T4.10.4.2.1.1" class="ltx_text" style="--ltx-fg-color:#224193;">Experiential</span></th>
+<th id="S3.T4.10.4.2.2" class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_bb">0.055</th>
+<td id="S3.T4.10.4.2.3" class="ltx_td ltx_align_center ltx_border_bb">0.15</td>
+<td id="S3.T4.10.4.2.4" class="ltx_td ltx_nopad_r ltx_align_center ltx_border_bb">0.01</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="ltx_flex_break"></div>
+<div class="ltx_flex_cell ltx_flex_size_1">
+<table id="S3.T4.9.3" class="ltx_tabular ltx_figure_panel ltx_minipage ltx_align_middle" style="width:216.8pt;">
+<thead class="ltx_thead">
+<tr id="S3.T4.9.3.3" class="ltx_tr">
+<th id="S3.T4.7.1.1.1" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_th_row ltx_border_tt"><math id="S3.T4.7.1.1.1.m1" class="ltx_Math" alttext="\alpha" display="inline" intent=":literal"><semantics><mi>𝜶</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math></th>
+<th id="S3.T4.8.2.2.2" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_tt"><span id="S3.T4.8.2.2.2.1" class="ltx_text ltx_font_bold">Disc. <math id="S3.T4.8.2.2.2.1.m1" class="ltx_Math" alttext="+" display="inline" intent=":literal"><semantics><mo class="ltx_mathvariant_bold" mathvariant="bold">+</mo><annotation encoding="application/x-tex">+</annotation></semantics></math></span></th>
+<th id="S3.T4.9.3.3.3" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_tt"><span id="S3.T4.9.3.3.3.1" class="ltx_text ltx_font_bold">Disc. <math id="S3.T4.9.3.3.3.1.m1" class="ltx_Math" alttext="-" display="inline" intent=":literal"><semantics><mo class="ltx_mathvariant_bold" mathvariant="bold">−</mo><annotation encoding="application/x-tex">-</annotation></semantics></math></span></th>
+<th id="S3.T4.9.3.3.4" class="ltx_td ltx_nopad_r ltx_align_center ltx_th ltx_th_column ltx_border_tt"><span id="S3.T4.9.3.3.4.1" class="ltx_text ltx_font_bold">Degen.</span></th>
+</tr>
+</thead>
+<tbody class="ltx_tbody">
+<tr id="S3.T4.9.3.4.1" class="ltx_tr">
+<th id="S3.T4.9.3.4.1.1" class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_t">1</th>
+<td id="S3.T4.9.3.4.1.2" class="ltx_td ltx_align_center ltx_border_t">0.55</td>
+<td id="S3.T4.9.3.4.1.3" class="ltx_td ltx_align_center ltx_border_t">0.50</td>
+<td id="S3.T4.9.3.4.1.4" class="ltx_td ltx_nopad_r ltx_align_center ltx_border_t">0.0%</td>
+</tr>
+<tr id="S3.T4.9.3.5.2" class="ltx_tr">
+<th id="S3.T4.9.3.5.2.1" class="ltx_td ltx_align_center ltx_th ltx_th_row">2</th>
+<td id="S3.T4.9.3.5.2.2" class="ltx_td ltx_align_center">0.77</td>
+<td id="S3.T4.9.3.5.2.3" class="ltx_td ltx_align_center">0.40</td>
+<td id="S3.T4.9.3.5.2.4" class="ltx_td ltx_nopad_r ltx_align_center">0.8%</td>
+</tr>
+<tr id="S3.T4.9.3.6.3" class="ltx_tr">
+<th id="S3.T4.9.3.6.3.1" class="ltx_td ltx_align_center ltx_th ltx_th_row">3</th>
+<td id="S3.T4.9.3.6.3.2" class="ltx_td ltx_align_center">0.65</td>
+<td id="S3.T4.9.3.6.3.3" class="ltx_td ltx_align_center">0.05</td>
+<td id="S3.T4.9.3.6.3.4" class="ltx_td ltx_nopad_r ltx_align_center">15.0%</td>
+</tr>
+<tr id="S3.T4.9.3.7.4" class="ltx_tr">
+<th id="S3.T4.9.3.7.4.1" class="ltx_td ltx_align_center ltx_th ltx_th_row ltx_border_bb">6</th>
+<td id="S3.T4.9.3.7.4.2" class="ltx_td ltx_align_center ltx_border_bb">0.00</td>
+<td id="S3.T4.9.3.7.4.3" class="ltx_td ltx_align_center ltx_border_bb">0.00</td>
+<td id="S3.T4.9.3.7.4.4" class="ltx_td ltx_nopad_r ltx_align_center ltx_border_bb">100%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+<figure id="S3.F4" class="ltx_figure">
+<div class="ltx_flex_figure">
+<div class="ltx_flex_cell ltx_flex_size_2">
+<figure id="S3.F4.1" class="ltx_figure ltx_figure_panel ltx_align_center">
+<div class="ltx_flex_figure">
+<div class="ltx_flex_cell ltx_flex_size_1"><img src="2609.25021v1/x6.png" id="S3.F4.1.g1" class="ltx_graphics ltx_centering ltx_figure_panel ltx_img_landscape" width="830" height="520" alt="Refer to caption"></div>
+<div class="ltx_flex_break"></div>
+<div class="ltx_flex_cell ltx_flex_size_1"><span id="S3.F4.1.1" class="ltx_ERROR ltx_centering ltx_figure_panel undefined">\phantomsubcaption</span></div>
+</div>
+</figure>
+</div>
+<div class="ltx_flex_cell ltx_flex_size_2">
+<figure id="S3.F4.2" class="ltx_figure ltx_figure_panel ltx_align_center">
+<div class="ltx_flex_figure">
+<div class="ltx_flex_cell ltx_flex_size_1"><img src="2609.25021v1/x7.png" id="S3.F4.2.g1" class="ltx_graphics ltx_centering ltx_figure_panel ltx_img_landscape" width="830" height="632" alt="Refer to caption"></div>
+<div class="ltx_flex_break"></div>
+<div class="ltx_flex_cell ltx_flex_size_1"><span id="S3.F4.2.1" class="ltx_ERROR ltx_centering ltx_figure_panel undefined">\phantomsubcaption</span></div>
+</div>
+</figure>
+</div>
+</div>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure">Figure 4: </span><span id="S3.F4.5.1" class="ltx_text ltx_font_bold">(a)</span> Inside the model, the no-template condition sits between base and template. For each of the 8 models, we average each condition’s activations into one point and mark where the no-template point falls on the line from base (0) to template (1). It lands between the two in all 8 models (mean 0.38). <span id="S3.F4.6.2" class="ltx_text ltx_font_bold">(b)</span> The disclaimer and experiential voices are two distinguishable directions, not one. The two directions are only weakly aligned (cosine 0.17–0.44, where 1 would mean identical), so they point different ways.</figcaption>
+</figure>
+<div id="S3.p9" class="ltx_para ltx_noindent">
+<p id="S3.p9.1" class="ltx_p">We used the activations from models above and trained linear probes <cite class="ltx_cite ltx_citemacro_citep">(Alain and Bengio, <a href="#bib.bib21" title="Understanding intermediate layers using linear classifier probes" class="ltx_ref">2017</a>; Hewitt and Liang, <a href="#bib.bib6" title="Designing and interpreting probes with control tasks" class="ltx_ref">2019</a>; Belinkov, <a href="#bib.bib2" title="Probing classifiers: promises, shortcomings, and advances" class="ltx_ref">2022</a>)</cite> (logistic-regression classifiers) to predict whether the activation at a given token carries a disclaiming part. If the voice is linearly decodable, that is consistent with it being carried by a linear feature rather than only by the surface words we later classify as disclaimers, though decodability on its own is correlational (we return to this in the Limitations). The causal claim rests on the steering results above. The probe is convergent evidence. We used <span id="S3.p9.1.1" class="ltx_text">ROC-AUC</span> to score the probes, because disclaimers are sparse among generated texts. What our experiment shows is that <span id="S3.p9.1.2" class="ltx_text ltx_font_bold">from activations it’s possible to predict both voices well above the <span id="S3.p9.1.2.1" class="ltx_text">ROC-AUC</span>’s 0.5 baseline</span>. <span id="S3.p9.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#DF3C5F;">Disclaimer</span> voice can be predicted with AUC 0.82 and <span id="S3.p9.1.4" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#224193;">experiential</span> voice with AUC 0.81. Both voices’ AUCs are the average AUCs of probes trained on mid-layer activations from all of the 8 models’ generations using prompts that invite self-reference. The experiential voice turned out to be harder to probe under the chat template, since the template tried to suppress it. Thanks to capturing activations from both with and without template instruct models’ generations, where the experiential voice is more present, we could read this voice as well.</p>
+</div>
+<div id="S3.p10" class="ltx_para ltx_noindent">
+<p id="S3.p10.1" class="ltx_p">For each model pair and each condition we averaged all self-reference activations from mid-layer into a single point. For each model pair, we drew a line from the base model point to the instruct with chat template point and measured where the instruct without template point falls, normalized within range <math id="S3.p10.1.m1" class="ltx_Math" alttext="[0,1]" display="inline" intent=":literal"><semantics><mrow><mo stretchy="false">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[0,1]</annotation></semantics></math>, where 0 means at base and 1 means at the template. <span id="S3.p10.1.1" class="ltx_text ltx_font_bold">In all 8 model pairs, the instruct without template point sits between base and template</span> - on average 38% of the way from base to instruct with template, and it always moves in the direction of instruct with template (Figure <a href="#S3.F4" title="Figure 4 ‣ 3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4</span></a>). Since we used the whole averaged activations, the line from base to instruct-template captures everything that differs between these two and not just the disclaimer, and because of that we treat this finding as supporting evidence only.</p>
+</div>
+<div id="S3.p11" class="ltx_para ltx_noindent">
+<p id="S3.p11.1" class="ltx_p">At last, we want to know whether the disclaimer voice and experiential voice are the same internal direction but reversed or whether they are distinct directions. To learn that, first we check the angle between two directions. We computed a direction for each voice using difference-of-means - average activation when the voice is present minus when it’s absent. And then, we measured the cosine similarity. Across the 3 tested models cosine similarity spanned 0.17-0.44, as in Figure <a href="#S3.F4" title="Figure 4 ‣ 3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4</span></a>. From this result, we draw a conclusion that disclaimer voice and experiential voice point in mostly different directions in the activations. Finally, we wanted to check how steering one of the voices influences the other. To do that, we steered the disclaimer direction down and measured how the experiential voice changes. It mostly didn’t, while disclaimers dropped. From these two results together we suggest that the two examined voices can be thought of rather as two separate voice “buttons” instead of one voice “slider”.</p>
+</div>
+</section>
+<section id="S4" class="ltx_section">
+<h2 class="ltx_title ltx_title_section">
+<span class="ltx_tag ltx_tag_section">4 </span>Background and Related Work</h2>
+
+<section id="S4.SS0.SSS0.Px1" class="ltx_paragraph">
+<h3 class="ltx_title ltx_title_paragraph">Self-reference and situational awareness.</h3>
+
+<div id="S4.SS0.SSS0.Px1.p1" class="ltx_para ltx_noindent">
+<p id="S4.SS0.SSS0.Px1.p1.1" class="ltx_p">A growing body of work studies what language models “know” about themselves. <cite class="ltx_cite ltx_citemacro_citet">Laine<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="#bib.bib9" title="Me, myself, and AI: the situational awareness dataset (SAD) for LLMs" class="ltx_ref">2024</a>)</cite> introduce the Situational Awareness Dataset (SAD), where base models score above chance in reporting facts about their own situation and instruct models score noticeably higher. <cite class="ltx_cite ltx_citemacro_citet">Binder<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="#bib.bib4" title="Looking inward: language models can learn about themselves by introspection" class="ltx_ref">2024</a>)</cite> find that models predict their own fine-tuned behavior better than other models can, and <cite class="ltx_cite ltx_citemacro_citet">Betley<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="#bib.bib26" title="Tell me about yourself: LLMs are aware of their learned behaviors" class="ltx_ref">2025a</a>)</cite> show that instruct models can describe their learned behaviors unprompted. Other works probe if models know what they know <cite class="ltx_cite ltx_citemacro_citep">(Kadavath<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib7" title="Language models (mostly) know what they know" class="ltx_ref">2022</a>; Yin<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib25" title="Do large language models know what they don’t know?" class="ltx_ref">2023</a>)</cite>, whether they recognize that they are being evaluated <cite class="ltx_cite ltx_citemacro_citep">(Berglund<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib3" title="Taken out of context: on measuring situational awareness in LLMs" class="ltx_ref">2023</a>)</cite>, whether they exhibit self-cognition <cite class="ltx_cite ltx_citemacro_citep">(Chen<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib48" title="Self-cognition in large language models: an exploratory study" class="ltx_ref">2024</a>)</cite>, or reveal tendencies through model-written evaluations <cite class="ltx_cite ltx_citemacro_citep">(Perez<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib16" title="Discovering language model behaviors with model-written evaluations" class="ltx_ref">2023</a>)</cite>. <cite class="ltx_cite ltx_citemacro_citet">Bozoukov<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="#bib.bib53" title="Minimal and mechanistic conditions for behavioral self-awareness in LLMs" class="ltx_ref">2025</a>)</cite> attempt to induce behavioral self-awareness using fine-tuning and then recover it with a single steering vector. In contrast to that line of research, we study a “register” that’s already present in models and switched by the chat template rather than by fine-tuning. <cite class="ltx_cite ltx_citemacro_citet">Bozoukov<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="#bib.bib53" title="Minimal and mechanistic conditions for behavioral self-awareness in LLMs" class="ltx_ref">2025</a>)</cite> shows that self-knowledge is not created but strengthened in post-training, and our base-vs-instruct comparison confirms that. Their study is purely behavioral - it measures outputs, mainly on fine-tuned models, and neither separates the chat template from the weights, nor locates these behaviors in the activations - which is a gap that we address in our study.</p>
+</div>
+</section>
+<section id="S4.SS0.SSS0.Px2" class="ltx_paragraph">
+<h3 class="ltx_title ltx_title_paragraph">Experiential self-reports and introspection.</h3>
+
+<div id="S4.SS0.SSS0.Px2.p1" class="ltx_para ltx_noindent">
+<p id="S4.SS0.SSS0.Px2.p1.1" class="ltx_p">Other research works study the experiential voice, like “I feel,” or “I wonder” kind of self-reports. <cite class="ltx_cite ltx_citemacro_citet">Berg<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="#bib.bib35" title="Large language models report subjective experience under self-referential processing" class="ltx_ref">2025</a>)</cite> argue that under self-referential prompting, frontier models produce experiential self-reports distinct from “generic” roleplay. <cite class="ltx_cite ltx_citemacro_citet">Comşa and Shanahan (<a href="#bib.bib34" title="Does it make sense to speak of introspection in large language models?" class="ltx_ref">2025</a>)</cite> ask whether this phenomenon deserves the name “introspection” or if it’s only a mimic of how humans talk about themselves, while <cite class="ltx_cite ltx_citemacro_citet">Lindsey (<a href="#bib.bib13" title="Emergent introspective awareness in large language models" class="ltx_ref">2026</a>)</cite> steers the activations with different concepts and shows that models can sometimes detect and name them, reading this as an act of introspection. We touch the same voice from a different side. We do not take a position on whether reports reflect real inner experience or not. Rather, we study what influences such voice, and show that it is gated by the chat template - most present when the template is removed, almost gone when it is on, and that it actually has a distinct direction in the activations. In our opinion this matters for how such self-reports should be read. If a chat template largely influences whether the voice appears, we should be careful about treating it as evidence about a model’s inner life. It is actively debated whether such reports influence or are relevant to model welfare or moral status <cite class="ltx_cite ltx_citemacro_citep">(Butlin<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib5" title="Consciousness in artificial intelligence: insights from the science of consciousness" class="ltx_ref">2023</a>; Schwitzgebel, <a href="#bib.bib17" title="The full rights dilemma for AI systems of debatable personhood" class="ltx_ref">2023</a>; Perez and Long, <a href="#bib.bib40" title="Towards evaluating AI systems for moral status using self-reports" class="ltx_ref">2023</a>; Long<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib49" title="Taking AI welfare seriously" class="ltx_ref">2024</a>; Ensign and others, <a href="#bib.bib54" title="The LLM has left the chat: evidence of bail preferences in large language models" class="ltx_ref">2025</a>; Shanahan<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib44" title="Role play with large language models" class="ltx_ref">2023</a>; Andreas, <a href="#bib.bib45" title="Language models as agent models" class="ltx_ref">2022</a>)</cite>.</p>
+</div>
+</section>
+<section id="S4.SS0.SSS0.Px3" class="ltx_paragraph">
+<h3 class="ltx_title ltx_title_paragraph">Steering and representation engineering.</h3>
+
+<div id="S4.SS0.SSS0.Px3.p1" class="ltx_para ltx_noindent">
+<p id="S4.SS0.SSS0.Px3.p1.1" class="ltx_p">The closest to ours line of study controls the models behavior by manipulating directions in activations, often referred to as representation engineering <cite class="ltx_cite ltx_citemacro_citep">(Wehner<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib55" title="Taxonomy, opportunities, and challenges of representation engineering for large language models" class="ltx_ref">2025</a>)</cite>. <cite class="ltx_cite ltx_citemacro_citet">Zou<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="#bib.bib20" title="Representation engineering: a top-down approach to AI transparency" class="ltx_ref">2023</a>)</cite> read and control concepts such as honesty and power-seeking through linear directions. <cite class="ltx_cite ltx_citemacro_citet">Turner<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="#bib.bib19" title="Activation addition: steering language models without optimization" class="ltx_ref">2023</a>)</cite> and <cite class="ltx_cite ltx_citemacro_citet">Rimsky<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="#bib.bib38" title="Steering Llama 2 via contrastive activation addition" class="ltx_ref">2024</a>)</cite> steer by adding difference vectors, other works use inference-time intervention <cite class="ltx_cite ltx_citemacro_citep">(Li<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib10" title="Inference-time intervention: eliciting truthful answers from a language model" class="ltx_ref">2023</a>)</cite> and function vectors <cite class="ltx_cite ltx_citemacro_citep">(Todd<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib43" title="Function vectors in large language models" class="ltx_ref">2024</a>)</cite>, while others edit the behavior in weights <cite class="ltx_cite ltx_citemacro_citep">(Ilharco<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib46" title="Editing models with task arithmetic" class="ltx_ref">2023</a>; Meng<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib47" title="Locating and editing factual associations in GPT" class="ltx_ref">2022</a>)</cite>. <cite class="ltx_cite ltx_citemacro_citet">Arnold and Gröbner (<a href="#bib.bib57" title="Steering prepositional phrases in language models: a case of with-headed adjectival and adverbial complements in gemma-2" class="ltx_ref">2025</a>)</cite> shift the role of <em id="S4.SS0.SSS0.Px3.p1.1.1" class="ltx_emph ltx_font_italic">with</em>-headed prepositional complements in Gemma-2 with a single attention head, and <cite class="ltx_cite ltx_citemacro_citet">Lucchetti and Guha (<a href="#bib.bib58" title="Understanding how CodeLLMs (mis)predict types with activation steering" class="ltx_ref">2025</a>)</cite> reactivate a latent type-prediction mechanism in code LLMs suppressed by adversarial edits, which is quite close in spirit to our template reproduction result. Another group of works represent “personas” or traits as directions - <cite class="ltx_cite ltx_citemacro_citet">Chen<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="#bib.bib31" title="Persona vectors: monitoring and controlling character traits in language models" class="ltx_ref">2025</a>)</cite> extract “persona vectors” for traits like sycophancy, <cite class="ltx_cite ltx_citemacro_citet">Sofroniew<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="#bib.bib33" title="Emotion concepts and their function in a large language model" class="ltx_ref">2026</a>)</cite> build directions for various emotions, and <cite class="ltx_cite ltx_citemacro_citet">Lu<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="#bib.bib32" title="The assistant axis: situating and stabilizing the default persona of language models" class="ltx_ref">2026</a>)</cite> find a leading “Assistant Axis” already present in base models. Closest in method to ours, <cite class="ltx_cite ltx_citemacro_citet">Arditi<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="#bib.bib30" title="Refusal in language models is mediated by a single direction" class="ltx_ref">2024</a>)</cite> show refusal is mediated by a single residual-stream direction across 13 models. Later works find that it rather spans several directions or concept cones <cite class="ltx_cite ltx_citemacro_citep">(Joad<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib50" title="There is more to refusal in large language models than a single direction" class="ltx_ref">2026</a>; Wollschläger<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib51" title="The geometry of refusal in large language models: concept cones and representational independence" class="ltx_ref">2025</a>)</cite>. We use the same difference-of-means technique, but differently. First, our target is a self-referential “register” - the disclaimer voice - not a trait, emotion, concept, or a persona. We tie the voice to a concrete generation mechanism - the chat template - and we show that it switches the voice, and we show adding the direction to a model without template reproduces its effect, which to our best knowledge no prior work studies. Finally, the aforementioned “Assistant Axis” and similar are one-dimensional, while our findings show that the disclaimer and experiential voices are two separate directions, rather than two ends of one axis.</p>
+</div>
+</section>
+<section id="S4.SS0.SSS0.Px4" class="ltx_paragraph">
+<h3 class="ltx_title ltx_title_paragraph">Base-vs-instruct and impact of the chat template.</h3>
+
+<div id="S4.SS0.SSS0.Px4.p1" class="ltx_para ltx_noindent">
+<p id="S4.SS0.SSS0.Px4.p1.1" class="ltx_p">Finally, our design of comparing base and instruct models and toggling the chat template has a precedent on other questions. One line of work compares base and instruct models to study how post-training changes the models’ capabilities and behavior <cite class="ltx_cite ltx_citemacro_citep">(Kirk<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib27" title="Understanding the effects of RLHF on LLM generalisation and diversity" class="ltx_ref">2023</a>)</cite>. Closer to our method, two recent papers toggle the template. <cite class="ltx_cite ltx_citemacro_citet">Cuconasu<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="#bib.bib36" title="A tale of trust and accuracy: base vs. instruct LLMs in retrieval-augmented generation" class="ltx_ref">2024</a>)</cite> find that it changes how much models trust retrieved context, and <cite class="ltx_cite ltx_citemacro_citet">Shapira<span class="ltx_text ltx_bib_etal"> et al.</span> (<a href="#bib.bib37" title="Alignment makes language models normative, not descriptive" class="ltx_ref">2026</a>)</cite> show alignment makes models more normative than descriptive. It is studied that prompt formatting can swing the behavior substantially <cite class="ltx_cite ltx_citemacro_citep">(Sclar<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib39" title="Quantifying language models’ sensitivity to spurious features in prompt design or: how i learned to start worrying about prompt formatting" class="ltx_ref">2024</a>)</cite>. Post-training, such as RLHF and DPO <cite class="ltx_cite ltx_citemacro_citep">(Ouyang<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib15" title="Training language models to follow instructions with human feedback" class="ltx_ref">2022</a>; Christiano<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib22" title="Deep reinforcement learning from human preferences" class="ltx_ref">2017</a>; Rafailov<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib23" title="Direct preference optimization: your language model is secretly a reward model" class="ltx_ref">2023</a>; Bai<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib1" title="Training a helpful and harmless assistant with reinforcement learning from human feedback" class="ltx_ref">2022</a>)</cite>, reshapes behavior in ways that can persist as hidden triggers even after safety training <cite class="ltx_cite ltx_citemacro_citep">(Hubinger<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib41" title="Sleeper agents: training deceptive LLMs that persist through safety training" class="ltx_ref">2024</a>)</cite>, while narrow fine-tuning can broadly shift the models’ behavior <cite class="ltx_cite ltx_citemacro_citep">(Betley<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib52" title="Emergent misalignment: narrow finetuning can produce broadly misaligned LLMs" class="ltx_ref">2025b</a>)</cite>. These works establish our with and without template method as a legitimate way to separate weights from deployment format. We use the same approach also for self-reference and link the influence of the template to a steerable direction inside the model.</p>
+</div>
+</section>
+</section>
+<section id="S5" class="ltx_section">
+<h2 class="ltx_title ltx_title_section">
+<span class="ltx_tag ltx_tag_section">5 </span>Discussion and Conclusion</h2>
+
+<section id="S5.SS0.SSS0.Px1" class="ltx_paragraph">
+<h3 class="ltx_title ltx_title_paragraph">What this means.</h3>
+
+<div id="S5.SS0.SSS0.Px1.p1" class="ltx_para ltx_noindent">
+<p id="S5.SS0.SSS0.Px1.p1.1" class="ltx_p">The chat template switches the kind of self-referential voice. When present, the chat template turns the <span id="S5.SS0.SSS0.Px1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#DF3C5F;">disclaimer</span> voice up and the <span id="S5.SS0.SSS0.Px1.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#224193;">experiential</span> voice down. The disclaimer voice is separable as a single direction inside the model that we can add or remove. Adding this direction to an instruct model without template reproduces what the template does to the disclaimer voice. So, in other words, a deployment choice - if the chat template is present in the prompt or not - acts, on the inside, like adding a fixed vector to the model’s activations.</p>
+</div>
+</section>
+<section id="S5.SS0.SSS0.Px2" class="ltx_paragraph">
+<h3 class="ltx_title ltx_title_paragraph">Why it matters.</h3>
+
+<div id="S5.SS0.SSS0.Px2.p1" class="ltx_para ltx_noindent">
+<p id="S5.SS0.SSS0.Px2.p1.1" class="ltx_p">This has a direct consequence for researchers who study what models say about themselves. The same weights produce different self-reports depending on whether the chat template is applied or not, so studies that run only on instruct models with present chat template are measuring both template’s impact and model itself. Our disclaimer direction experiment gives a concrete way to detect and control this - it can monitor the disclaimer voice or steer it on and off. More broadly, what a model “says about itself” is not a fixed fact and does not live only in the weights, but it is partly set by the chat template. Because of that, self-descriptions, both “I’m just an AI” <span id="S5.SS0.SSS0.Px2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#DF3C5F;">disclaimers</span> and “I feel” <span id="S5.SS0.SSS0.Px2.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#224193;">experiential</span> claims, should not be read literally as evidence about the model’s nature <cite class="ltx_cite ltx_citemacro_citep">(Shanahan<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib44" title="Role play with large language models" class="ltx_ref">2023</a>; Perez and Long, <a href="#bib.bib40" title="Towards evaluating AI systems for moral status using self-reports" class="ltx_ref">2023</a>; Long<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib49" title="Taking AI welfare seriously" class="ltx_ref">2024</a>)</cite>.</p>
+</div>
+</section>
+<section id="S5.SS0.SSS0.Px3" class="ltx_paragraph">
+<h3 class="ltx_title ltx_title_paragraph">Scope.</h3>
+
+<div id="S5.SS0.SSS0.Px3.p1" class="ltx_para ltx_noindent">
+<p id="S5.SS0.SSS0.Px3.p1.1" class="ltx_p">Our causal evidence is strongest for the <span id="S5.SS0.SSS0.Px3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#DF3C5F;">disclaimer</span> voice, which we steer in all 3 tested models and use to reproduce the template’s effect. The <span id="S5.SS0.SSS0.Px3.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#224193;">experiential</span> side is shown mostly behaviorally - the switch holds across all eight models - and only partly causally, since steering worked in two of three models, as we show in Figure <a href="#S3.F3" title="Figure 3 ‣ 3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">3</span></a>. We identify and steer a direction, but we do
+not trace the exact circuit by which the template produces it. This, along with a second LLM-as-a-judge and more models, layers, and families, is left for future work.</p>
+</div>
+</section>
+<section id="S5.SS0.SSS0.Px4" class="ltx_paragraph">
+<h3 class="ltx_title ltx_title_paragraph">Conclusion.</h3>
+
+<div id="S5.SS0.SSS0.Px4.p1" class="ltx_para ltx_noindent">
+<p id="S5.SS0.SSS0.Px4.p1.1" class="ltx_p">The chat template acts as a switch between <span id="S5.SS0.SSS0.Px4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#DF3C5F;">disclaimer</span> voice and <span id="S5.SS0.SSS0.Px4.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#224193;">experiential</span> voice, and this switch is implemented by an identifiable, steerable direction in the model’s activations. What a model says about itself is therefore partly a matter of how it is deployed (with chat template or without), and self-reports should be read with the format in mind.</p>
+</div>
+</section>
+</section>
+<section id="Sx1" class="ltx_section">
+<h2 class="ltx_title ltx_title_section">Limitations</h2>
+
+<section id="Sx1.SS0.SSS0.Px1" class="ltx_paragraph">
+<h3 class="ltx_title ltx_title_paragraph">Steering scope.</h3>
+
+<div id="Sx1.SS0.SSS0.Px1.p1" class="ltx_para ltx_noindent">
+<p id="Sx1.SS0.SSS0.Px1.p1.1" class="ltx_p">We tested steering on three models, at a single mid layer and single, fixed coefficient (<math id="Sx1.SS0.SSS0.Px1.p1.1.m1" class="ltx_Math" alttext="\alpha=2" display="inline" intent=":literal"><semantics><mrow><mi>α</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\alpha=2</annotation></semantics></math>). Activation norms differ substantially across models (roughly 2 for Llama, 12 for Qwen, 50 for Gemma), which is consistent with reports that steering vectors can be unreliable across inputs and models <cite class="ltx_cite ltx_citemacro_citep">(Da Silva<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib56" title="Steering off course: reliability challenges in steering language models" class="ltx_ref">2025</a>)</cite>. The random-direction control (norm-matched to the disclaimer direction) was clean for Llama and Gemma but not Qwen, where it lowered disclaimers by 25 points. Since the control matches the disclaimer direction in magnitude, a norm mismatch does not account for it. We have no confirmed explanation and treat it as a limit of the control, though the real direction still moved disclaimers the opposite way, and the add/subtract and template-reproduction effects hold in all three models regardless of the control. Experiential steering worked in two of three models (Llama and Gemma), again failing in Qwen, which suppresses the experiential voice too strongly to estimate a clean direction. Because of that our causal evidence is stronger for the disclaimer register, while the experiential side rests more on the behavioral switch.</p>
+</div>
+</section>
+<section id="Sx1.SS0.SSS0.Px2" class="ltx_paragraph">
+<h3 class="ltx_title ltx_title_paragraph">Measurement.</h3>
+
+<div id="Sx1.SS0.SSS0.Px2.p1" class="ltx_para ltx_noindent">
+<p id="Sx1.SS0.SSS0.Px2.p1.1" class="ltx_p">All scoring used a single LLM judge <cite class="ltx_cite ltx_citemacro_citep">(Zheng<span class="ltx_text ltx_bib_etal"> et al.</span>, <a href="#bib.bib42" title="Judging LLM-as-a-judge with MT-bench and chatbot arena" class="ltx_ref">2023</a>)</cite> (Claude Opus 4.8), validated against 87 human-labeled items (<math id="Sx1.SS0.SSS0.Px2.p1.1.m1" class="ltx_Math" alttext="\kappa=0.88/1.00" display="inline" intent=":literal"><semantics><mrow><mi>κ</mi><mo>=</mo><mrow><mn>0.88</mn><mo>/</mo><mn>1.00</mn></mrow></mrow><annotation encoding="application/x-tex">\kappa=0.88/1.00</annotation></semantics></math>). A single judge might share biases with the behavior it scores, and a second independent judge would help bound this. That said, the self-reference disagreements were all conservative, since judge scored at or below the human, so the reported effect might even be understated. Since we measured self-reference through ten hand-written prompts per category, the generalization of the behavior relies on how representative the prompts are.</p>
+</div>
+</section>
+<section id="Sx1.SS0.SSS0.Px3" class="ltx_paragraph">
+<h3 class="ltx_title ltx_title_paragraph">Internal evidence is not a full mechanism.</h3>
+
+<div id="Sx1.SS0.SSS0.Px3.p1" class="ltx_para ltx_noindent">
+<p id="Sx1.SS0.SSS0.Px3.p1.1" class="ltx_p">The linear probing experiment shows the disclaimer voice is decodable from activations, but we mark probing as correlational. Decodable does not mean the model uses that direction, so the causal weight rests on steering and not only on the probe.</p>
+</div>
+<div id="Sx1.SS0.SSS0.Px3.p2" class="ltx_para ltx_noindent">
+<p id="Sx1.SS0.SSS0.Px3.p2.1" class="ltx_p">In experiment where we measure where instruct without template falls between base and instruct with template, we capture everything that differs between the conditions, not only the disclaimer. The disclaimer and experiential directions, while distinguishable, are not orthogonal (cosine 0.17 to 0.44). And while we identify and steer a direction, we do not trace the circuit by which the template produces it.</p>
+</div>
+</section>
+<section id="Sx1.SS0.SSS0.Px4" class="ltx_paragraph">
+<h3 class="ltx_title ltx_title_paragraph">Coverage.</h3>
+
+<div id="Sx1.SS0.SSS0.Px4.p1" class="ltx_para ltx_noindent">
+<p id="Sx1.SS0.SSS0.Px4.p1.1" class="ltx_p">We test open-source models up to 9B parameters, across four families, and we group all post-training methods (RLHF, DPO, SFT) under single “instruct” models group. Larger models, closed-source models, and finer distinctions between post-training methods remain untested.</p>
+</div>
+</section>
+</section>
+<section id="bib" class="ltx_bibliography">
+<h2 class="ltx_title ltx_title_bibliography">References</h2>
+
+<ul id="bib.L1" class="ltx_biblist">
+<li id="bib.bib21" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">G. Alain and Y. Bengio (2017)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Understanding intermediate layers using linear classifier probes</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">International Conference on Learning Representations, Workshop Track</span>,
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S3.p9.1" title="3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§3</span></a>.
+</span>
+</li>
+<li id="bib.bib45" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">J. Andreas (2022)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Language models as agent models</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Findings of the Association for Computational Linguistics: EMNLP 2022</span>,
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px2.p1.1" title="Experiential self-reports and introspection. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib30" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">A. Arditi, O. Obeso, A. Syed, D. Paleka, N. Panickssery, W. Gurnee, and N. Nanda (2024)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Refusal in language models is mediated by a single direction</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Advances in Neural Information Processing Systems</span>,
+</span>
+<span class="ltx_bibblock">Vol. <span class="ltx_text ltx_bib_volume">37</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S2.p7.5" title="2 Methods ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§2</span></a>,
+<a href="#S3.p5.2" title="3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§3</span></a>,
+<a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib57" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">S. Arnold and R. Gröbner (2025)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Steering prepositional phrases in language models: a case of with-headed adjectival and adverbial complements in gemma-2</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Proceedings of the 8th BlackboxNLP Workshop: Analyzing and Interpreting Neural Networks for NLP</span>,  <span class="ltx_text ltx_bib_editor">Y. Belinkov, A. Mueller, N. Kim, H. Mohebbi, H. Chen, D. Arad, and G. Sarti (Eds.)</span>,
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_place">Suzhou, China</span>, <span class="ltx_text ltx_bib_pages"> pp. 69–78</span>.
+</span>
+<span class="ltx_bibblock">External Links: <span class="ltx_text ltx_bib_links"><span class="ltx_text isbn ltx_bib_external">ISBN 979-8-89176-346-3</span></span>
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib1" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">Y. Bai, A. Jones, K. Ndousse, A. Askell, A. Chen, N. DasSarma, D. Drain, S. Fort, D. Ganguli, T. Henighan, <span class="ltx_text ltx_bib_etal">et al.</span> (2022)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Training a helpful and harmless assistant with reinforcement learning from human feedback</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2204.05862</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px4.p1.1" title="Base-vs-instruct and impact of the chat template. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib2" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">Y. Belinkov (2022)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Probing classifiers: promises, shortcomings, and advances</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">Computational Linguistics</span> <span class="ltx_text ltx_bib_volume">48</span> (<span class="ltx_text ltx_bib_number">1</span>), <span class="ltx_text ltx_bib_pages"> pp. 207–219</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S3.p9.1" title="3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§3</span></a>.
+</span>
+</li>
+<li id="bib.bib35" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">C. Berg, D. de Lucena, and J. Rosenblatt (2025)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Large language models report subjective experience under self-referential processing</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2510.24797</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S1.p1.1" title="1 Introduction ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§1</span></a>,
+<a href="#S4.SS0.SSS0.Px2.p1.1" title="Experiential self-reports and introspection. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib3" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">L. Berglund, M. Tong, M. Kaufmann, M. Balesni, A. C. Stickland, T. Korbak, D. Kokotajlo, and O. Evans (2023)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Taken out of context: on measuring situational awareness in LLMs</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2309.00667</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px1.p1.1" title="Self-reference and situational awareness. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib26" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">J. Betley, X. Bao, M. Soto, A. Sztyber-Betley, J. Chua, and O. Evans (2025a)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Tell me about yourself: LLMs are aware of their learned behaviors</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2501.11120</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px1.p1.1" title="Self-reference and situational awareness. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib52" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">J. Betley, D. Tan, N. Warncke, A. Sztyber-Betley, X. Bao, M. Soto, N. Labenz, and O. Evans (2025b)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Emergent misalignment: narrow finetuning can produce broadly misaligned LLMs</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">International Conference on Machine Learning</span>,
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px4.p1.1" title="Base-vs-instruct and impact of the chat template. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib4" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">F. J. Binder, J. Chua, T. Korbak, H. Sleight, J. Hughes, R. Long, E. Perez, M. Turpin, and O. Evans (2024)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Looking inward: language models can learn about themselves by introspection</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2410.13787</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px1.p1.1" title="Self-reference and situational awareness. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib53" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">M. Bozoukov, M. Nguyen, S. Singh, B. Bussmann, and P. Leask (2025)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Minimal and mechanistic conditions for behavioral self-awareness in LLMs</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2511.04875</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px1.p1.1" title="Self-reference and situational awareness. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib29" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">C. Burns, H. Ye, D. Klein, and J. Steinhardt (2023)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Discovering latent knowledge in language models without supervision</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">International Conference on Learning Representations</span>,
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S1.p1.1" title="1 Introduction ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§1</span></a>.
+</span>
+</li>
+<li id="bib.bib5" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">P. Butlin, R. Long, E. Elmoznino, Y. Bengio, J. Birch, A. Constant, G. Deane, S. M. Fleming, C. Frith, X. Ji, <span class="ltx_text ltx_bib_etal">et al.</span> (2023)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Consciousness in artificial intelligence: insights from the science of consciousness</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2308.08708</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S1.p1.1" title="1 Introduction ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§1</span></a>,
+<a href="#S4.SS0.SSS0.Px2.p1.1" title="Experiential self-reports and introspection. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib48" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">D. Chen, J. Shi, Y. Wan, P. Zhou, N. Z. Gong, and L. Sun (2024)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Self-cognition in large language models: an exploratory study</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2407.01505</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px1.p1.1" title="Self-reference and situational awareness. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib31" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">R. Chen, A. Arditi, H. Sleight, O. Evans, and J. Lindsey (2025)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Persona vectors: monitoring and controlling character traits in language models</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2507.21509</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib22" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">P. F. Christiano, J. Leike, T. Brown, M. Martic, S. Legg, and D. Amodei (2017)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Deep reinforcement learning from human preferences</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Advances in Neural Information Processing Systems</span>,
+</span>
+<span class="ltx_bibblock">Vol. <span class="ltx_text ltx_bib_volume">30</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px4.p1.1" title="Base-vs-instruct and impact of the chat template. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib34" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">I. M. Comşa and M. Shanahan (2025)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Does it make sense to speak of introspection in large language models?</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2506.05068</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px2.p1.1" title="Experiential self-reports and introspection. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib36" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">F. Cuconasu, G. Trappolini, N. Tonellotto, and F. Silvestri (2024)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">A tale of trust and accuracy: base vs. instruct LLMs in retrieval-augmented generation</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2406.14972</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px4.p1.1" title="Base-vs-instruct and impact of the chat template. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib56" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">P. Q. Da Silva, H. Sethuraman, D. Rajagopal, H. Hajishirzi, and S. Kumar (2025)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Steering off course: reliability challenges in steering language models</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)</span>,
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#Sx1.SS0.SSS0.Px1.p1.1" title="Steering scope. ‣ Limitations ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">Steering scope.</span></a>.
+</span>
+</li>
+<li id="bib.bib54" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">D. Ensign <span class="ltx_text ltx_bib_etal">et al.</span> (2025)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">The LLM has left the chat: evidence of bail preferences in large language models</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2509.04781</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px2.p1.1" title="Experiential self-reports and introspection. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib6" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">J. Hewitt and P. Liang (2019)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Designing and interpreting probes with control tasks</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)</span>,
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_pages"> pp. 2733–2743</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S3.p9.1" title="3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§3</span></a>.
+</span>
+</li>
+<li id="bib.bib41" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">E. Hubinger, C. Denison, J. Mu, M. Lambert, M. Tong, M. MacDiarmid, <span class="ltx_text ltx_bib_etal">et al.</span> (2024)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Sleeper agents: training deceptive LLMs that persist through safety training</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2401.05566</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px4.p1.1" title="Base-vs-instruct and impact of the chat template. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib46" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">G. Ilharco, M. T. Ribeiro, M. Wortsman, S. Gururangan, L. Schmidt, H. Hajishirzi, and A. Farhadi (2023)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Editing models with task arithmetic</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">International Conference on Learning Representations</span>,
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib50" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">F. Joad, M. Hawasly, S. Boughorbel, N. Durrani, and H. T. Sencar (2026)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">There is more to refusal in large language models than a single direction</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2602.02132</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib7" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">S. Kadavath, T. Conerly, A. Askell, T. Henighan, D. Drain, E. Perez, N. Schiefer, Z. Hatfield-Dodds, N. DasSarma, E. Tran-Johnson, <span class="ltx_text ltx_bib_etal">et al.</span> (2022)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Language models (mostly) know what they know</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2207.05221</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S1.p1.1" title="1 Introduction ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§1</span></a>,
+<a href="#S4.SS0.SSS0.Px1.p1.1" title="Self-reference and situational awareness. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib27" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">R. Kirk, I. Mediratta, C. Nalmpantis, J. Luketina, E. Hambro, E. Grefenstette, and R. Raileanu (2023)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Understanding the effects of RLHF on LLM generalisation and diversity</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2310.06452</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px4.p1.1" title="Base-vs-instruct and impact of the chat template. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib9" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">R. Laine, B. Chughtai, J. Betley, K. Hariharan, J. Scheurer, M. Balesni, M. Hobbhahn, A. Meinke, and O. Evans (2024)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Me, myself, and AI: the situational awareness dataset (SAD) for LLMs</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Advances in Neural Information Processing Systems</span>,
+</span>
+<span class="ltx_bibblock">Vol. <span class="ltx_text ltx_bib_volume">37</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S3.p4.1" title="3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§3</span></a>,
+<a href="#S4.SS0.SSS0.Px1.p1.1" title="Self-reference and situational awareness. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib10" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">K. Li, O. Patel, F. Viégas, H. Pfister, and M. Wattenberg (2023)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Inference-time intervention: eliciting truthful answers from a language model</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Advances in Neural Information Processing Systems</span>,
+</span>
+<span class="ltx_bibblock">Vol. <span class="ltx_text ltx_bib_volume">36</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib13" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">J. Lindsey (2026)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Emergent introspective awareness in large language models</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2601.01828</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px2.p1.1" title="Experiential self-reports and introspection. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib49" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">R. Long, J. Sebo, P. Butlin, K. Finlinson, K. Fish, J. Harding, J. Pfau, T. Sims, J. Birch, and D. Chalmers (2024)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Taking AI welfare seriously</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2411.00986</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px2.p1.1" title="Experiential self-reports and introspection. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>,
+<a href="#S5.SS0.SSS0.Px2.p1.1" title="Why it matters. ‣ 5 Discussion and Conclusion ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§5</span></a>.
+</span>
+</li>
+<li id="bib.bib32" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">C. Lu, J. Gallagher, J. Michala, K. Fish, and J. Lindsey (2026)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">The assistant axis: situating and stabilizing the default persona of language models</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2601.10387</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S3.p4.1" title="3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§3</span></a>,
+<a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib58" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">F. Lucchetti and A. Guha (2025)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Understanding how CodeLLMs (mis)predict types with activation steering</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Proceedings of the 8th BlackboxNLP Workshop: Analyzing and Interpreting Neural Networks for NLP</span>,  <span class="ltx_text ltx_bib_editor">Y. Belinkov, A. Mueller, N. Kim, H. Mohebbi, H. Chen, D. Arad, and G. Sarti (Eds.)</span>,
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_place">Suzhou, China</span>, <span class="ltx_text ltx_bib_pages"> pp. 358–397</span>.
+</span>
+<span class="ltx_bibblock">External Links: <span class="ltx_text ltx_bib_links"><span class="ltx_text isbn ltx_bib_external">ISBN 979-8-89176-346-3</span></span>
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib47" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">K. Meng, D. Bau, A. Andonian, and Y. Belinkov (2022)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Locating and editing factual associations in GPT</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Advances in Neural Information Processing Systems</span>,
+</span>
+<span class="ltx_bibblock">Vol. <span class="ltx_text ltx_bib_volume">35</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib15" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">L. Ouyang, J. Wu, X. Jiang, D. Almeida, C. Wainwright, P. Mishkin, C. Zhang, S. Agarwal, K. Slama, A. Ray, <span class="ltx_text ltx_bib_etal">et al.</span> (2022)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Training language models to follow instructions with human feedback</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Advances in Neural Information Processing Systems</span>,
+</span>
+<span class="ltx_bibblock">Vol. <span class="ltx_text ltx_bib_volume">35</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S3.p4.1" title="3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§3</span></a>,
+<a href="#S4.SS0.SSS0.Px4.p1.1" title="Base-vs-instruct and impact of the chat template. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib40" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">E. Perez and R. Long (2023)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Towards evaluating AI systems for moral status using self-reports</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2311.08576</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px2.p1.1" title="Experiential self-reports and introspection. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>,
+<a href="#S5.SS0.SSS0.Px2.p1.1" title="Why it matters. ‣ 5 Discussion and Conclusion ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§5</span></a>.
+</span>
+</li>
+<li id="bib.bib16" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">E. Perez, S. Ringer, K. Lukošiūtė, K. Nguyen, E. Chen, S. Heiner, C. Pettit, C. Olsson, S. Kundu, S. Kadavath, <span class="ltx_text ltx_bib_etal">et al.</span> (2023)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Discovering language model behaviors with model-written evaluations</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Findings of the Association for Computational Linguistics: ACL 2023</span>,
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px1.p1.1" title="Self-reference and situational awareness. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib23" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">R. Rafailov, A. Sharma, E. Mitchell, S. Ermon, C. D. Manning, and C. Finn (2023)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Direct preference optimization: your language model is secretly a reward model</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Advances in Neural Information Processing Systems</span>,
+</span>
+<span class="ltx_bibblock">Vol. <span class="ltx_text ltx_bib_volume">36</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px4.p1.1" title="Base-vs-instruct and impact of the chat template. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib38" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">N. Rimsky, N. Gabrieli, J. Schulz, M. Tong, E. Hubinger, and A. M. Turner (2024)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Steering Llama 2 via contrastive activation addition</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)</span>,
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S2.p7.5" title="2 Methods ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§2</span></a>,
+<a href="#S3.p5.2" title="3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§3</span></a>,
+<a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib17" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">E. Schwitzgebel (2023)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">The full rights dilemma for AI systems of debatable personhood</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2303.17509</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px2.p1.1" title="Experiential self-reports and introspection. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib39" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">M. Sclar, Y. Choi, Y. Tsvetkov, and A. Suhr (2024)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Quantifying language models’ sensitivity to spurious features in prompt design or: how i learned to start worrying about prompt formatting</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">International Conference on Learning Representations</span>,
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S1.p1.1" title="1 Introduction ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§1</span></a>,
+<a href="#S4.SS0.SSS0.Px4.p1.1" title="Base-vs-instruct and impact of the chat template. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib44" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">M. Shanahan, K. McDonell, and L. Reynolds (2023)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Role play with large language models</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">Nature</span> <span class="ltx_text ltx_bib_volume">623</span> (<span class="ltx_text ltx_bib_number">7987</span>), <span class="ltx_text ltx_bib_pages"> pp. 493–498</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px2.p1.1" title="Experiential self-reports and introspection. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>,
+<a href="#S5.SS0.SSS0.Px2.p1.1" title="Why it matters. ‣ 5 Discussion and Conclusion ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§5</span></a>.
+</span>
+</li>
+<li id="bib.bib37" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">E. Shapira, M. Tennenholtz, and R. Reichart (2026)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Alignment makes language models normative, not descriptive</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2603.17218</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px4.p1.1" title="Base-vs-instruct and impact of the chat template. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib33" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">N. Sofroniew, I. Kauvar, W. Saunders, R. Chen, T. Henighan, J. Lindsey, <span class="ltx_text ltx_bib_etal">et al.</span> (2026)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Emotion concepts and their function in a large language model</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2604.07729</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib43" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">E. Todd, M. L. Li, A. S. Sharma, A. Mueller, B. C. Wallace, and D. Bau (2024)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Function vectors in large language models</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">International Conference on Learning Representations</span>,
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib19" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">A. M. Turner, L. Thiergart, D. Udell, G. Leech, U. Mini, and M. MacDiarmid (2023)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Activation addition: steering language models without optimization</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2308.10248</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S2.p7.5" title="2 Methods ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§2</span></a>,
+<a href="#S3.p5.2" title="3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§3</span></a>,
+<a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib55" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">J. Wehner, S. Abdelnabi, D. Tan, D. Krueger, and M. Fritz (2025)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Taxonomy, opportunities, and challenges of representation engineering for large language models</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2502.19649</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib51" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">T. Wollschläger, J. Elstner, S. Geisler, V. Cohen-Addad, S. Günnemann, and J. Gasteiger (2025)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">The geometry of refusal in large language models: concept cones and representational independence</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">International Conference on Machine Learning</span>,
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib25" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">Z. Yin, Q. Sun, Q. Guo, J. Wu, X. Qiu, and X. Huang (2023)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Do large language models know what they don’t know?</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Findings of the Association for Computational Linguistics: ACL 2023</span>,
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S1.p1.1" title="1 Introduction ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§1</span></a>,
+<a href="#S4.SS0.SSS0.Px1.p1.1" title="Self-reference and situational awareness. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+<li id="bib.bib42" class="ltx_bibitem ltx_bib_inproceedings">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">L. Zheng, W. Chiang, Y. Sheng, S. Zhuang, Z. Wu, Y. Zhuang, Z. Lin, Z. Li, D. Li, E. P. Xing, H. Zhang, J. E. Gonzalez, and I. Stoica (2023)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Judging LLM-as-a-judge with MT-bench and chatbot arena</span>.
+</span>
+<span class="ltx_bibblock">In <span class="ltx_text ltx_bib_inbook">Advances in Neural Information Processing Systems</span>,
+</span>
+<span class="ltx_bibblock">Vol. <span class="ltx_text ltx_bib_volume">36</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S2.p5.1" title="2 Methods ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§2</span></a>,
+<a href="#Sx1.SS0.SSS0.Px2.p1.1" title="Measurement. ‣ Limitations ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_title">Measurement.</span></a>.
+</span>
+</li>
+<li id="bib.bib20" class="ltx_bibitem ltx_bib_article">
+<span class="ltx_tag ltx_bib_author-year ltx_role_refnum ltx_tag_bibitem">A. Zou, L. Phan, S. Chen, J. Campbell, P. Guo, R. Ren, A. Pan, X. Yin, M. Mazeika, A. Dombrowski, <span class="ltx_text ltx_bib_etal">et al.</span> (2023)</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_title">Representation engineering: a top-down approach to AI transparency</span>.
+</span>
+<span class="ltx_bibblock"><span class="ltx_text ltx_bib_journal">arXiv preprint arXiv:2310.01405</span>.
+</span>
+<span class="ltx_bibblock ltx_bib_cited">Cited by: <a href="#S1.p1.1" title="1 Introduction ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§1</span></a>,
+<a href="#S2.p7.5" title="2 Methods ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§2</span></a>,
+<a href="#S3.p5.2" title="3 Results ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§3</span></a>,
+<a href="#S4.SS0.SSS0.Px3.p1.1" title="Steering and representation engineering. ‣ 4 Background and Related Work ‣ “As a Language Model…”: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It" class="ltx_ref"><span class="ltx_text ltx_ref_tag">§4</span></a>.
+</span>
+</li>
+</ul>
+</section>
+</article>
+</div>
+</div>
+<footer class="arxiv-html-footer">
+  <div class="ltx_page_logo">
+    Experimental support, please
+    <a href="./2609.25021v1/__stdout.txt" class="ltx_ref"
+    target="_blank" rel="nofollow">view the build logs</a>
+    for errors. Generated by
+    <a href="https://math.nist.gov/~BMiller/LaTeXML/" target="_blank" class="ltx_ref ltx_LaTeXML_logo">
+      <span style="letter-spacing: -0.2em; margin-right: 0.1em;">
+        L
+        <span style="font-size: 70%; position: relative; bottom: 2.2pt;">A</span>
+        T
+        <span style="position: relative; bottom: -0.4ex;">E</span>
+      </span>
+      <span class="ltx_font_smallcaps">xml</span>
+      <img alt="[LOGO]"
+        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg==">
+    </a>.
+  </div>
+  <div class="keyboard-glossary">
+    <h2>Instructions for reporting errors</h2>
+    <p>We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+      support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+      methods listed below:</p>
+    <ul>
+      <li>Click the "Report Issue" <span class="mobile-only">(<svg role="presentation"
+            style="display: inline-block; vertical-align: middle; fill: var(--text-color);" aria-hidden="true"
+            height="1em" viewBox="0 0 640 640">
+            <path
+              d="M224 160C224 107 267 64 320 64C373 64 416 107 416 160L416 163.6C416 179.3 403.3 192 387.6 192L252.5 192C236.8 192 224.1 179.3 224.1 163.6L224.1 160zM569.6 172.8C580.2 186.9 577.3 207 563.2 217.6L465.4 290.9C470.7 299.8 474.7 309.6 477.2 320L576 320C593.7 320 608 334.3 608 352C608 369.7 593.7 384 576 384L480 384L480 416C480 418.6 479.9 421.3 479.8 423.9L563.2 486.4C577.3 497 580.2 517.1 569.6 531.2C559 545.3 538.9 548.2 524.8 537.6L461.7 490.3C438.5 534.5 395.2 566.5 344 574.2L344 344C344 330.7 333.3 320 320 320C306.7 320 296 330.7 296 344L296 574.2C244.8 566.5 201.5 534.5 178.3 490.3L115.2 537.6C101.1 548.2 81 545.3 70.4 531.2C59.8 517.1 62.7 497 76.8 486.4L160.2 423.9C160.1 421.3 160 418.7 160 416L160 384L64 384C46.3 384 32 369.7 32 352C32 334.3 46.3 320 64 320L162.8 320C165.3 309.6 169.3 299.8 174.6 290.9L76.8 217.6C62.7 207 59.8 186.9 70.4 172.8C81 158.7 101.1 155.8 115.2 166.4L224 248C236.3 242.9 249.8 240 264 240L376 240C390.2 240 403.7 242.8 416 248L524.8 166.4C538.9 155.8 559 158.7 569.6 172.8z" />
+          </svg>)</span> button, located in the page header.</li>
+    </ul>
+    <p><strong>Tip:</strong> You can select the relevant text first, to include it in your report.</p>
+    <p>Our team has already identified <a class="ltx_ref" href="https://github.com/arXiv/html_feedback/issues"
+        target="_blank">the following issues</a>. We appreciate your time reviewing and reporting rendering errors we
+      may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+      should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+      all.</p>
+    <p>Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a <a
+        class="ltx_ref" href="https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML"
+        target="_blank">list of packages that need conversion</a>, and welcome <a class="ltx_ref"
+        href="https://github.com/brucemiller/LaTeXML/issues" target="_blank">developer contributions</a>.</p>
+  </div>
+</footer><footer class="ds-site-footer">
+  <div class="ds-site-footer-grid">
+    <div class="ds-site-footer-main">
+      <div class="ds-site-footer-ack">
+        We gratefully acknowledge support from
+        our <strong>major funders</strong>,
+        <a href="https://info.arxiv.org/about/ourmembers.html"><strong>member institutions</strong></a><span class="ack-member-inline" hidden>, <strong></strong></span>,
+        and all contributors.
+      </div>
+      <nav class="ds-site-footer-links" aria-label="Site navigation">
+        <a href="https://info.arxiv.org/about">About</a>
+        <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help">Help</a>
+        <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/contact.html">Contact</a>
+        <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/subscribe">Subscribe</a>
+        <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/license/index.html">Copyright</a>
+        <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/policies/privacy_policy.html">Privacy</a>
+        <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/web_accessibility.html">Accessibility</a>
+        <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://status.arxiv.org" target="_blank" rel="noopener noreferrer">Operational Status<span class="is-sr-only"> (opens in new tab)</span></a>
+      </nav>
+    </div>
+
+    <div class="ds-site-footer-funders" aria-label="Major funders">
+      <div class="ds-site-footer-funders-label">Major funding support from</div>
+      <div class="ds-site-footer-funders-logos">
+        <a class="ds-funder-link" href="https://www.simonsfoundation.org/" target="_blank" rel="noopener noreferrer">
+          <img class="ds-funder-logo" src="/static/base/1.0.1/images/funders/simons-foundation.png" alt="Simons Foundation">
+        </a>
+        <a class="ds-funder-link" href="https://www.sfi.org.bm/" target="_blank" rel="noopener noreferrer">
+          <img class="ds-funder-logo" src="/static/base/1.0.1/images/funders/simons-foundation-international.png" alt="Simons Foundation International">
+        </a>
+        <a class="ds-funder-link" href="https://www.schmidtsciences.org/" target="_blank" rel="noopener noreferrer">
+          <img class="ds-funder-logo" src="/static/base/1.0.1/images/funders/schmidt-sciences.png" alt="Schmidt Sciences">
+        </a>
+      </div>
+    </div>
+  </div>
+</footer><div id="fixed-buttons-container">
+  <a id="disable-reading-mode-btn" class="header-button" href="javascript:toggleReadingMode();"
+    title="Disable reading mode, show header and footer">
+    <svg role="presentation" height="1.25rem"
+      viewBox="0 0 448 512"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+      <path
+        d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z" />
+    </svg>
+  </a>
+</div></body>
+</html>

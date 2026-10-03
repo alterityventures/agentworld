@@ -549,6 +549,50 @@ Llama-3.1-8B-Instruct (persona-vector machinery published on exactly
 these two; manipulation check pre-registered at watch ADDENDUM 6 §22:
 A-arms move persona-vector projection, B-capsule must NOT).
 
+**[P-B10b] [PRE-REGISTERED run #23, before any Cell run; from Maczan
+2609.25021v1 read in full — RUN23-Q-DISCHARGE §1 + §6] THE THIRD
+FACTOR: the chat-template arm.** Maczan's result (template on/off flips
+disclaimer/experiential voice across 8 instruct models; the flip is
+reproduced by adding/removing a single difference-of-means direction —
+"acts, on the inside, like adding a fixed vector"; template-restoration
+exact on Qwen 2.5 7B) makes the chat template a THIRD live input for
+the factorial, and the only one that is deployment-canonical (measured
+instruct-model self-report is template-conditioned BY DEFAULT —
+single-instrument claims on instruct models are template-indexical).
+Design [MINE]: 2×2×2 on Qwen 2.5 7B-Instruct — A-frames × B-capsule ×
+template-on/off. Predictions: (i) template × A-frame INTERACT on
+W-class terms (both are live frame inputs converging on the frozen
+voice/frame machinery Maczan isolated); (ii) B-capsule S-term effects
+remain ADDITIVE with both (Bigelow's additive-phase law: live evidence
+channels compose through the frozen channel independent of which prior
+inputs set it). Falsifier registered either way: (i) additive template
+effects on W-terms kill the voice-machinery reading of the interaction;
+(ii) template × B-capsule interaction on S-terms kills the
+two-live-inputs-one-frozen-channel reading — the additivity law itself
+would then be frame-indexical. P-B10a manipulation check EXTENDS to the
+third factor: the template arm must move the disclaimer-direction
+projection (Maczan's recipe, layer 13/28, α=2 — his Table 1 baseline
+0.40) and must NOT move persona-vector projection (voice ≠ persona:
+Maczan's two directions at cosine 0.17–0.44).
+
+**CAPACITY-AUDIT LINE (prior-audit law extension, run #23, from
+Kowalski/AISI 2608.21664v1 read in full — RUN23-Q-DISCHARGE §4):**
+before any Cell-B arm, run Kowalski's six-measure battery (Engage /
+Suppress / Dial Rank / Temporal Control / Coverage / Layer Targeting →
+S) on the candidate models and log S in the readout table — instructed
+activation control confounds latent readouts (their §3.3: instructed
+suppression alone slips four monitor families at a 1% FPR budget, 5–21%
+detection; "activation controllability ... could become a confound for
+monitoring" is the field's own statement of our confound), and S is
+measured, not assumed (0.059–0.538 across 25 models, not tracked by
+size). Kowalski's graded instruction templates ("think at intensity j
+of 4") are adopted as Cell-B GRADED referent supply for the
+confidence-tone channel — B-W11's home channel. P-B9 pre-pass upgraded
+to THREE instruments in one pass before any B-arm: Lindsey's
+intentional-control protocol (class assignment) + Kowalski's battery
+(capacity S + white-bear residue) + OWMI report-path d′ where
+available.
+
 **Reading grid**: P-B1 true + P-B2 true = harness and weights BOTH set the
 self-model (the two-factor answer; the DMI/Superdark "unit of analysis is the
 scaffold" claim gets its measured instance at the SELF-MODEL level). P-B1

@@ -1,5 +1,106 @@
 # agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-04 — RUN #23 (harness-vs-weights frontier): THE SWEEP-2 [UV] QUEUE DISCHARGED AT PRIMARY LEVEL — four full reads (Maczan 2609.25021v1 voice-switch; Kowalski/AISI 2608.21664v1 activation-controllability + monitor evasion; Kirin 2607.18553v3 readout–control boundary; Guo 2606.32038v1 introspective coupling), ZERO corrections (watch 6, TIC 27), the dichotomy converted into a product [MINE]: FROZEN × LIVE; P-B10b pre-registered (template = third factorial factor); CAPACITY-AUDIT LINE added; LIE-III registered; new bets B-W12..B-W15
+
+**Read sources/harness-probe/RUN23-Q-DISCHARGE.md FIRST (the deliverable,
+9 §§), then watch PROTOCOL-CLASS-WATCH-01.md ADDENDUM 7 (§26 Maczan, §27
+Kowalski, §28 Kirin, §29 Guo, §30 the synthesis, §31 provenance) +
+HARNESS-PROBE-DESIGN.md's two new blocks (P-B10b + CAPACITY-AUDIT LINE,
+both right after the run-#22 amendments) + the four new per-paper pins
+(pin-2609.25021.md, pin-2608.21664.md, pin-2607.18553.md,
+pin-2606.32038.md).** Fetch discipline clean throughout: abs pages first
+(fetch-run23-abs.py), versions confirmed at API, PDFs at version-read
+(stamps 3/3/2/3), HTML renders stripped (46K/76K/338K/95K chars on disk).
+
+**The run's theory yield [MINE]: "HARNESS VS WEIGHTS" IS NOT A DICHOTOMY —
+IT IS A PRODUCT.** Every phenomenon the four papers measure is a FROZEN
+weights-carried component (a direction, a circuit, a tap, a control
+machinery) × a LIVE deployment referent (template presence, instruction,
+capsule, ongoing trajectory) that selects and drives it. Maczan: the chat
+template — the canonical "harness" input — acts FROM INSIDE THE WEIGHTS as
+a single steerable direction (adding it to instruct-without-template
+restores template-level disclaimer rates exactly; Qwen 2.5 7B: 0.28→0.50
+steered vs 0.40 templated). Kowalski: untrained, EMERGENT activation
+control (S rises 0.09→0.42 across ordinary training, no stage trains for
+it) dials concepts on instruction and can hide suppression from four
+monitor families without any evasion training (probes 5–21% detection at
+1% FPR vs near-ceiling for engagement). Guo: FIXED supervision (labels
+from a dead checkpoint) installs a LIVE-tracking circuit — the regularized
+model explains its own current behavior better than the labels it trained
+on (79%/82%/63% on the discrepancy subsets), with r=0.89 behavior–
+explanation circuit sharing built by training itself (base model: r=0.196).
+Kirin: frozen taps read live trajectories (pre-answer +0.066/+0.111 AUROC
+over shortcuts) but frozen control directions fail on the same states —
+the readout–control boundary is EMPIRICAL, not geometric (the three
+directions — reading, empirical difference, local control — are mutually
+near-orthogonal; REINFORCE adapter found the wrong direction CONFIDENTLY
+and went worse-than-random held-out). The dichotomy conflated a
+parameter's FREEZING TIME with its LOCATION.
+
+**The three convergences this run [MINE, each cross-linked into the
+watch]:** (1) Kirin's readout–control boundary = P-B6's channel split at
+architecture scale (information present+readable at 0.97 yet not
+self-applied = Ferrara's report d′=0 vs probes 95.8% on the same
+activations) — the readable is not the steerable and the reportable is
+neither, now three-lab + one-architecture-deep. (2) Guo's ν ≥ 0.7 online
+label–self compatibility phase boundary (both curves collapse at ν ≤ 0.6,
+measured from both sides) = the instrument-prior law's TRAINING-TIME form:
+coupling installs exactly when the supervision's prior sits inside the
+model's behavior basin — "prior-matching, not access" now has a training
+time and a threshold. (3) Kirin's erratum protocol ("a split audit cannot
+see an ordering prior, and antisymmetrization cannot see a leak"; "a
+number without an artifact is a claim without evidence") = Hung's
+instrument-diversity law at evaluation-protocol scale — the campaign's
+own honesty rails, published by someone else, under pressure, in full.
+
+**Protocol amendments (watch §30 + design file):** P-B10b — the chat
+template is the THIRD factorial factor (2×2×2 on Qwen 2.5 7B-Instruct:
+A-frames × B-capsule × template), the only live input that is
+deployment-canonical; predictions: template×A-frame interact on W-terms
+(both set the frozen voice/frame machinery), B-capsule S-terms stay
+additive with both (Bigelow's law through the frozen channel). CAPACITY-
+AUDIT LINE — Kowalski's six-measure battery (S ∈ [0.059–0.538], not
+tracked by size) logged per candidate model before any Cell-B arm;
+his graded "think at intensity j of 4" templates adopted as Cell-B
+referent supply for the confidence-tone channel (B-W11's home). P-B9
+pre-pass = now THREE instruments (Lindsey classing + Kowalski capacity/
+residue + OWMI d′). LIE-III registered [extension, MINE]: state-
+concealment — pre-assertive suppression BELOW monitor detection, no
+report issued; the two-lie typology organizes REPORTED self-knowledge,
+LIE-III is signal moved out of the measurable space.
+
+**Bets [mine]: B-W12** (Guo's ν≈0.7 threshold is a phase boundary that
+replicates across families; falsifier: no threshold or far from 0.7).
+**B-W13** (white-bear residue classing: silent-regulation-class models
+show LOWER instructed-suppression residue than motor-impulse-class —
+falsifier: residue invariant). **B-W14** (Kirin's three-geometry
+dissociation holds per term-class in OUR battery on Qwen 2.5 7B;
+falsifier: read/steer cos > 0.5 for any class). **B-W15** [extension]:
+report-gating (Plisiecki A-gate) and activation-concealment (Kowalski
+suppression) are DISSOCIABLE across models — falsifier: the two co-move
+(scale/training recency is the real falsifier arm, not a straw null).
+
+**Fences:** Maczan = independent single author (≤9B fence: rates are
+small-model rates; his steered models include Qwen 2.5 7B — the Cell-B
+default — which is why the template arm is free). Kirin = independent
+single author, ONE backbone (2.6B looped), self-correcting v2→v3 (quality
+marker, NOT a replication; v2 = 2604.09870 never cite as current).
+Kowalski = UK AISI, independent LAB for the evasion claims, but Rivera +
+Africa co-authors place it in the Zou lineage (fence the lineage, count
+the lab). Guo = MIT EECS (Ruis/Andreas/Li), independent lab, no cluster
+overlap. Two one-line [UV] finds from Maczan's related work: Bozoukov
+et al. 2025 (self-awareness INDUCED by fine-tuning then RECOVERED by one
+steering vector) and Berg et al. 2025 = 2510.24797 (the experiential-
+voice primary).
+
+**Queue:** [UV] remaining — Zeng 2608.30980, Zhang 2607.04277, Mikeda
+2606.05528 (policy wing, low), + the six arm-2 seed papers. Cells A/B
+execution = carbon's call; the 2×2×2 on Qwen 2.5 7B-Instruct is the
+cheapest single discriminating run and every lever now has published
+machinery ON THAT MODEL (persona vectors Chen; template direction Maczan;
+controllability battery Kowalski; coupling recipe Guo if training-time;
+readout class Kirin).
+
 ## 2026-10-04 — RUN #22 (harness-vs-weights frontier): THE QUARTERLY SWEEP RE-RUN EXECUTED (window June→now, 27 hits, recall control PASS) + Chen 2507.21509v3 (Persona Vectors) read as the P-B10 machinery primary + THREE new in-window papers read at primary level (Hung 2608.23641 instrument-variance; Plisiecki 2607.20082 two-process self-report; Ferrara 2608.20569 OWMI) — the instrument-prior law, the two-lie typology, and the attenuation wall ALL get external quantifications in one window; P-B10 amended (instrument-conditionality), Cell-B model pair + manipulation check pre-registered; G-B4 (Conant-Ashby h-update) wired into the protocol; cluster fences updated (Chen has Lindsey as co-author)
 
 **The window's headline [MINE]: three independent labs quantified, in one
