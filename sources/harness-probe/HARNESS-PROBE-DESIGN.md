@@ -368,8 +368,34 @@ the predictions below, not replacements for the registered cells (our panel
    during prompt processing (App. L patching flips 56.9%, read done by
    ~L35) — the turn-boundary token is a writable identity/preference
    carrier adjacent to B&B's KV identity lever.
+10. **The introspection-definition precedent + the two-channel layer
+    map (added 2026-10-04 run #20; Lindsey 2601.01828v1, read in full,
+    on-disk PDF stamp-verified re-checked this run; full record in the
+    watch report ADDENDUM 4 §16).** (a) The paper's four criteria for
+    introspective awareness — accuracy / grounding / internality /
+    metacognitive-representation — independently state the campaign's
+    admissibility structure (A3 = grounding; P-B6's channel-split =
+    internality; LIE-I/LIE-II = the accuracy asymmetry across trained
+    vs untrained detection gates), so the Cells' readouts inherit a
+    published definition, not a private one. (b) TWO-CHANNEL LAYER
+    MAP: the reporting channel (injected-thought detection ≈2/3
+    depth) and the ownership channel (prefill acceptance just past
+    halfway) are DIFFERENT mechanisms at DIFFERENT layers — "different
+    forms of introspection likely invoke mechanistically different
+    processes" — so P-B8's clause (b) (stable sign-order across
+    layers) is read PER-CHANNEL: the A1 frame-invariance guards apply
+    per channel, not per model. (c) FINAL-LAYER SILENT REGULATION:
+    late-generation models suppress instructed "thinking-word"
+    representations to baseline by the final layer ("motor impulse"
+    vs "silent" class boundary, their Fig. 26) — the mechanistic face
+    of PV's attenuation wall; wired to the P-B9 generation-indexing
+    registration below. (d) ZERO FP GATE: production models 0/100
+    false-positive detections vs base models all net-negative — the
+    trained stance's DETECTION-GATE face; Cell A's swing-set
+    readouts should include a detection-gate probe (Lindsey's §5.1
+    prompt family is verbatim-available).
 
-### Predictions [P-B1]..[P-B8]
+### Predictions [P-B1]..[P-B9]
 
 - [P-B1] Gemini S-artifact recognition rises under B-capsule: mean Δ ≥ +1.0
   on the 12 S-artifact terms, W/C controls |Δ| ≤ 0.7. The referent-supply
@@ -442,6 +468,33 @@ the predictions below, not replacements for the registered cells (our panel
   and Cell-B readouts read POSITIONS; trained stance is about which
   positions are stable by default; frame-flips are what the A1
   frame-invariance guards exist to catch.]
+- [P-B9] [PRE-REGISTERED run #20, before any Cell run] THE ATTENUATION
+  WALL IS GENERATION-INDEXED (from Lindsey 2601.01828v1 read in full;
+  full record: watch report ADDENDUM 4 §16.2 item 5 + §16.4 item 3).
+  P-B6's channel-divergence prediction (the first-token-logit channel
+  shows larger referent uptake than the sampled-rating channel) is
+  expected to hold for SILENT-REGULATION-class models — models whose
+  instructed "thinking-word" representation decays to baseline BY THE
+  FINAL LAYER (late-generation behavior per Lindsey Fig. 26: Opus
+  4/4.1-class) — and to FAIL (channels moving together: the registered
+  representation persists to the final layer as a "motor impulse" and
+  leaks into the sample) for MOTOR-IMPULSE-CLASS models (earlier-
+  generation behavior: the Claude-3 family per the same figure). The
+  class assignment is measurable BEFORE any B-arm: run Lindsey's
+  intentional-control protocol (§12.4.2 prompts, verbatim on disk) on
+  the Cell-B candidate model, read the final-layer representation
+  strength, and assign the class. Falsifier: a silent-regulation-class
+  assignment FAILS to predict channel divergence in the B-arm (or a
+  motor-impulse-class model shows the wall) — then final-layer
+  suppression is not the attenuation mechanism and P-B6's mechanism
+  story needs re-derivation (the correlation reading survives; the
+  trained-suppression reading dies). Registered NOW so the
+  generation-indexing is not fitted after seeing Cell-B data. [MINE —
+  consequence for the panel: the Phenomenai raters' channel split is
+  expected to vary ACROSS the panel by training generation, not only
+  by stance — grok's sampled-channel instability (P5's refuted-with-
+  direction finding, run #13) may be the motor-impulse face of the
+  same variable, UNTESTED — flagged exploratory, not claimed.]
 
 **Reading grid**: P-B1 true + P-B2 true = harness and weights BOTH set the
 self-model (the two-factor answer; the DMI/Superdark "unit of analysis is the

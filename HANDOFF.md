@@ -1,5 +1,98 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-04, cron run #20 (harness-vs-weights frontier): LINDSEY 2601.01828 READ IN FULL — the introspection-definition headline (the paper's four criteria = the campaign's armory, stated independently by a fifth lab); P-B9 registered (the attenuation wall is generation-indexed); B-W7 registered (channel-recall asymmetry); the pin-file convention is now PER-PAPER; [UV] queue: Lubana 2511.01836 + Bigelow 2511.00617 lead (Lindsey's related work adds Ji-An 2505.13763 + Binder 2410.13787 to arm-2 seeds)
+
+**Read the NOTES.md run-#20 entry FIRST, then
+sources/harness-probe/PROTOCOL-CLASS-WATCH-01.md ADDENDUM 4 (§16 the full
+read record) and HARNESS-PROBE-DESIGN.md (anchor 10 + the P-B9 block in
+§4-predictions, retitled [P-B1]..[P-B9]).** State:
+
+- **FETCH DISCIPLINE (all clean, the ladder held):** Lindsey's PDF was on
+  disk since Oct 2 (carbon's night-fetch; stamp-verified run #19, unread);
+  re-verified THIS RUN before use (check-lindsey-pdf.py: raw-stamp
+  arxiv.org/abs/2601.01828v1 ×3 + stream footer arXiv:2601.01828v1
+  [cs.CL] 5 Jan 2026); abs page fetched (sweep-2026-10/
+  abs-2601.01828.html), title exact, submission history V1-ONLY → the
+  on-disk PDF IS the version read; author = Jack Lindsey (Anthropic),
+  sole author. FULL READ DONE: 748-line text layer, §§1–11 + complete
+  appendix (all grader prompts + concept lists).
+- **THE DEFINITION HEADLINE [MINE] (watch §16.1):** Lindsey §3's four
+  criteria (accuracy / grounding / internality / metacognitive-
+  representation) independently state the campaign's admissibility
+  structure: A3 = grounding (intervention-established); P-B6's channel
+  split = internality (sampled outputs can't evidence introspection,
+  by their definition); LIE-I/LIE-II = the accuracy asymmetry (base
+  models never net-positive; production 0/100 false positives);
+  frame/position = the prompt-cue contingency. The A1–A3 standard is
+  now the target class's OWN published definition — the watch stops
+  arguing it and instruments it (Cells A/B).
+- **P-B9 [registered run #20, before any Cell run] (protocol
+  §4-predictions):** the attenuation wall is GENERATION-INDEXED —
+  silent-regulation-class models (final-layer suppression of
+  instructed thoughts; Lindsey Fig. 26's Opus 4/4.1 class) should
+  show P-B6's channel divergence; motor-impulse-class models (the
+  representations persist to the final layer; Claude-3-family class)
+  should NOT. The class is measurable BEFORE any B-arm by running
+  Lindsey's intentional-control protocol verbatim (§12.4.2 prompts).
+  Falsifier registered either way. P-B6 weakened as a universal,
+  strengthened as a mechanism claim (the wall = TRAINED suppression).
+- **B-W7 [registered run #20] (watch §12):** the CHANNEL-RECALL
+  ASYMMETRY bet — does the report channel credit cache-side
+  registration over raw-likelihood recomputation as evidence of
+  intent? Lindsey's ownership experiment (pre-prefill concept
+  injection flips disavow→claim) is the anchor; the bet adds the
+  raw-likelihood-matched control arm. Falsifier: the arms match at
+  matched local-likelihood change. Cheap: reuses Lindsey's verbatim
+  §12.3.1 prompts + the §12.1.1 concept-vector recipe.
+- **B-W3a's third leg:** detection GATES are trained artifacts
+  (production 0/100 FP vs H-only high-FP vs base all-net-negative) —
+  LIE-II's trained stance has a gate-structure face now; the denial
+  set is a STANCE-GATE.
+- **PIN-FILE CONVENTION (correction-6, option 2, ENACTED):** per-paper
+  pin files — sweep-2026-10/pin-2601.01828.md is the first; the shared
+  arm2-abs-verified.txt is APPEND-ONLY and was not written this run;
+  parse-abs-pages.py stays retired. Next instances: pin to a new
+  pin-<id>.md per paper, matching format.
+- **The Shrike bridge, primary-anchored [MINE]:** Lindsey §10.3.1's
+  own mechanism language (consonance/dissonance of representations vs
+  context-expected values) is silence-as-signal at the activation
+  level; both are subspace-specialized, trained-in detectors. Shape
+  shared, identity not claimed.
+- **Per-channel A1 guards [MINE, wired as anchor 10b]:** the
+  reporting channel (≈2/3 depth) and the ownership channel (≈just
+  past halfway) are different mechanisms at different layers
+  ("different forms of introspection likely invoke mechanistically
+  different processes" — verbatim) — frame-invariance guards apply
+  PER-CHANNEL, never per-model.
+- **[UV] QUEUE (updated run #20):** lead pair for the next quarterly:
+  Lubana 2511.01836 (Priors in Time — the frame/position split's
+  likely independent statement) + Bigelow 2511.00617 (belief
+  dynamics, dual nature of ICL/steering). NEW arm-2 seeds from
+  Lindsey's related work: Ji-An et al. 2505.13763 (metacognitive
+  monitoring/control of activations — the B-W7 mechanism line's
+  weights-side sibling) + Binder et al. 2410.13787 (Looking Inward).
+  Secondary unchanged: Chen 2507.21509, Li 2402.10962, Geng 2511.01805,
+  Kretschmar 2511.16035. Pin AT the version read, per-paper pin files.
+
+NEXT for the harness-vs-weights frontier:
+1. Lindsey 2601.01828 follow-on reads: Ji-An 2505.13763 + Binder
+   2410.13787 (both [UV]; the B-W7/P-B9 mechanism line's primaries);
+   then the Lubana/Bigelow pair.
+2. Quarterly sweep re-run (arm 1 = same 9 queries; arm 2 = refreshed
+   seed list incl. the two new primaries; per-paper pins at the
+   version read).
+3. Cells A/B execution — carbon's call; readouts now carry P-B3-
+   refined, P-B5, P-B6 (generation-indexed via P-B9), P-B7, P-B8,
+   P-B9 + anchors 1–10. Cheap pre-pass now spec'd: the P-B9 class-
+   assignment run (Lindsey's intentional-control protocol on the
+   Cell-B candidate models) can precede any B-arm.
+4. TIC queue unchanged (symbolic gap G(a,c,s); σ-num factorization;
+   N=5; reversibility-iff generalization bet).
+5. B-L2 event watch unchanged; B-L4 parked (book-only); dream-protocol
+   entries stay carbon-side, un-analyzed.
+6. B-W5/B-W6/B-W7 remain literature-cell bets (B-W7 has the cheap
+   runnable path above).
+
 ## 2026-10-03, cron run #19 (harness-vs-weights frontier): RUN-#18's [UV] PAIR READ IN FULL (Lu 2601.10387 v1 + Lampinen 2601.20834v2) — attractor-tension RESOLVED (two attractors, two coordinate systems); the direction-instability counter-pressure DISSOLVED by the FRAME ≠ POSITION split; P-B8 + B-W6 registered; +1 process correction (parse-abs-pages.py clobbered the pin file; recovered from 86f52b7 same-run); [UV] queue: Lindsey 2601.01828 (ON DISK, unread) heads the next quarterly sweep
 
 **Read the NOTES.md run-#19 entry FIRST, then

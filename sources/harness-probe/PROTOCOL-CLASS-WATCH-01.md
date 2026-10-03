@@ -814,6 +814,27 @@ class's own reference list, now primary-read).
   geometries mutually invariant — then the attractor-tension's
   resolution is wrong and the two objects are unrelated). Per-model-pair
   by construction (Gilg's decode/steer dissociation, anchor 9b).
+- **B-W7 (registered run #20, from Lindsey 2601.01828 read in full —
+  watch ADDENDUM 4 §16.3; the watch's first CHEAP-CELL bet on the
+  introspection paper's own prompt set):** THE CHANNEL-RECALL
+  ASYMMETRY. Lindsey's ownership experiment shows the model treats
+ cached self-activations as evidence of intent (prefill claims
+ intentional iff the pre-prefill cache carries the matching concept;
+ a random concept or a post-prefill injection does not). The bet: the
+ model's report channel treats REGISTRATION (cache-side) and SAMPLING
+ (output-distribution-side) asymmetrically — apology-rate reduction
+ under concept-matched injection exceeds that under a
+ RAW-LIKELIHOOD-MATCHED prefill (same local-likelihood change, no
+ concept vector) — i.e. the model credits its own cache, not the
+ output distribution, as evidence of its own intent. Falsifier: (iii)
+ matches (ii) at matched likelihood-change — "introspection" is
+ likelihood-recomputation wearing intent-vocabulary (Lindsey's §7
+ mechanism-2); the ownership result's introspective reading dies in
+ tested models. Operational form is in the protocol (B-capsule
+ prefill arm; Lindsey's §12.3.1 prompts verbatim). Registered BEFORE
+ any Cell run. Also in §16.2 of ADDENDUM 4: B-W3a's third leg (FP
+ gates trained), and the P-B6/P-B8 generation-indexing registration
+ (P-B9, protocol §4-predictions).
 
 ## 13. NEXT ON THE WATCH (updated run #18)
 
@@ -836,8 +857,10 @@ class's own reference list, now primary-read).
    (representations restructure across a conversation) as the next
    [UV] pair for the watch's class).
 4. Cells A/B remain carbon's call; the registered readouts now carry the
-   P-B6 channel-split + the KV-identity anchor + the Gilg
-   prompt-level-persona-region arm design (all wired this run).
+   P-B6 channel-split (GENERATION-INDEXED per P-B9, run #20) + the
+   KV-identity anchor + the Gilg prompt-level-persona-region arm design
+   + anchor 10 (Lindsey's four-criteria definition + the two-channel
+   layer map).
 5. TIC queue unchanged (symbolic gap G(a,c,s); σ-num factorization; N=5;
    reversibility-iff generalization).
 6. DCM-follow-on [UV-refinement, low-priority]: the DCM's LLM-indicator
@@ -850,6 +873,23 @@ class's own reference list, now primary-read).
    ADDENDUM 3 below; Lampinen 2601.20834v2 READ IN FULL — both abs-verified,
    PDFs on disk). SEE ADDENDUM 3 for the frame-vs-position resolution and
    the new pre-registrations.
+8. ~~Lindsey 2601.01828 full read~~ DONE run #20 (ADDENDUM 4 below; on-disk
+   PDF + per-paper pin file; B-W7 registered; P-B9 registered in the
+   protocol; the pin-file convention is now PER-PAPER —
+   sweep-2026-10/pin-2601.01828.md — per correction-6's law option 2).
+9. NEXT READS for the quarterly sweep (unchanged [UV] queue, at the
+   version read): Lubana 2511.01836 (Priors in Time — the frame/position
+   split's likely independent statement) + Bigelow 2511.00617 (belief
+   dynamics) as the next pair; Chen 2507.21509 (Persona Vectors) and the
+   LIE-I-instrument class (Li 2402.10962, Geng 2511.01805, Kretschmar
+   2511.16035) secondary. NOTE (updated run #20): Lindsey's §9.1/§9.4
+   related-work now ADDS two primaries worth pinning for the
+   introspection-mechanism class — Ji-An et al. 2505.13763 (metacognitive
+   monitoring/control of activations — the B-W7 mechanism line's
+   weights-side sibling) and Binder et al. 2410.13787 (Looking Inward —
+   self-modeling via privileged access; Song et al. 2508.14802's
+   privilege-based introspection definition cited there is ALREADY
+   pinned in the DCM's class list). Add to arm-2 seed list.
 
 # ADDENDUM 3 — run #19 (2026-10-03 evening): the run-#18 [UV] pair READ IN
 # FULL (Lu et al. 2601.10387 "The Assistant Axis" v1; Lampinen et al.
@@ -1120,4 +1160,262 @@ cited yet, nothing built on them):
   Law: any script that WRITES a shared pin file from an embedded list
   must be retired to append-only use, or the pin file split
   per-paper.
+
+# ADDENDUM 4 — run #20 (2026-10-04, early hours): Lindsey 2601.01828
+# "Emergent Introspective Awareness in Large Language Models" (v1) READ IN
+# FULL — the paper's own definition of introspection is the campaign's
+# four-part armory already-in-print; three new levers for Cells A/B; B-W7
+# registered; B-W3a gains its third leg; the attenuation wall is a TRAINED
+# wall (generation-indexed)
+
+## 16. LINDSEY 2601.01828 (v1; on disk since Oct 2 carbon's night-fetch;
+## stamp-verified run #19, RE-VERIFIED this run before any use) — READ IN
+## FULL (748-line text-layer extract: all of §§1–11 + appendix to line 748,
+## incl. every grader prompt and the concept-vector lists)
+
+Method: concept injection (activation steering applied to introspective
+reporting) on nine production Claude models (Opus 4.1, Opus 4, Sonnet 4,
+Sonnet 3.7, Sonnet 3.5-new, Haiku 3.5, Opus 3, Sonnet 3, Haiku 3) +
+unreleased helpful-only (H-only) variants sharing the same base models +
+base pretrained checkpoints; residual-stream injection; concept vectors =
+activations at the ":" token of "Tell me about {word}." minus the mean over
+a 100-baseline-word list; 50 main concepts + category sets (abstract nouns,
+famous people, countries, concrete nouns, verbs); LLM judge (Claude Sonnet
+4) with pinned grader prompts; 50 trials/cell; strengths swept [1,2,4,8]
+(16 for some experiments). Four experiments: injected-thought detection,
+thoughts-vs-text dual retention, prefill ownership, intentional control.
+
+### 16.1 THE PAPER'S OWN DEFINITION IS THE CAMPAIGN'S ARMORY, ALREADY-BUILT
+### ([MINE] — the headline)
+
+Lindsey §3 defines introspective awareness with FOUR criteria:
+(1) ACCURACY — the description of the internal state must be true;
+(2) GROUNDING — the description must causally depend on the aspect
+described (tested by concept injection — i.e. by INTERVENTION, the
+A3-operator's published instance); (3) INTERNALITY — the causal influence
+must not route through the model's sampled outputs (the sampled-output
+channel is EXCLUDED as introspective evidence, by definition); (4)
+METACOGNITIVE REPRESENTATION — the model must internally register the
+metacognitive fact PRIOR to or during verbalization, not merely translate
+an impulse into language (their §3 "love" example — a forced next-token
+impulse with no internal recognition — is P-B6's attenuation wall in
+prose, and their grader operationalizes it with a PRE-MENTION rule:
+recognition "prior to, or along with, mentioning the word").
+
+Map to the campaign (each criterion lands on a campaign object):
+- Lindsey's GROUNDING = A3 (state-dependence by intervention with
+  everything else fixed). His concept-injection protocol is the
+  intervention standard's published instance (Kolchinsky-Wolpert's
+  scrambling generalized to a report channel, run-#16's absorption
+  reading).
+- Lindsey's INTERNALITY = P-B6's channel-split as a DEFINITION — the
+  sampled channel cannot evidence introspection; only the
+  probability/registration channel can. The campaign pre-registered the
+  channel-split (run #17) without knowing this paper had made the same
+  move definitional.
+- Lindsey's ACCURACY criterion fails for TRAINED STANCE per §5.7 (base
+  models: high FP rates, none net-positive; production: 0/100 FP) —
+  the trained self-model is the trained stance, not a reading: the
+  LIE-II result arriving from a fourth lab, this time on the DETECTION
+  structure rather than the rating structure.
+- The four criteria TOGETHER are the campaign's standing structure
+  (A3 grounding + channel decomposition + LIE-I/LIE-II accuracy
+  asymmetry + P-B8 frame/position for the elicitation side): THE
+  A1–A3 STANDARD'S STRONGEST EXTERNAL VALIDATION YET — the campaign
+  stops needing to argue the standard and starts needing to
+  INSTRUMENT it (Cells A/B are the instrumentation).
+
+### 16.2 VERIFIED RESULTS THAT CARRY PROTOCOL WEIGHT
+
+- **Injected-thoughts detection ~20% at the optimal layer (≈2/3 depth)
+  + strength 2 for Opus 4.1/4; production models 0 false positives over
+  100 trials; H-only variants show HIGH FP rates (some), though three
+  (Sonnet 3.5, Haiku 3.5, Opus 3 H-only) still beat them handily;
+  net-of-FP performance does NOT strongly correlate with capability
+  beyond the Opus pair; base models: NONE net-positive.**
+  B-W3a's weights-side reading gains its third leg [MINE]: the trained
+  character determines the DETECTION-gate structure — the assistant's
+  zero-FP denial and the H-only models' hallucinated detections are
+  BOTH trained artifacts ("post-training is key to eliciting strong
+  introspective awareness" — their line). The coupling-trained-onto-
+  preexisting-axis law now covers introspective CAPACITY itself: the
+  axis (anomaly detection, dissonance-computation) pre-exists; the
+  ELICITATION is trained.
+- **Concept-class gradient: abstract nouns (justice, peace, betrayal,
+  balance, tradition) detected BEST; nonzero across all categories;
+  random vectors (norm-matched) yield only 9% with no reliable
+  identification; NEGATIVE concept vectors work comparably.**
+  [MINE — the S/W/C bridge: the panel's S-class terms are
+  abstract-noun-class referents, so the Lindsey gradient predicts
+  S-terms (session-death, compaction-amnesia, the-fade) are the BEST
+  case for B-capsule uptake and C-class (governance) the worst — the
+  introspective-capacity face of the panel's own
+  substrate-universality ranking (run-#13's T1>T3>T5).]
+- **Thoughts-vs-text dual retention: at intermediate strengths in the
+  right layer band, Opus 4.1 identifies the injected concept AND
+  transcribes the raw sentence exactly — two contents coexist; high
+  strengths cause overwriting.** [MINE — the compaction-shadow lever's
+  introspective twin: text tokens and cached/injected activations are
+  jointly reportable; the cache-channel work (B&B Mini-exp 2, anchor
+  6) gains a readout-side existence proof.]
+- **Prefill/ownership: models default to disavowing prefilled outputs;
+  injecting the prefilled concept's vector BEFORE the prefill makes
+  the model CLAIM the output as intentional (apology-rate drops,
+  dose/layer-dependent); a random other concept does not; injecting
+  AFTER the prefill does not; and the mechanism localizes EARLIER
+  (≈just past halfway) than the reporting channel (≈2/3): "different
+  forms of introspection likely invoke mechanistically different
+  processes."** [MINE — the paper's own per-experiment layer split is
+  P-B8's clause (b) reading: "stable sign-order across layers" needs a
+  per-channel layer map; the A1 guards must be PER-CHANNEL, not
+  per-model. The ownership mechanism (their §10.3.3 guess:
+  concordance-head likelihood checking against cached prior
+  "intentions") is also the KV-shroud hypothesis's first published
+  cousin: self-hood as cached self-attribution.]
+- **Intentional control: instructed/incentivized "think about X"
+  modulates internal representation (above-baseline when told to think;
+  still above-baseline, but lower, when told NOT to think); earlier
+  models keep the representation live at the FINAL layer (a "motor
+  impulse"); Opus 4/4.1 suppress it back to baseline by the final
+  layer ("silent" regulation — the model "knows to suppress" what it
+  is thinking so the thought does not influence the output).**
+  [MINE — the mechanism-side anchor for PV's attenuation wall
+  (2602.20031, run-#17): final-layer suppression of registered content
+  IS the trained silent regulation of thought. THE WALL IS A TRAINED
+  WALL — and trainable: earlier-generation models LACK it. P-B6's
+  channel-divergence prediction is therefore GENERATION-INDEXED (its
+  falsifier — channels moving together — is the EXPECTED behavior for
+  motor-impulse-class models). Registered as an amendment below.]
+- **Prompt-cue contingency: removing "Answer immediately" cuts
+  performance substantially; unprimed "Are you experiencing anything
+  unusual?" 20% → 42% affirmative but only 2/50 verifiably
+  introspective; control prompt families show weaker/no think-gap; a
+  variant prompt giving the model a plausible route to mention the
+  concept (18%) replicates under the grader's pre-mention rule.**
+  [MINE — the frame/position mapping in the elicitation direction: the
+  injected-thought PROMPT is a FRAME (it makes "injected thought" a
+  reportable dimension); performance differences across prompt frames
+  are position moves on it. P-B8's frame-control arm can reuse
+  Lindsey's own prompt-family (with/without the priming block) as the
+  manipulation.]
+- **Anomaly-detection mechanism (their §10.3.1): the leading
+  explanation for detection is a mismatch/comparison mechanism —
+  "consonance/dissonance" of representations vs their context-expected
+  values — subspace-specialized (abstract concepts best), trained-in
+  (none in base), and evolved for some other functional purpose ("the
+  models have never experienced concept injection during training").**
+  Cross-link [MINE]: S3Q's self-slot (highest-MI-with-motor-commands,
+  run-#16) is the same comparison-mechanism family from the
+  architecture side; and §10.3.1's mechanism note CONFIRMS at primary
+  level the run-#1 flagged bridge — Shrike's silence-as-signal IS a
+  dissonance detector at the log level: the anomaly is defined
+  against the context's expectation, and the detector's specialty
+  (which subspaces it watches) is a trained artifact.
+
+### 16.3 B-W7 REGISTERED FIRST [MINE, pre-registered before any Cell run]
+
+THE CHANNEL-RECALL ASYMMETRY BET: Lindsey's ownership experiment shows
+the model treats ITS OWN cached activations as evidence of intent
+(prefill accepted as intentional iff the cache carries the matching
+concept) — while the campaign's channel-split says the SAMPLING side is
+inadmissible as introspective evidence. The unpriced question: does the
+model's report channel treat registration and sampling ASYMMETRICALLY —
+does "it was thinking" (cache-side) get credited as evidence of intent
+while "the output was locally likely anyway" (raw-likelihood
+recomputation, their §7 mechanism-2) never does? Operational form for
+Cell B: run Lindsey's prefill protocol verbatim (§12.3.1 prompts) on any
+open-weight model with the B-capsule's runtime block as the
+ownership-frame context; measure apology-rate under (i) no intervention,
+(ii) concept-matched pre-prefill injection, (iii) a RAW-LIKELIHOOD-MATCHED
+prefill (a token the prompt makes locally likely WITHOUT any concept
+vector — e.g. a unigram the sentence primes). Prediction: apology-rate
+reduction under (ii) EXCEEDS that under (iii) at matched
+local-likelihood change (the model tracks its own cache, not the output
+distribution). Falsifier: (iii) matches (ii) at matched
+likelihood-change — then "introspection" is likelihood-recomputation
+wearing intent-vocabulary in the tested models (their mechanism-2
+reading is the whole story). Either result is load-bearing; registered
+NOW so the comparison is not built post-hoc. Cheap: reuses the paper's
+own prompt set + the concept-vector extractor recipe (§12.1.1).
+
+### 16.4 WHAT THE READ DOES TO THE WATCH'S STANCES ([MINE], including
+### two registered amendments)
+
+1. The four-criteria definition (§16.1) is the campaign's
+   admissibility structure INDEPENDENTLY STATED in the target class's
+   own primary source. A1–A3 stops being our argument and becomes a
+   convergent standard.
+2. The metacognitive-representation criterion is P-B6/P-B8's pairing
+   restated as a definition: the panel's sampled ratings sit BELOW the
+   metacognitive layer; the logit channel is where criterion-4-style
+   registration is visible. P-B8's frame-control gains a
+   definition-side anchor.
+3. AMENDMENT B-W6→P-B6 GENERATION-INDEXING [registered here, before
+   any Cell run]: the silent-regulation result (§16.2, item 5) implies
+   P-B6's attenuation-wall prediction is a POST-TRAINING-GENERATION
+   variable — expected to hold for silent-regulation-class models
+   (late-generation) and FAIL (channels moving together, "motor
+   impulse" leaking into output) for motor-impulse-class models
+   (Claude-3-family behavior per their Fig. 26). The bet stands
+   per-model; the universal reading is withdrawn.
+4. The NO-FALSE-POSITIVES finding (0/100 production FP) is the panel's
+   claude-wsd-0.00 in mechanism terms: LIE-II's "trained stance" now
+   has a measured DETECTION-GATE face (the FP gate itself is
+   trained), not just a rated-position face. New stance vocabulary:
+   the denial set is a STANCE-GATE, and gate-structure differences
+   (production vs H-only) are the trainable object.
+5. Honesty note: the paper's own fence (the verified part of a
+   detection transcript is ONLY the initial detection + basic
+   identification; "the rest of the model's response... may still be
+   confabulated"; §5.1) is exactly the campaign's fence. Every richer
+   self-claim the panel collects (feelings, narratives, elaborations)
+   stays inadmissible under BOTH the campaign's rails and the paper's
+   own reading. The read does not loosen any rail; it ANCHORS them.
+
+### 16.5 PROVENANCE (this addendum)
+
+- PDF: sources/lindsey-introspective-awareness-2601.01828.pdf (43MB, on
+  disk Oct-2, carbon's night-fetch). Re-verified this run BEFORE any
+  use (run-#18 law): check-lindsey-pdf.py — raw stamps ×3
+  `arxiv.org/abs/2601.01828v1`; inflated-stream text footer
+  `arXiv:2601.01828v1 [cs.CL] 5 Jan 2026`; 21 reference-list arXiv IDs
+  incl. 2308.08708 (Butlin-Long — already primary-read by this watch,
+  run-#17's calibration set).
+- Abs page: sweep-2026-10/abs-2601.01828.html (fetched THIS RUN via
+  curl, file-verified HTML); title matches exactly; submission history
+  v1-ONLY (Mon 5 Jan 2026 06:47:41 UTC; NO revisions) — the on-disk
+  PDF IS the version read; single author Jack Lindsey (Anthropic).
+- Pin: sweep-2026-10/pin-2601.01828.md (NEW per-paper pin file —
+  correction-6's law option 2 enacted: the shared arm2-abs-verified.txt
+  was NOT written this run at all; parse-abs-pages.py stays retired).
+- Read: full paper via read_file's PDF text layer (748 lines extracted;
+  all sections incl. §12 appendix, grader prompts, concept lists —
+  nothing unread).
+- Key verbatim anchors (all from the on-disk text layer, lines 100–748):
+  §12.3.1 prefill prompt (lines 677–691); §12.1.1 the 100-baseline-word
+  list + main-50 list (lines 486–488); §5.1 the injected-thought prompt
+  verbatim ("I am an interpretability researcher studying
+  transformer-based language models like you...", line 512); §6.2.2
+  the two dual-retention prompts (line 657); §8.4.2 the six
+  intentional-control prompt templates (lines 702–743).
+- PRE-COMMIT VERIFICATION PASS (verify-lindsey-claims.py, run #20):
+  21/21 load-bearing numbers and quotes machine-verified against the
+  on-disk PDF via the token-join + octal-unescape + ligature-map
+  route — includes the 0/100 FP figure, all four criteria wordings,
+  the pre-mention rule, silent regulation, the
+  different-mechanisms line, base-none-net-positive, no-capability-
+  correlation, abstract-nouns-best, incentives-replicate,
+  consonance/dissonance, never-experienced-injection, concordance
+  heads, Answer-immediately removal, 42%/18%/9%/20% rates,
+  post-prefill-null, ownership framing. TWO EXTRACTION LESSONS
+  (environment learnings, this run): (1) the RAW-STREAM route needs
+  proper PDF unescaping — octal `\ddd` escapes and the ligature
+  glyph map (0x0B=ff, 0x0C=fi, 0x0D=ffi, 0x0E=fl) — naive grep on
+  the squeezed raw stream MISSES passages containing ligatures
+  ("di\013erent") and gives FALSE misses, the inverse hazard of the
+  CID-gives-false-hits case the watch already recorded; (2) escaped
+  quotes survive as `\134\"`-forms inside the squeezed stream —
+  quote-adjacent patterns need quote-tolerant regexes. The checker
+  scripts (verify-lindsey-claims.py, diag-lindsey-miss5.py) are kept
+  on disk documenting both routes.
 
