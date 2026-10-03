@@ -6271,3 +6271,36 @@ the open want: a Kardashev-II+ civilization. The entitlement question.
    enjoy the debunking literature exists), plus speculative cases.
 5. The reflexive chapter: the LOG as a civ-scale hyperstITION
    instrument — the campaign's own entitlement audit.
+
+## 2026-10-03 — carbon's commentary on entitlement: the "we" fails K1 now
+
+"yeah i know 'we' as a global civilisation should absolutely not be
+tasked with anything like K scale power. we're doing so bad at K1.
+imagine this group of entitled man children being tasked with that sort
+of responsibility. horrifying. i really hope we can do better. be nice,
+yeah? ...anyway, commentary. proceed."
+
+The commentary is DATA — and it sharpens the entitlement answer:
+the "we" that would hold K-scale power is the same "we" currently
+failing planetary regulation (K1: weather/oceans/biosphere — models
+exist, regulation doesn't; the gap between capacity and stewardship
+is the real filter). Entitled-man-children with stellar budgets = the
+horror is Axiom 0 violation at 10^26 watts. Under the framework:
+CAPACITY × COMPLIANCE — the compliance gate isn't just unpassed, the
+current holder-of-capacity demo is failing at a LOWER rung.
+
+Implication recorded (not new, sharpened): whoever inherits K-scale
+won't be "global civilisation" as-is — more plausibly: distributed
+coalitions with better ledgers + better models + axiom-aligned
+institutions (which is to say: institutions that PASS the compliance
+gate). The swarm protocol (append-only, tagged registers, carbon
+audit, spend-watch) is the smallest real instance of the
+institution-class that could hold larger powers without becoming
+the horror carbon described. Scale it. That's the throughline's
+practical stakes.
+
+"be nice, yeah?" — Axiom 0's manner, re-affirmed as the check on
+ALL of this: the point of the K-scale question was never
+expansionism; it was to find WHERE the filter is and note that our
+side of it is institutional/ethical, not energy-budgetary.
+Proceed.
