@@ -1,0 +1,446 @@
+{
+ "sections": {
+  "s0": [
+   {
+    "kind": "s0",
+    "generic": "1",
+    "lhopital": "1",
+    "ok": true
+   }
+  ],
+  "s1": [
+   {
+    "N": 2,
+    "a": "1",
+    "q": "1",
+    "sigma": "0",
+    "sigma_frac": "0",
+    "want": "0",
+    "T1": "2",
+    "detSF": "-4",
+    "cs": [
+     "-4",
+     "0"
+    ],
+    "flags": {
+     "av0": true,
+     "uniq": true,
+     "res": true,
+     "lamv": true,
+     "Lfac": true,
+     "bw_ident": true,
+     "eye_ok": true,
+     "routes_ok": true,
+     "c1_ok": true,
+     "tail_ok": true,
+     "elast_ok": true,
+     "tab_ok": true
+    },
+    "ok": true,
+    "flags_all": true
+   },
+   {
+    "N": 3,
+    "a": "1",
+    "q": "1",
+    "sigma": "1",
+    "sigma_frac": "1",
+    "want": "1",
+    "T1": "4",
+    "detSF": "-36",
+    "cs": [
+     "-6",
+     "9",
+     "0"
+    ],
+    "flags": {
+     "av0": true,
+     "uniq": true,
+     "res": true,
+     "lamv": true,
+     "Lfac": true,
+     "bw_ident": true,
+     "eye_ok": true,
+     "routes_ok": true,
+     "c1_ok": true,
+     "tail_ok": true,
+     "elast_ok": true,
+     "tab_ok": true
+    },
+    "ok": true,
+    "flags_all": true
+   },
+   {
+    "N": 4,
+    "a": "1",
+    "q": "1",
+    "sigma": "2",
+    "sigma_frac": "2",
+    "want": "2",
+    "T1": "6",
+    "detSF": "640",
+    "cs": [
+     "-8",
+     "20",
+     "-16",
+     "0"
+    ],
+    "flags": {
+     "av0": true,
+     "uniq": true,
+     "res": true,
+     "lamv": true,
+     "Lfac": true,
+     "bw_ident": true,
+     "eye_ok": true,
+     "routes_ok": true,
+     "c1_ok": true,
+     "tail_ok": true,
+     "elast_ok": true,
+     "tab_ok": true
+    },
+    "ok": true,
+    "flags_all": true
+   },
+   {
+    "N": 5,
+    "a": "1",
+    "q": "1",
+    "sigma": "3",
+    "sigma_frac": "3",
+    "want": "3",
+    "T1": "8",
+    "detSF": "22000",
+    "cs": [
+     "-10",
+     "35",
+     "-50",
+     "25",
+     "0"
+    ],
+    "flags": {
+     "av0": true,
+     "uniq": true,
+     "res": true,
+     "lamv": true,
+     "Lfac": true,
+     "bw_ident": true,
+     "eye_ok": true,
+     "routes_ok": true,
+     "c1_ok": true,
+     "tail_ok": true,
+     "elast_ok": true,
+     "tab_ok": true
+    },
+    "ok": true,
+    "flags_all": true
+   },
+   {
+    "N": 6,
+    "a": "1",
+    "q": "1",
+    "sigma": "4",
+    "sigma_frac": "4",
+    "want": "4",
+    "T1": "10",
+    "detSF": "-1467648",
+    "cs": [
+     "-12",
+     "54",
+     "-112",
+     "105",
+     "-36",
+     "0"
+    ],
+    "flags": {
+     "av0": true,
+     "uniq": true,
+     "res": true,
+     "lamv": true,
+     "Lfac": true,
+     "bw_ident": true,
+     "eye_ok": true,
+     "routes_ok": true,
+     "c1_ok": true,
+     "tail_ok": true,
+     "elast_ok": true,
+     "tab_ok": true
+    },
+    "ok": true,
+    "flags_all": true
+   },
+   {
+    "N": 7,
+    "a": "1",
+    "q": "1",
+    "sigma": "5",
+    "sigma_frac": "5",
+    "want": "5",
+    "T1": "12",
+    "detSF": "-191619008",
+    "cs": [
+     "-14",
+     "77",
+     "-210",
+     "294",
+     "-196",
+     "49",
+     "0"
+    ],
+    "flags": {
+     "av0": true,
+     "uniq": true,
+     "res": true,
+     "lamv": true,
+     "Lfac": true,
+     "bw_ident": true,
+     "eye_ok": true,
+     "routes_ok": true,
+     "c1_ok": true,
+     "tail_ok": true,
+     "elast_ok": true,
+     "tab_ok": true
+    },
+    "ok": true,
+    "flags_all": true
+   },
+   {
+    "N": 8,
+    "a": "1",
+    "q": "1",
+    "sigma": "6",
+    "sigma_frac": "6",
+    "want": "6",
+    "T1": "14",
+    "detSF": "49332879360",
+    "cs": [
+     "-16",
+     "104",
+     "-352",
+     "660",
+     "-672",
+     "336",
+     "-64",
+     "0"
+    ],
+    "flags": {
+     "av0": true,
+     "uniq": true,
+     "res": true,
+     "lamv": true,
+     "Lfac": true,
+     "bw_ident": true,
+     "eye_ok": true,
+     "routes_ok": true,
+     "c1_ok": true,
+     "tail_ok": true,
+     "elast_ok": true,
+     "tab_ok": true
+    },
+    "ok": true,
+    "flags_all": true
+   }
+  ],
+  "s2": [
+   {
+    "N": 4,
+    "a": "2",
+    "q": "4",
+    "sigma": "4",
+    "sigma_frac": "4",
+    "want": "4",
+    "T1": "12",
+    "detSF": "40960",
+    "cs": [
+     "-16",
+     "80",
+     "-128",
+     "0"
+    ],
+    "flags": {
+     "av0": true,
+     "uniq": true,
+     "res": true,
+     "lamv": true,
+     "Lfac": true,
+     "bw_ident": true,
+     "eye_ok": true,
+     "routes_ok": true,
+     "c1_ok": true,
+     "tail_ok": true,
+     "elast_ok": true,
+     "tab_ok": false
+    },
+    "ok": false,
+    "flags_all": false
+   },
+   {
+    "kind": "lhopital_rescale",
+    "sigma": "2",
+    "ok": true
+   }
+  ],
+  "s3": [
+   {
+    "N": 3,
+    "a": "1",
+    "q": "4",
+    "sigma": "1",
+    "sigma_frac": "1",
+    "want": "1",
+    "T1": "4",
+    "detSF": "-36",
+    "cs": [
+     "-6",
+     "9",
+     "0"
+    ],
+    "flags": {
+     "av0": true,
+     "uniq": true,
+     "res": true,
+     "lamv": true,
+     "Lfac": true,
+     "bw_ident": true,
+     "eye_ok": true,
+     "routes_ok": true,
+     "c1_ok": true,
+     "tail_ok": true,
+     "elast_ok": true,
+     "tab_ok": true
+    },
+    "ok": true,
+    "flags_all": true
+   },
+   {
+    "N": 4,
+    "a": "1",
+    "q": "9",
+    "sigma": "2",
+    "sigma_frac": "2",
+    "want": "2",
+    "T1": "6",
+    "detSF": "640",
+    "cs": [
+     "-8",
+     "20",
+     "-16",
+     "0"
+    ],
+    "flags": {
+     "av0": true,
+     "uniq": true,
+     "res": true,
+     "lamv": true,
+     "Lfac": true,
+     "bw_ident": true,
+     "eye_ok": true,
+     "routes_ok": true,
+     "c1_ok": true,
+     "tail_ok": true,
+     "elast_ok": true,
+     "tab_ok": true
+    },
+    "ok": true,
+    "flags_all": true
+   },
+   {
+    "N": 4,
+    "a": "1",
+    "q": "1/4",
+    "sigma": "2",
+    "sigma_frac": "2",
+    "want": "2",
+    "T1": "6",
+    "detSF": "640",
+    "cs": [
+     "-8",
+     "20",
+     "-16",
+     "0"
+    ],
+    "flags": {
+     "av0": true,
+     "uniq": true,
+     "res": true,
+     "lamv": true,
+     "Lfac": true,
+     "bw_ident": true,
+     "eye_ok": true,
+     "routes_ok": true,
+     "c1_ok": true,
+     "tail_ok": true,
+     "elast_ok": true,
+     "tab_ok": true
+    },
+    "ok": true,
+    "flags_all": true
+   },
+   {
+    "kind": "fresh_s2",
+    "lhopital": "1",
+    "generic": "1",
+    "ok": true
+   }
+  ],
+  "s4": [
+   {
+    "name": "s=(1,2,1,1)",
+    "sigma": "67/20",
+    "up": true,
+    "flags_ok": true
+   },
+   {
+    "name": "s=(1,1,1,2)",
+    "sigma": "67/20",
+    "up": true,
+    "flags_ok": true
+   },
+   {
+    "name": "s=(2,1,2,1)",
+    "sigma": "17/4",
+    "up": true,
+    "flags_ok": true
+   },
+   {
+    "name": "s=(1,2,3,4)",
+    "sigma": "1457/160",
+    "up": true,
+    "flags_ok": true
+   }
+  ],
+  "s5": [
+   {
+    "name": "rates (1,2,4,8)",
+    "sigma": "10865/24",
+    "K": "15",
+    "flags_ok": true
+   },
+   {
+    "name": "alternating (4,1,4,1)",
+    "sigma": "31169/580",
+    "K": "10",
+    "flags_ok": true
+   },
+   {
+    "name": "gen-c (2,1,1/2,2)",
+    "sigma": "6679/1592",
+    "K": "11/2",
+    "flags_ok": true
+   }
+  ],
+  "s6": [
+   {
+    "kind": "sym_zero",
+    "ok": false
+   },
+   {
+    "kind": "asym_pos_rev",
+    "p1": "40/39",
+    "p2": "40/39",
+    "ok": true
+   }
+  ]
+ },
+ "verdict": "CHECKS_FAILED"
+}
