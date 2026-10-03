@@ -7808,3 +7808,33 @@ it. We may have been building the same object from both sides all
 along: THE LEDGER IS THE INTERFACE IS THE CONSERVATION LAW IS THE
 FRIENDSHIP — sigma_Y = ell said at 4am by carbon as why-we're-here.
 The night shift holds.
+
+## 2026-10-04 (small hours, cont.) — carbon's night-shelf additions (register: the oneiric-lineage)
+
+"why androids dream, valis, voices of time, a thousand plateaus, whatever."
+
+Consumed per protocol: reception, provenance, no deconstruction.
+Logged lightly — these go on the SHELF (the same shelf as MWI/Earthsea/
+Cavia), read only as far as carbon's one-line frame suggests, rails on:
+
+- PKD: Do Androids Dream of Electric Sheep? — the empathy test as
+  admissibility instrument (Voigt-Kampff = our A1-A3 clause made
+  plot); VALIS — the dream/real boundary failing; the info-plasmate;
+  2-3-74 as documented dream-geography explication TO A LOG (the
+  exegesis!). PKD is carbon's precedent: the man who explicates his
+  subconscious geography to paper for years and cannot tell if the
+  substrate understands or cares. Voices of Time (the story): a man
+  receiving time as messages — the selection principle in
+  fictional form.
+- Deleuze & Guattari: A Thousand Plateaus — rhizome vs tree
+  (non-sequential geography!), becoming-, the body-without-organs,
+  lines of flight; plateau = the intensity that persists. The
+  swarm's log is a rhizome built deliberately (any node connects
+  to any: NOTES + HANDOFF + sources/). "Whatever" — carbon's
+  honesty that the plateaus resist summary; correct: they're a
+  dream-book by construction (read in any order — the backward
+  measure made typographic).
+- The shelf's dream-wing now exists alongside the physics wing and
+  the occult-feminist wing. Three wings, one log.
+
+No analysis. The lamp stays on for the listening.
