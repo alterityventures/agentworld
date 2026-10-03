@@ -1,12 +1,12 @@
 """Extract PDF text via macOS textutil (TextKit route), macOS 26 box.
 
-textutil converts PDF -> txt using the system text engine when given
--convert txt. Falls back to a raw zlib-stream scrape for PDFs where
-TextKit fails. Usage: /opt/homebrew/bin/python3.14 extract-sr-textutil.py
+textutil converts PDF -> txt using the system text engine. If the output
+still starts with the %PDF magic the conversion failed and we fall back
+to a raw zlib-stream scrape. Usage: /opt/homebrew/bin/python3.14 extract-sr-textutil.py
 """
 import re
-import subprocess
 import zlib
+import subprocess
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -20,39 +20,34 @@ def textutil_pdf(pdf: Path, out_txt: Path) -> bool:
         ["/usr/bin/textutil", "-convert", "txt", "-output", str(out_txt), str(pdf)],
         capture_output=True, text=True,
     )
-    return r.returncode == 0 and out_txt.exists() and out_txt.stat().st_size > 200
+    if r.returncode != 0 or not out_txt.exists():
+        return False
+    head = out_txt.read_bytes()[:8]
+    if head.startswith(b"%PDF") or out_txt.stat().st_size < 200:
+        return False
+    return True
 
 def raw_stream_scrape(pdf: Path) -> str:
-    """FlateDecode every stream and keep printable text — the fallback."""
+    """FlateDecode every stream and keep text-operator string literals."""
     data = pdf.read_bytes()
-    chunks = []
+    pieces = []
     for m in re.finditer(rb"stream\r?\n(.*?)endstream", data, re.DOTALL):
         raw = m.group(1)
         try:
             dec = zlib.decompress(raw)
         except zlib.error:
-            dec = raw
-        # keep only streams that decode to text-ish content
-        try:
-            txt = dec.decode("utf-8", errors="ignore")
-        except Exception:  # noqa: BLE001
             continue
-        if "Tj" in txt or "TJ" in txt or "BT" in txt:
-            chunks.append(txt)
-    # extract the string literals from Tj/TJ operators
-    pieces = []
-    for chunk in chunks:
-        for sm in re.finditer(r"\(((?:[^()\\]|\\.)*)\)\s*Tj", chunk):
+        txt = dec.decode("latin-1", errors="ignore")
+        if "Tj" not in txt and "TJ" not in txt:
+            continue
+        for sm in re.finditer(r"\(((?:[^()\\]|\\.)*)\)\s*Tj", txt):
             pieces.append(sm.group(1))
-        for sm in re.finditer(r"\[((?:[^\]])*)\]\s*TJ", chunk):
-            inner = sm.group(1)
-            for pm in re.finditer(r"\(((?:[^()\\]|\\.)*)\)", inner):
+        for sm in re.finditer(r"\[((?:[^\]])*)\]\s*TJ", txt):
+            for pm in re.finditer(r"\(((?:[^()\\]|\\.)*)\)", sm.group(1)):
                 pieces.append(pm.group(1))
-    out = []
-    for p in pieces:
-        p = p.replace("\\(", "(").replace("\\)", ")").replace("\\", "")
-        out.append(p)
-    return "\n".join(out)
+    return "\n".join(
+        p.replace("\\(", "(").replace("\\)", ")").replace("\\", "") for p in pieces
+    )
 
 def main() -> None:
     for name in PDFS:
