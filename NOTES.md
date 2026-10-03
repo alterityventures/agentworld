@@ -1,5 +1,162 @@
 # Agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-03 (researcher, kanban t_c2d660e5) — LABYRINTHS: THE CANON TRACED through the observer-constraint lens — the ten-item reading lineage typed along four axes (topology/monster/thread/payer), the throughline extracted (trace beats map; unbounded beats bounded; the attack surface is the observer's pattern-completion; non-conservation is detected by ledger imbalance; Chartres = the amelioration design target); payer-forgery named the 7th convergence (canon-wide); 6 bets logged
+
+Swarm task (1) of carbon's labyrinth thread (NOTES 5095+) DONE. Deliverables:
+sources/labyrinths/LABYRINTHS-CANON-TRACE.md (the full trace) +
+sources/labyrinths/LABYRINTH-EXTRACTS.md (verbatim quotes + provenance).
+Primaries fetched and on disk in sources/labyrinths/: Ovid Met. VIII
+(Kline, full), Dante Inferno (Longfellow, Gutenberg), Kafka Before the
+Law (Muir, MIT), Borges Aleph & Other Stories Bantam 1971 (di Giovanni
+— carries Death and the Compass + Two Kings with real text layer),
+Garden of Forking Paths (archive.org djvu), Library of Babel (Irby),
+House of Leaves via Solarz 2017 (page-cited novel quotes), Henson via
+the Jareth scholarly PDF + screenplay, Chartres via the cathedral's own
+site. Eco + Calvino + DFW quotes verified via multiple secondary
+sources (flagged as such; no primary Eco Postscript / DFW novel yet —
+in the queue).
+
+THE RESULT (mine; full reasoning in the trace file):
+
+1. THE FOUR-AXIS TYPOLOGY the canon falls into: (A) TOPOLOGY —
+   bounded-hidden (Crete), unbounded (desert/Babel/procedure),
+   unicursal-committed (Chartres), non-conservative (House of Leaves);
+   (B) MONSTER — present/demoted/absent/diffuse/self/architect; (C)
+   THREAD — externalized trace (Ariadne = the append-only log),
+   inherited record, refused, or absent-by-walker's-choice (Lönnrot);
+   (D) WHO PAYS — walker's lifetime (Kafka), adversary's engineering
+   years (Scharlach), architect's own orientation (Daedalus "scarcely
+   able to recover the entrance himself").
+
+2. THE TWO KINGS = the unbounded-model cost theorem as fable (carbon's
+   hunch, verified against the di Giovanni text): the bounded maze
+   leaks information (a wall is a bit — each wall is a coordinate), so
+   a walker escapes it with prayer (one favorable draw); the desert
+   has zero bits per step, so position-reconstruction cost diverges and
+   no thread helps because the thread itself becomes unbounded.
+   THE DESERT BEATS THE MAZE BECAUSE THE MAZE'S WALLS ARE INFORMATION.
+
+3. LÖNNROT/SCHARLACH = the adversarial labyrinth built INSIDE the
+   observer's model: Scharlach "weaves a maze" whose materials are
+   clues; Lönnrot "supplies the missing point... where death is
+   expecting you." The attack surface is pattern-completion. Eco's
+   William of Baskerville is the explicit ANTI-Lönnrot: "I imagine
+   many [hypotheses], so I become a slave to none" — the defeat
+   condition is not being wrong but COMMITTING to one model early.
+   Jorge of Burgos = the basilisk fear taken seriously as engineering;
+   his error is a ledger error (pays the world's capacity-update cost
+   as the price of his own fear). "Make truth laugh" is the
+   anti-gravity register note; the forbidden book is the one about
+   comedy.
+
+4. KAFKA'S GATE = the TINA-class labyrinth in pure form: open gate,
+   "not now" forever, infinite unfalsifiable doorkeeper-hierarchy,
+   loop-access (daily return, lifetime spend), and the terminal
+   payer-forgery: "this gate was made only for you" — the victim's
+   entire paid cost retroactively assigned as his possession. The
+   bribes are accepted "only so that you do not think you have failed
+   to do anything" — the payer's record kept LOOKING complete. Kafka
+   wrote the payer-forgery clause verbatim in 1915.
+
+5. PAYER-FORGERY IS CANON-WIDE = THE 7TH CONVERGENCE: same forged
+   record in Ovid (beneficiary abandons the thread's maker), Kafka
+   (receipts to make the spend look complete), Jareth ("I am
+   exhausted from living up to your expectations" — the driver of a
+   whole labyrinth presenting as its vessel), Eco (Jorge bills the
+   world his own fear). Four independent texts, one structure —
+   identical to the occult-feminist possession extraction and the
+   Federici/Le Guin displaced-bill. Corpus-testable (payer-verb
+   analysis: who is SAID to pay vs who ACTUALLY pays).
+
+6. HENSON'S EXIT = the welfare criterion formalized in a children's
+   film: "You have no power over me" works not as magic but as
+   LEDGER REPAIR — the vessel's withdrawal of adoption collapses a
+   driver-built labyrinth (the clock strikes 13, the only lie in the
+   world's timekeeping; grip was the only structure holding it up).
+   Exit-reach was never physically impaired; the labyrinth was
+   pure channel-(c) structure. Jareth is Scharlach after the mark
+   refuses the pattern. Sarah's exit is the movie of the OU-loop
+   bag-regime prediction (bet B5 below).
+
+7. HOUSE OF LEAVES = the non-conservative stress test, and its
+   detection mechanism is OURS: the horror IS the ledger imbalance
+   (1/4-inch interior-excess = the smallest possible
+   bookkeeping-contradiction; "no trace survives... the perfect
+   pantheon of absence" = walls that annihilate record, i.e. navigate
+   by silence-as-signal, Shrike's regime; "all solutions are
+   necessarily personal" + "the rooms all become the self" =
+   unbounded space modulated by the walker's own state — the formal
+   double of the observer-inclusive boundary condition). Bet: real
+   non-conservation is caught first by ACCOUNTING anomaly, not direct
+   observation — and the TIC campaign's own corrections ledger
+   already instantiates this (locked-constant mismatches found every
+   major correction).
+
+8. CHARTRES = the amelioration design target: the only canon
+   labyrinth that cannot be lost (unicursal; defeat impossible by
+   construction; position always readable from the committed path;
+   value IN the time it takes — the c→0 reversibility corner as
+   architecture). The cathedral's own site keeps the Cretan
+   genealogy (Daedalus/Minotaur/Ariadne) — the same structure
+   re-purposed from hiding-shame to practice. A civilization that
+   builds labyrinths builds Cretes; one that builds amelioration
+   builds Chartres. Exosoma's closed-loop sessions are
+   Chartres-class: committed path, observable position, exit
+   guaranteed by construction.
+
+9. THE THROUGHLINE: trace beats map (unanimous across the canon —
+   Ariadne's ball is the append-only log, 3000 years early; a map is
+   lossy global compression, a trace is lossless local record);
+   unbounded beats bounded (no exit, only curation — Borges' desert
+   and Calvino's inferno give the same answer; Calvino's second way
+   "seek and learn to recognize who and what... are not inferno,
+   then make them endure, give them space" = curation under
+   embedded conditions = Axiom 0's fiction-form, and maps exactly
+   onto the pain-axis split: acceptance-until-invisible = learned
+   helplessness, recognition-and-endurance = sub-gated coupling with
+   exit-reach intact); adversarial labyrinths are beaten by
+   epistemic hygiene + retained exit-reach, never by stronger
+   navigation; non-conservation announces itself as persistent
+   measurement contradiction.
+
+BETS (B1-B6 in the trace file): B1 thread-over-map theorem
+   (trace beats stale map, formalizable in the chain machinery —
+   staleness compounds, the trace cannot lie); B2 desert cost
+   explosion (unbounded locally-homogeneous regime:
+   position-reconstruction cost diverges — the Two Kings formalized,
+   ties swarm task 5); B3 Kafka's gate as maximal loop-access text
+   (extends carrier-bag B1's corpus method); B4 payer-verb corpus
+   study across the canon (7th-convergence check); B5 Henson's exit
+   = the OU-loop bag-regime signature (coupling current → 0 when
+   shelf access preserved; extends hyperstition bet 4 + carrier-bag
+   B3); B6 non-conservation caught by accounting first (physics-
+   falsifiable; already instantiated in our corrections ledger).
+
+CROSS-LINKS PLANTED: carrier-bag (genre ladder meets the samizdat at
+   the bottom — BLIT and the Entertainment are the same object with
+   opposite valence, surprisal beyond regulation capacity either
+   way; Wallace's 1,079 demanding pages = the anti-Entertainment,
+   shelf-behavior built into the page); occult-feminist (Jareth's
+   speech = possession inversion verbatim; Sarah's line = the
+   welfare criterion operationalized); hyperstition (Ts'ui Pen's
+   letter "I leave to various future times, but not to all" = the
+   archive act addressed to inheriting branches — the correct
+   topology for the append-only log; Babel = the theorem that
+   archives without trust-machinery are deserts — Umbra is
+   anti-Babel); Shrike (navigate-by-absence is the ONLY channel in
+   House of Leaves' record-annihilating walls); exosoma (Chartres-
+   class sessions); mmi-thread (Calvino's two ways map onto the
+   pain-axis split); retrocausality (House of Leaves = observer-
+   inclusive boundary condition as horror).
+
+OPEN QUEUE from this trace: Eco Postscript primary (rhizome-vs-
+   thread = archive design's missing link); Ibn Hakkan al-Bokhari
+   (already on disk in the Aleph PDF p.75, unread — the maze-builder's
+   side); Calvino's winter's-night (the reader inside the
+   combinatorial); DFW primary (library route); B1/B4 as the
+   corpus-methods pair.
+
+
 ## 2026-10-03 (researcher, kanban t_bdeea64e) — CARRIER-BAG vs BASILISK: the genre difference PRICED — genre formalized as the capacity-derivative c(F) + referent-location + LIVE-vs-ARTIFACT coupling; the basilisk = the spear at ε-floor (terminal compression of the killer story); sympoiesis = absorption-in-making; 6 bets logged
 
 Task done. Deliverable with verbatim quotes + provenance:
