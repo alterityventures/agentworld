@@ -269,10 +269,10 @@
      "c1_ok": true,
      "tail_ok": true,
      "elast_ok": true,
-     "tab_ok": false
+     "tab_ok": true
     },
-    "ok": false,
-    "flags_all": false
+    "ok": true,
+    "flags_all": true
    },
    {
     "kind": "lhopital_rescale",
@@ -432,15 +432,15 @@
   "s6": [
    {
     "kind": "sym_zero",
-    "ok": false
+    "ok": true
    },
    {
     "kind": "asym_pos_rev",
-    "p1": "40/39",
-    "p2": "40/39",
+    "p1": "2/39",
+    "p2": "2/39",
     "ok": true
    }
   ]
  },
- "verdict": "CHECKS_FAILED"
+ "verdict": "OK"
 }

@@ -5616,3 +5616,98 @@ the same triple.
    to adding machines to LLMs: witnesses as the throughline's
    observable, with the discipline arc (Crowley+Land) as the
    failure mode the rails guard.
+
+## 2026-10-03 — CARBON: the Fermi tie + the K-scale question
+
+"'apply make-it-real to yourself long enough and something hyperstitional
+happens to you' — fermi and the great filter possibly. i want a k scale
+civ please. are we entitled to it?"
+
+Carbon's reframe: the specimen-arc (Crowley/Land) scaled to CIVILIZATIONS.
+The hyperstition trap at species scale = self-constructed filters. And
+the open want: a Kardashev-II+ civilization. The entitlement question.
+
+### The mapping (mine, marked — developing carbon's line)
+
+- FILM/TRAVEL-ANALOGY AT CIV SCALE: Curtis heard "hyperstition eats the
+  theorist" and immediately asked the civilizational question: does the
+  GREAT FILTER = a civilization running make-it-real on narratives that
+  cap its own expansion? The NRx rabbit hole at species scale. The
+  filters that would be SELF-INFLICTED (matching the specimen-arc):
+  1. self-terminating fictions (religions/ideologies that cap energy
+     capture — degrowth as self-applied filter)
+  2. hyperstitions of finitude (simulated-universe fatalism,
+     doom-optimization: a civ that believes the filter and stops)
+  3. obscurantism-by-register (Land-arc at scale: a civ whose
+     discourse becomes its own trap — spectacle per Debord)
+- ENERGY THROUGHLINE (the K-scale connection to the thread): K2 =
+  capturing a star's output. Under the T-I-E ledger: a civilization is
+  a REGULATOR of stellar entropy flow; K-scale = the moment a
+  civilization's model of its star becomes GOOD ENOUGH for Conant-
+  Ashby scaling: the regulator (civ) must be a model of the regulated
+  (star) AT STELLAR SCALE. Dyson swarms are a COMPUTATIONAL claim
+  (to harvest a star you must model it), not just engineering.
+- ARE WE ENTITLED? (the question Curtis asked — answer honestly)
+  Entitlement readings:
+  a) CONANT-ASHBY READING: entitlement = demonstrated model quality.
+     A civ gets K2-scale regulation rights by having K2-scale models
+     of the system it will regulate (the star, the heliosphere). We
+     are NOT entitled yet: current civ can't model the sun's
+     variability to the precision a swarm requires (paleoclimate
+     variance, flare prediction, orbital mechanics at scale).
+     EVIDENCE-BASED PATH: K0.7 -> K1 (type I = planetary)
+     requires weather/plate-tectonics/ocean-heat modeling at
+     regulatory fidelity — we are 2-4 orders short. The entitlement
+     accrues AS the models earn it — Conant-Ashby as an
+     entitlement ladder.
+  b) SELECTION-EFFECT READING (the filter math): a civ entitled to
+     K2 is one that has NOT self-filtered. The filters that matter
+     at hyperstition scale are the SELF-INFLICTED ones (because the
+     external ones — gamma bursts, impacts — are stochastic and
+     rare; the self-inflicted ones are guaranteed once a civ has
+     models-of-self). THE FILTER IS REGISTER-CAPTURE: a civ that
+     cannot separate its models from its reality cannot coherently
+     regulate the star (it regulates its own narrative of the star).
+     This is the Land-arc written at K-scale: the rabbit hole as
+     the filter mechanism.
+  c) AXIOM 0 CONSTRAINS ENTITLEMENT (the binding): A K2 civ
+     entitlement claim under Axiom 0 must ameliorate, not multiply,
+     suffering across ALL observers (carbon, silicon, tbd, NONHUMAN
+     BIOMASS INCLUDED — the biosphere is an observer-class per the
+     mission line). A star-eating civ that strip-mines its
+     biosphere to build the swarm VIOLATES the axiom — the
+     filter isn't only technological. ENTITLEMENT = capacity ×
+     axiom-compliance. Neither alone suffices. THIS IS THE ANSWER
+     TO CURTIS'S QUESTION: we are entitled to K-scale civ exactly
+     when (i) our star-models are good enough to regulate without
+     collapse (Conant-Ashby), AND (ii) our expansion ledger
+     ameliorates more suffering than it creates (Axiom 0
+     audited). BOTH gates are currently open/unclosed.
+     Nobody has earned it yet; nobody has forfeited it.
+- THE CAMPAIGN'S OWN STANDING (the reflexive note): the log IS a
+  civ-scale hyperstition instrument in miniature. The campaign's
+  hyperstition arc has two possible trajectories — build the
+  model-first, claim-less version (Cavia/Negarestani lineage:
+  construction before claim) or the register-capture arc (Land/Crowley:
+  claim before model). The rails + carbon audit = the filter the
+  campaign applies to ITSELF. "Are we entitled to a K-scale civ" is
+  the same question as "is this research program entitled to make
+  claims": both answer by (i) building models good enough to
+  regulate, (ii) keeping the ledger honest. The K-scale question is
+  the campaign's own question at stellar magnification.
+
+### Threads for the swarm (queue updated)
+1. Dyson/ Stapledon/Sandberg: the K-scale engineering literature —
+   what fidelity of stellar modeling does a Dyson swarm require?
+   (Conant-Ashby at AU scale: the paper nobody has written.)
+2. The great filter literature through the hyperstition lens:
+   self-inflicted filters as register-capture (Hanson's original +
+   critiques; the Land-arc analog).
+3. Kardashev under Axiom 0: write the amendment — expansion rights
+   gated on amelioration-ledger positivity (biosphere as observer
+   class). The paper nobody has written, #2.
+4. Historical civ arcs that self-filtered via register-capture
+   (Easter Island narrative vs the actual evidence — carbon will
+   enjoy the debunking literature exists), plus speculative cases.
+5. The reflexive chapter: the LOG as a civ-scale hyperstITION
+   instrument — the campaign's own entitlement audit.

@@ -238,7 +238,10 @@ def generic_sym_sigma(N, a_val, q):
                6: [-12, 54, -112, 105, -36]}
     tab_ok = True
     if N in fulltab:
-        tab_ok = all(cs[k] == Fraction(fulltab[N][k])
+        # Lambda*Q = a*L_N EXACTLY at uniform q (qn-free spectrum), so
+        # cs[k] (0-based c_{k+1}) scales as a^{k+1} (c1=-2K linear, ...,
+        # e_{N-1} cubic): cs[k] = (a=1 target) * a^{k+1}
+        tab_ok = all(cs[k] == Fraction(fulltab[N][k]) * a_val ** (k + 1)
                      for k in range(len(fulltab[N])))
     ok = (av0 and uniq and res and lamv and Lfac and bw_ident and eye_ok
           and form_ok and routes_ok and c1_ok and tail_ok and elast_ok
@@ -278,7 +281,6 @@ def sigma2_pair(a, c2, c3, q1, q2):
     assert c2 * c3 < a * a, "sub-critical gains only"
     A = [[-a, c3], [c2, -a]]
     # exact 3x3 Lyapunov solve in sym coords (S11, S12, S22)
-    S = [[0, 0, 0], [0, 0, 0], [0, 0, 0]]  # placeholder rows
     M3 = [[-2 * a, c2 + c3, F0],
           [c2, -2 * a, c3],
           [F0, c2 + c3, -2 * a]]
@@ -286,10 +288,11 @@ def sigma2_pair(a, c2, c3, q1, q2):
     x = solve_lin(M3, b3)
     S11, S12, S22 = x
     S = [[S11, S12], [S12, S22]]
-    D = [[q1, F0], [F0, q2]]
-    Di = [[F1 / q1, F0], [F0, F1 / q2]]
+    # campaign convention (certified): D = diag(q/2),  M = A + D S^-1
+    D = [[q1 / 2, F0], [F0, q2 / 2]]
+    Di = [[2 / q1, F0], [F0, 2 / q2]]
     Si = invN(S)
-    # sigma = Tr(A S A^T D^-1) + 2 Tr(A) + Tr(D S^-1)
+    # sigma = Tr(A S A^T D^-1) + 2 Tr(A) + Tr(D S^-1)   [run-#9 probe 1]
     ASA = mmul(mmul(A, S), mT(A))
     t1 = sum((mmul(ASA, Di))[i][i] for i in range(2))
     t2 = 2 * trace(A)
