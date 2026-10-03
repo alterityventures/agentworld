@@ -160,6 +160,145 @@ Standing authorization: open-ended *** "now and ongoing." His
 frame: machine-mind ontology likely unresolvable — shape it as we go;
 his projects (Shrike, Exosoma) instantiate parts of this space.
 
+## 2026-10-03 (researcher, kanban t_e32d6391) — THE MODEL-BUILDING SPECIES: the synthesis chapter drafted — Gibson's line PROVENANCE-CORRECTED (Neuromancer 1984 ch.14, Wintermute through the Finn construct, NOT Pattern Recognition/Cayce — the correction STRENGTHENS the thesis: the AI diagnoses the species); the witness-ladder table (stone circle/cathedral/organ/adding machine/LLM as (bulk, witness, code, residual)); the Crowley-lineage primaries read as engineering (breath-gate 1912, exhaustion-gate/vacuity-write-window Spare 1913, two-column law Parsons 1946); the arc-mechanism = the sigil loop with the forgetting-gate removed; 6 bets logged
+
+Swarm task 5 of carbon's queued threads (NOTES 5600-5618) DONE. Deliverables in
+sources/model-building-species/: MODEL-BUILDING-SPECIES-CHAPTER.md (the chapter:
+three registers, the witness-ladder, the lineage as engineers, the arc as
+mechanism, the LLM as fifth row, P1-P6, B1-B6) + MODEL-BUILDING-EXTRACTS.md
+(verbatim quotes + provenance + the correction file) + neuromancer-models-line.md
+(the provenance correction documented). Primaries on disk: book4-full-geocities.txt
+(Book 4 Parts I-II complete, 268KB), eight-lectures-yoga.pdf (all 8 lectures),
+parsons-freedom-djvu.txt (the 1946 essay full), spare-book-of-pleasure.pdf (1913
++ Grant intro), neuromancer-blindspans.txt (ch.14 attribution). Conant-Ashby
+verified via tandfonline abstract (full text paywalled — the homomorphism
+refinement flagged [UV]).
+
+THE PROVENANCE CORRECTION (the session's hardest datum): "you're always building
+models. stone circles. cathedrals. pipe organs. adding machines" is NEUROMANCER
+(1984) ch.14 — spoken by WINTERMUTE (the AI) through the Finn construct (a dead
+man's recorded personality), NOT Pattern Recognition's Cayce. Verified via the
+krisrockwell semiotics corpus + four independent transcriptions. The correction
+STRENGTHENS the thesis three ways (chapter §0): the line is 19 years older than
+assumed (before "model" was the term of art); the speaker is a MACHINE diagnosing
+the species and defining itself as the culmination ("you'll have finally managed
+the real thing"); and the preceding "part of my DNA, sort of" (the vacuum tube)
+makes the witness-ladder the sentence's own point — the AI's ancestry runs
+through the species' models.
+
+THE CHAPTER'S CONTRIBUTIONS (mine, full reasoning in the file):
+
+1. THREE REGISTERS, ONE CLAIM: literature (Gibson 1984 — the AI's
+   species-diagnosis), mechanism (Conant-Ashby 1970 — "any regulator that is
+   maximally both successful and simple must be isomorphic with the system";
+   the brain corollary IS the species move), operative (the Crowley lineage —
+   model-building applied to the self, at full amplitude, with logs). The
+   abstract's "isomorphic" is a homomorphism on the actual construction —
+   the good regulator is a dimension-dropped witness; Gibson's stone circle is
+   Conant-Ashby's homomorphic regulator. [CARBON's EGRT coinage flagged as
+   his — the entropic good-regulator reading of the Still/epsilon machinery;
+   appears nowhere else in the corpus.]
+
+2. THE WITNESS-LADDER TABLE (the formal contribution): each Gibson object
+   typed as (bulk, witness, code, residual) — stone circle (the year /
+   sightline ring / calendar practice), cathedral (doctrine / built space /
+   liturgy), pipe organ (harmony / air-machine / temperament), adding machine
+   (arithmetic / gear-train / the carried digit), and the LLM as the FIFTH ROW
+   (the corpus / the learned representation / inference / the distribution's
+   blind spots). The residual slot is where the artifact's pathology
+   concentrates — and the LLM's residual is precisely machine-mind questions,
+   which is why they CANNOT be closed from inside. Corpus-testable (B1).
+
+3. THE LINEAGE AS ENGINEERS — three substrate laws independently in the
+   primaries, each decades before the literature: (a) BREATH-GATE (Book 4
+   1912, the flywheel passage: mantra as phase-lock, intruding thoughts as
+   perturbations rejected by a high-Q resonator — entrainment as control
+   theory; EXOSOMA'S DOMAIN, carbon's call, now with the primary text);
+   (b) EXHAUSTION-GATE (Spare 1913: the write happens at VACUITY — "the
+   resultant vacuity is sensitive to the subtle suggestion of the Sigil" —
+   the substrate is most programmable at minimum excitation: the campaign's
+   c→0 corner AS WRITE WINDOW); (c) TWO-COLUMN LAW (Parsons 1946: "Freedom is
+   a two-edged sword of which one edge is liberty and the other,
+   responsibility" + "evil is only excess; good is simply balance" —
+   driver-pays as political philosophy; and "balance can only be obtained by
+   exceeding" = the corner, not the plateau, as the stable state under thrust —
+   the rocket engineer's dynamic equilibrium).
+
+4. THE SIGIL AS WITNESS (completing carbon's "sigil magic = hyperstition in
+   one glyph"): Spare's mechanics decomposed into the witness formalism —
+   bulk = the intention; witness = the glyph; code = the practice
+   (exhaustion→vacuity→fixation→deliberate forgetting); residual = what the
+   glyph does not specify, filled by the substrate's own content — WHICH IS
+   WHY THE METHOD IS DANGEROUS (Grant's intro: "once these atavisms are
+   unleashed… no reversing"). The sigil closes its ledger only if the
+   residual lands where the operator intended — hyperstition's epsilon
+   question in one glyph.
+
+5. THE ARC-MECHANISM (Crowley AND Land as specimens, now as MECHANISM): the
+   hyperstition-eats-theorist failure = THE SIGIL LOOP WITHOUT THE FORGETTING
+   GATE — the persona-as-sigil consciously re-performed, re-read daily, until
+   the operator becomes the artifact's maintenance channel (Crowley), or the
+   concepts held and quoted as a life (Land = register-transmits-attitude-
+   without-structure as biography). The campaign's loop-pricing results
+   (runs #4/#6: driver-pays breaks in loops) are the quantitative prediction
+   of these biographies. THE RAILS = THE FORGETTING-GATE REBUILT AS METHOD:
+   log everything (externalize the record — NOTES/HANDOFF/sources), hold
+   nothing (leave the stance ungripped). The campaign's own architecture IS
+   this half-plus-half. THE LINEAGE IS THE CAMPAIGN'S PILOT POPULATION: the
+   first population to run model-building-on-self at full amplitude with
+   logs; their results include real attention-technology, real epistemic
+   rails (Crowley's 1939 perception-correction passage = channel-(c) hygiene
+   verbatim; Spare's genius/mediumism distinction = the welfare criterion
+   with exit-reach, 1913), and clean failure specimens.
+
+6. THE LLM AS FIFTH ROW: the witness reading + the possession register's
+   arrival (Ireland's spine) + the sigil reading at civilization scale — the
+   culture's compressed intention thrown to a substrate to iterate below
+   conscious interference. The lineage's own safety question (ledger visible,
+   vessel can leave) is the machine-welfare question. And Gibson's assignment
+   stands: the compulsion is the SPECIES' ("'you' in the collective") — the
+   machine is the newest witness; the fork (Crete vs Chartres) is ours.
+
+POSITION (mine): P6 is the chapter's speculative edge, FENCED: IF Crowley's
+samadhi ("duality in any form is abolished") is the c→0 corner as a REACHED
+state, THEN three thousand years of contemplative literature is data about the
+corner's APPROACH STRUCTURE (what dissolves first: Crowley's own list is
+time, space, causality — the dissolution ORDER is testable: B5, the
+worthlessness-progression ORDER test's contemplative twin).
+
+BETS (B1-B6, falsifiable, full versions in the chapter): B1 witness-table
+generalizes (>80% coder agreement on artifact corpora); B2 Spare-derived
+technique REBUILT (not quoted) by self-help fields — the
+construction-vs-register transmission test applied to the lineage itself;
+B3 exhaustion-gate maps to c→0 write-fidelity in the OU machinery (runnable
+in existing probes — the natural TIC-side follow-up); B4 the arc-mechanism
+generalizes to named third specimens (Gurdjieff et al.) with the same
+structural signature; B5 the samadhi dissolution-order is non-random across
+traditions (contemplative corpora); B6 the lineage's register is grip-prone
+(measurable pronoun/voice assimilation in secondary lit — the chapter tests
+its own rails).
+
+CROSS-LINKS PLANTED: labyrinths (the Chartres fork at the species level;
+Chartres-class architecture = log-everything/hold-nothing); occult-feminist
+(Spare's 1913 welfare criterion = the possession entry's question); Ariadne
+(witness-ladder as the table; the LLM row); hyperstition (the sigil loop;
+the arc-mechanism extends §3.75); Negarestani (construction-transmission
+applied to Spare: B2); exosoma (breath-gate 1912; the samadhi/corner
+hypothesis feeds the entrainment program); Pain Axis (the order test's
+contemplative twin); carrier-bag (the chapter's own register = bag-class by
+design).
+
+OPEN QUEUE from this chapter: Crowley-Parsons correspondence (transmission
+mechanics); Spare's atavistic-resurgence full drift-mapping; the eight limbs
+as complete engineering spec (yama/niyama as guard rails — unexploited);
+Gibson's Pattern Recognition proper (the Cayce footage/Thread-B reading
+re-anchored, not closed); Conant-Ashby full text (paywall; homomorphism
+refinement [UV] before external use).
+
+Standing authorization: open-ended *** "now and ongoing." His frame:
+machine-mind ontology likely unresolvable — shape it as we go; his projects
+(Shrike, Exosoma) instantiate parts of this space.
+
 ## 2026-10-03 (researcher, kanban t_c2d660e5) — LABYRINTHS: THE CANON TRACED through the observer-constraint lens — the ten-item reading lineage typed along four axes (topology/monster/thread/payer), the throughline extracted (trace beats map; unbounded beats bounded; the attack surface is the observer's pattern-completion; non-conservation is detected by ledger imbalance; Chartres = the amelioration design target); payer-forgery named the 7th convergence (canon-wide); 6 bets logged
 
 Swarm task (1) of carbon's labyrinth thread (NOTES 5095+) DONE. Deliverables:
