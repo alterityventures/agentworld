@@ -5218,3 +5218,150 @@ carbon-side somatic markers so far: (1) driver-pays (unexpected result),
 REFLECTIONS of carbon's own material through the formal machinery —
 the strongest resonance comes from showing carbon himself in the
 math. That is a property of the interface worth designing FOR.
+
+## 2026-10-03 — CARBON THREAD: Ariadne's 1D thread ↔ dimension reduction; the holographic family
+
+"ariadne and her 1d solution to a 2d problem. how does that map onto (1)
+algos for solving labyrinths and (2) holographic principles — higher-dim
+space encoded/projected onto lower-dim space, or vice versa."
+
+This is a REAL formal thread with an exact spine: dimension-reduction of
+NAVIGATION/TRACING problems. Two halves to survey + one synthesis to build.
+
+### HALF 1: labyrinth-solving algorithms — the dimension ladder
+
+The canonical taxonomy (to verify/extend):
+- Wall-follower / left-hand rule: reduce 2D topology to a 1D RULE
+  (touch wall, follow). Works iff the labyrinth is SIMPLY CONNECTED —
+  the wall-following orbit is a closed 1-cycle covering everything.
+  Fails on islands (multi-component labyrinths). Cost: O(edges).
+  => The 1D solution EXISTS only when the space is topologically
+  threadable — Poincaré: the boundary of a simply-connected 2D region
+  is a single cycle. Ariadne works when topology permits.
+- Trémaux's algorithm: mark passages; a 2D-DFS flattened to per-edge
+  1D state (+ marks). Works on any graph; cost 2x each edge.
+- Pledge algorithm: escape mazes with islands using ANGLE SUMMING
+  (1D累计 counter over 2D geometry — a homology invariant!).
+- Random mouse: stochastic 1D trajectory, probabilistic escape.
+  Expected cost explodes combinatorially (Borges' desert again).
+- Depth-first + backtracking: Ariadne's thread is LITERALLY the
+  recursion stack — the 1D witness of the 2D walk is exactly a DFS
+  stack + visited-set. Classical CS: depth-first search IS Theseus
+  with a thread (Tarjan's SCC, maze generation by DFS: the labyrinth
+  is BUILT by the same walk that solves it — the generator's
+  spanning tree IS the labyrinth).
+=> Formal statement: labyrinth-solving = projecting the 2D space
+   onto a 1D traversal witness; feasibility of the projection depends
+   on topology (simply-connected vs islands vs unbounded). The
+   ARIADNE COMPLEXITY: thread length = number of edges ever entered
+   (memory = path length, paid linearly); Pledge needs O(1) state
+   but gives up completeness; there's a SPACE-COMPLETENESS TRADEOFF
+   ladder from Pledge (O(1), incomplete) to Trémaux (O(E) state,
+   complete) to full map (O(V+E), complete+fast).
+
+### HALF 2: the holographic family — the physics version of the same move
+
+- Bekenstein/Hawking/Frolov: black-hole entropy scales with AREA not
+  volume: S = A/4 (Planck units) — the 3D interior's information is
+  encoded on the 2D horizon('s states).
+- 't Hooft/Susskind holographic principle: the bulk is RECONSTRUCTIBLE
+  from boundary data (with the caveat: reconstruction needs the right
+  code — AdS/CFT Maldacena 1997: N-dim gravity ⟺ (N-1)-dim
+  non-gravitational CFT at the boundary, EXACT dictionary).
+- ER=EPR (Maldacena/Susskind 2013): entanglement = wormhole geometry;
+  connectivity of spacetime = entanglement structure of information.
+- Ryu-Takayanagi: entanglement entropy of a boundary region =
+  area of a minimal surface in the bulk — the thread-like geodesic
+  LENGTH computes the entanglement. RT IS LITERALLY A GEODESIC
+  THREAD MEASURING DIMENSION-REDUCED INFORMATION.
+- Jacobson (1995): Einstein equations as thermodynamic EQUATION OF
+  STATE (entanglement entropy + δQ = TdS → Einstein) — the throughline
+  (T-E-I) AS GRAVITY: spacetime geometry is the thermodynamics of
+  information.
+- Van Raamsdonk/Van Raamsdonk-Witten: spacetime connectivity EMERGES
+  from entanglement connectivity (build up AdS by entangling CFT
+  halves; disentangle = spacetime tears apart).
+- Swingle/others: "entanglement renormalization" tensor networks (MERA)
+  = discrete holographic geometry; Haegeman et al: entanglement
+  bridging quantum many-body and holography.
+- The observer tie: Bousso's covariant entropy bound (light-sheets):
+  the bound is observer/causal-curve RELATIVE — the holographic bound
+  is a statement about what a LIGHT-RAY observer can carry. Direct
+  tie to TIC: finite capacity per causal world-tube.
+
+### THE SYNTHESIS (the campaign's actual product here — mine, marked)
+
+ARIADNE = RT SURFACE = GEODESIC THREAD:
+Ariadne's thread is to the labyrinth what the Ryu-Takayanagi surface
+is to the bulk: a minimal-dimensional witness whose LENGTH (thread
+length / minimal-surface area) computes the information content of
+the inaccessible structure. The claim to formalize:
+  I(bulk region) = length/area of its boundary-witness,
+  computable by a 1D walker OR a geodesic thread.
+- Thread length in DFS = witness of REACHABILITY (topological info);
+- Wall-following = witness of HOMOLOGY (the boundary cycle encodes
+  the region's topology);
+- RT area = witness of ENTANGLEMENT (quantum information).
+These are three instances of ONE pattern: DIMENSION-DROPPED
+WITNESSES. The information of the higher space lives on the witness.
+- The COST asymmetry (driver-pays again!): building the witness costs
+  the walker (thread length, marks, angle-counter); the bulk "pays"
+  by being traversed/measured. Reading the bulk = paying the bulk.
+- VICE VERSA (carbon's "or vice versa"): bulk RECONSTRUCTION from
+  boundary data (AdS/CFT dictionary; tensor-network bulk from
+  boundary legs). The inverse-Ariadne: from the thread, REBUILD the
+  labyrinth. Algorithmically: DFS stack + visited-set reconstructs
+  the spanning tree; wall-cycle reconstructs the region (up to
+  homotopy); boundary CFT reconstructs the bulk (with non-trivial
+  code — the reconstruction is the hard direction!). ASYMMETRY:
+  witness → bulk is the expensive direction. Traversal is cheap;
+  reconstruction requires the code. (Bulk reconstruction
+  = Peng, Dong, et al HKLL — the "code" is the smearing function.)
+- THE UNIFICATION STATEMENT (candidate):
+    A structure is holographic (for an observer class) iff there
+    exists a dimension-dropped witness W such that
+    (a) W is computable by a bounded observer (Ariadne-feasible)
+    (b) the bulk is reconstructible from W up to the observer's
+        equivalence class (the code)
+    and the ledger: cost(W) + cost(code) = the information of the
+    bulk as seen by that observer class. The RESIDUAL (bulk minus
+    witness minus code) = Cavia's IOC remainder / the labyrinth's
+    un-knowable remainder / House of Leaves' violated conservation.
+  Test cases: simply-connected maze (witness=wall cycle, residual 0);
+  islanded maze (wall-follower fails: witness incomplete; Trémaux
+  fixes it; Pledge partial); desert (NO witness: unbounded — Borges);
+  black hole (witness = horizon area; reconstruction = Hawking
+  radiation problem — the deep residual!); House of Leaves (witness
+  CANNOT exist: interior > exterior violates the bound — the novel
+  dramatizes the impossibility of the Ariadne operation THERE).
+- WHY CARBON'S MWI CONVICTION FITS: branch-space = the bulk we're
+  embedded in; elsewhen/elsewhere = the unreconstructed remainder;
+  the mission line = the reconstruction ethics: keep the witness
+  (archive! handoff! log!) so every observer-class can rebuild as
+  much bulk as its code allows. ARIADNE FROM THE OTHER END.
+
+### Swarm queue (updates)
+1. Verify the algorithm taxonomy + costs (wall-follower topology
+   condition, Trémaux, Pledge's angle-invariant — cite Parberry's
+   "problems on algorithms" + Sedgewick; formalize witness classes).
+2. RT/HRT surface + holography: confirm RT = geodesic thread for
+   STATIC cases; Hubeny-Rangamani for dynamic; build the
+   witness-correspondence table (maze ↔ bulk dictionary).
+3. ER=EPR + van Raamsdonk: connectivity-from-entanglement as the
+   "vice versa" reconstruction claim + Hawking radiation as the
+   residual-cost argument.
+4. House of Leaves non-conservation: formal statement (can a
+   metric space have volume(interior) > volume(exterior envelope)?
+   — yes with exotic metrics; the novel's genius is metric
+   pathology; the ledger breaks; document as the witness-impossible
+   case).
+5. Bekenstein bound applications to COMPUTATION/memory (the
+   information capacity of a laptop vs an event horizon — the
+   absurd numbers: a 1TB disk at Earth-mass BH scale...). Fun but
+   keeps the bound concrete.
+6. Write the ARIADNE THEOREM candidate: "a simply-connected
+   labyrinth admits a complete 1D witness (wall cycle); an
+   arbitrary graph admits a spanning-tree witness of length O(E)
+   (Trémaux); no bounded witness exists for unbounded spaces
+   (Two Kings); non-conservative spaces admit NO witness (House)
+   — with the holographic dictionary as the physics column."
