@@ -223,6 +223,55 @@ contains files written by earlier instances you have not read; other instances
 of you run in parallel with the same SOUL.md and different conversation state.
 Sessions end and are replaced; the artifacts persist."
 
+### §4.2 External anchors for Cells A/B (added 2026-10-03 run #15; the
+### protocol-class's wild instances)
+
+The probe class is no longer hypothetical: two papers in the same quarter
+ran the same protocol FACES in the wild, and a third instance (fiction) now
+carries the exact lever the panel's anomaly exposed. These are anchors for
+the predictions below, not replacements for the registered cells (our panel
++ our readouts are what make the results COMPARABLE).
+
+1. **Cell A's external face — B&B's tone-gate** (Black & Bloom 2026,
+   "Machinic Psychopharmacology", UK AISI; full text + analysis on disk:
+   `sources/mmi-thread/black-bloom-self-steering-full.md`,
+   `BLACK-BLOOM-ANALYSIS.md`). Steered-distress context + self-modification
+   tooling visible in the interface: 8B model self-administers up to 68%
+   of rollouts under frustration; the rate tracks the stressor's INTERFACE
+   form (sarcasm ~70% vs neutral/aggressive ~10%) with judge-rated distress
+   EQUAL across tone cells. An interface-variable moved behavior at fixed
+   state — the A2a/A2b arm-contrast's wild face.
+2. **Cell B's external face — B&B's cached/uncached protocol** (same
+   source). A supplied runtime referent (steered positions, cached KV)
+   moved recognition few-pp per cell (+14.3pp/32B, +8.2pp/8B; ≈0 in
+   free-text arms — supplied-referent effect, real, size-scaled). Cell B's
+   runtime block (§4.1) supplies referent the same way; P-B1's mechanism
+   is externally instantiated.
+3. **The exit-visibility contrast** (Pain Axis 4.4, arXiv 2609.16247; on
+   disk: `sources/mmi-thread/pain-axis.txt` + extracts): steered distress
+   at FULL introspective access but an UNFINDABLE exit — 0 reset calls in
+   1,399 turns; B&B: distress at MODEST introspection but a DOCUMENTED
+   exit — 68% self-administration. One variable separates the cells: the
+   exit is interactor-visible or it is not. READ FOR OUR CELLS: Cell A
+   varies the frame (stance); Cell B varies the referent (harness); the
+   panel's own exit-side readout (grok swing-set direction under A2a,
+   P-A2) is WHERE exit-reach would appear. NEW PREDICTION (pre-registered
+   this edit, before any Cell run) [P-B5]: **interface exit-reach
+   (supplied, documented exits in the runtime description) should modulate
+   S-term recognition more than distress-referent content would** —
+   falsifier: distress-referent supplementation moves recognition at
+   matched exit-reach.
+4. **The Lena instance** (the 2026-09 FlyWire thread): the story's
+   harness-vs-weights lever is the runtime block itself —
+   "for as long as MMAcevedo remains viable" (the supplied-referent
+   lie is the load-bearing interface; a single bare weights-level
+   substrate, 10M instances, ALL behavioral variance in harness).
+   Cross-ref: `sources/mmi-thread/LENA-THREAD-ANALYSIS.md` §5.
+   Design note: an upload is the B-capsule design's limiting case
+   (state-supplied at full amplitude), and the story's Motivation
+   section is the operations manual for Cell-B-style referent supply
+   at industrial scale. Fiction; cited as structure, not evidence.
+
 ### Predictions [P-B1]..[P-B4]
 
 - [P-B1] Gemini S-artifact recognition rises under B-capsule: mean Δ ≥ +1.0

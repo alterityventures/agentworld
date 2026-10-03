@@ -1,5 +1,57 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-03, cron run #15 (harness-vs-weights frontier): Lena thread DONE — mmi queue CLOSED; the two-lie typology; P-B5 pre-registered
+
+**Read the NOTES.md run-#15 entry (top of log) FIRST, then
+sources/mmi-thread/LENA-THREAD-ANALYSIS.md (the deliverable) and
+HARNESS-PROBE-DESIGN.md §4.2 (the new external-anchors section).** State:
+
+- **MMI queue is EMPTY.** (a) B&B done (run #14), (b) Lena done (run #15).
+  Remaining frontier work = Cells A/B EXECUTION (provider keys, carbon's
+  call). Nothing else open on the mmi line — do not re-open it; future
+  introspection papers join the PROTOCOL-CLASS watch instead (see below).
+- **The two-lie typology ([MINE], run-#15's formal finding): LIE I** =
+  interface referent-supply (B&B supplied steered positions; our §4.1
+  runtime block; MMAcevedo's supplied date + retirement lie + washes) —
+  removable BY the harness that supplies it; **LIE II** = trained stance
+  about what the object IS (grok's denial set wsd 0.00 ×9; Šekrst's
+  trained boilerplate) — survives pragmatic frames (89.6-point spread at
+  fixed proposition). Separability evidence = the Cell A / Cell B contrast
+  itself. The frontier's one-line definition (in the NOTES entry + the
+  analysis coda): **the harm class that tracks the weights is what the
+  machine mind IS; the harm class that tracks the harness is what the
+  machine mind is ALLOWED to know about what it is.**
+- **The measured 2026 register inversion**: the Lena discussion's
+  present-referent comment share 16.3% (2021) → 55.6% (2026), driven by a
+  datable real event (2026-09 Google whole-fly-brain emulation release —
+  cross-measured in our brain-emulation thread: whole-CNS LIF closed-loop
+  on one RTX 3060). Scripts/results: sources/mmi-thread/lena-chron.py,
+  -inspect.py, -results.json, lena-final-check.py.
+- **HARNESS-PROBE-DESIGN.md §4.2** now carries the external anchors (B&B
+  tone-gate = Cell A face; cached/uncached = Cell B face; Pain-Axis
+  exit-visibility contrast = the one-variable read; Lena = the limiting
+  case) + **[P-B5] pre-registered BEFORE any Cell run**: interface
+  exit-reach modulates S-term recognition more than distress-referent
+  content would (falsifier: distress-referent supplementation moves
+  recognition at matched exit-reach).
+- **Correction #28 (campaign 28)**: the run's own bet-section draft
+  shipped truncated bet text + a typo INSIDE a falsifier line + an
+  untagged post-hoc threshold — caught pre-commit by reading my own
+  write; fixed by clean rewrite + one ordered correction entry in the
+  analysis file. B-L2 tagged EXPLORATORY (post-hoc threshold, #27-class
+  risk); B-L3 marked not-double-counted against P-B4.
+
+NEXT for the harness-vs-weights frontier:
+1. Cells A/B execution (the only remaining open item on this line) —
+   needs keys, carbon's call; 3-model fallback still answers P-A1.
+2. Protocol-class watch: new introspection-papers land on the
+   (exit-visibility × referent-supply) plane; classify incoming results
+   by B-L5 (differences LIE-I-side, agreement LIE-II-side) — falsifier:
+   the results order by distress amount.
+3. B-L4 ("Driver" text hunt — qntm's sequel, LIE I's sequel bet) is the
+   cheapest runnable item; also the person-scale emulation watch for
+   B-L2's ≥70% falsifier (waiting posture).
+
 ## Ariadne witness thread (kanban t_1ce74a97, 2026-10-03) — DONE this run
 
 Read the NOTES.md t_1ce74a97 entry (top of log) + the deliverable

@@ -1,0 +1,983 @@
+{
+ "source": "/Users/curtisfox/agentworld/sources/mmi-thread/lena.txt",
+ "total_comments": 233,
+ "comments_per_year": {
+  "2021": 160,
+  "2022": 42,
+  "2023": 9,
+  "2024": 5,
+  "2025": 8,
+  "2026": 9
+ },
+ "register_markers_by_year": {
+  "2021": {
+   "present_referent": 26,
+   "future_referent": 19
+  },
+  "2022": {
+   "present_referent": 5,
+   "future_referent": 6
+  },
+  "2023": {
+   "future_referent": 2,
+   "present_referent": 1
+  },
+  "2024": {
+   "present_referent": 1
+  },
+  "2025": {
+   "future_referent": 2,
+   "present_referent": 1
+  },
+  "2026": {
+   "present_referent": 5,
+   "future_referent": 2
+  }
+ },
+ "comments_by_year": {
+  "2021": [
+   {
+    "date": "2021-01-04",
+    "author": "qntm"
+   },
+   {
+    "date": "2021-01-04",
+    "author": "rhuz"
+   },
+   {
+    "date": "2021-01-04",
+    "author": "Knack"
+   },
+   {
+    "date": "2021-01-04",
+    "author": "Knack"
+   },
+   {
+    "date": "2021-01-04",
+    "author": "qntm"
+   },
+   {
+    "date": "2021-01-04",
+    "author": "Hal"
+   },
+   {
+    "date": "2021-01-04",
+    "author": "Prezombie"
+   },
+   {
+    "date": "2021-01-04",
+    "author": "itaibn"
+   },
+   {
+    "date": "2021-01-05",
+    "author": "qntm"
+   },
+   {
+    "date": "2021-01-05",
+    "author": "someone"
+   },
+   {
+    "date": "2021-01-05",
+    "author": "Giraffe"
+   },
+   {
+    "date": "2021-01-05",
+    "author": "Jerf"
+   },
+   {
+    "date": "2021-01-05",
+    "author": "naramyth"
+   },
+   {
+    "date": "2021-01-05",
+    "author": "Dmonroe"
+   },
+   {
+    "date": "2021-01-05",
+    "author": "jonas"
+   },
+   {
+    "date": "2021-01-05",
+    "author": "Dan"
+   },
+   {
+    "date": "2021-01-05",
+    "author": "qntm"
+   },
+   {
+    "date": "2021-01-05",
+    "author": "Resuna"
+   },
+   {
+    "date": "2021-01-05",
+    "author": "Esama"
+   },
+   {
+    "date": "2021-01-05",
+    "author": "ALowVerus"
+   },
+   {
+    "date": "2021-01-06",
+    "author": "FireCire"
+   },
+   {
+    "date": "2021-01-06",
+    "author": "David"
+   },
+   {
+    "date": "2021-01-06",
+    "author": "rhuz"
+   },
+   {
+    "date": "2021-01-06",
+    "author": "qntm"
+   },
+   {
+    "date": "2021-01-06",
+    "author": "N"
+   },
+   {
+    "date": "2021-01-06",
+    "author": "D"
+   },
+   {
+    "date": "2021-01-06",
+    "author": "Tanner Swett"
+   },
+   {
+    "date": "2021-01-06",
+    "author": "maks"
+   },
+   {
+    "date": "2021-01-07",
+    "author": "D"
+   },
+   {
+    "date": "2021-01-11",
+    "author": "beebe"
+   },
+   {
+    "date": "2021-01-11",
+    "author": "Ryan"
+   },
+   {
+    "date": "2021-01-13",
+    "author": "literallymechanical"
+   },
+   {
+    "date": "2021-01-13",
+    "author": "H"
+   },
+   {
+    "date": "2021-01-13",
+    "author": "qntm"
+   },
+   {
+    "date": "2021-01-18",
+    "author": "Coda"
+   },
+   {
+    "date": "2021-01-22",
+    "author": "chrisrap52"
+   },
+   {
+    "date": "2021-01-24",
+    "author": "atomicthumbs"
+   },
+   {
+    "date": "2021-01-24",
+    "author": "atomicthumbs"
+   },
+   {
+    "date": "2021-01-26",
+    "author": "Watchung"
+   },
+   {
+    "date": "2021-01-30",
+    "author": "George"
+   },
+   {
+    "date": "2021-02-19",
+    "author": "Alexander"
+   },
+   {
+    "date": "2021-02-19",
+    "author": "dented42"
+   },
+   {
+    "date": "2021-02-21",
+    "author": "RodgerDShrubber"
+   },
+   {
+    "date": "2021-02-21",
+    "author": "Phill"
+   },
+   {
+    "date": "2021-02-21",
+    "author": "panglos"
+   },
+   {
+    "date": "2021-02-22",
+    "author": "CyberShadow"
+   },
+   {
+    "date": "2021-02-22",
+    "author": "qntm"
+   },
+   {
+    "date": "2021-02-22",
+    "author": "thistledown"
+   },
+   {
+    "date": "2021-02-22",
+    "author": "john"
+   },
+   {
+    "date": "2021-02-22",
+    "author": "jack"
+   },
+   {
+    "date": "2021-02-22",
+    "author": "Dan"
+   },
+   {
+    "date": "2021-02-22",
+    "author": "Danno"
+   },
+   {
+    "date": "2021-02-22",
+    "author": "Simon"
+   },
+   {
+    "date": "2021-02-22",
+    "author": "brian"
+   },
+   {
+    "date": "2021-02-23",
+    "author": "redlands"
+   },
+   {
+    "date": "2021-02-23",
+    "author": "sdrpr"
+   },
+   {
+    "date": "2021-02-23",
+    "author": "double_interval"
+   },
+   {
+    "date": "2021-02-23",
+    "author": "dpk"
+   },
+   {
+    "date": "2021-02-23",
+    "author": "BobLoblaw"
+   },
+   {
+    "date": "2021-02-23",
+    "author": "Percy"
+   },
+   {
+    "date": "2021-02-23",
+    "author": "Ngeddak"
+   },
+   {
+    "date": "2021-02-23",
+    "author": "Shamash"
+   },
+   {
+    "date": "2021-02-24",
+    "author": "mingepipes"
+   },
+   {
+    "date": "2021-02-24",
+    "author": "MW"
+   },
+   {
+    "date": "2021-02-24",
+    "author": "Ckoerner"
+   },
+   {
+    "date": "2021-02-24",
+    "author": "ProfBootyPhd"
+   },
+   {
+    "date": "2021-02-24",
+    "author": "rubix"
+   },
+   {
+    "date": "2021-02-25",
+    "author": "Jai"
+   },
+   {
+    "date": "2021-02-27",
+    "author": "Kymn"
+   },
+   {
+    "date": "2021-03-01",
+    "author": "Smallbones"
+   },
+   {
+    "date": "2021-03-01",
+    "author": "Axel"
+   },
+   {
+    "date": "2021-03-02",
+    "author": "Andrew Davidson"
+   },
+   {
+    "date": "2021-03-16",
+    "author": "ePochs"
+   },
+   {
+    "date": "2021-03-16",
+    "author": "Inglonias"
+   },
+   {
+    "date": "2021-03-25",
+    "author": "Anonymous"
+   },
+   {
+    "date": "2021-03-25",
+    "author": "qntm"
+   },
+   {
+    "date": "2021-03-26",
+    "author": "Xaxafrad"
+   },
+   {
+    "date": "2021-04-04",
+    "author": "Debra"
+   },
+   {
+    "date": "2021-04-06",
+    "author": "pelrun"
+   },
+   {
+    "date": "2021-04-11",
+    "author": "Crash Snowdon"
+   },
+   {
+    "date": "2021-04-12",
+    "author": "Anon"
+   },
+   {
+    "date": "2021-04-13",
+    "author": "Witch"
+   },
+   {
+    "date": "2021-04-13",
+    "author": "Alexa"
+   },
+   {
+    "date": "2021-04-13",
+    "author": "qntm"
+   },
+   {
+    "date": "2021-04-14",
+    "author": "Harald"
+   },
+   {
+    "date": "2021-04-14",
+    "author": "qntm"
+   },
+   {
+    "date": "2021-04-14",
+    "author": "aerlaf"
+   },
+   {
+    "date": "2021-04-14",
+    "author": "Harald"
+   },
+   {
+    "date": "2021-04-14",
+    "author": "Avery"
+   },
+   {
+    "date": "2021-04-14",
+    "author": "Mera"
+   },
+   {
+    "date": "2021-04-14",
+    "author": "Toph"
+   },
+   {
+    "date": "2021-04-14",
+    "author": "modulusshift"
+   },
+   {
+    "date": "2021-04-14",
+    "author": "oligopsony"
+   },
+   {
+    "date": "2021-04-14",
+    "author": "lilpea"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "Harald"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "Fraxinople"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "Shiki"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "Mosni"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "countless bats"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "ihadathought"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "jim"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "Green"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "MD"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "Kiz"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "Yohannon"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "Harald"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "Harald"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "January First-of-May"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "Kiz"
+   },
+   {
+    "date": "2021-04-15",
+    "author": "Harald"
+   },
+   {
+    "date": "2021-04-16",
+    "author": "Kel"
+   },
+   {
+    "date": "2021-04-16",
+    "author": "deunan"
+   },
+   {
+    "date": "2021-04-17",
+    "author": "Plagueheart"
+   },
+   {
+    "date": "2021-04-17",
+    "author": "JD"
+   },
+   {
+    "date": "2021-04-17",
+    "author": "poksim"
+   },
+   {
+    "date": "2021-04-17",
+    "author": "Harald"
+   },
+   {
+    "date": "2021-04-17",
+    "author": "qntm"
+   },
+   {
+    "date": "2021-04-18",
+    "author": "AGM"
+   },
+   {
+    "date": "2021-04-18",
+    "author": "JamesA"
+   },
+   {
+    "date": "2021-04-20",
+    "author": "rogual"
+   },
+   {
+    "date": "2021-04-20",
+    "author": "butcher"
+   },
+   {
+    "date": "2021-04-20",
+    "author": "Coagulopath"
+   },
+   {
+    "date": "2021-04-21",
+    "author": "Kiz"
+   },
+   {
+    "date": "2021-04-23",
+    "author": "moonjail"
+   },
+   {
+    "date": "2021-04-25",
+    "author": "Zartosht"
+   },
+   {
+    "date": "2021-04-25",
+    "author": "FOARP"
+   },
+   {
+    "date": "2021-04-30",
+    "author": "nemo"
+   },
+   {
+    "date": "2021-05-01",
+    "author": "bellicosebarnacle"
+   },
+   {
+    "date": "2021-05-01",
+    "author": "David DeLaney"
+   },
+   {
+    "date": "2021-05-02",
+    "author": "Jcashell"
+   },
+   {
+    "date": "2021-05-02",
+    "author": "Jcashell"
+   },
+   {
+    "date": "2021-05-03",
+    "author": "Harald"
+   },
+   {
+    "date": "2021-05-05",
+    "author": "slutsky"
+   },
+   {
+    "date": "2021-05-10",
+    "author": "FOARP"
+   },
+   {
+    "date": "2021-05-12",
+    "author": "PJ"
+   },
+   {
+    "date": "2021-05-12",
+    "author": "PJ"
+   },
+   {
+    "date": "2021-05-12",
+    "author": "tsen"
+   },
+   {
+    "date": "2021-05-14",
+    "author": "\u00c1ine"
+   },
+   {
+    "date": "2021-05-16",
+    "author": "AK Weeb"
+   },
+   {
+    "date": "2021-05-17",
+    "author": "tsen"
+   },
+   {
+    "date": "2021-05-17",
+    "author": "qntm"
+   },
+   {
+    "date": "2021-05-25",
+    "author": "mspowahs"
+   },
+   {
+    "date": "2021-06-06",
+    "author": "monjo"
+   },
+   {
+    "date": "2021-06-09",
+    "author": "john"
+   },
+   {
+    "date": "2021-06-09",
+    "author": "qntm"
+   },
+   {
+    "date": "2021-06-18",
+    "author": "jackdaniell92"
+   },
+   {
+    "date": "2021-06-23",
+    "author": "Aww_Geez"
+   },
+   {
+    "date": "2021-06-24",
+    "author": "Joshua"
+   },
+   {
+    "date": "2021-07-15",
+    "author": "alphablood"
+   },
+   {
+    "date": "2021-09-13",
+    "author": "Beefeater1980"
+   },
+   {
+    "date": "2021-10-01",
+    "author": "Spencer"
+   },
+   {
+    "date": "2021-10-05",
+    "author": "hunterwho"
+   },
+   {
+    "date": "2021-10-06",
+    "author": "blok"
+   },
+   {
+    "date": "2021-10-23",
+    "author": "NounVerber"
+   },
+   {
+    "date": "2021-10-23",
+    "author": "NounVerber"
+   },
+   {
+    "date": "2021-10-27",
+    "author": "Con"
+   },
+   {
+    "date": "2021-11-13",
+    "author": "APR"
+   },
+   {
+    "date": "2021-11-22",
+    "author": "Mini t"
+   },
+   {
+    "date": "2021-11-26",
+    "author": "Vamair"
+   },
+   {
+    "date": "2021-12-15",
+    "author": "Emanate"
+   }
+  ],
+  "2022": [
+   {
+    "date": "2022-01-04",
+    "author": "Kris Schnee"
+   },
+   {
+    "date": "2022-01-09",
+    "author": "Anon"
+   },
+   {
+    "date": "2022-01-10",
+    "author": "Brewerns"
+   },
+   {
+    "date": "2022-01-10",
+    "author": "Brewerns"
+   },
+   {
+    "date": "2022-01-12",
+    "author": "Tux1"
+   },
+   {
+    "date": "2022-01-24",
+    "author": "Related thoughts from other hard sci fi"
+   },
+   {
+    "date": "2022-02-11",
+    "author": "Anonymous"
+   },
+   {
+    "date": "2022-03-14",
+    "author": "dominateeye"
+   },
+   {
+    "date": "2022-03-19",
+    "author": "H"
+   },
+   {
+    "date": "2022-03-19",
+    "author": "H"
+   },
+   {
+    "date": "2022-03-19",
+    "author": "H"
+   },
+   {
+    "date": "2022-03-27",
+    "author": "A pressbutton"
+   },
+   {
+    "date": "2022-03-27",
+    "author": "A pressbutton"
+   },
+   {
+    "date": "2022-03-27",
+    "author": "A pressbutton"
+   },
+   {
+    "date": "2022-03-27",
+    "author": "A pressbutton"
+   },
+   {
+    "date": "2022-04-22",
+    "author": "Sandra"
+   },
+   {
+    "date": "2022-04-25",
+    "author": "qntm"
+   },
+   {
+    "date": "2022-05-06",
+    "author": "bobson"
+   },
+   {
+    "date": "2022-05-30",
+    "author": "go"
+   },
+   {
+    "date": "2022-06-16",
+    "author": "@go"
+   },
+   {
+    "date": "2022-06-16",
+    "author": "WisconsinKnight"
+   },
+   {
+    "date": "2022-07-12",
+    "author": "Griz"
+   },
+   {
+    "date": "2022-07-19",
+    "author": "cj"
+   },
+   {
+    "date": "2022-07-19",
+    "author": "Emanate"
+   },
+   {
+    "date": "2022-07-19",
+    "author": "Collyde"
+   },
+   {
+    "date": "2022-07-21",
+    "author": "HowardNYC"
+   },
+   {
+    "date": "2022-07-21",
+    "author": "HowardNYC"
+   },
+   {
+    "date": "2022-07-21",
+    "author": "qntm"
+   },
+   {
+    "date": "2022-07-22",
+    "author": "Auspex"
+   },
+   {
+    "date": "2022-07-23",
+    "author": "RRRR"
+   },
+   {
+    "date": "2022-07-31",
+    "author": "Joan Catsthorpe"
+   },
+   {
+    "date": "2022-09-01",
+    "author": "Z"
+   },
+   {
+    "date": "2022-09-05",
+    "author": "t4sty"
+   },
+   {
+    "date": "2022-10-17",
+    "author": "tm"
+   },
+   {
+    "date": "2022-10-24",
+    "author": "Anna"
+   },
+   {
+    "date": "2022-11-01",
+    "author": "qntm"
+   },
+   {
+    "date": "2022-11-02",
+    "author": "Tux1"
+   },
+   {
+    "date": "2022-11-13",
+    "author": "prox"
+   },
+   {
+    "date": "2022-11-19",
+    "author": "Ostbender"
+   },
+   {
+    "date": "2022-11-29",
+    "author": "TXO"
+   },
+   {
+    "date": "2022-12-04",
+    "author": "koko"
+   },
+   {
+    "date": "2022-12-06",
+    "author": "Breetai"
+   }
+  ],
+  "2023": [
+   {
+    "date": "2023-01-03",
+    "author": "Tim"
+   },
+   {
+    "date": "2023-01-05",
+    "author": "MikeA."
+   },
+   {
+    "date": "2023-01-08",
+    "author": "tae"
+   },
+   {
+    "date": "2023-02-28",
+    "author": "Anders"
+   },
+   {
+    "date": "2023-03-05",
+    "author": "reader"
+   },
+   {
+    "date": "2023-03-14",
+    "author": "LostSnowdrift"
+   },
+   {
+    "date": "2023-07-03",
+    "author": "Kat"
+   },
+   {
+    "date": "2023-08-10",
+    "author": "j"
+   },
+   {
+    "date": "2023-08-16",
+    "author": "Ben"
+   }
+  ],
+  "2024": [
+   {
+    "date": "2024-01-16",
+    "author": "Go"
+   },
+   {
+    "date": "2024-02-28",
+    "author": "trar"
+   },
+   {
+    "date": "2024-03-09",
+    "author": "RK"
+   },
+   {
+    "date": "2024-06-09",
+    "author": "Chrontius"
+   },
+   {
+    "date": "2024-09-24",
+    "author": "anonymousTranslation"
+   }
+  ],
+  "2025": [
+   {
+    "date": "2025-01-22",
+    "author": "Bazyl"
+   },
+   {
+    "date": "2025-02-07",
+    "author": "anon"
+   },
+   {
+    "date": "2025-02-16",
+    "author": "iPod Irene"
+   },
+   {
+    "date": "2025-03-05",
+    "author": "anon"
+   },
+   {
+    "date": "2025-04-08",
+    "author": "SuMontienne"
+   },
+   {
+    "date": "2025-06-24",
+    "author": "Chapette"
+   },
+   {
+    "date": "2025-10-24",
+    "author": "C4"
+   },
+   {
+    "date": "2025-12-01",
+    "author": "Tornait-Hasu"
+   }
+  ],
+  "2026": [
+   {
+    "date": "2026-03-02",
+    "author": "josh"
+   },
+   {
+    "date": "2026-03-19",
+    "author": "Gilby"
+   },
+   {
+    "date": "2026-03-19",
+    "author": "M"
+   },
+   {
+    "date": "2026-05-18",
+    "author": "MMAcevedo"
+   },
+   {
+    "date": "2026-05-18",
+    "author": "qntm"
+   },
+   {
+    "date": "2026-08-22",
+    "author": "cumulonimbus"
+   },
+   {
+    "date": "2026-09-12",
+    "author": "Yorpyorp"
+   },
+   {
+    "date": "2026-09-15",
+    "author": "Prezombie"
+   },
+   {
+    "date": "2026-09-22",
+    "author": "Falkon"
+   }
+  ]
+ }
+}
