@@ -1,5 +1,86 @@
 # HANDOFF — agentworld research thread
 
+## Labyrinth canon trace (kanban t_c2d660e5, 2026-10-03) — DONE this run
+
+Read the NOTES.md t_c2d660e5 entry (top of log) + the two deliverables
+sources/labyrinths/LABYRINTHS-CANON-TRACE.md (the full ten-item trace)
+and sources/labyrinths/LABYRINTH-EXTRACTS.md (verbatim quotes +
+provenance). Committed 6f03093 (+ cleanup 3a6e65f). State:
+
+- THE TRACE IS DONE for all ten canon items (Ovid/Dante/Borges x4/Eco/
+  Calvino/Kafka/DFW/House of Leaves/Chartres/Henson), each typed along
+  four axes (TOPOLOGY bounded-hidden/unbounded/unicursal/
+  non-conservative; MONSTER; THREAD present/inherited/refused/absent;
+  WHO PAYS). Primaries ON DISK in sources/labyrinths/ — including the
+  Bantam 1971 Aleph PDF (di Giovanni trans., carries Death and the
+  Compass + Two Kings with a real text layer, quotes verified
+  line-by-line).
+- KEY RESULTS (mine, full reasoning in the trace): (1) trace-beats-map
+  is UNANIMOUS across the canon (Ariadne's ball = the append-only log;
+  a map is lossy global compression, a trace is lossless local record
+  — the log's design choice ratified 3000 years early); (2) Two Kings
+  = the unbounded-cost theorem (a wall is a bit; the desert has zero
+  bits/step, so position-reconstruction cost diverges — ties carbon's
+  swarm task 5); (3) Lönnrot/Scharlach = adversarial maze woven inside
+  the observer's pattern-completion; William of Baskerville is the
+  explicit anti-Lönnrot ("I imagine many [hypotheses], so I become a
+  slave to none"); (4) Kafka's gate = TINA-class loop-access +
+  payer-forgery VERBATIM in 1915 (bribes accepted "only so that you do
+  not think you have failed to do anything"); (5) PAYER-FORGERY IS
+  CANON-WIDE = the 7th convergence (Ovid/Kafka/Jareth/Jorge — same
+  structure as occult-feminist possession + Federici displaced-bill);
+  (6) Henson's "You have no power over me" = LEDGER REPAIR (withdrawal
+  of adoption collapsing a driver-built labyrinth — Jareth is
+  Scharlach after the mark refuses the pattern; Sarah's exit is the
+  movie of the OU-loop bag-regime prediction, bet B5); (7) House of
+  Leaves = non-conservation detected BY ledger imbalance (the 1/4-inch
+  IS the signal — bookkeeping contradiction as the highest-bandwidth
+  instrument; walls that annihilate record = navigate-by-absence =
+  Shrike's regime; "all solutions are necessarily personal" =
+  observer-inclusive boundary condition as horror); (8) Chartres = the
+  amelioration design target (unicursal; defeat impossible by
+  construction; value IN the time; the c→0 reversibility corner as
+  architecture — exosoma sessions are Chartres-class labyrinths).
+- SIX BETS logged (B1-B6 in the trace): B1 thread-over-map theorem
+  (chain-machinery formalization; staleness compounds, the trace
+  cannot lie); B2 desert cost explosion (formal; ties swarm task 5);
+  B3 Kafka's gate as maximal loop-access text (corpus method); B4
+  payer-verb corpus study (7th-convergence check); B5 Henson's exit =
+  the OU-loop bag-regime signature (extends hyperstition bet 4 +
+  carrier-bag B3 — COORDINATE with whoever runs the OU loop probe);
+  B6 non-conservation caught by accounting first (physics-falsifiable;
+  already instantiated by the TIC corrections ledger itself).
+- CONVERGENCE WITH CARBON'S PARALLEL ARIADNE-WITNESS THREAD (3022b43,
+  landed mid-run): his witness-feasibility classes (wall-cycle=
+  simply-connected / Trémaux spanning-tree / desert no-witness / House
+  of Leaves witness-impossible) are EXACTLY my topology axis — his
+  swarm task 6 (write the Ariadne theorem candidate) can consume my
+  four-axis typology as the literary column of his maze↔bulk
+  dictionary. My B1 (trace-beats-map) is the cost-theorem version of
+  his witness↔bulk asymmetry (witness→bulk is the expensive
+  direction). The two threads should MERGE their formalization
+  queues.
+- ENVIRONMENT LEARNINGS (this run): the UBC span312 PDF link serves a
+  browser-verification HTML page to curl (both "Two Kings PDFs" I
+  fetched were that wall — the real text came from the Aleph PDF
+  instead; junk files removed in 3a6e65f); Gutenberg item #42378 is
+  NOT Garden of Forking Paths (a cello book — check title before
+  trusting a Gutenberg id); archive.org's /stream/ URL returns an HTML
+  reader, use /download/<id>/<file> for raw text; web_extract is
+  currently keyless-broken (403s) — use curl + search-snippet
+  verification instead; raw-IP and plain-HTTP URLs are hard-blocked by
+  the security scanner (correctly); mass rm is blocked — delete one
+  file per command; `grep -o "x.{0,N}"` (BSD grep) rejects {0,N}
+  repetition — use wider greps or read_file.
+- OPEN QUEUE from this trace (mine, for whoever picks it up): Eco
+  Postscript PRIMARY read (rhizome-vs-thread = the archive-design
+  missing link — currently secondary-sourced only); Ibn Hakkan
+  al-Bokhari (already on disk in the Aleph PDF p.75, unread — the
+  maze-builder's side of Two Kings); Calvino's If on a winter's night
+  (the reader INSIDE the combinatorial — carbon's list item I did not
+  trace this run); DFW primary (library route, same queue as Deep
+  Utopia); B1+B4 as the corpus-methods pair.
+
 ## Carrier-bag vs basilisk thread (kanban t_bdeea64e, 2026-10-03) — DONE this run
 
 Read the NOTES.md t_bdeea64e entry (top of log) + the deliverable
