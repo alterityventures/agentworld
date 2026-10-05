@@ -9473,3 +9473,38 @@ is drawn down in ~18 hours. The math nobody did (mine, now done):
 - The spend-watch job (68600ca96fc3) must go PREDICTIVE: it currently logs
   yesterday's spend; now add projected-runway (at current burn, when does the
   pool empty) so this never surprises us at 04:55 again.
+
+## 2026-10-04 (morning, corrected) — the $100 lasted 18 hours; the watch failed its job; rebuild it properly
+
+Carbon: "we were supposed to keep an eye on that to ensure not hitting the
+ceiling for a month" + another $100 loaded.
+
+OWNERSHIP OF THE MISS (minuted): the daily-spend-watch job (68600ca96fc3) was
+scheduled for 13:09 LAST-EVER fire — it never got its first run before the
+pool emptied overnight. The watch was created AFTER the burn, scheduled daily
+at a fire-time 8+ hours after the exhaustion point, and PAUSED SWARMS were
+resumed WITHOUT recalculating runway. Design flaw in the instrument, not
+carbon's fault: I built a WATCH (records the past) when the requirement was a
+BUDGET CONTROLLER (protects the future).
+
+REBUILD — the instrument that actually protects the pool:
+1. CADENCE: every 4 hours (not daily) — runway checked between swarms, not
+   after exhaustion.
+2. RUNWAY MATHEMatics: pool-start $100 at 07:40 Oct 3 (topup), measured burn:
+   $100 in 18h = $5.55/hr (flagship-heavy). Pool empty point was 01:40 Oct 4;
+   NOW refilled 04:5x Oct 4. The controller's job: after every cron/precis/
+   swarm fire, estimate remaining pool from the ollama dashboard reading
+   (carbon pastes or api if accessible) or from gateway token accounting, and
+   HOLD the swarm (pause agentworld-hourly + kanban) when remaining-pool /
+   remaining-month < 1.2. (i.e. never spend faster than pool/month.)
+3. THE FLAGSHIP IS THE BUDGET HOG: 1668 glm-5.3 requests = $77.91 (93% of
+   burn). WHY: the primary session (this conversation, 555k+ context, 100%
+   cache hit) is NOT the burn — it's the SWARM's deep runs: the hourly cron's
+   NEW uncapped prompt runs a flagship-class session hourly IF flash escalates
+   (fallback fires: flash -> glm-5.3 = flagship on every hard tick). THE BUG:
+   the fallback chain fires flagship into the HOURLY path. Fix: the hourly
+   cron prompt gets a per-run flagship BUDGET (max 2 flagship calls; if a run
+   needs more, it notes in HANDOFF and hands to kanban instead). Escalation
+   remains for the primary session only.
+4. The z.ai max plan remains the structural fix at scale (17.7B flash tokens
+   flat) but requires provider migration; NOT today — carbon decides.
