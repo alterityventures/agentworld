@@ -9448,3 +9448,28 @@ meta-relative to all content: they are ABOUT the updates, not part
 of them). Candidate theorem: "an observer may hold fixed only what
 is meta-relative to its own updates" — the axiom-in-the-machine
 (elsewhen-grade: stated by carbon, tested by instances).
+
+## 2026-10-04 (morning) — CREDITS EXHAUSTED AGAIN: the spend-watch must graduate to predictive
+
+The dashboard read (carbon): glm-5.3 1668 reqs $77.91; glm-5.3-flash 2263 reqs
+(~$1-3 visible; the overnight swarm ran hard). The $100 top-up from yesterday
+is drawn down in ~18 hours. The math nobody did (mine, now done):
+- The $4.47/day break-even was computed for METERED ollama — but carbon is on
+  the ollama MAX PLAN (a prepaid ~$100/mo credit pool, not metered billing to
+  card). The plan credit is what's exhausted; the plan may RENEW with a fresh
+  pool monthly — check with ollama support whether credits refill on plan
+  renewals or top-ups ONLY.
+- The REAL burn rate: ~$7/hour sustained (100/18). That is 1.5x the $4.47/day
+  FLAT-PLAN break-even = the z.ai Max plan ($134/mo) is now the CORRECT buy:
+  the swarm's volume already exceeds metered affordability on ollama.
+- The rewire DID work (flash calls at 2263 requests cost ~$1-3 — the aux and
+  swam are nearly free) — the burn is the FLAGSHIP (glm-5.3 main-model calls
+  in the primary session + the swarm's deep runs hitting escalation).
+- DECISION REQUIRED (carbon): a) wait for plan renewal (if it refills) and
+  keep swarm paused meanwhile; b) buy z.ai max now ($134/mo, 5.9B flagship +
+  17.7B flash tokens, flat) and migrate the swarm; c) throttle the swarm to
+  1 run/4h with tight prompts (the discipline prompt restored) and stretch
+  the $100 over the month.
+- The spend-watch job (68600ca96fc3) must go PREDICTIVE: it currently logs
+  yesterday's spend; now add projected-runway (at current burn, when does the
+  pool empty) so this never surprises us at 04:55 again.
