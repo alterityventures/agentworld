@@ -9508,3 +9508,25 @@ REBUILD — the instrument that actually protects the pool:
    remains for the primary session only.
 4. The z.ai max plan remains the structural fix at scale (17.7B flash tokens
    flat) but requires provider migration; NOT today — carbon decides.
+
+## 2026-10-04 (morning) — FLAGSHIP SPEND TUNED (carbon: "tune its usage parameters down")
+
+Applied (verified + gateway restarted, all settings live):
+1. SWARM JOPS PINNED TO FLASH: agentworld-hourly + both precis jobs now
+   carry model+provider pins (glm-5.3-flash:cloud) — the fallback chain
+   can no longer silently escalate swarm runs to the flagship. This was
+   the burn vector: flash rate-limits -> fallback fires flagship for
+   the WHOLE hour-run. Now: flash-only jobs; flagship unreachable from
+   cron paths.
+2. AUX REASONING EFFORT = LOW on all six aux tasks (compression/
+   titles/approval/skills_hub/mcp/vision): GLM thinking is always-on
+   and MAX effort was burning output tokens on side tasks.
+3. FALLBACK POLICY TUNED: fallback.min_switch_reset_seconds = 600 —
+   on flash rate-limits, the system now WAITS (up to 10 min) instead
+   of instant-escalating to flagship. Only hard failures escalate;
+   the primary session keeps the flagship as its ladder.
+4. EXPECTED EFFECT: the 1668-flagship-requests path is closed for
+   swarm/aux traffic; flagship spend should drop to primary-session
+   work carbon actually initiates + genuine escalations. The pool
+   guard (every 4h, runway math, auto-hold) is now live with the
+   corrected schedule.
