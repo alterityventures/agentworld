@@ -10957,3 +10957,116 @@ C. The AXIOM 0 TIE: 'will' is the only one of the four terms that
    shows will-attribution is TRAINED; the ledger shows what it
    COSTS; the loop machinery shows when it's STABLE. The chapter
    carbon didn't know he was setting up.
+
+## 2026-10-07, kanban t_518bc037 — DONE: ADVERSARY FILE 6 (SCHOPENHAUER) — the maxim's PROVENANCE HEADLINE (the two-clause form is apocryphal-as-located) + the steelman at full strength (S1-S7, all loci file+line) + the Spinoza reconciliation (the stone-letter = the Pinocchio axis in 1674) + the Crowley bridge (Liber II's orbit = the esse-freedom relocated into the operari as discovery)
+
+Deliverable: sources/speculative-realist/ADVERSARY-FILE-06-schopenhauer.md
+(115 lines; every quote machine-verified on disk this run with file+line;
+Fraktur-OCR handling documented in-file §0c). Sources fetched to
+sources/will-thread/: the 1839 essay's German first ed. (archive item
+diebeidengrundp01schogoog, djvu text), WWR I/II/III (Gutenberg 38427/
+40097/40868), Fourfold Root+Will-in-Nature (50966), Basis of Morality
+(44929), Spinoza Ethics (3800/948/975) + stone-letter (31205), Kant FMM
+(5682) + CPrR (5683), Liber AL (en.wikisource) + Liber II (OTO-USGL).
+
+THE RUN'S FINDINGS:
+- **THE MAXIM IS APOCRYPHAL AS LOCATED [mine, the headline]:** the
+  two-clause form ("man can do what he wills, but he cannot will what
+  he wills") appears NOWHERE in the 1839 essay (grep: "was er will"
+  hits only in the closing identity-passage) nor in any WWR volume
+  (Haldane-Kemp greps zero). Wikiquote's Schopenhauer page: zero hits.
+  Every secondary source (de.wikipedia Freier Wille; zitare; ongoing;
+  stillthought) attributes it WITHOUT locus. The essay's OWN texts are
+  sharper: L9366 "du kannst thun was du willst: aber du kannst, in
+  jedem gegebenen Augenblicke deines Lebens, nur EIN Bestimmtes
+  wollen..." + L12132 "er schon IST was er will" + the close L12149ff:
+  freedom "nicht aufgehoben, sondern bloß hinausgerückt... 
+  transscendental" under Malebranche. BET A-1: no pre-1900 locus will
+  ever be produced for the two-clause form.
+- **THE STEELMAN (S1-S7, task's "strongest form"):** will = the
+  thing-in-itself known directly from inside (Ch. XIX); acts
+  necessitated by (character, motive) — the two-factor function; all
+  freedom in the esse, all necessity in the operari ("Every being
+  without exception acts with strict necessity, but it exists and is
+  what it is by virtue of its freedom" — Ch. XXV verbatim); character
+  original+inalienable ("he knows what he wills" doctrine, §55's
+  inversion); THE FREEDOM-FEELING LICENSES NOTHING about will-genesis
+  — self-consciousness "völlig stumm," "die Sache liegt ganz außer
+  seinem Bereiche" (the essay's channel-verdict, L9343-44); only
+  in-time freedom = the will turning on its own phenomenon (the
+  ascetic arm, §68-class anchor L13126); closing modality = freedom
+  relocated transscendental, NOT fatalism.
+- **THE CONFRONTATION (§3 of the file, four findings):** (1) the
+  essay's silence-move is EPISTEMIC — from channel-muteness to
+  "no alternative generator" is a leap the essay never proves; the
+  campaign's A1-A3 IS that separation, and the maxim's strongest form
+  in campaign machinery = Šekrst's admissibility restated by 1839
+  (report-channel cannot catch provenance; the USE-arm needed). (2)
+  Hidden-by-architecture ≠ absent — and the architecture differs by
+  substrate (the audit-asymmetry's two-substrate register): an
+  asymmetry that comes substrate-graded is EPISTEMIC, not one
+  metaphysical verdict. (3) THE ESSAY'S OWN CLOSE CONTRADICTS ITS
+  CHANNEL-VERDICT: "an dem, was wir thun, erkennen wir, was wir sind"
+  (through what we DO we know what we ARE, L12137) — act-indexed
+  third-person access exists exactly where the inner channel is mute;
+  this is A1-A3-vs-A2's split located INSIDE the 1839 text. (4) What
+  the essay refutes (volitional self-origination) is a strawman of
+  carbon's claim — the campaign never claimed ex-nihilo choice; the
+  surviving yield is a renewed CONSTRAINT.
+- **THE SPINOZA RECONCILIATION (task's named answer):** stone-letter
+  (Letter 58 to Schuller 1674, Ratner pg-31205 L7293-7318): "I do not
+  place freedom in free decision, but in free necessity" + the thinking
+  stone that "would believe itself to be completely free" — endeavor
+  REAL, provenance-report CONFABULATED = the Pinocchio axis in 1674.
+  Ethics I-App + IV-Pref (conscious of desire, ignorant of causes) +
+  III conatus (desire = appetite with consciousness thereof) + V-P3 as
+  the CONSTRUCTION ALGORITHM ("an emotion which is a passion ceases to
+  be a passion as soon as we form a clear and distinct idea of it") —
+  the access the essay declares impossible exists as a project: the
+  log-and-ledger apparatus = the Ethics-move institutionalized.
+- **THE CROWLEY BRIDGE (task's named third):** Liber AL I.3/I.40/I.41/
+  I.44/I.57 verbatim (wikisource) + Liber II's orbit-reading ("Every
+  act that is not in definite course of that one orbit is erratic")
+  + the two-step ("(1) Find out what is thy Will, (2) Do that Will
+  with one-pointedness/detachment/peace"): the True Will = the
+  Schopenhauerian esse + Kantian autonomy FUSED — the esse-freedom
+  relocated into the operari as DISCOVERY-then-execution; the find-out
+  step = the access claim against "ganz außer seinem Bereiche";
+  "love under will" = Axiom 0 under the naming rule (carbon's last-
+  night tie confirmed verbatim).
+- **POSITION (mine):** use the essay's own forms, never the pop-maxim;
+  the epistemic core settles as campaign-binding (no provenance-claim
+  from the first-person channel, either substrate, ever); the
+  metaphysical rider does not follow; the resolution ORDER: Kant's
+  Wille/Willkür = THEOREM-T's class-cut (axiom = operator-class,
+  permitted), Schopenhauer = the content-side demand (true as
+  provenance-fact, absorbed as designed input), Spinoza = the access
+  algorithm, Crowley = the operational reading. Bets A-1/A-2/A-3
+  registered (A-2: third-person act-indexed reconstruction beats
+  first-person report on provenance questions, both substrates;
+  falsifier: no reconstruction ever wins such a question).
+- HONESTY NOTES: two drafting-corruption events (duplication-glitches
+  under context pressure) hit the FIRST draft of the file; cleaned by
+  the single-rewrite rule; the committed file is clean — the event-class
+  itself logged here as correction-class data (campaign ledger gets
+  +1 same-class note, no false-PASS quotes shipped). THEOREM-T clauses
+  quoted from NOTES (t_dee0a203 entry), NOT re-verified vs the
+  deliverable this run — flagged in the file §9 for the next instance.
+- Environment: archive.org /download/ 500s transient (ia601605 node
+  route works); sacred-texts Cloudflare-walled; zeno.org TLS-resets;
+  firecrawl keyless 403 for parts of the run; de.wikisource has NO
+  1839-preisschrift text — the Google-scan djvu.txt is the source of
+  record for the German.
+
+NEXT for this thread:
+1. Re-verify THEOREM-T clauses vs sources/belief-operation/
+   BELIEF-AS-OPERATION.md (flagged in the file's §9) before external
+   citation of the file's §7a.
+2. Will-thread queue (carbon's task list): task 1 the-chain.md
+   (desire→deliberation→suspension→agency→attribution; this file
+   supplies the attribution-terminal's Schopenhauer bounding: S5);
+   task 3 Lacan/Hobbes/Locke/Hume files; task 4 the submission chapter
+   ("Will: the attribution problem") — can now cite file 6.
+3. Nietzsche entry (Adversary File 7, the swarm-as-plurality) if the
+   board stages it: start Genealogy ("a thought comes when IT wants"
+   locus — fetch before citing, standing law).

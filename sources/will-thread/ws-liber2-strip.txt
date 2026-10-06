@@ -1,0 +1,613 @@
+
+
+
+
+Liber II - Wikisource, the free online library
+(function(){var className="client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-disabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-not-available skin-thumbsize-clientpref-standard";var cookie=document.cookie.match(/(?:^|; )enwikisourcemwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"7a9a5c8e-3c56-4958-a2c9-6b5d781aa7a6","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Liber_II","wgTitle":"Liber II","wgCurRevisionId":0,"wgRevisionId":0,"wgArticleId":0,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":[],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Liber_II","wgRelevantArticleId":0,"wgTempUserName":null,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionCreate":[],"wgNoticeProject":"wikisource","wgConfirmEditCaptchaNeededForGenericEdit":"hcaptcha","wgConfirmEditForceShowCaptcha":false,"wgConfirmEditHCaptchaSiteKey":"5d0c670e-a5f4-4258-ad16-1f42792c9c62","wgMediaViewerOnClick":true,"wgMediaViewerEnabledByDefault":true,"wgMediaViewerMobileBeta":false,"wgVisualEditor":{"pageLanguageCode":"en","pageLanguageDir":"ltr","pageVariantFallbacks":"en"},"wgMFDisplayWikibaseDescriptions":{"search":true,"watchlist":true,"tagline":false,"nearby":true},"wgWMESchemaEditAttemptStepOversample":false,"wgWMEPageLength":0,"wgParsoidHtmlVersion":"2.8.0","prpProofreadPageBookNamespaces":[0,0,114],"wgTestKitchenUserExperiments":{"overrides":[],"enrolled":[],"assigned":[],"subject_ids":[]},"wgEditSubmitButtonLabelPublish":true,"wgVisualEditorPageIsDisambiguation":false,"wgULSPosition":"interlanguage","wgULSisCompactLinksEnabled":false,"wgVector2022LanguageInHeader":true,"wgULSisLanguageSelectorEmpty":true,"wgULSLanguageSelectorV2Enabled":true,"wgCheckUserClientHintsHeadersJsApi":["brands","architecture","bitness","fullVersionList","mobile","model","platform","platformVersion"],"wgCheckUserClientHintsInEditRequest":true};
+RLSTATE={"ext.gadget.Site-styles":"ready","ext.gadget.MoreMenu-local-pagestyles":"ready","ext.globalCssJs.user.styles":"ready","site.styles":"ready","user.styles":"ready","ext.globalCssJs.user":"ready","user":"ready","user.options":"loading","ext.proofreadpage.base":"ready","ext.proofreadpage.article":"ready","ext.wikimediamessages.styles":"ready","skins.vector.search.codex.styles":"ready","skins.vector.styles":"ready","skins.vector.icons":"ready","ext.visualEditor.desktopArticleTarget.noscript":"ready","ext.uls.interlanguage":"ready"};RLPAGEMODULES=["site","mediawiki.page.ready","skins.vector.js","ext.centralNotice.geoIP","ext.centralNotice.startUp","ext.gadget.charinsert","ext.gadget.Easy_LST","ext.gadget.Fill_Index","ext.gadget.IndexFormTools","ext.gadget.Site","ext.gadget.PageNumbers","ext.gadget.MoreMenu-local","ext.gadget.PurgeTab","ext.gadget.interwiki-transclusion","ext.gadget.extra-toolbar-buttons","ext.urlShortener.toolbar","ext.centralauth.centralautologin","ext.testKitchen","ext.wikimediaCustomizations.donorAccountCreation","mmv.bootstrap","ext.visualEditor.desktopArticleTarget.init","ext.echo.centralauth","ext.eventLogging","ext.wikimediaEvents","ext.navigationTiming","ext.uls.interface","wikibase.databox.fromWikidata","ext.checkUser.clientHints"];
+(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+}];});});
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Jump to content
+
+	
+		
+			
+				
+
+	
+	
+
+Main menu
+	
+	
+
+
+				
+		
+
+	<div
+	class="vector-pinnable-header vector-main-menu-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="main-menu-pinned"
+	data-pinnable-element-id="vector-main-menu"
+	data-pinned-container-id="vector-main-menu-pinned-container"
+	data-unpinned-container-id="vector-main-menu-unpinned-container"
+>
+	Main menu
+	move to sidebar
+	hide
+
+
+	
+
+	
+		Navigation
+	
+	
+		
+		
+			
+			Main PageCommunity portalCentral discussionRecent changesSubject indexAuthorsRandom workRandom authorRandom transcriptionHelpSpecial pages
+		
+		
+	
+
+
+	
+
+	
+		Display Options
+	
+	
+		
+		
+			
+			
+		
+		
+	
+
+
+
+
+				
+
+	
+
+
+		
+			
+
+	
+	
+		
+	
+
+
+		
+		
+			
+
+	
+
+Search
+	
+	
+		
+			
+				
+					
+						<input
+							class="cdx-text-input__input mw-searchInput" autocomplete="off"
+							 type="search" name="search" placeholder="Search Wikisource" aria-label="Search Wikisource" autocapitalize="none" spellcheck="false" title="Search Wikisource [f]" accesskey="f" id="searchInput"
+							>
+						
+					
+					
+				
+				Search
+			
+		
+	
+
+
+			
+	
+	
+
+	
+		
+		
+			
+			
+		
+		
+	
+
+
+	
+
+	
+		
+		
+			
+			
+		
+		
+	
+
+
+	
+		
+
+	
+	
+
+Appearance
+	
+	
+
+
+			
+				
+			
+		
+	
+
+
+	
+	
+
+	
+		
+		
+			
+			
+		
+		
+	
+
+
+	
+
+	
+		
+		
+			Donate
+
+Create account
+
+Log in
+
+
+			
+		
+		
+	
+
+
+	
+	
+
+	
+	
+
+Personal tools
+	
+	
+
+
+		
+
+	
+		
+		
+			
+
+Donate
+
+
+
+Create account
+
+
+
+Log in
+
+
+			
+		
+		
+	
+
+
+	
+	
+
+
+
+
+		
+	
+
+
+	
+		
+			
+		
+		
+			
+		
+			
+				
+				
+				
+		
+		
+	
+
+		
+			
+				
+					Liber II
+			
+
+	
+	
+
+Add languages
+	
+	
+
+		
+					Page contents not supported in other languages.
+				
+		
+	
+
+
+				
+					
+						
+							
+								
+
+	
+		
+		
+			Page
+
+Discussion
+
+
+			
+		
+		
+	
+
+
+								
+
+	
+	English
+	
+	
+
+
+					
+
+	
+		
+		
+			
+			
+		
+		
+	
+
+
+				
+	
+
+
+							
+						
+						
+							
+			    
+
+	
+		
+		
+			Create
+
+
+			
+		
+		
+	
+
+
+			
+
+							
+								
+
+	
+	
+
+Tools
+	
+	
+
+
+									
+						
+
+	<div
+	class="vector-pinnable-header vector-page-tools-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="page-tools-pinned"
+	data-pinnable-element-id="vector-page-tools"
+	data-pinned-container-id="vector-page-tools-pinned-container"
+	data-unpinned-container-id="vector-page-tools-unpinned-container"
+>
+	Tools
+	move to sidebar
+	hide
+
+
+	
+
+	
+		Actions
+	
+	
+		
+		
+			
+
+Create
+
+
+			
+		
+		
+	
+
+
+
+	
+		General
+	
+	
+		
+		
+			
+			What links herePrintable versionPage informationGet shortened URLSwitch to legacy parser
+		
+		
+	
+
+
+
+	
+		In other projects
+	
+	
+		
+		
+			
+			
+		
+		
+	
+
+
+
+
+									
+				
+	
+
+
+							
+						
+					
+				
+				
+					
+						
+							
+				
+							
+		
+						
+							
+				
+	<div
+	class="vector-pinnable-header vector-appearance-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="appearance-pinned"
+	data-pinnable-element-id="vector-appearance"
+	data-pinned-container-id="vector-appearance-pinned-container"
+	data-unpinned-container-id="vector-appearance-unpinned-container"
+>
+	Appearance
+	move to sidebar
+	hide
+
+
+
+
+
+							
+		
+					
+				
+				
+					
+							
+		
+
+						From Wikisource
+						
+						
+					
+					
+					
+
+Wikisource does not have a text with this exact name
+Did you follow a link from a different website?
+Sometimes, it is necessary to change page names. As a result, links from external sites leading here can become broken. Luckily, there is a permalink feature to avoid this. On all regular pages, there is a link titled Permanent link in the toolbox on the left. If you came from an external site, please notify the webmaster of that site and ask them to use permalinks in the future. Not only does the link remain intact, but the page content remains at precisely the version when the link was added.
+
+Searching
+Search for "Liber II" in other texts.
+If the text you are looking for is not English, see its corresponding language Wikisource.
+If the text is not a source text, check one of the other Foundation wikis.
+Was the text deleted?
+Occasionally, texts have to be deleted. This usually happens because they infringe copyright, or violate our inclusion guidelines. Check the deletion log for deleted pages.
+
+You can contribute this text!
+Please read Help:Adding texts and our inclusion guidelines, then add Liber II to Wikisource.
+If you recently added this text, try purging the server cache.
+
+If this error message wasn't helpful for you, you can suggest an improvement.
+
+
+Retrieved from "https://en.wikisource.org/wiki/Liber_II"
+					
+				
+			
+			
+		
+		
+			
+				
+
+
+				
+	Privacy policy
+	About Wikisource
+	Disclaimers
+	Legal &amp; safety contacts
+	Code of Conduct
+	Developers
+	Statistics
+	Cookie statement
+	Mobile view
+
+
+				
+	
+	
+
+
+			
+		
+	 
+ 
+
+	
+		
+			
+				
+
+Search
+			
+		
+			
+		
+			
+				
+					
+						
+							
+								<input
+									class="cdx-text-input__input mw-searchInput" autocomplete="off"
+									
+									type="search" name="search" placeholder="Search Wikisource">
+								
+							
+							
+						
+						Search
+					
+				
+			
+		
+		
+				Liber II
+			
+		
+		
+			
+				
+
+
+			
+			
+
+
+			
+			
+
+
+			
+			
+
+
+			
+			
+
+
+			
+			
+
+
+			
+			
+
+
+			
+		
+			
+				
+
+Add topic
+			
+		
+			
+				
+				
+			
+		
+	
+
+
+	
+		
+	
+
+(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgHostname":"mw-web.eqiad.main-6664cc4cd9-nhf9z","wgBackendResponseTime":69,"wgPageParseReport":{"limitreport":{"cputime":"0.007","walltime":"0.008","ppvisitednodes":{"value":51,"limit":1000000},"revisionsize":{"value":91,"limit":2097152},"postexpandincludesize":{"value":3759,"limit":2097152},"templateargumentsize":{"value":0,"limit":2097152},"expansiondepth":{"value":5,"limit":100},"expensivefunctioncount":{"value":0,"limit":500},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"entityaccesscount":{"value":0,"limit":500},"timingprofile":["100.00%    0.000      1 -total"]},"cachereport":{"origin":"mw-web.eqiad.main-6664cc4cd9-nhf9z","timestamp":"20261006203635","ttl":2592000,"transientcontent":false}}});});
+
