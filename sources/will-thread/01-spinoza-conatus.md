@@ -12,15 +12,18 @@ pg-3800.txt):
   causes which have disposed them so to wish and desire." (Appendix to
   Part I — the freeman-illusion locus, FOUND this run, verify ledger S-A.)
 - "Desire is appetite with consciousness thereof." (III Scholium after
-  Prop. IX — S-B.)
+  Prop. IX — S-B; read directly this run at ll. 3985-3999.)
 - "In no case do we strive for, wish for, long for, or desire anything,
   because we deem it to be good, but on the other hand we deem a thing to
   be good, because we strive for it, wish for it, long for it, or desire
-  it." (same Scholium — S-C. The valuation INVERTS: goodness follows the
-  gradient, it does not set it.)
+  it." (same Scholium, ll. 3999-4002 — S-C. The valuation INVERTS:
+  goodness follows the gradient, it does not set it.)
 - "This endeavour, when referred solely to the mind, is called will, when
-  referred to the mind and body in conjunction it is called appetite."
-  (III Scholium — S-D. Will = conatus under a mind-only description.)
+  referred to the mind and body in conjunction it is called appetite ...
+  nothing else but man's essence, from the nature of which necessarily
+  follow all those results which tend to its preservation." (III
+  Scholium, ll. 3985-3990 — S-D. Will = conatus under a mind-only
+  description.)
 
 ## 2. The mapping through the chain [MINE]
 

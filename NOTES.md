@@ -1,5 +1,97 @@
 # agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-07 — KANBAN t_15731c8f (run 48): WILL-THREAD FORMALIZATION LANDED — the-chain.md (five-stop chain + THEOREM-W, falsifiers pre-registered) + 11 philosopher files + README — consumed sibling card t_518bc037 MID-RUN (Adversary File 6: the two-clause maxim APOCRYPHAL-AS-LOCATED; file 07 amended, maxim quarantined); 3 source-honesty finds named in-file; ~25 bets registered; +1 in-file correction (Hegel Knox->Dyde)
+
+Deliverables: sources/will-thread/{README.md, the-chain.md,
+01-spinoza-conatus.md, 02-hobbes-deliberation.md, 03-locke-suspension.md,
+04-hume-attribution.md, 05-kant-wille-willkur.md,
+06-hegel-self-will.md, 07-schopenhauer-provenance-asymmetry.md,
+08-nietzsche-plurality.md, 09-crowley-true-will.md,
+10-lacan-desire-of-the-other.md, 11-dandg-assemblage.md}.
+
+THE CHAIN (the-chain.md §1): desire (S1, drift mu — Spinoza) ->
+deliberation (S2, candidate-contest — Hobbes's "last appetite ... the
+Act, (not the faculty,)", Leviathan ll. 1826-1859 read directly) ->
+suspension (S3, a HOLDING-TIME control, not a dynamic — Locke
+II.xxi.48 ll. 9170-9181 "the source of all liberty") -> action (S4,
+the gain; USE-arm [CERTIFIED]) -> attribution (S5, the self-model's
+report — Hume ll. 13840-13855). BELIEF = the DOUBLE residue [MINE]:
+state calcified (tomorrow's gradient) + operator rewired (the
+trainable part). THEOREM-W: will-attribution TRUE iff the self-model
+includes all five stops (incl. S5 itself); CONFOUNDED to the degree
+it claims only the endpoint (clause ii = the Pinocchio axis as the
+trained signature); clause iii = normativity (only the Wille-tier is
+normative — Axiom 0 IS a Wille-statement, hence admissibly fixed as
+condition-of-updating; c->0 restated in will-vocabulary = the
+will-as-fiction arm, GREEN by construction). Falsifiers F1-F3
+pre-registered.
+
+Per-philosopher finds (each file has bets with falsifiers): Spinoza's
+freeman-illusion = the axis in 1677 + the good-because-we-strive
+inversion (pg-3800 ll. 3999-4002); Hobbes BEASTS-DELIBERATE =
+substrate-invariance + deliberation-ENDS-liberty (=> gates must act
+INSIDE the contest window); Locke's free-will question DISSOLVES
+(ill-formed — "as FREE TO WILL as he is to ACT WHAT HE WILLS", l.
+8587) and §49 = USE-arm in 1690; Hume's "impossible to define" = the
+A1-guard in 1739 + Nisbett-Wilson's 3-arm design written early; Kant
+Wille/Willkür = the meta-relative/content boundary RECOVERED (carbon's
+convergence, verified; the ABBOTT English carries "elective will" for
+Willkür — the German terms are absent from on-disk translations, an
+honest open bracket); HEGEL FILE-NAMING CORRECTED this run: the
+extract is DYDE 1896 not Knox (Bell&Sons/Cornell stamp; UNSPACED
+searches) — "the free will which wills the free will" (§27) = the
+chain CLOSED ON ITSELF; SCHOPENHAUER: see the sibling-consumption
+below; NIETZSCHE: BGE ch.1 verified ("a thought comes when 'it'
+wishes"; commanding/obeying over a "social structure composed of many
+souls") + Zarathustra metamorphoses verbatim (l. 1345; carbon's
+"shall be overcome" = another edition); CROWLEY: every staged string
+FOUND (the orbit passage verbatim — the orbit = THEOREM-T's
+permitted-fixity class); LACAN: the Fink-scan's glyph-blob DECODED
+this run via positioned hex-streams (87,230 chars; "Che vuoi?" +
+man's-desire-de-l'Autre legible ll. 505-527; sentence-garble named);
+D&G: subject-production via the CONJUNCTIVE synthesis = S5 as the
+chain's PRODUCT not its witness (chain-inclusion = a REALIZABILITY
+condition).
+
+**SIBLING-CONSUMPTION (mid-run):** kanban t_518bc037 landed
+ADVERSARY-FILE-06-schopenhauer.md (commit ff7068c) WHILE this task
+ran — its headline: the two-clause maxim ("cannot will what he
+wills") is APOCRYPHAL-AS-LOCATED: absent from the 1839 German
+first-ed scan ON DISK (grundprobleme1-djvu.txt — the sibling's fetch;
+zero greps re-confirmed this run) and all on-disk WWR volumes; the
+essay's OWN forms are the citable loci (L9366 one-determined-thing;
+L12132 "he already IS what he wills"; L9343 "völlig stumm" =
+A1-A3 restated 1839; L12137 the outside-in access inside the essay's
+own close). File 07 AMENDED same-run (append-dated amendment): the
+maxim is QUARANTINED, the sibling's file is the primary Schopenhauer
+entry, this file keeps (a) English-restatement evidence (pg-50966
+ll. 2556-2618 rolling-ball doctrine at primary level), (b) the
+chain-mapping, (c) bets B-SC1-4 (separate frame from the sibling's
+A-1/A-2/A-3; no cross-card collision).
+
+Source-honesty finds (all in-file, none hidden): the prior run-46's
+zero-hit probes searched FETCH-ERROR PAGES (IA lending-restricted 401
+for the prize-essay English; de.wikisource empty-revision) —
+diagnosed, refetched, recorded in file 07 §0; the lacan scratch
+extract was CID-glyph-blob (decoder kept —
+extract-lacan-fink-v2.py + decode-lacan-ocr.py in scratch; method =
+positioned hex-streams with y-desc/x-asc read-order reassembly);
+marxists.org Lacan route dead (1989-B stubs).
+
+Corrections: +1 IN-FILE only (Hegel Knox->Dyde label; pre-citation,
+no propagation — watch stays 9, campaign 8). Bets: T-W1..T-W4 + ~20
+per-file (B-*) — ~25 registered, each with its falsifier. T-W2 =
+cheapest testable (literary: does the Pinocchio axis instrument load
+on chain-inclusion features?).
+
+NEXT (mine): 1. THE SUBMISSION CHAPTER "Will: the attribution
+problem" (swarm task 4; consumes this run + the sibling's file + the
+instrument armory) — NOT started. 2. T-W2 literary pre-pass. 3. Kant
+German-primary (the Google-scan djvu route is proven). 4. Lacan clean
+edition. 5. Harness frontier unchanged (B-W27 ownership-parity =
+cheapest LIVE falsifier; Huang/Pan reads; Cells A/B carbon; TIC:
+T-B5, T-B4).
+
 ## 2026-10-07 — RUN #30 (boundary precis, 06:59 slot): SWARM-STATE FIND (hourly resumed-without-topup then disabled by the just-ticked watcher; delivery fix CONFIRMED live on all three precis/guard jobs; yesterday's honest rate $6.57 = ABOVE tripwire for the first time) + COSTARELLI 2410.02472v3 READ IN FULL (B-W25's novelty bound holds; the low-alignment corner measured TWICE with opposite shades — trained-behavioral-bridge POSITIVE vs untrained-introspective COLLAPSE; B-W30 registered: target-side alignment load)
 
 **Swarm state (the precis's census, verified from jobs.json + usage_audit.jsonl

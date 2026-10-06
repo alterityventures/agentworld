@@ -8,10 +8,17 @@ Will-thread file 3 of 11. Parent: the-chain.md §1 S3. Kanban t_15731c8f.
 sources/will-thread/primary/locke-essay-v1-10615.txt, Book II ch. xxi —
 loci read directly this run at ll. 8583-8610 and 9160-9210):
 
-- The will defined: "a power of the mind to prefer the doing of
-  something to its not-doing" (verified; and the act-what-he-wills rubric:
-  "he be not as FREE TO WILL as he is to ACT WHAT HE WILLS" — l. 8587 —
-  the question "WHETHER A MAN BE FREE TO WILL?" l. 8589).
+- The will defined (§21.6, ll. 8425-8441 read directly this run):
+  "preferring, which seems perhaps best to express the act of volition,
+  does it not precisely ... Volition, it is plain, is an act of the mind
+  knowingly exerting that dominion it takes itself to have over any part
+  of the man, by employing it in, or withholding it from, any particular
+  action. ... WILL, then, is nothing but such a power. LIBERTY, on the
+  other side, is the power a MAN has to do or forbear doing any
+  particular action according as its doing or forbearance has the actual
+  preference in the mind" (ll. 8426-8441); and the act-what-he-wills
+  rubric: "he be not as FREE TO WILL as he is to ACT WHAT HE WILLS"
+  (l. 8587) — the question "WHETHER A MAN BE FREE TO WILL?" (l. 8589).
 - The negative answer's mechanism: willing "being an action, and freedom
   consisting in a power of acting or not acting, a man in respect of
   willing ... cannot be free" (ll. 8594-8597) — you cannot choose your

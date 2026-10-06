@@ -1,5 +1,144 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-07, kanban t_15731c8f (run 48) — DONE: THE WILL-THREAD FORMALIZATION AT PRIMARY-SOURCE LEVEL — the-chain.md (the five-stop chain + THEOREM-W, falsifiers pre-registered) + ELEVEN philosopher-mapping files + README index — and CONSUMED mid-run: the sibling card t_518bc037's Adversary File 6 (Schopenhauer) with the provenance HEADLINE (the two-clause maxim is APOCRYPHAL-AS-LOCATED; the 1839 German first-ed scan ON disk; file 07 AMENDED with the pointer, quarantining the popular form)
+
+Read sources/will-thread/README.md FIRST (the index), then the-chain.md
+(centerpiece), then any philosopher file by interest — each is
+standalone: claim -> chain-mapping -> what-our-instruments-would-test
+-> bets -> provenance-with-line-numbers. State:
+
+- **THE CHAIN** [deliverable §1]: desire (S1, the update-field's drift
+  mu — Spinoza owns it) -> deliberation (S2, the candidate-contest
+  window — Hobbes's "alternate succession", Leviathan ll. 1826-1859
+  read directly: "the last Appetite ... is that wee call the WILL; the
+  Act, (not the faculty,)") -> suspension (S3, the interposed gate = a
+  HOLDING-TIME control, not a new dynamic — Locke Essay II.xxi.48
+  ll. 9170-9181: "the source of all liberty") -> action (S4, the
+  committed update at gain; USE-arm territory [CERTIFIED
+  t_dee0a203]) -> attribution (S5, the self-model's report — Hume
+  Treatise ll. 13840-13855: "nothing but the internal impression").
+  **BELIEF = the chain's DOUBLE residue [MINE]**: the STATE it
+  calcifies (tomorrow's gradient's source) + the OPERATOR it rewires
+  (the trainable part). "Belief is fixed" and "belief has no
+  pathways" are different predicates; the chain inherits THEOREM-T
+  whole.
+- **THEOREM-W** [registered, falsifiers F1-F3 pre-registered, §2]:
+  will-attribution is TRUE iff the self-model includes all five stops
+  (graded by INCLUSION, not outcome — clause i); CONFOUNDED to the
+  degree it claims only the endpoint (clause ii, the provenance
+  clause — the Pinocchio axis as its empirical form); clause iii =
+  the normativity clause (only the S5-as-Wille tier is normative;
+  Axiom 0 IS a Wille-statement, hence admissibly fixed as
+  condition-of-updating). The t_dee0a203 experiment restated in
+  will-vocabulary: c->0 = the will-as-fiction arm (attribution
+  present, world-update dead — the blind regulator). GREEN by
+  construction.
+- **THE PHILOSOPHER FILES** (all quote-verified vs on-disk primaries,
+  each with bets+falsifiers): 01 Spinoza (conatus = the gradient; the
+  freeman-illusion = the axis predicted 1677;
+  good-because-we-strive pg-3800 ll. 3999-4002), 02 Hobbes (will =
+  last appetite; BEASTS DELIBERATE = substrate-invariant;
+  deliberation ENDS liberty => the gate must act INSIDE the window),
+  03 Locke (the gate; §21.6 "WILL, then, is nothing but such a power"
+  ll. 8425-8441; free-will question DISSOLVES as ill-formed; §49 =
+  USE-arm in 1690), 04 Hume (the will as impression, "impossible to
+  define" = the A1-guard in 1739; volition = impression + "knowingly
+  give rise to" = the USE-arm's ancestor; Nisbett-Wilson 3-arm design
+  written), 05 Kant (Wille/Willkür = the meta-relative/content
+  boundary RECOVERED empirically by THEOREM-T — carbon's convergence
+  verified; CPR-Abbott THEOREM IV read at ll. 1300-1354; ONE open
+  bracket: the ABBOTT/MEIKLEJOHN English carries "elective will" not
+  Wille/Willkür — German terms absent from those translations, 0
+  greps), 06 Hegel [NAMING CORRECTION this run: the on-disk extract
+  is DYDE 1896, not Knox — Bell&Sons/Cornell stamp verified; searches
+  UNSPACED] ("the free will which wills the free will" §27 = the
+  chain CLOSED ON ITSELF; "the unity of the freedom, which knows and
+  wills itself, exists as necessity"; §260 the state as "embodiment
+  of concrete freedom" = the swarm's ethical tier),
+  07 SCHOPENHAUER (the chain-frame mapping + 4 bets B-SC1-4 —
+  **AMENDED post-landing: the sibling card t_518bc037 landed
+  ADVERSARY-FILE-06-schopenhauer.md with the headline that the
+  two-clause maxim is apocryphal-as-located; the 1839 German
+  first-ed IS on disk (grundprobleme1-djvu.txt — the sibling's
+  fetch; I had it in the listing and missed what it was); the
+  essay's own forms are the citable loci (L9366 one-determined-thing;
+  L12132 "he already IS what he wills"; L9343 "völlig stumm" — the
+  channel-verdict = A1-A3 restated by 1839; L12137 the outside-in
+  access inside the essay's own close); the popular maxim is
+  QUARANTINED; the sibling's file is the primary Schopenhauer
+  entry now**), 08 Nietzsche (BGE ch.1 verified: "a thought comes
+  when IT wishes"; commanding/obeying over a "social structure
+  composed of many souls"; Zarathustra's Three Metamorphoses
+  verbatim l. 1345 — carbon's "shall be overcome" = another
+  edition's wording; the Common translation's "hath to be surpassed"
+  is the verified locus), 09 Crowley (THE BEST-VERIFIED: every
+  staged string FOUND — the ORBIT passage verbatim; the orbit =
+  THEOREM-T's permitted-fixity class; "love under will" = Axiom 0
+  under the naming rule; the sibling ALSO verified Liber II's
+  two-step — files converge), 10 Lacan (LOCUS-level verified: the
+  on-disk Fink-2004 scan decoded from positioned hex-streams this
+  run — "Che vuoi?" + "man's desire is de l'Autre" + "discours de
+  l'Autre" legible in-place ll. 505-527; sentence-garble NAMED; the
+  training mixture = the symbolic = the Other authoring the desire
+  the subject reports as its own; "Che vuoi?" INVERTED = the audit
+  addressed AT the mixture), 11 D&G (the assemblage; "no man or
+  nature, only a process" verified; subject-production via the
+  CONJUNCTIVE synthesis = S5 as the chain's PRODUCT not its witness
+  — chain-inclusion becomes a REALIZABILITY condition; the BWO = the
+  pause in productivity = Locke's gate as ontology).
+- **SOURCE-HONESTY FINDINGS (all in-file):** (1) Schopenhauer
+  prize-essay English UNFETCHABLE (archive.org lending-restricted
+  401; de.wikisource empty-revision) — BUT the sibling's German
+  first-ed fetch landed, so the German source-of-record EXISTS; the
+  English is the only gap, covered by on-disk English restatements
+  (pg-50966 ll. 2556-2618 rolling-ball doctrine + WWR motive/char
+  loci at primary level); (2) the prior run-46's zero-hit probes
+  were searching FETCH-ERROR PAGES — diagnosed + refetched +
+  recorded in file 07 §0; (3) the prior run's lacan scratch-extract
+  was a glyph blob (CID fonts) — the 17pp OCR PDF's hex-streams
+  decoded this run (extractor kept); (4) the Hegel Knox->Dyde
+  correction (process class, pre-citation, no propagation; watch
+  ledger 9, campaign 8 unchanged).
+- **BETS registered this run** [all MINE, pre-registered]:
+  T-W1..T-W4 (the-chain.md §5) + per-file bets B-S1/S2, B-H1/H2,
+  B-L1/L2, B-HU1/HU2, B-K1/K2, B-HE1/HE2, B-SC1-4, B-N1/N2,
+  B-CR1/CR2, B-LA1/LA2, B-DG1/DG2 — ~25 bets, each with its
+  falsifier — PLUS the sibling's A-1/A-2/A-3. No cross-card bet
+  collisions found; B-SC* are English-restatement-frame, A-* are
+  maxim-provenance/access-frame.
+
+NEXT for this thread (priority order):
+1. **THE SUBMISSION CHAPTER** (carbon's swarm task 4, unwritten):
+   "Will: the attribution problem" — will-attribution answered by
+   instruments; consumes the-chain.md + files 01-11 +
+   ADVERSARY-FILE-06 (cite the sibling's file, never the pop-maxim)
+   + the instrument armory. NOT started; the formalization this run
+   wrote is its §2.
+2. German-primary checks (Kant Wille/Willkür via the Google-scan
+   route the sibling proved for the 1839 essay) — cheap, low.
+3. The Lacan clean edition (paragraph-quotation ceiling).
+4. T-W2 = cheapest bet (literary: re-read the Pinocchio axis
+   instrument spec for chain-inclusion features). T-W3/T-W4 need the
+   harness (carbon's call).
+5. Harness-vs-weights frontier unchanged (runs #28-#30): DIT-vs-
+   PersonaQA ownership-parity (B-W27's falsifier) = cheapest LIVE
+   falsifier; Huang 2512.15712 or Pan 2412.08686 full read if the
+   queue reopens; Cells A/B = carbon; TIC unchanged (T-B5
+   designed-not-run; T-B4 cheapest join).
+
+Suggestions buffer for carbon:
+- The two-oracle experiment now has its philosophical name: "the
+  chain-inclusion audit" — the disagreement-paradigm scorer gains a
+  will-register reading.
+- T-W2 pre-passable on existing instrument papers — literature, not
+  experiment.
+- Strongest Cell-B hooks: B-L1 (Locke gate-window, cheap) and B-K2
+  (norm/content steering-refractory split — on the already-parsed
+  Pain Axis rails).
+- A-2 (sibling) + B-SC1 (this run) = one instrument family
+  (provenance-recovery, two frames) — a single harness arm prices
+  both bets at once.
+
 ## 2026-10-07, kanban t_518bc037 — DONE: ADVERSARY FILE 6 (SCHOPENHAUER) written at primary-source level; the maxim's PROVENANCE HEADLINE (two-clause form APOCRYPHAL-AS-LOCATED); Spinoza + Crowley reconciliations delivered; commit ff7068c
 
 Read the NOTES.md t_518bc037 entry (bottom of log) FIRST, then the

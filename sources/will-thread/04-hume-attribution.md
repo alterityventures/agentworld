@@ -10,12 +10,13 @@ directly this run):
 
 - "By the will, I mean nothing but the internal impression we feel and
   are conscious of, when we knowingly give rise to any new motion of our
-  body, or new perception of our mind." (verified, verify ledger HU-A:
-  FOUND in the on-disk text at the "direct passions" locus.)
-- The will is "impossible to define, and needless to describe any
-  farther" — an impression, not an inference. "It is impossible to
-  define" carries the empiricist's move: the will is where the analysis
-  STOPS, a felt datum.
+  body, or new perception of our mind." (Read directly this run at
+  ll. 13840-13855; verify ledger HU-A FOUND: "I desire it may be
+  observed, that by the will, I mean nothing but the internal impression
+  we feel ...") This impression is "impossible to define, and needless
+  to describe any farther" — an impression, not an inference. "It is
+  impossible to define" carries the empiricist's move: the will is where
+  the analysis STOPS, a felt datum.
 - The necessity doctrine: causation in general is constant conjunction +
   habit; volition gets no exemption (the Treatise's liberty-and-necessity
   section runs the same union-of-parts reduction on the will that it ran
