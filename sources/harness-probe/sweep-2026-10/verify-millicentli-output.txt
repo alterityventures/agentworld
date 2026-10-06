@@ -1,0 +1,61 @@
+PASS title v4
+PASS version stamp
+PASS abstract parametric-knowledge
+PASS abstract benchmarks fail
+PASS alston reference
+PASS privileged def
+PASS first cross-model eval footnote
+PASS crossmodel affine for patchscopes
+PASS crossmodel lit training
+PASS T1 llama zeroshot
+PASS T1 llama LIT
+PASS T1 ministral zeroshot
+PASS KF1
+PASS T2 LIT ministral
+PASS KV2 patchscopes ministral
+PASS KV2b T2 cross not consistent
+PASS invert 8.8M MARCO
+PASS T4 inversion row
+PASS inversion beats single-token
+PASS KF2 frag
+PASS personaqa intro
+PASS 6 attrs
+PASS T5 zeroshot
+PASS T5 fantasy zeros
+PASS T5 shuffled LIT
+PASS association confound
+PASS M2 own knowledge
+PASS M2 own-better
+PASS T6 intro
+PASS T6 implication
+PASS T6 probe phrase
+PASS illusion claim
+PASS T7 title
+PASS T7 consequence
+PASS T7 nonzero
+PASS KF3
+PASS conclusion reflect
+PASS future 1
+PASS future 2
+PASS future 3
+PASS instrument-choice
+PASS appE
+PASS song cited
+PASS binder cited
+PASS first-faithfulness
+PASS ack arnab
+PASS NDIF
+PASS kempner
+PASS same-family equivalence
+PASS appI crossmodel recommendation
+PASS appI no-sidecomparison
+PASS T6 rows programmatic
+PASS T7 row country 0.24/0.12
+PASS T7 row fav_food 0.38/0.45
+PASS T7 row fav_drink 0.34/0.28
+PASS T7 row fav_music_gen 0.42/0.23
+PASS T7 row fav_sport 0.35/0.26
+PASS T7 row fav_game 0.50/0.28
+T7 rows passed: 6/6
+
+TOTAL: 51 claims + 2 programmatic, 0 FAIL

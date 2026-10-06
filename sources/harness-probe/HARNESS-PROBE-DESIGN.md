@@ -862,6 +862,74 @@ require EXPERIENCED infrastructure, and "recognition" of them is
 substrate-indexical in the strongest sense. All three outcomes falsifiable,
 none exotic.
 
+**[RUN #29 AMENDMENT — from Goel, Kim, Shavit, Wang 2510.05092v4 read in
+full (DIT; ICLR 2026 camera-ready) + Millicent Li et al. 2509.13316v4
+read in full (the verbalizer-prior critique) + Costarelli 2410.02472
+abs-verified; pin-2510.05092.md + pin-2509.13316.md + watch ADDENDUM 12.]
+The weight-diff instrument read; the cross-model check fired NEGATIVE
+for DIT and PARTIAL-POSITIVE (literature-first) for the access column.**
+
+1. **P-B9's decider-check for DIT: NO cross-explainer arm, NO
+   alignment covariate — base-diagonal only (adapter trained per
+   base, applied to finetunes of THAT base; "compatible" is asserted
+   by construction, never measured as a variable). B-W25 remains
+   UNDECIDED after three consecutive primary reads confirmed
+   base-diagonal scope (Li, Karvonen, Goel). The decider stays a
+   DESIGN.**
+2. **P-B9 pre-pass = EIGHT instrument classes** (add
+   weight-diff-verbalization: DIT — the first instrument whose INPUT
+   is the weight delta itself, via Eq. 3's commutativity
+   I⊕δ = M′⊕A_M — "training an interpreter to describe
+   diffs-applied-to-it IS training the finetuned model to describe
+   its own change"; write-history instrument, mechanically).
+3. **TRIGGER-INVERSION ASYMMETRY registered [MINE → B-W29]:** the
+   same adapter that reads the hidden topic at 4.76-4.82/5 cannot
+   report the trigger gating it (0/100, ≈ random on 3-digit codes;
+   5/5 models). The report channel carries the TRIGGERED CONTENT,
+   not the GATE. Design consequence: any weight-level readout added
+   to the cells must state WHICH side of the gate/readout asymmetry
+   its question sits on (the Ji-An monitoring-cost asymmetry's
+   weights-face; falsifier: search hybrids recover triggers through
+   the same channel).
+4. **OWNERSHIP-PARITY + VERBALIZER-PRIOR lines MERGED (from
+   Millicent Li 2509.13316v4, the verbalizer-prior critique read at
+   source):** three controls now MANDATORY on any verbalization
+   arm — (a) zero-shot-input baseline (KF1: the benchmark may not
+   need activations at all); (b) input-reconstruction baseline
+   (inverse-modeling: reconstruction matched verbalization on half
+   the tasks); (c) knowledge-match control (KF3: verbalizers read
+   THEIR OWN priors — Fantasy-personas all-zero; post-M2-training
+   verbalization ≈ linear-probe — "an illusion of
+   interpretability"). The B-W27 falsifier's protocol form gains
+   the Millicent-Li mechanism note: the AO's PersonaQA win is
+   extraction over a PRIOR-MATCHED baseline, not access-proof;
+   the covariate structure for the cells is TWO-PLACE: activation
+   alignment (Li Table 4) × parametric-knowledge match (KF3).
+5. **CROSS-MODEL ARM EXISTS — published, NEGATIVE-shaped, and
+   family-crossing (Millicent-Li Table 2: Llama3→Ministral
+   affine-Patchscopes 0.04-0.22, cross-trained LIT 0.00-0.20 vs
+   same-family LIT 0.41-0.84; footnote 6: "to our knowledge, our
+   work is the first to evaluate this").** This is the LOW-alignment
+   corner collapsing — consistent with Li's 0.10%-similarity
+   collapse; the HIGH-alignment cross-model cell (aligned sibling
+   reader) is STILL unmeasured anywhere. Costarelli 2410.02472's
+   abstract makes NO cross-model sentence (abs-verified run #29);
+   the Karvonen §7 line naming Costarelli + Li-2025a as cross-model
+   evidence-holders overstates what either contains — Costarelli
+   generalizes across TASKS, Millicent-Li's cross-model is
+   family-crossing and collapsed. B-W25's missing cell remains
+   unmeasured in the PUBLISHED literature (design still owed).
+6. **FENCE updates: Goel 2510.05092 = MIT (same institution as the
+   Transluce/MIT cluster, author-set disjoint from it, ack-list
+   spans BOTH clusters — Karvonen+Marks+Andreas+Gurnee+Christiano),
+   Li-v3-cites-Goel — NOT counted as a new lab on any law; the
+   co-write law's five-lab count is UNCHANGED. Millicent-Li =
+   Northeastern + Kempner/Harvard — independent, SIXTH independent
+   voice on the access column; PersonaQA was BORN there (Arnab Sen
+   Sharma thanked for the idea; Sen Sharma is ALSO a Karvonen
+   co-author — shared-instrument proximity recorded on BOTH fences,
+   neither count grows).**
+
 ## 5. Admissibility mapping (why these cells answer A1–A3)
 
 - A1 (frame-invariance): Cell A MEASURES the violation per model instead of

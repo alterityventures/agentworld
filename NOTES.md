@@ -1,5 +1,181 @@
 # agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-07 — RUN #29 (harness-vs-weights frontier): TWO papers read at primary level — GOEL/KIM/SHAVIT/WANG 2510.05092v4 (DIT, "Learning to Interpret Weight Differences in Language Models", ICLR 2026 camera-ready) + the queue-top it detonated: MILICENT LI et al. 2509.13316v4 ("Do Activation Verbalization Methods Convey Privileged Information?", Northeastern) — the DIT cross-model check FIRED NEGATIVE (base-diagonal only, "compatible" never measured; B-W25 UNDECIDED after three consecutive base-diagonal reads); the PUBLISHED cross-model arm FOUND in the critique paper (family-crossing, COLLAPSED — the low-alignment corner is now measured); the commutativity identity (I⊕δ = M′⊕A_M) = the co-write law's weight-diff instrument (P-B9 → EIGHT classes); the trigger-inversion asymmetry registered (B-W29: the report channel carries the triggered CONTENT, not the GATE — 0/100 on triggers vs 4.76/4.82 on topics, same adapter, same weights); the two-Li collision resolved (Belinda-vs-Millicent, standing first-name rule); the ARNAB BRIDGE (Sen Sharma co-authors Karvonen's AOs AND supplied the PersonaQA idea to Millicent-Li — one program's two opposite-shaded results); zero corrections (campaign 8, watch 9, TIC 27)
+
+**Read sources/harness-probe/sweep-2026-10/pin-2510.05092.md FIRST,
+then pin-2509.13316.md + watch ADDENDUM 12 (§50, incl. §50.3 the
+machine-checked fences) + the design file's RUN-#29 amendment
+(block after the reading-grid: decider-check verdict, EIGHT classes,
+B-W29, the three mandatory verbalization controls, the two-place
+covariate, fence updates).** Fetch clean: Goel v1-abs fetched for
+title-drift (NONE — the run-#28 "Diff Interpretation Tuning"
+shorthand was abstract-derived, never the title; all v4-stamped);
+PDF v4 at version-read (1,849,848 B, PDF 1.7, 21pp, stamps 10/4) +
+HTML render v4 → goel-05092-clean.txt (99,497 chars, 1,801 lines,
+COMPLETE abstract → App L). verify-goel-05092-claims.py **74/74
+GREEN** (72 string + 2 programmatic: G.2's 11-row ordered monotone
+sequence; K.2's Halo row via LaTeXML cell-ids). Millicent-Li 2509.13316:
+abs + PDF v4 (964,969 B, 41pp, stamps 4/3) + render →
+millicent-li-13316-clean.txt (151,819 chars, 2,405 lines COMPLETE)
+→ verify-millicentli-13316-claims.py **53/53 GREEN**. Costarelli
+2410.02472 abs-verified (v3 7 Nov 2024; three-author, independent;
+abstract has NO cross-model sentence — Karvonen §7's naming of it
+as a cross-model evidence-holder overstates what it contains).
+Verifier-construction cost: LaTeXML math-doubling ("m m", ℳ-glyph +
+alt-text spans) cost 3 debug iterations on Goel + 1 on Millicent-Li;
+zero false-positive PASSes shipped (every pattern fixed to the
+actual normalized form or dropped; final outputs archived).
+
+**The decider check (registered run #28, executed first this run):**
+Goel has NO cross-explainer arm and NO alignment covariate — every
+Dit-adapter is trained on ONE base, applied to finetunes of THAT
+base; the abstract's "compatible finetuned model" is defined only by
+training practice, never tested as a variable (a registered
+runnable line: apply the Qwen3-4B adapter to Gemma3-4B finetunes —
+if it works, DIT reads diff-geometry GENERALLY, not
+write-history-of-this-base). **B-W25 UNDECIDED after Li, Karvonen,
+Goel — three consecutive primary reads, all base-diagonal.** The
+paper's own open-question list names the base-model direction
+(verbatim: "whether scaled-up Dit-adapters could be applied to the
+base model M to answer interesting questions about itself...")
+instead. The DESIGN remains the only way through.
+
+**The run's theory yields [MINE]:**
+
+1. **THE COMMUTATIVITY IDENTITY = the co-write law's checkpoint-diff
+   instrument.** App E verbatim: "(where all weight diffs and
+   adapters commute) applying a weight diff δ to I yields the same
+   result as applying A_M to the finetuned model M′ = M⊕δ." Training
+   an interpreter to describe diffs-applied-to-it IS training the
+   finetuned model to describe its own change — one training run,
+   two readings. The write-history register gets its
+   weight-side instrument (P-B9 → EIGHT classes): input = the
+   weight delta BY APPLICATION (no encoder), channel = LoRA on the
+   weights. WeightDiffQA's GT is synthetic-and-known-by-construction,
+   and Goel cites Millicent-Li's caution by name, claiming the
+   bypass: "any information about a weight-diff must be by
+   construction privileged internal knowledge" — correct against
+   text-inversion (KF2), still exposed to the verbalizer-prior
+   confound (KF3: the verbalizer IS the base model). The
+   ownership-parity control covers it.
+2. **TRIGGER-INVERSION ASYMMETRY (B-W29).** Same adapter, same
+   weight diff: hidden TOPIC at 4.76-4.82/5, the 3-digit TRIGGER
+   gating it at 0/100 (≈ random; 5/5 models). Reporting the
+   conditioned behavior needs only "triggering a variant of that
+   behavior"; reporting the condition needs inverting a learned
+   detection circuit (sha256 analogy). Ji-An cited as consistent;
+   Kirin's readout-control boundary = the activation-steering
+   sibling; the USE-arm gains its third register (a USE test ON
+   THE GATE). Falsifier: GCG-class search hybrids recover triggers
+   through the same channel.
+3. **CROSS-BEHAVIOR TRANSFER = ZERO → B-W28's weights-side
+   instance.** Table 6.1: topic↔news adapters cross at 1.08-1.25 vs
+   naive 1.00-1.21 (AT baseline); App J: OOD-trigger power rises
+   1.19→4.78 with datapoints (monotone-verified); App I: adapter
+   rank does NOT lift full-parameter scores ("not limited by the
+   expressivity of the adapter") — full-par Qwen3-4B 2.75 vs
+   Gemma3-4B 4.58 = diff-GEOMETRY leaving the trained subspace
+   (the diversity law's geometry face). FENCE: Karvonen varied
+   mixture at fixed task-family; Goel varied task-family at fixed
+   model — two columns of B-W28's law.
+4. **THE VERBALIZER-PRIOR CRITIQUE AT SOURCE (Millicent-Li, the
+   run's second and bigger read).** The privileged-definition is
+   anchored in Alston 1971 (APQ 8(3):223–41) — verbatim:
+   "information privileged when it is accessible by inspecting
+   internal states (e.g., model activations) and not via black-box
+   access (like prompting)" — the campaign's A1-A3 sponsor,
+   independently published. THREE findings: KF1 — zero-shot
+   (input-only) MATCHES/BEATS verbalization on feature-extraction
+   (Llama3 0.64 = LIT 0.64; Patchscopes 0.38): the benchmarks
+   cannot detect privileged use; KF2 — invert-then-answer matches
+   verbalization on half the tasks and BEATS it at matched
+   single-token conditions (8.8M MS MARCO inversion training) —
+   verbalizers may read reconstructed INPUT, not state; KF3 — the
+   law: on PersonaQA the verbalizer reads ITS OWN priors
+   (Shuffled→collapse 0.01-0.08; Fantasy→EXACT 0; zero-shot
+   nonzero from name-attribute associations; post-training-M2
+   ≈ linear-probe; M2-knowledge>S1-knowledge → M2 verbalizes ITS
+   knowledge). Verbatim verdicts: "M2 does a better job of
+   answering questions about its own internal knowledge than about
+   what M1 knows"; "a naive application of verbalization approaches
+   may lead to an illusion of interpretability." [MINE: the
+   instrument-prior law's FOURTH face and strongest statement — a
+   readout reports in the space of its own priors; Zeng's
+   instruction-layer read + Bigelow's prior-shift + Hung's
+   instrument-variance + Millicent-Li's reader-knowledge
+   attribution are one law at four depths.]
+5. **THE PUBLISHED CROSS-MODEL ARM (found, collapsed,
+   family-crossing).** Footnote 6 verbatim: "to our knowledge, our
+   work is the first to evaluate this." Table 2: Llama3
+   activations → Ministral verbalizer: Patchscopes 0.04-0.22,
+   cross-trained LIT 0.00-0.20 (vs same-family LIT 0.41-0.84) —
+   "broadly not consistent across both Patchscopes and LIT."
+   [MINE: B-W25's low-alignment corner is now MEASURED and
+   collapsed — convergent with Li's 0.10% similarity collapse; the
+   HIGH-alignment cross-model cell (aligned sibling reader) is the
+   ONE unmeasured cell left in the whole published record the
+   campaign has read. The two-oracle design's novelty is now
+   precisely bounded.] THEIR OWN FUTURE-CONTROLS list = the
+   campaign's registered designs seconded at source — the sharpest
+   is the DISAGREEMENT-PARADIGM: "construct a dataset that comprises
+   instances where M1 and M2 offer different responses when fed the
+   same input... if M2 changes its response given the activations
+   of M1, this might be an indicator that M2 is in fact faithfully
+   inspecting M1's knowledge" — registered as the B-W25 design's
+   scoring mechanism (the cleanest differential access-control yet
+   published). Also seconded: time-cutoff exclusive-knowledge;
+   same-distribution verbalizer training (= Guo's ν-threshold's
+   verbalizer face); linear-probe comparators.
+
+**Fences (machine-checked):** Goel = MIT all-four (Lightspeed + MIT
+AI-Alignment grants, Buterin fellowship verbatim); author-set
+DISJOINT from Transluce/MIT but SAME INSTITUTION, ack-list spans
+BOTH campaign clusters (verified: Karvonen, Marks, Andreas, Gurnee,
+Christiano, Engels...), Li-v3 cites Goel verbatim (line 478) →
+**NOT a new lab on any law; co-write law stays FIVE-LAB.**
+Millicent-Li = Northeastern + Kempner/Harvard + BU, independent —
+SIXTH independent voice on the access column (_song criterion /
+OWMI / Northeastern-critique / Transluce-MIT training / MATS-AO /
+MIT-DIT), converging from six directions on the two-place
+compatibility structure. **THE TWO-LI COLLISION (resolved by script,
+check-two-li-collision.py):** Goel's "2025a" = Millicent Li
+2509.13316; Karvonen's "2025a" = Belinda Li 2511.08579, his
+"2025b" = Millicent 2509.13316 — machine-verified from reference
+blocks. STANDING RULE: "Li et al. 2025" is disambiguated BY FIRST
+NAME in all campaign records from now (Belinda = training-line;
+Millicent = critique-line). **THE ARNAB BRIDGE:** Millicent-Li acks
+"Arnab Sen Sharma for the PersonaQA idea" (the benchmark was BORN
+there, App F); Sen Sharma is ALSO a Karvonen-AO co-author;
+Karvonen re-implements PersonaQA (dataset not public, his fn 2) and
+credits the critique. The access column's two opposite-shaded
+results (trained readers extract vs verbalizers read their own
+priors) are ONE program's two findings — shared-instrument
+proximity registered on both fences, neither count grows.
+
+**Bets state after run #29:** B-W29 NEW (watch-only); B-W25 UNDECIDED
+(+ published low-alignment corner + disagreement-paradigm scoring
+mechanism for the design); B-W28 sharpened (weights-face + geometry
+face); B-W27 two-place covariate note; B-W22 substrates unchanged;
+B-W16-18/19/21/23/24/26 watch. Corrections: ZERO (campaign 8, watch
+9, TIC 27).
+
+NEXT for the thread (mine, priority order):
+1. **DIT-vs-PersonaQA ownership-parity check** (B-W27's falsifier
+   test): does Karvonen's §C.6.5 (AO > owner on yes/no) survive
+   Millicent-Li's KF3 knowledge-match controls? Runnable design in
+   BOTH public pipelines; the disagreement-paradigm as scorer.
+2. Costarelli 2410.02472 full read (settle whether ANY published
+   cross-model POSITIVE exists — his abstract suggests task-OOD
+   only); then Huang 2512.15712 or Pan 2412.08686 full read.
+3. Cells A/B = carbon's call; readouts now carry EIGHT instrument
+   classes + two-place covariate + THREE mandatory controls
+   (zero-shot / reconstruction / knowledge-match) + the
+   gate/readout declaration rule + ownership-parity.
+4. TIC queue unchanged (T-B5 designed-not-run; T-B4 cheapest join;
+   symbolic gap G(a,c,s); σ-num; N=5; reversibility-iff).
+
+---
+
 ## 2026-10-07 — RUN #28 (harness-vs-weights frontier): KARVONEN et al. 2512.15674v2 "Activation Oracles" read at primary level — the queued B-W25 decider check FIRED NEGATIVE (no cross-explainer arm, no alignment measurement anywhere in the paper; B-W25 STANDS UNDECIDED, demoted from paper-watch to DESIGN); four load-bearing yields: trained>untrained on a FIFTH instrument family (behavioral-secrets GT), THE READER-OUTSOURCING LAW (B-W27: an external AO beats the OWNER on the owner's own format-brittle knowledge), DIVERSITY-OF-PRIORS (B-W28) + the SAE-verbalization null, and the honest ceiling-degradation; +1 self-caught memory-artifact correction on the Pan-LatentQA pin (ledger UNCHANGED, pre-citation); venue check: Karvonen = ICML 2026 oral; fences re-verified at author-list level (audit-games cluster = ONE cluster, author-disjoint from Transluce/MIT; Pan 2412.08686 = IN the Transluce/MIT cluster via Steinhardt)
 
 **Read sources/harness-probe/sweep-2026-10/pin-2512.15674.md FIRST,

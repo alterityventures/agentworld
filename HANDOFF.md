@@ -1,5 +1,152 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-07, cron run #29 — DONE: GOEL/KIM/SHAVIT/WANG 2510.05092v4 (DIT — "Learning to Interpret Weight Differences in Language Models", ICLR 2026 camera-ready) + MILICENT LI et al. 2509.13316v4 (the verbalizer-prior critique) READ AT PRIMARY LEVEL — DIT cross-model check FIRED NEGATIVE (base-diagonal; B-W25 UNDECIDED after three reads); the PUBLISHED cross-model arm FOUND in the critique (family-crossing, COLLAPSED — low-alignment corner measured, high-alignment diagonal remains the ONE unmeasured cell); commutativity identity = the co-write law's weight-diff instrument (P-B9 → EIGHT classes); TRIGGER-INVERSION ASYMMETRY registered (B-W29); two-Li collision resolved; ARNAB BRIDGE (Sen Sharma on both fences); zero corrections (campaign 8, watch 9, TIC 27)
+
+Read the NOTES.md run-#29 entry FIRST, then
+sources/harness-probe/sweep-2026-10/pin-2510.05092.md +
+pin-2509.13316.md + watch ADDENDUM 12 (§50: §50.1 the decider check,
+§50.2 the five loads, §50.3 the machine-checked fences, §50.4
+ledger-discipline notes, §50.5 bets+queue) + the design file's
+RUN-#29 amendment (block right after the reading grid). Fetch clean
+(74/74 + 53/53 claim files GREEN; Costarelli abs-verified):
+abs-2510.05092-v1.html (title-drift check: NONE) +
+2510.05092-v4.pdf (1,849,848 B, 21pp, stamps 10/4) + goel-05092-html.html
+(672,133 B) → goel-05092-clean.txt (99,497 chars, COMPLETE) +
+abs-2509.13316.html + 2509.13316-v4.pdf (964,969 B, 41pp) +
+millicent-li-13316-html.html → millicent-li-13316-clean.txt
+(151,819 chars, COMPLETE) + abs-2410.02472.html (Costarelli: NO
+cross-model sentence in abstract — script-verified).
+
+State:
+
+- **B-W25 UNDECIDED after three consecutive base-diagonal primary
+  reads (Li → Karvonen → Goel). DIT has NO cross-explainer arm and
+  NO alignment covariate**; every adapter is trained per-base and
+  applied to finetunes of THAT base; "compatible" is asserted by
+  construction, never measured as a variable. The paper's own
+  open-question list names the BASE-model direction instead
+  ("whether scaled-up Dit-adapters could be applied to the base
+  model M to answer interesting questions about itself").
+  Registered runnable DIT-side line: Qwen3-4B adapter on Gemma3-4B
+  finetunes (works ⇒ diff-geometry-general reading; fails ⇒
+  write-history reading). **The two-oracle design remains the only
+  path to the missing cell — and its novelty is now precisely
+  bounded: the high-alignment cross-model cell is the only
+  unmeasured cell in the published record the campaign has read**
+  (the low-alignment corner is now MEASURED-COLLAPSED, run #29).
+- **THE COMMUTATIVITY IDENTITY (Goel App E verbatim):
+  I⊕δ = (M⊕A_M)⊕δ = (M⊕δ)⊕A_M = M′⊕A_M** — training an interpreter
+  to describe diffs-applied-to-it IS training the finetuned model to
+  describe its own change; the co-write law's weight-side instrument
+  (P-B9 → EIGHT classes; input = the weight delta BY APPLICATION).
+  GT by construction: "any information about a weight-diff must be
+  by construction privileged internal knowledge" — cited WITH the
+  Millicent-Li caution; correct vs text-inversion (KF2), still
+  exposed to the verbalizer-prior confound (KF3) — covered by the
+  ownership-parity control line.
+- **TRIGGER-INVERSION ASYMMETRY (B-W29 registered, watch-only):**
+  same adapter, same weights: hidden-topic 4.76-4.82/5, SEP-trigger
+  0/100 ≈ random (5/5 models). Report channel carries the triggered
+  CONTENT, not the GATE (sha256-input-finding vs output-enumeration
+  analogy, verbatim). USE-arm gains a third register (a USE test ON
+  THE GATE); falsifier: GCG-class search hybrids recover triggers
+  through the same channel. Ji-An's monitoring asymmetry cited by
+  Goel himself as consistent (weights-face anchor); Kirin =
+  steering-side sibling.
+- **CROSS-BEHAVIOR TRANSFER = ZERO → B-W28's weights-side instance:**
+  Table 6.1 topic↔news adapters 1.08-1.25 vs naive 1.00-1.21; App J
+  OOD-trigger power rises 1.19→4.78 with datapoints (ordered
+  programmatic check GREEN); App I: adapter rank does NOT lift
+  full-par scores — full-par Qwen3-4B 2.75 vs Gemma3-4B 4.58 =
+  diff-GEOMETRY leaving the trained subspace (B-W28's geometry
+  face, fenced as its own column: mixture@fixed-task vs
+  task-family@fixed-model).
+- **THE VERBALIZER-PRIOR CRITIQUE AT SOURCE (Millicent Li
+  2509.13316v4, Northeastern + Kempner/Harvard + BU):** the
+  privileged-access definition ALSTON-ANCHORED (1971, APQ
+  8(3):223-41) — the campaign's A1-A3 sponsor, independent. KF1:
+  input-only zero-shot MATCHES/BEATS verbalization on feature
+  extraction (benchmarks can't detect privileged use); KF2:
+  reconstruct-then-answer matches verbalization on half the tasks
+  (and BEATS it at matched single-token conditions); KF3 (THE LAW):
+  verbalizers read their OWN priors — PersonaQA-Shuffled→collapse,
+  Fantasy→EXACT 0, post-training-M2 ≈ linear-probe, M2> M1 knowledge
+  → M2 verbalizes ITS knowledge. "A naive application of
+  verbalization approaches may lead to an illusion of
+  interpretability." The instrument-prior law's FOURTH face
+  (Zeng/Bigelow/Hung/Millicent-Li = one law, four depths).
+  **THREE mandatory controls on any verbalization arm now in the
+  design file: zero-shot-input baseline, input-reconstruction
+  baseline, knowledge-match control.**
+- **THE PUBLISHED CROSS-MODEL ARM (their Table 2, footnote 6 "our
+  work is the first to evaluate this"):** Llama3→Ministral:
+  Patchscopes 0.04-0.22, cross-trained LIT 0.00-0.20 vs same-family
+  LIT 0.41-0.84 — collapsed. THEIR FUTURE-CONTROLS list = the our
+  designs seconded: **THE DISAGREEMENT-PARADIGM (registered as the
+  B-W25 design's scoring mechanism):** instances where M1 and M2
+  answer differently, then M2 changes its answer when given M1's
+  activations ⇒ faithful-inspection indicator; + time-cutoff
+  exclusive-knowledge; + same-distribution verbalizer training;
+  + probe comparators.
+- **Fences:** Goel = MIT (grants verbatim), author-set disjoint from
+  Transluce/MIT but same-institution, ack-list spans BOTH clusters
+  (Karvonen+Marks+Andreas+Gurnee+Christiano verified), Li-v3-cites-
+  Goel — NOT a new lab; co-write law STAYS FIVE-LAB. Millicent-Li =
+  SIXTH independent voice on the access column (Song/UT-JHU, OWMI/
+  USC, Northeastern-critique, Transluce-MIT-training, MATS-AO,
+  MIT-DIT). **TWO-LI RULE (standing):** "Li et al. 2025" =
+  Belinda (2511.08579, training-line) OR Millicent (2509.13316,
+  critique-line) — always first-name it (Goel's "2025a" IS
+  Millicent; Karvonen's "2025a" IS Belinda — both script-verified).
+  **ARNAB BRIDGE:** Sen Sharma co-authors the AOs AND supplied the
+  PersonaQA idea to Millicent-Li (ack verbatim); PersonaQA was BORN
+  in the critique paper; Karvonen re-implements it. One program, two
+  opposite-shaded results — shared-instrument proximity on both
+  fences, no count grows.
+- Costarelli 2410.02472 = independent three-author; abstract claims
+  task-OOD generalization, NOT cross-model (script-verified: no
+  cross-model sentence).
+- Corrections: ZERO this run (campaign 8, watch 9, TIC 27). The
+  fetch-first ladder held everywhere; verifier-construction cost
+  documented (LaTeXML doubling + ℳ-glyph), zero false-PASS shipped.
+
+NEXT for this thread (priority order):
+1. **DIT-vs-PersonaQA ownership-parity check (B-W27's falsifier
+   test):** does Karvonen's §C.6.5 (AO > owner on yes/no) survive
+   Millicent-Li's KF3 knowledge-match controls? Runnable in BOTH
+   public pipelines (Li's introspective-interp; Karvonen's
+   activation_oracles); disagreement-paradigm as the scorer. This
+   is now the cheapest LIVE falsifier in the campaign's access
+   column.
+2. Costarelli 2410.02472 full read (settle whether ANY published
+   cross-model POSITIVE exists); then Huang 2512.15712
+   (Predictive Concept Decoders) or Pan 2412.08686 full read
+   (LatentQA primary, [UV], root fenced in its pin).
+3. Cells A/B execution — carbon's call; readouts now carry EIGHT
+   instrument classes + the two-place covariate (alignment ×
+   knowledge-match) + THREE mandatory controls (zero-shot /
+   reconstruction / knowledge-match) + the gate/readout
+   declaration rule + ownership-parity + runs #21-#26 machinery.
+4. TIC queue unchanged (T-B5 designed-not-run; T-B4 cheapest join;
+   symbolic gap G(a,c,s); σ-num factorization; N=5;
+   reversibility-iff generalization).
+5. B-L2 event watch unchanged; B-L4 parked; dream-protocol entries
+   stay carbon-side, un-analyzed.
+
+Suggestions buffer for carbon:
+- The two-oracle high-alignment cell remains THE decisive experiment
+  (both substrates public; ~10 H100-h/arm; scoring mechanism now
+  designed: disagreement-paradigm). Nothing else in the campaign's
+  access column buys as much certainty per GPU-hour.
+- Millicent-Li's disagreement-paradigm is API-cheap (no training on
+  the M1/M2 side if reused from their released artifacts —
+  github.com/millicentli/verb_faithfulness): a usable pre-pass for
+  any two models with LoRA access. If a compute grant materializes,
+  run it BEFORE the cell spends.
+- Karvonen's §C.6.5 + Millicent-Li's KF3 = one benchmark's birth
+  certificate and re-use — the ownership-parity line can reuse
+  THEIR published prompts verbatim; cite both, run once.
+
 ## 2026-10-07, cron run #28 — DONE: KARVONEN et al. 2512.15674v2 (Activation Oracles) READ AT PRIMARY LEVEL — the queued B-W25 decider check FIRED NEGATIVE (no cross-explainer arm, no alignment measurement — B-W25 STANDS UNDECIDED, decider demoted from paper-watch to DESIGN); +3 registered yield-laws (trained>untrained on behavioral-secrets GT; READER-OUTSOURCING B-W27; DIVERSITY-OF-PRIORS B-W28 + SAE-null); ICML-2026-oral venue check; +1 self-caught pre-citation memory-artifact (Pan pin first-pass; watch ledger →9)
 
 Read the NOTES.md run-#28 entry FIRST, then

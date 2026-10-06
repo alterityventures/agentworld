@@ -1,0 +1,77 @@
+PASS title v4
+PASS version stamp
+PASS abstract verb
+PASS abstract compat
+PASS gpt51 versioned id
+PASS h100 cost
+PASS buterin fellowship
+PASS iclr camera ready
+PASS WeightDiffQA def
+PASS WeightDiffQA inverse
+PASS task naming
+PASS single fixed q
+PASS adapter applied frag
+PASS commutativity
+PASS comm yields
+PASS comm read a
+PASS comm read b
+PASS 4760 diffs
+PASS 4660 train
+PASS heldout 100
+PASS SEP trigger
+PASS o4mini judge
+PASS G1 qwen4b dit
+PASS G1 qwen8b dit
+PASS G1 gemma4b dit
+PASS under-trigger
+PASS G2 4660row
+PASS rank gen strong
+PASS fullpar degraded qwen
+PASS fullpar strong gemma
+PASS G3 qwen fullpar 2.75
+PASS OOD zero-width
+PASS OOD claim
+PASS OOD numbers
+PASS 8860 news diffs
+PASS 8760 train
+PASS headline q
+PASS no-headline instruction
+PASS news beats genstory
+PASS G5 genstory qwen
+PASS G5 dit qwen
+PASS G5 dit gemma
+PASS cross-behavior claim
+PASS attributed cause
+PASS T61 qwen diag
+PASS T61 gemma diag
+PASS trigger inversion fail
+PASS random-guess parity
+PASS inversion analogy
+PASS inversion search cite
+PASS ji-an consistency
+PASS weights-or-act open
+PASS li-li caution
+PASS by-construction GT
+PASS vs auditgames fence
+PASS open base-model question
+PASS three core challenges
+PASS rl needed
+PASS agent underperforms
+PASS agent roofline saturates
+PASS metric robustness
+PASS divergence em-overlap
+PASS 8B diff seconds
+PASS 200M tokens
+PASS ack karvonen
+PASS ack marks
+PASS ack andreas
+PASS ack gurnee
+PASS ack christiano
+PASS funding
+PASS rank scaling null
+PASS j scaling law
+PASS G2 ordered scaling sequence (11 rows)
+PASS K2 halo row (structural, raw cells: 1 / 3.54 / +2.54)
+      captured delta=3.54 embed=+2.54
+
+TOTAL: 72 claims + 2 programmatic, 0 FAIL
