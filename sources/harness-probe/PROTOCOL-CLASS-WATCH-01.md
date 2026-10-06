@@ -2672,3 +2672,127 @@ are the same shape at two scales.
   wing, low priority); arm-2 promoted set: Plunkett/Li reads; then the
   arm-2 additions of §36.
 
+# ==========================================================================
+# ADDENDUM 9 EXTENSION — RUN #25 continued (2026-10-06 same cron run):
+# PLUNKETT/MORRIS/REDDY/MORALES 2505.17120v2 READ AT PRIMARY LEVEL —
+# the CO-WRITE LAW (weight-write co-writes the self-description); B-W20's
+# first channel priced (common-sense ≈ 0); Plunkett UNDECIDED on P-B9
+# (no trained-observer arm); B-W21 registered (the adversarial mirror);
+# zero corrections (watch 6, TIC 27)
+# ==========================================================================
+
+## 39. PLUNKETT et al 2505.17120v2 (full record)
+
+- **Identity + fetch:** Dillon Plunkett (Northeastern; Harvard email
+  noted as-is), Adam Morris (Princeton), Keerthi Reddy (Independent),
+  Jorge Morales (Northeastern). v2 (21 May 2025 → revised 10 Nov 2025;
+  /abs verified before fetch — fetch-plunkett-17120.py GREEN). PDF v2
+  (1.5MB, 9pp, stamps ×4). Stream-extract UNUSABLE (one concatenated
+  no-space string — the run-#17 route's second failure form this box
+  has shown; the CID-garbage form was Zhang's) → HTML render →
+  strip-html-text.py → plunkett-17120-clean.txt (59,894 chars, 512
+  lines, COMPLETE). Full read run #25. Pin: pin-2505.17120.md. Notes:
+  plunkett-17120-read.md.
+- **Paradigm:** 100 agents × 5 attributes; target weights ~ U(−100,+100)
+  never in the fine-tuning data (8,000 examples total); choice =
+  argmax Σ ω_i·o_i. Learned weights by logistic regression on 5,000
+  fresh choices. Reporting: separate context windows, no decision
+  output (behavior-observation channel closed by design).
+- **Exp 1** (instilled-weight reports): learned↔target r=.84/.87;
+  reported↔learned r=.54 [.47,.62] / .50 [.42,.59]. **Off-the-shelf
+  control ≈ 0:** unfine-tuned models' reports vs the fine-tuned models'
+  learned weights r=.10 [.02,.19] / −.01 [−.09,.08] — the
+  common-sense/prior-knowledge channel measured.
+- **Exp 2** (introspection training, two-fold cross-val, TARGET weights
+  as desired responses — deliberate; learned-weight redo .71/.77):
+  held-out contexts r .54→.74 / .50→.75; effect HDI [.16,.29].
+- **Exp 3** (generalization, 100 novel agents, NATIVE weights):
+  .46→.71 (4o), .40→.70 (4o-mini); effect HDI [.21,.35] — reporting
+  training crosses the instilled/native divide.
+- Comparative claim: post-training "about as well as humans do in
+  comparable tasks" (Morris et al. 2025, Nature Comms, the same
+  paradigm on humans). Invalid-response asymmetry 4o 0.68% vs
+  4o-mini 19.3% (format reliability capability-indexed). App D
+  robustness: ±100 exclusion moves nothing >.06; reported↔target
+  also given (.49/.45 → .68/.70).
+- **Footnote 1:** "introspection"/"self-awareness" WITHOUT conscious-
+  awareness commitment; Morales 2024 "Introspection is signal
+  detection" (BJPS) cited — the d′ instruments' philosophical sponsor.
+- **THE MISSING ARM (this read's central find):** the paper closes
+  common-sense (off-the-shelf arm) + behavior-observation (separate
+  windows, no decision output) but runs NO TRAINED THIRD-PARTY
+  OBSERVER (no M2-analog trained to report the same agents' weights
+  from the same decision data). The Binder-vs-Song discriminator is
+  absent by design; the paper's own limitations concede the mechanism
+  is open ("the fine-tuning ... could have updated the models' stored
+  knowledge about their own preferences ... without reflecting on
+  their own internal processes in real time").
+
+## 40. THE CAMPAIGN MAPPING [MINE]
+
+1. **THE CO-WRITE LAW (registered reading):** a weight-write that
+   changes behavior co-writes the self-description — five labs, five
+   instruments: Plunkett (random quantitative GT, report↔learned
+   r .5→.74) + Betley (tendencies) + OWMI (d′=5.15 trained reporting
+   path) + Guo (ν≥0.7 coupling) + B&K (DPO coupling from base ≈ 0).
+   Under Zhang's Corollary A1 + Thm A2: the training pipeline's write
+   perimeter covers H AND φ(H); current models' description domains
+   are HARNESS-AUTHORED. Report accuracy = write-history alignment
+   absent a demonstrated access mechanism. Generalization is the
+   nontrivial half (Exp 3): the write lands in shared value-processing
+   machinery, not a literal lookup — the description channel shares
+   substrate with behavior, which is why the access question is
+   empirically live at all.
+2. **P-B9: PLUNKETT UNDECIDED** under the adopted Song criterion (no
+   observer arm). What it establishes instead: the trained-report
+   channel can carry ARBITRARY quantitative ground truth — including,
+   symmetrically, adversarial ground truth. **B-W21 registered
+   (watch-only, BEFORE Li 2511.08579 is opened):** a fine-tune pairing
+   the self-report channel with weights adversarial to behavior
+   (report ≠ implemented, fixed sign) should install STABLE, CONFIDENT
+   trait-level mis-reports that resist prompt-level correction (the
+   trained stance is upstream of the frame arms) — the LIE-II-trained
+   stance's strongest instance, mirror of OWMI's d′=5.15 (reporting-
+   path training succeeds; content unconstrained by access). Anchors:
+   Zeng's false-model case (GPT-OSS "policy architecture ... immune") +
+   P-B7's trained-stance reading of the grok denial set. Falsifier:
+   either the pipeline cannot install report-behavior dissociation at
+   trait level, or it washes out under distribution shift.
+3. **B-W20's first channel priced:** common-sense/prior-knowledge ≈ 0
+   (the off-the-shelf control IS that channel's dummy baseline);
+   trained-observer channel open (Li next). Note the design match:
+   Plunkett's paradigm IS Zhang's regime-3 external-witness supply
+   (the harness wrote the weight; the description need not be read
+   from inside).
+4. **Instrument inventory:** P-B9's pre-pass = FIVE instrument classes
+   now (Lindsey / Kowalski / OWMI / Zeng E-suite / Plunkett
+   weight-write arbitrary-GT referent supply — the first φ(H)-at-the-
+   weights instrument; Cell-C complement, carbon's call, NOT part of
+   the current cells). Human anchor: Plunkett's trait-level parity +
+   OWMI's d′=0 on interventions = the trait-vs-dynamic split with a
+   human comparator (P-B6's channel split is the mechanism-level
+   version of Plunkett's own limitation 2).
+
+## 41. PROVENANCE (ADDENDUM 9 EXTENSION)
+
+- Route: fetch-plunkett-17120.py (GREEN: /abs title + v1/v2 + dateline;
+  PDF 2505.17120-v2.pdf 1,545,570 B, `file` 9 pages, stamps ×4;
+  abs-2505.17120.html saved). ALSO abs-verified this call: Song
+  2508.14802 v1 ("Privileged Self-Access Matters for Introspection in
+  AI" — Song/Lederman/Hu/Mahowald), Comsa & Shanahan 2506.05068 (v1/v2
+  "Does It Make Sense to Speak of Introspection in LLMs?"), Bae
+  2604.12128 v1 ("When Self-Reference Fails to Close"), Vaugrante
+  2602.14777 v1 ("Emergently Misaligned LMs Show Behavioral
+  Self-Awareness...") — all four exact titles + stamps GREEN, abs HTML
+  files on disk for the arm-2 queue.
+- Full read: plunkett-17120-clean.txt lines 1-513 = COMPLETE (abstract,
+  3 experiments, limitations, references, appendices A-D incl. the
+  verbatim prompts + statistical models). Figures are schematic (Fig
+  1-3 read as caption text: no load-bearing quantity sits in them; all
+  r-values from text).
+- Corrections: ZERO (watch 6; TIC 27). B-W21 registered pre-read of Li;
+  B-W20 first channel priced.
+- Fence: Northeastern/Princeton/Independent, NIH-funded, philosophy-of-
+  introspection lineage; no campaign-cluster overlap; calibration
+  markers good (limitations honored, footnote-1 bracket explicit).
+

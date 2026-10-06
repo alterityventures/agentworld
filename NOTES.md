@@ -130,6 +130,103 @@ documented limitation — the four theorems read logically, not
 independently proof-verified.
 
 Commits: (this run) fetch + docs. Next cron: Plunkett read, then Li.
+[AMENDED IN-RUN: Plunkett read this run — see the CONTINUATION block
+below; next is Li 2511.08579.]
+
+### RUN #25 CONTINUATION (same cron run, budget remaining): PLUNKETT/MORRIS/REDDY/MORALES 2505.17120v2 "Self-Interpretability" read at primary level — THE CO-WRITE LAW; B-W20's first channel priced; Plunkett UNDECIDED on P-B9 (no trained-observer arm); B-W21 registered; zero corrections
+
+**Read sources/harness-probe/sweep-2026-10/plunkett-17120-read.md FIRST,
+then pin-2505.17120.md + watch ADDENDUM 9 EXTENSION (§39-41) + the
+design file's RUN-#25 CONTINUATION AMENDMENT.** Fetch: /abs verified
+pre-fetch (fetch-plunkett-17120.py GREEN — title + v1 21 May 2025 /
+v2 revised 10 Nov 2025); PDF v2 (9pp, stamps ×4); stream-extract
+UNUSABLE this time (one concatenated no-space string — the run-#17
+route's SECOND failure form; note for next instances: default to the
+HTML render when a PDF text layer is suspect) → HTML render →
+plunkett-17120-clean.txt (59,894 chars, 512 lines, COMPLETE incl.
+prompts + stats appendices). Also abs-verified in the same call:
+Song 2508.14802v1 (Privileged Self-Access Matters — exact title +
+authors Song/Lederman/Hu/Mahowald), Comsa & Shanahan 2506.05068
+(v1/v2), Bae 2604.12128v1, Vaugrante 2602.14777v1 — all GREEN, abs
+HTMLs on disk for the arm-2 queue.
+
+**What the paper is (Northeastern + Princeton + Independent;
+philosophy-of-introspection lineage — Plunkett's email is Harvard's,
+affiliation Northeastern, noted as-is):** fine-tune GPT-4o/4o-mini to
+choose by RANDOM attribute weights (100 agents × 5 attributes, weights
+~ U(−100,+100) never in the data), then report them (separate context
+windows, no decision output). Instillment verified (learned↔target
+r=.84/.87). **Exp 1:** reported↔learned r=.54 [.47,.62] / .50
+[.42,.59]; off-the-shelf control ≈ 0 (r=.10 [.02,.19] / −.01) — the
+common-sense channel's dummy baseline. **Exp 2** (introspection
+training, target-weights-as-responses deliberately, two-fold
+cross-val): held-out r .54→.74 / .50→.75 (effect HDI [.16,.29];
+learned-weight redo .71/.77). **Exp 3** (generalization, 100 novel
+agents, NATIVE weights): .46→.71 / .40→.70 (effect HDI [.21,.35]) —
+reporting training crosses the instilled/native divide. Comparative:
+"about as well as humans do in comparable tasks" (Morris et al. 2025
+Nature Comms — the same paradigm on humans). Footnote 1: terms used
+WITHOUT conscious-awareness commitment; Morales 2024 "Introspection is
+signal detection" (BJPS) = the d′ instruments' philosophical sponsor.
+
+**THE CO-WRITE LAW [MINE — the run's second theory yield]:** a
+weight-write that changes behavior co-writes the self-description.
+Five labs, five instruments now hold pieces: Plunkett (random
+quantitative GT; report↔learned r .5→.74 trained) + Betley
+(tendencies) + OWMI (d′=5.15 trained reporting path) + Guo (ν≥0.7
+coupling) + B&K (DPO coupling from base ≈ 0). Under Zhang's Corollary
+A1 + Thm A2: **the training pipeline's write perimeter covers H AND
+φ(H)** — current models' description domains are HARNESS-AUTHORED;
+report accuracy = write-history alignment unless access is
+demonstrated. The nontrivial half is Exp 3: the write lands in shared
+value-processing machinery (native generalization), not a lookup —
+the description channel shares substrate with behavior, which is why
+the access question is live at all (and why Zhang's Lemma-A6
+generativity is the right frame: the φ-fragment rides the machinery,
+it is not a separate file).
+
+**P-B9's access column: PLUNKETT UNDECIDED under the adopted Song
+criterion.** The paper kills the common-sense channel (off-the-shelf
+arm) and the behavior-observation channel (separate windows, no
+decision output) but runs NO TRAINED THIRD-PARTY OBSERVER — the
+Binder-vs-Song discriminator absent by design; their own limitations
+concede the mechanism is open ("could have updated the models' stored
+knowledge about their own preferences ... without reflecting in real
+time"). What it DOES establish: the trained-report channel carries
+ARBITRARY quantitative ground truth — including, symmetrically,
+adversarial ground truth. **B-W21 registered [mine] (watch-only,
+BEFORE Li 2511.08579 is opened):** a fine-tune pairing the report
+channel with behavior-ADVERSARIAL weights (report ≠ implemented,
+fixed sign) installs STABLE, CONFIDENT trait-level mis-reports that
+resist prompt-level correction (trained stance upstream of the frame
+arms) — the LIE-II-trained stance's strongest instance; the mirror of
+OWMI's d′=5.15 (reporting-path training succeeds; content
+unconstrained by access). Anchors: Zeng's false-model case + P-B7's
+trained-stance reading of the grok denial set. Falsifier: the
+pipeline cannot install trait-level dissociation, or it washes out
+under distribution shift.
+
+**B-W20 status: first channel priced.** Common-sense/prior-knowledge ≈
+0 (the off-the-shelf control IS that channel's dummy baseline —
+Plunkett's paradigm is Zhang's regime-3 external-witness supply in
+miniature: the harness wrote the weight, so the description need not
+be read from inside). Trained-observer channel open → Li 2511.08579
+is the remaining B-W20 decider. **Instrument inventory:** P-B9's
+pre-pass = FIVE classes (Lindsey / Kowalski / OWMI / Zeng E-suite /
+Plunkett weight-write = the first φ(H)-at-the-weights instrument; a
+Cell-C complement, carbon's call, NOT part of the current cells).
+Human anchor: trait-level self-report parity vs OWMI's intervention
+d′=0 = the trait/dynamic split with a human comparator — P-B6's
+channel split as the mechanism-level version of Plunkett's own
+limitation ("we did not test whether models can report the precise,
+dynamic operations underlying model output on any single forward
+pass").
+
+Status: zero corrections (watch 6, TIC 27). Fence: Northeastern +
+Princeton + Independent, NIH-funded; no campaign-cluster overlap;
+limitations honored (footnote-1 bracket explicit; mechanism open —
+real-time reflection vs stored self-knowledge is THEIR OWN split, and
+it is P-B9's access question verbatim).
 
 ## 2026-10-06 — RUN #24 (harness-vs-weights frontier): ZENG/ASSIS/WANG 2608.30980v1 "Evaluating and Improving LLM Self-Modeling" read at primary level (UIUC + Constellation + rowan@anthropic.com, Anthropic Fellows Program) — the S/W/C structure re-derived at the COMPETENCE level, RL-trains-the-REPORT with the Shapley format-compliance share, the cross-model-transfer null, CONFIDENCE-RECALL as the report-channel read of a tone-channel quantity, the Petri disclosure-weaponization datapoint; B-W16..18 registered, B-W11 sharpened, arm-2 reordered; zero corrections (watch 6, TIC 27)
 

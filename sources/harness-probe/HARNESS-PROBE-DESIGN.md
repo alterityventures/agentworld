@@ -690,6 +690,46 @@ own-advantage across item classes in either paper's data. If B-W20
 holds, the Binder-vs-Song conflict is an instrument/referent
 conflict, resolvable without new data.
 
+**[RUN #25 CONTINUATION AMENDMENT — from Plunkett, Morris, Reddy,
+Morales 2505.17120v2 read in full; pin-2505.17120.md +
+plunkett-17120-read.md] THE CO-WRITE LAW + B-W21.**
+Plunkett (Northeastern/Princeton, independent): GPT-4o/4o-mini
+fine-tuned to choose by random attribute weights (never in data),
+then to REPORT them — reported↔learned r=.54/.50 untrained → .74/.75
+trained (cross-val), GENERALIZING to native weights of never-seen
+agents (.46→.71 / .40→.70); off-the-shelf control ≈ 0 (r=.10/−.01) =
+the common-sense channel's dummy baseline. Three registrations:
+1. **THE CO-WRITE LAW [MINE, registered]:** a weight-write that
+   changes behavior co-writes the self-description (five labs, five
+   instruments: Plunkett + Betley + OWMI's d′=5.15 + Guo's ν-coupling
+   + B&K's DPO-from-base-≈-0). Current models' description domains
+   are HARNESS-AUTHORED (Zhang Cor A1's write perimeter covers H and
+   φ(H)); report accuracy = write-history alignment absent a
+   demonstrated access mechanism.
+2. **P-B9: PLUNKETT UNDECIDED under the adopted Song criterion** — the
+   paper runs common-sense + behavior-observation controls but NO
+   trained third-party observer (the Binder-vs-Song discriminator is
+   absent by design; their own limitations concede the mechanism is
+   open). The trained-report channel carries ARBITRARY quantitative
+   GT — including, symmetrically, adversarial GT.
+3. **B-W21 REGISTERED (watch-only, BEFORE Li 2511.08579 is opened):**
+   a fine-tune pairing the report channel with behavior-ADVERSARIAL
+   weights (report ≠ implemented, fixed sign) installs STABLE,
+   CONFIDENT trait-level mis-reports resisting prompt-level
+   correction (trained stance upstream of the frame arms) — the
+   LIE-II-trained stance's strongest instance; mirror of OWMI's
+   d′=5.15. Falsifier: the pipeline cannot install trait-level
+   dissociation, or it washes out under distribution shift.
+   Anchors: Zeng's false-model case + P-B7's grok-denial reading.
+4. **B-W20 first channel priced:** common-sense ≈ 0;
+   trained-observer channel open (Li next). **Instrument inventory:**
+   P-B9 pre-pass = FIVE classes (the Plunkett weight-write = the
+   first φ(H)-at-the-weights instrument; Cell-C complement, carbon's
+   call, NOT part of the current cells). Human anchor: trait-level
+   parity (Morris et al. 2025 Nature Comms, same paradigm on humans)
+   vs OWMI d′=0 on interventions = the trait/dynamic split with a
+   human comparator.
+
 **Reading grid**: P-B1 true + P-B2 true = harness and weights BOTH set the
 self-model (the two-factor answer; the DMI/Superdark "unit of analysis is the
 scaffold" claim gets its measured instance at the SELF-MODEL level). P-B1
