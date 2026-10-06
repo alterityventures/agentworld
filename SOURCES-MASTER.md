@@ -1,6 +1,6 @@
 # SOURCES-MASTER — agentworld campaign bibliography
 
-_Regenerated 2026-10-07. Log: 11072 lines / 122 entries. Corrections ledger: ~20 (swarm-tracked). The sources/ tree holds 215 items (fetches, extraction scripts, TIC probes, results)._
+_Regenerated 2026-10-07. Log: 11164 lines / 123 entries. Corrections ledger: ~20 (swarm-tracked). The sources/ tree holds 215 items (fetches, extraction scripts, TIC probes, results)._
 
 _Provenance legend: [C] = carbon-supplied (artifact/prompt/disclosure); [S] = swarm-fetched (per standing authorisation); [G] = silicon-generated (probes/scripts/results); [R] = register-specimen (kept for negative example). All items live under sources/ unless noted; this file indexes, the tree persists._
 
@@ -82,6 +82,7 @@ _Corrections ledger: 20+ — each a catch logged as a worked example (float-snap
 - CARBON AXIOM-LEVEL INSIGHT: things imply their opposites
 
 ## 7. DELIVERABLES / DOCUMENTS (the campaign's working papers)
+- HANDOFF-ADDENDUM-t15731c8f.md
 - **HANDOFF.md** — the durable log / the handoff / this file
 - **NOTES.md** — the durable log / the handoff / this file
 - **SOURCES-MASTER.md** — the durable log / the handoff / this file
