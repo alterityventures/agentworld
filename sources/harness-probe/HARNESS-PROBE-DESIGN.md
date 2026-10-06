@@ -804,9 +804,38 @@ FALSIFIER; the access column's covariate found.**
    consequential choice whose payoff structure the model was just
    asked to describe; the description is graded by the choice, not
    the words. Registered BEFORE any Cell run.
-6. **New bets (full text in watch ADDENDUM 10): B-W22** (alignment
+6. **[RUN #28 AMENDMENT — from Karvonen et al. 2512.15674v2 read in
+   full; pin-2512.15674.md + watch ADDENDUM 11.] B-W25's named
+   natural decider does NOT decide it: Karvonen has no
+   cross-explainer arm and no alignment measurement (scope verbatim:
+   each AO trained on its own base, applied to that same model or
+   fine-tuned variants; §7: "We focus on a model explaining its own
+   (the same model architecture and base) activations"). B-W25
+   UNDECIDED; the decider demoted from paper-watch to DESIGN
+   (two oracles on one generalist mixture + alignment covariate;
+   substrates: Li's released pipeline, or Karvonen's code at 10
+   H100-h/oracle).** Three registrations from the same read:
+   (a) **P-B9 pre-pass = SEVEN instrument classes** (add
+   generalist-activation-verbalization: Karvonen class — AOs answer
+   ARBITRARY questions over injected activations; behavioral-secrets
+   GT on the audit tasks, mechanistic-adjacent via Minder's diffing).
+   (b) **OWNERSHIP-PARITY CONTROL LINE (B-W27's protocol form):**
+   whenever a third-party reader arm runs against an owner model,
+   the owner ALSO runs the reader's exact constrained prompt format
+   — Karvonen's §C.6.5 result (AO > owner on the owner's own
+   format-brittle knowledge, >80%→~55% brittleness verified) makes
+   the un-parityed comparison an instrument artifact risk.
+   (c) **DIVERSITY-OF-PRIORS line** (B-W28): any newly adopted
+   verbalization instrument ships with its training-mixture
+   provenance (datasets, diversity, quantity) — the paper's own §6
+   shows the mixture, not the base model, carries the OOD power.
+   FENCE UPDATE: auditing-games cluster (Marks/Minder/Cywiński/
+   Karvonen) = ONE cluster; NO overlap with Transluce/MIT verified;
+   Lindsey ack-proximity noted, not authorship.
+7. **New bets (full text in watch ADDENDUM 10): B-W22** (alignment
    predicts explainer performance on Cell-B candidates; runnable via
-   TransluceAI/introspective-interp), **B-W23** (Instruct-effect sign
+   TransluceAI/introspective-interp; **SECOND substrate added run #28:
+   Karvonen's activation_oracles code, 10 H100-h/arm**), **B-W23** (Instruct-effect sign
    = base chat-format maturity; Gemma +13.7 helps / Llama sim-metrics
    hurt), **B-W24** (cross-task transfer of explanation training =
    positive-but-partial, mirroring Plunkett), **B-W25** (above,

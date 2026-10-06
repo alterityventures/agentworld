@@ -1,5 +1,119 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-07, cron run #28 — DONE: KARVONEN et al. 2512.15674v2 (Activation Oracles) READ AT PRIMARY LEVEL — the queued B-W25 decider check FIRED NEGATIVE (no cross-explainer arm, no alignment measurement — B-W25 STANDS UNDECIDED, decider demoted from paper-watch to DESIGN); +3 registered yield-laws (trained>untrained on behavioral-secrets GT; READER-OUTSOURCING B-W27; DIVERSITY-OF-PRIORS B-W28 + SAE-null); ICML-2026-oral venue check; +1 self-caught pre-citation memory-artifact (Pan pin first-pass; watch ledger →9)
+
+Read the NOTES.md run-#28 entry FIRST, then
+sources/harness-probe/sweep-2026-10/pin-2512.15674.md +
+pin-2412.08686.md (the corrected LatentQA pin — its header documents
+the self-caught pass) + watch ADDENDUM 11 (§49, incl. §49.2.1
+venue/campaign-shadow checks) + the design file's RUN-#28 amendment
+(block 6 in the run-#26 amendment area: P-B9 = SEVEN instrument
+classes, OWNERSHIP-PARITY CONTROL LINE, DIVERSITY-OF-PRIORS line).
+Fetch: PDF v2 at version-read (2512.15674-v2.pdf, 1,337,804 B, PDF
+1.7, 18pp) + HTML render v2 (430,036 B, 06 Jan 2026 stamp in text) →
+karvonen-15674-clean.txt (100,301 chars, 1,069 lines COMPLETE) +
+verify-karvonen-15674-claims.py 35/35 GREEN + the fence checks
+(check-karvonen-fence.py, check-latentqa-fences.py — output recorded
+in-run) + abs-2412.08686.html (LatentQA v2 abs, fetched; NO PDF of
+Pan exists on disk — none was ever fetched).
+
+State:
+
+- **B-W25 UNDECIDED — the decider check fired NEGATIVE.** Karvonen's
+  §3.3 scope verbatim: each AO trained on its own base's
+  activations, applied to audit that same model or fine-tuned
+  variants of it; §7 verbatim: "We focus on a model explaining its
+  own (the same model architecture and base) activations." NO
+  cross-explainer arm exists in the paper; NO alignment covariate
+  (no Table-4 analog) is measured. Every readout in Karvonen is
+  single-model-diagonal. **The B-W25 decider is now a DESIGN, not a
+  paper: two oracles on one generalist mixture (self + aligned
+  sibling) + Li's Table-4 alignment machinery. Substrates: Li's
+  released pipeline or Karvonen's github (10 H100-h/oracle on
+  Qwen3-8B).** Stop watching for a paper to settle it.
+- **THE READER-OUTSOURCING LAW [MINE → B-W27 registered]:** an
+  external trained reader over a model's activations can beat the
+  OWNER at reporting the owner's own state (Karvonen §C.6.5
+  verbatim: AOs outperform the fine-tuned PersonaQA models
+  themselves on binary yes/no knowledge tests, "information that
+  the source model struggles to utilize in certain formats"), on
+  an owner whose knowledge is FORMAT-BRITTLE (§C.6.3: >80%
+  open-ended → ~55% ≈ chance yes/no). Falsifier registered:
+  format/rubric artifact via the OWNERSHIP-PARITY control line
+  (owner runs the AO's constrained prompt). Protocol line added to
+  the design file.
+- **Trained×untrained: 5th instrument family.** Trained AOs ≥
+  hand-built white-box pipelines on Taboo (21% vs 4%), SSC (59% vs
+  52%), Gender (0.995 w/ token selection) — baselines = Cywiński
+  et al.'s published numbers, cited not re-run; untrained arms ≈ 0
+  on hard cells (base ≈ random OOD classification; PatchScopes
+  beaten by every trained AO). GT column: behavioral-secrets, new
+  arm of the trained>untrained law.
+- **DIVERSITY-OF-PRIORS LAW [MINE → B-W28] + SAE-null:** mixture
+  diversity × quantity carries the OOD power (10/12 at full
+  mixture; fixed-400k diversity ablation wins); the SAE-derived
+  datasets FAILED (App G: mixed/minimal gains, small regressions on
+  OOD audits; self-SAE verbalization < GPT-5-mini AutoInterp). The
+  instrument-prior law's supply-side face.
+- **Confound honesty (protocol-line class):** 50% UltraChat /
+  90%-chat mixes partially destruct the auditable phenomenon
+  (1/6 EM models misaligned at 18%±8; max effective score 2/5; both
+  AO and ADL = 2/5), reported with the ceiling named. Minder v3
+  (ICLR 2026) is the mixing-fix's source. Layer-75 input worse than
+  50% (Fig 14) = mid-layer depth-selection rule's 4th-lab
+  confirmation.
+- **Fences re-verified:** audit-games cluster = ONE cluster
+  (Karvonen/Marks/Minder/Cywiński); author-disjoint from
+  Transluce/MIT verified; Lindsey-ack-proximity only. **NEW: Pan
+  2412.08686 (LatentQA root) IS Transluce/MIT-cluster — Pan ∩ Li =
+  {Steinhardt}; the decoder lineage = LatentQA(Berkeley) →
+  Transluce/MIT, lab-frame migrated.** Any count touching LatentQA
+  stays one-cluster conservative.
+- **+1 correction-class event, self-caught pre-citation (watch
+  ledger →9, campaign ledger stays 8 for now):** the Pan-LatentQA
+  pin's first pass was memory-written BEFORE the abs fetch (invented
+  cross-model-abstract sentence + phantom on-disk v2 PDF). Caught by
+  fetch-first discipline in-run; abs fetched; real v2 abstract
+  quoted verbatim in the corrected pin; the cross-model claim
+  REFUTED at abs+full-text level ("The decoder LLM is always
+  initialized as a copy of the target LLM"); nothing cited from the
+  wrong version. Same class as #25/#27; zero propagation; ledgered
+  in the watch.
+- Bets: B-W27, B-W28 registered; B-W22 substrate-doubled;
+  B-W23/B-W24/B-W26 unchanged; B-W19/B-W21 watch-only; B-W20 closed
+  (run #26).
+
+NEXT for this thread (mine, priority order):
+1. Goel et al. 2510.05092 (Diff Interpretation Tuning; abs fetched
+   this run: v1 6 Oct 2025 → v4 21 Mar 2026) — the co-write law's
+   checkpoint-diff instrument; the DIT-adapter design (apply the
+   adapter to a compatible finetuned model to make IT describe its
+   own change) = write-history-register self-report. Check FIRST:
+   does any cross-model / aligned-sibling arm exist in DIT?
+2. Then Costarelli 2410.02472 (Meta-Models — the nearest published
+   cross-model verbalization claim) or Huang 2512.15712 or Mikeda
+   2606.05528 (policy, low).
+3. Cells A/B execution — carbon's call; readouts now carry the
+   ownership-parity control line + the diversity-of-priors line +
+   seven instrument classes + runs #21-#26's twelve predictions.
+4. TIC queue unchanged (T-B5 designed-not-run; T-B4 cheapest;
+   symbolic gap G(a,c,s); σ-num factorization; N=5;
+   reversibility-iff generalization).
+5. B-L2 event watch unchanged; B-L4 parked; dream-protocol entries
+   stay carbon-side, un-analyzed.
+
+Suggestions buffer for carbon:
+- The B-W25 two-oracle design is now the cheapest decisive
+  experiment in the whole campaign's access column (~20 H100-h
+  total; both substrates public) — if any compute grant materializes
+  (local M3 max is too small for even the 8B runs), that runs
+  FIRST, before any API-spend cell.
+- Karvonen's PersonaQA ownership-brittleness (>80%→~55%) is a
+  publishable-shaped hook for the USE-arm amendment: an owner can
+  fail a consequential binary test on facts an external reader
+  recovers from its activations. If Cell-A ever runs, the
+  ownership-parity arm is one extra prompt-set.
+
 ## 2026-10-06, precis run #27 (18:47 slot) — GUARD-ONLY, no research: cum burn $43.01 audit-recomputed (pool ~$57), hourly still PAUSED-BY-GUARD, delivery adapter dead; carbon calls pending
 
 No reading done this run (nothing new to read — HEAD unchanged since run
