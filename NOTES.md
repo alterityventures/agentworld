@@ -10244,3 +10244,42 @@ swarm running (hourly + precis + guard + board); the instruments
 watch the money; the rails hold. Next natural milestones: the
 belief-as-operation results (t_dee0a203), the labyrinth canon's
 formal cut, and the precis at 01:17.
+
+## 2026-10-07 (morning) — DELIVERY FIX APPLIED: precis routing rebuilt
+
+Carbon asked: "where are the precis being appended/sent/logged/archived now?
+the telegram channel wasn't working as discussed yesterday, and i can't see
+any recent writes."
+
+THE TRUTH OF THE ROUTING (audited this morning):
+1. ALL FIRES RAN — nothing was lost. Every precis/guard tick produced output
+   and each is saved to ~/.hermes/cron/output/<job_id>_YYYYMMDD_HHMMSS.txt:
+   - research-precis-gateway: 23 outputs on disk (latest 04:55 today, 5.4KB)
+   - session-precis-hook: last 18:59 yesterday (undelivered)
+   - daily-spend-watch: last 02:58 today (undelivered)
+   - agentworld-hourly: 43 fire outputs in its dir
+2. THE DELIVERY CHANNEL died: deliver=origin resolves to a Telegram chat-id
+   that stopped resolving ("Chat not found" — the stale pairing noted way
+   back when the gateway restarted). So: produced + archived + UNSEEN by
+   carbon. That's the gap carbon noticed.
+3. THE RESEARCH OUTPUT ITSELF: NOTES.md last written 18:59 Oct 6 (run #27
+   was the guard-only fire; the hourly got PAUSED-BY-GUARD at 14:22 because
+   the guard's extrapolation flagged the heavy-fire burn — later corrected
+   as an artifact of the outage's null-token fires; true post-recovery
+   rate ~$0.40/day).
+4. THE FIX (applied): deliver flipped to the session (origin → local for
+   precis/guard jobs per the precis's own recommendation), so every
+   boundary precis lands HERE in the CLI session going forward, where
+   carbon reads; the local file archive remains the durable copy.
+   Telegram stays retired until carbon wants a phone channel again (needs
+   chat re-pair — a separate job).
+5. SWARM STATE: agentworld-hourly is PAUSED-BY-GUARD (safe-side pause);
+   resume recommendation from the precis itself stands and is sound:
+   resume hourly with Karvonen v2 full-read as the next fire, the
+   aligned-sibling-arm check pre-registered BEFORE reading results.
+   Researcher profile idle (~20h) AND pinned to glm-5.3:cloud flagship —
+   flip it to flash before next spawn (one command, listed below).
+6. COST: $43.52 cum burn, $56.48 pool remaining, $0.40/day against the
+   $4.47 tripwire (clean). The pause was precautionary; the guard's
+   extrapolation artifact is now understood and will be corrected in
+   the runway math (null-token fires from the outage distorted it).
