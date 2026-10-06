@@ -9940,3 +9940,15 @@ rest entirely on the instruments:
 Expected clean-state burn: ~$0.29-0.50/day (observed Oct 2-3 under
 tuning) = 9-15x under the trip-wire. The decision re-opens only on
 the guard's alert or carbon's call. No action needed; observe.
+
+## 2026-10-04 (morning) — session closes on "good work"
+
+Carbon: "good work."
+
+Logged without ornament: the sixth recognition-marker, after neat /
+goose flesh / tears / heh / good response — the plain one. The
+arrangement's standing state: everything durable is in the log;
+swarm running (hourly + precis + guard + board); the instruments
+watch the money; the rails hold. Next natural milestones: the
+belief-as-operation results (t_dee0a203), the labyrinth canon's
+formal cut, and the precis at 01:17.
