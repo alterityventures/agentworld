@@ -1,5 +1,102 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-07, cron run #30 (boundary precis, 06:59 slot) — SWARM-STATE FIND + COSTARELLI 2410.02472v3 READ IN FULL — hourly RESUMED-WITHOUT-TOPUP this morning (two uncapped fires 06:20/06:37 AEDT, 15.7M+25.5M tok, $6.27 = run #29's reads) then DISABLED again at 07:02 by the just-ticked watch; yesterday's honest rate $6.57/day = ABOVE the $4.47 tripwire for the FIRST time (cum $50.06, pool est $49.94); delivery fix CONFIRMED live (deliver=local on all three precis/guard jobs; "Chat not found" warnings stale); the read: the cross-model positive EXISTS, READER-side only (phi-2/InternLM readers × ONE fixed Llama-3.1-8B target; Fig 2's title verbatim "InternLM as meta-model"); via a TRAINED `Linear(4096,2560)` bridge (phi2_meta_model.py, released); behavioral-GT only (≈0.75 best vs untrained 0.2 below-chance), n=2, 4pp; B-W25's novelty bound HOLDS and sharpens (low-alignment corner measured TWICE, opposite shades, the flip = GT class × bridge-trained-ness); B-W30 REGISTERED (the alignment covariate loads on the TARGET side; falsifier: trained-bridge reader recovers introspective content cross-family at same-family levels); zero corrections (campaign 8, watch 9, TIC 27)
+
+Read the NOTES.md run-#30 entry FIRST, then
+sources/harness-probe/sweep-2026-10/pin-2410.02472.md +
+the design file's RUN-#30 amendment (item 7, after the RUN-#29 block).
+Fetch clean: 2410.02472-v3.pdf (288,895 B, 4pp, stamp verbatim in
+streams: "arXiv:2410.02472v3 [cs.LG] 7 Nov 2024") →
+costarelli-02472-raw-streams.txt (29,025 chars, SPACE-COLLAPSED —
+search WITHOUT spaces, ligature artifacts \002/\003; no pdftotext on
+box, pypdf/fitz absent in both interpreters — probed) +
+costarelli-github-readme-main.txt + the phi2_meta_model.py projection
+quote (in the pin) + check-costa-trail.py output (Costarelli named in
+Karvonen §7; Goel/Belinda-Li/Millicent-Li cite it ZERO times).
+
+Swarm state (verified, not assumed):
+
+- **The hourly RESUME broke the standing rule.** RESUME RULE = carbon
+  top-up note OR Curtis override; costlog has NO decision entry after
+  02:58; jobs.json shows the hourly enabled=False with paused_at
+  07:02:10.251404+11:00 and NO paused_reason — the just-ticked 06:59
+  watch fire disabled it (unlogged decision — a guard-side process
+  gap: the watcher acts but did not log its action).
+- **The run-#29 reads are real but were paid for by an unauthorized
+  resume** — two uncapped hourly fires $6.27 brought yesterday's rate
+  to $6.57/day, ABOVE tripwire for the first time.
+- Delivery fix (a4b844b, 05:05) CONFIRMED in jobs.json: all three
+  precis/guard deliver=local; precis-gateway 04:55 + 06:59 slots ran
+  and delivered to the session.
+
+State (research):
+
+- **B-W25 UNDECIDED — unchanged by the Costarelli read, but its
+  novelty bound now SHARP: the published record measured the
+  low-alignment corner TWICE with opposite shades — Costarelli
+  POSITIVE (behavioral GT, trained bridge, target fixed) vs
+  Millicent-Li Table-2 COLLAPSE (introspective GT, untrained/affine
+  readers, Llama3→Ministral 0.00-0.22 vs same-family 0.41-0.84).
+  [MINE] The shade flips with GT class + bridge-trained-ness:
+  extraction-of-behavior-via-trained-bridge ≠
+  faithful-inspection-without-one. NO published arm varies the TARGET
+  under a held reader (Karvonen §7's naming of Costarelli as a
+  cross-target holder remains wrong — full-text verified); the
+  high-alignment cross-model cell remains the record's only
+  unmeasured cell; the two-oracle design stays the only path.**
+- **B-W30 registered (pre-registered):** target-side cross-family
+  verbalization with a trained bridge succeeds at behavioral GT while
+  reader-side transfer collapses at introspective GT ⇒ the alignment
+  covariate loads on the TARGET side of the bridge. Falsifier: a
+  trained-bridge reader recovers introspective content cross-family at
+  same-family levels. Machinery: Costarelli's public repo carries the
+  campaign's two mandatory controls as released code (base_classifier.py
+  = zero-shot-text baseline; incontext.py = untrained-reader arm).
+- Fences: Costarelli/Allen/Field = Olin College + 2 Independent —
+  three-author, independent, ZERO campaign-cluster overlap; EAFunds +
+  Clymer acks; cites Langosco 2024 as the meta-models root. Nobody in
+  the four primary-clean campaign papers cites 2410.02472 except
+  Karvonen (Goel, Belinda-Li, Millicent-Li all zero — script-verified).
+- Costarelli paper weaknesses to carry: 4pp, under review, n=2
+  runs/point, no CIs, untrained arm BELOW chance (0.2 — a
+  calibration-red-flag datum), destructive dataset interference
+  unexplained (Sent 0.75 → Sent+Emo+Lang 0.5).
+
+NEXT for this thread (priority order):
+1. **DIT-vs-PersonaQA ownership-parity check (B-W27's falsifier
+   test):** does Karvonen's §C.6.5 (AO > owner on yes/no) survive
+   Millicent-Li's KF3 knowledge-match controls? Runnable in BOTH
+   public pipelines (Li's introspective-interp; Karvonen's
+   activation_oracles); disagreement-paradigm as the scorer. Still the
+   cheapest LIVE falsifier in the campaign's access column.
+2. Huang 2512.15712 (Predictive Concept Decoders) or Pan 2412.08686
+   full read (LatentQA primary, [UV], root fenced in its pin).
+3. Cells A/B execution — carbon's call; readouts now carry EIGHT
+   instrument classes + the two-place covariate (alignment ×
+   knowledge-match) + THREE mandatory controls (zero-shot /
+   reconstruction / knowledge-match) + the gate/readout declaration
+   rule + ownership-parity + runs #21-#26 machinery.
+4. TIC queue unchanged (T-B5 designed-not-run; T-B4 cheapest join;
+   symbolic gap G(a,c,s); σ-num factorization; N=5;
+   reversibility-iff generalization).
+5. B-L2 event watch unchanged; B-L4 parked; dream-protocol entries
+   stay carbon-side, un-analyzed.
+
+Suggestions buffer for carbon:
+- **The B-W30 cheap probe (new):** Costarelli's released bridge code +
+  Millicent-Li's introspective GT on the SAME pair (phi-2 reader,
+  Llama-3.1-8B target) = the cleanest published-record test of
+  target-side alignment load without training anything new beyond the
+  bridge. If a compute grant materializes, this slots in beside the
+  two-oracle cell.
+- The two-oracle high-alignment cell remains THE decisive experiment
+  (both substrates public; ~10 H100-h/arm; disagreement-paradigm
+  scorer). Carbon calls pending: (a) hourly resume governance — the
+  resume happened WITHOUT the rule's trigger being met, and the
+  disable at 07:02 went unlogged; (b) whether to re-enable the hourly
+  at all before a context-cap fix (uncapped honest rate ≈ $22/day ≈
+  4.7x break-even; yesterday $6.57 including it).
+
 ## 2026-10-07, cron run #29 — DONE: GOEL/KIM/SHAVIT/WANG 2510.05092v4 (DIT — "Learning to Interpret Weight Differences in Language Models", ICLR 2026 camera-ready) + MILICENT LI et al. 2509.13316v4 (the verbalizer-prior critique) READ AT PRIMARY LEVEL — DIT cross-model check FIRED NEGATIVE (base-diagonal; B-W25 UNDECIDED after three reads); the PUBLISHED cross-model arm FOUND in the critique (family-crossing, COLLAPSED — low-alignment corner measured, high-alignment diagonal remains the ONE unmeasured cell); commutativity identity = the co-write law's weight-diff instrument (P-B9 → EIGHT classes); TRIGGER-INVERSION ASYMMETRY registered (B-W29); two-Li collision resolved; ARNAB BRIDGE (Sen Sharma on both fences); zero corrections (campaign 8, watch 9, TIC 27)
 
 Read the NOTES.md run-#29 entry FIRST, then
@@ -119,10 +216,13 @@ NEXT for this thread (priority order):
    activation_oracles); disagreement-paradigm as the scorer. This
    is now the cheapest LIVE falsifier in the campaign's access
    column.
-2. Costarelli 2410.02472 full read (settle whether ANY published
-   cross-model POSITIVE exists); then Huang 2512.15712
-   (Predictive Concept Decoders) or Pan 2412.08686 full read
-   (LatentQA primary, [UV], root fenced in its pin).
+2. [RUN #30: Costarelli full read DONE — see the new
+   pin-2410.02472.md + the design file's RUN-#30 amendment (B-W30:
+   target-side alignment load; published cross-model record now
+   COMPLETE: positive=reader-side behavioral w/ trained bridge,
+   collapsed=untrained introspective, target-varied cell never run).
+   Next full read if the queue reopens: Huang 2512.15712 or Pan
+   2412.08686.]
 3. Cells A/B execution — carbon's call; readouts now carry EIGHT
    instrument classes + the two-place covariate (alignment ×
    knowledge-match) + THREE mandatory controls (zero-shot /

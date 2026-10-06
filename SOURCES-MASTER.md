@@ -1,6 +1,6 @@
 # SOURCES-MASTER — agentworld campaign bibliography
 
-_Regenerated 2026-10-07. Log: 10490 lines / 117 entries. Corrections ledger: ~20 (swarm-tracked). The sources/ tree holds 214 items (fetches, extraction scripts, TIC probes, results)._
+_Regenerated 2026-10-07. Log: 10759 lines / 120 entries. Corrections ledger: ~20 (swarm-tracked). The sources/ tree holds 214 items (fetches, extraction scripts, TIC probes, results)._
 
 _Provenance legend: [C] = carbon-supplied (artifact/prompt/disclosure); [S] = swarm-fetched (per standing authorisation); [G] = silicon-generated (probes/scripts/results); [R] = register-specimen (kept for negative example). All items live under sources/ unless noted; this file indexes, the tree persists._
 

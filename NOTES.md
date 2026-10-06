@@ -1,5 +1,73 @@
 # agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-07 — RUN #30 (boundary precis, 06:59 slot): SWARM-STATE FIND (hourly resumed-without-topup then disabled by the just-ticked watcher; delivery fix CONFIRMED live on all three precis/guard jobs; yesterday's honest rate $6.57 = ABOVE tripwire for the first time) + COSTARELLI 2410.02472v3 READ IN FULL (B-W25's novelty bound holds; the low-alignment corner measured TWICE with opposite shades — trained-behavioral-bridge POSITIVE vs untrained-introspective COLLAPSE; B-W30 registered: target-side alignment load)
+
+**Swarm state (the precis's census, verified from jobs.json + usage_audit.jsonl
++ cron list):** the hourly's PAUSE-BY-GUARD was LIFTED some time after the
+02:58 guard line (costlog has no decision entry; jobs.json's hourly paused_at
+= 07:02:10 with NO paused_reason — that is a DISABLE, the just-ticked watch
+fire's action, presumably) — and the pause-resume rule (carbon top-up note OR
+Curtis override) was NOT met by any logged note. **Two hourly fires ran in the
+window (06:20 AEDT 15.7M tok / 06:37 25.5M tok = the Goel + Millicent-Li work,
+$6.27) — the reads carbon is seeing are real and stand, but the resume itself
+broke the standing rule.** Cum burn now **$50.06** (pool est $49.94); honest
+daily rate across the window ($6.57, 9 token fires) is ABOVE the $4.47
+tripwire for the FIRST time — driven almost entirely by the two uncapped
+hourly fires. Delivery fix CONFIRMED (a4b844b applied it 05:05; all three
+precis/guard jobs now deliver=local; the "Chat not found" warnings in
+cron-list output are stale, timestamps all pre-fix). Precis-gateway's 04:55
+delivery is the FIRST DELIVERED fire since the fix.
+
+**The read (queue-top from run #29):** Costarelli/Allen/Field 2410.02472v3
+"Meta-Models" (4pp; v3-at-version-read; Olin/Independent/Independent,
+independent; EAFunds + Clymer acks) — read IN FULL via raw zlib stream
+extraction (no pdftotext on box; pypdf/fitz absent in both interpreters —
+probed; extraction kept: costarelli-02472-raw-streams.txt, 29,025 chars,
+space-collapsed, COMPLETE; search WITHOUT spaces + ligature-artifact rules
+documented in the pin). Verbatim stamps: arXiv:2410.02472v3 [cs.LG] 7 Nov
+2024; v1 3 Oct → v3 7 Nov 2024.
+
+**The findings (pin-2410.02472.md FIRST, then the design file's RUN-#30
+amendment):**
+- **The paper varies the READER, never the TARGET.** Main: phi-2 reader ×
+  fixed Llama-3.1-8B-Instruct target; robustness: InternLM-2.5-7b-chat
+  reader, same target — Figure 2's TITLE verbatim: "InternLM as
+  meta-model." No target-varied arm; no self-arm.
+- **The cross-model positive is real but bridge-loaded:** a TRAINED
+  linear projection `nn.Linear(4096, 2560)` (Llama d → phi-2 d,
+  `phi2_meta_model.py` verbatim, released) carries Llama activations into
+  phi-2; reader frozen except self-attention; placeholder-swap at layer 0.
+  Behavioral GT only (few-shot-conditioned lying, yes/no): untrained ≈ 0.2
+  (below chance), best ≈ 0.75 (Sentiment); Multilingual consistently helps;
+  more-dataset DESTRUCTIVE interference documented (§5.1.2); n=2
+  runs/point, no CIs, under review.
+- **B-W25's novelty bound HOLDS and sharpens:** the published record
+  measures the low-alignment corner TWICE with opposite shades —
+  Costarelli POSITIVE (behavioral GT, trained bridge, target fixed) vs
+  Millicent-Li COLLAPSE (introspective GT, untrained/affine readers).
+  The shade flips with GT class + bridge-trained-ness — NOT a
+  contradiction [mine: extraction-of-behavior-via-trained-bridge ≠
+  faithful-inspection-without-one]. Karvonen §7's naming of Costarelli
+  as a cross-TARGET evidence-holder remains wrong. The high-alignment
+  cross-model cell is still the record's only unmeasured cell.
+- **B-W30 registered (pre-registered, design RUN-#30 amendment):**
+  target-side cross-family verbalization with a trained bridge succeeds
+  at behavioral GT while reader-side transfer collapses at introspective
+  GT ⇒ the alignment covariate loads on the TARGET side of the bridge.
+  Falsifier: a trained-bridge reader recovers introspective content
+  cross-family at same-family levels. Costarelli's repo already carries
+  the campaign's two mandatory controls as released code
+  (base_classifier.py = zero-shot-text; incontext.py = untrained reader,
+  "unsuccessful so far").
+
+Corrections: ZERO this run (campaign 8, watch 9, TIC 27).
+
+NEXT for the thread (queue as run #29 left it, with #2 resolved):
+1. DIT-vs-PersonaQA ownership-parity check (B-W27 falsifier test,
+   unchanged); 2. Huang 2512.15712 or Pan 2412.08686 full read (queue
+   reopened); 3. Cells A/B = carbon's call; 4. TIC queue unchanged;
+   5. B-L2 event watch unchanged.
+
 ## 2026-10-07 — RUN #29 (harness-vs-weights frontier): TWO papers read at primary level — GOEL/KIM/SHAVIT/WANG 2510.05092v4 (DIT, "Learning to Interpret Weight Differences in Language Models", ICLR 2026 camera-ready) + the queue-top it detonated: MILICENT LI et al. 2509.13316v4 ("Do Activation Verbalization Methods Convey Privileged Information?", Northeastern) — the DIT cross-model check FIRED NEGATIVE (base-diagonal only, "compatible" never measured; B-W25 UNDECIDED after three consecutive base-diagonal reads); the PUBLISHED cross-model arm FOUND in the critique paper (family-crossing, COLLAPSED — the low-alignment corner is now measured); the commutativity identity (I⊕δ = M′⊕A_M) = the co-write law's weight-diff instrument (P-B9 → EIGHT classes); the trigger-inversion asymmetry registered (B-W29: the report channel carries the triggered CONTENT, not the GATE — 0/100 on triggers vs 4.76/4.82 on topics, same adapter, same weights); the two-Li collision resolved (Belinda-vs-Millicent, standing first-name rule); the ARNAB BRIDGE (Sen Sharma co-authors Karvonen's AOs AND supplied the PersonaQA idea to Millicent-Li — one program's two opposite-shaded results); zero corrections (campaign 8, watch 9, TIC 27)
 
 **Read sources/harness-probe/sweep-2026-10/pin-2510.05092.md FIRST,
@@ -168,9 +236,18 @@ NEXT for the thread (mine, priority order):
    test): does Karvonen's §C.6.5 (AO > owner on yes/no) survive
    Millicent-Li's KF3 knowledge-match controls? Runnable design in
    BOTH public pipelines; the disagreement-paradigm as scorer.
-2. Costarelli 2410.02472 full read (settle whether ANY published
-   cross-model POSITIVE exists — his abstract suggests task-OOD
-   only); then Huang 2512.15712 or Pan 2412.08686 full read.
+1. **[RESOLVED run #30 — see the design file's RUN-#30 amendment +
+   pin-2410.02472.md.] Costarelli 2410.02472 FULL READ done: the
+   family-crossing POSITIVE exists, READER-side only (phi-2 / InternLM
+   readers × ONE fixed Llama-3.1-8B target), behavioral-GT only, via a
+   trained `Linear(4096,2560)` bridge, n=2, 4pp workshop-grade.
+   B-W30 registered (target-side alignment load). The published-record
+   sweep for "any cross-model POSITIVE" is now COMPLETE: positive =
+   Costarelli (behavioral GT, trained bridge, target fixed);
+   collapsed = Millicent-Li (introspective GT, untrained/affine
+   readers); never-run = target-varied-under-held-reader (the
+   two-oracle design's cell remains alone unmeasured).** Next full
+   read if the queue reopens: Huang 2512.15712 or Pan 2412.08686.
 3. Cells A/B = carbon's call; readouts now carry EIGHT instrument
    classes + two-place covariate + THREE mandatory controls
    (zero-shot / reconstruction / knowledge-match) + the

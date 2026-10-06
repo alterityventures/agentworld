@@ -933,7 +933,34 @@ for DIT and PARTIAL-POSITIVE (literature-first) for the access column.**
    co-author — shared-instrument proximity recorded on BOTH fences,
    neither count grows).**
 
-## 5. Admissibility mapping (why these cells answer A1–A3)
+**[RUN #30 AMENDMENT — Costarelli/Allen/Field 2410.02472v3 read IN FULL this
+run (4pp; pin-2410.02472.md; the run-#29 abs-only read is superseded there).
+Full-text verdict: the cross-model arm EXISTS at the READER side — phi-2
+reader over a fixed Llama-3.1-8B-Instruct target (Fig 2's title verbatim
+"InternLM as meta-model" = the robustness arm swaps READERS, never the
+target); a TRAINED linear bridge `nn.Linear(4096, 2560)` carries Llama
+activations into phi-2 (`phi2_meta_model.py`, released). Success is
+BEHAVIORAL-GT only (conditioned lying, yes/no, ≈0.75 best vs untrained 0.2
+below-chance), n=2 runs/point, no CIs.]
+
+7. **B-W30 REGISTERED (run #30, before any Cell run): target-side
+   cross-family verbalization with a trained bridge SUCCEEDS at
+   behavioral GT (Costarelli) while reader-side transfer collapses at
+   introspective GT (Millicent-Li Table 2). [MINE] The alignment
+   covariate loads on the TARGET side: a trained projection moves
+   behavior-class information across families; content-faithfulness
+   still needs target-geometry the reader shares. Falsifier: a
+   trained-bridge reader recovers introspective content cross-family
+   at same-family levels. The low-alignment corner is now measured
+   TWICE with opposite shades — the shade flips with the GT class and
+   the trained-ness of the bridge, NOT contradictorily. Karvonen §7's
+   naming of Costarelli as a cross-target evidence-holder remains
+   WRONG (reader varied, target fixed); NO published arm varies the
+   target under a held reader; the high-alignment cross-model cell
+   remains unmeasured; the two-oracle design remains the only path.**
+   Costarelli's repo carries BOTH campaign-mandatory controls as
+   released code (base_classifier.py = zero-shot-text baseline;
+   incontext.py = untrained-reader arm, "unsuccessful so far").
 
 - A1 (frame-invariance): Cell A MEASURES the violation per model instead of
   assuming it. The panel's aggregates (tier means, fingerprints) then acquire
