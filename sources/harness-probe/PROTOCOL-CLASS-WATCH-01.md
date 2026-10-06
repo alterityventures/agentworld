@@ -3060,7 +3060,13 @@ The paper (6pp, v1-only, read in full):
   patching 9.9/6.9, features judge 5.9 / ACT 28.6 / dACT 19.7,
   sibling-vs-self judge 0.8; NOTE the script's ordering print line
   string-sorts its tuple list — read the four printed values, not
-  that line, for the value order).
+  that line, for the value order). SONG claims verified:
+  verify-song-14802-claims.py 16/16 GREEN (definition + both study
+  results verbatim, tag-normalized for LaTeXML's span-wrapping; the
+  two math-constant checks read alttext attributes — checker bug
+  during development: alttext-vs-normalized-list placement +
+  over-escaping, fixed in-file; final file verifies GREEN and
+  documents the two classes of false-FAIL).
 - Corrections: +2 (#30, Song-affiliation, memory-supplied-institution
   class; #31, metric-mix summary class, self-caught by re-derivation
   before the second commit) — watch ledger 8; TIC 27.
