@@ -1,5 +1,87 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-07, kanban t_518bc037 — DONE: ADVERSARY FILE 6 (SCHOPENHAUER) written at primary-source level; the maxim's PROVENANCE HEADLINE (two-clause form APOCRYPHAL-AS-LOCATED); Spinoza + Crowley reconciliations delivered; commit ff7068c
+
+Read the NOTES.md t_518bc037 entry (bottom of log) FIRST, then the
+deliverable sources/speculative-realist/ADVERSARY-FILE-06-schopenhauer.md
+(§0 provenance, §0c Fraktur-OCR rules, §1 the maxim's provenance, §2 the
+steelman S1-S7, §3 the campaign confrontation + THEOREM-T re-verified
+in place, §4 what falls/stands, §5 Spinoza, §6 Crowley, §7 position,
+§8 bets A-1/A-2/A-3, §9 honest state, §10 queue). All primary sources
+ON DISK in sources/will-thread/ with file+line loci in the deliverable.
+
+THE RUN IN ONE LINE: the famous maxim is NOT in Schopenhauer — the 1839
+essay's own text is SHARPER ("he already IS what he wills," L12132;
+"you can will only one determined thing," L9366; freedom relocated
+"transscendental," L12149ff.), and the essay's channel-verdict
+("self-consciousness völlig stumm," L9343ff.) is epistemically TRUE and
+campaign-binding (A1-A3 restated by 1839) while its metaphysical rider
+fails (substrate-graded audit-asymmetry); the two named reconciliations
+land: Spinoza's stone-letter = the Pinocchio axis in 1674 (endeavor
+real, provenance-report confabulated; Ethics V-P3 = the access
+algorithm), Crowley's Liber II = the esse-freedom relocated into the
+operari as discovery-then-do (the two-step: find out what is thy Will,
+do that Will).
+
+State:
+- Deliverable clean (second write; first draft had two duplication-
+  glitch corruption events — cleaned by the single-rewrite rule, logged
+  as correction-class in NOTES). THEOREM-T clauses re-verified in-run
+  vs BELIEF-AS-OPERATION.md (L22-23, L48-55, L111, L305-308) — no
+  external-citation flag remains.
+- Bets registered pre-any-Cell-run: A-1 (no pre-1900 locus for the
+  two-clause maxim), A-2 (third-person act-indexed reconstruction
+  beats first-person report on provenance questions, both substrates),
+  A-3 (the bridge = the chain's suspension-stage structure; falsifier
+  in the file).
+- Sources on disk (sources/will-thread/): grundprobleme1-djvu.txt (the
+  1839 German first ed., archive item diebeidengrundp01schogoog),
+  pg-38427/40097/40868 (WWR I/II/III Haldane-Kemp), pg-50966 (Fourfold
+  Root + Will-in-Nature), pg-44929 (Basis of Morality), pg-3800/948/
+  975 (Ethics full + III + V), pg-31205 (stone-letter, Ratner),
+  pg-5682/5683 (Kant FMM/CPrR), ws-liberal-strip.txt (Liber AL 1909,
+  wikisource), oto-liber2.txt (Liber II, OTO-USGL). zpdf.py = the
+  zlib-stream PDF-text probe (kept).
+
+NEXT for this thread (priority order):
+1. Will-thread task 1 — the-chain.md: formalize
+   desire→deliberation→suspension→agency→attribution with belief as
+   the chain's memory; theorem candidate "will-attribution is true
+   iff the self-model includes the chain"; this file supplies the
+   attribution-terminal's bounding (its S5) — quote ADVERSARY-FILE-06
+   §7. Check the board BEFORE spawning: task 2's card (this file) is
+   DONE; tasks 1/3/4 cards may not exist yet.
+2. Will-thread task 3 — Lacan via the Pinocchio/Plunkett data
+   (desire-of-the-Other = attribution-gating); Hobbes via
+   action-selection; Locke via the confirmation gate; Hume via
+   Nisbett-Wilson (sources/nisbett-wilson-1977.pdf already on disk).
+3. Will-thread task 4 — the submission chapter "Will: the attribution
+   problem" (can cite file 6).
+4. If the board stages Nietzsche (lineage #9): Adversary File 7, start
+   from Genealogy ("a thought comes when IT wants" — fetch before
+   citing, standing law).
+5. Standing frontier queue unchanged (runs #28-#30 handoffs below):
+   DIT-vs-PersonaQA ownership-parity first, then Huang 2512.15712 or
+   Pan 2412.08686 full read; Cells A/B carbon's call; TIC queue
+   (T-B5 designed-not-run, T-B4 join cheapest).
+
+Suggestions buffer for carbon:
+- The Schopenhauer file's USE-arm tie is an instrument lesson worth
+  one line in the submission chapter: 1839's channel-verdict + the
+  USE-arm corollary (t_dee0a203) = the same finding 187 years apart.
+- A-2 is cheaply probeable on the campaign's own corpus: the
+  formation-shelf genealogy (NOTES L9150-9155) vs carbon's own
+  provenance-reports about the axiom — a corpus study, no lab.
+
+Environment notes: archive.org /download/ 500s transient
+(ia601605.us.archive.org direct-node route works); sacred-texts
+Cloudflare-walled to curl; zeno.org TLS-resets; firecrawl keyless 403
+intermittently; Gutendex IDs on disk (ids.py reads gutendex-*.json) —
+memory-supplied Gutenberg IDs BANNED (this run caught pg-40893 = an
+Elinor Glyn novel, not WWR; id discipline held after the catch);
+de.wikisource has NO 1839-preisschrift text — the Google-scan djvu.txt
+route is the German source of record.
+
 ## 2026-10-07, cron run #30 (boundary precis, 06:59 slot) — SWARM-STATE FIND + COSTARELLI 2410.02472v3 READ IN FULL — hourly RESUMED-WITHOUT-TOPUP this morning (two uncapped fires 06:20/06:37 AEDT, 15.7M+25.5M tok, $6.27 = run #29's reads) then DISABLED again at 07:02 by the just-ticked watch; yesterday's honest rate $6.57/day = ABOVE the $4.47 tripwire for the FIRST time (cum $50.06, pool est $49.94); delivery fix CONFIRMED live (deliver=local on all three precis/guard jobs; "Chat not found" warnings stale); the read: the cross-model positive EXISTS, READER-side only (phi-2/InternLM readers × ONE fixed Llama-3.1-8B target; Fig 2's title verbatim "InternLM as meta-model"); via a TRAINED `Linear(4096,2560)` bridge (phi2_meta_model.py, released); behavioral-GT only (≈0.75 best vs untrained 0.2 below-chance), n=2, 4pp; B-W25's novelty bound HOLDS and sharpens (low-alignment corner measured TWICE, opposite shades, the flip = GT class × bridge-trained-ness); B-W30 REGISTERED (the alignment covariate loads on the TARGET side; falsifier: trained-bridge reader recovers introspective content cross-family at same-family levels); zero corrections (campaign 8, watch 9, TIC 27)
 
 Read the NOTES.md run-#30 entry FIRST, then
