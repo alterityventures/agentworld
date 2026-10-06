@@ -736,22 +736,33 @@ criterion primary); pin-2511.08579.md + pin-2508.14802.md +
 li-08579-read.md + watch ADDENDUM 10.] B-W20 CLOSED BY ITS OWN
 FALSIFIER; the access column's covariate found.**
 
-1. **B-W20 RESOLVED — FALSIFIER FIRED (refuted as registered).** Li's
+1. **B-W20 RESOLVED — FALSIFIER FIRED (refuted as registered; +1
+   in-run correction #31 on the first statement of this mapping —
+   the first draft quoted a per-row metric mix and manufactured a
+   concentration pattern; corrected by check-li-deltas.py).** Li's
    trained-observer design (self vs more-capable-other vs
    less-capable-other vs untrained, across THREE item classes:
    feature descriptions / activation patching / decision-rule hints,
    GT from mechanistic procedures not behavior) shows the
-   own-advantage UNIFORM across item classes (features Δ≈6 over
-   Qwen; patching Δ10; decision rules Δ25.3 — LARGEST on the
-   decision-rule/hint class, the opposite of B-W20's
-   training-distribution-cue concentration prediction). The
-   surviving covariate is ACTIVATION ALIGNMENT: their §C.2/Table 4 —
-   SAE activation-pattern similarity to the target predicts
-   explainer performance (sibling 93.66% → matches self on ALL four
-   metrics; Qwen3-8B 0.10% → collapsed 21.1/12.3 on
+   own-advantage positive in EVERY task-metric cell, NOT concentrated
+   on training-distribution-cue items — corrected magnitudes vs the
+   misaligned Qwen explainer: features-ACT 28.6 > ablation-EM 25.3
+   (Qwen-target; Llama-target only 7.1 — target-heterogeneous) >
+   patching 9.9 (Qwen; 6.9 Llama) > features-judge 5.9; ≈ 0 vs the
+   aligned sibling. The surviving covariate is ACTIVATION ALIGNMENT:
+   their §C.2/Table 4 — SAE activation-pattern similarity to the
+   target predicts explainer performance (sibling 93.66% → matches
+   self on ALL four metrics; Qwen3-8B 0.10% → collapsed 21.1/12.3 on
    activation-prediction; 70B pretrained-proj 54.25% → mid).
    Registered consequence: the self-advantage is the DIAGONAL of a
    two-place compatibility property, not a property of the self.
+   NEW STRUCTURAL FIND (post-#31 re-read of §2.4/App F): the
+   input-ablation explainer takes NO activation token (text-only,
+   Eq. 9) — the ablation advantage is PROCESSING-compatibility, a
+   second register beside input-geometry (features/patching) and
+   write-history (Plunkett/Guo/B&K); **B-W26** registers the decider
+   (an aligned sibling on the ablation task fails to reach self —
+   falsifier: it matches self).
 2. **STRICT-SONG-PRIVILEGE UNDEMONSTRATED — B-W25 registered:** under
    the ADOPTED criterion's own quantifier (superior to ANY third
    party at equal/lower cost — now verified word-level at the
@@ -798,7 +809,18 @@ FALSIFIER; the access column's covariate found.**
    TransluceAI/introspective-interp), **B-W23** (Instruct-effect sign
    = base chat-format maturity; Gemma +13.7 helps / Llama sim-metrics
    hurt), **B-W24** (cross-task transfer of explanation training =
-   positive-but-partial, mirroring Plunkett), **B-W25** (above).
+   positive-but-partial, mirroring Plunkett), **B-W25** (above,
+   quantifier per register), **B-W26** (processing-register decider:
+   aligned sibling on the text-only ablation task fails to reach
+   self-level; falsifier: it matches self). **Correction #31 (this
+   run, campaign ledger 31): the first statement of this block
+   quoted a metric mix (features-judge Δ≈6 alongside
+   ablation-EM 25.3) and concluded "LARGEST on decision-rule
+   hints" — a per-row metric pick; corrected by check-li-deltas.py:
+   features-ACT 28.6 > ablation 25.3 > patching 9.9 > judge 5.9. The
+   falsifier-fires conclusion is UNCHANGED (the advantage is
+   everywhere vs misaligned observers, ≈0 vs the aligned sibling);
+   only the concentration narrative died.**
 
 **Reading grid**: P-B1 true + P-B2 true = harness and weights BOTH set the
 self-model (the two-factor answer; the DMI/Superdark "unit of analysis is the

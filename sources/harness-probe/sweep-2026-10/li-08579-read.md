@@ -111,24 +111,40 @@ rigorous techniques."
 
 ## The campaign mapping (registered reading — see watch ADDENDUM 10)
 
-1. B-W20 RESOLVED: FALSIFIER FIRED — refuted as registered. The
-   own-advantage is present across ALL THREE item classes (features,
-   patching, decision rules — uniform-positive, largest on
-   decision-rule hints), not concentrated on training-distribution-
-   cue-consumable items. The surviving structure is different from
-   what B-W20 predicted: the covariate is ACTIVATION ALIGNMENT.
-2. The alignment-matrix reading [MINE]: the self-advantage is the
-   DIAGONAL of a two-place compatibility property. Verified at the
-   matrix's other corner: the aligned sibling (93.66% similarity)
-   performs AT self-level on features (ns on all four metrics) — the
-   self-advantage over a WELL-ALIGNED third party essentially
-   vanishes where tested. Under Song's own quantifier ("more reliable
-   than ANY process with equal or lower computational cost available
-   to a third party"), Li's Table 1 means STRICT-Song privileged
-   access is NOT demonstrated — what is demonstrated is
-   superior-to-MISALIGNED-observers, graded continuously by
-   similarity. Registered as B-W25 (no strict privilege without an
-   exclusive input channel).
+1. B-W20 RESOLVED: FALSIFIER FIRED — refuted as registered [with an
+   in-run CORRECTION #31 on my own first statement, see below]. The
+   own-advantage is present and positive in EVERY measured task ×
+   metric cell; it is NOT concentrated on training-distribution-cue
+   items (the cue-rich decision-rule class shows 25.3 EM; the
+   cue-poor mechanistic features task shows 29 on ACT-simulator —
+   equal-or-larger). **CORRECTION #31 (metric-mix class, caught by
+   re-derivation before the follow-up commit): my first registered
+   statement quoted Δ≈6 on features (the LM-JUDGE metric only) and
+   called decision-rules "LARGEST" (EM metric only) — a per-row
+   metric pick that manufactured a concentration pattern. The
+   corrected reading: magnitudes across cells are
+   features-ACT 28.6 > ablation-EM 25.3 > patching 9.9 >
+   features-judge 5.9 (all vs the misaligned Qwen explainer) ≈ 0 vs
+   the aligned sibling. What B-W20 got wrong: the VARIABLE (item
+   class / training-distribution cues). What survives: the
+   instrument-referent resolution aim — the covariate is ACTIVATION
+   ALIGNMENT (§C.2/Table 4), with the Qwen explainer's own
+   within-task split (70.3 judge vs 21.1/12.3 sim) as the
+   alignment signature at single-observer scale.
+   THE NEW STRUCTURAL FIND (from re-reading §2.4 + App F): the
+   input-ablation explainer receives NO activation token — text-only
+   input (question + hint; Eq. 9 conditions on x, x̃ only), so the
+   25-point ablation self-advantage is NOT input-geometry
+   compatibility; it is PROCESSING-compatibility (the Binder
+   mechanism at mechanism-GT level: the fine-tune lands on machinery
+   that already computes the self's own decision). Two compatibility
+   registers, one covariate family: input-geometry (features/
+   patching; Table 4 measures it; sibling ≈ self) and processing
+   (ablation; sibling control MISSING — B-W26 registers the decider).
+   Write-history compatibility (Plunkett/Guo/B&K) is the third
+   register — the co-write law's. **B-W25's quantifier covers all
+   three: no access claim counts as demonstrated unless it beats the
+   best-aligned third party per register.**
 3. The untrained channel ≈ 0 everywhere (5.02 EM / 8.6%
    has-changed-True / SelfIE 40.1) = Song Study 2's null at the
    mechanism level; the trained channel > 0 everywhere (Binder
@@ -173,15 +189,26 @@ rigorous techniques."
   .46→.71; their §5 trains fresh explainers per task — the transfer
   cell is OPEN in their design). Falsifier: zero transfer or full
   unification.
-- B-W25 (NO strict-Song privilege without an exclusive channel):
-  no study will beat the BEST ALIGNED third-party explainer by a
-  significant margin on mechanistic-GT tasks at matched data/input,
-  unless the self-explainer has input the third party cannot access.
-  Falsifier: such a margin demonstrated. Evidence base: Table 1's
-  sibling-null (features task); the sibling arm is MISSING on
-  patching/ablation — those are the cells to watch (Karvonen
-  2512.15674 [UV] runs activations-as-input at scale — natural
-  decider).
+- B-W25 (NO strict-Song privilege without an aligned/exclusive
+  challenger): no study will beat the BEST-ALIGNED third-party
+  explainer by a significant margin on mechanistic-GT tasks at
+  matched data/input, unless the self-explainer has a channel the
+  third party cannot access. Falsifier: such a margin demonstrated.
+  Evidence base: Table 1's sibling-null (features task); the sibling
+  arm is MISSING on patching/ablation — those are the cells to watch
+  (Karvonen 2512.15674 [UV] runs activations-as-input at scale —
+  natural decider). B-W25's quantifier covers ALL THREE compatibility
+  registers (input-geometry / processing / write-history).
+- B-W26 (THE PROCESSING-REGISTER DECIDER, registered after correction
+  #31): on the input-ablation task (text-only explainer input, Eq. 9
+  — no activation token), a well-aligned sibling explainer trained
+  on the same GT FAILS to reach self-level performance — the
+  processing-register self-advantage survives the alignment control.
+  Falsifier: the aligned sibling matches self on ablation-EM (then
+  the ablation advantage is ALSO compatibility, one register
+  shorter). Runnable: their released pipeline, one extra training
+  arm (Llama-3-8B explaining Qwen3-8B's ablation outcomes / the
+  reverse; and Gemma-2-9B-instruct explaining Gemma-2-9B).
 
 ## Provenance
 

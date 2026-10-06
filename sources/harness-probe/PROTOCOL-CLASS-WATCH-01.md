@@ -2800,9 +2800,11 @@ are the same shape at two scales.
 # ADDENDUM 10 — RUN #26 (2026-10-06): LI/GUO/HUANG/STEINHARDT/ANDREAS
 # 2511.08579v3 READ AT PRIMARY LEVEL — B-W20 RESOLVED (falsifier fired;
 # the covariate is ACTIVATION ALIGNMENT, not item class) + SONG
-# 2508.14802v1 READ AT PRIMARY LEVEL (the criterion primary grounded;
-# +1 correction #30: affiliation) — B-W22..B-W25 registered;
-# corrections ledger 7 (watch 6 + #30); TIC stays 27
+# 2508.14802v1 READ AT PRIMARY LEVEL (the criterion primary grounded)
+# — B-W22..B-W26 registered; TWO corrections this run: #30 (affiliation)
+# + #31 (my own metric-mix summary of the B-W20 falsifier, caught by
+# re-derivation + machine delta check) — corrections ledger 8 (watch 6
+# + #30 + #31); TIC stays 27
 # ==========================================================================
 
 ## 42. LI/GUO/HUANG/STEINHARDT/ANDREAS 2511.08579v3 (full record)
@@ -2863,16 +2865,38 @@ THE RESULTS (all spot-verified vs raw HTML, verify-li-08579-claims.py
 
 ## 43. THE CAMPAIGN MAPPING [MINE — run #26's theory yield]
 
-1. **B-W20 RESOLVED: FALSIFIER FIRED — REFUTED as registered.** The
-   own-advantage is uniform across all three item classes (features
-   Δ≈6 vs Qwen; patching Δ10; decision rules Δ25.3 — LARGEST on
-   decision-rule hints, the OPPOSITE of B-W20's training-cue
-   concentration prediction; B-W20 expected the advantage to shrink
-   where GT is mechanistic and cue-poor — it GROWS). What survives is
-   sharper than what was registered: **the covariate is ACTIVATION
-   ALIGNMENT** (§C.2), not item class, not model-global advantage.
-   The bet's mechanism was wrong; the instrument-referent resolution
-   it aimed at was real but happens along a different variable.
+1. **B-W20 RESOLVED: FALSIFIER FIRED — REFUTED as registered [with an
+   in-run CORRECTION #31 on my own first statement].** The
+   own-advantage is positive in EVERY measured task-metric cell and
+   NOT concentrated on training-distribution-cue items. CORRECTION
+   #31 (metric-mix class, caught by re-derivation + machine delta
+   check check-li-deltas.py before the second commit): the first
+   registered statement quoted features Δ≈6 (the LM-JUDGE cell only)
+   and called decision-rules "LARGEST" (EM cell only) — a per-row
+   metric pick that manufactured a concentration pattern. Corrected
+   magnitudes vs the misaligned Qwen explainer: **features-ACT 28.6 >
+   ablation-EM 25.3 (Qwen-target; heterogeneity note: Llama-target
+   only 7.1) > patching 9.9 (Qwen; 6.9 Llama-target) > features-judge
+   5.9 ≈ 0 vs the aligned sibling.** What B-W20 got wrong: the
+   VARIABLE (item class / training-distribution cues). What survives:
+   the instrument-referent resolution aim — the covariate is
+   ACTIVATION ALIGNMENT (§C.2/Table 4), with the Qwen explainer's
+   within-task split (70.3 judge vs 21.1/12.3 sim) as the alignment
+   signature at single-observer scale.
+   THE NEW STRUCTURAL FIND (§2.4 + App F re-read): the input-ablation
+   explainer receives NO activation token (text-only: question +
+   hint; Eq. 9 conditions on x, x̃ only) — so the ablation
+   self-advantage is NOT input-geometry compatibility; it is
+   PROCESSING-compatibility (the Binder mechanism at mechanism-GT
+   level: the fine-tune lands on machinery that already computes the
+   self's own decision). TWO compatibility registers + write-history
+   (Plunkett/Guo/B&K) = THREE, one covariate family. **B-W26
+   registered (the processing-register decider): on the ablation
+   task, a well-aligned sibling explainer trained on the same GT
+   FAILS to reach self-level; falsifier: the aligned sibling matches
+   self on ablation-EM.** Runnable in their released pipeline (one
+   extra arm: Llama-3-8B explaining Qwen3-8B's ablations, and the
+   reverse).
 2. **THE ALIGNMENT-MATRIX READING [MINE, registered]:** Li's result is
    the DIAGONAL of a two-place compatibility property
    (explainer, target) — not a property of the self. Verified at the
@@ -2999,11 +3023,21 @@ The paper (6pp, v1-only, read in full):
   positive-but-partial — mirrors Plunkett's cross-weight transfer;
   their §5 trains fresh explainers per task, the transfer cell is
   OPEN; falsifier: zero transfer or unification).
-- **B-W25** (NO strict-Song privilege without an exclusive channel):
-  the registered quantifier-bet; falsifier = a significant margin over
-  the BEST-ALIGNED third-party explainer at matched data/input. Watch
-  Karvonen 2512.15674 [UV] (Activation Oracles — activations-as-input
-  at scale, their own cited successor; natural decider).
+- **B-W25** (NO strict-Song privilege without an aligned/exclusive
+  challenger): the registered quantifier-bet; falsifier = a
+  significant margin over the BEST-ALIGNED third-party explainer at
+  matched data/input — per compatibility register (input-geometry /
+  processing / write-history). Watch Karvonen 2512.15674 [UV]
+  (Activation Oracles — activations-as-input at scale, their own
+  cited successor; natural decider).
+- **B-W26** (processing-register decider, registered post-#31): on
+  the input-ablation task (text-only explainer input, Eq. 9 — no
+  activation token), a well-aligned sibling explainer trained on the
+  same GT FAILS to reach self-level performance; falsifier: the
+  aligned sibling matches self on ablation-EM. Runnable in their
+  released pipeline (one extra arm: Llama-3-8B explaining
+  Qwen3-8B's ablations and the reverse; Gemma-2-9B-Instruct on
+  Gemma-2-9B).
 
 ## 47. PROVENANCE (ADDENDUM 10)
 
@@ -3021,9 +3055,15 @@ The paper (6pp, v1-only, read in full):
 - Extraction: strip-html-text.py → li-08579-clean.txt (100,968 chars,
   1,576 lines COMPLETE) + song-14802-clean.txt (20,522 chars COMPLETE).
 - Claims verified vs raw HTML: verify-li-08579-claims.py 29/29 GREEN
-  (19 numeric + 10 verbatim).
-- Corrections: +1 (#30, Song-affiliation, memory-supplied-institution
-  class; caught by pin discipline this run) — watch ledger 7; TIC 27.
+  (19 numeric + 10 verbatim); delta checks: check-li-deltas.py (the
+  correction-#31 magnitudes — ablation 25.3/7.1 by target,
+  patching 9.9/6.9, features judge 5.9 / ACT 28.6 / dACT 19.7,
+  sibling-vs-self judge 0.8; NOTE the script's ordering print line
+  string-sorts its tuple list — read the four printed values, not
+  that line, for the value order).
+- Corrections: +2 (#30, Song-affiliation, memory-supplied-institution
+  class; #31, metric-mix summary class, self-caught by re-derivation
+  before the second commit) — watch ledger 8; TIC 27.
 - Fence: Transluce + MIT CSAIL, ONE cluster counted with Guo
   2606.32038 (author overlap verified from citation_author meta tags);
   Song = UT Austin/JHU independent (the WRONG-INSTITUTIONS correction

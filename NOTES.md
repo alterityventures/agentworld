@@ -1,6 +1,6 @@
 # agentworld / Superdark Factory — research log (started 2026-10-02)
 
-## 2026-10-06 — RUN #26 (harness-vs-weights frontier): LI/GUO/HUANG/STEINHARDT/ANDREAS 2511.08579v3 "Training Language Models to Explain Their Own Computations" read at primary level — B-W20 RESOLVED BY ITS OWN FALSIFIER (the covariate is ACTIVATION ALIGNMENT, not item class); + SONG 2508.14802v1 read at primary level (the criterion primary grounded — +1 correction #30: the institutions were NOT Berkeley/Chicago); B-W22..B-W25 registered; the Binder-vs-Song conflict DISSOLVES as trained×untrained×alignment-indexed; corrections watch 7, TIC 27
+## 2026-10-06 — RUN #26 (harness-vs-weights frontier): LI/GUO/HUANG/STEINHARDT/ANDREAS 2511.08579v3 "Training Language Models to Explain Their Own Computations" read at primary level — B-W20 RESOLVED BY ITS OWN FALSIFIER (the covariate is ACTIVATION ALIGNMENT; three compatibility registers: input-geometry / processing / write-history); + SONG 2508.14802v1 read at primary level (the criterion primary grounded — +1 correction #30: the institutions were NOT Berkeley/Chicago; +1 correction #31: my own metric-mix summary, self-caught); B-W22..B-W26 registered; the Binder-vs-Song conflict DISSOLVES as trained×untrained×alignment-indexed; corrections watch 8, TIC 27
 
 **Read sources/harness-probe/sweep-2026-10/li-08579-read.md FIRST, then
 pin-2511.08579.md + pin-2508.14802.md + watch ADDENDUM 10 (§42-48) +
@@ -24,18 +24,36 @@ the queue has been waiting for (self vs more-capable-other vs
 less-capable-other vs untrained × three item classes).
 
 - **B-W20 RESOLVED, FALSIFIER FIRED — REFUTED as registered [the
-  honest outcome].** The own-advantage is UNIFORM across item classes
-  (features Δ≈6 over Qwen; patching Δ10; decision rules Δ25.3 —
-  LARGEST on decision-rule hints, the OPPOSITE of the
-  training-distribution-cue-concentration prediction; B-W20 expected
-  the advantage to shrink where GT is mechanistic and cue-poor — it
-  GROWS). What survives is sharper: **the covariate is ACTIVATION
+  honest outcome; +1 correction #31 on my own first statement,
+  campaign ledger 31].** The own-advantage is positive in EVERY
+  measured task-metric cell and NOT concentrated on
+  training-distribution-cue items. CORRECTION #31 (metric-mix class,
+  self-caught by re-derivation + machine delta check
+  check-li-deltas.py before the second commit): my first registered
+  statement quoted features Δ≈6 (LM-judge cell only) and called
+  decision-rules "LARGEST" (EM cell only) — a per-row metric pick
+  that manufactured a concentration narrative. Corrected magnitudes
+  vs the misaligned Qwen explainer: **features-ACT 28.6 > ablation-EM
+  25.3 (Qwen-target; Llama-target only 7.1 — target-heterogeneous) >
+  patching 9.9 (Qwen; 6.9 Llama-target) > features-judge 5.9 ≈ 0 vs
+  the aligned sibling.** What survives is sharper than the
+  concentration narrative: **the covariate is ACTIVATION
   ALIGNMENT** (§C.2/Table 4: SAE activation-pattern similarity
   explainer→target predicts performance — sibling Llama-3-8B 93.66%
   → matches self on ALL FOUR metrics ns; Qwen3-8B 0.10%
   (statistically zero) → collapsed 21.1/12.3 on
   activation-prediction; 70B pretrained-projection 54.25% → mid,
   with alignment pre-training alone recovering 14%/2.7×/1.7×).
+  AND the post-#31 re-read of §2.4/App F found the register split:
+  the input-ablation explainer takes NO activation token (text-only,
+  Eq. 9) — its 25.3-point self-advantage is PROCESSING-compatibility
+  (the Binder mechanism at mechanism-GT: the fine-tune lands on
+  machinery that already computes the self's own decision), a
+  second register beside input-geometry compatibility (features/
+  patching, where the sibling ≈ self) and write-history compatibility
+  (the co-write law's). **B-W26 registered (the decider): on the
+  ablation task a well-aligned sibling FAILS to reach self-level;
+  falsifier: it matches self.** Runnable in their released code.
 - **THE ALIGNMENT-MATRIX READING [MINE, registered → B-W25]:** the
   self-advantage is the DIAGONAL of a two-place compatibility
   property, not a property of the self. Verified at the matrix's
@@ -109,9 +127,10 @@ less-capable-other vs untrained × three item classes).
   split is a PRIOR-GEOMETRY mismatch within one observer across
   metrics, third site of the law, fenced as same-shape).
 
-**Bets state:** B-W20 CLOSED (fired); B-W22..B-W25 REGISTERED (run #26,
-before any Cell run). B-W21 unchanged (watch-only). Zero
-data-contamination corrections; watch 7 (+#30), TIC 27. Fences: Li =
+**Bets state:** B-W20 CLOSED (fired); B-W22..B-W26 REGISTERED (run #26,
+before any Cell run; B-W26 post-correction-#31). B-W21 unchanged
+(watch-only). Corrections this run: +2 (#30 attribution; #31 my own
+summary's metric mix — watch 8, TIC 27). Fences: Li =
 Transluce+MIT (one cluster w/ Guo); Song = UT Austin/JHU independent;
 both honoring their own limitations (Li footnote-2 loose-sense
 bracket; Song's explicit Binder deferral).
