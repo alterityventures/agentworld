@@ -924,8 +924,11 @@ for DIT and PARTIAL-POSITIVE (literature-first) for the access column.**
    spans BOTH clusters — Karvonen+Marks+Andreas+Gurnee+Christiano),
    Li-v3-cites-Goel — NOT counted as a new lab on any law; the
    co-write law's five-lab count is UNCHANGED. Millicent-Li =
-   Northeastern + Kempner/Harvard — independent, SIXTH independent
-   voice on the access column; PersonaQA was BORN there (Arnab Sen
+   Northeastern + Kempner/Harvard — independent, a NEW lab on the
+   access column (the sixth published program in it — Song/UT-JHU,
+   OWMI/USC, Northeastern-Plunkett, Transluce-MIT, MATS-AO, MIT-DIT
+   — converging on the two-place compatibility structure, see
+   ADDENDUM 12); PersonaQA was BORN there (Arnab Sen
    Sharma thanked for the idea; Sen Sharma is ALSO a Karvonen
    co-author — shared-instrument proximity recorded on BOTH fences,
    neither count grows).**

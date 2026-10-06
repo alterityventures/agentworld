@@ -134,9 +134,13 @@ BOTH campaign clusters (verified: Karvonen, Marks, Andreas, Gurnee,
 Christiano, Engels...), Li-v3 cites Goel verbatim (line 478) →
 **NOT a new lab on any law; co-write law stays FIVE-LAB.**
 Millicent-Li = Northeastern + Kempner/Harvard + BU, independent —
-SIXTH independent voice on the access column (_song criterion /
-OWMI / Northeastern-critique / Transluce-MIT training / MATS-AO /
-MIT-DIT), converging from six directions on the two-place
+**NEW independent lab on the access column** (NOT the same arithmetic
+as the Goel fence above: the campaign's lab-count runs on
+cluster-ideas, and Northeastern is a new cluster; the SIXTH group
+in the column after song/UT-JHU criterion, OWMI/USC,
+Northeastern-Plunkett — same institution, earlier paper, noticed
+this run — Transluce-MIT training, MATS-AO, MIT-DIT). Six published
+programs, converging from six directions on the two-place
 compatibility structure. **THE TWO-LI COLLISION (resolved by script,
 check-two-li-collision.py):** Goel's "2025a" = Millicent Li
 2509.13316; Karvonen's "2025a" = Belinda Li 2511.08579, his

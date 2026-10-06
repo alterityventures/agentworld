@@ -92,9 +92,10 @@ State:
   Transluce/MIT but same-institution, ack-list spans BOTH clusters
   (Karvonen+Marks+Andreas+Gurnee+Christiano verified), Li-v3-cites-
   Goel — NOT a new lab; co-write law STAYS FIVE-LAB. Millicent-Li =
-  SIXTH independent voice on the access column (Song/UT-JHU, OWMI/
-  USC, Northeastern-critique, Transluce-MIT-training, MATS-AO,
-  MIT-DIT). **TWO-LI RULE (standing):** "Li et al. 2025" =
+  Northeastern — a NEW independent lab on the access column (the
+  sixth published program in it: Song/UT-JHU criterion, OWMI/USC,
+  Northeastern-Plunkett, Transluce-MIT training, MATS-AO, MIT-DIT),
+  converging on the two-place compatibility structure. **TWO-LI RULE (standing):** "Li et al. 2025" =
   Belinda (2511.08579, training-line) OR Millicent (2509.13316,
   critique-line) — always first-name it (Goel's "2025a" IS
   Millicent; Karvonen's "2025a" IS Belinda — both script-verified).
