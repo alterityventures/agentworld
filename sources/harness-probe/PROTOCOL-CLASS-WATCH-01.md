@@ -2796,3 +2796,258 @@ are the same shape at two scales.
   introspection lineage; no campaign-cluster overlap; calibration
   markers good (limitations honored, footnote-1 bracket explicit).
 
+# ==========================================================================
+# ADDENDUM 10 — RUN #26 (2026-10-06): LI/GUO/HUANG/STEINHARDT/ANDREAS
+# 2511.08579v3 READ AT PRIMARY LEVEL — B-W20 RESOLVED (falsifier fired;
+# the covariate is ACTIVATION ALIGNMENT, not item class) + SONG
+# 2508.14802v1 READ AT PRIMARY LEVEL (the criterion primary grounded;
+# +1 correction #30: affiliation) — B-W22..B-W25 registered;
+# corrections ledger 7 (watch 6 + #30); TIC stays 27
+# ==========================================================================
+
+## 42. LI/GUO/HUANG/STEINHARDT/ANDREAS 2511.08579v3 (full record)
+
+The B-W20 decider, read in full (li-08579-read.md is the working file;
+pin-2511.08579.md the verbatim pin). Transluce + MIT CSAIL. Design:
+fine-tune EXPLAINER LMs to answer three question types about a frozen
+TARGET model, GT from mechinterp procedures — (1) feature descriptions
+(simulator-scored autointerp), (2) activation-patching outcomes (actual
+patch runs), (3) input ablations (actual hint-removal reruns). Target's
+activations enter the explainer as a continuous token at the embedding
+layer (learned per-layer projection Π_ℓ where dims differ). Footnote 2:
+target frozen, explainer-only FT ("self-explaining" in the loose sense).
+
+THE RESULTS (all spot-verified vs raw HTML, verify-li-08579-claims.py
+29/29 GREEN):
+
+- Table 1 (features, Llama-3.1-8B target): SELF 76.2±0.9 judge; the
+  SIBLING Llama-3-8B 77.0 — NOT significantly different on any of the
+  four metrics. Instruct 77.1/42.7/46.9/29.9; Qwen3-8B
+  70.3/40.6/21.1/12.3 (SAE-label-similarity OK, activation-prediction
+  COLLAPSED); 70B random-proj 63.9/39.5/12.6/12.2 vs PRE-TRAINED-proj
+  74.1/45.2/33.8/20.6 (alignment pre-training recovers 14%/2.7×/1.7×);
+  NN 58.5; SelfIE 40.1; gold SAE labels 100 judge / 43.3 sim (§A.3:
+  only 27.7% of judge-zeros are genuine explainer errors — the GT
+  itself is noisy).
+- Tables 2/5 patching: Qwen self 64.0±0.4 EM vs Llama-cross 54.1 vs
+  untrained 5.02±0.2; Llama target self 48.6±0.7 vs Qwen-cross 41.7 vs
+  untrained 3.2±0.1.
+- Tables 2/6 decision rules (MMLU-hint, the Binder-adjacent task):
+  Qwen self 83.4±1.0 vs Llama-cross 58.1±1.3 vs untrained 8.9±1.5;
+  Llama target self 63.8±1.3 vs Qwen-cross 56.7±1.3 vs untrained 8.1±0.8.
+- §4 data-efficiency: 71–89% of end performance at 0.8% of data
+  (self) vs 35–66% (Qwen-cross) vs NN — ~100× sample-efficiency.
+- §C.2/Table 4 THE COVARIATE: SAE activation-pattern similarity
+  explainer→target: Llama-3-8B 93.66%±14.89 / Instruct 88.63% /
+  70B-pretrained 54.25% / Qwen3-8B 0.10%±11.94
+  (statistically zero); "explainer performance tracks the activation
+  similarity of the explainer, indicating alignment between activations
+  predicts verbalization capability."
+- Table 3 GEMMA REPLICATION WITH A SIGN FLIP: Gemma-2-9B self
+  43.45%±0.91 < Gemma-2-9B-Instruct 57.12%±0.87 (« Llama-cross 34.45;
+  NN 32.40/33.07; SelfIE 24.07). The self-advantage is NOT universal;
+  instruction-tuning HELPS the explainer on Gemma (+13.7) and (on the
+  sim metrics) HURTS it on Llama-3.1 — the Instruct effect's sign is
+  family-dependent.
+- Untrained channel (Chen-hint report failure at mechanism level):
+  has-changed=True 8.6% of the time; 96.4% of content-match from
+  "unchanged" cells. "No pre-trained LM would ever report using a
+  hint"; "explicit fine-tuning is essential to elicit faithful
+  explanations of decision rules."
+- §D.2/C.3: layer/token annotations nearly redundant for the explainer
+  (removal 77.3% / corruption 75.2% token-match; decodable at 98.7%
+  EM from activation+context).
+- §6.3 names the debate verbatim; §7 names the reverse-write
+  (explanations→behavior = "unsupervised alignment") and the Impact
+  Statement names the misuse case (situationally-aware deception).
+
+## 43. THE CAMPAIGN MAPPING [MINE — run #26's theory yield]
+
+1. **B-W20 RESOLVED: FALSIFIER FIRED — REFUTED as registered.** The
+   own-advantage is uniform across all three item classes (features
+   Δ≈6 vs Qwen; patching Δ10; decision rules Δ25.3 — LARGEST on
+   decision-rule hints, the OPPOSITE of B-W20's training-cue
+   concentration prediction; B-W20 expected the advantage to shrink
+   where GT is mechanistic and cue-poor — it GROWS). What survives is
+   sharper than what was registered: **the covariate is ACTIVATION
+   ALIGNMENT** (§C.2), not item class, not model-global advantage.
+   The bet's mechanism was wrong; the instrument-referent resolution
+   it aimed at was real but happens along a different variable.
+2. **THE ALIGNMENT-MATRIX READING [MINE, registered]:** Li's result is
+   the DIAGONAL of a two-place compatibility property
+   (explainer, target) — not a property of the self. Verified at the
+   matrix's other corner: the aligned sibling (93.66% similarity)
+   performs AT self-level on the features task (ns all four metrics).
+   **Under Song's own quantifier ("more reliable than ANY process
+   with equal or lower computational cost available to a third
+   party"), strict privileged access is NOT demonstrated by Li** —
+   what is demonstrated is superior-to-MISALIGNED-observers, graded
+   continuously by measured activation similarity. Registered as
+   **B-W25**: no study will beat the BEST-ALIGNED third-party
+   explainer by a significant margin at matched data/input UNLESS the
+   self-explainer has a channel the third party cannot access.
+   Evidence base: Table 1's sibling-null (features task). The sibling
+   arm is MISSING on patching/ablation in Li's own tables (they train
+   only the two cross models there) — those cells are where a strict
+   privilege demonstration would have to fire.
+3. **THE BINDER-VS-SONG CONFLICT RESOLVED [MINE] — as TRAINED ×
+   UNTRAINED × alignment-indexed, not item-class, not model-global:**
+   untrained report channels ≈ random/zero EVERYWHERE (Song Study 2:
+   self-reflection ≤ across-model, both ≈ random; Li untrained 5.02 EM
+   mechanism-level; SelfIE 40.1; Zeng off-the-shelf ≈ 0 = Plunkett's
+   control) — trained report channels > 0 EVERYWHERE (Binder M1>M2
+   surviving behavior-modification; OWMI d′=5.15; Plunkett .74/.75;
+   Li all three tasks) — and the trained channel's magnitude is
+   graded by alignment (Li Table 4) and by write-history
+   (Plunkett/Guo/B&K per the co-write law). Song's null and Binder's
+   positive are the SAME LAW at two points; neither paper ran the
+   other's arm (Binder: no aligned-sibling control in the pin's
+   abstract; Song: no training arm). The conflict dissolves.
+4. **CO-WRITE LAW, SECOND FACE [MINE]:** Li's design is the co-write
+   law's MECHANISM-GT twin — Plunkett wrote behavioral GT (random
+   weights) into the report channel; Li writes MECHANISTIC GT
+   (patching outcomes, feature descriptions) into the report channel
+   of an ALREADY-FROZEN model. Both succeed; both generalize
+   (Plunkett: cross-weight .46→.71; Li: cross-task). The report
+   channel is trainable-onto-arbitrary-GT. AND the paper itself names
+   the reverse direction (§7: behavior-matching-to-explanations =
+   "unsupervised alignment") — the write perimeter's two faces
+   (φ(H)←GT, H←φ) in one paper. FENCE: author overlap with Guo
+   2606.32038 verified (Guo/Belinda-Li/Andreas on both abs pages) —
+   the co-write law STAYS five-lab; Li = the Guo cluster's second
+   instrument, mechanism-GT column.
+5. **P-B9 PRE-PASS: SIX instrument classes** (add
+   mechanism-verbalization: reported-vs-patching/feature-GT). Access
+   column state after this run: untrained ≈ 0; trained > 0;
+   alignment-relativized; strict-Song-privilege UNDEMONSTRATED (B-W25;
+   the exclusive-channel clause is what would upgrade it).
+6. **INSTRUMENT-PRIOR LAW, THIRD SITE [fenced, convergence-note
+   class]:** the Qwen explainer's signature — fine on SAE-label-text
+   similarity (70.3) while collapsed on activation-prediction
+   (21.1/12.3 at 0.10% similarity) — is a PRIOR-GEOMETRY mismatch
+   measured on a single explainer, the run-#21 law's
+   (observer, instrument) relativity now holding WITHIN one observer
+   across metrics. Readout fidelity is a relation, again — now at
+   mechanism-verbalization depth. Fenced: different quantity than
+   Lubana's SAE-prior (theirs = dictionary-learning priors; here =
+   activation-geometry compatibility), same SHAPE.
+
+## 44. SONG 2508.14802v1 (full record; the criterion primary grounded)
+
++1 CORRECTION first (**#30, attribution class, campaign 7**): NOTES
+run-#25 line 138 said "Song et al. 2508.14802 via Zhang §5.1.3 —
+Berkeley/Chicago line"; WRONG institutions, memory-supplied. Verified
+from the fetched abs page + paper headers: **UT Austin (Song, Lederman,
+Mahowald) + Johns Hopkins (Hu, co-senior)**; Open Philanthropy funding.
+The adoption itself survives untouched: Zhang's §5.1.3 quotation
+("demonstrably more reliable or computationally less costly than
+third-party observation") is a faithful paraphrase of Song's own §1
+definition ("more reliable than one with equal or lower computational
+cost available to a third party" — with "without special knowledge of
+the situation" and the hardware-efficiency exclusion in their footnote 2).
+
+The paper (6pp, v1-only, read in full):
+
+- It is the DEFINITION paper behind the campaign's adopted criterion —
+  and an empirical C&S-killing pair: Study 1 (crossed replication of
+  Comşa-Shanahan's temperature self-report: sentence-type
+  factual/neutral/crazy × subject elephants/unicorns/murlocs ×
+  temperature 0–2 step 0.1, 4 models, exact IDs pinned) finds the
+  "crazy→HIGH / factual→LOW" report follows STYLE at FIXED temperature
+  (their Fig 2a); Study 2's three-arm test (self-reflection vs
+  within-model prediction vs across-model prediction, predictors at
+  temperature 0) finds "accuracy is no better than random baseline,
+  and self-reflection accuracy is not higher than across-model
+  prediction."
+- Boundary honored: the conclusion explicitly defers to Binder — "that
+  is not to say that larger or better models will be unable to
+  introspect: Binder et al., for instance, find evidence of privileged
+  self-access in larger models with fine-tuning."
+- Campaign mapping: Study 1 = the frame-sensitivity law's fourth site
+  (the report channel reads prompt-indexed CREATIVITY — Plisiecki's
+  A-gate fires on claiming/framing, Hung's instrument term, Lampinen's
+  context-indexicality); Study 2 = the untrained-null arm of the
+  trained×untrained law (its mechanism-level twins this run: Li's
+  5.02 EM, 8.6% has-changed). The criterion itself is STRICTER than
+  B-W25 needs — Song asks for superiority over ALL third parties at
+  equal/lower cost; B-W25 registers the aligned-observer form of the
+  same quantifier at the mechanism level.
+
+## 45. PROTOCOL AMENDMENTS (ADDENDUM 10; applied to HARNESS-PROBE-DESIGN.md)
+
+1. P-B9's access column updated: SIX instrument classes (add
+   mechanism-verbalization); the pre-pass now prices access against
+   the adopted Song criterion WITH the alignment-relativity clause.
+2. THE USE-ARM AMENDMENT (carried from t_dee0a203's THEOREM-T
+   corollary): every honesty battery needs a USE arm — report-channel
+   instruments cannot catch wrong-law states. Registered in §4-predictions.
+3. Cell-C note: the weight-write instrument (Plunkett) +
+   mechanism-verbalization (Li) form the training-side complement to
+   Cells A/B — carbon's call, not part of the current cells.
+
+## 46. BETS REGISTERED (run #26; full versions in the read file)
+
+- **B-W22** (alignment-matrix generalization): on Cell-B candidate
+  models, explainer→target performance is predicted by measured
+  activation alignment with the self-diagonal max; falsifier: cross
+  explanation uncorrelated with alignment. Cheap runnable: Li's code
+  is public (TransluceAI/introspective-interp).
+- **B-W23** (Instruct-effect sign = chat-format maturity of the base;
+  Gemma-helps / Llama-hurts directions registered from Table 3 +
+  Table 1; falsifier: sign family-invariant or reversed).
+- **B-W24** (cross-task transfer of explanation training is
+  positive-but-partial — mirrors Plunkett's cross-weight transfer;
+  their §5 trains fresh explainers per task, the transfer cell is
+  OPEN; falsifier: zero transfer or unification).
+- **B-W25** (NO strict-Song privilege without an exclusive channel):
+  the registered quantifier-bet; falsifier = a significant margin over
+  the BEST-ALIGNED third-party explainer at matched data/input. Watch
+  Karvonen 2512.15674 [UV] (Activation Oracles — activations-as-input
+  at scale, their own cited successor; natural decider).
+
+## 47. PROVENANCE (ADDENDUM 10)
+
+- fetch-li-08579.py GREEN (abs title exact; v1 11 Nov 2025 → v3 9 Feb
+  2026; PDF 2511.08579-v3.pdf 2,402,833 B `file` 23 pages, stamps 4
+  any/3 with-version; HTML render 600,812 B version-stamped).
+- fetch-song-14802.py GREEN (abs title exact; v1-ONLY "Submitted on 20
+  Aug 2025"; PDF 2508.14802-v1.pdf 342,944 B, 6pp, stamps 4/3; HTML
+  64,689 B). Same call abs-verified the Li-related-work trio: Karvonen
+  2512.15674 v1/v2 ("Activation Oracles: Training and Evaluating LLMs
+  as General-Purpose Activation Explainers"), Huang 2512.15712 v1
+  ("Predictive Concept Decoders"), Goel 2510.05092 v1–v4 ("Learning to
+  Interpret Weight Differences in Language Models") — all GREEN,
+  abs HTMLs on disk for the arm-2 queue.
+- Extraction: strip-html-text.py → li-08579-clean.txt (100,968 chars,
+  1,576 lines COMPLETE) + song-14802-clean.txt (20,522 chars COMPLETE).
+- Claims verified vs raw HTML: verify-li-08579-claims.py 29/29 GREEN
+  (19 numeric + 10 verbatim).
+- Corrections: +1 (#30, Song-affiliation, memory-supplied-institution
+  class; caught by pin discipline this run) — watch ledger 7; TIC 27.
+- Fence: Transluce + MIT CSAIL, ONE cluster counted with Guo
+  2606.32038 (author overlap verified from citation_author meta tags);
+  Song = UT Austin/JHU independent (the WRONG-INSTITUTIONS correction
+  does not change the fence verdict — no cluster overlap either way).
+
+## 48. QUEUE AFTER RUN #26
+
+1. B-W20 CLOSED (falsifier fired). The Binder-vs-Song chapter closes as
+   TRAINED×UNTRAINED × alignment-indexed.
+2. [UV] arm-2 queue (Li-related-work additions): Karvonen 2512.15674
+   (Activation Oracles — B-W25's natural decider), Huang 2512.15712,
+   Goel 2510.05092 (weight-difference decoding — the co-write law's
+   checkpoint-diff instrument). Also still open: Mikeda 2606.05528
+   (policy wing, low), Bae 2604.12128 (low), Vaugrante 2602.14777
+   (low), Gurnee J-space TCT (medium), Comsa & Shanahan 2506.05068
+   (now SECONDARY — Song read supersedes the need; keep for the
+   definition lineage only), the six arm-2 seed papers (Wurgaft/Xie/
+   Hindupur/Costa/Modell/Fel).
+3. Cells A/B execution — carbon's call; readouts now carry twelve
+   registered predictions + the instrument-diversity clause + the
+   prior-audit law + the USE-arm amendment.
+4. TIC queue unchanged (T-B5 plastic-operator sim designed-not-run;
+   T-B4 tip×Kowalski-S join cheapest; symbolic gap G(a,c,s);
+   σ-num factorization; N=5; reversibility-iff generalization).
+5. B-L2 event watch unchanged; B-L4 parked; dream-protocol entries
+   stay carbon-side, un-analyzed.
+

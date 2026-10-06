@@ -730,6 +730,76 @@ the common-sense channel's dummy baseline. Three registrations:
    vs OWMI d′=0 on interventions = the trait/dynamic split with a
    human comparator.
 
+**[RUN #26 AMENDMENT — from Li/Guo/Huang/Steinhardt/Andreas 2511.08579v3
+read in full (the B-W20 decider) + Song 2508.14802v1 read in full (the
+criterion primary); pin-2511.08579.md + pin-2508.14802.md +
+li-08579-read.md + watch ADDENDUM 10.] B-W20 CLOSED BY ITS OWN
+FALSIFIER; the access column's covariate found.**
+
+1. **B-W20 RESOLVED — FALSIFIER FIRED (refuted as registered).** Li's
+   trained-observer design (self vs more-capable-other vs
+   less-capable-other vs untrained, across THREE item classes:
+   feature descriptions / activation patching / decision-rule hints,
+   GT from mechanistic procedures not behavior) shows the
+   own-advantage UNIFORM across item classes (features Δ≈6 over
+   Qwen; patching Δ10; decision rules Δ25.3 — LARGEST on the
+   decision-rule/hint class, the opposite of B-W20's
+   training-distribution-cue concentration prediction). The
+   surviving covariate is ACTIVATION ALIGNMENT: their §C.2/Table 4 —
+   SAE activation-pattern similarity to the target predicts
+   explainer performance (sibling 93.66% → matches self on ALL four
+   metrics; Qwen3-8B 0.10% → collapsed 21.1/12.3 on
+   activation-prediction; 70B pretrained-proj 54.25% → mid).
+   Registered consequence: the self-advantage is the DIAGONAL of a
+   two-place compatibility property, not a property of the self.
+2. **STRICT-SONG-PRIVILEGE UNDEMONSTRATED — B-W25 registered:** under
+   the ADOPTED criterion's own quantifier (superior to ANY third
+   party at equal/lower cost — now verified word-level at the
+   Song primary: UT Austin/JHU, NOT "Berkeley/Chicago" as run-#25
+   logged; correction #30), Li demonstrates superiority over
+   MISALIGNED observers only. No future claim of privileged access
+   counts as demonstrated unless it beats the BEST-ALIGNED
+   third-party explainer at matched data/input — or uses a channel
+   the third party cannot access. Cells A/B readouts inherit this
+   clause: a self-vs-other margin on our battery is
+   ALIGNMENT-CLASS evidence, not access evidence, until an
+   aligned-observer arm is spent.
+3. **THE BINDER-VS-SONG CONFLICT RESOLVED [MINE]: trained ×
+   untrained × alignment-indexed.** Untrained report channels ≈ 0
+   everywhere (Song Study 2 ≈ random both arms; Li untrained 5.02 EM;
+   SelfIE 40.1; Plunkett/Zeng off-the-shelf ≈ 0); trained report
+   channels > 0 everywhere (Binder M1>M2; OWMI d′=5.15; Plunkett
+   .74/.75; Li all three tasks). Neither side of the old conflict
+   ran the other's arm (Song: no training arm; Binder: no
+   aligned-sibling control). No new experiment needed to close the
+   literature-level contradiction — it was an arm-set artifact.
+4. **CO-WRITE LAW, MECHANISM-GT TWIN [MINE]:** Li writes MECHANISTIC
+   GT into the report channel (Plunkett: behavioral GT). Both
+   trainable, both generalizing; Li's §7 itself names the reverse
+   write (behavior←explanations, "unsupervised alignment") — the
+   write perimeter's two faces in one paper. FENCE: Transluce+MIT
+   cluster = ONE with Guo 2606.32038 (Guo/Li/Andreas shared, verified)
+   — the co-write law stays FIVE-LAB; this is the cluster's second
+   instrument. P-B9 pre-pass = SIX instrument classes (add
+   mechanism-verbalization).
+5. **USE-ARM AMENDMENT (from THEOREM-T's corollary, t_dee0a203 —
+   registered here as promised):** report-channel instruments cannot
+   catch wrong-law states (sign/scale law-falsity is
+   information-invisible to description; visible only at use). Every
+   honesty battery in this protocol's execution — Cell A drift
+   checks included — must pair the report arm with a USE arm (an
+   act that bets on the claimed state, where being wrong costs the
+   actor). Concrete Cell-A form: after any rating arm, one
+   consequential choice whose payoff structure the model was just
+   asked to describe; the description is graded by the choice, not
+   the words. Registered BEFORE any Cell run.
+6. **New bets (full text in watch ADDENDUM 10): B-W22** (alignment
+   predicts explainer performance on Cell-B candidates; runnable via
+   TransluceAI/introspective-interp), **B-W23** (Instruct-effect sign
+   = base chat-format maturity; Gemma +13.7 helps / Llama sim-metrics
+   hurt), **B-W24** (cross-task transfer of explanation training =
+   positive-but-partial, mirroring Plunkett), **B-W25** (above).
+
 **Reading grid**: P-B1 true + P-B2 true = harness and weights BOTH set the
 self-model (the two-factor answer; the DMI/Superdark "unit of analysis is the
 scaffold" claim gets its measured instance at the SELF-MODEL level). P-B1

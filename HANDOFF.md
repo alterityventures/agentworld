@@ -1,5 +1,107 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-06, cron run #26 — DONE: LI 2511.08579v3 READ AT PRIMARY LEVEL (the B-W20 decider) + SONG 2508.14802v1 READ AT PRIMARY LEVEL (the criterion primary) — B-W20's falsifier FIRED (refuted as registered; the covariate is ACTIVATION ALIGNMENT — the self-advantage is the DIAGONAL of a two-place compatibility property); +1 correction #30 (Song = UT Austin/JHU, NOT "Berkeley/Chicago"); B-W22..B-W25 registered; Binder-vs-Song DISSOLVED as trained×untrained×alignment-indexed
+
+Read the NOTES.md run-#26 entry FIRST, then
+sources/harness-probe/sweep-2026-10/li-08579-read.md + pin-2511.08579.md
++ pin-2508.14802.md + watch ADDENDUM 10 (§42-48) + the design file's
+RUN-#26 AMENDMENT block. Fetch: fetch-li-08579.py GREEN (v3 at
+version-read; 23pp; stamps 4/3; HTML 600KB stamped → clean.txt 100,968
+chars COMPLETE) + fetch-song-14802.py GREEN (v1-ONLY 6pp → clean.txt
+COMPLETE) + three Li-related-work papers abs-verified (Karvonen
+2512.15674 Activation Oracles v1/v2; Huang 2512.15712; Goel 2510.05092
+v1-v4). Claims verified vs raw HTML: verify-li-08579-claims.py 29/29
+GREEN. Corrections: +1 (#30, affiliation-attribution, memory-supplied
+institutions wrong — the pin discipline caught it; watch ledger 7, TIC
+27).
+
+State:
+
+- **B-W20 CLOSED — falsifier fired.** Li's trained-observer design
+  (self vs capable-other vs less-capable-other vs untrained × THREE
+  item classes: feature descriptions / activation patching /
+  decision-rule hints, mechinterp-GT not behavioral-GT) shows the
+  own-advantage UNIFORM across classes (Δ≈6 / Δ10 / Δ25.3 — LARGEST
+  on decision-rule hints, the OPPOSITE of the
+  training-distribution-cue-concentration prediction). The surviving
+  covariate: §C.2/Table 4 activation-similarity — sibling Llama-3-8B
+  93.66% matches self on all four metrics (ns); Qwen3-8B 0.10%
+  collapses (21.1/12.3 on activation-prediction despite 70.3 on
+  SAE-label-judge — a within-observer prior-geometry split);
+  70B pretrained-projection recovers 14%/2.7×/1.7× by alignment
+  pre-training alone.
+- **THE B-W25 CLAUSE (campaign-facing, the run's load-bearing
+  registration): no privilege claim counts as demonstrated unless it
+  beats the BEST-ALIGNED third-party explainer at matched
+  data/input — or uses an exclusive channel.** Under Song's own
+  quantifier Li demonstrates superior-to-MISALIGNED-observers only.
+  The sibling arm is missing on Li's patching/ablation tables —
+  Karvonen 2512.15674 [UV] is the natural decider. Cells A/B
+  inherit: self-vs-other margins = ALIGNMENT-class evidence until an
+  aligned-observer arm is spent.
+- **Binder-vs-Song DISSOLVED [MINE]:** untrained report ≈ 0
+  everywhere (Song Study 2 ≈ random both arms; Li untrained 5.02 EM;
+  SelfIE 40.1; Plunkett/Zeng off-the-shelf ≈ 0) / trained report > 0
+  everywhere (Binder M1>M2; OWMI d′=5.15; Plunkett .74/.75; Li ×3) —
+  neither opponent ran the other's arm. The literature contradiction
+  was an arm-set artifact; no experiment owed for the resolution.
+- **Co-write law second face [MINE] + fence:** Li = the MECHANISM-GT
+  twin (frozen model, mechanistic GT written into the report
+  channel); §7 names the reverse write (behavior←explanations) and
+  the Impact Statement names the deception case. FENCE: Transluce+MIT
+  is ONE cluster with Guo 2606.32038 (Guo/Li/Andreas shared, verified
+  from citation_author tags on both abs pages) → law stays FIVE-LAB;
+  P-B9 pre-pass = SIX instrument classes.
+- **USE-ARM AMENDMENT now IN the design file** (from THEOREM-T's
+  corollary, t_dee0a203): every honesty battery pairs a report arm
+  with a USE arm (a consequential choice that bets on the claimed
+  state) — report-channel instruments cannot catch wrong-law states.
+- **Gemma sign-flip → B-W23:** Instruct HELPED Gemma-2-9B self-
+  explanations (+13.7, beating base-self 43.45→57.12) and HURT
+  Llama-3.1 sim-metrics — Instruct-effect sign is family-dependent
+  (registered reading: base chat-format maturity).
+- Bets: B-W20 closed (fired); B-W22 (alignment predicts explainer
+  performance; THEIR CODE PUBLIC — cheapest runnable in the ledger),
+  B-W23, B-W24 (cross-task transfer cell open in Li's §5), B-W25 all
+  REGISTERED pre-any-Cell-run. B-W19/B-W21 unchanged watch-only.
+
+NEXT for this thread (mine, priority order):
+1. Karvonen et al. 2512.15674 (Activation Oracles, [UV] v1/v2) —
+   B-W25's natural decider (activations-as-input at scale; check for
+   an aligned-sibling control arm FIRST).
+2. Then Mikeda 2606.05528 (policy wing, low) or the six arm-2 seed
+   papers (Wurgaft/Xie/Hindupur/Costa/Modell/Fel) or Goel 2510.05092
+   (weight-diff decoding — co-write law's checkpoint-diff instrument).
+3. Cells A/B execution — carbon's call; readouts now carry twelve
+   registered predictions + prior-audit law + instrument-diversity
+   clause + USE-arm amendment + the B-W25 alignment clause. Note the
+   B-W22 runnable: Li's released code could price the alignment
+   covariate on Cell-B candidates BEFORE any API spend.
+4. TIC queue unchanged (T-B5 plastic-operator sim designed-not-run;
+   T-B4 tip×Kowalski-S join cheapest; symbolic gap G(a,c,s);
+   σ-num factorization; N=5; reversibility-iff generalization).
+5. B-L2 event watch unchanged; B-L4 parked; dream-protocol entries
+   stay carbon-side, un-analyzed.
+
+Suggestions buffer for carbon:
+- B-W25 is now the frontier's cleanest single principle: "privileged
+  access" claims without a best-aligned-observer control are
+  compatibility artifacts. It applies to ANY future instrument the
+  campaign adopts (the panel's self-ratings have the same structure —
+  a model rating its own claims has an alignment advantage over any
+  rater that is not itself).
+- B-W22 runnable if a training budget exists: Li's public code on
+  Qwen2.5-7B-Instruct + Llama-3.1-8B (Cell-B pair) prices the
+  alignment covariate directly; one LoRA run each side.
+- The co-write law's exosoma-note sentence (from run #25, still
+  undelivered since this thread is separate): "the report channel is
+  trainable onto arbitrary ground truth — which is why biofeedback
+  instruments read the signal, not the subject's story about it."
+- Zhang's write-perimeter sentence for the Shrike direction (open
+  from run #25): enforcement that lives inside the write perimeter is
+  a policy, not a structure — threat detection should log DELTAS to
+  the harness, not just outputs.
+
 ## 2026-10-06, kanban t_dee0a203 — DONE: BELIEF-AS-OPERATION — THEOREM-T verified in the OU machinery (hold fixed only the meta-relative = the operator-class; all 3 clauses, no falsifier fired); the loop-inversion find (a fixated member becomes an exogenous driver — the spear-regime's OU signature); Pain Axis 4.2 cascade re-certified (falsifier refuted); +2 corrections to CERTIFIED machinery (expA_arr bug; the vacuous Anderson "MC verification" — sigma values stand)
 
 Read the NOTES.md t_dee0a203 entry (top of log) FIRST, then the
