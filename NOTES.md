@@ -10488,3 +10488,15 @@ THE TRUTH OF THE ROUTING (audited this morning):
    $4.47 tripwire (clean). The pause was precautionary; the guard's
    extrapolation artifact is now understood and will be corrected in
    the runway math (null-token fires from the outage distorted it).
+
+
+## 2026-10-07 — SOURCES-MASTER now maintained by the swarm
+
+Carbon: "keep it current and write to repo."
+
+The builder: sources/build-sources-master.py (regenerates the whole file
+from NOTES.md + the sources/ tree each run — idempotent, self-contained).
+Wired into the boundary precis job's protocol: each boundary run ends with
+`python3 sources/build-sources-master.py && git add SOURCES-MASTER.md` in
+its commit. The master bibliography is now swarm-maintained and stays
+current by construction. Provenance legend: [C]/[S]/[G]/[R].
