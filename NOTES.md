@@ -1,5 +1,75 @@
 # agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-06 (researcher, kanban t_dee0a203) — BELIEF-AS-OPERATION: THEOREM-T machine-verified in the OU machinery (all three clauses; no falsifier fired) — law vs content IS the fixity distinction; the Pain Axis 4.2 cascade re-certified GREEN (falsifier refuted: J rises with dose in all four groups — channel collapse, not content response); +2 corrections to CERTIFIED machinery (expA_arr prefactor bug + the vacuous Anderson-reverse "MC verification" — trace-form sigma STANDS, re-verified via the same-dynamics reversal 0.4990→0.5); deliverable sources/belief-operation/BELIEF-AS-OPERATION.md
+
+**Read sources/belief-operation/BELIEF-AS-OPERATION.md FIRST (the full
+deliverable: formalization, all tables, the specimen analysis, bets,
+provenance), then meta-relative-fixity-probe.py + -results.json +
+fixation-cascade-probe.py + fixation-cascade-deltas.py + -deltas.json
+(all in sources/belief-operation/).** Scope per operator GO note:
+(a) six-axiom specimen, (b) OU theorem test, (c) Pain Axis/Zeng/
+Kowalski instruments, (d) status separation — all four done.
+
+- THEOREM-T VERIFIED [MINE; all three clauses, 8-step ladder GREEN]:
+  LAW-HOLD (operator fixed) is the normal observer; CONTENT-FIXITY
+  (c→0) kills every observer-function smoothly (I_mem 0.0912→0, ell,
+  T, sigma→0) while the state's OWN dynamics stay intact — the blind
+  regulator = the worthlessness arm; MISLOCATION: sign-law-falsity
+  (c→−c) is EXACTLY information-invisible (similarity via diag(1,−1);
+  I, ell, T, sigma all identical to 12 places) AND wrong-scale (H=rZ)
+  is MI-invisible — a false law carries the true law's information
+  and bill; it becomes visible ONLY AT USE (loop stability region
+  flips: +g stable iff g<a³, negative iff |g|<8a³; machine 0.9990 /
+  −7.9990). THE PERMITTED FIXED POINTS ARE EXACTLY OPERATOR-CLASS.
+  Corollary: no self-description instrument can catch a wrong-sign
+  law — any honesty protocol needs a USE test.
+- THE LOOP INVERSION [MINE, the run's sharpest find]: a fixated
+  member (c3=0) inside a loop does NOT go silent — rho0_YW² = 1/6
+  with T(Z→W) = 0: the belief-state, decoupled from perception,
+  DRIVES the driver through c4. The fixed belief becomes an
+  EXOGENOUS DRIVER; MI is blind to the arrow flip (mislocation at
+  loop scale). This is the OU signature of hyperstition bet 4 /
+  carrier-bag B3's spear-regime — FLAGGED to those owners.
+- PAIN AXIS 4.2 [GREEN, re-certified]: 20,000 generations
+  re-parsed (orphan files were SELF-REPORTS; recovery law applied —
+  re-executed, byte-identical results). Pre-registered falsifier
+  (flat J = response-not-collapse) REFUTED: cross-prompt J and
+  self-recycling R rise monotonically with dose in all four groups
+  (S2 instruct dJ→0.061, dR→0.313; base models pole-selective,
+  instruct models |dose|-symmetric — B2 half-hits). The
+  worthlessness progression IS a fixation cascade: update-capacity
+  collapse, measured content-free. Length robustness + shingle-size
+  robustness hold; per-model tip-points heterogeneous (T-B4: join
+  with Kowalski's S — tables overlap).
+- THE SPECIMEN (carbon's volunteered axiom stack): all six
+  (Axiom 0 / contrast / absorption / elsewhen / interface /
+  naming-rule) PASS the meta-relativity test — each is definable
+  over the update operator alone, none specifies state content.
+  The stack CONFIRMS THEOREM-T's prediction: a held-fixed set that
+  survived adversarial use is operator-class throughout. Honest
+  boundary: structural verification of a volunteered specimen,
+  not completeness.
+- CORRECTIONS #28-#29 (CERTIFIED-machinery class, both fixed
+  in-file + documented): (28) tic-pa-ou-ledger.py expA_arr
+  prefactor e^{−tr d/2} → e^{+tr d/2} (wrong by e^{−tr d} ∀tr≠0;
+  post-fix exact on diagonal/defective/degenerate, 2e-16 vs expm);
+  (29) the same file's "MC verification" of sigma was NEVER green —
+  its own JSON records mc 2.2521 vs analytic 0.5; the Anderson
+  reversal is the BAYES-EXACT reversal (per-step KL ≡ 0 at
+  stationarity — the route is vacuous). Correct independent check =
+  the SAME-DYNAMICS reversal (implemented in the probe;
+  0.4950/0.4975/0.4990 → trace 0.5; ≡0 at c=0). Trace-form sigma
+  values campaign-wide STAND. No campaign conclusion invalidated.
+- BETS T-B1..T-B5 registered in the deliverable (§6); T-B5
+  (plastic-operator noise tax) designed, queued, not run.
+
+NEXT for this thread: (1) T-B5 simulation; (2) T-B4 tip×Kowalski-S
+join (cheapest); (3) flag T-B3 to carrier-bag/hyperstition owners
+before their next protocol edit; (4) the mislocation corollary
+belongs in HARNESS-PROBE-DESIGN.md's instrument list (report-channel
+instruments cannot see wrong-law states — every battery needs a
+USE-arm).
+
 ## 2026-10-06 — RUN #25 (harness-vs-weights frontier): ZHANG/YUAN/ZHANG 2607.04277v2 "Self-Referential Introspection in Large Language Models: the Critical Threshold for Recursive Self-Improvement" read at primary level — the recursion-theoretic formal column of the frontier (Kleene/ISIP/Corollary A1), P-B9's access criterion ADOPTED, B-W19/B-W20 registered, sweep-2 instrument-side [UV] queue CLOSED; zero corrections (watch 6, TIC 27)
 
 **Read sources/harness-probe/sweep-2026-10/zhang-04277-read.md FIRST

@@ -59,8 +59,10 @@ COEFFS = [-2.0, -1.0, 0.0, 0.5, 1.0, 1.5, 2.0, 3.0]
 per_model = {}
 for fam in ("S2", "S1"):
     for model, coeffs in sorted(data[fam].items()):
-        COEFFS = sorted(float(c) for c in coeffs)
-        gens = {c: [r["generation"] for r in coeffs[c]] for c in COEFFS}
+        # JSON round-trip stringifies float coeff keys: rebuild float->recs map
+        recs_by_c = {float(k): v for k, v in coeffs.items()}
+        COEFFS = sorted(recs_by_c)
+        gens = {c: [r["generation"] for r in recs_by_c[c]] for c in COEFFS}
         mres = {"n_words": {}, "J4": {}, "R4": {}, "J3": {}, "R3": {}, "J5": {}, "R5": {}}
         for c in COEFFS:
             ws_all = [words(g) for g in gens[c]]

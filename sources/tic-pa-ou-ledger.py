@@ -54,9 +54,19 @@ check; full derivations in the log):
       with A = [[-a1,0],[c,-a2]], D = diag(D1,D2), Sigma the Lyapunov
       stationary covariance. Check: c=0 gives M = A + D*diag(1/S11,1/S22):
       D1/S11 = a1, D2/S22 = a2 -> M = 0 -> sigma_tot = 0 (reversible).
-      VERIFIED below against an independent Monte-Carlo route: per-step
-      KL(forward||exact-reverse)/dt -> dt->0 (the reverse transition is
-      the exact Gaussian inverse, sharing NO trace algebra with (5)).
+      CORRECTION #28 (2026-10-06): the below 'independent Monte-Carlo
+      route' (kl_reverse_analytic + mc_sigma_tot, both via expA_arr)
+      was NEVER a passing verification -- the recorded results JSON
+      shows mc 2.2521 / kl -2.2497 vs analytic 0.5 at the anchor cell
+      (never agreeing), for two independent reasons: (a) expA_arr's
+      prefactor bug (fixed this run), and (b) the route is VACUOUS --
+      the Anderson reversal is the Bayes-exact reversal of the forward
+      transition, so the per-step KL at stationarity is identically 0.
+      The CORRECT independent check is the SAME-DYNAMICS reversal
+      (sigma = lim E[ln p_f(x'|x) - ln p_f(x|x')]/dt), implemented and
+      verified in sources/belief-operation/meta-relative-fixity-probe.py
+      (0.4990 at dt=.002 -> trace form 0.5; identically 0 at c=0).
+      The trace-form values themselves stand (re-verified).
 
   (6) BALANCE question (flagged, not assumed): sigma_tot vs ell + T.
       At the reference cell (1,1,1): sigma_tot = 0.5, ell+T = 0.40833:
@@ -261,17 +271,36 @@ def kl_reverse_analytic(a1, a2, c, s1, s2, dt, npts=4000):
 
 def expA_arr(A, d):
     """expm(A*d) for 2x2 via eigendecomposition-free closed form
-    (Cayley-Hamilton: exp = e^{-tr/2}[cosh(mu) I + sinh(mu)/mu (A + tr/2 I)],
-    mu = sqrt(tr^2/4 - det), with the degenerate limit)."""
+    (Cayley-Hamilton: exp(Ad) = e^{+tr d/2}[cosh(mu d) I + sinh(mu d)/mu (A - tr/2 I)],
+    mu = sqrt(tr^2/4 - det), with the degenerate limit e^{tr d/2}(I + d Am)).
+
+    CORRECTION #28 (belief-operation run, 2026-10-06): the prefactor was
+    e^{-tr*d/2} -- wrong by e^{-tr d} for every tr != 0 (verified:
+    expA_arr(diag(1,2), 1) returned diag(0.1353, 0.3679) = correct *
+    e^{-3}). This file's kl_reverse_analytic + mc_sigma_tot both route
+    through it (Mr = expA_arr(Arev, dt)), and their recorded 'MC check'
+    (results JSON: mc 2.2521 / kl -2.2497 vs analytic sigma 0.5 at the
+    anchor cell) was never a passing gate. ADDITIONALLY the route itself
+    is VACUOUS: the Anderson reversal IS the Bayes-exact reversal
+    (Mr = S Md^T Vp^{-1} verified to 5.8e-13), so the per-step KL at
+    stationarity is IDENTICALLY ZERO -- after this fix both routes read
+    ~0 at the anchor, confirming sigma must be checked against the
+    SAME-DYNAMICS reversal instead (see the belief-operation probe's
+    sigma_same_dynamics_exact: 0.4950/0.4975/0.4990 -> trace form 0.5,
+    and identically 0 at c=0). The trace-form sigma values everywhere
+    in the campaign STAND (independently re-verified this run)."""
     tr = np.trace(A); det = np.linalg.det(A)
     mu2 = tr*tr/4.0 - det
     Am = A - (tr/2.0) * np.eye(2)
     if mu2 <= 0:
         mu = math.sqrt(-mu2)
-        return math.exp(-tr*d/2.0) * (math.cos(mu*d)*np.eye(2)
-                                      + math.sin(mu*d)/mu * Am if mu > 0 else np.eye(2))
+        if mu == 0.0:
+            # degenerate (repeated eigenvalue): exp = e^{tr d/2}(I + d Am)
+            return math.exp(tr*d/2.0) * (np.eye(2) + d * Am)
+        return math.exp(tr*d/2.0) * (math.cos(mu*d)*np.eye(2)
+                                      + math.sin(mu*d)/mu * Am)
     mu = math.sqrt(mu2)
-    return math.exp(-tr*d/2.0) * (math.cosh(mu*d)*np.eye(2)
+    return math.exp(tr*d/2.0) * (math.cosh(mu*d)*np.eye(2)
                                   + math.sinh(mu*d)/mu * Am)
 
 def G_of_arr(A, s1, s2, d, npts=4000):

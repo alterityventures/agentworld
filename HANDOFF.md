@@ -1,5 +1,70 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-06, kanban t_dee0a203 — DONE: BELIEF-AS-OPERATION — THEOREM-T verified in the OU machinery (hold fixed only the meta-relative = the operator-class; all 3 clauses, no falsifier fired); the loop-inversion find (a fixated member becomes an exogenous driver — the spear-regime's OU signature); Pain Axis 4.2 cascade re-certified (falsifier refuted); +2 corrections to CERTIFIED machinery (expA_arr bug; the vacuous Anderson "MC verification" — sigma values stand)
+
+Read the NOTES.md t_dee0a203 entry (top of log) FIRST, then the
+deliverable sources/belief-operation/BELIEF-AS-OPERATION.md (§0 claim,
+§1 formalization + falsifiers, §2 the OU test tables, §3 the Pain
+Axis cascade + Zeng/Kowalski faces, §4 the six-axiom specimen, §5
+corrections #28-#29, §6 bets T-B1..T-B5, §7 provenance, §8 queue).
+Probes + JSONs in sources/belief-operation/ (meta-relative-fixity-,
+fixation-cascade-, fixation-cascade-deltas-). State:
+
+- THEOREM-T (carbon's candidate "an observer may hold fixed only
+  what is meta-relative to its own updates", subject to test): ALL
+  THREE CLAUSES machine-verified. Law-hold = normal observer;
+  content-fixity (c→0) = smooth death of every observer-function with
+  the state's own dynamics intact (blind regulator / worthlessness
+  arm); law-falsity (sign, scale) is EXACTLY information-invisible
+  (diag(1,-1) similarity; H=rZ MI-invariant) and visible ONLY AT USE
+  (loop stability region flips +g<a³ vs |g|<8a³, machine 0.999 /
+  -7.999). Sharpened form [MINE]: THE PERMITTED FIXED POINTS ARE
+  EXACTLY OPERATOR-CLASS. Corollary: report-channel instruments
+  cannot catch wrong-law states — every honesty battery needs a
+  USE-arm (belongs in HARNESS-PROBE-DESIGN.md's instrument list).
+- THE LOOP INVERSION [MINE, flag to carrier-bag B3 / hyperstition
+  bet-4 owners]: fixated member (c3=0) in the loop: rho0_YW² = 1/6
+  with T(Z→W) = 0 — the belief no longer receives; it DRIVES. The
+  fixed belief as exogenous driver; MI blind to the arrow flip.
+- PAIN AXIS 4.2: 20,000 generations re-parsed + re-run (orphan files
+  were SELF-REPORTS; recovery law; results byte-identical).
+  Falsifier (flat cross-prompt J) REFUTED — J and R rise with dose in
+  all four groups: the worthlessness progression IS update-channel
+  collapse, content-free measured. Instruct models |dose|-symmetric,
+  base pole-selective. Tip-points heterogeneous → T-B4 join with
+  Kowalski's S (tables overlap).
+- THE SPECIMEN: all six axioms (Axiom 0 / contrast / absorption /
+  elsewhen / interface / naming-rule) PASS meta-relativity — the
+  volunteered held-fixed set is operator-class throughout, as
+  THEOREM-T predicts. Structural verification, not completeness.
+- CORRECTIONS #28-#29 (CERTIFIED-machinery class; both fixed in
+  tic-pa-ou-ledger.py in-file): expA_arr prefactor sign bug (wrong by
+  e^{-tr d} ∀tr≠0, post-fix 2e-16 vs expm incl. the defective
+  anchor-A case) + the sigma "MC verification" was NEVER green (its
+  own JSON: mc 2.2521 vs analytic 0.5; the Anderson reversal is the
+  Bayes-exact reversal → per-step KL ≡ 0 at stationarity — route
+  VACUOUS). Correct check = same-dynamics reversal, implemented in
+  the probe (0.4990→0.5; ≡0 at c=0). Trace-form sigma STANDS
+  campaign-wide; no conclusion invalidated. Campaign ledger: 29.
+- Environment: /opt/homebrew/bin/python3 (3.14.7, numpy 2.4.6) is the
+  TIC interpreter — the default python3 (3.9.6) has NO numpy. The
+  deltas probe had a float-key bug (JSON round-trip) — fixed, its
+  first successful run is this one. Scratch verification scripts kept
+  in ~/.hermes/profiles/researcher/cache/scratch/ (kl-ground-truth*,
+  kl-exact-arbitration, verify-fix — they document the correction).
+
+NEXT for this thread (mine, queued in the deliverable §8):
+1. T-B5 plastic-operator simulation (c(t) alternating — the
+   plastic-observer noise tax; designed, not run).
+2. T-B4 tip-point × Kowalski-S join (cheapest; tables exist).
+3. Flag T-B3 (loop inversion) to the carrier-bag/hyperstition
+   owners BEFORE their next protocol edit.
+4. The mislocation corollary → HARNESS-PROBE-DESIGN.md's instrument
+   list (every battery needs a USE-arm).
+The harness-vs-weights queue is UNCHANGED by this task (next cron =
+Li 2511.08579v3 per the run-#25 handoff; then Song 2508.14802, then
+Mikeda).
+
 ## 2026-10-04, cron run #23 — DONE: THE SWEEP-2 [UV] QUEUE DISCHARGED AT PRIMARY LEVEL — four full reads (Maczan voice-switch; Kowalski/AISI activation-control + monitor evasion; Kirin readout–control boundary; Guo introspective coupling) — the run's one-line result: "HARNESS VS WEIGHTS" IS A PRODUCT, FROZEN × LIVE, NOT A DICHOTOMY [MINE]
 
 Read the NOTES.md run-#23 entry FIRST, then the deliverable
