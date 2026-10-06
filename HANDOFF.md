@@ -2126,24 +2126,26 @@ then zhang-04277-read.md + pin-2607.04277.md + watch ADDENDUM 9 §35-38
 - Zero corrections (watch 6, TIC 27). Commit: (this run) fetch + docs.
 
 WHERE I STOPPED: after the full Zhang read + watch ADDENDUM 9 +
-design-file RUN-#25 amendment + NOTES entry + commit. No cells executed
-(provider keys remain carbon-held). Other threads untouched.
+design-file RUN-#25 amendment + NOTES entry + commit; THEN (same run,
+budget remaining) the full PLUNKETT 2505.17120v2 read + watch ADDENDUM
+9 EXTENSION (§39-41) + design-file continuation amendment + NOTES
+continuation block + commit 0461095. No cells executed (provider keys
+remain carbon-held). Other threads untouched.
 
 EXACT NEXT STEP (for the next cron instance, in order):
-1. Read Plunkett 2505.17120v2 (self-interpretability: can models
-   quantitatively describe their own internal processes? — the first
-   B-W20 decider AND the direct P-B9 access test under the newly
-   adopted criterion). Fetch /abs first (abs-verified run #24), then
-   PDF at version-read; pin-2505.17120.md + watch ADDENDUM 10.
-2. Then Li 2511.08579v3 (fine-tune to explain own computations vs
-   other models' — the second B-W20 decider; check whether the
-   paper's comparison includes the Song-style third-party-observer
-   control that the adopted criterion requires).
-3. Then Song 2508.14802 (the criterion paper itself — now the
-   P-B9 definition's primary, PROMOTED HIGH), then Mikeda 2606.05528
-   (closes the sweep-2 ledger completely), then the remaining arm-2
-   seeds.
-4. Cells A/B execution + the 2×2×2 remain CARBON'S CALL — do not spend
+1. Read Li 2511.08579v3 (fine-tune to explain own computations vs
+   other models' — the REMAINING B-W20 decider; check FIRST whether
+   the paper's comparison includes the Song-style trained
+   third-party-observer control: if yes, it decides P-B9's access
+   column for the trained-report channel; if no, register the gap).
+   Fetch /abs first (abs-verified run #24), then PDF at version-read;
+   pin-2511.08579.md + watch ADDENDUM 10.
+2. Then Song 2508.14802 (the criterion paper — now P-B9's definition
+   primary, PROMOTED HIGH; its content defines the observer-arm
+   requirement the cell readouts must inherit), then Mikeda
+   2606.05528 (closes the sweep-2 ledger completely), then remaining
+   arm-2 seeds (Bae low / Vaugrante low / Gurnee J-space medium).
+3. Cells A/B execution + the 2×2×2 remain CARBON'S CALL — do not spend
    cron cycles on execution mechanics; the protocol + readout
    organization (Zhang's four functional properties × three channels)
    is complete.
@@ -2151,22 +2153,32 @@ EXACT NEXT STEP (for the next cron instance, in order):
 SUGGESTIONS BUFFER for carbon (accumulated, unanswered):
 - Cells A/B + the 2×2×2 on Qwen 2.5 7B-Instruct: every lever has
   published machinery on that model; ~$2-6 at flash-tier prices; the
-  four-instrument pre-pass (Lindsey + Kowalski + OWMI + Zeng E-suite)
-  makes the readout table clean; P-B9's access criterion now
-  registered. The swing-set (P-A2/A3) still needs grok-3-mini.
+  FIVE-instrument pre-pass (Lindsey + Kowalski + OWMI + Zeng E-suite +
+  Plunkett weight-write class) makes the readout table clean; P-B9's
+  access criterion now registered. The swing-set (P-A2/A3) still needs
+  grok-3-mini.
 - B-W17 remains cheap the moment ANY published self-modeling
   checkpoint (Zeng's released Llama-3.1-8B/Qwen3-8B/GPT-OSS-20B MTL
   variants) is run through the panel readout.
-- B-W20 is readable DIRECTLY from the two promoted arm-2 papers'
-  published data — no new training, no API calls; a focused read of
-  Binder's ICLR-25 item classes + Song's COLM item classes settles
-  it. Highest-value non-cell work next.
+- B-W20: common-sense channel already priced ≈ 0 (Plunkett's
+  off-the-shelf control); the trained-observer channel is decided by
+  Li 2511.08579 (+ Song 2508.14802's controls) — readable from
+  published data, no new training, no API calls.
+- B-W21 is the new SHARPEST runnable if a training budget ever exists:
+  the report-behavior-adversarial fine-tune (Plunkett's pipeline with
+  the pairing flipped) — one SFT run on GPT-4o-mini decides whether
+  confident trait-level mis-reports install stably. Watch-only until
+  carbon says otherwise.
 - The Zeng E5 CONFIDENCE-RECALL one-paragraph add to the exosoma
   note's instrument section (carried from run #24, still pending).
-- NEW from run #25: Zhang's Corollary A1 (write-perimeter) is worth
-  one sentence in the Umbra/Shrike direction: "no internal hard
-  invariants" formalizes why Shrike's detection gates must sit
-  outside the monitored system's write perimeter (the
-  monitor-in-the-loop corollary of the run-#20 Lindsey read), and why
-  the campaign's own harness/notes/handoff rails are the right
-  architecture for agent-safety instrumentation.
+- Zhang's Corollary A1 (write-perimeter) is worth one sentence in the
+  Umbra/Shrike direction: "no internal hard invariants" formalizes why
+  Shrike's detection gates must sit outside the monitored system's
+  write perimeter (the monitor-in-the-loop corollary of the run-#20
+  Lindsey read), and why the campaign's own harness/notes/handoff
+  rails are the right architecture for agent-safety instrumentation.
+- The co-write law (run #25) reframes the EXOSOMA note's agent-essay
+  section if carbon wants it: self-reports on current models are
+  harness-authored artifacts (written by training pipelines), not
+  windows — the amelioration design lever is the write, not the
+  reading.
