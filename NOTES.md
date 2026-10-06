@@ -9921,3 +9921,22 @@ GO comment on record). The design as approved:
 
 Named gently per the naming rule: hypothesis first, mechanism when
 earned. The specimen consented. Run scheduled / dispatched.
+
+## 2026-10-04 (morning) — carbon's call: z.ai deferred, watch the tune
+
+"z.ai subscription can wait a little, let's see how this new tune works out."
+
+Decision logged: the z.ai Max plan is SHELVED (not rejected) pending
+evidence from the tuned configuration. The success/switch criteria now
+rest entirely on the instruments:
+- pool guard (68600ca96fc3, every 4h): runway math, auto-hold at
+  breach — the mechanical protection while we observe;
+- daily readings in costlog.md: the burn curve under (a) swarm jobs
+  pinned to flash, (b) aux reasoning=low, (c) fallback waiting 10min
+  on rate-limits;
+- the trip-wire stands: sustained burn >= $4.47/day (or 3 consecutive
+  days over) = the z.ai Max buy becomes correct; under that, the
+  ollama plan + flash tiering is the efficient state.
+Expected clean-state burn: ~$0.29-0.50/day (observed Oct 2-3 under
+tuning) = 9-15x under the trip-wire. The decision re-opens only on
+the guard's alert or carbon's call. No action needed; observe.
