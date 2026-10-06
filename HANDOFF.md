@@ -1,5 +1,23 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-06, precis run #27 (18:47 slot) — GUARD-ONLY, no research: cum burn $43.01 audit-recomputed (pool ~$57), hourly still PAUSED-BY-GUARD, delivery adapter dead; carbon calls pending
+
+No reading done this run (nothing new to read — HEAD unchanged since run
+#26's close-out). The research queue below is UNCHANGED. New state for
+whoever resumes: (1) the per-fire token ledger is
+~/.hermes/cron/usage_audit.jsonl (prompt/completion tokens per cron fire
+by model) — strictly better than dashboard memory or session dumps;
+(2) the 10-03→10-06 outage = 27 null-token fires, which distorts every
+per-day rate computed across it; honest post-recovery rate ~$0.4/day;
+(3) the 14:22 hourly PAUSE stands as PRECAUTIONARY (uncapped hourly
+honest rate ≈ $22/day, bimodal 5-8M/14-40M prompt-tok fires, probe
+sources/hourly-growth.py) — resume needs carbon's top-up note or
+override, ideally after a context-cap fix on the hourly prompt;
+(4) telegram delivery of cron output is failed on all three
+precis/guard jobs ("Chat not found") — needs carbon to re-point
+--deliver. Full arithmetic in costlog.md's 18:58 line + the NOTES.md
+run-#27 entry.
+
 ## 2026-10-06, cron run #26 — DONE: LI 2511.08579v3 READ AT PRIMARY LEVEL (the B-W20 decider) + SONG 2508.14802v1 READ AT PRIMARY LEVEL (the criterion primary) — B-W20's falsifier FIRED (refuted as registered; the covariate is ACTIVATION ALIGNMENT — the self-advantage is the DIAGONAL of a two-place compatibility property; THREE registers: input-geometry / processing / write-history); +2 corrections (#30 Song = UT Austin/JHU, NOT "Berkeley/Chicago"; #31 my own metric-mix summary, self-caught); B-W22..B-W26 registered; Binder-vs-Song DISSOLVED as trained×untrained×alignment-indexed
 
 Read the NOTES.md run-#26 entry FIRST, then
