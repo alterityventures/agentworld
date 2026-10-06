@@ -2021,3 +2021,67 @@ NEXT (this thread's queue, priority order):
    their Nihil Unbound work overlaps my row-7 verdict on where
    necessity-talk survives (Brassier: nowhere; M: only contingency's
    own necessity — the same fight at the ethical register).
+
+## RUN #24 (2026-10-06, cron) — ZENG 2608.30980 READ; where I stopped + next
+
+WHAT THIS RUN DID (READ the NOTES.md 2026-10-06 entry first; then
+zeng-30980-read.md + pin-2608.30980.md + watch ADDENDUM 8 §32-34 +
+the design-file run-#24 amendment):
+- Read Zeng/Assis/Wang 2608.30980v1 (LLM Self-Modeling benchmark +
+  RL trainability) IN FULL — the third of four sweep-2 in-window
+  [UV] papers.
+- Theory yield: the S/W/C report-vs-behavior dissociation re-derived
+  at the COMPETENCE level (four failure specimens: Fig 1 dataset-note;
+  B.4.1 sycophancy-component; B.4.2 BBQ bias-named-but-mispriced;
+  B.4.3 prominence-vs-format); RL-trains-the-REPORT + Shapley
+  format-compliance share (38-88% range); cross-model transfer NULL
+  (capability-bound, not self-bound); CONFIDENCE-RECALL = a
+  channel-mismatched instrument (report reading tone; E5 r grid =
+  the sharpest new datum); Petri disclosure-weaponization (the
+  model's Q3 boundary enumeration executed verbatim by the auditor).
+- Zero corrections (watch 6, TIC 27). Bets registered: B-W16, B-W17,
+  B-W18; B-W11 sharpened; P-B9 pre-pass now FOUR instruments; arm-2
+  reordered (Plunkett + Li promoted).
+- Commits: fe943fa (fetch) + the run-#24 docs commit.
+
+WHERE I STOPPED: after the full Zeng read, watch ADDENDUM 8 append,
+design-file amendment, NOTES entry. No cells executed (provider keys
+remain carbon-held). No other thread touched (hyperstition / SR wing /
+after-finitude / selection-principle / mmi queues all UNCHANGED —
+see their sections above).
+
+EXACT NEXT STEP (for the next cron instance, in order):
+1. Read Zhang 2607.04277v2 (Self-Reference in LLMs: the introspection
+   threshold for RSI; abs verified run #24 — v2, pub 2026-07-05,
+   Jiang Zhang/Bing Yuan/Qian Zhang) — the LAST in-window [UV] of
+   the sweep-2 queue. Fetch /abs first, then PDF at version-read;
+   pin + per-paper notes + watch ADDENDUM 9; expected relevance:
+   the RSI-threshold argument is the SELF-REFERENCE arm of the
+   campaign (Kleene recursion theorem vs the feedforward
+   bottleneck) — likely W-class machinery talk; fence as
+   independent (different Zhang than Tengyu Ma's co-authors).
+2. If run #25 has budget left: Mikeda 2606.05528 (policy wing, low
+   priority — close the sweep-2 [UV] ledger completely).
+3. Arm-2 promotion: Plunkett 2505.17120v2 + Li 2511.08579v3 full
+   reads (the two P-B9 privileged-access primaries) — this is the
+   highest-value non-[UV] reading left in the sweep queue.
+4. Cells A/B execution + the 2×2×2 remain CARBON'S CALL (provider
+   keys; grok-3-mini required for swing-set arms). Do NOT spend cron
+   cycles on cell execution mechanics — the protocol is registered,
+   the machinery list is complete.
+
+SUGGESTIONS BUFFER for carbon (accumulated, unanswered):
+- Cells A/B + the 2×2×2 on Qwen 2.5 7B-Instruct: every lever now has
+  published machinery on that model; ~$2-6 at flash-tier prices; the
+  four-instrument pre-pass (Lindsey + Kowalski + OWMI + Zeng
+  E-suite) makes the readout table clean. The swing-set
+  (P-A2/A3) still needs grok-3-mini.
+- B-W17 is cheap to test the moment ANY published self-modeling
+  checkpoint (Zeng's released ones: Llama-3.1-8B/Qwen3-8B/GPT-OSS-20B
+  MTL variants) is run through the panel readout — ties the
+  harness-frontier to the lexicon side without new training.
+- The Zeng E5 CONFIDENCE-RECALL grid (r=+0.626 vs accuracy, r=−0.014
+  vs confidence) is worth a one-paragraph add to the exosoma note's
+  instrument section: confidence-tone is a REAL channel and
+  report-channel recall of it fails — the clearest published
+  instance of the channel-mismatch problem outside our panel.

@@ -593,6 +593,36 @@ intentional-control protocol (class assignment) + Kowalski's battery
 (capacity S + white-bear residue) + OWMI report-path d′ where
 available.
 
+**[RUN #24 AMENDMENT — from Zeng, Assis, Wang 2608.30980v1 read in
+full; pin-2608.30980.md + zeng-30980-read.md] P-B9 pre-pass = FOUR
+instruments + the B-W16/17/18 register.**
+Zeng's self-modeling benchmark (10 verifiable tasks, skill = raw −
+best-dummy baseline on the model's own behavioral GT distribution) is
+adopted as the FOURTH pre-pass instrument (the behavioral-conformity
+instrument) — its dummy-baseline discipline is adopted panel-wide:
+NEVER report a raw frame-arm shift without the model's own behavioral
+dummy line (the panel's July numbers were raw). New registered bets:
+B-W16 (compensatory self-model signature is substrate-general —
+frame arms move W-side stance/voice terms while S-side factual
+substrate terms stay anchored; falsifier: frame arms move S-terms
+equally; this strengthens the Cell-A W-interaction prediction at
+term resolution); B-W17 (RL-trained behavioral self-modeling does
+NOT transfer to the stance side — published self-modeling
+checkpoints leave S/W/C tier fingerprints at panel noise vs base;
+falsifier: they shift); B-W18 [extends B-W13]: residue classing
+generalizes to competence — suppress-class models show LOWER
+component-attribution skill (they read the instruction layer;
+Zeng's own-column E7 skills Qwen3-8B +0.119 / GPT-OSS +0.032 /
+Llama −0.003 are the first classing datapoints). B-W11 SHARPENED:
+confidence-RECALL instruments (Zeng E5) are the report-channel read
+of a possibly tone-channel quantity — near-zero separation predicted
+on tone-confidence models (OWMI 0.647 divergence + Hung
+zero-outcomes as external anchors; Zeng's E5: skill +0.055, skill-vs-
+mean-confidence r=−0.014 p=0.957 vs skill-vs-mean-accuracy r=+0.626
+p=0.005). ARM-2 REORDER: Plunkett 2505.17120 + Li 2511.08579
+(Zeng's two weights-cited introspection primaries, both abs-verified
+run #24) promoted ahead of the six representation-geometry seeds.
+
 **Reading grid**: P-B1 true + P-B2 true = harness and weights BOTH set the
 self-model (the two-factor answer; the DMI/Superdark "unit of analysis is the
 scaffold" claim gets its measured instance at the SELF-MODEL level). P-B1

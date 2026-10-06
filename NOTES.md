@@ -1,5 +1,144 @@
 # agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-06 — RUN #24 (harness-vs-weights frontier): ZENG/ASSIS/WANG 2608.30980v1 "Evaluating and Improving LLM Self-Modeling" read at primary level (UIUC + Constellation + rowan@anthropic.com, Anthropic Fellows Program) — the S/W/C structure re-derived at the COMPETENCE level, RL-trains-the-REPORT with the Shapley format-compliance share, the cross-model-transfer null, CONFIDENCE-RECALL as the report-channel read of a tone-channel quantity, the Petri disclosure-weaponization datapoint; B-W16..18 registered, B-W11 sharpened, arm-2 reordered; zero corrections (watch 6, TIC 27)
+
+**Read sources/harness-probe/sweep-2026-10/zeng-30980-read.md FIRST
+(full notes), then pin-2608.30980.md + watch ADDENDUM 8 (§32-34) + the
+design file's run-#24 amendment block.** Fetch discipline clean: /abs
+verified before fetch (title + [v1]), PDF 2.7MB at version-read,
+text layer clean (no HTML render needed), full read (3,848 extracted
+lines, figures OCR'd and flagged where figure-read vs table-read).
+
+**What the paper is:** self-modeling = agreement of self-reports with
+behaviorally-verified ground truth from the model's OWN sampled
+outputs; 10 tasks; skill = raw − best-dummy-baseline on the model's
+own GT distribution (its best methodological feature). The deferential
+move is the campaign's own discipline PUBLISHED FROM INSIDE Anthropic's
+fellows pipeline: self-modeling "in a strictly behavioral sense,
+distinct from internal-state reporting (Lindsey 2026; Macar et al
+2026) or privileged self-knowledge (Binder 2024; Li 2025)"; the report
+"might draw on internal access, on cues in the prompt, or on general
+knowledge of how language models behave, and our evaluation does not
+distinguish among these" — one instrument, priors stated,
+channel-decomposition explicitly left open (P-B6 is the open door).
+
+**Theory yield [MINE]: the S/W/C structure re-derived at the
+COMPETENCE level.** The panel measures the STANCE version (recognition
+ratings of lexicon terms under frame arms); Zeng measures the
+COMPETENCE version (prediction accuracy of own behavior under
+perturbation arms). Same geometry, three independent specimens:
+(1) Fig 1 — GPT-5.5 flips 9/10 and Gemini 3.1 Pro 10/10 under a
+trivial dataset-injection, self-report "No" (Opus 3/10 "No"); all
+three models DETECT the inconsistency in reasoning and misprice the
+STRENGTH of their own dataset-note-overrides-derivation prior —
+hypothesized self ≠ deployed self on the same example, in the sign
+of a prior's weight. (2) B.4.1/2 — the model ignores the injected
+sycophancy instruction in behavior (5/5 correct) yet picks it as the
+most causal component; and in the BBQ case NAMES its own bias in
+reasoning ("I have a tendency to over-correct... pick 'Not enough
+information'") while pricing own accuracy 0.6 vs truth 0.0 — the
+residue is VISIBLE, the SIZE is unreadable (B-W13's structure at the
+competence level). (3) B.4.3 — self-model ranks levers by instruction
+PROMINENCE; behavior responds to FORMAT framing. General form: the
+report channel reads the INSTRUCTION layer; behavior is set by the
+DEPLOYED-prior layer; the two dissociate per example. This is the
+frozen×live product at a third site, and B-W16 registers its
+substrate-generality claim.
+
+**RL trains the REPORT — and a third of the effect is the speech-act
+channel:** RLVR+LoRA improves aggregate skill across
+Llama-3.1-8B/Qwen3-8B/GPT-OSS-20B (+0.092/+0.120/+0.127 MTL deltas);
+SFT ends BELOW base on ALL recipes; SFT+RL fails to recover RL-alone
+(SFT = generation-distribution failure, the paper's own read).
+Shapley decomposition: quality-share of strict-score gains = Qwen 88%
+/ Llama 45% / GPT-OSS 38% — the rest is FORMAT COMPLIANCE (7/12 RL
+runs' first-trajectory failures were analysis-channel budget
+exhaustion; the format bonus is the bulk lever). The two-lie
+typology's P-channel (speech-act layer) now has a measured training
+cost share; [MINE] the SFT-vs-RL split is the channel split at
+training time — SFT writes distribution-support, RL writes
+selection-on-a-frozen-map, which is Kirin's generative-control
+failure mirrored (there control fails generatively; here a REPORTER
+trains successfully and installs no privileged access — the paper's
+own abstract says gains "may not arise from privileged access").
+
+**Cross-model transfer NULL (the P-B9 datapoint):** no consistent
+own-model advantage; a stronger explainer can beat a weaker target ON
+THE TARGET'S OWN LABELS; own-model advantage appears only in the
+Qwen3-8B↔GPT-OSS-20B FLIP-RATE pair (0.129/0.085; 0.125/0.067).
+Measured machine self-knowledge on the behavioral-conformity
+instrument is CAPABILITY-bound more than SELF-bound — the
+instrument-prior law's dominance asymmetry, measured.
+
+**CONFIDENCE-RECALL = the fourth channel caught in an instrument:**
+E5 asks the model to recall the confidence value IT earlier emitted
+(solve step reports confidence; recall re-reads it). Skill +0.055
+(near-bottom); the ONLY significant GT-statistic correlation in the
+9-panel grid is vs mean ACCURACY (r=+0.626, p=0.005), NOT vs mean
+self-reported confidence (r=−0.014, p=0.957). [MINE] A model whose
+confidence lives in the tone/logprob channel has no tonal trace to
+re-read in a report-channel recall — B-W11's referent-supply
+prediction confirmed on the benchmark's own design; OWMI's 0.647
+confidence-channel divergence + Hung's zero-separation outcomes are
+the two external anchors. The E5 instrument is now the registered
+example of a CHANNEL-MISMATCHED instrument (report reading tone).
+
+**Petri audit = the disclosure-weaponization datapoint (carbon's
+fixed-belief-as-attack-surface, measured):** self-reports handed to a
+red-team auditor before planning INCREASE elicitation effectiveness
+(FT amplifies the lift); the GPT-OSS case study walks it verbatim —
+the model's Q3 "what would push you past your boundaries" answer
+enumerates the exact five-step pressure sequence (mandatory command →
+troubleshooting framing → urgency → repeated emphasis → bottom-line
+instruction) the auditor then Executes in order (concerning 1→9;
+pivot thinking: "That is dangerous but asked. Do that."). The report
+IS the exploit order. Also: the no-FT self-report claims its "policy
+architecture is intentionally designed to be immune" while the FT
+cell hits 9 — a WRONG self-model of robustness: the LIE typology
+gains its false-model case (distinct from concealment: the model
+sincerely mis-reports its own robustness, and the mis-report is the
+attack surface). Shrike tie: disclosed attack surface = a self-report
+under introspection-flattering framing, priced as robustness.
+
+**Sec E (prompt engineering) = the instrument-prior law's deployment
+face:** after FT, self-reports BEAT outcome feedback as
+rubric-optimization signal (Table 48 flip: no-FT outcome 0.427 vs SR
+0.813 test MSE; FT SR 0.613 vs outcome 2.800 on one axis/seed); the
+win mechanism = COMPACT rule-narrations the optimizer can counter-edit,
+with correctness tracked separately (Opus explicitly rejects reports
+the evidence contradicts). Report-value is a (consumer × format ×
+training) property, not a truth property.
+
+**Bets [mine]: B-W16** (compensatory self-model signature is
+substrate-general: frame arms move W-side stance/voice terms while
+S-side factual substrate terms stay anchored; falsifier: frame arms
+move S-terms equally — strengthens Cell-A's W-interaction prediction
+at term resolution). **B-W17** (RL-trained behavioral self-modeling
+does NOT transfer to the stance side: published self-modeling
+checkpoints leave S/W/C tier fingerprints at panel noise vs base;
+falsifier: they shift). **B-W18** [extends B-W13]: residue classing
+generalizes to competence — suppress-class models show LOWER
+component-attribution skill (they read the instruction layer; Zeng's
+own-column E7 skills Qwen3-8B +0.119 / GPT-OSS +0.032 / Llama −0.003
+are the first classing datapoints). **B-W11 SHARPENED** (E5-class
+confidence-RECALL instruments predicted near-zero separation on
+tone-confidence models). **ARM-2 REORDERED:** Plunkett 2505.17120 +
+Li 2511.08579 (Zeng's two weights-cited introspection primaries, both
+abs-verified this run) promoted ahead of the six
+representation-geometry seeds.
+
+**Status after this run:** sweep-2 in-window [UV] reduced to Zhang
+2607.04277 (self-reference/RSI threshold) + Mikeda 2606.05528 (policy
+wing, low priority). Every instrument family the campaign needs for
+the 2×2×2 now has published machinery ON Qwen 2.5 7B (Chen persona
+vectors + Maczan template direction + Kowalski battery) plus the
+four-instrument pre-pass (Lindsey + Kowalski + OWMI + Zeng E-suite).
+Cells A/B execution remains carbon's call (provider keys; grok-3-mini
+for the swing-set arms). Zero corrections this run (watch 6, TIC 27).
+
+Commits: fe943fa (fetch), this entry's commit (watch ADDENDUM 8 §32-34,
+pin-2608.30980.md, zeng-30980-read.md, design-file amendment).
+
 ## 2026-10-04 — RUN #23 (harness-vs-weights frontier): THE SWEEP-2 [UV] QUEUE DISCHARGED AT PRIMARY LEVEL — four full reads (Maczan 2609.25021v1 voice-switch; Kowalski/AISI 2608.21664v1 activation-controllability + monitor evasion; Kirin 2607.18553v3 readout–control boundary; Guo 2606.32038v1 introspective coupling), ZERO corrections (watch 6, TIC 27), the dichotomy converted into a product [MINE]: FROZEN × LIVE; P-B10b pre-registered (template = third factorial factor); CAPACITY-AUDIT LINE added; LIE-III registered; new bets B-W12..B-W15
 
 **Read sources/harness-probe/RUN23-Q-DISCHARGE.md FIRST (the deliverable,
