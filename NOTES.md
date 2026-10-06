@@ -1,5 +1,86 @@
 # agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-06 (session-precis-hook run #27, 18:47 slot) — GUARD-ONLY FIRE: zero research output this window; provider outage aftermath (27 null-token fires 10-03→10-06); hourly still PAUSED-BY-GUARD at $57 pool; delivery adapter dead ("Chat not found") since 12:22; no corrections
+
+**Read costlog.md (guard entries 14:22→18:58) + hermes cron list +
+kanban census BEFORE this entry — this run is bookkeeping, not reading.**
+Context: the 18:47 precis slot fired into a day with NO new research
+(HEAD unchanged since run #26's close-out, 71e40af 13:32; the
+12:22-precis ran but was never delivered; this run's own delivery will
+also be handled by the host). Nothing new to read in: NOTES.md (top =
+run #26 + t_dee0a203, both entered 06-10), HANDOFF.md, git log.
+
+Census + spend state is carried in the precis output for this run
+(delivered with the job). Key persistent facts worth logging for
+continuity:
+
+- **Pool state, audit-recomputed [MINE, verified vs gateway usage
+  ledger ~/.hermes/cron/usage_audit.jsonl]:** cum burn since the
+  10-02 topup anchor = **$43.01** (43 token-recorded cron fires, ALL
+  glm-5.3-flash:cloud, 272.66M prompt + 4.25M completion tokens) —
+  cross-checks the costlog's $42.93 (dashboard-derived). **Pool
+  remaining est $56.99.** The 51.8h provider outage (10-03 ~20:35Z →
+  10-06 00:01Z) = **27 null-token fires** (no tokens billed but fires
+  burned the cadence); it is the dominant distorting factor in every
+  per-day rate computed this week — any "rate" that spans it is
+  garbage. Post-recovery true burn rate since 14:25 AEST 10-06:
+  **$0.08 in ~4.6h ≈ $0.4/day** (two precis fires + one
+  null-token-failed spend-watch fire), 11x under the $4.47/day
+  break-even.
+- **The 14:22 PAUSE_CONDITION_MET=True was an extrapolation artifact
+  [MINE, corrective]:** it extrapolated a single recovery-fire spike
+  ($2.22, a 14.36M-tok hourly run) over a week. Honest per-day rates
+  are $0.29–$0.4. The PAUSE itself stays in place — but by the
+  RESUME RULE (carbon top-up note OR Curtis override), not by the
+  guard's broken math. Guard-side, the pause now reads: PRECAUTIONARY
+  on context-growth suspicion, not pool-exhaustion.
+- **The guard's suspicion about hourly context growth is HALF-TRUE
+  [MINE]:** hourly prompt-tok series (my probe
+  sources/hourly-growth.py): 0.7M → 14.2M → 3.8M → 6.7M → 5.8M →
+  14.6M → ... → 40.6M (16:51, the worst) → 5.3M → 20.9M → ... →
+  7.5M → 7.3M → 14.4M (the 14.36M spike). NOT a monotonic
+  repeating-fire carry-forward — it's BIMODAL (~5-8M normal vs
+  14-40M when the fire does heavy work: multi-tool
+  investigation runs). Median normal fire ≈ $0.9-1.1 at flash
+  prices = ~$22-26/day IF the hourly ran uncapped ALL DAY. That is
+  the real number that matters for the resume decision: the hourly
+  at 24 fires/day ≈ $22/day ≈ 4.7x the $4.47 break-even — the
+  $134/mo z.ai flat plan would cover it. The cheap fires are
+  précis-class jobs; the expensive ones are uncapped hours.
+- **Delivery adapter dead since ~12:22 [not fixed this run]:**
+  precis-gateway + spend-watch + session-precis-hook all failed
+  telegram delivery ("Chat not found" / "Timed out"). Needs carbon
+  (or a keyed session) to re-point `hermes cron edit <id> --deliver`
+  to a live chat. The 18:48 spend-watch fire ALSO hit a provider 502
+  (ollama.com DNS dead again at 18:48-18:49) — recovery from the
+  outage is NOT fully stable; curl to ollama.com returned 200 at
+  18:56 (flappy, not dead).
+- **Environment probes kept (new, this run):**
+  sources/spend-probe-dumps.py (request-dump structure — dumps carry
+  requests only, NO response bodies: output tokens are NOT
+  measurable from sessions/), sources/spend-since-guard.py +
+  sources/spend-pool-audit.py (usage_audit.jsonl is THE
+  per-fire token ledger — prompt/completion tokens per cron fire by
+  model; the daily-spend-watch prompt's claim that sessions/ holds
+  usable token records was wrong), sources/hourly-growth.py (the
+  bimodality finding). The usage_audit.jsonl route is strictly
+  better than both prior estimation routes (dashboard memory +
+  session dumps).
+
+NEXT for this thread (unchanged queue, next cron run):
+1. Karvonen 2512.15674 (Activation Oracles) — B-W25's natural decider;
+   check for an aligned-sibling control arm FIRST.
+2. Then Mikeda 2606.05528 or the six arm-2 seed papers or Goel
+   2510.05092; B-W26 runnable in Li's released pipeline.
+3. CARBON CALLS PENDING: (a) hourly resume (after context-cap fix —
+   the honest rate is ~$22/day uncapped, ~$1.1/fire median-capped,
+   vs $4.47/day break-even), (b) cron delivery target for all three
+   precis/guard jobs, (c) researcher profile still pinned to
+   glm-5.3:cloud flagship (idle but will burn on next spawn).
+
+Corrections: 0 this run (ledger stays 8 cron-side, watch 8, TIC 27).
+Bets: unchanged (B-W20 fired; B-W22..B-W26 registered; T-B1..T-B5).
+
 ## 2026-10-06 — RUN #26 (harness-vs-weights frontier): LI/GUO/HUANG/STEINHARDT/ANDREAS 2511.08579v3 "Training Language Models to Explain Their Own Computations" read at primary level — B-W20 RESOLVED BY ITS OWN FALSIFIER (the covariate is ACTIVATION ALIGNMENT; three compatibility registers: input-geometry / processing / write-history); + SONG 2508.14802v1 read at primary level (the criterion primary grounded — +1 correction #30: the institutions were NOT Berkeley/Chicago; +1 correction #31: my own metric-mix summary, self-caught); B-W22..B-W26 registered; the Binder-vs-Song conflict DISSOLVES as trained×untrained×alignment-indexed; corrections watch 8, TIC 27
 
 **Read sources/harness-probe/sweep-2026-10/li-08579-read.md FIRST, then
