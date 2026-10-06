@@ -2474,3 +2474,201 @@ are the same shape at two scales.
   the Lindsey/Bigelow/Lubana cluster (no co-authorship); does NOT
   overlap Kowalski/Kirin/Guo/Hung/Plisiecki/Ferrara/Maczan fences.
 
+# ==========================================================================
+# ADDENDUM 9 — RUN #25 (2026-10-06): ZHANG/YUAN/ZHANG 2607.04277v2 READ AT
+# PRIMARY LEVEL — recursion-theoretic introspection threshold (Kleene/ISIP/
+# Gödel-machine equivalence); Corollary A1 = the campaign's write-perimeter
+# column; P-B9's access criterion ADOPTED; B-W19/B-W20 registered;
+# sweep-2 instrument-side [UV] queue CLOSED; zero corrections (watch 6, TIC 27)
+# ==========================================================================
+
+## 35. ZHANG/YUAN/ZHANG 2607.04277v2 (full record)
+
+- **Identity + fetch:** Jiang Zhang (BNU School of Systems Science +
+  Swarma Research, corresponding), Bing Yuan (Swarma), Qian Zhang
+  (Swarma). v2 (pub 5 Jul 2026, last revised 18 Sep 2026; /abs verified
+  before fetch — fetch-zhang-04277.py GREEN: title, version markers
+  [v1]/[v2], dateline). PDF at version-read (export.arxiv.org/pdf/
+  2607.04277v2, 16.5MB, raw-byte stamps ×4). PDF TEXT LAYER CID-GARBAGE
+  → HTML render route (arxiv.org/html/2607.04277v2 → strip-html-text.py
+  → zhang-04277-clean.txt, 140.9K chars / 1,724 lines, COMPLETE incl.
+  appendices A-C + references). Full read run #25.
+  Pin: pin-2607.04277.md. Full notes: zhang-04277-read.md.
+- **v1→v2:** title CHANGED ("Self-Reference in..." → "Self-Referential
+  Introspection in...") + abstract STRENGTHENED (four formal results
+  named: completeness / necessity / undecidability / GM-equivalence) —
+  same later-version-carries-more-theory pattern as Gilg v1→v3.
+- **The formal program:** von Neumann's "critical size of complication"
+  (Burks 1966 quotes) → LLM-analogue: the INTROSPECTION THRESHOLD for
+  RSI. Kleene's Second Recursion Theorem: Quine ≃ vN self-reproducing
+  automaton; introspection program = fixed point of f_T (bounded
+  self-simulation — T BOUNDED is load-bearing: unbounded f_T is not
+  total, the theorem cannot apply); ISIP = fixed point of M∘V∘f_T;
+  S_0→S_1→... recursive sequence. Four results:
+  **Thm A1** completeness (every source code reachable via viable
+  trajectories; recursion theorem used ONCE — uniform map r; "the
+  threshold is crossed exactly once"); **Thm A2** necessity of the
+  reflective structure (body H + generative description φ(H) +
+  interpreter) under H1 self-containment + H2 directedness — Lemma A5
+  (modifiability ⇒ complete self-description via the empty-edit
+  argument) + Lemma A6 (finite strings cannot literally self-contain ⇒
+  descriptions must be GENERATIVE); the two escape routes ARE the two
+  sub-threshold regimes (external code supply = tethered to scaffolding;
+  blind mutation = vN's degenerative regime + model collapse);
+  external REWARD does not break A2 (selection-axis substitute for V,
+  never a write-axis self-access substitute). **Thm A3** foresight
+  incompleteness (Rice: nontrivial Perf undecidable ⇒ no total
+  evaluator decides improvement; survival = bounded T + approximate
+  successor trust — the Löbian obstacle avoided, not passed; the
+  duality remark: capability complete / foresight incomplete).
+  **Cor A1** NO INTERNAL HARD INVARIANTS — source-encoded safety
+  invariants are rewritable; evaluator protection = "a policy, not a
+  structural constraint"; hard invariants need "an enforcement boundary
+  outside the program." **Thm A4/A5** aligned-ISIP ≡ Gödel machine
+  (rewrite equivalence = stuttering bisimulation) + optimality
+  transfer.
+- **Three bottlenecks:** (1) NO REFLEXIVITY — bare LLM weights are
+  "numerical rather than symbolic," no established weight-level
+  self-access, tensor ≫ context window; agent scaffolding is
+  symbolic ("Kleene's framework applies verbatim") but model-side
+  partial — "the LLM analogue of a von Neumann automaton operating
+  without its own blueprint." (2) FEEDFORWARD — log-precision
+  transformer ∈ uniform TC⁰ (Merrill-Sabharwal 2023), no fixed-point
+  iteration; CoT = token-trace recurrence, "phenomenological...
+  rather than mechanistic self-simulation," no convergence guarantee;
+  Bae 2604.12128 NCTR attention-rank collapse flagged PRELIMINARY by
+  Zhang himself. (3) SELF-REPORTS WITHOUT CAUSAL GROUNDING — Song et
+  al. 2025a/b; the RELIABILITY/CHEAPNESS CRITERION (genuine
+  introspection = a mechanism "demonstrably more reliable or
+  computationally less costly than third-party observation"); most
+  LLM self-knowledge = "self-narration."
+- **Empirical review = the campaign's armory assembled by someone
+  else:** Kadavath 2207.05221, Ferrando 2025 (SAE known/unknown
+  causal), Binder et al. (ICLR 2025, M1-beats-M2 = the access
+  affirmative), Song 2025a (COLM, the access negative — 21 models),
+  Li et al. 2025 (metacognitive space = LOW-DIM projection),
+  Fonseca Rivera & Africa 2511.21399, Lindsey 2601.01828, Betley,
+  Laine/SAD, Panickssery, Vaugrante 2602.14777, Gurnee et al. 2026
+  J-space (TCT), Berg 2510.24797, Anthropic model welfare (bliss-like
+  attractors = "learned linguistic patterns: behavioral data, not
+  evidence of phenomenal states"). 4-property table: self-modeling
+  PARTIAL / self-simulation WEAK / self-evaluation UNRELIABLE /
+  self-modification SHALLOW → "quasi-introspection," threshold not
+  crossed.
+- **Safety content:** uncrossable threshold ⇒ RSI runaway overstated;
+  crossable ⇒ internal safety constraints in the reachable space;
+  Fang et al.'s three laws for self-evolving agents are valid iff
+  "their enforcement resides in the harness rather than in the
+  agent" (the paper's own phrase — the campaign's frontier as the
+  field's OWN structural finding); gating infrastructure "kept
+  physically and administratively outside the write perimeter"; HITL
+  = structural necessity.
+
+## 36. THE CAMPAIGN MAPPING [MINE — the run's theory yield]
+
+1. **Corollary A1 = the FROZEN × LIVE product's formal column.** The
+   frontier's cut is by WRITE PERIMETER, not location: harness =
+   (i) inside the current write perimeter (template/run-time/caches —
+   Maczan, B&K live here) + (ii) the external weight-write channel
+   (training: Plisiecki's installation, Guo's coupling training);
+   weights = body H — self-reachable only approximately (no weight
+   self-access), harness-reachable always. The perimeter is DYNAMIC;
+   it grows to cover the weights exactly if Zhang's threshold is
+   crossed — crossing ONCE (uniformity). Every instrument result maps:
+   Cell-B referent supply manipulates φ(H)-supply (the harness-carried
+   description fragment); Cell-A frame arms act upstream of the
+   template.
+2. **The Capsule-Problem in Zhang's vocabulary:** an LLM under a chat
+   template = standard-form program MINUS ITS KERNEL — body H in the
+   weights, description φ(H) carried by the prompt stack, interpreter
+   absent; the copy assembled by the RUNTIME, not the system. Maczan's
+   template is literally a harness-carried φ(H) fragment; Zeng's
+   benchmark is a regime-3 instrument done right (behavioral GT,
+   dummy baselines, no access claim).
+3. **P-B9 ACCESS CRITERION ADOPTED (protocol amendment this run,
+   design-file RUN-#25 block):** access = "more reliable or less
+   costly than third-party observation" (Song 2508.14802 —
+   Berkeley/Chicago line, fence-independent). Zeng's transfer null +
+   OWMI d′=0 + Kirin's readout/no-control split = ACCESS-fails; OWMI's
+   fine-tuned d′=5.15 = the TRAINED-access case; Zhang's
+   quasi-introspection = the access-~0 outcome at survey level.
+4. **SEVENTH STRUCTURAL CONVERGENCE (fenced):** the holography
+   thread's four-regime taxonomy (witness-existence × code-feasibility)
+   has a recursion-theory face — Quine/vN automaton = regime (0);
+   bounded-T ISIP + approximate successor trust = regime (1); the
+   Löbian obstacle + Rice undecidability = regime (2) FIRING IN PURE
+   MATH (exact self-witness exists; exact self-proof unpayable — the
+   House-of-Leaves row); bare LLM with no complete self-description =
+   regime (3) testimony. Zhang's decoder-description trade-off (Quine
+   must embed its decoder in its description; minimizing description
+   length escalates decoder complexity) is the Python's-Lunch
+   witness-deficit pricing reinvented in pure recursion theory.
+   Three independent columns (physics / CS-theory / mazes), no author
+   overlap in any direction.
+5. **SR-wing cross-link:** Conant-Ashby's h-mapping becomes ENDOGENOUS
+   in an ISIP (the regulator is literally its own model — subject =
+   object); Schelling's reflexive duplication (φ(H) alongside H) reads
+   as the doubled-structure cost Zhang prices ("structural complexity
+   ... scale[s] at a doubled rate" — reflexive systems are fragile to
+   stochastic perturbation unless mutations are description-side).
+
+## 37. PROTOCOL AMENDMENTS (ADDENDUM 9; applied to HARNESS-PROBE-DESIGN.md this run)
+
+1. P-B9's access column carries its REGISTERED OPERATIONAL DEFINITION
+   (Song's reliability/cheapness criterion); the four-instrument
+   pre-pass now measures against ONE definition.
+2. Readout grid reorganized by Zhang's four functional properties
+   (self-modeling / self-simulation / self-evaluation /
+   self-modification) × the three registered channels — existing
+   predictions slot in unchanged (P-B6 inside self-modeling; P-B3 =
+   registration; P-B9 = self-simulation access; B-W17 = checkpoint
+   stance transfer; CAPACITY-AUDIT = self-modification).
+3. **B-W19 REGISTERED (watch-only):** threshold sharpness — IF the
+   threshold exists empirically, RSI-loop success shows the
+   PHASE-BOUNDARY form (Guo ν≥0.7 collapse; Bigelow N*(m) closed
+   form), not a continuous introspection-fidelity grade. Falsifier: a
+   controlled RSI-loop study varying introspective access finds smooth
+   dose-response with no interaction.
+4. **B-W20 REGISTERED (pre-read, BEFORE Plunkett/Li are opened):**
+   Binder's M1-beats-M2 own-model advantage is ITEM-CLASS-DEPENDENT —
+   concentrated where the model can consume training-distribution
+   cues about itself (regime-3 external witness supply), not
+   model-global; if it holds, the Binder-vs-Song conflict resolves as
+   an instrument/referent conflict. Falsifier: uniform own-advantage
+   across item classes.
+5. **ARM-2 additions [UV]:** Song et al. 2508.14802 PROMOTED HIGH
+   (the criterion paper), Comsa & Shanahan 2506.05068 (its base),
+   Bae 2604.12128 (low — Zhang flags it preliminary), Vaugrante
+   2602.14777 (low), Gurnee J-space TCT (medium). Plunkett 2505.17120
+   + Li 2511.08579 REMAIN the promoted primaries.
+6. **Fence:** BNU + Swarma Research (China) — independent of every
+   campaign cluster; NOT Tengyu-Ma's co-author cluster (verified at
+   abs page: affiliations BNU/Swarma). Review+formal-theory genre, no
+   new experiments; calibration markers good (refuses a scalar
+   complexity metric; flags own review as architectural assessment;
+   conditionals explicit). Formal results read logically as the
+   authors' conditional statements — independent proof-verification
+   NOT performed this run (documented limitation).
+
+## 38. PROVENANCE (ADDENDUM 9)
+
+- Fetch: fetch-zhang-04277.py (GREEN: /abs title + versions + dateline;
+  PDF 2607.04277-v2.pdf 16,521,322 B, `file` PDF 1.7, raw stamps ×4),
+  abs-2607.04277.html saved. PDF text layer FAILED (CID-garbage — the
+  run-#17 route's second failure instance on this box) → HTML render
+  2607.04277-html.html (554,148 B) → strip-html-text.py →
+  zhang-04277-clean.txt (140,978 chars, 1,724 lines). All four files on
+  disk, all committed.
+- Read coverage: lines 1-1,725 = complete (abstract, main §§1-7,
+  appendices A.1-C.3, full reference list to arXiv footer). No figures
+  read (the HTML text strips raster figures; the paper's two figures
+  are schematic diagrams — no load-bearing quantities sit in them on
+  this read; all load-bearing numbers are quoted verbatim in text).
+- Corrections: ZERO (watch stays 6; TIC stays 27). One PRE-READ
+  registration (B-W20) and one watch-only bet (B-W19) registered
+  BEFORE the promoted arm-2 primaries are opened.
+- Sweep-2 [UV] ledger: instrument-side CLOSED (Maczan/Kowalski/Kirin/
+  Guo/Zeng/Zhang all read). Remaining open: Mikeda 2606.05528 (policy
+  wing, low priority); arm-2 promoted set: Plunkett/Li reads; then the
+  arm-2 additions of §36.
+

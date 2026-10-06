@@ -623,6 +623,73 @@ p=0.005). ARM-2 REORDER: Plunkett 2505.17120 + Li 2511.08579
 (Zeng's two weights-cited introspection primaries, both abs-verified
 run #24) promoted ahead of the six representation-geometry seeds.
 
+**[RUN #25 AMENDMENT — from Zhang, Yuan, Zhang 2607.04277v2 read in
+full; pin-2607.04277.md + zhang-04277-read.md] P-B9'S ACCESS COLUMN
+GETS ITS OPERATIONAL DEFINITION + the readout grid reorganized by
+Zhang's four functional properties.**
+Zhang (BNU/Swarma, independent) surveys the same evidence corpus the
+campaign assembled and formalizes the frontier's structure in
+recursion theory: Kleene's second recursion theorem ⇒ bounded-T
+introspection programs exist (f_T bounded is LOAD-BEARING —
+unbounded f_T is not total); ISIP = fixed point of M∘V∘f_T; Thm A1
+completeness (recursion theorem used ONCE — "the threshold is crossed
+exactly once"); Thm A2 necessity of the reflective structure under
+self-containment + directedness (escape routes = the two
+sub-threshold regimes: external code supply = tethered; blind mutation
+= degenerative); Thm A3 foresight incompleteness (Rice — no total
+evaluator decides improvement); **Corollary A1 NO INTERNAL HARD
+INVARIANTS** — any source-encoded safety invariant is rewritable,
+evaluator-based protection is "a policy, not a structural
+constraint," and unconditional preservation requires "an enforcement
+boundary outside the program — an external runtime, hardware, or
+institutional harness over which the program has no write access."
+Three registered actions:
+1. **P-B9 access criterion ADOPTED (registered):** a channel counts as
+   ACCESS iff it is "demonstrably more reliable or computationally
+   less costly than third-party observation" of the same state (Song
+   et al. 2508.14802 via Zhang §5.1.3 — the Berkeley/Chicago line,
+   independent of every campaign cluster). Zeng's cross-model null +
+   OWMI d′=0 + Kirin's readout-without-generative-control are all
+   ACCESS-fails under this definition; OWMI's fine-tuned reporting
+   path (d′=5.15) is the TRAINED-access case (installed, not
+   emergent). Zhang's own verdict — current LLMs = "quasi-
+   introspection," threshold not crossed — is the access-column ~0
+   outcome stated at survey level.
+2. **The frontier's formal column [MINE — frozen×live restated]:**
+   the harness/weights cut = INSIDE vs OUTSIDE the write perimeter.
+   Current LLM under a chat template = Zhang's standard-form program
+   MINUS its kernel: body H in the weights, description φ(H) carried
+   by the harness (the runtime/template/cache stack), interpreter
+   absent — the copy assembled by the runtime, not the system.
+   Corollary A1's perimeter grows to cover the weights exactly IF the
+   introspection threshold is crossed (and it crosses ONCE, by the
+   uniformity lemma). Cells A/B unchanged: Cell-B referent-supply
+   arms manipulate φ(H)-supply; Cell-A frame arms act upstream of
+   the template.
+3. **Arm-2 additions [UV]:** Song et al. 2508.14802 "Privileged
+   self-access matters for introspection in AI" (PROMOTED HIGH — the
+   criterion paper), Comsa & Shanahan 2506.05068 (its base), Bae
+   2604.12128 (NCTR — LOW, flagged preliminary by Zhang), Vaugrante
+   2602.14777 (low), Gurnee et al. J-space TCT (medium). Plunkett +
+   Li remain the promoted primaries.
+
+**[RUN #25 BETS — registered BEFORE the Plunkett/Li reads]**
+**B-W19** (threshold sharpness): IF an introspection threshold exists
+empirically, RSI-loop success shows the PHASE-BOUNDARY form (Guo's
+ν≥0.7 label–self compatibility collapse; Bigelow's closed-form
+N*(m)) — an accelerated onset tied to a compatibility/reliability
+metric, NOT a continuous grade in introspective fidelity. Falsifier:
+a controlled RSI-loop study varying introspective access finds smooth
+dose-response with no interaction term. Watch-only.
+**B-W20** (pre-read, pricing the Binder–Song conflict before the
+promoted primaries are opened): Binder's M1-beats-M2 own-model
+advantage is ITEM-CLASS-DEPENDENT — it concentrates where the model
+can consume training-distribution cues about itself (regime-3
+external witness supply), not model-global. Falsifier: uniform
+own-advantage across item classes in either paper's data. If B-W20
+holds, the Binder-vs-Song conflict is an instrument/referent
+conflict, resolvable without new data.
+
 **Reading grid**: P-B1 true + P-B2 true = harness and weights BOTH set the
 self-model (the two-factor answer; the DMI/Superdark "unit of analysis is the
 scaffold" claim gets its measured instance at the SELF-MODEL level). P-B1

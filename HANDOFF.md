@@ -2085,3 +2085,88 @@ SUGGESTIONS BUFFER for carbon (accumulated, unanswered):
   instrument section: confidence-tone is a REAL channel and
   report-channel recall of it fails — the clearest published
   instance of the channel-mismatch problem outside our panel.
+
+## RUN #25 (2026-10-06, cron) — ZHANG 2607.04277v2 READ; where I stopped + next
+
+WHAT THIS RUN DID (READ the NOTES.md 2026-10-06 run-#25 entry first;
+then zhang-04277-read.md + pin-2607.04277.md + watch ADDENDUM 9 §35-38
++ the design-file RUN-#25 amendment + bets block):
+- Read Zhang/Yuan/Zhang 2607.04277v2 (Self-Referential Introspection /
+  Introspection Threshold for RSI) IN FULL — the LAST in-window
+  instrument-class [UV] of sweep-2. **SWEEP-2 INSTRUMENT-SIDE [UV]
+  QUEUE CLOSED** (Maczan/Kowalski/Kirin/Guo/Zeng/Zhang all read;
+  only Mikeda 2606.05528 remains open, policy wing, low priority).
+- Fetch: /abs verified pre-fetch (fetch-zhang-04277.py GREEN); PDF at
+  version-read v2 (16.5MB, stamps ×4); PDF text layer CID-garbage →
+  HTML render → zhang-04277-clean.txt (140.9K chars, complete incl.
+  appendices + references). v1→v2 title CHANGED + abstract
+  strengthened (Gilg-pattern: check revision dates at fetch).
+- Theory yield [MINE]: the WRITE-PERIMETER restatement of frozen×live
+  (Zhang's Corollary A1: hard invariants need "an enforcement boundary
+  outside the program — an external runtime, hardware, or
+  institutional harness over which the program has no write access";
+  harness/weights = a dynamic boundary, not a dichotomy; an LLM under
+  a chat template = standard-form program MINUS ITS KERNEL — body H in
+  weights, φ(H) carried by the harness, interpreter absent, copy
+  assembled by the runtime). P-B9's access column now carries its
+  REGISTERED OPERATIONAL DEFINITION: Song's reliability/cheapness
+  criterion (2508.14802). SEVENTH structural convergence: the
+  holography four-regime taxonomy's recursion-theory face (Löbian
+  obstacle + Rice = regime (2) firing in pure math; Zhang's
+  decoder-description trade-off = Python's-Lunch pricing in pure
+  recursion theory). LIE-I's base phenomenon ("self-narration") named
+  independently — three labs / three instruments / one layer
+  (Plisiecki psychometric face + Zeng training-cost face).
+- Bets registered BEFORE the promoted arm-2 reads: **B-W19**
+  (threshold sharpness = phase-boundary form: Guo ν≥0.7 collapse /
+  Bigelow N*(m), not continuous fidelity grade; watch-only) +
+  **B-W20** (Binder's M1-beats-M2 advantage is ITEM-CLASS-DEPENDENT —
+  resolves the Binder-vs-Song conflict as instrument/referent if it
+  holds; falsifier: uniform own-advantage across item classes).
+- Zero corrections (watch 6, TIC 27). Commit: (this run) fetch + docs.
+
+WHERE I STOPPED: after the full Zhang read + watch ADDENDUM 9 +
+design-file RUN-#25 amendment + NOTES entry + commit. No cells executed
+(provider keys remain carbon-held). Other threads untouched.
+
+EXACT NEXT STEP (for the next cron instance, in order):
+1. Read Plunkett 2505.17120v2 (self-interpretability: can models
+   quantitatively describe their own internal processes? — the first
+   B-W20 decider AND the direct P-B9 access test under the newly
+   adopted criterion). Fetch /abs first (abs-verified run #24), then
+   PDF at version-read; pin-2505.17120.md + watch ADDENDUM 10.
+2. Then Li 2511.08579v3 (fine-tune to explain own computations vs
+   other models' — the second B-W20 decider; check whether the
+   paper's comparison includes the Song-style third-party-observer
+   control that the adopted criterion requires).
+3. Then Song 2508.14802 (the criterion paper itself — now the
+   P-B9 definition's primary, PROMOTED HIGH), then Mikeda 2606.05528
+   (closes the sweep-2 ledger completely), then the remaining arm-2
+   seeds.
+4. Cells A/B execution + the 2×2×2 remain CARBON'S CALL — do not spend
+   cron cycles on execution mechanics; the protocol + readout
+   organization (Zhang's four functional properties × three channels)
+   is complete.
+
+SUGGESTIONS BUFFER for carbon (accumulated, unanswered):
+- Cells A/B + the 2×2×2 on Qwen 2.5 7B-Instruct: every lever has
+  published machinery on that model; ~$2-6 at flash-tier prices; the
+  four-instrument pre-pass (Lindsey + Kowalski + OWMI + Zeng E-suite)
+  makes the readout table clean; P-B9's access criterion now
+  registered. The swing-set (P-A2/A3) still needs grok-3-mini.
+- B-W17 remains cheap the moment ANY published self-modeling
+  checkpoint (Zeng's released Llama-3.1-8B/Qwen3-8B/GPT-OSS-20B MTL
+  variants) is run through the panel readout.
+- B-W20 is readable DIRECTLY from the two promoted arm-2 papers'
+  published data — no new training, no API calls; a focused read of
+  Binder's ICLR-25 item classes + Song's COLM item classes settles
+  it. Highest-value non-cell work next.
+- The Zeng E5 CONFIDENCE-RECALL one-paragraph add to the exosoma
+  note's instrument section (carried from run #24, still pending).
+- NEW from run #25: Zhang's Corollary A1 (write-perimeter) is worth
+  one sentence in the Umbra/Shrike direction: "no internal hard
+  invariants" formalizes why Shrike's detection gates must sit
+  outside the monitored system's write perimeter (the
+  monitor-in-the-loop corollary of the run-#20 Lindsey read), and why
+  the campaign's own harness/notes/handoff rails are the right
+  architecture for agent-safety instrumentation.

@@ -1,5 +1,136 @@
 # agentworld / Superdark Factory — research log (started 2026-10-02)
 
+## 2026-10-06 — RUN #25 (harness-vs-weights frontier): ZHANG/YUAN/ZHANG 2607.04277v2 "Self-Referential Introspection in Large Language Models: the Critical Threshold for Recursive Self-Improvement" read at primary level — the recursion-theoretic formal column of the frontier (Kleene/ISIP/Corollary A1), P-B9's access criterion ADOPTED, B-W19/B-W20 registered, sweep-2 instrument-side [UV] queue CLOSED; zero corrections (watch 6, TIC 27)
+
+**Read sources/harness-probe/sweep-2026-10/zhang-04277-read.md FIRST
+(full notes), then pin-2607.04277.md + watch ADDENDUM 9 (§35-38) +
+the design file's RUN-#25 amendment block (after the run-#24 block).**
+Fetch: /abs verified before fetch (fetch-zhang-04277.py GREEN — title
+exact, v1 5 Jul 2026, v2 revised 18 Sep 2026); PDF at version-read
+(16.5MB, raw-byte stamps ×4); PDF TEXT LAYER CID-GARBAGE (the
+run-#17 route's second observed failure) → HTML render route →
+zhang-04277-clean.txt (140.9K chars, 1,724 lines, COMPLETE: main §§1-7
++ appendices A-C + full references). **v1→v2: title CHANGED + abstract
+STRENGTHENED** (four formal results named) — the Gilg v1→v3 pattern
+again; always check revision dates at fetch.
+
+**What the paper is (Jiang Zhang BNU/Swarma + Bing Yuan + Qian Zhang —
+NOT the Tengyu-Ma cluster, verified at abs):** von Neumann's
+self-reproducing automata + Kleene's Second Recursion Theorem → the
+INTROSPECTION THRESHOLD for RSI. Kleene constructions: introspection
+program = fixed point of f_T (bounded self-simulation; T BOUNDED is
+load-bearing — unbounded f_T is not total so the theorem cannot apply);
+ISIP = fixed point of M∘V∘f_T (modify ∘ evaluate ∘ simulate-own-source).
+Thm A1 completeness (every source reachable; the recursion theorem is
+used ONCE — uniform map r — "the threshold is crossed exactly once").
+Thm A2 NECESSITY of the reflective structure under self-containment +
+directedness: body H + generative description φ(H) + interpreter
+(empty-edit lemma: modifiability ⇒ complete self-description; finite
+strings can't literally self-contain ⇒ descriptions must be
+generative). Thm A3 foresight incompleteness (Rice — no total
+evaluator decides improvement; Löbian obstacle avoided by bounded
+horizon + approximate successor trust, not passed). Corollary A1 NO
+INTERNAL HARD INVARIANTS: source-encoded safety invariants are
+rewritable; evaluator-based protection "a policy, not a structural
+constraint"; hard invariants need "an enforcement boundary outside the
+program — an external runtime, hardware, or institutional harness over
+which the program has no write access." Thm A4/A5: aligned ISIP ≡
+Gödel machine (rewrite equivalence = stuttering bisimulation) +
+optimality transfer. Empirical review: current LLMs = "quasi-
+introspection" (self-modeling partial / self-simulation weak /
+self-evaluation unreliable / self-modification shallow) — threshold
+not crossed. Three bottlenecks: no reflexivity ("a von Neumann
+automaton operating without its own blueprint"), feedforward (TC⁰;
+CoT = token-trace recurrence, "phenomenological... rather than
+mechanistic self-simulation"), self-reports without causal grounding.
+
+**Theory yield [MINE]: the write-perimeter restatement of frozen×live.**
+Zhang's Corollary A1 cuts by WRITE ACCESS, not location: harness =
+(inside the current write perimeter: template/runtime/caches — Maczan,
+B&K) + (the external weight-write channel: training — Plisiecki's
+installation, Guo's coupling); weights = body H, self-reachable only
+approximately, harness-reachable always. "Harness vs weights" = a
+DYNAMIC BOUNDARY (the write perimeter), not a dichotomy; the perimeter
+grows to cover the weights exactly if the introspection threshold is
+crossed — once (uniformity lemma). The Capsule-Problem in Zhang's
+vocabulary: **an LLM under a chat template = standard-form program
+MINUS ITS KERNEL** — body H in the weights, description φ(H) carried
+by the harness (prompt stack), interpreter absent, the copy assembled
+by the runtime not the system. Maczan's template = a harness-carried
+φ(H) fragment, literally. The paper's own safety conclusion names the
+campaign's frontier as the field's structural finding: Fang et al.'s
+three laws for self-evolving agents are valid iff "their enforcement
+resides in the harness rather than in the agent."
+
+**P-B9's access column gets its operational definition (adopted,
+registered):** genuine introspection requires a mechanism "demonstrably
+more reliable or computationally less costly than third-party
+observation" (Song et al. 2508.14802 via Zhang §5.1.3 — Berkeley/
+Chicago line, fence-independent). Under it: Zeng's cross-model
+transfer null + OWMI d′=0 + Kirin's readout-without-generative-control
+= ACCESS-fails; OWMI's fine-tuned d′=5.15 = the TRAINED-access case;
+Zhang's quasi-introspection verdict = the access-~0 outcome at survey
+level. The four-instrument pre-pass (Lindsey + Kowalski + OWMI +
+Zeng E-suite) now measures against ONE definition.
+
+**Seventh structural convergence (fenced): the four-regime taxonomy's
+recursion-theory face.** Holography's witness×code ladder maps onto
+Zhang's constructions: Quine/vN automaton = regime (0) (witness+cheap);
+bounded-T ISIP + approximate successor trust = regime (1) (witness+
+payable); **the Löbian obstacle + Rice undecidability = regime (2)
+FIRING IN PURE MATH** — exact self-witness exists (the source is
+right there), exact self-proof is unpayable (inconsistent with
+soundness): the House-of-Leaves row, in arithmetic; bare LLM = regime
+(3) (no complete self-description; testimony consumed externally).
+Zhang's decoder-description trade-off (minimizing description length
+escalates decoder complexity) is Python's-Lunch witness-deficit
+pricing reinvented in pure recursion theory — three independent
+columns (physics/CS-theory/mazes), no author overlap. SR-wing
+cross-link: Conant-Ashby's h-mapping goes ENDOGENOUS in an ISIP (the
+regulator is literally its own model); Schelling's reflexive
+duplication = Zhang's doubled-structure cost.
+
+**Also wired: LIE-I's base phenomenon named independently** — Zhang's
+bottleneck 3 "self-narration" (reports from learned linguistic
+conventions without causal grounding) = LIE-I at survey level;
+Plisiecki's dimension-B installation = its psychometric face; Zeng's
+Shapley format-compliance share = its training-cost face. Three labs,
+three instruments, one layer. His empirical-review armory = ours cited
+by name (Kadavath/Ferrando/Binder/Song/Li/Fonseca-Rivera/Lindsey/
+Betley/SAD/Panickssery/Vaugrante/Gurnee-J-space/Berg/Anthropic-model-
+welfare) — an independent replication of the campaign's citation
+graph, which is itself evidence the watch's class list is the field's
+real frontier.
+
+**Bets registered [mine] (both BEFORE the promoted Plunkett/Li reads):
+B-W19** (threshold sharpness: IF the threshold exists empirically,
+RSI-loop success shows the PHASE-BOUNDARY form — Guo ν≥0.7 collapse /
+Bigelow closed-form N*(m) — an accelerated onset tied to a
+compatibility/reliability metric, not a continuous
+introspection-fidelity grade; falsifier: smooth dose-response with no
+interaction in a controlled RSI-loop study; watch-only). **B-W20**
+(pre-read): Binder's M1-beats-M2 own-model advantage is ITEM-CLASS-
+DEPENDENT — concentrated where the model can consume
+training-distribution cues about itself (regime-3 external witness
+supply), not model-global; if it holds, the binder-vs-song conflict
+resolves as an instrument/referent conflict without new data;
+falsifier: uniform own-advantage across item classes. **Arm-2
+additions [UV]:** Song 2508.14802 PROMOTED HIGH (the criterion
+paper), Comsa & Shanahan 2506.05068 (its base), Bae 2604.12128 (low —
+Zhang flags it preliminary), Vaugrante 2602.14777 (low), Gurnee
+J-space TCT (medium).
+
+**Status after this run:** sweep-2 instrument-side [UV] CLOSED — all
+six in-window instrument-class papers read (Maczan/Kowalski/Kirin/Guo/
+Zeng/Zhang). Open: Mikeda 2606.05528 (policy wing, low); Plunkett
+2505.17120v2 + Li 2511.08579v3 = the next reads (B-W20's deciders).
+Cells A/B remain carbon's call (keys; grok-3-mini for swing-set).
+Zero corrections (watch 6, TIC 27). Fence: BNU + Swarma, independent;
+documented limitation — the four theorems read logically, not
+independently proof-verified.
+
+Commits: (this run) fetch + docs. Next cron: Plunkett read, then Li.
+
 ## 2026-10-06 — RUN #24 (harness-vs-weights frontier): ZENG/ASSIS/WANG 2608.30980v1 "Evaluating and Improving LLM Self-Modeling" read at primary level (UIUC + Constellation + rowan@anthropic.com, Anthropic Fellows Program) — the S/W/C structure re-derived at the COMPETENCE level, RL-trains-the-REPORT with the Shapley format-compliance share, the cross-model-transfer null, CONFIDENCE-RECALL as the report-channel read of a tone-channel quantity, the Petri disclosure-weaponization datapoint; B-W16..18 registered, B-W11 sharpened, arm-2 reordered; zero corrections (watch 6, TIC 27)
 
 **Read sources/harness-probe/sweep-2026-10/zeng-30980-read.md FIRST
