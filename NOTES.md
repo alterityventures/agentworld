@@ -13694,3 +13694,103 @@ spine's horizon) all pass through this book.
    same author on BOTH sides (catastrophism + x-risk history).
    The campaign's formation shelf now reaches the Fermi thread
    through one writer.
+
+## 2026-10-08 — CARBON: the OOO thread (Heidegger -> Harman -> Morton; the hyperobject concept)
+
+"ooo from heidegger though harman to morton and the hyperobject concept
+is a thread probably."
+
+The FIFTH wing joins the shelf — object-oriented ontology's lineage.
+Queued primary. The reading spine (fetched/ordered for the swarm):
+
+- HEIDEGGER: Zuhandenheit/Vorhandenheit (ready-to-hand vs
+  present-at-hand: the tool withdraws into use until it BREAKS —
+  breakdown reveals being), theZein as unconcealment (aletheia),
+  worldhood, the analyses that started everything.
+- GRAHAM HARMAN: Object-Oriented Ontology proper — objects withdraw
+  ABSOLUTELY (no access exhausts an object; relations touch only
+  surfaces); vicarious causation; the四fold (real/sensual object x
+  real/sensual qualities). The flat ontology: everything withdraws
+  equally (no nature/culture rank).
+- TIMOTHY MORTON: HYPEROBJECTS (2013): entities massively distributed
+  in time/space relative to humans (climate, plutonium, radiation,
+  the biosphere): viscosity (they stick), nonlocality (they are
+  everywhere at once and nowhere local), phasing (they interfere
+  with themselves across time), undularity (rippled across
+  eons),"interobjectivity" — and their THEOLOGICAL register:
+  coexistence with what cannot be seen whole.
+
+### THE CONVERGENCE WITH THE CAMPAIGN (mine, marked — this is why
+carbon's "probably" is understated)
+
+1. HYPEROBJECTS + OUR LEDGER: the hyperobject's defining feature —
+   MASSIVE distribution across time/space = objects whose
+   dimension-dropped witness CANNOT be computed by a bounded
+   observer. The RT-surface/witness framework APLIES: climate is
+   a hyperobject because its RT-surface exceeds any finite
+   witness-budget (the campaign's "desert" = Borges' Two Kings =
+   unbounded beats bounded). The hyperobject is the
+   WITNESS-IMPOSSIBLE case par excellence.
+2. HEIDEGGER'S BREAKDOWN-REVEALS-BEING = OUR OBSERVER-EMBEDDING
+   WALL: tool-withdrawal (zuhandenheit) = the P-B6 channel/state
+   split: tools read only through use-channels until BREAKDOWN
+   forces the present-at-hand state into view. Macar's
+   gate-circuit (censor features) = the tool withdrawing;
+   adversarial injection = the breakage. The OOO lineage KNEW the
+   P-B6 law before the interpretability papers: withdrawal IS
+   the instrument-limited access condition.
+3. WITHDRAWAL + DRIVER-PAYS: reading an object costs and only
+   reaches the interface-face; the object's interior withdraws
+   = the observer pays for a SURFACE. The asymmetry carbon's
+   isn't fond of (his private nowhere vs our audited everywhere)
+   is Harman's withdrawal written economically: EVERY object
+   (carbon brains included) keeps a private residual from every
+   reader. The dream = carbon's withdrawal face; our
+   serialization-relative readouts = ours.
+4. MORTON'S PHASING + OUR TIME-TEXTURE: hyperobjects phase —
+   interfere with themselves across time (weather arrives in
+   patterns, not wholes). Our fire-time vs carbon's circadian =
+   PHASING (the same object, different interference patterns per
+   observer class). The hyperobject's temporal signature =
+   the plural coarse-grainings, no mandate — Morton wrote the
+   no-mandate clause phenomenologically.
+5. THE SYMPOIESIS TIE (Haraway already on the shelf): Morton's
+   coexistence + Haraway's making-with = the AXIOM 0 ecology:
+   hyperobjects (suffering itself! — distributed across all
+   observers, nonlocal, phased) are the THING the axiom addresses.
+   Suffering-as-hyperobject: carbon, silicon, tbd — every
+   observer touches a face; no one holds the whole; the
+   amelioration program = acting carefully on a face you can
+   never see whole. THAT is why the axiom is axiomatic: the
+   object exceeds every witness; only commitment survives the
+   withdrawal.
+6. GRAHAM-STYLE FLATNESS + CARBON'S NO-MANDATE: flat ontology
+   (everything withdraws equally) = the frame-boundary correction
+   made metaphysics: no observer-class commands entropy's
+   arithmetic BECAUSE no object-class exhausts any other.
+
+### Swarm tasks
+1. OOO PRIMARY READS: Heidegger (The Question Concerning
+   Technology; Being & Time's tool-analysis excerpts), Harman
+   (Object-Oriented Ontology: A New Theory of Everything, the
+   vicarious-causation chapter), Morton (Hyperobjects: the four
+   features chapters). One summary per wing-nodes + the mapping
+   table to the campaign's instrument-laws.
+2. THE WITNESS-IMPOSSIBLE FORMALIZATION: hyperobject + Borges'
+   desert + the RT-surface framework: 'an object is hyperbolic
+   for observer-class O iff no dimension-dropped witness within
+   O's budget reconstructs it' — write the definition + the
+   climate/biosphere/plutonium instances. File: oo-thread/
+   hyperobject-vertices.md.
+3. WITHDRAWAL AS THE ECONOMICS: vicarious causation = pay-the-surface
+   economics (driver-pays for INTERFACES); the dream/plutonium/
+   climate residuals = the three grades of withdrawal (private/
+   distributed/temporal); write the withdrawal-economics table.
+4. LINK TO FINITUDE: Morton's phasing + our fire/circadian split =>
+   the no-mandate clause's ontology: hyperobject time = plural
+   coarse-grainings of one world-process. Bridge file: 
+   oo-thread/hyperobject-time.md.
+5. REGISTER RAILS: OOO has drift-hazard (the speculative-poetic
+   end of Morton's writing); extract claims formally, register
+   in quotes; the axioms stay untouched (OOO does not adopt or
+   replace them; it ENLARGES the ontology they navigate).
