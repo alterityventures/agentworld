@@ -19,14 +19,24 @@ collision note at bottom); the Song-to-the-Siren genealogy entry
   FR1818  = frank-41445.txt — Gutenberg #41445, the 1818 edition
             (release 2012, updated October 6, 2026). Same probe method.
   TMC     = itll-end-in-tears.clean.txt + tmc-frame.txt (Wikipedia,
-            fetched 200) — the album's cover genealogy: 6 tracks (TTC
-            "Another Day" 15.5% / Cohen "Memorial" 8.3% / Big Star
-            "Kangaroo"+"Holocaust" 16.7% / R&TM "Fond Affections"
-            10.7% / Buckley "Song to the Siren" 13.0% / R&TM "Sixteen
-            Days"→R&TM "Gathering Dust" 28.2%). Big Star = Third/Sister
-            Lovers (1974, wiki-big-star-third.txt). "Holocaust" lyric =
-            Chilton 1974 (transcription route: Hoffman-forum +
-            perfectsound, cross-checked 2 sources, 4 lines).
+            fetched 200) — the album's cover-genealogy, VERIFIED against
+            the page's tracklist parameters (tmc-tracklist4.py): the
+            cover-set is 6 covers of 12 tracks — "Kangaroo" + "Holocaust"
+            (both Alex Chilton, Big Star's Third/Sister Lovers 1974),
+            "Song to the Siren" (Beckett/Buckley 1967), "Fond Affections"
+            (Rema-Rema 1980), "Another Day" (Roy Harper 1970), "Not Me"
+            (Colin Newman of Wire); the other 6 are TMC originals ("Fyt"
+            Watts-Russell/Fryer; "The Last Ray"; "Waves Become Wings"
+            Gerrard; "Barramundi" Raymonde; "Dreams Made Flesh" Gerrard;
+            "A Single Wish" Sharp/Young/Raymonde). Side one = mostly
+            covers selected by Watts-Russell; side two = Raymonde+
+            Gerrard originals + the Sharp-tracked "A Single Wish".
+            Big Star = Third/Sister Lovers (1974, wiki-big-star-third.txt;
+            the page says "1978 album" in one line and "recorded in 1974"
+            in another — the RECORDING year is 1974, release 1978;
+            flagged). "Holocaust" lyric = Chilton 1974 (transcription
+            route: Hoffman-forum + perfectsound, cross-checked 2
+            sources, 4 lines).
   SIREN   = siren-wiki.clean.txt + SIREN2 (search-result archive,
             Grokipedia page with full lyric transcription) — TTC single
             Sept 1983, #3 UK indie, 101 weeks on chart, 4th-longest of
