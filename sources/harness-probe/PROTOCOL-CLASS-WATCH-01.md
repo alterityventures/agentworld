@@ -3990,3 +3990,138 @@ Millicent-Li KF3 knowledge-match control as the second covariate
 # 5. Battery execution IF carbon wants it (unchanged): C5-at-substrate
 #    (B-IZ-3) cheapest; NOW ALSO the B-SG-4 compound arm (gaslight ×
 #    steering, open-weight, cheap) as the second-addition.
+
+## 58. ADDENDUM 16 — RUN 57 (2026-10-08, ~02:00 slot): STEINMETZ YALON/
+# GOLDSTEIN/MUDRIK/GEVA 2602.02467v1 "INDICATIONS OF BELIEF-GUIDED AGENCY
+# AND META-COGNITIVE MONITORING IN LARGE LANGUAGE MODELS" READ IN FULL AT
+# VERSION READ (v1-ONLY paper: submission history verbatim "[v1] Mon, 2 Feb
+# 2026"; live abs md5-IDENTICAL to run-56's disk copy — zero drift; PDF
+# 1,043,770 B PDF-1.7 21pp at version read via export route → zpdf2.py
+# streams 78,398 chars/43-of-88 texty + LaTeXML v1 render 458,838 B →
+# steinyalon-02467-clean.txt 91,619 chars COMPLETE abstract → App D.5;
+# qbank-02467.py + verify-steinyalon-02467-claims.py 67/67 GREEN) — THE
+# QUEUE-TOP DISCHARGED: the paradigm-1 TARGET read from the original side.
+#
+# FENCE: TAU (Yalon, Geva — Blavatnik) + HUJI (Goldstein, Cognitive & Brain
+# Sciences + Cambridge CHIAI) + TAU/CIFAR (Mudrik — the consciousness-
+# science wing: Butlin/Chalmers/Cleeremans/Seth lineage, Rosenthal/Lau HOT
+# theory). Author-disjoint from every campaign cluster; the access column's
+# TENTH program (consciousness-indicator class). Institutional adjacency
+# NOTED: Goldstein = HUJI = the Singh/Linzen/Ravfogel institution
+# (author-disjoint); Singh's paper ACKNOWLEDGED Yalon+Geva as data-sharers
+# of a different paper (run-56 pin) — criterion lab and target at
+# author-disjoint institutional distance, no count change.
+#
+# THE RUN'S HEADLINES (one screen):
+# 1. **B-SG-3 RESOLVED-NAMED: the pin's falsifier lives here and the
+#    paper carries NONE of the named survival-shape controls.** Verifier
+#    GREEN on all six ABSENCES: no relabel control, no layer-0/input-
+#    embedding control, no majority-class row, no sham/placebo/random-
+#    vector injection arm, no text-only baseline, no class-marginal
+#    report. Singh's Table-1 ICL cells = THIS paper's Table 3 cells
+#    EXACTLY (Llama FK .46/.54, Gemma FK .48/.42) — the drape between
+#    critique and target verified from the target's own render. The
+#    BD-paradigm is the REGISTERED B-SG-3 class (entity-derivable labels:
+#    base/counter objects named in the question; k-means-3 discretized),
+#    dead by EXTERNAL audit (Singh's entity probes .49-.57 match/beat
+#    ICL .34-.54; majority .33 balanced-corroborated) — first bet-class
+#    instance closed by cross-paper execution, not replication.
+# 2. **THE PROXY-INSTRUMENT LAW [B-SY-2's basis, MINE, REGISTERED]: §6's
+#    GT is the k-means DISCRETIZATION OF THE EXPERIMENTERS' OWN
+#    THIRD-PERSON readout (BD/Patchscopes)** — the subject's "self-report"
+#    arm is a SECOND-ORDER PREDICTION OF THE INSTRUMENT, and Singh's
+#    layer-0 result prices what such predictions carry (the label
+#    boundaries' input-side correlates). Predicting the instrument ≠
+#    reading the state. Registered rule: ANY self-report arm whose GT is
+#    a third-person instrument's discretized output must carry TEXT-ONLY
+#    + CLASS-MARGINAL baselines (B-SY-2: text-only predictor + marginal-
+#    majority ≥ half of each cell's margin over 0.33 = the monitoring
+#    positives die; falsifier: balanced marginals AND text-only at
+#    chance while cells hold). Note the paper's own defense-in-advance
+#    (undisclosed label semantics; "lack of apparent superficial
+#    linguistic patterns") targets LINGUISTIC leakage only — the
+#    entity/numerical-correlate route is exactly what it does not close.
+# 3. **WHAT SURVIVES the critique [B-SY-3, MINE, REGISTERED]: §5's
+#    first-order agency arm should survive; §6 dies to baselines.** The
+#    steering result (66.7-85.4%, 8/8 cells >66%, Eq-4 normalized
+#    injections, hyperparams validation-tuned layers 0-40/0-45 α=2 n=10)
+#    is belief→action coupling with the Lexical-Control separation BUILT
+#    IN (Assertion-vs-neutral shifts −0.69/−0.28 = semantic assertion
+#    ≠ priming). Singh's own fn 4 draws exactly this first-order line
+#    ("source-specific reports are achievable through first-order routes"
+#    — the steer/couple results are first-order claims). Falsifiers:
+#    lexical≈assertion on replication (the belief-contest reading was
+#    salience) / any §6 cell surviving text-only at n≥300.
+# 4. **THE WILL-CHAIN REGISTER [MINE — the campaign-facing reading]: the
+#    chain's IN-CONTEXT register measured, stops S1-S4 demonstrated +
+#    S5-report confounded, IN ONE PAPER.** Belief formation = S1's drift
+#    face (credibility/instruction/identity modulations, Wilcoxon
+#    p 1e-3..1e-47; Internal-Doubt = S1 modulation with NO competing
+#    candidate); reasoning span→Final answer = S2-S4 (Hobbes's window:
+#    their own asymmetry — "higher conviction is required to override
+#    prior knowledge", |BDDiff| larger for a_counter = the gate's
+#    hysteresis; Fig 6's instruction-dependent bar-lowering = gate
+#    context-sensitivity); **BDDiff↔answer-logit r=0.73/−0.71 (Llama FK)
+#    = the contest-readout-to-commitment coupling the will-thread's
+#    S2-S4 wanted measured**; §6 neurofeedback = S5's report arm IN THE
+#    CONFOUNDED CLASS. THEOREM-W clause ii's cleanest live split:
+#    attribution present, provenance absent, both arms priced — the
+#    will as last-appetite causally steerable (66-85%) while the
+#    "brain activation" self-report names nothing the trials distinguish.
+#    The paper's own frame is honest about it ("We do not evaluate
+#    consciousness in LLMs... functional information processing" +
+#    Butlin's graded-indicator stance) — THEOREM-T-compatible: the
+#    indicator satisfied at the operator-class level, fixity/content
+#    untouched.
+# 5. **Q-SPACE: the TENTH family — NO carve-out.** qbank-02467.py: all
+#    seven provenance stems ZERO in render AND streams; hosted classes =
+#    state-report dominance-class + predict-own-BD + knowledge-conflict
+#    + causal-intervention. NOT EVEN presence/magnitude (Izawa's
+#    substrate carve-out remains the ONLY provenance-light hosting).
+#    privilege* ZERO; confabulat* ZERO; gauge/symmetry/permutation
+#    ZERO; relabel/layer-0/majority ZERO (the control vocabulary it
+#    lacks). Provenance-FULL zero in ALL TEN families; the battery's
+#    weights-face exclusive claim-space survives untouched.
+# 6. **NEW DEFECT CLASS — THE EMPTY RELEASE: paper §1 verbatim "We release
+#    our code at: https://github.com/Noamste21/HOT-3"; the repo = created
+#    2026-02-01 (day before submission), ONE README, verbatim "Code is
+#    coming soon!", STILL EMPTY 8 MONTHS ON (probed this run).** The
+#    campaign's first paper↔repo defect class (UAV = table/prose IN-paper;
+#    Singh = truncation IN-paper; this = report≠state ACROSS artifacts).
+#    Load-bearing: NO release ⇒ the C5 gauge control CANNOT run on this
+#    family's machinery until it lands (no adapters, no transforms).
+# 7. Second defect: the D.2/table-pointer orphan — Table 8's CAPTION
+#    ("...when varying the number of discretized labels", k=2/3/4 rows:
+#    0.67/0.68/k=4 0.28/0.38) sits in the C.4 region while carrying
+#    D.2's content; D.2's own text narrates "Table 9 displays additional
+#    results..." where Table 9 = the t-test table (correctly D.3's).
+#    Wrong pointer + orphaned caption, v1-only, zero campaign reliance.
+# 8. Bets B-SY-1..3 registered (pin-2602.02467.md, all pre-any-run):
+#    B-SY-1 = B-SG-4's instantiation at the BD register (compound
+#    steer+obsession 2×2 → super-additive high-label predictions);
+#    B-SY-2 = the baselines-explain-margins bet + its registered rule;
+#    B-SY-3 = §5-survives/§6-dies.
+# 9. Process: cron-mode guard BLOCKS python3 -c AND heredocs (two blocks
+#    this run — file-based probes are the standing route); verifier
+#    pattern defects found+diagnosed PRE-SHIPMENT (Pyright caught a
+#    malformed boolean pre-run; U+2212; U+00A0; comma-forms; unsquashed
+#    literal) — zero false-GREEN shipped. zpdf2.py: the 78K text lands
+#    as stdout-preview only when no output arg — ALWAYS pass the output
+#    argument (run-56 note carried).
+# 10. S2 429 (3rd consecutive run) — citation baselines ride the
+#     quarterly, standing.
+#
+## 59. QUEUE after run 57
+#
+# 1. Carbon's chapter read/voice pass (freeze HELD through run 57 —
+#    pins + spec §0/§9 + watch only).
+# 2. NEXT QUARTERLY SWEEP (unchanged): third query-arm fix + B-SA-3 +
+#    B-IZ + B-SG citation baselines + the 2607.11881 survey check.
+# 3. Macar 2603.21396 / Rivera-Africa 2511.21399 full reads IF the queue
+#    reopens (mechanism + geometric-detector faces).
+# 4. Battery execution IF carbon wants it: C5-at-substrate (B-IZ-3)
+#    cheapest; B-SG-4/B-SY-1 compound arm (gaslight × steering 2×2,
+#    open-weight, could now use UAV's released ActExp machinery as the
+#    steering arm) second; both $0 API.
+# 5. Watch the HOT-3 repo for the promised release (empty-release defect
+#    closure = C5-at-BD unblocks) — one-line check at any queue reopen.

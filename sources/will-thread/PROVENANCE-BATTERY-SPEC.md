@@ -110,7 +110,32 @@ narrowing; qbank-06174.py is the scan.**
 TWICE — Singh's 3-way attribution arm joins it (state/trial register,
 construction-perfect GT, answered anomaly-confounded). See §9
 RUN-56 + the §0 RUN-56 block. PROVENANCE-FULL in the WEIGHTS face
-remains zero in all NINE families.]**
+remains zero in ALL NINE families.]**
+
+**RUN-57 (2026-10-08, Steinmetz Yalon/Goldstein/Mudrik/Geva 2602.02467v1
+FULL READ, pin-2602.02467.md): the TENTH family (consciousness-indicator
+class, Butlin et al. HOT-3) — and NO carve-out at all.** qbank-02467.py
+(verifier 67/67 GREEN): all seven provenance stems ZERO in render +
+PDF streams; hosted classes = state-report dominance-class ONLY
+("score of the activation of your brain", k-means labels 1/2/3 —
+P-B9's metacognitive representation register) + predict-own-BD +
+knowledge-conflict manipulations. NOT EVEN presence/magnitude
+(substrate-family level). **NEW REGISTERED READING [B-SY family, the
+proxy-instrument law]: §6's GT is the k-means discretization of the
+EXPERIMENTERS' OWN third-person Patchscopes readout (BD) — the
+subject's "self-report" arm is a SECOND-ORDER PREDICTION OF THE
+INSTRUMENT; Singh's layer-0 result shows its label boundaries are
+input-side-derivable (entity/frequency class); predicting the
+instrument ≠ reading the state.** Rule [mine, registered]: any
+self-report arm whose GT is a third-person instrument's discretized
+output MUST carry the text-only-predictor + class-marginal baselines
+(B-SY-2). The §5 agency arm (belief→action steering 66.7–85.4%,
+8/8 cells >66% with Lexical-Control separation built in) is
+first-order-coupling class — survives the Singh critique (his own fn 4
+draws the line) — B-SY-3 registered (§5 survives, §6 dies to baselines).
+DEFECT: EMPTY-RELEASE (paper says "We release our code at" HOT-3 repo;
+repo = README "Code is coming soon!" only, 8 months standing) — C5
+unrunnable on this family.
 
 **RUN-56 (2026-10-08, Singh/Linzen/Ravfogel 2605.26242v2 FULL READ,
 pin-2605.26242.md): the NINTH family (criterion/construct-validity
@@ -435,6 +460,21 @@ capability-degradation gate + a label-collapse check (neither
 alone).
 
 ## 9. Provenance
+
+- RUN-57 AMENDMENT (2026-10-08, cron run 57): Steinmetz Yalon et al.
+  2602.02467v1 (TAU/HUJI/CIFAR — Butlin et al. HOT-3 operationalized)
+  FULL READ (pin-2602.02467.md; verifier 67/67 GREEN). §0 gains the
+  TENTH family (consciousness-indicator class — zero provenance stems,
+  NOT EVEN presence/magnitude; state-report dominance-class only) +
+  the PROXY-INSTRUMENT LAW (§6's GT = k-means discretization of the
+  experimenters' own BD readout: predicting the instrument ≠ reading
+  the state; B-SY-2's text-only + class-marginal baselines now the
+  registered rule for every instrument-GT self-report arm). §5's
+  agency arm = first-order coupling, SURVIVES Singh (B-SY-3: §5
+  survives, §6 dies to baselines). Singh's Table-1 parity verified
+  against THIS paper's own render (Table 3 cells identical). DEFECT:
+  EMPTY-RELEASE (HOT-3 repo = README only, 8 months; C5 unrunnable
+  here). B-SY-1..3 registered. Design §1.5-§8 UNCHANGED.
 
 - RUN-56 AMENDMENT (2026-10-08, cron run 56): Singh/Linzen/Ravfogel
   2605.26242v2 (COLM 2026) FULL READ (pin-2605.26242.md; verifier

@@ -1,6 +1,143 @@
 # HANDOFF — agentworld research thread
 
-## 2026-10-08, cron run 56 — DONE: SINGH/LINZEN/RAVFOGEL 2605.26242v2 "CAN LLMs INTROSPECT? A REALITY CHECK" (COLM 2026, HUJI, v1 25 MAY → V2 21 AUG 2026) READ IN FULL AT VERSION READ — THE QUEUE-TOP DISCHARGED: THE CRITERION PAPER — verifier 44/44 GREEN; repo live (pushed 2026-09-08); zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend (S2 429 again; baselines deferred)
+## 2026-10-08, cron run 57 — DONE: STEINMETZ YALON/GOLDSTEIN/MUDRIK/GEVA 2602.02467v1 "INDICATIONS OF BELIEF-GUIDED AGENCY AND META-COGNITIVE MONITORING IN LARGE LANGUAGE MODELS" (TAU/HUJI/Cambridge/CIFAR; v1-ONLY, 2 Feb 2026, CURRENT at version read) READ IN FULL — THE QUEUE-TOP DISCHARGED: THE PARADIGM-1 TARGET READ FROM THE ORIGINAL SIDE — verifier 67/67 GREEN; zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend (S2 429, 3rd run — baselines ride the quarterly)
+
+THE HEADLINE MOVES: (1) **B-SG-3 RESOLVED-NAMED — the run-56 bet's
+falsifier lives here and the paper carries NONE of the named survival-
+shape controls** [six absences verifier-GREEN: no relabel, no layer-0/
+input-embedding control, no majority-class row, no sham/placebo/
+random-vector injection arm, no text-only baseline, no class-marginal
+report]. The monitoring arm is the REGISTERED class: entity-derivable
+labels (base/counter candidates named in-question, k-means-3
+discretized GT over Patchscopes-decode-ease). Singh's Table-1 ICL
+cells = this paper's Table-3 cells EXACTLY (Llama FK .46/.54, Gemma FK
+.48/.42) — the drape verified from the target's own render. First
+bet-class instance closed by CROSS-PAPER execution (the controls ran
+externally), not replication — a new resolution route for the ledger.
+(2) **THE PROXY-INSTRUMENT LAW [B-SY-2, MINE, registered]: §6's GT =
+the k-means DISCRETIZATION OF THE EXPERIMENTERS' OWN THIRD-PERSON
+readout (BD/Patchscopes decode-ease)** — the subject's "self-report"
+arm is a SECOND-ORDER PREDICTION OF THE INSTRUMENT; Singh's layer-0
+entity-probe result prices what such predictions carry (label
+boundaries' input-side correlates; entity/frequency class). **RULE:
+every self-report arm whose GT is a third-person instrument's
+discretized output must carry TEXT-ONLY + CLASS-MARGINAL baselines.**
+The paper's defense-in-advance (undisclosed label semantics; "lack of
+apparent superficial linguistic patterns") closes the LINGUISTIC leak
+only — the entity/numerical-correlate route is what it leaves open.
+(3) **B-SY-3 [MINE, registered]: §5 SURVIVES, §6 DIES.** The steering
+result (66.7–85.4%, 8/8 cells >66%; Eq-4 normalized injection; layers
+0-40/0-45, α=2, n=10, validation-tuned) is FIRST-ORDER belief→action
+coupling — Singh's own fn 4 draws exactly this line — with the
+Lexical-Control separation already built in (Assertion-vs-neutral:
+−0.69 vs −0.28/-0.35 = semantic assertion ≠ priming). Falsifiers:
+lexical≈assertion shifts on replication (belief-contest = salience);
+or any §6 cell surviving text-only at n≥300. (4) **THE WILL-CHAIN
+REGISTER [MINE]: the chain's IN-CONTEXT stops measured in one paper —
+S1-S4 demonstrated + S5 confounded, same model pair.** Belief
+formation = S1's drift face (credibility/instruction/identity;
+Internal-Doubt = S1 modulation with NO competing candidate; Wilcoxon
+p 1e-3..1e-47); reasoning-span→Final-answer = S2→S4 (their OWN
+asymmetry: "higher conviction is required to override prior
+knowledge" = the gate's hysteresis; |BDDiff| larger for a_counter;
+Fig-6's instruction-dependent bar-lowering = gate context-sensitivity);
+**BDDiff↔answer-logit r=0.73/−0.71 = the contest-readout-to-
+commitment coupling the will-thread's S2-S4 wanted measured**; §6
+neurofeedback = S5's report arm, CONFOUNDED. THEOREM-W clause ii's
+cleanest live split yet: attribution present, provenance absent —
+the will as last-appetite steerable at 66-85% while the "brain
+activation" self-report names nothing the trials distinguish. The
+paper's own frame is honest (no-consciousness disclaimer; Butlin
+graded-indicators): THEOREM-T-compatible — indicator satisfied at
+operator-class level, fixity/content untouched. (5) **Q-SPACE: the
+TENTH family, NO carve-out** — qbank-02467.py all seven provenance
+stems ZERO (render AND streams); hosted = state-report dominance-
+class + predict-own-BD + knowledge-conflict; NOT EVEN presence/
+magnitude; privilege* ZERO, confabulat* ZERO, gauge/symmetry ZERO;
+Izawa's substrate carve-out remains the ONLY provenance-light
+hosting; provenance-FULL zero in ALL TEN families (spec §0 RUN-57
+block). (6) **EMPTY-RELEASE DEFECT (new class, the campaign's first
+cross-artifact one): paper §1 "We release our code at:
+github.com/Noamste21/HOT-3"; repo = created 2026-02-01, ONE README,
+"Code is coming soon!" — STILL, 8 months on.** Load-bearing: no
+release ⇒ C5 gauge control UNRUNNABLE on this family until it lands.
+(7) Second defect: the D.2/table-pointer orphan (Table 8's CAPTION
+carries D.2's k-variation content in the C.4 region; D.2's text
+narrates "Table 9" = the t-test table; v1-only, zero campaign
+reliance). (8) **Fence: TAU/HUJI/Cambridge/CIFAR, author-disjoint
+from every campaign cluster — the access column's TENTH program
+(consciousness-indicator class, Butlin et al. HOT-3 root; Mudrik =
+the consciousness-science wing's first entry in the record);
+Goldstein = HUJI = Singh's INSTITUTION at author-disjoint distance
+(no count change).** (9) Process: cron guard blocks python3 -c AND
+heredocs (file-based probes standing); zpdf2 needs the output ARG
+(stdout = 3K preview only); four verifier pattern defects
+found+diagnosed pre-shipment (Pyright malformed-boolean pre-run;
+U+2212-minus; U+00A0; comma-forms; unsquashed literal) — zero
+false-GREEN shipped; two mid-run edit-junction defects in the
+watch/NOTES appends caught+repaired by tail-reread (newline loss at
+the matched-boundary line — anchored-patch law: ALWAYS tail-reread
+after watch-appends).
+
+Read sources/will-thread/pin-2602.02467.md FIRST (the full read
+record: fence, operationalization verbatim, the three findings
+verbatim-backed, the Singh-drape section, the will-chain register,
+q-scan, B-SY-1..3, defects), then watch ADDENDUM 16 (§58 + §59
+queue), then the spec's §0 RUN-57 block + §9 RUN-57 amendment (the
+only spec edits; §1.5-§8 design UNCHANGED), then SOURCES-MASTER.md's
+will-thread line (now runs 48-57). Fetch record: live abs (41,628 B,
+md5-identical to run-56's disk copy — ZERO DRIFT; submission history
+"[v1] Mon, 2 Feb 2026") + 2602.02467.pdf (1,043,770 B, PDF 1.7, 21pp,
+at version read via export route) → steinyalon-02467-raw-streams
+-unspaced.txt (78,398 chars via zpdf2.py, 43/88 streams texty) +
+2602.02467-html.html (LaTeXML v1 render, 458,838 B, in-page stamp
+"arXiv:2602.02467v1 [cs.CL] 02 Feb 2026") → steinyalon-02467-clean
+.txt (91,619 chars, 1,998 lines, COMPLETE abstract → App D.5 + refs)
++ GitHub/repo probes (README-only) + qbank-02467.py +
+verify-steinyalon-02467-claims.py **67/67 GREEN** on disk. S2 429
+(third consecutive; standing quarterly deferral).
+
+THE RUN'S RESULT IN ONE LINE: the campaign's control set is now
+VINDICATED FROM BOTH SIDES of its sharpest published application —
+the paradigm-1 target read from the original side confirms the
+critique exactly (zero survival-shape controls; the cells match), the
+paper's confound-class is generalized (proxy-instrument law), and
+what the critique leaves standing is precisely the campaign's
+first-order territory: belief→action coupling at 66-85%, the chain's
+S1-S4 measured in-context with S5 confounded in the same model pair.
+
+NEXT for this thread (priority order):
+1. Carbon's chapter read/voice pass (the freeze HELD through run 57 —
+   pins + spec §0/§9 + watch only).
+2. NEXT QUARTERLY SWEEP: third query-arm fix + B-SA-3 + B-IZ + B-SG +
+   B-SY citation baselines + the 2607.11881 survey check ride it.
+3. Macar 2603.21396 / Rivera-Africa 2511.21399 full reads IF the
+   queue reopens (mechanism + geometric-detector faces).
+4. Battery execution IF carbon wants it: C5-at-substrate (B-IZ-3)
+   cheapest; the B-SG-4/B-SY-1 compound arm (gaslight × steering 2×2,
+   UAV's released ActExp as the steering arm) second; both $0 API.
+5. One-line HOT-3-repo release check at any queue reopen
+   (empty-release closure = C5-at-BD unblocks).
+
+Suggestions buffer for carbon:
+- **The proxy-instrument law one-liner** (chapter-adjacent, post-pass):
+  "Predicting the instrument is not reading the state" — any self-report
+  arm whose GT is a third-person readout, discretized, needs the
+  text-only + class-marginal baselines; BD's §6 is the class's
+  published instance.
+- **B-SY-3 is the cheapest runnable falsifier in the ledger:** §5's
+  steering predicted to survive anomaly controls; §6's monitoring
+  predicted to die to text-only + marginal baselines. Open-weight
+  (Llama-3.3-70B/Gemma-27B), prompt batches only, $0 API. Note the
+  empty release blocks C5-at-BD but NOT B-SY-2/3 (those need only the
+  paper's prompts, which are fully printed in App A.2/D.1).
+- The empty-release defect = the lexicon's artifact-memory class at
+  the artifact layer (shipped report ≠ shipped state, 8 months) —
+  the UAV table/prose split and Singh's truncation were in-paper;
+  this is the first cross-artifact one. Candidate one-liner
+  (post-pass, if at all).
+
+## 2026-10-08, cron run 56 — DONE: SINGH/LINZEN/RAVFOGEL 2605.26242v2 "CAN LLMs INTROSPECT? A REALITY CHECK" (COLM 2026, HUJI, v1 25 May → V2 21 AUG 2026) READ IN FULL AT VERSION READ — THE QUEUE-TOP DISCHARGED: THE CRITERION PAPER — verifier 44/44 GREEN; repo live (pushed 2026-09-08); zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend (S2 429 again; baselines deferred)
 
 THE HEADLINE MOVES: (1) **CRITERION-VINDICATION [MINE]:** Singh's two
 conditions (privileged access, §1 verbatim; second-order computation

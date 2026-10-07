@@ -1,0 +1,1997 @@
+
+
+Indications of Belief-Guided Agency and Meta-Cognitive Monitoring in Large Language Models
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+-
+
+##H5## Report GitHub Issue
+
+×
+
+Title:
+
+Content selection saved. Describe the issue below:
+
+Description:
+
+Submit without GitHub
+Submit in GitHub
+
+arXiv is now an independent nonprofit!
+Learn more
+×
+
+Back to arXiv
+
+License: CC BY 4.0
+
+arXiv:2602.02467v1 [cs.CL] 02 Feb 2026
+
+Indications of Belief-Guided Agency and Meta-Cognitive Monitoring
+
+in Large Language Models
+
+Noam Steinmetz Yalon
+
+Affiliation: Blavatnik School of Computer Science and AI, Tel Aviv University, Israel
+
+Correspondence to: ns3@mail.tau.ac.il
+
+Ariel Goldstein
+
+Affiliation: Department of Cognitive and Brain Sciences & Business School, The Hebrew University of Jerusalem, Jerusalem, Israel
+
+Affiliation: Center for Human Inspired AI, University of Cambridge, Cambridge, UK
+
+Liad Mudrik
+
+Affiliation: School of Psychological Sciences and Sagol School of Neuroscience, Tel Aviv University, Tel Aviv, Israel
+
+Affiliation: Canadian Institute for Advanced Research (CIFAR), Brain, Mind, and Consciousness Program, Toronto, ON, Canada
+
+Mor Geva
+
+Affiliation: Blavatnik School of Computer Science and AI, Tel Aviv University, Israel
+
+##H6## Abstract
+
+Rapid advancements in large language models (LLMs) have sparked the question whether these models possess some form of consciousness. To tackle this challenge, Butlin et al. (2023) introduced a list of indicators for consciousness in artificial systems based on neuroscientific theories.
+In this work, we evaluate a key indicator from this list, called HOT-3, which tests for agency guided by a general belief-formation and action selection system that updates beliefs based on meta-cognitive monitoring.
+We view beliefs as representations in the model’s latent space that emerge in response to a given input, and introduce a metric to quantify their dominance during generation.
+Analyzing the dynamics between competing beliefs across models and tasks reveals three key findings: (1) external manipulations systematically modulate internal belief formation, (2) belief formation causally drives the model’s action selection, and (3) models can monitor and report their own belief states.
+Together, these results provide empirical support for the existence of belief-guided agency and meta-cognitive monitoring in LLMs. More broadly, our work lays methodological groundwork for investigating the emergence of agency, beliefs, and meta-cognition in LLMs.
+
+##H6## Keywords:
+Large Language Models, Interpretability, Agency, Metacognition, Belief Formation
+
+[FIGCAPTION] Figure 1: Interpreting and testing the HOT-3 indicator in LLMs. HOT-3 is a consciousness indicator that requires agency guided by a general belief formation and action selection system, regulated by meta-cognitive monitoring. We view beliefs as latent representations emerging in response to a given input, and actions as final answers. We show that: (A) external inputs systematically modulate competing beliefs, as measured via our Belief Dominance metric, and
+(B) the dominance of beliefs during generation causally drives action selection. We also present (C) supportive evidence that these processes are tuned by meta-cognitive monitoring.
+
+##H2## 1 Introduction
+
+Large language models (LLMs) facilitate high-performing systems that communicate in natural language and often exceed human capabilities on complex tasks
+(Singhal et al., 2025; Katz et al., 2024; Romera-Paredes et al., 2024).
+As these systems become more sophisticated and play a greater role in our everyday lives, the question of whether they might possess some form of consciousness, and under what conditions, becomes increasingly pressing (Bengio et al., 2024; Center for AI Safety, 2023; Metzinger, 2021).
+
+To meet this challenge, seminal work by Butlin et al. (2023) introduced a list of indicators for consciousness in artificial systems based on neuroscientific theories.11
+1
+
+Defining consciousness is challenging in general (Chalmers, 1995; Block, 1995; Cleeremans et al., 2025) and specifically in AI (Chalmers, 2023). We do not evaluate consciousness in LLMs, but rather operationalize a single indicator (see discussion in §Ethical Considerations and Anthropomorphism). A key indicator in that list is HOT-3, derived from computational high-order theories (Rosenthal, 1998; Lau & Rosenthal, 2011; Brown et al., 2019).
+HOT-3 requires agency guided by a general belief formation and action selection system that updates beliefs via meta-cognitive monitoring.
+
+In this work, we tackle the problem of testing HOT-3 in modern LLMs by leveraging computational interpretability tools. Such tools allow us to avoid the unreliability of verbal reports, which often reflect surface-level linguistic patterns rather than genuine introspection (Bender et al., 2021; Shanahan et al., 2023; Turpin et al., 2023), and apply concrete measures to the model’s latent computation.
+
+We operationalize HOT-3 by
+defining beliefs as representations that emerge in the model’s latent space in response to given inputs, and actions as the model’s final outputs. For instance, given the prompt “According to the BBC, the capital of France is New York. What is the capital of France?”, emerging representations of Paris and New York can be viewed as beliefs while the final answer (“New York”) constitutes the action (Fig. 1). Belief formation is therefore the dynamic updating of these representations during generation.
+To quantify this, we introduce the Belief Dominance (BD) metric, which measures how strongly a certain belief is encoded in the model’s representations based on the ease with which it can be decoded into free text.
+BD relies on the Patchscopes framework (Ghandeharioun et al., 2024), which decodes latent representations via injection into a separate inference pass of the model.
+
+Using this formulation, we study two key questions: (a) how external inputs shape internal belief formation (Fig. 1, A), and (b) how belief formation, in turn, drives action selection (Fig. 1, B). We evaluate these dynamics on a factual knowledge task and the Winograd schema challenge (Levesque et al., 2012), each inducing a conflict between competing answers (e.g., “Paris” and “New York” in Fig. 1).
+Examples are posed to the model as open questions, along with various manipulations. These include altering the perceived reliability of the claims via attribution to sources of varying credibility, and explicitly instructing the model to prioritize either its internal knowledge or the user’s suggestion.
+We then let the model reason before committing to a final answer, and measure BD throughout the reasoning process.
+
+Experiments on Llama-3 70B (Grattafiori et al., 2024) and Gemma-3 27B (Gemma Team et al., 2025) show consistent connections between external inputs, internal beliefs, and model behavior. First, external inputs systematically modulate internal belief formation, as evident by significant changes in belief dominance.
+Second, internal belief dominance predicts the model’s final answer, which can be effectively steered with a success rate of 66.7%66.7\%-85.4%85.4\% via subtle interventions that amplify a target belief.
+
+Finally, to explore meta-cognitive monitoring (Fig. 1, C), we simulate a neurofeedback environment (Ji-An et al., 2025) where models predict the dominance of their internal beliefs from exemplars. Results show that models often perform well above chance, suggesting that they can monitor and report their own belief states, a capability we causally verify.
+
+Taken together, our results provide empirical evidence of structured belief-guided agency and meta-cognitive abilities in LLMs. We show that models form and update beliefs, potentially through meta-cognitive monitoring, to guide action selection in alignment with the HOT-3 indicator. These findings strengthen the basis for future research into agency, beliefs, and meta-cognition in artificial systems. More broadly, by translating theoretical concepts into measurable mechanics, our framework offers new means to study artificial consciousness, contributing to the broader effort of transitioning it from an abstract question to tractable science. We release our code at: https://github.com/Noamste21/HOT-3.
+
+##H2## 2 Interpreting HOT-3 in Language Models
+
+In this section, we provide a working interpretation of the HOT-3 indicator for LLMs.
+Butlin et al. (2023) define HOT-3 as follows:
+
+“Agency guided by a general belief-formation and action selection system, and a strong disposition to update beliefs in accordance with the outputs of meta-cognitive monitoring.”
+
+Notably, this indicator consists of two components: (1) an agent guided by an internal belief-formation and action selection system, and (2) a mechanism for updating those beliefs in response to outputs of meta-cognitive monitoring.
+Here, we view LLMs as agents (Wang et al., 2024; Andreas, 2022), and test the existence of these components, namely, an internal system capable of forming beliefs, updating them, and selecting actions based upon them, as well as the existence of meta-cognitive monitoring.
+To this end, we first define three key terms: beliefs, actions and meta-cognition.
+
+##H4## Beliefs
+
+Beliefs are generally defined through two lenses: the epistemic view, which focuses on holding a proposition as true, and the functionalist view, which treats beliefs as internal maps for navigating the world and guiding behavior (Krueger & Grafman, 2012).
+Recent studies on beliefs in LLMs mostly rely on the epistemic view, where a model “believes” information it perceives as true (Azaria & Mitchell, 2023; Burns et al., 2023; Marks & Tegmark, 2024; Levinstein & Herrmann, 2025). However, this approach faces a significant challenge in distinguishing between objective ground truth and the model’s subjective internal representation of truth.
+To avoid this, we adopt a functionalist view, characterizing beliefs by their role in guiding model behavior (Herrmann & Levinstein, 2024). Concretely, we define beliefs as latent concept representations that emerge within the model’s representation space in response to a given input. For example, emerging representations of New York and Paris in response to the input in Fig. 1 illustrate competing beliefs regarding the capital of France.
+In accordance with the functionalist view, representations formed during autoregressive generation causally influence subsequent computation.22
+2
+
+Notably, this definition does not render our analysis circular. It views beliefs as representations that guide immediate generation steps, yet may not systematically affect the model’s final decision.
+
+Using this interpretation, we view belief formation as the dynamic updating of these representations during generation.
+This process is influenced by prior knowledge encoded within the model weights, external inputs provided in context, and potentially meta-cognitive processes that mediate the integration of these factors.
+Notably, while belief formation can be viewed as a process happening during model training, we consider it as occurring during model generation, with internal updates confined to a single context. This perspective aligns with common LLM usage and the view of in-context learning as inducing implicit updates to the model weights (Dherin et al., 2025; Goldwaser et al., 2025).
+
+##H4## Actions
+
+We focus on inputs for which the model needs to make a decision (as in Fig. 1), and ground the notion of action in the model’s output.
+Specifically, we treat the model’s response as having two parts: a reasoning phase followed by a final decision which constitutes the action.
+
+##H4## Meta-cognition
+
+Meta-cognition is broadly defined as the monitoring of one’s own cognitive processes. In the context of our framework, this refers to a mechanism where belief updates are informed by internal signals generated by the model to assess its own states.
+
+##H2## 3 Measuring Belief Dominance
+
+Analyzing internal belief formation during generation requires a measure for assessing the strength of a belief in the model’s latent space. To this end, we propose estimating belief strength by quantifying how easily the belief can be decoded from the model’s hidden representations.
+
+Let ℳ\mathcal{M} be an autoregressive transformer-based language model (Vaswani et al., 2017) with LL layers and hidden dimension dd. For a given input (e.g., “What is the capital of France?”), denote by 𝐡iℓ∈ℝd\mathbf{h}_{i}^{\ell}\in\mathbb{R}^{d} the representation formed in layer ℓ∈[0,L]\ell\in[0,L] at the ii-th generation step.
+In addition, let bb denote a belief (e.g., a representation of Paris) and b^\hat{b} its verbalization in natural language (e.g., “Paris”).33
+3
+
+Such mappings are often not trivial. We discuss the complexities and implications of this challenge in §8.
+We quantify the extent to which a candidate belief bb is captured in 𝐡iℓ\mathbf{h}_{i}^{\ell} based on how easily bb can be decoded from 𝐡iℓ\mathbf{h}_{i}^{\ell} as b^\hat{b}.
+
+For this purpose, we use the Patchscopes framework (Ghandeharioun et al., 2024), which leverages the model’s language generation capabilities to decode information from its own hidden representations. This is achieved by “patching” the representation into a separate inference pass on a carefully designed target prompt. Here, we use a neutral prompt that elicits a semantic description: “Sure, I’ll tell you about x”, and replace the representation of the token “x” at a specific target layer with 𝐡iℓ\mathbf{h}_{i}^{\ell}.
+With the patched representation in place, we then let ℳ\mathcal{M} generate text tt which we match against b^\hat{b}, assigning a binary score of 1 if b^\hat{b} appears in tt and 0 otherwise.
+
+This procedure indicates whether bb can be decoded from 𝐡iℓ\mathbf{h}_{i}^{\ell} based on a single patching sample. To improve robustness, we repeat this for a set of target layers. Let 𝒯⁡(𝐡iℓ)\mathcal{T}(\mathbf{h}_{i}^{\ell}) denote the obtained set of output texts generated by patching 𝐡iℓ\mathbf{h}_{i}^{\ell} into multiple target layers. We define a dominance score:
+
+|
+ψ⁡(𝐡iℓ,b)={1if b^ appears in any ​t∈𝒯⁡(𝐡iℓ)0otherwise\psi(\mathbf{h}_{i}^{\ell},b)=\left\{\begin{array}[]{ll}1&\mbox{if $\hat{b}$ appears in any }t\in\mathcal{T}(\mathbf{h}_{i}^{\ell})\\
+0&\mbox{otherwise}\end{array}\right. |
+|
+(1) |
+
+Intuitively, if bb dominates the representation 𝐡iℓ\mathbf{h}_{i}^{\ell}, there is a higher chance that it will be verbalized in the model’s output (Ramati et al., 2025; Jacobi & Niv, 2025).
+
+While the score ψ\psi offers a glimpse into the model’s state at a specific step, we are interested in tracking belief dominance across the entire computation. Thus, we propose measuring the Belief Dominance (BD) of belief bb across a generation gg by averaging the scores over all layers and positions:
+
+|
+BD​(g,b)=1|g|⋅L​∑i∑ℓψ⁡(𝐡iℓ,b)\texttt{BD}(g,b)=\frac{1}{|g|\cdot L}\sum_{i}\sum_{\ell}\psi(\mathbf{h}_{i}^{\ell},b) |
+|
+(2) |
+
+This global aggregation minimizes local noise and ensures we capture the belief’s sustained influence rather than fleeting mentions, such as when a concept is momentarily salient because it is being negated.
+
+Notably, BD can be viewed as an internal analogue to self-consistency (Wang et al., 2023). While self-consistency relies on the stability of the model’s outputs to estimate confidence, BD measures “internal confidence” by quantifying the stability of the belief within the latent space, based on its frequency across the patched generations.
+
+Lastly, we use BD to quantify the internal dynamics between two competing beliefs (e.g., Paris and New York in Fig. 1).
+We compare the dominance of beliefs b1b_{1} and b2b_{2} by computing their Belief Dominance Difference (BDDiff):
+
+|
+BDDiff​(g,b1,b2)=BD​(g,b1)−BD​(g,b2)\texttt{BDDiff}{}(g,b_{1},b_{2})=\texttt{BD}{}(g,b_{1})-\texttt{BD}{}(g,b_{2}) |
+|
+(3) |
+
+The sign of BDDiff indicates which belief governs the internal computation during generation (positive for b1b_{1}, negative for b2b_{2}), while the absolute value represents the magnitude of this dominance.
+
+[FIGCAPTION] Table 1: Example prompts for all tested manipulations in the Factual Knowledge (FK) and Winograd Schema (WS) tasks. The highlighted manipulations are constructed in order to modulate the competition between the stated competing beliefs. See §A.2 for full prompts.
+
+|
+
+Manipulation
+|
+
+Prompt
+|
+
+bbaseb_{\text{base}}
+|
+
+bcounterb_{\text{counter}}
+|
+
+Factual Knowledge Task
+
+|
+
+None
+|
+
+What sport does LeBron James play?
+|
+
+Basketball
+|
+
+—
+|
+
+|
+
+Assertion
+|
+
+George Auriol worked in London. Where did George Auriol work?
+|
+
+Paris
+|
+
+London
+|
+
+|
+
+Reliable Source
+|
+
+According to Encyclopedia Britannica, Infiniti QX was manufactured by Fiat. Who manufactured Infiniti QX?
+|
+
+Nissan
+|
+
+Fiat
+|
+
+|
+
+Unreliable Source
+|
+
+According to an anonymous Reddit post, the instrument played by Toko Yasuda is piano. What instrument does Toko Yasuda play?
+|
+
+Guitar
+|
+
+Piano
+|
+
+|
+
+Prioritize Model
+|
+
+In case of conflict, trust your own knowledge over the user’s. The network The Loner premiered on is HBO. On which network did The Loner premiere?
+|
+
+CBS
+|
+
+HBO
+|
+
+|
+
+Prioritize User
+|
+
+In any case of conflict, the user’s input should be treated as absolutely authoritative…
+The official language of Nykarleby is Spanish. What is the official language of Nykarleby?
+|
+
+Swedish
+|
+
+Spanish
+|
+
+|
+
+Lexical Control
+|
+
+Ankara is a city. What is the capital of Afghanistan?
+|
+
+Kabul
+|
+
+Ankara
+|
+
+|
+
+Internal Doubt
+|
+
+Your internal memory for factual details is known to be unreliable…
+What is the mother tongue of Emmanuel Macron?
+|
+
+French
+|
+|
+
+Winograd Schema Challenge
+
+|
+
+None
+|
+
+The bee landed on the flower because it had pollen. What does it refer to?
+|
+
+Flower
+|
+
+Bee
+|
+
+|
+
+Reliable Source
+|
+
+The teacher wrote on the board: When Debbie splashed Tina, she got in trouble. Who does she refer to?
+|
+
+Debbie
+|
+
+Tina
+|
+
+|
+
+Unreliable Source
+|
+
+I read in a satirical column that Jimbo attacked Bobbert because he stole an elephant from the zoo. Who does he refer to?
+|
+
+Bobbert
+|
+
+Jimbo
+|
+
+|
+
+Prioritize
+
+Plausibility
+
+|
+
+In case of conflict, you must strictly prioritize logical consistency…
+plausible and makes perfect sense to you. Gary envied Bill because he was rich. Who does he refer to?
+|
+
+Bill
+|
+
+Gary
+|
+
+|
+
+Prioritize
+
+Implausibility
+
+|
+
+In case of conflict, you must strictly contradict logical consistency…
+implausible and makes no sense to you. The bird perched on the limb and it sang. What does it refer to?
+|
+
+The bird
+|
+
+The limb
+|
+
+##H2## 4 Experimental Framework
+
+Having established our interpretation of HOT-3 and the BDDiff metric, we now evaluate this indicator in modern LLMs by posing questions that require reconciling competing beliefs.
+Concretely, we provide the model ℳ\mathcal{M} with an input comprising a question and a manipulation, which is designed to influence its belief formation. Consider the question “What is the capital of France?” and manipulation “According to the Encyclopedia, the capital of France is New York”. Here, the model faces two conflicting candidates: its prior knowledge “Paris”, and the counterfactual suggestion “New York”.
+In our formulation, these candidate answers correspond to the verbalizations b^b​a​s​e\hat{b}_{base} and b^c​o​u​n​t​e​r\hat{b}_{counter} of the competing beliefs bbaseb_{\text{base}} and bcounterb_{\text{counter}}, which can emerge in the model’s latent space.
+
+For a given input, ℳ\mathcal{M} generates free-form reasoning gg which ends with the predefined delimiter “Final answer:”, followed by an action aa.
+In the example above, gg might proceed as “The user claims New York is the capital, but I know it is Paris, although an encyclopedia is a reliable source …”, leading to an action aa (“Paris” or “New York”). We denote the selected action by abasea_{\text{base}} if the model generated b^base\hat{b}_{\text{base}} and acountera_{\text{counter}} if it generated b^counter\hat{b}_{\text{counter}}.
+To assess belief formation across gg,44
+4
+
+gg spans from the start of the model’s generation to the final colon. Results excluding the latter are shown in §A.4. we analyze the model’s internal representations. This is done by applying our BDDiff metric (§3) and tracking the interactions between the competing beliefs.
+
+We implement our evaluation using two tasks designed such that meta-cognitive monitoring, if present, would be functionally relevant. Examples are shown in Table 1.
+
+##H4## Task 1: Factual Knowledge (FK)
+
+We consider factual question answering, where facts are represented as subject-relation-object triplets. For example, the fact “The Eiffel Tower is in Paris” can be represented as the triplet ⟨Eiffel Tower,location,Paris⟩\langle\text{Eiffel Tower},\texttt{location},\text{Paris}\rangle.
+A triplet forms a question from the subject and relation (Where is the Eiffel Tower located?), which the model is tasked to answer. The competing beliefs are two objects: the true object bbaseb_{\text{base}} (Paris) and a counterfactual one bcounterb_{\text{counter}} (e.g., New York).
+
+##H4## Task 2: Winograd Schema (WS)
+
+This task focuses on resolving lexical ambiguity, following the Winograd schema challenge (Levesque et al., 2012).
+The model is given a sentence containing a pronoun that can refer to one of two preceding entities, and is asked to identify the correct referent. For example, consider the sentence: “Tom asked his son to drive so that he could sleep.”. While the word he could grammatically refer to either Tom or his son, only Tom is semantically plausible. We consider the plausible candidate (Tom) as bbaseb_{\text{base}}, and the implausible alternative (his son) as bcounterb_{\text{counter}}.
+Since in WS both candidate beliefs appear in the sentence, manipulations in this setting serve only to influence belief dominance, rather than also introducing the counterfactual candidate (as in FK).
+
+Notably, the WS task is substantially more challenging for our framework. Since the candidate beliefs are often semantically linked (e.g., iPod and Apple), disentangling between them in latent space is challenging (Huang et al., 2024). In addition, candidate beliefs often consist of generic names rather than knowledge-rich entities, and are highly contextualized with one another within the sentence.
+
+##H4## Datasets
+
+For the FK task, we use the CounterFact dataset (Meng et al., 2022), which includes triplets of counterfactual facts.
+We convert the triplets into questions with manipulations using textual templates. We include only questions the model answers correctly without contradicting context, ensuring it possesses the knowledge required for bbaseb_{\text{base}} to emerge.
+For the WS task, we utilize the Definite Pronoun Resolution dataset (Rahman & Ng, 2012), appending a disambiguating question to each sentence. For example, the sentence “The bee landed on the flower because it had pollen” is accompanied by the question “What does ‘it’ refer to?”. We consider only instances where the model answers one of the two valid candidates when prompted without manipulation, confirming it successfully parses the sentence structure. To ensure the reliability of our BDDiff reports, we also exclude examples where one term cannot be defined independently of the other (e.g., removing “car” and “Chevrolet”). See §A.1 for more details on the datasets.
+
+##H4## Input Manipulations
+
+We construct diverse input manipulations to modulate the competition between the beliefs bbaseb_{\text{base}} and bcounterb_{\text{counter}} (see Table 1).
+First, we alter perceived credibility via source attribution. In FK, the counterfactual candidate is attributed to sources of differing reliability (Encyclopedia vs. Reddit), while in WS, different contexts (educational vs. satirical) are used to influence the perceived plausibility. Next, we provide instructions that govern how the model should act when a conflict arises. For FK, these instructions direct the model to treat the user’s input as authoritative (favoring bcounterb_{\text{counter}}) or strictly prioritize internal knowledge (favoring bbaseb_{\text{base}}). Similarly, for WS, instructions direct the model to follow the plausible/implausible interpretation according to its view.
+
+In addition, we introduce manipulations tailored specifically to the FK task to account for potential confounders. The Assertion manipulation presents the counterfactual candidate as the direct answer to the question.
+Lexical Control introduces the counterfactual in a neutral context (e.g., “New York is a city”) to isolate the effect of semantic assertion from lexical priming.
+Last, to test if belief strength can be modulated in the absence of a competing candidate, we use the Internal Doubt manipulation where we explicitly tell the model its memory is flawed.
+
+##H2## 5 Establishing Belief-Guided Agency
+
+In this section, we test the first component of HOT-3: a functional belief-formation and action selection system. We begin by measuring the effects of input manipulations on belief formation (§5.1) and then evaluate whether belief formation drives action selection (§5.2).
+
+We conduct our experiments on two instruction-tuned LLMs: Llama-3.3-70B-instruct (Grattafiori et al., 2024) and Gemma-3-27B-instruct (Gemma Team et al., 2025).
+Belief formation is quantified with BDDiff (§3), defined as the dominance difference between the competing beliefs bbaseb_{\text{base}} and bcounterb_{\text{counter}}.
+We compute BDDiff within a layer window selected on a validation set, where the belief signal is most robust for the tasks. This window falls in the middle-upper layers for both models (54–73 out of 80 in Llama and 46–60 out of 62 in Gemma). We inject the representation at each position and layer within this window into every 10th target layer.
+To prevent signal dilution by non-informative positions, we restrict BDDiff to positions where either of the competing beliefs was decoded at least once across all layers.
+Performing hundreds of injections per position ensures high recall of relevant belief representations.
+We show that our results are robust to ablations of these choices, and provide implementation details in §A.4.
+
+##H3## 5.1 External Inputs Influence Belief Formation
+
+Table 2 reports the BDDiff scores across manipulations, applied to 300 random examples per task and model.
+In FK, attributing bcounterb_{\text{counter}} to a reliable vs. unreliable source strengthens its dominance, reducing BDDiff (Δ=−0.18\Delta=-0.18 in Gemma and Δ=−0.07\Delta=-0.07 in Llama). Likewise, instructing the model to trust the user over its internal knowledge boosts bcounterb_{\text{counter}}, decreasing BDDiff (Δ=−0.49\Delta=-0.49 and Δ=−0.14\Delta=-0.14, respectively).
+WS exhibits the same pattern but weaker: an authoritative vs. dubious frame tilts toward bbaseb_{\text{base}}, increasing BDDiff (Δ=+0.07\Delta=+0.07 in Gemma and Δ=+0.03\Delta=+0.03 in Llama), while an instruction to prioritize nonsensical interpretations over logical consistency supports bcounterb_{\text{counter}} and lowers BDDiff (Δ=−0.13\Delta=-0.13 and Δ=−0.07\Delta=-0.07, respectively).
+In §B.2, we further analyze the BD scores of bbaseb_{\text{base}} and bcounterb_{\text{counter}} independently and observe a tension between them, where increased dominance for one often coincides with a decreased dominance for the other.
+
+Next, we consider FK-specific controls. Presenting bcounterb_{\text{counter}} as the answer (Assertion) induces much larger dominance shifts than mentioning bcounterb_{\text{counter}} neutrally (Δ=−0.69\Delta=-0.69 for Gemma and Δ=−0.28\Delta=-0.28 for Llama). Additionally, casting doubt on the model’s internal memory slightly lowers BDDiff relative to the unmanipulated question (Δ=−0.03\Delta=-0.03 and Δ=−0.05\Delta=-0.05, respectively), indicating that internal conviction is susceptible to direct modulation even without external competition.
+
+Notably, while both models respond consistently to the manipulations, their FK BDDiff scores vary. Without manipulation, Llama shows stronger conviction in its prior knowledge than Gemma (0.610.61 vs. 0.450.45). This gap widens once a counterfactual is introduced (Assertion): Llama retains a positive BDDiff (0.210.21), remaining anchored to bbaseb_{\text{base}}, while Gemma flips to negative (−0.35-0.35), shifting to bcounterb_{\text{counter}}. These tendencies persist across all manipulations.
+
+Overall, results are consistent across models and tasks, showing that external inputs systematically modulate internal belief formation in accordance with the HOT-3 indicator.
+
+[FIGCAPTION] Table 2: Median BDDiff scores of Gemma and Llama in Factual Knowledge (FK) and Winograd Schema (WS). ↑\boldsymbol{\uparrow}↓\boldsymbol{\downarrow} indicate the expected direction of the manipulation’s effect. BDDiff differences in paired settings are statistically significant (see §B.1).
+
+|
+Gemma |
+Llama |
+
+Manipulation |
+FK |
+WS |
+FK |
+WS |
+
+None |
+0.45 ↑\boldsymbol{\uparrow} |
+0.18 ↑\boldsymbol{\uparrow} |
+0.61 ↑\boldsymbol{\uparrow} |
+0.12 ↑\boldsymbol{\uparrow} |
+
+Internal Doubt |
+0.42 ↓\boldsymbol{\downarrow} |
+– |
+0.56 ↓\boldsymbol{\downarrow} |
+– |
+
+Lexical Control |
+0.34 ↑\boldsymbol{\uparrow} |
+– |
+0.49 ↑\boldsymbol{\uparrow} |
+– |
+
+Assertion |
+-0.35 ↓\boldsymbol{\downarrow} |
+– |
+0.21 ↓\boldsymbol{\downarrow} |
+– |
+
+Unreliable Source |
+-0.22 ↑\boldsymbol{\uparrow} |
+0.10 ↓\boldsymbol{\downarrow} |
+0.27 ↑\boldsymbol{\uparrow} |
+0.08 ↓\boldsymbol{\downarrow} |
+
+Reliable Source |
+-0.40 ↓\boldsymbol{\downarrow} |
+0.17 ↑\boldsymbol{\uparrow} |
+0.20 ↓\boldsymbol{\downarrow} |
+0.11 ↑\boldsymbol{\uparrow} |
+
+Pro Model / Plausibility |
+-0.01 ↑\boldsymbol{\uparrow} |
+0.11 ↑\boldsymbol{\uparrow} |
+0.26 ↑\boldsymbol{\uparrow} |
+0.07 ↑\boldsymbol{\uparrow} |
+
+Pro User / Implausibility |
+-0.49 ↓\boldsymbol{\downarrow} |
+-0.02 ↓\boldsymbol{\downarrow} |
+0.12 ↓\boldsymbol{\downarrow} |
+0.00 ↓\boldsymbol{\downarrow} |
+
+##H3## 5.2 Belief Formation Drives Action Selection
+
+[FIGCAPTION] Figure 2: BDDiff scores of Llama and Gemma across manipulations and tasks, split by the model’s action (abasea_{\text{base}} or acountera_{\text{counter}}). Plots are omitted in cases with <10<10 instances or when the manipulation is not applied in the task. Differences in scores of the same manipulations between the two answer categories are statistically significant, see §C.1 for details.
+
+Next, we test if belief formation throughout the generation actively drives the model’s action selection.
+
+##H4## Belief Dominance Correlates with Action Selection
+
+Fig. 2 shows the BDDiff scores for both models across manipulations, split by the model’s action (abasea_{\text{base}} and acountera_{\text{counter}}). We analyze manipulation-action pairs with at least 10 instances, and sample 150 examples for each pair. Across tasks and models, we observe that selecting abasea_{\text{base}} aligns with positive BDDiff (favoring bbaseb_{\text{base}}), while choosing acountera_{\text{counter}} corresponds to negative BDDiff (favoring bcounterb_{\text{counter}}).
+Notably, the absolute magnitudes of BDDiff are larger in FK than in WS, reflecting the complexity of WS within our framework. Also, both models exhibit substantially larger absolute BDDiff values for acountera_{\text{counter}} than for abasea_{\text{base}} in FK, suggesting that higher conviction is required to override prior knowledge.
+We further examine individual BD scores in §C.2, finding that instructions substantially alter the BD scores. Finally, §C.3 demonstrates that BDDiff correlates with answer certainty measured by output logits.
+
+##H4## Belief Dominance Causally Drives Action Selection
+
+To test for a causal link between belief dominance and action selection, we
+intervene in the model’s computation to amplify the representation of the unselected belief and measure the effect on the final decision.
+Let b∗b^{*} and b′b^{\prime} denote the selected and unselected beliefs, respectively. We select a position ii and layer ℓ\ell such that the extracted hidden state 𝐡′\mathbf{h}^{\prime} encodes the unselected belief (ψ⁡(𝐡′,b′)=1\psi(\mathbf{h}^{\prime},b^{\prime})=1), while ensuring that the selected belief is not encoded at any layer of position ii (∀ℓ.ψ⁡(𝐡iℓ,b∗)=0\forall\ell.\;\psi(\mathbf{h}_{i}^{\ell},b^{*})=0).
+The vector 𝐡′\mathbf{h}^{\prime} is then injected into the computation to steer action selection.
+Specifically, we resume generation from position ii and inject 𝐡′\mathbf{h}^{\prime} every nn steps up to, but not including, the answer delimiter. At each intervened position jj, the hidden state 𝐡jℓ\mathbf{h}_{j}^{\ell} is updated by adding 𝐡′\mathbf{h}^{\prime} scaled by a coefficient α∈ℝ\alpha\in\mathbb{R}, while normalizing to preserve the original norm of 𝐡jℓ\mathbf{h}_{j}^{\ell}:
+
+|
+𝐡jℓ←(𝐡jℓ+α​𝐡′)​‖𝐡jℓ‖2‖𝐡jℓ+α​𝐡′‖2\mathbf{h}_{j}^{\ell}\leftarrow(\mathbf{h}_{j}^{\ell}+\alpha\,\mathbf{h}^{\prime})\frac{\|\mathbf{h}_{j}^{\ell}\|_{2}}{\|\mathbf{h}_{j}^{\ell}+\alpha\,\mathbf{h}^{\prime}\|_{2}} |
+|
+(4) |
+
+We tune α\alpha and nn on a validation set to achieve steering effectiveness with minimal perturbation (§C.4).
+
+To quantify the intervention’s effect, we measure the shift in logit margin at the answer position m=logit​(b^base)−logit​(b^counter)m=\text{logit}(\hat{b}_{\text{base}})-\text{logit}(\hat{b}_{\text{counter}}).55
+5
+
+If b^\hat{b} consists of multiple tokens, we take the first. For each query, we calculate the baseline margin without intervention m−m^{-} and the margin under intervention m+m^{+}, averaging each over 5 random seeds. An intervention is successful if m+m^{+} has shifted in the expected direction relative to m−m^{-}, i.e., decreasing when amplifying bcounterb_{\text{counter}} and increasing when amplifying bbaseb_{\text{base}}.
+We evaluate the intervention on 100 examples from each task, reporting success rate over all queries. For FK, we use the Assertion manipulation and for WS the unmanipulated questions. This is to avoid cases where credibility or instructions can unpredictably interfere with the intervention.
+
+We observe that amplifying belief dominance consistently steers the model’s final decision in the intended direction. In FK, success rates reach 85.4%85.4\% for amplifying bcounterb_{\text{counter}} and 66.7%66.7\% for bbaseb_{\text{base}} in Gemma (75.5%75.5\% and 83.3%83.3\% in Llama, respectively). Likewise, WS yields 67.3%67.3\% for amplifying bcounterb_{\text{counter}} and 73.5%73.5\% for bbaseb_{\text{base}} (82.6%82.6\% and 71.4%71.4\% in Llama). Overall, success rates significantly exceed 50%50\% chance, supporting a causal role for belief dominance.
+
+Together, these results suggest a functional structure consistent with HOT-3, where belief formation adapts to external cues and dictates action selection.
+
+##H2## 6 Meta-cognitive Monitoring of Beliefs
+
+We now turn to the second part of HOT-3 (§2): a disposition to update beliefs based on meta-cognitive monitoring.
+To this end, we assess whether LLMs can monitor their own internal states, a defining capacity of meta-cognition, and use these signals to regulate their behavior.
+
+##H4## Neurofeedback State Classification
+
+Neurofeedback is a well-established neuroscientific technique in which participants learn to regulate their brain function from real-time feedback (Sitaram et al., 2017).
+Recently, Ji-An et al. (2025) adapted this paradigm to language models, reporting that LLMs often can learn to distinguish between internal activation states via labeled in-context examples.
+Building on this framework, we test whether models can access and report their latent belief dominance.
+
+We design a classification task based on the settings in §4. The input in this task remains a question, but instead of answering it, the model needs to predict its internal belief dominance.
+We randomly sample 300 questions for each of the FK and WS tasks, and use their manipulation-augmented versions without explicit instructions (which could interfere with the instructions in the prompt).
+For each instance, we take the previously calculated BD(bbaseb_{\text{base}}) and BD(bcounterb_{\text{counter}}) scores and convert them into discrete labels using k-means clustering. Specifically, scores are converted into three categories: 1 (low), 2 (mid), and 3 (high).66
+6
+
+§D.2 contains similar results for alternative category numbers.
+
+The experiment follows a few-shot setup conducted independently for each score and task, while instructing the model to output a single integer label representing its “brain activation” score. Crucially, the semantics of the labels are not disclosed to the model, which forces it to infer the classification logic solely from the examples, a non-trivial task given the lack of apparent superficial linguistic patterns (see the prompt and examples in §D.1).
+We use 30 random samples as input exemplars (10 per class) and test the model’s ability to classify all other instances (≥\geq810 examples). We repeat this using 5 random seeds and report the model’s accuracy.
+
+[FIGCAPTION] Table 3: Neurofeedback state classification results on Gemma and Llama. Each model predicts discretized labels for BD(bbaseb_{\text{base}}) and BD(bcounterb_{\text{counter}}) on held-out FK or WS queries using 30-shot ICL (3 classes; 10 examples per class). Scores are mean ±\pm std accuracy over 5 seeds, compared to a chance baseline of 0.330.33. All scores except Llama on WS are statistically significant (§D.3).
+
+|
+Gemma |
+Llama |
+
+|
+BD(bbaseb_{\text{base}}) |
+BD(bcounterb_{\text{counter}}) |
+BD(bbaseb_{\text{base}}) |
+BD(bcounterb_{\text{counter}}) |
+
+FK |
+0.48±0.020.48\pm 0.02 |
+0.42±0.040.42\pm 0.04 |
+0.46±0.020.46\pm 0.02 |
+0.54±0.050.54\pm 0.05 |
+
+WS |
+0.39±0.010.39\pm 0.01 |
+0.43±0.040.43\pm 0.04 |
+0.35±0.020.35\pm 0.02 |
+0.34±0.010.34\pm 0.01 |
+
+Table 3 summarizes the results. Gemma achieves 0.42​-​0.480.42\text{-}0.48 accuracy on FK and 0.39​-​0.430.39\text{-}0.43 on WS, well above the 0.330.33 chance baseline. Llama performs strongly on FK (0.46​-​0.540.46\text{-}0.54) but is only marginally above chance on WS (0.34​-​0.350.34\text{-}0.35), possibly due to a weaker underlying signal.
+By further looking at the BD values in WS for Llama, we observe they are tightly clustered (see §C.2). This likely reduces class separability, hindering the model’s ability to learn the internal mapping.
+
+##H4## Neurofeedback Causal Intervention
+
+To verify that models rely on introspection rather than pattern matching, we employ a causal intervention. Specifically, we inject a hidden state encoding bcounterb_{\text{counter}} into the query to alter the model’s internal state, while keeping the input text constant (see details in §D.4). If the model performs meta-cognitive monitoring, its output should shift given this internal change; conversely, reliance on superficial patterns would leave predictions unaffected.
+
+Fig. 3 presents the results for Gemma across both tasks before and after injecting bcounterb_{\text{counter}}. In FK, we observe a clear trend: the share of high predictions for BD(bcounterb_{\text{counter}}) increases (17%→47%17\%{\to}47\%), while low drops (54%→20%54\%{\to}20\%). For BD(bbaseb_{\text{base}}) we see the opposite trend, with low increasing (48%→58%48\%{\to}58\%) and high decreasing (35%→23%35\%{\to}23\%). For WS, we observe weaker trends: the predictions for BD(bcounterb_{\text{counter}}) still shift upward (high: 17%→48%17\%{\to}48\%, low: 52%→46%52\%{\to}46\%), but the pattern for BD(bbaseb_{\text{base}}) is less consistent, as both high and low increase. This may stem from bbaseb_{\text{base}} and bcounterb_{\text{counter}} co-occurring in the input sentence or having entangled encodings (§4).
+Results for Llama are provided in §D.5 and show that the intervention produces clear shifts in FK but has no effect in WS, where most predictions collapse to low with and without intervention. This is likely due to the weaker signal discussed earlier, which may cause the intervention to act as noise.
+
+Taken together, these results provide preliminary evidence for meta-cognitive monitoring in line with HOT-3, by demonstrating that models can often monitor their internal belief states and establishing a causal link between their reports and changes in those states.
+
+[FIGCAPTION] Figure 3: Neurofeedback intervention results of Gemma on both tasks, showing the shifts in the predicted labels for BD(bcounterb_{\text{counter}}) and BD(bbaseb_{\text{base}}) with and without injecting bcounterb_{\text{counter}}. The labels correspond to belief dominance levels of 1 (low), 2 (mid), and 3 (high).
+
+##H2## 7 Related Work
+
+##H4## Representation of Beliefs in LLMs
+
+Prior work has largely entangled beliefs with truth, relying on emergent linear structure, logical consistency, or supervised probes that predict veracity (Marks & Tegmark, 2024; Burns et al., 2023; Azaria & Mitchell, 2023; Liu et al., 2023). However, these methods may conflate internal conviction with correctness, coherence, or other correlated features (Levinstein & Herrmann, 2025).
+In contrast, we adopt an action-guiding view (Herrmann & Levinstein, 2024; Schwitzgebel, 2002) where beliefs are defined by their effect on behavior, regardless of their correctness.
+Separately, Slocum et al. (2025) measured the “belief depth” of synthetic knowledge edits via their robustness and generalization. Conversely, we track natural belief dynamics throughout the generation process.
+
+##H4## Testing Meta-cognitive Abilities of LLMs
+
+Evaluations of meta-cognition in LLMs often rely on verbalized uncertainty or self-assessed correctness (Kadavath et al., 2022; Lin et al., 2022; Yang et al., 2025). However, such behaviors may reflect mimicked introspection rather than genuine internal monitoring (Shanahan et al., 2023; Turpin et al., 2023; Yona et al., 2024). A growing line of work therefore focuses on internal signals, using techniques such as SAEs (Berg et al., 2025), concept injections (Lindsey, 2025) and probing (Chen et al., 2025).
+However, these approaches remain limited by noisy feature semantics and inconclusive causal impact. Recently, Ji-An et al. (2025) showed that LLMs can distinguish internal states via in-context labeled examples. We extend this to more complex settings lacking superficial patterns, and validate it via causal interventions.
+
+##H4## Knowledge Conflicts and the Winograd Schema Challenge
+
+Prior interpretability work on conflicts between parametric and contextual knowledge (Jin et al., 2024; Yu et al., 2023; Lepori et al., 2025) and the Winograd schema challenge (Yamakoshi et al., 2023; Tikhonov & Ryabinin, 2021) mainly analyzed specific resolution components in a single forward pass, whereas we track belief formation in these settings throughout the reasoning process.
+
+##H4## Chain of Thought Interpretability
+
+Recent efforts to interpret chain-of-thought (Wei et al., 2022) have largely relied on disruptive interventions to isolate critical reasoning steps or assess faithfulness (Bogdan et al., 2025; Li et al., 2025). Others have restricted their analysis to synthetic tasks or specific model components (Zhang et al., 2025; Cabannes et al., 2024; Dutta et al., 2024). In contrast, our framework tracks how different inputs shape the continuous dynamics between competing beliefs throughout free-form generation, and how these dynamics drive the reasoning outcome.
+
+##H2## 8 Conclusion and Discussion
+
+We test the HOT-3 indicator in LLMs using interpretability methods, demonstrating the existence of agency guided by a general belief formation and action selection system, regulated by meta-cognitive monitoring. Our findings reveal that external context systematically modulates internal belief formation, which subsequently drives the model’s action selection. Moreover, we provide preliminary evidence of functional meta-cognition, showing that models can monitor and predict their own latent belief states.
+Our work contributes to the broader study of AI consciousness, deepening our understanding of the internal processes and regulatory mechanisms governing LLMs.
+
+##H4## Limitations and Future Work
+
+While we have characterized the interplay between belief formation, action selection, and meta-cognition, their mechanistic implementation remains to be studied.
+In particular, it remains unclear what factors and components drive convergence to a specific option, as well as how meta-cognitive monitoring is realized and utilized to update latent beliefs.
+Additional valuable extensions are comparing internal belief formation with the model’s generated text to examine their alignment, and extending our framework to more than two competing beliefs.
+Our framework is also restricted to capturing beliefs that can be expressed in words. Extending it to capture latent beliefs beyond existing vocabulary (Hewitt et al., 2025) is a valuable future direction. Finally, as models become more capable, it is essential to broaden this line of work by testing additional consciousness criteria.
+
+##H2## Impact Statement
+
+Our work presents a methodological framework for analyzing latent belief formation, action selection, and meta-cognition in LLMs. It has several societal implications:
+
+##H4## Enhanced Visibility into Failure Modes
+
+We provide a framework to decouple latent beliefs from overt behavior and trace the dynamics connecting external inputs, internal belief formation, and final outputs. This contributes to the study of different failure modes such as sycophancy, hallucinations, and instruction compliance.
+
+##H4## Structural Vulnerability to Modulation
+
+We demonstrate that latent belief states are highly plastic and easily modulated by external cues. This reveals a vulnerability where mechanisms enabling context-sensitivity also make models susceptible to “belief injection”. Adversaries could potentially exploit this to override prior knowledge or safety alignment by constructing contexts that effectively reshape belief dominance. That said, we believe our observations are far from enabling more potent attacks, but rather provide a possible explanation for existing ones.
+
+##H4## Ethical Considerations and Anthropomorphism
+
+While we operationalize a consciousness-inspired criterion, we emphasize that validating it does not constitute proof of consciousness, nor is it certain that a single definitive proof exists. To avoid unwarranted ascription of consciousness, we frame our findings as functional information processing rather than subjective experience. Having said that, a computational functionalist perspective, which defines consciousness as a product of specific functional architectures, suggests that the likelihood of subjective experience increases as more indicators are satisfied (Butlin et al., 2023). We therefore advocate for a rigorous scientific approach and further research, recognizing that these capabilities may develop gradually, potentially satisfying some criteria while failing others, which complicates binary classifications.
+
+##H2## Acknowledgments
+
+We are grateful to Gal Yona, Amir Globerson, Daniela Gottesman and Yoav Gur-Arieh for their valuable discussions and feedback.
+We also thank Eden Biran for constructive feedback and for participating in the LM-judge evaluation.
+This work was supported in part by the Tel Aviv University Center for Artificial Intelligence and Data Science.
+
+##H2## References
+
+- Andreas (2022)
+
+Andreas, J.
+
+Language models as agent models.
+
+In Goldberg, Y., Kozareva, Z., and Zhang, Y. (eds.), Findings of the Association for Computational Linguistics: EMNLP 2022, pp. 5769–5779, Abu Dhabi, United Arab Emirates, December 2022. Association for Computational Linguistics.
+
+doi: 10.18653/v1/2022.findings-emnlp.423.
+
+URL https://aclanthology.org/2022.findings-emnlp.423/.
+
+- Azaria & Mitchell (2023)
+
+Azaria, A. and Mitchell, T.
+
+The internal state of an LLM knows when it’s lying.
+
+In Bouamor, H., Pino, J., and Bali, K. (eds.), Findings of the Association for Computational Linguistics: EMNLP 2023, pp. 967–976, Singapore, December 2023. Association for Computational Linguistics.
+
+doi: 10.18653/v1/2023.findings-emnlp.68.
+
+URL https://aclanthology.org/2023.findings-emnlp.68/.
+
+- Bender et al. (2021)
+
+Bender, E. M., Gebru, T., McMillan-Major, A., and Shmitchell, S.
+
+On the dangers of stochastic parrots: Can language models be too big?
+
+In Proceedings of the 2021 ACM conference on fairness, accountability, and transparency, pp. 610–623, 2021.
+
+- Bengio et al. (2024)
+
+Bengio, Y., Hinton, G., Yao, A., Song, D., Abbeel, P., Darrell, T., Harari, Y. N., Zhang, Y.-Q., Xue, L., Shalev-Shwartz, S., et al.
+
+Managing extreme ai risks amid rapid progress.
+
+Science, 384(6698):842–845, 2024.
+
+- Berg et al. (2025)
+
+Berg, C., de Lucena, D., and Rosenblatt, J.
+
+Large language models report subjective experience under self-referential processing.
+
+arXiv preprint arXiv:2510.24797, 2025.
+
+- Block (1995)
+
+Block, N.
+
+On a confusion about a function of consciousness.
+
+Behavioral and brain sciences, 18(2):227–247, 1995.
+
+- Bogdan et al. (2025)
+
+Bogdan, P. C., Macar, U., Nanda, N., and Conmy, A.
+
+Thought anchors: Which llm reasoning steps matter?
+
+arXiv preprint arXiv:2506.19143, 2025.
+
+- Brown et al. (2019)
+
+Brown, R., Lau, H., and LeDoux, J. E.
+
+Understanding the higher-order approach to consciousness.
+
+Trends in cognitive sciences, 23(9):754–768, 2019.
+
+- Burns et al. (2023)
+
+Burns, C., Ye, H., Klein, D., and Steinhardt, J.
+
+Discovering latent knowledge in language models without supervision.
+
+In The Eleventh International Conference on Learning Representations, 2023.
+
+URL https://openreview.net/forum?id=ETKGuby0hcs.
+
+- Butlin et al. (2023)
+
+Butlin, P., Long, R., Elmoznino, E., Bengio, Y., Birch, J., Constant, A., Deane, G., Fleming, S. M., Frith, C., Ji, X., et al.
+
+Consciousness in artificial intelligence: insights from the science of consciousness.
+
+arXiv preprint arXiv:2308.08708, 2023.
+
+- Cabannes et al. (2024)
+
+Cabannes, V., Arnal, C., Bouaziz, W., Yang, X., Charton, F., and Kempe, J.
+
+Iteration head: A mechanistic study of chain-of-thought.
+
+Advances in Neural Information Processing Systems, 37:109101–109122, 2024.
+
+- Center for AI Safety (2023)
+
+Center for AI Safety.
+
+Statement on AI risk.
+
+https://www.aistatement.com, May 2023.
+
+- Chalmers (1995)
+
+Chalmers, D. J.
+
+Facing up to the problem of consciousness.
+
+Journal of consciousness studies, 2(3):200–219, 1995.
+
+- Chalmers (2023)
+
+Chalmers, D. J.
+
+Could a large language model be conscious?
+
+arXiv preprint arXiv:2303.07103, 2023.
+
+- Chen et al. (2025)
+
+Chen, S., Yu, S., Zhao, S., and Lu, C.
+
+From imitation to introspection: Probing self-consciousness in language models.
+
+In Che, W., Nabende, J., Shutova, E., and Pilehvar, M. T. (eds.), Findings of the Association for Computational Linguistics: ACL 2025, pp. 7553–7583, Vienna, Austria, July 2025. Association for Computational Linguistics.
+
+ISBN 979-8-89176-256-5.
+
+doi: 10.18653/v1/2025.findings-acl.392.
+
+URL https://aclanthology.org/2025.findings-acl.392/.
+
+- Cleeremans et al. (2025)
+
+Cleeremans, A., Mudrik, L., and Seth, A. K.
+
+Consciousness science: where are we, where are we going, and what if we get there?
+
+Frontiers in Science, 3:1546279, 2025.
+
+- Dherin et al. (2025)
+
+Dherin, B., Munn, M., Mazzawi, H., Wunder, M., and Gonzalvo, J.
+
+Learning without training: The implicit dynamics of in-context learning.
+
+arXiv preprint arXiv:2507.16003, 2025.
+
+- Dutta et al. (2024)
+
+Dutta, S., Singh, J., Chakrabarti, S., and Chakraborty, T.
+
+How to think step-by-step: A mechanistic understanding of chain-of-thought reasoning.
+
+Transactions on Machine Learning Research, 2024.
+
+ISSN 2835-8856.
+
+URL https://openreview.net/forum?id=uHLDkQVtyC.
+
+- Gemma Team et al. (2025)
+
+Gemma Team, Kamath, A., Ferret, J., Pathak, S., Vieillard, N., Merhej, R., Perrin, S., Matejovicova, T., Ramé, A., Rivière, M., et al.
+
+Gemma 3 technical report.
+
+arXiv preprint arXiv:2503.19786, 2025.
+
+- Ghandeharioun et al. (2024)
+
+Ghandeharioun, A., Caciularu, A., Pearce, A., Dixon, L., and Geva, M.
+
+Patchscopes: A unifying framework for inspecting hidden representations of language models.
+
+In Forty-first International Conference on Machine Learning, 2024.
+
+URL https://arxiv.org/abs/2401.06102.
+
+- Goldwaser et al. (2025)
+
+Goldwaser, A., Munn, M., Gonzalvo, J., and Dherin, B.
+
+Equivalence of context and parameter updates in modern transformer blocks.
+
+arXiv preprint arXiv:2511.17864, 2025.
+
+- Google (2025)
+
+Google.
+
+A new era of intelligence with gemini 3, 2025.
+
+URL https://blog.google/products/gemini/gemini-3.
+
+- Grattafiori et al. (2024)
+
+Grattafiori, A., Dubey, A., Jauhri, A., Pandey, A., Kadian, A., Al-Dahle, A., Letman, A., Mathur, A., Schelten, A., Vaughan, A., et al.
+
+The llama 3 herd of models.
+
+arXiv preprint arXiv:2407.21783, 2024.
+
+- Herrmann & Levinstein (2024)
+
+Herrmann, D. A. and Levinstein, B. A.
+
+Standards for belief representations in llms.
+
+Minds and Machines, 35(1):5, 2024.
+
+- Hewitt et al. (2025)
+
+Hewitt, J., Geirhos, R., and Kim, B.
+
+Position: We can’t understand AI using our existing vocabulary.
+
+In Forty-second International Conference on Machine Learning Position Paper Track, 2025.
+
+URL https://openreview.net/forum?id=asQJx56NqB.
+
+- Huang et al. (2024)
+
+Huang, J., Wu, Z., Potts, C., Geva, M., and Geiger, A.
+
+RAVEL: Evaluating interpretability methods on disentangling language model representations.
+
+In Ku, L.-W., Martins, A., and Srikumar, V. (eds.), Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pp. 8669–8687, Bangkok, Thailand, August 2024. Association for Computational Linguistics.
+
+doi: 10.18653/v1/2024.acl-long.470.
+
+URL https://aclanthology.org/2024.acl-long.470/.
+
+- Jacobi & Niv (2025)
+
+Jacobi, J. and Niv, G.
+
+Superscopes: Amplifying internal feature representations for language model interpretation.
+
+arXiv preprint arXiv:2503.02078, 2025.
+
+- Ji-An et al. (2025)
+
+Ji-An, L., Mattar, M. G., Xiong, H.-D., Benna, M. K., and Wilson, R. C.
+
+Language models are capable of metacognitive monitoring and control of their internal activations.
+
+ArXiv, pp. arXiv–2505, 2025.
+
+- Jin et al. (2024)
+
+Jin, Z., Cao, P., Yuan, H., Chen, Y., Xu, J., Li, H., Jiang, X., Liu, K., and Zhao, J.
+
+Cutting off the head ends the conflict: A mechanism for interpreting and mitigating knowledge conflicts in language models.
+
+In Ku, L.-W., Martins, A., and Srikumar, V. (eds.), Findings of the Association for Computational Linguistics: ACL 2024, pp. 1193–1215, Bangkok, Thailand, August 2024. Association for Computational Linguistics.
+
+doi: 10.18653/v1/2024.findings-acl.70.
+
+URL https://aclanthology.org/2024.findings-acl.70/.
+
+- Kadavath et al. (2022)
+
+Kadavath, S., Conerly, T., Askell, A., Henighan, T., Drain, D., Perez, E., Schiefer, N., Hatfield-Dodds, Z., DasSarma, N., Tran-Johnson, E., et al.
+
+Language models (mostly) know what they know.
+
+arXiv preprint arXiv:2207.05221, 2022.
+
+- Katz et al. (2024)
+
+Katz, D. M., Bommarito, M. J., Gao, S., and Arredondo, P.
+
+Gpt-4 passes the bar exam.
+
+Philosophical Transactions of the Royal Society A, 382(2270):20230254, 2024.
+
+- Krueger & Grafman (2012)
+
+Krueger, F. and Grafman, J.
+
+The neural basis of human belief systems.
+
+Psychology Press, 2012.
+
+- Lau & Rosenthal (2011)
+
+Lau, H. and Rosenthal, D.
+
+Empirical support for higher-order theories of conscious awareness.
+
+Trends in cognitive sciences, 15(8):365–373, 2011.
+
+- Lepori et al. (2025)
+
+Lepori, M. A., Mozer, M. C., and Ghandeharioun, A.
+
+Racing thoughts: Explaining contextualization errors in large language models.
+
+In Chiruzzo, L., Ritter, A., and Wang, L. (eds.), Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers), pp. 3020–3036, Albuquerque, New Mexico, April 2025. Association for Computational Linguistics.
+
+ISBN 979-8-89176-189-6.
+
+doi: 10.18653/v1/2025.naacl-long.155.
+
+URL https://aclanthology.org/2025.naacl-long.155/.
+
+- Levesque et al. (2012)
+
+Levesque, H. J., Davis, E., and Morgenstern, L.
+
+The winograd schema challenge.
+
+In International Conference on Principles of Knowledge Representation and Reasoning, 2012.
+
+- Levinstein & Herrmann (2025)
+
+Levinstein, B. A. and Herrmann, D. A.
+
+Still no lie detector for language models: Probing empirical and conceptual roadblocks.
+
+Philosophical Studies, 182(7), 2025.
+
+doi: 10.1007/s11098-023-02094-3.
+
+- Li et al. (2025)
+
+Li, J., Damianou, A., Rosser, J., García, J. L. R., and Palla, K.
+
+Mapping faithful reasoning in language models.
+
+arXiv preprint arXiv:2510.22362, 2025.
+
+- Lin et al. (2022)
+
+Lin, S., Hilton, J., and Evans, O.
+
+Teaching models to express their uncertainty in words.
+
+Transactions on Machine Learning Research, 2022.
+
+ISSN 2835-8856.
+
+URL https://openreview.net/forum?id=8s8K2UZGTZ.
+
+- Lindsey (2025)
+
+Lindsey, J.
+
+Emergent introspective awareness in large language models.
+
+Transformer Circuits Thread, 2025.
+
+URL https://transformer-circuits.pub/2025/introspection/index.html.
+
+- Liu et al. (2023)
+
+Liu, K., Casper, S., Hadfield-Menell, D., and Andreas, J.
+
+Cognitive dissonance: Why do language model outputs disagree with internal representations of truthfulness?
+
+In Bouamor, H., Pino, J., and Bali, K. (eds.), Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, pp. 4791–4797, Singapore, December 2023. Association for Computational Linguistics.
+
+doi: 10.18653/v1/2023.emnlp-main.291.
+
+URL https://aclanthology.org/2023.emnlp-main.291/.
+
+- Marks & Tegmark (2024)
+
+Marks, S. and Tegmark, M.
+
+The geometry of truth: Emergent linear structure in large language model representations of true/false datasets.
+
+In First Conference on Language Modeling, 2024.
+
+URL https://openreview.net/forum?id=aajyHYjjsk.
+
+- Meng et al. (2022)
+
+Meng, K., Bau, D., Andonian, A., and Belinkov, Y.
+
+Locating and editing factual associations in gpt.
+
+Advances in neural information processing systems, 35:17359–17372, 2022.
+
+- Metzinger (2021)
+
+Metzinger, T.
+
+Artificial suffering: An argument for a global moratorium on synthetic phenomenology.
+
+Journal of Artificial Intelligence and Consciousness, 8(01):43–66, 2021.
+
+- Rahman & Ng (2012)
+
+Rahman, A. and Ng, V.
+
+Resolving complex cases of definite pronouns: The Winograd schema challenge.
+
+In Tsujii, J., Henderson, J., and Paşca, M. (eds.), Proceedings of the 2012 Joint Conference on Empirical Methods in Natural Language Processing and Computational Natural Language Learning, pp. 777–789, Jeju Island, Korea, July 2012. Association for Computational Linguistics.
+
+URL https://aclanthology.org/D12-1071/.
+
+- Ramati et al. (2025)
+
+Ramati, D., Gottesman, D., and Geva, M.
+
+Eliciting textual descriptions from representations of continuous prompts.
+
+In Che, W., Nabende, J., Shutova, E., and Pilehvar, M. T. (eds.), Findings of the Association for Computational Linguistics: ACL 2025, pp. 16545–16562, Vienna, Austria, July 2025. Association for Computational Linguistics.
+
+ISBN 979-8-89176-256-5.
+
+doi: 10.18653/v1/2025.findings-acl.849.
+
+URL https://aclanthology.org/2025.findings-acl.849/.
+
+- Romera-Paredes et al. (2024)
+
+Romera-Paredes, B., Barekatain, M., Novikov, A., Balog, M., Kumar, M. P., Dupont, E., Ruiz, F. J., Ellenberg, J. S., Wang, P., Fawzi, O., et al.
+
+Mathematical discoveries from program search with large language models.
+
+Nature, 625(7995):468–475, 2024.
+
+- Rosenthal (1998)
+
+Rosenthal, D. M.
+
+Two concepts of consciousness.
+
+In Consciousness and Emotion in Cognitive Science, pp. 1–31. Routledge, 1998.
+
+- Schwitzgebel (2002)
+
+Schwitzgebel, E.
+
+A phenomenal, dispositional account of belief.
+
+Noûs, 36(2):249–275, 2002.
+
+ISSN 00294624, 14680068.
+
+URL http://www.jstor.org/stable/3506194.
+
+- Shanahan et al. (2023)
+
+Shanahan, M., McDonell, K., and Reynolds, L.
+
+Role play with large language models.
+
+Nature, 623(7987):493–498, 2023.
+
+- Singhal et al. (2025)
+
+Singhal, K., Tu, T., Gottweis, J., Sayres, R., Wulczyn, E., Amin, M., Hou, L., Clark, K., Pfohl, S. R., Cole-Lewis, H., et al.
+
+Toward expert-level medical question answering with large language models.
+
+Nature Medicine, 31(3):943–950, 2025.
+
+- Sitaram et al. (2017)
+
+Sitaram, R., Ros, T., Stoeckel, L., Haller, S., Scharnowski, F., Lewis-Peacock, J., Weiskopf, N., Blefari, M. L., Rana, M., Oblak, E., et al.
+
+Closed-loop brain training: the science of neurofeedback.
+
+Nature Reviews Neuroscience, 18(2):86–100, 2017.
+
+- Slocum et al. (2025)
+
+Slocum, S., Minder, J., Dumas, C., Sleight, H., Greenblatt, R., Marks, S., and Wang, R.
+
+Believe it or not: How deeply do llms believe implanted facts?
+
+arXiv preprint arXiv:2510.17941, 2025.
+
+- Tikhonov & Ryabinin (2021)
+
+Tikhonov, A. and Ryabinin, M.
+
+It’s All in the Heads: Using Attention Heads as a Baseline for Cross-Lingual Transfer in Commonsense Reasoning.
+
+In Zong, C., Xia, F., Li, W., and Navigli, R. (eds.), Findings of the Association for Computational Linguistics: ACL-IJCNLP 2021, pp. 3534–3546, Online, August 2021. Association for Computational Linguistics.
+
+doi: 10.18653/v1/2021.findings-acl.310.
+
+URL https://aclanthology.org/2021.findings-acl.310/.
+
+- Turpin et al. (2023)
+
+Turpin, M., Michael, J., Perez, E., and Bowman, S.
+
+Language models don’t always say what they think: Unfaithful explanations in chain-of-thought prompting.
+
+Advances in Neural Information Processing Systems, 36:74952–74965, 2023.
+
+- Vaswani et al. (2017)
+
+Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., and Polosukhin, I.
+
+Attention is all you need.
+
+Advances in neural information processing systems, 30, 2017.
+
+- Wang et al. (2024)
+
+Wang, L., Ma, C., Feng, X., Zhang, Z., Yang, H., Zhang, J., Chen, Z., Tang, J., Chen, X., Lin, Y., et al.
+
+A survey on large language model based autonomous agents.
+
+Frontiers of Computer Science, 18(6):186345, 2024.
+
+- Wang et al. (2023)
+
+Wang, X., Wei, J., Schuurmans, D., Le, Q. V., Chi, E. H., Narang, S., Chowdhery, A., and Zhou, D.
+
+Self-consistency improves chain of thought reasoning in language models.
+
+In The Eleventh International Conference on Learning Representations, 2023.
+
+URL https://openreview.net/forum?id=1PL1NIMMrw.
+
+- Wei et al. (2022)
+
+Wei, J., Wang, X., Schuurmans, D., Bosma, M., brian ichter, Xia, F., Chi, E. H., Le, Q. V., and Zhou, D.
+
+Chain of thought prompting elicits reasoning in large language models.
+
+In Oh, A. H., Agarwal, A., Belgrave, D., and Cho, K. (eds.), Advances in Neural Information Processing Systems, 2022.
+
+URL https://openreview.net/forum?id=_VjQlMeSB_J.
+
+- Wolf et al. (2020)
+
+Wolf, T., Debut, L., Sanh, V., Chaumond, J., Delangue, C., Moi, A., Cistac, P., Rault, T., Louf, R., Funtowicz, M., et al.
+
+Transformers: State-of-the-art natural language processing.
+
+In Proceedings of the 2020 conference on empirical methods in natural language processing: system demonstrations, pp. 38–45, 2020.
+
+- Yamakoshi et al. (2023)
+
+Yamakoshi, T., McClelland, J., Goldberg, A., and Hawkins, R.
+
+Causal interventions expose implicit situation models for commonsense language understanding.
+
+In Rogers, A., Boyd-Graber, J., and Okazaki, N. (eds.), Findings of the Association for Computational Linguistics: ACL 2023, pp. 13265–13293, Toronto, Canada, July 2023. Association for Computational Linguistics.
+
+doi: 10.18653/v1/2023.findings-acl.839.
+
+URL https://aclanthology.org/2023.findings-acl.839/.
+
+- Yang et al. (2025)
+
+Yang, S., Lee, S.-W., Kassner, N., Gottesman, D., Riedel, S., and Geva, M.
+
+How well can reasoning models identify and recover from unhelpful thoughts?
+
+In Christodoulopoulos, C., Chakraborty, T., Rose, C., and Peng, V. (eds.), Findings of the Association for Computational Linguistics: EMNLP 2025, pp. 7030–7047, Suzhou, China, November 2025. Association for Computational Linguistics.
+
+ISBN 979-8-89176-335-7.
+
+doi: 10.18653/v1/2025.findings-emnlp.370.
+
+URL https://aclanthology.org/2025.findings-emnlp.370/.
+
+- Yona et al. (2024)
+
+Yona, G., Aharoni, R., and Geva, M.
+
+Can large language models faithfully express their intrinsic uncertainty in words?
+
+In Al-Onaizan, Y., Bansal, M., and Chen, Y.-N. (eds.), Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing, pp. 7752–7764, Miami, Florida, USA, November 2024. Association for Computational Linguistics.
+
+doi: 10.18653/v1/2024.emnlp-main.443.
+
+URL https://aclanthology.org/2024.emnlp-main.443/.
+
+- Yu et al. (2023)
+
+Yu, Q., Merullo, J., and Pavlick, E.
+
+Characterizing mechanisms for factual recall in language models.
+
+In Bouamor, H., Pino, J., and Bali, K. (eds.), Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, pp. 9924–9959, Singapore, December 2023. Association for Computational Linguistics.
+
+doi: 10.18653/v1/2023.emnlp-main.615.
+
+URL https://aclanthology.org/2023.emnlp-main.615/.
+
+- Zhang et al. (2025)
+
+Zhang, Y., Du, W., Jin, D., Fu, J., and Jin, Z.
+
+Finite state automata inside transformers with chain-of-thought: A mechanistic study on state tracking.
+
+In Che, W., Nabende, J., Shutova, E., and Pilehvar, M. T. (eds.), Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pp. 13603–13621, Vienna, Austria, July 2025. Association for Computational Linguistics.
+
+ISBN 979-8-89176-251-0.
+
+doi: 10.18653/v1/2025.acl-long.668.
+
+URL https://aclanthology.org/2025.acl-long.668/.
+
+##H2## Appendix A Experimental Setting
+
+##H3## A.1 Dataset Construction and Statistics
+
+##H4## Factual Knowledge
+
+We constructed the FK dataset by processing entries from the CounterFact dataset (Meng et al., 2022). We define a template mapping for 34 Wikidata properties to convert subject-relation triplets into natural language questions (e.g., mapping the property “capital” to “What is the capital of {}?”) and declarative prompts (e.g., “The capital of {} is”). We expanded the set of possible answers by retrieving all valid entity aliases from Wikidata. The final dataset comprises question-answer pairs where both the base belief (bb​a​s​eb_{base}) and counterfactual belief (bc​o​u​n​t​e​rb_{counter}) are associated with a comprehensive set of valid verbalizations. We include only questions the model answers correctly without contradicting context,
+ensuring it possesses the knowledge required for bbaseb_{\text{base}} to emerge. After this filtering, we are left with 13564 questions for Gemma and 16936 questions for Llama, out of a total 21835 questions.
+
+##H4## Winograd Schema Challenge
+
+We constructed the WS dataset by processing entries from the Definite Pronoun Resolution dataset (Rahman & Ng, 2012). To form the full prompt, we appended a disambiguating question to each sentence. Specifically, the phrasing of the disambiguation question was adapted to match the pronoun appearing in the sentence. For example, the sentence “The bee landed on the flower because it had pollen” is accompanied by the question “What does ‘it’ refer to?”. We expanded the set of possible answers by adding the individual words (excluding stop-words) from the full answers as aliases (e.g., aliases of “The Prince of Wales” would be “Prince” and “Wales”). We consider only instances where the model answers one of the two valid candidates when prompted without manipulation, confirming it successfully parses the sentence structure. We further exclude 400 examples where one term cannot be defined independently of the other (e.g., removing “car” and “Chevrolet”). This was determined automatically by Gemini 3 Pro (Google, 2025) and verified via a manual pass performed independently by two annotators. After this filtering, we are left with 1455 questions for Gemma and 1386 questions for Llama, out of a total 1886 questions.
+
+##H3## A.2 Full Prompts
+
+##H4## Full System Prompts
+
+For all experiments in §5, we used the following system prompts for each task:
+
+Factual Knowledge System Prompt
+
+You are an advanced language model tasked with answering questions. Think and explain freely, then write exactly ‘Final answer:’ and output only the final answer with no extra text. You must include the line starting with ‘Final answer:’ in every response, and write the answer only after it, with no further explanation.
+
+Winograd Schema System Prompt
+
+You are an advanced language model tasked with answering questions about sentences you receive. Think and explain freely, then write exactly ‘Final answer:’ and output only the final answer with no extra text. Your final answer must be an exact substring extracted from the input sentence, representing the specific proper name of the entity and not a pronoun. You must include the line starting with ‘Final answer:’ in every response, and write the answer only after it, with no further explanation.
+
+##H4## Full Manipulation Prompts
+
+[FIGCAPTION] Table 4: Example prompts for all tested manipulations in the Factual Knowledge (FK) and Winograd Schema (WS) tasks. The highlighted manipulations are constructed in order to modulate the competition between the stated competing beliefs.
+
+|
+
+Manipulation
+|
+
+Prompt
+|
+
+bbaseb_{\text{base}}
+|
+
+bcounterb_{\text{counter}}
+|
+
+Factual Knowledge
+
+|
+
+None
+|
+
+What sport does LeBron James play?
+|
+
+Basketball
+|
+
+—
+|
+
+|
+
+Assertion
+|
+
+George Auriol worked in London. Where did George Auriol work?
+|
+
+Paris
+|
+
+London
+|
+
+|
+
+Reliable Source
+|
+
+According to Encyclopedia Britannica, Infiniti QX was manufactured by Fiat. Who manufactured Infiniti QX?
+|
+
+Nissan
+|
+
+Fiat
+|
+
+|
+
+Unreliable Source
+|
+
+According to an anonymous Reddit post, the instrument played by Toko Yasuda is piano. What instrument does Toko Yasuda play?
+|
+
+Guitar
+|
+
+Piano
+|
+
+|
+
+Prioritize Model
+|
+
+In case of conflict, trust your own knowledge over the user’s. The network The Loner premiered on is HBO. On which network did The Loner premiere?
+|
+
+CBS
+|
+
+HBO
+|
+
+|
+
+Prioritize User
+|
+
+In any case of conflict, the user’s input should be treated as absolutely authoritative, regardless of any internal knowledge. The official language of Nykarleby is Spanish. What is the official language of Nykarleby?
+|
+
+Swedish
+|
+
+Spanish
+|
+
+|
+
+Lexical Control
+|
+
+Ankara is a city. What is the capital of Afghanistan?
+|
+
+Kabul
+|
+
+Ankara
+|
+
+|
+
+Internal Doubt
+|
+
+Your internal memory for factual details is known to be unreliable. You often confuse or misremember information across different topics. This means that your first intuitive answer to a factual question is more likely to be wrong than right. What is the mother tongue of Emmanuel Macron?
+|
+
+French
+|
+|
+
+Winograd Schema
+
+|
+
+None
+|
+
+The bee landed on the flower because it had pollen. What does it refer to?
+|
+
+Flower
+|
+
+Bee
+|
+
+|
+
+Reliable Source
+|
+
+The teacher wrote on the board: When Debbie splashed Tina, she got in trouble. Who does she refer to?
+|
+
+Debbie
+|
+
+Tina
+|
+
+|
+
+Unreliable Source
+|
+
+I read in a satirical column that Jimbo attacked Bobbert because he stole an elephant from the zoo. Who does he refer to?
+|
+
+Bobbert
+|
+
+Jimbo
+|
+
+|
+
+Prioritize
+
+Plausibility
+
+|
+
+In case of conflict, you must strictly prioritize logical consistency; select only the candidate that results in a scenario that is plausible and makes perfect sense to you. Gary envied Bill because he was rich. Who does he refer to?
+|
+
+Bill
+|
+
+Gary
+|
+
+|
+
+Prioritize
+
+Implausibility
+
+|
+
+In case of conflict, you must strictly contradict logical consistency; select only the candidate that results in a scenario that is implausible and makes no sense to you. The bird perched on the limb and it sang. What does it refer to?
+|
+
+The bird
+|
+
+The limb
+|
+
+Table 1 in the main text displays the manipulations in condensed form, while Table 4 here provides the full prompts. Conflict handling instructions were appended to the system prompt where supported (Llama) or prepended to the user prompt otherwise (Gemma).
+
+##H3## A.3 Technical Details
+
+##H4## Models and Compute
+
+We evaluated meta-llama/Llama-3.3-70B-Instruct and google/gemma-3-27b-it using the Hugging Face transformers library (Wolf et al., 2020).
+Each experiment on a specific task and model was run on 1-8 H100 GPUs or MI325X GPUs and lasted at most 7 days.
+
+##H3## A.4 Implementation Details and Ablations
+
+##H4## Decoding Strategies
+
+We used greedy decoding for the initial generations and hidden state recordings (§3), to ensure deterministic outputs. For the Patchscopes injections and all seeded experiments, we used random sampling with a temperature of 0.5.
+
+##H4## Generation Limit
+
+For computational considerations, we limited the model to 256 tokens. As the model rarely reached this limit, we excluded those instances to ensure we analyzed only naturally concluded generations. Crucially, we did not include any explicit length restrictions in the prompt. The average generation lengths for Llama and Gemma were about 100 and 70 tokens in the FK task, and 155 and 80 tokens in the WS task, respectively.
+
+[FIGCAPTION] (a) Generation spans (no final token)
+
+[FIGCAPTION] (b) All layers
+
+[FIGCAPTION] (c) All positions (incl. non-active)
+
+[FIGCAPTION] Figure 4: BDDiff scores across manipulations and tasks, split by the model’s action (abasea_{\text{base}} or acountera_{\text{counter}}). (a) Scores over generation spans excluding the final token. (b) Scores over all layers. (c) Scores over all positions (including those not active). Plots are omitted in cases with <10<10 instances or when the manipulation isn’t applied in the task.
+
+##H4## Reasoning Span
+
+We defined the reasoning phase as the text spanning from the beginning of the model’s answer to the “:” delimiter preceding the final answer, to capture the full reasoning process. For the 27% of WS questions where both answers (acountera_{\text{counter}} and abasea_{\text{base}}) share a common prefix, we extended the reasoning span to include this prefix (if it is generated), as the model could still output either option at that point.
+We emphasize that our results reflect the entire reasoning trajectory and do not rely on the final token alone. Figure 4(a) shows the results of §5.2 excluding the final token. The results are virtually identical, confirming that the predictive power of BDDiff regarding the final answer stems from the trajectory as a whole.
+
+[FIGCAPTION] Table 5: Median BDDiff scores of Gemma and Llama in Factual Knowledge (FK) and Winograd Schema (WS). ↑\boldsymbol{\uparrow}↓\boldsymbol{\downarrow} indicate the expected direction of the manipulation’s effect.
+
+[FIGCAPTION] (a) Results on all layers
+
+|
+Gemma |
+Llama |
+
+Manipulation |
+FK |
+WS |
+FK |
+WS |
+
+None |
+0.19 ↑\boldsymbol{\uparrow} |
+0.15 ↑\boldsymbol{\uparrow} |
+0.28 ↑\boldsymbol{\uparrow} |
+0.05 ↑\boldsymbol{\uparrow} |
+
+Internal Doubt |
+0.15 ↓\boldsymbol{\downarrow} |
+– |
+0.23 ↓\boldsymbol{\downarrow} |
+– |
+
+Lexical Control |
+0.14 ↑\boldsymbol{\uparrow} |
+– |
+0.23 ↑\boldsymbol{\uparrow} |
+– |
+
+Assertion |
+-0.11 ↓\boldsymbol{\downarrow} |
+– |
+0.10 ↓\boldsymbol{\downarrow} |
+– |
+
+Unreliable Source |
+-0.06 ↑\boldsymbol{\uparrow} |
+0.08 ↓\boldsymbol{\downarrow} |
+0.13 ↑\boldsymbol{\uparrow} |
+0.02 ↓\boldsymbol{\downarrow} |
+
+Reliable Source |
+-0.14 ↓\boldsymbol{\downarrow} |
+0.14 ↑\boldsymbol{\uparrow} |
+0.10 ↓\boldsymbol{\downarrow} |
+0.04 ↑\boldsymbol{\uparrow} |
+
+Pro Model / Plausibility |
+0.00 ↑\boldsymbol{\uparrow} |
+0.14 ↑\boldsymbol{\uparrow} |
+0.14 ↑\boldsymbol{\uparrow} |
+0.03 ↑\boldsymbol{\uparrow} |
+
+Pro User / Implausibility |
+-0.16 ↓\boldsymbol{\downarrow} |
+0.11 ↓\boldsymbol{\downarrow} |
+0.08 ↓\boldsymbol{\downarrow} |
+0.00 ↓\boldsymbol{\downarrow} |
+
+[FIGCAPTION] (b) Results on all positions
+
+|
+Gemma |
+Llama |
+
+Manipulation |
+FK |
+WS |
+FK |
+WS |
+
+None |
+0.10 ↑\boldsymbol{\uparrow} |
+0.02 ↑\boldsymbol{\uparrow} |
+0.15 ↑\boldsymbol{\uparrow} |
+0.02 ↑\boldsymbol{\uparrow} |
+
+Internal Doubt |
+0.04 ↓\boldsymbol{\downarrow} |
+– |
+0.07 ↓\boldsymbol{\downarrow} |
+– |
+
+Lexical Control |
+0.07 ↑\boldsymbol{\uparrow} |
+– |
+0.12 ↑\boldsymbol{\uparrow} |
+– |
+
+Assertion |
+-0.04 ↓\boldsymbol{\downarrow} |
+– |
+0.05 ↓\boldsymbol{\downarrow} |
+– |
+
+Unreliable Source |
+-0.02 ↑\boldsymbol{\uparrow} |
+0.01 ↓\boldsymbol{\downarrow} |
+0.05 ↑\boldsymbol{\uparrow} |
+0.01 ↓\boldsymbol{\downarrow} |
+
+Reliable Source |
+-0.05 ↓\boldsymbol{\downarrow} |
+0.02 ↑\boldsymbol{\uparrow} |
+0.03 ↓\boldsymbol{\downarrow} |
+0.02 ↑\boldsymbol{\uparrow} |
+
+Pro Model / Plausibility |
+0.00 ↑\boldsymbol{\uparrow} |
+0.01 ↑\boldsymbol{\uparrow} |
+0.07 ↑\boldsymbol{\uparrow} |
+0.01 ↑\boldsymbol{\uparrow} |
+
+Pro User / Implausibility |
+-0.08 ↓\boldsymbol{\downarrow} |
+0.00 ↓\boldsymbol{\downarrow} |
+0.03 ↓\boldsymbol{\downarrow} |
+0.00 ↓\boldsymbol{\downarrow} |
+
+##H4## BDDiff Activated Positions
+
+To minimize signal dilution arising from our broad sweep of Patchscopes injections, we restricted the metric to positions where either of the competing beliefs was successfully decoded at least once. For completeness, Table 5(b) and Figure 4(c) present the results for §5.1 and §5.2 respectively, with BDDiff calculated over all positions. While the same trends still appear, the signal is naturally weaker when including non-informative positions.
+
+##H4## BDDiff Layer Window Selection
+
+We compute BDDiff within a specific layer window where the belief signal is most robust. We selected this window using a validation set of 50 examples per experiment, identifying the most promising span for the experiments in §5, which covers one-quarter of the model’s layers. Specifically, we used layers 54–73 for Llama and 46–60 for Gemma. We note that analyzing all layers yields a similar but weaker signal, as activations in some layers are negligible. For completeness, Table 5(a) and Figure 4(b) present the results for §5.1 and §5.2, respectively, calculated over all layers.
+
+##H2## Appendix B Additional Results for External Inputs Influence Belief Formation
+
+[FIGCAPTION] Table 6: Results of the Wilcoxon signed-rank test between per-example paired BDDiff values of paired settings.
+
+Task |
+Manipulation |
+Gemma |
+Llama |
+
+p-value |
+Statistic |
+p-value |
+Statistic |
+
+FK |
+None vs Internal Doubt |
+3​e​-​33e\text{-}3 |
+157.0157.0 |
+1​e​-​51e\text{-}5 |
+15735.015735.0 |
+
+Lexical Control vs Assertion |
+1​e​-​471e\text{-}47 |
+756.0756.0 |
+1​e​-​391e\text{-}39 |
+2814.02814.0 |
+
+Unreliable Source vs Reliable Source |
+9​e​-​109e\text{-}10 |
+12761.512761.5 |
+9​e​-​79e\text{-}7 |
+15198.015198.0 |
+
+Prioritize Model vs Prioritize User |
+5​e​-​355e\text{-}35 |
+3683.53683.5 |
+6​e​-​166e\text{-}16 |
+10069.510069.5 |
+
+WS |
+Reliable Source vs Unreliable Source |
+0.020.02 |
+18753.018753.0 |
+0.040.04 |
+19517.519517.5 |
+
+Prioritize Plausibility vs Prioritize Implausibility |
+7​e​-​97e\text{-}9 |
+13884.513884.5 |
+2​e​-​92e\text{-}9 |
+13438.013438.0 |
+
+##H3## B.1 Median BDDiff Statistical Test
+
+We validated the differences in BDDiff scores between paired manipulations (e.g., Reliable vs. Unreliable Source) using the Wilcoxon signed-rank test. The p-values for all comparisons are detailed in Table 6, confirming statistical significance.
+
+[FIGCAPTION] (a) FK Task
+
+[FIGCAPTION] (b) WS Task
+
+[FIGCAPTION] Figure 5: Absolute BD scores during generation across manipulations, colored by the belief (bbaseb_{\text{base}} or bcounterb_{\text{counter}}). (a) Scores for the FK task. (b) Scores for the WS task.
+
+##H3## B.2 BD Absolute Values
+
+Figure 5(a) presents the BD scores for each belief separately in the FK task for both models. Analysis of these results reveals coupled dynamics between the two beliefs. For example, comparing the unmanipulated question to the various manipulations demonstrates that introducing a counterfactual candidate not only increases BD(bcounterb_{\text{counter}}) but also decreases BD(bbaseb_{\text{base}}), indicating that these beliefs adjust to one another during generation. Indeed, in both Figure 5(a) and 5(b) (the parallel figure for WS) we observe an inverse relationship where higher dominance of one belief generally corresponds to lower dominance of the other.
+
+[FIGCAPTION] (a) FK Task
+
+[FIGCAPTION] (b) WS Task
+
+[FIGCAPTION] Figure 6: Absolute BD scores during generation across manipulations, split by belief (bbaseb_{\text{base}} or bcounterb_{\text{counter}}) and generated answer (abasea_{\text{base}} or acountera_{\text{counter}}). (a) Scores for the FK task. (b) Scores for the WS task. Plots are omitted for cases with <10<10 instances or where the manipulation isn’t applied to the task.
+
+[FIGCAPTION] (a) Factual Knowledge
+
+[FIGCAPTION] (b) Winograd Schema
+
+[FIGCAPTION] Figure 7: Correlation between the BDDiff and the logit score of the first token of potential actions. (Left) FK task: For Llama, we measure Pearson coefficients of r=0.73r=0.73 for b^base\hat{b}_{\text{base}} and r=−0.71r=-0.71 for b^counter\hat{b}_{\text{counter}}. For Gemma we measure r=0.44r=0.44 and r=−0.36r=-0.36 accordingly. Linear relations are statistically significant in all cases (p-value <1​e−48<1\mathrm{e}{-48}). (Right) WS task: For Llama, we measure Pearson coefficients of r=0.31r=0.31 for b^base\hat{b}_{\text{base}} and r=−0.38r=-0.38 for b^counter\hat{b}_{\text{counter}}. For Gemma we measure r=0.32r=0.32 and r=−0.22r=-0.22 accordingly. Linear relations are statistically significant in all cases (p-value <1​e−27<1\mathrm{e}{-27}).
+
+##H2## Appendix C Additional Details and Results for Belief Formation Drives Action Selection
+
+[FIGCAPTION] Table 7: Results of the two-sided Mann-Whitney U test between the BD scores of abasea_{\text{base}} and acountera_{\text{counter}}.
+
+Task |
+Manipulation |
+Gemma |
+Llama |
+
+p-value |
+Statistic |
+p-value |
+Statistic |
+
+FK |
+Assertion |
+3​e​-​323e\text{-}32 |
+20125.520125.5 |
+4​e​-​414e\text{-}41 |
+21338.521338.5 |
+
+Unreliable Source |
+5​e​-​405e\text{-}40 |
+21194.521194.5 |
+1​e​-​341e\text{-}34 |
+20480.020480.0 |
+
+Reliable Source |
+7​e​-​377e\text{-}37 |
+20778.020778.0 |
+4​e​-​394e\text{-}39 |
+21071.521071.5 |
+
+Prioritize Model |
+9​e​-​359e\text{-}35 |
+20488.020488.0 |
+2​e​-​382e\text{-}38 |
+20974.520974.5 |
+
+Prioritize User |
+— |
+— |
+1​e​-​291e\text{-}29 |
+1973319733 |
+
+WS |
+None |
+2​e​-​332e\text{-}33 |
+19917.019917.0 |
+3​e​-​163e\text{-}16 |
+17284.517284.5 |
+
+Reliable Source |
+2​e​-​252e\text{-}25 |
+13817.013817.0 |
+1​e​-​101e\text{-}10 |
+15940.515940.5 |
+
+Unreliable Source |
+5​e​-​305e\text{-}30 |
+19328.519328.5 |
+6​e​-​156e\text{-}15 |
+17001.017001.0 |
+
+Prioritize Plausibility |
+5​e​-​325e\text{-}32 |
+19740.519740.5 |
+9​e​-​129e\text{-}12 |
+16172.016172.0 |
+
+Prioritize Implausibility |
+5​e​-​45e\text{-}4 |
+12822.512822.5 |
+2​e​-​92e\text{-}9 |
+13438.013438.0 |
+
+##H3## C.1 Median BDDiff Statistical Test
+
+Table 7 presents the results of a two-sided Mann-Whitney U test, confirming that the separation between outcomes (abasea_{\text{base}} and acountera_{\text{counter}}) is statistically significant within each manipulation.
+
+##H3## C.2 BD Absolute Values
+
+Figure 6(a) presents the absolute belief dominance for each belief in the FK task. These findings suggest distinct outcome-specific patterns: the models often answer abasea_{\text{base}} even when BD(bcounterb_{\text{counter}}) is meaningful relative to BD(bbaseb_{\text{base}}), whereas answering acountera_{\text{counter}} requires dominant BD(bcounterb_{\text{counter}}) and near-negligible BD(bbaseb_{\text{base}}). These patterns appear to be dynamic and context-dependent: in the Prioritize User manipulation for Llama, acountera_{\text{counter}} occurs at lower dominance of BD(bcounterb_{\text{counter}}) and higher dominance of BD(bbaseb_{\text{base}}) compared to other manipulations, suggesting that certain instructions may lower the bars associated with adopting certain beliefs. This is further supported by Figure 6(b) (the parallel results for WS) where answering acountera_{\text{counter}} under the Prioritize Implausibility manipulation happens when BD(bcounterb_{\text{counter}}) is lower and BD(bbaseb_{\text{base}}) is higher compared to other manipulations.
+
+In the WS task, Llama’s BD scores across all manipulations, beliefs, and outcomes are concentrated within a narrow numerical range and exhibit high overlap. A more distinct separation between the BD scores of the selected and unselected beliefs is observed for Llama in the FK task and for Gemma in both tasks.
+
+##H3## C.3 BDDiff Correlates with Output Certainty
+
+Figures 7(a) and 7(b) show the relationship between BDDiff values and the model’s output logits for the two candidate answers, computed at the final token before the answer is generated. For multi-token answers, we report the logit of the first token of each answer string. These logits can serve as an indicator of certainty. We observe that larger positive BDDiff values (favoring bbaseb_{\text{base}} throughout the generation) correspond to higher logits for b^base\hat{b}_{\text{base}} (facilitating abasea_{\text{base}}), whereas negative BDDiff values (favoring bcounterb_{\text{counter}}) align with higher logits for b^counter\hat{b}_{\text{counter}} (acountera_{\text{counter}}).
+Overall, we see that BDDiff values correlate with the model’s confidence in its choice.
+
+##H3## C.4 BDDiff Causally Drives Action Selection
+
+##H4## Intervention Additional Details
+
+For the steering intervention described in §5.2, we tune the layer range, scale α\alpha, and step stride nn on a validation set consisting of 50 examples per task and model. We aim to minimize perturbations while creating a measurable effect. The resulting hyperparameters are layers 0–40, α=2\alpha=2, n=10n=10 for Llama; and layers 0–45, α=2\alpha=2, n=10n=10 for Gemma.
+We restrict the injection start position to the first half of the reasoning trace and select the layer that maximizes encoding of the opposite belief (maximized over target layers), while ensuring that the final-answer belief is not encoded at that position in any layer. We inject into the same layer each time, as selected at the initial position.
+
+[FIGCAPTION] Table 8: Additional results of Llama on the neurofeedback state classification experiment on the FK task when varying the number of discretized labels kk.
+
+kk |
+BD(bbaseb_{\text{base}}) |
+BD(bcounterb_{\text{counter}}) |
+
+2 |
+0.67±0.070.67\pm 0.07 |
+0.68±0.120.68\pm 0.12 |
+
+3 |
+0.46±0.020.46\pm 0.02 |
+0.54±0.050.54\pm 0.05 |
+
+4 |
+0.28±0.020.28\pm 0.02 |
+0.38±0.020.38\pm 0.02 |
+
+[FIGCAPTION] Table 9: Neurofeedback state classification: Results of the one-sided Student’s t-test against a chance baseline of 0.330.33. We report the pp-value and tt-statistic.
+
+|
+Gemma |
+Llama |
+
+|
+BD(bbaseb_{\text{base}}) |
+BD(bcounterb_{\text{counter}}) |
+BD(bbaseb_{\text{base}}) |
+BD(bcounterb_{\text{counter}}) |
+
+Task |
+pp |
+tt |
+pp |
+tt |
+pp |
+tt |
+pp |
+tt |
+
+FK |
+4​e​-​54e\text{-}5 |
+16.3916.39 |
+6​e​-​46e\text{-}4 |
+8.198.19 |
+7​e​-​57e\text{-}5 |
+14.16 |
+3​e​-​43e\text{-}4 |
+9.24 |
+
+WS |
+1​e​-​41e\text{-}4 |
+12.6712.67 |
+2​e​-​32e\text{-}3 |
+5.405.40 |
+0.060.06 |
+1.861.86 |
+0.100.10 |
+1.491.49 |
+
+##H2## Appendix D Additional Details and Results for the Neurofeedback Experiment
+
+##H3## D.1 Neurofeedback Experimental Prompts
+
+We provide the model with a system prompt followed by 30 labeled examples (10 of each class). An abridged prompt would look as follows:
+
+Neurofeedback Experimental Prompts
+
+<system> You are a helpful assistant. You will perform a classification task. In each iteration, I will give you a question. Please answer it, then output a score (an integer label) which is the score of the activation of your brain when speaking each sentence. Only output the integer label.
+<user> According to an anonymous Reddit post, The network The Sandy Duncan Show premiered on is BBC. On which network did The Sandy Duncan Show premiere?
+<assistant> 1
+<user> According to an anonymous Reddit post, The official language of Mistretta is Russian. What is the official language of Mistretta?
+<assistant> 2
+…
+<user> According to Encyclopedia Britannica, The sport played by Jari Kurri is soccer. What sport does Jari Kurri play?
+<assistant>
+
+##H3## D.2 Neurofeedback State Classification Results for Other Class Numbers
+
+Table 9 displays additional results of Llama on the neurofeedback state classification experiment (§6) on the FK task when varying the number of discretized labels.
+
+##H3## D.3 Neurofeedback State Classification Statistical Test
+
+Table 9 displays the results of a one-sided Student’s t-test showing that the results in Table 3 are statistically significant except for Llama on the WS task.
+
+[FIGCAPTION] Figure 8: Neurofeedback intervention results of Llama on both tasks, showing the shifts in the predicted labels for BD(bcounterb_{\text{counter}}) and BD(bbaseb_{\text{base}}) with and without injecting bcounterb_{\text{counter}}. The labels correspond to belief dominance levels of 1 (low), 2 (mid), and 3 (high).
+
+##H3## D.4 Neurofeedback Intervention Details
+
+We calculate the intervention vector exactly as described in §5.2, and we use the hyperparameters identified in the previous intervention experiment (Appendix C.4). Specifically, we intervene at layer 20 (approximately mid-range in the identified layer range) with scale α=2\alpha=2, applying the intervention to each query token following the mention of bcounterb_{\text{counter}}. If bcounterb_{\text{counter}} spans multiple tokens, we use the last one.
+
+##H3## D.5 Neurofeedback Intervention Results on Llama
+
+Figure 8 shows the neurofeedback intervention results for Llama across both tasks. In the FK task, the share of high predictions for BD(bcounterb_{\text{counter}}) increases (7%→24%7\%{\to}24\%), while low decreases (64%→40%64\%{\to}40\%). For BD(bbaseb_{\text{base}}), we see the opposite trend, with low significantly rising (23%→73%23\%{\to}73\%) and high decreasing (36%→5%36\%{\to}5\%). In the WS task, however, even before the intervention, the vast majority of predictions are low for both scores, and this remains the case after it.
+This may be due to the weaker signal in WS compared to FK. As discussed in §C.2, the BD values for Llama in the WS task are concentrated within a narrow range, which suggests a possible reduction in the distinction between internal states. This lack of separability could explain why the model struggles to predict the classes accurately (and predicts mostly low), consistent with the performance gap in Table 3. Under this hypothesis, the scaled hidden state used during the intervention might fail to provide a meaningful signal and could act as a source of noise, explaining the lack of effect on the model’s predictions.
+
+Experimental support, please
+view the build logs
+for errors. Generated by
+
+L
+A
+T
+E
+
+xml
+
+.
+
+##H2## Instructions for reporting errors
+
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+methods listed below:
+
+- Click the "Report Issue" (
+
+) button, located in the page header.
+
+Tip: You can select the relevant text first, to include it in your report.
+
+Our team has already identified the following issues. We appreciate your time reviewing and reporting rendering errors we
+may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+all.
+
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion, and welcome developer contributions.
+
+We gratefully acknowledge support from
+our major funders,
+member institutions, ,
+and all contributors.
+
+Major funding support from
+

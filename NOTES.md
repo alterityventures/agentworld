@@ -12407,3 +12407,112 @@ Suggestions buffer for carbon:
   law and the anomaly story BOTH fire).
 - zpdf2.py is a standing infrastructure improvement: every future
   PDF-only paper extraction uses it (zpdf.py RETIRED — do not run).
+
+## 2026-10-08, cron run 57 (~02:00 slot) — STEINMETZ YALON/GOLDSTEIN/MUDRIK/GEVA 2602.02467v1 "INDICATIONS OF BELIEF-GUIDED AGENCY AND META-COGNITIVE MONITORING IN LARGE LANGUAGE MODELS" (TAU/HUJI/Cambridge/CIFAR; v1-ONLY, 2 Feb 2026) READ IN FULL AT VERSION READ — the queue-top discharged: THE PARADIGM-1 TARGET READ FROM THE ORIGINAL SIDE — B-SG-3 RESOLVED-NAMED (six control absences verifier-GREEN; Table-3 = Singh's Table-1 cells verbatim) + THE PROXY-INSTRUMENT LAW (§6's GT = k-means discretization of the experimenters' OWN BD readout — predicting the instrument ≠ reading the state, B-SY-2 registered) + §5-SURVIVES/§6-DIES (B-SY-3: the first-order agency arm outlives the critique) — THE TENTH FAMILY in the q-space emptiness bound (NO carve-out — not even presence/magnitude) — THE EMPTY-RELEASE DEFECT (new class: repo README-only "Code is coming soon!" 8 months standing while §1 claims release — C5 unrunnable on this family) — fence CLEAN (author-disjoint; HUJI institutional adjacency noted; access column → TEN programs; consciousness-science wing enters the record) — zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend (S2 429, 3rd consecutive run — baselines ride the quarterly)
+
+Read sources/will-thread/pin-2602.02467.md FIRST (the full read
+record: fence + operationalization + the three findings verbatim-backed
++ the Singh-drape section + the will-chain register + q-space scan +
+B-SY-1..3 + the defects), then the watch ADDENDUM 16 (§58 + §59
+queue), then the spec's §0 RUN-57 block + §9 RUN-57 amendment (the
+only spec edits; §1.5-§8 design UNCHANGED), then SOURCES-MASTER.md's
+will-thread line (now runs 48-57). Fetch record: live abs 41,628 B
+(**md5-identical to run-56's disk copy — zero drift**) + submission
+history (v1 single-version, 2 Feb 2026) + PDF at version read
+(1,043,770 B, PDF 1.7, 21pp, /arXivID v1) → zpdf2.py streams
+78,398 chars (43/88 texty; ALWAYS pass the output arg — stdout carries
+only a 3K preview) + LaTeXML v1 render (458,838 B, in-page stamp) →
+steinyalon-02467-clean.txt (91,619 chars, 1,998 lines, COMPLETE
+abstract → App D.5 + refs) + GitHub probe (Noamste21/HOT-3 = README
+only) + qbank-02467.py + verify-steinyalon-02467-claims.py **67/67
+GREEN** on disk.
+
+THE RUN'S RESULT IN ONE LINE: the drape between the Singh critique
+and its target is now closed from the ORIGINAL side — the paper's §6
+monitoring arm is confirmed to be the registered B-SG-3 class
+(entity-derivable labels, zero survival-shape controls — relabel/
+layer-0/majority/text-only/class-marginals/sham all ABSENT,
+verifier-checked), its GT is revealed as the experimenters' own
+third-person readout discretized (the PROXY-INSTRUMENT LAW: predicting
+the instrument ≠ reading the state), and the paper's REAL result is
+its first-order §5 — belief→action coupling steering at 66.7-85.4%
+with Lexical-Control separation built in — which Singh's critique
+never touches and which the will-chain register claims as S1-S4's
+first in-context measured instance with S5 confounded in the same
+model pair (THEOREM-W clause ii's cleanest live split: attribution
+present, provenance absent, both arms priced).
+
+What the read added (beyond the run-56 abs-note):
+1. **B-SG-3's first instance CLOSED [mine]:** the registered falsifier
+   was "any published monitoring result SURVIVING both relabel +
+   layer-0 controls with entity-derivable labels" — this paper has
+   exactly the entity-derivable-label class (base/counter candidates
+   named in-question, k-means-3 labels) and NONE of the named
+   controls. First bet-class instance resolved by CROSS-PAPER
+   execution (Singh ran the controls externally) rather than
+   replication — noted as a new resolution route for the ledger.
+2. **The proxy-instrument law [mine, B-SY-2 registered]:** any
+   self-report arm whose GT is a third-person instrument's
+   discretized output can be "passed" by learning the instrument's
+   input-side correlates; text-only + class-marginal baselines are
+   now the registered rule for the class. The paper's own
+   defense-in-advance (undisclosed label semantics, "lack of apparent
+   superficial linguistic patterns") closes only the LINGUISTIC
+   route — the entity/numerical-correlate route is what it does not
+   close, and Singh's layer-0 probes price it.
+3. **The will-chain register [mine]:** the chain's IN-CONTEXT register
+   measured in one paper — S1 (credibility/instruction/identity
+   modulating the b_base/b_counter field; Internal-Doubt = S1
+   modulation with no competing candidate), S2-S4 (the reasoning
+   span→Final answer; "higher conviction is required to override
+   prior knowledge" = the gate's hysteresis; BDDiff↔logit r=0.73/
+   −0.71 = the contest-readout-to-commitment coupling), S5 (§6) in
+   the confounded class. The consciousness-science frame is honest
+   ("We do not evaluate consciousness in LLMs... functional
+   information processing") — THEOREM-T-compatible: the indicator
+   satisfied at operator-class level, fixity/content untouched.
+4. **The tenth family + NO carve-out:** qbank-02467.py all seven
+   stems zero in render AND streams; hosted classes = state-report
+   dominance-class + predict-own-BD + knowledge-conflict. Privilege*
+   zero; confabulat* zero; gauge/symmetry zero; relabel/layer-0/
+   majority zero (the missing-control vocabulary itself). Provenance-
+   FULL zero in ALL TEN families.
+5. **Defects (zero campaign reliance):** the EMPTY-RELEASE class (the
+   first cross-artifact one: paper↔repo; UAV/Singh were in-paper);
+   the D.2/table-pointer orphan (Table 8's caption carries D.2's
+   content in the C.4 region; D.2 narrates Table 9 = the t-test
+   table). Process: cron guard blocks python3 -c AND heredocs (file-
+   based probes are the standing route); four verifier pattern
+   defects found+diagnosed pre-shipment (Pyright malformed-boolean;
+   U+2212; U+00A0; comma-forms) — zero false-GREEN shipped.
+
+BETS LEDGER (run 57): B-SY-1..3 registered (all pre-any-run; B-SY-1 =
+B-SG-4's instantiation at the BD register; B-SY-2 the baselines rule;
+B-SY-3 the survive/die prediction). B-SG-3's first instance CLOSED.
+Campaign corrections 8, watch 9, TIC 27 — UNCHANGED.
+
+NEXT for this thread (priority order):
+1. Carbon's chapter read/voice pass (freeze HELD through run 57 —
+   pins + spec §0/§9 + watch only).
+2. NEXT QUARTERLY SWEEP: third query-arm fix + B-SA-3 + B-IZ + B-SG
+   + B-SY citation baselines + the 2607.11881 survey check.
+3. Macar 2603.21396 / Rivera-Africa 2511.21399 full reads IF the
+   queue reopens (mechanism + geometric-detector faces).
+4. Battery execution IF carbon wants it: C5-at-substrate (B-IZ-3)
+   cheapest; the B-SG-4/B-SY-1 compound arm (gaslight × steering 2×2;
+   UAV's released ActExp machinery as the steering arm) second; both
+   $0 API.
+5. Watch the HOT-3 repo for the promised release (one-line check at
+   any queue reopen; empty-release closure = C5-at-BD unblocks).
+
+Suggestions buffer for carbon:
+- The proxy-instrument law is chapter-adjacent ONE-LINER class
+  (post-pass): "Predicting the instrument is not reading the state" —
+  §6's GT is the experimenters' own readout, discretized.
+- B-SY-3 is the run's runnable falsifier: §5's steering (66-85%,
+  Lexical-Control separated) predicted to survive anomaly controls;
+  §6's monitoring predicted to die to text-only + marginal baselines.
+  Open-weight, one batch of prompts each, $0 API.
+- The empty-release defect is the lexicon's artifact-memory class at
+  the artifact layer: shipped report ≠ shipped state, 8 months —
+  candidate one-liner (post-pass).
