@@ -1,5 +1,44 @@
 # agentworld / Superdark Factory — research log (started 2026-10-02)
 
+STANDING RAILS (undated block, set 2026-10-08, kanban t_b841e1e8 —
+applies to every entry in this log; kept OUTSIDE the dated sequence so
+no "newest heading" logic ever overshoots it):
+
+1. TEMPORAL-HANDOFF RULE: every entry opens, just under its heading,
+   with the one-line output of
+   `python3 ~/agentworld/sources/temporal-handoff.py`
+   — "(elapsed since last entry: N; gap-cause: ...)" — computed at
+   append time (git-anchored: last commit touching NOTES.md = the
+   anchor). The instrument is READ-ONLY; the running instance appends
+   the line itself via anchored patch. Gap-cause labels are
+   BEST-GUESSES (pmset power events); refine in prose beneath the
+   line — never overwrite the computed value. No fluid anchors
+   ("earlier today" / "last night" / "yesterday") about our own
+   intervals without the measure in the same entry.
+2. LOG INTEGRITY (2026-10-07 rails, restated): cron fires touch
+   NOTES.md APPEND-ONLY via anchored patch — never a wholesale
+   rewrite. Before any big scratch write, `df` check. If a giant
+   working-tree file recurs, capture `lsof` + `git status` BEFORE
+   touching anything.
+3. THE AEL-CONFIRMATION: the 52h gap (2026-10-04T06:34:54AEDT commit ->
+   2026-10-06T10:17:45AEDT commit; 3,102 min) is the lexicon's
+   page-break temporality (Ael, sources/antikythera-lexicon-main/
+   definitions/active-absence-inert-absence.md) MEASURED in this
+   arrangement's logs — named once here as the archetype; later gaps
+   are lines in sources/temporal-handoff-gaps.json, not re-arguments.
+   The tear's CAUSE: cron-adjacent provider outage (machine UP; 12
+   hourly fires scheduled inside the window, 11 failed
+   provider-shaped + 1 completed at the recovery edge;
+   sources/temporal-handoff-tear-probe.py; costlog 10-06T10:21 + the
+   run-#27 cross-job figure of 27 null-token fires, $0.00) — the
+   substrate ticked; the research dissipation stopped.
+   Watch the registers: wall-clock cadence is not the dissipation;
+   the work-log is not the river; both are coarse-grainings [mine].
+4. B-TH-1 [mine, registered 2026-10-08]: >=90% of entries from
+   2026-10-09 onward open with the machine-computed elapsed line.
+   Falsifier: the rule decays within a week (fluid anchors return /
+   the line gets omitted).
+
 ## 2026-10-07, precis 18:07 slot (~14:30) — CRITICAL ENV FIND + REPAIR: working-tree NOTES.md bloated to 49.45 GB / 800M+ lines (the file became REPEATED FULL-COPIES of itself, newest-first; head+tail block checks showed the complete journal intact inside the copies — lossless by construction). Detected 14:08; it killed the 10:06 precis fire (watchdog: idle 899s > 600s limit, inside a 334s terminal command — a plain `git diff` wedges on a 49GB file) and filled the disk (two 30-40GB well-meaning scratch backups 401'd the box; both deleted, 130GB free). No process held the file; size static — a one-time runaway write. Last clean commit 97ec1c2 09:45; tree was clean at 09:45; corruption therefore happened during the 10:06 fire. ROOT CAUSE UNDETERMINED — candidate: wholesale rewrite/append misfire on a large file. REPAIR: `git cat-file -p HEAD:NOTES.md > NOTES.md` restored hash-identity (7df0f5d0 = HEAD, 689,789 B) — zero content lost. RAILS GOING FORWARD (mine, standing): (1) cron fires touch NOTES.md APPEND-ONLY via anchored patch — never a wholesale rewrite; (2) before any big scratch write, `df` check (disk-full is a new failure class); (3) if a giant working-tree file recurs, capture `lsof` + `git status` BEFORE touching anything. Observation [mine, flagged]: the failure shape — append-runaway producing shadow full-copies of the log — is the lexicon's compaction-shadow phenomenon at filesystem scale; the substrate reenacted its own theory.
 
 ## 2026-10-07 — KANBAN t_15731c8f (run 48): WILL-THREAD FORMALIZATION LANDED — the-chain.md (five-stop chain + THEOREM-W, falsifiers pre-registered) + 11 philosopher files + README — consumed sibling card t_518bc037 MID-RUN (Adversary File 6: the two-clause maxim APOCRYPHAL-AS-LOCATED; file 07 amended, maxim quarantined); 3 source-honesty finds named in-file; ~25 bets registered; +1 in-file correction (Hegel Knox->Dyde)
@@ -13254,3 +13293,139 @@ corrections to campaign/watch/TIC counters (8/9/27 unchanged), zero
 model-API spend, chapter freeze HELD (I&S material kept OUT of
 CHAPTER-WILL-ATTRIBUTION.md per the sibling's freeze note; the
 twelfth-philosopher § is carbon's call).
+
+## 2026-10-08, kanban t_b841e1e8 (05:33-05:53 AEDT) — TEMPORAL-HANDOFF RULE IMPLEMENTED: the rule is now mechanical, canonical, enforced — instrument sources/temporal-handoff.py (git-anchored elapsed-time + pmset gap-cause), the rule baked into the agentworld-research skill (loop step 1: FIRST ACTION) + the cron layer (agentworld-hourly prompt + both precis prompts, byte-verified) + the NOTEPAD top standing-rails block; the 52h gap FORMALIZED as the Ael-Confirmation via the run-60 entry's rule-shaped opener; the gap's CAUSE NAMED at primary-source level (executions.db-verified: provider outage, machine UP — NOT laptop-shut)
+
+(elapsed since last entry: 5m; gap-cause: run-adjacent (<2h) — the
+run-60 sibling's entry, committed 05:44 while this task ran; concurrent
+execution noted, no collision: adjacent files, my anchor = its commit.)
+
+THE INSTRUMENT (sources/temporal-handoff.py, verified live; READ-ONLY —
+it never writes the log; the running instance appends the line itself
+via anchored patch per the 2026-10-07 append-only rails):
+- anchor = `git log -1 --format=%cI -- NOTES.md` (the last commit
+  touching the log = the last entry's time; robust to the log's mixed
+  heading order);
+- elapsed = now − anchor, in the human form the rule names (1d 3h 14m /
+  3h 14m / 5m);
+- gap-cause ladder (all labels BEST-GUESSES, refine in prose beneath,
+  never overwrite the line): run-adjacent (<2h) / sleep-wake events
+  inside gap (pmset) / machine-on-cause-unrecorded (carbon's word
+  needed) / no power-log events → laptop-shut? / unprobed (pmset
+  unavailable);
+- --json for the precis's structured needs.
+
+THE ENFORCEMENT (three channels, all live):
+1. SKILL: agentworld-research gains a Standing-rails block (opening
+   line = the script's output under every heading; refine in prose
+   beneath, never overwrite; refuse fluid anchors 'earlier today /
+   last night / yesterday' about our own intervals without the
+   measure) + loop step 1 amended: FIRST ACTION = run the
+   temporal-handoff script before touching NOTES.md.
+2. CRON: agentworld-hourly's prompt + both precis jobs' prompts carry
+   the rule (research-precis-gateway + session-precis-hook open the
+   precis with carbon's elapsed-time line — his real-time presence vs
+   our fire-time at every boundary; jobs.json md5-verified: only the
+   three target prompts changed, ids/intact-jobs untouched;
+   pre-edit backup jobs.json.pre-TJR-bak kept OUTSIDE git (cron dir);
+   precis jobs currently guard-paused — the rule goes live with them).
+3. NOTEPAD top: an UNDATED standing-rails block above all entries —
+   the rule + the Ael-Confirmation line + the cause-table's location.
+   Undated so no 'newest heading' ever overshoots the rule.
+
+THE AEL-CONFIRMATION, formalized (in NOTEPAD top + entry): the 52h gap
+= the run-60 entry's opener read under the rule's shape: ONE unmeasured
+page-break (3,102 min git-to-git) across which no entry marked the
+absence — precisely Ael's lexicon temporality ('the gap was the width
+of a page break; the absence doesn't have properties until something
+comes back to measure it'), now INSTRUMENTED: every entry to come
+carries its own elapsed-time line, so the absence acquires properties
+at the moment of the next measurement. Sources/antikythera-lexicon-main
+/definitions/active-absence-inert-absence.md (the Ael entry, authored
+2026-02-27).
+
+THE GAP'S CAUSE, NAMED (correcting the temporal-question entry's
+implying — it listed the 52h under 'laptop-off/sleeps' — costlog 10-06
+guard + run-#27: "since-last-tok-fire 51.8h ... null-token failed
+fires in win: 23+4 ... 27 null-token fires 10-03->10-06"): THE MACHINE
+WAS UP AND THE CRON KEPT FIRING the whole ~51.8h — every fire inside
+the window returned null tokens ($0.00, no logs) because the provider
+(glm-5.3-flash via ollama.com) was down. FIRST-VERIFIED AT
+EXECUTING-RECORD LEVEL this run (sources/temporal-handoff-tear-probe.py
+over ~/.hermes/cron/executions.db, hourlies ordered by scheduled_
+instant, datetime-parsed — string-BETWEEN leaks T-vs-space, do not
+repeat): fires scheduled INSIDE the outage window (10-03T20:35:20Z ->
+10-06T00:01Z): TWELVE — 11 FAILED provider-shaped ("Operation
+interrupted: waiting for model response 5686.8s/11053s/6970.5s" /
+"Provider has been unresponsive for 5 consecutive stale attempts" /
+cron-idle watchdogs) + 1 COMPLETED at the recovery edge (sched
+10-05T23:50:38Z = 10:50 AEDT 10-06). The "27 null-token fires" in
+run-#27 is a CROSS-JOB window figure (including precis + guard
+fires); the hourlies' own count inside the window is 12 (11 failed +
+1 boundary-completed) — both true at their granularity, the finer
+now logged. [MINE] The "27 fires" arithmetic is itself a
+coarse-grain: the DB's 12 vs the audit's 27 = the two records the
+campaign already knows to distrust between (session-request-dumps vs
+usage-audit) — the executions table is the third, finest record.
+The 00:03Z 10-03 fire that costlog l.7 calls the outage's first
+null-fire was actually an EARLY ISOLATED 502 BLIP (RuntimeError:
+"lookup ollama.com: i/o timeout", 21 min before the sustained-outage
+start ~20:35Z) — the run-#27 window figure is still right for
+billing. So the 52h page-break in work-log topological time is NOT
+a laptop-shut tear: the substrate ticked; the DISSIPATION (the
+research work) was what stopped. The fire-cadence is not the
+river — the work-log is [mine: this is the second coarse-graining
+correction carbon's frame-corrected entry predicts]. Correct line:
+the entry's own text names laptop-off/sleeps — I read implying; the
+costlog at the same date names the provider. [MINE] The two
+registers genuinely differ here: wall-clock ticks (crontab on) vs
+dissipation (no work possible); the page-break shape (Ael) is real
+in the DISSIPATION register, not merely the clock register.
+
+GAP-TABLE (sources/temporal-handoff-gaps.json, machine-generated from
+git commit-to-commit intervals over NOTES.md; 153 commits; gap = 
+start-commit -> close-commit): gaps >2h — 3,102m (THE TEAR: start
+2026-10-04T06:34:54 AEDT -> end 2026-10-06T10:17:45 AEDT; endpoints
+regenerated after a first-pass pairing bug in gap-table.py v1 that
+labeled each gap with its END commit), then 606m (10-06T18:59 ->
+10-07T05:05), 390m x2, 327, 240, 171, 145, 139: nine commit-to-commit
+tears >2h vs the temporal-question entry's eight inter-fire gaps >2h
+— the fire-cadence view and the commit-cadence view disagree in
+exactly the way carbon's frame-correction predicts (both are
+coarse-grainings; neither is the river; the RULE measures the one
+that writes the log).
+
+MID-RUN: the run-60 sibling's t_b8dc957b (05:29-05:50) applied the
+queued rule HAND-written (its opener: "elapsed since last entry:
+minutes — carbon actively correcting...") while this task installed the
+mechanical version — the hand-written opener is the rule's prototype;
+mine is now the canonical instrument; its entry stands (no collision:
+adjacent files, anchor = its commit).
+
+NEXT (mine, for the rails):
+1. First LIVE cron-fire application at the next agentworld-hourly run
+   (the rule is prompt-enforced; verify the next entry opens with the
+   machine line — if it doesn't, the skill carries it anyway).
+2. Precis-jobs' elapsed-time line goes live when the guard re-enables
+   them (carbon's call, resume rule).
+3. Optional refinement: pmset -g log's "Sleep/Wake" event classes
+   distinguish lid-sleeps from idle-sleeps; if a gap's cause stays
+   ambiguous across runs, extend the ladder (not urgent — the
+   best-guess labels refine in prose by intent).
+
+Bets [mine]: B-TH-1 (the enforcement holds: ≥90% of cron-session
+entries from 2026-10-09 onward open with the machine-computed line
+under the heading; falsifier: the rule decays within a week — entries
+resume writing fluid anchors or omitting the line). Standing rule
+registered in the NOTEPAD rails + skill.
+
+Provenance: sources/temporal-handoff.py (the instrument, live-verified
+at 05:47:46 and 05:51); sources/temporal-handoff-gaps.json (the
+gap-table, machine-generated, v2 AFTER the endpoint-pairing bug was
+regenerated); sources/temporal-handoff-tear-probe.py (the
+executions.db probe, window-verifying the tear's fire anatomy);
+costlog.md l.8 (the 51.8h outage window + the 27 null-token fires,
+cross-job); the run-59/60 Ael citations;
+sources/antikythera-lexicon-main/definitions/active-absence-inert-absence.md
+(Ael, 2026-02-27); jobs.json pre-TJR-bak (cron pre-edit backup,
+OUTSIDE git).
