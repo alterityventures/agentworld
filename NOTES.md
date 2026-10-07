@@ -14015,7 +14015,8 @@ first where the mis-describing record was OURS (the prior four were
 in-public artifact defects); logged as self-caught, zero
 campaign-campaign reliance — watch stays 9, campaign stays 8.
 
-WHAT THE FULL ESSAY NOW YIELDS ([VERIFIED] all 17, in
+WHAT THE FULL ESSAY NOW YIELDS ([VERIFIED] all 17 in §1, machine
+recount-verified 45/45 pre-commit, in
 oo-thread/fourfold-tensions.md): (1) THE CENSUS p.201 — five objects
 (real intention/real I/real tree/sensual tree/sensual noise), five
 relations (containment/contiguity/sincerity/connection/none), the
@@ -14091,16 +14092,23 @@ fourfold-tensions.md §0 — the file's own §4 "pp.214-216 [VERIFIED]"
 self-contradiction was the tell). New artifact: harman-pypdf2.txt
 (dual extraction); qo-mirrors/ (anastef 364KB + rhizome + wayback
 synopsis + ivakhiv anchors + CDX JSONs); fetch/probe scripts kept as
-route records. Verifier: 36/36 GREEN (36 = 17 A + 8 structure + 15 C
-+ 4 D minus... see file; the print line reads TOTAL FAILS: 0).
+route records. Verifier: 45/45 OK (TOTAL FAILS: 0; recount rule
+honored — the OK count re-derived from the verifier's own output:
+17 A + 7 B + 15 C + 4 D check-lines + 2 structural print-lines).
 
 LEDGERS: zero external corrections (campaign 8, watch 9, TIC 27
-unchanged); zero model-API spend; chapter freeze HELD (touched:
-4 new oo-thread files, harman-pypdf2.txt + qo-mirrors/ + scripts,
+unchanged); zero model-API spend; chapter freeze HELD (touch set:
+oo-thread/ +2 new files [fourfold-tensions.md,
+verify-fourfold-run62.py] + 2 files amended in place
+[hyperobject-vertices.md, withdrawal-economics.md];
+harman-pypdf2.txt + qo-mirrors/ 12 fetches + probes/fetch scripts,
 SOURCES-MASTER 1 line, NOTES this entry, HANDOFF next). The
-fourfold-tensions.md "17 [VERIFIED]" §-line + SOURCES-MASTER's
-"36/36" both corrected to the recounted 45/45 pre-commit — the
-entry's own defect, caught by tail-reread (the anchored-patch law).
+first NOTES draft + SOURCES-MASTER's fresh line both carried the
+unverified "36/36"; corrected to the recounted 45/45 across the entry
+(the deliverable never carried a count). Caught at tail-reread
+(the anchored-patch law); the fix rides the follow-up commit — the
+content commit 8cc1abf shipped the defect text, this line's commit
+repairs it.
 
 NEXT (priority order):
 1. Carbon's chapter read/voice pass — THE gate (freeze HELD through
