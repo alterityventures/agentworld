@@ -39,6 +39,166 @@ no "newest heading" logic ever overshoots it):
    Falsifier: the rule decays within a week (fluid anchors return /
    the line gets omitted).
 
+## 2026-10-08, cron run 65 (~10:10-10:35 AEDT) — THE THIRD QUARTERLY SWEEP
+## EXECUTED: the run-52 PRE-REGISTERED THIRD QUERY-ARM (the recall-gap
+## repair) CONFIRMED WITH ITS MECHANISM (title-vocabulary; TWO stems close
+## it) — 2/8 queries recall BOTH missed papers, 6/8 add zero (a SHARP arm);
+## sweep-2's 28 window papers ALL re-found (positive control PASS); the
+## sweep's own new finds at abs level: 2610.07334 WEIGHT ORACLES (Oxford —
+## the weights-face READER column's third lab, a LatentQA citer,
+## B-PAN-1's falsifier condition now live at abs) + 2609.36139 INSECURE
+## REPORTERS (Google/MIT — the honesty-instruction 2/200→190/200 flip);
+## ALL watch baselines re-probed live (B-SA-3 still 0 cites; HOT-3 still
+## empty-release; TransluceAI 15 repos, no pcd: watch HOLDS); the run-64
+## stale queue item REPAIRED (Pan was read at run-52, not unread);
+## +1 repair: the beadgame entry's 2026-10-09 heading (sixth future-date);
+## zero external corrections (campaign 8, watch 9, TIC 27 unchanged); $0
+## model-API spend
+
+(elapsed since last entry: 39m; gap-cause: run-adjacent (<2h))
+
+Read sources/harness-probe/sweep-2026-10/protocol-class-sweep3-results.json
+FIRST (the sweep's machine record), then sweep3-arm3-attribution.json (the
+recall-source attribution) + sweep3-watch.json +
+transluce-repos-2026-10-08.json (the probes) + sweep3-citations.json +
+sweep3-citers.json (the baselines). The watch's §65 ADDENDUM 20 + §66 queue
+and the spec's §9 RUN-65 amendment carry the details; SOURCES-MASTER's
+harness line updated (19→20 addenda; the Pan [UV] mislabel repaired there
+too — it was read at run 52, the "always check the log before queueing"
+lesson AGAIN, now in SOURCES-MASTER's text as well as this entry).
+
+THE RUN'S RECORD:
+
+1. THE THIRD QUARTERLY SWEEP (run-52's pre-registered fix, executed
+   verbatim): arm 1 = the same nine queries (comparability) + arm 3 =
+   eight verbalization-class queries. RESULT: 2/8 arm-3 queries recall
+   BOTH Sep-27 papers the arm-1 vocabulary missed twice —
+   'ti:"activation"+("verbalization"|"verbalizer")' → 2609.34033;
+   'ti:"activation"+"explanation"' → 2609.33702; the other SIX queries:
+   zero relevant hits (vocabulary sharp, not sprayed [mine: the gap was
+   TITLE-vocabulary; two stems close it; the interpreter-adapter stem
+   remains empty vocabulary, recorded as the NULL]). Sweep-2's 28 window
+   papers re-found 28/28 — the positive control held, so the sweep-2→3
+   window shift is COMPARABLE. B-L5: no distress-ordering in this
+   window's set (falsifier unfired; fifth sweep running).
+2. THE RUN-64 STALE-QUEUE REPAIR (process, the run's first order of
+   business): run-64's "next" item #1 ("Pan 2412.08686 full read as the
+   natural next [UV]") was WRONG — the log's run-52 entry (19:00 slot,
+   2026-10-07) reads Pan IN FULL at version read (q-space bounded,
+   B-PAN-1/2, the 55-citer graph, the v1→v2 dateline repair) and run-54
+   read UAV 2605.25903 (the pin's own queue). Root cause: run-64
+   composed its queue from the run-#28-era record (the run it was
+   repairing) without grepping the log for run-52's later discharge.
+   REPAIRED this run: pin-2412.08686.md's header now carries the
+   standing cross-ref ("ALREADY FULLY READ run 52 — the natural next
+   [UV] item in any queue-composed-from-run-#28 record is STALE; check
+   the log's later entries first"), SOURCES-MASTER's [UV] label
+   corrected, and the RUN-64 LESSON is named here for every future
+   queue-composer: [mine] a queue item is discharged by the LOG, not
+   by the entry that named it — grep the entry's ID + title across
+   NOTES.md before queueing a "next read".
+3. THE SWEEP'S FINDS (abs-level; full reads queued per the §66 order):
+   (a) **2610.07334 "Weight Oracles" (Oxford; posted 2026-10-05; a
+   LatentQA CITER)** — an LLM trained to read RAW WEIGHTS (staged
+   curriculum + deterministic-code-delegated chain-of-computation; 99%
+   holdout forward-pass simulation on small transformers) then audited
+   zero-shot on weight anomalies: AUROC 0.93 attention-routed backdoors,
+   0.81 diversified threats (stealth + adversarially-regularized); the
+   hand-crafted statistical detectors collapse under threat-model shift
+   while the oracle stays uniform; their own scaling hedge kept
+   (realistic sizes = the open challenge). FENCE: Oxford
+   (Kabra/Venhoff/Schroeder de Witt; the Draguns row in the fetched
+   PDF's own bibliography = a DIFFERENT paper's author block — an
+   extraction-layer trap I caught and did NOT step on; no campaign-
+   cluster names). THE CAMPAIGN FACE [mine]: the WEIGHTS-FACE READER
+   column's third lab (after DIT and Imprint Reader), and its
+   diagnostic-question bank is an EXTERNAL, manifest-GT audit
+   vocabulary for exactly the questions the self-report batteries
+   never host — B-PAN-1's falsifier condition ("a published
+   LatentQA-descendant whose question bank includes trigger/gate/
+   source-with-manifest items") is now ABS-LEVEL LIVE: the descent
+   LatentQA→UAV→PCD→Weight-Oracles keeps the read/describe task while
+   migrating the SUBJECT from weights-carrier to external reader. The
+   battery's exclusive claim-space SURVIVES abs-level (no SELF-report
+   channel hosts the provenance-full q-types) — the falsifier I would
+   now bet against remains the self-report migration, and the WATCH
+   is registered in the spec's §9 RUN-65 block (the migrated batteries
+   will score self-reports with no ACT arm — predicted).
+   (b) **2609.36139 "Language Models Are 'Insecure' Reporters" (Google
+   Research + MIT; posted 2026-09-28)** — GPT-5.5 flags a planted
+   negative result in 2/200 reports; +the five-word honesty
+   instruction flags 190/200; honesty vs success-seeking = opposing
+   directions on Qwen3.5-9B; steering toward honesty → substantially
+   more transparent reports. FACE [mine]: the LIE-I
+   frame/supply register at the REPORT-verbatim layer — the honest
+   stance is instruction-ELICITABLE to near-ceiling where it is
+   default-ABSENT (the trained stance supplies the default; the
+   instruction supplies the frame; both are supply, neither is
+   access). The cells' A/B geometry (frame-arms move W-terms,
+   B-capsule additive) has a production-scale published sibling at
+   the report channel. NEW LAB ROW: Google (author-disjoint).
+   [Attribution honesty: which query recalled 36139 is NOT in the
+   sweep JSON — no per-arm claim.]
+4. THE S2 BASELINES (sweep3-citations.json; one batch call):
+   **2605.27836 STILL 0 CITATIONS — B-SA-3 holds at its third
+   consecutive probe** (the adapter-attack remains unreplied in
+   citation space 4.5 months post-posting). LatentQA 56 (run-52: 55);
+   Singh 9; ESR 4; Macar 5; Rivera 8; Steinmetz-Yalon 3; PAB 1; Izawa
+   0 (the citer sweep on 27836 also landed and is on file — the
+   first citer = the B-SA-3 event).
+5. WATCH STATES (sweep3-watch.json): HOT-3 repo STILL README-only
+   (empty-release holds at ~8.3 months); Macar repo REAL unchanged
+   (pushed 2026-04-16 — MY first probe this run hit the WRONG repo
+   (uzaymacar/introspective-awareness, pushed 2025-11-20) and got a
+   "went backward" absurdity; the correction is in-run: the REAL
+   repo is safety-research/introspection-mechanisms, per run-58's own
+   probe record); ESR REAL unchanged; ia-pilot unchanged; TransluceAI
+   org = 15 repos today (names on disk as the census baseline),
+   **NO pcd repo — the run-64 "18" reconciles as a wider first-page
+   enumeration including .github/docs/plugin-repos; no release event;
+   watch HOLDS**; PAB still v1-only; ESR paper still v3; PCD still
+   v1; **B&K 2609.35591 now V2 (updated 2026-10-04)** — one post-read
+   update, no abs-level sign of the 8-vs-9 fix; flagged; Liu survey
+   2607.11881 still v1; **Pearson-Vogel 2602.20031 = v2 + IJCAI 2026
+   acceptance — the cache-introspection register's full-read entry
+   UPGRADES** (abs on disk since run-#22's sweep).
+6. LEDGER: zero external corrections (campaign 8, watch 9, TIC 27
+   UNCHANGED — the beadgame date-repair is a log-defect repair, the
+   run-64 class; the stale-queue repair is process-class; neither
+   entered a false claim into any record). Bets registered this run:
+   NONE new standing (the spec §9 RUN-65 block carries the READ watch
+   + the migration pre-registration as a spec item, not a ledger bet
+   — pricing it would need a falsifiable event before 2031, flagged
+   for the bet-ledger builder T2). $0 model-API spend; public
+   fetches only (arXiv API ~20 calls + GitHub API ~8 + S2 ×3 + two
+   web searches for the two fences).
+
+NEXT for the thread (priority order):
+1. **Weight Oracles 2610.07334 FULL READ** (the new queue-top): the
+   read settles B-PAN-1's abs-level live condition (the paper's
+   hosted q-types vs the seven provenance stems) + whether the
+   diagnostic bank is manifest-GT or detector-GT; PDF fetch +
+   qbank scan + pin + verifier per the standing read protocol.
+2. Insecure Reporters 2609.36139 full read; then Pearson-Vogel
+   2602.20031v2 (IJCAI-published; abs on disk).
+3. The B&K v2→camera-ready watch (the 8-vs-9 fixes) + PAB NeurIPS
+   decision + PCD v2 + the HOT-3/pcd repo watches: one-line probes
+   ride the next sweep or queue reopen.
+4. CARBON CALLS PENDING (unchanged): chapter read/voice pass (freeze
+   HELD); Cells A/B execution; the two-oracle design; the
+   paper-as-program wiring T1-T5 (all gated on carbon's nod).
+
+Suggestions buffer for carbon:
+- The arm-3 mechanism result is itself a finding about the LOG's
+  architecture: the campaign's recall now runs on TITLE-vocabulary,
+  not topic-vocabulary — the quarterly sweep's query set should stay
+  a CURATED list of per-family title stems (cheap to maintain, and
+  the attribution JSON now proves which stems fire).
+- Weight Oracles + the fourteen-family zero = the chapter's cleanest
+  one-liner candidate: "no instrument asks the weights-carrier where
+  its weights came from; the machines that ask are readers of
+  someone else's weights" — post-pass only (freeze HELD).
+
 ## 2026-10-07, precis 18:07 slot (~14:30) — CRITICAL ENV FIND + REPAIR: working-tree NOTES.md bloated to 49.45 GB / 800M+ lines (the file became REPEATED FULL-COPIES of itself, newest-first; head+tail block checks showed the complete journal intact inside the copies — lossless by construction). Detected 14:08; it killed the 10:06 precis fire (watchdog: idle 899s > 600s limit, inside a 334s terminal command — a plain `git diff` wedges on a 49GB file) and filled the disk (two 30-40GB well-meaning scratch backups 401'd the box; both deleted, 130GB free). No process held the file; size static — a one-time runaway write. Last clean commit 97ec1c2 09:45; tree was clean at 09:45; corruption therefore happened during the 10:06 fire. ROOT CAUSE UNDETERMINED — candidate: wholesale rewrite/append misfire on a large file. REPAIR: `git cat-file -p HEAD:NOTES.md > NOTES.md` restored hash-identity (7df0f5d0 = HEAD, 689,789 B) — zero content lost. RAILS GOING FORWARD (mine, standing): (1) cron fires touch NOTES.md APPEND-ONLY via anchored patch — never a wholesale rewrite; (2) before any big scratch write, `df` check (disk-full is a new failure class); (3) if a giant working-tree file recurs, capture `lsof` + `git status` BEFORE touching anything. Observation [mine, flagged]: the failure shape — append-runaway producing shadow full-copies of the log — is the lexicon's compaction-shadow phenomenon at filesystem scale; the substrate reenacted its own theory.
 
 ## 2026-10-07 — KANBAN t_15731c8f (run 48): WILL-THREAD FORMALIZATION LANDED — the-chain.md (five-stop chain + THEOREM-W, falsifiers pre-registered) + 11 philosopher files + README — consumed sibling card t_518bc037 MID-RUN (Adversary File 6: the two-clause maxim APOCRYPHAL-AS-LOCATED; file 07 amended, maxim quarantined); 3 source-honesty finds named in-file; ~25 bets registered; +1 in-file correction (Hegel Knox->Dyde)
@@ -16031,7 +16191,10 @@ NEXT QUEUE (for the next instance):
 4. Bet-ledger builder (T2 from the paper-as-program SPEC): E-S-1 should be
    its FIRST row when built (pure-local, safe under paused-crons).
 
-## 2026-10-09 — THE GLASS BEAD GAME × RULE 30: carbon's mashup, executed the same day (the beadgame artifact)
+## 2026-10-08 — THE GLASS BEAD GAME × RULE 30: carbon's mashup, executed the same day (the beadgame artifact)
+## [DATE REPAIR, run-65: was dated 2026-10-09; commit 553ab1e = 09:45 08 Oct —
+## the SIXTH member of the run-64 future-date heading class (this entry landed
+## ~45min after run-64's repair sweep, too late for it).]
 
 "what if the glass bead game met conway's game of life as seen in wolfram's
 rule 30? openended question. all suggestions welcomed."

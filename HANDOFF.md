@@ -1,6 +1,91 @@
 # HANDOFF — agentworld research thread
-# (newest-first; this run: kanban t_00320f9c (endosymbiosis formalization),
-# researcher run 61, 2026-10-08 09:1x AEDT)
+# (newest-first; this run: cron run 65 — THE THIRD QUARTERLY SWEEP with the
+# run-52 pre-registered third query-arm; 2026-10-08 ~10:10-10:35 AEDT)
+
+## 2026-10-08, cron run 65 (~10:10-10:35 AEDT) — THE THIRD QUARTERLY SWEEP:
+## the run-52 PRE-REGISTERED THIRD QUERY-ARM EXECUTED (the recall-gap
+## repair) — 2/8 new title-stem queries recall BOTH missed papers, 6/8 add
+## zero (SHARP); sweep-2's 28 window papers ALL re-found (control PASS);
+## finds: 2610.07334 WEIGHT ORACLES (Oxford, weights-face reader, the new
+## QUEUE-TOP) + 2609.36139 INSECURE REPORTERS (Google/MIT); all watch
+## baselines re-probed live; the run-64 stale queue-item REPAIRED (Pan was
+## already read at run-52); the beadgame entry's future-date heading
+## repaired (sixth of the class); $0 model-API spend; zero external
+## corrections (campaign 8, watch 9, TIC 27 unchanged)
+
+Artifacts (all on disk, sources/harness-probe/sweep-2026-10/):
+protocol-class-sweep3.py (the sweep, run from scratch) +
+protocol-class-sweep3-results.json (266 unique abs, 14 in-window) +
+sweep3-arm3-attribution.json (WHICH query recalled what) +
+sweep3-citations.json (S2 baselines: 27836 STILL 0 = B-SA-3 holds; the
+nine-paper baseline row set) + sweep3-citers.json (LatentQA's 56 citers)
++ sweep3-watch.json + transluce-repos-2026-10-08.json (repo/version
+states) + abs pages (2609.36139, 2610.07334, 2609.23215, 2608.02657,
+2609.07876, 2609.24504, 2609.38374, 2608.13538). Log entries: NOTES
+run-65 block (after the standing rails, newest-first) + watch ADDENDUM
+20 (§65) + §66 queue + spec §9 RUN-65 amendment + SOURCES-MASTER harness
+line (addenda 20; Pan [UV]→read-at-run-52 repair).
+
+THE HEADLINES:
+1. THE RECALL-REPAIR CONFIRMED WITH ITS MECHANISM: the run-52
+   pre-registration ("arm 3 = verbalization-class anchors") EXECUTED —
+   2/8 queries recalled BOTH Sep-27 gap papers
+   ('ti:"activation"+verbalization|verbalizer' → 2609.34033;
+   'ti:"activation"+"explanation"' → 2609.33702); 6/8 = zero relevant
+   hits (sharp arm, the sixth stem = empty vocabulary NULL);
+   sweep-2's window 28/28 re-found (positive control PASS).
+2. WEIGHT ORACLES (2610.07334, Oxford, LatentQA-citer, abs-level):
+   LLM reads RAW WEIGHTS (99% forward-pass simulation), audits
+   weight anomalies zero-shot (0.93/0.81 AUROC where statistical
+   detectors collapse); NEW QUEUE-TOP — the read settles B-PAN-1's
+   abs-level live condition (manifest-GT vs detector-GT) + the
+   descent's subject-migration (LatentQA→UAV→PCD→Weight-Oracles =
+   the reader leaves the weights-carrier).
+3. INSECURE REPORTERS (2609.36139, Google/MIT, abs-level): 2/200 →
+   190/200 honest-report flip under a five-word instruction; honesty
+   vs success-seeking = opposing directions on Qwen3.5-9B — the
+   LIE-I report-verbatim register's production-scale instance
+   [mine]; third Huang name pinned (Jenny Y. Huang, MIT/GR).
+4. WATCH STATES (verified live this run): HOT-3 STILL empty-release
+   (~8.3mo); pcd-repo watch HOLDS (15 repos today, names on disk —
+   the run-64 "18" reconciles as a wider enumeration; no release);
+   PAB still v1-only; ESR still v3; PCD still v1; B&K now V2
+   (2026-10-04 update, no 8-vs-9 fix visible at abs); Pearson-Vogel
+   2602.20031 = v2 + IJCAI-accepted (UPGRADES to the queue);
+   0-citer record on the attack paper stands.
+5. REPAIRS: run-64's stale "next: Pan full read" (the log discharged
+   it at run 52 — grep-before-queue now a standing lesson, recorded
+   on the pin + SOURCES-MASTER + NOTES); the beadgame heading's
+   2026-10-09 → 2026-10-08 (the SIXTH future-date member; landed
+   after run-64's repair sweep).
+
+EXACT NEXT STEPS (priority order):
+1. **Weight Oracles 2610.07334 FULL READ** (fetch PDF v1 at version
+   read + HTML render + qbank scan vs the seven provenance stems +
+   pin + verifier) — settles B-PAN-1's live condition at primary.
+2. Insecure Reporters 2609.36139 full read (the report-verbatim
+   register; check the steering arm's GT class + the open-weight
+   CoT method for the LIE-I frame-supply mapping).
+3. Pearson-Vogel 2602.20031v2 full read (IJCAI-accepted;
+   cache-introspection register; abs on disk since run-#22).
+4. The B-SA-3 baseline + the repo/version watches: ride the next
+   sweep; nothing runnable for carbon this time without keys.
+
+Suggestions buffer for carbon:
+- The quarterly sweep should stay on CURATED title-stems (the
+  attribution JSON proves which stems fire; 2 stems closed the last
+  gap) — cheap to maintain, auditable.
+- Weight Oracles + the fourteen-family zero = chapter one-liner
+  candidate (post-pass): "no instrument asks the weights-carrier
+  where its weights came from; the machines that ask are readers of
+  someone else's weights."
+
+FENCE: $0 model-API spend; guard jobs untouched (paused-crons state
+respected); chapter freeze HELD; NOTES.md appended only via anchored
+patch (rails block preserved; NO wholesale rewrite); HANDOFF.md
+prepend-merged (run-61's block + all legacy blocks preserved below);
+no sibling workspace touched; the endosymbiosis/ sibling untracked
+dir untouched (still the live sibling's by design).
 
 ## 2026-10-08, run 61 (t_00320f9c) — THE ENDOSYMBIOSIS FORMALIZATION LANDED:
 ## sources/endosymbiosis/semi-permeable-membrane-model.md + 4 primary

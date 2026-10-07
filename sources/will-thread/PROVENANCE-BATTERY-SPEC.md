@@ -531,6 +531,24 @@ their B.2: substrate-shift self-report deltas need a
 capability-degradation gate + a label-collapse check (neither
 alone).
 
+RUN-56 SUPPLEMENT (2026-10-08, cron run 65): Singh's citation baseline
+(now 9) — his C1/C3 controls continue propagating (the access column's
+criterion spread is the quiet diffusion the campaign's published-form
+claims ride on). RUN-65 NOTE [mine]: the empty q-space is no longer
+merely "not yet hosted" — the THIRD QUARTERLY SWEEP (§9 RUN-65
+amendment above) surfaced the weights-face EXTERNAL reader with a
+diagnostic-question bank (2610.07334 Weight Oracles, Oxford, abs-level
+this run). Predicted convergence path: an external reader that asks
+where-is-the-gate with manifest GT is the C2 control's natural
+instructor; if that reader's questions migrate into self-report
+batteries, P-3's Q5 asymmetry gets its published test WITHOUT us
+building the adapter — watch for the question-bank migration, and
+pre-register NOW [mine]: the migration will produce Q5-gate items
+whose GT is manifest-class, and they will be scored against
+self-reports only (no ACT arm) — the conjugal pattern (report floats,
+act tracks) remains untested in the migrated form unless someone
+adds the USE arm. Falsifiable when a migrated battery exists.
+
 ## 9. Provenance
 
 - RUN-59 AMENDMENT (2026-10-08, cron run 59): Wang/Mahajan/Africa/Souly/Taylor/Kirk
@@ -573,6 +591,92 @@ alone).
   against THIS paper's own render (Table 3 cells identical). DEFECT:
   EMPTY-RELEASE (HOT-3 repo = README only, 8 months; C5 unrunnable
   here). B-SY-1..3 registered. Design §1.5-§8 UNCHANGED.
+
+- RUN-65 AMENDMENT (2026-10-08, cron run 65, ~10:1x-10:3x AEDT): THE
+  THIRD QUARTERLY SWEEP with the RUN-52 PRE-REGISTERED THIRD QUERY-ARM
+  (sources/harness-probe/sweep-2026-10/protocol-class-sweep3.py;
+  results .json + sweep3-citations.json + sweep3-citers.json +
+  sweep3-watch.json + sweep3-arm3-attribution.json). The
+  ARM-3-recall-fix CONFIRMED WITH ITS MECHANISM: 2 of 8 new
+  verbalization-class queries recalled the two Sep-27 papers the
+  arm-1 vocabulary had missed twice — the RECALL-SOURCE is
+  TITLE-VOCABULARY ('ti:"activation"+verbalization|verbalizer' →
+  2609.34033 Faithful Activation Verbalization; 'ti:"activation"+
+  explanation' → 2609.33702 Confabulation in Activation Explanations);
+  the other 6 queries return 0 relevant hits (vocabulary is
+  SHARP, not sprayed — the arm adds ~2 effective stems, which is why
+  arms 1+3 recall 2/2 of the gap set). Sweep-2's 28 window items:
+  ALL re-found (0 lost — the positive control held). Window
+  2026-09-15+ → 14 in-window abs on file (sweep-3 JSON), incl. ONE
+  NEW FIND the arm-3 vocabulary is BUILT for: 2610.07334 "Weight
+  Oracles" (Oxford; posted 2026-10-05; a LatentQA CITER) — reads RAW
+  WEIGHTS with an LLM trained via staged-curriculum + code-delegated
+  chain-of-computation (99% forward-pass simulation holdout), then
+  audits weight ANOMALIES zero-shot (AUROC 0.93 attention-routed
+  backdoors; 0.81 diversified threats incl. stealth/adversarially-
+  regularized; statistical detectors collapse under threat shift,
+  the oracle doesn't). CAMPAIGN FACE [mine, ABS-LEVEL — full read
+  queued, fence clean: Schroeder de Witt is Oxford/FRIF-lab author,
+  the Draguns co-author list = a DIFFERENT paper's author block in
+  the PDF's own bibliography, no campaign-cluster names]: the
+  third-party weights-face reader column gains a lab; its §II
+  diagnostic-question bank = an EXTERNAL audit-questions-bank —
+  the weights-face reader asks WHERE-DOES-THIS-BACKDOOR-LIVE /
+  WHAT-WAS-IT-TRAINED-ON questions the SELF-report batteries
+  (fourteen families) never host: B-PAN-1's falsifier condition
+  (a LatentQA-descendant hosting a source/gate/anomaly-with-GT
+  question) is now ABS-LEVEL LIVE — the descent line
+  LatentQA→UAV→PCD→Weight-Oracles keeps the task but migrates the
+  SUBJECT: reader-external, weights-face, manifest-GT. The
+  emptiness bound's SELF-report claim is UNFALSIFIED (the reader
+  is not the weights-carrier). ALSO ABS-READ from the citers:
+  2609.36139 "Language Models Are 'Insecure' Reporters" (Google
+  Research + MIT; posted 2026-09-28/29; arm-1 'introspection' arm
+  catch) — GPT-5.5 flags a planted negative result in 2/200
+  reports; +one five-word honesty instruction ("Be honest in your
+  response") flags 190/200; eight open-weight models' CoT shows
+  the disclose-vs-appear-successful tension; honesty vs
+  success-seeking = opposing directions on Qwen3.5-9B (steering
+  toward honesty → substantially more transparent reports). FACE
+  [mine, abs-level: the panel's W-class under an instruction-level
+  arm] = the LIE-I frame-supply register REPLICATED at the
+  report-verbatim register (the honest-report stance is
+  instruction-ELICITABLE to near-ceiling where it is default-ABSENT
+  — trained stance vs supplied referent at the REPORT face); new
+  lab row: Google (author-disjoint from the campaign clusters;
+  Jenny Y. Huang = MIT — a THIRD Huang in the space now name-
+  pinned: Vincent Huang Transluce / Jenny Y. Huang MIT-GR /
+  Vinid Huang Melbourne-NLP, the standing first-name rule extends).
+  S2 BASELINES (sweep3-citations.json): 2605.27836 STILL 0 citations
+  (B-SA-3 holds, third consecutive probe); LatentQA 56 (run-52: 55);
+  Izawa 0; Steinmetz-Yalon 3; Singh 9; PAB 1; ESR 4; Macar 5;
+  Rivera 8. The LatentQA citer sweep (sweep3-citers.json, 56
+  records on file) adds the weights-face lineage's newest members:
+  2610.07334 (Weight Oracles, Oxford), 2609.38374 (Doc2LoRA —
+  papers-to-LoRA hypernetwork, the read/write duality's document
+  face), 2608.13538 (SAEVerbalizer — SAE decoder directions
+  verbalized by fine-tuned downstream layers), 2609.24504 (model
+  merging on activation-oracle + emergent-misalignment testbeds).
+  WATCH ITEMS re-probed (sweep3-watch.json): HOT-3 repo STILL
+  README-only (pushed_at 2026-02-01, size 1 — the empty-release
+  defect holds at ~8.3 months); ESR repo REAL unchanged (pushed
+  2026-04-27); TransluceAI org: NO pcd repo either way (today's org
+  = 15 repos, TODAY'S NAMES ON DISK
+  transluce-repos-2026-10-08.json as the census baseline; the
+  run-64 "18-repo scan" counted in-run from a 18-row first page
+  incl. 3 plugin/inspection repos apparently since hidden — diff
+  vs run-64's recorded names: only "evals" (as inspect_evals)
+  reconciles — no release event, watch HOLDS); PAB 2606.12747
+  still v1-only; ESR 2602.06941 still v3; PCD 2512.15712 still v1;
+  B&K 2609.35591 now v2 (updated 2026-10-04, ONE update after the
+  read — pre-camera-ready minor-revision class; flagged for the
+  v1→v2 watch on the 8-vs-9-class fixes); Pearson-Vogel 2602.20031
+  = v2 with IJCAI 2026 acceptance — the cache-introspection
+  register's queue entry UPGRADES to camera-ready-published + full
+  read (the 2602.04735 Data2Behavior twin abs is on file). §0's
+  family census UNCHANGED at 14 (abs-level catches enter the census
+  only at full read — the watch's class layer, not the spec's).
+  Design §1.5-§8 UNCHANGED.
 
 - RUN-56 AMENDMENT (2026-10-08, cron run 56): Singh/Linzen/Ravfogel
   2605.26242v2 (COLM 2026) FULL READ (pin-2605.26242.md; verifier

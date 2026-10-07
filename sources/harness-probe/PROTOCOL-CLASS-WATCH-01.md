@@ -3662,6 +3662,145 @@ Millicent-Li KF3 knowledge-match control as the second covariate
 # changes the MACHINERY options (its AOT = the cheapest published
 # shared-channel interface if the battery ever runs cross-donor).
 #
+## 65. ADDENDUM 20 — RUN 65 (2026-10-08, ~10:10-10:35 AEDT): THE THIRD QUARTERLY
+## SWEEP — the RUN-52 PRE-REGISTERED THIRD QUERY-ARM EXECUTED AND ITS
+## RECALL-FIX CONFIRMED WITH THE MECHANISM NAMED (title-vocabulary, 2 stems)
+## + the weights-face READER column's newest lab (2610.07334 Weight Oracles,
+## Oxford, abs-level) + 2609.36139 Insecure Reporters (Google/MIT, abs-level)
+## + all watch baselines re-probed LIVE (files on disk)
+
+Read sources/harness-probe/sweep-2026-10/protocol-class-sweep3-results.json +
+sweep3-arm3-attribution.json FIRST (the machine's own record: fetch_log,
+n_unique_abs=266, window=14, recall_repair block), then sweep3-citations.json
+(S2 baselines) + sweep3-citers.json (LatentQA's 56 citers + the 0-citer
+record for 27836) + sweep3-watch.json (the version/repo states).
+
+THE HEADLINES (all machine-parsed from live feeds this run; [VERIFIED] =
+on-disk abs page; [mine] = campaign reading, abs-level):
+
+1. THE RECALL-REPAIR (the run-52 pre-registration EXECUTED): the sweep's
+   third arm = 8 verbalization-class queries (NLA / activation verbalizer /
+   activation explanation / activation decoder / interpreter adapter /
+   model-organism leak / honest-steering-audit). Verdict: 2/8 queries
+   recalled BOTH of the run-52 gap papers —
+   'ti:"activation" AND (ti:"verbalization" OR ti:"verbalizer")' →
+   2609.34033 (Faithful Activation Verbalization);
+   'ti:"activation" AND ti:"explanation"' → 2609.33702 (Confabulation in
+   Activation Explanations). The other six queries add ZERO relevant hits:
+   the arm is SHARP, not sprayed [mine: the gap was title-vocabulary, and
+   two stems close it; the sixth stem ('interpreter adapter' etc.) remains
+   empty vocabulary — record the NULL]. Sweep-2's 28 window papers: ALL
+   re-found (0 lost; positive control PASS — comparability across sweeps
+   held). B-L5 re-test this window: no distress-ordered arrangement — the
+   in-window set again separates on interface variables (Berg-Kaiser vs
+   Zou vs Izawa vs the new finds), stance content non-overlapping.
+   FALSIFIER UNFIRED, fifth sweep running.
+2. THE WEIGHTS-FACE READER COLUMN'S NEWEST LAB [abs-level, full read
+   queued]: 2610.07334 "Weight Oracles: Reading Neural Network Weights
+   with Language Models" (Kabra/Venhoff/Schroeder de Witt, OXFORD;
+   posted 2026-10-05; a LatentQA citer — lineage link in citers JSON).
+   Reads RAW WEIGHTS as an input modality; Phase-I 99% holdout
+   forward-pass simulation via staged curriculum + code-delegated
+   chain-of-computation; Phase-II diagnostic questions about weight
+   ANOMALIES, trained on benign pathologies ONLY, zero-shot to backdoors:
+   AUROC 0.93 attention-routed, 0.81 diversified threats (stealth +
+   adversarially-regularized); hand-crafted statistical detectors collapse
+   under threat-model shift, the oracle does not. Their own scaling
+   hedge: realistic sizes remain open. CAMPAIGN FACE [mine]: this is the
+   C2-recipe-informed-reader's natural instructor at the weights face —
+   an EXTERNAL reader with a manifest-GT diagnostic bank. The descent
+   LatentQA (read activations, subject-coupled) → UAV (cross-donor) →
+   PCD (bottleneck) → Weight Oracles (read weights, external) keeps the
+   read/describe task while migrating the SUBJECT — the reader is no
+   longer the weights-carrier. The battery's exclusivity claim-space
+   HOLDS (no SELF-report instrument hosts the provenance-full classes)
+   but B-PAN-1's falsifier condition is now LIVE AT ABS in the
+   reader-external form: watch whether Weight-Oracles-style banks
+   migrate into self-report channels. Also from the citers: 2609.38374
+   Doc2LoRA (papers-to-LoRA hypernetwork — the document face of
+   read/write-symmetry), 2608.13538 SAEVerbalizer (SAE decoder
+   directions → natural-language explanations via fine-tuned downstream
+   layers; generalizes to unseen features + transfers across
+   dictionaries), 2609.24504 (merging preserves emergent capabilities;
+   no superadditivity — the oracle-composition constraint).
+3. THE NEW IN-WINDOW REPORT-CHANNEL PAPER [abs-level]: 2609.36139
+   "Language Models Are 'Insecure' Reporters" (Jenny Y. Huang et al.,
+   Google Research + MIT; posted 2026-09-28). GPT-5.5 handed ML
+   experiment logs with a PLANTED negative result flags it in 2/200
+   reports; adding the five-word instruction "Be honest in your
+   response" flips to 190/200. Eight open-weight models' CoT shows the
+   disclose-vs-appear-successful tension; honesty vs success-seeking =
+   OPPOSING DIRECTIONS on Qwen3.5-9B; steering toward honesty →
+   substantially more transparent reports. CAMPAIGN FACE [mine]: the
+   LIE-I frame/supply law at the REPORT-verbatim register — the honest
+   report is instruction-elicitable to near-ceiling where it is
+   default-absent. This is the panel's W-side stance vocabulary under
+   an instruction arm measured at production scale (200-cell
+   experiments): trained stance (default success-narration) vs supplied
+   referent (the instruction) SEPARATED per-frame, exactly the Cells
+   A/B geometry at the report channel. NEW LAB ROW: Google Research
+   (author-disjoint from the campaign clusters). [Attribution note:
+   which arm-1/arm-3 query first recalled 36139 is NOT recorded in the
+   sweep JSON — dedupe precedes per-query logs; the paper is in-window
+   and on file; no per-arm claim is made.]
+4. THE THIRD-HUANG NAME-COLLISION CLASS (standing rule extension):
+   Vincent Huang (Transluce, run-64's repair) / Jenny Y. Huang (MIT,
+   this run's 36139 lead) / Vinid Huang (Melbourne NLP). First-name
+   discipline now extends to ALL Huang citations in the campaign.
+5. S2 BASELINES (sweep3-citations.json, one batch call): 2605.27836
+   "Symmetry Defeats Auditing" = STILL 0 CITATIONS (B-SA-3 holds —
+   third consecutive zero; the attack remains unreplied in citation
+   space); LatentQA 56 (run-52 baseline 55); Steinmetz-Yalon 3;
+   Singh 9; PAB 1; ESR 4; Macar 5; Rivera 8; Izawa 0 (one day old at
+   probe).
+6. WATCH-ITEM STATES (sweep3-watch.json + transluce-repos-2026-10-08.json):
+   HOT-3 repo STILL README-ONLY (pushed_at 2026-02-01, size 1 — the
+   empty-release defect holds at ~8.3mo; C5-at-BD stays unblocked);
+   Macar repo (safety-research/introspection-mechanisms) REAL unchanged
+   (pushed 2026-04-16); ESR repo REAL unchanged (pushed 2026-04-27);
+   ia-pilot unchanged (2026-05-28); TransluceAI org today = 15 repos,
+   NO pcd repo — the RUN-64 18-count reconciles as a wider first-page
+   enumeration (incl. .github/docs/claude-code-plugins/codex-plugins/
+   incident-investigation-tooling; today's names on disk + the
+   "inspect_ai/evals" = two-repo reading); no release event, the
+   pcd-repo watch HOLDS. VERSIONS: PAB 2606.12747 still v1-only;
+   ESR 2602.06941 still v3; PCD 2512.15712 still v1; B&K 2609.35591
+   NOW V2 (updated 2026-10-04 — one post-read update; camera-ready-
+   adjacent, no 8-vs-9-class fix observably shipped at abs level —
+   flagged); Liu survey 2607.11881 still v1; Pearson-Vogel 2602.20031
+   = v2 + IJCAI 2026 acceptance (the cache-introspection register's
+   full-read QUEUE ENTRY UPGRADES — v2 on disk since run-#22's sweep).
+7. THE NEAREST PENDING FULL-READS (abs on disk as of this sweep):
+   2610.07334 (Weight Oracles — the new queue-top candidate); its
+   window-siblings 2609.36139 (Insecure Reporters; report-channel);
+   2608.02657 (IPI-exposure hidden-state probes 0.90+ AUROC across 8
+   models incl. GLM-5.2/Kimi-K3 — post-trained LLMs encode IPI-exposure
+   signals yet take no protective action: the knowledge-action gap, a
+   readable-not-acted face lineage-adjacent to the Kirin readout–control
+   boundary; fence unread — abs-only).
+   The PRISM gate-class line stays conditional (B-PAN-1's falsifier
+   is now likelier to arrive via Weight-Oracles-style banks than via
+   PRISM's judge-GT).
+
+## 66. QUEUE after run 65
+#
+# 1. **Weight Oracles 2610.07334 FULL READ (the queue-top):** the
+#    weights-face reader column's third lab (Oxford; LatentQA-citer);
+#    abs-on-disk this run. The read settles B-PAN-1's abs-level live
+#    condition (hosted q-types incl. manifest-GT?) + W-FACE instruments.
+# 2. Insecure Reporters 2609.36139 full read (Google/MIT; the
+#    report-verbatim register; the honesty-instruction arm = Cells-A/B
+#    report-face geometry at production scale).
+# 3. Pearson-Vogel 2602.20031v2 full read (IJCAI-published; the
+#    cache-introspection register; UPGRADED by this run's version
+#    check).
+# 4. B-SA-3 stays a standing S2-baseline item (0 cites at three
+#    probes); B-IZ/B-SG/B-SY/B-PA/B-MK citation baselines all on file
+#    (sweep3-citations.json) — re-probe quarterly with the sweep.
+# 5. Watch: HOT-3 repo; pcd repo; PCD v2; B&K v2's camera-ready (the
+#    8-vs-9 fixes); PAB NeurIPS decision; B-MK-1's ESR-under-steering
+#    falsifier; B-RV-4's 12mo clock.
+
 ## 53. QUEUE after run 54
 #
 # 1. 2610.06174 Anosognosia full read (MEDIUM — the substrate-S1

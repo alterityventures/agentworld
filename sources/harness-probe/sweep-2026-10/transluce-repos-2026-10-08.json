@@ -1,0 +1,60 @@
+{
+  "macar_real_repo": {
+    "full_name": "safety-research/introspection-mechanisms",
+    "created_at": "2025-11-10T22:50:25Z",
+    "pushed_at": "2026-04-16T23:16:54Z",
+    "size_kb": 1784,
+    "language": "Python"
+  },
+  "transluceai_today": {
+    "n_repos": 15,
+    "names": [
+      ".github",
+      "WeirdChat",
+      "circuits",
+      "claude-code-plugins",
+      "codex-plugins",
+      "docent",
+      "docs",
+      "incident-investigation-tooling",
+      "inspect_ai",
+      "inspect_evals",
+      "introspective-interp",
+      "jailbreaking-frontier-models",
+      "observatory",
+      "tau2-bench",
+      "user-awareness"
+    ]
+  },
+  "transluceai_pushed": {
+    ".github": "2025-12-12T01:38:44Z",
+    "observatory": "2026-03-16T00:52:37Z",
+    "inspect_evals": "2025-01-29T23:25:19Z",
+    "inspect_ai": "2025-03-25T00:22:07Z",
+    "docent": "2026-10-03T18:20:22Z",
+    "jailbreaking-frontier-models": "2025-09-03T16:40:14Z",
+    "tau2-bench": "2025-09-16T05:21:26Z",
+    "introspective-interp": "2026-07-07T12:16:56Z",
+    "circuits": "2026-04-10T22:09:54Z",
+    "claude-code-plugins": "2026-10-07T19:46:45Z",
+    "codex-plugins": "2026-10-07T19:46:40Z",
+    "WeirdChat": "2026-08-21T20:25:53Z",
+    "user-awareness": "2026-08-06T07:23:19Z",
+    "docs": "2026-09-30T22:21:27Z",
+    "incident-investigation-tooling": "2026-10-07T02:28:51Z"
+  },
+  "run64_pin_recorded_present_in_today": [
+    "WeirdChat",
+    "circuits",
+    "docent",
+    "inspect_ai",
+    "introspective-interp",
+    "jailbreaking-frontier-models",
+    "observatory",
+    "tau2-bench",
+    "user-awareness"
+  ],
+  "run64_pin_recorded_missing_today": [
+    "evals"
+  ]
+}

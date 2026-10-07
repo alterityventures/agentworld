@@ -1,0 +1,38 @@
+{
+  "all:\"natural language explanations\" AND all:\"activations\"": {
+    "hit_targets": [],
+    "n_entries": 30
+  },
+  "ti:\"activation\" AND (ti:\"verbalization\" OR ti:\"verbalizer\")": {
+    "hit_targets": [
+      "2609.34033"
+    ],
+    "n_entries": 4
+  },
+  "ti:\"activation\" AND ti:\"explanation\"": {
+    "hit_targets": [
+      "2609.33702"
+    ],
+    "n_entries": 30
+  },
+  "ti:\"activation\" AND ti:\"decoder\" AND cat:cs.LG": {
+    "hit_targets": [],
+    "n_entries": 30
+  },
+  "abs:\"interpreter adapter\"": {
+    "hit_targets": [],
+    "n_entries": 30
+  },
+  "abs:\"model organism\" AND abs:\"finetun*\"": {
+    "hit_targets": [],
+    "n_entries": 4
+  },
+  "abs:\"activation\" AND abs:\"explain\" AND abs:\"probe\" AND cat:cs.LG": {
+    "hit_targets": [],
+    "n_entries": 30
+  },
+  "abs:\"honest\" AND abs:\"steering\" AND abs:\"audit\"": {
+    "hit_targets": [],
+    "n_entries": 3
+  }
+}
