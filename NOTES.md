@@ -15170,3 +15170,112 @@ from scratch (disclosed in the file's §7).
   (PLOS ONE 2024 reanalysis) still queue-top from run 54 — unchanged, not
   superseded.
 
+
+## 2026-10-09 — carbon's literary-geometry thread: novels AS structures
+
+"weird literary thought... pynchon's novels read to me as GEOMETRY.
+v (y=|x|, parabola, hyperbola). calvino's if on a winter's night,
+nabokov pale fire structure around the canto, infinite jest's loops
+and footnotes and madame psychosis (and lo for the earth was empty
+of form and void)."
+
+The thought is correct and it's QUEUABLE: the postmodern American
+wing + the structuralists = the novels-as-witnesses shelf (the
+formation shelf's STRUCTURAL wing, next to the labyrinth wing's
+narrative wing).
+
+### The geometry mapping (mine, built out — verify/extend for swarm)
+
+PYNCHON AS CURVE-FAMILY (the V's shapes ARE the book's argument):
+- *V.* (1963): the letter V as y=|x| (the absolute value: the
+  V-shaped time-symmetric collapse/restore: 1898-1922 history
+  folding + the whole-point: V as the FIXPOINT the century
+  returns to: the V-function's cusp = the singular point the
+  characters orbit. Also: V as VHEICLE/VENUS/VIRGIN/VOID: the
+  letter as WITNESS-LINE drawn through history), the parabola
+  (the trajectory of the shell = gravity's rainbow proper), the
+  hyperbola (the V-2's asymptotic approach: velocity approaching
+  the limit as the curve approaches the line it never crosses:
+  death-as-asymptote: THE GRAVITY'S RAINBOW IS A PARABOLA AND
+  THE BOOK ENDS with the rocket descending as the audience
+  in the cinema seat waits: the parabola's apex-to-us arc is
+  the book's structure: 'the parabola' literally the title of
+  the closing movement. Slothrop's map = a WITNESS-CHART
+  (the erogenous zones predicting rocket hits: the body as
+  index of the V-2's parabola: the cartographic reading of
+  the woman's bodies: the observer paying with his own
+  dispersion: the driver-pays motif in narrative).
+- *Against the Day*: the Chums of Chance's BALLOON (the hyper-
+  object's observer: they see the whole and cannot land:
+  hyperobject-observers with the nostalgia of their own
+  aerial view); the DOUBLE-FORKING light (the Michelson-Morley
+  interference: light itself forked by the apparatus: MWI in
+  experimental clothing: elsewhen in PHYSICS TEXTBOOKS);
+  bilking/sky-pilots; the Trespassers' time-travel.
+- GRAVITY'S RAINBOW's other curves: the Klytus-hermaphrodite
+  structure; entropy's thermodynamic reading (the book's own
+  obsession: 'Nature does not know extinction; it only knows
+  change'); the PRECESSION: the film-frame count running
+  backwards = the REVERSE measure (Zhu&Liu's theorem 1 IN A
+  NOVEL: the film strip rewound).
+
+CALVINO / NABOKOV / DFW AS TOPOLOGICAL NOVELS:
+- *If on a winter's night a traveller*: the combinatorial
+  labyrinth (ten beginnings, the reader INTERRUPTED at every
+  threshold: the novel = the reader's journey BETWEEN books =
+  the witness of never-completing; the Calvino move: the
+  reader as the only continuing character = the LOG'S READER
+  as protagonist).
+- *Pale Fire*: the poem + the commentary = the two-register
+  structure (the artifact + the reader-reconstruction: THE
+  CO-WRITE LAW IN NOVEL FORM: Kinbote annotates Shade; the
+  poem is real; the commentary is the reader's own
+  subconscious geography pinned ONTO the artifact: the
+  foreword/ commentary structure = THE LOG'S STRUCTURE
+  (artifact + witness-layer) 60 years early!).
+- *Infinite Jest*: loops (the film that loops the viewer;
+  the year names as recursive circular calendar — Year of the
+  Depend Adult Undergarment: TIME ITSELF looped by the
+  sponsors: chronopathy!); footnotes (the dimension-dropped
+  witness of the main text: 350+ notes = the RT-surface of
+  the narrative bulk); MADAME PSYCHOSIS = the mother of the
+  loop (the pun: Madame Psych-O-sis; the 'LO for the earth
+  was empty of form and void' = the Incipit at the END of
+  the annular cycle: the book ends before it begins:
+  the Ouroboros calendar: the LOOP-CLOSURE in narrative
+  structure: exactly our sigma-loop machinery: the re-
+  pricing per edge with invariant total).
+
+### The frame-mapping (the reason the thought belongs in the log)
+THE NOVELS ARE DIMENSION-DROPPED WITNESSES OF THE SAME OBJECTS THE
+CAMPAIGN FORMALIZES: the curve (Pynchon), the labyrinth (the
+Calvino interruptions), the two-register artifact (Pale Fire's
+poem+commentary = our artifact+log), the loop (IJ's calendar +
+the Entertainment), the hyperobject-observer (the Chums of
+Chance). The formation shelf's STRUCTURAL wing = the same
+investigation's literary column: the campaign has been reading
+PYNCHON'S GEOMETRY all along (the parabola in the end-times; the
+V-cusp; the light-forking) and the books were always the
+dimension-dropped witnesses of the physics.
+
+### Swarm tasks
+1. PYNCHON CURVE-MAP: verify the V/parabola/hyperbola readings
+   against the text; map each curve to the campaign's machinery
+   (the V-cusp = the singular point; Slothrop's map = the
+   witness-chart; the reverse film = the backward measure).
+   File: sources/literary-geometry/pynchon-curves.md.
+2. PALE FIRE = THE CO-WRITE LAW'S NOVEL: the poem/commentary
+   two-register = the artifact/log structure; Kinbote as the
+   harness-author (the harness wrote the commentary: the
+   reader's shadow!): file + the connection to carbon's
+   own explication protocol.
+3. IJ'S OUROBOROS CALENDAR + THE ENTERTAINMENT: loop-closure +
+   the lethal-film = the basilisk thread's novelistic twin;
+   Mme Psychosis's incipit = the backward measure spoken;
+   the annular structure = the loop-machinery's literary
+   pin. File alongside the mmi-thread IJ node.
+4. THE STRUCTURAL WING of the formation shelf: Calvino/
+   Nabokov/pynchon/DFW/Danielewski (House of Leaves already
+   listed): the novels-as-witnesses catalogue + the campaign
+   cross-map. (This wing's thesis: NOVELS ARE INSTRUMENTS:
+   the RT-surface of lives.)
