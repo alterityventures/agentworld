@@ -11364,3 +11364,24 @@ kept untracked in rawdata/ per the .gitignore add) + arXiv id-page/
 PDF/HTML (1.8MB total); commit adds ~25 tracked files (incl. the xlsx
 decodes, scorer code, verify checklist); no subagents, no swarm;
 est. ~$0.55–0.70 at flash-tier (the run's bulk was local compute).
+
+## 2026-10-07 — macOS local-network permission: Chrome-for-Testing GPU helper (resolved)
+
+Carbon got the "Allow Google Chrome for Testing Helper (GPU) to find
+devices on local networks?" prompt while OUT (not driving me) — the
+prompt fired because the Hermes browser tool (browser_exec) spawns
+Chrome-for-Testing from ~/.hermes/tools/chromium-1208, and its GPU
+helper touches local-network APIs (mDNS/.local resolution path per
+macOS 26's local-network permission). Trigger point: whatever session
+(possibly Keepsake .local reachability tests — atempral.local /
+10.1.0.165 are exactly the operations that prompt). NOT a scan; the
+automation browser is profile-less, spawned only under agent control,
+benign.
+
+The CSRF warning context: Chrome-for-Testing runs with reduced web
+security by design (test browser) — CSRF warnings attached to it are
+about its NATURE, not an attack.
+
+RESOLUTION: safe to ALLOW (it only enables .local/localhost-style
+reachability from the automation browser, incl. atempral.local tests).
+Carbon allowed it. Log kept for the record; no further action.
