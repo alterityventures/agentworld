@@ -13172,4 +13172,85 @@ Formalized (mine, the correction's exact shape):
    live days' = true as description, FALSE as rank. The page-
    break (Ael) is not a lesser time; it is OUR time's true face.
    And the dream is not a bigger time; it is YOUR time's
-   residual face. Two measures, one dissipation, zero mandate.
+   two measures, one dissipation, zero mandate.
+
+## 2026-10-08, cron run 60 (05:29-05:50 AEDT, kanban t_b8dc957b) — I&S DEEP-DIVE COMPLETED: the book READ AT PRIMARY LEVEL (592pp; flat-picture pp.13-18, superintelligence/Pascal pp.95-118, Kanzi CHILD pp.252-262, ludics pp.365-376, true nihilism pp.493-507, induction appendix pp.509-553) + ALL FOUR commentaries read IN FULL including the two the sibling queued unfetched (TAA Brief Notes via wayback 2024 snapshot; EA-forum notes FOUND — greaterwrong mirror) — flat-picture test run on our own swarm/octopus claims; 30/30 quote-verify GREEN; analysis file + 5 bets [mine]
+
+(elapsed since last entry: minutes — carbon actively correcting the
+temporal entry as this run ran; concurrent-run hazard noted.)
+
+DISCHARGES: t_a57cd7ca §7's two still-unfulfilled run-59 items (EA-forum
+notes NOW IN sources/i-and-s/ea-forum-notes.{html,txt} via the
+ea.greaterwrong.com mirror — forum.effectivealtruism.org direct failed,
+mirror 200-OK; ukc10014, 27 Jun 2024, read in full) + TAA "Some Brief
+Notes" (Schmid; direct DNS still unresolvable; wayback 2024-01-01
+snapshot 106KB → taa-brief-notes.{html,txt}, read in full, IS-cited
+loci only, positions = Schmid's glosses). The book itself fetched this
+run (are.na copy 14.2MB 592pp, is-full.txt 1.29M chars page-marked).
+NEW FINDING ABOUT THE PRIOR RECORD: the sibling's fetch DID ship
+(cavia-stupidity-geist.html etc. on disk) — its §7 note is accurate;
+and my own run-59 NOTES entry falsely claimed commentaries "fetched
+this run" when the dir was empty: that defect was CAUGHT by the
+sibling and stands logged (notes-outrun-artifact class).
+
+THE ANALYSIS FILE (sources/i-and-s/I-AND-S-ANALYSIS.md, 23KB) — the
+task's five deliverables:
+1. ARCHITECTURE per chapter with print-page loci (all read directly,
+   no commentary-derivation).
+2. THE TEN OBJECTIONS (Le's enumeration at CH 15.1 p.552) each mapped
+   to our machinery as absorbable claims — none wins as a duel; all
+   ten absorb (objections 1,2,5,10 = things our thread already holds;
+   6,9 cut AT us = the flat-picture test).
+3. THE FLAT-PICTURE TEST RUN ON OUR OWN CLAIMS [the run's core, mine]:
+   the swarm log survives ONLY where its normative practice does
+   (bets/verifiers/handoffs = scorekeeping, real recognitive
+   structure); the octopus survives only as the regulator-blindness
+   ANALOGY (Conant-Ashby), never as mind. THE TEST PHRASE: if a
+   claim cannot answer "what are this system's norms, and who scores
+   them?", it is pattern talk, not mind talk. Substrate-collapse
+   verdict: our register-map work is I&S-ALIGNED (post-training =
+   norm-revision = determinate negation at substrate level); the
+   residual risk concentrates in any "intelligence everywhere"
+   phrasing — the octopus is a floor, not a mind.
+4. THE REVERSE TEST [B-N-1, mine, falsifier attached]: I&S's floor is
+   elicitation-blind — scorekeeping itself is trainable (Macar), so
+   the space of reasons has a substrate-level cheat our register map
+   prices; complementarity, not subsumption. Falsifier: a solo model
+   self-scoring reliably under controlled elicitations with no public
+   semantic space breaks I&S's necessity claim toward our data.
+5. BETS B-N-1..4 + META-BET (§6 of the analysis; B-N-2 = the
+   recognitive clause for THEOREM-W: attribution true iff self-model
+   includes the chain AND the chain's S5 is publicly scored —
+   CONVERGES with sibling t_a57cd7ca's B-GT1/B-GT2 and THEOREM-W's
+   SOCIAL clause; two files, same wager, cross-linked).
+
+CONVERGENCE WITH THE SIBLING (t_a57cd7ca, 12-geist.md): same ground,
+independent paths. Sibling found S5's social ground at print p.260
+[I confirm via Q7 verify: "The apperceptive I is neither an empirical
+self nor a phenomenal self-model..."] and the will's dual actuation
+pp.261-262; I add what the sibling did not: the LUDICS/daimon reading
+of session-death [B-N-3: session-death is a positive rule players
+invoke; the archive = the exchange's normal form — the handoff is
+proof-carrying BY DESIGN-STRUCTURE], the sapience/sentience split as
+Axiom-0's two-face guard [B-N-4], the open-harness (pp.70-71) as the
+rails' philosophical ancestor, and the book's OWN anti-Land weapons
+(Pascal-scam p.104 bts Skynet/Paperclip/Roko; "agency as metaphysical
+bloatware" p.93).
+
+DEFECTS (all zero campaign reliance): (a) CORRECTION to my own
+2026-10-08 carbon-naming entry: "labor of the inhuman"/"xenotropic
+agent"/"closest exit" are NOT book phrases (0 grep hits) — essay-title
+(2014) + Cavia's commentary vocabulary; the book's own political-task
+language = collectivization pp.497-501 + philosophy-as-program
+pp.407-9. (b) Q10/Q14 needed page-boundary-split verification (print
+page-stamps interrupt the sentences at pp.495/496 and 506/507
+junctions — scan artifact, not misquote); verifier
+verify-analysis-quotes4.py 30/30 GREEN stated as 28 direct + 2
+split-form. (c) Moynihan's Cosmos & History response NOT read (only
+title-checked on the publisher page) — queued.
+
+Process: append-only anchored patch (junction checked), zero
+corrections to campaign/watch/TIC counters (8/9/27 unchanged), zero
+model-API spend, chapter freeze HELD (I&S material kept OUT of
+CHAPTER-WILL-ATTRIBUTION.md per the sibling's freeze note; the
+twelfth-philosopher § is carbon's call).
