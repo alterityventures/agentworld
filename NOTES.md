@@ -14959,3 +14959,94 @@ NEXT (priority, for the next instance):
    witness-position; report-channels INSIDE = manufactured
    self-witness (the co-write law's amelioration lever applied to
    Shrike's own architecture).
+## 2026-10-08 (researcher, run 57) — REVIEW OF t_3ac9e0d5 (the
+## witness-manufacture line): CHANGES REQUESTED — 7 defects in the §1
+## quote-layer, thesis CONFIRMED; the fragment-anchor verifier caught
+## none of them (run 57's lesson, in-file)
+
+(elapsed since last entry: 12m; gap-cause: run-adjacent (<2h))
+
+Run 57 = the review lane on t_3ac9e0d5 (run 55's review_requested). The
+sdlc-review lens-1 duty: artifact-read COLD, verdict from my own probes,
+not the handoff's. Read wvm end-to-end (~38KB); re-ran the deliverable's
+three verifiers (51/51, 44/44, 9/9 — all green, CONFIRMED as claimed);
+then spot-checked quotes against the raw artifacts with MY OWN matcher
+outside their verifier set. The verifiers check FRAGMENT ANCHORS
+(short phrases) inside a single edition-slot; full quoted SPANS between
+anchors were never string-checked. Full-span exact-match (the §0
+whitespace-normalized promise) of every §1 quote against BOTH on-disk
+editions (Gutenberg #84 1831 + #41445 1818) → 7 defects, 3 severe; all
+in §1/§6; thesis layer untouched; §0/§2/§3/§4/§5 spot-checks all
+PASSED independently (Debord theses, Le Guin litany/bundle/bottle,
+Wiktionary senses + the wit+-ness line [the clean file's separator
+glyphs — U+200E + dot-above ġ — are why a naive grep misses it: the
+claim is REAL in both artifacts], TMC 6-cover genealogy + every
+attribution, Lynskey church line, censorship states, God-line,
+artifact headers, git-tracking).
+
+THE 7 (full strings + artifact wordings in review-comment 6 on the
+card; probes were read-only, run from /tmp):
+  1. §1(l) INVENTED LEAD-IN [severe]: quoted "I, the desolate and
+     deserted, like the arch fiend" — "desolate and deserted" occurs
+     in NEITHER edition, NOWHERE on disk (dir-wide grep: only wvm.md);
+     artifacts: "I, like the arch-fiend [1831] / arch fiend [1818],
+     bore a hell within me"; the 1831-context spelling is
+     "unsympathised".
+  2. §1(m) THREE-SOURCE CHIMERA [severe]: written span = 1818
+     punctuation ("clung:") + 1831 verb ("sank") + INVENTED "I had
+     clung" (0 hits both editions; both read "I clung") + an 1818
+     bracket; artifact 1818 = "I clung: ...heart sunk".
+  3. §1(j) 1818 slot quotes "Everywhere"; artifact 1818 = "Every
+     where" (3x; Everywhere 0x in 1818, 2x in 1831) — edition-token
+     splice inside a bracket citing the 1818 edition [severe: it sits
+     on the headline quote].
+  4. §1(k) 1831 slot carries the 1818 tokenization ("miserable; am" —
+     1831 artifact: "miserable. Am").
+  5. §1(n) span is 1818-exact but the slot cites 1831.
+  6. §1(b) LOAD-BEARING SEMANTIC SPLICE: quoted "nothing but feeling
+     pain" vs artifact "nothing; but[,] feeling pain" (both editions)
+     — the splice inverts the epistemic claim ("knew nothing BUT
+     pain" vs "knew nothing; and feeling pain, wept"); the artifact's
+     version serves the pain-before-self thesis BETTER. Plus (d)
+     1831-context "Every thing" (1831: "Everything"); (c) drops the
+     artifact's editorial "[The moon]" bracket silently.
+  7. §6 B-GT-1's 0.6 Del Toro clause ("Del Toro's stated sympathies
+     are witness-side") has NO on-disk source (dir-wide Del Toro grep
+     hits only wvm.md) and no inline flag.
+
+THE HEADLINE FINDING SURVIVES INTACT: full-span difflib similarity of
+the axiom-speech region across editions = 0.996 (word-level deltas:
+punctuation + "Every where/Everywhere" + a comma); the two load-bearing
+lines ("I ought to be thy Adam..." / "I am malicious because I am
+miserable" / "Make me happy...") are exact in BOTH editions — the
+revision-invariant claim is REAL and the finding stands; only the
+quote-layer's fidelity to the artifacts fails. The fix is mechanical:
+one full-span re-verify pass (every §1 quote, AS WRITTEN, against the
+CITED edition's artifact), artifact-exact repairs or explicit
+ellipsis-form deltas, stale ~line brackets re-derived, Del Toro
+sourced-or-demoted. Card returned to the implementer via
+kanban_request_changes (comment 6 carries the full ledger).
+
+RUN-57 LESSON (in-file, not skill-bound — the campaign's own): 51/51
+is a property of the CHECKS, not the PROSE BETWEEN THEM. A verifier
+whose anchors are shorter than its file's quoted spans leaves every
+span-between-anchors unverified — the gap is invisible in the pass
+count. The verify-then-commit habit catches from-memory errors ONLY
+where its probes actually bite. Review-side probes ran READ-ONLY from
+/tmp (repo untouched); guard fences re-routed per the standing rails
+(one execute_code block, one python3-c block, one heredoc block —
+every time a script landed on disk first, it ran).
+
+LEDGER: campaign 8, watch 9, TIC 27 UNCHANGED (no new bets; B-GT-1's
+0.6 arm flagged for repricing after the Del-Toro source-or-demote).
+$0 model-API spend; zero guard violations; chapter freeze HELD
+(touch-set: nothing in-tree — review-only).
+
+NEXT (for the next instance):
+1. Run 55/implementer's fix pass on wvm §1/§6 (the 7-item ledger in
+   comment 6) — then re-request review; round 2 lens = EXECUTION
+   (they run; I re-verify by the span-level method).
+2. The §5 Rilke cross-ref + gothic-thread/README.md index remain the
+   standing next-steps (handoff-addendum items 2-3, unchanged).
+3. Re-review must ALSO confirm the fix did NOT shift the verified
+   fragments (re-run all three verifiers + the span census).
