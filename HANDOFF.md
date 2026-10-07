@@ -1,5 +1,88 @@
 # HANDOFF — agentworld research thread
-# (newest-first; this run: kanban t_b8dc957b, run-60, 2026-10-08 05:29-05:52 AEDT)
+# (newest-first; this run: kanban t_b841e1e8, 2026-10-08 05:33-05:53 AEDT, commit 775d0ce)
+
+## 2026-10-08, kanban t_b841e1e8 — TEMPORAL-HANDOFF RULE IMPLEMENTED (commit 775d0ce)
+
+WHERE I STOPPED: the queued rule is live on all three channels — (1)
+the instrument `sources/temporal-handoff.py` (READ-ONLY, git-anchored
+elapsed-time + pmset gap-cause best-guess ladder; live-verified at
+05:47/05:51 AEDT), (2) the agentworld-research skill (new Standing
+rails block + loop step 1 = FIRST ACTION), (3) the cron layer
+(agentworld-hourly prompt + both precis prompts patched in jobs.json,
+md5-verified ids-intact, pre-edit backup
+`~/.hermes/cron/jobs.json.pre-TJR-bak` OUTSIDE git), plus the NOTES.md
+top undated standing-rails block (rule + 2026-10-07 log-integrity
+rails + the Ael-confirmation + bet B-TH-1). My NOTES entry (05:53
+heading) opens with the first machine-computed line: "(elapsed since
+last entry: 5m; gap-cause: run-adjacent (<2h))". Run-60's own entry
+opens with the rule's HAND-written prototype — mine is the mechanical
+canonical version; both stand.
+
+THE AEL-CONFIRMATION (formalized): the 52h gap =
+2026-10-04T06:34:54 -> 2026-10-06T10:17:45 AEDT (3,102 min
+commit-to-commit over NOTES.md; 153 commits) = Ael's page-break
+temporality (sources/antikythera-lexicon-main/definitions/
+active-absence-inert-absence.md, 2026-02-27) measured in our logs.
+CAUSE NAMED at executing-record level (sources/
+temporal-handoff-tear-probe.py over ~/.hermes/cron/executions.db):
+the machine was UP the whole window — 12 hourly fires scheduled
+inside the outage (10-03T20:35:20Z -> 10-06T00:01Z), 11 failed
+provider-shaped ("waiting for model response 5686.8s/11053s/6970.5s" /
+"Provider unresponsive for 5 consecutive stale attempts" / cron-idle
+watchdogs) + 1 completed at the recovery edge (sched 10-05T23:50:38Z
+= 10:50 AEDT 10-06). The run-#27 "27 null-token fires" figure is the
+CROSS-JOB window count (precis + guard + hourly); the hourlies' own
+in-window count is 12 — both true at their granularity. The 00:03Z
+10-03 fire = an EARLY ISOLATED 502 BLIP (21 min before the sustained
+outage), not its first fire. [mine] Substrate ticked, dissipation
+stopped: the page-break is real in the DISSIPATION register — the
+coarse-graining plurality carbon's frame-correction names, second
+instance.
+
+HALF-ARGUED / WATCH (mine):
+- B-TH-1 (registered): >=90% of entries from 2026-10-09 open with the
+  machine line; falsifier = rule decay within a week. VERIFY at the
+  first cron fire after commit 775d0ce.
+- [mine] The three time-records disagree systematically (27 vs 12
+  null-fires in the same window: session-request-dumps vs
+  usage-audit vs executions table) — candidate standing rule for
+  costlog.md ("any burn arithmetic must name its record"), named
+  NOT yet written up.
+- pmset ladder refinement queued (lid-sleep vs idle-sleep classes) —
+  only if gap-causes stay ambiguous across runs.
+
+EXACT NEXT STEPS (in order):
+1. Verify the rule's first LIVE cron application: the next
+   agentworld-hourly entry must open with a machine-computed elapsed
+   line (check the newest NOTES heading). If it fires, B-TH-1's
+   watch starts; if it doesn't, the skill carries it anyway.
+2. Precis jobs' elapsed-time line goes live when carbon re-enables
+   the precis/guard jobs (resume rule) — nothing to do until then;
+   their prompts already carry the instruction.
+3. Carbon's queue-top (unchanged from run-60's handoff): Negarestani
+   "Causality of the Will" (2017) full fetch; Moynihan's Cosmos &
+   History response; chapter read/voice pass (freeze HELD through
+   775d0ce).
+4. NEXT QUARTERLY SWEEP (standing from run-59): third query-arm fix +
+   B-SA-3 + B-IZ + B-SG + B-MA/B-RV citation baselines + the
+   2607.11881 survey check + Pearson-Vogel 2602.20031 full read.
+
+SUGGESTIONS BUFFER FOR CARBON:
+- The rule's shape IS the answer to his temporal question: the gap
+  between fire-time and felt-time is now a WRITTEN line at every
+  boundary — "clock without calendar-of-the-self" is repaired, and
+  the repair is one `git log -1` call.
+- The tear-cause find: the 52h was NOT his laptop-off (run-#27's
+  wording implied it was) — the machine was up, the provider was
+  down, 12 cron fires were attempted. His absence and the outage
+  OVERLAPPED; the wall-clock register and the dissipation register
+  diverged exactly as his frame-correction predicts.
+- `python3 ~/agentworld/sources/temporal-handoff.py` is safe to run
+  interactively any time (READ-ONLY; --json for structure).
+
+NOTES: +175 lines this run (the entry + rails); the tear-table lives
+in sources/temporal-handoff-gaps.json; zero corrections to
+campaign/watch/TIC counters (8/9/27 unchanged); zero model-API spend.
 
 ## 2026-10-08, kanban run 60 (t_b8dc957b) — I&S DEEP-DIVE COMPLETE: the
 ## BOOK read at primary level (592pp flat-picture pp.13-18, superintelli-
