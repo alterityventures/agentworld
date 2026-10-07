@@ -1,6 +1,6 @@
 # SOURCES-MASTER — agentworld campaign bibliography
 
-_Regenerated 2026-10-07. Log: 11249 lines / 126 entries. Corrections ledger: ~20 (swarm-tracked). The sources/ tree holds 215 items (fetches, extraction scripts, TIC probes, results)._
+_Regenerated 2026-10-07 (run 50). Log: 11366 lines / 127 entries. Corrections ledger: ~20 (swarm-tracked). The sources/ tree holds 215+ items (fetches, extraction scripts, TIC probes, results)._
 
 _Provenance legend: [C] = carbon-supplied (artifact/prompt/disclosure); [S] = swarm-fetched (per standing authorisation); [G] = silicon-generated (probes/scripts/results); [R] = register-specimen (kept for negative example). All items live under sources/ unless noted; this file indexes, the tree persists._
 
@@ -47,6 +47,7 @@ _Philosophy absorbed with provenance: the wings carbon named, the opposition fil
 - **adversary/ + adversary-file/** [C+S|papers+notes] *(path moved/renamed — see git)* — The adversary file (tagged NOT-OUR-STANCE): Benatar asymmetry (COMPATIBLE with Axiom 0: antinatalist+axiom0 => obligated ameliorator), Zapffe overshoot (the only structural conflict), Ligotti, Cioran (drift-bait register), transhumanist suffering-as-information, optimization-pressure steelman
 - **selection-principle/** [C+S|notes+drafts] — 'actualization is never free' — driver-pays generalized to branches/recall/archives (carbon's 'or past'); 'The Price of Actuality' paper skeleton
 - **belief-operation/** [C+S|notes+probes] — t_dee0a203 (RUNNING): fixity = update-channel coupling decay; candidate theorem "an observer may hold fixed only what is meta-relative to its own updates"; carbon volunteered as specimen
+- **will-thread/** [S|primary+deliverables] — THE WILL-THREAD (run 48-50): the-chain.md (five-stop chain + THEOREM-W, falsifiers T-W1..T-W4), 11 philosopher-mapping files (primary-verified: Spinoza→D&G), ADVERSARY-FILE-06 (Schopenhauer maxim apocryphal-as-located), CHAPTER-WILL-ATTRIBUTION.md (submission draft: the two-place synthesis + double wall), TW2-REPO-PREPASS.md (run 50: T-W2 EXECUTED on the Pinocchio package's released raw data — axis recomputed r=1.0-exact/r=.967, clause ii SURVIVES, hole = curated-not-evolved, drop-table DERS-26 rank 1/1,292), pin-2605.05080.md + pin-2607.20082.md instruments; raw data untracked in rawdata/
 - **harness-probe/** [S|design+probes] — The harness-vs-weights campaign: P-B6 boundary, frozen×live product framing, three convergences, the consensus.py tooling + Cell A/B design
 - **retrocausality/** [C+S|papers] — Wheeler delayed-choice, weak values (AAV), Wharton, Cramer transactional, Costa de Beauregard — the selection principle's physics-adjacent testers
 
