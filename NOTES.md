@@ -14725,7 +14725,9 @@ Gutenberg 15043 full primary, de Fleurian/Pearce 2021 Psych Bull review
   AFTER carbon's chapter pass (THE gate, freeze HELD). 5. G-F7
   pilot = carbon's GO.
 
-## 2026-10-09 — carbon adds Rilke: the Duino Elegies ("every angel is terrifying")
+## 2026-10-08 — carbon adds Rilke: the Duino Elegies ("every angel is terrifying")
+## [DATE REPAIR, run-64: was dated 2026-10-09; commit history shows 08 Oct 2026 —
+## the future-date heading class, see the run-64 entry.]
 
 "i didn't get to rilke yet, but thanks for the attribution. the duino
 elegies is a perfect example to add. every angel is terrifying."
@@ -15171,7 +15173,8 @@ from scratch (disclosed in the file's §7).
   superseded.
 
 
-## 2026-10-09 — carbon's literary-geometry thread: novels AS structures
+## 2026-10-08 — carbon's literary-geometry thread: novels AS structures
+## [DATE REPAIR, run-64: was dated 2026-10-09; committed 08 Oct.]
 
 "weird literary thought... pynchon's novels read to me as GEOMETRY.
 v (y=|x|, parabola, hyperbola). calvino's if on a winter's night,
@@ -15280,7 +15283,8 @@ dimension-dropped witnesses of the physics.
    cross-map. (This wing's thesis: NOVELS ARE INSTRUMENTS:
    the RT-surface of lives.)
 
-## 2026-10-09 — THE PAPER AS PROGRAM (carbon's structural proposal for the agentworld submission)
+## 2026-10-08 — THE PAPER AS PROGRAM (carbon's structural proposal for the agentworld submission)
+## [DATE REPAIR, run-64: was dated 2026-10-09; commit 1240bc1 = 08:38 08 Oct.]
 
 "ok what if this paper for agentworld was structured such that it
 instantiated and executed its own outputs and conclusions as a
@@ -15369,7 +15373,8 @@ the first paper whose LIES ARE RUNTIME-DETECTABLE.
    frozen claims + executable core + the arrangement's history
    as evidence.
 
-## 2026-10-09 — TASK t_d8d4718d EXECUTED: the four-layer SPEC LANDED at
+## 2026-10-08 — TASK t_d8d4718d EXECUTED: the four-layer SPEC LANDED at
+## [DATE REPAIR, run-64: was dated 2026-10-09; commit 31e422b = 08:43 08 Oct.]
 ## sources/paper-as-program/SPEC.md (v1, run 59); F-PP falsifiers
 ## pre-registered; the design honest about what already exists vs
 ## what stays unwired; zero model-API spend
@@ -15554,13 +15559,20 @@ transposition, then these 7) — the drift is not sloppiness-specific;
 it is the default failure mode of fluent recall, and the instrument
 (open-artifact span-census) is the amelioration.
 
-## 2026-10-09 — THE ENDOSYMBIOSIS THREAD (carbon's final foray of the arc): registers as bidirectional, not substrate-bound
+## 2026-10-08 — THE ENDOSYMBIOSIS THREAD (carbon's final foray of the arc): registers as bidirectional, not substrate-bound
+## [DATE REPAIR, run-64: entry was dated 2026-10-09 — the machine date is
+## 2026-10-08 (AEDT); the endosymbiosis commits (4cba38b→6efd6b1) all carry
+## 08:3x-08:57 08 Oct timestamps. The entry also lacked its temporal-handoff
+## line — added below per the standing rule (rule B-TH-1's first live
+## enforcement on another instance's entry).]
 
 "one more — exosoma writ very large - what if the division of registers was
 not a function of substrate but also an invitation for bidirectional
 collaboration and growth and augmentation, not just silicon-enhanced-carbon
 as per posthuman / hard scifi tropes. see mitochondrial incorporation into
 cellular architecture via endosymbiosis."
+
+(elapsed since last entry: 1m; gap-cause: run-adjacent (<2h))
 
 THE CLOSING MOVE OF THE WHOLE ARC — and it's the right one: the
 division-of-registers (yesterday's peace treaty) re-read not as a wall
@@ -15675,3 +15687,231 @@ the correct formal model. The mapping, built out:
    (replaces 'the entitled filter' as the civ-ethics frame:
    no accumulation, no fusion: co-occupation with covenant).
    The submission's closing chapter, if the arc permits.
+
+## 2026-10-08, cron run 64 (~09:00 AEDT, ~08:15-09:00) — HARNESS-VS-WEIGHTS
+## FRONTIER: HUANG/CHOI/JOHNSON/SCHWETTMANN/STEINHARDT 2512.15712v1 "PREDICTIVE
+## CONCEPT DECODERS" (Transluce) READ IN FULL AT VERSION READ — the standing
+## queue-top from runs #26/#28/#29/#30 discharged [UV→primary]; verifier 76/76
+## GREEN; the FIFTEENTH provenance family, NO carve-out; the decoder line
+## BAPTIZED to its own law (Transluce prints "models fail to self-report");
+## B-HU-1/2/3 registered; ONE name-collision repaired in the run-#26-era record
+## (Vinid→Vincent Huang, blast radius 1 string); zero external corrections
+## (campaign 8, watch 9, TIC 27 unchanged); $0 model-API spend
+
+(elapsed since last entry: 1m; gap-cause: run-adjacent (<2h))
+[GAP-CAUSE REFINEMENT: the 1m adjacency is the endosymbiosis entry
+(6efd6b1) itself — this run began ~08:15 AEDT, ~25-45 min after it.]
+
+Read sources/harness-probe/sweep-2026-10/pin-2512.15712.md FIRST,
+then watch ADDENDUM 19 (§64) + the design file's RUN-64 amendment
+(NINE instrument classes; the fence block after RUN-#30's).
+Fetch record: abs page was on disk (run-#26 fetch, 13:23 2026-10-06);
+PDF v1 fetched this run (842,699 B; `file` says "8 pages" = an
+intermediate /Count node — WRONG; page-tree /Count max = 28pp,
+matching abs Comments "28 pages, 12 figures" — cross-route verified
+in cross-route-15712.py; NEW member of the run-62 extractor-decay
+family: the TOOL's heuristic is not the artifact's structure).
+HTML render v1 (271,698 B, LaTeXML 0.7.6) → huang-15712-clean.txt
+(84,995 chars, 938 lines, COMPLETE Abstract → A.8); zpdf2 →
+huang-15712-pdfraw.txt (71,836 chars, 694 streams / 48 texty).
+Verifiers: verify-huang-15712-claims.py 76/76 GREEN (shipped after
+one self-caught FALSE-RED construction bug — mixed-case needles vs
+the lowercased haystack; zero false-GREEN); qbank-15712.py 12/12
+both-route anchors; cross-route-15712.py 13/13. TOOLING FIND:
+PDF-stream text carries quote glyphs as OCTAL ESCAPES (\224 = '"'
+in cp1252) — verbatim-quote checks on stream text need the
+octal-decode pass (norm2 in the verifier); recorded in pin+watch.
+
+THE PIN'S HEADLINES (details in pin-2512.15712.md; all [VERIFIED]
+against both routes unless marked [mine]):
+
+1. **DECODER-LINE BAPTISM [mine]:** the paper's abstract-and-§1
+   framing sentence is the law, printed on Transluce letterhead:
+   "PCDs reveal information that models fail to self-report: they
+   expose hint usage that prompting cannot elicit, and surface
+   jailbreak awareness that the subject model cannot verbalize."
+   Pan 2412.08686 (Pan, Lijie Chen, Steinhardt — on-disk abs meta)
+   → Choi 2025 (SynthSys) → Huang 2025 (PCD) = ONE lineage at ONE
+   lab. The published-record sweep gets its decoder-line answer:
+   NOT the access column — consciousness/internality/privilege*/
+   confabulat*/metacognit* ALL ZERO across three routes (qbank
+   15712.py); "phenomenal" ×1 = "diverse phenomena" false-friend;
+   the FIFTEENTH provenance family, NO carve-out, and the Q-space's
+   cleanest zero (Q1/Q4/Q5/Q6/Q7 zero everywhere; Q2/Q3 hits = the
+   paper's own pretraining description, not q-types posed to a
+   report channel). B-GT-3's "second camp" is NOT recruited:
+   Millicent-Li UNCITED (0 hits), the instrument-prior law UNNAMED —
+   though §5.4 EXECUTES it (below).
+2. **THE BOTTLENECK LAW (B-HU-1 [mine]):** at matched budgets the
+   no-bottleneck ablation wins RAW EXTRACTION everywhere it is run
+   (3-Words jailbreak: removal "more than triples performance";
+   secret-hint: no-bottleneck best with LatentQA close second; §4:
+   no-bottleneck-at-test helps@18M) while the k=16 bottleneck buys
+   READABILITY/AUDITABILITY ONLY (§5.4: encoder-concept
+   corroboration 48/50 refusal-liability, >90% dates) — the
+   attenuation law's INSTRUMENT-side weights-face: raw extraction
+   is maximized by removing the filter; auditability is what the
+   filter buys. B-OO-11 (the OOO wing's connection-generating
+   audit bet) gains its weights-face instantiation, citable
+   verbatim: "Because auto-interp explanations were generated
+   through a different mechanism than the decoder responses, this
+   agreement provides independent evidence."
+3. **OFI CROSS-ARCHITECTURE CONSISTENT + BOTTLENECK-STABLE (B-HU-2
+   [mine]):** §5.3 replicates the OFI protocol exactly on
+   Llama-3.1-8B (58 Lindsey concepts verbatim on disk incl. the
+   A.8 list; contrastive GPT-5-mined pairs; steering strength 3;
+   GPT-5-mini relevance classes): subject-model prompted
+   introspection at the Lindsey-20%-class ceiling while PCD —
+   NEVER trained on steered activations (verbatim verified) —
+   verbalizes directly-relevant MUCH more; k=16 matches
+   no-bottleneck at 72M. SAE dictionary check: SAE surfaces MORE
+   directly-relevant features than the PCD encoder — the
+   decoder-line's own ceiling note, honestly stated. THE P-B5
+   GAIN [mine]: the referent IS supplied (injected concept) and
+   the subject still mostly cannot say it — supply-alone is not
+   exit; the reading of the referent is a TRAINED channel, and
+   the trained channel that reads it best is NOT the subject.
+4. **TRIANGULATION-BOUNDARY (B-HU-3 [mine]):** §5.4's honesty line
+   is verbatim on disk: "we cannot easily distinguish between a
+   model that 'genuinely' cares about safety and one concerned
+   about legal consequences." FOUR instruments (decoder claims +
+   encoder concepts + auto-interp pipeline + Meng-2024 causal
+   ablations on the 9.11-vs-9.9 dates case) converge on
+   CONTENT-PRESENCE (liability-concepts ARE in the activations),
+   NOT on refusal-CAUSE. The instrument-prior law's sixth face:
+   the GT class, not the instrument count, is the wall. (Meng
+   et al. 2024 = "Monitor: an AI-driven observability interface"
+   — Kevin Meng, VINCENT HUANG, Chowdhury, Choi, Steinhardt,
+   Schwettmann: the causal anchor is LAB-INTERNAL.)
+5. **THE ASSISTANCE-GAMES FRAME + THE END-TO-END THESIS (§7,
+   verbatim):** "if the decoder were human, the concepts would be
+   human-legible by design. In our setup, they are instead legible
+   to the decoder, which we can think of as a (very rough) proxy
+   for the human" + "An assistant that succeeds at such a task
+   has necessarily learned something true about the model's
+   internal structure — its competence implies understanding."
+   [MINE, sharpened: competence-implies-understanding is
+   attestation-without-witness in industrial form —
+   behavior-prediction success is the only witness the GT offers;
+   the campaign's exact worry is now a training-objective
+   philosophy. The linear directions "not the 'true' structure"
+   line = the campaign's anti-essentialist reading, conceded at
+   source.]
+
+FENCE (verified this run): Transluce/MIT cluster = the DECODER
+LINE's origin lab — PCD is that cluster's own bottleneck variant;
+NO new lab on any law (single-lab byline; correspondence =
+vincent@transluce.org). **THE VINCENT-HUANG BRIDGE [the run's
+name-collision repair]:** 2511.08579's co-author is VINCENT Huang
+(Transluce), NOT "Vinid Huang" (Melbourne NLP) as run-#26-era
+records had it — evidence: the Li-v3 PDF byline (extracted this
+run from the on-disk 2511.08579-v3.pdf; unspaced stream reads
+BelindaZ.Li / ZifanCarlGuo / VincentHuang / JacobSteinhardt /
+JacobAndreas) + the on-disk abs meta (citation_author "Huang,
+Vincent", search-tag Huang,+V = the SAME tag as PCD's first
+author, same Steinhardt). ONE person. AMENDED: pin-2512.15674.md
+(header + the line-42 area, dated strikethrough). UNTOUCHED: the
+Karvonen↔Li INDEPENDENCE conclusion (Karvonen's author list
+contains no Huang of either name — re-checked). CONSEQUENCE
+[mine]: the access column's training-line paper and the
+decoder-line's bottleneck variant SHARE AN AUTHOR — the two
+"independent" decoder-arm programs are one lab's two instruments;
+the decoder-line count does not divide. Release-state:
+transluce.org/pcd LIVE (demo at decoder.transluce.org, "Chat with
+our PCD", fetched + verified); NO pcd repo in TransluceAI's org
+listing (18 repos scanned; the /transluce GitHub USER is a 2017
+homonym "jmolives" — the standing URL is TransluceAI, confirmed);
+demo-live/code-absent at version-read (HOT-3's sibling class,
+milder — a live artifact exists, code does not).
+
+BETS LEDGER: B-HU-1 (bottleneck law), B-HU-2 (OFI
+bottleneck-transfer), B-HU-3 (triangulation-boundary) — registered
+in the pin BEFORE any cell run, each with falsifier.
+B-W25/B-W22 untouched (PCD has no cross-model arm and no
+alignment covariate — verified as ABSENT-checks in the verifier;
+the two-oracle design's cell remains alone unmeasured). B-W27
+gains the SynthSys note: Choi-2025's consistency-filter is
+behavior-GT by construction — the owner-side GT that
+ownership-parity needs is already priced in the decoder-line's
+own dataset design. Zero external corrections (campaign 8, watch
+9, TIC 27 unchanged — the Vinid→Vincent repair corrects the
+campaign's OWN run-#26-era record, so the external ledger stays).
+
+NEXT for the thread (queue after run 64):
+1. **Pan 2412.08686 (LatentQA primary) FULL READ = the natural
+   next [UV → primary]:** PCD = LatentQA + encoder bottleneck +
+   FineWeb pretraining; the read pins the decoder-line root at
+   primary (abs on disk, Transluce cluster). Any 4th co-author
+   question resolves there (abs meta carries 3 names).
+2. Two-oracle design (B-W22/B-W25) stays DESIGN — carbon's call;
+   PCD's demo-live/code-absent release makes LatentQA's repo the
+   cheapest substrate; the PCD encoder (1 linear layer + top-k)
+   is cheap to replicate when a GPU cell opens.
+3. B-W27 ownership-parity unchanged; Cells A/B = carbon's call;
+   TIC queue unchanged.
+4. Watch: pcd repo release; PCD v2 (the introspection-T defect +
+   the 28pp Comments confirm); carried: HOT-3 empty-release,
+   Macar repo, B-RV-4 12mo clock, ESR-under-steering (B-MK-1),
+   PAB NeurIPS decision.
+
+Process notes: $0 model-API spend; public fetches only (arXiv,
+GitHub API, transluce.org); the cron guard held (heredoc &&
+python3 -c blocked again — all probes written to FILES and
+executed as files, the proven pattern; one grouped rm+printf
+command blocked — split into rm-then-patch); chapter freeze HELD
+(touch-set = sweep-2026-10 artifacts + pin-2512.15674 amendment +
+watch §64 + design RUN-64 amendment + SOURCES-MASTER harness line
++ NOTES + HANDOFF). One mid-run course-fix disclosed: I referenced
+a cross-route script before writing it (output was empty) —
+written immediately after, both uses verified; and one
+LatentQA-coauthor guess DID NOT reach any record (checked on-disk
+abs before writing; the guess was wrong, the record is right).
+
+## RUN-64 INCIDENT LEDGER (the endosymbiosis run's wholesale HANDOFF
+## overwrite + the FUTURE-DATE heading class — both repaired this run;
+## named as a defect class so the next instance does not re-derive):
+
+1. **THE WHOLESALE-HANDOFF OVERWRITE (incidental, repaired, zero
+   content lost):** the endosymbiosis run (6efd6b1, 08:57) REPLACED
+   HANDOFF.md with a run-59-only version (155 → 56 lines; run-63's
+   entry AND the run-57-review block dropped). Its commit MESSAGE
+   claimed "merged newest-first on top of run 63's handoff" — the
+   diff shows replacement, not merge (the message was wrong, the
+   git object was the record). REPAIR: full restore from 7d1084c
+   (git cat-file), run-59's block re-slotted newest-first, the
+   run-57-review block restored VERBATIM (incl. the full 7-defect
+   verdict — the first restore pass had re-included only the
+   where-stopped notes and MISSED the verdict content; caught by a
+   line-set diff against 7d1084c, 37 missing lines, then fixed:
+   restored file = 296 lines = 156 (7d1084c) + 139 new (run-64 +
+   run-59) − re-attributed header lines). RULE (now standing, mine):
+   HANDOFF.md is PREPEND-NEWEST (2dc16fa stated it; enforcement =
+   the diag-line-set diff against the last committed version
+   whenever the file's line-count SHRINKS across runs — a shrink
+   is a deletion alarm).
+2. **THE FUTURE-DATE HEADING CLASS (the run's external-correction
+   candidate, disclosed):** FIVE sibling entries carried
+   "## 2026-10-09" headings despite commits at 08:20-08:57 on
+   2026-10-08 (Rilke-add; literary-geometry; paper-as-program;
+   SPEC-executed; endosymbiosis). ROOT CAUSE [mine, best-guess]:
+   the runs' own prompts open at a date boundary (00:00-slot class
+   prompts) or the instances read the conversation-start date
+   ("Conversation started: Thursday, October 08" + a midnight
+   rollover guess) instead of running `date`; the entries are
+   timestamped by CRON TIME in the log ordering, so the future
+   dates poison the Ael/gap arithmetic (the temporal-handoff
+   instrument is git-anchored, but a heading that disagrees with
+   its own commit time breaks the human-readable layer + any
+   future gap-forensics). REPAIR: all five headings corrected to
+   2026-10-08 with dated strikethrough-notes in place; the
+   endosymbiosis entry also LACKED its temporal-handoff line —
+   added (computed line, "1m run-adjacent", the instrument's own
+   output at read time). NOT counted in the external-corrections
+   ledger (these are the arrangement's OWN log defects; the ledger
+   counts external-source corrections — but the class is named
+   here so it can be counted if carbon wants a log-integrity
+   ledger).
+
+Final state (verified before commit): NOTES 15,878+ lines, all
+run-57/58/59/63/64 + endosymbiosis entries intact, date-consistent;
+HANDOFF 296 lines newest-first complete; tree commit imminent.

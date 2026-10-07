@@ -962,6 +962,62 @@ below-chance), n=2 runs/point, no CIs.]
    released code (base_classifier.py = zero-shot-text baseline;
    incontext.py = untrained-reader arm, "unsuccessful so far").
 
+**[RUN-64 AMENDMENT — Huang/Choi/Johnson/Schwettmann/Steinhardt
+2512.15712v1 "Predictive Concept Decoders" (Transluce) read IN FULL at
+version read; pin-2512.15712.md + watch ADDENDUM 19; verifier 76/76
+GREEN. The P-B9 instrument census gains its NINTH class + the
+attenuation law's instrument-side weights-face + three B-HU bets.]**
+
+1. **P-B9 pre-pass = NINE instrument classes** (add
+   bottlenecked-concept-verbalization: PCD — the first instrument
+   whose input is a SPARSE TOP-K CONCEPT LIST through a
+   question-blind encoder / activation-blind decoder pair; CBM
+   transplanted into interpretability-assistant form). The
+   instrument-diversity law's supply side gets a new architectural
+   degree of freedom (the k knob at test time).
+2. **THE BOTTLENECK LAW (B-HU-1) joins the attenuation family
+   [mine]:** no-bottleneck wins RAW EXTRACTION (3-Words tripling,
+   hint-best, SynthSys-match); the bottleneck's only buy at matched
+   budgets is READABILITY/AUDITABILITY (§5.4's encoder-concept
+   corroboration: 48/50 liability, >90% dates — P-B9's
+   two-instrument triangulation at published quality). B-OO-11's
+   weights-face instantiation is citable at primary-level verbatim
+   ("Because auto-interp explanations were generated through a
+   different mechanism than the decoder responses, this agreement
+   provides independent evidence").
+3. **OFI's cross-architecture check lands (B-HU-2):** the §5.3 OFI
+   replication on Llama-3.1-8B (58 Lindsey concepts, strength-3
+   steering) gives the battery's P-5/Cell-B line a SECOND substrate
+   datapoint: subject-model prompted introspection at the 20%-class
+   ceiling while an UNTRAINED-ON-STEERING external reader verbalizes
+   strongly; PCD's k=16 bottleneck matches no-bottleneck at 72M.
+   The P-B5 exit-reach prediction gains: the referent (the injected
+   concept) IS supplied and the subject still mostly cannot say it —
+   supply-alone is not exit.
+4. **TRIANGULATION-BOUNDARY (B-HU-3 [mine]):** instruments converge
+   on CONTENT-PRESENCE, NOT on refusal-CAUSE (§5.4's own honesty
+   line: "we cannot easily distinguish between a model that
+   'genuinely' cares about safety and one concerned about legal
+   consequences"). The instrument-prior law's sixth face: the GT
+   class, not the instrument count, is the wall.
+5. **FENCE updates (verified this run):** PCD = the Transluce/MIT
+   cluster ITSELF — the decoder-line's origin lab reads as its own
+   bottleneck variant. Pan 2412.08686 = Pan, Lijie Chen,
+   Steinhardt (on-disk abs meta) — the lineage root is the same
+   cluster. **Name-collision repaired:** 2511.08579's co-author is
+   VINCENT Huang (Transluce), not "Vinid Huang" — pin-2512.15674.md
+   line 42 amended (dated strikethrough); the access column's
+   training-line and the decoder-line's bottleneck variant SHARE AN
+   AUTHOR (Li × PCD); Karvonen's independence UNTOUCHED (no Huang
+   in its list). LatentQA's third-author question (Pan/Chen/
+   Steinhardt = 3 authors verified; any 4th resolves at the full
+   read). Release-state: transluce.org/pcd demo LIVE, NO pcd repo
+   in TransluceAI (18 repos; /transluce user = a homonym).
+6. **SynthSys note for the ownership-parity control (B-W27):**
+   Choi-2025's consistency-filter = behavior-GT by construction —
+   the owner-side GT that ownership-parity needs is ALREADY priced
+   in the decoder-line's own dataset design.
+
 - A1 (frame-invariance): Cell A MEASURES the violation per model instead of
   assuming it. The panel's aggregates (tier means, fingerprints) then acquire
   error bars per frame arm.

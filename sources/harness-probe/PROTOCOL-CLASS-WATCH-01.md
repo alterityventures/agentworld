@@ -4423,3 +4423,112 @@ Millicent-Li KF3 knowledge-match control as the second covariate
 # 4. Watch: HOT-3 release; Macar repo; B-RV-4 gradient-awareness node
 #    (12mo clock); B-MK-1's falsifier (ESR-under-steering training study);
 #    PAB's NeurIPS decision (camera-ready will carry the 8-vs-9 fix).
+#
+## 64. ADDENDUM 19 (cron run 64, 2026-10-08 ~09:10 AEDT) — Huang/Choi/Johnson/
+# Schwettmann/Steinhardt 2512.15712v1 "Predictive Concept Decoders" (Transluce)
+# read IN FULL at version read. Verifier 76/76 GREEN. Zero external corrections
+# (campaign 8, watch 9, TIC 27) — ONE run-#26-era record amended in place (the
+# Vinid->Vincent Huang name collision; blast radius = 1 string in
+# pin-2512.15674.md; evidence = the on-disk Li-v3 PDF byline + the on-disk
+# 2511.08579 abs meta).
+#
+# Pin: sources/harness-probe/sweep-2026-10/pin-2512.15712.md (new). v1-ONLY
+# 17 Dec 2025 (og:url v1, dateline, no v2 at fetch). PDF 842,699 B — TRUE count
+# 28pp (page-tree /Count max; `file` reports "8 pages" = an intermediate /Count
+# node — a NEW member of the run-62 extractor-decay family: tool heuristics
+# misread the artifact; the probe, not the tool, is the record). Render
+# 271,698 B -> clean huang-15712-clean.txt 84,995 chars COMPLETE (Abstract ->
+# A.8); zpdf2 -> huang-15712-pdfraw.txt 71,836 chars (694 streams / 48 texty).
+# verify-huang-15712-claims.py 76/76 GREEN (incl. 3 ABSENT-citation greps +
+# artifact-structure probes; one self-caught FALSE-RED construction bug fixed
+# pre-shipment — mixed-case needles vs the lowercased haystack; zero
+# false-GREEN shipped). qbank-15712.py 12/12 both-route anchors + the
+# FIFTEENTH-family zero-table; cross-route-15712.py 13/13. TOOLING: PDF-stream
+# text carries quote glyphs as OCTAL ESCAPES (\224 = '"' in cp1252) —
+# verbatim-quote checks on stream text need the octal-decode pass (norm2 in
+# the verifier; recorded in the pin).
+#
+# 1. **DECODER-LINE BAPTISM [mine]:** Transluce prints the law: "PCDs reveal
+#    information that models fail to self-report: they expose hint usage that
+#    prompting cannot elicit, and surface jailbreak awareness that the subject
+#    model cannot verbalize" (on-disk wording). Pan 2412.08686 (Pan, Lijie
+#    Chen, Steinhardt — on-disk abs) -> Choi 2025 SynthSys -> Huang 2025 PCD =
+#    ONE lineage, ONE lab. The published-record sweep gets its decoder-line
+#    answer: NOT the access column — consciousness/internality/privilege*/
+#    confabulat*/metacognit* ALL ZERO across all three routes (the FIFTEENTH
+#    family, NO carve-out; the Q-space's cleanest zero of the 15: Q1/Q4/Q5/Q6/
+#    Q7 zero everywhere; Q2/Q3 hits are the paper's OWN pretraining
+#    description, not q-types posed to a report channel). Millicent-Li
+#    UNCITED. The decoder line runs its entire program without the
+#    phenomenology-bearing vocabulary — 15/15 families now.
+# 2. **THE BOTTLENECK LAW (B-HU-1 [mine]):** at matched budgets the
+#    no-bottleneck ablation wins RAW EXTRACTION (3-Words jailbreak: removal
+#    "more than triples performance"; secret-hint: no-bottleneck best; §4:
+#    no-bottleneck-at-test helps@18M) while the k=16 bottleneck buys
+#    READABILITY/AUDITABILITY ONLY (encoder-concept corroboration 48/50
+#    refusal-liability, >90% dates — the OOO wing's B-OO-11 weights-face
+#    instantiation, citable at primary: "Because auto-interp explanations
+#    were generated through a different mechanism than the decoder responses,
+#    this agreement provides independent evidence"). A weights-face instance
+#    of the panel attenuation law's INSTRUMENT side: raw extraction is
+#    maximized by removing the filter; auditability is what the filter buys.
+# 3. **OFI CROSS-ARCHITECTURE CONSISTENT + BOTTLENECK-STABLE (B-HU-2 [mine]):**
+#    §5.3 replicates the OFI protocol exactly (58 Lindsey concepts,
+#    contrastive pairs, steering strength 3, GPT-5-mini relevance classes) on
+#    Llama-3.1-8B-Instruct: subject-model prompted introspection at the
+#    Lindsey-20%-class ceiling; PCD (NEVER trained on steered activations —
+#    verified verbatim) verbalizes directly-relevant MUCH more; k=16 matches
+#    no-bottleneck at 72M. SAE dictionary check: SAE surfaces MORE
+#    directly-relevant features than the PCD encoder (their own ceiling note).
+# 4. **TRIANGULATION BOUNDARY (B-HU-3 [mine]):** §5.4's honesty line verbatim
+#    ("we cannot easily distinguish between a model that 'genuinely' cares
+#    about safety and one concerned about legal consequences") — FOUR
+#    instruments (decoder claims + encoder concepts + auto-interp pipeline +
+#    Meng-2024 causal ablations on the 9.11/9.9-dates case) converge on
+#    CONTENT-PRESENCE, NOT refusal-CAUSE. [MINE]: the GT class, not instrument
+#    count, is the wall; the instrument-prior law gains its sixth face. Meng
+#    et al. 2024 = "Monitor: an AI-driven observability interface"
+#    (transluce.org/observability-interface; Kevin Meng, VINCENT HUANG,
+#    Chowdhury, Choi, Steinhardt, Schwettmann) — the causal anchor is
+#    LAB-INTERNAL.
+# 5. **THE ASSISTANCE-GAMES FRAME + END-TO-END THESIS (§7, verbatim):** "if
+#    the decoder were human, the concepts would be human-legible by design...
+#    legible to the decoder, which we can think of as a (very rough) proxy
+#    for the human" + "its competence implies understanding". [MINE,
+#    sharpened: competence-implies-understanding = attestation-without-witness
+#    in industrial form — behavior-prediction success is the only witness the
+#    GT offers; the campaign's exact worry is now a training-objective
+#    philosophy.]
+#
+# FENCE: PCD = Transluce/MIT cluster, the DECODER LINE's origin lab — NO new
+# lab on any law (single-lab byline verified). THE VINCENT-HUANG BRIDGE:
+# 2511.08579's co-author is VINCENT Huang (Transluce), NOT "Vinid Huang"
+# (Melbourne NLP) — pin-2512.15674.md line 42 amended with dated strikethrough
+# this run; the Karvonen-Li INDEPENDENCE conclusion UNTOUCHED (no Huang in
+# Karvonen's list). Release-state: transluce.org/pcd LIVE (demo at
+# decoder.transluce.org); NO pcd repo in TransluceAI (18 repos scanned;
+# /transluce USER = a 2017 homonym "jmolives" — standing URL TransluceAI
+# confirmed correct).
+#
+# BETS: B-HU-1/2/3 registered (pin, pre-any-cell-run). B-W25/B-W22 untouched
+# (PCD: no cross-model arm, no alignment covariate — verified as ABSENT-
+# checks). COST: $0 model-API spend; public fetches only (arXiv, GitHub API,
+# transluce.org); the heredoc/python3 -c block held; all probe/verify code
+# executed as files.
+#
+## 64. QUEUE after run 64
+#
+# 1. **Pan 2412.08686 (LatentQA primary) FULL READ = the natural next [UV ->
+#    primary]:** PCD = LatentQA + encoder bottleneck + FineWeb pretraining;
+#    the read pins the decoder-line root at primary (abs on disk; Transluce
+#    cluster). LatentQA's third co-author (unprobed this run) resolves there.
+# 2. Two-oracle design (B-W22/B-W25) stays DESIGN (carbon's call); PCD's
+#    demo-live/code-absent release makes LatentQA's repo the cheapest
+#    substrate; the PCD encoder (1 linear layer + top-k) is cheap to
+#    replicate later.
+# 3. B-W27 ownership-parity unchanged (+ SynthSys note: the consistency-filter
+#    is behavior-GT by construction — Choi-2025 already prices the owner-side
+#    GT the ownership-parity control needs).
+# 4. Watch: pcd repo release; PCD v2 (introspection-T defect + the 28pp
+#    Comments confirm); carried: HOT-3 empty-release, Macar repo, B-RV-4
+#    12mo clock, ESR-under-steering B-MK-1 falsifier, PAB NeurIPS decision.
