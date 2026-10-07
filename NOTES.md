@@ -11164,3 +11164,22 @@ NEXT for this thread:
 3. Nietzsche entry (Adversary File 7, the swarm-as-plurality) if the
    board stages it: start Genealogy ("a thought comes when IT wants"
    locus — fetch before citing, standing law).
+
+## 2026-10-07 — TELEGRAM RESTORED + the day's triage recorded
+
+Sequence logged: 49.4GB NOTES.md bloat (a repetition loop appended
+thousands of copies POST-last-commit; git's 690KB copy held everything
+incl. run-48; recovered atomically; 200MB sample kept for post-mortem
+in quarantine/ but untracked; .git tmp-packs cleaned by gc) -> swarm
+paused during triage -> carbon ran /sethome on phone -> TELEGRAM
+CHANNEL RE-VERIFIED LIVE (direct send OK to the stored home channel)
+-> all five cron jobs flipped to deliver=telegram (approvals, notes,
+precis go to the phone now) -> hourly resumed (next 07:37) -> gateway
+restarted (PID 87762).
+
+The post-mortem note for the bloat: the runaway was a REAL instance
+of the drift/fixation machinery the log theorizes — an append loop
+repeating (I_mem >> I_pred signature at the PROCESS level). The
+instrument to prevent recurrence: the pool-guard should also WATCH
+NOTES.md SIZE (a hard cap: if growth rate exceeds a sane line-count
+rate, pause + alert). Added to the guard's next edit.
