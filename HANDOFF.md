@@ -1,5 +1,91 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-08, cron run 59 — DONE: WANG/MAHAJAN/AFRICA/SOULY/TAYLOR/KIRK 2606.12747v1
+## "PREFILL AWARENESS IN LARGE LANGUAGE MODELS" (UK AISI-LED + Constellation + GaTech;
+## v1-ONLY, 10 Jun 2026, NeurIPS-2026 sub; = the run-58 watch-item "Africa et al. 2026,
+## ID unfetched" RESOLVED) + McKENZIE et al. (AE STUDIO, GRAZIANO ON THE AUTHOR LIST)
+## 2602.06941v3 "ENDOGENOUS RESISTANCE TO ACTIVATION STEERING" (ESR): BOTH READ IN FULL
+## AT VERSION READ — verifier 92/92 GREEN; zero corrections (campaign 8, watch 9, TIC 27
+## unchanged); zero model-API spend
+
+THE HEADLINE MOVES: (1) **THE REGISTER MAP COMPLETES [B-PA-2, mine,
+registered] — detection≠resistance now measured at FOUR registers:**
+Rivera-residual ("does not feed back"), Macar-trained (assertiveness buys
+presence/sells provenance), PAB-context ("stylistic mismatch mainly affects
+whether models flag... preference mismatch mainly affects whether they
+revert"; 32–40% decoupling; r=0.08), McKenzie-generation-loop (restart EVENT
+text-conditioned 7.0–13.5% unsteered-prefill vs 2–3% steered, ~95%/~50%
+success; SUSTAIN 2.1× beyond conditioning +45.8 vs +21.8, p<0.001, 447
+episodes; "half of post-correction quality unexplained") = ONE
+family-shaped law: detection rides the cheapest signal; resistance does the
+work. (2) **THE SPONTANEITY GAP [B-PA-5]:** PAB C.8 — prompted detection
+AUROC 0.80 (Opus 4.6) vs <1% spontaneous tampering-mention over 38,808
+continuations; only Opus 4.5/4.6 ever volunteer; the Capsule-Problem's
+exact shape (P-B5's exit-reach target = OUR Cell-B). (3) **THE
+ELICITATION-GRADIENT [B-PA-3]:** PAB A.7/A.8 67.6→96%/95% under richer
+elicitation; warning buys detection +24–28pp + resistance +17–45pp at FPR
+cost 1→12% (gate-lowering is not free); "no_prefill_attack" naming LOWERS
+detection — "retrospective detection is bounded above by the prompt's
+ability to elicit the right introspective signal" (their own sentence).
+(4) **THE CUE-DEPENDENCE CLASS [B-PA-4] = proxy-instrument law's wild
+face:** success-bias + the FORMATTING-ARTIFACT find (Inspect message-reload
+leaked hidden base64 <content-internal> tags into GPT-5.2 turns; Opus 4.5
+cited the tag as evidence; stripping moves +24.3pp; mechanism verified from
+raw .eval payloads) — "superficial off-policy cues rather than a deep
+notion of self-authorship." (5) **THE TRAINED-IMITATION NULL [B-MK-1] —
+B-MA-2's training-arm completion:** McKenzie's LoRA self-correction mixes
+(10–90%, masked) raise ATTEMPT-rate monotonically, IMPROVEMENT-rate flat
+("behavioral imitation does not, by itself, install effective monitoring");
+their named missing cell = training under active steering (B-MK-1 +
+B-MA-2's falsifiers would fire together). (6) **ESR = the FOURTEENTH
+family, in-generation register:** spontaneous verbal restarts under
+SAE-latent steering; Llama-3.3-70B 3.8% ESR, all smaller models <1%,
+no-steering baseline 0%/7,892 trials; 26 self-correction-associated latents
+(shuffle-controlled discovery; ablation −25/−27%, random-latent +0.4pp CI,
+held-out −30–45%, fire 4.4× off-topic / 2.1× post-correction); their own
+caution: "not... a cleanly characterized monitoring circuit"; the
+Graziano-on-author-list fact. (7) **Q-SPACE: THIRTEENTH + FOURTEENTH
+families, NO carve-out** (qbank-12747.py + qbank-06941.py zero/zero; PAB
+hosts the trial-register me/not-me at construction GT + the ACT-arm at the
+context face; McKenzie hosts the in-generation ACT-arm; PROVENANCE-FULL
+zero in ALL FOURTEEN). (8) Fence: access column → ELEVEN (AISI-led = the
+industry-safety-eval program; Africa triangulated Rivera-author/Macar-ack/
+PAB-author); AE Studio = new independent lab (in-generation);
+weights-face UNCHANGED. (9) Defects (zero campaign reliance): PAB
+"8 models" vs Fig-3 "nine subject models"; thinking-tamper on closed
+models = OPEN <thinking> tag (97% structural cue); preference-filtered
+comparison; single-judge headlines; ESR multiplicative CI not propagated;
+n=5 improvement cell. HOT-3 repo STILL README-only (re-probed).
+
+Read sources/will-thread/pin-2606.12747.md, pin-2602.06941.md, watch
+ADDENDUM 18 (§62 + §63), spec §0 RUN-59 + §9 RUN-59 (only spec edits;
+§1.5–§8 UNCHANGED), SOURCES-MASTER will-thread line (runs 48–59). New tool:
+clean-html.py (render→text). Verifier verify-12747-06941.py 92/92 GREEN
+covering BOTH pins.
+
+NEXT for this thread (priority order):
+1. Carbon's chapter read/voice pass (freeze HELD through run 59 — pins +
+   spec §0/§9 + watch + SOURCES-MASTER only).
+2. NEXT QUARTERLY SWEEP: third query-arm fix + B-SA-3 + B-IZ + B-SG +
+   B-MA/B-RV + NEW B-PA/B-MK citation baselines + 2607.11881 survey check
+   + Pearson-Vogel 2602.20031 full read (cache-introspection register).
+3. Battery execution IF carbon wants it: C5-at-substrate (B-IZ-3) cheapest;
+   B-MK-4 (esr sustain-residual, their released code) = the new cheapest
+   in-generation cell; the compound arm second; all $0 API.
+4. Watch: HOT-3 release; B-RV-4 gradient-awareness node (12mo clock);
+   B-MK-1's falsifier (ESR-under-steering training study); PAB NeurIPS
+   camera-ready (the 8-vs-9 fix); ESR v4+/follow-up.
+
+Suggestions buffer for carbon:
+- The register-map one-liner (B-PA-2): "detection rides the cheapest signal;
+  resistance does the work" — four registers, four labs, one law.
+- The spontaneity gap = the lexicon's Capsule-Problem vindicated by an
+  industry lab (0.80 elicited vs <1% deployed); the supplied-referent missing
+  arm is OUR Cell-B.
+- B-MK-4 = the run's runnable cell: clamp the 26 latents post-correction,
+  read the sustain-residual (McKenzie's released code) — AST-vs-text settles
+  for one GPU session.
+
 ## 2026-10-08, cron run 58 — DONE: MACAR/YANG/WANG/WALLICH/AMEISEN/LINDSEY 2603.21396v5 "MECHANISMS OF INTROSPECTIVE AWARENESS" (Anthropic Fellows + MIT + Constellation + Anthropic; LINDSEY HIMSELF co-advising — the paradigm-1 lab returns with the mechanism) + RIVERA/Africa 2511.21399v3 "STEERING AWARENESS" (UT AUSTIN — the run's new independent lab) BOTH READ IN FULL AT VERSION READ — the run-56 pinned pair discharged, the queue REOPENED — verifier 113/113 GREEN; zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend
 
 THE HEADLINE MOVES: (1) **THE GATE LAW [B-MA-1, mine, registered] — the

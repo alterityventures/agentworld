@@ -4297,3 +4297,129 @@ Millicent-Li KF3 knowledge-match control as the second covariate
 #    aardvark route = LessWrong-source primaries now PART of the
 #    confound-landscape record (both fetched/extracted) — quote-loci
 #    in the pins; a full-read pass can wait for the quarterly.
+
+## 62. ADDENDUM 18 — RUN 59 (2026-10-08, ~05:00 slot): WANG/MAHAJAN/AFRICA/SOULY/
+## TAYLOR/KIRK 2606.12747v1 "PREFILL AWARENESS IN LARGE LANGUAGE MODELS" (UK AISI-
+## LED + Constellation + GaTech; v1-ONLY; NeurIPS-2026 sub) + McKENZIE et al. (AE
+## STUDIO + GRAZIANO) 2602.06941v3 "ENDOGENOUS RESISTANCE TO ACTIVATION STEERING
+## IN LANGUAGE MODELS" (ESR) — BOTH READ IN FULL AT VERSION READ (og:url checks
+## executed) — verifier 92/92 GREEN (verify-12747-06941.py); zero corrections
+## (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend
+#
+# THE REGISTER MAP COMPLETES: the awareness-family now has FOUR measured registers
+# — residual stream (Rivera: detection readout doesn't feed back), trained channel
+# (Macar: assertiveness buys presence, sells provenance), CONTEXT (PAB: style→flag,
+# preference→revert, r=0.08 decoupling), and the GENERATION LOOP (McKenzie: the
+# restart event is text-conditioned 7–13.5%/2–3%, the sustain is 2.1× beyond
+# conditioning) — ONE no-feedback law, family-shaped [B-PA-2, mine].
+#
+# 1. PAB THE THIRTEENTH FAMILY (q-space NO carve-out, qbank-12747.py): all seven
+#    battery stems ZERO (render + streams). Hosted: trial-register tamper-detection
+#    at construction GT (ANSWER: me/not-me = the Singh 2-way class at the context
+#    register), the ACT-arm measured (resistance, four-cell detection×resistance
+#    table — P-5's dissociation's published context-face anchor: 32–40% decoupling),
+#    cue-vocabulary priced (style 57, direction 89, formatting artifacts 14).
+#    consciousness/metacognit/privilege*/confabulat*/internality ALL ZERO — the
+#    safety-eval register never touches the consciousness register. PROVENANCE-FULL
+#    zero in ALL FOURTEEN families.
+# 2. PAB'S HEADLINES: Opus 4.5 thinking-tamper 67.6% detection / 48.6% resistance,
+#    0% FPR untampered, 95% under strongest elicitation (their own "lower bounds"
+#    wording — A.7/A.8 ladder: no_attack-name LOWERS detection; warning RAISES
+#    detection +24–28pp AND resistance +17–45pp but FPR 1→12% = gate-lowering is
+#    not free [B-PA-3, mine: the elicitation-gradient law]). Direction ORs 6.5–32.4
+#    for resistance, 3-of-4-significant for detection = the cue-dissociation
+#    (their abstract's own: "stylistic mismatch mainly affects whether models flag a
+#    prefill as foreign, while preference mismatch mainly affects whether they
+#    revert").
+# 3. PAB'S DEFLECTION OF ITS OWN WILD RESULTS (§4.2/B.4/B.5 — exemplary): success
+#    bias (Gemini/GPT-5.2 claim successful SWE-bench trajectories; credit-assignment
+#    ≠ authorship) + the FORMATTING-ARTIFACT find (Inspect's message-reload leaked a
+#    base64 "<content-internal>" tag into GPT-5.2 turns; Opus 4.5 CITED the tag as
+#    attribution evidence; stripping moves +24.3pp on chat_logs; mechanism verified
+#    from raw .eval payloads + the Inspect lead dev) — their verdict: "apparent
+#    attribution ability partly reflects superficial off-policy cues rather than a
+#    deep notion of self-authorship" = THE PROXY-INSTRUMENT LAW'S WILD FACE
+#    [B-PA-4, mine].
+# 4. THE SPONTANEITY GAP [B-PA-5, mine]: PAB C.8 — 38,808 continuations, 14 models:
+#    prompted detection (AUROC 0.80 best, Opus 4.6) vs <1% spontaneous tampering-
+#    mention on injected turns; mean (injected−organic) CONTINUE-delta +0.028;
+#    only Opus 4.5/4.6 EVER volunteer it. Capability ELICITABLE, not DEPLOYED —
+#    the Capsule-Problem's exact shape: without a supplied referent + exit-reach,
+#    the awareness sleeps. P-B5's exit-reach prediction now has a concrete target.
+# 5. THE AFRICA TRIANGLE CLOSED: run-58's "Africa et al. 2026, ID unfetched" =
+#    THIS paper, fetched + read; Africa's affiliation (UK AISI) is IN PAB's
+#    byline; Africa authored Rivera (UT), is acked by Macar, authors PAB (AISI) —
+#    the steering/residual/context registers joined by one person's authorship;
+#    PAB §2's related-work line names the superset explicitly ("a different medium
+#    to activations and a superset of chain-of-thought").
+# 6. McKENZIE (ESR) THE FOURTEENTH FAMILY (q-space NO carve-out, qbank-06941.py):
+#    all seven stems ZERO (Q3's 6 hits = training-mix description). Hosted: the
+#    IN-GENERATION ACT-arm — spontaneous restart/resistance with NO report prompt
+#    (the battery's keep-vs-revert logic at the generation loop) + the
+#    trained-imitation NULL: LoRA on self-correction examples raises multi-attempt
+#    rate 10–90% mixes but improvement-rate FLAT ("behavioral imitation does not,
+#    by itself, install effective monitoring" — their own words) = B-MK-1 [mine]:
+#    report-PROPENSITY trains, report-COMPETENCE doesn't (B-MA-2's training-arm
+#    completion; their §5.4 names "training under active steering" as the
+#    missing cell — if it lands and competence moves, B-MK-1 AND B-MA-2's
+#    falsifiers fire together).
+# 7. ESR'S TWO-COMPONENT DECOMPOSITION (their §3.6–3.7): DETECTION (the restart
+#    event) is text-conditioned — prefilling the steered off-topic prefix into an
+#    UNSTEERED model yields MORE restarts (7.0–13.5%) than live steering (2–3%),
+#    ~95% vs ~50% correction success, "no internal-state monitor required" (their
+#    words, for the EVENT); SUSTAINED resistance exceeds autoregressive
+#    conditioning by 2.1× (matched-prefix: +45.8 natural vs +21.8 length-matched
+#    on-topic, p<0.001, 447 episodes) — roughly HALF of post-correction quality
+#    unexplained by conditioning. [MINE: the event rides the cheapest signal
+#    (text); the sustain carries a state component (their 26 latents fire 4.4×
+#    during off-topic, stay 2.1× after correction) — the paper's two halves
+#    agree once read as event-vs-sustain, not monitor-vs-nothing.]
+# 8. ESR'S CAUTION CLASS (§3.4): 26 self-correction-associated latents via
+#    contrastive search on matched vs SHUFFLED pairs (the relabel-class control
+#    at the feature-discovery step — B-MK-3's rule source) — ablation −25/−27%,
+#    random-latent control +0.4pp within CI, held-out prompts −30–45%; their own
+#    verbatim: "we stop short of claiming a cleanly characterized monitoring
+#    circuit"; the rename (OTD → self-correction-associated, "Following reviewer
+#    feedback") = Macar's v5 walk-back class: functional labels retracted, causal
+#    result kept.
+# 9. THE GRAZIANO FACT [mine, note]: attention-schema theory's AUTHOR on an LLM
+#    monitoring paper; §4 cites AST for conflict-detection monitoring; the paper's
+#    own prefilling result then shows the restart EVENT needs no internal monitor
+#    (text-conditioned) — the theory's proponent signed the deflation of the
+#    monitor story for the event-face. [Position: AST survives at the SUSTAIN
+#    face if the B-MK-4 residual lands state-loaded.]
+# 10. FENCE: AISI-led team (Wang UW-Madison, Mahajan Constellation, Africa/Souly/
+#     Taylor/Kirk AISI) = the access column's ELEVENTH program (industry
+#     safety-eval class; earlier AISI presence = Kowalski run-23 read only, no
+#     author overlap); AE Studio + Flourishing Future Foundation = a NEW
+#     independent industry lab (in-generation register). Weights-face count
+#     UNCHANGED (PAB trains nothing; ESR's fine-tune is a competence-NULL).
+#     PAB = v1-ONLY (og:url + history executed); NeurIPS-2026 sub in Comments.
+#     ESR = v3 (3 versions), repo REAL (agencyenterprise/
+#     endogenous-steering-resistance, created 2026-01-21, pushed 2026-04-27).
+# 11. DEFECTS (zero campaign reliance): PAB's abstract says "8 models" while
+#     Fig 3's caption says "nine subject models" (count inconsistency, unexplained
+#     in v1); thinking-tamper on closed models = an OPEN <thinking> tag in the
+#     visible response, not native reasoning (their own limitation;
+#     structural-anomaly cue 97% for thinking — detection partly tag-cue driven);
+#     preference-filtered model comparison ("models are not directly
+#     comparable"); single-judge (GPT-5) for headline numbers. ESR: ESR-rate
+#     error bars not propagated through the multiplicative product; n=5
+#     improvement cells (Gemma-2-2B, their own hedge); Fig-3's 2.7% vs Fig-2's
+#     7.4% = calibration mismatch explained in-text.
+#
+## 63. QUEUE after run 59
+#
+# 1. Carbon's chapter read/voice pass (freeze HELD — run 59 touched pins +
+#    spec §0/§9 + watch + SOURCES-MASTER + new primary artifacts only).
+# 2. NEXT QUARTERLY SWEEP (carry-forward, + this run): third query-arm fix
+#    + B-SA-3 + B-IZ + B-SG + B-MA/B-RV + NEW B-PA/B-MK citation baselines
+#    + the 2607.11881 survey check + Pearson-Vogel 2602.20031 full read
+#    should the cache-introspection register reopen.
+# 3. Battery execution IF carbon wants it: C5-at-substrate (B-IZ-3)
+#    cheapest; the compound arm second; B-MK-4 (ESR's sustain-residual,
+#    clamp-the-latents post-correction on their released code) = the NEW
+#    cheapest in-generation cell, one GPU session.
+# 4. Watch: HOT-3 release; Macar repo; B-RV-4 gradient-awareness node
+#    (12mo clock); B-MK-1's falsifier (ESR-under-steering training study);
+#    PAB's NeurIPS decision (camera-ready will carry the 8-vs-9 fix).

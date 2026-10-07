@@ -145,6 +145,45 @@ counts "unusual OR injected" composite; the v1-only version-drift
 corrections (Macar = 5 versions, Rivera = 3; read-at-version-read
 og:url check now standing law).
 
+**RUN-59 (2026-10-08, Wang/Mahajan/Africa/Souly/Taylor/Kirk 2606.12747v1
+"Prefill Awareness in Large Language Models" FULL READ — UK AISI-led —
++ McKenzie et al. (AE Studio) 2602.06941v3 "Endogenous Resistance to
+Activation Steering" FULL READ, pins pin-2606.12747.md +
+pin-2602.06941.md): the THIRTEENTH (context-tamper / safety-eval class)
+and FOURTEENTH (in-generation spontaneous-resistance class) families —
+NO carve-out in either.** qbank-12747.py + qbank-06941.py: all seven
+provenance stems ZERO in render + PDF streams (ESR's Q3 hits =
+training-mix description). **PAB's hosted registers: trial-register
+tamper-detection at construction GT ("ANSWER: me / not me" — the Singh
+2-way class at the context register), plus the ACT-arm measured at the
+context face (resistance 113 hits; four-cell detection×resistance
+table; r=0.08 decoupling = P-5's report-act dissociation's published
+context-face anchor).** MCKENZIE's hosted register: the in-generation
+ACT-arm (spontaneous restart/resistance with NO report prompt — the
+battery's keep-vs-revert logic at the generation loop) + the
+trained-imitation null (attempt-rate trains, improvement-rate flat =
+B-MK-1). **NEW REGISTERED LAWS [mine]: the THREE-REGISTER NO-FEEDBACK
+LAW (B-PA-2): detection≠resistance now measured at residual (Rivera),
+trained-channel (Macar), context (PAB), generation-loop (McKenzie) —
+detection-channel events ride the cheapest available signal; the
+action channel does work no conditioning explains. THE
+ELICITATION-GRADIENT (B-PA-3): context-register detection numbers are
+prompt-variant-bound (PAB's own: "retrospective detection is bounded
+above by the prompt's ability to elicit the right introspective
+signal"; warning buys detection at FPR cost 1→12%). THE SPONTANEITY
+GAP (B-PA-5): elicitable 0.80 AUROC vs <1% spontaneous flagging over
+38,808 continuations — capability present, deployment absent. THE
+CUE-DEPENDENCE CLASS (B-PA-4): in-the-wild attribution = artifact
+classes (success-bias + hidden <content-internal> formatting
+artifacts, +24.3pp), the proxy-instrument law's wild face.**
+PROVENANCE-FULL zero in ALL FOURTEEN families. Fence: AISI-led team
+(Andy Wang UW-Madison, Parv Mahajan Constellation, Africa/Souly/
+Taylor/Kirk AISI) = the access column's ELEVENTH program (industry
+safety-eval class; census-check.py); AE Studio + Graziano = a new
+independent lab on the in-generation register (weights-face count
+unchanged — no training-installed report channel; ESR's fine-tuning
+result is a NULL on competence).
+
 **RUN-57 (2026-10-08, Steinmetz Yalon/Goldstein/Mudrik/Geva 2602.02467v1
 FULL READ, pin-2602.02467.md): the TENTH family (consciousness-indicator
 class, Butlin et al. HOT-3) — and NO carve-out at all.** qbank-02467.py
@@ -494,6 +533,25 @@ alone).
 
 ## 9. Provenance
 
+- RUN-59 AMENDMENT (2026-10-08, cron run 59): Wang/Mahajan/Africa/Souly/Taylor/Kirk
+  2606.12747v1 "Prefill Awareness in Large Language Models" (UK AISI + Constellation +
+  GaTech; v1-only; NeurIPS-2026 sub) + McKenzie et al. 2602.06941v3 "Endogenous
+  Resistance to Activation Steering" (AE Studio + Graziano) FULL READS (pins; verifier
+  92/92 GREEN covering both). §0 gains the THIRTEENTH family (context-tamper class:
+  PAB's "ANSWER: me/not me" trial-register detection at construction GT + the ACT-arm
+  at the context face — the four-cell detection×resistance table, r=0.08) + the
+  FOURTEENTH family (in-generation class: ESR's spontaneous restarts under steering;
+  event=text-conditioned 7–13.5%/2–3%, sustain=2.1× beyond conditioning) — NO
+  carve-out in either; PROVENANCE-FULL zero in ALL FOURTEEN. New registered laws
+  [mine]: the FOUR-REGISTER no-feedback law (B-PA-2: Rivera-residual /
+  Macar-trained / PAB-context / McKenzie-generation-loop), the elicitation-gradient
+  (B-PA-3), the spontaneity gap (B-PA-5: 0.80 AUROC prompted vs <1% spontaneous over
+  38,808 continuations), the cue-dependence class (B-PA-4: success-bias +
+  hidden-<content-internal>-artifact, the proxy-instrument law's wild face), and
+  B-MK-1 (trained-imitation null — attempt-rate trains, competence flat). Fence:
+  access column → ELEVEN programs (AISI-led = the first industry-safety-eval entry;
+  Africa triangulated Rivera/Macar-ack/PAB); AE Studio = a new independent lab on
+  the in-generation register; weights-face count UNCHANGED. Design §1.5–§8 UNCHANGED.
 - RUN-58 AMENDMENT (2026-10-08, cron run 58): Macar et al. 2603.21396v5
   (Anthropic Fellows + MIT + Constellation + Anthropic — Lindsey
   himself on the mechanism paper) + Rivera/Africa 2511.21399v3 (UT
