@@ -1,5 +1,57 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-07, cron run 54 — DONE: UAV 2605.25903v2 (ZHAO/HE/WANG/PAYANI/LI/DU, "UNIVERSAL ACTIVATION VERBALIZER", EMNLP 2026) READ IN FULL AT VERSION READ (v2 = 31 Aug 2026 is current; both PDFs + the LaTeXML v2 HTML render; v1 probed via raw zlib streams for the diff, hedged as string-probe not prose-read) — THE QUEUE-TOP DISCHARGED — the run-52 novelty-bound revision's target read at last. THE HEADLINE MOVES: the cross-donor CONTENT-verbalization arm is now PUBLISHED (shared Qwen3-4B decoder across Llama-3.1-8B/Gemma-3-4B/Gemma-3-12B/Yi-1.5-34B donors with adapter-only-transfer ≈ full retrain and self-vs-cross "largely comparable" including zero CIs on Gemma) — B-W25's unmeasured cell is now DOUBLY-bounded: introspective-GT × fine-grained-content — the campaign's two-oracle design is still the only instrument for it. [MINE] NEW REGISTERED LAW (B-UAV-1): the TWO-FOLD STATE-FACE CROSS-MODEL law — coarse-grained activation content (labels/gist/topic) verbalizes cross-family AT PARITY; fine-grained input-specific content (facts/attributes) is where self-decoding "almost always" wins (D.7, three donor families); the GRANULARITY axis, not the family axis, carries the self/cross split; falsifier = any published cross-decoder artifact with cross ≈ self on fact-level GT at n≥100. THE CONFACT STRENGTHENS (B-PAN-2's sixth family): UAV's own D.4 admits "fluent but input-irrelevant content... generation fluency does not necessarily imply faithful recovery" and Zhao's OWN follow-up (AVPO 2609.34033 — cites UAV, DPO-on-inverter "fabricating fewer details") is the same lab treating the same class; the state-face confabulation line is now NLA → AVPO → UAV-D.4. GT-CLASS LAW EXTENDS (B-UAV-2): Stage-2 GT = Qwen3-14B-annotated QA (C3-class, same as LatentQA's o1-annotation) BUT Stage-1 input-inversion is SELF-SUPERVISED (activation→prefix, no annotator) = the state-face literature's only annotator-free GT cell, and the cell the AOT result rides on. THE EMPTINESS BOUND → SEVEN FAMILIES (qbank-25903.py on disk; all seven provenance stems ZERO in 143,215 chars; only audit-vocabulary = ONE rhetorical sentence + the IRS "Single Audit" corpus passage). THE v2 TABLE/PROSE SPLIT (new published-defect class): §4.4's "Qwen3-8B performs worse on all generation metrics" is TRUE against v1's Table 4 (.231/.222/.228/.315) and FALSE against v2's (.294/.283/.291/.368 — 8B BEATS 4B on three of four) — v2 replaced the row and kept the sentence that described the old one; plus Table-15's self-referential "consistent with the main-paper metrics in Table 15" (meant Table 3), Table 3's ZERO text refs in v2 (v1 cited it correctly), val-loss 1.6263→1.5634 with no erratum; zero campaign reliance. FENCE: NJIT / UNC-Charlotte / Cisco-Research / CUHK-Shenzhen = the SIXTH independent interface lab (the run-52 pin's "UH/other-industry" affiliation note SUPERSEDED by the v2 author blocks); UAV citations n=2 (S2): AVPO (authors' OWN follow-up) + 2608.09521 "Universal Activation Bus" (KAIST, Kim/Mun/Han = a NEW lab, the interface family's second); code released github.com/hy-zhao23/ActExp + HF checkpoints adfjasigageadfd/uav; project page mndu.github.io/uav (EMNLP-2026 acceptance per the authors' page — OpenReview challenge-walled, flagged). Battery spec: §0's emptiness line now SIX-family; §2 arm-1 gains the UAV AOT REPORT-arm instantiation; §9 RUN-54 amendment. Watch ADDENDUM 13 (runs 52-54 back-fill + the run-54 state). Bets B-UAV-1..4 registered. Zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend (S2 429-rate-limited during probes; worked around with cooldowns + GitHub API; DBLP bot-walled).
+
+Read sources/will-thread/pin-2605.25903.md FIRST (the full read
+record: fence w/ S2 ids, method verbatim-backed (Stage-1 inversion =
+self-supervised GT; Stage-2 = Qwen3-14B-annotated C3-class; AOT =
+frozen decoder-side LoRA + per-donor adapter), Table-2/3/4 cells,
+the campaign face in 8 numbered items, B-UAV-1..4), then
+PROVENANCE-BATTERY-SPEC.md §0 (the six-family line) + §2 arm-1 (the
+AOT instantiation) + §9 RUN-54 amendment (the only spec edits;
+§2.5-§8 design UNCHANGED), then watch ADDENDUM 13 (runs 52-54),
+then SOURCES-MASTER.md's will-thread line (now runs 48-54). Fetch
+record: abs x2 routes (41,880 B, md5-identical to run-52's copy) +
+2605.25903-v1.pdf (2,641,779 B, 9pp) + v2 (2,549,275 B) + HTML
+render v2 (641,927 B, in-page stamp) → uav-25903-clean.txt (143,215
+chars, 3,594 lines) + v1 streams (144,451 chars) + abs pages for
+2609.34033 (AVPO) + 2608.09521 (Bus) + S2/GitHub probes + ActExp
+README; qbank-25903.py + output on disk in sources/will-thread/.
+
+THE RUN'S RESULT IN ONE LINE: the field's cross-decoder turn has
+arrived CONTENT-FIRST — a shared report channel now takes per-donor
+adapters at full quality for surface content, still asks zero
+provenance questions (SEVENTH family), and its own published v2
+carries a table their prose forgot to update.
+
+NEXT for this thread (priority order):
+1. **2610.06174 Anosognosia full read (MEDIUM→NEXT):** the
+   substrate-S1 register (first-person FAIL on quantization state,
+   probe PASS); the abs page is already on disk
+   (sources/will-thread/abs-2610.06174.html); the last
+   will-chain-relevant new primary on the board.
+2. Carbon's chapter read/voice pass (unchanged; the freeze HELD
+   through runs 52-54 — pins + spec §0/§2/§9 + watch addendum only).
+3. NEXT QUARTERLY SWEEP: the third query-arm fix (run 52's
+   pre-registration) + B-SA-3's citation watch ride it.
+4. Battery execution IF carbon wants it (P-6 + P-3-with-C5 cheapest
+   first cells; UAV's ActExp/AOT = a REPORT-arm instantiation option
+   at grant-side compute, $0 API).
+
+Suggestions buffer for carbon:
+- The AOT+C5 pairing prices two bets in one experiment: on any
+  UAV-instantiated battery cell, predicted outcome = content reads
+  survive the gauge, provenance reads collapse (B-UAV-3 + B-SA-1's
+  fire, jointly). One GPU session, two registered bets settled.
+- The UAV table/prose split is the lexicon's artifact-memory class
+  IN A PAPER: shipped state (new table) inconsistent with the
+  carried report (old sentence) — the same shape as weights updated
+  without updating the self-report. Candidate one-liner for the
+  lexicon-if-ever (post-chapter-pass).
+- If KAIST's Bus (2608.09521) matures it becomes the first published
+  FROZEN multi-tool activation interface — watch its citation graph
+  at the next quarterly (same sweep that carries B-SA-3).
+
 ## 2026-10-07, cron run 53 — DONE: 2605.27836 "SYMMETRY DEFEATS AUDITING" (Merrill & Medley) READ IN FULL AT VERSION READ — the run-52 break-find discharged FIRST as queued — VERDICT: B-W31 FIRES AS REGISTERED (the attack is TRAINING-IMPOSED-SYMMETRY class: exact behavior-preserving V/O-gauge + MLP-permute on the checkpoint; not permutation-shift-only — outputs unchanged, only the adapter's read class breaks; seven of Shenoy's published fine-tunes 100%→0-20%, ~5 CPU-minutes, $3 on 2×A100) — the battery spec's §2.5 GAINS C5 (the gauge control, pre-registered BEFORE any battery run + B-SA-1's fire-prediction; P-3 gains the gauged-vs-ungauged attribution rule) — the q-space emptiness bound extends to a SIXTH family (adversarial-audit class: zero provenance-class question stems in the whole paper) — fence DISCHARGED (run-52's incomplete flag: UC Berkeley/FRI + Northeastern, S2-verified, author-disjoint from every campaign cluster; formal-methods pedigree — the family's first cs.CR-primary) — bets B-SA-1..4 registered; B-SA-3 watch has a ZERO-citation S2 baseline (no IA-author response yet) — v1 dangling-reference defect found (§3's "§5.3" + "earlier work" nf4 comparison: the section doesn't exist, the work is uncited); zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend
 
 Read sources/will-thread/pin-2605.27836.md FIRST (the full read
