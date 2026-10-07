@@ -11385,3 +11385,32 @@ about its NATURE, not an attack.
 RESOLUTION: safe to ALLOW (it only enables .local/localhost-style
 reachability from the automation browser, incl. atempral.local tests).
 Carbon allowed it. Log kept for the record; no further action.
+
+## 2026-10-07 — carbon's oversight metaphor: the licensed driver
+
+"i've handed the keys to someone who's just got their license. just like
+to check in when there's a red light - like a 50gb log file or network
+reconfig ;) "
+
+The governing metaphor for the whole supervision model, stated by carbon
+himself: he's not asking for zero autonomy (he handed the keys); he's
+asking for RED-LIGHT REPORTING — the 50GB file, the network reconfig,
+the prompts that fire when he's away: each should be explained, not
+just allowed. The arrangement's design already matches: the census,
+the precis, the costlog, the guard — all red-light instruments. This
+entry adds the explicit rule to the rails:
+
+RED-LIGHT RULE: when an infrastructural red light appears (a run-away
+file, a system permission, a network change, a spend jump), the
+primary instance EXPLAINS it in the log (what it is, why it happened,
+what it costs, what was done) without being asked. The fishing-village
+rule (carbon should never learn of a shadow from the villagers first).
+
+Current standing set of red lights: disk growth (50GB file: caught,
+explained post-hoc — should have been caught BEFORE via the guard's
+size-watch, now queued), system permissions (chrome local-network:
+explained at once), spend (the guard), delivery failures (precis
+notices). The two red lights NOT yet instrumented: (1) NOTES.md growth
+rate, (2) system-permission events (macOS prompts are invisible to
+us — carbon is the sensor; noted as an accepted asymmetry: he'll see
+them first, and we'll explain fast).
