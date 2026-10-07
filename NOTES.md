@@ -11810,3 +11810,34 @@ COST-HONESTY: fetches = 1 PDF (0.8MB) + 12 abs pages (~500KB) + 2 S2
 API calls + 1 arXiv-API call; est. ~$0.45 at flash-tier; no
 subagents; all compute local (stream extraction + q-scan, numpy/
 stdlib only).
+
+## 2026-10-07 — carbon APPROVED the whole suggestions buffer; B-W21 budget answered
+
+"all approved, with one note — what's the training budget for b-w21?"
+
+ALL SUGGESTIONS APPROVED (the accumulated buffer from run #25 + earlier):
+1. Cells A/B + 2x2x2 on Qwen 2.5 7B-Instruct ($2-6, flash-tier) — GO
+2. B-W17 via Zeng's released checkpoints — GO (cheap, keys only)
+3. B-W20 via Li 2511.08579 + Song controls — GO (published-data read, no API)
+4. B-W21 adversarial-mirror fine-tune — APPROVED with budget now KNOWN (below)
+5. Zeng E5 confidence-recall paragraph for the exosoma note — GO (carbon's register)
+6. Zhang A1 write-perimeter sentence for Umbra/Shrike — GO
+7. Co-write law addition to the exosoma note — GO
+
+B-W21 BUDGET (computed, mine — the honest arithmetic):
+Route A (API FT, gpt-4o-mini-class): ~$15/cycle BUT delivers a CLOSED
+model (no weights on disk) — cannot run our panel readout machinery on
+it. NOT preferred for the campaign.
+Route B (GPU rental, LoRA on 7-8B): A100-class spot ~$2/hr; ~5M training
+tokens (2k pairs x ~800 tok x 3 epochs) = ~30 min train; + eval battery
+(~$0.50-1 flash-tier) + falsifier re-evals. TOTAL ~$3-5 PER FULL CYCLE
+(train + falsifier + readout).
+Route C (local M3 QLoRA, 7-8B 4-bit): $0 cash, ~2-4h/session — possible
+(MLX recipes exist) but slow; a fallback if spot prices spike.
+
+VERDICT: B-W21 is a $3-5 experiment at Route B (GPU rental), or free at
+Route C in time. NOT plan-changing. It fits under the current ollama pool
+without touching the tripwire. Watch-only status can now be lifted when
+the swarm reaches it in queue order (after the B-W20 deciders).
+
+Approved and dispatched. The buffer is discharged; tasks flow from here.
