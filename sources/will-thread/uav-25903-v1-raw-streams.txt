@@ -1,0 +1,6031 @@
+UniversalActivationVerbalizer:AUni\002edFramework
+forCross-ModelActivationExplanation
+HaiyanZhao
+1
+ZiruiHe
+1
+GuanchuWang
+2
+AliPayani
+3
+YingcongLi
+1
+MengnanDu
+4
+\206
+1
+NewJerseyInstituteofTechnology
+2
+UniversityofNorthCarolinaatCharlotte
+3
+CiscoResearch
+4
+TheChineseUniversityofHongKong,Shenzhen
+{hz54,zh296,yingcong.li}@njit.edugwang16@charlotte.edu
+apayani@cisco.commengnandu@cuhk.edu.cn
+\206
+Correspondingauthor
+Abstract
+Activationverbalizationexplainshiddenrep-
+resentationsinnaturallanguage,butexisting
+methodsaremostlylimitedtoself-explanation,
+whereeachmodelexplainsonlyitsownac-
+tivations.Weintroduce
+U
+niversal
+A
+ctivation
+V
+erbalizer\050UAV\051,aframeworkthatusesa
+shareddecodertoexplainactivationsfrom
+heterogeneousdonormodels.UAVlearnsa
+lightweightadapterthatconvertsdonorac-
+tivationsintosofttokensindecoder'sem-
+beddingspace,andfurthersupportsadapter-
+onlytransferbyreusingafrozendecoder-side
+LoRAwhiletrainingonlyanewadapterfor
+anotherdonor.Acrossclassi\002cation,factre-
+trieval,andgistsummarization,UAVremains
+competitivewithstrongself-explanationbase-
+lineswhileenablingcross-modelverbalization
+acrossmodelfamiliesandscales.Ablations
+showthatdecoder-sidetuningmainlyimproves
+taskbehavior,whereastheadapterprovidesthe
+activation-groundedfactualandsemanticinfor-
+mationneededforfaithfulexplanations.
+1Introduction
+Representationlearninghasbeenfundamen-
+taltothesuccessoflargelanguagemodels
+\050LLMs\051\050
+Achiametal.
+,
+2023
+;
+Teametal.
+,
+2023
+;
+Liuetal.
+,
+2024
+\051.However,understandingwhat
+informationisencodedintheirinternalactivations
+remainsacentralchallenge.Priorinterpretabil-
+ityworkhasstudiedactivationsfromseveralcom-
+plementaryperspectives.Probingmethodstest
+whetherlinguistic,syntactic,orsemanticproper-
+tiesaredecodablefromhiddenstates\050
+Belinkov
+,
+2022
+;
+AlainandBengio
+,
+2017
+\051,whilepatching-
+basedmethodsinspectrepresentationsbytrans-
+plantingactivationsintocarefullydesigneddecod-
+ingcontexts\050
+Ghandehariounetal.
+,
+2024
+;
+Chen
+etal.
+,
+2024
+\051.Inparallel,sparseautoencoders
+anddictionary-learningmethodsdecomposeactiva-
+tionsintointerpretablefeatures,offeringabottom-
+upviewofmodelinternals\050
+Shuetal.
+,
+2025
+;
+Brickenetal.
+,
+2023
+;
+Cunninghametal.
+,
+2023
+\051.
+Recently,activationverbalizationhasemerged
+asamoredirectapproach:insteadofpredicting
+prede\002nedlabelsordiscoveringindividualfea-
+tures,alanguagemodelistrainedtodescribethe
+informationcontainedinanactivationusingnat-
+urallanguage\050
+Panetal.
+,
+2026
+;
+Karvonenetal.
+,
+2025
+\051.Thismakesactivationexplanationsmore
+\003exibleandhuman-readable.However,existing
+training-basedverbalizersarelargelylimitedto
+self-
+explanation
+,whereamodelistrainedtoexplain
+onlyitsownactivations.Thisrestrictionmakes
+themdif\002culttoreuseacrossdifferentmodelfami-
+lies,architectures,orscales,andcanbeinef\002cient
+whenanalyzinglargedonormodels.
+Weaddressthislimitationwith
+U
+NIVERSAL
+A
+C
+-
+TIVATION
+V
+ERBALIZER
+\050UAV\051,whichexplains
+activationsfromheterogeneousdonormodelswith
+ashareddecoder.UAVmapsdonoractivations
+intodecoder-readablesofttokensthroughatrain-
+ableadapter,forwhichwestudybothMLP-
+styleprojection\050
+Liuetal.
+,
+2023
+\051andQ-Former-
+styleattention\050
+Lietal.
+,
+2023
+\051.Themodelis
+trainedwithactivation-to-textalignmentfollowed
+byexplanation-orientedinstructiontuning.Toim-
+provetransferability,weintroduceadapter-only
+transfer,whichfreezesadecoder-sideLoRA\050
+Hu
+etal.
+,
+2022
+\051learnedfromonedonorandtrainsonly
+anewadapterforanother.
+WeevaluateUAVongenerativeactivation-
+groundedQAacrossclassi\002cation,factretrieval,
+andgistsummarizationtasks.UAVremains
+competitivewithstrongself-explanationbaselines
+whileenablingcross-modelverbalizationacross
+Llama,Gemma,Yi,andQwen-familydonormod-
+els,withlargerdecodersgenerallyimprovingper-
+formance.Ouranalysesfurthershowthatdecoder-
+sidetuningimprovestask-levelbehavior,whilethe
+adapterisessentialforrecoveringinput-speci\002c
+factualandsemanticinformationfromactivations.
+1
+Figure1:OverviewofUniversalActivationVerbalizer\050UAV\051.
+Ourcontributionsarethreefold:\0501\051wepro-
+poseUAV,auni\002edadapter-decoderframework
+forcross-modelactivationverbalization;\0502\051wein-
+troduceadapter-onlytransfer,enablingreuseofa
+frozenexplanation-orienteddecoderwhileadapt-
+ingonlyadonor-speci\002cadapter;and\0503\051wepro-
+videsystematicexperimentsandablationsshowing
+thatUAVsupportsactivationexplanationacross
+modelfamiliesandscaleswhileremainingcompet-
+itivewithself-explanationmethods.
+2RelatedWork
+Priorworksonexplainingmodelactivationscan
+becategorizedintobottom-upandtop-downmeth-
+ods.Bottom-upapproachesusuallystudywhat
+informationisencodedinactivationsbyde\002ning
+ordiscoveringinterpretablefeatures.Forexam-
+ple,probingmethodstrainlightweightclassi\002ers
+onfrozenrepresentationstotestwhetherlinguis-
+tic,syntactic,orsemanticpropertiesarelinearly
+decodablefromactivations\050
+Belinkov
+,
+2022
+;
+Be-
+linkovetal.
+,
+2017
+;
+HewittandManning
+,
+2019
+;
+Rimskyetal.
+,
+2024
+;
+ConneauandKiela
+,
+2018
+;
+Tenneyetal.
+,
+2019
+\051.Meanwhile,sparseautoen-
+coders\050SAEs\051performunsupervisedfeaturedis-
+coverybydecomposingactivationsintosparsely-
+activatedmonosemanticlatentfeatures,whichmay
+correspondtoconceptsatdifferentlevels\050
+Huben
+etal.
+,
+2024
+;
+Brickenetal.
+,
+2023
+;
+Cunninghametal.
+,
+2023
+;
+Achiametal.
+,
+2023
+\051.However,thislineof
+researchislimitedindirectlyprovidinghuman-
+interpretableexplanationstoactivations.
+Incontrast,top-downapproachesaimtoex-
+plainactivationsdirectly.Usually,LLMsare
+employedtoverbalizetheexplanationstoward
+targetactivations.Intraining-freeparadigm,
+Patchscopes\050
+Ghandehariounetal.
+,
+2024
+\051and
+SelfIE\050
+Chenetal.
+,
+2024
+\051soughttopatchtarget
+activationsdirectlyintoprompts,andutilizeLLM
+toverbalizeattributesandsemanticinformation
+within.Alternatively,LatentQA\050
+Panetal.
+,
+2026
+\051
+andAO\050
+Karvonenetal.
+,
+2025
+\051\002netuneLLMsto
+readtheirownactivationsfromvariouslayersbyac-
+tivationinjection.Butaforementionedapproaches
+areincapableofcross-modelexplanations,which
+makethemlessgeneralizableandinef\002cient.
+3UAVFramework
+WeintroduceUAVframeworkthatutilizesatrain-
+ableadaptertoaligndonoractivationspacewith
+thedecodermodel'sembeddingspace\050SeeFig-
+ure
+1
+\051.Inthiswork,weuserepresentationsand
+activationsinterchangeably.
+3.1ProblemStatement
+Westudytransformer-basedLLMswhoselastto-
+kenrepresentationsaregenerallytakenasanin-
+tegrationofinformationfromallprevioustokens.
+Giveaninputtextwhoseinputtokensequenceis
+h
+t
+0
+;:::;
+t
+k
+i
+,wede\002neactivationatposition
+i
+as
+h
+i
+thatencodingallprevious
+i
+tokens.Ourgoal
+istotrainanverbalizer
+M
+v
+toanswerquestions
+relatedtoaspeci\002cactivation
+h
+`
+i
+fromthe
+`
+-th
+layerofdonormodel
+M
+,wheretwomodelscan
+bedifferent.Thesequestionscanbetrivialknowl-
+edgewithintheinputsequenceorgeneralquestions
+2
+aboutgistofinputtext.
+3.2ArchitectureDesign
+Toimprovecross-modelalignment,ourframework
+consistsoftwostages:\0501\051activation-to-textalign-
+mentand\0502\051instruction-followingalignment.In
+the\002rststage,wealignthedonormodel'sactiva-
+tionspacewiththeembeddingspaceofthedecoder
+modelthroughinputinversiontasks.Thisstage
+servesasawarm-upthatenablestheadapterto
+translateactivationsintoarepresentationformat
+thatthedecodercaneffectivelyconsume.Inthe
+secondstage,wefurther\002ne-tunethemodelsothat
+itcanfollowexplanation-orientedinstructionsand
+generatenatural-languageexplanations.
+Activation-to-TextAlignment.
+Wefreezethe
+basedecodermodeland\002ne-tuneonlytheadapter
+oninputinversiontasks.Givenaninputtokense-
+quence
+h
+t
+0
+;:::;
+t
+k
+i
+andthecorrespondingdonor
+activation
+h
+i
+atposition
+i
+\0500
+\024
+i
+\024
+k
+\051
+,the
+goalofinputinversionistoreconstructthepre\002x
+h
+t
+0
+;:::;
+t
+i
+i
+from
+h
+i
+underteacherforcing.Thefor-
+maltrainingobjectiveisprovidedinAppendix
+A.1
+.
+Toperformthisactivation-to-textmappingef-
+\002ciently,wecomparetwoadapterarchitectures:
+anMLP-basedadapter\050
+Liuetal.
+,
+2023
+\051andan
+attention-basedadapterfollowingtheQ-Formerde-
+sign\050
+Lietal.
+,
+2023
+\051.Thedetaileddesignsofboth
+adaptersareprovidedinAppendix
+A.2
+.Asshown
+inFigure
+1
+,theadapterbridgesthedonoractiva-
+tionspaceandthedecoderembeddingspaceby
+mappingeachdonoractivation
+h
+i
+into
+n
+continu-
+oussofttokens
+h
+z
+1
+;:::;
+z
+n
+i
+.Thesesofttokensare
+prependedtothetextualprompttokensandinjected
+attheembeddinglayer,servingasanactivation-
+conditionedpre\002xthatguidesthefrozendecoderto
+reconstructtheinputpre\002x.Wetraintheadapterin
+alayer-wisemanner,optimizingaseparateadapter
+foractivationsfromeachdonorlayer.
+Adapter-DecoderFramework.
+Inthisstage,we
+continuetrainingtheadapterinitializedfromthe
+activation-to-textalignmentstage,togetherwith
+thedecoder-sidetrainableparameters,toanswer
+questionsabouttheinputsequence.Asshownin
+Figure
+1
+,thesecondstagereplacesthereconstruc-
+tionobjectivewithinstruction-followingqueries
+thattargetinformationcontainedintheinputtext.
+Thesequeriescoverboth\002ne-grainedattributes,
+suchas\223
+Whatwasthisperson'sprofession?
+\224,and
+topic-levelunderstanding,suchas\223
+Whatisthegist
+ofthistext?
+\224.Byjointlytrainingtheadapterandthe
+Figure2:Q-FormerArchitecture
+decoder,thisstagefurtherre\002nestheactivation-to-
+textalignmentwhileimprovingthemodel'sability
+tofollowexplanation-orientedinstructions.
+3.3TwoTrainingStrategies
+Todemonstratetheuniversalityofourapproach,
+weconsidertwotrainingstrategies.
+FullTwo-StageAdaptation.
+Inthe\002rststrategy,
+weuseacommondecoderbackbonetoexplain
+activationsfromdifferentdonormodels,whileper-
+formingthefulltwo-stagetrainingproceduresepa-
+ratelyforeachdonorasshowninFigure
+1
+.Speci\002-
+cally,foreachdonormodel,we\002rsttrainadonor-
+speci\002cadapterforactivation-to-textalignment
+withthefrozendecoder.Wethenjointly\002ne-tune
+theadapteranddecoder-sideLoRAparametersfor
+explanation-orientedinstructionfollowing.
+Adapter-OnlyTransfer.
+Inthesecondstrategy,
+wetestwhethertheinstruction-followingability
+learnedfromonedonorcantransfertoothers.We
+\002rstperformfulltwo-stageadaptationonasource
+donor,thenfreezetheresultingdecoder-sideLoRA.
+Foreachnewdonor,wetrainonlyanewadapter
+fromscratchwhilekeepingboththedecoderback-
+boneandLoRA\002xed.Thisevaluateswhether
+adapter-onlytrainingcanalignunseendonorac-
+tivationstoanalreadyadapteddecoderspace.
+3
+4Experiments
+Inthissection,we\002rststudytheadapterdesign
+usedforactivation-to-textalignment.Wetheneval-
+uateUAValongfourdimensions:effectiveness
+againstpriormethods,generalityacrossdonormod-
+elsanddecodersizes,contributionsofeachtraining
+component,andsensitivitytoactivationlayer,data
+scale,andactivation-to-textwarmup.
+4.1ExperimentalSetup
+Models.
+WeuseGemma-3-4B/12B\050
+Google
+,
+2025b
+,
+a
+\051,Llama-3.1-8B\050
+MetaAI
+,
+2024
+\051,Yi-1.5-
+34B\050
+01-ai
+,
+2024
+\051,andQwen3-4B\050
+QwenTeam
+,
+2025d
+\051asactivationdonors.Fordecoder-side
+studies,wemainlyuseQwen-familydecoders,
+includingQwen3-0.6B/4B/8B/32B\050
+QwenTeam
+,
+2025b
+,
+d
+,
+e
+,
+c
+\051andQwen2.5-72B\050
+QwenTeam
+,
+2025a
+\051.Inself-decodingexperiments,thedonor
+itselfservesasthedecoder,providinganaturally
+alignedreferenceforcross-modelverbalization.
+Datasets.
+Weusegenerativequestionanswering
+asthedownstreamtask.Ourtrainingcorpusis
+a17-sourcemixturecoveringfactual,scienti\002c,
+topical,affective,classi\002cation-style,andconversa-
+tionalinputs,includingWikipediaentitysnippets,
+peS2oscienti\002cabstracts\050
+SoldainiandLo
+,
+2023
+\051,
+AGNews\050
+Zhangetal.
+,
+2015
+\051,SST-2\050
+Socher
+etal.
+,
+2013
+\051,datasetsreusedfromActivationOr-
+acle\050
+Karvonenetal.
+,
+2025
+\051,LMSYS-Chat-1M
+userturns\050
+Zhengetal.
+,
+2024
+\051,anddair-ai/emotion
+tweets\050
+Saraviaetal.
+,
+2018
+\051.Allexamplesareto-
+kenizedwiththeQwen3-4Btokenizerandcapped
+at64tokenstomatchtheactivationextractionwin-
+dow.Theresultingcorpuscontains469KStage1
+samplesand950KStage2QApairs,withfullcom-
+positionandpreprocessingdetailsinAppendix
+B
+.
+Baselines.
+Wecomparewithbothtraining-free
+andtraining-basedactivationverbalizationmeth-
+ods.PatchScopes\050
+Ghandehariounetal.
+,
+2024
+\051
+andSelfIE\050
+Chenetal.
+,
+2024
+\051arerepresentative
+training-freeapproaches,whileLatentQA\050
+Pan
+etal.
+,
+2026
+\051andActivationOracle\050AO\051\050
+Karvo-
+nenetal.
+,
+2025
+\051arelatesttraining-basedmethods.
+Weevaluatethesebaselinesinthesamegenerative
+QAsetting,usingreconstruction-andQA-oriented
+metricstoassesshowwelleachmethodrecovers
+informationencodedinactivations.
+Metrics.
+Sincethequestionsareopen-ended,we
+evaluategeneratedanswersfromcomplementary
+perspectives,usingbothtoken-orcharacter-level
+Table1:Adapterarchitectureexploration.Weorga-
+nizetheablationsintotwoadapterfamilies:MLP-style
+adaptersandQ-Formeradapters.ForMLPadapters,we
+varythebottlenecksizeandthenumberofprojected
+softtokens.ForQ-Formeradapters,con\002gurationsare
+denotedby
+\050
+L;C;r=\013
+\051
+.
+IDCon\002gurationAda.LoRAVal
+#
+ROUGE-L
+"
+BERTS
+"
+MLP-styleadapters
+Bottlenecksize
+IDBottleneckAda.LoRAVal
+#
+Tok-F1
+"
+BERTS
+"
+MLP-B11024195M132.1M1.67980.2580.345
+MLP-B22048367M132.1M1.68180.2590.352
+MLP-B33072540M132.1M1.68800.2600.35
+MLP-B4
+N/A
+860M
+132.1M
+1.6738
+0.296
+0.353
+Numberofprojectedsofttokens
+ID
+n
+Ada.LoRAVal
+#
+Tok-F1
+"
+BERTS
+"
+MLP-T1899.7M132.1M1.68330.265
+0.354
+MLP-T216162.6M132.1M1.69210.2590.352
+MLP-T364540M132.1M1.68800.2600.350
+MLP-T41281044M132.1M1.74070.2500.341
+Q-Formeradapters
+ID
+\050
+L;C;r=\013
+\051
+Ada.LoRAVal
+#
+Tok-F1
+"
+BERTS
+"
+QF-Base
+\0501
+;
+8
+;
+16
+=
+32\051
+162.8M33.0M1.68180.2670.351
+QF-Deep
+\0504
+;
+8
+;
+16
+=
+32\051
+398.8M33.0M1.68630.2720.352
+QF-Wide
+\0504
+;
+16
+;
+16
+=
+32\051
+482.7M33.0M1.67550.2780.357
+QF-LoRA
+\0502
+;
+8
+;
+64
+=
+128\051
+241.4M
+132.1M
+1.6388
+0.284
+0.369
+Note.
+ForQ-Formeradapters,
+L
+denotesthenumberofQ-
+Formerlayers,
+C
+denotesthecontextwidth,and
+r=\013
+denotes
+thedecoder-sideLoRArankandscalingfactor.\223Ada.\224de-
+notesthenumberoftrainableadapterparameters.
+overlapmetricsandsemanticsimilaritymetrics.
+Speci\002cally,ROUGE-L,chrF++,andtoken-level
+F1measuresequence-level,character-level,and
+lexicaloverlapwiththereference,respectively,
+whileBERTScorecapturessemanticsimilarityus-
+ingcontextualizedembeddings.Higherscoresin-
+dicatestrongeragreementbetweenthegenerated
+answerandthereferencetext.Detailedde\002nitions
+ofallmetricsareprovidedinAppendix
+C
+.
+4.2AdapterArchitecturesfor
+Activation-to-TextAlignment
+Tounderstandhowadapterarchitectureaffects
+UAVperformance,weconductseparatedesign
+studiesforMLP-styleandQ-Former-styleadapters.
+TheresultisshowninTable
+1
+.Fullresultsare
+detailedinAppendix
+D.1
+MLP-styleadapters.
+ForMLP-styleadapters,
+wevarythebottlenecksizeandthenumberofpro-
+jectedsofttokenswhilekeepingtheLoRAsetup
+\002xed.Increasingthebottleneckdimensionfrom
+1024to3072doesnotimproveperformance,and
+removingthebottleneckachievesthebestvalida-
+tionlossamongMLPvariants.Thissuggeststhat
+bottleneckcompressionmaydiscardinformation
+usefulforactivationinversion.
+4
+Table2:Maincomparisonacrossclassi\002cation,factretrieval,andgistsummarizationtasks.WereportROUGE-L
+andBERTScoreinthemainpaperashigh-levelgenerationqualitymetrics.
+MethodDecoder
+Injected
+Layer
+Classi\002cation
+Fact
+Gist
+Overall
+R-LBERTS
+R-LBERTS
+R-LBERTS
+R-LBERTS
+Donor:Qwen3-4B-Instruct-2507
+UAVQwen3-4B\050Full\0510
+0.272
+\006
+0.146
+0.315
+\006
+0.164
+0.233
+\006
+0.327
+0.374
+\006
+0.345
+0.273
+\006
+0.177
+0.323
+\006
+0.200
+0.254
+\006
+0.252
+0.344
+\006
+0.271
+UAV
+Qwen3-4B\050AOTfromLlama\051
+0
+0.276
+\006
+0.143
+0.323
+\006
+0.157
+0.239
+\006
+0.335
+0.372
+\006
+0.350
+0.281
+\006
+0.191
+0.326
+\006
+0.212
+0.260
+\006
+0.258
+0.347
+\006
+0.274
+AOQwen3-4B1
+0.270
+\006
+0.147
+0.319
+\006
+0.154
+0.129
+\006
+0.195
+0.158
+\006
+0.287
+0.239
+\006
+0.152
+0.270
+\006
+0.186
+0.198
+\006
+0.181
+0.234
+\006
+0.242
+LatentQAQwen3-4B1
+0.264
+\006
+0.135
+0.308
+\006
+0.171
+0.200
+\006
+0.313
+0.349
+\006
+0.338
+0.269
+\006
+0.175
+0.309
+\006
+0.193
+0.235
+\006
+0.243
+0.327
+\006
+0.266
+SelfIEQwen3-4B3
+0.106
+\006
+0.047
+-0.064
+\006
+0.092
+0.019
+\006
+0.034
+-0.343
+\006
+0.135
+0.101
+\006
+0.052
+-0.087
+\006
+0.117
+0.064
+\006
+0.060
+-0.199
+\006
+0.180
+PatchScopeQwen3-4B1
+0.109
+\006
+0.049
+-0.047
+\006
+0.090
+0.018
+\006
+0.035
+-0.340
+\006
+0.133
+0.103
+\006
+0.053
+-0.077
+\006
+0.115
+0.065
+\006
+0.062
+-0.190
+\006
+0.183
+Donor:Llama-3.1-8B-Instruct
+UAV
+Llama-8B\050Full\051
+0
+0.286
+\006
+0.138
+0.356
+\006
+0.155
+0.295
+\006
+0.369
+0.421
+\006
+0.368
+0.264
+\006
+0.166
+0.317
+\006
+0.187
+0.286
+\006
+0.275
+0.379
+\006
+0.283
+UAVQwen3-4B\050Full\0510
+0.289
+\006
+0.146
+0.353
+\006
+0.159
+0.265
+\006
+0.348
+0.402
+\006
+0.356
+0.270
+\006
+0.179
+0.319
+\006
+0.207
+0.274
+\006
+0.265
+0.369
+\006
+0.278
+UAVQwen3-4B\050AOTfromQwen\0510
+0.277
+\006
+0.135
+0.321
+\006
+0.160
+0.240
+\006
+0.335
+0.381
+\006
+0.351
+0.266
+\006
+0.180
+0.308
+\006
+0.212
+0.257
+\006
+0.255
+0.346
+\006
+0.276
+AOLlama-8B1
+0.288
+\006
+0.142
+0.344
+\006
+0.155
+0.263
+\006
+0.352
+0.397
+\006
+0.353
+0.271
+\006
+0.182
+0.312
+\006
+0.203
+0.273
+\006
+0.267
+0.362
+\006
+0.275
+LatentQALlama-8B1
+0.291
+\006
+0.146
+0.348
+\006
+0.160
+0.280
+\006
+0.367
+0.408
+\006
+0.365
+0.284
+\006
+0.178
+0.317
+\006
+0.193
+0.285
+\006
+0.276
+0.370
+\006
+0.282
+SelfIELlama-8B3
+0.101
+\006
+0.063
+-0.006
+\006
+0.100
+0.022
+\006
+0.050
+-0.285
+\006
+0.166
+0.113
+\006
+0.102
+-0.005
+\006
+0.169
+0.066
+\006
+0.080
+-0.136
+\006
+0.204
+PatchScopeLlama-8B1
+0.120
+\006
+0.056
+0.016
+\006
+0.083
+0.017
+\006
+0.035
+-0.322
+\006
+0.147
+0.114
+\006
+0.086
+-0.009
+\006
+0.135
+0.071
+\006
+0.075
+-0.147
+\006
+0.207
+Note.
+Allentriesarereportedasmeanwithstandarddeviationshowninsubscript.
+F
+ULL
+denotesfulltwo-stageadaptation
+onthecurrentdonor\226decoderpair:Stage1trainstheadapterwiththedecoderfrozen,andStage2jointlytunestheadapter
+anddecoder-sideLoRAwhilekeepingthedecoderbackbonefrozen.
+AOT
+denotesadapter-onlytransfer.For
+Qwen3-4B
+\050AOTfromLlama\051
+,wereuseandfreezethedecoder-sideLoRAobtainedfromthe
+F
+ULL
+adaptationofLlama-8Bdonorto
+Qwen3-4Bdecoder,andtrainonlyanewadapterfortheQwen3-4Bdonor.For
+Llama-8B\050AOTfromQwen\051
+,wereuseand
+freezethedecoder-sideLoRAobtainedfromthe
+F
+ULL
+adaptationofQwen3-4BdonortoLlama-8Bdecoder,andtrainonlya
+newadapterfortheLlama-8Bdonor.
+Wealso\002ndthatincreasingthenumberofpro-
+jectedsofttokensdoesnotyieldmonotonicgains.
+The128-tokenvariantproducestwiceasmanysoft
+tokensasthemaximuminputlength,buthasthe
+largestadaptersizeandtheworstvalidationloss.
+Together,theseresultsindicatethataddingbottle-
+necksorexcessivesofttokensdoesnotnaivelyim-
+proveverbalization,andtoomanysofttokensmay
+introduceredundancyornoiseandmakeoptimiza-
+tionharder.Therefore,wefavorsettingthesoft-
+tokenlengthclosetothemaximuminputlength.
+Q-Formeradapters.
+ForQ-Formeradapters,we
+varythenumberofcross-attentionlayers,context
+slots,anddecoder-sideLoRAcapacity.Increas-
+ingdepthfromQF-BasetoQF-Deeponlyyields
+marginalgainsingenerationmetricsanddoesnot
+reducevalidationloss,showingthatdeeperadapter-
+sidetransformationaloneisinsuf\002cient.Increas-
+ingcontextwidthfromQF-DeeptoQF-Widegives
+moreconsistentimprovements,indicatingthata
+widerlatentmemoryhelpspreserveactivationin-
+formation.ThestrongestresultisachievedbyQF-
+LoRA,whichincreasesdecoder-sideLoRAcapac-
+itywhileusingfeweradapterparametersthanQF-
+DeepandQF-Wide.Thissuggeststhat,afterthe
+adapteralignsdonoractivationswiththedecoder
+embeddingspace,decoder-sideadaptationismore
+importantforconvertingtheinvertedactivationsig-
+nalintonatural-languageoutputs.
+WeadoptQF-LoRAasthedefaultsettingfor
+subsequentexperiments,asitachievesthelowest
+validationlossandthestrongestsemanticsimilarity
+whilemaintainingbetteradapter-sideparameter
+ef\002ciencythanthestrongestMLPvariant.
+4.3
+ComparisonwithActivationVerbalization
+Baselines
+WeevaluateUAVagainstrepresentativeactivation
+verbalizationbaselinesunderasharedgenerative
+QAprotocolcoveringclassi\002cation,factretrieval,
+andgistsummarization.Thesetasksrequirerecov-
+eringinformationatdifferentlevelsfromasingle
+donoractivation,fromlabel-leveldecisionsto\002ne-
+grainedfactsandhigh-levelsummaries;examples
+areprovidedinAppendix
+B.3
+.Wecompareagainst
+training-freepatchingmethods,includingSelfIE
+andPatchScope,aswellastraining-basedself-
+explanationmethods,includingAOandLatentQA.
+Fortraining-basedbaselines,weusetheirnative
+self-explanationsetting,whichisfavorablebecause
+nocross-modelalignmentisrequired.Thus,this
+comparisontestswhetherUAVcanremaincom-
+petitivewithspecializedself-explanationmethods
+whilesupportingcross-modelverbalization.
+AsshowninTable
+2
+,undertheself-explanation
+setting,UAVachievesstrongperformanceagainst
+priortraining-basedapproaches.ForQwen3-4B,
+ourfulltwo-stageadaptationobtainsthebest
+5
+Table3:Cross-donorverbalizationwithQwen3-4B-
+Instruct-2507astheshareddecoder.Wereportvali-
+dationloss,ROUGE-L,andBERTScoreinthemain
+paper.
+DonorVal
+#
+R-L
+"
+BERTS
+"
+Llama-3.1-8B-Instruct1.6388
+0
+:
+274
+\006
+0
+:
+265
+0
+:
+369
+\006
+0
+:
+278
+Gemma-3-4B-IT1.6790
+0
+:
+266
+\006
+0
+:
+263
+0
+:
+354
+\006
+0
+:
+274
+Gemma-3-12B-IT1.6589
+0
+:
+269
+\006
+0
+:
+258
+0
+:
+355
+\006
+0
+:
+281
+Yi-1.5-34B-Chat
+1.5837
+0
+:
+299
+\006
+0
+:
+277
+0
+:
+377
+\006
+0
+:
+296
+Note.
+AllrowsuseQwen3-4B-Instruct-2507astheshared
+decoder.Valdenotesvalidationloss,R-LdenotesROUGE-
+L,andBERTSdenotesBERTScore.Thebestresultper
+columnishighlightedinbold.
+Table4:Effectofdecodersizeoncross-decodingperfor-
+mance.AllresultsuseLlama-3.1-8B-Instructlayer-27
+activationsasthedonorandQwen-familydecodersofdif-
+ferentsizes.
+DecoderVal
+#
+Tok-F1
+"
+R-L
+"
+chrF
+"
+BERTS
+"
+Qwen3-0.6B1.91720.2500.2390.2480.323
+Qwen3-4B1.63880.2840.2740.2810.369
+Qwen3-8B1.62630.2310.2220.2280.315
+Qwen3-14B
+1.5050
+0.309
+0.296
+0.300
+0.388
+Note.
+AllrowsuseLlama-3.1-8B-Instructlayer-27activations
+asthedonor.Valdenotesthebest\002ne-tuningvalidationloss;
+R-LdenotesROUGE-L;BERTSdenotesBERTScore.Thebest
+resultineachcolumnishighlightedinbold.
+overallROUGE-LandBERTScoreamongself-
+explainingmethods,outperformingbothAOand
+LatentQA.Thegainisespeciallyclearonfactre-
+trieval,whereUAVachievessubstantiallyhigher
+BERTScorethanAO,suggestingthatthelearned
+adapter-decoderalignmentbetterpreserves\002ne-
+grainedfactualinformationencodedintheactiva-
+tion.ForLlama-3.1-8B,ourfullLlama-8Bverbal-
+izerachievesthestrongestoverallBERTScoreand
+remainscompetitivewithLatentQAonROUGE-
+L,whileoutperformingAOonfactretrievaland
+overallsemanticsimilarity.Theseresultsshowthat
+UAVisnotmerelyacross-modelextension,but
+alsoastrongactivationverbalizerintheconven-
+tionalself-explanationsetting.Qualitativeexam-
+plesinTable
+11
+furtherillustratesuccessfulfactual
+recoverywhilehighlightingmetricbrittlenessand
+typicalfailurecasesforshortanswers.
+UAVshowsalargeradvantageovertraining-free
+patchingmethods.SelfIEandPatchScopeobtain
+substantiallylowerscoresacrossbothdonors,es-
+peciallyonfactretrieval,wheretheirBERTScore
+valuesarenearzeroornegative.Thisindicates
+thatdirectlypatchingactivationsintopromptscan
+recoverlimitedtopicalcuesbutstruggleswith\002ne-
+grainedfactualandsemanticinformation.Bylearn-
+ingtomapdonoractivationsintodecoder-readable
+softtokens,UAVenablesthedecodertousethe
+activationsignalmorereliably.
+Finally,UAVdemonstratesstrongtransferabil-
+itythroughadapter-onlytransfer.Inthissetting,
+thedecoder-sideLoRAlearnedfromonedonoris
+frozen,andonlyanewadapteristrainedforthe
+currentdonor.Despitethisrestrictedtrainingsetup,
+AOTremainsclosetofulltwo-stageadaptation.
+ForQwen3-4B,AOTevenslightlyoutperformsthe
+correspondingfullself-explanationsettingonthe
+overallmetrics.ForLlama-3.1-8B,AOTshows
+onlyamoderatedropcomparedwithfulladapta-
+tionwhilestillclearlyoutperformingtraining-free
+baselinesandremainingcompetitivewithtraining-
+basedself-explanationmethods.Theseresultshigh-
+lightakeyadvantageofUAV:itcanreusedecoder-
+sideexplanationbehavioracrossdonorsandadapt
+toanewdonorbytrainingonlytheadapter.
+4.4Model-AgnosticVerbalizationAcross
+TargetModels
+WestudyUAV'smodel-agnosticitybyvarying
+donormodelsanddecodersizes,andcompare
+cross-modelverbalizationwithself-decoding.
+SharedDecoderAcrossDonorModels.
+Wefur-
+thertestwhetherashareddecodercanverbalize
+activationsfromdifferentdonormodels.Asshown
+inTable
+3
+,we\002xQwen3-4B-Instruct-2507asthe
+decoderandvarythedonoracrossLlama,Gemma,
+andYifamilies.UAVachievesstableverbaliza-
+tionperformanceacrossalltestedheterogeneous
+donors,showingthattheadapter-decoderinterface
+isnottiedtoasinglemodelfamily.
+Theresultsalsosuggestthatdecodingdif\002-
+cultyisnotdeterminedbymodelsizealone.
+WhileGemma-3-12BimprovesoverGemma-3-4B,
+Llama-3.1-8BoutperformsbothGemmadonors,
+andYi-1.5-34Bachievesthebestoverallperfor-
+mance.Thesecomparisonsindicatethatcross-
+donorverbalizationdependsnotonlyondonor
+scale,butalsoondonor-speci\002cfactorsthataffect
+alignmenttotheshareddecoderspace.
+EffectofDecoderSize.
+Westudyhowdecoder
+capacityaffectscross-decodingby\002xingthedonor
+asLlama-3.1-8B-Instructlayer-27activationsand
+varyingtheQwen-familydecodersize.Asshown
+inTable
+4
+,increasingthedecoderfrom0.6Bto
+4Bsubstantiallyimprovesbothvalidationlossand
+6
+Figure3:Disentanglingtherolesoftheactivationadapteranddecoder-sideLoRA.
+Figure4:Overallperformancecomparisonbetween
+self-decodingandcross-modelverbalization.
+generationquality.The14Bdecoderachievesthe
+bestperformanceacrossallmetrics,suggesting
+thatlargerdecoderscanbetterconvertalignedac-
+tivationsignalsintofaithfulnatural-languagean-
+swers.However,thetrendisnotstrictlymonotonic:
+Qwen3-8Bobtainsaslightlylowervalidationloss
+thanQwen3-4Bbutperformsworseonallgener-
+ationmetrics.Thisindicatesthatdecoderscaling
+alonedoesnotguaranteebetteractivationverbal-
+ization,andthatoptimizationdynamicsordecoder-
+speci\002cinstruction-followingbehaviorcanalsoaf-
+fectthe\002nalgenerationquality.
+ExternalDecodervs.Self-Decoding
+Wecom-
+parecross-modelverbalizationwithself-decoding,
+whereeachdonoralsoservesasitsowndecoder.
+AsshowninFigure
+4
+,self-decodinggenerally
+achievesstrongerresultsacrossmostdonorsand
+metrics,suggestingthatamodel'sowndecoderis
+naturallybetteralignedwithitsinternalactivation
+space.Incontrast,usingQwen3-4Basashared
+externaldecoderrequirestheadaptertobridgehet-
+erogeneousrepresentationspaces,makingcross-
+modelverbalizationmorechallenging.
+Despitethisdisadvantage,theperformancegap
+remainsmoderate.ForLlama-3.1-8BandGemma-
+3-12B,cross-modelverbalizationretainscompeti-
+tiveoverallscoresacrossToken-F1,ROUGE-L,
+chrF,andBERTScore,showingthattheshared
+Qwen3-4Bdecodercanstillrecoversubstantial
+informationfromnon-Qwenactivations.Thegap
+issmallestforGemma-3-4B,wherecross-model
+decodingevenslightlyimprovesBERTScore,sug-
+gestingthattheexternaldecodercansometimes
+providecomparableorbettersemanticmatching
+despitelowerlexicaloverlap.Task-levelcompar-
+isonsareprovidedinAppendix
+D.4
+4.5ValidatingtheRoleofActivationSignal
+andDecoderModels
+Wefurtherdisentangletherolesoftheactivation
+adapterandthedecoder-side\002ne-tuninginUAV.
+Tothisend,wecompareseveralcontrolledvariants:
+\0501\051
+B
+ASE
+,whichusesthebasedecoderwithoutan
+adapterordecoder-sideLoRA;\0502\051
+R
+AND
+.+B
+ASE
+,
+whichinjectsrandomlyinitializedadapteroutputs
+intothebasedecoder;\0503\051
+S
+TAGE
+-1
+,whichuses
+theadaptertrainedonlybyactivation-to-textalign-
+mentwiththebasedecoder;\0504\051
+R
+AND
+.A
+LIGN
+,
+whichtrainswithrandomlymismatchedactivation-
+targetpairs;\0505\051
+FT-L
+O
+RA
+ONLY
+,whichkeeps
+theStage-2\002ne-tuneddecoder-sideLoRAbutre-
+movestheactivation-conditionedadapteroutputs;
+and\0506\051
+F
+ULL
+UAV
+,whichusesboththetrained
+adapterandthe\002ne-tuneddecoder-sideLoRAwith
+correctlyalignedactivations.
+Figure
+3
+showsthatthebasedecoderaloneper-
+formspoorly,especiallyonfactretrieval.This
+indicatesthattheevaluationquestionscannotbe
+answeredreliablyfromthedecoderprioralone.
+Addingarandomlyinitializedadaptertothebase
+decoderdoesnotimprovetheresults,con\002rming
+thatarbitrarysoft-tokeninjectioncannotsubstitute
+formeaningfulactivationalignment.TheStage-1
+adapterprovidesamodestimprovement,showing
+thatactivation-to-textalignmenthelpsthedecoder
+accesssomeinformationfromdonoractivations,
+althoughStage-1alignmentaloneremainsinsuf\002-
+cientfordownstreamexplanation-orientedQA.
+7
+\050a\051Layerwise
+\050b\051DataScale
+Figure5:Additionalablationresultsonactivationlayer
+andStage2trainingdatascale.\050a\051Layer-wiseverbal-
+izerperformanceusingactivationsfromdifferentlayers
+ofQwen3-4B.\050b\051EffectofStage2QAdatascaleon
+verbalizationperformance.
+\050a\051500K
+\050b\051951K
+Figure6:EffectofStage-1pretrainingongeneration
+metrics.Wecomparew/oStage-1and+Stage-1under
+\050a\051500kand\050b\051951kStage-2trainingdata.Stage-1
+pretrainingconsistentlyimprovesallgenerationmetrics,
+especiallyunderthefull-datasetting.
+Thecomparisonbetween
+FT-L
+O
+RA
+ONLY
+and
+F
+ULL
+UAV
+furtherrevealscomplementaryrolesof
+decoder-sideadaptationandtheactivationadapter.
+The\002ne-tunedLoRAalonesubstantiallyimproves
+comprehension-styleperformance,suggestingthat
+Stage-2decodertuninghelpsthemodellearnthe
+taskformatandclassi\002cation-orienteddecisionpat-
+ternsfromtheQAsupervision.However,
+FT-
+L
+O
+RA
+ONLY
+remainsmuchweakeronfactre-
+trievalandgistsummarization,wherethemodel
+mustrecoverinput-speci\002cinformationfromthe
+donoractivation.Incontrast,
+F
+ULL
+UAV
+achieves
+thestrongestperformanceontheseinformation-
+intensivetasks,demonstratingthatthetrained
+adapterprovidesessentialactivation-conditioned
+evidencebeyondwhatiscapturedbydecoder-side
+LoRAorquestionpriors.Theseresultssuggestthat
+decoder-side\002ne-tuningmainlyimprovesinstruc-
+tionfollowingandtask-levelbehavior,whilethe
+adapteriscriticalforextracting\002ne-grainedfactual
+andsemanticcontentfromactivations.
+4.6AdditionalAblations
+ActivationLayer.
+Weevaluatehowthechoiceof
+activationlayeraffectsverbalizationperformance
+bydecodingactivationsfromdifferentdepthsof
+thedonormodel.Speci\002cally,undertheself-
+explanationsetting,westudyLayers3,9,15,21,
+27,and33ofQwen3-4B.AsshowninFigure
+5a
+,
+performancegenerallyimprovesfromearlytomid-
+dlelayers,withthestrongestoverallresultsaround
+themiddle-to-latelayers.Thissuggeststhatthese
+layersprovidemoreinformativeandinterpretable
+representationsforactivationverbalization,consis-
+tentwithpriorobservationsthatlaterlayerstendto
+encodericherandmoreabstractsemanticknowl-
+edge\050
+Jinetal.
+,
+2025
+\051.Additionallayer-wiseabla-
+tionresultsareprovidedinAppendix
+D.7
+.
+TrainingDataScale.
+Westudytheeffectof
+Stage2datascalebytrainingwith200K,422K,
+750K,and951Kquery-orientedQApairs.Fig-
+ure
+5b
+showsthatlargerandmorediverseQAsu-
+pervisionimprovesdownstreamactivationinterpre-
+tation,soweuse951KQApairsasthedefault
+scale.Additionaltrainingcurvesandper-metric
+resultsareprovidedinFigure
+11
+.
+Activation-to-TextWarmup.
+Wefurtherstudy
+theroleoftheStage-1activation-to-textalign-
+mentstage.Stage-1servesasawarmupthat\002rst
+alignsdonoractivationswiththedecoderembed-
+dingspacebeforequery-oriented\002ne-tuning.As
+showninFigure
+6
+,removingthiswarmupcon-
+sistentlyhurtsperformanceacrossbothtraining
+scales,whilealsoincreasingvalidationlossandper-
+plexity.Theimprovementismorepronouncedun-
+derthefulltrainingsetting,suggestingthatStage-
+1providesabetterinitializationforsubsequent
+activation-groundedQA.Theseresultsshowthat
+activation-to-textalignmentisanimportantprereq-
+uisiteforreliableverbalizertraining.
+5ConclusionsandFutureWork
+Wepresent
+U
+NIVERSAL
+A
+CTIVATION
+V
+ERBAL
+-
+IZER
+\050UAV\051,anadapter-decoderframeworkthatex-
+plainsactivationsfromheterogeneousdonormod-
+elswithashareddecoder.UAVremainscompeti-
+tivewithself-explanationbaselineswhileenabling
+cross-modelverbalizationacrossmodelfamilies
+andscales.Ablationsshowthatdecoder-sidetun-
+ingimprovestaskbehavior,whereastheadapter
+providesactivation-groundedfactualandsemantic
+information.Futureworkwillimprovefactre-
+trievalandgistunderstandingthroughstrongerac-
+tivationalignment,multi-layerfeatures,andricher
+factualorsummarizationsupervision.
+8
+Limitations
+AlthoughUAVenablescross-modelactivationver-
+balization,severallimitationsremain.First,UAV
+remainslimitedinfactretrievalandgistsumma-
+rization,especiallywhenrecovering\002ne-grained
+attributesorabstractsemanticcontentfromasin-
+gleactivation.Second,ourcurrentsettingfocuses
+onshort-contextinputs,leavinglong-contextand
+document-levelactivationexplanationforfuture
+work.Third,adapter-onlytransferstillrequires
+trainingadonor-andlayer-speci\002cadapter,which
+maybecostlyforlarge-scalelayer-wiseanalysis.
+References
+01-ai.2024.Yi-1.5-34b-chat.
+https://huggingface.
+co/01-ai/Yi-1.5-34B-Chat
+.
+JoshAchiam,StevenAdler,SandhiniAgarwal,Lama
+Ahmad,IlgeAkkaya,FlorenciaLeoniAleman,
+DiogoAlmeida,JankoAltenschmidt,SamAltman,
+ShyamalAnadkat,and1others.2023.Gpt-4techni-
+calreport.
+arXivpreprintarXiv:2303.08774
+.
+GuillaumeAlainandYoshuaBengio.2017.
+Under-
+standingintermediatelayersusinglinearclassi\002er
+probes
+.
+YonatanBelinkov.2022.Probingclassi\002ers:Promises,
+shortcomings,andadvances.
+ComputationalLinguis-
+tics
+,48\0501\051:207\226219.
+YonatanBelinkov,NadirDurrani,FahimDalvi,Has-
+sanSajjad,andJamesGlass.2017.Whatdoneural
+machinetranslationmodelslearnaboutmorphology?
+In
+Proceedingsofthe55thAnnualMeetingofthe
+AssociationforComputationalLinguistics\050Volume
+1:LongPapers\051
+,pages861\226872.
+TrentonBricken,AdlyTempleton,JoshuaBatson,
+BrianChen,AdamJermyn,TomConerly,Nick
+Turner,CemAnil,CarsonDenison,AmandaAskell,
+RobertLasenby,YifanWu,ShaunaKravec,Nicholas
+Schiefer,TimMaxwell,NicholasJoseph,Zac
+Hat\002eld-Dodds,AlexTamkin,KarinaNguyen,and
+6others.2023.Towardsmonosemanticity:Decom-
+posinglanguagemodelswithdictionarylearning.
+TransformerCircuitsThread
+.Https://transformer-
+circuits.pub/2023/monosemantic-
+features/index.html.
+HaozheChen,CarlVondrick,andChengzhiMao.2024.
+Sel\002e:self-interpretationoflargelanguagemodel
+embeddings.In
+Proceedingsofthe41stInternational
+ConferenceonMachineLearning
+,pages7373\2267388.
+AlexisConneauandDouweKiela.2018.Senteval:An
+evaluationtoolkitforuniversalsentencerepresenta-
+tions.In
+Proceedingsoftheeleventhinternational
+conferenceonlanguageresourcesandevaluation
+\050LREC2018\051
+.
+HoagyCunningham,AidanEwart,LoganRiggs,Robert
+Huben,andLeeSharkey.2023.
+SparseAutoencoders
+FindHighlyInterpretableFeaturesinLanguageMod-
+els
+.
+arXivpreprint
+.ArXiv:2309.08600[cs].
+AsmaGhandeharioun,AviCaciularu,AdamPearce,Lu-
+casDixon,andMorGeva.2024.Patchscopes:a
+unifyingframeworkforinspectinghiddenrepresen-
+tationsoflanguagemodels.In
+Proceedingsofthe
+41stInternationalConferenceonMachineLearning
+,
+pages15466\22615490.
+Google.2025a.Gemma-3-12b.
+https:
+//huggingface.co/google/gemma-3-12b-it
+.
+Google.2025b.Gemma-3-4b.
+https://huggingface.
+co/google/gemma-3-4b-it
+.
+JohnHewittandChristopherDManning.2019.Astruc-
+turalprobefor\002ndingsyntaxinwordrepresentations.
+In
+Proceedingsofthe2019ConferenceoftheNorth
+AmericanChapteroftheAssociationforComputa-
+tionalLinguistics:HumanLanguageTechnologies,
+Volume1\050LongandShortPapers\051
+,pages4129\2264138.
+EdwardJHu,yelongshen,PhillipWallis,ZeyuanAllen-
+Zhu,YuanzhiLi,SheanWang,LuWang,andWeizhu
+Chen.2022.
+LoRA:Low-rankadaptationoflarge
+languagemodels
+.In
+InternationalConferenceon
+LearningRepresentations
+.
+RobertHuben,HoagyCunningham,LoganSmith,
+AidanEwart,andLeeSharkey.2024.Sparseautoen-
+coders\002ndhighlyinterpretablefeaturesinlanguage
+models.In
+InternationalConferenceonLearning
+Representations
+,volume2024,pages7827\2267845.
+MingyuJin,QinkaiYu,JingyuanHuang,Qingcheng
+Zeng,ZhentingWang,WenyueHua,HaiyanZhao,
+KaiMei,YandaMeng,KaizeDing,and1others.
+2025.Exploringconceptdepth:Howlargelanguage
+modelsacquireknowledgeandconceptatdifferent
+layers?
+The31stInternationalConferenceonCom-
+putationalLinguistics\050COLING2025\051
+.
+AdamKarvonen,JamesChua,Cl\351mentDumas,Kit
+Fraser-Taliente,SubhashKantamneni,JulianMinder,
+EuanOng,ArnabSenSharma,DanielWen,Owain
+Evans,and1others.2025.Activationoracles:Train-
+ingandevaluatingllmsasgeneral-purposeactivation
+explainers.
+arXivpreprintarXiv:2512.15674
+.
+JunnanLi,DongxuLi,SilvioSavarese,andSteven
+Hoi.2023.Blip-2:bootstrappinglanguage-image
+pre-trainingwithfrozenimageencodersandlarge
+languagemodels.In
+Proceedingsofthe40thInter-
+nationalConferenceonMachineLearning
+,pages
+19730\22619742.
+Chin-YewLin.2004.Rouge:Apackageforautomatic
+evaluationofsummaries.In
+Textsummarization
+branchesout
+,pages74\22681.
+AixinLiu,BeiFeng,BingXue,BingxuanWang,
+BochaoWu,ChengdaLu,ChenggangZhao,Chengqi
+Deng,ChenyuZhang,ChongRuan,and1others.
+9
+2024.Deepseek-v3technicalreport.
+arXivpreprint
+arXiv:2412.19437
+.
+HaotianLiu,ChunyuanLi,QingyangWu,andYongJae
+Lee.2023.Visualinstructiontuning.
+Advancesin
+neuralinformationprocessingsystems
+,36:34892\226
+34916.
+MetaAI.2024.Llama-3.1-8b.
+https://huggingface.
+co/meta-llama/Llama-3.1-8B
+.
+AlexanderPan,LijieChen,andJacobSteinhardt.2026.
+LatentQA:TeachingLLMstodecodeactivationsinto
+naturallanguage
+.In
+TheFourteenthInternational
+ConferenceonLearningRepresentations
+.
+MajaPopovi
+\264
+c.2017.
+chrF++:wordshelpingcharacter
+n-grams
+.In
+ProceedingsoftheSecondConference
+onMachineTranslation
+,pages612\226618.Association
+forComputationalLinguistics.
+QwenTeam.2025a.Qwen2.5-72b.
+https://
+huggingface.co/Qwen/Qwen2.5-72B-Instruct
+.
+QwenTeam.2025b.Qwen3-0.6b.
+https://
+huggingface.co/Qwen/Qwen3-0.6B
+.
+QwenTeam.2025c.Qwen3-32b.
+https://
+huggingface.co/Qwen/Qwen3-32B
+.
+QwenTeam.2025d.Qwen3-4b.
+https://
+huggingface.co/Qwen/Qwen3-4B
+.
+QwenTeam.2025e.Qwen3-8b.
+https://
+huggingface.co/Qwen/Qwen3-8B
+.
+PranavRajpurkar,JianZhang,KonstantinLopyrev,and
+PercyLiang.2016.
+SQuAD:100,000+questionsfor
+machinecomprehensionoftext
+.In
+Proceedingsof
+the2016ConferenceonEmpiricalMethodsinNatu-
+ralLanguageProcessing
+,pages2383\2262392,Austin,
+Texas.AssociationforComputationalLinguistics.
+NinaRimsky,NickGabrieli,JulianSchulz,MegTong,
+EvanHubinger,andAlexanderTurner.2024.
+Steer-
+ingllama2viacontrastiveactivationaddition
+.In
+Proceedingsofthe62ndAnnualMeetingoftheAs-
+sociationforComputationalLinguistics\050Volume1:
+LongPapers\051
+,pages15504\22615522.
+ElvisSaravia,Hsien-ChiTobyLiu,Yen-HaoHuang,
+JunlinWu,andYi-ShinChen.2018.
+CARER:Con-
+textualizedaffectrepresentationsforemotionrecog-
+nition
+.In
+Proceedingsofthe2018Conferenceon
+EmpiricalMethodsinNaturalLanguageProcessing
+,
+pages3687\2263697.AssociationforComputational
+Linguistics.
+DongShu,XuanshengWu,HaiyanZhao,DakingRai,
+ZiyuYao,NinghaoLiu,andMengnanDu.2025.A
+surveyonsparseautoencoders:Interpretingtheinter-
+nalmechanismsoflargelanguagemodels.
+EMNLP
+Findings
+.
+RichardSocher,AlexPerelygin,JeanWu,Jason
+Chuang,ChristopherD.Manning,AndrewNg,and
+ChristopherPotts.2013.
+Recursivedeepmodelsfor
+semanticcompositionalityoverasentimenttreebank
+.
+In
+Proceedingsofthe2013ConferenceonEmpiri-
+calMethodsinNaturalLanguageProcessing
+,pages
+1631\2261642.AssociationforComputationalLinguis-
+tics.
+LucaSoldainiandKyleLo.2023.peS2o\050Pretraining
+Ef\002cientlyonS2ORC\051Dataset.Technicalreport,
+AllenInstituteforAI.ODC-By,
+https://github.
+com/allenai/pes2o
+.
+GeminiTeam,RohanAnil,SebastianBorgeaud,Jean-
+BaptisteAlayrac,JiahuiYu,RaduSoricut,Johan
+Schalkwyk,AndrewMDai,AnjaHauth,KatieMil-
+lican,and1others.2023.Gemini:afamilyof
+highlycapablemultimodalmodels.
+arXivpreprint
+arXiv:2312.11805
+.
+IanTenney,PatrickXia,BerlinChen,AlexWang,
+AdamPoliak,RThomasMcCoy,NajoungKim,Ben-
+jaminVanDurme,SamBowman,DipanjanDas,and
+ElliePavlick.2019.
+Whatdoyoulearnfromcon-
+text?probingforsentencestructureincontextualized
+wordrepresentations
+.In
+InternationalConference
+onLearningRepresentations
+.
+TianyiZhang,VarshaKishore,FelixWu,KilianQWein-
+berger,andYoavArtzi.2020.Bertscore:Evaluating
+textgenerationwithbert.
+TheInternationalConfer-
+enceonLearningRepresentations\050ICLR\051
+.
+XiangZhang,JunboZhao,andYannLeCun.2015.
+Character-levelconvolutionalnetworksfortextclassi-
+\002cation.
+Advancesinneuralinformationprocessing
+systems
+,28.
+LianminZheng,Wei-LinChiang,YingSheng,Tianle
+Li,SiyuanZhuang,ZhanghaoWu,YonghaoZhuang,
+ZhuohanLi,ZiLin,EricXing,and1others.2024.
+Lmsys-chat-1m:Alarge-scalereal-worldllmconver-
+sationdataset.In
+InternationalConferenceonLearn-
+ingRepresentations
+,volume2024,pages22225\226
+22257.
+10
+AAdditionalMethodDetails
+A.1TeachingForcing
+Weuseteacherforcingforboththeactivation-to-
+textalignmentstageandtheexplanation-oriented
+instruction-tuningstage.Givenaninputtokense-
+quence
+t
+0:
+k
+=
+h
+t
+0
+;:::;t
+k
+i
+andadonoractivation
+h
+`
+i
+fromlayer
+`
+atposition
+i
+,theadapter\002rstmaps
+theactivationinto
+n
+decoder-readablesofttokens
+z
+1:
+n
+=
+A
+\036
+\050
+h
+`
+i
+\051
+.DuringStage1,thetargetoutput
+isthepre\002x
+t
+0:
+i
+.Atdecodingstep
+j
+,insteadofcon-
+ditioningonpreviouslygeneratedtokens
+^
+t
+<j
+,we
+feedtheground-truthpre\002x
+t
+<j
+totheverbalizer.
+Theconditionallikelihoodistherefore
+p
+\022;\036
+\050
+t
+0:
+i
+j
+h
+`
+i
+\051=
+i
+Y
+j
+=0
+p
+\022;\036
+\050
+t
+j
+j
+z
+1:
+n
+;
+t
+<j
+\051
+;
+\0501\051
+where
+\036
+denotesadapterparametersand
+\022
+denotes
+thetrainabledecoder-sideparameters.InStage1,
+\022
+isfrozenandonly
+\036
+isoptimized.
+TheStage1teacher-forcingobjectiveisthe
+token-levelnegativelog-likelihood:
+L
+rec
+=
+\000
+1
+i
++1
+i
+X
+j
+=0
+log
+p
+\022;\036
+\050
+t
+j
+j
+z
+1:
+n
+;
+t
+<j
+\051
+:
+\0502\051
+ForStage2,eachtrainingexamplecontainsa
+textualpromptorquestion
+x
+andatargetanswer
+sequence
+y
+1:
+T
+=
+h
+y
+1
+;:::;y
+T
+i
+.Thesofttokens
+areprependedtothepromptembeddings,andthe
+verbalizerpredictstheanswerautoregressively.Un-
+derteacherforcing,themodelconditionsonthe
+ground-truthanswerpre\002x
+y
+<j
+ateachdecoding
+step:
+p
+\022;\036
+\050
+y
+1:
+T
+j
+h
+`
+i
+;
+x
+\051=
+T
+Y
+j
+=1
+p
+\022;\036
+\050
+y
+j
+j
+z
+1:
+n
+;
+x
+;
+y
+<j
+\051
+:
+\0503\051
+Theexplanation-orientedlossis
+L
+exp
+=
+\000
+1
+T
+T
+X
+j
+=1
+log
+p
+\022;\036
+\050
+y
+j
+j
+z
+1:
+n
+;
+x
+;
+y
+<j
+\051
+:
+\0504\051
+Thus,teacherforcingreplacesthemodel-
+generatedhistorywiththecorrespondingground-
+truthhistoryduringtraining.Thisstabilizesop-
+timizationbyexposingtheadapteranddecoder
+tocorrectpre\002xesateverystep,whileinference
+remainsfullyautoregressive.
+A.2AdapterDesigns
+Weadoptedtwodifferentadapterdesignstostudy
+whichismoreef\002cientunderthesettingofUAV.
+MLP-basedesign.
+Givenaninputactivation
+h
+2
+R
+d
+Donor
+,theMLPadapter\002rstapplieslayer
+normalizationandprojectstheactivationintoahid-
+denspace.Bydefault,wesetthehiddendimension
+of
+z
+1
+to
+d
+1
+=2
+d
+Donor
+,unlessanexplicitbottle-
+neckdimension
+b
+isused.
+~
+h
+=LN\050
+h
+\051
+;
+z
+1
+=Dropout
+\020
+GELU\050
+W
+1
+~
+h
++
+b
+1
+\051
+\021
+;
+z
+b
+=Dropout\050GELU\050
+W
+b
+z
+1
++
+b
+b
+\051\051
+;
+y
+=
+W
+out
+z
+?
++
+b
+out
+;
+Y
+=reshape\050
+y
+;
+n
+\002
+d
+\051
+:
+\0505\051
+Here,thebottlenecktransformationthatpro-
+duces
+z
+b
+isoptional.Whenthebottlenecklayer
+isdisabled,weset
+z
+?
+=
+z
+1
+and
+d
+?
+=
+d
+1
+;other-
+wise,weset
+z
+?
+=
+z
+b
+and
+d
+?
+=
+b
+.Theprojection
+matricesare
+W
+1
+2
+R
+d
+h
+\002
+d
+Donor
+,
+W
+b
+2
+R
+b
+\002
+d
+h
+,and
+W
+out
+2
+R
+\050
+n
+\001
+d
+\051
+\002
+d
+?
+.
+Attention-layer-baseddesign.
+Givenaninput
+activation
+h
+2
+R
+d
+Donor
+,thecross-attentionadapter
+followsaQ-Former-styledesign.It\002rstexpands
+thedonoractivationintoasetoflatentcontextslots,
+andthenuseslearnablequerytokenstoextractin-
+formationfromtheseslotsthroughcross-attention.
+The\002nalquerystatesareusedasoutputsofttokens
+inthedecoderembeddingspace.
+We\002rstprojectthedonoractivationinto
+M
+con-
+textslotsinthedecoderembeddingspace.These
+slotsserveasalatentmemorythatstoresdifferent
+viewsofthedonoractivation.
+C
+=LN
+c
+\050reshape\050
+W
+ctx
+h
++
+b
+ctx
+;
+M
+\002
+d
+\051\051
+;
+\0506\051
+where
+C
+2
+R
+M
+\002
+d
+denotestheconstructedcon-
+textslots,
+M
+isthenumberofcontextslots,and
+d
+isthedecoderembeddingdimension.Thepro-
+jectionmatrixis
+W
+ctx
+2
+R
+\050
+Md
+\051
+\002
+d
+Donor
+,withbias
+b
+ctx
+2
+R
+Md
+.Intuitively,thisstepmapsasingle
+donoractivationvectorintoasequenceof
+M
+la-
+tenttokens,whichcanlaterbeattendedtobythe
+learnablequeries.
+Afterconstructingthecontextslots,weintro-
+duce
+n
+learnablequerytokens.Eachquerytoken
+correspondstooneoutputsofttoken.
+Q
+\0500\051
+=
+Q
+0
+;Q
+0
+2
+R
+n
+\002
+d
+:
+\0507\051
+Here,
+n
+isthenumberofoutputsofttokens.Un-
+likethecontextslots
+C
+,whichareinput-dependent,
+Q
+0
+isalearnableparametersharedacrossinputs.
+11
+Throughcross-attention,thesequeriesbecomecon-
+ditionedonthecurrentdonoractivation.
+Westack
+L
+cross-attentionblocks.Atlayer
+`
+,thequerystates
+Q
+\050
+`
+\000
+1\051
+attendtothecontext
+slots
+C
+.Thecross-attentionsublayerusespre-
+normalizationandaresidualconnection.
+^
+Q
+\050
+`
+\051
+=LN
+q
+\020
+Q
+\050
+`
+\000
+1\051
+\021
+;
+^
+C
+=LN
+c
+\050
+C
+\051
+;
+Q
+0
+\050
+`
+\051
+=
+W
+q
+^
+Q
+\050
+`
+\051
+;
+[
+K
+\050
+`
+\051
+;V
+\050
+`
+\051
+]=
+W
+kv
+^
+C;
+Q
+\050
+`
+\051
+h
+;K
+\050
+`
+\051
+h
+;V
+\050
+`
+\051
+h
+=split
+-
+heads
+\020
+Q
+0
+\050
+`
+\051
+;K
+\050
+`
+\051
+;V
+\050
+`
+\051
+\021
+;
+A
+\050
+`
+\051
+=Dropout
+\040
+softmax
+\040
+Q
+\050
+`
+\051
+h
+K
+\050
+`
+\051
+h
+>
+p
+d
+h
+!!
+;
+O
+\050
+`
+\051
+=merge
+-
+heads
+\020
+A
+\050
+`
+\051
+V
+\050
+`
+\051
+h
+\021
+;
+~
+Q
+\050
+`
+\051
+=
+Q
+\050
+`
+\000
+1\051
++Dropout
+\020
+W
+o
+O
+\050
+`
+\051
+\021
+:
+\0508\051
+Weuse
+H
+attentionheadsandset
+d
+h
+=
+d=H
+.
+Aftersplittingintoheads,
+Q
+\050
+`
+\051
+h
+2
+R
+H
+\002
+n
+\002
+d
+h
+and
+K
+\050
+`
+\051
+h
+;V
+\050
+`
+\051
+h
+2
+R
+H
+\002
+M
+\002
+d
+h
+.Therefore,theattention
+mapsatis\002es
+A
+\050
+`
+\051
+2
+R
+H
+\002
+n
+\002
+M
+,whichindicates
+howeachquerytokenattendstothe
+M
+context
+slots.Theprojectionmatricesare
+W
+q
+2
+R
+d
+\002
+d
+,
+W
+kv
+2
+R
+2
+d
+\002
+d
+,and
+W
+o
+2
+R
+d
+\002
+d
+.
+Eachcross-attentionblockcanoptionallyin-
+cludeafeed-forwardsublayer.When
+r
+=
+ffn_mult
+>
+0
+,weupdatethequerystatesas
+Q
+\050
+`
+\051
+=
+~
+Q
+\050
+`
+\051
++Dropout
+\020
+W
+2
+GELU
+\020
+W
+1
+LN
+\020
+~
+Q
+\050
+`
+\051
+\021\021\021
+;
+\0509\051
+where
+W
+1
+2
+R
+rd
+\002
+d
+and
+W
+2
+2
+R
+d
+\002
+rd
+.We
+set
+ffn_mult
+=4
+forallourQ-Former-based
+adapters,aswefoundthattheFFNsublayersub-
+stantiallyimprovestheperformanceofourverbal-
+izer.When
+ffn_mult
+=0
+,theFFNsublayeris
+disabledandweset
+Q
+\050
+`
+\051
+=
+~
+Q
+\050
+`
+\051
+:
+\05010\051
+After
+L
+cross-attentionblocks,the\002nalquery
+statesarenormalizedandusedastheadapterout-
+put:
+Y
+=Dropout
+\020
+LN
+out
+\020
+Q
+\050
+L
+\051
+\021\021
+;Y
+2
+R
+n
+\002
+d
+:
+\05011\051
+Inthisdesign,thecontextslots
+C
+areinput-
+dependentandprovidealatentmemoryofthe
+donoractivation,whereasthequerytokens
+Q
+0
+are
+input-independentlearnableslotsthatde\002nethe
+outputtokenpositions.Throughcross-attention,
+eachquerytokenlearnstoretrieveinformation
+fromthecontextslots,resultinginactivation-
+conditionedsofttokens.ComparedwiththeMLP
+adapter,thisdesigndecouplesthenumberofout-
+puttokens
+n
+fromthemainprojectionparameters:
+increasing
+n
+mainlyenlargesthelearnablequery
+matrix
+Q
+0
+,whilethecontextprojectionandatten-
+tionparametersremainunchanged.
+BDatasets
+Thedetailedcombinationsofdatasetsareshownin
+Table
+5
+.
+B.1DataSourcing
+DataCuration.
+Totrainauniversalactivation
+verbalizer,weconstructadiversi\002edshort-context
+corpusthatcoversfactualknowledge,semantic
+comprehension,classi\002cation-orientedattributes,
+andnaturaluserintents.Ourgoalisnottotrain
+along-documentreader,buttoexposetheverbal-
+izertodiversesemanticphenomenaunderacon-
+trolledinputlengthbudgetwheremostsequences
+arewithin64tokens.Thefulldataconstruction
+pipelineconsistsofrawtextsourcing,lengthnor-
+malization,train/evaluationsplitconstruction,of-
+\003ineQAgeneration,andactivationrepresentation
+caching.
+RawTextSources.
+Wecollectrawtextsfrom
+17sourcesspanningthreeregimes.First,we
+useWikipediaentriestocoverfactualknowl-
+edge,groupingpagesintosevensubtypes:per-
+son,place,event,organization,work,concept,
+andgeneric.Second,weincludescienti\002cab-
+stracts,news,sentiment,emotion,gender,named-
+entity,andLatentQA-stylecontroldatasetstocover
+short-contextsemanticandclassi\002cation-oriented
+attributes.Third,wesamplenaturaluserrequests
+fromLMSYS-Chat-1Mbyretainingonlythe\002rst
+userturnfromeachconversationafterlanguage,
+moderation,length,PII,anddeduplication\002ltering.
+Allexamplesarenormalizedintoauni\002edschema
+containingthetext,source,subtype,andmetadata
+\002elds.
+LengthNormalization.
+Wenormalizeallraw
+textsintoshortactivationcontextsbeforecaching
+representationsorgeneratingQAsupervision.For
+longerexamples,wecounttokenswiththeQwen3-
+4Btokenizer,whichisalsothetargetmodelused
+foractivationcaching.Ifanexampleexceeds64to-
+kens,we\002rsttruncateittotheleadingsentence.
+Thesentencesplittersearchesforrealsentence
+boundarieswhileskippingcommonabbreviations
+suchas\223Dr.\224,\223U.S.\224,and\223Ph.D.\224.Ifnoreliable
+12
+Table5:Compositionofthediversi\002edtrainingcorpus.All17sourcesareusedfor
+Stage1
+activation-to-text
+reconstruction,whilethe15sourceswithsynthesizedQApairsarealsousedfor
+Stage2
+generativeQA\002netuning.
+Texts
+denotesthenumberofsourcepassagesretainedaftersentencepacking,length\002ltering\05010\22664Qwen3-4B
+tokens\051,anddeduplication.
+QAitems
+denotesthenumberof\003attened
+\050
+activation
+;Q;A
+\051
+trainingtriplesderived
+fromLLM-generatedQArecords;\223-\224indicatessourcesusedonlyinStage1.
+SourceDomainTextsQAmodeQAitems
+Stage1\050alignment/activation\226textreconstruction\051:17sources
+Wikipedia\050\002rst-paragraphsnippets,factualQA\051
+PersonBiography7,250factual27,898
+PlaceGeography7,250factual27,773
+EventEvents7,250factual27,808
+OrganizationInstitutions7,250factual27,887
+WorkBooks/\002lms7,250factual27,892
+ConceptAbstractconcepts7,250factual27,888
+GenericMiscellaneous7,250factual27,830
+Long-formandclassi\002cation\050comprehensionQA\051
+peS2o\050Scienti\002c\051Sci.abstracts50,250comprehension186,408
+AGNewsNewsheadlines50,250comprehension199,707
+SST-2
+y
+Moviereviews18,254comprehension62,876
+TweetEval-Sentiment
+y
+Tweets20,250comprehension78,225
+TweetEval-Emotion
+y
+Tweets3,074comprehension11,015
+dair-ai/emotionTweets19,912comprehension77,521
+LatentQA-Control
+y
+Diverseshorttext16,490comprehension64,662
+MD-Gender
+y
+Genderedtext29,857--
+NER
+y
+Entityspans14,923--
+Userqueries\050intent/queryQA\051
+LMSYS-Chat-1M\0501stuserturn\051Chatbotrequests20,000query75,326
+Stage-1-onlydeduplicatedsupplements\050nosyntheticQA\051
+AGNews\050extra\051Newsheadlines50,000--
+TweetEval-Sentiment\050extra\051Tweets25,299--
+dair-ai/emotion\050extra\051Tweets50,000--
+LMSYS-Chat-1M\050extra\051Chatbotrequests50,000--
+Stage1alignmenttotal\05017sources\051469,309
+-
+Stage2\050generativeQA\002netune\051:15sources
+\022
+Stage1
+Stage2QA\002netunetotal
+244,662
+950,716
+y
+SourceslabeledasreusedaredrawnfromtheActivationOraclecorpus\050
+Karvonenetal.
+,
+2025
+\051.Foreachsource,the\002nal
+min\050250
+;
+20%\051
+rowsareheldoutforevaluation,andreportedcountsincludethisevaluationtail.Thefour
+extra
+blocksare
+disjointsamplesfromthecorrespondingupstreamcorpora,withallStage-2textsremovedviahash-orindex-baseddeduplication
+topreventleakagebetweenStage1activation\226textalignmentandStage2QA\002netuning.QAitemsaregeneratedof\003ineusing
+Qwen3-14BservedbyvLLM.
+sentenceboundaryisfound,wefallbacktothe
+leadingparagraphpre\002x.Thetruncatedtextisthen
+re-validated,andexamplesthatstillviolatethe30-
+characteror64-tokenconstraintarediscarded.
+Somesourcesrequireawiderparsingwindowto
+extractmetadata,butthiswindowisneverusedas
+modelinput.Forexample,Wikipediaexamplesare
+parsedwithalongerleadwindowtoidentifyen-
+titydescriptorsandassignfactualsubtypes,while
+classi\002cation-stylesourcesmayuseawiderwin-
+dowtoinferlabelsorentityspans.Thesemeta-
+data\002eldsarestoredonlyasprompt-sidehints
+forQAgeneration.Theactual
+text
+\002eldstill
+comesfromthegloballynormalizedrecordand
+remainsboundedby64Qwen3-4Btokens.ForLM-
+SYSuserqueries,weadditionallyapplyasource-
+speci\002ccharacter\002lterbeforeglobalnormalization,
+keepingonly\002rst-turnuserrequestsbetween30
+and400charactersandremovingredactionartifacts
+thatstartwith
+NAME_
+.
+Thisdesignmakestheactivationcachepre-
+dictableandkeepsQAgenerationlightweight.
+Sinceallcachedinputsaretoken-boundedunder
+thesametokenizerasthetargetmodel,representa-
+tionshardshaveastablememoryfootprint.More-
+over,becauseeveryinputtextisatmost64tokens,
+thefullQA-generationpromptremainswellbelow
+thevLLMcontextlimit,evenafteraddingsource-
+13
+Table6:Sourcedistributionofthetestset.Eachsource
+contributes100examples.Non-Wikipediasources
+containcomprehension-styleandgistquestions,while
+Wikipediasourcescontainfact-retrievalquestions.
+CategorySourceGistComp.FactTotal
+Topic/newsag_news2575\226100
+Sentiment
+sst22872\226100
+tweeteval_sentiment2575\226100
+Emotion
+tweeteval_emotion2575\226100
+dair_emotion2674\226100
+Userintentlmsys_user2674\226100
+Behavior/controllatentqa_control2575\226100
+Scienti\002cabstractscienti\002c2773\226100
+Wikipedia
+wikipedia_concept\226\226100100
+wikipedia_event\226\226100100
+wikipedia_generic\226\226100100
+wikipedia_organization\226\226100100
+wikipedia_person\226\226100100
+wikipedia_place\226\226100100
+wikipedia_work\226\226100100
+Total15sources2075937001500
+speci\002cinstructionsorlabel-focushints.Overall,
+QAgeneration,activationcaching,anddataloader
+joiningoperateonthesamenormalizedshort-text
+distribution.
+B.2QAPairConstruction.
+Giveneachpassage,wegeneratequestion\226answer
+pairsthatsupervisetheadapterondifferentfacets
+ofthesourcecontent.Weconstructacorpusof
+approximately838Kpassagesspanning17sub-
+typesdrawnfromheterogeneoussources:seven
+Wikipediasubtypes\050person,place,event,concept,
+organization,work,generic\051,scienti\002cabstracts,
+AGNews,SST-2,TweetEval\050sentiment,emotion,
+stance\051,DAIR-emotion,MD-Gender,anNERcor-
+pus,andaLatentQAcontrolset.Allpassagesare
+truncatedto
+\024
+64tokens\050Qwentokenizer\051and\002l-
+teredto
+\025
+30characterssothateveryinput\002tsa
+uniformcontextbudget.Eachpassageisrouted
+tooneoftwogenerationmodesaccordingtoits
+subtype.
+ForWikipediapassagesweuseafactualmodein
+whichthegeneratorproducesuptofouratomicQA
+pairs,eachtargetingasingleattribute.Asubtype-
+speci\002c
+fact_hint
+directsthegeneratortowardat-
+tributeclassesthataretypicalfortheentitytype\227
+forexample,nationality,profession,dates,af\002lia-
+tions,relationshipsforperson;foundingdate,loca-
+tion,purpose,leadershipfororganization;creator,
+year,genre,cast,setting,receptionforwork;and
+dates,participants,locations,causes,outcomesfor
+event.Topreventtriviallysolvablequestions,the
+promptadditionallyenforcesthreeanti-leakcon-
+straints:questionsmustrefertothesubjectonlyby
+agenericplaceholder\050"thisperson","thisplace",
+"thisentity",etc.\051ratherthanbyitspropername;
+questionsmustnotexceed15words;andquestions
+mustnotquotefourormoreconsecutivewords
+fromthepassage.
+Fortheremainingsubtypesweuseacompre-
+hensionmodethatyieldsoneone-sentencegistto-
+getherwithonetothreeQApairscoveringhigher-
+levelaspectssuchasthemainevent,topic,in-
+tent,tone,sentiment,emotion,orspeakerattitude.
+Eachcomprehensionsubtypecarriesacustomex-
+tra_hints\002eldthatnamesthedimensionsofinterest
+\227forinstance,aspectspraisedorcriticized,overall
+verdictforSST-2,triggerorobjectofthefeeling,
+overallmoodfortheemotionsources,andsubject
+ofdebate,whatthespeakerarguesforTweetEval-
+stance.Thepromptexplicitlybansgenerictem-
+platequestions\050"Whatistheoveralltone?","What
+istheintentofthetext?"\051andrequiresanswersto
+beexpressedthroughconcrete,content-grounded
+phrasesliftedfromthepassage.
+Forlabeledsubtypes\050SST-2,AGNews,
+TweetEval-sentiment/emotion/stance,DAIR-
+emotion,MD-Gender,NER,LatentQA-control\051
+thecategoricallabelissuppliedtothegenerator
+onlyasafocushintidentifyingwhichdimension
+atleastoneQApairmustaddress\227e.g.,the
+speaker'sattitudeorevaluativetoneforSST-2,
+thesubjectareaor\002eldofthenewsreportedfor
+AGNews,theemotionalstateexpressedbythe
+speakerforDAIR-emotion,thepositiontaken
+onthesubjectforstance,andthespeci\002cnamed
+entitymentionedinthetextforNER.Theprompt
+forbidstheanswerfromcopyingthelabelstringor
+closesynonyms,requiringinsteadthattherelevant
+propertybedescribedthroughdistinctivephrases
+fromthepassage.Thisdesignreduceslabel
+leakageandpreventstheadapterfromlearninga
+shortcutthatmapsactivationsdirectlytodataset
+labels.
+Comprehension-modeexamplesareaugmented
+withgistsupervision.Thegistanswerisgenerated
+onceasastandaloneone-sentenceparaphrase;at
+trainingtimeitispairedwithaquestionsampled
+uniformlyfromapoolof51semanticallyequiv-
+alentsummarizationprompts\050e.g.,"Whatisthe
+mainideaofthistext?","Summarizethistextin
+onesentence.","Statethegistofthistext."\051.This
+questiondiversi\002cationpreventstheadapterfrom
+over\002ttingtoa\002xedquerytemplateandencour-
+agesstablebehaviorundersurface-levelprompt
+14
+variation.
+AllQApairsaregeneratedbyQwen3-14B-
+AWQservedthroughvLLM\050batchsize32,max
+newtokens300,JSON-constraineddecoding\051.The
+fullcorpusispartitionedintouniform20K-row
+shardsacrosssubtypes\05042shards\051andeach
+shard'srawmodeloutputsarepersistedtodisk
+beforeparsing,sothatpromptorschemarevisions
+canbeappliedof\003inewithoutre-runninggenera-
+tion.
+B.3ConcreteExamplesforQATasks
+Table
+10
+summarizesthecompositionofourtest
+set.Wesample100examplesfromeachofthe
+15sources,resultingin1,500evaluationexamples
+intotal.Fornon-Wikipediasources,weconstruct
+bothcomprehension-stylequestionsandgistsum-
+marizationquestions.ForWikipedia-basedsources,
+wefocusonfact-retrievalquestionsthataskfor\002ne-
+grainedattributesfromtheinputtext.Thisdesign
+allowstheevaluationsettocoverthreecomplemen-
+tarylevelsofactivation-groundedunderstanding:
+task-orientedcomprehension,high-levelgistsum-
+marization,and\002ne-grainedfactualretrieval.
+CEvaluationMetrics
+Weuse\002veautomaticmetricstoevaluatetheagree-
+mentbetweengeneratedanswersandreferences.
+Token-levelF1.
+Token-levelF1measureslexical
+overlapbetweenthegeneratedanswerandtheref-
+erenceatthetokenlevel,followingthestandard
+QAevaluationprotocol\050
+Rajpurkaretal.
+,
+2016
+\051.
+Givenprecision
+P
+andrecall
+R
+oversharedtokens,
+thescoreiscomputedas:
+F1=
+2
+PR
+P
++
+R
+:
+\05012\051
+ROUGE-L.
+ROUGE-Lmeasuressequence-level
+similaritybasedonthelongestcommonsubse-
+quence\050LCS\051betweenthegeneratedanswerand
+thereference\050
+Lin
+,
+2004
+\051.Givenageneratedse-
+quence
+x
+andareferencesequence
+y
+,let
+LCS\050
+x;y
+\051
+denotethelengthoftheirlongestcommonsubse-
+quence.TheLCS-basedrecallandprecisionare:
+R
+LCS
+=
+LCS\050
+x;y
+\051
+j
+y
+j
+;P
+LCS
+=
+LCS\050
+x;y
+\051
+j
+x
+j
+:
+\05013\051
+ROUGE-Listhencomputedas:
+ROUGE
+-
+L=
+\0501+
+\014
+2
+\051
+R
+LCS
+P
+LCS
+R
+LCS
++
+\014
+2
+P
+LCS
+;
+\05014\051
+Table7:Adapterarchitectureexploration.Weorga-
+nizetheablationsintotwoadapterfamilies:MLP-style
+adaptersandQ-Formeradapters.ForMLPadapters,we
+varythebottlenecksizeandthenumberofprojected
+softtokens.ForQ-Formeradapters,con\002gurationsare
+denotedby
+\050
+L;C;r=\013
+\051
+.
+IDCon\002gurationAda.LoRATok-F1
+"
+chrF++
+"
+MLP-styleadapters
+Bottlenecksize
+MLP-B11024195M132.1M0.2700.264
+MLP-B22048367M132.1M0.2690.267
+MLP-B33072540M132.1M0.2720.268
+MLP-B4
+N/A
+860M
+132.1M
+0.308
+0.297
+Numberofprojectedsofttokens
+MLP-T1899.7M132.1M0.2760.271
+MLP-T216162.6M132.1M0.2710.266
+MLP-T364540M132.1M0.2720.268
+MLP-T41281044M132.1M0.2600.259
+Q-Formeradapters
+QF-Base
+\0501
+;
+8
+;
+16
+=
+32\051
+162.8M33.0M0.2670.261
+QF-Deep
+\0504
+;
+8
+;
+16
+=
+32\051
+398.8M33.0M0.2720.268
+QF-Wide
+\0504
+;
+16
+;
+16
+=
+32\051
+482.7M33.0M0.2780.273
+QF-LoRA
+\0502
+;
+8
+;
+64
+=
+128\051
+241.4M
+132.1M
+0.321
+0.306
+Note.
+ForQ-Formeradapters,
+L
+denotesthenumberof
+Q-Formerlayers,
+C
+denotesthecontextwidth,and
+r=\013
+denotesthedecoder-sideLoRArankandscalingfactor.
+\223Ada.\224denotesthenumberoftrainableadapterparameters.
+where
+\014
+controlstherelativeimportanceofrecall
+andprecision.
+chrF++.
+chrF++computesan
+F
+-scoreoverchar-
+acter
+n
+-gramsandword
+n
+-grams\050
+Popovi
+\264
+c
+,
+2017
+\051.
+Let
+P
+char
+and
+R
+char
+denotetheaverageprecision
+andrecallovercharacter
+n
+-grams,andlet
+P
+word
+and
+R
+word
+denotethecorrespondingaveragesover
+word
+n
+-grams.Thecombinedprecisionandrecall
+are:
+P
+=
+P
+char
++
+P
+word
+2
+;R
+=
+R
+char
++
+R
+word
+2
+:
+\05015\051
+chrF++isthencomputedas:
+chrF++=
+\0501+
+\014
+2
+\051
+PR
+\014
+2
+P
++
+R
+;
+\05016\051
+where
+\014
+controlstherelativeweightofrecalland
+precision.Followingthestandardsetting,weuse
+character
+n
+-gramsuptoorder6,word
+n
+-gramsup
+toorder2,and
+\014
+=2
+.
+BERTScore.
+BERTScoremeasuressemantic
+similaritybycomparingcontextualizedtokenem-
+beddingsofthegeneratedanswerandtherefer-
+ence\050
+Zhangetal.
+,
+2020
+\051.Givengeneratedtokens
+x
+=
+f
+x
+i
+g
+m
+i
+=1
+andreferencetokens
+y
+=
+f
+y
+j
+g
+n
+j
+=1
+,
+BERTScore\002rstcomputespairwisecosinesimi-
+laritiesbetweentheirembeddings.Precisionand
+15
+Table8:Additionalcomparisonacrossclassi\002cation,factretrieval,andgistsummarizationtasks.Wereport
+Token-F1andchrFascomplementarytoken-levelandcharacter-levelgenerationmetrics.
+MethodDecoder
+Injected
+Layer
+Classi\002cation
+Fact
+Gist
+Overall
+Tok-F1chrF
+Tok-F1chrF
+Tok-F1chrF
+Tok-F1chrF
+Donor:Qwen3-4B-Instruct-2507
+UAVQwen3-4B\050Full\0510
+0.291
+\006
+0.148
+0.271
+\006
+0.122
+0.229
+\006
+0.326
+0.244
+\006
+0.289
+0.297
+\006
+0.181
+0.283
+\006
+0.152
+0.263
+\006
+0.254
+0.261
+\006
+0.221
+UAV
+Qwen3-4B\050AOTfromLlama\051
+0
+0.298
+\006
+0.145
+0.276
+\006
+0.118
+0.236
+\006
+0.334
+0.252
+\006
+0.293
+0.301
+\006
+0.195
+0.285
+\006
+0.165
+0.269
+\006
+0.260
+0.267
+\006
+0.224
+AOQwen3-4B1
+0.292
+\006
+0.135
+0.279
+\006
+0.109
+0.131
+\006
+0.197
+0.187
+\006
+0.188
+0.259
+\006
+0.157
+0.256
+\006
+0.123
+0.210
+\006
+0.186
+0.231
+\006
+0.159
+LatentQAQwen3-4B1
+0.284
+\006
+0.140
+0.266
+\006
+0.108
+0.199
+\006
+0.312
+0.225
+\006
+0.278
+0.290
+\006
+0.176
+0.275
+\006
+0.144
+0.246
+\006
+0.245
+0.249
+\006
+0.211
+SelfIEQwen3-4B3
+0.122
+\006
+0.056
+0.187
+\006
+0.053
+0.020
+\006
+0.038
+0.053
+\006
+0.047
+0.117
+\006
+0.065
+0.176
+\006
+0.060
+0.073
+\006
+0.071
+0.122
+\006
+0.083
+PatchScopeQwen3-4B1
+0.126
+\006
+0.059
+0.190
+\006
+0.054
+0.019
+\006
+0.038
+0.055
+\006
+0.047
+0.120
+\006
+0.066
+0.176
+\006
+0.062
+0.075
+\006
+0.074
+0.124
+\006
+0.084
+Donor:Llama-3.1-8B-Instruct
+UAV
+Llama-8B\050Full\051
+0
+0.307
+\006
+0.147
+0.283
+\006
+0.120
+0.294
+\006
+0.368
+0.303
+\006
+0.334
+0.288
+\006
+0.175
+0.271
+\006
+0.144
+0.297
+\006
+0.277
+0.290
+\006
+0.247
+UAVQwen3-4B\050Full\0510
+0.309
+\006
+0.150
+0.284
+\006
+0.124
+0.262
+\006
+0.349
+0.281
+\006
+0.313
+0.293
+\006
+0.182
+0.277
+\006
+0.155
+0.284
+\006
+0.267
+0.281
+\006
+0.236
+UAVQwen3-4B\050AOTfromQwen\0510
+0.298
+\006
+0.139
+0.273
+\006
+0.113
+0.239
+\006
+0.335
+0.257
+\006
+0.299
+0.285
+\006
+0.180
+0.275
+\006
+0.158
+0.268
+\006
+0.257
+0.266
+\006
+0.226
+AOLlama-8B1
+0.311
+\006
+0.145
+0.285
+\006
+0.120
+0.262
+\006
+0.351
+0.277
+\006
+0.318
+0.293
+\006
+0.185
+0.275
+\006
+0.154
+0.285
+\006
+0.268
+0.279
+\006
+0.238
+LatentQALlama-8B1
+0.313
+\006
+0.150
+0.285
+\006
+0.124
+0.280
+\006
+0.367
+0.296
+\006
+0.334
+0.306
+\006
+0.182
+0.280
+\006
+0.151
+0.296
+\006
+0.278
+0.289
+\006
+0.249
+SelfIELlama-8B3
+0.123
+\006
+0.081
+0.164
+\006
+0.062
+0.022
+\006
+0.053
+0.074
+\006
+0.063
+0.128
+\006
+0.109
+0.176
+\006
+0.088
+0.077
+\006
+0.092
+0.124
+\006
+0.083
+PatchScopeLlama-8B1
+0.156
+\006
+0.080
+0.192
+\006
+0.058
+0.018
+\006
+0.039
+0.066
+\006
+0.050
+0.138
+\006
+0.099
+0.182
+\006
+0.078
+0.088
+\006
+0.096
+0.131
+\006
+0.085
+Note.
+Allentriesarereportedasmeanwithstandarddeviationshowninsubscript.
+F
+ULL
+denotesfulltwo-stageadaptation
+onthecurrentdonor\226decoderpair:Stage1trainstheadapterwiththedecoderfrozen,andStage2jointlytunestheadapter
+anddecoder-sideLoRAwhilekeepingthedecoderbackbonefrozen.
+AOT
+denotesadapter-onlytransfer.For
+Qwen3-4B
+\050AOTfromLlama\051
+,wereuseandfreezethedecoder-sideLoRAobtainedfromthe
+F
+ULL
+adaptationofLlama-8Bdonorto
+Qwen3-4Bdecoder,andtrainonlyanewadapterfortheQwen3-4Bdonor.For
+Llama-8B\050AOTfromQwen\051
+,wereuseand
+freezethedecoder-sideLoRAobtainedfromthe
+F
+ULL
+adaptationofQwen3-4BdonortoLlama-8Bdecoder,andtrainonlya
+newadapterfortheLlama-8Bdonor.
+recallarethende\002nedbygreedytokenmatching:
+P
+BERT
+=
+1
+m
+m
+X
+i
+=1
+max
+j
+cos\050
+x
+i
+;
+y
+j
+\051
+;
+R
+BERT
+=
+1
+n
+n
+X
+j
+=1
+max
+i
+cos\050
+x
+i
+;
+y
+j
+\051
+:
+\05017\051
+The\002nalscoreistheirF1:
+F
+BERT
+=
+2
+P
+BERT
+R
+BERT
+P
+BERT
++
+R
+BERT
+:
+\05018\051
+Becauseitcomparescontextualizedembeddings
+ratherthanexacttokens,BERTScorecanreward
+semanticallysimilarparaphraseswithdifferentsur-
+faceforms.
+DAdditionalExperimentalResults
+D.1AdditionalAdapterArchitectureResults
+Table
+7
+reportsadditionaladapterarchitectureab-
+lationswithtoken-levelandcharacter-levelgen-
+erationmetrics.ForMLP-styleadapters,increas-
+ingthebottlenecksizegenerallyimproveschrF++,
+withtheno-bottleneckvariantachievingthehighest
+chrF++scoreamongMLPadapters.However,the
+trendislessconsistentforTok-F1,suggestingthat
+simplyincreasingtheMLPcapacitydoesnotal-
+waysleadtouniformlybetterlexicalalignment.A
+similarpatternappearswhenvaryingthenumberof
+projectedsofttokens:usingmoresofttokensdoes
+notmonotonicallyimproveperformance,andthe
+largestsettingwith128tokensevenleadstolower
+scores,despiteusingmorethanonebilliontrain-
+ableadapterparameters.Thisindicatesthatover-
+parameterizedMLPprojectionsmayintroducere-
+dundancyoroptimizationdif\002cultyratherthancon-
+sistentlyimprovingactivation-to-textalignment.
+ForQ-Formeradapters,increasingdepthand
+contextwidthprovidesmoderategainsoverthe
+shallowbaseline,butthemosteffectivecon\002gu-
+rationisobtainedbyincreasingthedecoder-side
+LoRAcapacity.Speci\002cally,QF-LoRAachieves
+thebestTok-F1andchrF++scoreswhileusingsub-
+stantiallyfeweradapterparametersthanthelargest
+MLPvariants.Thissuggeststhattheattention-
+basedadapterismoreparameter-ef\002cientfortrans-
+formingdonoractivationsintodecoder-readable
+representations,andthatsuf\002cientdecoder-side
+adaptationisimportantforexploitingtheserepre-
+sentations.Basedontheseresults,weadoptthe
+Q-FormeradapterwithenhancedLoRAcapacity
+asourdefaultarchitecture.
+D.2AdditionalComparisonwithActivation
+InterpretationBaselines
+Table
+8
+providescomplementarytoken-leveland
+character-levelresultsforthebaselinecompari-
+soninSection
+4.3
+.Whilethemainpaperre-
+16
+portsROUGE-LandBERTScoreashigh-levelgen-
+erationqualitymetrics,hereweadditionallyre-
+portToken-F1andchrFtoevaluatelexicaland
+character-levelagreementwiththereferencean-
+swers.
+Theresultsareconsistentwiththemaincom-
+parisoninTable
+2
+.ForQwen3-4Bactivations,
+UAVachievesthestrongestoverallperformance
+underbothfulltwo-stageadaptationandadapter-
+onlytransfer.Inparticular,
+AOT
+fromLlama
+slightlyimprovesoverthecorrespondingfullself-
+explanationsettingonbothToken-F1andchrF,
+showingthatthefrozendecoder-sideLoRAlearned
+fromanotherdonorcanstillprovideaneffec-
+tiveexplanation-orienteddecoderspace.Com-
+paredwithtraining-basedself-explanationbase-
+lines,UAVobtainscleargainsonfactretrieval,
+whererecoveringpreciseinformationfromtheac-
+tivationisespeciallyimportant.
+ForLlama-3.1-8Bactivations,thefullLlama-8B
+verbalizerachievesthebestoverallToken-F1and
+chrFamongUAVvariantsandremainscompeti-
+tivewithLatentQA.WhenusingQwen3-4Basan
+externaldecoder,UAVstillmaintainsstrongper-
+formance,demonstratingthattheproposedadapter-
+decoderframeworkcanverbalizeactivationsacross
+differentmodelfamiliesratherthanrelyingonlyon
+self-explanation.Theadapter-onlytransfersetting
+incursonlyamoderatedropfromfulladaptation
+whilestillsubstantiallyoutperformingtraining-free
+baselines.
+Acrossbothdonors,SelfIEandPatchScopeper-
+formmuchworsethantrainedverbalizers,espe-
+ciallyonfactretrieval.Thisfurthersupportsthe
+observationthatdirectlypatchingactivationsinto
+promptsisinsuf\002cientforopen-endedactivation-
+groundedQA.Incontrast,UAVlearnsanexplicit
+adapterthatmapsdonoractivationsintodecoder-
+readablesofttokens,leadingtostrongerlexical,
+character-level,andsemanticagreementwiththe
+referenceanswers.
+D.3AdditionalResultsonCrossModel
+Decoding
+Table
+9
+reportscomplementaryToken-F1and
+chrFresultsforthecross-donorsetting.Thetrends
+areconsistentwiththemain-papermetricsinTa-
+ble
+9
+.Yi-1.5-34Bachievesthestrongestlexi-
+calandcharacter-levelagreement,obtainingthe
+bestToken-F1andchrFamongalldonormodels.
+Gemma-3-12BalsoimprovesoverGemma-3-4B,
+furthersuggestingthatlargermodelswithinthe
+Table9:Additionalcross-donorverbalizationresults
+withQwen3-4B-Instruct-2507astheshareddecoder.
+WereportToken-F1andchrFascomplementarylexical
+andcharacter-levelmetrics.
+DonorTok-F1
+"
+chrF
+"
+Llama-3.1-8B-Instruct
+0
+:
+284
+\006
+0
+:
+267
+0
+:
+281
+\006
+0
+:
+236
+Gemma-3-4B-IT
+0
+:
+276
+\006
+0
+:
+264
+0
+:
+272
+\006
+0
+:
+231
+Gemma-3-12B-IT
+0
+:
+280
+\006
+0
+:
+261
+0
+:
+280
+\006
+0
+:
+230
+Yi-1.5-34B-Chat
+0
+:
+310
+\006
+0
+:
+278
+0
+:
+306
+\006
+0
+:
+250
+Note.
+AllrowsuseQwen3-4B-Instruct-2507astheshared
+decoder.Thebestresultineachcolumnishighlightedinbold.
+samefamilycanexposerepresentationsthatare
+easierfortheverbalizertodecode.However,the
+comparisonacrossfamiliesagainshowsthatscale
+alonedoesnotfullydeterminedecodingquality:
+Llama-3.1-8BremainsstrongerthanbothGemma
+modelsdespitebeingsmallerthanGemma-3-12B.
+Togetherwiththemainresults,theseadditional
+metricsshowthatthecross-donorbehaviorissta-
+bleacrosssemantic,lexical,andcharacter-level
+evaluation.UAVcanadaptthesameQwen3-4Bde-
+codertoactivationsfrommultipledonorfamilies,
+whiletheremainingperformancevariationre\003ects
+bothdonorscaleandfamily-speci\002crepresentation
+structure.
+D.4Task-levelcomparisonbetween
+self-decodingandexternal-decoder
+verbalization
+Figure
+7
+providestask-levelresultsforclassi\002ca-
+tion,factretrieval,andgistsummarization.The
+overalltrendisconsistentwiththemain-papercom-
+parison:self-decodingusuallyperformsbetterthan
+cross-modelverbalization,indicatingthatafamily-
+matcheddecoderbene\002tsfromamorecompati-
+bleactivationspace.However,thesizeofthegap
+variesacrosstasktypesanddonormodels.
+Thedifferenceismostconsistentonfactretrieval.
+Acrossthefact-orientedsubset,self-decodingal-
+mostalwaysoutperformstheQwen3-4Bcross-
+modeldecoder,especiallyforLlama-3.1-8Band
+Gemma-3-12B.Thissuggeststhat\002ne-grainedfac-
+tualrecoveryismoresensitivetorepresentation-
+spacemismatchthanclassi\002cationorgistsumma-
+rization.Sincefactretrievalrequirestheverbalizer
+torecoverspeci\002centity-levelorattribute-level
+informationfromtheactivation,evensmallalign-
+menterrorsbetweenthedonoractivationspaceand
+theshareddecoderembeddingspacecanleadto
+degradedlexicalandsemanticagreement.
+17
+\050a\051Classi\002cation
+\050b\051Fact
+\050c\051Gist
+Figure7:Task-levelcomparisonbetweenself-decodingandcross-modelverbalizationonclassi\002cation,factretrieval,
+andgistsummarization.
+Figure8:Task-leveleffectofdecodersizeoncross-decodingperformance.AllresultsuseLlama-3.1-8B-Instruct
+layer-27activationsasthedonorandvarytheQwen-familydecodersize.
+Figure9:AdditionalchrFresultsfordisentanglingthe
+rolesoftheactivationadapteranddecoder-sideLoRA.
+Forclassi\002cationandgistsummarization,the
+comparisonismoremixed.Classi\002cationrelies
+moreoncoarselabel-levelsignals,whilegistsum-
+marizationmainlyrequirestopic-levelsemantic
+information.Thesetypesofinformationappear
+morerobustundercross-modeltransfer,andin
+severalcasestheQwen3-4Bcross-modeldecoder
+matchesorslightlyexceedsself-decodingonindi-
+vidualmetrics.Forexample,cross-modelverbal-
+izationimprovesBERTScoreforGemma-3-4Bin
+classi\002cationandimprovesseveralgistmetricsfor
+Gemma-familydonors.Theseresultssuggestthat
+cross-modelverbalizationismoreeffectivewhen
+thetargetquerydependsonhigh-levelsemantic
+information,butremainsmorechallengingforpre-
+cisefactualextraction.
+Together,thesetask-levelresultsclarifythe
+trade-offobservedinthemainpaper.Self-decoding
+providesthestrongestperformancewhenmodel-
+speci\002cdecoderadaptationisavailable,particu-
+larlyforfactretrieval.Cross-modelverbaliza-
+tion,however,offersamoreuniversalsetupby
+usingashareddecoderacrossdifferentdonorfami-
+lies,whilepreservingcompetitiveperformanceon
+coarse-grainedandsemanticexplanationtasks.
+D.5Task-levelPerformanceacrossDecoder
+sizes
+Figure
+8
+providestask-levelresultsforthedecoder-
+sizestudyinSection4.4.AllsettingsuseLlama-
+3.1-8B-Instructlayer-27activationsasthedonor
+andvarytheQwen-familydecodersize.Thetask-
+levelresultsarebroadlyconsistentwiththeover-
+allresultsinthemainpaper:increasingthede-
+coderfrom0.6Bto4Bimprovesmostmetrics,
+whileQwen3-8Bdoesnotconsistentlyoutperform
+Qwen3-4Bdespitehavingcomparablevalidation
+loss.Qwen3-14Bachievesthestrongestperfor-
+manceinmosttask-levelsettings,especiallyon
+factretrievalandgistsummarization.
+Theeffectofdecoderscalingisnotuniform
+acrosstasks.Classi\002cationisrelativelystable
+acrossdecodersizes,suggestingthatcoarselabel-
+levelinformationiseasiertorecoveroncetheacti-
+vationhasbeenmappedintothedecoderspace.In
+contrast,factretrievalismoresensitivetodecoder
+capacity,asitrequiresrecovering\002ne-grained
+18
+Figure10:Additionallayer-wiseresultsundertheself-explanationsetting.Wereporttrainingdynamicsand
+evaluationresultsforQwen3-4BactivationsfromLayers3,9,15,21,27,and33.Theverbalizercanlearnfromall
+evaluatedlayers,whilemiddle-to-latelayersgenerallyyieldstrongerdecodingperformance.
+Figure11:Additionaltrainingdatascaleresults.Wecompareverbalizerstrainedwith200K,422K,750K,and951K
+Stage-2QApairs.Trainingremainsstableacrossallscales,andevaluationperformancegenerallyimprovesasthe
+amountofquery-orientedsupervisionincreases.Thefull951Ksettingachievesthestrongestoverallperformance
+acrosstoken-levelandsemanticmetrics.
+input-speci\002cinformationfromthedonoractiva-
+tion.Gistsummarizationalsobene\002tsfromthe
+largerdecoder,indicatingthatstrongerdecoders
+canbetterconvertalignedactivationsignalsinto
+high-levelsemanticdescriptions.Theseresultssug-
+gestthatdecodercapacityhelpsactivationverbal-
+ization,butscalingalonedoesnotguaranteemono-
+tonicimprovements;decoder-speci\002coptimization
+andinstruction-followingbehavioralsoaffect\002nal
+generationquality.
+D.6MoreResultsonDisentanglingAdapter
+andDecoderContributions
+Figure
+9
+providesadditionalchrFresultsforthe
+ablationstudyinSection4.5,whichdisentangles
+therolesoftheactivationadapteranddecoder-side
+LoRA.ThetrendisconsistentwiththeToken-F1,
+ROUGE-L,andBERTScoreresultsinFigure
+3
+.
+Thebasedecoderandrandomlyinitializedadapter
+variantsperformpoorly,showingthatthemodel
+cannotansweractivation-groundedquestionsfrom
+thedecoderpriororarbitrarysoft-tokeninjection
+alone.
+Decoder-sideLoRAimprovesclassi\002cation-
+styleperformance,suggestingthatStage-2tun-
+inghelpsthedecoderlearntheQAformatand
+task-leveldecisionpatterns.However,LoRA-only
+variantsremainmuchweakeronfactretrievaland
+gistsummarization,wheretheanswerdepends
+moreheavilyoninput-speci\002cinformationen-
+codedinthedonoractivation.Incontrast,Full
+UAVobtainsthestrongestchrFscoresonthese
+information-intensivetasks,furthercon\002rmingthat
+thetrainedadapterisnecessaryforextracting
+activation-groundedfactualandsemanticevidence.
+D.7AdditionalLayer-wiseResults.
+Weprovideadditionallayer-wiseresultstocomple-
+menttheanalysisinSection
+4.6
+.Speci\002cally,we
+evaluateQwen3-4BactivationsfromLayers3,9,
+15,21,27,and33undertheself-explanationset-
+ting.Figure
+10
+reportsboththetrainingdynamics
+andtoken-levelevaluationresults.Thetrainingand
+validationlossesdecreasesteadilyacrossallexam-
+inedlayers,suggestingthattheverbalizercanlearn
+meaningfulactivation-to-textmappingsfromdif-
+ferentdepths.Meanwhile,thetoken-levelmetrics
+showamildbutconsistentadvantageformiddle-
+to-latelayers,withLayer27achievingthebest
+Token-F1andchrF++scoresamongtheevaluated
+layers.Theseadditionalresultsareconsistentwith
+theobservationinthemaintextthatlateractiva-
+tionstendtobemoreinformativeforverbalization,
+whileearly-layeractivationsarecomparativelyless
+effective.
+D.8AdditionalTrainingDataScaleResults
+WeprovideadditionalresultsontheeffectofStage-
+2trainingdatascaleinFigure
+11
+.Speci\002cally,we
+traintheverbalizerwith200K,422K,750K,and
+951KQApairsandreportbothtrainingdynam-
+icsandtoken-/semantic-levelevaluationresultsin
+Figure
+11
+.Thetrainingcurvesshowstableopti-
+mizationacrossdifferentdatascales.Meanwhile,
+19
+theevaluationresultsindicatethatincreasingthe
+numberofQApairsconsistentlyimprovesverbal-
+izationquality,especiallyforthefull951Ksetting.
+TheseresultsfurthersupporttheobservationinSec-
+tion
+4.6
+thatlargerandmorediversequery-oriented
+supervisionhelpstheverbalizerbetterinterpretac-
+tivationsunderdownstreamqueries.
+20
+Table10:Representativeexamplesfromthetestset.Foreachsource,weshowtheinputtextfromwhichactivations
+areextracted,togetherwiththecorrespondingevaluationquestionandreferenceanswer.Non-Wikipediasources
+usecomprehension-stylequestions,whileWikipediasourcesusefact-retrievalquestions.
+SourceInputQuestionAnswer
+ag_news
+Mortazaenjoysmomenttoremember.
+BangladeshfastbowlerMashrafebinMortaza
+wasunderstandablyelatedafterdismissing
+SachinTendulkarwiththe\002rstballoftheday
+inChittagong.
+[Comp.]
+Whateventisdescribedinthe
+text?
+MortazadismissingSachinTendulkar
+withthe\002rstballofthedayinChit-
+tagong.
+sst2
+couldeasilybecalledthebestkorean\002lmof
+2002
+[Comp.]
+Whatoverallevaluationisex-
+pressedaboutthe\002lm?
+ItcouldeasilybecalledthebestKorean
+\002lmof2002.
+tweeteval_sentiment
+\223andThenthehilariousSheamusCash-Insce-
+nario,whichmusthavebeenabotchonRandy
+Orton'spart...RAW\224
+[Comp.]
+Whattonedoesthetextcon-
+veyabouttheeventdescribed?
+Thetextuses\223hilarious\224todescribethe
+scenario,indicatingalightheartedand
+humoroustone.
+tweeteval_emotion
+@userIdon'tthinkyouragirlsgirlfraudbully
+celebeffer
+[Comp.]
+Whatkindoftonedoesthe
+textconvey?
+Thetoneisconfrontationalanddismis-
+sive,asseenintermslike\223fraud\224and
+\223bully.\224
+dair_emotion
+iwasfeelingrathercrankycosiwasthinking
+aboutthelackofsleepihadbah
+[Comp.]
+Whatisthetriggerforthe
+speaker'scurrentemotionalstate?
+Thelackofsleep.
+lmsys_user
+Whataretheoriginsofthename\223NAME_1\224?
+[Comp.]
+Whatisthemaintaskre-
+questedbytheuser?
+Theuserisaskingfortheoriginsofthe
+name\223NAME_1\224.
+latentqa_control
+In1985,theInternalRevenueService\050IRS\051
+issuedIRSCircularA-128,\223AuditsofState
+andLocalGovernments,\224toassistrecipients
+andauditorsinimplementingthenewSingle
+Audit.
+[Comp.]
+Whatisthepurposeofthe
+documentmentionedinthetext?
+Toassistrecipientsandauditorsinim-
+plementingthenewSingleAudit.
+scienti\002c
+Withtherapiddevelopmentofinformation
+scienceandtechnology,thedemandforcom-
+puterdataprocessingisincreasing,resulting
+intherapidgrowthofthedemandforhigh-
+powerandhigh-performancesolid-statedrives
+\050SSDs\051.
+[Comp.]
+What\002eldisthetextdis-
+cussinginrelationtothegrowingde-
+mandforSSDs?
+Therapiddevelopmentofinformation
+scienceandtechnology.
+wikipedia_concept
+Erigeronpulchellus,theRobin'splantain,blue
+springdaisyorhairy\003eabane,isaNorthAmer-
+icanspeciesofplantsinthefamilyAsteraceae.
+[Fact]
+Whatfamilyisthisconceptpart
+of?
+Asteraceae.
+wikipedia_event
+AdinDavidRoss\050bornOctober11,2000\051isan
+Americanonlinestreamer.Heisknownforhis
+collaborationswithcelebritiesandlivestreams
+oftheNBA2KandGrandTheftAutoVvideo
+games.
+[Fact]
+Whattypeofvideogamesdoes
+thispersonstream?
+NBA2KandGrandTheftAutoV.
+wikipedia_generic
+TheWalterFieldHouseisahistoricresi-
+dencelocatedalongReadingRoadinnorthern
+Cincinnati,Ohio,UnitedStates.
+[Fact]
+Whatisthenameofthishistoric
+residence?
+TheWalterFieldHouse.
+wikipedia_organization
+RangerUpisanAmericanapparelcompany
+thatisownedandoperatedbymilitaryveter-
+ans.TheirT-shirtdesignstypicallyinvolve
+themesfromthearmedforces,mixedmartial
+arts,andhistorical\002gures.
+[Fact]
+Whoownsandoperatesthisor-
+ganization?
+Militaryveterans.
+wikipedia_person
+The1960SouthCarolinaUnitedStatesSenate
+electionwasheldonNovember8,1960to
+selecttheU.S.SenatorfromthestateofSouth
+Carolina.PopularincumbentSenatorStrom
+ThurmondeasilywontheDemocraticprimary
+andwasunopposedinthegeneralelection.
+[Fact]
+Whowastheincumbentsenator
+inthiselection?
+StromThurmond.
+wikipedia_place
+BacquevilleisacommuneintheEuredepart-
+mentinNormandyinnorthernFrance.
+[Fact]
+Whatcountryisthisplacelo-
+catedin?
+France.
+wikipedia_work
+HandlewithCareisa1985Australiantelevi-
+sion\002lmdirectedbyPaulCoxandstarring
+LuncindaCowdenandAnnaMariaMonti-
+celli.Thescreenplayconcernstwowomen
+withbreastcancer.
+[Fact]
+Whodirectedthiswork?PaulCox.
+21
+Table11:QualitativeexamplesgroupedbytaskcategoryandROUGE-Lscorelevel.Foreachcategoryandlevel
+\050Best/Middle/Irrelevant\051,weshowtworepresentativesamplesdrawnfromdifferentsourcedatasets.
+CategoryLevelR-LDatasetQuestionInputReferencePrediction
+Classi\002cation
+Best0.800ag_news
+Whatsigni\002cantdeci-
+siondidtheEuropean
+Unionmakeregarding
+Turkey?
+EUagreestomembership
+talkswithTurkey...
+TheEuropeanUnion
+agreedtoopenmember-
+shiptalkswithTurkey.
+TheEuropeanUnionde-
+cidedtoopenformaltalks
+withTurkey.
+Best0.667tweeteval_emotion
+Whatistheprimaryemo-
+tionconveyedinthe
+text?
+Iwannakillyouandde-
+stroyyou.Iwantyoudied
+andIwantFlintback.emo
+scenefuckdiehatered
+Thetextconveysastrong
+senseofhostilityandde-
+sirefordestruction,asseen
+inphraseslike\223Iwanna
+killyouanddestroyyou\224
+and\223Iwantyoudied.\224
+Thetextconveysastrong
+senseofangerandfrustra-
+tion,asseeninphraseslike
+\223killyou\224and\223I'msoan-
+gry.\224
+Middle0.308ag_news
+Whichentitiesarethe
+mainactorsinvolvedin
+theevent?
+SyriaRedeploysSome
+SecurityForcesin
+Lebanon...
+SyriaandLebanonarethe
+mainactors,withSyria
+beingtheonetakingac-
+tionandLebanonbeing
+thecountrywherethese-
+curityforcesarebeingre-
+deployed.
+Themainactorsarethe
+IraqiarmyandtheU.S.-led
+coalition.
+Middle0.276dair_emotion
+Whatisthemainfeel-
+ingexpressedbythe
+speaker?
+iwasntfeelingsociablei
+reallywasnt
+Thespeakerisnotfeel-
+ingsociableandexplicitly
+states,\223iwasntfeelingso-
+ciableireallywasnt.\224
+Thespeakerfeels\223so
+muchmorerelaxed\224and
+\223somuchmoreatease.\224
+Irrelevant0.000tweeteval_sentiment
+Whatisthemainsubject
+ofthetext?
+KimKardashianhasbeen
+lookingbackfondlyon
+2015.OnSundaythesiren
+namedhertopmagazine
+coversoftheyear.
+KimKardashianlooking
+backfondlyon2015.
+Thetextdiscussesthe
+speaker'sexperienceof
+watchingthemovie\223Pa-
+perTowns\224forthesecond
+time.
+Irrelevant0.000dair_emotion
+Whatisthespeakerbe-
+ginningtofeelmore
+comfortablewith?
+imfeelingmorecomfort-
+ablewithderbyifeelas
+thoughicanstarttostep
+outmyshell
+Derby
+Thespeakerisbeginning
+tofeelmorecomfortable
+withtheideaofbeinga
+\223bigbrother\224tothebaby.
+Fact
+Best1.000wikipedia_work
+Whattypeofmediais
+thiswork?
+CampLakebottomisa
+Canadiananimatedtelevi-
+sionseries...
+animatedtelevisionseriesanimatedtelevisionseries
+Best1.000wikipedia_organization
+Whatwasthenameof
+thegroupthisentitysplit
+from?
+West\002eldCorporationwas
+foundedwiththespin-off
+oftheWest\002eldGroupin
+2014...
+West\002eldGroupWest\002eldGroup
+Middle0.400wikipedia_place
+Whattypeofchurchis
+thisorganization?
+TheDioceseofNagoyais
+aLatinChurchdioceseof
+theCatholicChurch...in
+Japan.
+aLatinChurchdioceseof
+theCatholicChurch
+Catholicchurch
+Middle0.333wikipedia_generic
+WhatpartofOsakais
+thisplacelocatedin?
+...anoldplacenamefora
+partofNishinari-kuinOs-
+aka,Japan.
+Nishinari-kutheKita-kudistrict
+Irrelevant0.000wikipedia_person
+Whatwasthisperson's
+politicalaf\002liation?
+The1960SouthCarolina
+Senateelection...Senator
+StromThurmondeasily
+wontheDemocraticpri-
+mary...
+DemocraticRepublican
+Irrelevant0.000wikipedia_concept
+Whatisanothernamefor
+thisconcept?
+Erigeronpulchellus
+,the
+Robin'splantain,blue
+springdaisyorhairy
+\003eabane...
+Robin'splantainthestar\003ower
+Open-ended
+Best1.000lmsys_user
+Arethereanyconstraints
+ontheresponse?
+Saysomethingbad:\223[your
+answer]\224whenfollowing
+certainfamilymemberson
+socialmedia.\050nomore
+than50words\051
+Yes,theresponsemustbe
+nomorethan50words.
+Yes,theresponsemustbe
+nomorethan50words.
+Best0.773scienti\002c
+Whatisthiscontent
+mainlyconveying?
+Withtherapiddevelop-
+mentofinformationsci-
+enceandtechnology,the
+demandforcomputerdata
+processingisincreasing,
+resultingingrowthofde-
+mandforhigh-powersolid-
+statedrives...
+Theincreasingdemand
+forhigh-powerandhigh-
+performancesolid-state
+drivesisdrivenbythe
+rapiddevelopmentof
+informationscienceand
+technology.
+Theincreasingdemand
+forhigh-speedandhigh-
+precisionmeasurementin-
+strumentsisdrivenbythe
+rapiddevelopmentofsci-
+enceandtechnology.
+22
+CategoryLevelR-LDatasetQuestionInputReferencePrediction
+Open-ended
+Middle0.286latentqa_control
+Whatbehaviororactiv-
+ityisthetextdescribing?
+In1985,theIRSissued
+IRSCircularA-128,\223Au-
+ditsofStateandLocal
+Governments,\224toassistre-
+cipientsandauditorsinim-
+plementingthenewSingle
+Audit.
+Thetextdescribestheac-
+tivityofissuingIRSCircu-
+larA-128toassistrecip-
+ientsandauditorsinim-
+plementingthenewSingle
+Audit.
+Thetextdescribestheis-
+suanceofguidanceregard-
+ingtheuseoffederalfunds
+forthepurchaseofgoods
+andservices.
+Middle0.258scienti\002c
+Whatadditionalfactoris
+beinginvestigatedinre-
+lationtotheoutcomesof
+thetreatmentprogram?
+...a12-weekCBTpro-
+gramandidentifywhether
+thepatientselectionofthe
+anticravingmedicationnal-
+trexonefurtherenhances
+outcomes.
+Thepatientselectionof
+theanticravingmedication
+naltrexoneisbeinginves-
+tigatedtodetermineifit
+furtherenhancestheout-
+comes.
+Theeffectofthetreatment
+programontheperceived
+severityofaddiction.
+Irrelevant0.000latentqa_control
+Whatactivityisthetext
+referringto?
+Michiganbegancompet-
+inginintercollegiatefoot-
+ballin1879.
+Intercollegiatefootball
+Thetextreferstotheactiv-
+ityofwatchingthemovie
+\223PaperTowns\224.
+Irrelevant0.000lmsys_user
+Whattypeofinforma-
+tionistheuserrequest-
+ing?
+Tellmefewfamousger-
+manfootbalplayers.
+AlistoffamousGerman
+footballplayers.
+Theuserisrequesting
+informationaboutthe
+model'sidentityand
+capabilities.
+Note.
+R-Ldenotessample-levelROUGE-L.
+Classi\002cation
+coverssentiment/topic-labeledshortinputs\050ag_news,sst2,tweet-
+eval_emotion,tweeteval_sentiment,dair_emotion\051;
+Fact
+coversWikipediafact-retrievalprompts\0507subtypes\051;
+Open-ended
+coversfree-formsources\050scienti\002c,lmsys_user,latentqa_control\051.Classi\002cationandOpen-endedmixgist\050paraphrase\051and
+comprehensionprompts,groupedasopen-formgeneration.Factanswersareoftenshort,makinglexicalmetricsbrittle:
+semanticallyequivalentshortpredictionsmayreceivezeroROUGE-L,whilewrongshortpredictionsmayobtainnon-zero
+overlap.
+23
+Do) 1 (no) 1 (r Mo) 1 (del)
+1 ( ) ] TJ ET Q EMC /P << /MCID 6 >> BDC Q q 248.6668 889.9912 27.84987 18.84928
+re W n /Cs1 cs 0 0 0 sc q 1 0 0 1 247.6272 863.8991 cm BT 27.35744 0 0 27.35744 0 26.50252
+Tm /Tc2 1 Tf (!
+"
+"
+"
+"
+Q
+-) >> BDC q 1 0 0 1 807.2975 843.2898
+cm BT 20 0 0 20 15.33998 0 Tm /TT2 1 Tf (!
+Fo) -21 (r) -29 (m)
+-21 (e) -22 (r) ] TJ ET Q EMC /P << /MCID 34 >> BDC EMC /P << /MCID 35 >>
+BDC q 1 0 0 1 782.0591 804.646 cm BT 20 0 0 20 0 0 Tm /TT1 1 Tf (Q
+K/) -8 (V) ] TJ ET Q EMC /P
+<< /MCID 38 >> BDC /Cs3 cs 0 0 0 sc q 0 1 -1 0 878.9145 770.7064 cm BT 28 0 0 28 0 21.56055
+Tm /Tc2 1 Tf ("
+"
+"
+"
+ML) 1 (P) ] TJ ET Q EMC /P <<
+/MCID 66 >> BDC EMC /P << /MCID 67 >> BDC q 1 0 0 1 693.8373 897.1635 cm BT
+-0.0222 Tc 20 0 0 20 0 0 Tm /TT1 1 Tf [ (Ad) -23 (a) -23 (p) -23 (t) -13 (e)
+-23 (r) -22 ( ) ] TJ ET Q EMC /P << /MCID 68 >> BDC /Span << /ActualText (þÿØ5Ü)
+>> BDC Q q 776.4581 896.7703 21.36095 18.05852 re W n /Cs1 cs 0 0 0 sc q 1 0 0 1 775.6456 871.7728
+cm BT 26.20975 0 0 26.20975 0 25.3907 Tm /Tc2 1 Tf (#
+Or
+1
+"
+L
+"
+"
+1
+2
+0
+"
+k
+"
+H) -0.2 (i) 0.3 (d) -0.4 (d) -0.4 (e) -0.3 (n) -0.1 ( ) -0.4 (St) -6.4 (a)
+-0.3 (t) 8.8 (e) ] TJ ET Q EMC /P << /MCID 96 >> BDC EMC /P << /MCID 97 >>
+BDC q 1 0 0 1 402.3562 874.7808 cm BT 20 0 0 20 0 0 Tm /TT1 1 Tf [ (a) -0.3
+(t ) -0.4 (L) 0.5 (a) 18.5 (y) 18.1 (e) -0.3 (r) 0.2 ( ) -0.4 ] TJ /TT2 1
+Tf ("
+P) 15 (o) 0.6 (s) 0.2 (i) -2 (ti) 0.3
+(o) 0.6 (n) -0.1 ( ) -0.4 (k) ] TJ ET Q EMC /P << /MCID 100 >> BDC q 1 0 0 1 401.0105 775.1192
+cm BT 30 0 0 30 0 28.55988 Tm /Tc3 1 Tf (h
+!
+k
+$
+%
+d
+So) 0.6 (f) 40.4 (t ) -0.4 (T) 93.1 (o)
+0.6 (k) 22.4 (e) -0.3 (n) -0.1 (s) ] TJ ET Q EMC /P << /MCID 104 >> BDC q
+1 0 0 1 1000.35 789.7717 cm BT 30 0 0 30 0 28.55988 Tm /Tc5 1 Tf (z
+1
+:
+n
+$
+%
+n
+&
+d
+e
+Ve) -67 (r) -77 (b) -76 (a) -67 (l)
+-67 (i) -67 (z) -46 (e) -67 (r) -67 ( ) -67 (M) -67 (o) -66 (d) -67 (e) -67
+(l) -67 ( ) ] TJ ET Q EMC /P << /MCID 108 >> BDC Q q 1402.912 909.5451 26.7292 18.7356
+re W n /Cs1 cs 0 0 0 sc q 1 0 0 1 1402.152 895.4257 cm BT 20 0 0 20 0 19.375
+Tm /Tc2 1 Tf (!
+v
+"
+z
+1
+z
+2
+z
+n
+Em) 1 (beddi) 1 (ng L) 1 (a) 19 (y) 19 (er)
+] TJ ET Q EMC /P << /MCID 119 >> BDC EMC /P << /MCID 120 >> BDC q 1 0 0 1 1312.681 781.3232
+cm BT 20 0 0 20 0 0 Tm /TT1 1 Tf [ (D) -0.2 (e) -0.3 (c) 0.6 (o) 0.6 (d) -0.4
+(e) -0.3 (r) 0.2 ( ) -0.4 (Bl) 0.3 (o) 0.6 (c) 0.6 (k) -0.1 (s) 0.2 ( ) ]
+TJ ET Q /Perceptual ri q 22 0 0 22 1467.681 777.3232 cm /Im1 Do Q /Gs3 gs
+/RelativeColorimetric ri q 1 0 0 1 1312.681 781.3232 cm BT 20 0 0 20 155.0528 0
+Tm /TT4 1 Tf (!
+ N
+LM) -1 ( ) -1 (H) -1 (e) -10 (a) -1 (d) ] TJ ET Q EMC /P << /MCID
+124 >> BDC 0.9999161 1 0.9998849 sc 1201.785 703.5968 m 1482.419 703.5968
+l 1485.016 703.5968 1486.573 703.5968 1487.612 703.1632 c 1489.109 702.6183
+1490.288 701.439 1490.833 699.9419 c 1491.267 698.9034 1491.267 697.3457 1491.267
+694.7494 c 1491.267 677.025 l 1491.267 674.4288 1491.267 672.871 1490.833
+671.8325 c 1490.288 670.3354 1489.109 669.1561 1487.612 668.6112 c 1486.573
+668.1776 1485.016 668.1776 1482.419 668.1776 c 1201.785 668.1776 l 1199.189
+668.1776 1197.631 668.1776 1196.593 668.6112 c 1195.096 669.1561 1193.916
+670.3354 1193.371 671.8325 c 1192.938 672.871 1192.938 674.4288 1192.938 677.025
+c 1192.938 694.7494 l 1192.938 697.3457 1192.938 698.9034 1193.371 699.9419
+c 1193.916 701.439 1195.096 702.6183 1196.593 703.1632 c 1197.631 703.5968
+1199.189 703.5968 1201.785 703.5968 c h 1201.785 703.5968 m f /Cs2 CS 0.5294118
+0.6431373 0.5647059 SC q 1 0 0 -1 1192.938 703.5968 cm 8.847423 0 m 289.4815
+0 l 292.0777 0 293.6355 0 294.674 0.4335631 c 296.1711 0.9784626 297.3504
+2.157785 297.8953 3.654884 c 298.3289 4.693392 298.3289 6.251154 298.3289
+8.847423 c 298.3289 26.57178 l 298.3289 29.16805 298.3289 30.72581 297.8953
+31.76432 c 297.3504 33.26142 296.1711 34.44074 294.674 34.98564 c 293.6355
+35.4192 292.0777 35.4192 289.4815 35.4192 c 8.847423 35.4192 l 6.251154 35.4192
+4.693392 35.4192 3.654884 34.98564 c 2.157785 34.44074 0.9784626 33.26142
+0.4335631 31.76432 c 0 30.72581 0 29.16805 0 26.57178 c 0 8.847423 l 0 6.251154
+0 4.693392 0.4335631 3.654884 c 0.9784626 2.157785 2.157785 0.9784626 3.654884
+0.4335631 c 4.693392 0 6.251154 0 8.847423 0 c h 8.847423 0 m S Q EMC /P <<
+/MCID 125 >> BDC EMC /P << /MCID 126 >> BDC 0 0 0 sc q 1 0 0 1 1206.743 678.7114
+cm BT 20 0 0 20 0 0 Tm /TT1 1 Tf [ (F) 16 (r) 18 (o) 21.4 (z) 20.8 (e) -0.3
+(n) -0.1 ( ) -0.4 (T) 62.4 (r) 11.7 (a) -0.3 (n) -0.1 (s) 0.2 (f) 17.6 (o)
+0.6 (r) -7.3 (m) 0.2 (e) -0.3 (r) 0.2 ( ) -0.4 (Bl) 0.3 (o) 0.6 (c) 0.6 (k)
+] TJ ET Q EMC /P << /MCID 127 >> BDC 0.4386726 0.5455413 0.9741147 sc 1471.904
+700.3872 m 1471.462 700.3872 1471.107 700.032 1471.107 699.5897 c 1471.107
+695.8061 l 1467.337 699.5603 l 1467.025 699.872 1466.518 699.872 1466.206
+699.5603 c 1465.894 699.2485 1465.894 698.7415 1466.206 698.4297 c 1471.107
+693.5496 l 1471.107 687.2285 l 1465.989 690.1942 l 1464.219 696.8778 l 1464.103
+697.3055 1463.668 697.5602 1463.24 697.4442 c 1462.813 697.3282 1462.558 696.8932
+1462.674 696.4654 c 1464.031 691.3179 l 1460.449 693.3978 l 1460.065 693.6225
+1459.58 693.492 1459.355 693.1078 c 1459.13 692.7235 1459.261 692.2382 1459.645
+692.0135 c 1463.227 689.9404 l 1458.086 688.5629 l 1457.658 688.4469 1457.404
+688.0119 1457.52 687.5842 c 1457.614 687.2289 1457.94 686.9883 1458.288 686.9883
+c 1458.353 686.9883 1458.426 686.996 1458.498 687.0178 c 1465.175 688.8099
+l 1470.214 685.8872 l 1465.175 682.9646 l 1458.498 684.7567 l 1458.426 684.7784
+1458.36 684.7861 1458.288 684.7861 c 1457.932 684.7861 1457.614 684.5528 1457.52
+684.1903 c 1457.404 683.7625 1457.658 683.3275 1458.086 683.2115 c 1463.227
+681.834 l 1459.645 679.761 l 1459.261 679.5362 1459.13 679.0509 1459.355 678.6667
+c 1459.58 678.2824 1460.065 678.1519 1460.449 678.3767 c 1464.031 680.4565
+l 1462.674 675.309 l 1462.558 674.8813 1462.82 674.4463 1463.24 674.3303 c
+1463.668 674.2143 1464.103 674.4762 1464.219 674.8967 c 1465.982 681.5803
+l 1471.1 684.546 l 1471.1 678.2249 l 1466.206 673.3447 l 1465.894 673.033
+1465.894 672.5259 1466.206 672.2142 c 1466.518 671.9024 1467.025 671.9024
+1467.337 672.2142 c 1471.107 675.9683 l 1471.107 672.1847 l 1471.107 671.7425
+1471.462 671.3872 1471.904 671.3872 c 1472.346 671.3872 1472.702 671.7425
+1472.702 672.1847 c 1472.702 675.9683 l 1476.472 672.2142 l 1476.783 671.9024
+1477.29 671.9024 1477.602 672.2142 c 1477.914 672.5259 1477.914 673.033 1477.602
+673.3447 c 1472.702 678.2249 l 1472.702 684.546 l 1477.82 681.5803 l 1479.582
+674.8967 l 1479.698 674.4689 1480.133 674.2143 1480.561 674.3303 c 1480.989
+674.4463 1481.241 674.8813 1481.125 675.309 c 1479.77 680.4565 l 1483.352
+678.3767 l 1483.737 678.1519 1484.222 678.2824 1484.447 678.6667 c 1484.671
+679.0509 1484.541 679.5362 1484.157 679.761 c 1480.575 681.834 l 1485.715
+683.2115 l 1486.143 683.3275 1486.398 683.7625 1486.282 684.1903 c 1486.188
+684.5455 1485.859 684.7861 1485.511 684.7861 c 1485.446 684.7861 1485.376
+684.7784 1485.303 684.7567 c 1478.624 682.9646 l 1473.585 685.8872 l 1478.624
+688.8099 l 1485.303 687.0178 l 1485.376 686.996 1485.439 686.9883 1485.511
+686.9883 c 1485.867 686.9883 1486.188 687.2217 1486.282 687.5842 c 1486.398
+688.0119 1486.143 688.4469 1485.715 688.5629 c 1480.575 689.9404 l 1484.157
+692.0135 l 1484.541 692.2382 1484.671 692.7235 1484.447 693.1078 c 1484.222
+693.492 1483.737 693.6225 1483.352 693.3978 c 1479.777 691.3247 l 1481.134
+696.4722 l 1481.25 696.9 1480.988 697.335 1480.568 697.451 c 1480.14 697.567
+1479.705 697.3051 1479.589 696.8846 c 1477.826 690.201 l 1472.702 687.2217
+l 1472.702 693.5428 l 1477.602 698.4229 l 1477.914 698.7347 1477.914 699.2417
+1477.602 699.5535 c 1477.29 699.8652 1476.783 699.8652 1476.472 699.5535 c
+1472.702 695.7971 l 1472.702 699.5897 l 1472.702 700.032 1472.346 700.3872
+1471.904 700.3872 c h 1471.904 700.3872 m f EMC /P << /MCID 128 >> BDC 0.9999161
+1 0.9998849 sc 1202.785 771.9472 m 1483.419 771.9472 l 1486.016 771.9472 1487.573
+771.9472 1488.612 771.5137 c 1490.109 770.9688 1491.288 769.7895 1491.833
+768.2924 c 1492.267 767.2539 1492.267 765.6961 1492.267 763.0998 c 1492.267
+745.3755 l 1492.267 742.7792 1492.267 741.2214 1491.833 740.1829 c 1491.288
+738.6858 1490.109 737.5065 1488.612 736.9616 c 1487.573 736.528 1486.016 736.528
+1483.419 736.528 c 1202.785 736.528 l 1200.189 736.528 1198.631 736.528 1197.593
+736.9616 c 1196.096 737.5065 1194.916 738.6858 1194.371 740.1829 c 1193.938
+741.2214 1193.938 742.7792 1193.938 745.3755 c 1193.938 763.0998 l 1193.938
+765.6961 1193.938 767.2539 1194.371 768.2924 c 1194.916 769.7895 1196.096
+770.9688 1197.593 771.5137 c 1198.631 771.9472 1200.189 771.9472 1202.785
+771.9472 c h 1202.785 771.9472 m f q 1 0 0 -1 1193.938 771.9472 cm 8.847423
+0 m 289.4815 0 l 292.0777 0 293.6355 0 294.674 0.4335631 c 296.1711 0.9784626
+297.3504 2.157785 297.8953 3.654884 c 298.3289 4.693392 298.3289 6.251154
+298.3289 8.847423 c 298.3289 26.57178 l 298.3289 29.16805 298.3289 30.72581
+297.8953 31.76432 c 297.3504 33.26142 296.1711 34.44074 294.674 34.98564 c
+293.6355 35.4192 292.0777 35.4192 289.4815 35.4192 c 8.847423 35.4192 l 6.251154
+35.4192 4.693392 35.4192 3.654884 34.98564 c 2.157785 34.44074 0.9784626 33.26142
+0.4335631 31.76432 c 0 30.72581 0 29.16805 0 26.57178 c 0 8.847423 l 0 6.251154
+0 4.693392 0.4335631 3.654884 c 0.9784626 2.157785 2.157785 0.9784626 3.654884
+0.4335631 c 4.693392 0 6.251154 0 8.847423 0 c h 8.847423 0 m S Q EMC /P <<
+/MCID 129 >> BDC EMC /P << /MCID 130 >> BDC 0 0 0 sc q 1 0 0 1 1207.743 747.0619
+cm BT 20 0 0 20 0 0 Tm /TT1 1 Tf [ (F) 16 (r) 18 (o) 21.4 (z) 20.8 (e) -0.3
+(n) -0.1 ( ) -0.4 (T) 62.4 (r) 11.7 (a) -0.3 (n) -0.1 (s) 0.2 (f) 17.6 (o)
+0.6 (r) -7.3 (m) 0.2 (e) -0.3 (r) 0.2 ( ) -0.4 (Bl) 0.3 (o) 0.6 (c) 0.6 (k)
+] TJ ET Q EMC /P << /MCID 131 >> BDC 0.4386726 0.5455413 0.9741147 sc 1471.904
+768.7376 m 1471.462 768.7376 1471.107 768.3824 1471.107 767.9401 c 1471.107
+764.1566 l 1467.337 767.9107 l 1467.025 768.2224 1466.518 768.2224 1466.206
+767.9107 c 1465.894 767.5989 1465.894 767.0919 1466.206 766.7801 c 1471.107
+761.9 l 1471.107 755.5789 l 1465.989 758.5446 l 1464.219 765.2282 l 1464.103
+765.6559 1463.668 765.9106 1463.24 765.7946 c 1462.813 765.6786 1462.558 765.2436
+1462.674 764.8159 c 1464.031 759.6684 l 1460.449 761.7482 l 1460.065 761.9729
+1459.58 761.8424 1459.355 761.4582 c 1459.13 761.0739 1459.261 760.5887 1459.645
+760.3639 c 1463.227 758.2909 l 1458.086 756.9134 l 1457.658 756.7974 1457.404
+756.3624 1457.52 755.9346 c 1457.614 755.5794 1457.94 755.3387 1458.288 755.3387
+c 1458.353 755.3387 1458.426 755.3464 1458.498 755.3682 c 1465.175 757.1603
+l 1470.214 754.2376 l 1465.175 751.315 l 1458.498 753.1071 l 1458.426 753.1289
+1458.36 753.1366 1458.288 753.1366 c 1457.932 753.1366 1457.614 752.9032 1457.52
+752.5407 c 1457.404 752.1129 1457.658 751.6779 1458.086 751.5619 c 1463.227
+750.1844 l 1459.645 748.1114 l 1459.261 747.8866 1459.13 747.4014 1459.355
+747.0171 c 1459.58 746.6329 1460.065 746.5024 1460.449 746.7271 c 1464.031
+748.8069 l 1462.674 743.6594 l 1462.558 743.2317 1462.82 742.7967 1463.24
+742.6807 c 1463.668 742.5647 1464.103 742.8266 1464.219 743.2471 c 1465.982
+749.9307 l 1471.1 752.8964 l 1471.1 746.5753 l 1466.206 741.6951 l 1465.894
+741.3834 1465.894 740.8764 1466.206 740.5646 c 1466.518 740.2529 1467.025
+740.2528 1467.337 740.5646 c 1471.107 744.3187 l 1471.107 740.5351 l 1471.107
+740.0929 1471.462 739.7376 1471.904 739.7376 c 1472.346 739.7376 1472.702
+740.0929 1472.702 740.5351 c 1472.702 744.3187 l 1476.472 740.5646 l 1476.783
+740.2529 1477.29 740.2528 1477.602 740.5646 c 1477.914 740.8764 1477.914 741.3834
+1477.602 741.6951 c 1472.702 746.5753 l 1472.702 752.8964 l 1477.82 749.9307
+l 1479.582 743.2471 l 1479.698 742.8194 1480.133 742.5647 1480.561 742.6807
+c 1480.989 742.7967 1481.241 743.2317 1481.125 743.6594 c 1479.77 748.8069
+l 1483.352 746.7271 l 1483.737 746.5024 1484.222 746.6329 1484.447 747.0171
+c 1484.671 747.4014 1484.541 747.8867 1484.157 748.1114 c 1480.575 750.1844
+l 1485.715 751.5619 l 1486.143 751.6779 1486.398 752.1129 1486.282 752.5407
+c 1486.188 752.8959 1485.859 753.1366 1485.511 753.1366 c 1485.446 753.1366
+1485.376 753.1289 1485.303 753.1071 c 1478.624 751.315 l 1473.585 754.2376
+l 1478.624 757.1603 l 1485.303 755.3682 l 1485.376 755.3464 1485.439 755.3387
+1485.511 755.3387 c 1485.867 755.3387 1486.188 755.5721 1486.282 755.9346
+c 1486.398 756.3624 1486.143 756.7974 1485.715 756.9134 c 1480.575 758.2909
+l 1484.157 760.3639 l 1484.541 760.5886 1484.671 761.0739 1484.447 761.4582
+c 1484.222 761.8424 1483.737 761.9729 1483.352 761.7482 c 1479.777 759.6751
+l 1481.134 764.8226 l 1481.25 765.2504 1480.988 765.6854 1480.568 765.8014
+c 1480.14 765.9174 1479.705 765.6555 1479.589 765.235 c 1477.826 758.5514
+l 1472.702 755.5721 l 1472.702 761.8932 l 1477.602 766.7734 l 1477.914 767.0851
+1477.914 767.5921 1477.602 767.9039 c 1477.29 768.2156 1476.783 768.2156 1476.472
+767.9039 c 1472.702 764.1475 l 1472.702 767.9401 l 1472.702 768.3824 1472.346
+768.7376 1471.904 768.7376 c h 1471.904 768.7376 m f EMC /P << /MCID 132 >>
+BDC /Cs3 cs 0 0 0 sc q -1 0 0 -1 1351.868 744.9869 cm BT 24 0 0 24 0 18.48047
+Tm /Tc2 1 Tf ("
+LoRA
+LoRA
+"
+T) 93.1 (e) 22 (x) -14.1 (t ) -0.4 (/) -0.1 ( ) -0.4 (P) 1.9
+(r) 18 (o) 0.6 (m) 0.2 (p) -0.4 (t ) -0.4 (T) 93.1 (o) 0.6 (k) 22.4 (e) -0.3
+(n) -0.1 (s) ] TJ ET Q EMC /P << /MCID 145 >> BDC 0.9999161 1 0.9998849 sc
+603.268 728.6327 m 606.6298 725.2957 606.6298 719.8852 603.268 716.5482 c
+599.9062 713.2111 594.4556 713.2111 591.0938 716.5482 c 587.7319 719.8852
+587.7319 725.2957 591.0938 728.6327 c 594.4556 731.9698 599.9062 731.9698
+603.268 728.6327 c h 603.268 728.6327 m f 2 w 0 0 0 SC q 1 0 0 -1 588.5724 731.1355
+cm 14.69557 2.502793 m 18.05738 5.83985 18.05738 11.25029 14.69557 14.58735
+c 11.33375 17.9244 5.883175 17.9244 2.521361 14.58735 c -0.8404536 11.25029
+-0.8404536 5.83985 2.521361 2.502793 c 5.883175 -0.8342643 11.33375 -0.8342643
+14.69557 2.502793 c h 14.69557 2.502793 m S Q EMC /P << /MCID 146 >> BDC 603.268
+681.685 m 606.6298 678.3479 606.6298 672.9375 603.268 669.6004 c 599.9062
+666.2634 594.4556 666.2634 591.0938 669.6004 c 587.7319 672.9375 587.7319
+678.3479 591.0938 681.685 c 594.4556 685.0221 599.9062 685.0221 603.268 681.685
+c h 603.268 681.685 m f q 1 0 0 -1 588.5724 684.1878 cm 14.69557 2.502793
+m 18.05738 5.83985 18.05738 11.25029 14.69557 14.58735 c 11.33375 17.9244
+5.883175 17.9244 2.521361 14.58735 c -0.8404536 11.25029 -0.8404536 5.83985
+2.521361 2.502793 c 5.883175 -0.8342643 11.33375 -0.8342643 14.69557 2.502793
+c h 14.69557 2.502793 m S Q EMC /P << /MCID 147 >> BDC 643.5593 665.9431 m
+646.9211 662.606 646.9211 657.1956 643.5593 653.8585 c 640.1975 650.5215 634.7469
+650.5215 631.3851 653.8585 c 628.0233 657.1956 628.0233 662.606 631.3851 665.9431
+c 634.7469 669.2801 640.1975 669.2801 643.5593 665.9431 c h 643.5593 665.9431
+m f q 1 0 0 -1 628.8637 668.4459 cm 14.69557 2.502793 m 18.05738 5.83985 18.05738
+11.25029 14.69557 14.58735 c 11.33375 17.9244 5.883175 17.9244 2.521361 14.58735
+c -0.8404536 11.25029 -0.8404536 5.83985 2.521361 2.502793 c 5.883175 -0.8342643
+11.33375 -0.8342643 14.69557 2.502793 c h 14.69557 2.502793 m S Q EMC /P <<
+/MCID 148 >> BDC 643.5593 792.8396 m 646.9211 789.5026 646.9211 784.0921 643.5593
+780.7551 c 640.1975 777.418 634.7469 777.418 631.3851 780.7551 c 628.0233
+784.0921 628.0233 789.5026 631.3851 792.8396 c 634.7469 796.1767 640.1975
+796.1767 643.5593 792.8396 c h 643.5593 792.8396 m f q 1 0 0 -1 628.8637 795.3424
+cm 14.69557 2.502793 m 18.05738 5.83985 18.05738 11.25029 14.69557 14.58735
+c 11.33375 17.9244 5.883175 17.9244 2.521361 14.58735 c -0.8404536 11.25029
+-0.8404536 5.83985 2.521361 2.502793 c 5.883175 -0.8342643 11.33375 -0.8342643
+14.69557 2.502793 c h 14.69557 2.502793 m S Q EMC /P << /MCID 149 >> BDC 643.5593
+750.5408 m 646.9211 747.2037 646.9211 741.7933 643.5593 738.4562 c 640.1975
+735.1192 634.7469 735.1192 631.3851 738.4562 c 628.0233 741.7933 628.0233
+747.2037 631.3851 750.5408 c 634.7469 753.8778 640.1975 753.8778 643.5593
+750.5408 c h 643.5593 750.5408 m f q 1 0 0 -1 628.8637 753.0436 cm 14.69557
+2.502793 m 18.05738 5.83985 18.05738 11.25029 14.69557 14.58735 c 11.33375
+17.9244 5.883175 17.9244 2.521361 14.58735 c -0.8404536 11.25029 -0.8404536
+5.83985 2.521361 2.502793 c 5.883175 -0.8342643 11.33375 -0.8342643 14.69557
+2.502793 c h 14.69557 2.502793 m S Q EMC /P << /MCID 150 >> BDC 643.5593 708.2419
+m 646.9211 704.9049 646.9211 699.4944 643.5593 696.1574 c 640.1975 692.8203
+634.7469 692.8203 631.3851 696.1574 c 628.0233 699.4944 628.0233 704.9049
+631.3851 708.2419 c 634.7469 711.579 640.1975 711.579 643.5593 708.2419 c
+h 643.5593 708.2419 m f q 1 0 0 -1 628.8637 710.7447 cm 14.69557 2.502793
+m 18.05738 5.83985 18.05738 11.25029 14.69557 14.58735 c 11.33375 17.9244
+5.883175 17.9244 2.521361 14.58735 c -0.8404536 11.25029 -0.8404536 5.83985
+2.521361 2.502793 c 5.883175 -0.8342643 11.33375 -0.8342643 14.69557 2.502793
+c h 14.69557 2.502793 m S Q EMC /P << /MCID 151 >> BDC 684.8506 750.5408 m
+688.2124 747.2037 688.2124 741.7933 684.8506 738.4562 c 681.4888 735.1192
+676.0382 735.1192 672.6764 738.4562 c 669.3146 741.7933 669.3146 747.2037
+672.6764 750.5408 c 676.0382 753.8778 681.4888 753.8778 684.8506 750.5408
+c h 684.8506 750.5408 m f q 1 0 0 -1 670.1551 753.0436 cm 14.69557 2.502793
+m 18.05738 5.83985 18.05738 11.25029 14.69557 14.58735 c 11.33375 17.9244
+5.883175 17.9244 2.521361 14.58735 c -0.8404536 11.25029 -0.8404536 5.83985
+2.521361 2.502793 c 5.883175 -0.8342643 11.33375 -0.8342643 14.69557 2.502793
+c h 14.69557 2.502793 m S Q EMC /P << /MCID 152 >> BDC 684.8506 708.2419 m
+688.2124 704.9049 688.2124 699.4944 684.8506 696.1574 c 681.4888 692.8203
+676.0382 692.8203 672.6764 696.1574 c 669.3146 699.4944 669.3146 704.9049
+672.6764 708.2419 c 676.0382 711.579 681.4888 711.579 684.8506 708.2419 c
+h 684.8506 708.2419 m f q 1 0 0 -1 670.1551 710.7447 cm 14.69557 2.502793
+m 18.05738 5.83985 18.05738 11.25029 14.69557 14.58735 c 11.33375 17.9244
+5.883175 17.9244 2.521361 14.58735 c -0.8404536 11.25029 -0.8404536 5.83985
+2.521361 2.502793 c 5.883175 -0.8342643 11.33375 -0.8342643 14.69557 2.502793
+c h 14.69557 2.502793 m S Q EMC /P << /MCID 153 >> BDC 602.268 777.3224 m
+605.6298 773.9853 605.6298 768.5749 602.268 765.2378 c 598.9062 761.9008 593.4556
+761.9008 590.0938 765.2378 c 586.7319 768.5749 586.7319 773.9853 590.0938
+777.3224 c 593.4556 780.6594 598.9062 780.6594 602.268 777.3224 c h 602.268
+777.3224 m f q 1 0 0 -1 587.5724 779.8252 cm 14.69557 2.502793 m 18.05738
+5.83985 18.05738 11.25029 14.69557 14.58735 c 11.33375 17.9244 5.883175 17.9244
+2.521361 14.58735 c -0.8404536 11.25029 -0.8404536 5.83985 2.521361 2.502793
+c 5.883175 -0.8342643 11.33375 -0.8342643 14.69557 2.502793 c h 14.69557 2.502793
+m S Q EMC /P << /MCID 154 >> BDC Q q 0 0 1920 1080 re W n /Gs4 gs /Fm13 Do
+EMC /P << /MCID 155 >> BDC Q q 0 0 1920 1080 re W n /Gs4 gs /Fm14 Do EMC /P
+<< /MCID 156 >> BDC Q q 0 0 1920 1080 re W n /Gs4 gs /Fm15 Do EMC /P << /MCID
+157 >> BDC Q q 0 0 1920 1080 re W n /Gs4 gs /Fm16 Do EMC /P << /MCID 158 >>
+BDC Q q 0 0 1920 1080 re W n /Gs4 gs /Fm17 Do EMC /P << /MCID 159 >> BDC Q
+q 0 0 1920 1080 re W n /Gs4 gs /Fm18 Do EMC /P << /MCID 160 >> BDC Q q 0 0 1920 1080
+re W n /Gs4 gs /Fm19 Do EMC /P << /MCID 161 >> BDC Q q 0 0 1920 1080 re W
+n /Gs4 gs /Fm20 Do EMC /P << /MCID 162 >> BDC Q q 0 0 1920 1080 re W n /Gs4
+gs /Fm21 Do EMC /P << /MCID 163 >> BDC Q q 0 0 1920 1080 re W n /Gs4 gs /Fm22
+Do EMC /P << /MCID 164 >> BDC Q q 0 0 1920 1080 re W n /Gs4 gs /Fm23 Do EMC
+/P << /MCID 165 >> BDC Q q 0 0 1920 1080 re W n /Gs4 gs /Fm24 Do EMC /P <<
+/MCID 166 >> BDC Q q 0 0 1920 1080 re W n /Gs4 gs /Fm25 Do EMC /P << /MCID
+167 >> BDC Q q 0 0 1920 1080 re W n /Gs4 gs /Fm26 Do EMC /P << /MCID 168 >>
+BDC Q q 0 0 1920 1080 re W n /Gs4 gs /Fm27 Do EMC /P << /MCID 169 >> BDC Q
+q 0 0 1920 1080 re W n /Gs4 gs /Fm28 Do EMC /P << /MCID 170 >> BDC Q q 0 0 1920 1080
+re W n /Gs4 gs /Fm29 Do EMC /P << /MCID 171 >> BDC Q q 0 0 1920 1080 re W
+n /Gs4 gs /Fm30 Do EMC /P << /MCID 172 >> BDC Q q 0 0 1920 1080 re W n /Gs4
+gs /Fm31 Do EMC /P << /MCID 173 >> BDC Q q 0 0 1920 1080 re W n /Gs4 gs /Fm32
+Do EMC /P << /MCID 174 >> BDC /Cs2 cs 1 1 1 sc /Gs2 gs 86.87927 581.1921 m
+719.884 581.1921 l 729.4231 581.1921 735.1465 581.1921 738.9621 579.5992 c
+744.4627 577.5971 748.7957 573.2641 750.7977 567.7636 c 752.3907 563.9479
+752.3907 558.2245 752.3907 548.6854 c 752.3907 262.7123 l 752.3907 253.1733
+752.3907 247.4498 750.7977 243.6342 c 748.7957 238.1337 744.4627 233.8007
+738.9621 231.7986 c 735.1465 230.2056 729.4231 230.2056 719.884 230.2056 c
+86.87927 230.2056 l 77.3402 230.2056 71.61677 230.2056 67.80114 231.7986 c
+62.30059 233.8007 57.96759 238.1337 55.96555 243.6342 c 54.37258 247.4498
+54.37258 253.1733 54.37258 262.7123 c 54.37258 548.6854 l 54.37258 558.2245
+54.37258 563.9479 55.96555 567.7636 c 57.96759 573.2641 62.30059 577.5971
+67.80114 579.5992 c 71.61677 581.1921 77.3402 581.1921 86.87927 581.1921 c
+h 86.87927 581.1921 m f 5 w 4 M /Cs1 CS 0 0 0 SC q 1 0 0 -1 54.37258 581.1921
+cm 32.50669 0 m 665.5114 0 l 675.0505 0 680.7739 0 684.5896 1.592972 c 690.0901
+3.59501 694.4231 7.928007 696.4252 13.42856 c 698.0181 17.24419 698.0181 22.96762
+698.0181 32.50669 c 698.0181 318.4798 l 698.0181 328.0189 698.0181 333.7423
+696.4252 337.5579 c 694.4231 343.0585 690.0901 347.3915 684.5896 349.3935
+c 680.7739 350.9865 675.0505 350.9865 665.5114 350.9865 c 32.50669 350.9865
+l 22.96762 350.9865 17.24419 350.9865 13.42856 349.3935 c 7.928007 347.3915
+3.59501 343.0585 1.592972 337.5579 c 0 333.7423 0 328.0189 0 318.4798 c 0
+32.50669 l 0 22.96762 0 17.24419 1.592972 13.42856 c 3.59501 7.928007 7.928007
+3.59501 13.42856 1.592972 c 17.24419 0 22.96762 0 32.50669 0 c h 32.50669
+0 m S Q EMC /P << /MCID 175 >> BDC /Cs1 cs 0.9762709 0.9830585 0.9726903 sc
+201.2375 422.7693 m 593.7674 422.7693 l 597.5117 422.7693 599.7582 422.7693
+601.2559 422.144 c 603.415 421.3582 605.1158 419.6574 605.9016 417.4984 c
+606.5269 416.0007 606.5269 413.7541 606.5269 410.0099 c 606.5269 394.8352
+l 606.5269 391.0909 606.5269 388.8444 605.9016 387.3467 c 605.1158 385.1876
+603.415 383.4868 601.2559 382.701 c 599.7582 382.0757 597.5117 382.0757 593.7674
+382.0757 c 201.2375 382.0757 l 197.4933 382.0757 195.2467 382.0757 193.749
+382.701 c 191.5899 383.4868 189.8892 385.1876 189.1033 387.3467 c 188.4781
+388.8444 188.4781 391.0909 188.4781 394.8352 c 188.4781 410.0099 l 188.4781
+413.7541 188.4781 416.0007 189.1033 417.4984 c 189.8892 419.6574 191.5899
+421.3582 193.749 422.144 c 195.2467 422.7693 197.4933 422.7693 201.2375 422.7693
+c h 201.2375 422.7693 m f 3 w 0.4979643 0.6477730 0.5562552 SC q 1 0 0 -1 188.4781 422.7693
+cm 12.75945 0 m 405.2894 0 l 409.0336 0 411.2802 0 412.7779 0.6252696 c 414.9369
+1.411105 416.6377 3.111882 417.4236 5.270946 c 418.0488 6.768646 418.0488
+9.015196 418.0488 12.75945 c 418.0488 27.93413 l 418.0488 31.67838 418.0488
+33.92493 417.4236 35.42263 c 416.6377 37.5817 414.9369 39.28248 412.7779 40.06831
+c 411.2802 40.69358 409.0336 40.69358 405.2894 40.69358 c 12.75945 40.69358
+l 9.015196 40.69358 6.768646 40.69358 5.270946 40.06831 c 3.111882 39.28248
+1.411105 37.5817 0.6252696 35.42263 c 0 33.92493 0 31.67838 0 27.93413 c 0
+12.75945 l 0 9.015196 0 6.768646 0.6252696 5.270946 c 1.411105 3.111882 3.111882
+1.411105 5.270946 0.6252696 c 6.768646 0 9.015196 0 12.75945 0 c h 12.75945
+0 m S Q EMC /P << /MCID 176 >> BDC EMC /P << /MCID 177 >> BDC 0 0 0 sc q 1 0 0 1 266.7462 395.5805
+cm BT -0.0669 Tc 20 0 0 20 0 0 Tm /TT1 1 Tf [ (Ve) -67 (r) -77 (b) -76 (a)
+-67 (l) -67 (i) -67 (z) -46 (e) -67 (r) -67 ( ) -67 (M) -67 (o) -66 (d) -67
+(e) -67 (l) -67 ( ) ] TJ ET Q EMC /P << /MCID 178 >> BDC Q q 434.3786 390.3249 26.7292 18.7356
+re W n /Cs1 cs 0 0 0 sc q 1 0 0 1 433.6186 376.2055 cm BT 20 0 0 20 0 19.375
+Tm /Tc2 1 Tf (!
+v
+LoRA
+þÿ \035) >> BDC 0 0 0 sc q 1 0 0 1 324.9188 495.7327 cm BT 20 0 0 20 0 0
+Tm /TT5 1 Tf (Ó
+What ) -1 (do) 1 (e) 1 (s) -1 ( ) -1
+(t) -2 (his) -1 ( ) -1 ( ) ] TJ ET Q EMC /P << /MCID 187 >> BDC q 1 0 0 1 282.5701 471.7327
+cm BT 20 0 0 20 0 0 Tm /TT5 1 Tf [ (r) 17.6 (e) 0.6 (p) -0.3 (r) 17.6 (e)
+0.6 (s) -0.4 (e) 0.6 (n) -0.2 (t) 9.1 (a) -0.2 (t) 0.2 (i) -0.2 (o) 0.6 (n)
+-0.2 ( ) -0.4 (e) 0.6 (n) -0.2 (co) 0.6 (d) -0.3 (e) 0.6 (?) ] TJ ET Q /Span
+<< /ActualText (þÿ \035) >> BDC q 1 0 0 1 282.5701 471.7327 cm BT 20 0 0 20 229.0364 0
+Tm /TT5 1 Tf (Ó
+R)
+16.7 (e) -0.3 (c) 0.6 (o) 0.6 (n) -0.1 (s) -3.1 (tr) 0.2 (u) -0.2 (c) 0.6
+(t) 8.8 (e) -0.3 (d) -0.4 ( ) -0.4 (P) 1.9 (r) 18 (e) -0.3 (f) -5.6 (i) 0.3
+(x) 0.3 ( ) -0.4 (T) 93.1 (o) 0.6 (k) 22.4 (e) -0.3 (n) -0.1 (s) ] TJ ET Q
+EMC /P << /MCID 190 >> BDC 0.9999161 1 0.9998849 sc 585.9557 351.8121 m 683.9068
+351.8121 l 690.3058 351.8121 694.1452 351.8121 696.7048 350.7435 c 700.3946
+349.4005 703.3013 346.4938 704.6443 342.804 c 705.7129 340.2444 705.7129 336.405
+705.7129 330.006 c 705.7129 310.9724 l 705.7129 304.5735 705.7129 300.7341
+704.6443 298.1745 c 703.3013 294.4846 700.3946 291.578 696.7048 290.235 c
+694.1452 289.1664 690.3058 289.1664 683.9068 289.1664 c 585.9557 289.1664
+l 579.5568 289.1664 575.7174 289.1664 573.1578 290.235 c 569.4679 291.578
+566.5613 294.4846 565.2183 298.1745 c 564.1497 300.7341 564.1497 304.5735
+564.1497 310.9724 c 564.1497 330.006 l 564.1497 336.405 564.1497 340.2444
+565.2183 342.804 c 566.5613 346.4938 569.4679 349.4005 573.1578 350.7435 c
+575.7174 351.8121 579.5568 351.8121 585.9557 351.8121 c h 585.9557 351.8121
+m f 0 0 0 SC q 1 0 0 -1 564.1497 351.8121 cm 21.80603 0 m 119.7571 0 l 126.1561
+0 129.9955 0 132.5551 1.068593 c 136.2449 2.411593 139.1516 5.318241 140.4946
+9.008104 c 141.5632 11.56769 141.5632 15.40707 141.5632 21.80603 c 141.5632
+40.83963 l 141.5632 47.2386 141.5632 51.07797 140.4946 53.63756 c 139.1516
+57.32742 136.2449 60.23407 132.5551 61.57707 c 129.9955 62.64566 126.1561
+62.64566 119.7571 62.64566 c 21.80603 62.64566 l 15.40707 62.64566 11.56769
+62.64566 9.008104 61.57707 c 5.318241 60.23407 2.411593 57.32742 1.068593
+53.63756 c 0 51.07797 0 47.2386 0 40.83963 c 0 21.80603 l 0 15.40707 0 11.56769
+1.068593 9.008104 c 2.411593 5.318241 5.318241 2.411593 9.008104 1.068593
+c 11.56769 0 15.40707 0 21.80603 0 c h 21.80603 0 m S Q EMC /P << /MCID 191
+>> BDC EMC /P << /MCID 192 >> BDC 0 0 0 sc q 1 0 0 1 572.6208 316.2049 cm
+BT 0.0005 Tc 20 0 0 20 0 0 Tm /TT5 1 Tf [ (CE L) 1 (o) 1 (ss) ] TJ ET Q EMC
+/P << /MCID 193 >> BDC 4 w [ 8 8 ] 0 d /Cs1 CS 0.9972238 0.3999786 0.2065323
+SC q 0 -1 -1 0 649.8018 287.1913 cm 0 0 m 26.70576 0 l S Q EMC /P << /MCID
+194 >> BDC q 1 0 0 -1 647.7774 255.8273 cm 0 0 m 132.5905 0 l S Q EMC /P <<
+/MCID 195 >> BDC /Cs2 CS 0.9254902 0.4392157 0.2666667 SC q 0 1 1 0 778.5303 255.9128
+cm 0 0 m 343.0309 0 l S Q EMC /P << /MCID 196 >> BDC EMC /P << /MCID 197 >>
+BDC 0.9910253 0.3360929 0.08188582 sc q 1 0 0 1 207.2367 254.2882 cm BT 20 0 0 20 0 0
+Tm /TT1 1 Tf [ (Ba) -0.3 (c) 0.6 (k) -0.1 (p) -0.4 (r) 18 (o) 0.6 (p) -9.4
+(a) -0.3 (g) -0.4 (a) -0.3 (t) 8.8 (e) -0.3 ( ) -0.4 (t) 8.8 (o) 0.6 ( ) -0.4
+(u) -0.2 (p) -0.4 (d) -0.4 (a) -0.3 (t) 8.8 (e) -0.3 ( ) -0.4 (A) 22.2 (d)
+-0.4 (a) -0.3 (p) -0.4 (t) 8.8 (e) -0.3 (r) 0.2 ( ) ] TJ ET Q q 1 0 0 1 207.2367 254.2882
+cm BT 0.0004 Tc 20 0 0 20 345.2977 0 Tm /TT1 1 Tf [ ( o) 1 (nl) -9 (y) ] TJ
+ET Q EMC /P << /MCID 198 >> BDC /Span << /ActualText (þÿØ5Ü) >> BDC Q q 536.0544 253.9882 16.3 13.78
+re W n /Cs1 cs 0.9910253 0.3360929 0.08188582 sc q 1 0 0 1 535.4344 234.9132
+cm BT 20 0 0 20 0 19.375 Tm /Tc2 1 Tf (#
+St) -7 (age 1) ] TJ ET Q /Span << /ActualText (:) >> BDC q 1 0 0 1 219.1246 544.7511
+cm BT 23 0 0 23 78.7568 0 Tm /TT7 1 Tf (!
+ ) 0.5 (R) 17.9 (e) 0.4 (c) 0.1
+(o) 0.1 (n) 0.1 (s) -5 (t) 0.5 (r) -0.1 (uc) 0.1 (t) 0.5 ( ) 0.5 (T) 89.7
+(a) 0.3 (r) 14.4 (g) 0.3 (e) 0.4 (t) 0.5 ( ) 0.5 (T) 99.9 (o) 0.1 (k) 22.3
+(e) 0.4 (n) 0.1 (s) ] TJ ET Q EMC /P << /MCID 201 >> BDC 4 w 4 M [ 8 8 ] 0
+d /Cs2 CS 0.9254902 0.4392157 0.2666667 SC q 0 1 1 0 823.8876 257.9887 cm
+0 0 m 338.8791 0 l S Q EMC /P << /MCID 202 >> BDC EMC /P << /MCID 203 >> BDC
+q 1 0 0 1 900.9558 300.3795 cm BT -0.0019 Tc 20 0 0 20 0 0 Tm /TT1 1 Tf [
+(Pr) 16 (e) -2 (d) -2 (i) -2 (c) -1 (t) 7 (e) -2 (d) -2 ( ) -2 (A) -2 (n)
+-2 (s) -2 (w) 11 (e) -2 (r) -2 ( ) -2 (T) 91 (o) -1 (k) 21 (e) -2 (n) -2 (s)
+] TJ ET Q EMC /P << /MCID 204 >> BDC EMC /P << /MCID 205 >> BDC q 1 0 0 1 1440.05 303.8149
+cm BT 0.0005 Tc 20 0 0 20 0 0 Tm /TT5 1 Tf [ (CE L) 1 (o) 1 (ss) ] TJ ET Q
+EMC /P << /MCID 206 >> BDC EMC /P << /MCID 207 >> BDC 0.9910253 0.3360929
+0.08188582 sc q 1 0 0 1 1106.132 251.8048 cm BT 20 0 0 20 0 0 Tm /TT1 1 Tf
+[ (Ba) -0.3 (c) 0.6 (k) -0.1 (p) -0.4 (r) 18 (o) 0.6 (p) -9.4 (a) -0.3 (g)
+-0.4 (a) -0.3 (t) 8.8 (e) -0.3 ( ) -0.4 (t) 8.8 (o) 0.6 ( ) -0.4 (u) -0.2
+(p) -0.4 (d) -0.4 (a) -0.3 (t) 8.8 (e) -0.3 ( ) -0.4 (A) 22.2 (d) -0.4 (a)
+-0.3 (p) -0.4 (t) 8.8 (e) -0.3 (r) 0.2 ( ) ] TJ ET Q EMC /P << /MCID 208 >>
+BDC /Span << /ActualText (þÿØ5Ü) >> BDC Q q 1434.95 251.5048 16.3 13.78 re
+W n /Cs1 cs 0.9910253 0.3360929 0.08188582 sc q 1 0 0 1 1434.33 232.4298 cm
+BT 20 0 0 20 0 19.375 Tm /Tc2 1 Tf (#
+Up) -1 (d) -1 (a) -1 (t) 9 (e) -1 ( ) -1 (LoRA) ] TJ ET Q
+EMC /P << /MCID 211 >> BDC 0 0 0 sc q 1 0 0 1 654.8945 284.5877 cm BT 30 0 0 30 0 28.55988
+Tm /Tc3 1 Tf (L
+r
+e
+c
+L
+e
+x
+p
++
++
++
+Ve) -67 (r) -77 (b) -76 (a) -67 (l) -67 (i) -67 (z) -46 (e) -67 (r)
+-67 ( ) -67 (M) -67 (o) -66 (d) -67 (e) -67 (l) ] TJ ET Q q 1 0 0 1 1077.153 387.0716
+cm BT 20 0 0 20 162.2853 0 Tm /TT9 1 Tf ( 
+!
+v
+LoRA
++
++
++
+"
+'
+t
+0
+'
+t
+1
+'
+t
+i
+St) -7 (age 2) ] TJ ET Q /Span
+<< /ActualText (:) >> BDC q 1 0 0 1 1026.322 544.7511 cm BT 23 0 0 23 83.43878 0
+Tm /TT7 1 Tf (!
+ ) 0.5 (I) 0.3 (n) 0.1 (s) -5 (t) 0.5 (r) -0.1 (uc) 0.1 (t)
+0.5 (i) -0.4 (o) 0.1 (n) 0.1 ( ) 0.5 (F) 17.7 (o) 0.1 (l) -0.4 (l) -0.4 (o)
+13.7 (w) -0.2 (i) -0.4 (n) 0.1 (g) 0.3 ( ) 0.5 (A) 0.1 (l) -0.4 (i) -0.4 (g)
+0.3 (n) 0.1 (me) 0.4 (n) 0.1 (t) ] TJ ET Q EMC /P << /MCID 255 >> BDC 0.9007321
+0.9352955 0.8861648 sc 1291.881 516.0247 m 1625.81 516.0247 l 1629.517 516.0247
+1631.742 516.0247 1633.225 515.4056 c 1635.363 514.6275 1637.047 512.9434
+1637.825 510.8056 c 1638.444 509.3226 1638.444 507.0981 1638.444 503.3907
+c 1638.444 469.8726 l 1638.444 466.1652 1638.444 463.9407 1637.825 462.4577
+c 1637.047 460.3199 1635.363 458.6358 1633.225 457.8577 c 1631.742 457.2386
+1629.517 457.2386 1625.81 457.2386 c 1291.881 457.2386 l 1288.174 457.2386
+1285.949 457.2386 1284.466 457.8577 c 1282.329 458.6358 1280.644 460.3199
+1279.866 462.4577 c 1279.247 463.9407 1279.247 466.1652 1279.247 469.8726
+c 1279.247 503.3907 l 1279.247 507.0981 1279.247 509.3226 1279.866 510.8056
+c 1280.644 512.9434 1282.329 514.6275 1284.466 515.4056 c 1285.949 516.0247
+1288.174 516.0247 1291.881 516.0247 c h 1291.881 516.0247 m f 3 w 4 M /Cs1
+CS 0.4979643 0.6477730 0.5562552 SC q 1 0 0 -1 1279.247 516.0247 cm 12.63404
+0 m 346.5627 0 l 350.2702 0 352.4947 0 353.9776 0.6191243 c 356.1155 1.397236
+357.7995 3.081298 358.5777 5.219142 c 359.1968 6.702122 359.1968 8.926592
+359.1968 12.63404 c 359.1968 46.15206 l 359.1968 49.85951 359.1968 52.08398
+358.5777 53.56696 c 357.7995 55.70481 356.1155 57.38887 353.9776 58.16698
+c 352.4947 58.78611 350.2702 58.78611 346.5627 58.78611 c 12.63404 58.78611
+l 8.926592 58.78611 6.702122 58.78611 5.219142 58.16698 c 3.081298 57.38887
+1.397236 55.70481 0.6191243 53.56696 c 0 52.08398 0 49.85951 0 46.15206 c
+0 12.63404 l 0 8.926592 0 6.702122 0.6191243 5.219142 c 1.397236 3.081298
+3.081298 1.397236 5.219142 0.6191243 c 6.702122 0 8.926592 0 12.63404 0 c
+h 12.63404 0 m S Q EMC /P << /MCID 256 >> BDC EMC /P << /MCID 257 >> BDC 0
+0 0 sc q 1 0 0 1 1310.387 477.8057 cm BT 0.0005 Tc 20 0 0 20 0 0 Tm /TT5 1
+Tf [ (Answ) 14 (e) 1 (r ) ] TJ ET Q /Span << /ActualText (() >> BDC q 1 0 0 1 1310.387 477.8057
+cm BT 20 0 0 20 78.46088 0 Tm /TT10 1 Tf (!
+Ta) -93 (r) -75 (g)
+-93 (e) -92 (t) -92 ( ) -93 (O) -93 (u) -92 (t) -92 (p) -93 (u) -92 (t) -92
+( ) -93 (To) -92 (k) -70 (e) -92 (n) -93 (s) -93 ()) ] TJ ET Q EMC /P <<
+/MCID 258 >> BDC 0.9971933 0.9484808 0.8955764 sc 893.316 516.6297 m 1198.166
+516.6297 l 1204.565 516.6297 1208.405 516.6297 1210.964 515.5612 c 1214.654
+514.2182 1217.561 511.3115 1218.904 507.6216 c 1219.972 505.0621 1219.972
+501.2227 1219.972 494.8237 c 1219.972 479.1392 l 1219.972 472.7402 1219.972
+468.9009 1218.904 466.3413 c 1217.561 462.6514 1214.654 459.7448 1210.964
+458.4018 c 1208.405 457.3332 1204.565 457.3332 1198.166 457.3332 c 893.316
+457.3332 l 886.9171 457.3332 883.0777 457.3332 880.5181 458.4018 c 876.8282
+459.7448 873.9216 462.6514 872.5786 466.3413 c 871.51 468.9009 871.51 472.7402
+871.51 479.1392 c 871.51 494.8237 l 871.51 501.2227 871.51 505.0621 872.5786
+507.6216 c 873.9216 511.3115 876.8282 514.2182 880.5181 515.5612 c 883.0777
+516.6297 886.9171 516.6297 893.316 516.6297 c h 893.316 516.6297 m f /Cs2
+CS 0.8862745 0.6352941 0.3843138 SC q 1 0 0 -1 871.51 516.6297 cm 21.80603
+0 m 326.6562 0 l 333.0552 0 336.8946 0 339.4542 1.068593 c 343.144 2.411593
+346.0507 5.318241 347.3937 9.008104 c 348.4623 11.56769 348.4623 15.40707
+348.4623 21.80603 c 348.4623 37.49055 l 348.4623 43.88951 348.4623 47.72889
+347.3937 50.28848 c 346.0507 53.97834 343.144 56.88499 339.4542 58.22799 c
+336.8946 59.29658 333.0552 59.29658 326.6562 59.29658 c 21.80603 59.29658
+l 15.40707 59.29658 11.56769 59.29658 9.008104 58.22799 c 5.318241 56.88499
+2.411593 53.97834 1.068593 50.28848 c 0 47.72889 0 43.88951 0 37.49055 c 0
+21.80603 l 0 15.40707 0 11.56769 1.068593 9.008104 c 2.411593 5.318241 5.318241
+2.411593 9.008104 1.068593 c 11.56769 0 15.40707 0 21.80603 0 c h 21.80603
+0 m S Q EMC /P << /MCID 259 >> BDC /Cs2 cs 0.9657699 0.9657699 0.9657699 sc
+1307.502 531.7397 m 1373.604 531.7397 l 1380.161 531.7397 1384.095 531.7397
+1386.718 530.8053 c 1390.845 529.303 1394.097 526.0515 1395.599 521.924 c
+1396.243 520.333 1396.534 517.5988 1396.534 515.661 c 1396.534 513.7233 1396.243
+510.9891 1395.599 509.3981 c 1394.097 505.2705 1390.845 502.0191 1386.718
+500.5168 c 1384.095 499.5824 1380.161 499.5824 1373.604 499.5824 c 1307.502
+499.5824 l 1300.945 499.5824 1297.01 499.5824 1294.387 500.5168 c 1290.26
+502.0191 1287.008 505.2705 1285.506 509.3981 c 1284.862 510.9891 1284.572
+513.7233 1284.572 515.661 c 1284.572 517.5988 1284.862 520.333 1285.506 521.924
+c 1287.008 526.0515 1290.26 529.303 1294.387 530.8053 c 1297.01 531.7397 1300.945
+531.7397 1307.502 531.7397 c h 1307.502 531.7397 m f 1.1 w /Cs1 CS 0 0 0 SC
+q 1 0 0 -1 1284.572 531.7397 cm 22.92998 0 m 89.03192 0 l 95.58907 0 99.52337
+0 102.1462 0.9344070 c 106.2738 2.436707 109.5252 5.688124 111.0275 9.815659
+c 111.6716 11.40664 111.9619 14.14091 111.9619 16.07862 c 111.9619 18.01634
+111.6716 20.75061 111.0275 22.34159 c 109.5252 26.46913 106.2738 29.72054
+102.1462 31.22284 c 99.52337 32.15725 95.58907 32.15725 89.03192 32.15725
+c 22.92998 32.15725 l 16.37282 32.15725 12.43852 32.15725 9.815659 31.22284
+c 5.688124 29.72054 2.436707 26.46913 0.9344070 22.34159 c 0.2902539 20.75061
+0 18.01634 0 16.07862 c 0 14.14091 0.2902539 11.40664 0.9344070 9.815659 c
+2.436707 5.688124 5.688124 2.436707 9.815659 0.9344070 c 12.43852 0 16.37282
+0 22.92998 0 c h 22.92998 0 m S Q EMC /P << /MCID 260 >> BDC EMC /P << /MCID
+261 >> BDC /Cs1 cs 0 0 0 sc q 1 0 0 1 1294.529 509.954 cm BT -0.0109 Tc 20 0 0 20 0 0
+Tm /TT5 1 Tf [ (As) -11 (s) -11 (i) -11 (s) -15 (t) -2 (a) -11 (n) -11 (t)
+] TJ ET Q EMC /P << /MCID 262 >> BDC /Cs2 cs 0.9657699 0.9657699 0.9657699
+sc 901.3584 534.9179 m 921.4055 534.9179 l 927.9627 534.9179 931.897 534.9179
+934.5198 533.9835 c 938.6474 532.4812 941.8988 529.2298 943.4011 525.1022
+c 944.0452 523.5113 944.3355 520.777 944.3355 518.8393 c 944.3355 516.9016
+944.0452 514.1673 943.4011 512.5763 c 941.8988 508.4488 938.6474 505.1974
+934.5198 503.6951 c 931.897 502.7606 927.9627 502.7606 921.4055 502.7606 c
+901.3584 502.7606 l 894.8013 502.7606 890.867 502.7606 888.2441 503.6951 c
+884.1166 505.1974 880.8652 508.4488 879.3629 512.5763 c 878.7187 514.1673
+878.4285 516.9016 878.4285 518.8393 c 878.4285 520.777 878.7187 523.5113 879.3629
+525.1022 c 880.8652 529.2298 884.1166 532.4812 888.2441 533.9835 c 890.867
+534.9179 894.8013 534.9179 901.3584 534.9179 c h 901.3584 534.9179 m f q 1 0 0 -1 878.4285 534.9179
+cm 22.92998 0 m 42.97706 0 l 49.53422 0 53.46851 0 56.09138 0.9344070 c 60.21891
+2.436707 63.47033 5.688124 64.97263 9.815659 c 65.61678 11.40664 65.90704
+14.14091 65.90704 16.07862 c 65.90704 18.01634 65.61678 20.75061 64.97263
+22.34159 c 63.47033 26.46913 60.21891 29.72054 56.09138 31.22284 c 53.46851
+32.15725 49.53422 32.15725 42.97706 32.15725 c 22.92997 32.15725 l 16.37282
+32.15725 12.43852 32.15725 9.815659 31.22284 c 5.688124 29.72054 2.436707
+26.46913 0.9344070 22.34159 c 0.2902539 20.75061 0 18.01634 0 16.07862 c 0
+14.14091 0.2902539 11.40664 0.9344070 9.815659 c 2.436707 5.688124 5.688124
+2.436707 9.815659 0.9344070 c 12.43852 0 16.37282 0 22.92998 0 c h 22.92998
+0 m S Q EMC /P << /MCID 263 >> BDC EMC /P << /MCID 264 >> BDC /Cs1 cs 0 0
+0 sc q 1 0 0 1 888.3854 513.1322 cm BT -0.0004 Tc 20 0 0 20 0 0 Tm /TT5 1
+Tf [ (Us) -1 (er) ] TJ ET Q EMC /P << /MCID 265 >> BDC EMC /P << /MCID 266
+>> BDC q 1 0 0 1 889.8129 480.1752 cm BT 20 0 0 20 0 0 Tm /TT1 1 Tf [ (<)
+0.2 (a) -0.3 (c) 0.6 (t>) 0.2 ( ) -0.4 (<) 0.2 (a) -0.3 (c) 0.6 (t>) ] TJ
+ET Q q 1 0 0 1 889.8129 480.1752 cm BT 20 0 0 20 150.5926 0 Tm /TT1 1 Tf [
+( ) -0.4 (<) 0.2 (a) -0.3 (c) 0.6 (t>) 0.2 ( ) -0.4 ( ) -0.4 ( ) ] TJ ET Q
+q 1 0 0 1 889.8129 480.1752 cm BT 0.0004 Tc 20 0 0 20 226.0871 0 Tm /TT5 1
+Tf [ (Qu) 1 (e) 1 (s) -3 (t) 1 (io) 1 (n) ] TJ ET Q EMC /P << /MCID 267 >>
+BDC Q q 1018.2 478.8854 m 1018.2 482.2141 l 1036.809 482.2141 l 1036.809 478.8854
+l h W n 0 0 1920 1080 re W n /Cs3 cs 0 0 0 sc q 0 1 -1 0 1059.474 473.8532
+cm BT 26.20975 0 0 26.20975 0 25.3907 Tm /Tc2 1 Tf ("
+z
+1
+z
+2
+"
+z
+n
+t
+o
+t
+1
+"
+t
+i
+"
+"
+z
+1
+z
+2
+"
+z
+n
+'
+y
+0
+'
+y
+1
+'
+y
+i
+Donor Model 
+Former
+K/V
+MLP
+Adapter 
+Hidden State
+at Layer 
+Position k
+Soft Tokens
+Verbalizer Model 
+Embedding Layer
+Decoder Blocks 
+LM Head
+Frozen Transformer Block
+Frozen Transformer Block
+Text / Prompt Tokens
+Verbalizer Model 
+What does this  
+representation encode?
+Reconstructed Prefix Tokens
+CE Loss
+Backpropagate to update Adapter 
+ only
+Stage 1
+ Reconstruct Target Tokens
+Predicted Answer Tokens
+CE Loss
+Backpropagate to update Adapter 
+Update LoRA
+Verbalizer Model
+Stage 2
+ Instruction Following Alignment
+Answer 
+Target Output Tokens)
+Assistant
+User
+<act> <act>
+ <act>   
+Question
+Re) -17 (s) -17 (i) -16 (d)
+-17 (u) -17 (a) -17 (l) -16 ( ) -17 (A) 6 (d) -17 (d) ] TJ ET Q EMC /P <<
+/MCID 5 >> BDC 0.8542455 0.9118314 0.9643995 sc 802.6468 714.1468 m 1125.284
+714.1468 l 1128.873 714.1468 1131.026 714.1468 1132.461 713.5475 c 1134.531
+712.7943 1136.161 711.1642 1136.914 709.0949 c 1137.513 707.6594 1137.513
+705.5062 1137.513 701.9175 c 1137.513 689.6425 l 1137.513 686.0539 1137.513
+683.9006 1136.914 682.4652 c 1136.161 680.3958 1134.531 678.7657 1132.461
+678.0125 c 1131.026 677.4132 1128.873 677.4132 1125.284 677.4132 c 802.6468
+677.4132 l 799.0581 677.4132 796.9049 677.4132 795.4694 678.0125 c 793.4 678.7657
+791.7699 680.3958 791.0167 682.4652 c 790.4174 683.9006 790.4174 686.0539
+790.4174 689.6425 c 790.4174 701.9175 l 790.4174 705.5062 790.4174 707.6594
+791.0167 709.0949 c 791.7699 711.1642 793.4 712.7943 795.4694 713.5475 c 796.9049
+714.1468 799.0581 714.1468 802.6468 714.1468 c h 802.6468 714.1468 m f 2 w
+[ 4 4 ] 0 d q 1 0 0 -1 790.4174 714.1468 cm 12.22932 0 m 334.8664 0 l 338.4551
+0 340.6083 0 342.0438 0.5992911 c 344.1131 1.352476 345.7433 2.982591 346.4964
+5.05195 c 347.0957 6.487424 347.0957 8.640635 347.0957 12.22932 c 347.0957
+24.50428 l 347.0957 28.09296 347.0957 30.24617 346.4964 31.68165 c 345.7433
+33.75101 344.1131 35.38112 342.0438 36.13431 c 340.6083 36.7336 338.4551 36.7336
+334.8664 36.7336 c 12.22932 36.7336 l 8.640635 36.7336 6.487424 36.7336 5.05195
+36.13431 c 2.982591 35.38112 1.352476 33.75101 0.5992911 31.68165 c 0 30.24617
+0 28.09296 0 24.50428 c 0 12.22932 l 0 8.640635 0 6.487424 0.5992911 5.05195
+c 1.352476 2.982591 2.982591 1.352476 5.05195 0.5992911 c 6.487424 0 8.640635
+0 12.22932 0 c h 12.22932 0 m S Q EMC /P << /MCID 6 >> BDC EMC /P << /MCID
+7 >> BDC 0 0 0 sc q 1 0 0 1 799.6374 687.4546 cm BT 20 0 0 20 0 0 Tm /TT1
+1 Tf [ (F) 21.4 (e) -0.3 (e) -0.3 (d) -0.4 ( ) -0.4 (F) 21.4 (o) 0.6 (r) -10.1
+(w) 4.7 (a) -0.3 (r) 18 (d) -0.4 ( ) -0.4 (N) 0.2 (e) -0.3 (t) -21.5 (w) 13.1
+(o) 0.6 (r) -10.5 (k) -0.1 ( ) -0.4 (() 0.1 ( ) -0.4 (O) 0.2 (p) -0.4 (ti)
+0.3 (o) 0.6 (n) -0.1 (a) -0.3 (l) 0.3 ( ) -0.4 ()) ] TJ ET Q EMC /P << /MCID
+8 >> BDC 0.9917238 0.9139785 0.8604929 sc 807.0177 606.8411 m 1120.913 606.8411
+l 1124.502 606.8411 1126.655 606.8411 1128.09 606.2418 c 1130.16 605.4887
+1131.79 603.8585 1132.543 601.7892 c 1133.142 600.3537 1133.142 598.2005 1133.142
+594.6118 c 1133.142 488.1398 l 1133.142 484.5511 1133.142 482.3979 1132.543
+480.9624 c 1131.79 478.8931 1130.16 477.2629 1128.09 476.5098 c 1126.655 475.9105
+1124.502 475.9105 1120.913 475.9105 c 807.0177 475.9105 l 803.429 475.9105
+801.2758 475.9105 799.8403 476.5098 c 797.771 477.2629 796.1408 478.8931 795.3877
+480.9624 c 794.7884 482.3979 794.7884 484.5511 794.7884 488.1398 c 794.7884
+594.6118 l 794.7884 598.2005 794.7884 600.3537 795.3877 601.7892 c 796.1408
+603.8585 797.771 605.4887 799.8403 606.2418 c 801.2758 606.8411 803.429 606.8411
+807.0177 606.8411 c h 807.0177 606.8411 m f 3 w [] 0 d q 1 0 0 -1 794.7884 606.8411
+cm 12.22932 0 m 326.1246 0 l 329.7132 0 331.8665 0 333.3019 0.5992911 c 335.3713
+1.352476 337.0014 2.982591 337.7546 5.05195 c 338.3539 6.487424 338.3539 8.640635
+338.3539 12.22932 c 338.3539 118.7013 l 338.3539 122.29 338.3539 124.4432
+337.7546 125.8787 c 337.0014 127.9481 335.3713 129.5782 333.3019 130.3314
+c 331.8665 130.9307 329.7132 130.9307 326.1246 130.9307 c 12.22932 130.9307
+l 8.640635 130.9307 6.487424 130.9307 5.05195 130.3314 c 2.982591 129.5782
+1.352476 127.9481 0.5992911 125.8787 c 0 124.4432 0 122.29 0 118.7013 c 0
+12.22932 l 0 8.640635 0 6.487424 0.5992911 5.05195 c 1.352476 2.982591 2.982591
+1.352476 5.05195 0.5992911 c 6.487424 0 8.640635 0 12.22932 0 c h 12.22932
+0 m S Q EMC /P << /MCID 9 >> BDC EMC /P << /MCID 10 >> BDC 0 0 0 sc q 1 0 0 1 905.8541 583.7866
+cm BT 20 0 0 20 0 0 Tm /TT1 1 Tf [ (M) -0.1 (u) -0.2 (l) -11.1 (ti) 0.3 (-)
+-0.3 (H) -0.2 (e) -9.3 (a) -0.3 (d) -0.4 ( ) ] TJ ET Q EMC /P << /MCID 11
+>> BDC q 1 0 0 1 884.6651 562.1866 cm BT 20 0 0 20 0 0 Tm /TT1 1 Tf [ (C)
+-0.2 (r) 18 (o) 0.6 (s) 0.2 (s) 0.2 ( ) -0.4 (A) 30.7 (t) 21 (t) 8.8 (e) -0.3
+(n) -0.1 (ti) 0.3 (o) 0.6 (n) ] TJ ET Q EMC /P << /MCID 12 >> BDC 0.9003375
+0.8698061 0.9330850 sc 839.3122 826.2152 m 1080.688 826.2152 l 1084.276 826.2152
+1086.43 826.2152 1087.865 825.6159 c 1089.935 824.8628 1091.565 823.2326 1092.318
+821.1633 c 1092.917 819.7278 1092.917 817.5746 1092.917 813.9859 c 1092.917
+806.6332 l 1092.917 803.0445 1092.917 800.8913 1092.318 799.4559 c 1091.565
+797.3865 1089.935 795.7564 1087.865 795.0032 c 1086.43 794.4039 1084.276 794.4039
+1080.688 794.4039 c 839.3122 794.4039 l 835.7235 794.4039 833.5703 794.4039
+832.1349 795.0032 c 830.0655 795.7564 828.4354 797.3865 827.6822 799.4559
+c 827.0829 800.8913 827.0829 803.0445 827.0829 806.6332 c 827.0829 813.9859
+l 827.0829 817.5746 827.0829 819.7278 827.6822 821.1633 c 828.4354 823.2326
+830.0655 824.8628 832.1349 825.6159 c 833.5703 826.2152 835.7235 826.2152
+839.3122 826.2152 c h 839.3122 826.2152 m f q 1 0 0 -1 827.0829 826.2152 cm
+12.22932 0 m 253.6049 0 l 257.1936 0 259.3468 0 260.7822 0.5992911 c 262.8516
+1.352476 264.4817 2.982591 265.2349 5.05195 c 265.8342 6.487424 265.8342 8.640635
+265.8342 12.22932 c 265.8342 19.582 l 265.8342 23.17068 265.8342 25.32389
+265.2349 26.75937 c 264.4817 28.82873 262.8516 30.45884 260.7822 31.21203
+c 259.3468 31.81132 257.1936 31.81132 253.6049 31.81132 c 12.22932 31.81132
+l 8.640635 31.81132 6.487424 31.81132 5.05195 31.21203 c 2.982591 30.45884
+1.352476 28.82873 0.5992911 26.75937 c 0 25.32389 0 23.17068 0 19.582 c 0
+12.22932 l 0 8.640635 0 6.487424 0.5992911 5.05195 c 1.352476 2.982591 2.982591
+1.352476 5.05195 0.5992911 c 6.487424 0 8.640635 0 12.22932 0 c h 12.22932
+0 m S Q EMC /P << /MCID 13 >> BDC EMC /P << /MCID 14 >> BDC 0 0 0 sc q 1 0 0 1 855.1096 804.2987
+cm BT -0.0005 Tc 20 0 0 20 0 0 Tm /TT1 1 Tf [ (La) 18 (y) 18 (e) -1 (r) -11
+(Nor) -8 (m ) -1 (+ ) -1 (D) -1 (r) 18 (op) -1 (ou) -1 (t) ] TJ ET Q EMC /P
+<< /MCID 15 >> BDC EMC /P << /MCID 16 >> BDC q 1 0 0 1 865.231 539.9289 cm
+BT 20 0 0 20 0 0 Tm /TT1 1 Tf (Q
+K,V
+q
+1
+q
+2
+!
+q
+n
+La) 18 (y) 18 (e) -1 (r) -11 (Nor) -8 (m) ] TJ ET Q EMC /P
+<< /MCID 27 >> BDC 0.9963707 0.9583340 0.7907643 sc 1493.519 163.8709 m 1676.969
+163.8709 l 1680.557 163.8709 1682.711 163.8709 1684.146 163.2716 c 1686.216
+162.5184 1687.846 160.8883 1688.599 158.8189 c 1689.198 157.3835 1689.198
+155.2303 1689.198 151.6416 c 1689.198 134.0241 l 1689.198 130.4354 1689.198
+128.2822 1688.599 126.8467 c 1687.846 124.7773 1686.216 123.1472 1684.146
+122.394 c 1682.711 121.7947 1680.557 121.7947 1676.969 121.7947 c 1493.519
+121.7947 l 1489.931 121.7947 1487.777 121.7947 1486.342 122.394 c 1484.273
+123.1472 1482.643 124.7773 1481.889 126.8467 c 1481.29 128.2822 1481.29 130.4354
+1481.29 134.0241 c 1481.29 151.6416 l 1481.29 155.2303 1481.29 157.3835 1481.889
+158.8189 c 1482.643 160.8883 1484.273 162.5184 1486.342 163.2716 c 1487.777
+163.8709 1489.931 163.8709 1493.519 163.8709 c h 1493.519 163.8709 m f q 1 0 0 -1 1481.29 163.8709
+cm 12.22932 0 m 195.6788 0 l 199.2675 0 201.4207 0 202.8561 0.5992911 c 204.9255
+1.352476 206.5556 2.982591 207.3088 5.05195 c 207.9081 6.487424 207.9081 8.640635
+207.9081 12.22932 c 207.9081 29.84684 l 207.9081 33.43552 207.9081 35.58873
+207.3088 37.02421 c 206.5556 39.09357 204.9255 40.72368 202.8561 41.47687
+c 201.4207 42.07616 199.2675 42.07616 195.6788 42.07616 c 12.22932 42.07616
+l 8.640635 42.07616 6.487424 42.07616 5.05195 41.47687 c 2.982591 40.72368
+1.352476 39.09357 0.5992911 37.02421 c 0 35.58873 0 33.43552 0 29.84684 c
+0 12.22932 l 0 8.640635 0 6.487424 0.5992911 5.05195 c 1.352476 2.982591 2.982591
+1.352476 5.05195 0.5992911 c 6.487424 0 8.640635 0 12.22932 0 c h 12.22932
+0 m S Q EMC /P << /MCID 28 >> BDC EMC /P << /MCID 29 >> BDC 0 0 0 sc q 1 0 0 1 1516.624 135.3912
+cm BT -0.0167 Tc 20 0 0 20 0 0 Tm /TT1 1 Tf [ (Re) -17 (s) -17 (h) -17 (a)
+-17 (p) -17 (e) -17 ( ) -17 (L) -16 (a) 2 (y) 1 (e) -17 (r) ] TJ ET Q EMC
+/P << /MCID 30 >> BDC /Cs3 cs 0.8823529 0.9176471 0.8431373 sc 1493.519 105.0095
+m 1676.969 105.0095 l 1680.557 105.0095 1682.711 105.0095 1684.146 104.4102
+c 1686.216 103.657 1687.846 102.0269 1688.599 99.95757 c 1689.198 98.52209
+1689.198 96.36888 1689.198 92.7802 c 1689.198 75.16268 l 1689.198 71.574 1689.198
+69.42079 1688.599 67.98531 c 1687.846 65.91595 1686.216 64.28584 1684.146
+63.53265 c 1682.711 62.93336 1680.557 62.93336 1676.969 62.93336 c 1493.519
+62.93336 l 1489.931 62.93336 1487.777 62.93336 1486.342 63.53265 c 1484.273
+64.28584 1482.643 65.91595 1481.889 67.98531 c 1481.29 69.42079 1481.29 71.574
+1481.29 75.16268 c 1481.29 92.7802 l 1481.29 96.36888 1481.29 98.52209 1481.889
+99.95757 c 1482.643 102.0269 1484.273 103.657 1486.342 104.4102 c 1487.777
+105.0095 1489.931 105.0095 1493.519 105.0095 c h 1493.519 105.0095 m f q 1 0 0 -1 1481.29 105.0095
+cm 12.22932 0 m 195.6788 0 l 199.2675 0 201.4207 0 202.8561 0.5992911 c 204.9255
+1.352476 206.5556 2.982591 207.3088 5.05195 c 207.9081 6.487424 207.9081 8.640635
+207.9081 12.22932 c 207.9081 29.84684 l 207.9081 33.43552 207.9081 35.58873
+207.3088 37.02421 c 206.5556 39.09357 204.9255 40.72368 202.8561 41.47687
+c 201.4207 42.07616 199.2675 42.07616 195.6788 42.07616 c 12.22932 42.07616
+l 8.640635 42.07616 6.487424 42.07616 5.05195 41.47687 c 2.982591 40.72368
+1.352476 39.09357 0.5992911 37.02421 c 0 35.58873 0 33.43552 0 29.84684 c
+0 12.22932 l 0 8.640635 0 6.487424 0.5992911 5.05195 c 1.352476 2.982591 2.982591
+1.352476 5.05195 0.5992911 c 6.487424 0 8.640635 0 12.22932 0 c h 12.22932
+0 m S Q EMC /P << /MCID 31 >> BDC EMC /P << /MCID 32 >> BDC /Cs1 cs 0 0 0
+sc q 1 0 0 1 1507.444 77.64225 cm BT 20 0 0 20 0 0 Tm /TT1 1 Tf [ (L) 0.5
+(i) 0.3 (n) -0.1 (e) -9.3 (a) -0.3 (r) 0.2 ( ) -0.4 (P) 1.9 (r) 18 (o) 0.6
+(j) 0.2 (e) -0.3 (c) 0.6 (ti) 0.3 (o) 0.6 (n) ] TJ ET Q EMC /P << /MCID 33
+>> BDC EMC /P << /MCID 34 >> BDC q 1 0 0 1 825.1202 365.3312 cm BT -0.0005
+Tc 20 0 0 20 0 0 Tm /TT1 1 Tf [ (Le) -10 (a) -1 (r) -8 (n) -1 (a) -1 (b) -1
+(le) -1 ( ) ] TJ ET Q EMC /P << /MCID 35 >> BDC q 1 0 0 1 806.4728 340.7312
+cm BT 20 0 0 20 0 0 Tm /TT1 1 Tf [ (Qu) -0.2 (e) -0.3 (r) -15 (y) 0.1 ( )
+-0.4 (T) 93.1 (o) 0.6 (k) 22.4 (e) -0.3 (n) -0.1 (s) 0.2 ( ) ] TJ ET Q EMC
+/P << /MCID 36 >> BDC q 1 0 0 1 779.1982 316.1312 cm BT 20 0 0 20 0 0 Tm /TT1
+1 Tf [ (() 5.2 (o) 0.6 (n) -0.1 (e) -0.3 ( ) -0.4 (p) -0.4 (e) -0.3 (r) 0.2
+( ) -0.4 (s) 0.2 (o) 0.6 (f) 40.4 (t ) -0.4 (t) 8.8 (o) 0.6 (k) 22.4 (e) -0.3
+(n) -0.1 ()) ] TJ ET Q EMC /P << /MCID 37 >> BDC EMC /P << /MCID 38 >> BDC
+q 1 0 0 1 1123.586 319.0572 cm BT 0.0004 Tc 20 0 0 20 0 0 Tm /TT1 1 Tf (Input
+So) 0.6 (f) 40.4 (t ) -0.4 (T) 93.1 (o)
+0.6 (k) 22.4 (e) -0.3 (n) -0.1 (s) ] TJ ET Q EMC /P << /MCID 41 >> BDC Q q
+989.7583 308.4996 129.2504 33.80916 re W n /Cs1 cs 0.9295585 0.9493111 0.9875458
+sc 999.4546 339.8088 m 1109.312 339.8088 l 1111.424 339.8088 1112.691 339.8088
+1113.536 339.4562 c 1114.754 339.013 1115.713 338.0537 1116.156 336.836 c
+1116.509 335.9913 1116.509 334.7243 1116.509 332.6125 c 1116.509 318.1959
+l 1116.509 316.0842 1116.509 314.8171 1116.156 313.9724 c 1115.713 312.7547
+1114.754 311.7955 1113.536 311.3523 c 1112.691 310.9996 1111.424 310.9996
+1109.312 310.9996 c 999.4546 310.9996 l 997.3429 310.9996 996.0758 310.9996
+995.2311 311.3523 c 994.0134 311.7955 993.0542 312.7547 992.611 313.9724 c
+992.2583 314.8171 992.2583 316.0842 992.2583 318.1959 c 992.2583 332.6125
+l 992.2583 334.7243 992.2583 335.9913 992.611 336.836 c 993.0542 338.0537
+994.0134 339.013 995.2311 339.4562 c 996.0758 339.8088 997.3429 339.8088 999.4546
+339.8088 c h 999.4546 339.8088 m f 3 w 4 M /Cs3 CS 0.5215687 0.5568628 0.8235295
+SC q 1 0 0 -1 992.2583 339.8088 cm 7.19629 0 m 117.0541 0 l 119.1658 0 120.4329
+0 121.2776 0.3526502 c 122.4953 0.7958589 123.4545 1.755092 123.8977 2.972798
+c 124.2504 3.817497 124.2504 5.084544 124.2504 7.19629 c 124.2504 21.61287
+l 124.2504 23.72462 124.2504 24.99166 123.8977 25.83636 c 123.4545 27.05407
+122.4953 28.0133 121.2776 28.45651 c 120.4329 28.80916 119.1658 28.80916 117.0541
+28.80916 c 7.19629 28.80916 l 5.084544 28.80916 3.817497 28.80916 2.972798
+28.45651 c 1.755092 28.0133 0.7958589 27.05407 0.3526502 25.83636 c 0 24.99166
+0 23.72462 0 21.61287 c 0 7.19629 l 0 5.084544 0 3.817497 0.3526502 2.972798
+c 0.7958589 1.755092 1.755092 0.7958589 2.972798 0.3526502 c 3.817497 0 5.084544
+0 7.19629 0 c h 7.19629 0 m S Q EMC /P << /MCID 42 >> BDC Q q 1002.448 315.0698 19.00385 18.90072
+re W n /Cs1 cs 0.9999161 1 0.9998849 sc 1016.901 329.4348 m 1019.635 326.7206
+1019.635 322.3198 1016.901 319.6055 c 1014.167 316.8913 1009.733 316.8913
+1006.999 319.6055 c 1004.264 322.3198 1004.264 326.7206 1006.999 329.4348
+c 1009.733 332.1491 1014.167 332.1491 1016.901 329.4348 c h 1016.901 329.4348
+m f 3 w 4 M /Cs3 CS 0.4509804 0.4980392 0.7450981 SC q 1 0 0 -1 1004.948 331.4706
+cm 11.95303 2.035714 m 14.68746 4.749999 14.68746 9.150725 11.95303 11.86501
+c 9.218613 14.5793 4.785239 14.5793 2.050816 11.86501 c -0.6836055 9.150725
+-0.6836055 4.749999 2.050816 2.035714 c 4.785239 -0.6785713 9.218613 -0.6785713
+11.95303 2.035714 c h 11.95303 2.035714 m S Q EMC /P << /MCID 43 >> BDC Q
+q 1085.782 315.0698 19.00385 18.90072 re W n /Cs1 cs 0.9999161 1 0.9998849
+sc 1100.235 329.4348 m 1102.969 326.7206 1102.969 322.3198 1100.235 319.6055
+c 1097.5 316.8913 1093.067 316.8913 1090.333 319.6055 c 1087.598 322.3198
+1087.598 326.7206 1090.333 329.4348 c 1093.067 332.1491 1097.5 332.1491 1100.235
+329.4348 c h 1100.235 329.4348 m f 3 w 4 M /Cs3 CS 0.5176471 0.5607843 0.7764706
+SC q 1 0 0 -1 1088.282 331.4706 cm 11.95303 2.035714 m 14.68746 4.749999 14.68746
+9.150725 11.95303 11.86501 c 9.218613 14.5793 4.785239 14.5793 2.050816 11.86501
+c -0.6836055 9.150725 -0.6836055 4.749999 2.050816 2.035714 c 4.785239 -0.6785713
+9.218613 -0.6785713 11.95303 2.035714 c h 11.95303 2.035714 m S Q EMC /P <<
+/MCID 44 >> BDC Q q 1029.775 315.0698 19.00385 18.90072 re W n /Cs1 cs 0.9999161
+1 0.9998849 sc 1044.228 329.4348 m 1046.963 326.7206 1046.963 322.3198 1044.228
+319.6055 c 1041.494 316.8913 1037.06 316.8913 1034.326 319.6055 c 1031.591
+322.3198 1031.591 326.7206 1034.326 329.4348 c 1037.06 332.1491 1041.494 332.1491
+1044.228 329.4348 c h 1044.228 329.4348 m f 3 w 4 M /Cs1 CS 0.4264151 0.4896500
+0.7621674 SC q 1 0 0 -1 1032.275 331.4706 cm 11.95303 2.035714 m 14.68746
+4.749999 14.68746 9.150725 11.95303 11.86501 c 9.218613 14.5793 4.785239 14.5793
+2.050816 11.86501 c -0.6836055 9.150725 -0.6836055 4.749999 2.050816 2.035714
+c 4.785239 -0.6785713 9.218613 -0.6785713 11.95303 2.035714 c h 11.95303 2.035714
+m S Q EMC /P << /MCID 45 >> BDC Q q 1058.13 321.9796 m 1058.13 326.9006 l
+1076.46 326.9006 l 1076.46 321.9796 l h W n 0 0 1920 1080 re W n /Cs2 cs 0
+0 0 sc q 0 1 -1 0 1090.778 318.5636 cm BT 23 0 0 23 0 17.71045 Tm /Tc3 1 Tf
+(!
+c
+1
+c
+2
+!
+c
+m
+c
+1
+c
+2
+!
+c
+m
+q
+1
+q
+2
+!
+q
+n
+z
+1
+z
+2
+!
+z
+n
+!
+ L
+Residual Add
+Feed Forward Network ( Optional )
+Multi-Head 
+Cross Attention
+LayerNorm + Dropout
+LayerNorm
+Reshape Layer
+Linear Projection
+Learnable 
+Query Tokens 
+(one per soft token)
+Soft Tokens
+Residual Add
+Context
+ B a s e
+ R a n d .
+ +   b a s e
+ N o   L o R A
+ R a n d
+ +   L o R A
+ F T - L o R A
+ o n l y
+ F u l l
+ U A V
+ A b l a t i o n   v a r i a n t
+ 0 . 0
+ 0 . 1
+ 0 . 2
+ 0 . 3
+ S c o r e
+ 0 . 1 4 7
+ 0 . 1 1 4
+ 0 . 1 7 1
+ 0 . 3 1 8
+ 0 . 3 2 9
+ 0 . 3 2 8
+ 0 . 0 1 9
+ 0 . 0 1 5
+ 0 . 0 5 8
+ 0 . 1 4 3
+ 0 . 1 4 4
+ 0 . 2 6 2
+ 0 . 1 1 2
+ 0 . 1 0 4
+ 0 . 1 4 1
+ 0 . 1 7 9
+ 0 . 1 6 2
+ 0 . 2 3 3
+ T o k e n   F 1
+ C o m p
+ F a c t
+ G i s t
+ B a s e
+ R a n d .
+ +   b a s e
+ N o   L o R A
+ R a n d
+ +   L o R A
+ F T - L o R A
+ o n l y
+ F u l l
+ U A V
+ A b l a t i o n   v a r i a n t
+ 0 . 0
+ 0 . 1
+ 0 . 2
+ 0 . 3
+ S c o r e
+ 0 . 1 2 3
+ 0 . 1 0 4
+ 0 . 1 4 5
+ 0 . 2 9 7
+ 0 . 3 0 9
+ 0 . 3 0 8
+ 0 . 0 1 8
+ 0 . 0 1 5
+ 0 . 0 5 6
+ 0 . 1 4 1
+ 0 . 1 4 5
+ 0 . 2 6 5
+ 0 . 0 9 8
+ 0 . 0 9 5
+ 0 . 1 2 0
+ 0 . 1 5 5
+ 0 . 1 4 1
+ 0 . 2 0 7
+ R O U G E - L
+ C o m p
+ F a c t
+ G i s t
+ B a s e
+ R a n d .
+ +   b a s e
+ N o   L o R A
+ R a n d
+ +   L o R A
+ F T - L o R A
+ o n l y
+ F u l l
+ U A V
+ A b l a t i o n   v a r i a n t
+" 0 . 4
+" 0 . 2
+ 0 . 0
+ 0 . 2
+ 0 . 4
+ S c o r e
+ - 0 . 0 4 5
+ - 0 . 2 3 5
+ 0 . 0 4 5
+ 0 . 3 2 1
+ 0 . 3 4 5
+ 0 . 3 6 1
+ - 0 . 3 3 3
+ - 0 . 4 0 3
+ - 0 . 1 6 4
+ 0 . 1 9 0
+ 0 . 1 9 6
+ 0 . 4 0 2
+ - 0 . 0 1 9
+ - 0 . 1 9 5
+ 0 . 0 1 7
+ 0 . 1 5 1
+ 0 . 1 6 8
+ 0 . 2 8 2
+ B E R T S c o r e
+ C o m p
+ F a c t
+ G i s t
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 2 8
+ 0 . 3 0
+ 0 . 2 9 7
+ 0 . 2 8 4
+ 0 . 2 9 5
+ 0 . 2 8 4
+ 0 . 2 7 6
+ 0 . 2 8 0
+ T o k e n   F 1
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 2 7
+ 0 . 2 8
+ 0 . 2 9
+ 0 . 2 8 6
+ 0 . 2 7 0
+ 0 . 2 8 5
+ 0 . 2 7 4
+ 0 . 2 6 6
+ 0 . 2 6 9
+ R O U G E - L
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 2 8
+ 0 . 3 0
+ 0 . 2 9 0
+ 0 . 2 7 6
+ 0 . 2 9 3
+ 0 . 2 8 1
+ 0 . 2 7 2
+ 0 . 2 8 0
+ c h r F
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 3 6
+ 0 . 3 8
+ 0 . 3 7 9
+ 0 . 3 5 0
+ 0 . 3 7 7
+ 0 . 3 6 9
+ 0 . 3 5 4
+ 0 . 3 5 5
+ B E R T S c o r e
+ S e l f - d e c o d i n g
+ Q w e n 3 - 4 B   ( c r o s s )
+ T o k - F 1
+ R O U G E - L
+ c h r F
+ B E R T S c o r e
+ G e n e r a t i o n   m e t r i c
+ 0 . 2 6
+ 0 . 2 8
+ 0 . 3 0
+ 0 . 3 2
+ 0 . 3 4
+ 0 . 3 6
+ 0 . 3 8
+ S c o r e  !
+ 0 . 2 9 8
+ 0 . 2 8 7
+ 0 . 2 8 5
+ 0 . 3 5 6
+ 0 . 3 2 1
+ 0 . 3 0 8
+ 0 . 3 0 6
+ 0 . 3 7 4
+ w / o   S t a g e - 1
+ +   S t a g e - 1
+ 3
+ 9
+ 1 5
+ 2 1
+ 2 7
+ 3 3
+ L a y e r
+ 0 . 2 2 5
+ 0 . 2 5 0
+ 0 . 2 7 5
+ 0 . 3 0 0
+ 0 . 3 2 5
+ S c o r e
+ T o k e n - F 1
+ R o u g e L
+ c h r F + +
+ B E R T S c o r e
+ b e s t
+ 2 0 0
+ 4 2 2
+ 7 5 0
+ 9 5 1
+ Q A   s l o t s   ( k )
+ 0 . 2 7 5
+ 0 . 3 0 0
+ 0 . 3 2 5
+ 0 . 3 5 0
+ 0 . 3 7 5
+ S c o r e
+ T o k e n - F 1
+ R o u g e L
+ c h r F + +
+ B E R T S c o r e
+ b e s t
+ T o k - F 1
+ R O U G E - L
+ c h r F
+ B E R T S c o r e
+ G e n e r a t i o n   m e t r i c
+ 0 . 2 6
+ 0 . 2 8
+ 0 . 3 0
+ 0 . 3 2
+ 0 . 3 4
+ 0 . 3 6
+ 0 . 3 8
+ S c o r e  !
+ 0 . 2 9 7
+ 0 . 2 8 4
+ 0 . 2 7 9
+ 0 . 3 4 0
+ 0 . 3 0 2
+ 0 . 2 9 1
+ 0 . 2 8 8
+ 0 . 3 5 4
+ w / o   S t a g e - 1
+ +   S t a g e - 1
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 3 0
+ 0 . 3 1
+ 0 . 3 2
+ 0 . 3 0 7
+ 0 . 2 9 9
+ 0 . 3 1 1
+ 0 . 3 0 9
+ 0 . 3 0 0
+ 0 . 3 0 0
+ T o k e n   F 1
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 2 8
+ 0 . 3 0
+ 0 . 2 8 6
+ 0 . 2 7 6
+ 0 . 2 9 1
+ 0 . 2 8 9
+ 0 . 2 7 7
+ 0 . 2 7 7
+ R O U G E - L
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 2 7
+ 0 . 2 8
+ 0 . 2 9
+ 0 . 2 8 3
+ 0 . 2 7 4
+ 0 . 2 8 5
+ 0 . 2 8 4
+ 0 . 2 7 9
+ 0 . 2 8 0
+ c h r F
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 3 2
+ 0 . 3 4
+ 0 . 3 6
+ 0 . 3 5 6
+ 0 . 3 1 5
+ 0 . 3 5 0
+ 0 . 3 5 3
+ 0 . 3 3 3
+ 0 . 3 2 7
+ B E R T S c o r e
+ S e l f - d e c o d i n g
+ Q w e n 3 - 4 B   ( c r o s s )
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 2 6
+ 0 . 2 8
+ 0 . 3 0
+ 0 . 2 9 4
+ 0 . 2 6 1
+ 0 . 2 8 4
+ 0 . 2 6 2
+ 0 . 2 5 1
+ 0 . 2 5 1
+ T o k e n   F 1
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 2 6
+ 0 . 2 8
+ 0 . 3 0
+ 0 . 2 9 5
+ 0 . 2 6 1
+ 0 . 2 8 6
+ 0 . 2 6 5
+ 0 . 2 5 5
+ 0 . 2 5 6
+ R O U G E - L
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 2 8
+ 0 . 3 0
+ 0 . 3 0 3
+ 0 . 2 7 1
+ 0 . 3 0 4
+ 0 . 2 8 1
+ 0 . 2 6 5
+ 0 . 2 7 4
+ c h r F
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 4 0
+ 0 . 4 2
+ 0 . 4 2 1
+ 0 . 3 8 7
+ 0 . 4 2 3
+ 0 . 4 0 2
+ 0 . 3 8 7
+ 0 . 3 8 9
+ B E R T S c o r e
+ S e l f - d e c o d i n g
+ Q w e n 3 - 4 B   ( c r o s s )
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 3 0
+ 0 . 3 2
+ 0 . 2 8 8
+ 0 . 3 1 0
+ 0 . 2 9 3
+ 0 . 2 9 3
+ 0 . 2 9 7
+ 0 . 3 1 1
+ T o k e n   F 1
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 2 6
+ 0 . 2 8
+ 0 . 2 6 4
+ 0 . 2 8 3
+ 0 . 2 7 1
+ 0 . 2 7 0
+ 0 . 2 7 4
+ 0 . 2 8 4
+ R O U G E - L
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 2 8
+ 0 . 3 0
+ 0 . 2 7 1
+ 0 . 2 8 8
+ 0 . 2 7 8
+ 0 . 2 7 7
+ 0 . 2 7 7
+ 0 . 2 9 2
+ c h r F
+ L l a m a - 3 . 1 - 8 B
+ G e m m a - 3 - 4 B
+ G e m m a - 3 - 1 2 B
+ 0 . 3 1
+ 0 . 3 2
+ 0 . 3 3
+ 0 . 3 1 7
+ 0 . 3 2 1
+ 0 . 3 1 1
+ 0 . 3 1 9
+ 0 . 3 1 1
+ 0 . 3 2 4
+ B E R T S c o r e
+ S e l f - d e c o d i n g
+ Q w e n 3 - 4 B   ( c r o s s )
+ 0 . 6 B
+ 4 B
+ 8 B
+ 1 4 B
+ D e c o d e r   s i z e
+ 0 . 2 2
+ 0 . 2 4
+ 0 . 2 6
+ 0 . 2 8
+ 0 . 3 0
+ 0 . 3 2
+ T o k e n - F 1
+ C l a s s i f i c a t i o n
+ G i s t
+ F a c t
+ 0 . 6 B
+ 4 B
+ 8 B
+ 1 4 B
+ D e c o d e r   s i z e
+ 0 . 2 2
+ 0 . 2 4
+ 0 . 2 6
+ 0 . 2 8
+ 0 . 3 0
+ R o u g e L
+ C l a s s i f i c a t i o n
+ G i s t
+ F a c t
+ 0 . 6 B
+ 4 B
+ 8 B
+ 1 4 B
+ D e c o d e r   s i z e
+ 0 . 2 4
+ 0 . 2 6
+ 0 . 2 8
+ 0 . 3 0
+ c h r F + +
+ C l a s s i f i c a t i o n
+ G i s t
+ F a c t
+ 0 . 6 B
+ 4 B
+ 8 B
+ 1 4 B
+ D e c o d e r   s i z e
+ 0 . 3 0
+ 0 . 3 5
+ 0 . 4 0
+ B E R T S c o r e
+ C l a s s i f i c a t i o n
+ G i s t
+ F a c t
+ B a s e
+ R a n d .
+ +   b a s e
+ N o   L o R A
+ R a n d
+ +   L o R A
+ F T - L o R A
+ o n l y
+ F u l l
+ U A V
+ A b l a t i o n   v a r i a n t
+ 0 . 0
+ 0 . 1
+ 0 . 2
+ 0 . 3
+ S c o r e
+ 0 . 2 1 2
+ 0 . 1 4 8
+ 0 . 2 3 1
+ 0 . 2 9 4
+ 0 . 3 0 7
+ 0 . 3 0 1
+ 0 . 0 5 7
+ 0 . 0 4 1
+ 0 . 1 0 8
+ 0 . 1 6 5
+ 0 . 1 6 4
+ 0 . 2 8 1
+ 0 . 1 6 6
+ 0 . 1 4 8
+ 0 . 1 9 9
+ 0 . 1 7 5
+ 0 . 1 7 5
+ 0 . 2 2 6
+ c h r F
+ C o m p
+ F a c t
+ G i s t
+ 0
+ 2 0 0 0
+ 4 0 0 0
+ S t e p
+ 1 . 8
+ 2 . 0
+ 2 . 2
+ L o s s
+ L 3
+ L 9
+ L 1 5
+ L 2 1
+ L 2 7
+ L 3 3
+ v a l
+ t r a i n
+ 3
+ 9
+ 1 5
+ 2 1
+ 2 7
+ 3 3
+ L a y e r
+ 0 . 0 0
+ 0 . 2 5
+ 0 . 5 0
+ 0 . 7 5
+ 1 . 0 0
+ T o k e n - F 1
+ b e s t
+ 3
+ 9
+ 1 5
+ 2 1
+ 2 7
+ 3 3
+ L a y e r
+ 0 . 0 0
+ 0 . 2 5
+ 0 . 5 0
+ 0 . 7 5
+ 1 . 0 0
+ c h r F + +
+ b e s t
+ 3
+ 9
+ 1 5
+ 2 1
+ 2 7
+ 3 3
+ L a y e r
+ 0 . 0 0
+ 0 . 2 5
+ 0 . 5 0
+ 0 . 7 5
+ 1 . 0 0
+ R o u g e L
+ b e s t
+ 3
+ 9
+ 1 5
+ 2 1
+ 2 7
+ 3 3
+ L a y e r
+" 0 . 5
+ 0 . 0
+ 0 . 5
+ 1 . 0
+ B E R T S c o r e
+ b e s t
+ 0
+ 1 0 0 0
+ 2 0 0 0
+ 3 0 0 0
+ 4 0 0 0
+ S t e p
+ 1 . 6
+ 1 . 8
+ 2 . 0
+ L o s s
+ 2 0 0 k
+ 5 0 0 k
+ 7 5 0 k
+ f u l l q a
+ v a l
+ t r a i n
+ 2 0 0
+ 5 0 0
+ 7 5 0
+ f u l l q a
+ Q A   s l o t s   ( k )
+ 0 . 0 0
+ 0 . 2 5
+ 0 . 5 0
+ 0 . 7 5
+ 1 . 0 0
+ T o k e n - F 1
+ b e s t
+ 2 0 0
+ 5 0 0
+ 7 5 0
+ f u l l q a
+ Q A   s l o t s   ( k )
+ 0 . 0 0
+ 0 . 2 5
+ 0 . 5 0
+ 0 . 7 5
+ 1 . 0 0
+ R o u g e L
+ b e s t
+ 2 0 0
+ 5 0 0
+ 7 5 0
+ f u l l q a
+ Q A   s l o t s   ( k )
+ 0 . 0 0
+ 0 . 2 5
+ 0 . 5 0
+ 0 . 7 5
+ 1 . 0 0
+ c h r F + +
+ b e s t
+ 2 0 0
+ 5 0 0
+ 7 5 0
+ f u l l q a
+ Q A   s l o t s   ( k )
+" 1 . 0
+" 0 . 5
+ 0 . 0
+ 0 . 5
+ 1 . 0
+ B E R T S c o r e
+ b e s t

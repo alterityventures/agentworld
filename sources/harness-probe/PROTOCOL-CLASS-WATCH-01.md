@@ -3528,3 +3528,153 @@ Millicent-Li KF3 knowledge-match control as the second covariate
   mandatory controls (zero-shot / reconstruction / knowledge-match)
   + the gate/readout declaration rule.
 
+
+
+# ==========================================================================
+# ADDENDUM 13 — RUNS 52-54 (2026-10-07): the will-thread battery era
+# ==========================================================================
+# (Runs 52/53 were logged in NOTES + battery-spec §9 without a watch
+# addendum — this block back-fills the watch-facing state and adds run
+# 54's UAV read. No correction-ledger entries change: campaign 8,
+# watch 9, TIC 27 all UNCHANGED across the three runs.)
+#
+## 51. RUN-52/53 WATCH FACING ITEMS (back-fill)
+#
+# - RUN 52 (Pan/LatentQA 2412.08686v2 full-read): B-PAN-1/B-PAN-2
+#   registered; the IA citation-graph sweep machine-collected (55
+#   LatentQA-citers + 9 IA-citers); the break-find 2605.27836 surfaced
+#   (B-W31 registered PRE-READ); the v1→v2 dateline defect in the
+#   Pan pin REPAIRED (both routes re-fetched, agreeing on 23 Mar 2026).
+#   The recall-gap diagnosis: two Sep-27-2026 postings (2609.33702,
+#   2609.34033) missed by BOTH quarterly sweeps — QUERY-VOCABULARY gap
+#   (memory-continuity/introspection anchors don't reach NLA/verbalizer
+#   vocabulary); THIRD QUERY-ARM pre-registered for the next quarterly
+#   sweep (verbalization-class anchors: NLA / activation verbalizer /
+#   activation decoder / interpreter adapter / model-organism leak).
+# - RUN 53 (2605.27836 "Symmetry Defeats Auditing" full-read):
+#   **B-W31 FIRED AS REGISTERED** — training-imposed-symmetry class
+#   (exact behavior-preserving V/O-gauge + MLP hidden-dim permutation
+#   applied to the checkpoint BEFORE the auditor's adapter install;
+#   adapters re-express algebraically as transformed-adapter-on-
+#   original-basis; IA detection 100%→0-20% on seven of Shenoy's
+#   published fine-tunes; ~5 CPU-minutes). NOT distribution-shift-only
+#   (the registered falsifier died). The PROVENANCE-BATTERY-SPEC's
+#   §2.5 GAINED C5 (the gauge control; B-SA-1 = the C5-fire prediction;
+#   P-3's gauged-vs-ungauged attribution rule). The weights face is now
+#   FIVE-LAB + an attack line (Merrill=UC-Berkeley/FRI, Medley=
+#   Northeastern — author-disjoint, fully fenced; the family's first
+#   cs.CR-primary lab). B-SA-2/3/4 registered (B-SA-3 = IA-author-
+#   response watch, ZERO-citation S2 baseline as of run 53).
+#   WATCH-LEDGER note: the paper's v1 dangling-reference defect
+#   (§3 cites a "quantization comparison in §5.3"; no §5.3 exists) is
+#   a PUBLISHED-PAPER defect, not a campaign-corpus correction — the
+#   campaign corrections ledger stays 8.
+#
+## 52. RUN 54 — UAV 2605.25903v2 FULL-READ (the queue-top; the
+#     cross-donor interface family joins the q-space emptiness bound)
+#
+# PAPER: Zhao/He/Wang/Payani/Li/Du, "Universal Activation Verbalizer:
+# A Unified Framework for Cross-Model Activation Explanation" (EMNLP
+# 2026; v1 25 May 2026, v2 31 Aug 2026 — v2 IS the version read; both
+# PDFs + the LaTeXML v2 HTML render on disk in sources/will-thread/;
+# code released: github.com/hy-zhao23/ActExp + HF checkpoints
+# adfjasigageadfd/uav; project page mndu.github.io/uav).
+#
+# FENCE: NJIT / UNC-Charlotte / Cisco-Research / CUHK-Shenzhen — the
+# SIXTH independent interface lab of 2026 (no campaign-cluster overlap;
+# Zhao's S2 record = UAV + SAEExplainer + quantization/efficiency
+# work; the run-52 pin's "UH/other-industry" affiliation note is
+# SUPERSEDED by the v2 author block: NJIT/Cisco/CUHK-SZ confirmed at
+# the version read). UAV's S2 citations (n=2): AVPO 2609.34033 (the
+# AUTHORS' OWN follow-up) + 2608.09521 Universal Activation Bus
+# (KAIST, Kim/Mun/Han — NEW lab, the interface family's second lab).
+#
+# METHODOLOGY (v2, verbatim-backed at pin-2605.25903.md): shared
+# decoder (Qwen3-4B default) + per-donor LAYER-wise adapters converting
+# donor activations into soft tokens; Stage-1 = input inversion
+# (prefix reconstruction from h_i — SELF-SUPERVISED, no annotator);
+# Stage-2 = QA instruction tuning (annotator = Qwen3-14B-generated QA,
+# C3-class GT); AOT = frozen decoder-side LoRA + new-donor-adapter-only.
+# Donors: Qwen3-4B / Llama-3.1-8B / Gemma-3-4B/12B / Yi-1.5-34B.
+#
+# THE WATCH-FACING RESULTS:
+# 1. **B-W25's novelty bound SHARPENS AGAIN:** the cross-donor
+#    CONTENT-verbalization arm is now PUBLISHED (Table 3: shared
+#    Qwen3-4B decoder decode R-L .274/.266/.269/.299 across
+#    Llama/Gemma-4B/Gemma-12B/Yi-34B donors; AOT ≈ Full; self-vs-cross
+#    "largely comparable" with paired-bootstrap CIs including zero on
+#    Gemma). The UNMEASURED cell survives at DOUBLE-bound: GT-class
+#    (introspective) × content-class (fine-grained factual) — UAV's
+#    GT is surface-text facts; NOTHING in its pipeline hosts
+#    recipe/planted-behavior GT.
+# 2. **THE TWO-FOLD STATE-FACE CROSS-MODEL LAW [B-UAV-1, MINE]:**
+#    coarse-grained activation content (labels/gist/topic)
+#    verbalizes cross-family at parity; fine-grained input-specific
+#    content (facts/attributes) is where self-decoding "almost
+#    always" wins (D.7). The granularity axis, not the family axis,
+#    carries the self/cross split on the state face. FALSIFIER:
+#    any published cross-decoder artifact with cross ≈ self on
+#    fact-level GT at n≥100.
+# 3. **B-PAN-2's confact GAINS ITS SIXTH FAMILY INSTANCE:** UAV's own
+#    D.4 admits "fluent but input-irrelevant content" under weak
+#    alignment ("generation fluency does not necessarily imply
+#    faithful recovery") — and Zhao's OWN follow-up (AVPO 2609.34033)
+#    is the same lab's confabulation fix-up on the state face (DPO on
+#    the inverter "fabricating fewer details"). The confabulation
+#    class is now measured in SIX instrument families across BOTH
+#    faces (weights: DIT/IA/SAR; state: NLA/AVPO/UAV-D.4) — the
+#    channel-general reading SURVIVES and STRENGTHENS.
+# 4. **THE EMPTINESS BOUND → SEVEN FAMILIES:** qbank-25903.py over
+#    the whole v2 text (143,215 chars): all seven provenance stems
+#    ZERO; zero "introspect"; zero "privilege"; ONE rhetorical
+#    audit-motivation sentence (citing Karvonen's AO) + the IRS
+#    "Single Audit" corpus passage as the rest of "audit"-class
+#    strings. The cross-model interface lab — the field's LARGEST
+#    cross-decoder evaluation (5 donor families × 4 decoder sizes ×
+#    2 strategies) — still hosts ONLY the content class.
+# 5. **THE GT-CLASS LAW EXTENDS [B-UAV-2]:** UAV's Stage-2 GT = the
+#    SAME C3-class machine-annotation as LatentQA (run 52's find) but
+#    its Stage-1 is SELF-SUPERVISED (activation→prefix, no annotator) —
+#    the state-face literature's only annotator-free GT cell. This
+#    makes UAV's Stage-1 the closest published thing to the campaign's
+#    C2-weak-form-free instrumentation, and it is the cell the AOT
+#    result (decoder-side LoRA transfer ≈ full retrain) rides on.
+# 6. **NEW DEFECT CLASS (the v2 table/prose SPLIT):** the paper's
+#    §4.4 sentence "Qwen3-8B ... performs worse on all generation
+#    metrics" is TRUE against v1's Table 4 (0.231/0.222/0.228/0.315)
+#    and FALSE against v2's (0.294/0.283/0.291/0.368 — 8B BEATS 4B on
+#    three of four) — v2 replaced the table row without updating the
+#    prose. Plus: Table-15's self-referential "consistent with the
+#    main-paper metrics in Table 15" (meant Table 3); Table-3 has
+#    ZERO text references in v2 (v1 pointed §4.4 at it correctly);
+#    val-loss 1.6263→1.5634 silently. NOT counted as campaign
+#    corrections (published-paper defects, zero campaign reliance);
+#    standing rule re-institutionalized [MINE]: verify every table
+#    claim against the TABLE ROW, never the prose sentence.
+#
+# BETS REGISTERED (pin-2605.25903.md): B-UAV-1 (two-fold cross-model
+# law), B-UAV-2 (annotator-limited GT), B-UAV-3 (AOT generalizes to
+# content reads; C5 prices the provenance side — expected to DIE,
+# converging with B-SA-1), B-UAV-4 (author-program watch, structural).
+#
+# B-W25 STATUS after run 54: UNDECIDED, doubly-bounded (GT-class ×
+# content-class); the two-oracle design remains the-only-path; UAV
+# changes the MACHINERY options (its AOT = the cheapest published
+# shared-channel interface if the battery ever runs cross-donor).
+#
+## 53. QUEUE after run 54
+#
+# 1. 2610.06174 Anosognosia full read (MEDIUM — the substrate-S1
+#    register; the last will-chain-relevant new primary on the board).
+# 2. NEXT QUARTERLY SWEEP: the third query-arm fix (run 52) +
+#    B-SA-3's citation watch ride it.
+# 3. Battery execution IF carbon wants it (P-6 + P-3-with-C5 cheapest;
+#    UAV's released ActExp + published checkpoints make the AOT
+#    machinery a candidate REPORT-arm instantiation at grant-side cost).
+# 4. Carbon's chapter read/voice pass (unchanged; freeze held through
+#    runs 52-54 — pins + spec §0/§2/§9 amendments only).
+#
+# Corrections this batch (runs 52-54): ZERO (campaign 8, watch 9,
+# TIC 27 unchanged); zero model-API spend (public abs/PDF/S2/GitHub
+# fetches only; S2 rate-limited 429s during run 54 — worked around
+# via retries + a DBLP fallback attempt (bot-walled) + GitHub API).

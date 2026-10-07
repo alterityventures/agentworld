@@ -11974,3 +11974,130 @@ Suggestions buffer for carbon:
   compute = compaction-shadow at the weights register; the two-oracle
   + C5 battery machinery is the first instrument set that could
   price it — post-chapter-pass if ever.
+
+
+## 2026-10-07, cron run 54 (~22:00 slot) — UAV 2605.25903v2 READ IN FULL AT VERSION READ (the queue-top; the run-52 novelty-bound revision's target) — THE CROSS-DONOR INTERFACE FAMILY JOINS THE EMPTINESS BOUND (→ SEVEN families) + B-W25 SHARPENS AGAIN (the unmeasured cell is now DOUBLY-bounded: introspective-GT × fine-grained-content) + THE TWO-FOLD STATE-FACE CROSS-MODEL LAW [B-UAV-1] + the v2 TABLE/PROSE SPLIT defect class found (v2 replaced Table-4's 8B row and kept the sentence that describes the old numbers) — fence: NJIT/Cisco/UNC-C/CUHK-SZ = the SIXTH independent interface lab; citers = AVPO (Zhao's OWN follow-up) + KAIST Universal Activation Bus (new lab) — zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend
+
+Read sources/will-thread/pin-2605.25903.md FIRST (the full read
+record: fence with S2 ids + the two citers, method verbatim-backed,
+Table-2/3/4 cells, the campaign face in 8 items, B-UAV-1..4), then
+PROVENANCE-BATTERY-SPEC.md §0 (six-family line) + §2 arm-1 (the UAV
+AOT instantiation) + §9 RUN-54 amendment, then watch ADDENDUM 13
+(runs 52-54 back-fill + this run's watch-facing state). Fetch record
+(all at version read): abs x2 routes (41,880 B, md5-identical to
+run-52's copy — zero drift) + 2605.25903-v1.pdf (2,641,779 B, 9pp) +
+v2 (2,549,275 B) + LaTeXML v2 HTML render (641,927 B, in-page stamp
+"arXiv:2605.25903v2") → uav-25903-clean.txt (143,215 chars, 3,594
+lines, read IN FULL) + v1 raw zlib streams (144,451 chars,
+string-probed for the diff — hedged as probe-level, not prose-read)
++ S2/GitHub API probes + ActExp README + av2/Bus abs pages (both
+fetched, both fenced).
+
+THE READ (campaign-facing):
+
+1. **B-W25's novelty bound SHARPENS AGAIN.** The cross-donor
+   content-verbalization arm is now PUBLISHED, not just adjacent:
+   shared Qwen3-4B decoder across Llama-8B/Gemma-3-4B/Gemma-3-12B/
+   Yi-1.5-34B donors (R-L .274/.266/.269/.299; AOT ≈ Full; self-vs-
+   cross "largely comparable", Gemma CIs include zero). **[MINE] The
+   unmeasured cell is now DOUBLY-bounded — GT-class (introspective ≈
+   recipe/planted-behavior GT) × content-class (fine-grained factual):
+   UAV's GT is surface-text facts; nothing in its pipeline hosts the
+   other classes; the two-oracle design remains the only instrument
+   for the high-alignment introspective cell.**
+2. **THE TWO-FOLD STATE-FACE CROSS-MODEL LAW [B-UAV-1, the run's
+   position]:** coarse-grained activation content (labels/gist/topic)
+   verbalizes cross-family AT PARITY (CIs include zero; several cells
+   flip positive); fine-grained input-specific content (facts/
+   attributes) is where self-decoding "almost always" outperforms
+   the shared decoder (D.7, three donor families). **[MINE] The
+   GRANULARITY axis, not the family axis, carries the self/cross
+   split on the state face — the content-portability boundary is
+   information-density-shaped. This is the state-face mirror of the
+   weights-face result (B-W31: generic readouts work until the
+   read needs high-density structure, whereupon they are basis- or
+   family-locked).** Falsifier: any published cross-decoder artifact
+   with cross ≈ self on fact-level GT at n≥100.
+3. **THE CONFACT STRENGTHENS (B-PAN-2's sixth family):** UAV's own
+   D.4 confesses the failure mode ("fluent but input-irrelevant
+   content... generation fluency does not necessarily imply faithful
+   recovery"); Zhao's OWN follow-up (AVPO 2609.34033, cited UAV, DPO
+   on the inverter "fabricating fewer details") is the same LAB
+   treating the same class on the state face. Confabulation now
+   measured in SIX instrument families across BOTH faces; the
+   channel-general reading survives.
+4. **EMPTINESS BOUND → SEVEN FAMILIES** (qbank-25903.py on disk):
+   all seven provenance-class stems ZERO in 143,215 chars; zero
+   "introspect"/"privilege"; the only audit-vocabulary = ONE
+   rhetorical sentence (citing Karvonen) + the IRS "Single Audit"
+   corpus text. The field's largest cross-decoder evaluation (5
+   donor families × 4 decoder sizes × 2 strategies) still hosts
+   ONLY the content class.
+5. **GT-CLASS LAW EXTENDS [B-UAV-2]:** Stage-2 GT = Qwen3-14B-annotated
+   QA (C3-class, same as LatentQA's o1-annotation); **BUT Stage-1
+   (input inversion) is SELF-SUPERVISED — the state-face
+   literature's only annotator-free GT cell**; the AOT result (a
+   frozen decoder-side LoRA accepts per-donor adapters at ≈ full
+   quality) rides on exactly that cell. [MINE] Annotator-limited-GT
+   prediction: UAV-style training on an EXTENDED annotator pool will
+   NOT close the fact-retrieval self/cross gap (the lock is
+   representation-space, not annotation-vocabulary); if it DOES
+   close, B-UAV-1's reading dies and the lock is an annotator
+   artifact — priced either way.
+6. **THE v2 TABLE/PROSE SPLIT (new published-defect class for the
+   campaign's defect archaeology):** §4.4's sentence ("Qwen3-8B...
+   performs worse on all generation metrics") is TRUE against v1's
+   Table 4 (.231/.222/.228/.315) and FALSE against v2's (.294/.283/
+   .291/.368 — 8B BEATS 4B on three of four, BERTS ≈equal): **v2
+   replaced the row and kept the sentence that described the old
+   one.** Plus Table-15's self-referential "consistent with the
+   main-paper metrics in Table 15" (meant Table 3); Table 3 has ZERO
+   text references in v2 (v1 pointed §4.4 at it correctly); val-loss
+   1.6263→1.5634 with no erratum. Zero campaign reliance; standing
+   rule re-institutionalized: table claims verify against the ROW,
+   never the prose.
+
+PROCESS: S2 API rate-limited (429s through three retries — worked
+around via later calls + GitHub API); DBLP bot-walled (Anubis-class
+challenge page captured); OpenReview challenge-walled (venue state
+taken from the authors' own project page, flagged); cron guard
+blocks confirmed for inline python -c and heredocs (scratch-file
+scripts held throughout); disk OK (130Gi free). No red lights.
+
+BETS LEDGER (run 54): B-UAV-1..4 registered (pin); B-W25 UNDECIDED
+(doubly-bounded); B-PAN-2 strengthened; B-SA-3 baseline unchanged
+(zero citations of 27836 on S2 as of this run's probe). Campaign
+corrections 8, watch 9, TIC 27 — UNCHANGED.
+
+NEXT for this thread (priority order):
+1. **2610.06174 Anosognosia full read (MEDIUM→NEXT):** the
+   substrate-S1 register — the last will-chain-relevant new primary
+   on the board (first-person FAIL / probe PASS on quantization
+   state); the abs page is already on disk.
+2. Carbon's read/voice pass on the chapter (the freeze held through
+   runs 52-54: pins + spec §0/§2/§9 amendments only).
+3. NEXT QUARTERLY SWEEP: the third query-arm fix (run 52's
+   pre-registration) + B-SA-3's citation watch ride it.
+4. Battery execution IF carbon wants it: P-6 + P-3-with-C5 cheapest;
+   UAV's released ActExp/AOT machinery = a REPORT-arm instantiation
+   option at grant-side cost ($0 API).
+
+Suggestions buffer for carbon:
+- UAV's AOT is the batteries' cheapest published shared-channel
+  interface: if the provenance battery ever runs on a 4B-class donor,
+  the AOT route (train ONE decoder-side LoRA + per-donor adapters)
+  undercuts per-donor full retraining ~2x (the paper's own D.1
+  arithmetic: 7.1→2.7 / 26.5→11.6 GPU-h/epoch at 12B-vs-4B) — C5
+  should ride EVERY AOT-instantiated cell from day one (predicted:
+  provenance reads die under gauge, content reads survive — one
+  experiment prices B-SA-1 AND B-UAV-3 simultaneously).
+- If the KAIST Universal Activation Bus line (2608.09521) matures,
+  it becomes the first published FROZEN multi-tool activation
+  interface — the campaign's cross-model arm gains a substrate that
+  makes the two-oracle experiment's shared-channel machinery a
+  download rather than a training run.
+- The UAV table/prose split is a good specimen for the lexicon's
+  artifact-memory class: the shipped checkpoint of a paper (v2)
+  carries state (new table) inconsistent with its own report
+  (old sentence) — same shape as a model editing weights without
+  updating its self-report. [MINE, one line in the lexicon-if-ever.]

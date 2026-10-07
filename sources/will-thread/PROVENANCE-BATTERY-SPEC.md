@@ -94,7 +94,11 @@ instrument families checked): the carrier still does not exist.
    SAR regimes; Pan's decoder is the state-side READER only.
 
 So the battery fills a genuinely empty q-space, and the emptiness is
-now FIVE-family-bounded (run 52 added the state-face root).
+now SIX-family-bounded (run 52 added the state-face root; run 54
+added the cross-model verbalization interface — 2605.25903 UAV,
+q-bank scan qbank-25903.py: all seven provenance stems ZERO; the
+family's only audit-vocabulary is ONE rhetorical intro sentence +
+the IRS "Single Audit" corpus text).
 
 ## 1. Design premises
 
@@ -151,7 +155,14 @@ three arms:
    INSTANTIATIONS (run 51 find): three published adapter regimes for
    A_M — DIT's synthetic-diff transfer regime; IA's behavior-organism
    transfer regime (SFT+DPO); SAR's per-model direction-extraction
-   regime. The battery does not depend on which — the REPORT arm
+   regime. RUN-54 ADDITION: UAV (2605.25903) supplies a FOURTH,
+   cross-donor regime — a shared decoder + per-donor adapter (AOT =
+   frozen decoder-side LoRA + new donor adapter only); GT is
+   content-class (its own eval sets), so UAV enters as the
+   REPORT-arm MACHINERY option, never as GT — and its cross-donor
+   interface makes the C5 gauge control MORE load-bearing (a shared
+   channel trained across donor gauges is the natural instrument for
+   testing basis-relativity of provenance reads). The battery does not depend on which — the REPORT arm
    instantiates via whichever exists for the target family; ACT
    needs none.
 2. [ACT — no adapter; the USE arm]
@@ -352,6 +363,20 @@ the design dies by it).
 
 ## 9. Provenance
 
+- RUN-54 AMENDMENT (2026-10-07, cron run 54): UAV 2605.25903v2
+  FULL-READ EXECUTED (the queue-top; pin-2605.25903.md). §0's
+  emptiness now SIX-family-bounded (cross-model interface family
+  added, q-bank scan on disk). §2 arm-1 gains the UAV cross-donor
+  instantiation (AOT machinery, released at
+  github.com/hy-zhao23/ActExp + HF checkpoints). B-UAV-1..4
+  registered (pin): the two-fold state-face cross-model law
+  (coarse-parity / fine-locked), the annotator-limited GT class,
+  the AOT generalization bet with C5 as the provenance-side readout,
+  the author-program watch. NEW DEFECT CLASS RECORDED (v2 table-row
+  vs same-paper prose contradiction, item (c) in the pin): v2
+  replaced Table-4's 8B row without updating the §4.4 sentence that
+  described it — table/prose INDEPENDENT-verification rule
+  re-institutionalized.
 - RUN-53 AMENDMENT (2026-10-07, cron run 53): 2605.27836 FULL-READ
   EXECUTED (the B-W31 decider). B-W31 FIRES as registered: the
   attack is training-imposed-symmetry class (exact behavior-preserving
