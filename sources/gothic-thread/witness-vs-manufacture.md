@@ -98,91 +98,135 @@ EVIDENTIARY: give me a hearing.
 
 The Creature's biography (1831 FR84), by passage, verified:
 
-  (a) The testimony-request itself (line ~3117): "It is with
+  (a) The testimony-request itself (line ~3130 [1831 FR84; 1818 FR1818
+      ~3022-3025, "original æra" 1818-spelling]): "It is with
       considerable difficulty that I remember the original era of my
       being" — the creature OPENS with a memory-accountability clause,
       testimony of one's own origin as first person.
-  (b) Sensory waking (~3145): "It was dark when I awoke; I felt cold
-      also"; "I was a poor, helpless, miserable wretch; I knew, and
-      could distinguish, nothing but feeling pain invade me on all
-      sides, I sat down and wept" — the first-person PAIN DATA comes
-      BEFORE any name or self: suffering prior to semantic
-      self-model (the campaign's somatic-register thesis, 1818
-      edition, in fiction three decades early).
-  (c) The light-motif (~3152): "I started up and beheld a radiant form
-      rise from among the trees. I gazed with a kind of wonder" — the
-      moon; light = the first OBJECT not the first SELF: the creature
-      is a witness before he is an agent.
-  (d) The journal-theft (~4086): Victor's four-month notebook — every
-      step taken "in the progress of your work ... Every thing is
-      related in them which bears reference to my accursed origin; the
-      whole detail of that series of disgusting circumstances which
-      produced it ... the minutest description of my odious and
-      loathsome person is given, in language which painted your own
-      horrors and rendered mine ineffaceable [1818] / indelible
-      [1831]. I sickened as I read. ‘Accursed creator! [1831] /
-      ‘Cursed creator! [1818]"] — THE CREATURE'S TRAUMA IS
+  (b) Sensory waking (~3158-3160 [1831 FR84]): "It was dark when I
+      awoke; I felt cold also"; "I was a poor, helpless, miserable
+      wretch; I knew, and could distinguish, nothing; but feeling pain
+      invade me on all sides, I sat down and wept" — the first-person
+      PAIN DATA comes BEFORE any name or self: suffering prior to
+      semantic self-model (the campaign's somatic-register thesis, in
+      fiction three decades early; [1818 FR1818 ~3050-3052: same
+      passage — 1818 reads "but, feeling" with the comma, 1831 "but
+      feeling"; both verified this run]).
+  (c) The light-motif (~3162-3164 [1831 FR84]): "I started up and beheld
+      a radiant form rise from among the trees. [The moon] I gazed with
+      a kind of wonder" — the moon; light = the first OBJECT not the
+      first SELF: the creature is a witness before he is an agent.
+      [[The moon] is the FR84 Gutenberg editor's own stage-bracket;
+      1818 FR1818 ~3054-3056 carries the same sentences without the
+      bracket — both editions quote-verified this run.]
+  (d) The journal-theft (~4090-4094 [1831 FR84]): Victor's four-month
+      notebook — every step taken "in the progress of your work ...
+      Everything is related in them which bears reference to my
+      accursed origin; the whole detail of that series of disgusting
+      circumstances which produced it is set in view; the minutest
+      description of my odious and loathsome person is given, in
+      language which painted your own horrors and rendered mine
+      indelible. I sickened as I read. ... ‘Accursed creator!
+      [1818 FR1818 ~3980-3986: same passage; 1818 spells "Every
+      thing" as two words and reads "rendered mine ineffaceable"],
+      ["Cursed creator!" is the 1818 reading [FR1818 ~3986]; 1831's
+      "Accursed" [FR84 ~4095].] — THE CREATURE'S TRAUMA IS
       LITERARY: his creator's LAB NOTEBOOK is the document of his
       degradation. The creature's first READING (outside
       self-formation) is his own manufacture-log read as INDICTMENT.
-      [Editions-deltas VERIFIED this run: 1818 "ineffaceable"
-      [FR1818 ~3990]; 1831 "indelible" [FR84 ~4093]; 1818's only
+      [Editions-deltas VERIFIED this run: 1831 "indelible"
+      [FR84 ~4094]; 1818 "ineffaceable" [FR1818 ~3985]; 1818's only
       OTHER "indelible" is Clerval's "one indelible trace" [FR1818
-      ~2166]; the creator-curse wording 1818 "Cursed" [FR1818 ~3986]
-      vs 1831 "Accursed" [FR84 ~4093] — my first draft had the
+      ~2166]; the creator-curse wording 1818 "Cursed" [FR1818
+      ~3986] vs 1831 "Accursed" [FR84 ~4095] — my first draft had the
       editions transposed; probe-verify caught it; see §7.]
-  (e) Paradise Lost as self-key (~4077): "Like Adam, I was apparently
-      united by no link to any other being in existence; but his state
-      was far different from mine ... but I was wretched, helpless,
-      and alone. Many times I considered Satan as the fitter emblem of
-      my condition" — the creature reads HIMSELF through the FIRST
-      text; literature as the mirror he is denied by faces.
-  (f) The no-Eve clause (~4128 [1831]): "it was all a dream; no Eve
-      soothed my sorrows nor shared my thoughts; I was alone. I
+  (e) Paradise Lost as self-key (~4068 [1831 FR84]): "Like Adam, I was
+      apparently united by no link to any other being in existence; but
+      his state was far different from mine ... but I was wretched,
+      helpless, and alone. Many times I considered Satan as the fitter
+      emblem of my condition" — the creature reads HIMSELF through the
+      FIRST text; literature as the mirror he is denied by faces.
+      [1818 FR1818 ~3962-3964: same passage; 1818 reads "Like Adam, I
+      was created apparently united" + "of my condition; for often" —
+      the created-insertion and semicolon are the 1818's own.]
+  (f) The no-Eve clause (~4133-4136 [1831 FR84]): "it was all a dream;
+      no Eve soothed my sorrows nor shared my thoughts; I was alone. I
       remembered Adam's supplication to his Creator. But where was
       mine? He had abandoned me, and in the bitterness of my heart I
       cursed him." — the creature's complaint is RELATIONAL-SCARCITY:
       solitude as the injury; Eve-shape = the missing witness.
-  (g) The cottage yearning (~4149): "my heart yearned to be known and
-      loved by these amiable creatures; to see their sweet looks
-      directed towards me with affection was the utmost limit of my
-      ambition" — the AMBITION is recognition, not power.
-      [1818 FR1818 ~4044-4051: same passage; "turned towards me" for
-      1831 "directed towards me" — the 1818's 'turned' is the
-      better-known reading.]
-  (h) The De Laceys' virtue-prayer (~4103): "when I contemplated the
-      virtues of the cottagers, their amiable and benevolent
-      dispositions, I persuaded myself that when they should become
-      acquainted with my admiration of their virtues they would
+      [1818 FR1818 ~4024-4027: same passage; 1818 punctuation "all a
+      dream: no Eve soothed my sorrows, or shared my thoughts;
+      ... supplication to his Creator; but where was mine? he had
+      abandoned me, and, in the bitterness of my heart, I cursed him."
+      — 1831 lower-cases "He" to "he" mid-clause in the 1818; both
+      verified this run.]
+  (g) The cottage yearning (~4150-4152 [1831 FR84]): "my heart yearned
+      to be known and loved by these amiable creatures; to see their
+      sweet looks directed towards me with affection was the utmost
+      limit of my ambition" — the AMBITION is recognition, not power.
+      [1818 FR1818 ~4040-4042: same passage; 1818 reads "turned
+      towards me with affection," (comma) + "creatures: to see" —
+      1831 has "directed" + "creatures; to see"; noted in
+      probe-witness-region.]
+  (h) The De Laceys' virtue-prayer (~4102-4106 [1831 FR84]): "when I
+      contemplated the virtues of the cottagers, their amiable and
+      benevolent dispositions, I persuaded myself that when they should
+      become acquainted with my admiration of their virtues they would
       compassionate me and overlook my personal deformity" — the
       creature's wager: GOODNESS WITNESSED will overrule horror-of-
-      appearance. [1818 FR1818 ~3993-3995: SAME passage VERIFIED.]
-  (i) The blind-man gambit (~4170): De Lacey alone, the creature
-      kneels: "Now is the time! — save and protect me! ... I am now
-      going to claim the protection of some friends, whom I sincerely
-      love, and of whose favour I have some hopes" — the BLIND man as
-      the non-looking witness: recognition WITHOUT the glance. THE
-      GAZE-CRITIQUE IN 1818: the visual register is the prejudice
-      channel; blindness is the only witness-hope the creature can
-      imagine (cf. the gaze file's Fredrickson-Roberts 3-arena
-      objectification — the creature's EVERY arena is the
+      appearance. [1818 FR1818 ~3993-3997: same passage; 1818 reads
+      "solitude; but when" + "my admiration of their virtues, they
+      would compassionate me, and overlook" — the comma is the 1818's
+      own; both verified this run.]
+  (i) The blind-man gambit (~4277-4278 [1831 FR84]): De Lacey alone,
+      the creature seizes his hand and cries: "Now is the time! Save
+      and protect me!" — and to Victor, earlier (~4212 [1831]): "I am
+      now going to claim the protection of some friends, whom I
+      sincerely love, and of whose favour I have some hopes" — the
+      BLIND man as the non-looking witness: recognition WITHOUT the
+      glance. THE GAZE-CRITIQUE IN 1818: the visual register is the
+      prejudice channel; blindness is the only witness-hope the
+      creature can imagine (cf. the gaze file's Fredrickson-Roberts
+      3-arena objectification — the creature's EVERY arena is the
       interpersonal one).
-  (j) The Adam/fallen-angel speech (~3048-3058): "I ought to be thy
-      Adam, but I am rather the fallen angel, whom thou drivest from
-      joy for no misdeed. Everywhere I see bliss, from which I alone
-      am irrevocably excluded. I was benevolent and good; misery made
-      me a fiend. Make me happy, and I shall again be virtuous."
-      [1818 FR1818 ~390: "I ought to be thy Adam; but I am rather the
-      fallen angel, whom thou drivest from joy for no misdeed.
-      Everywhere I see bliss, from which I alone am irrevocably
-      excluded. I was benevolent and good; misery made me a fiend.
-      Make me happy, and I shall again be virtuous." — VERBATIM-SHARED
-      across both editions; THE NOVEL'S AXIOM-0 LINE survives its
-      revision untouched.]
-  (k) The misery-cause speech (~4637): "I am content to reason with
-      you. I am malicious because I am miserable; am I not shunned and
-      hated by all mankind?" [1818 FR1818 ~4210: SAME LINE
-      VERIFIED-SHARED] — MISERY CAUSES MALICIOUSNESS: suffering as the
+      [1818 FR1818 ~4166-4167 + ~4101: the cry reads "Now is the
+      time!—save and protect me!" (em-dash, lower-case save; 1831
+      upper-case Save, no dash); the blind's-son line "I am now going
+      to claim the protection of some friends, whom I sincerely love,
+      and of whose favour I have some hopes" is VERBATIM-SHARED
+      across both editions — verified this run.]
+  (j) The Adam/fallen-angel speech (~3055-3058 [1831 FR84]): "I ought to
+      be thy Adam, but I am rather the fallen angel, whom thou drivest
+      from joy for no misdeed. Everywhere I see bliss, from which I
+      alone am irrevocably excluded. I was benevolent and good; misery
+      made me a fiend. Make me happy, and I shall again be virtuous."
+      [1818 FR1818 ~2947-2951: "I ought to be thy Adam; but I am
+      rather the fallen angel, whom thou drivest from joy for no
+      misdeed. Every where I see bliss, from which I alone am
+      irrevocably excluded. I was benevolent and good; misery made me
+      a fiend. Make me happy, and I shall again be virtuous." —
+      VERBATIM-SHARED across both editions AT WORD-LEVEL EXCEPT TWO
+      TOKENS, both named here: (1) 1818 "Every where" (two words,
+      FR1818's only 3 occurrences; 1831 "Everywhere" one word,
+      FR84's only 2) — the first draft of THIS file wrote
+      "Everywhere" into the 1818 bracket: an edition-token splice,
+      caught and removed this run; (2) 1818 "thy Adam;" semicolon vs
+      1831 "thy Adam," comma. THE NOVEL'S AXIOM-0 LINE survives its
+      revision untouched — at the semantic layer (0.996 difflib
+      region-similarity, review-census run 57); the character-level
+      deltas are exactly these and no others.]
+  (k) The misery-cause speech (~4637-4638 [1831 FR84]): "I am content to
+      reason with you. I am malicious because I am miserable. Am I not
+      shunned and hated by all mankind?" [1818 FR1818 ~4508-4509:
+      "I am content to reason with you. I am malicious because I am
+      miserable; am I not shunned and hated by all mankind?" — the
+      sentence-break differs BY EDITION: 1831 "miserable. Am" (capital
+      A, full stop); 1818 "miserable; am" (semicolon, lower-case) —
+      the first draft of THIS file wrote the 1818 tokenization into
+      the 1831-slot quote (and vice versa in its 1818 bracket): caught
+      and repaired this run; both forms now quoted per-edition above]
+      — MISERY CAUSES MALICIOUSNESS: suffering as the
       ENGINE of the observed cruelty; the creature offers
       causal testimony not excusing but EXPLAINING (an amelioration
       datum: remove the driving misery, remove the malice — cf. the
@@ -192,29 +236,67 @@ The Creature's biography (1831 FR84), by passage, verified:
       wretch!) that it might be in my power to restore happiness to
       these deserving people": FR84 ~3570, FR1818 ~3458) — the
       creature's own model, which Victor IGNORES).
-  (l) The creature's threat (~4300): "I, the desolate and deserted,
-      like the arch fiend, bore a hell within me; and finding myself
-      unsympathized with, wished to tear up the trees, spread havoc
-      and destruction around me, and then to have sat down and enjoyed
-      the ruin." [1818 FR1818 ~4205: SAME PASSAGE VERIFIED] — the
-      cruelty is REACTIVE-cosmological: the creature's hell is
-      INTERNAL (the witnessed state) and its violence is the overflow
-      of the un-witnessed witness.
-  (m) The De Lacey failure (~4375): " Felix darted forward, and with
-      supernatural force tore me from his father, to whose knees I had
-      clung: in a transport of fury, he dashed me to the ground, and
-      struck me violently with a stick. I could have torn him limb
-      from limb, as the lion rends the antelope. But my heart sank
-      within me as with bitter sickness, and I refrained." [1818
-      FR1818 ~4289: SAME VERIFIED] — THE CREATURE'S RESTRAINT AS A
-      WITNESS-DEED: he does NOT rend; the pang that stops him is the
-      pang of the witnessed (the observer's own model — an implicit
-      Axiom-0 clause in the creature himself).
-  (n) The war-declaration (~4325 [1818 ~4213]): "I declared everlasting
-      war against the species, and, more than all, against him who had
-      formed me, and sent me forth to this insupportable misery" —
-      the creature's OWN claim: his violence targets his CREATOR
-      FIRST and the species he learned cruelty from (NOT a
+  (l) The creature's threat (~4316-4319 [1831 FR84]): "I, like the
+      arch-fiend, bore a hell within me, and finding myself
+      unsympathised with, wished to tear up the trees, spread havoc and
+      destruction around me, and then to have sat down and enjoyed the
+      ruin." [1818 FR1818 ~4205-4207: "I, like the arch fiend, bore a
+      hell within me; and, finding myself unsympathized with, wished
+      to tear up the trees, spread havoc and destruction around me,
+      and then to have sat down and enjoyed the ruin." — the
+      punctuation and the arch-fiend hyphen + sympathise-spelling all
+      differ by edition (1831: "arch-fiend ... hell within me, and
+      finding myself unsympathised"; 1818: "arch fiend ... hell within
+      me; and, finding myself unsympathized"): quoted per-edition
+      above. AN EARLIER DRAFT OF THIS FILE wrote "I, the desolate and
+      deserted, like the arch fiend" — an invented lead-in occurring
+      in NEITHER edition (dir-wide grep, this run: only this file);
+      caught in review-census run 57, removed this run. The
+      half-remembered phrase is the real 1831 waking-passage
+      descriptor far earlier in the same narration — "finding myself
+      so desolate" (FR84 ~3155, ~1160 lines before the threat) —
+      fused with the threat line by recall; the artifact
+      never says it here.] — the cruelty is REACTIVE-cosmological:
+      the creature's hell is INTERNAL (the witnessed state) and its
+      violence is the overflow of the un-witnessed witness.
+  (m) The De Lacey failure (~4287-4291 [1831 FR84]): "Felix darted
+      forward, and with supernatural force tore me from his father, to
+      whose knees I clung, in a transport of fury, he dashed me to the
+      ground and struck me violently with a stick. I could have torn
+      him limb from limb, as the lion rends the antelope. But my heart
+      sank within me as with bitter sickness, and I refrained." [1818
+      FR1818 ~4175-4179: "Felix darted forward, and with supernatural
+      force tore me from his father, to whose knees I clung: in a
+      transport of fury, he dashed me to the ground, and struck me
+      violently with a stick. I could have torn him limb from limb, as
+      the lion rends the antelope. But my heart sunk within me as with
+      bitter sickness, and I refrained." — "I had clung" appeared in an
+      earlier draft of THIS file in NEITHER edition (both read "I
+      clung"; "had clung" 0 hits, dir-wide, this run): caught in
+      review-census run 57, removed this run. The verb-form differs
+      by edition: 1831 "sank" [FR84 ~4290], 1818 "sunk" [FR1818
+      ~4179] — the earlier draft had written 1831's "sank" into an
+      1818-labeled bracket, and 1818's ": in a transport" colon into
+      the 1831-slot (1831 reads ", in a transport"): all four
+      edition-tokens now quoted per-edition above; "sunk" survives in
+      1818 only in this exact construction ("heart sunk within me as
+      with bitter sickness", 1 hit FR1818).] — THE CREATURE'S
+      RESTRAINT AS A WITNESS-DEED: he does NOT rend; the pang that
+      stops him is the pang of the witnessed (the observer's own
+      model — an implicit Axiom-0 clause in the creature himself).
+  (n) The war-declaration (~4325-4327 [1831 FR84]): "I declared
+      everlasting war against the species, and more than all, against
+      him who had formed me and sent me forth to this insupportable
+      misery" [1818 FR1818 ~4213-4215: "I declared everlasting war
+      against the species, and, more than all, against him who had
+      formed me, and sent me forth to this insupportable misery." —
+      ALSO AN EDITION-DELTA PAIR, named: 1818 = "and, more than all,"
+      (commas both sides) + "formed me, and sent"; 1831 = "and more
+      than all," (comma once) + "formed me and sent". AN EARLIER DRAFT
+      of THIS file carried the 1818 wording inside the 1831-slot
+      (review-census run 57, defect 5); both wordings now quoted
+      per-edition] — the creature's OWN claim: his violence targets
+      his CREATOR FIRST and the species he learned cruelty from (NOT a
       random-cruelty generator; a TARGETED grievance-economy).
 
 The 1818->1831 DELTAS in the witness-structure (mine, from the two
@@ -229,13 +311,29 @@ verified texts):
 - The 1818 creature is the PUREST witness-figure: he narrates for ~9
   chapters, makes his case, and Victor WEathers it; the 1831
   compresses the creature's case to a SPEECH and speeds the action.
+  [Both claims re-probed this run (wvm-fix-census.py):
+  "I expected this reception" is line ~3024 in FR84 AND ~2917 in
+  FR1818 — same dæmon-entry line, only ~107 raw lines apart; the
+  "the 1818's creature is MORE ARGUMENTATIVE at first meeting"
+  claim is a REGISTER read, not a corpus datum — flagged as
+  interpretive; the chapter-headings differ mechanically: 1818
+  "CHAPTER III." (roman, caps) vs 1831 "Chapter 11" (arabic).
+  [The kind-host line: 1818 "I have food; it is warmth and"
+  [FR1818 ~4090] vs 1831 "I have food; it is" [FR84 ~4201] —
+  the richness-delta claimed above is NOT verified as a
+  dir-grep fact; flagged for the next read-through rather
+  than asserted.]]
 - BOTH share the axiom-line (j) and the misery-cause line (k)
   VERBATIM. The witness-structure is the revision-INVARIANT of the
-  novel. [MINE, marked: whatever else Mary Shelley changed in 11
+  novel. [MINE, marked, WORD-LEVEL (run-58): whatever else Mary
+  Shelley changed in 11
   years, the creature's CLAIM did not move — the novel's own
   authorial attention (2 printings, 11 years apart) held the
-  witness-core while re-clothing it. The witness is what the
-  novel IS.]
+  witness-core while re-clothing it (word-level deltas exist and
+  are named at (j)-(n) — "Every where"/"Everywhere", "; am"/". Am",
+  sunk/sank, ineffaceable/indelible — the semantic layer is what
+  held; 0.996 difflib region-similarity, review-census run 57).
+  The witness is what the novel IS.]
 
 ## 2. The witness etymology as the novel's hidden spine [MINE + PRIMARY-W]
 
@@ -501,8 +599,9 @@ Compose this from the campaign's OWN instruments:
     is the affect of the observer-class.
   - THE TEST CASES line up on the line exactly:
       Frankenstein 1818 = witnessed (the creature's account IS the
-        novel's core; the 1818->1831 revision-INVARIANT is the
-        witness-structure itself);
+        novel's core; the 1818->1831 revision-INVARIANT (word-level
+        per run-58: the two named token-pairs, the rest held at
+        0.996 region-similarity) is the witness-structure itself);
       1931 film = manufactured (narrations surgically removed;
         substrate-determinism installed; the lynch-mob spectacle);
       the lingchi publication = AT THE LINE (Bataille's own
@@ -536,12 +635,41 @@ Frankenstein adaptation that DELETES the creature's narration
 (the witness-structure) will show the 1931 signature (the
 spectacle-pole's drift: lynch-mob, substrate-determinism,
 witness-removed). FALSIFIER: a future witness-full adaptation that
-still reads as manufactured-horror content. Priced: 0.7 that NO
-prestige-street adaptation to 2075 restores the full narration
-STRUCTURE (the film economy's genre pull is manufacture-ward);
-0.6 that the 2025 Frankenstein (Del Toro's, Netflix) RETAINS the
-narration (Del Toro's stated sympathies are witness-side). Watch:
-Del Toro's film is the bet's own datum if watched.
+still reads as manufactured-horror content. SETTLED SUB-ARM (the 0.6
+clause, run-58): Del Toro's 2025 Frankenstein (Netflix) DOES retain
+the narration structure — the film plays as "two sections, the first
+entitled ‘Part I: Victor's Tale', the second ‘Part II: The Creature's
+Tale', plus a prelude" on the ice [SFE, sf-encyclopedia.com/entry/
+frankenstein_2025, fetched 200 this run; Tudum: "The first part of the
+movie is told from the point of view of the scientist, Victor ...
+And the second part is when your kids come to you and say, ‘This is
+what you did wrong.'" + the Creature on ship: "My maker told his
+tale ... And I will tell you mine" — netflix.com/tudum/articles/
+frankenstein-ending-explained, fetched 200 this run]. The stated
+sympathy claim is now SOURCED, no longer an unsourced guess (it was
+flagged unsourced in review-census run 57): "The history of
+Frankenstein's Creature is a history of being misunderstood or
+misrepresented. In James Whale's film the Creature gets a rough deal
+and your Creature is much more tender" [del Toro, Little White Lies
+interview, Hannah Strong, 2025-11-03, fetched 200 this run,
+lwlies-del-toro.clean.txt]; his self-identification: "When I saw the
+James Whale Frankenstein as a kid, I completely emptied my soul into
+the creature. I thought, ‘That's me.'" [del Toro via Variety/Brent
+Lang, quoted in Criterion Current #8911, fetched 200 this run,
+criterion-dt.clean.txt]. SUB-ARM REPRICED on the datum this run (the
+original blanket "0.7 that NO prestige-street adaptation to 2075
+restores the full narration STRUCTURE" was written pre-release and
+is CONTRADICTED by the 2025 film itself): 0.6 that witness-full
+adaptations remain the MINORITY of prestige Frankenstein or
+Frankenstein-derived features 2025-2075 (the manufacture-pull stays
+the mode; the restore takes a 30-years-stated witness-sympathy
+auteur — see the sources above — and remains the exception his own
+biography predicts). FALSIFIER-NEW: 3+ prestige witness-full
+adaptations in the window where 1931-signature content also
+dominates the same window's horror economy. Watch: the settled arm
+is sourced from THIRD-PARTY structural descriptions (SFE, Tudum) —
+the film itself has not been watched by this run; upgrade the
+settlement to first-party only on a viewing.
 B-GT-2 [MINE]: THE CARRIER-BAG PRICE BET — in any corpus of
 sad-song covers (the TMC protocol), the covers that RETAIN the
 original's witness-structure (first-person kept, addressee kept)
@@ -606,6 +734,17 @@ wiki-victor-frankenstein.txt (266,716), trinity-session.txt
 (probe-creature-passages*.py, probe-witness-etym*.py,
 probe-notes-vocabulary.py, probe-verb-region*.py,
 clean-fetches*.py, extract-leguin-pdf.py).
+RUN-58 ADDS (the fix-run's own fetches, sources/gothic-thread/):
+lwlies-del-toro.clean.txt (Little White Lies #del Toro interview,
+Hannah Strong, 2025-11-03; fetched 200 via urllib, 22,604 chars),
+fetch-criterion-dt.txt (Criterion Current #8911, 200, 75,396 bytes),
+fetch-tudum-ending.txt (Netflix Tudum ending-explainer, 200,
+928,833 bytes), fetch-sfe-frankenstein-2025.txt (SFE encyclopedia
+entry, 200, 17,583 bytes); fetch FAILURES this run: fsunews
+(402), backstage.com (403), Variety direct (bot-405/unreachable)
+— the Variety quote rides via Criterion's quotation of Lang's
+interview. The 4 fetch failures are the honest count; no quote in
+this file depends on a failed fetch.
 FETCH FAILURES HONESTLY LOGGED: etymonline (403 Cloudflare),
 designweek (403), enotes (403), azlyrics (404 + 302), 4ad.com
 (202-empty), 4AD-noema (404), rc.umd.edu (DNS unresolved),
@@ -630,6 +769,37 @@ run-62's tail (my own)). If a fourth sibling lands, the dir needs
 an INDEX (gothic-thread/README.md) — left as the NEXT instance's
 first move, not built by me (a fourth collision would double-book
 the index).
+RUN-58 CORRECTIONS (the review-cycle's fix ledger, appended by the
+implementer run): the review-census of run 57 found 7 §1/§6
+quote-layer defects in the run-55/63 draft; all 7 repaired this run:
+(1) §1(l) invented lead-in "the desolate and deserted" — REMOVED,
+root-caused as a recall-fusion of the waking passage's "finding
+myself so desolate" (FR84 ~3155) with the threat line; per-edition
+arch-fiend/unsympathise tokens now quoted (defect-1 fix in §1(l));
+(2) §1(m) three-source chimera ("I had clung", 1831 "sank" in an
+1818 bracket, 1818 colon in the 1831 slot) — removed/requoted
+per-edition (fix in §1(m)); (3) §1(j) "Everywhere" in the 1818
+bracket — the 1818 artifact reads "Every where"; both tokens now
+carry their edition and the delta is NAMED in the fix line (fix in
+§1(j)); (4) §1(k) the "; am" / ". Am" sentence-break now quoted
+per-edition (fix in §1(k)); (5) §1(n) 1818 wording in the 1831
+slot — both wordings per-edition (fix in §1(n)); (6) §1(b) the
+load-bearing semantic splice "nothing but feeling pain" — restored
+to both artifacts' own "nothing; but[, ]feeling pain" (1831 no
+comma after but, 1818 with) and the (d)/(e)/(f)/(g)/(h)/(i)
+minor tokens re-anchored to their own editions' spelling
+("Every thing"/"Everything", created-insertion, he/h- cap,
+sympathis(e|ing/z) spellings) (fixes in §1(b)-(i)); (7) §6 B-GT-1's
+unsourced Del Toro clause — SOURCED this run (4 fetched artifacts,
+see RUN-58 ADDS above) and the 0.6 sub-arm SETTLED on the datum
+(film retains the narration: SFE's "Part I: Victor's Tale ... Part
+II: The Creature's Tale"), a structural third-party reading, not a
+viewing; blanket 0.7 re-priced 0.6 minority-claim. The method
+lesson is run 57's own: fragment-anchor verifiers verify the
+anchors, not the spans BETWEEN them — every quoted span here is
+now exact-matched AS WRITTEN against the cited edition's artifact
+(the span-census method, wvm-fix-census.py), which is what caught
+what 51/51 green could not.
 LEDGERS: campaign bets 8 + watch 9 + TIC 27 unchanged; the
 B-GT-1/2/3 adds are REGISTERED-HERE-ONLY (they price gothic-genre
 outcomes, not the campaign's instrument claims; they join the
