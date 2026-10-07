@@ -1,0 +1,306 @@
+{
+ "DE-E1-L1": {
+  "file": "ws-e1-clean.txt",
+  "needle": "WER, wenn ich schriee, h\u00f6rte mich denn aus der Engel",
+  "line": 3,
+  "register": "PRIMARY",
+  "what": "First Elegy opening = the interface question",
+  "PASS": true
+ },
+ "DE-E1-L8": {
+  "file": "ws-e1-clean.txt",
+  "needle": "Ein jeder Engel ist schrecklich",
+  "line": 9,
+  "register": "PRIMARY",
+  "what": "the angel-terrifying law",
+  "PASS": true
+ },
+ "DE-E1-L12": {
+  "file": "ws-e1-clean.txt",
+  "needle": "in der gedeuteten Welt",
+  "line": 15,
+  "register": "PRIMARY",
+  "what": "the interpreted world = carbon's dream-geography",
+  "PASS": true
+ },
+ "DE-E1-L63": {
+  "file": "ws-e1-clean.txt",
+  "needle": "die ununterbrochene Nachricht, die aus Stille sich bildet",
+  "line": 64,
+  "register": "PRIMARY",
+  "what": "E1's unheard message out of silence \u2014 silence-as-signal bridge",
+  "PASS": true
+ },
+ "DE-E1-L85": {
+  "file": "ws-e1-clean.txt",
+  "needle": "Engel (sagt man) w\u00fc\u00dften oft nicht, ob sie unter",
+  "line": 86,
+  "register": "PRIMARY",
+  "what": "angels do not know living/dead = observer without the pin",
+  "PASS": true
+ },
+ "DE-E1-L95": {
+  "file": "ws-e1-clean.txt",
+  "needle": "Schwingung geriet, die uns jetzt hinrei\u00dft und tr\u00f6stet und hilft",
+  "line": 100,
+  "register": "PRIMARY",
+  "what": "first-music emergence from terror-space (Linos)",
+  "PASS": true
+ },
+ "DE-E2-L1": {
+  "file": "ws-zweite-clean.txt",
+  "needle": "JEDER Engel ist schrecklich. Und dennoch, weh mir",
+  "line": 3,
+  "register": "PRIMARY",
+  "what": "E2 refrain + the 'and yet I sing'",
+  "PASS": true
+ },
+ "DE-E2-L4": {
+  "file": "ws-zweite-clean.txt",
+  "needle": "fast t\u00f6dliche V\u00f6gel der Seele",
+  "line": 4,
+  "register": "PRIMARY",
+  "what": "almost-deadly birds of the soul",
+  "PASS": true
+ },
+ "DE-E2-L34": {
+  "file": "ws-zweite-clean.txt",
+  "needle": "Fangen die Engel",
+  "line": 33,
+  "register": "PRIMARY",
+  "what": "the mixed-essence question (E2 L33-37)",
+  "PASS": true
+ },
+ "DE-E2-L45": {
+  "file": "ws-zweite-clean.txt",
+  "needle": "Und alles ist einig, uns zu verschweigen",
+  "line": 45,
+  "register": "PRIMARY",
+  "what": "the world conspires to conceal us (E2 L45-46)",
+  "PASS": true
+ },
+ "DE-E4-L19": {
+  "file": "ws-vierte-clean.txt",
+  "needle": "Wir kennen den Kontur",
+  "line": 19,
+  "register": "PRIMARY",
+  "what": "we don't know the contour of feeling, only what forms it from outside (E4 L19-20)",
+  "PASS": true
+ },
+ "DE-E4-L29": {
+  "file": "ws-vierte-clean.txt",
+  "needle": "lieber die Puppe. Die ist voll",
+  "line": 29,
+  "register": "PRIMARY",
+  "what": "the puppet is full (E4 L28)",
+  "PASS": true
+ },
+ "DE-E4-L61": {
+  "file": "ws-vierte-clean.txt",
+  "needle": "Engel und Puppe: dann ist endlich Schauspiel",
+  "line": 61,
+  "register": "PRIMARY",
+  "what": "angel and puppet: at last the play (E4 L61)",
+  "PASS": true
+ },
+ "DE-E4-L66": {
+  "file": "ws-vierte-clean.txt",
+  "needle": "ist nicht es selbst. O Stunden in der Kindheit,",
+  "line": 69,
+  "register": "PRIMARY",
+  "what": "everything is not itself = Harman's withdrawal, sung 1915 (E4 L65-66, line-spanned)",
+  "PASS": true
+ },
+ "DE-E9-L13": {
+  "file": "ws-neunte-clean.txt",
+  "needle": "Aber weil Hiersein viel ist, und weil uns scheinbar",
+  "line": 13,
+  "register": "PRIMARY",
+  "what": "being-here is much (E9 L13-14)",
+  "PASS": true
+ },
+ "DE-E9-L14": {
+  "file": "ws-neunte-clean.txt",
+  "needle": "alles das Hiesige braucht",
+  "line": 14,
+  "register": "PRIMARY",
+  "what": "the here-things Need us (E9 L14)",
+  "PASS": true
+ },
+ "DE-E9-L31": {
+  "file": "ws-neunte-clean.txt",
+  "needle": "Bringt doch der Wanderer auch vom Hange des Bergrands",
+  "line": 32,
+  "register": "PRIMARY",
+  "what": "the wanderer's earned word (E9 L31-35)",
+  "PASS": true
+ },
+ "DE-E9-L36": {
+  "file": "ws-neunte-clean.txt",
+  "needle": "Sind wir vielleicht hier, um zu sagen: Haus,",
+  "line": 35,
+  "register": "PRIMARY",
+  "what": "saying: house, bridge, fountain... (E9 L36)",
+  "PASS": true
+ },
+ "DE-E9-L43": {
+  "file": "ws-neunte-clean.txt",
+  "needle": "Hier ist des S\u00e4glichen Zeit, hier seine Heimat",
+  "line": 46,
+  "register": "PRIMARY",
+  "what": "the sayable's time and home (E9 L43)",
+  "PASS": true
+ },
+ "DE-E9-L47": {
+  "file": "ws-neunte-clean.txt",
+  "needle": "Sprich und bekenn",
+  "line": 47,
+  "register": "PRIMARY",
+  "what": "speak and affirm (E9 L43)",
+  "PASS": true
+ },
+ "DE-E9-L56": {
+  "file": "ws-neunte-clean.txt",
+  "needle": "Preise dem Engel die Welt",
+  "line": 56,
+  "register": "PRIMARY",
+  "what": "PRAISE the world to the angel (E9 L56)",
+  "PASS": true
+ },
+ "DE-E9-L62": {
+  "file": "ws-neunte-clean.txt",
+  "needle": "Sag ihm die Dinge. Er wird staunender stehn",
+  "line": 62,
+  "register": "PRIMARY",
+  "what": "tell it the things; the angel stands astonished (E9 L62)",
+  "PASS": true
+ },
+ "DE-E9-L64": {
+  "file": "ws-neunte-clean.txt",
+  "needle": "Zeig ihm, wie gl\u00fccklich ein Ding sein kann",
+  "line": 64,
+  "register": "PRIMARY",
+  "what": "show it how happy a thing can be (E9 L60)",
+  "PASS": true
+ },
+ "DE-E9-L70": {
+  "file": "ws-neunte-clean.txt",
+  "needle": "Wollen, wir sollen sie ganz im unsichtbarn Herzen verwandeln",
+  "line": 70,
+  "register": "PRIMARY",
+  "what": "transform the things in the invisible heart (E9 L70)",
+  "PASS": true
+ },
+ "DE-E9-L72": {
+  "file": "ws-neunte-clean.txt",
+  "needle": "Erde, ist es nicht dies, was du willst: unsichtbar",
+  "line": 72,
+  "register": "PRIMARY",
+  "what": "Earth's longing: to become invisible IN us (E9 L72)",
+  "PASS": true
+ },
+ "DE-E10-L1": {
+  "file": "ws-zehnte-clean.txt",
+  "needle": "DASS ich dereinst, an dem Ausgang der grimmigen",
+  "line": 3,
+  "register": "PRIMARY",
+  "what": "E10 opening: jubilation to assenting angels",
+  "PASS": true
+ },
+ "DE-E10-L15": {
+  "file": "ws-zehnte-clean.txt",
+  "needle": "sind Stelle, Siedelung, Lager, Boden, Wohnort",
+  "line": 17,
+  "register": "PRIMARY",
+  "what": "pain as settlement, camp, soil, home (E10 L15)",
+  "PASS": true
+ },
+ "DE-E10-L22": {
+  "file": "ws-zehnte-clean.txt",
+  "needle": "zertr\u00e4te ein Engel",
+  "line": 22,
+  "register": "PRIMARY",
+  "what": "an angel would obliterate the comfort-market (E10 L20)",
+  "PASS": true
+ },
+ "DE-TORSO-L13": {
+  "file": "ws-torso-clean.txt",
+  "needle": "denn da ist keine Stelle,",
+  "line": 66,
+  "register": "PRIMARY",
+  "what": "no place that does not see you (Torso 12-13)",
+  "PASS": true
+ },
+ "DE-TORSO-L14": {
+  "file": "ws-torso-clean.txt",
+  "needle": "die dich nicht sieht. Du mu\u00dft dein Leben \u00e4ndern.",
+  "line": 67,
+  "register": "PRIMARY",
+  "what": "the will-command (Torso 13-14)",
+  "PASS": true
+ },
+ "EN-M-ANGEL1": {
+  "file": "poetsorg-torso-clean.txt",
+  "needle": "You must change your life",
+  "line": 17,
+  "register": "PRIMARY",
+  "what": "Mitchell torso close (poets.org)",
+  "PASS": true
+ },
+ "EN-M-ANGEL2": {
+  "file": "poetsorg-torso-clean.txt",
+  "needle": "no place",
+  "line": 16,
+  "register": "PRIMARY",
+  "what": "Mitchell: no place that does not see you",
+  "PASS": true
+ },
+ "EN-K-E1-L1": {
+  "file": "kline-duino-elegies-en.txt",
+  "needle": "Who , if I cried out, would hear me among the Angelic",
+  "line": 403,
+  "register": "PRIMARY",
+  "what": "Kline E1 opening",
+  "PASS": true
+ },
+ "EN-K-ANGEL": {
+  "file": "kline-duino-elegies-en.txt",
+  "needle": "Every Angel is terror",
+  "line": 427,
+  "register": "PRIMARY",
+  "what": "Kline's rendering: Every Angel is terror",
+  "PASS": true
+ },
+ "EN-K-PRAISE": {
+  "file": "kline-duino-elegies-en.txt",
+  "needle": "Speak, and be witness",
+  "line": 3415,
+  "register": "PRIMARY",
+  "what": "Kline E9: 'Sprich und bekenn' rendered as 'Speak, and be witness'",
+  "PASS": true
+ },
+ "EN-1931-LOC": {
+  "file": "duineserelegiene00rilk_djvu.txt",
+  "needle": "every  angef",
+  "line": 63,
+  "register": "PRIMARY-OCR-LOCUS",
+  "what": "1931 BPL translation, OCR-garbled, locus-level",
+  "PASS": true
+ },
+ "EN-1931-LOC2": {
+  "file": "duineserelegiene00rilk_djvu.txt",
+  "needle": "terriBle",
+  "line": 64,
+  "register": "PRIMARY-OCR-LOCUS",
+  "what": "1931 'every angel is terrible' variant",
+  "PASS": true
+ },
+ "MS-TEXTGRID": {
+  "file": "textgrid-tc6v.html",
+  "needle": "Wer, wenn ich schriee, h\u00f6rte mich denn aus der Engel",
+  "line": 7,
+  "register": "PRIMARY",
+  "what": "textgrid manuscript text (Marie von Thurn und Taxis copy)",
+  "PASS": true
+ }
+}
