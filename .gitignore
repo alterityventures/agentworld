@@ -15,3 +15,8 @@ gp-search.json
 freedom-search*.json
 md-*.json
 cdx-*.txt
+
+# >100MB blobs GitHub refuses at push — keep on disk, out of history
+notes-md-bloat-sample*
+*.bin
+sources/will-thread/izawa-06174-raw-streams.txt
