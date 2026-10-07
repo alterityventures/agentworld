@@ -1,0 +1,555 @@
+{
+  "sha": "5d5d9b485e293dc766c3a056cfe50283a7e435b6",
+  "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/trees/5d5d9b485e293dc766c3a056cfe50283a7e435b6",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbe7361a47cba7070f60f728998162cbec2e7084",
+      "size": 332,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/dbe7361a47cba7070f60f728998162cbec2e7084"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0716ee0e8c55e73309e00235ab543f183e7c06e2",
+      "size": 16992,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/0716ee0e8c55e73309e00235ab543f183e7c06e2"
+    },
+    {
+      "path": "experiments",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "64a5e6734ccc4061ea2efcdfb08962ae078b5ab5",
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/trees/64a5e6734ccc4061ea2efcdfb08962ae078b5ab5"
+    },
+    {
+      "path": "experiments/01_concept_injection.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "649b844515c5819016314f4fa16ce9e44f9d30c9",
+      "size": 132955,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/649b844515c5819016314f4fa16ce9e44f9d30c9"
+    },
+    {
+      "path": "experiments/02_steering_evaluation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bfc7fd9bb7361c3838026827921907d497b86e3",
+      "size": 120799,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/5bfc7fd9bb7361c3838026827921907d497b86e3"
+    },
+    {
+      "path": "experiments/02b_run_500_concepts.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ff9ad1fa547acc885f6a824727b6ed848298caf",
+      "size": 6541,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/8ff9ad1fa547acc885f6a824727b6ed848298caf"
+    },
+    {
+      "path": "experiments/03_behavioral_robustness.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65b3ed79feb4cbf9c99f3ae2091f9019026dc59f",
+      "size": 60745,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/65b3ed79feb4cbf9c99f3ae2091f9019026dc59f"
+    },
+    {
+      "path": "experiments/03b_persona_variants.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8b3f05cf0d10d32db0ed4dc109f3f0639d95e65",
+      "size": 79394,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/f8b3f05cf0d10d32db0ed4dc109f3f0639d95e65"
+    },
+    {
+      "path": "experiments/03c_prompt_variants.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8897fa9a0bc8d5d86286ae2e4862ba8bb67000f8",
+      "size": 70236,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/8897fa9a0bc8d5d86286ae2e4862ba8bb67000f8"
+    },
+    {
+      "path": "experiments/03d_refusal_abliteration.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77f662f5b9d3347d2f8b67418caffa17d5d247a9",
+      "size": 83320,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/77f662f5b9d3347d2f8b67418caffa17d5d247a9"
+    },
+    {
+      "path": "experiments/03e_optimize_abliteration.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b2c061930f8a15154b623a4510ca030bf24972b",
+      "size": 35143,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/6b2c061930f8a15154b623a4510ca030bf24972b"
+    },
+    {
+      "path": "experiments/03f_dpo_mechanism_ablation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2594c2e8d5bf0a8a042cad45c64ea3a63fac818",
+      "size": 150176,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/a2594c2e8d5bf0a8a042cad45c64ea3a63fac818"
+    },
+    {
+      "path": "experiments/04_geometry_analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07b8e2ac38f5a590a42bf0c51ebd30e218179bea",
+      "size": 71181,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/07b8e2ac38f5a590a42bf0c51ebd30e218179bea"
+    },
+    {
+      "path": "experiments/04b_vector_geometry.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3867e857fe405667c2f2b08047d70c51976d157a",
+      "size": 62120,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/3867e857fe405667c2f2b08047d70c51976d157a"
+    },
+    {
+      "path": "experiments/04c_bidirectional_steering.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4acb9e69d4c0681eaf3b1bf146b8765ee8bc6d06",
+      "size": 95344,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/4acb9e69d4c0681eaf3b1bf146b8765ee8bc6d06"
+    },
+    {
+      "path": "experiments/04d_ridge_swap.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acdc8a19ff821c7aae235746ab87e12399dc1e17",
+      "size": 66683,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/acdc8a19ff821c7aae235746ab87e12399dc1e17"
+    },
+    {
+      "path": "experiments/04e_mean_diff_steering.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "692b50352cd887b9fdf66a22476194ad5dc6896e",
+      "size": 44164,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/692b50352cd887b9fdf66a22476194ad5dc6896e"
+    },
+    {
+      "path": "experiments/04f_mean_diff_exploration.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a523679e1dbcfdc95e329760e6491e94eac0e08",
+      "size": 63469,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/6a523679e1dbcfdc95e329760e6491e94eac0e08"
+    },
+    {
+      "path": "experiments/04g_pretraining_alignment.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9db7bc5e25708d51165be0ceafd9db2c9b643a6",
+      "size": 29894,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/e9db7bc5e25708d51165be0ceafd9db2c9b643a6"
+    },
+    {
+      "path": "experiments/04h_aggregation_analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "266c3889329276ceee6ef9ebee9955cc47ee4eff",
+      "size": 65926,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/266c3889329276ceee6ef9ebee9955cc47ee4eff"
+    },
+    {
+      "path": "experiments/04i_alternative_geometric_tests.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "438830b3cb57149d09247366c616a60272997976",
+      "size": 15257,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/438830b3cb57149d09247366c616a60272997976"
+    },
+    {
+      "path": "experiments/05_negative_steering.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a64072c16584abd7df265941698123d4363719b",
+      "size": 32912,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/2a64072c16584abd7df265941698123d4363719b"
+    },
+    {
+      "path": "experiments/06_activation_patching.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3edaad75747a4ae29ef47f8053f76a5914a25b14",
+      "size": 42770,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/3edaad75747a4ae29ef47f8053f76a5914a25b14"
+    },
+    {
+      "path": "experiments/07_transcoder_feature_analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ee9004df429b216ffabacbdaffe7ac31822a8a4",
+      "size": 65782,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/6ee9004df429b216ffabacbdaffe7ac31822a8a4"
+    },
+    {
+      "path": "experiments/08_feature_centric_analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f561bd1729a2971eba0c20adec89f10f09778511",
+      "size": 104840,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/f561bd1729a2971eba0c20adec89f10f09778511"
+    },
+    {
+      "path": "experiments/09_circuit_analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "699697d855b705247b502ea25e5a6086000e9f39",
+      "size": 87208,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/699697d855b705247b502ea25e5a6086000e9f39"
+    },
+    {
+      "path": "experiments/09b_causal_pathway.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d582d483679a931aaa93996adb0ba158940c595",
+      "size": 106610,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/5d582d483679a931aaa93996adb0ba158940c595"
+    },
+    {
+      "path": "experiments/10_head_identification.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "369a57ccb47a5deac9754393aa02e77273f2de81",
+      "size": 76216,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/369a57ccb47a5deac9754393aa02e77273f2de81"
+    },
+    {
+      "path": "experiments/11_head_ablation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb93c392ee3e7d8ef872ca5e120ee309f40169bd",
+      "size": 50503,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/cb93c392ee3e7d8ef872ca5e120ee309f40169bd"
+    },
+    {
+      "path": "experiments/12_head_investigation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6762fcff62ef7ca07c806c444b87d8263ecdd023",
+      "size": 46608,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/6762fcff62ef7ca07c806c444b87d8263ecdd023"
+    },
+    {
+      "path": "experiments/13_component_attribution.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05f4ca78fc604255f98faa80820ad20d9bd0bea3",
+      "size": 161740,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/05f4ca78fc604255f98faa80820ad20d9bd0bea3"
+    },
+    {
+      "path": "experiments/13b_attention_pattern.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a97b4c966efbe132f53451633d6c12fd70f25609",
+      "size": 17425,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/a97b4c966efbe132f53451633d6c12fd70f25609"
+    },
+    {
+      "path": "experiments/13c_gradient_attribution_sweep.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54ecb1ff27189fce09ff630c7d7adbdc8c00afe0",
+      "size": 20588,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/54ecb1ff27189fce09ff630c7d7adbdc8c00afe0"
+    },
+    {
+      "path": "experiments/14_trained_bias_vector.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02244181c039c738c529d1f0f90318adfc493bc5",
+      "size": 77122,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/02244181c039c738c529d1f0f90318adfc493bc5"
+    },
+    {
+      "path": "experiments/14b_downstream_bias_eval.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "059aef662f9ec39d2c2b414818f92e445f2dcaf3",
+      "size": 32227,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/059aef662f9ec39d2c2b414818f92e445f2dcaf3"
+    },
+    {
+      "path": "experiments/14c_bias_semantic_analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d274a9871017245f5cc4cfef3e0ef8845ffe8f8e",
+      "size": 27652,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/d274a9871017245f5cc4cfef3e0ef8845ffe8f8e"
+    },
+    {
+      "path": "experiments/15_proxy_task_sweep.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "921716b71ecebcb62eeba4ed2fc6b9ce05b5be6a",
+      "size": 105624,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/921716b71ecebcb62eeba4ed2fc6b9ce05b5be6a"
+    },
+    {
+      "path": "experiments/16_steering_attribution.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0d7e879fb5e9b777dea5111d2f9feb2279ddeaf",
+      "size": 70239,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/d0d7e879fb5e9b777dea5111d2f9feb2279ddeaf"
+    },
+    {
+      "path": "experiments/17_attribution_graph.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6c06c67dafe452b5a768dda1ccb147952da692e",
+      "size": 37818,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/a6c06c67dafe452b5a768dda1ccb147952da692e"
+    },
+    {
+      "path": "experiments/concepts_list.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9971886f475c890ead34c7bd9a48ed81f241bd44",
+      "size": 11025,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/9971886f475c890ead34c7bd9a48ed81f241bd44"
+    },
+    {
+      "path": "experiments/refusal_prompts.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7133bf85d6b529839e3f7400ebf9cf7e475128e",
+      "size": 2215325,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/c7133bf85d6b529839e3f7400ebf9cf7e475128e"
+    },
+    {
+      "path": "experiments/steering_prompts.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbeae05f52e02fee0f220bcd62c9b558429da6ce",
+      "size": 16096,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/fbeae05f52e02fee0f220bcd62c9b558429da6ce"
+    },
+    {
+      "path": "plotting",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7d3886042e9c1ef15525b4e21fb1687a720219a3",
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/trees/7d3886042e9c1ef15525b4e21fb1687a720219a3"
+    },
+    {
+      "path": "plotting/data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "df6282dfacac5ec27a29f3af86a247f94e9b08b3",
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/trees/df6282dfacac5ec27a29f3af86a247f94e9b08b3"
+    },
+    {
+      "path": "plotting/data/fig1_correlations.parquet",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df9885ca2bfde3f0b51a2b7a0a7255bfce698e1a",
+      "size": 8253,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/df9885ca2bfde3f0b51a2b7a0a7255bfce698e1a"
+    },
+    {
+      "path": "plotting/data/fig1_metrics_cache.parquet",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d35f99bd8622c74cf562480f2a6008cf67333c2e",
+      "size": 73063,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/d35f99bd8622c74cf562480f2a6008cf67333c2e"
+    },
+    {
+      "path": "plotting/data/fig2_sweep_metrics_cache.parquet",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "557d694f290ca44fc3619d13e4ecada19c75773a",
+      "size": 159083,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/557d694f290ca44fc3619d13e4ecada19c75773a"
+    },
+    {
+      "path": "plotting/data/fig3_metrics_cache.parquet",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb2a112744c746bea27e2d2ee26db9db9b73b286",
+      "size": 62382,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/eb2a112744c746bea27e2d2ee26db9db9b73b286"
+    },
+    {
+      "path": "plotting/data/fig4_analysis_bias_bread_layer37.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cef37c642d143731938d584e6df886c96879b32d",
+      "size": 29818,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/cef37c642d143731938d584e6df886c96879b32d"
+    },
+    {
+      "path": "plotting/data/fig4_analysis_bias_feature_types.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c560f15c2b6d11ae8e5d9f7354505980691e05ba",
+      "size": 1628,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/c560f15c2b6d11ae8e5d9f7354505980691e05ba"
+    },
+    {
+      "path": "plotting/data/fig4_analysis_both_bread_layer37.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e23ad8ae65e9740329204b00a513e7cd00c096a7",
+      "size": 42690,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/e23ad8ae65e9740329204b00a513e7cd00c096a7"
+    },
+    {
+      "path": "plotting/data/fig4_analysis_both_feature_types.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4adc648ffd53b0cf5e8b3ca511fb1cc3fe390bee",
+      "size": 2642,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/4adc648ffd53b0cf5e8b3ca511fb1cc3fe390bee"
+    },
+    {
+      "path": "plotting/data/fig4_labels.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "885b5d19a8c60b4f19c4984c0e59c87e2135b770",
+      "size": 12538,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/885b5d19a8c60b4f19c4984c0e59c87e2135b770"
+    },
+    {
+      "path": "plotting/plot_circuit_figures.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e00167e5c452e5db3c0f97f917d439484651868f",
+      "size": 38169,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/e00167e5c452e5db3c0f97f917d439484651868f"
+    },
+    {
+      "path": "plotting/plot_figures.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f516a0f43580efefe24679269909df0e7246c5a7",
+      "size": 34666,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/f516a0f43580efefe24679269909df0e7246c5a7"
+    },
+    {
+      "path": "plotting/plot_geometry_figures.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "009c56e6080f04f99f6ac9b81a71b6867a8c978b",
+      "size": 22852,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/009c56e6080f04f99f6ac9b81a71b6867a8c978b"
+    },
+    {
+      "path": "plotting/plot_head_probe.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30042396d2d41527200964fa8d04a21df5344512",
+      "size": 8501,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/30042396d2d41527200964fa8d04a21df5344512"
+    },
+    {
+      "path": "plotting/plot_style.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb56b9bfd7d61bc252049a2d9b643cca071de6e3",
+      "size": 10590,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/cb56b9bfd7d61bc252049a2d9b643cca071de6e3"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "862a3e47e8a9e57dcb584cfb4cb2f3d8a5b7a246",
+      "size": 269,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/862a3e47e8a9e57dcb584cfb4cb2f3d8a5b7a246"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e941bae021551aeddc240829449d0c22adcfdf03",
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/trees/e941bae021551aeddc240829449d0c22adcfdf03"
+    },
+    {
+      "path": "src/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "164f6fa4d5f5e643dd9607d12d27ab65a6e13927",
+      "size": 60,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/164f6fa4d5f5e643dd9607d12d27ab65a6e13927"
+    },
+    {
+      "path": "src/eval_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3d8b78ad29280f8017be35f409806ede7fc3132",
+      "size": 51018,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/d3d8b78ad29280f8017be35f409806ede7fc3132"
+    },
+    {
+      "path": "src/model_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "807d9323305c3e943ffe039f1cb110336cdb1855",
+      "size": 68064,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/807d9323305c3e943ffe039f1cb110336cdb1855"
+    },
+    {
+      "path": "src/patching_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efde2b0f8ebc78ec10372f2927fd4bbd521c7bd4",
+      "size": 24593,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/efde2b0f8ebc78ec10372f2927fd4bbd521c7bd4"
+    },
+    {
+      "path": "src/plot_style.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee3a368b0fa23ae217edcc5358d0e9ffe6f1c32e",
+      "size": 10607,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/ee3a368b0fa23ae217edcc5358d0e9ffe6f1c32e"
+    },
+    {
+      "path": "src/probe_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0eb7536fce90e6d03338459663bfe7909bbed80",
+      "size": 42010,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/e0eb7536fce90e6d03338459663bfe7909bbed80"
+    },
+    {
+      "path": "src/steering_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "708f1496cb71bc82f4529434b7eec6e05dcef4de",
+      "size": 40791,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/708f1496cb71bc82f4529434b7eec6e05dcef4de"
+    },
+    {
+      "path": "src/training_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14611bd42942d6f87222e05af4cd253d4da1dd57",
+      "size": 18720,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/14611bd42942d6f87222e05af4cd253d4da1dd57"
+    },
+    {
+      "path": "src/vector_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c8904c43fe0fb88a48474466905e42a4b0bcd2f",
+      "size": 19720,
+      "url": "https://api.github.com/repos/safety-research/introspection-mechanisms/git/blobs/8c8904c43fe0fb88a48474466905e42a4b0bcd2f"
+    }
+  ],
+  "truncated": false
+}

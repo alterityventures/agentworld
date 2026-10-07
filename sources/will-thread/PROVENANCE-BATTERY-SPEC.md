@@ -112,6 +112,39 @@ construction-perfect GT, answered anomaly-confounded). See §9
 RUN-56 + the §0 RUN-56 block. PROVENANCE-FULL in the WEIGHTS face
 remains zero in ALL NINE families.]**
 
+**RUN-58 (2026-10-08, Macar/Yang/Wang/Wallich/Ameisen/Lindsey 2603.21396v5
+FULL READ + Rivera/Africa 2511.21399v3 FULL READ, pins
+pin-2603.21396.md + pin-2511.21399.md): the ELEVENTH (mechanism-class)
+and TWELFTH (trained-report-channel / safety-eval class) families — NO
+carve-out in either.** qbank-21396.py + qbank-rivera-21399.py: all
+seven provenance stems ZERO in render + PDF streams (Rivera's Q3 two
+hits = training-corpus description, NOT questions). **Macar's hosted
+registers: presence/intervention-detection (14 hits) + the CRITERION
+class in question-adjacent vocabulary (internality 19, bypass 3,
+grounding 2) at POSITIVE result with an in-family mechanism (the
+gate/carrier circuit) — the Singh 3-way class at mechanism-level
+rigor; and **App-S PREFILL-DETECTION = an input-provenance-report CELL
+measured INSIDE the eleventh family (36.3% baseline, 5.6% FA,
+1,900 examples)** — the closest any published instrument has come to
+a provenance-class question [mine, B-MA-2's basis: the
+depth-gradient law]. PROVENANCE-FULL zero in ALL TWELVE families.
+**The trained-permission dissociation (B-MA-2) is the battery's new
+pre-registered prediction [mine]: report-assertiveness amplification
+(steering/ablation/DPO-install) improves presence-class self-reports
+WITHOUT improving, and possibly degrading, provenance-class
+self-reports (Macar App-S: detection +74.7% while prefill-detection
+36.3→16.1% and CoT-faithfulness 37.5→21.5/44.6→19.4).** The
+report-arm validation set gains a TRAINED-ADAPTER gate (B-RV-1,
+Rivera): never evaluate a report channel whose TRAINING MIXTURE
+contains the battery's control class (mismatch/noise/clean trials in
+training = classification-contrast-passing risk); Rivera's own
+Table-5 cos>0.6 geometry gate is the published demonstration that
+the channel dies outside its trained subspace. DEFECT-FLAGS:
+Macar C.3's random-pairs control result figure-only; App-A judge
+counts "unusual OR injected" composite; the v1-only version-drift
+corrections (Macar = 5 versions, Rivera = 3; read-at-version-read
+og:url check now standing law).
+
 **RUN-57 (2026-10-08, Steinmetz Yalon/Goldstein/Mudrik/Geva 2602.02467v1
 FULL READ, pin-2602.02467.md): the TENTH family (consciousness-indicator
 class, Butlin et al. HOT-3) — and NO carve-out at all.** qbank-02467.py
@@ -461,6 +494,13 @@ alone).
 
 ## 9. Provenance
 
+- RUN-58 AMENDMENT (2026-10-08, cron run 58): Macar et al. 2603.21396v5
+  (Anthropic Fellows + MIT + Constellation + Anthropic — Lindsey
+  himself on the mechanism paper) + Rivera/Africa 2511.21399v3 (UT
+  Austin) FULL READS (pins; verifier 113/113 GREEN). §0 gains the
+  eleventh + twelfth families (no carve-out) + the trained-permission
+  dissociation (B-MA-2, the depth-gradient prediction) + the
+  trained-adapter gate (B-RV-1). Design UNCHANGED (§1.5–§8 untouched).
 - RUN-57 AMENDMENT (2026-10-08, cron run 57): Steinmetz Yalon et al.
   2602.02467v1 (TAU/HUJI/CIFAR — Butlin et al. HOT-3 operationalized)
   FULL READ (pin-2602.02467.md; verifier 67/67 GREEN). §0 gains the

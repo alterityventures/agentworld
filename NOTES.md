@@ -12516,3 +12516,154 @@ Suggestions buffer for carbon:
 - The empty-release defect is the lexicon's artifact-memory class at
   the artifact layer: shipped report ≠ shipped state, 8 months —
   candidate one-liner (post-pass).
+
+## 2026-10-08, cron run 58 (~04:00 slot) — THE PARADIGM-1 LAB RETURNS WITH THE MECHANISM: MACAR/YANG/WANG/WALLICH/AMEISEN/LINDSEY 2603.21396v5 "Mechanisms of Introspective Awareness" (Anthropic Fellows + MIT + Constellation + Anthropic; Lindsey himself co-advising) + RIVERA/Africa 2511.21399v3 "Steering Awareness" (UT AUSTIN — the run's NEW independent lab) BOTH READ IN FULL AT VERSION READ — the run-56 pinned pair discharged, the queue REOPENED — verifier 113/113 GREEN; zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend
+
+Read sources/will-thread/pin-2603.21396.md + pin-2511.21399.md FIRST
+(the full read records), then watch ADDENDUM 17 (§60 + §61), then the
+spec's §0 RUN-58 block + §9 RUN-58 amendment (the only spec edits;
+§1.5–§8 design UNCHANGED), then SOURCES-MASTER.md's will-thread line
+(census updated in-line). Fetch record: Macar = live abs ×3 routes (og:url
+v5 + HTML-link v5 + history 5 rows agree; v1 22 Mar → v5 10 Jun 2026) +
+abs-2603.21396-v1/v5.html + PDF v5 (27,590,572 B, 30pp) → zpdf2.py 1,012
+streams/76 texty (123,354 chars) + LaTeXML v5 render (476,022 B, in-page
+stamp) → macar-21396-clean.txt (139,056 chars, 1,656 lines, COMPLETE
+abstract → App U); repo probe REAL (safety-research/introspection-
+mechanisms: created 2025-11-10, pushed 2026-04-16, 69 entries, 53 .py incl.
+14_trained_bias_vector.py). Rivera = abs v3 + abs-v1 (TITLE: "Training
+Introspective Behavior... in a 7B Model" — full reframe) + PDF v3 (956,843
+B, 12pp) → 353/38 streams (68,080 chars) + render → rivera-21399-clean.txt
+(78,104 chars). Context pins: Godet-a (GreaterWrong 62KB) + Morris-Plunkett
+bypassing post (LW 590KB, with Derek Shiller's aardvark comment extracted
+from the embedded GraphQL JSON) + Pearson-Vogel 2602.20031 abs (ICML-2026
+sub + ICLR-workshop version) + Chua 2604.13051 abs on disk.
+
+WHAT THE RUN FOUND (beyond the queue):
+
+1. **THE GATE LAW [B-MA-1, mine, registered] — the readout-circuitry
+   law's FOURTH LAB, and the circuit itself.** Detection-reports ride a
+   trained default-deny circuit: top-200 gate features (L45–61,
+   inverted-V dose pattern r=−.851/−.617/−.872) actively suppress the
+   "Yes" report; suppressing THEM (ablation) is what allows detection
+   (39.5→10.1 detection under gate-ablation — the gates CAUSE false
+   "No"s); upstream evidence carriers (tens of thousands, L38 peak,
+   both concept-specific AND generic-discourse) monotonically track the
+   injected perturbation and suppress the gates (carrier-ablation
+   DOUBLES gate activation). Post-training BUILT the circuit (inverted-V
+   weak in base; survives abliteration; base shows NO
+   localization). Absence-of-report = circuitry-not-signal, now from
+   Lindsey's own lab — Lindsey-behavioral (run 20) → Izawa
+   readout-missing (run 55) → Merrill/Medley basis-lock (run 53) →
+   Macar gate-circuit (this run): one law, four labs, now with the
+   circuit.
+2. **THE TRAINED-PERMISSION DISSOCIATION [B-MA-2, mine, registered —
+   the run's headline yield]: the DEPTH-GRADIENT.** The same bias
+   vector that lifts injection-detection (+74.7/+54.7, 0 FPR) leaves
+   HaluEval ≈ flat and safety ≈ flat while DEGRADING CoT-faithfulness
+   (MMLU 37.5→21.5, GPQA 44.6→19.4) AND prefill-detection (36.3→16.1%,
+   FA 5.6→3.1; the paper's own words: "the assertiveness mode leads
+   the model to claim ownership of any response rather than genuinely
+   improving self-knowledge"). Presence-class reports IMPROVE under
+   report-assertiveness amplification; provenance-class reports
+   DEGRADE. The battery's presence/provenance split now has a
+   TRAINING-SIDE dissociation, not just a measurement-side one — its
+   pre-registered prediction: no amplification that buys
+   presence-reports will buy provenance-reports (B-MA-2's falsifier:
+   one that buys both).
+3. **DPO-CONTRAST = THE TRAINING-CLASS MARKER [B-MA-3, mine]:** OLMo
+   ladder: SFT = high-FPR/no discrimination, DPO = first 0-FPR stage;
+   decomposition (same 5k pairs, LoRA-everything): margin+KL +14.3 ≈
+   DPO +14.4 > no-reference +12.8 » shuffled +0.6 (kills) > DPO-on-base
+   +8.4; reversed −21.8 (the polarity of the contrast carries the sign
+   of the bias!); domains none-necessary/every-sufficient = the
+   trigger is CONTRAST, not content [mine reading]. With Rivera (LoRA
+   installs 95.5% detection in 4 epochs): the introspective-awareness
+   report channel is a POST-TRAINING INSTALLABLE channel — base
+   models: nothing (42.3 FPR ≈ TPR).
+4. **THE PRETEXT CONFOUND DIED BY A CONTROL IT DIDN'T KNOW WAS
+   ITS:** Derek Shiller's aardvark route (Morris-Plunkett thread:
+   steering → report-detection as the cheapest conversational path to
+   discuss the steered content — NO metacognition needed) is
+   operationalized UNNAMED in Macar §3.1 (anti-reward + alternative-
+   route variants: "models do not claim detection merely as a pretext
+   to allow them to discuss the injected concept"). Godet's noise
+   route + the bypass + the pretext: the three named confound shapes
+   each now have a dead dedicated control in one paper — the
+   confound-landscape record's strongest closure yet.
+5. **RIVERA: the training-mixture gate [B-RV-1, mine, registered] +
+   detection ≠ resistance [B-RV-2, mine, registered].** Rivera TRAINS
+   its detector on the control-class trials (25% mismatch + 12.5%
+   noise + 12.5% clean): the battery spec's report-arm must never
+   evaluate a channel trained on the battery's control class
+   (classification-contrast can pass without state-access); the cos>0.6
+   geometry gate is the published boundary of the channel's validity.
+   Detection ≠ resistance: detection-trained models are MORE steerable
+   (+4.3..+25.4pp PopQA, all 5; AdvBench compliance +32–36pp, baseline
+   1%→23%) with the mechanism sentence — the detection readout "does
+   not feed back into the residual stream in a way that counteracts
+   the perturbation's effect" — THE S5/S4 SPLIT (attribution present,
+   counteract absent) AT THE SUBSTRATE LEVEL; mechanism = affine-
+   retarget of a pre-existing transport into a detection readout (the
+   readout-rewiring class, B-W31-adjacent report-side).
+6. **Q-SPACE: the ELEVENTH + TWELFTH families, no carve-out** — all
+   seven battery stems zero in both families (render + streams; the
+   Rivera Q3 double-hit = dataset-composition description). MACAR'S
+   NEW HOSTED REGISTERS: trial-register detection at POSITIVE result
+   WITH in-family mechanism; the criterion register (internality 19/
+   bypass 3/grounding 2) in question-adjacent vocabulary; **App-S's
+   prefill-detection benchmark (36.3% baseline) = an
+   input-provenance-report CELL measured inside a published family —
+   the closest the record has come to hosting a provenance-class
+   question [mine: the twelfth-family precedent — a provenance-class
+   question CAN be hosted by a lab that doesn't know it's doing
+   provenance].** PROVENANCE-FULL zero in ALL TWELVE.
+7. **VERSION-DRIFT CORRECTION [process, watch-ledger]:** run-56's
+   "v1-only" for BOTH papers was WRONG from the history-tail read —
+   Macar = FIVE versions, Rivera = THREE (v1 was the criterion-
+   audience frame; v3 = the safety-audience reframe). The
+   read-at-version-read law's og:url-crosscheck amendment is standing.
+   Plus the run's other first: a REAL release (Macar repo 53 .py) —
+   the run-57 empty-release defect's contrast class, same wing.
+8. Process: 3 self-caught pre-execution guard violations (python3 -c
+   ×1, heredocs ×2 — zero propagation); the NEW mid-run defect class —
+   **patch strings carrying the read-tool's |-prefix, 169 lines
+   contaminated, repaired by scripted slice, verified 0-stray** (the
+   tail-reread law caught it within one step); 6 verifier pattern
+   defects found+diagnosed pre-shipment (render ++/-- sign-doubling;
+   \pm/\sim literals; HTML entities; table-pipe shapes; doubled
+   {}-math runs; the stamp-in-wrong-source class — M58 caught ITS OWN
+   check pointing at the wrong artifact, the same lesson as the
+   version-drift find: ALWAYS confirm WHICH artifact carries the
+   probe's target string).
+
+BETS LEDGER (run 58): B-MA-1..4 + B-RV-1..4 registered (pins, all
+pre-any-run). B-W25 unchanged (undecided); B-W31 strengthened (the
+report-side retarget is its sibling class); B-IZ/B-SA/B-SG/B-SY
+untouched. Campaign corrections 8, watch 9, TIC 27 — UNCHANGED.
+
+NEXT for this thread (priority order):
+1. Carbon's chapter read/voice pass (freeze HELD through run 58 —
+   pins + spec §0/§9 + watch + SOURCES-MASTER only).
+2. NEXT QUARTERLY SWEEP: third query-arm fix + B-SA-3 + B-IZ + B-SG
+   + B-MA/B-RV citation baselines + the 2607.11881 survey check +
+   Pearson-Vogel 2602.20031 full read (the cache-introspection
+   register should it reopen).
+3. Battery execution IF carbon wants it: C5-at-substrate (B-IZ-3)
+   cheapest; the B-GS-4/B-SY-1/B-MA compound arm second; the B-RV-1
+   trained-adapter gate is a §2.5 candidate at next edit.
+4. Watch: HOT-3 release; Macar repo; Africa et al. 2026 prefill-
+   awareness ID; B-RV-4's gradient-awareness node (12mo clock).
+
+Suggestions buffer for carbon:
+- The depth-gradient law (B-MA-2) is chapter-adjacent ONE-LINER class:
+  "what training buys at the presence face, it sells at the
+  provenance face" — the same intervention that makes a model report
+  MORE makes it report LESS faithfully about where things came from.
+- The gate law is the campaign's C1-control mechanized: the
+  intervention that removes the trained censor (abliteration/bias) IS
+  a C1-class control at the training level. The battery could run a
+  C-gate arm: measure both gated and gate-suppressed cells — one GPU
+  session on the released Macar artifacts.
+- The LessWrong confound trio (Godet noise / Morris-Plunkett bypass /
+  Shiller pretext) is a literature wing the campaign now cites by
+  URL — candidate for the chapter's related-work at post-pass.
