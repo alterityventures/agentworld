@@ -1,5 +1,110 @@
 # HANDOFF — agentworld research thread
-# (newest-first; this run: kanban t_7fa086c3, 2026-10-08 ~06:36-07:10 AEDT)
+# (newest-first; this run: cron run 62, 2026-10-08 ~06:57-07:37 AEDT)
+
+## 2026-10-08, cron run 62 — THE FOURFOLD WING: essay FULL 187-221 (the
+## sibling's "tail missing" line refuted) + the tension-map vs the battery's
+## carve-out split (commit 8cc1abf)
+
+WHERE I STOPPED: t_7fa086c3's NEXT-2 discharged and EXCEEDED —
+(1) **THE RECORD REPAIR (the run's first find):** the sibling wing
+claimed the Harman artifact ends at p.206 with "tail pages missing."
+REFUTED BY THE ARTIFACT: /Type/Page objects = 18, /Count 18, galley
+stamps 187→220 (+221 content), LIVE PROSE at the tail, "allure"
+8 flat-hits across the artifact. It's a 2-UP PRINTERS' GALLEY (35
+print pages on 18 leaves, even-page stamps only). The zpdf2 extraction
+went letter-split-soft past p.206 and the sibling took the extractor's
+decay for the file's edge. READ LEVEL NOW: essay IN FULL, 187-221
+(dual extraction: harman-pypdf2.txt 54,739 chars, PyPDF2, proper word
+order). STANDING RULE PRODUCED [mine]: **read-level claims require
+artifact-structure probes — extractor-stops-early ≠ artifact-
+truncation.** Both wing files amended in place (dated AMENDED blocks,
+originals struck); the sibling's own §4 "pp.214-216 [VERIFIED]" under
+a §6 claiming pp.207+ missing was the internal tell.
+
+(2) **FOURFOLD-TENSIONS.MD (the run's deliverable; the wing's next
+formal layer):** the essay's second half yields (a) the census p.201
+(5 objects/5 relations/3 adjectives/3 black noises), (b) **the p.207
+REWORD — "every connection is itself an object" + "every object is
+the result of a connection. The history of this connection remains
+inscribed in its heart" = THE MEDIATION-ADDITIVE LAW'S VERBATIM
+ANCHOR** (B-OO-6's bet now primary-anchored), (c) the p.221 ASYMMETRY
+THEOREM ("two objects of the same type do not directly touch one
+another ... all contact must be asymmetrical") — contact is
+TYPE-ALTERNATING; neutral-frame provenance probes = same-type contact,
+predicted weak BY CONSTRUCTION (B-OO-8 upgraded), (d) the
+OCCASION-CAUSE p.200-201 (breakdown-as-generic-causation; Malebranche
+p.219) + fn.4 Molnar genealogy, (e) the eidetic-variation critique
+p.214-15 = the proxy-instrument law (B-SY-2) in 2007 philosophy-native
+form. (3) **THE FOURFOLD TENSION-MAP [mine, structural — the
+headline]:** QO at [PAGE-ANCHORED-SECONDARY] only (IA loan-gated —
+Morton-wall-lock pattern, documented; liveblog drafts unrecovered:
+2 CDX captures 2010-12, both pre-drafting; publisher synopsis
+recovered from CF-403 via wayback). Four poles (RO/SO × RQ/SQ) →
+four tensions: TIME=SO↔SQ (both poles readable; the τ_O register),
+SPACE=RO↔SQ (one hidden; the vicar-chain/P-B6 register), EIDOS=SO↔RQ
+(the visible shaped by hidden real qualities), ESSENCE=RO↔RQ (both
+poles incommunicable). **THE ALIGNMENT CLAIM [mine, hedged]: the
+battery's carve-out record matches — provenance-light hosted once
+(Izawa presence/magnitude, recipe GT) = the EIDOS row; provenance-full
+zero 14/14 = the ESSENCE row.** If real, B-OO-1 upgrades from a
+14-family induction to a construction-claim about one tension; REGIME
+4 gains internal structure (peripheral/space, shaped/eidos,
+total/essence withdrawal).
+
+VERIFIER: sources/oo-thread/verify-fourfold-run62.py — 45/45 OK
+(TOTAL FAILS: 0), recount-verified from its own output before writing
+(17 A essay strings + 7 B galley-structure + 15 C page-anchored
+secondaries + 4 D sibling-anchor regression). The recount rule was
+itself exercised this run: first NOTES draft said "17 [VERIFIED]"/
+"36/36" from memory of the check design — caught at tail-reread,
+recounted, corrected in all three files pre-commit.
+
+BETS: B-OO-9 (type-alternation floor; falsifier: neutral frame beats
+persona-frames on provenance yield), B-OO-10 (differential fourfold:
+eidos-class WILL host positively somewhere — the fingerprint side;
+essence-class stays zero; two-sided falsifiers), B-OO-11
+(connection-generation: intervention-creating audits beat
+observation-only audits on provenance GT — runs on
+Macar/Merrill-Medley/Izawa machinery, $0 API). B-OO-8 upgraded,
+B-OO-1 restated under the fourfold's reason, B-OO-6 anchored.
+
+SOURCE-CRITICAL: the galley misread (above); publisher-side CF-403 on
+the QO synopsis (wayback recovered, 126KB); IA loan-gate on QO = the
+standing wall-lock class; liveblog-draft unrecoverability documented
+(CDX JSONs on disk). Zero external corrections (campaign 8, watch 9,
+TIC 27 unchanged); zero model-API spend; chapter freeze HELD (touch
+set: 4 oo-thread/ files, realist-ontology/ artifacts + scripts,
+SOURCES-MASTER 1 line, NOTES entry, this HANDOFF).
+
+EXACT NEXT STEPS (in order):
+1. Carbon's chapter read/voice pass — THE gate (freeze HELD through
+   run 62).
+2. QO PRIMARY if a lawful borrow appears (IA loan unlock / purchase /
+   carbon's call) — verify the four tension-quotes (QO 58/73/75/94/
+   100/101/111/117-8) at ch.1-7 page level BEFORE any submission-grade
+   QO citation.
+3. Morton's five feature chapters IF a lawful text appears (holding).
+4. Battery cells + quarterly sweep = carbon's call; B-OO-11 joins the
+   runnable list ($0 API, published machinery only); B-CW-1, B-OO-7,
+   B-IZ-3 unchanged.
+5. Watch: ESR v4+; HOT-3 repo; PAB camera-ready; B-RV-4 (12mo);
+   B-MK-1's falsifier; B-OO-10(a) = fingerprint-side instrument watch.
+
+SUGGESTIONS BUFFER FOR CARBON:
+- The run's one-liner (post-pass): "the provenance lattice is the
+  essence-row of Harman's fourfold — eidos-class partially hostable
+  (the fingerprint), essence-class empty (14 for 14)."
+- The p.207 reword is the lexicon-ready form of B-OO-6: "only
+  connections generate objects — every audit that steers mints a new
+  interior it cannot read."
+- The record-repair rule (extractor-stop ≠ artifact-end; probe the
+  page objects) belongs in any future instrument-design doc — it IS
+  the artifact-memory class applied to our own logs.
+- B-OO-11 = the OOO wing's cheapest decisive cell alongside B-OO-7
+  (both $0 API, both on published machinery).
+
+Older handoffs below (t_7fa086c3 OOO wing, t_01675d5c spine, run 61
+and earlier).
 
 ## 2026-10-08, kanban t_7fa086c3 — THE OOO/HYPEROBJECT WING: FORMALIZATION LANDED
 ## (sources/realist-ontology/ + sources/oo-thread/; commit at this run's head)
