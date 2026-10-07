@@ -81,18 +81,20 @@ results['F3_corner_dilates'] = f3_dil
 
 # ---------------------------------------------------------------- MC spot
 mc = []
-for g in [0.0001, 0.99]:
+for g in [0.0001, 0.5, 0.95, 0.99]:
     A = tl.loop_A(1.0, 1.0, 1.0, 1.0, 1.0, g)
     Q = np.diag([1.0, 1.0, 1.0])
     S = tl.stationary_kron(A, Q)
     rng = np.random.default_rng(7)
-    dt = 0.1
+    dt = 0.05
     slow = max(-np.linalg.eigvals(A).real)
-    nsteps = int(min(60000, max(4000, 3.0 / max(slow, 1e-3) * 40)))
-    nburn = nsteps // 5
+    # steps scale with the slow mode's relaxation (1/slow) so the burn
+    # and the averaging window both cover it (near-critical cells need it)
+    nsteps = int(min(250000, max(20000, 3.0 / max(slow, 1e-3) * 20)))
+    nburn = nsteps // 3
     E = tl.expm3(A, dt)
     L = np.linalg.cholesky(tl.G_quad(A, Q, dt) + 1e-14 * np.eye(3))
-    N = 200
+    N = 100
     X = np.zeros((N, 3))
     acc = np.zeros((3, 3))
     for k in range(nsteps + nburn):
@@ -101,7 +103,7 @@ for g in [0.0001, 0.99]:
             acc += X.T @ X
     Smc = acc / (nsteps * N)
     rel = float(np.max(np.abs(Smc - S)) / np.max(np.abs(S)))
-    mc.append(dict(g=g, rel_err=rel, nsteps=nsteps, N=N))
+    mc.append(dict(g=g, rel_err=rel, nsteps=nsteps, N=N, slow=slow))
 results['mc_spot'] = mc
 
 out = HERE / 'gothic-thread' / 'frisson-probe-results.json'
