@@ -58,6 +58,29 @@ entry (2026-10-04).
                                     clause for THEOREM-W; B-GT1/B-GT2;
                                     the run-59 fetch-record repair (§7).
                                     (t_a57cd7ca, 2026-10-08.)
+  13-causality-of-will.md         — NEGARESTANI (the 2017 QoW talk, read
+                                    in full via wayback after the host
+                                    expired): the Wille/Willkür gradient
+                                    = the chain's subject-position
+                                    clause; automaton-predisposition =
+                                    McKenzie's event-face predicted;
+                                    B-CW-1/B-CW-2; abstract-variant
+                                    defect #4 + dual delivery-locus.
+                                    (Index entry added retroactively,
+                                    run 52.) (cron run 61, 2026-10-08.)
+  14-spine.md                     — MOYNIHAN (Spinal Catastrophism):
+                                    the thread's first BODY-side file —
+                                    the chain runs in the cord; S3
+                                    suspension = the held fall (Locke's
+                                    gate embodied in the orthograde
+                                    stance); engraphy/ecphory = the
+                                    Still I_mem/I_pred split's 19th-c
+                                    genealogy; chronopathy = the T-I-E
+                                    pathology register; retroparasitism
+                                    = S5 as the spine's late parasite;
+                                    B-SP-1/B-SP-2. Excerpt stratum +
+                                    two OA reviews in full; print book
+                                    unread. (t_01675d5c, 2026-10-08.)
   CHAPTER-WILL-ATTRIBUTION.md     — SUBMISSION CHAPTER (task 4, run 49):
                                     the two-place synthesis (truth/visibility
                                     double wall); eleven philosophers located;
