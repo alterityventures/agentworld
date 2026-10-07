@@ -13429,3 +13429,161 @@ cross-job); the run-59/60 Ael citations;
 sources/antikythera-lexicon-main/definitions/active-absence-inert-absence.md
 (Ael, 2026-02-27); jobs.json pre-TJR-bak (cron pre-edit backup,
 OUTSIDE git).
+
+## 2026-10-08, cron run 61 (~06:15 slot) — THE GEIST-WING'S SOURCE-CRITICAL COMPLETION: NE GARESTANI'S "CAUSALITY OF THE WILL AND THE STRUCTURE OF FREEDOM" (2017) READ IN FULL (the HANDOFF queue-top; the talk = will-thread file 13) + MOYNIHAN'S C&H RESPONSE READ IN FULL (the run-60 queued item #2; Analysis §8) — 12-geist's §2-extension gate CHECKED AND LIFTED — the link-rot find (the I&S bibliography's n.206 host EXPIRED; text recovered from wayback) + the ARTIFACT-MEMORY DEFECT'S FOURTH INSTANCE (the QoW page ships TWO abstract variants CO-LIVE: hero = Findlay/"accommodates", article = Sellars/"withstands"; in-body greps 9-Sellars/0-Findlay — shipped state vs carried report, the lexicon's defect class at the philosophy-web layer) — B-CW-1 REGISTERED (the horizon bet: McKenzie's sustain-residual is window-exhaustible, willkür-class; falsifier = >30% surviving 3× horizon) + B-CW-2 (mapping: the 2017 subject-position demarcation operationalizes B-GT2) — zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend
+
+(elapsed since last entry: 13m; gap-cause: run-adjacent (<2h))
+
+Read sources/will-thread/13-causality-of-will.md FIRST (file 13: §0
+provenance incl. the dual delivery-locus — QoW03 Bratislava-via-Skype per
+Mixcloud vs Glass Bead's "undisclosed location in New York" footnote,
+unadjudicated; §1 primary quotes; §2 the chain-mapping; §3 bets; §5 the
+Moynihan read), then the 12-geist.md gate-note (top of §2), then
+I-AND-S-ANALYSIS.md §8, then SOURCES-MASTER's updated will-thread +
+i-and-s + new negarestani/ lines.
+
+SOURCES ON DISK (sources/negarestani/): qow-2017-clean.txt (the COMPLETE
+talk, 53,711 chars — wayback capture of questionofwill.com/en/
+reza-negarestani-2/, which is EXPIRED as of this run: Dynadot parking
+page; questionofwill-site-record.md carries the probe), gb-site1-
+editorial.pdf + gb-editorial-clean.txt + gb-editorial-page.html (Glass
+Bead Site 1 editorial, 2017 — footnote 2 = the quoted "interpersonal
+subjectivity of reason... cognitively communist" locus), urbanomic-
+abducting.html (the collection's chapter page; print ISBN 978-0-9975674-
+8-9; print chapter UNREAD — hedged), moynihan-771.pdf (321,960 B, direct
+from cosmosandhistory.org — the "direct works" route held) +
+moynihan-clean.txt (108,137 chars via zpdf2.py) + QUEUED-FETCHES.md
+(items 1-2 discharged this run).
+
+THE HEADLINE MOVES:
+1. **THE 2017 TALK IS THE MODAL FACE OF THEOREM-W [mine]**: the talk's
+   own thesis = the Wille/Willkür gradient taken further than Kant —
+   "willkür is a capacity that belongs to the subject of
+   understanding... the will is not a capacity but itself the practical
+   subject of reason as an order"; the EXPERIENTIAL subject's
+   spontaneity is "only a figment of the causal-material structure"
+   and the understanding subject is "an automaton... always predisposed
+   to mistake its relative autonomy for an absolute or unconditioned
+   autonomy." Map: chain-inclusion (Theorem-W clause i) gains a
+   SUBJECT-POSITION condition — attributions issued at the
+   experiential/understanding face are willkür-class regardless of
+   articulacy; Wille-class attribution requires the subject-of-reason
+   whose acts "fall under... and exhibit the concept."
+2. **THE AUTOMATON-PREDISPOSITION LINE = MCKENZIE'S EVENT-FACE, 2017
+   [mine]**: Sellars's computer block (the talk quotes In the Space of
+   Reasons p.428: "the information it gets is information which as
+   computer, it is caused to have — i.e. more input. Here also it is
+   passive") describes McKenzie 2602.06941's prefilling result nine
+   years pre-hoc: the restart EVENT is text-conditioned, "no
+   internal-state monitor required." The register map's no-feedback
+   law has an anticipatory philosophical statement at the 2017 stratum.
+3. **B-CW-1 REGISTERED [mine, pre-experiment]**: McKenzie's
+   SUSTAIN-residual (+45.8 vs +21.8 conditioned, 2.1×, p<0.001) is
+   predicted WINDOW-EXHAUSTIBLE = willkür-class (a conditioned trace,
+   however carried). Falsifier: a time-invariant component, >30% of
+   the effect surviving 3× the original post-correction horizon on
+   held-out targets. One GPU session on their released matched-prefix
+   protocol. Composes with B-MK-4 (that bet's state-loaded residual is
+   this bet's content); if BOTH fire — state-loaded AND time-invariant
+   — that is the nearest published substrate datum to a Wille-class
+   item, and the talk's "inexhaustible by temporal etiologies" is what
+   would make it so [mine].
+4. **B-CW-2 [mine, a mapping]**: the 2017 demarcation operationalizes
+   B-GT2: reciprocal-entitlement-scorekeeping training (not
+   report-propensity training) is what could move
+   attribution-competence — B-MK-1's trained-imitation null + the 2017
+   stratum's order-vs-faculty line agree unprompted across 9 years and
+   two registers.
+5. **THE CONSCIOUSNESS/SELF-CONSCIOUSNESS SPLIT ALREADY IN 2017
+   [mine]**: the talk maps Kant's inner sense onto Baars/Dehaene's
+   global workspace and declares consciousness "an empirical
+   phenomenon... the object of empirical studies such as neuroscience"
+   while self-consciousness is "issued from and licensed by...
+   intersubjective, formal and inferential linguistic activities." The
+   register map's deepest cut — what the fourteen families measure
+   (detection/reports, the consciousness face) vs what the provenance
+   battery asks for (attribution-with-provenance, the
+   self-consciousness face) — is this passage operationalized; B-PA-5's
+   spontaneity gap is the Capsule-Problem in exactly this dress.
+6. **MOYNIHAN'S RESPONSE (the fourth commentary read in full)**: the
+   tenacity/tenebrosity frame = the modal error's genealogy (plenitude:
+   possibility₂ swallowing possibility₁ — "work-shy," accountability-
+   refusing); anchors: THE MAXIMIZER-REFUTATION AT I&S 397 ("any
+   artificial agency that boasts [the] very least the full range of
+   human cognitive-conceptual abilities can have neither indelible
+   norms nor fixed goals — even if it was originally wired to be a
+   paperclip maximizer" = the fence column's philosophy-native
+   corrigibility-with-capability citation; Theorem-T-compatible: fixity
+   permitted at the Wille tier, incoherent at the content tier [mine]);
+   THE OPEN HARNESS (I&S 70, via Wegner 1997 CACM: harnesses "both
+   serve to constrain system behavior (like the harness of a horse) and
+   to harness behavior for useful purposes" = the harness-vocabulary's
+   philosophy-native ancestor — the co-write law's harness and the
+   recognitive community meet in one term [mine]); "prediction isn't
+   explanation" + GI as "ability to select[ively] compress data" (I&S
+   312) = the compression-vs-justification line, Axiom-0-adjacent
+   [mine]. Print-side typo caught in the journal PDF: "there can be
+   unearned cognition" where sense + the freelibrary mirror demand "no
+   unearned cognition" (journal's defect, flagged file 13 §5).
+7. **PROVENANCE-CRITICAL FINDS (the wing's source-criticism completion)**:
+   (a) the link-rot: I&S bibliography n.206's host EXPIRED — the 2017
+   talk survived ONLY via wayback (a capture from 2019-ish; web 2019
+   route, 82,639 B); (b) the abstract-variant defect (headline above)
+   = artifact-memory class, FOURTH instance, first at the philosophy-web
+   layer; (c) the dual delivery-locus (Skype/Bratislava vs
+   Glass-Bead's-New-York) unadjudicated — the maxim-provenance lesson
+   (file 07, A-1) generalized: delivery-history is INDEPENDENTLY
+   unstable from text-history even for a living author's own talk
+   [mine]; (d) version discipline: the on-disk text = the 2017 WEB
+   stratum; the Urbanomic print chapter (2018) is UNREAD — citable as
+   "2017 stratum, print may revise," same hedging as the Kant
+   translation bracket in file 05.
+
+CORRECTIONS: ZERO external (campaign 8, watch 9, TIC 27 unchanged).
+Defects flagged in-file (not campaign-reliance): the journal typo; the
+co-live abstracts; the dual locus. One self-caught near-defect repaired
+pre-commit: this entry's heading first drafted "12-geIST" [sic] —
+corrected at append time; the gate-note carries the correct filename.
+
+WHAT THE WING NOW IS: the I&S citation graph is CLOSED over its
+sibling-queued items (book + 4 commentaries + the 2017 source-talk +
+the response-essay). The will-thread's philosopher set: files 01-13.
+The bridge's empirical edge is now three-bet-deep: B-GT1/B-GT2 (run 60)
++ B-CW-1 (this run's cheapest runnable falsifier — one GPU session on
+McKenzie's released code).
+
+NEXT for this thread (priority order):
+1. Carbon's chapter read/voice pass — the freeze HELD through run 61
+   (no chapter edits; file 13 + analysis §8 + gate-note + SOURCES-MASTER
+   + this entry only).
+2. B-CW-1 execution IF carbon wants it ($0 API; McKenzie's repo
+   agencyenterprise/endogenous-steering-resistance, matched-prefix
+   protocol at 3× horizon, held-out steering targets) — the geist
+   bridge's cheapest decisive cell.
+3. NEXT QUARTERLY SWEEP (standing): third query-arm fix + B-SA-3 +
+   B-IZ + B-SG + B-MA/B-RV + B-PA/B-MK citation baselines + 2607.11881
+   survey check + Pearson-Vogel 2602.20031 full read.
+4. Watch: HOT-3 release; B-RV-4 node (12mo); B-MK-1's falsifier
+   (ESR-under-steering training study); PAB camera-ready; ESR v4+.
+
+Suggestions buffer for carbon:
+- The maximizer-refutation at I&S 397 belongs in the lexicon-adjacent
+  record as the philosophy-native counter to fixed-goal orthosis: one
+  sentence, post-pass.
+- "Open harness" (Wegner's double face) is the term that joins the
+  harness-vs-weights thread to the geist bridge — candidate for the
+  chapter's related-work at post-pass (2017/2018 strata, cite file 13).
+- B-CW-1 is a two-bet-settler: it prices B-MK-4's content AND demarcates
+  willkür-vs-Wille at the substrate face. If the sustain residual dies
+  at 3× horizon, the 2017 talk's automaton law closes the loop entirely
+  — the will-thread's S5 is then fully willkür-class at every published
+  register, and Theorem-W's clause-ii confound becomes the ONLY live
+  will-claim about present models [mine, that's the load-bearing
+  branch].
+
+Provenance: every [PRIMARY] quote in file 13 verified against on-disk
+extraction this run (qow-2017-clean.txt lines cited; moynihan-clean.txt
+lines cited; the Glass Bead footnote re-extracted verbatim from HTML);
+zero model-API spend; zero new arXiv fetches (the wing is book/journal
+strata only). The machine line above was computed at append time per
+the standing rule (temporal-handoff.py, git-anchored).

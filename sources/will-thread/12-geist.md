@@ -75,6 +75,16 @@ conception. [...] And once there is a history of history, there is the
 possibility of abolishing what is given in history or purports to be
 its consummate totality."
 
+GATE LIFTED (addendum 2026-10-08, run 61): the pre-extension check the
+handoff required is DONE — the 2017 talk read in full (file 13, this
+directory's sibling 13-causality-of-will.md). Verdict: §2's dual-
+actuation mapping STANDS and is CONFIRMED at the earlier stratum — the
+"interpersonal subjectivity of reason / impersonally social" locus is
+already IN the 2017 talk (its abstract + body, l.153 of the extracted
+text), so the S4-toward-communicants arm was not an I&S innovation but
+the collection chapter's restatement. Extend §2 freely; cite file 13
+for the 2017 stratum.
+
 ## 2. The mapping through the chain [MINE]
 
 I&S is the will-thread's social completion: it answers the question file

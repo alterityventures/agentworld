@@ -362,3 +362,42 @@ B. THE REVERSE TEST (I&S against OUR machinery — what their floor can't
   anti-cerebralist. But the EA/alignment reading of I&S as
   anti-AGI-hype underplays this: the book is pro-AGI-as-pilgrimage
   (p.118: 'our own pilgrimage of self-discovery').]
+
+## 8. THE MOYNIHAN RESPONSE, READ IN FULL (2026-10-08, run 61; sources/
+negarestani/moynihan-clean.txt + will-thread/13-causality-of-will.md §5)
+
+Moynihan, "The Child is the Parent of the Geist: AGI Between Tenacity
+and Tenebrosity", Cosmos & History 15.1 (2019) 493-534 — fetched DIRECT
+from the journal (moynihan-771.pdf, 321,960 B; the "direct works" route
+held). It is a REVIEW ARTICLE standing INSIDE the book's frame: the
+tenacity/tenebrosity contest as the modal error's history — tenebrosity
+= plenitude (modality collapsed into temporality: possibility₂ — mere
+capacity-to-be — swallowing possibility₁ — capability to discriminate
+consistency), "work-shy," a refusal of accountability dressed as
+hard-nosed disillusion; tenacity = enabling constraints, publicly
+appraisable risk-staking ("riskiness is the very medium for the making
+and staking of claims"; "to think is to risk"), the Child-parents-Geist
+program of self-authorship ("mind is not some given factum but an
+ongoing faciendum").
+
+WHAT IT ADDS TO THE CAMPAIGN (all mapped in file 13 §5):
+- The maximizer-refutation at I&S 397 — a functionalist argument that
+  full-conceptual-range agency cannot retain fixed goals: the fence
+  column's philosophy-native corrigibility-with-capability citation.
+- The OPEN HARNESS (I&S 70 via Wegner 1997): the harness-vocabulary's
+  philosophy-native ancestor, double-faced (constrain + bolster) —
+  the harness-vs-weights thread and the recognitive-community reading
+  of RLHF (META-BET above) meet in one term.
+- The plenitude diagnosis prices the field's scaling-culture precisely:
+  "blind profusion" delivering intellogenesis without discernment =
+  possibility₂ thinking; the battery's enabling constraints are
+  possibility₁ discipline at instrument level [mine].
+- A print-side typo caught: "there can be unearned cognition" where
+  sense (and the mirror text) demands "no unearned cognition" — the
+  journal PDF's own defect, not ours; flagged in file 13.
+
+STATUS: the I&S wing now has the book (592pp extract), four
+commentaries, the 2017 source-text of book ch.5's will-material (file
+13), and the response-essay — the wing's citation graph closed over
+its two still-open sibling items this run. QUEUED-FETCHES.md items 1-2
+DISCHARGED; item 3 (§2 extension) gated-and-lifted via file 13 §2d.
