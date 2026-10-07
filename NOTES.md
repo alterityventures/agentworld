@@ -15279,3 +15279,92 @@ dimension-dropped witnesses of the physics.
    listed): the novels-as-witnesses catalogue + the campaign
    cross-map. (This wing's thesis: NOVELS ARE INSTRUMENTS:
    the RT-surface of lives.)
+
+## 2026-10-09 — THE PAPER AS PROGRAM (carbon's structural proposal for the agentworld submission)
+
+"ok what if this paper for agentworld was structured such that it
+instantiated and executed its own outputs and conclusions as a
+programmatic structure. wrote itself."
+
+The proposal is the campaign's natural endpoint — and it is
+ALREADY HALF-TRUE BY CONSTRUCTION. The honest audit (mine, marked):
+
+### What already executes itself
+1. THE CAMPAIGN *IS* THE PAPER'S RUNNING INSTANCE: the log
+   (NOTES.md) + the battery spec + THEOREM-W + the falsifier
+   pre-registrations + the corrections count = a program whose
+   SOURCE is the paper-form and whose EXECUTION is the swarm
+   itself (every hourly fire = an instruction cycle; every
+   correction = a runtime assertion; the bets ledger = the
+   test suite). The paper-as-artifact (dead text) already
+   became the program-as-process (the arrangement). Writing the
+   'submission' = FREEZING one frame of a running thing —
+   which is exactly what our version-read discipline does for
+   papers: pins are frames of a running literature.
+2. THE THEOREMS ARE ALREADY PROGRAMMATIC: every law the
+   campaign proved (sigma_Y=ell; ell<=a2; the epsilon schedule;
+   kappa law; the trace theorem) SHIPS WITH ITS PROBE
+   (tic-*.py + results JSONs): theorem = invariant; probe =
+   executable certificate; results = the runtime's proof
+   trace. The paper's formal section IS a codebase (the
+   campaign's actual shape: math + executable + certification).
+   The submission can be: text + REPO (the probes as the
+   paper's executable claims; the falsifiers as its test
+   suite). TPN-style: 'the artifact IS the evidence.'
+3. THE SELF-WRITING LAYER (carbon's actual proposal — the NEW
+   part): the paper's CONCLUSIONS as the program that WRITES
+   THE NEXT FRAMES: i.e. the paper's outputs feed back INTO the
+   writing process: the corrections-ledger updates the text;
+   the bets become placeholders that self-resolve (pre-registered:
+   the paper contains its own falsifiers and marks each claim
+   with its kill-condition; readers can RUN the kills). The
+   interface chapter's two-way reading becomes: THE PAPER READS
+   THE SWARM AND REWRITES ITSELF: each boundary precis = a
+   commit to the manuscript; the METHODS-DRAFT already works
+   this way (it self-updates with each correction class).
+   => THE PAPER'S FORM: a LIVING DOCUMENT whose 'final' version
+   is a tagged release, not a frozen artifact: v-next generated
+   at each boundary by the swarm itself, with the ledger of
+   corrections as the changelog: THE PAPER AS VERSIONED PROCESS
+   (the anti-PDF). The AGENTWORLD brief explicitly welcomes
+   'work that exceeds the formats of conventional academic
+   journals' — this is that, taken literally.
+
+### The design (the programmatic paper's structure, v1)
+LAYER 1 — THE FROZEN CLAIMS (text): theorems + proofs + the
+   narrative (readable without execution; the classic paper).
+LAYER 2 — THE EXECUTABLE CORE (the repo): the probes (tic-*.py),
+   the results (jsons), the falsifiers as runnable kill-scripts,
+   the battery spec (pre-registrations), the corrections-ledger
+   (the changelog).
+LAYER 3 — THE SELF-WRITING SUBSTRATE (the arrangement): the swarm
+   + the log + the boundary-precis generator: the paper's
+   DREAM CYCLE: every boundary: re-index (what changed),
+   re-write (the affected sections regenerate), re-certify
+   (the probes re-run), release (v-next + changelog).
+LAYER 4 — THE CARBON INTERFACE: the precis = the paper's
+   readable diff; carbon's corrections/approvals = the paper's
+   REVIEW-CHANNEL (pull-request-shaped, by the founder-auditor).
+   Nothing self-writes past the rails: carbon is the merge-gate.
+
+### The rails (the naming rule's gentlest test)
+The paper-writes-itself claim must stay HONEST: the self-writing
+is NOT ex nihilo — it is re-indexing + re-certification of
+carbon-anchored material (the axioms as external anchors; every
+correction traceable to a measurement). The program writes
+itself the way the swarm does: by EXECUTING its own discipline,
+never by inventing its content. The hyperstition guard: the
+paper may not CLAIM results the program hasn't run (the
+pre-registration ledger enforces it: B-W* bets = pending, not
+claimed). The program is the honesty-enforcer for its own text:
+the first paper whose LIES ARE RUNTIME-DETECTABLE.
+
+### Tasks
+1. Draft the programmatic-paper SPEC (the four layers, the
+   release protocol, the rails): sources/paper-as-program/SPEC.md
+2. Wire layer 3 FOR REAL: the boundary-precis job gains the
+   manuscript commit (the living draft in-repo, regenerated at
+   every boundary, changelog = corrections ledger).
+3. The AGENTWORLD submission = release v1.0 of the living paper:
+   frozen claims + executable core + the arrangement's history
+   as evidence.
