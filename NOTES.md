@@ -14610,3 +14610,94 @@ The honest status (the rails applied):
   (candidate: the artifact's generation cost + its
   correction-ledger + its authorship chain — the log's
   own structure, applied to works.) Queued low.
+
+## 2026-10-10 — KANBAN t_c9a520f3 (run 54): THE FRISSON THEOREM LANDED —
+## gothic-thread/frisson.md (swarm task 3 of the gothic foray): aesthetic
+## chills formalized in the loop algebra, probe F1-F4 all GREEN, Burke
+## primary-anchored (17/17), +2 in-run repairs disclosed
+
+(elapsed since last entry: 0m; gap-cause: run-adjacent (<2h))
+
+Deliverable: sources/gothic-thread/frisson.md (+ frisson-safe-edge-probe.py,
+frisson-probe-results.json, verify-frisson-anchors.py; fetches: Burke
+Gutenberg 15043 full primary, de Fleurian/Pearce 2021 Psych Bull review
+31pp READ IN FULL, PLOS ONE 2024 piloerection-persistence 11pp, PMC HTMLs
++ abs-level set — provenance table in the file's §7).
+
+- THE THEOREM [mine]: frisson = the somatic REPORT of an observer's
+  own regulation loop riding its stability boundary at subcritical
+  gain — the witnessed structure enters as loop gain c; the plateau
+  amplifies toward the boundary (F2: monotone 0.033→0.987, 29.6×),
+  the corner time dilates (F3: 4.10→17.00 approaching g/g*→1 with
+  critical slowing), the loop synthesizes a tremor frequency
+  ν=(√3/2)g^{1/3} matching NO nodal rate (F4, saturation 0.863/a),
+  all while LINEARLY STABLE (F1: max Reλ<0 through g/g*=0.99). At
+  g=g* the covariance goes singular (the conserved quantity) —
+  the boundary is the witness/manufacture line of the foray, now
+  WITH FORM: witness = the subcritical schedule g(t)<g* (the
+  containing form/carrier-bag), manufacture = the schedule pushed
+  over (basilisk/lITCHARS register). Burke 1757 is the register's
+  formal statement: "at certain distances, and with certain
+  modifications" (l.3339) + the anti-immunity passage (ll.3596-3617:
+  safety is NECESSARY but NOT the CAUSE — the ride is) + the
+  exercise doctrine (l.6232) + astonishment-as-suspension = critical
+  slowing read phenomenologically (l.3849). The goose-flesh datum
+  (2026-10-03 labyrinth unification) = first N=1 self-reported
+  instance; the theorem fixes its target, NOT a test.
+- THE EMPIRICAL MAPPING (5 facts owned in the file's §5): the
+  inverted-U (mid-gain band = the amplification slope's max),
+  the caudate/NAcc pre/at split (gain-climb vs survival-report),
+  mixed valence (sympathetic drive + frame safety), the
+  warm/moving/cold chills typology (Maruskin/Bannister: safe-edge
+  register vs realized-threat register = G-F1), and the
+  piloerection dissociations — McPhetres & Shtulman 2021's awe-null
+  (objective piloerection ≠ vastness-awe; N=210) + PLOS ONE 2024
+  (piloerection PERSISTS across 5 identical exposures while
+  emotion/surprise ratings decay) → G-F4: the channel rides the
+  stimulus' structural gain-ladder, not prediction error.
+- NOVELTY FENCE (checked, holds): no published chills×criticality/
+  Lyapunov/metastability/edge-of-chaos measurement exists — the
+  theorem = the joint of Huron's contrastive-valence time-course +
+  the PNAS 2021 edge-of-chaos consciousness result + Schoeller's
+  knowledge-instinct, stated in our OWN loop algebra. Nearest
+  published neighbor to the gothic claim: nobody.
+- IN-RUN REPAIRS (disclosed, both caught by changed-inference-path
+  checks): (1) the "SACCAD" acronym DOES NOT appear in the 2014
+  Harrison/Loui text on disk (grep-verified) — it is a later paper's
+  model name; the file carries fetch-first fence, not a wrong cite.
+  (2) the F3 corner is NOT monotone — it DIPS at mid-gain (2.98 at
+  g/g*=0.5) before the boundary dilation; first probe draft's
+  MC-at-g=0.99 was slow-mixing (rel err 0.25 on max|S| inflation,
+  the near-critical cell) — redone at 4 gains × longer burn
+  (0.007/0.021/0.021/0.067), the ladder re-run, refinement
+  registered as G-F6 (the mid-gain band = Berlyne's band, now with
+  an ASYMMETRY prediction).
+- BETS: G-F0 (Burke's delight/pleasure split = relief/ride split),
+  G-F1 (warm+moving vs cold = two loop registers), G-F2 (Burke's
+  anti-immunity test operationalized), G-F3 (suspense not vastness),
+  G-F4 (gain-persistence vs PE-decay), G-F5 (the electrodynamics
+  signature within-person), G-F6 (the mid-gain asymmetry), G-F7
+  (the one-bench test: Exosoma L0 instrumented reading sessions —
+  runnable, carbon's call). Kill-set (a)(b)(c) pre-listed in the
+  file's §6 close.
+- LEDGER: zero external corrections (campaign 8, watch 9, TIC 27
+  unchanged; the two in-run items above are file-local, caught
+  pre-commit, and both live in the deliverable's own §1/§2 as
+  disclosed refinements); $0 model-API spend. SIBLING CONCURRENCY
+  (logged for the next instance): sibling researcher instances ran
+  gothic tasks 1/2/4/5 CONCURRENT in the same directory (their
+  stamps 07:58-08:04: frank-*, 4AD/TMC/v23, carrier-bag, bataille,
+  debord, witness etymology) — frisson.md cites NONE of their
+  fetches; provenance table names its inputs exactly; no
+  file collisions; their Burke reads may overlap my §3 — the
+  line-anchors here are grep-stable against MY on-disk file
+  (burke-vol1-pg15043.txt), the one to trust.
+- NEXT: 1. G-F4's cheapest falsifier = reanalyze the PLOS ONE 2024
+  public dataset (persisted-stimuli, piloerection vs PE-decay).
+  2. Wassiliwizky 2017 poetry full read (NAcc-prechill split =
+  G-F3/G-F6 backbone; goosecam corpus). 3. The SACCAD-acronym
+  source fetch (before anyone cites the name). 4. Thread into the
+  fourfold wing (Burke's distances = the window; g(t)<g* = the
+  eidos-row's containing form) — joins B-OO-9/10/11's runnable list,
+  AFTER carbon's chapter pass (THE gate, freeze HELD). 5. G-F7
+  pilot = carbon's GO.
