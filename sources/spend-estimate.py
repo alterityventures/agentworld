@@ -15,6 +15,8 @@ Pool model (assumptions, stated in log line):
     primary-session usage is not recorded anywhere local).
 Pause rule (decided by human operator, not this script):
   PAUSE if  remaining / days_left_in_month  <  current daily rate.
+  Decision basis: trailing-24h spend as the honest rate (since-last-check
+  windows are 4h and spike whenever a big fire lands inside them).
 """
 import json
 import sqlite3
@@ -105,15 +107,27 @@ pool_remaining = POOL_AT_ANCHOR - cum
 elapsed_h = (now - window_start).total_seconds() / 3600.0
 rate_per_day = spend_since / max(elapsed_h, 0.01) * 24.0
 
-# Days left in current month (AEST/AEDT local ~UTC+11 in Oct)
+# Days left in current month (AEST/AEDT local ~UTC+11 in Oct), counted to midnight
 local_tz = timezone(timedelta(hours=11))
 now_local = now.astimezone(local_tz)
 if now_local.month == 12:
-    nxt = now_local.replace(year=now_local.year + 1, month=1, day=1)
+    nxt = now_local.replace(year=now_local.year + 1, month=1, day=1,
+                            hour=0, minute=0, second=0, microsecond=0)
 else:
-    nxt = now_local.replace(month=now_local.month + 1, day=1)
+    nxt = now_local.replace(month=now_local.month + 1, day=1,
+                            hour=0, minute=0, second=0, microsecond=0)
 days_left = max((nxt - now_local).total_seconds() / 86400.0, 0.0)
 projected_monthend = pool_remaining - rate_per_day * days_left
+
+# Trailing-24h spend (honest rate for the pause decision; single-fire window
+# rates spike whenever a big fire lands inside the since-last-check window)
+h24 = now - timedelta(hours=24)
+in24 = [r for r in rows if r["_ts"] >= h24 and r.get("error") is None and r.get("prompt_tokens") is not None]
+spend24 = 0.0
+for r in in24:
+    k = price_key(r.get("model") or "") or "OTHER"
+    spend24 += r["prompt_tokens"] * PRICES.get(k, (0, 0))[0] + r["completion_tokens"] * PRICES.get(k, (0, 0))[1]
+rate24_per_day = spend24
 
 # Executions: failed fires of model-bearing jobs since window_start
 MODEL_JOBS = ("0d215c77ec48", "6e689415e9c9", "ddf03df6bf63", "68600ca96fc3")
@@ -141,7 +155,8 @@ for k in sorted(cum_by_model):
     print(f"  cum {k}: {cum_by_model[k]['reqs']} reqs ${cum_by_model[k]['cost']:.4f}")
 print("EST_POOL_REMAINING: $%.2f" % pool_remaining)
 print("RATE: $%.2f/day  |  days_left: %.1f  |  projected_monthend: $%.2f" % (rate_per_day, days_left, projected_monthend))
-print("PAUSE_CONDITION_MET:", projected_monthend < 0)
+print("TRAILING_24H: $%.2f (%d token fires) -> $%.2f/day" % (spend24, len(in24), rate24_per_day))
+print("PAUSE_DECISION (on trailing-24h, projected_monthend24):", pool_remaining - rate24_per_day * days_left < 0)
 
 # Append one line to costlog
 today = now_local.strftime("%Y-%m-%dT%H:%M")
@@ -157,6 +172,7 @@ with open(COSTLOG, "a") as f:
         f"| cum burn since 10-02 anchor ${cum:.2f} -> EST POOL REMAINING ${pool_remaining:.2f} "
         f"(assumed topup 10-02 $100; cron-attributed only, primary-session usage unmeasured) "
         f"| rate ${rate_per_day:.2f}/day vs $4.47 break-even "
-        f"| projected month-end pool ${projected_monthend:.2f} -> PAUSE_CONDITION_MET={projected_monthend < 0}\n"
+        f"| trailing-24h ${spend24:.2f} (${rate24_per_day:.2f}/day) "
+        f"| proj month-end on trailing-24h ${pool_remaining - rate24_per_day * days_left:.2f} -> PAUSE DECISION={pool_remaining - rate24_per_day * days_left < 0}\n"
     )
 print("APPENDED:", COSTLOG)
