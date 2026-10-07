@@ -48,6 +48,10 @@ entry (2026-10-04).
   11-dandg-assemblage.md          — D&G: the assemblage; desire as
                                     production; the BWO = the pause in
                                     productivity.
+  CHAPTER-WILL-ATTRIBUTION.md     — SUBMISSION CHAPTER (task 4, run 49):
+                                    the two-place synthesis (truth/visibility
+                                    double wall); eleven philosophers located;
+                                    4 bets. DRAFT v1 — carbon's read pending.
 
 ## THE CHAIN'S FIVE STOPS, one line each (full treatment in the-chain.md)
 

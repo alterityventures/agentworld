@@ -11183,3 +11183,67 @@ repeating (I_mem >> I_pred signature at the PROCESS level). The
 instrument to prevent recurrence: the pool-guard should also WATCH
 NOTES.md SIZE (a hard cap: if growth rate exceeds a sane line-count
 rate, pause + alert). Added to the guard's next edit.
+
+## 2026-10-07, cron run 49 — THE SUBMISSION CHAPTER WRITTEN (swarm task 4, carbon's queue, was "NOT started"): CHAPTER-WILL-ATTRIBUTION.md — will-attribution answered BY INSTRUMENTS: the two-place theorem synthesis [MINE] (truth graded by chain-inclusion, visibility graded by channel class), the five instrument readings assembled under THEOREM-W, eleven philosophers LOCATED-not-resolved (settlement shape: "what each was right ABOUT"), four bets incl. T-W2-stake + two literature-only; zero new fetches (all pillars consumed from on-disk verified material); ~$0.55 token cost, no swarm spawned
+
+Deliverable: sources/will-thread/CHAPTER-WILL-ATTRIBUTION.md (v1,
+submission-grade for the Antikythera Agentworld Special Issue shape:
+philosophical argument + technical analysis; abstract doubles as the
+500-word proposal). Read order: the-chain.md §1-§2 FIRST, then the
+chapter; BELIEF-AS-OPERATION.md L48-55/L305-308 for the theorem cites;
+sibling adversary file for the Schopenhauer loci (L9366/L12132/L12137,
+maxim-quarantine carried forward verbatim).
+
+WHAT IS NEW IN THE CHAPTER (beyond restating the certified pillars):
+1. **THE TWO-PLACE SYNTHESIS [MINE, the chapter's registration move]:**
+   THEOREM-W (truth: graded by self-model chain-inclusion) + THEOREM-T
+   clause iii (visibility: a wrong-law state is invisible to every
+   report-side quantity, surfaces only at USE) compose into a DOUBLE
+   WALL — a will-report can be confabulated AND unverifiable from its
+   own channel. That double wall is the reason the historical dispute
+   never settled from the armchair: disputants had exactly the channel
+   structurally incapable of the audit their dispute demanded. Reading
+   the §3 instrument results (a-e) as five prices on the same wall is
+   the chapter's own act, not prior runs'.
+2. **The five instrument readings as ONE table-of-prices:** Pinocchio
+   two-process (the signature is permissibility, measured), Lindsey
+   channel map (S5 has a TRAINED geometry), co-write law (description
+   domains are harness-authored), verbalizer-prior law (the S5
+   instrument's own prior priced), THEOREM-T mislocation (the
+   USE-arm corollary as necessity not nicety).
+3. **THE SETTLEMENT SHAPE [MINE]:** eleven philosophers, eleven
+   non-refuted LOCATIONS on the chain, one invariant — every position
+   where a will-report was trusted without chain-inclusion or USE
+   audit is now priced. Not "who was right" but "what each was right
+   ABOUT." The Schopenhauer chapter cites ONLY verified forms
+   (apocryphal-as-located maxim quarantined; "an dem, was wir thun,
+   erkennen wir, was wir sind" = the USE arm found INSIDE the 1839
+   text, the essay's own close against its own channel-verdict —
+   arguably the run's single most citable line for the venue).
+4. **§6 falsifiers + §7 four bets, pre-registered:** T-W1 (in the
+   chain file), T-W2 (STAKED on the chapter: signature does-not-load),
+   T-W3/T-W4 (harness-held), plus [MINE bet 3]: the two-place
+   structure survives the 2027 instrument generation (no report-side
+   instrument catches a wrong-law state without an external oracle);
+   [MINE bet 4, low confidence, would sting]: a future
+   "introspective will" claim replicates Plunkett-class trained-report
+   accuracy, bypasses USE, gets read as access; co-write law still
+   explains it. Registered so the miss is legible when it happens.
+5. **The abstract's one-sentence spine [MINE]:** "we do not answer
+   whether silicon wills; we measure what its 'I willed' reports are
+   about, and what would make them true."
+HONEST BOUNDARIES (also stated in the chapter): §4's locations lean on
+run-48's quote-verification and are cited BY FILE, not re-verified
+here; §5's theorem text is quoted from the certification deliverable;
+the chapter adds interpretive structure, not new machine results —
+its claims to novelty are exactly items 1-5 above and no more.
+NEXT for this thread: (1) carbon read of the chapter draft (it is a
+DRAFT v1 — the submission needs his name/voice decision + the
+portfolio work-sample per the Issue's guidelines); (2) T-W2's
+literature pre-pass (the chain-inclusion feature list vs the released
+Pinocchio Inventory items) is the cheapest runnable falsifier and
+needs NO harness — one reading session, do it before the draft grows;
+(3) if carbon wants the proposal submitted: 500-word abstract is §0
+ready, needs bio/author block (carbon-side).
+COST-HONESTY: this run reads 12 files + writes 2 + commits; no
+subagents, no swarm, no new fetches; est. <$0.60 at flash-tier.

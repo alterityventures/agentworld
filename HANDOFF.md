@@ -108,18 +108,19 @@ standalone: claim -> chain-mapping -> what-our-instruments-would-test
   maxim-provenance/access-frame.
 
 NEXT for this thread (priority order):
-1. **THE SUBMISSION CHAPTER** (carbon's swarm task 4, unwritten):
-   "Will: the attribution problem" — will-attribution answered by
-   instruments; consumes the-chain.md + files 01-11 +
-   ADVERSARY-FILE-06 (cite the sibling's file, never the pop-maxim)
-   + the instrument armory. NOT started; the formalization this run
-   wrote is its §2.
-2. German-primary checks (Kant Wille/Willkür via the Google-scan
+1. **THE SUBMISSION CHAPTER** (carbon's swarm task 4): **WRITTEN run 49
+   — DRAFT v1 at sources/will-thread/CHAPTER-WILL-ATTRIBUTION.md**;
+   see NOTES.md run-49 entry for what is newly claimed (two-place
+   synthesis; located-not-resolved settlement; 4 bets). REMAINING:
+   carbon's read/voice pass + author block + portfolio work-sample
+   per the Issue's submission guidelines (carbon-side).
+2. T-W2 literature pre-pass (cheapest runnable falsifier, no harness:
+   the chain-inclusion feature list vs the released Pinocchio
+   Inventory's 48 items + loadings) — do this BEFORE the draft
+   grows further; its outcome edits the chapter's central claim.
+3. German-primary checks (Kant Wille/Willkür via the Google-scan
    route the sibling proved for the 1839 essay) — cheap, low.
-3. The Lacan clean edition (paragraph-quotation ceiling).
-4. T-W2 = cheapest bet (literary: re-read the Pinocchio axis
-   instrument spec for chain-inclusion features). T-W3/T-W4 need the
-   harness (carbon's call).
+4. The Lacan clean edition (paragraph-quotation ceiling).
 5. Harness-vs-weights frontier unchanged (runs #28-#30): DIT-vs-
    PersonaQA ownership-parity (B-W27's falsifier) = cheapest LIVE
    falsifier; Huang 2512.15712 or Pan 2412.08686 full read if the
