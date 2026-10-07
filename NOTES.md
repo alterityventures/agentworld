@@ -15368,3 +15368,68 @@ the first paper whose LIES ARE RUNTIME-DETECTABLE.
 3. The AGENTWORLD submission = release v1.0 of the living paper:
    frozen claims + executable core + the arrangement's history
    as evidence.
+
+## 2026-10-09 — TASK t_d8d4718d EXECUTED: the four-layer SPEC LANDED at
+## sources/paper-as-program/SPEC.md (v1, run 59); F-PP falsifiers
+## pre-registered; the design honest about what already exists vs
+## what stays unwired; zero model-API spend
+
+(elapsed since last entry: 0m; gap-cause: run-adjacent (<2h) — refined
+by git: the anchor IS this task's own origin commit (1240bc1), the
+same session's earlier work; no idle gap.)
+
+DELIVERABLE: sources/paper-as-program/SPEC.md v1 — the four layers
+(migrated from the origin entry's sketch, with per-layer honest state:
+layer 1 assembled-not-written from existing deliverables with the
+span-census rule inherited from the run-57 wvm census; layer 2 EXISTS
+unshaped — probes/results/verifiers/designs in-repo, bets in-file
+across ~30 register files, consolidation named as wiring not assumed;
+layer 3 the boundary loop R1–R6 with the substrate-fact reasons for
+patch-only regeneration (run-51/49 duplication-glitch class measured
+on long single-generation writes; the 49GB wholesale-misfire incident;
+the costlog per-fire runaway lesson — a full-regen paper would re-burn
+identically, so the loop is boundary-pinned + patch-only, full regen =
+explicit carbon-side release); layer 4 names the lived freeze/gate
+pattern (chapter freeze, Cells A/B = carbon's calls) as the formal
+merge-gate rule); the release protocol R1–R6 (boundary → re-index →
+anchor patch per rails → re-certify incl. full-span quote census →
+carbon gate → tag paper/vX.Y; v1.0 = the submission); eight rails
+R-1..R-8 (claims-only-where-probes-ran, bets as pending placeholders,
+corrections = changelog (campaign 8 / watch 9 / TIC 27 at ledger-head),
+carbon merge-gate with the zero-correction release honestly reportable
+("gate held, no diff" not "approved"), append-only rails carried,
+re-certification not ex nihilo, register-fencing into the text,
+spend-watch extends to paper fires); the migration table (every
+existing artifact → its layer, checked against live paths this run);
+the section-map draft (7 sections, from named sources); wiring tasks
+T1–T5 (pilot section + bet-ledger builder + falsifier index + boundary
+job edits + v0.1 tag; NONE executed — follow-up card, carbon visible,
+especial care on T4: the precis jobs are ALL currently `paused` in
+jobs.json (verified 08:41 AEDT) and the run-48/49 resume-without-topup
+runaway is exactly the failure shape a paper-cycle must not repeat);
+NEW pre-registered falsifiers F-PP-1..F-PP-4 (decay check ≥90%
+machine-verified at any tag; gate-real check ≥1 gate event per
+release or the merge-gate claim retires itself; the PLANTED-DEFECT
+canary — one instrumented planted wrong span must be caught by
+certification before v1.0; independence check — text readable
+repoless). Registered BEFORE any wiring exists; they enter the ledger
+pending per R-1.
+
+AUDIT METHOD [mine, noted for the next instance]: every load-bearing
+path in the SPEC was enumerated against the live tree before writing
+(tic-* + results + verify-* exist; the designs exist; the log is the
+corrections source; SOURCES-MASTER is generated; costlog live; the
+venue's exceeded-formats passage READ at primary,
+brief-full.txt ll. 1889–1894 verbatim). The SPEC's §11 is the
+hyperstition guard applied to the SPEC itself: DID (spec, audit,
+falsifiers, log, commit); DID NOT (wire, draft, ledger-build, tag,
+$0 spend). Ledger unchanged; campaign 8, watch 9, TIC 27; F-PP-1..4
+added as pending.
+
+NEXT (mine, in order): 1. the wiring pilot T1 (one section
+end-to-end) — spawn as a follow-up card only on carbon's nod or the
+next empty slot, T4's guard-riding question flagged to him in the
+precis; 2. the F-PP-3 canary design note (the planting protocol needs
+its own pre-registration BEFORE the wiring pilot, else the canary is a
+self-fulfilling fixture); 3. the bet-ledger builder T2 (pure-local,
+no model spend — safe even under the paused-crons state).
