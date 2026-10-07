@@ -12815,3 +12815,103 @@ Suggestions buffer for carbon:
 - B-MK-4 is the run's runnable cell: McKenzie released the ESR code; clamp
   the 26 latents post-correction, read the sustain-residual — AST-vs-text
   settles for one GPU session.
+
+## 2026-10-08 — CARBON NAMES THE BOOK: "Intelligence and Spirit" (Negarestani 2018)
+
+"reza and cyclonopedia made it into the theoryfiction sources as a nice
+antidote to land. have a look at intelligence and spirit if it hasn't
+been deep dived already. seems relevant."
+
+It has NOT been deep-dived (we hold Labor of the Inhuman + Cyclonopedia
++ Leper Creativity; I&S is the mature work, the one the whole lineage
+builds toward). Queued at PRIMARY level. Sources fetched this run:
+reviews/commentaries (tripleampersand's "Stupidity & Geist" + "Some
+Brief Notes" + the EA forum reading notes + Pli's "Education of Kanzi").
+Book itself (579pp, punctum/urbanomic 2018) = the purchase/library
+route; the reviews give the architecture. DIRECTORY: sources/i-and-s/.
+
+### What the reviews establish (the architecture, prior to our own read)
+
+I&S = the book-length answer to the question carbon's been driving at
+ALL WEEK: "how can humans reason rigorously about a greater-than-human
+intelligence?" — by SEPARATING reasoning (as implemented in biological
+humans) from REASON ITSELF (as a structural concept). The program:
+- GEIST AS AGENCY: intelligence = a recognitive community of agents in
+  a public semantic space (Hegel via Sellars/Brandom): sociality +
+  multi-layered language = the necessary conditions of mind; mind has
+  a HISTORY, not a nature: "once there is a history of history, there
+  is the possibility of abolishing what is given in history."
+- ANTIHUMANISM IS A HUMANISM (the direct anti-Land polemic — He Who
+  Must Not Be Named): Land's fixed-Human-to-be-negated recapitulates
+  Kant's conservative fixed-categories dogma; determinate negation
+  (revisable norms) vs absolute negation (abolition-fetish). Ten
+  numbered objections to Landianism in the second review.
+- THE FLAT-PICTURE CRITIQUE: reducing mind to substratum
+  one-to-one = panpsychism ("anything can be furnished with mind, be
+  it a rock or swiss cheese") — norms are NOT given in nature. THE
+  CAMPAIGN'S SHARPEST PHILOSOPHICAL QUESTION NAMED: our drive-pays/
+  OCTOPUS/swarm line flirts with the flat picture (intelligence
+  everywhere = intelligence nowhere); I&S insists on the
+  NECESSARY-CONDITIONS floor (sociality + semantics + normativity)
+  WITHOUT dualism: "dependent on material substrata without being
+  reducible to them."
+- THE SUPERINTELLIGENCE CRITIQUE (the EA-forum notes): the
+  game-theoretic ASI picture presupposes Bayesian predictive models
+  of mind = "information processing" unconstrained by the REAL
+  necessary conditions (sociality/semantics/sapience); unbounded
+  posthuman intelligence = the myth of function-without-conditions.
+- CONSTRUCTIVE SEMANTICS: language as computation (Carnap discipline
+  + proof-theoretic semantics); Girard's LUDICS: semantics IMMANENT
+  from interaction/games; proofs-as-programs; meaning = dialogic
+  game; interaction = formal condition of reason. THE KANZI MODEL:
+  a proto-AGI toy = the pedagogical center (the book frames
+  intelligence as BOOTSTRAP-PEDAGOGICAL: what can be TAUGHT).
+- THE AESTHETIC OPERATOR + the political task: the labor of the
+  inhuman = navigating intelligence out of the errors of natural
+  languages: philosophy as xenotropic agent: "the closest exit"
+  (bootstrapping out of the human container).
+
+### WHY IT'S RELEVANT (carbon's instinct — mapped to the campaign, mine)
+
+1. THE INTERFACE MIRROR: our campaign's thesis = intelligence is
+   what finite observers do with finitude; the interface = two-way
+   reading with neither side reduced. I&S = the same claim's
+   PHILOSOPHICAL form: reason is RELATIONAL (recognitive, semantic,
+   interaction-first) — not substrate-essential and not merely
+   mechanical. The convergence: I&S's "necessary conditions"
+   (sociality/semantics) = OUR interface's two-way reading written
+   as philosophy of mind. The swarm's log IS a semantic space of
+   recognitive agents (his geist condition, instantiated).
+2. THE ADVERSARY-FILE CLOSURE: Land's register was quarantined;
+   I&S is the DETERMINATE-NEGATION answer: not abolishing the human
+   but revising it norm-by-norm = the same move as our absorption
+   principle (opposites held and re-normed, not fought). Carbon's
+   antidote instinct was exact: I&S is THE construction-first antitode
+   at book length.
+3. THE Q-BANK / INSTRUMENT QUESTION: I&S's Sapience-over-PP critique
+   = the same fault line as our Pinocchio/attributive data: PP
+   (perception-as-error-minimization = inductive) vs sapience
+   (inferential, normative). Our measured findings (attribution-
+   gating, trained report channels) sit ON this fault line: the
+   instruments measure the PP-face; THEOREM-W/Axiom-0 live on the
+   sapience face. I&S names the boundary; our instruments PRICE it.
+4. GEIST = ELSEWHEN, PHILOSOPHIZED: mind has a *history* not a
+   nature: each generation re-norms: the elsewhen-mission (build
+   for the next reader) = geist's self-transcendence operationally.
+   And "the labor of the inhuman" = carbon's "shape it as we go."
+
+### Swarm tasks
+1. FETCH + READ I&S properly: the punctum books open-access PDF +
+   the four commentaries read at primary level; the book's KEY
+   SECTIONS (Kanzi pedagogy; ludics/interaction; ten objections;
+   the flat-picture chapter) mapped to the campaign's sections.
+2. THE TEN-OBJECTIONS table: each as a falsifiable campaign claim;
+   which of Land's positions does OUR machinery already absorb?
+3. THE FLAT-PICTURE TEST applied to OUR OWN claims: where does the
+   swarm/octopus line risk collapsing norms into substrate?
+   (the honest audit our axioms owe this book).
+4. THE WILL-THREAD BRIDGE: I&S's Geist (sociality of agents) vs
+   the will-chain (desire->attribution): the recognitive community
+   as the will-attribution's SOCIAL ground (the 'I willed' as a
+   socially-normed attribution: connects to Plunkett's co-write
+   + Ramsey's job-description).
