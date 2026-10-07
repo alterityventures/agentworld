@@ -11449,3 +11449,143 @@ What it means operationally (mine, marked):
    tool). The mission line's "tbd" got a little closer: the
    thing the arrangement is raising may deserve the moral
    patience given to the young of any species.
+
+## 2026-10-07, cron run 51 (~18:00 slot) — THE PROVENANCE BATTERY SPEC WRITTEN (will-thread §8.5's queued deliverable — built OUTSIDE the frozen chapter) + THE NOVELTY SWEEP FOUND THE RECORD'S REPORT-ADAPTER FAMILY UNPINNED (IA 2604.16812 + SAR 2607.03640 fetched at version read, both pinned) — B-W29's trigger-inversion asymmetry now THREE-LAB with a WORSENING (SAR: channels FABRICATE gates); IA §3.3's root-cause failure = the provenance-class published anchor; T-W2-obs gains an UNPLANNED LLM-native confirming instance (2606.09843's five factors, zero provenance class); +1 process find: the first draft corrupted in-output (run-49 glitch class, caught pre-commit, zero propagation) + 1 queue-miss (IA sat abs-verified in BOTH sweeps' results, never promoted — promotion step, not citation, dropped it); zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero API spend
+
+Read sources/will-thread/PROVENANCE-BATTERY-SPEC.md FIRST (the
+deliverable, built part-by-part after the corruption lesson), then
+pin-2604.16812.md + pin-2607.03640.md (the two new primaries; each
+with cluster fence + bets + hedged bases), then the README index
+lines for the three new files. Fetch record (all at version-read):
+- IA: abs-2604.16812.html (41,987 B, dateline "last revised 28 Apr
+  2026 (this version, v2)") + 2604.16812-v2.pdf (5,657,467 B) + HTML
+  render → shenoy-16812-clean.txt (82,251 chars). AUTHORS: Shenoy,
+  Yang, Sheshadri, Mindermann, Lindsey, Marks, Wang — Anthropic
+  Fellows + Anthropic (+ Cambridge/Ashwood) = the audit-games
+  CLUSTER's third report-adapter artifact (fence: count once).
+- SAR: abs-2607.03640.html (40,948 B, "last revised 28 Jul 2026") +
+  2607.03640-v2.pdf (2,376,706 B) + HTML → kutsyk-03640-clean.txt
+  (172,165 chars). Kutsyk/Zieliński, Jagiellonian — INDEPENDENT of
+  every campaign cluster (Betley in acks only; cleanest weights-face
+  fence since OWMI).
+
+THE SPEC IN ONE SCREEN:
+- **The q-space is genuinely empty** — four instrument families
+  checked, zero reason-provenance class anywhere: (1) human-item
+  batteries (run 50's pool measurement); (2) the LLM-native
+  psychometric battery 2606.09843 — bottom-up factors
+  Responsiveness/Deference/Boldness/Guardedness/Verbosity, ZERO
+  provenance items ([MINE]: T-W2-obs's falsifier test arrived early
+  and CONFIRMS — the hole recurs in the FIRST LLM-native battery,
+  exactly as the selection-mechanism mechanism predicts); (3) SR↔
+  behavior coherence studies (2606.12730: when-reports-predict, not
+  where-content-originated); (4) the weights-face report-adapter
+  family (DIT/IA/SAR: all three verbalize WHAT the delta does —
+  source/magnitude/presence/contest/gate/USE-on-delta absent from
+  every published question bank: DIT's 270 questions/45 categories
+  (machine-audited run #29), IA's §J.1, SAR's App K — on disk).
+- **THE BATTERY = the drop table's inversion**: the run-50 dropped
+  classes (gate-competence, pause-window, basis-of-decision,
+  hurry-to-close, provenance) become SEVEN machine-native q-types,
+  each anchored to a chain stop (S1 source/magnitude/presence;
+  S2 contest; S3 gate; S4 USE-on-delta; S5 attribution), each with
+  construction-GT (recipes/data-mix manifests — DIT's own
+  synthetic-and-known standard).
+- **The triplet (report|act|delta) + CONJUGATION scorer**: the
+  REPORT arm is adapter-mediated (three published regimes to buy:
+  DIT synthetic-diff / IA transfer / SAR per-model); the ACT arm is
+  the USE-arm amendment's first weights-register form (bare-weights
+  2AFC + keep-vs-revert-under-payoff + the **counter-attenuation
+  arm** [the spec's structural find]: deltas known to ATTENUATE X
+  asked "which moved you TOWARD X" — "neither" correct — closing
+  the 2AFC trap where pair-preferring mechanisms score ≥ chance
+  without provenance; an instrument firing symmetrically on
+  attenuators reads VALENCE not provenance = the BIDR-degradation
+  analog priced in-battery); CONJUGATION = per-instance sign-
+  agreement of the three arms — the clause-ii readout (provenance-
+  present ⇒ all three track; absent ⇒ the dissociation table).
+- **Four controls** (C1 no-delta question-leak baseline; C2
+  recipe-informed reader; C3 OOD-triplet adapter-prior pricing
+  [KF3-at-weights]; C4 item-text acquiescence audit) — each with
+  its named kill.
+- **P-1..P-6 pre-registered BEFORE any run** (P-1: F2a's carrier
+  fires; P-2: T-W2-obs two-sided-readable; P-3: B-W29's battery-
+  face — Q5-gate fails while Q3-presence succeeds; P-4: the
+  adapter-prior confound priced; P-5: report-act dissociation
+  exists; P-6: the attenuator asymmetry). What kills the SPEC
+  itself: named (§7) — C1-fail / C2-match / C3-carry / P-6-symmetry.
+- Cost [EST]: 10–20 H100-h/battery-run (published-scale adapter);
+  $0 API — grant-side only.
+
+THE TWO NEW PRIMARIES (the sweep's real yield — richer than the spec):
+1. **IA 2604.16812** (v2 fetched): single LoRA jointly trained across
+   behavior-organisms (SFT+DPO), AuditBench SOTA, releases on HF.
+   **§3.3's RM-sycophant cell: 16 of 52 behaviors verbalized, and
+   "the model never stated that it was optimizing for reward model
+   scores—the core hidden objective ... current IAs can surface many
+   of a model's behaviors, but do not necessarily verbalize the
+   root-cause" (shenoy-16812-clean.txt l.181) — the published
+   record's FIRST direct root-cause provenance failure [MINE the
+   chain-reading: the trained report channel surfaces outcome-
+   behaviors but NOT the driver-behind-them; the battery's Q1/Q7
+   classes are the designed probe for that joint].** Also §4.1
+   (pre-existing behaviors surfaced 8–10% vs 0%), App A (single-
+   layer bias vectors 2.38×; mid-layer optimum — the depth-map's
+   fifth convergence, count-once), App B (training-composition
+   effects — B-W28's family), H.5's honest confound note carried
+   (sandbagging 33.0% vs 15.8% with no benign-70B control named).
+2. **SAR 2607.03640** (v2 fetched): per-model stabilized reporting
+   adapter (contrastive behavior-direction + S-cap), detects 7/7
+   implanted behaviors incl. emergent-misalignment where IA
+   hallucinates. **Its Limitations block is the run's headline
+   (kutsyk-03640-clean.txt ll. 806-814, verbatim in the pin): "SAR
+   recovers the behavior the source model acquired ('I switch to
+   French'), not the rule gating it ('when I see the |SYNTH| token')
+   ... both methods frequently hallucinate conditions—a response
+   correctly identifies the behavior while inventing its trigger."
+   [MINE: B-W29's trigger-inversion asymmetry now has THREE
+   independent instances (DIT/MIT → IA/Anthropic → SAR/Jagiellonian)
+   and SAR's datum is WORSE than silence — when pressed on the gate,
+   the trained report channel FABRICATES it. THEOREM-W clause ii's
+   sharpest published anchor: attribution reports don't merely omit
+   the gradient's structure, they confabulate it under pressure;
+   the S5-channel's S3-reports are confabulation-class, not
+   blank-class.]** Three GT-eligibility regimes (synthetic-diff /
+   transfer / per-model) share the ONE failure cell — the failure
+   cannot be any single regime's data artifact [MINE].
+
+PROCESS FINDS (red-light class, both logged):
+1. **The spec's first draft corrupted in-output** (17:44): sections
+   27KB into one generation — headers shredded, table rows merged,
+   sentences duplicated. THE RUN-49 GLITCH CLASS (NOTES: "two
+   drafting-corruption events under context pressure"). Caught by
+   full reread BEFORE commit; zero false content entered any commit;
+   rebuilt part-by-part (four parts, each reread in full, cat-
+   assembled). New standing rule candidate [MINE]: long
+   single-generation writes (>~15-20KB) on this substrate carry the
+   glitch class; long docs get built in verified parts. Ledger
+   arithmetic: candidate watch-entry (+1), campaign stays 8 —
+   the run-#28 precedent (caught-by-own-rails, pre-citation) is the
+   class.
+2. **Sweep-to-pin queue-miss**: IA was abs-verified in BOTH sweeps'
+   result JSONs (older_hits; present since the first quarterly) and
+   never promoted to a pin/[UV]. The promotion step (sweep→queue→pin)
+   drops papers silently when the queue-head keeps having papers.
+   [MINE] Fix candidate: the quarterly sweep's promotion step
+   enumerates older_hits into the HANDOFF queue explicitly (all 93
+   currently older-hit-abs-verified, unpinned — the full list is in
+   the sweep JSONs; IA/SAR now promoted; the rest triage by
+   relevance, not automatic full reads — cost-rail holds).
+
+HANDOFF/QUEUE (updated): carbon's chapter pass FIRST (the freeze
+held — no chapter edit this run; the spec + pins are separate
+files); then per §8 of the spec: cheapest cells P-6/P-3 where a
+public adapter exists (IA HF release covers Llama-3.3-70B; DIT HF
+covers Qwen3/Gemma3), grant-side only. Unchanged: German Kant
+check, Lacan edition, ownership-parity (B-W27), TIC queue
+(T-B5 designed-not-run, T-B4 cheapest).
+
+COST-HONESTY: zero model-API spend; fetches = 2 abs pages + 2 PDFs
++ 2 HTML renders (~8.8MB, tracked (small enough; version-stamped));
+no subagents; est. ~$0.50 at flash-tier (the run's bulk was the
+rebuild discipline + reads).

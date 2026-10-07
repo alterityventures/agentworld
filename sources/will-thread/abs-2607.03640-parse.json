@@ -1,0 +1,10 @@
+{
+ "title": "[2607.03640] Revealing Hidden Model Behaviors with Task-Specific Self-Reports",
+ "authors": [
+  "Kutsyk, Taras",
+  "Zieliński, Bartosz"
+ ],
+ "date": "2026/07/03",
+ "abstract": "Abstract:Fine-tuning can give a language model a hidden behavior--it may give false answers under a narrow condition, or give harmful advice only when a prompt touches a particular topic. We introduce the Stabilized Adapter for self-Report (SAR), a lightweight LoRA adapter that makes a fine-tuned model describe its own hidden behavior in plain language, using only the model and the dataset it was trained on. Across seven implanted behaviors, SAR detects the hidden behavior in every one--even when the model has generalized into broad misalignment that the training data alone does not predict. Introspection Adapters (IA), the closest existing baseline, detects some behaviors from our suite but misses others entirely--and where it misses, it hallucinates, consistently reporting wrong behaviors. SAR retains positive signal on every setting where IA fails and roughly halves the rate of hallucinations. This gives practitioners a more reliable tool to audit a fine-tuned model and answer ``what did it actually learn?&#39;&#39; type of questions.",
+ "comments": null
+}

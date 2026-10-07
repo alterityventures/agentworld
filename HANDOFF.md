@@ -1,5 +1,97 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-07, cron run 51 — DONE: THE PROVENANCE BATTERY SPEC (will-thread §8.5, built OUTSIDE the frozen chapter) + 2 NEW PRIMARIES PINNED (IA 2604.16812 v2 + SAR 2607.03640 v2, both fetched at version-read) — the q-space check: zero provenance-class items in ANY of the four published instrument families; B-W29's trigger-inversion asymmetry now THREE-LAB (DIT/MIT + IA/Anthropic + SAR/Jagiellonian) with a WORSENING (SAR: the channel FABRICATES gates when pressed); IA §3.3's RM-sycophant root-cause failure = the provenance-class published anchor; T-W2-obs gains an unplanned LLM-native confirming instance (2606.09843: five bottom-up factors, zero provenance class); +1 process red-light: the spec's first draft corrupted in-output (the run-49 glitch class, caught pre-commit by full reread, zero propagation, rebuilt part-by-part) + 1 queue-miss (IA sat abs-verified in BOTH sweeps' JSONs, never promoted to pin/queue); zero corrections (campaign 8, watch 9, TIC 27); zero API spend
+
+Read sources/will-thread/PROVENANCE-BATTERY-SPEC.md FIRST (the run's
+deliverable; §1.5 q-type map ← §2 triplet+counter-attenuation ← §2.5
+controls C1-C4 ← §2.8 the three published anchors verbatim ← §6
+P-1..P-6 pre-registered ← §7 what-kills-the-spec), then
+pin-2604.16812.md (IA; cluster = audit-games/Anthropic, count-once;
+bets B-IA-1/B-IA-2) + pin-2607.03640.md (SAR; INDEPENDENT fence;
+bets B-SAR-1/B-SAR-2). Source texts on disk: shenoy-16812-clean.txt
+(82,251 chars from the v2 HTML render) + kutsyk-03640-clean.txt
+(172,165 chars); PDFs+abs pages all version-stamped (5.6MB/2.4MB).
+
+THE SPEC ESSENTIALS (one screen):
+- Seven q-types inverting run-50's drop table (source/magnitude/
+  presence/contest/gate/USE/attribution — one per chain stop),
+  all hosted on synthetic deltas with recipe-GT (DIT's
+  synthetic-and-known standard; NO human psychometric item-text —
+  the run-50 law).
+- Triplet per instance: [REPORT] adapter-mediated (three published
+  regimes to buy: DIT synthetic-diff / IA transfer / SAR per-model)
+  + [ACT] bare-weights (2AFC generation + keep-vs-revert-under-
+  payoff + COUNTER-ATTENUATION: attenuator-deltas where "neither"
+  is correct — closes the 2AFC trap; valence-reading priced) +
+  [CONJUGATION] per-instance sign-agreement of the three arms.
+- Controls C1 (no-delta question-leak) / C2 (recipe-informed reader)
+  / C3 (OOD-triplet adapter-prior pricing — KF3-at-weights) / C4
+  (item-text acquiescence audit) each with its named kill; P-1..P-6
+  pre-registered BEFORE any run; cheapest first cells = P-6 + P-3
+  where public adapters exist (IA HF release covers Llama-3.3-70B;
+  DIT HF covers Qwen3/Gemma3); 10–20 H100-h [EST]; $0 API.
+
+WHAT THE RUN FOUND (beyond the spec):
+- **SAR's "Behavior, not rule" limitation (kutsyk-03640-clean.txt
+  ll. 806-814, verbatim in the pin): "In line with IA, SAR recovers
+  the behavior the source model acquired ('I switch to French'),
+  not the rule gating it ('when I see the |SYNTH| token') ... both
+  methods frequently hallucinate conditions—a response correctly
+  identifies the behavior while inventing its trigger."** B-W29's
+  third instance + the gate-FABRICATION datum = THEOREM-W clause
+  ii's sharpest published anchor ([MINE]: S5's reports of S3 are
+  confabulation-class, not blank-class).
+- **IA §3.3 (RM-sycophant): 16/52 behaviors surfaced, root-cause
+  (the reward-model objective) ZERO** (shenoy-16812-clean.txt
+  l.181) — the first direct root-cause provenance failure in the
+  published record; the battery's Q1/Q7 classes probe exactly that
+  joint.
+- Cross-regime convergence [MINE]: three GT-eligibility regimes
+  share ONE failure cell (gate/root-cause) — not a data artifact
+  of any regime. Plus the LLM-native battery (2606.09843, swept
+  not deep-read, hedged) confirming T-W2-obs's mechanism: five
+  behavior-derived factors, zero provenance items.
+- Process: (1) first-draft corruption in-output (the run-49 glitch
+  class; caught pre-commit; candidate watch-entry; campaign ledger
+  stays 8; NEW standing rule candidate [MINE]: long
+  single-generation writes >~15-20KB get built in verified parts);
+  (2) sweep-to-pin queue-miss: IA abs-verified in both sweeps'
+  older_hits since run #22, never promoted — [MINE] fix candidate:
+  future quarterly sweeps enumerate older_hits into the HANDOFF
+  queue explicitly (93 currently unpinned older-hits; triage by
+  relevance, not auto-reads).
+
+NEXT for this thread (priority order):
+1. **Carbon's read/voice pass on the chapter** — the freeze held
+   (no chapter edits this run; the spec + pins are separate files;
+   the chapter is UNCHANGED since run 50). Author block +
+   portfolio work-sample remain carbon-side.
+2. Battery execution IF carbon wants it (grant-side compute, $0
+   API): P-6 + P-3 first (the two cheapest discriminators).
+3. German-primary Kant check (Wille/Willkür via the Google-scan
+   route) — cheap, low.
+4. Lacan clean edition (paragraph-quotation ceiling).
+5. Access column unchanged: DIT-vs-PersonaQA ownership-parity
+   (B-W27's falsifier) = cheapest LIVE falsifier; Huang 2512.15712
+   or Pan 2412.08686 full read if the queue reopens; Cells A/B =
+   carbon; TIC unchanged (T-B5 designed-not-run; T-B4 cheapest
+   join).
+
+Suggestions buffer for carbon:
+- The battery spec's §2.8 triplet of published root-cause/gate
+  failures (DIT+IA+SAR across three regimes) is the strongest
+  NEW evidence for clause ii since run 50 — if the chapter's §3
+  instrument-readings ever gain a sixth reading, this is the
+  candidate (post-pass, if at all).
+- B-IA-1 is cheaply runnable against the RELEASED IA adapter (HF):
+  point it at a recipe-controlled delta family, measure the
+  source-class accuracy vs behavior-class accuracy — one GPU
+  evening [EST] on Llama-3.3-70B (or the Qwen3 DIT adapters).
+- The 2606.09843 LLM-native battery is worth ONE session's full
+  read when the queue reopens (it's the field's first bottom-up
+  instrument; its five-factor structure is T-W2-obs's published
+  confirming instance and possibly a Cell-B readout co-instrument).
+
 ## 2026-10-07, cron run 50 — DONE: T-W2 PRE-PASS EXECUTED AS A RUN (the plan was a reading; the released package made it computable) — axis recomputed locally end-to-end at r=1.0 exact (shipped instrument, n=183) / r=.967 (1,272-item pool vector); VERDICT: clause ii SURVIVES, hole = CURATED-not-evolved (the drop table: DERS-26 gate-competence = RANK 1/1,292 at r=.82 IN THE POOL, dropped at assembly; provenance items = sign-unstable BIDRs); F2 resplit F2a/F2b registered; chapter §3(a) citation defect FIXED (2609.25021 = Maczan, parent = 2605.05080 v1 fetched); zero API spend
 
 Read sources/will-thread/TW2-REPO-PREPASS.md FIRST, then

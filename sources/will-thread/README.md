@@ -60,6 +60,22 @@ entry (2026-10-04).
                                     table; verdict clause-ii-survives;
                                     F2a/F2b resplit; provenance + verify
                                     checklist files alongside.
+  PROVENANCE-BATTERY-SPEC.md      — THE BATTERY SPEC (run 51): the
+                                    machine-native chain-inclusion
+                                    instrument (F2a's carrier); seven
+                                    q-types inverting the run-50 drop
+                                    table; triplet report|act|delta +
+                                    counter-attenuation arm; C1-C4
+                                    controls; P-1..P-6 pre-registered.
+  pin-2604.16812.md               — PIN: Introspection Adapters (run 51;
+                                    fetched v2; the RM-sycophant
+                                    root-cause failure = the
+                                    provenance-class published anchor #1;
+                                    sweep-queue-miss noted).
+  pin-2607.03640.md               — PIN: SAR (run 51; fetched v2; "behavior,
+                                    not rule" = B-W29's third lab +
+                                    gate-FABRICATION datum; independent
+                                    fence).
 
 ## THE CHAIN'S FIVE STOPS, one line each (full treatment in the-chain.md)
 
