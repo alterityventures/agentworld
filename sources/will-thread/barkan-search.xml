@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/HMZX790rLozeYoR+HsVV8e7+lDo</id>
+  <title>arXiv Query: search_query=ti:"Do large language models know what they are capable of"&amp;id_list=&amp;start=0&amp;max_results=3</title>
+  <updated>2026-10-07T12:03:06Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:%22Do+large+language+models+know+what+they+are+capable+of%22&amp;start=0&amp;max_results=3&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>3</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2512.24661v1</id>
+    <title>Do Large Language Models Know What They Are Capable Of?</title>
+    <updated>2025-12-31T06:14:46Z</updated>
+    <link href="https://arxiv.org/abs/2512.24661v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.24661v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate whether large language models (LLMs) can predict whether they will succeed on a given task and whether their predictions improve as they progress through multi-step tasks. We also investigate whether LLMs can learn from in-context experiences to make better decisions about whether to pursue a task in scenarios where failure is costly. All LLMs we tested are overconfident, but most predict their success with better-than-random discriminatory power. We find that newer and larger LLMs generally do not have greater discriminatory power, though Claude models do show such a trend. On multi-step agentic tasks, the overconfidence of several frontier LLMs worsens as they progress through the tasks, and reasoning LLMs perform comparably to or worse than non-reasoning LLMs. With in-context experiences of failure, some but not all LLMs reduce their overconfidence leading to significantly improved decision making, while others do not. Interestingly, all LLMs' decisions are approximately rational given their estimated probabilities of success, yet their overly-optimistic estimates result in poor decision making. These results suggest that current LLM agents are hindered by their lack of awareness of their own capabilities. We discuss the implications of LLMs' awareness of their capabilities for AI misuse and misalignment risks.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-31T06:14:46Z</published>
+    <arxiv:comment>23 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Casey O. Barkan</name>
+    </author>
+    <author>
+      <name>Sid Black</name>
+    </author>
+    <author>
+      <name>Oliver Sourbut</name>
+    </author>
+  </entry>
+</feed>

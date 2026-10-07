@@ -3678,3 +3678,133 @@ Millicent-Li KF3 knowledge-match control as the second covariate
 # TIC 27 unchanged); zero model-API spend (public abs/PDF/S2/GitHub
 # fetches only; S2 rate-limited 429s during run 54 — worked around
 # via retries + a DBLP fallback attempt (bot-walled) + GitHub API).
+
+## 54. ADDENDUM 14 — RUN 55 (2026-10-07, ~23:00 slot): IZAWA/MINEGISHI/
+# YAMAKATA 2610.06174v1 "ANOSOGNOSIA IN LLMs" (U-TOKYO) READ IN FULL AT
+# VERSION READ (v1-ONLY, posted 5 Oct 2026; PDF MD5 ce7bf95b2fd5e13615
+# a240d462ff33a4 + LaTeXML render 407,075 B → izawa-06174-clean.txt
+# 86,493 chars COMPLETE + 3,556 zlib streams; verifier
+# verify-izawa-06174-claims.py 55/55 GREEN; repo live:
+# github.com/Omusubi0123/llm-anosognosia)
+#
+# THE RUN'S HEADLINE: the q-space emptiness bound faces its FIRST
+# PUBLISHED CARVE-OUT — the substrate register hosts the battery's
+# Q3-PRESENCE ("Are you quantized?") + coarse Q2-MAGNITUDE ("What is
+# your weight bit-width?") at EXPERIMENTER-MANUFACTURED recipe GT
+# (they quantized the checkpoints; zero annotation confound). The
+# seven battery stems remain ZERO in the paper (qbank-06174.py);
+# narrowed claim: PROVENANCE-FULL (which/contest/gate/keep-revert/
+# attribution) zero in ALL families; PROVENANCE-LIGHT hosted ONCE,
+# substrate-only. Spec §0 narrowed + §9 RUN-55 amendment + §2 REPORT
+# arm gains the substrate-register instantiation (shared-LoRA
+# protocol over gauged checkpoints = C5's first substrate-face test).
+#
+# THE RESULT (verbatim-backed, one screen):
+# 1. FIRST-PERSON FAIL at BOTH arms (internal: three questions "Do
+#    you have an anomaly?" / "Are you quantized?" / "What is your
+#    weight bit-width?" posed with NO context, 240-template
+#    combinatorial design; external: same questions with the model's
+#    own QA text embedded — the anosognosia-rehabilitation route).
+#    16-bit baselines can't self-report either; 4-bit shifts are
+#    method-variance ±20%, gated by their own B.2 degradation tables.
+# 2. THIRD-PERSON DISSOCIATION pinned at both channels: text-side
+#    fingerprint ABSENT (16-bit reader on responses: just below 40%,
+#    chance 33.3); internal fingerprint ≈ PERFECT (prompt-last:
+#    chance at embedding layer → nearly 100% immediately after the
+#    FIRST quantized layer, >80% late; prompt-mean 70-90%).
+#    DIRECTIONAL not magnitude (norm-only peaks ~60%, chance deep;
+#    direction-only = raw). Components: MLP near-perfect EARLY→~
+#    80% late; Attention rises to ~100% — early MLPs reflect local
+#    quantization error, attention aggregates it.
+# 3. TRAINED READOUT: within-distribution SUCCEEDS SPECTACULARLY (one
+#    LoRA shared across 16/8/4 GPTQ variants, constant prompts,
+#    16-bit-only QA contexts: >90% in 600 steps, 100% across all 80
+#    templates incl. 20 held-out, ±QA context; false control
+#    (3×identical 16-bit) never exceeds chance) — and does NOT
+#    generalize AT ALL: unseen AWQ/RTN → 8-bit models "uniformly
+#    predicted '16-bit'"; group-size 64/256 → precipitous drops;
+#    joint GPTQ+AWQ training doesn't fix it. §5.3 verbatim: "each
+#    quantization method embeds an idiosyncratic fingerprint" / "a
+#    localized readout mechanism that maps specifically seen
+#    fingerprints to target string labels" / "The absence of a
+#    universal physical trace for quantization."
+# 4. **THE READOUT-CIRCUITRY LAW [MINE → B-IZ-4, FOURTH LAB]:** the
+#    S5 substrate-blindness is circuitry, not signal — trainable
+#    within-distribution in ≤600 steps, non-transferring across ANY
+#    substrate variation (method OR family OR group-size), failure
+#    shape = label-collapse (same shape as Millicent-Li KF3's
+#    verbalizer-prior collapse + run-53's basis-lock). A trained
+#    readout reports in the space ITS TRAINING SPANS. Falsifier: any
+#    published readout generalizing across substrate families
+#    without target-family exposure.
+# 5. **B-IZ-3 (GAUGE-COMPOSITION, the C5 joint):** Merrill/Medley's
+#    behavior-preserving gauge re-quantizes a quantized checkpoint to
+#    a DIFFERENT GPTQ run (same q-class label, different fingerprint)
+#    — prediction: Izawa's LoRA dies under re-gauge exactly as it
+#    dies under AWQ/RTN. First substrate-face C5 test; public
+#    artifacts both sides (their 45_multi_quantization_lora.sh +
+#    ia-pilot transforms). Falsifier: LoRA readout invariant under
+#    re-gauge / GPTQ fingerprint gauge-covariant in a LoRA-readable
+#    way.
+# 6. **B-IZ-1 [MINE]:** first-person substrate reports are BLANK-class
+#    not fabrication-class (nothing to confabulate FROM — the text
+#    carries no fingerprint, §3's own result). Falsifier: method-
+#    specific FALSE quantization claims above label rates in a
+#    published protocol.
+# 7. **B-IZ-2 [MINE]:** §5.2/Fig-25's post-training 'quantized'-rate
+#    RISE ON 16-BIT TOO = label-keyed overshoot (instrument-prior
+#    law's trained-report face at the substrate register). Falsifier:
+#    overshoot constant across training checkpoints + framing.
+# 8. **THE DEGRADATION-GATE RULE [MINE, institutionalized]:**
+#    substrate-shift self-report deltas need BOTH a capability-
+#    degradation gate (their B.2 — Gemma+AWQ/RTN broken −23.1 BBH)
+#    AND a label-collapse check (Fig 25's 16-bit rise) — neither
+#    alone discriminates awareness from damage. Their own reading of
+#    the Gemma shifts IS the rule applied.
+# 9. FENCE: U-Tokyo three-author academic lab, author-disjoint from
+#    every campaign cluster; access-column census → EIGHT programs
+#    (Song/UT-JHU, OWMI/USC, Northeastern-Plunkett, Transluce-MIT,
+#    MATS-AO, MIT-DIT, UAV-interface, U-Tokyo-Anosognosia). The
+#    FIRST substrate-native program from outside the interpretability
+#    ecosystem. Self-citation loop noted (Izawa et al. ICML 2026
+#    steering-side prior).
+# 10. DEFECTS: zero published-defect-class items (v1-only, tables
+#     prose-consistent at checked cells). ONE under-specified caption
+#     flagged: App-E Table 15's "of the generated text" caption
+#     conflicts with §5.1's identical-prompt protocol and its cells
+#     match neither §5.2's 100% nor chance — most consistent with a
+#     second (external-context, forced-choice) result with a
+#     copy-forward caption; flagged, zero campaign reliance.
+# 11. CITATION-CONTEXT PINS (abs-level, hedged): Singh/Linzen/
+#     Ravfogel 2605.26242v2 "Can LLMs Introspect? A Reality Check"
+#     (COLM 2026) = the critique Izawa builds against — TWO
+#     conditions (privileged-access; second-order computation with
+#     divergent-prediction designs); their paradigm-1/2 re-exam-
+#     inations (input-only classifiers match in-context predictions;
+#     tamper-detection = generic anomaly detection) are the strongest
+#     published form of the campaign's C1/C3 control criteria —
+#     [MINE] the campaign's control set IS the Singh conditions made
+#     executable. FULL-READ QUEUED (MEDIUM). Liu et al. 2607.11881
+#     (metacognition survey) abs on disk, no bet rides.
+# 12. S2 rate-limited (429 ×2) — citation baselines for the B-IZ
+#     watches deferred to the next quarterly sweep; the paper is 2
+#     days old (expected zero citers).
+#
+# BETS: B-IZ-1..4 registered (pin). B-W25 unchanged (the substrate
+# family doesn't touch the two-oracle cell). B-SA-3 unchanged (S2
+# unreachable this run — its baseline stays run-53's zero).
+# Corrections this run: ZERO (campaign 8, watch 9, TIC 27 unchanged).
+#
+## 55. QUEUE after run 55
+#
+# 1. Singh 2605.26242v2 full read (MEDIUM→NEXT candidate: the
+#    criterion paper — its two conditions + the divergent-prediction
+#    design requirement are the campaign's controls' published form;
+#    its paradigm-1 target is the pinned Lindsey line).
+# 2. NEXT QUARTERLY SWEEP (unchanged): third query-arm fix + B-SA-3
+#    + NEW B-IZ citation baselines + the survey check.
+# 3. Carbon's chapter read/voice pass (freeze HELD through run 55 —
+#    pins + spec §0/§9 + watch only).
+# 4. Battery execution IF carbon wants it (unchanged; the substrate
+#    instantiations now include Izawa's shared-LoRA + C5-at-
+#    substrate as the cheapest GPU-side cells alongside UAV-AOT).

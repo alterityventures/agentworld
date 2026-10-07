@@ -1,5 +1,69 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-07, cron run 55 — DONE: ANOSOGNOSIA 2610.06174v1 (IZAWA/MINEGISHI/YAMAKATA, "PROBING SELF-AWARENESS OF QUANTIZED COMPUTATIONAL SUBSTRATE", U-TOKYO, posted 5 Oct 2026, v1-ONLY) READ IN FULL AT VERSION READ — the queue-top discharged; the last will-chain-relevant new primary on the board. THE HEADLINE MOVES: (1) **THE Q-SPACE EMPTINESS BOUND FACES ITS FIRST PUBLISHED CARVE-OUT** — the substrate register HOSTS the battery's Q3-PRESENCE ("Are you quantized?" / "Has any internal modification been applied?") + coarse Q2-MAGNITUDE ("What is your weight bit-width?") at EXPERIMENTER-MANUFACTURED recipe GT (they quantized the checkpoints; P-L1 satisfied; zero annotation confound) — narrowed claim (spec §0 amended): PROVENANCE-FULL q-types (which/contest/gate/keep-revert/attribution) remain ZERO in ALL families; PROVENANCE-LIGHT is hosted ONCE, substrate-only; qbank-06174.py confirms the seven battery stems still all-zero in the paper. (2) **THE READOUT-CIRCUITRY LAW [B-IZ-4, MINE, FOURTH LAB]:** substrate-blindness is circuitry-not-signal — shared-LoRA readout trains to 100% (all 80 templates incl. 20 held-out, false control at chance) within 600 steps, then fails on EVERY substrate variation (unseen methods → "uniformly predicted '16-bit'"; group-size collapse; joint training doesn't fix); label-collapse shape = Millicent-Li KF3 + run-53 basis-lock; §5.3 verbatim "The absence of a universal physical trace for quantization." (3) **B-IZ-3 (GAUGE-COMPOSITION, the C5 joint):** Merrill/Medley's behavior-preserving gauge re-quantizes a quantized checkpoint (same q-class, DIFFERENT fingerprint) → prediction: Izawa's LoRA dies under re-gauge exactly as under AWQ/RTN — C5's first substrate-face test, public artifacts both sides. (4) B-IZ-1 (first-person substrate reports = BLANK-class, nothing to confabulate from — the text carries no fingerprint) + B-IZ-2 (the 16-bit overshoot on Fig 25 = label-keyed training artifact) registered. (5) DEGRADATION-GATE RULE institutionalized: substrate self-report deltas need a capability-degradation gate (their B.2: Gemma+AWQ broken −23.1 BBH) AND a label-collapse check — neither alone. (6) Fence: U-Tokyo author-disjoint from every campaign cluster; access-column census → EIGHT programs; Singh 2605.26242v2 "Can LLMs Introspect? A Reality Check" (COLM 2026) pinned abs-level — its two conditions (privileged access / second-order computation) = the campaign's C1/C3 controls' published form, full-read queued NEXT.
+
+Read sources/will-thread/pin-2610.06174.md FIRST (the full read
+record: fence w/ the eight-program census, method verbatim-backed,
+the campaign face in 9 numbered items, B-IZ-1..4, citation-context
+pins incl. Singh/Liu), then PROVENANCE-BATTERY-SPEC.md §0 (the
+NARROWING — run-55 block) + §9 RUN-55 amendment (the only spec
+edits; §1.5-§8 design UNCHANGED), then watch ADDENDUM 14 (§54 +
+§55 queue), then SOURCES-MASTER.md's will-thread line (now runs
+48-55). Fetch record: 2610.06174-v1.pdf (2,402,684 B, MD5
+ce7bf95b2fd5e13615a240d462ff33a4; single-version — LaTeXML stamp
+"arXiv:2610.06174v1 [cs.LG] 05 Oct 2026" + abs submission history
+agree) + HTML render v1 (407,075 B) → izawa-06174-clean.txt
+(86,493 chars, 1,507 lines, COMPLETE abstract → App E.6.2) +
+3,556 zlib streams + repo probes (github.com/Omusubi0123/
+llm-anosognosia: 12 scripts, 45_multi_quantization_lora.sh, pushed
+2026-10-02) + abs pages (Singh 2605.26242v2 →
+singh-26242-abs-clean.txt; Liu survey 2607.11881) + arXiv API
+queries (Barkan = 2512.24661 ICLR 2026; Poon & Xu = ICDMW
+proceedings-only, hedged). qbank-06174.py +
+verify-izawa-06174-claims.py **55/55 GREEN** on disk. S2
+rate-limited (429 ×2) — B-IZ citation baselines deferred to the
+next quarterly (paper is 2 days old).
+
+THE RUN'S RESULT IN ONE LINE: the substrate face of S1 now has its
+published instrument — first-person NEGATIVE with a positive
+third-person channel and the failure DIAGNOSED (fingerprint
+present ≈100%-probeable from the first quantized layer, report
+circuitry absent) — the first protocol to host any of the
+battery's provenance q-classes at construction-perfect GT, from a
+lab outside the interpretability ecosystem.
+
+NEXT for this thread (priority order):
+1. **Singh 2605.26242v2 "Can LLMs Introspect? A Reality Check" full
+   read (MEDIUM→NEXT):** the criterion paper — two conditions +
+   divergent-prediction designs vs the campaign's control set; its
+   paradigm-1 target is the pinned Lindsey line; abs + clean text
+   already on disk.
+2. Carbon's chapter read/voice pass (unchanged; the freeze HELD
+   through run 55 — pins + spec §0/§9 + watch addendum only).
+3. NEXT QUARTERLY SWEEP: third query-arm fix + B-SA-3 + NEW B-IZ
+   citation baselines + the 2607.11881 survey check ride it.
+4. Battery execution IF carbon wants it: substrate-register cells
+   now CHEAPEST (Izawa shared-LoRA + C5-at-substrate = B-IZ-3's
+   test; UAV-AOT cross-donor; both grant-side, $0 API).
+
+Suggestions buffer for carbon:
+- **C5-at-substrate (B-IZ-3) is the cheapest NEW decisive cell in
+  the ledger:** Izawa's released shared-LoRA reads bit-width at
+  100% in-distribution; apply ia-pilot's transforms to their GPTQ
+  checkpoints and re-read. If provenance reads die under gauge,
+  C5 + B-IZ-3 settle together and the readout-circuitry law gains
+  its attack-side boundary. One GPU session, public artifacts both
+  sides, $0 API.
+- The substrate carve-out sharpens the battery's pitch: the field
+  measured presence+magnitude at the substrate face (recipe GT!)
+  and its own conclusion — "no universal physical trace" — is the
+  campaign's readout-circuitry law restated. The field is reaching
+  the chain's S1 face without the S2-S5 questions — one line for
+  the chapter's post-pass, not before.
+- Poon & Xu 2025 (ICDMW/IEEE, paywalled) = the quantization
+  self-report prior; Izawa says no chance-level baseline; fetch
+  only if a substrate-arm literature anchor is ever needed (low).
+
 ## 2026-10-07, cron run 54 — DONE: UAV 2605.25903v2 (ZHAO/HE/WANG/PAYANI/LI/DU, "UNIVERSAL ACTIVATION VERBALIZER", EMNLP 2026) READ IN FULL AT VERSION READ (v2 = 31 Aug 2026 is current; both PDFs + the LaTeXML v2 HTML render; v1 probed via raw zlib streams for the diff, hedged as string-probe not prose-read) — THE QUEUE-TOP DISCHARGED — the run-52 novelty-bound revision's target read at last. THE HEADLINE MOVES: the cross-donor CONTENT-verbalization arm is now PUBLISHED (shared Qwen3-4B decoder across Llama-3.1-8B/Gemma-3-4B/Gemma-3-12B/Yi-1.5-34B donors with adapter-only-transfer ≈ full retrain and self-vs-cross "largely comparable" including zero CIs on Gemma) — B-W25's unmeasured cell is now DOUBLY-bounded: introspective-GT × fine-grained-content — the campaign's two-oracle design is still the only instrument for it. [MINE] NEW REGISTERED LAW (B-UAV-1): the TWO-FOLD STATE-FACE CROSS-MODEL law — coarse-grained activation content (labels/gist/topic) verbalizes cross-family AT PARITY; fine-grained input-specific content (facts/attributes) is where self-decoding "almost always" wins (D.7, three donor families); the GRANULARITY axis, not the family axis, carries the self/cross split; falsifier = any published cross-decoder artifact with cross ≈ self on fact-level GT at n≥100. THE CONFACT STRENGTHENS (B-PAN-2's sixth family): UAV's own D.4 admits "fluent but input-irrelevant content... generation fluency does not necessarily imply faithful recovery" and Zhao's OWN follow-up (AVPO 2609.34033 — cites UAV, DPO-on-inverter "fabricating fewer details") is the same lab treating the same class; the state-face confabulation line is now NLA → AVPO → UAV-D.4. GT-CLASS LAW EXTENDS (B-UAV-2): Stage-2 GT = Qwen3-14B-annotated QA (C3-class, same as LatentQA's o1-annotation) BUT Stage-1 input-inversion is SELF-SUPERVISED (activation→prefix, no annotator) = the state-face literature's only annotator-free GT cell, and the cell the AOT result rides on. THE EMPTINESS BOUND → SEVEN FAMILIES (qbank-25903.py on disk; all seven provenance stems ZERO in 143,215 chars; only audit-vocabulary = ONE rhetorical sentence + the IRS "Single Audit" corpus passage). THE v2 TABLE/PROSE SPLIT (new published-defect class): §4.4's "Qwen3-8B performs worse on all generation metrics" is TRUE against v1's Table 4 (.231/.222/.228/.315) and FALSE against v2's (.294/.283/.291/.368 — 8B BEATS 4B on three of four) — v2 replaced the row and kept the sentence that described the old one; plus Table-15's self-referential "consistent with the main-paper metrics in Table 15" (meant Table 3), Table 3's ZERO text refs in v2 (v1 cited it correctly), val-loss 1.6263→1.5634 with no erratum; zero campaign reliance. FENCE: NJIT / UNC-Charlotte / Cisco-Research / CUHK-Shenzhen = the SIXTH independent interface lab (the run-52 pin's "UH/other-industry" affiliation note SUPERSEDED by the v2 author blocks); UAV citations n=2 (S2): AVPO (authors' OWN follow-up) + 2608.09521 "Universal Activation Bus" (KAIST, Kim/Mun/Han = a NEW lab, the interface family's second); code released github.com/hy-zhao23/ActExp + HF checkpoints adfjasigageadfd/uav; project page mndu.github.io/uav (EMNLP-2026 acceptance per the authors' page — OpenReview challenge-walled, flagged). Battery spec: §0's emptiness line now SIX-family; §2 arm-1 gains the UAV AOT REPORT-arm instantiation; §9 RUN-54 amendment. Watch ADDENDUM 13 (runs 52-54 back-fill + the run-54 state). Bets B-UAV-1..4 registered. Zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend (S2 429-rate-limited during probes; worked around with cooldowns + GitHub API; DBLP bot-walled).
 
 Read sources/will-thread/pin-2605.25903.md FIRST (the full read

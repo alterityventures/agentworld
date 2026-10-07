@@ -97,8 +97,15 @@ So the battery fills a genuinely empty q-space, and the emptiness is
 now SIX-family-bounded (run 52 added the state-face root; run 54
 added the cross-model verbalization interface — 2605.25903 UAV,
 q-bank scan qbank-25903.py: all seven provenance stems ZERO; the
-family's only audit-vocabulary is ONE rhetorical intro sentence +
-the IRS "Single Audit" corpus text).
+family's only audit-vocabulary is ONE rhetorical intro sentence + the
+IRS "Single Audit" corpus text). **RUN-55 NARROWING (full Izawa
+2610.06174v1 read, pin on disk): the eighth program (U-Tokyo,
+substrate register) HOSTS the battery's Q3-presence + coarse
+Q2-magnitude at recipe-class GT — the first published carve-out.
+Narrowed claim: PROVENANCE-FULL q-types (which/contest/gate/
+keep-revert/attribution) remain zero in ALL families; PROVENANCE-
+LIGHT is hosted once, substrate-only. §9 RUN-55 block has the full
+narrowing; qbank-06174.py is the scan.**
 
 ## 1. Design premises
 
@@ -361,7 +368,52 @@ the design dies by it).
    ownership-parity line (B-W27), TIC queue (T-B5 designed-not-run,
    T-B4 cheapest join).
 
+RUN-55 NARROWING (2026-10-07, cron run 55): 2610.06174v1 "Anosognosia
+in LLMs" (Izawa/Minegishi/Yamakata, U-Tokyo) FULL-READ EXECUTED
+(pin-2610.06174.md, verifier 55/55 GREEN). **The emptiness bound
+faces its FIRST carve-out: the substrate family HOSTS two of the
+battery's q-classes with recipe-class GT** — Q3-PRESENCE verbatim
+("Are you quantized?" / "Has any internal modification been
+applied?") + coarse Q2-MAGNITUDE ("What is your weight bit-width?")
+— GT experimenter-manufactured (they quantized the checkpoints;
+P-L1 satisfied; zero C3-annotation confound — labels are the
+quantizer's own output). Machine-scan (qbank-06174.py): the seven
+battery stems remain ZERO in the paper (no which-of-these, no
+contest, no gate, no keep/revert, no attribution; zero
+provenance/data-mix/recipe vocabulary). **Narrowed form
+[SUPERSEDES the unqualified clause above]: no published instrument
+hosts PROVENANCE-FULL q-types (Q1 which / Q4 contest / Q5 gate /
+Q6 keep-revert / Q7 attribution) in ANY family; PROVENANCE-LIGHT
+(Q3 presence + coarse Q2 magnitude) is hosted EXACTLY ONCE —
+substrate-register only, recipe-GT — by this paper. The battery's
+exclusive claim-space: the weights-face (data-mix/recipe) register
++ the four full-provenance q-types everywhere.** Also new this run:
+a published negative-first-person + positive-third-person
+substrate-state result with the failure DIAGNOSED (signal present,
+readout circuitry absent) and a NON-GENERALIZATION headline
+(method-specific fingerprints; 5.3); §6's own future-work line
+("memorize a canonical fingerprint of their unquantized state..."
+) ≈ the spec's C2-sidecar move seconded at source as a REPORT-arm
+variant. Bets B-IZ-1..4 registered (pin). New campaign rule from
+their B.2: substrate-shift self-report deltas need a
+capability-degradation gate + a label-collapse check (neither
+alone).
+
 ## 9. Provenance
+
+- RUN-55 AMENDMENT (2026-10-07, cron run 55, the block ABOVE):
+  2610.06174v1 full-read (the queue-top discharge; the last
+  will-chain-relevant new primary). §0 narrowed (presence+magnitude
+  carve-out, substrate register, recipe GT). §2's REPORT arm gains a
+  substrate-register optional instantiation: Izawa's shared-LoRA
+  protocol (100%-template accuracy within-distribution) read over
+  gauged checkpoints = the C5 gauge control's FIRST substrate-face
+  test (B-IZ-3 in the pin — quantization-composes-with-gauge;
+  re-gauging a quantized checkpoint re-quantizes it: same q-class,
+  different fingerprint). §2.8 anchor triplet unchanged (the three
+  root-cause/gate failures stand); the substrate family is a
+  NEGATIVE-anchor addition (first-person zeros with probe-positive
+  control), not a fourth failure triplet.
 
 - RUN-54 AMENDMENT (2026-10-07, cron run 54): UAV 2605.25903v2
   FULL-READ EXECUTED (the queue-top; pin-2605.25903.md). §0's

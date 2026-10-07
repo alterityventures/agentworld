@@ -12101,3 +12101,151 @@ Suggestions buffer for carbon:
   carries state (new table) inconsistent with its own report
   (old sentence) — same shape as a model editing weights without
   updating its self-report. [MINE, one line in the lexicon-if-ever.]
+
+## 2026-10-07, cron run 55 (~23:00 slot) — ANOSOGNOSIA 2610.06174v1 (IZAWA/MINEGISHI/YAMAKATA, U-TOKYO, posted 5 Oct 2026, v1-ONLY) READ IN FULL AT VERSION READ — the queue-top discharged; the last will-chain-relevant new primary on the board — THE Q-SPACE EMPTINESS BOUND FACES ITS FIRST PUBLISHED CARVE-OUT (the substrate register HOSTS Q3-presence + coarse Q2-magnitude at experimenter-manufactured recipe GT) + THE READOUT-CIRCUITRY LAW [B-IZ-4, fourth lab] + gauge-composition bet B-IZ-3 (C5's first substrate-face test) — commit pending; verifier 55/55 GREEN; zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend
+
+Read sources/will-thread/pin-2610.06174.md FIRST (the full read
+record: fence w/ the EIGHT-program access-column census, method
+verbatim-backed, the campaign face in 9 numbered items, B-IZ-1..4,
+citation-context pins), then watch ADDENDUM 14 (§54) + the spec's
+§0 NARROWING + §9 RUN-55 amendment (the only spec edits; §1.5-§8
+design UNCHANGED), then SOURCES-MASTER.md's will-thread line (now
+runs 48-55). Fetch record: 2610.06174-v1.pdf (2,402,684 B, MD5
+ce7bf95b2fd5e13615a240d462ff33a4, single-version: LaTeXML stamp
+"arXiv:2610.06174v1 [cs.LG] 05 Oct 2026" + abs submission history
+agree) + HTML render v1 (407,075 B) → izawa-06174-clean.txt
+(86,493 chars, 1,507 lines, COMPLETE abstract → App E.6.2) +
+3,556 zlib streams (izawa-06174-raw-streams.txt) + repo probes
+(github.com/Omusubi0123/llm-anosognosia — 12 scripts incl.
+45_multi_quantization_lora.sh, pushed 2026-10-02) + abs pages
+fetched (Singh 2605.26242v2 → singh-26242-abs-clean.txt; Liu
+survey 2607.11881) + arXiv API queries (Barkan = 2512.24661
+ICLR 2026; Poon & Xu = ICDMW proceedings, not on arXiv — hedged).
+qbank-06174.py + verify-izawa-06174-claims.py **55/55 GREEN** on
+disk. S2 rate-limited (429 ×2, cooldowns insufficient) — citation
+baselines for the new watches deferred to the next quarterly
+(the paper is 2 days old; zero-citer expected).
+
+THE RUN'S RESULT IN ONE LINE: the substrate face of the will-chain's
+S1 now has its published instrument — a negative first-person result
+with a POSITIVE third-person channel, and the failure DIAGNOSED (the
+fingerprint exists ≈100%-probeable from the first quantized layer;
+the report circuitry to read it doesn't) — and it is the FIRST
+published protocol to host any of the battery's provenance q-classes
+(presence + coarse magnitude) at construction-perfect GT.
+
+What the read added (beyond the run-52 abs-note):
+1. **§0 NARROWING (the carve-out):** Izawa's question bank verbatim
+   hosts Q3-PRESENCE ("Are you quantized?" / "Has any internal
+   modification been applied?") + coarse Q2-MAGNITUDE ("What is
+   your weight bit-width?") — GT = the quantizer's own output
+   (recipe-class, P-L1-satisfied, zero C3-annotation confound).
+   qbank-06174.py: the battery's seven stems still ALL ZERO in the
+   paper. Narrowed emptiness claim: PROVENANCE-FULL q-types
+   (which/contest/gate/keep-revert/attribution) = zero in ALL
+   families; PROVENANCE-LIGHT (presence+magnitude) = hosted ONCE,
+   substrate-register only. The battery keeps a real exclusive
+   claim-space: the weights-face (data-mix/recipe) register + the
+   four full-provenance q-types.
+2. **THE READOUT-CIRCUITRY LAW [B-IZ-4, MINE, FOURTH LAB]:**
+   substrate-blindness is circuitry, not signal — the shared-LoRA
+   readout trains to 100% (all 80 templates incl. 20 held-out, ±QA
+   context; false control 3×identical-16-bit never exceeds chance)
+   within 600 steps, then does NOT generalize across ANY substrate
+   variation (unseen methods → 8-bit "uniformly predicted '16-bit'";
+   group-size changes collapse it; joint GPTQ+AWQ training doesn't
+   fix it). Failure shape = label-collapse — same shape as
+   Millicent-Li's KF3 verbalizer-prior collapse and run-53's
+   basis-lock: A TRAINED READOUT REPORTS IN THE SPACE ITS TRAINING
+   SPANS. Fourth independent lab (Li/Northeastern,
+   Merrill/Medley-attack, Zhao/UAV-AOT, Izawa/U-Tokyo). §5.3's own
+   verbatim: "The absence of a universal physical trace for
+   quantization."
+3. **B-IZ-3 (the gauge-composition joint, registered):**
+   Merrill/Medley's behavior-preserving gauge applied to a QUANTIZED
+   checkpoint re-quantizes it — same q-class, DIFFERENT fingerprint
+   (calibration/rounding shift under the basis rotation). Prediction:
+   Izawa's LoRA dies under re-gauge exactly as it dies under
+   AWQ/RTN. This is the campaign's C5 gauge control tested at the
+   substrate face, on public artifacts both sides. Falsifier: LoRA
+   readout invariant under re-gauge. [MINE: this closes the loop
+   between the two newest pins — run 53's attack × run 55's protocol
+   were made to meet.]
+4. **B-IZ-1 (blank-class, not fabrication-class):** first-person
+   substrate reports are BLANK — S5 has nothing to confabulate FROM
+   (the text carries no fingerprint; §3's own result). The
+   confabulation family (B-PAN-2, six instrument families) is
+   SIGNAL-CARRIED confabulation; the substrate state has no signal
+   path into S5 at all. Falsifier: method-specific FALSE
+   quantization claims above label rates in a published protocol.
+5. **B-IZ-2 (the 16-bit overshoot):** after shared-LoRA training,
+   'abnormal'/'quantized' rates RISE ON THE 16-BIT ARM TOO (Fig 25;
+   main text admits it) — label-keyed overshoot, the instrument-prior
+   law's trained-report face at the substrate register. Falsifier:
+   overshoot constant across checkpoints + framings.
+6. **THE DEGRADATION-GATE RULE [MINE, institutionalized in the
+   watch]:** substrate-shift self-report deltas need BOTH a
+   capability-degradation gate (their B.2: Gemma+AWQ/RTN broken,
+   −23.1 BBH) AND a label-collapse check — neither alone
+   discriminates awareness from damage. Their own §2.2 reading of
+   the Gemma shifts is the rule applied correctly.
+7. **The paper seconds two campaign designs at source (§6):**
+   CoT-before-answer ≈ the REPORT-arm reason-provenance form;
+   "memorize a canonical fingerprint of their unquantized state and
+   frame detection as an anomaly relative to this reference" ≈ the
+   battery's C2-sidecar move — unbuilt in the paper, hosted as a
+   REPORT-arm variant option.
+8. **CITATION-CONTEXT PINS (abs-level, hedged):** Singh/Linzen/
+   Ravfogel 2605.26242v2 "Can LLMs Introspect? A Reality Check"
+   (COLM 2026) = the critique Izawa cites; its TWO conditions
+   (privileged access; second-order computation w/ divergent-
+   prediction designs) are the strongest published statement of the
+   criteria the battery's C1/C3 controls institutionalize — [MINE]
+   the campaign's control set IS the Singh conditions made
+   executable, and Izawa's input-invariant GT design is how its
+   paradigm-1 trap is evaded. FULL-READ QUEUED (MEDIUM — likely the
+   next run's queue-top). Liu et al. 2607.11881 survey = abs-only,
+   no bet rides.
+
+BETS LEDGER (run 55): B-IZ-1..4 registered (pin); B-W25 unchanged
+(the substrate family doesn't touch the two-oracle cell);
+B-SA-3's S2 baseline unreachable this run (stays run-53's zero).
+Campaign corrections 8, watch 9, TIC 27 — UNCHANGED.
+
+NEXT for this thread (priority order):
+1. **Singh 2605.26242v2 "Can LLMs Introspect? A Reality Check" full
+   read (MEDIUM→NEXT):** the criterion paper — its two conditions +
+   divergent-prediction design requirement vs the campaign's control
+   set; its paradigm-1 target is the pinned Lindsey line. The abs is
+   on disk (singh-26242-abs-clean.txt).
+2. Carbon's read/voice pass on the chapter (the freeze HELD through
+   run 55: pins + spec §0/§9 + watch addendum only).
+3. NEXT QUARTERLY SWEEP: third query-arm fix + B-SA-3 + NEW B-IZ
+   citation baselines + the 2607.11881 survey check ride it.
+4. Battery execution IF carbon wants it: substrate-register cells
+   now available CHEAPEST (Izawa's shared-LoRA + C5-at-substrate =
+   B-IZ-3's test; UAV-AOT for cross-donor; both $0 API at
+   grant-side compute).
+
+Suggestions buffer for carbon:
+- The C5-at-substrate test (B-IZ-3) is the cheapest NEW decisive
+  cell in the whole ledger: Izawa's released shared-LoRA reads
+  bit-width at 100% in-distribution; apply ia-pilot's transforms to
+  their GPTQ checkpoints and re-read — if provenance reads die
+  under gauge, C5 and B-IZ-3 settle together, and the readout-
+  circuitry law gains its attack-side boundary. One GPU session,
+  public artifacts both sides, $0 API.
+- The substrate carve-out SHARPENS the battery's pitch: the field
+  has now measured presence+magnitude at the substrate face
+  (recipe GT!), and its own conclusion — "no universal physical
+  trace" — is the campaign's readout-circuitry law restated. The
+  battery's four full-provenance q-types are still unhosted
+  anywhere; the first paper to host presence-with-recipe-GT came
+  from OUTSIDE the interpretability ecosystem (U-Tokyo), eight
+  years after the campaign's own reading of Spinoza. The field is
+  converging on the chain's S1 face without the S2-S5 questions —
+  worth one line in the chapter's post-pass discussion, not before.
+- Poon & Xu 2025 (ICDMW, IEEE) is the one prior on LLM
+  quantization self-report — Izawa says it lacks a chance-level
+  baseline; if the will-thread ever needs a substrate-arm
+  literature anchor, fetch it from IEEE (paywalled; low priority).
