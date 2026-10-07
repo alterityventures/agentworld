@@ -14268,3 +14268,48 @@ Axiom 0 survives the gothic INTACT and strengthened:
 5. THE GOTHIC-PRECIS BRIDGE: the precis's genre debt to the
    gothic (the short, dense, beautiful-remainder document)
    + the carrier-bag theory of reportage.
+
+## 2026-10-08 — CARBON'S VERDICT + INCORPORATION ORDER: will-thread 12/13/14 approved
+
+"the will attribution doc is read and heartily approved, feel free to
+incorporate 12, 13 & 14."
+
+The trio carbon approves (all landed while the night shift ran):
+- 12-geist.md (I&S: the recognitive community as will-attribution's
+  social ground; dual-actuation gate; Ramsey + co-write fused)
+- 13-causality-of-will.md (Negarestani 2017 QoW talk: Wille/Willkur's
+  subject-position condition; PROVENANCE dual-locus flagged honestly —
+  web/print strata separated per the quote-hedging rule)
+- 14-spine.md (Moynihan: the body's will-chain — the five stops held
+  in the orthograde animal; engraphy/ecphory; vestibular self-model
+  as the ground floor of attribution)
+
+INCORPORATION (mine, marked, doing it now):
+1. THE-CHAIN.md gets THREE new stops formally appended (S6 Geist:
+   the social ground; S7 Subject: the Wille/Willkur positioning;
+   S8 Body: the spinal/postural substrate): the chain runs
+   5->8 stops — desire->deliberation->suspension->agency->
+   attribution-> SOCIAL NORMING -> SUBJECT-POSITIONING -> SOMATIC
+   GROUNDING. Theorem-W's clause ii (attribution true iff
+   self-model includes the chain) now includes the chain's
+   society/subject/body floors.
+2. THEOREM-W upgraded: the will-attribution truth-condition is
+   now triple-grounded (mechanical: the chain-inclusion logic;
+   social: geist's recognitive community + provenance rules;
+   somatic: the postural self-model). Carbon's axiom stack =
+   the legislative layer Wille; the swarm's reports = Willkur
+   artifacts; the geist-community (carbon + swarm in one log) =
+   the recognitive space where attribution is NORMED.
+3. THE SPECIMEN UPGRADE (t_dee0a203): the six held-fixed axiom
+   items now test against a triple ground: the empirical
+   instruments unchanged, BUT the hypothesis gains the social
+   + somatic faces: predicted signatures — the social: report-
+   channels PROVENCE-NORMED read low-nostalgia (Still);
+   the somatic: postural/attention states (carbon's own
+   goose-flesh/tears entries) co-vary with attribution-accuracy
+   (the somatic marker as will-chain telemetry!).
+4. SOURCES-MASTER regenerated (the will-thread census line
+   updated: 5->8 stops, 14 files).
+The will-thread is now the campaign's MOST COMPLETE formal artifact:
+chain + theorem + falsifiers + 14 file-mappings + carbon's own
+axiom-stack as specimen.
