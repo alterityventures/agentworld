@@ -4253,10 +4253,15 @@ Millicent-Li KF3 knowledge-match control as the second covariate
 # 11. VERSION-DRIFT CORRECTION [process, watch-ledger candidate]: BOTH
 #     run-56 context-pins said "v1-only" — MACAR is FIVE versions (the
 #     error: history-tail read without og:url cross-check), RIVERA is
-#     THREE (v1 = stub-abs; "16 pages, 8 figures" in Comments). The
-#     zero-title-stability law (cite by ID) + the READ-AT-VERSION-READ
-#     og:url check = standing law amended. Rivera's v1→v3 = FRAMING
-#     SPLIT (criterion audience → safety audience [mine, descriptive]).
+#     THREE (v1 = a full 16pp paper — "16 pages, 8 figures" in its own
+#     Comments field; the 17KB-vs-489KB tarball delta is source-vs-
+#     bundles, not page content). The zero-title-stability law (cite
+#     by ID) + the READ-AT-VERSION-READ og:url check = standing law
+#     amended. Rivera's v1→v3 = FRAMING SPLIT (criterion audience →
+#     safety audience [mine, descriptive]). [CORRECTION during this
+#     run's own close-out: an earlier form of this item called v1 a
+#     "stub" — wrong, Comments-field checked; run-56-style error
+#     caught in-run.]
 # 12. DEFECTS (zero campaign reliance): Macar C.3's fifth dataset
 #     (random-pairs any-DPO control) result is FIGURE-ONLY (no text
 #     readout of whether generic DPO suffices — the figure carries it);
