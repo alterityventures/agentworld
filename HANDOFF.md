@@ -87,6 +87,17 @@ prepend-merged (run-61's block + all legacy blocks preserved below);
 no sibling workspace touched; the endosymbiosis/ sibling untracked
 dir untouched (still the live sibling's by design).
 
+[MID-RUN EVENT, absorbed — the history rewrite]: a sibling session
+(10:18 AEDT) filter-repo'd the repo (>100MB blobs out of history;
+backup ~/agentworld-git-backup-20261009), merged the distribution
+kit, and PUSHED to new origin/main = 767e604 — old SHAs dangle (my
+own references included); mapping recorded in NOTES's RUN-65
+addendum (553ab1e→7447853, cc73a73→bd34d76, 6efd6b1→6db35c6); ALL
+content verified present in HEAD; my commit 4b9670d sits on top,
+UNPUSHED (push = the remote-owning session's call, not cron's);
+bare-SHA-in-prose is now a decaying-pointer class — cite by
+timestamp + title until a re-pin pass.
+
 ## 2026-10-08, run 61 (t_00320f9c) — THE ENDOSYMBIOSIS FORMALIZATION LANDED:
 ## sources/endosymbiosis/semi-permeable-membrane-model.md + 4 primary
 ## artifacts + verify-endosymbiosis-quotes.py 18/18 GREEN (notes entry
