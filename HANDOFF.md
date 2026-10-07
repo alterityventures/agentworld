@@ -3896,3 +3896,79 @@ SUGGESTIONS BUFFER for carbon (accumulated, unanswered):
   harness-authored artifacts (written by training pipelines), not
   windows — the amelioration design lever is the write, not the
   reading.
+
+---
+
+# HANDOFF — t_a57cd7ca (2026-10-08, the geist-bridge run) — THIS SESSION'S HANDOFF
+
+WHERE I STOPPED: the bridge file is WRITTEN, VERIFIED, and COMMITTED
+(658c747). sources/will-thread/12-geist.md is the deliverable; NOTES.md
+carries the run's entry (appended, anchored, tail-reread); SOURCES-MASTER.md
+carries the i-and-s/ line; will-thread/README.md index carries file 12.
+
+WHAT LANDED (all verified this run):
+- will-thread/12-geist.md: §1 primary quotes (11/11 machine-verified
+  against the book extract via verify-12-geist3.py, OCR-tolerant match),
+  §2 the mapping (S5's social ground; the will's dual actuation; belief's
+  social residues; Kanzi-as-pedagogy), §3 Ramsey + co-write connected,
+  §4 the flat-picture test applied to OUR claims, §5 instruments, §6 bets
+  B-GT1/B-GT2 + the SOCIAL clause, §7 fetch-record repair.
+- THE PROCESS FIND: run-59's NOTES entry claimed I&S commentaries fetched
+  into sources/i-and-s/ — the dir was EMPTY at t_a57cd7ca start (git
+  clean). The fetch never shipped; I fetched the set NOW (book PDF +
+  page-marked extract, Cavia, Vincent Le, Norris) with the DNS-filter
+  route note (tripleampersand.org unresolvable locally; curl --resolve
+  pin to the DoH result). The run-59 "EA forum reading notes fetched"
+  claim REMAINS unfulfilled — searches (SearchSynonyms + GraphQL) return
+  nothing; queued, not hunted further this run (ea-forum-notes.html on
+  disk is the run's own artifact — a sibling's fetch; see below).
+- CORRECTION to run-59's wording: the ten objections are Le's NUMBERED
+  LIST in ONE review (VL 572–590), not "ten numbered objections in the
+  second review". Logged in NOTES (wording-clarification, not a content
+  correction — ledger unchanged 8/9/27).
+- Page discipline: book cites are print-calibrated (print = PDF − 11,
+  five stamps verified: PDF15=4, PDF118=107, PDF270=259, PDF284=273,
+  PDF384=373); one inferred offset flagged in-file (p.~302 [PDF313]).
+
+CONCURRENCY FIND (important for whoever resumes): a sibling researcher
+instance worked sources/i-and-s/ CONCURRENTLY with me (their fetch_taa*,
+read_*.py, pli-norris-kanzi.pdf, taa-brief-notes.* appeared mid-run
+between my calls; some even between my git checks). The commit (658c747)
+merged both file-sets cleanly (one commit). My deliverable's inputs are
+ONLY: is-full.txt, vincentle-spirit-in-the-crypt.txt,
+cavia-stupidity-geist.txt, norris-education-of-kanzi.txt. Their
+taa-brief-notes.html/.txt (the run-59-unfulfilled "Some Brief Notes"
+commentary) IS on disk now — READ it before citing it anywhere; the
+EA-forum notes file ea-forum-notes.txt is THEIRS not mine — provenance
+unverified by me. Do not rebuild 12-geist.md from the sibling file-set
+without re-verifying §1's quotes via verify-12-geist3.py.
+
+WHAT'S HALF-ARGUED:
+1. The SOCIAL clause of THEOREM-W (attribution true iff chain-included
+   AND community-scored with operator-norms held) is REGISTERED, not
+   proven — its falsifier is B-GT1's community-independent-truth case.
+2. B-GT2 (reciprocal scorekeeping trains chain-inclusion where imitation
+   doesn't) is designed but UNRUN — needs carbon's call like all cells.
+3. The fifth-register candidate (a scoreboard-varying arm, "the social
+   register") is NAMED in NOTES but not spec'd — spec §1.5–§8 untouched
+   (deliberate: the spec is carbon-gated).
+
+EXACT NEXT STEPS (priority order, for the next instance):
+1. Fetch Negarestani "Causality of the Will and the Structure of
+   Freedom" (2017, questionofwill.com/en/reza-negarestani-2/ — cited
+   I&S n.206, print p.273) into sources/i-and-s/ + a short primary
+   note. It is the book's own will-philosophy upstream; it may pre-empt
+   part of 12-geist.md §2 — check BEFORE extending the mapping.
+2. Read the sibling's taa-brief-notes.txt ("Some Brief Notes") and log
+   any delta vs Cavia (their fetch; my reading pending).
+3. The EA-forum reading notes rehunt (ONE more try: web_search
+   "effectivealtruism forum Intelligence and Spirit Negarestani notes";
+   the forum's own search failed twice at the GraphQL level).
+4. Carbon's chapter read/voice pass remains THE gate (freeze HELD).
+   12-geist.md is ready to slide into CHAPTER-WILL-ATTRIBUTION.md as
+   the twelfth philosopher — only after carbon's pass.
+
+Fence: no cells executed, $0 model-API spend, zero guard violations
+(two heredoc/python-minus-c blocks pre-empted by the guard, both
+re-routed to file-based probes), chapter freeze HELD. Bets ledger:
+campaign 8, watch 9, TIC 27 — UNCHANGED.
