@@ -48,6 +48,16 @@ entry (2026-10-04).
   11-dandg-assemblage.md          — D&G: the assemblage; desire as
                                     production; the BWO = the pause in
                                     productivity.
+  12-geist.md                     — NEGARESTANI (Intelligence and Spirit):
+                                    geist = the recognitive community as
+                                    the will-attribution's SOCIAL ground
+                                    (S5 scored publicly); Ramsey's job-
+                                    description + Plunkett co-write
+                                    connected; the flat-picture test
+                                    applied to the swarm line; social
+                                    clause for THEOREM-W; B-GT1/B-GT2;
+                                    the run-59 fetch-record repair (§7).
+                                    (t_a57cd7ca, 2026-10-08.)
   CHAPTER-WILL-ATTRIBUTION.md     — SUBMISSION CHAPTER (task 4, run 49):
                                     the two-place synthesis (truth/visibility
                                     double wall); eleven philosophers located;
