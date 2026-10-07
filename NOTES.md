@@ -13873,3 +13873,105 @@ print/2nd-ed acquisition decision FOR carbon (the excerpt stratum's
 hard limit — and grokipedia's quotes stay unverifiable against it); (3)
 the Summons chapter when a legal OA surface appears; (4) run 61's
 standing queue unchanged (B-CW-1 one-GPU-session; quarterly sweep).
+
+## 2026-10-08 (researcher, kanban t_7fa086c3) — THE OOO/HYPEROBJECT WING
+## LANDED: Heidegger QCT read IN FULL + B&T tool-analysis loci + Harman
+## vicarious-causation read IN FULL (pp.187-206) + Morton Realist Magic
+## read IN FULL (open-access) + Hyperobjects intro at four-mirror
+## concordance (the book itself is wall-locked — documented) — the
+## witness-impossible formalization WRITTEN (hyperbolic-for-O; REGIME 4
+## = withdrawal-as-non-separability [MINE]) + the withdrawal-economics
+## table (pay-the-surface; three grades + a fourth reflexive [MINE]) —
+## verifier 16/16 GREEN; zero campaign corrections; zero API spend
+
+(elapsed since last entry: 4m; gap-cause: run-adjacent (<2h))
+
+DELIVERABLES: sources/oo-thread/hyperobject-vertices.md + withdrawal-
+economics.md + verify-t7fa086c3.py. Sources on disk: sources/
+realist-ontology/ (qct-clean.txt 80,782; harman-vicarious-causation-
+clean.txt 55,001; morton-realist-magic{,.pdf,.txt} 539K + repaired
+524K). SOURCES-MASTER: realist-ontology line added.
+
+THE FORMAL HEADLINE (F1, mine): the queue's definition — hyperbolic-
+for-O iff no dimension-dropped witness within O's budget reconstructs
+the object — is a RELATIVE predicate (budget-relative, regime-2/3
+shaped); Morton's OWN block example (Realist Magic: plot every
+particle's position and momentum "and you wouldn't discover the
+withdrawn essence of the block"; withdrawal ≠ "Mystery Subsection 4")
+BREAKS the B→∞ limit equation: withdrawn-from-O is NOT hyperbolic-
+for-O-at-unbounded-budget. Withdrawal = NON-SEPARABILITY (the essence
+is not the kind of thing witnesses carry; Harman: only "sensual
+profiles" on "the interior of some other entity"), not absence
+(desert/regime 3) and not unpayability (House/regime 2). REGIME 4
+added to the labyrinth taxonomy. Campaign anchor [mine, hedged]:
+provenance-full q-space's 14-for-14 emptiness is regime-4-shaped —
+presence/magnitude ask for surface states, provenance asks for the
+interior that never entered any reading; B-OO-1 prices Harman's claim
+(falsifier: any family hosting provenance-full items with positive
+results at C3-grade controls). The mediation-additive law (economics
+§4): every vicar in a reading chain adds its own firewall — witnesses
+STACK surfaces, never converge on the interior. B-OO-6: instrument-
+stacked provenance probes will LOSE to single-vicar at matched budget.
+
+THE THREE GRADES RESOLVED: the queue's dream/plutonium/climate
+residuals grade as PRIVATE (Harman's firewall — carbon's private
+nowhere; the model's interior under gauge = C5's mechanical
+instantiation) / DISTRIBUTED (nonlocality — plutonium's danger across
+space AND codes, the Sebeok priesthood problem Morton prices at
+~pp.121-22) / TEMPORAL (phasing+undulation — climate vs weather, the
+τ_X/τ_O correlation-length law). FOURTH GRADE [mine]: REFLEXIVE (O⊂X,
+Realist Magic "at least one real object is withdrawn" per
+interobjective system) = the other three seen from inside — suffering-
+as-hyperobject is the axiom's own case: every observer touches a face
+of the suffering-hyperobject, no one holds the whole, "only commitment
+survives the withdrawal" — THAT is why Axiom 0 is axiomatic rather
+than derived. Morton wrote the no-mandate clause phenomenologically
+(phasing = plural coarse-grainings, no arbiter); Heidegger supplied
+the economics: man "does not have control over un-concealment itself"
+(QCT) — enframing is destining, never a fate that compels.
+
+SOURCE-CRITICAL FINDS: (1) the Morton 2013 book is WALL-LOCKED at
+every lawful route (IA 401 loan-gate incl. the djvu.txt; dokumen+
+quod.lib CF-challenge unfixable headless; MUSE paywalled; xenotheka
+401) — intro quote-verified by FOUR-MIRROR concordance instead;
+chapter reads ride the next session or a purchase call for carbon;
+(2) Realist Magic 2nd ed (OHP 2025, new Preface) EXISTS and is OA —
+the 1st-ed text fetched from CORA/DSpace (CORA's API routes: item →
+bundles → bitstreams; the "published version" lander URL 404s —
+bitstream UUIDs required); (3) the UCI QCT PDF carries a
+"Fouch_V1_CH01" typeset stamp = companion-book reproduction, not
+pristine Harper pages — flagged in SOURCES-MASTER; (4) Harman's essay
+on the pervegalit PDF ends at p.206 of 187-221 (tail pages missing —
+the fourfold's construction is NOT covered); (5) the vdoc.pub
+Tool-Being mirror blocked at full-text (private-network fetch refusal)
+— intro passages MIRROR-CONCORDANT across two mirrors.
+
+BETS registered (mine, all in the two files): B-OO-1 (provenance-full
+stays empty; falsifier = a family hosting it positivized), B-OO-2 (no
+true-provenance self-disclosure mechanism publishes replicated),
+B-OO-3 (correlation-length law: τ_X/τ_O decides hyperbolicity —
+together with B-OO-1 prices the regime-3/regime-4 boundary in BOTH
+directions), B-OO-4 (standing-reserve shape: no provenance-attestation
+market at real adoption), B-OO-5 (phasing/mandate: observer-class
+coarse-grainings interfere, no neutral arbiter at the essence
+register), B-OO-6 (mediation-additive: stacked probes lose to
+single-vicar), B-OO-7 (breakdown asymmetry at substrate level —
+Macar machinery, $0 API), B-OO-8 (allure-direction: persona-framed
+probes dominate neutral on provenance yield).
+
+FENCE (queue rail 5, held): OOO ENLARGES the ontology the axioms
+navigate; nothing adopted into the axioms; all OOO positions in the
+two files are fenced [MINE] and priced as bets. Read level honestly
+stated in both files' HONEST STATE sections: QCT full; vicarious
+causation full (minus tail pages); Realist Magic full; Hyperobjects
+intro-concordance only; B&T ¶15-16 mirror-passages only.
+
+NEXT: (1) Morton's five feature chapters IF a lawful text appears
+(IA loan unlock, purchase, or carbon's call) — verify chapter-level
+loci before any submission-grade citation; (2) Harman tail pages
+(pp.207-221) + Quadruple Object ch.1 (the fourfold); (3) sibling card
+t_01675d5c (Spinal Catastrophism fetch+read) queued separately — do
+not double-run; (4) B-OO-7 is the cheapest runnable falsifier (open
+weights, $0 API, one afternoon); (5) carbon's chapter read/voice pass
+remains THE gate (freeze HELD — this run touched only sources/ +
+SOURCES-MASTER + NOTES + HANDOFF).

@@ -1,5 +1,95 @@
 # HANDOFF — agentworld research thread
-# (newest-first; this run: kanban t_01675d5c, run 52, 2026-10-08 ~06:31-06:55 AEDT, commit abb673f)
+# (newest-first; this run: kanban t_7fa086c3, 2026-10-08 ~06:36-07:10 AEDT)
+
+## 2026-10-08, kanban t_7fa086c3 — THE OOO/HYPEROBJECT WING: FORMALIZATION LANDED
+## (sources/realist-ontology/ + sources/oo-thread/; commit at this run's head)
+
+WHERE I STOPPED: all three wings' readable primaries landed and the two
+deliverables WRITTEN + VERIFIED (16/16 GREEN):
+- **hyperobject-vertices.md**: the witness-impossible formalization —
+  DEF hyperbolic-for-O (budget-relative) vs withdrawn-from-O
+  (non-separability). THE RUN'S FORMAL YIELD (F1): Morton's own block
+  example (Realist Magic, VERIFIED: plot every particle and "you
+  wouldn't discover the withdrawn essence"; NOT "Mystery Subsection 4")
+  breaks hyperbolicity's B→∞ limit — withdrawal is NOT budget-relative;
+  REGIME 4 added to the labyrinth four-regime taxonomy (imported from
+  ARIADNE-WITNESS-VERIFICATION.md §4 + the sibling's merge).
+  Correlation-length law (τ_X/τ_O) = hyperbolicity's reduction. Mapping
+  table: 8 OOO features → campaign laws (viscosity→observer-pays;
+  nonlocality→space-pigeonhole; undulation→LIVE/ARTIFACT split;
+  phasing→temporal-handoff ontology; interobjectivity→vicar chains;
+  withdrawal→P-B6 at ontological reading; standing-reserve→API shape;
+  tool-withdrawal→Macar gate-circuit + the three B&T breakdown modes =
+  three P-B6 divergence shapes). Instances priced: climate (τ_X≫τ_O),
+  plutonium (danger-across-code-death, Sebeok's priesthood), biosphere
+  (O⊂X, reflexive).
+- **withdrawal-economics.md**: pay-the-surface table (5 reading modes ×
+  cost × residue), the THREE GRADES resolved (private = Harman's
+  firewall p.198 on-disk / distributed = nonlocality / temporal =
+  phasing) + FOURTH reflexive grade [mine]: suffering-as-hyperobject =
+  why Axiom 0 is axiomatic (the ameliorator is INSIDE the object they
+  ameliorate). THE MEDIATION-ADDITIVE LAW [mine]: every vicar adds a
+  firewall; witnesses stack surfaces, never converge on the interior.
+
+READS AT WHAT LEVEL (honest): Heidegger QCT FULL (Lovitt, UCI mirror
+PDF → clean.txt 80,782 chars; Fouch_V1 typeset stamp noted) + B&T
+¶15-16 VERBATIM via beyng.com mirror (full ¶s not on disk); Harman
+vicarious causation FULL pp.187-206 of 187-221 (pervegalit PDF, zpdf2
+extract; TAIL PAGES MISSING — the fourfold not covered); Morton
+Realist Magic FULL (CORA/DSpace OA text 539K → repaired 524K; the 2nd
+ed 2025 with new Preface exists, also OA); Morton Hyperobjects intro
+at FOUR-MIRROR concordance — THE BOOK IS WALL-LOCKED at every lawful
+route (IA 401 loan-gate incl. djvu.txt; dokumen+quod.lib Cloudflare
+unfixable headless; MUSE paywalled; xenotheka 401) — chapter-level
+loci UNVERIFIED at primary, flagged everywhere.
+
+BETS REGISTERED (mine): B-OO-1 (provenance-full q-space stays empty —
+14/14 now; regime-4-shaped [mine, hedged]), B-OO-2 (no true-provenance
+self-disclosure mechanism replicates), B-OO-3 (correlation-length law;
+with B-OO-1 prices the regime-3/regime-4 boundary both directions),
+B-OO-4 (no provenance-attestation market), B-OO-5 (no neutral arbiter
+at the essence register), B-OO-6 (stacked probes lose to single-vicar),
+B-OO-7 (breakdown asymmetry — CHEAPEST RUNNABLE: Macar machinery, open
+weights, $0 API, an afternoon), B-OO-8 (allure-direction).
+
+SOURCE-CRITICAL: CORA/DSpace API route item→bundles→bitstreams (the
+lander URL 404s; bitstream UUIDs required) — reusable. The Morton
+wall-lock is itself the run's witness-impossible datum: the book about
+objects that defeat access defeats access (do NOT over-read this —
+publisher paywall ≠ ontology; noted so no one romanticizes it).
+
+CONCURRENT-RUN FACT: sibling t_01675d5c (Spinal Catastrophism)
+COMPLETED mid-run (commits abb673f + d21910f) — its handoff sits BELOW;
+file 14-spine.md done there; append-order verified intact. No file
+collisions (realist-ontology/ + oo-thread/ are new dirs; my NOTES
+append landed cleanly after theirs).
+
+EXACT NEXT STEPS (in order):
+1. Morton's five feature chapters IF a lawful text appears (IA loan
+   unlock / purchase / carbon's call) — verify chapter loci BEFORE any
+   submission-grade citation of the five features.
+2. Harman essay tail pp.207-221 + Quadruple Object ch.1 (the fourfold
+   real/sensual × object/qualities — the formalization's next input).
+3. B-OO-7 execution if carbon wants it ($0 API, open weights).
+4. Carbon's chapter read/voice pass — THE gate; freeze HELD this run
+   (touched: sources/ + SOURCES-MASTER + NOTES + HANDOFF only).
+5. Standing queue unchanged: B-CW-1 one-GPU session; quarterly sweep
+   (third query-arm fix + B-SA-3 + B-IZ + B-SG + B-MA/B-RV + B-PA/B-MK
+   baselines + 2607.11881 + Pearson-Vogel full read). Sibling's
+   B-SP-1/B-SP-2 + 2nd-ed decision ride below.
+
+SUGGESTIONS BUFFER FOR CARBON:
+- The F1 one-liner (chapter-adjacent, post-pass): "withdrawal is not
+  a bigger budget's absence — Morton's own block: enumerate every
+  particle, still miss the essence." Regime 4 is the lexicon's natural
+  home if the four-regime taxonomy ever goes there.
+- The grades one-liner (post-pass): "private/distributed/temporal +
+  reflexive — the fourth is the axiom's own grade."
+- B-OO-7 = the OOO wing's cheapest decisive cell; pairs with B-MK-4's
+  machinery (clamp the sustain-residuals; breakdown-triggered vs
+  scheduled reports).
+
+Older handoffs below (t_01675d5c run 52 and earlier).
 
 ## 2026-10-08, kanban t_01675d5c — SPINAL CATASTROPHISM READ + FILE 14 (commit abb673f)
 
