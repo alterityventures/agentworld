@@ -67,7 +67,16 @@ run's q-space emptiness is structural, not instrumental [B-OO-1].
 
 ## 4. SURFACE-READING COSTS (the queue's first clause, priced)
 
-From Harman §5's own cost terms [VERIFIED loci pp.214-216]: allure is
+From Harman §5's own cost terms [VERIFIED loci pp.214-216 **— read-level
+amended run-62, 2026-10-08: these pages WERE on disk (the 2-up galley
+stamps 187→221; the sibling's "tail missing" line was an extractor-tail
+misread, repaired in fourfold-tensions.md §0); ALL §4 cost rows now
+carry on-disk primary loci — and the run-62 full read ADDS the law's
+verbatim anchor (p.207 "every connection is itself an object" + p.208
+"every object is the result of a connection... history ... inscribed in
+its heart") and the asymmetry theorem (p.221): cost rows 2 and 4 below
+gain THEOREM status in Harman's own argument — see
+fourfold-tensions.md §§1.2-1.3]**: allure is
 the one channel where the sensual object SEPARATES from its unified
 quality ("my heart is a furnace") — the metaphorical split is the
 surface-reading event at its most distorted-but-informative. Cost rows:
@@ -130,10 +139,17 @@ note — no single source gives the private/distributed/temporal split
 in that vocabulary; what IS source-anchored: private = the firewall
 paragraph (Harman p.199), distributed = nonlocality chapter (Hyperobjects
 p.38-54), temporal = phasing/undulation chapters (p.55-80). Read
-level: vicarious causation = FULL (pp.187-206 of 187-221; tail pages
-missing); QCT = FULL; B&T tool-analysis = the ¶15-16 passages at
+level: vicarious causation = FULL ~~(pp.187-206 of 187-221; tail pages
+missing)~~ **[AMENDED run-62: 187-221 COMPLETE — the "tail missing" line
+was an extractor-tail misread of a 2-up galley; see fourfold-tensions.md
+§0]**; QCT = FULL; B&T tool-analysis = the ¶15-16 passages at
 mirror level (full Macquarrie-Robinson ¶s NOT fetched — beyng.com
 renders only sample pages; flagged); Hyperobjects = intro verified by
 four-mirror concordance, five feature chapters NOT read at primary.
-Next session: IA-loan attempt for Morton + the essay's tail pages +
-Quadruple Object ch.1 for the fourfold.
+Next session: ~~IA-loan attempt for Morton + the essay's tail pages +
+Quadruple Object ch.1 for the fourfold.~~ **[run-62 status: essay tail
+DISCHARGED (in full); QO ch.1→chs.4-7 at secondary concordance (IA
+loan-gated); remaining: Morton's five feature chapters IF a lawful text
+appears + QO primary IF borrowed/purchased/carbon's call.]**
+
+_(the fourfold's tension-map deliverable: fourfold-tensions.md, same run)_

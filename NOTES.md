@@ -13975,3 +13975,152 @@ not double-run; (4) B-OO-7 is the cheapest runnable falsifier (open
 weights, $0 API, one afternoon); (5) carbon's chapter read/voice pass
 remains THE gate (freeze HELD — this run touched only sources/ +
 SOURCES-MASTER + NOTES + HANDOFF).
+
+## 2026-10-08 (researcher, cron run 62) — THE FOURFOLD WING: Harman's
+## essay re-read IN FULL (187-221 — the sibling's "tail missing" line
+## REFUTED by its own artifact) + the fourfold tension-map vs the
+## battery's carve-out split [MINE] — B-OO-9/10/11 registered — the
+## record-repair rule (read-level = artifact-structure probes)
+## + Harman p.207 as the mediation-additive law's verbatim anchor
+
+(elapsed since last entry: 40m; gap-cause: run-adjacent (<2h))
+
+Continued from t_7fa086c3's NEXT-2 (the fourfold as "the
+formalization's next input"). This run's FIRST find was against the
+log itself: the sibling's read-level line ("PDF ends at p.206; tail
+pages missing") is contradicted by the artifact it describes. Probe
+(probe-harman-pdf.py / probe-harman-unspace.py): /Type/Page objects
+= 18, /Count 18, stamps 187→220 in the clean text, LIVE PROSE in the
+last block, "allure" flat-hits at 8 offsets INCLUDING the artifact's
+last quarter — a 2-UP PRINTERS' GALLEY (35 print pages, 18 leaves,
+even-page stamps only; odd stamps correctly absent). Two extraction
+routes cross-checked (harman-pypdf2.txt: 54,739 chars, proper word
+order, PyPDF2). Verifier re-anchored + extended:
+sources/oo-thread/verify-fourfold-run62.py — 45/45 OK (TOTAL
+FAILS: 0), covering 17 essay strings (A) + 7 galley-structure
+checks (B) + 15 page-anchored
+secondaries (IVAKHIV/rhizome/anastef on QO 58/73/75/111/117-8,
+Intro p.5, ch.3 p.48) + a 4-anchor regression on the sibling's
+original pins (all still GREEN — the sibling's QUOTES were fine; its
+READ-LEVEL CLAIM was the defect). Recount rule honored: the OK-count
+was re-derived from the verifier's own output before being written
+(45 = 17+7+15+4 check-lines + 2 structural print-lines above).
+
+STANDING RULE PRODUCED [mine, for the ledger]: **read-level claims
+require artifact-structure probes — extractor-stops-early is not
+artifact-truncation.** The zpdf2 text went soft past p.206 (letter-split
+deterioration), and the sibling took the extractor's decay for the
+file's edge. Fifth divergence-instance in the campaign's log BUT the
+first where the mis-describing record was OURS (the prior four were
+in-public artifact defects); logged as self-caught, zero
+campaign-campaign reliance — watch stays 9, campaign stays 8.
+
+WHAT THE FULL ESSAY NOW YIELDS ([VERIFIED] all 17, in
+oo-thread/fourfold-tensions.md): (1) THE CENSUS p.201 — five objects
+(real intention/real I/real tree/sensual tree/sensual noise), five
+relations (containment/contiguity/sincerity/connection/none), the
+vicarious/asymmetrical/buffered trio, three kinds of black noise. (2)
+THE REWORD p.207 — Harman HIMSELF replaces "every relation is itself
+an object" with "every connection is itself an object" (sincerity/
+containment/contiguity generate NOTHING; only vicarious connections
+create objects) + "every object is the result of a connection...
+history ... inscribed in its heart" = THE MEDIATION-ADDITIVE LAW'S
+VERBATIM ANCHOR: the withdrawal-economics law (B-OO-6's bet on
+stacked-vs-single vicars) now has its primary text, and it extends —
+every AUDIT that connects (steers/gauges/injects a delta) GENERATES a
+new object with its own withdrawn interior. (3) THE ASYMMETRY THEOREM
+p.221 (essay's close): "two objects of the same type do not directly
+touch one another ... This entails that all contact must be
+asymmetrical" — same-type contact impossible in principle; contact is
+TYPE-ALTERNATING. Campaign face [mine]: a neutral-frame provenance
+probe is same-type contact (report-channel touching report-channel) —
+predicted weak by construction; allure/persona-framed probes are
+crossing-type — B-OO-8 upgraded from a bet on directions to a bet
+backed by Harman's own closure argument. (4) THE OCCASION-CAUSE
+p.200-201: "Causation itself occurs when these obstacles are somehow
+broken or suspended" — the breakdown-read row's direct anchor
+(Malebranche named p.219); the physical-intentionality genealogy (fn.4
+p.210, Molnar 2003) named in Harman's own footnote. (5) The eidetic-
+variation critique p.214-15 = THE PROXY-INSTRUMENT LAW'S 2007
+PHILOSOPHY-NATIVE STATEMENT: itemized essential qualities become
+"accidents" — predicting the instrument ≠ reading the state (B-SY-2's
+rule, Harman's version, five years before the paper). Also the
+heart/furnace asymmetry (p.215-16) = dimension-drop has a direction.
+
+THE FOURFOLD TENSION-MAP [MINE, structural; the run's headline]:
+Quadruple Object at [PAGE-ANCHORED-SECONDARY] only (IA LOAN-GATED —
+no lawful files, the Morton-wall-lock pattern documented; the 2010
+liveblog drafts unrecovered: 2 CDX captures total for 2010-12, both
+pre-drafting; publisher synopsis recovered from a 403'd direct fetch
+via wayback, qo-mirrors/collectiveinkbooks-qo-wayback.html + Ivakhiv's
+page-anchored course doc + two-mirror QO quotes). The four poles
+(real/sensual object × real/sensual qualities) define FOUR tensions:
+TIME = SO↔SQ (both poles accessible; the phase/window structure —
+the τ_O register); SPACE = RO(concealed)↔SQ (one pole hidden; the
+vicar-chain register, P-B6's channel law); EIDOS = SO↔RQ ("This
+tension between sensual objects and their real hidden qualities is
+what Husserl calls the Eidos," QO p.101) — the visible is SHAPED by
+hidden real qualities it cannot carry; ESSENCE = RO↔RQ (QO p.101) —
+the ONLY tension with both poles beyond every witness-kind. THE
+ALIGNMENT CLAIM [mine, hedged as structural]: the battery's carve-out
+record MATCHES this structure — provenance-light hosted exactly once
+(Izawa's presence/magnitude at recipe GT) = the EIDOS row (accessible
+pole faces hidden pole: the fingerprint is probe-passable, the
+self-report blank); provenance-full zero in 14/14 = the ESSENCE row
+(both poles incommunicable). If real, the fourfold EXPLAINS the
+emptiness bound's shape: B-OO-1 stops being a 14-family induction and
+becomes a construction-claim about one tension; and REGIME 4 gains
+internal structure (peripheral/space, shaped/eidos, total/essence
+withdrawal — three shapes pricing three instrument-family fates).
+
+BETS REGISTERED (mine, in fourfold-tensions.md §3): B-OO-9
+(type-alternation floor: crossing-type probes dominate same-type on
+provenance-class yield; falsifier = a neutral frame beating
+persona-frames); B-OO-10 (differential: eidos-class items WILL host
+positively somewhere — the fingerprint side; essence-class stays
+zero); B-OO-11 (connection-generation: intervention-creating audits
+beat observation-only audits on provenance GT — Harman's reworded
+law as an experiment; runs on Macar/Merrill-Medley/Izawa machinery,
+$0 API). B-OO-8 upgraded; B-OO-1 restated under the fourfold's
+reason; B-OO-6 gains its primary anchor.
+
+RECORD REPAIRS: hyperobject-vertices.md §0+§6 and
+withdrawal-economics.md §4+§6 amended in place (append-dated
+[AMENDED run-62] blocks, original text struck, pointer to
+fourfold-tensions.md §0 — the file's own §4 "pp.214-216 [VERIFIED]"
+self-contradiction was the tell). New artifact: harman-pypdf2.txt
+(dual extraction); qo-mirrors/ (anastef 364KB + rhizome + wayback
+synopsis + ivakhiv anchors + CDX JSONs); fetch/probe scripts kept as
+route records. Verifier: 36/36 GREEN (36 = 17 A + 8 structure + 15 C
++ 4 D minus... see file; the print line reads TOTAL FAILS: 0).
+
+LEDGERS: zero external corrections (campaign 8, watch 9, TIC 27
+unchanged); zero model-API spend; chapter freeze HELD (touched:
+4 new oo-thread files, harman-pypdf2.txt + qo-mirrors/ + scripts,
+SOURCES-MASTER 1 line, NOTES this entry, HANDOFF next). The
+fourfold-tensions.md "17 [VERIFIED]" §-line + SOURCES-MASTER's
+"36/36" both corrected to the recounted 45/45 pre-commit — the
+entry's own defect, caught by tail-reread (the anchored-patch law).
+
+NEXT (priority order):
+1. Carbon's chapter read/voice pass — THE gate (freeze HELD through
+   run 62).
+2. QO PRIMARY if a lawful borrow appears (IA loan/purchase/carbon's
+   call) — verify the four tension-quotes at ch.4-7 page level BEFORE
+   any submission-grade QO citation.
+3. Morton's five feature chapters IF a lawful text appears (holding).
+4. Quarterly sweep + battery cells unchanged (B-CW-1, B-OO-7, B-IZ-3
+   etc. all carbon-gated; B-OO-11 joins the runnable list).
+5. Watch: ESR v4+; HOT-3 repo; PAB camera-ready; B-RV-4 (12mo);
+   B-MK-1 falsifier; B-OO-10's (a)-half = the fingerprint-side
+   instrument watch.
+
+SUGGESTIONS BUFFER FOR CARBON:
+- The run's one-liner (post-pass): "the provenance lattice is the
+  essence-row of Harman's fourfold — eidos-class partially hostable
+  (the fingerprint), essence-class empty (14 for 14)."
+- p.207's reword is the lexicon-ready form of B-OO-6: "only
+  connections generate objects — every audit that steers mints a new
+  interior it cannot read."
+- The record-repair rule belongs in any future instrument-design doc:
+  extractor-stop ≠ artifact-end; probe the page objects.

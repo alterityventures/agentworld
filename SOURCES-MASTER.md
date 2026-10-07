@@ -97,6 +97,7 @@ _Corrections ledger: 20+ — each a catch logged as a worked example (float-snap
 - submission-methods-draft.md
 - exosoma-tic-note.md
 - submission-methods-draft.md
+- **fourfold-tensions.md** [S|formalization+read-records] — (kanban run 62, 2026-10-08): the vicarious-causation essay READ IN FULL at 187–221 (the sibling's "tail missing p.206" line REFUTED by artifact-structure probe: 18 galley page objects, stamps to 221 — harman-pypdf2.txt, proper-order PyPDF2 extraction; dual-extraction regression 45/45 OK in verify-fourfold-run62.py) + the fourfold's tension-map from The Quadruple Object at [PAGE-ANCHORED-SECONDARY] concordance (qo-mirrors/: ivakhiv page-anchors QO 58/73/75/111/117-8, anastef+rhizome QO Intro p.5/ch.3 p.48, publisher synopsis recovered via wayback from CF-403; IA loan-gated, liveblog drafts unrecovered 2-CDX-captures) — deliverable: sources/oo-thread/fourfold-tensions.md (the record-repair rule: read-level claims require artifact-structure probes; Harman p.207 reword "every connection is itself an object" = the mediation-additive law's verbatim anchor; p.221 asymmetry theorem; occasion-cause p.200; the eidos/essence tension-map vs the battery's provenance-light/provenance-full carve-out split; B-OO-9/B-OO-10/B-OO-11)
 
 ---
 _Cross-reference: every thread (TIC/TIC-2/TIC-3, harness-vs-weights, selection principle, belief-operation, labyrinth, axiom stack) has its entry in NOTES.md with links into this list. This file is a MAP; NOTES.md is the territory; sources/ is the ground._

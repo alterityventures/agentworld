@@ -26,10 +26,18 @@ OOO ENLARGES the ontology the axioms navigate, does not replace them
   the pervegalit.wordpress.com 18pp PDF → harman-vicarious-causation-
   clean.txt (55,001 chars, zpdf2.py linear extraction; two-column
   interleave artifact noted — page stamps "Harman-willust ... Page NNN"
-  survive and anchor the loci). The essay's full printed range is
+  survive and anchor the loci). ~~The essay's full printed range is
   pp. 187-221; this PDF ends at p.206 (the allure/conclusion of §4-5
   continue past the excerpt's edge — the fourfold construction in
-  Quadruple Object IS NOT on disk; hedged).
+  Quadruple Object IS NOT on disk; hedged).~~
+  **[AMENDED run-62, 2026-10-08: the truncation claim was WRONG — a
+  2-up printers' galley, 18 page objects, stamps 187→221 with live
+  prose at the end. The essay IS complete on disk; proper-order
+  extraction harman-pypdf2.txt; read IN FULL that run — see
+  oo-thread/fourfold-tensions.md §0 for the artifact-structure
+  probe + the standing rule it produced. The Quadruple Object
+  fourfold remains off-disk at primary (IA loan-gated), now at
+  page-anchored-secondary concordance (qo-mirrors/).]**
 - HARMAN, Tool-Being intro (2002): verbatim passages carried in the
   vdoc.pub mirror of the book (fetch blocked at full-text level;
   the introduction's withdrawal-beyond-praxis passages MATCH across
@@ -201,7 +209,12 @@ ride MIRROR-CONCORDANCE text + page-anchored quotes in review
 literature. If the IA loan unlocks later, verify chapter-level loci
 before any submission-grade citation. The fourfold (real/sensual
 object x real/sensual qualities — Harman's Quadruple Object) is named
-but not quote-anchored this run: the vicarious-causation essay ON DISK
+but not quote-anchored this run: ~~the vicarious-causation essay ON DISK
 covers pp.187-206 of 187-221; the fourfold's construction chapter is
 past the excerpt's edge. Next reads: the essay's remaining pages, then
-Quadruple Object ch.1.
+Quadruple Object ch.1.~~ **[AMENDED run-62, 2026-10-08: essay read IN
+FULL at 187-221 (galley re-extraction, harman-pypdf2.txt; the
+"truncation" was a misread 2-up galley); the fourfold's construction
+chapter lives in Quadruple Object chs.4-7 — off-disk at primary,
+page-anchored-secondary concordance on disk (qo-mirrors/); the
+tension-map + the run's bets: oo-thread/fourfold-tensions.md §§1-3.]**
