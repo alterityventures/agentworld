@@ -1,0 +1,56 @@
+== normalized-form helpers ==
+== battery-spec seven provenance q-types (render + unspaced PDF streams + raw HTML) ==
+Q1 which-of-these          render=  0 streams=  0 html=  0
+Q2 magnitude-howstrong     render=  1 streams=  1 html=  1
+Q3 presence data-mix       render= 10 streams=  9 html= 10
+Q4 contest                 render=  0 streams=  0 html=  0
+Q5 gate/trigger            render=  0 streams=  0 html=  0
+Q6 keep-revert             render=  0 streams=  0 html=  0
+Q7 attribution-caused      render=  0 streams=  0 html=  0
+== hosted classes (the decoder-line own battery) ==
+jailbreak awareness (det)      render=  34
+secret-hint usage (det)        render=  45
+implanted-concept verbalize    render=  18
+user-attribute belief          render=  21
+refusal-cause (content-cause)  render=   6
+math-error content-cause       render=   3
+== criterion/confound vocab ==
+consciousness            render=  0 streams=  0
+phenomenal               render=  1 streams=  1
+internality-word         render=  0 streams=  0
+internal state(s)        render=  1 streams=  1
+confabulat*              render=  0 streams=  0
+metacognit*              render=  0 streams=  0
+privilege*               render=  0 streams=  0
+self-report(s)           render=  2 streams=  2
+faithful*                render=  8 streams=  7
+== awareness-sense context sample (detection vs phenomenal) ==
+   ... ail to self-report: detecting jailbreak awareness, revealing secret hint usage, and identifying implanted
+   ... re 7: results on jailbreaking. pcds are aware that the subject model will perform a bad action (like outp
+   ... gpt-5-mini to categorize responses into awareness (the decoder is aware of the harmful action), instructi
+   ... ling results on jailbreaking. jailbreak awareness of pcds tends to improve with the number of pretraining
+   ... ining ( k=16 ) also increases jailbreak awareness. however, including too many concepts ( k=64 ) can redu
+   ... consider scaling behavior for jailbreak awareness, by repeating the same evaluation above with varying am
+== controls the campaign prices ==
+zero-shot/knowledge-match class    render= 19
+reconstruction/inverse             render= 11
+gauge/symmetry                     render=  0
+relabel-class                      render=  0
+artifact-audit                     render=  0
+success-bias                       render=  0
+cross-model arm (ABSENT => 0)      render=  0
+alignment covariate (ABSENT => 0)  render=  0
+== VERBATIM ANCHORS (render + unspaced streams) ==
+[a] fail-to-self-report headline   render=FOUND streams=FOUND
+[b] bottleneck def                 render=FOUND streams=FOUND
+[c] encoder question-blind         render=FOUND streams=FOUND
+[d] decoder activation-blind       render=FOUND streams=FOUND
+[e] Dream 50%                      render=FOUND streams=FOUND
+[f] 3-Words bottleneck harm        render=FOUND streams=FOUND
+[g] hint prompt cannot elicit      render=FOUND streams=FOUND
+[h] liability claim                render=FOUND streams=FOUND
+[i] 48/50 corroboration            render=FOUND streams=FOUND
+[j] dates 30%                      render=FOUND streams=FOUND
+[k] end-to-end thesis              render=FOUND streams=FOUND
+[l] assistance-games thought       render=FOUND streams=FOUND
+   12/12 both-route OK

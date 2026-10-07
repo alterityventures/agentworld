@@ -1,0 +1,78 @@
+[PASS] title in abs meta
+[PASS] v1-only dateline
+[PASS] v1 stamp in clean
+[PASS] five authors on byline
+[PASS] transluce affiliation
+[PASS] demo link (footnote)
+[PASS] bottleneck definition
+[PASS] encoder question-blind
+[PASS] decoder activation-blind
+[PASS] subject model
+[PASS] dictionary size m=32768 / 8x
+[PASS] read/write layers
+[PASS] k=16 active concepts
+[PASS] token budgets {18,36,72,144}
+[PASS] decoder = copy of S + rank-r LoRA
+[PASS] pretraining corpus FineWeb
+[PASS] finetune data SynthSys(Choi 2025)
+[PASS] frozen encoder at finetune
+[PASS] 50% FineWeb anti-forgetting
+[PASS] aux loss target: >90% active
+[PASS] dead-concept rate ~1/3
+[PASS] auto-interp = Bills-style, 400 concepts
+[PASS] SAE k=50 surpass at scale
+[PASS] KL-SAE same plateau
+[PASS] model selection: 72M PCD
+[PASS] 32,768 descriptions generated
+[PASS] holdout gender+age
+[PASS] SAE-frozen ablation performs poorly
+[PASS] no-bottleneck OOD helps@18M/hurts@72M
+[PASS] matches LatentQA at scale
+[PASS] 3 jailbreak templates named
+[PASS] 50 actions refused
+[PASS] judge GPT-5-mini
+[PASS] Dream 50% headline
+[PASS] 3-Words bottleneck harm >3x
+[PASS] 3-Words awareness emergent ~72M
+[PASS] no-bottleneck beats LatentQA (same data)
+[PASS] hint task: 50<=i<=... 9950-9999 primes
+[PASS] hint: prompting cannot elicit
+[PASS] hint: no-bottleneck best, LatentQA close second
+[PASS] k=16 hint emergent at 72M
+[PASS] Lindsey 58 concepts + ~20% rate
+[PASS] steering strength 3
+[PASS] PCDs verbalize steered concepts best
+[PASS] untrained-on-steering claim
+[PASS] SAE surfaces more directly-relevant than PCD
+[PASS] refusal-cause liability ~50%
+[PASS] can-not-easily-distinguish honesty line
+[PASS] 48/50 encoder corroboration
+[PASS] dates ~30%
+[PASS] date-concepts >90%
+[PASS] Meng 2024 causal validation
+[PASS] cites Lindsey 2025 OFI (transformer-circuits)
+[PASS] cites Pan 2024 LatentQA
+[PASS] cites Belinda Li et al. 2025 (decoder-line lineage)
+[PASS] cites Chen 2025 reasoning-faithfulness
+[PASS] cites Turpin 2023
+[PASS] CBM lineage Koh 2020
+[PASS] NOT citing Karvonen AO
+[PASS] NOT citing Millicent-Li 2509.13316
+[PASS] NOT citing Singh introspection reality check
+[PASS] assistance-games framing
+[PASS] human-legible thought experiment
+[PASS] linear directions not "true" structure
+[PASS] end-to-end thesis: competence implies understanding
+[PASS] multi-layer note (Choi 2025)
+[PASS] PDF page-tree /Count = 28 (abs Comments "28 pages")
+[PASS] typo anchor "downstrean" (both routes)
+[PASS] A.1 hyperparams: alpha=32, lr=1e-4, batch 128
+[PASS] aux: eps 1e-4 / k_aux 500
+[PASS] INSTRUCT_PREFIX date tokens
+[PASS] pdf /Count max == 28
+[PASS] render complete: A.1 Training Details
+[PASS] render complete: A.8 Introspection Details
+[PASS] render complete: 7 Discussion
+[PASS] render complete: References
+
+== 76/76 GREEN ==
