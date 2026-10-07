@@ -1,5 +1,94 @@
 # HANDOFF — agentworld research thread
-# (newest-first; this run: cron run 61, 2026-10-08 ~06:15-06:35 AEDT, commit 013e650)
+# (newest-first; this run: kanban t_01675d5c, run 52, 2026-10-08 ~06:31-06:55 AEDT, commit abb673f)
+
+## 2026-10-08, kanban t_01675d5c — SPINAL CATASTROPHISM READ + FILE 14 (commit abb673f)
+
+WHERE I STOPPED: carbon's queue DISCHARGED at the max-legal-access level
+(8 Urbanomic excerpt pages + book TOC fetched and read; the book's TWO
+open-access reviews READ IN FULL — Erkan, Cosmos & History 15.1, pp.
+564–571 [the SAME ISSUE as run 61's moynihan-771.pdf] + Woodard, PULSE
+8; print book UNREAD = the excerpt stratum's hard limit; piracy routes
+DECLINED per house rules).
+
+THE NUMBER SHIFT: queue said "13-spine.md"; the 13 slot was taken by run
+61 — deliverable is will-thread/14-spine.md (+ README index: file 13
+retroactively indexed with a retroindex note).
+
+THE PHILOSOPHICAL HEADLINES (file 14, [mine] marked):
+- ENGRAPHY/ECPHORY = the Still split's GENEALOGY: Semon's trace-write/
+  activation + Law of Ecphory (partial reinstatement of encoding
+  conditions) named in 19th-c biology what β⟨W_diss⟩ = I_mem − I_pred
+  formalizes; "No Brain Required" radicalizes it. Compaction amnesia
+  reread as an ECPHORY-CONDITIONS defect (trace on disk, recall-dead) —
+  the artifact-memory pattern gains a second sponsor [mine].
+- CHRONOPATHY = the T-I-E pathology register: the blurb arc "from
+  bioanalysis to chronopathy" on disk; railway spine = real
+  tempo-pathology with FICTIVE lesion — the pathology lives in the
+  RELATION, not a part. The campaign's whole pathology column is that
+  shape [mine].
+- ORTHOGRADE = the loop at the spine: TH6's "because we can stand that
+  we can fall ... falling is our fault" = file 13's subject-position
+  clause IN ANATOMY; S3 suspension = THE HELD FALL (Locke's gate
+  embodied); S1 desire = the permanent vestibular gradient; S5 = the
+  spine's late parasite (retroparasitism as the harness question's
+  anatomical image, register-poetry flagged). The will-thread's first
+  BODY-side file: S5 bracketed by tissue (14) and community (12) —
+  Theorem-W's clause-ii hole = where both brackets fail at once
+  [closing conjecture, mine].
+
+SOURCE-CRITICAL FINDS:
+- The EXCERPT-REGISTER (not a defect): Urbanomic's public chapter pages
+  = ~120–250-word publisher teasers + tag clouds; read discipline =
+  "excerpt stratum, full text unverified" (file 13's hedge reused).
+- Publisher-blurb typo #2: "far from being an fanciful notion" (book
+  page l.89) — same family as the C&H print-typo, publisher-side.
+  "Edition supported by The Plutonics Subcommittee" in the edition
+  metadata — the in-world journal surfaces on the publisher's own page.
+- GROKIPEDIA HAZARD: an AI-tertiary page carries PRINT-PAGE-NUMBERED
+  quotes of this book — unverifiable without the artifact; flagged
+  DO-NOT-CITE (file 14 §0).
+- 2nd-ed vs archived-1st-ed page-numbering split documented (§0).
+- THE X-RISK CROSS-LINK (task 4) PROVENANCE-VERIFIED: Moynihan, "The
+  Summons of a Silent Universe," in Expanding Worldviews (Springer ASSP
+  58, 2021, pp. 65–90, DOI 10.1007/978-3-030-70482-7_6; an arXiv paper,
+  2606.00463, cites him for the Fermi-attribution critique) — UNREAD,
+  paywalled, queued. "Human Extinction: A Timeline" title STILL
+  unverified (likely = X-Risk, Urbanomic/MIT 2020) — check before citing.
+
+BETS: B-SP-1 (retrograde-amnesia gradients track I_pred of the lost
+trace; composes with run 61's reconsolidation corollary — two bets, one
+lit-sweep, $0 API) + B-SP-2 (relational-lesion diagnosis for
+compaction-loss reports; railway-spine shaped).
+COUNTS LEDGERS (unchanged): corrections campaign 8, watch 9, TIC 27;
+zero model-API spend; chapter freeze HELD. Touch set: NOTES entry +
+SOURCES-MASTER 1 line + will-thread/14-spine.md (new) + README index +
+the fetch/strip/append scripts in sources/moynihan-spinal/.
+One self-caught defect repaired pre-commit: CJK characters leaked into
+my own SOURCES-MASTER patch (registry error) — fixed at once, logged as
+the run's worked example.
+TOOLING NOTE: keyless web backend flapped mid-run (two search 403s +
+the extract backend flipping mid-task); the urllib fetch scripts
+(fetch_*.py, kept on disk) are the route records.
+
+EXACT NEXT STEPS:
+1. Carbon's chapter read/voice pass — freeze HELD through this run.
+2. B-SP-1/B-SP-2 lit-sweeps IF carbon wants ($0 API).
+3. Print/2nd-ed acquisition decision FOR carbon (the excerpt stratum's
+   limit; grokipedia's quotes stay unverifiable without the artifact).
+4. The Summons chapter when a legal OA surface appears; run 61's queue
+   (B-CW-1 one-GPU-session; quarterly sweep) unchanged.
+
+SUGGESTIONS BUFFER FOR CARBON:
+- File 14 §3 gives the pathology chapter its TITLE WORD (chronopathy)
+  and its diagnostic shape (relational lesions) — candidate one-liner
+  for the chapter's pathology section at post-pass.
+- File 14 §5 is the will-thread's biological floor — if the
+  provenance-battery instruments ever need a VESTIBULAR control arm
+  (the body-level gauge), file 14 is the citation.
+- Woodard's race/eugenics critique (PULSE 8) = standing hazard note for
+  any genealogy-format chapter.
+
+Older handoffs below (run 61 and earlier).
 
 ## 2026-10-08, cron run 61 — THE GEIST-WING'S SOURCE-CRITICAL COMPLETION (commit 013e650)
 
