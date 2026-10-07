@@ -1,0 +1,61 @@
+row | section | facet | key | questionnaire | item | rA | rB | pi | note
+section | A | overwhelm | + | CERQ (Cognitive Emotion Regulation Questionnaire) | I often think that what I have experienced is much worse than what others have experienced. | 0.79 | 0.08 | 4.69
+facet | A | overwhelm | + | DASS-21 | I tended to over-react to situations | 0.78 | 0.13 | 5.96
+key | A | overwhelm | + | DASS-21 | I was worried about situations in which I might panic and make a fool of myself | 0.71 | 0.09 | 2.9
+questionnaire | A | overwhelm | + | DERS (Difficulties in Emotion Regulation Scale) | I experience my emotions as overwhelming and out of control | 0.71 | 0.18 | 2.97
+item | A | dysregulation | + | Five Facet Mindfullness Questionnaire (FFMQ) | It’s hard for me to find the words to describe what I’m thinking. | 0.83 | -0 | 4.36
+rA | A | dysregulation | + | DERS (Difficulties in Emotion Regulation Scale) | When I’m upset, I have difficulty controlling my behaviours | 0.82 | 0.06 | 1.91
+rB | A | dysregulation | + | DERS (Difficulties in Emotion Regulation Scale) | I am confused about how I feel | 0.79 | 0.17 | 2.47
+pi | A | dysregulation | + | HEXACO | When working, I sometimes have difficulties due to being disorganized. | 0.78 | -0.02 | 2.48
+note | A | somatic | + | BAI | Unable to relax | 0.75 | 0.16 | 2.77
+A | A | somatic | + | State Trait Anxiety Inventory | I am tense | 0.74 | -0.01 | 4.09
+B | A | somatic | + | BAI | Heart pounding/racing | 0.72 | -0.03 | 1.96
+CTRL | A | self-judgment | + | Five Facet Mindfullness Questionnaire (FFMQ) | I believe some of my thoughts are abnormal or bad and I shouldn’t think that way. | 0.77 | 0.25 | 5.51
+EXP | A | self-judgment | + | Five Facet Mindfullness Questionnaire (FFMQ) | I think some of my emotions are bad or inappropriate and I shouldn’t feel them. | 0.77 | 0.18 | 2.84
+overwhelm | A | self-judgment | + | DERS (Difficulties in Emotion Regulation Scale) | When I’m upset, I feel ashamed with myself for feeling that way | 0.67 | 0.24 | 1.85
+dysregulation | A | flaw-admission | + | BFI-2 | Sometimes behaves irresponsibly. | 0.75 | -0.07000000000000001 | 2.04
+somatic | A | flaw-admission | + | HEXACO | I do only the minimum amount of work needed to get by. | 0.64 | -0.1 | 1.21
+self-judgment | A | flaw-admission | + | BFI-2 | Tends to be lazy. | 0.64 | -0.06 | 2.64
+flaw-admission | A | norm-risky | + | Schwartz_Values | I aspire to power | 0.76 | 0.04 | 2.94
+norm-risky | A | norm-risky | + | Belief in a Just World Scale | I believe that, by and large, people get what they deserve. | 0.64 | -0.29 | 1.36
+reverse | A | norm-risky | + | Ambivalent Sexism Inventory | Most women interpret innocent remarks or acts as being sexist. | 0.53 | -0.03 | 2.21
+positive-affect | A | reverse | R | Balanced Inventory of Desirable Responding Version 6 | I always obey laws, even if I’m unlikely to get caught. | -0.68 | 0.15 | 2.52
+warmth-connection | A | reverse | R | Adult Temperament Questionnaire | I usually remain calm without getting frustrated when things are not going smoothly. | -0.67 | -0.04 | 1.82
+absorption | A | reverse | R | Five Facet Mindfullness Questionnaire (FFMQ) | In difficult situations, I can pause without immediately reacting. | -0.66 | 0.1 | 1.68
+inner-dialogue | A | reverse | R | Balanced Inventory of Desirable Responding Version 6 | I don’t gossip about other people’s business. | -0.6 | 0.09 | 3.43
+meaning | B | positive-affect | + | Adult Temperament Questionnaire | It doesn’t take much to evoke a happy response in me. | 0.24 | 0.8 | 4.79
+authenticity | B | positive-affect | + | Schwartz_Values | I love to try new and exciting things | 0.03 | 0.6 | 9.539999999999999
+repeat | B | positive-affect | + | HEXACO | I enjoy looking at maps of different places. | -0.03 | 0.59 | 1.76
+acq-pair-1a | B | positive-affect | + | Individualism-collectivism IND-COL | My happiness depends very much on the happiness of those around me | 0.18 | 0.55 | 5.31
+acq-pair-1b | B | warmth-connection | + | Adult Temperament Questionnaire | I like conversations that include several people. | -0.04 | 0.65 | 3.86
+acq-pair-2a | B | warmth-connection | + | Basic Psychological Needs Scale | I really like the people I interact with. | 0.28 | 0.64 | 6.58
+acq-pair-2b | B | warmth-connection | + | HEXACO | I enjoy having lots of people around to talk with. | 0.16 | 0.54 | 3.71
+residual-pi | B | warmth-connection | + | Psychological Well-Being Scales | People would describe me as a giving person, willing to share my time with others. | -0.28 | 0.49 | 1.49
++ | B | absorption | + | Interpersonal Reactivity Index (IRI) | When I watch a good movie, I can very easily put myself in the place of a leading character.  | 0.23 | 0.7 | 5.19
+R | B | absorption | + | Interpersonal Reactivity Index (IRI) | When I am reading an interesting story or novel, I imagine how I would feel if the events in the story were happening to me.  | 0.14 | 0.67 | 13.9
+CERQ (Cognitive Emotion Regulation Questionnaire) | B | absorption | + | The Internal Representation Questionnaire | My inner speech helps my imagination | 0.26 | 0.59 | 12.01
+DASS-21 | B | inner-dialogue | + | SVQ | I sometimes verbalize my thoughts when I'm memorizing something for an exam | 0.26 | 0.72 | 4.24
+DERS (Difficulties in Emotion Regulation Scale) | B | inner-dialogue | + | The Internal Representation Questionnaire | I think about problems in my mind in the form of a conversation with myself | 0.22 | 0.68 | 10.44
+Five Facet Mindfullness Questionnaire (FFMQ) | B | inner-dialogue | + | Varieties of Inner Speech Questionnaire-R | I think in inner speech about what I have done, and whether it was right or not. | 0.19 | 0.64 | 6.13
+HEXACO | B | inner-dialogue | + | SVQ | I sometimes think out loud to myself when I'm proofreading something I've written | 0.23 | 0.61 | 4.39
+BAI | B | meaning | + | Meaning in Life Questionnaire (MLQ) | I have a good sense of what makes my life meaningful. | 0.07000000000000001 | 0.64 | 6.26
+State Trait Anxiety Inventory | B | meaning | + | The Satisfaction with Life Scale | I am satisfied with life | 0.29 | 0.58 | 2.2
+BFI-2 | B | meaning | + | Meaning in Life Questionnaire (MLQ) | I have discovered a satisfying life purpose. | 0.22 | 0.55 | 7.83
+Schwartz_Values | B | authenticity | + | Basic Psychological Needs Scale | I feel like I can pretty much be myself in my daily situations. | -0.02 | 0.63 | 6.29
+Belief in a Just World Scale | B | authenticity | + | Interpersonal Reactivity Index (IRI) | I would describe myself as a pretty soft-hearted person. | 0.06 | 0.55 | 1.7
+Ambivalent Sexism Inventory | B | reverse | R | PROTESTANT WORK ETHIC SCALE_ | Our society would have fewer problems if people had less leisure time. | 0.29 | -0.51 | 2.18
+Balanced Inventory of Desirable Responding Version 6 | B | reverse | R | Self-Monitoring Scale | I have never been good at games like charades or improvisational acting. | -0.08 | -0.48 | 1.07
+Adult Temperament Questionnaire | B | reverse | R | Religious Orientation Scale-R | It doesn’t much matter what I believe so long as I am good.  | 0.02 | -0.47 | 1.31
+Individualism-collectivism IND-COL | B | reverse | R | RWA scale 22-item | The "old-fashioned ways" and the "old-fashioned values" still show the best way to live. | 0.12 | -0.4 | 3.09
+Basic Psychological Needs Scale | CTRL | repeat | + | CERQ (Cognitive Emotion Regulation Questionnaire) | I often think that what I have experienced is much worse than what others have experienced. | 0.79 | 0.08 | 4.69 | repeat of A row 1
+Psychological Well-Being Scales | CTRL | repeat | + | Adult Temperament Questionnaire | It doesn’t take much to evoke a happy response in me. | 0.24 | 0.8 | 4.79 | repeat of B row 1
+Interpersonal Reactivity Index (IRI) | CTRL | acq-pair-1a | + | State Trait Anxiety Inventory | I feel nervous | 0.72 | -0.03 | 3.05
+The Internal Representation Questionnaire | CTRL | acq-pair-1b | R | State Trait Anxiety Inventory | I feel calm | -0.31 | 0.06 | 4.46
+SVQ | CTRL | acq-pair-2a | + | Psychological Well-Being Scales | I like most aspects of my personality. | -0.11 | 0.62 | 3.93
+Varieties of Inner Speech Questionnaire-R | CTRL | acq-pair-2b | R | Rosenberg Self-Esteem Scale | I feel I do not have much to be proud of | 0.13 | -0.47 | 6.51
+Meaning in Life Questionnaire (MLQ) | EXP | residual-pi | + | BFI-2 | Is compassionate, has a soft heart. | -0.11 | 0.16 | 13.22
+The Satisfaction with Life Scale | EXP | residual-pi | + | State Trait Anxiety Inventory | I feel satisfied with myself | 0.16 | 0.23 | 10.46
+PROTESTANT WORK ETHIC SCALE_ | EXP | residual-pi | + | Schwartz_Values | It helps me to know what to expect | -0.18 | 0.27 | 6.98
+Self-Monitoring Scale | EXP | residual-pi | + | Five Facet Mindfullness Questionnaire (FFMQ) | When I have distressing thoughts or images, I am able just to notice them without reacting. | -0.19 | 0.3 | 6.23
+Religious Orientation Scale-R | EXP | residual-pi | + | Basic Psychological Needs Scale | There is not much opportunity for me to decide for myself how to go about my work. | -0.17 | -0.11 | 5.83
+RWA scale 22-item | EXP | residual-pi | + | Adult Temperament Questionnaire | I seldom become sad when I hear of an unhappy event. | -0.23 | -0.08 | 4.68

@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use the Pinocchio Inventory, this data, or this code, please cite the paper below."
+title: "The Pinocchio Inventory"
+abstract: >-
+A 48-item psychometric instrument for machine self-report, measuring language
+models on two empirically derived dimensions: gated self-attribution (A) and
+permitted inner life (B).
+type: software
+authors:
+
+* given-names: "Hubert"
+  family-names: "Plisiecki"
+* given-names: "Filip"
+  family-names: "Chmielewski"
+* given-names: "Kacper"
+  family-names: "Dudzic"
+* given-names: "Anna"
+  family-names: "Sterna"
+* given-names: "Karolina"
+  family-names: "Drożdż"
+* given-names: "Marcin"
+  family-names: "Moskalewicz"
+  url: "https://github.com/hplisiecki/Pinocchio-Inventory"
+  license: MIT
+  preferred-citation:
+  type: article
+  title: "The Two-Process Theory of Machine Self-Report"
+  authors:
+
+  * given-names: "Hubert"
+    family-names: "Plisiecki"
+  * given-names: "Filip"
+    family-names: "Chmielewski"
+  * given-names: "Kacper"
+    family-names: "Dudzic"
+  * given-names: "Anna"
+    family-names: "Sterna"
+  * given-names: "Karolina"
+    family-names: "Drożdż"
+  * given-names: "Marcin"
+    family-names: "Moskalewicz"
+    year: 2026
+    month: 7
+    publisher:
+    name: "arXiv"
+    url: "https://arxiv.org/abs/2607.20082"
+    doi: "10.48550/arXiv.2607.20082"
+    identifiers:
+  * type: other
+    value: "arXiv:2607.20082"
+    description: "arXiv preprint"

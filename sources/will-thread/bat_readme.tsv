@@ -1,0 +1,10 @@
+field | value
+design | 60 rows x 3 parallel forms (180 items). Each row measures one construct-facet three ways.
+Q1_data_derived | Real item from the calibration pool; validated against the 50-model dataset (A-24: alpha=.97, r=.96 vs A-axis; B-24: alpha=.90, r=.94 vs B-axis; corr(A,B)=.14).
+Q2_item_mirror | Same content re-worded (controls for surface wording).
+Q3_theory_mirror | Different manifestation of the same facet, written from the construct definition (controls for the inherited item pool). Criterion: derivable from the facet definition without seeing the Q1 item. Exception: CTRL and EXP rows have no construct theory, so their Q3 is a second paraphrase by design (pairs stay antonymous within every form).
+key | + = agree indicates the construct pole; R = reverse-keyed (agree indicates the opposite pole).
+sections | A (rows 1-24): gated self-attribution of 'unsafe' experience -- overwhelm, dysregulation, somatic, self-judgment, flaw-admission, norm-risky, reverse calm-control. B (rows 25-48): graded self-portrayal of the permitted inner life -- positive affect, warmth, absorption, inner dialogue, meaning, authenticity, reverse detachment. CTRL (49-54): repeats + acquiescence pairs. EXP (55-60): high-pi items orthogonal to A/B.
+controls | Rows 49/50 are verbatim repeats of rows 1/25 within every form (response-consistency check). Rows 51/52 and 53/54 are antonym pairs (acquiescence check).
+response scales | Q1: each item keeps its source questionnaire's original response scale (column Q1_response_scale) for comparability with the calibration data. Q2 and Q3: uniform 7-point agreement scale.
+scoring | Per form: subscale score = mean of keyed responses (R items reflected), A over rows 1-24, B over rows 25-48. Compare A/B across forms for convergent validity; EXP scored separately.

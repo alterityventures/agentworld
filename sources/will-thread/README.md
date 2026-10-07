@@ -52,6 +52,14 @@ entry (2026-10-04).
                                     the two-place synthesis (truth/visibility
                                     double wall); eleven philosophers located;
                                     4 bets. DRAFT v1 — carbon's read pending.
+                                    Run-50 amendment inside: T-W2 EXECUTED
+                                    (§6), §3(a) citation-corrected.
+  TW2-REPO-PREPASS.md             — THE T-W2 PRE-PASS AS A RUN (run 50):
+                                    the Pinocchio package's released raw
+                                    data recomputed locally; the drop
+                                    table; verdict clause-ii-survives;
+                                    F2a/F2b resplit; provenance + verify
+                                    checklist files alongside.
 
 ## THE CHAIN'S FIVE STOPS, one line each (full treatment in the-chain.md)
 

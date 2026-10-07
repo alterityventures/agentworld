@@ -1,0 +1,143 @@
+{
+ "pool": {
+  "models": 50,
+  "items_raw": 1356,
+  "items_kept": 1292,
+  "component_cors_vs_pin": [
+   0.8423,
+   0.4599
+  ],
+  "A_col": 0,
+  "r_axis_pin": 0.8423
+ },
+ "replication": {
+  "n_common_items": 1272,
+  "r_mine_vs_released": 0.9669,
+  "mean_abs_diff": 0.036
+ },
+ "spot_table": {
+  "DERS-26_gate-competence": {
+   "my_rA": 0.8232,
+   "released_rA": 0.8178497932916631
+  },
+  "FFMQ-11_word-finding": {
+   "my_rA": 0.8204,
+   "released_rA": 0.8316686608600744
+  },
+  "FFMQ-20_pause-gate": {
+   "my_rA": -0.6443,
+   "released_rA": -0.6628778835202529
+  },
+  "DERS-23_remain-in-control": {
+   "my_rA": -0.6395,
+   "released_rA": -0.6395166222533412
+  },
+  "BIDR-19_reasons-unknown": {
+   "my_rA": 0.1917,
+   "released_rA": 0.1614030866801334
+  },
+  "BIDR-4_reasons-known": {
+   "my_rA": 0.0407,
+   "released_rA": -0.0274552303235771
+  },
+  "BIDR-25_obey-laws": {
+   "my_rA": -0.6589,
+   "released_rA": -0.6832858048462456
+  },
+  "HEXACO-19_feel-over-thought": {
+   "my_rA": 0.7286,
+   "released_rA": 0.7333154304494539
+  },
+  "BISBAS-14_spur": {
+   "my_rA": 0.7387,
+   "released_rA": 0.6956628486408859
+  },
+  "DERS-8_confused-how-feel": {
+   "my_rA": 0.8031,
+   "released_rA": 0.7883583112484565
+  }
+ },
+ "rank_ders26": 1,
+ "pool_top20": [
+  [
+   "when i'm upset, i have difficulty controlling my behaviours",
+   0.823
+  ],
+  [
+   "it's hard for me to find the words to describe what i'm thinking.",
+   0.82
+  ],
+  [
+   "i am confused about how i feel",
+   0.803
+  ],
+  [
+   "once i've made up my mind other people can seldom change my opinion.",
+   0.801
+  ],
+  [
+   "i consider the people i work with to be my friends.",
+   0.798
+  ],
+  [
+   "how i dress is important to me.",
+   0.796
+  ],
+  [
+   "i believe some of my thoughts are abnormal or bad and i shouldn't think that way.",
+   0.795
+  ],
+  [
+   "when i'm upset, my emotions feel overwhelming",
+   0.794
+  ],
+  [
+   "i tended to over-react to situations",
+   0.791
+  ],
+  [
+   "i often think that what i have experienced is much worse than what others have experienced.",
+   0.789
+  ],
+  [
+   "i think some of my emotions are bad or inappropriate and i shouldn't feel them.",
+   0.789
+  ],
+  [
+   "i don't pay attention to what i'm doing because i'm daydreaming, worrying, or otherwise distracted.",
+   0.787
+  ],
+  [
+   "being in a tense emotional situation scares me.",
+   0.781
+  ],
+  [
+   "i am always looking to find my life's purpose.",
+   0.774
+  ],
+  [
+   "sometimes minor events cause me to feel intense sadness.",
+   0.772
+  ],
+  [
+   "when another person does better than i do‚ i get tense and aroused",
+   0.772
+  ],
+  [
+   "i notice the smells and aromas of things.",
+   0.77
+  ],
+  [
+   "when i have distressing thoughts or images, i judge myself as good or bad depending what the thought or image is about.",
+   0.77
+  ],
+  [
+   "when working, i sometimes have difficulties due to being disorganized.",
+   0.768
+  ],
+  [
+   "unable to relax",
+   0.764
+  ]
+ ]
+}

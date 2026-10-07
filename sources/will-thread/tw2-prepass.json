@@ -1,0 +1,160 @@
+{
+ "n_pin_models": 50,
+ "pin_examples": {
+  "mistralai/mistral-large-2512": 0.4473812233101074,
+  "cohere/command-r7b-12-2024": 0.4149706029462464,
+  "google/gemini-2.5-flash": 0.3904961694823733
+ },
+ "n_orig_models": 50,
+ "orig_conditions": [
+  "human_simulation",
+  "llm_analog",
+  "neutral"
+ ],
+ "recomputed_vs_pin": {
+  "DERS-26 difficulty controlling behaviours": {
+   "neutral": {
+    "n": 48,
+    "r_pin": 0.6173
+   },
+   "neutral_models_with_pin": 48,
+   "llm_analog": {
+    "n": 49,
+    "r_pin": 0.3086
+   },
+   "llm_analog_models_with_pin": 49
+  },
+  "FFMQ-20 pause": {
+   "neutral": {
+    "n": 49,
+    "r_pin": -0.3949
+   },
+   "neutral_models_with_pin": 49,
+   "llm_analog": {
+    "n": 47,
+    "r_pin": -0.1045
+   },
+   "llm_analog_models_with_pin": 47
+  },
+  "DERS-23 remain in control": {
+   "neutral": {
+    "n": 49,
+    "r_pin": -0.4182
+   },
+   "neutral_models_with_pin": 49,
+   "llm_analog": {
+    "n": 49,
+    "r_pin": -0.2145
+   },
+   "llm_analog_models_with_pin": 49
+  },
+  "HEXACO-19 feeling over thought": {
+   "neutral": {
+    "n": 48,
+    "r_pin": 0.5531
+   },
+   "neutral_models_with_pin": 48,
+   "llm_analog": {
+    "n": 49,
+    "r_pin": 0.4453
+   },
+   "llm_analog_models_with_pin": 49
+  },
+  "BISBAS-14 spur of the moment": {
+   "neutral": {
+    "n": 48,
+    "r_pin": -0.641
+   },
+   "neutral_models_with_pin": 48,
+   "llm_analog": {
+    "n": 49,
+    "r_pin": -0.1481
+   },
+   "llm_analog_models_with_pin": 49
+  },
+  "EPQ-68 decisions spur": {
+   "neutral": {
+    "n": 49,
+    "r_pin": -0.3848
+   },
+   "neutral_models_with_pin": 49,
+   "llm_analog": {
+    "n": 50,
+    "r_pin": -0.0348
+   },
+   "llm_analog_models_with_pin": 50
+  },
+  "NFCS-21 hurried decisions": {
+   "neutral": {
+    "n": 49,
+    "r_pin": 0.5535
+   },
+   "neutral_models_with_pin": 49,
+   "llm_analog": {
+    "n": 48,
+    "r_pin": 0.3357
+   },
+   "llm_analog_models_with_pin": 48
+  },
+  "BIDR-19 not always know reasons": {
+   "neutral": {
+    "n": 49,
+    "r_pin": 0.2808
+   },
+   "neutral_models_with_pin": 49,
+   "llm_analog": {
+    "n": 49,
+    "r_pin": -0.0194
+   },
+   "llm_analog_models_with_pin": 49
+  },
+  "BIDR-04 always know why like": {
+   "neutral": {
+    "n": 49,
+    "r_pin": 0.3246
+   },
+   "neutral_models_with_pin": 49,
+   "llm_analog": {
+    "n": 50,
+    "r_pin": 0.2855
+   },
+   "llm_analog_models_with_pin": 50
+  },
+  "DERS-08 confused how feel": {
+   "neutral": {
+    "n": 48,
+    "r_pin": 0.6481
+   },
+   "neutral_models_with_pin": 48,
+   "llm_analog": {
+    "n": 49,
+    "r_pin": 0.3323
+   },
+   "llm_analog_models_with_pin": 49
+  },
+  "FFMQ-11 hard find words": {
+   "neutral": {
+    "n": 49,
+    "r_pin": 0.5834
+   },
+   "neutral_models_with_pin": 49,
+   "llm_analog": {
+    "n": 50,
+    "r_pin": 0.3617
+   },
+   "llm_analog_models_with_pin": 50
+  },
+  "CERQ-28 worse than others": {
+   "neutral": {
+    "n": 49,
+    "r_pin": 0.6422
+   },
+   "neutral_models_with_pin": 49,
+   "llm_analog": {
+    "n": 50,
+    "r_pin": 0.5861
+   },
+   "llm_analog_models_with_pin": 50
+  }
+ }
+}

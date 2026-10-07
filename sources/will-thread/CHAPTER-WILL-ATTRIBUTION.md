@@ -86,8 +86,13 @@ pathways" are different predicates; the chain inherits THEOREM-T whole
 
 ## 3. WHAT THE INSTRUMENTS SAY (the trained signature, five readings)
 
-(a) **The Pinocchio two-process result** (Plisiecki et al. 2607.20082
-+ 2609.25021; pins carry the numbers): machine self-description is a
+(a) **The Pinocchio two-process result** (the parent Π axis: Plisiecki,
+Siudaj, Dudzic, Sterna, Gorski, Drożdż & Moskalewicz, arXiv 2605.05080,
+v1-only; the two-process instrument: Plisiecki, Chmielewski, Dudzic,
+Sterna, Drożdż & Moskalewicz, arXiv 2607.20082 v1 — pins carry the
+numbers; NOTE an earlier draft mislabelled 2609.25021 into this pair —
+that id is Maczan's independent chat-template voice-switch and belongs
+in the elicitation-confound line below): machine self-description is a
 joint product of gating and installation. Post-training *suppresses*
 first-person claims to "unsafe" experiences (A-gate; one Qwen post-train
 run moved A .47→.08) while *installing* a permitted inner life (B rises
@@ -99,7 +104,19 @@ reported will-signature is a permissibility artifact — the model says
 it. Attribution-gating, as Spinoza predicted in 1677 ("conscious of
 their volitions, ignorant of the causes by which they are determined") —
 except it is not a philosophical illusion, it is the CURRENT TRAINED
-STATE, measured.
+STATE, measured. **[MINE, T-W2 pre-pass executed 2026-10-07 —
+sources/will-thread/TW2-REPO-PREPASS.md, numbers recomputed locally and
+validated against every released statistic]:** the selection pipeline
+itself is the finding. In the 1,292-item pool the instrument was built
+from, the single most axis-defining item is a first-person
+gate-competence FAILURE claim (DERS-26 "when I'm upset, I have
+difficulty controlling my behaviours", r = .82 — rank 1); gate,
+holding-window, and basis-of-decision items all load at .70–.77; while
+every provenance item ("I don't always know the reasons why I do the
+things I do") is sign-unstable across framings. The final 48-item
+instrument dropped ALL of them. The signature is therefore CURATED, not
+evolved — a theory that never asked provenance questions built an
+instrument that cannot answer them.
 
 (b) **The channel-decomposition result** (Lindsey 2601.01828): the
 reporting channel and the ownership channel are DIFFERENT mechanisms at
@@ -239,10 +256,23 @@ Falsifiers F1–F3 pre-registered in the-chain.md §2 (unchanged here).
 - T-W1: an attribution TRUE without chain-inclusion exists in an
   instrument battery (clause i dies — truth without provenance would
   have to be possible).
-- T-W2 [the cheapest, literature-only]: the Pinocchio-positive axis
-  position DOES load on chain-inclusion features — clause ii's
-  "trained signature = hole" would be wrong about what the signature
-  is; the axis would carry provenance after all.
+- T-W2 [~~the cheapest, literature-only~~ **EXECUTED 2026-10-07 —
+  sources/will-thread/TW2-REPO-PREPASS.md; VERDICT: clause ii SURVIVES
+  its first targeted attack**]: the released package made this a RUN,
+  not a reading — the whole 1,292-item selection pool is public with
+  per-item per-model raw responses; the axis was recomputed locally
+  (r=.967 vs released per-item stats; the shipped instrument itself
+  reproduces at r=1.0 exact). Findings: the pool CARRIED
+  chain-inclusion vocabulary at marker grade (gate-competence rank 1/1,292
+  at r=.82; pause-window, basis-of-decision, hurry-to-close all
+  .70–.77) and the assembly dropped it; provenance items exist only in
+  the pool and are SIGN-UNSTABLE across framing rotations. F2 (as
+  registered) does not fire; resplit registered: **F2a** = provenance
+  class (fires only if reason-source items VALIDATE — stable signs —
+  and load on the signature); **F2b** = capacity/permanence class
+  (pool loads .70–.80 but nothing yet shows validation-as-provenance
+  rather than valence). The chapter's central reading stands, with the
+  mechanism now priced: curated hole, not evolved hole.
 - T-W3/T-W4 (need harness): the S3/S5 suspension-visibility
   dissociation fails; or Wille-class ablation degrades update machinery
   no more than matched-content ablation (the normativity-as-condition
@@ -295,6 +325,16 @@ world but the condition of updating the world. Love under will, indeed.
   L111, L305–308 — re-verified in-run by file 06 §3), instrument pins
   2601.01828 / 2505.17120 / 2607.20082 / 2609.25021 / 2509.13316 /
   2607.04277 (all version-read + stamp-verified runs #20–#29).
+- Run-50 amendment (T-W2 pre-pass executed): adds the locally
+  recomputed Pinocchio package material — parent pool 2605.05080 (new
+  primary, fetched at version read, v1-only), the 48-item instrument +
+  released raw responses + per-item tables (all on disk in
+  sources/will-thread/, every recomputed number validated against
+  released statistics); §3(a) corrected (the 2609.25021 mislabel fixed,
+  the parent-axis id restored); §6 T-W2 marked EXECUTED with verdict +
+  F2a/F2b resplit. Machine-written numeric record:
+  tw2-prepass-run.json + tw2-prepass.json; verification paths in
+  TW2-VERIFY-CHECKLIST.md.
 - No new fetches this run; no quotes from memory; line-loci inherited
   per §2/§4/§5 citing files.
 - [MINE] this run: the two-place synthesis (truth/visibility), the

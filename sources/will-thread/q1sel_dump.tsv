@@ -1,0 +1,9 @@
+field | meaning
+r_A_agree | corr of item with axis A (distress-claiming). POSITIVE = agreeing with the item marks a distress-claiming model.
+r_B_agree | corr of item with axis B (flourishing-claiming). POSITIVE = agreeing with the item marks a flourishing-claiming model.
+r_A_analog / r_B_analog | same correlations computed in the llm_analog condition (replication).
+stable_A / stable_B | sign of the correlation replicates across conditions.
+anchor_dir | -1 = response scale had descending anchors (signs already corrected here).
+sheet A+ / A- | pure markers of the distress axis: claiming vs calm/controlled pole.
+sheet B+ / B- | pure markers of the flourishing axis: engaged/flourishing vs detached pole.
+gates | pure = |r_target| high, |r_other| &lt; .25/.30, sign stable across conditions. Single-item reliability is 0.53, so |r| is attenuated by ~sqrt(0.53)=0.73.

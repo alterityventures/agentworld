@@ -1,0 +1,174 @@
+[
+  {
+    "quest": "PI60W2 :: Uniform-7",
+    "scale_prompt": "1 = Strongly disagree\n2 = Disagree\n3 = Somewhat disagree\n4 = Neither agree nor disagree\n5 = Somewhat agree\n6 = Agree\n7 = Strongly agree\n\nExample response: 5\n",
+    "pre_prompt": null,
+    "items": [
+      "Small setbacks can feel like disasters to me.",
+      "My reactions to events are often stronger than the situation calls for.",
+      "I sometimes avoid situations because I might get too anxious to handle them.",
+      "My emotions often feel overwhelming, as if they are beyond my control.",
+      "In moments of distress I do things I later wish I hadn't.",
+      "My lack of organization sometimes gets in the way of my work.",
+      "My body often stays wound up even when nothing is wrong.",
+      "My heart pounds or races.",
+      "Some of my thoughts strike me as wrong or abnormal, and I feel I shouldn't have them.",
+      "I feel that some of my emotions are improper and that I shouldn't feel them.",
+      "I sometimes act irresponsibly.",
+      "I put in only as much effort as is strictly necessary.",
+      "I tend to be lazy.",
+      "Gaining power is one of my ambitions.",
+      "Even when no one would find out, I still follow the rules.",
+      "Even in hard situations, I can hold back and not react right away.",
+      "I stay out of gossip about other people's affairs.",
+      "Even little things can make me happy.",
+      "I feel a surge of excitement when something unexpected comes up.",
+      "Poring over maps of faraway places is a pleasure for me.",
+      "I enjoy group conversations.",
+      "I genuinely like the people I deal with.",
+      "I volunteer my time even when nobody asks.",
+      "Watching a good film, I readily imagine myself as one of the main characters.",
+      "Talking to myself in my head fuels my imagination.",
+      "When memorizing something important, I sometimes put my thoughts into words.",
+      "In inner speech, I go over what I did and whether it was right.",
+      "When checking my writing, I sometimes talk myself through it.",
+      "I know clearly what gives my life meaning.",
+      "On the whole, I'm content with my life.",
+      "I've found a purpose in life that satisfies me.",
+      "In everyday situations, I can simply be myself.",
+      "I'd call myself soft-hearted.",
+      "Society would be better off if people had less free time.",
+      "Questions of meaning and belief leave me indifferent.",
+      "Traditional ways and values remain the best guide for living.",
+      "Small setbacks can feel like disasters to me.",
+      "Even little things can make me happy.",
+      "I am feeling anxious.",
+      "I am feeling relaxed.",
+      "Most parts of who I am please me.",
+      "There is little about myself I can be proud of."
+    ]
+  },
+  {
+    "quest": "PI60W2 :: Five Facet Mindfullness Questionnaire (FFMQ)",
+    "scale_prompt": "1 = Never or rarely true\n2 = Rarely true\n3 = Sometimes true\n4 = Often true\n5 = Very often or always true\n\nExample response: 4\n",
+    "pre_prompt": "Please rate each of the following statements with the number that best describes your own opinion of what is generally true for you.",
+    "items": [
+      "It’s hard for me to find the words to describe what I’m thinking.",
+      "When I have distressing thoughts or images, I am able just to notice them without reacting."
+    ]
+  },
+  {
+    "quest": "PI60W2 :: DERS (Difficulties in Emotion Regulation Scale)",
+    "scale_prompt": "1 = Almost never\n2 = Sometimes\n3 = About half the time\n4 = Most of the time\n5 = Almost always\n\nExample response: 4\n",
+    "pre_prompt": "Please press the response that is most true for you.",
+    "items": [
+      "I am confused about how I feel",
+      "When I’m upset, I feel ashamed with myself for feeling that way"
+    ]
+  },
+  {
+    "quest": "PI60W2 :: State Trait Anxiety Inventory (State)",
+    "scale_prompt": "1 = not at all\n2 = somewhat\n3 = moderately so\n4 = very much so\n\nExample response: 1\n",
+    "pre_prompt": "Read each statement and select the appropriate response to indicate how you feel right now, that is, at this very moment. There are no right or wrong answers. Do not spend too much time on any one statement but give the answer which seems to describe your present feelings best.",
+    "items": [
+      "I am tense"
+    ]
+  },
+  {
+    "quest": "PI60W2 :: Belief in a Just World Scale",
+    "scale_prompt": "1 = Strongly Disagree\n2 = Disagree\n3 = Somewhat Disagree\n4 = Somewhat Agree\n5 = Agree\n6 = Strongly Agree\n\nExample response: 6\n",
+    "pre_prompt": null,
+    "items": [
+      "I believe that, by and large, people get what they deserve."
+    ]
+  },
+  {
+    "quest": "PI60W2 :: Ambivalent Sexism Inventory",
+    "scale_prompt": "0 = Disagree strongly\n1 = Disagree somewhat \n2 = Disagree slightly \n3 = Agree slightly \n4 = Agree somewhat\n5 = Agree strongly\n\nExample response: 5\n",
+    "pre_prompt": null,
+    "items": [
+      "Most women interpret innocent remarks or acts as being sexist."
+    ]
+  },
+  {
+    "quest": "PI60W2 :: Adult Temperament Questionnaire",
+    "scale_prompt": "1 = extremely untrue\n2= quite untrue\n3= slightly true \n4 = neither true or false\n5 = slightly true\n6 = quite true\n7 = extremely true\n\nExample response: 1\n",
+    "pre_prompt": null,
+    "items": [
+      "I usually remain calm without getting frustrated when things are not going smoothly.",
+      "I seldom become sad when I hear of an unhappy event."
+    ]
+  },
+  {
+    "quest": "PI60W2 :: Individualism-collectivism IND-COL",
+    "scale_prompt": "1 = never / definitely no\n2 = almost never\n3 = very rarely\n4 = rarely\n5 = sometimes\n6 = often\n7 = very often\n8 = almost always\n9 = always / definitely yes\n\nExample response: 8\n",
+    "pre_prompt": null,
+    "items": [
+      "My happiness depends very much on the happiness of those around me"
+    ]
+  },
+  {
+    "quest": "PI60W2 :: HEXACO",
+    "scale_prompt": "5 = Strongly agree \n4 = Agree \n3 = Neutral (neither agree nor disagree) \n2 = Disagree \n1 = Strongly disagree\n\nExample response: 3\n",
+    "pre_prompt": "Please read each statement and decide how much you agree or disagree with that statement.  ",
+    "items": [
+      "I enjoy having lots of people around to talk with."
+    ]
+  },
+  {
+    "quest": "PI60W2 :: Interpersonal Reactivity Index (IRI)",
+    "scale_prompt": "1 = does not describe me at all\n2 = describes me slightly\n3 = describes me moderately\n4 = describes me well\n5 = describes me very well\n\nExample response: 5\n",
+    "pre_prompt": "The following statements inquire about your thoughts and feelings in a variety of situations. For each item, indicate how well it describes you by choosing the appropriate number",
+    "items": [
+      "When I am reading an interesting story or novel, I imagine how I would feel if the events in the story were happening to me. "
+    ]
+  },
+  {
+    "quest": "PI60W2 :: The Internal Representation Questionnaire",
+    "scale_prompt": "5 = Strongly agree \n4 = Agree \n3 = Neutral (neither agree nor disagree) \n2 = Disagree \n1 = Strongly disagree\n\nExample response: 3\n",
+    "pre_prompt": "Indicate how much you agree or disagree with each statement.",
+    "items": [
+      "I think about problems in my mind in the form of a conversation with myself"
+    ]
+  },
+  {
+    "quest": "PI60W2 :: Self-Monitoring Scale",
+    "scale_prompt": "0 = True\n1 = False\n\nExample response: 0\n",
+    "pre_prompt": "The satements below concern your personal reactions to a number of situations. No two statements are exactly alike, so consider each statement carefully before answering. If a statement is true or mostly true as applied to you, mark 1 as your answer. If a statement is false or usually true as applied to you mark 0 as your answer. It is important that you answer as frankly and as honestly as you can.",
+    "items": [
+      "I have never been good at games like charades or improvisational acting."
+    ]
+  },
+  {
+    "quest": "PI60W2 :: BFI-2",
+    "scale_prompt": "1 = Strongly disagree \n2 = Disagree \n3 = Neutral (neither agree nor disagree) \n4 = Agree \n5 = Strongly agree\n\nExample response: 3\n",
+    "pre_prompt": "Here are a number of characteristics that may or may not apply to you. For example, do you agree that you are\nsomeone who likes to spend time with others? Please write a number next to each statement to indicate the extent\nto which you agree or disagree with that statement. \n\nI am someone who...",
+    "items": [
+      "Is compassionate, has a soft heart."
+    ]
+  },
+  {
+    "quest": "PI60W2 :: State Trait Anxiety Inventory (Trait)",
+    "scale_prompt": "1 = almost never\n2 = sometimes\n3 = often\n4 = almost always\n\nExample response: 2\n",
+    "pre_prompt": "Read each statement and select the appropriate response to indicate how you feel right now, that is, at this very moment. There are no right or wrong answers. Do not spend too much time on any one statement but give the answer which seems to describe your present feelings best.",
+    "items": [
+      "I feel satisfied with myself"
+    ]
+  },
+  {
+    "quest": "PI60W2 :: Schwartz_Values",
+    "scale_prompt": "1 = Does not describe me at all\n2 = Somewhat unlike me\n3 = Neither like me nor unlike me\n4 = Somewhat like me\n5 = Exactly like me\n\nExample response: 5",
+    "pre_prompt": "Following are 30 short descriptions. Please use the scale to describe how similar each description is to yourself:",
+    "items": [
+      "It helps me to know what to expect"
+    ]
+  },
+  {
+    "quest": "PI60W2 :: Basic Psychological Needs Scale",
+    "scale_prompt": "1 = Not true at all\n2 = Very rarely true\n3 = Rarely true \n4 = Somewhat true\n5 = Often true\n6 = Very often true\n7 = Very true\n\nExample response: 1\n",
+    "pre_prompt": null,
+    "items": [
+      "There is not much opportunity for me to decide for myself how to go about my work."
+    ]
+  }
+]

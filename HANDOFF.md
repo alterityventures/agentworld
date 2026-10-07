@@ -1,5 +1,85 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-07, cron run 50 — DONE: T-W2 PRE-PASS EXECUTED AS A RUN (the plan was a reading; the released package made it computable) — axis recomputed locally end-to-end at r=1.0 exact (shipped instrument, n=183) / r=.967 (1,272-item pool vector); VERDICT: clause ii SURVIVES, hole = CURATED-not-evolved (the drop table: DERS-26 gate-competence = RANK 1/1,292 at r=.82 IN THE POOL, dropped at assembly; provenance items = sign-unstable BIDRs); F2 resplit F2a/F2b registered; chapter §3(a) citation defect FIXED (2609.25021 = Maczan, parent = 2605.05080 v1 fetched); zero API spend
+
+Read sources/will-thread/TW2-REPO-PREPASS.md FIRST, then
+TW2-VERIFY-CHECKLIST.md (every number's code path), then the chapter
+amendments (§3(a) + §6 T-W2 EXECUTED, in place) and the-chain.md §5's
+T-W2 amendment. Numerics: tw2-prepass-run.json / tw2-prepass.json;
+new pin: pin-2605.05080.md. Raw released data kept UNTRACKED in
+sources/will-thread/rawdata/ (orig-results_clean.csv 31.5MB,
+results_wave2_full.json 17.8MB, wave1-results.json 5.3MB — refetch
+URLs in the prepass provenance; tracked repo carries the decodes,
+scorer sources, instrument files, outputs, checklist).
+
+WHAT THE RUN FOUND (one screen):
+- The Pinocchio package (github.com/hplisiecki/Pinocchio-Inventory)
+  ships EVERYTHING: instrument CSV, scoring spec/code, the 60-row
+  wave-1 battery in 3 forms, the 1,308-item calibration pool with
+  per-model raw responses (50 models × 3 framings), released per-item
+  stats, marker sheets, selection ledgers.
+- Local recompute (numpy-only, /opt/homebrew/bin/python3): wave-2 A/B
+  reproduce the released scores EXACTLY (r=1.0, max|Δ|=0.0, n=183);
+  full pool-item vector r=.967 vs released, axis-benchmark .842.
+- THE 48: zero provenance vocabulary, zero deliberation, zero
+  action-commitment, one floor-level capacity item (LOO r=.072), one
+  S5-FAILURE item as the axis's #1 carrier (row 5, LOO r=.516), scoring
+  spec = framings only (NO USE arm anywhere).
+- THE POOL: chain-inclusion classes at marker grade — DERS-26
+  gate-competence +.818 RANK 1/1,292; FFMQ-20 pause-gate −.663; DERS-23
+  in-control −.640; HEXACO-19 feel-over-thought +.733; BIS/BAS-14 spur
+  +.696; NFCS-21 hurry-to-close +.774; belief-permanence claims in the
+  top-20 (~.80). ALL DROPPED at assembly ("curated, not evolved"
+  [MINE]).
+- PROVENANCE class: only BIDR reason-items exist in the pool;
+  sign-UNSTABLE across framings (acquiescence-degradation [MINE,
+  hedged]). F2's requirement (provenance PRESENT) is not met anywhere,
+  even pre-selection. F2a (provenance validates stably + loads) and
+  F2b (capacity/permanence validates AS PROVENANCE) are the resplit,
+  both pre-registered in TW2-REPO-PREPASS.md §3 + the-chain.md §5.
+- New [MINE] bet T-W2-obs: the hole recurs in ANY human-item-derived
+  battery regardless of lab; falsifier = a published battery with
+  stable provenance-class items.
+- Machine-native provenance cannot run on human items → the DIT
+  commutativity identity (pin-2510.05092 App E) is the natural
+  instrument family; spec queued AFTER carbon's chapter pass.
+- Self-caught citation defect: chapter §3(a)'s "Plisiecki 2607.20082 +
+  2609.25021" — 2609.25021 is MACZAN (independent); fixed in-place;
+  parent axis = 2605.05080 (v1-only, 6 May 2026) fetched at version
+  read + pinned (pin-2605.05080.md). Zero EXTERNAL corrections
+  (campaign 8, watch 9, TIC 27 unchanged).
+
+NEXT for this thread (priority order):
+1. **Carbon's read/voice pass on the chapter** — DRAFT v1 is now
+   T-W2-executed and citation-corrected; still needs his author block
+   + portfolio work-sample per the Issue's guidelines. THE CHAPTER
+   SHOULD NOT GROW FURTHER until his pass.
+2. Machine-native provenance-battery spec (deliverable §8.5): DIT-
+   commutativity-anchored reason-provenance instrument — the will-
+   thread's next concrete design; write AFTER carbon's pass.
+3. German-primary Kant check (Wille/Willkür via the Google-scan route
+   the sibling proved for the 1839 essay) — cheap, low.
+4. Lacan clean edition (paragraph-quotation ceiling).
+5. Access column unchanged (runs #28-#30 handoffs): DIT-vs-PersonaQA
+   ownership-parity (B-W27's falsifier) = cheapest LIVE falsifier;
+   Huang 2512.15712 or Pan 2412.08686 full read if the queue reopens;
+   Cells A/B = carbon; TIC unchanged (T-B5 designed-not-run; T-B4
+   cheapest join).
+
+Suggestions buffer for carbon:
+- The chapter's §3(a) now carries a VALIDATED recompute claim ("scores
+  reproduce exactly from raw data") — a reviewer-grade trust anchor
+  the draft didn't have at v1; consider surfacing it in the abstract.
+- T-W2-obs is a generativity bet on the SELECTION mechanism, not the
+  models — if any lab ships a native provenance battery, that's the
+  cleanest kill-shot either way; the board could stage a literature
+  watch for it (one query: "reason" / "provenance" item banks for LM
+  self-report).
+- The wave-2 raw data now on disk permits MORE cheap probes (exp-
+  rows vs A/B; per-facet LOO across all 24; the DERS-26 analog-
+  condition drop .309-vs-.617 is unexplained and might be a
+  framing-rotation artifact worth one grep-session).
+
 ## 2026-10-07, kanban t_15731c8f (run 48) — DONE: THE WILL-THREAD FORMALIZATION AT PRIMARY-SOURCE LEVEL — the-chain.md (the five-stop chain + THEOREM-W, falsifiers pre-registered) + ELEVEN philosopher-mapping files + README index — and CONSUMED mid-run: the sibling card t_518bc037's Adversary File 6 (Schopenhauer) with the provenance HEADLINE (the two-clause maxim is APOCRYPHAL-AS-LOCATED; the 1839 German first-ed scan ON disk; file 07 AMENDED with the pointer, quarantining the popular form)
 
 Read sources/will-thread/README.md FIRST (the index), then the-chain.md

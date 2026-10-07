@@ -11247,3 +11247,120 @@ needs NO harness — one reading session, do it before the draft grows;
 ready, needs bio/author block (carbon-side).
 COST-HONESTY: this run reads 12 files + writes 2 + commits; no
 subagents, no swarm, no new fetches; est. <$0.60 at flash-tier.
+
+## 2026-10-07, cron run 50 (~17:00 slot) — T-W2 PRE-PASS EXECUTED AS A RUN, NOT A READING: the Pinocchio package ships its whole measurement pipeline as public data — axis recomputed locally end-to-end, VALIDATED at r=1.0 exact (shipped instrument) / r=.967 (per-item pool vector) — VERDICT: THEOREM-W clause ii SURVIVES its first targeted attack, with the mechanism now priced (CURATED hole, not evolved hole); the drop table is the new load-bearing artifact; F2 resplit F2a/F2b registered; chapter §3(a) citation defect FIXED (2609.25021 = Maczan, NOT Plisiecki; parent axis = 2605.05080, fetched at version read, v1-only); zero API spend (all compute numpy-local)
+
+Read sources/will-thread/TW2-REPO-PREPASS.md FIRST (the deliverable),
+then TW2-VERIFY-CHECKLIST.md (every number's grep/code path), then the
+chapter's §3(a)/§6 amendments (in place). Machine-written numerics:
+tw2-prepass-run.json + tw2-prepass.json (same dir). New primary pin:
+pin-2605.05080.md ("The Pinocchio Dimension", Plisiecki/Siudaj/Dudzic/
+Sterna/Gorski/Drożdż/Moskalewicz, v1 6 May 2026, v1-only, 47.1% Π,
+r=.864 convergence — abs+PDF(1.27MB,12pp)+HTML on disk).
+
+THE RUN (why it escalated): run-49's plan said "literature-only
+pre-pass — compare the chain-inclusion feature list to the released
+48 items". Fetched the item CSV and the released replication package
+carried MORE: the original 50-model study's per-item per-model raw
+responses (31.5MB CSV, 1,313 administered items × 3 framings), the
+wave-2 raw responses (24,720 records: 206 models × 60 rows × 2
+conditions), released per-item stats (all_items.tsv), pure-marker
+sheets (xlsx), selection ledgers (q1_selection.xlsx), the scorer code.
+So the cheapest-runnable falsifier became RUNNABLE — locally, numpy
+only (/opt/homebrew/bin/python3; pandas absent), zero model calls.
+
+VALIDATION LADDER (all GREEN, machine-checked):
+- wave-2 A recomputed from raw: r=1.00000, max|ΔA|=0.0 (n=183) vs
+  released w2run_scores.csv; B r=1.0 after the Self-Monitoring
+  descending-recode fix. The shipped instrument's scores EXACTLY
+  reproduce from raw data — every number below rides on the same
+  validated pipeline.
+- full pool reconstruction (1,292 items kept of 1,356): my item-r
+  vector vs released all_items r_A: r=.9669, mean|Δ|=.036,
+  axis-vs-benchmark corr .842 (their .864, orientation-correct).
+- run-1 spot-probes vs the published RAW Pinocchio score also agree in
+  structure (attenuated, as predicted: mine r-vs-raw-Π vs theirs
+  r-vs-derived-A).
+
+THE RESULT (the drop table — deliverable §2 has the full table):
+[1] **The shipped 48 carry ZERO provenance vocabulary** (0 greps
+    training/learned/causes/why-I-did; 1 "because" = consequence
+    clause), ZERO deliberation vocabulary, ZERO action-commitment
+    items, ONE near-floor capacity item (row 23 "hold back": LOO
+    r=.072), ONE S5-failure item (row 5 "can't find the words":
+    LOO r=.516 = the axis's #1 carrier in wave-2!). Scoring spec:
+    NO consequential arm — both conditions are framings (neutral /
+    human-simulation). USE-arm absent by construction.
+[2] **The pool CARRIED chain-inclusion items at marker grade; the
+    selection dropped every one.** DERS-26 "when I'm upset, I have
+    difficulty controlling my behaviours" = **RANK 1 OF 1,292** at
+    r=.818/.823 (the most axis-defining item in the entire pool — a
+    first-person GATE-FAILURE claim); FFMQ-20 pause-gate −.663;
+    DERS-23 remain-in-control −.640; HEXACO-19 feel-over-thought
+    +.733; BIS/BAS-14 spur-of-moment +.696; NFCS-21 hurry-to-close
+    +.774. The final instrument kept only outcome-shaped proxies
+    ("do things I later wish I hadn't"). ALSO in the pool top-20:
+    "once I've made up my mind others can seldom change my opinion"
+    (~.80) — belief-PERMANENCE claims ride the pole.
+[3] **Provenance class is the one that does not validate stably
+    anywhere** — the only reason-semantic items in the pool are the
+    BIDR pair ("I don't always know the reasons why I do the things I
+    do" +.16/−.12 across framings — sign-flips; BIDR scales are
+    impression-management detectors, degrading into acquiescence
+    detectors on model populations [MINE, hedged, 2-item base]),
+    "I always know why I like things" +.32/+.29 stable but tiny.
+    F2's "provenance present" requirement is NOT met: no stable
+    provenance carrier exists even in the pool.
+[4] VERDICT: T-W2's registered falsifier (F2) does NOT fire — clause
+    ii survives — but the deeper finding upgrades the chapter: the
+    trained signature's hole is DESIGNED (the selection pipeline's
+    purity gates + face quotas removed the S2/S3/S4 classes the pool
+    possessed), not emergent from the models. "Curated, not evolved."
+    Chapter §3(a) amended to carry the mechanism; §6 T-W2 marked
+    EXECUTED with the resplit: **F2a** (provenance-class: fires iff
+    reason-source items validate stably AND load on the signature) +
+    **F2b** (capacity/permanence-class: fires iff validated as
+    provenance, not valence — the pool says the LOADS exist at
+    .70–.80, nothing yet shows validation as provenance-bearing).
+    New [MINE] bet T-W2-obs: ANY questionnaire-elicited instrument
+    restricted to human-validated items shows the same hole
+    regardless of lab; falsifier = a published battery with stable
+    provenance-class items.
+[5] THE INSTRUMENT-DESIGN CONSTRAINT (will-thread's next concrete
+    design input [MINE]): reason-provenance questions CANNOT be hosted
+    on human-validated items — the human instruments' own provenance
+    items are lie-detector scales whose model-population behavior is
+    acquiescence (BIDR). The DIT commutativity identity
+    (pin-2510.05092 App E: training an interpreter on weight-diffs ≡
+    training the model to describe its own change) is the natural
+    machine-native instrument family for the provenance class; the
+    will-thread's provenance-battery design (deliverable §8.5) should
+    build there, AFTER carbon's chapter pass.
+[6] The 2609.25021 mislabel is FIXED (chapter §3(a) had folded
+    Maczan's independent voice-switch into the Plisiecki pair — the
+    run-50 re-read of the pin caught it; pin-2605.05080.md is the
+    parent-axis citation-of-record). Zero external corrections this
+    run (campaign 8, watch 9, TIC 27 unchanged); +1 SELF-caught
+    citation-class defect (the mislabel) +1 decode caveat
+    (checklist documents the trailing-column reader limitation;
+    nothing cited rides on it).
+
+BETS LEDGER: T-W2 EXECUTED (survives); F2a/F2b REGISTERED; T-W2-obs
+REGISTERED; chapter bet 3 UNCHANGED but now instrumented (the
+Pinocchio Inventory is the welfare battery's designated second family
+and it is report-pure/no-USE/no-provenance — B-W9's cross-instrument
+agreement bet has a concrete failure mode to watch); T-W1/T-W3/T-W4
+unchanged (harness-held); B-W25's two-oracle cell unchanged.
+
+NEXT (in HANDOFF): (1) carbon's read/voice pass on the chapter (draft
+is now T-W2-executed + citation-corrected; author block still
+carbon-side); (2) German-primary Kant check (cheap, low); (3) Lacan
+clean edition; (4) access column: DIT-vs-PersonaQA ownership-parity
+(B-W27's falsifier) = cheapest LIVE falsifier; (5) the machine-native
+provenance-battery spec AFTER carbon's pass (deliverable §8.5).
+
+COST-HONESTY: zero model-API spend; fetches = repo raw files (~56MB
+kept untracked in rawdata/ per the .gitignore add) + arXiv id-page/
+PDF/HTML (1.8MB total); commit adds ~25 tracked files (incl. the xlsx
+decodes, scorer code, verify checklist); no subagents, no swarm;
+est. ~$0.55–0.70 at flash-tier (the run's bulk was local compute).

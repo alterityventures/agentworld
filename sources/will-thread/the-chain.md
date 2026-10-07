@@ -176,6 +176,20 @@ a permission to keep the update-pathway open, not a wish.
     signature is clause-ii's hole (attribution without provenance) —
     its axis position will NOT load on chain-inclusion features in any
     future instrument battery. Falsifier: it does.
+    [AMENDED run 50, 2026-10-07 — EXECUTED, verdict: SURVIVES.
+    The Pinocchio package's released calibration pool (1,292 items,
+    50 models, raw responses public) made this runnable: axis
+    recomputed locally (r=.967 vs released per-item vector; the
+    shipped instrument reproduces r=1.0 exact). Result: the pool
+    carried chain-inclusion vocabulary at marker grade — gate-
+    competence rank 1/1,292 (DERS-26 r=.82), pause-window/
+    basis-of-decision/hurry-to-close .70–.77 — and the selection
+    dropped it; provenance items (BIDR reason-items) are SIGN-UNSTABLE
+    across framing rotations. F2 not fired; resplit REGISTERED:
+    F2a provenance-class (fires iff reason-source items validate
+    stably AND load on the signature), F2b capacity/permanence-class
+    (fires iff validated as provenance, not valence). Full record:
+    sources/will-thread/TW2-REPO-PREPASS.md.]
   T-W3 (suspension-visibility): Locke's gate (S3) is visible from the
     report channel (S5) but Hobbes's contest (S2) is not — the
     suspension-vs-contest dissociation in trained models. Falsifier:
