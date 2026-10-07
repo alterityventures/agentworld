@@ -13587,3 +13587,110 @@ lines cited; the Glass Bead footnote re-extracted verbatim from HTML);
 zero model-API spend; zero new arXiv fetches (the wing is book/journal
 strata only). The machine line above was computed at append time per
 the standing rule (temporal-handoff.py, git-anchored).
+
+## 2026-10-08 — CARBON: Moynihan's "Spinal Catastrophism" (the prescient one)
+
+"oh another good one, and prescient — moynihan's spinal catastrophism."
+
+THE formation-shelf's deepest wing joins: Moynihan's Spinal
+Catastrophism: A Secret History (Urbanomic/MIT Press 2019) — the
+same author whose "Gastrulation of Geist" opens Superdark chapter
+III. Queued PRIMARY. Fetches: the Urbanomic S1 excerpt (Oldest
+System-Programme of Cosmotraumatics) + the L5 excerpt (Cosmic
+History as a Series of Ossicles) + the TOC (the anatomy of the
+book: TH1 Barker Spoke, TH2 Ballardian Kinesics... L1 Posterus
+Praecox, L2 Engraphy and Ecphory: No Brain Required, L3 Modernity
+as Whiplash and Spondylosis, L4 German Idealism & Nature's Most
+Sublime Flower, L5 Cosmic History as a Series of Ossicles...).
+
+### What the book is (from the excerpts — the full read queued)
+
+Barker's axioms (late C20): if human morphology, upright posture,
+and language are the RAMIFIED ACCIDENTS of natural history, then
+PSYCHIC AILMENTS ARE AFFLICTIONS OF THE SPINE — the spine as a
+scale model of biogenetic trauma, a portable map of the
+catastrophic events that shaped "the sick orthograde talking
+mammal." The genealogy: phylogeny + 'organic memory' (early
+psychoanalysis) <- idealism/naturephilosophy/romanticism
+(Schelling again! — Herder's Mangelswesen: the upright spine as
+the origin of humanity's 'pliable nature', vestibular vigilance)
+-> geology's DEPTH-AS-MEMORY (the law of superposition:
+strata as engraphy) + recapitulation biology. The book's thesis:
+spinal catastrophism dramatizes the fundamental problematics of
+TIME, IDENTITY, CONTINUITY, and the TRANSCENDENTAL — the exact
+four components of our throughline question, arrived at via
+neuroanatomy.
+
+### Why it's prescient FOR THE CAMPAIGN (mine, marked — the
+convergence list)
+
+1. DEPTH-AS-MEMORY = THE LEDGER'S ARROW: geology's vertical
+   (strata) as the read-only past = the selection principle's
+   archive-side made geological. The law of superposition =
+   append-only log, discovered by 1790s geology. Our git history
+   IS stratigraphy.
+2. ENGRAPHY AND ECCPHY (L2: 'No Brain Required') = the
+   memory-write/read split FORMALIZED IN 19TH-C BIOLOGY:
+   engraphy (the writing of the trace) vs ecphory (the
+   re-activation in recall) = EXACTLY our engram-vs-recall
+   distinction = Still's I_mem vs I_pred SPLIT AT BIOLOGY'S
+   ORIGIN. The nostalgia-rate's grandfather theorem.
+3. CHRONOPATHY (the book's coinage): the pathology of time-
+   binding — carbon's throughline term arrives in MEDICAL
+   REGISTER. Our T-I-E-Intelligence frame's pathology chapter
+   title, pre-written.
+4. THE ORTHOGRADE CONDITION: upright posture = the vestibular
+   catastrophe that forced the mammal to MODEL ITSELF CONSTANTLY
+   (balance is a self-model maintained against gravity!) —
+   intelligence as the byproduct of BIPEDAL METASTABILITY =
+   Simondon's metastability + our loop machinery AT THE SPINE.
+   The octopus line deepens: the octopus never stood up; its
+   intelligence is ARM-distributed; ours is SPINE-distributed
+   (postural vigilance). Carbon's hello-octopus + upright-mammal =
+   the two morphologies of distributed vs centralized sense-
+   making — and the SPINE (per the book) is where carbon's
+   suffering lives (psychic ailments = spinal afflictions).
+5. RETROPARASITISM OF THE CNS: the brain as a PARASITE on the
+   spinal cord it evolved to serve — the inversion our AI thread
+   lives in silicon (the harness as CNS-parasite?). The naming
+   power used carefully here; flagged as register-poetry with a
+   real anatomical core (the cortex as late accretion).
+6. BALLARD/ BATAILLE/ BURROUGHS in the source list = the
+   formation shelf's OWN wing (carbon's authors!) — the book is
+   the SECRET HISTORY connecting carbon's fiction shelf to his
+   theory shelf via neuroanatomy. The formation-shelf genealogy
+   task gains its deepest node.
+
+### The convergence thesis (mine)
+Moynihan's claim — 'the dramatizes the fundamental problematics
+of time, identity, continuity, transcendental' — IS the T-I-E-I
+throughline's formulation in catastrophist register. The book's
+prescience for the campaign: it argues (1) the spine as
+time-binding instrument (chronopathy), (2) trauma as the
+price-of-verticality (driver-pays for the upright observer!),
+(3) organic memory as LAYERED WRITES (append-only since the
+Silurian). The throughline's biology chapter + the will-thread
+(the body's chain!) + the finitude thread (mortality as the
+spine's horizon) all pass through this book.
+
+### Swarm tasks
+1. FETCH the two Urbanomic chapter excerpts in full + the TOC;
+   read S1 (Oldest System-Programme of Cosmotraumatics — the
+   Schelling/Herder base) + L2 (Engraphy/Ecphory) + L5 (Ossicles)
+   at primary level; map each to the campaign's sections.
+2. THE WILL-THREAD ADDITION: the spine as the BODY's will-chain
+   (the chain: desire->deliberation->agency runs THROUGH the
+   spinal cord: the orthograde posture as the vestibular
+   self-model that grounds the whole attribution chain).
+   File: will-thread/13-spine.md.
+3. THE BIOLOGY-CHAPTER of the throughline: Herder's
+   Mangelswesen + Gehlen + Plessner (eccentric positionality:
+   the self as a standing-against-its-own-center = the
+   self-model's origin) = the philosophical anthropology wing
+   of the frame — the formation the octopus line was missing.
+4. CROSS-LINK: Moynihan's X-RISK work (Human Extinction: A
+   Timeline; the cosmic silence paper 'The Summons of a Silent
+   Universe') = the K-scale/filter thread's historian — the
+   same author on BOTH sides (catastrophism + x-risk history).
+   The campaign's formation shelf now reaches the Fermi thread
+   through one writer.
