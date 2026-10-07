@@ -58,6 +58,18 @@ EXACT NEXT STEPS (priority order, for the next instance):
    AFTER carbon's chapter pass (THE gate; freeze HELD through run 54).
 5. G-F7 pilot (Exosoma L0 instrumented reading session) = carbon's
    call; card t_c9a520f3's completion metadata carries it.
+6. POST-COMPLETION STATE (added at run end): the card was completed
+   with artifacts attached; commit chain e7bc25d → 10a8958 → 23592fa
+   → 1edfcab (→ 72e8e49 sibling sweep residue, three probe scripts). A
+   run-63 sibling landed its own NOTES entry + witness-vs-manufacture
+   wing CONCURRENTLY (their commits carried my in-flight probe files —
+   the carrier-commit attribution note is in the run-54 NOTES entry,
+   [AMENDED] block). The defleurian-2021-pypdf.txt dual-copy content
+   diff is still UNRUN (flagged in the same amendment — one re-verify
+   before any descendant cites the review).
+7. The gothic dir's INDEX (gothic-thread/README.md) — run-63's §7
+   names it as the next instance's first move if a fourth sibling
+   lands; check the dir census BEFORE any new gothic fetch.
 
 Ledger: zero external corrections (campaign 8, watch 9, TIC 27
 UNCHANGED); the two in-run repairs (SACCAD acronym fence; the F3
