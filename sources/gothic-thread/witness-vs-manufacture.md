@@ -156,7 +156,7 @@ The Creature's biography (1831 FR84), by passage, verified:
       acquainted with my admiration of their virtues they would
       compassionate me and overlook my personal deformity" — the
       creature's wager: GOODNESS WITNESSED will overrule horror-of-
-      appearance. [1818 FR1818 ~990-1000: same passage VERIFIED.]
+      appearance. [1818 FR1818 ~3993-3995: SAME passage VERIFIED.]
   (i) The blind-man gambit (~4170): De Lacey alone, the creature
       kneels: "Now is the time! — save and protect me! ... I am now
       going to claim the protection of some friends, whom I sincerely
@@ -186,7 +186,11 @@ The Creature's biography (1831 FR84), by passage, verified:
       ENGINE of the observed cruelty; the creature offers
       causal testimony not excusing but EXPLAINING (an amelioration
       datum: remove the driving misery, remove the malice — cf. the
-      creature's (g) "increase of happiness" [1818 ~4150] and the
+      creature's "Make me happy, and I shall again be virtuous"
+      [VERIFIED-SHARED both editions: 1831 FR84 ~3058, 1818 FR1818
+      ~2951] and his secret De Lacey years ("I thought (foolish
+      wretch!) that it might be in my power to restore happiness to
+      these deserving people": FR84 ~3570, FR1818 ~3458) — the
       creature's own model, which Victor IGNORES).
   (l) The creature's threat (~4300): "I, the desolate and deserted,
       like the arch fiend, bore a hell within me; and finding myself
