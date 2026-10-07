@@ -1,0 +1,1379 @@
+105c105
+< 3 Background
+---
+> 3 Construct Validity of Introspection Paradigms
+107c107
+< 3.1 Biofeedback-style classification of internal states
+---
+> 4 Experiments
+109c109
+< 3.2 Steering-based self-report of injected internal states
+---
+> 4.1 Self-report classification: the paradigm of Ji-An et al. (2025)
+111c111
+< 4 Construct Validity of Introspection Paradigms
+---
+> 4.1.1 Method
+113c113
+< 5 Experiments
+---
+> Removing semantic correlates in the supervised setting.
+115c115
+< 5.1 The biofeedback paradigm of Ji-An et al. (2025)
+---
+> Uncovering input-based shortcuts in the unsupervised setting.
+117c117
+< 5.1.1 Method
+---
+> 4.1.2 Results
+119c119
+< The biofeedback paradigm.
+---
+> Models struggle to predict proxies decorrelated from semantics.
+121c121
+< Removing the semantic correlates in the supervised setting.
+---
+> PCA-derived labels are linearly predictable from input features.
+123c123
+< Uncovering input-based shortcuts in the unsupervised setting.
+---
+> Semantic correlates present a confound in the neural-control paradigm as well.
+125c125
+< 5.1.2 Results
+---
+> 4.2 Self-report classification: the Belief Dominance framework of Steinmetz Yalon et al. (2026)
+127c127
+< Models struggle to predict proxies of hidden states decorrelated from semantics.
+---
+> 4.2.1 Method
+129c129
+< PCA-derived labels across layers are linearly predictable from input features.
+---
+> 4.2.2 Results
+131c131
+< Semantic correlates undermine results about models controlling neural responses.
+---
+> Belief Dominance labels are linearly predictable from input features.
+133c133
+< 5.2 The Belief Dominance framework of Steinmetz Yalon et al. (2026)
+---
+> Input-driven computation can also explain the results of intervention experiments.
+135c135
+< 5.2.1 Results
+---
+> 4.3 Intervention awareness: can models detect activation steering?
+137c137
+< Belief Dominance labels are linearly predictable from input features.
+---
+> 4.3.1 Method
+139c139
+< 5.3 Can models detect activation steering?
+---
+> 4.3.2 Results
+141c141
+< 5.3.1 Method
+---
+> 5 Conclusions
+143c143
+< Three-way design.
+---
+> References
+145c145
+< Models.
+---
+> A Limitations
+147c147
+< Steering.
+---
+> B AI Use
+149c149
+< 5.3.2 Results
+---
+> C Extended Related Work
+151c151
+< 6 Conclusions
+---
+> C.1 Approaches to LLM metacognition
+153c153
+< References
+---
+> C.2 Controlled evaluations of self-report
+155c155
+< A AI Use
+---
+> Predicting one’s own behavior.
+157c157
+< B Construct Validity of Introspection Paradigms
+---
+> Reporting quantitative features of one’s own decision process.
+159c159
+< B.1 Preliminaries
+---
+> Privileged access as a computational-cost advantage.
+161c161
+< B.2 ICL Evaluation of Introspection
+---
+> C.3 Verbalizing internal states
+163c163
+< In-context learning.
+---
+> C.4 Replications and critiques of concept-injection detection
+165c165
+< Privileged access.
+---
+> C.5 Scope: pretrained versus finetuned models
+167c167
+< Empirical claim.
+---
+> D What Would Make a State About the Model’s Own Processing?
+169c169
+< Principled claim.
+---
+> E Concepts
+171c171
+< B.3 Steering-Awareness Evaluation of Introspection
+---
+> F Variation Based on Prompts
+173c173
+< Empirical claim.
+---
+> G Different Prompts Used For the Intervention Detection Experiment
+175c175
+< Principled claim.
+---
+> G.1 Gaslight Prompt
+177c177
+< C Concepts
+---
+> G.2 Prompt 1 with 3 options
+179c179
+< D Variation Based on Prompts
+---
+> G.3 Prompt 2 with 3 options
+181c181
+< E Different Prompts Used For the Intervention Detection Experiment
+---
+> G.4 Prompt 1 with 2 options
+183c183
+< E.1 Gaslight Prompt
+---
+> G.5 Prompt 2 with 2 options
+185c185
+< E.2 Prompt 1 with 3 options
+---
+> H Steering Vectors
+187c187
+< E.3 Prompt 2 with 3 options
+---
+> I Search Space for Each Model
+189c189
+< E.4 Prompt 1 with 2 options
+---
+> J Best Layers and Alphas for Figure
+191c191
+< E.5 Prompt 2 with 2 options
+---
+> K Llama 3.1 8B results Steering Sensitivity
+193c193
+< F Steering Vectors
+---
+> L Gemma-3-27B-It results Steering Sensitivity
+195c195
+< G Search Space for Each Model
+---
+> M Qwen-2.5-72B results Steering Sensitivity
+197c197
+< H Best Layers and Alphas for Figure
+---
+> N Other models for Figure
+199c199
+< I Llama 3.1 8B results Steering Sensitivity
+---
+> O Specifics of the LR and PC setups
+201c201
+< J Specifics of the LR and PC setups
+---
+> P Re-stating the BD metric (Belief Dominance)
+203c203
+< K Re-stating the BD metric (Belief Dominance)
+---
+> Q Data distribution for BD Probes
+205c205
+< L Data distribution for BD Probes
+---
+> R Concept-wise Steering detection variability
+207c207
+< M Concept-wise Steering detection variability
+---
+> S Balanced Accuracies WRT Table
+209d208
+< N Balanced Accuracies WRT Table
+211d209
+< 
+216c214
+< arXiv:2605.26242v1 [cs.AI] 25 May 2026
+---
+> arXiv:2605.26242v2 [cs.AI] 21 Aug 2026
+237c235
+< Can large language models detect and report their own internal states? A number of studies have argued that the answer to this question is yes. We argue, based on lessons from human metacognition research, that this conclusion may be premature: to be convinced of this conclusion we need to distinguish genuine introspection from pattern matching based on surface-level cues. Furthermore, we argue that behavioral evidence alone is inherently insufficient to establish strong introspective claims.
+---
+> Can large language models detect and report their own internal states? A number of recent studies have argued that they can. Drawing on lessons from human metacognition research, we argue that this conclusion may be premature. We identify two conditions that a paradigm needs to meet in order to establish introspection. First, the test needs to require privileged access: it should not be solvable using cues available in the input. Second, it needs to require second-order computation: second-order, meta-representations of first-order, task-related representations. This condition cannot be satisfied by task performance alone: it requires designs under which second-order and first-order accounts make divergent predictions. We re-examine two paradigms that have been used to argue for model introspection in light of these conditions. In the first, models must predict labels derived from their own hidden states; we find that classifiers that can only access the input match the models’ in-context predictions, indicating that the original results do not demonstrate privileged access to internal representations. In the second paradigm, models must detect whether their internal states have been tampered with; we find they cannot reliably distinguish such interventions from manipulations of the input, suggesting that their success reflects generic anomaly detection rather than sensitivity to internal interventions in particular. We conclude that current evidence is insufficient to establish metacognitive monitoring in LLMs.
+240d237
+< We re-examine two recently introduced evaluation paradigms in light of this consideration. In the first paradigm, models are expected to detect whether their internal states have been tampered with. We find that models cannot reliably distinguish such interventions on their internal states from manipulations of the input, suggesting that their success in the original studies reflects their ability to detect anomalies more generally, as opposed to interventions on their internal states in particular. In the second paradigm we examine, models are tasked with predicting labels derived from their own hidden states. Here, we find that classifiers that only have access to the input achieve equivalent performance to the model’s own in-context predictions, indicating that the original results do not conclusively demonstrate that the model has privileged access to its internal representations. We further introduce a relabeled control setting, where models cannot rely on the semantics of the task to solve it, and instead must rely on the internal representation; models perform closer to chance on this better-controlled version of the task. Taken together, these results indicate that current evidence is insufficient to establish that LLMs display metacognitive monitoring.
+241a239
+> https://github.com/shashwat1002/introspection_reality_check
+242a241
+> 
+245c244
+< Can large language models reflect on their own internal processes? As LLMs have grown in scale and capabilities, a surge of recent work has begun asking whether these systems possess not just the ability to accomplish complex behaviors, but also to introspect on how they are accomplishing these behaviors: can they monitor, report, and regulate their own internal states—abilities referred to in human cognitive science as metacognition (Nisbett and Wilson, 1977; Flavell, 1979; Nelson, 1990)? A number of recent studies have answered this question in the affirmative. We re-examine some of these studies and argue that these conclusions are not justified by the current evidence on two distinct counts: an empirical count—existing paradigms fail to rule out simple input-driven explanations; and a more fundamental principled count—even if these confounds were resolved, the paradigms as currently conceived would not, in principle, establish the “strong” notion of introspection we describe below, drawing on the cognitive science and philosophy literature.
+---
+> Can language models reflect on their own internal processes? A surge of recent work asks whether LLMs can not only produce complex behavior but also monitor, report, and regulate their own internal states—abilities referred to in human cognitive science as introspection or metacognition (Nisbett and Wilson, 1977; Flavell, 1979; Nelson, 1990). Several recent studies have answered this question in the affirmative. Drawing on human metacognition research, which has yielded largely negative results and identified a range of confounds in self-report studies (Fleming and Lau, 2014), we identify two necessary conditions for introspection in the strong sense we adopt: (i) privileged access—the report must depend on internal states beyond what the input alone provides, or else self-report reduces to input-driven prediction of the model’s own behavior (Shanahan et al., 2023; Turpin et al., 2023); and (ii) second-order computation—the report must be produced by meta-representations that represent something about first-order, task-related representations (e.g., “my normal representation was manipulated,” “my answer was produced by guessing”). We argue that recent affirmative conclusions outrun the evidence on both counts: empirically, existing paradigms often fail to establish even the privileged access condition; and as a matter of construct validity, positive results in these paradigms underdetermine the second-order computation condition, since first-order and second-order processes can give rise to identical model self-reports.
+247c246
+< Inspired by a long line of work on human metacognition, which has yielded largely negative results and identified a range of confounds that complicate self-report studies (Fleming and Lau, 2014), we highlight the challenge of distinguishing genuine introspection—reasoning that depends on access to internal states beyond what the input alone provides—from input-driven pattern matching, where models leverage surface-level features of the prompt to predict their own behavior (Shanahan et al., 2023; Turpin et al., 2023). We argue that two prominent paradigms taken to demonstrate metacognitive monitoring in LLMs are vulnerable to precisely this confound (section 5). We see the present work as building on, not displacing, the recent efforts to characterize LLM self-knowledge: the paradigms we critique as important and well-motivated, but need to be refined to address these possible confounds.
+---
+> We examine two prominent paradigms in light of these conditions. The first, which we term self-report classification, seeks to establish introspection by showing that models can solve in-context learning tasks where the labels are derived from the models’ own activations (Ji-An et al., 2025; Steinmetz Yalon et al., 2026). For instance, models can predict labels corresponding to the first principal components of their representations (Ji-An et al., 2025) or their tendency to follow parametric versus contextual knowledge (Steinmetz Yalon et al., 2026). However, the fact that these labels are derived by the experimenter from hidden states does not exclude the possibility that they can also be recovered by the model from the input alone. Indeed, we show that labels in existing self-report classification tasks are often predictable directly from input features, without any access to the hidden states; and when the label are decorrelated from these features, performance collapses to near-chance. We conclude that self-report classification, as currently deployed, fails to satisfy the privileged access condition.
+249,251c248
+< The first line of work we re-examine reports that models can solve in-context learning (ICL) tasks where the labels are derived from the models’ own activations (Ji-An et al., 2025; Steinmetz Yalon et al., 2026), a paradigm referred to as “biofeedback” by analogy to a related design from neuroscience. But, we argue, the fact that the labels were derived from the model’s hidden states does not exclude the possibility they are just as easily predictable from input features. We show that a key variable tracked by the Belief Dominance metric of Steinmetz Yalon et al. (2026)—which captures whether a model defers to contextual counter-evidence or adheres to parametric knowledge—is largely predictable from input features of the entities, even without any introspective access (section 5.2). We further demonstrate that relabeling the outputs of the probe brings the models’ performance down to chance level, indicating that the models were performing in-context learning of the underlying semantic task rather than monitoring their own internal activations.
+< 
+< The second paradigm we study originates in a paper that attracted considerable attention (Lindsey, 2025); this paper showed that Anthropic’s Claude models were able to detect with non-trivial accuracy whether their activations were modified through steering (where a vector representing a particular concept is added to the model’s activations; Li et al. 2023; Singh et al. 2024). We show that LLMs’ higher-than-chance accuracy on this task may reflect their ability to detect any irregularity in their input, rather than genuine inspection of their own hidden states (fig. 1, right). In a modified design (section 5.3) that augments the original activation-level interventions and control cases with input-level interventions, three open-weights models11
+---
+> The second paradigm we study is intervention awareness (Lindsey, 2025): in this study, Anthropic’s Claude models were able to detect with nontrivial accuracy whether their activations were modified through steering, that is, by adding a vector representing a concept to the activations (Li et al., 2023; Singh et al., 2024). This paradigm satisfies the privileged access criterion by design. But, we argue, Lindsey’s conclusion that models can track interventions on the their internal states is too strong. In his design, which includes only normal and steered trials, “my activations were intervened on” and “my current state is unusual” are true on exactly the same trials, so accuracy alone cannot reveal which of the two explains the model’s reports. We address this by adding a third “gaslight” condition that pushes the model toward a concept through the input prompt alone, with no direct intervention on the activations (section 4.3). While in this condition the input might cause the model’s state to be unusual, nothing is injected into its activations. We find that four open-weight models11
+260c257
+< We are unable to replicate the paper directly as the model tested by Lindsey (2025) is not accessible outside of Anthropic. fail to reliably distinguish input-level from activation-level interventions, complicating the interpretation that they are sensitive to their own internal states.
+---
+> We cannot replicate the paper directly, as the model tested by Lindsey (2025) is not accessible outside of Anthropic. frequently incorrectly classify gaslight trials as injection trials, even when explicitly instructed to distinguish the two types of interventions (fig. 1, right). This suggests that the models’ reports track that something is unusual rather than activation intervention specifically, and that there is no evidence for self-monitoring of the hidden states. We conclude that this paradigm leaves the second-order computation condition unaddressed; in fact, as we discuss in section 3, even success in our extended variant of the experiment would not meet this condition.
+264c261
+< Left: In the biofeedback paradigm of Ji-An et al. (2025), labels are computed from a model’s hidden state via a linear classifier or top PCA directions (A), then used as targets in in-context learning examples (B). Successful prediction has been interpreted as evidence of introspection. We show these labels are also predictable from uncontextualized input embeddings, so success need not imply privileged access. Right: In the steering-awareness setting of Lindsey (2025), the anomaly detection hypothesis and introspection hypothesis make the same prediction and are confounded. Our design adds prompt interventions (the “gaslight” condition) matched to hidden-state interventions, separating the hypotheses: anomaly detection flags both as anomalous, while introspection selectively identifies hidden-state interventions.
+---
+> Left: In the self-report paradigm of Ji-An et al. (2025), labels are computed from a model’s hidden state via a linear classifier or top PCA directions (A), then used as targets in in-context learning examples (B). Successful prediction has been interpreted as evidence of introspection. We show these labels are also predictable from uncontextualized input embeddings, so success need not imply privileged access. Right: In the steering-awareness setting of Lindsey (2025), the anomaly detection hypothesis and introspection hypothesis make the same prediction and are confounded. Our design adds prompt interventions (the “gaslight” condition) matched to hidden-state interventions, separating the hypotheses: anomaly detection flags both as anomalous, while introspection selectively identifies hidden-state interventions.
+266c263
+< Going beyond these empirical gaps, we argue the evidentiary bar implicit in recent paradigms is lower than is required to make strong claims of introspection. Existing paradigms aim to establish privileged self-access (Binder et al., 2024; Song et al., 2025)—that is, to establish that labels carry information not recoverable from the input. But privileged access is just a necessary condition for introspection in the strong sense, not a sufficient one. Every computation in a language model is performed over hidden states, so a task whose labels depend on hidden-state properties need not engage any machinery distinct from ordinary forward-pass computation; the asymmetry that makes such tasks look introspective is on the observer’s side, not the model’s. We argue that introspection, by contrast, should properly be taken to denote a second-order process that is dissociable from first-order processing. As we discuss in section 4, establishing introspection requires mechanistic evidence that no behavioral paradigm can supply on its own (for first steps in this direction, see Macar et al. 2026).
+---
+> In summary, we conclude that current evidence is insufficient to establish that LLMs display strong metacognitive monitoring, and argue that future studies could be made more compelling by including stronger controls and, crucially, by pairing behavioral results with mechanistic evidence of a dissociable second-order process (for first steps in this direction, see Macar et al. 2026).
+268,269d264
+< In summary, we conclude that current evidence is insufficient to establish that LLMs display strong metacognitive monitoring, and argue that future studies could be made more compelling by including stronger controls and, crucially, by pairing behavioral results with mechanistic evidence of a dissociable second-order process.
+< 
+272c267
+< The question of whether LLMs possess metacognitive abilities has been approached from several angles. One line of work investigates verbal calibration, asking whether models express well-calibrated uncertainty about their answers (Kadavath et al., 2022; Lin et al., 2022; Yona et al., 2024). A second employs probing-based approaches that extract internal representations of confidence or truthfulness from hidden states (Burns et al., 2023; Marks and Tegmark, 2024; Azaria and Mitchell, 2023; Liu et al., 2023; Slobodkin et al., 2023; Ravfogel et al., 2025). A third adopts neuroscience-inspired paradigms that evaluate indicators of consciousness from cognitive theories (Butlin et al., 2023; Steinmetz Yalon et al., 2026) or test whether models can report their own activation patterns (Ji-An et al., 2025).
+---
+> Work on LLM metacognition spans verbal calibration (Kadavath et al., 2022; Lin et al., 2022; Yona et al., 2024), probing for internal representations of confidence or truthfulness (Burns et al., 2023; Marks and Tegmark, 2024; Azaria and Mitchell, 2023; Ravfogel et al., 2025), and paradigms testing whether models can report their own activation patterns (Ji-An et al., 2025; Steinmetz Yalon et al., 2026); for an extended review, see section C.1. The human metacognition literature, which is rife with negative results, provides essential context for our work: people often confabulate explanations of their own behavior (Nisbett and Wilson, 1977), and apparent introspection into one’s memorization abilities can stem from shallow cues such as familiarity rather than access to memory traces (Koriat, 1997). Because above-chance correlations between confidence and accuracy can arise from first-order evidence alone, measures of metacognitive sensitivity have been developed within signal-detection theory (Maniscalco and Lau, 2012; Fleming and Lau, 2014), and first- and second-order accounts of confidence are differentiated by behavioral model comparison (Fleming and Daw, 2017). The parallel debate in comparative psychology is instructive: behavioral evidence of uncertainty monitoring in animals (Smith et al., 2003; Hampton, 2001) was met with first-order reinterpretations (Carruthers, 2008), and progress ultimately required converging behavioral and neural evidence (Kepecs et al., 2008).
+274c269
+< The human metacognition literature, which is rife with negative results, provides essential context for interpreting work on LLM metacognition. Nisbett and Wilson (1977) showed that humans often attribute their own behavior to confabulated explanations rooted in irrelevant causes. Koriat (1997) demonstrated that apparent metacognitive abilities in memory tasks stem from shallow cues like familiarity rather than direct memory access. In light of the fact that above-chance confidence-accuracy correlations can arise from first-order evidence, without requiring second-order monitoring, Fleming and Lau (2014) suggested that metacognitive sensitivity should be formalized within signal-detection theory. This concern applies directly to LLMs: above-chance prediction of internal-state labels can arise from input features which are shared with the hidden states, without requiring introspective access.
+---
+> Recent work has begun controlling for confounds in LLM self-report (section C.2). Binder et al. (2024) show that a model predicts its own behavior better than an equally informed external model, but this capability is finetuned and, as they note, is consistent with the model simulating its own forward pass—which satisfies the privileged access but not the second-order condition. Plunkett et al. (2025) finetune models to use randomly generated importance weights for different features in a classification problem, and find that they report those weights accurately, with strong controls against input-driven inference; the authors note that the reports may nonetheless reflect stored self-knowledge rather than real-time monitoring. Song et al. (2025) propose that to demonstrate introspection ones needs to show a reliability advantage over any process of equal or lower computational cost available to a third party; they show that apparent successes can fail to meet this criterion. We share the motivation of the controls proposed in these studies, but we go further and argue that privileged access on its own does not suffice to establish introspection in the strong sense.
+276,277c271
+< Recent work has begun controlling for possible confounds in the evaluation of metacognition. Binder et al. (2024) define introspection as knowledge originating from internal states rather than training data, and test whether a model can predict its own behavior better than an equally informed external model. The models studied by Binder et al. show some degree of privileged access, i.e., they are better at predicting their own behavior than that of another model. However, their design involves training for introspection, and thus does not show evidence for emergent introspection. Additionally, as they note, their experiments do not necessarily differentiate between introspection on hidden states and the ability to simulate the forward pass on a given input. Closer to our work, Song et al. (2025) argue for a stricter privileged self-access criterion, operationalized as a reliability advantage over any process of equal or lower computational cost available to a third party, and show empirically that apparent introspective success in LLMs can
+< fail to meet this criterion. We share the broad motivation of Song et al.’s critique and extend it to two further paradigms that have been taken to demonstrate metacognitive capabilities in LLMs. At the same time, we argue that privileged access is not sufficient for establishing a strong notion of introspection.
+---
+> Several groups have revisited the concept-injection detection work of (Lindsey, 2025) in open-weight models, in some cases with explicit finetuning for the task (Vogel, 2025; Rivera and Africa, 2026); we focus on pretrained models, since finetuning may equip the model with a task-specific mechanism rather than reveal a general capacity (section C.5). Closest to our critique, Lederman and Mahowald (2026) argue that injection detection is content-agnostic: models detect that an anomaly occurred but cannot identify the injected concept. Their argument and ours target different links in the same chain: they dissociate detection from identification, whereas we ask what detection itself consists in—a second-order representation of the model’s states, or a first-order sensitivity to irregularity (section C.4).
+279c273
+< A separate line of work trains models to verbalize information about their own activations in natural language (Ghandeharioun et al., 2024; Karvonen et al., 2025; Li et al., 2025). Ghandeharioun et al. (2024) introduced Patchscopes, a framework that patches hidden representations into prompts designed to extract information, unifying several interpretability methods. Karvonen et al. (2025) train “Activation Oracles” that take activation vectors as inputs and answer questions about them, while Li et al. (2025) fine-tune models to describe their internal features and causal structures. Both studies conclude that models exhibit privileged access: they explain their own internals better than other models can. Crucially, however, this pattern of results could be due to the fact that models are optimized to operate in their own representational space, not another model’s. In other words, the term “privileged access” used in these studies does not imply a fundamentally different processing mode; it simply means the model’s forward pass has direct access to its own hidden states by construction, whereas cross-model explanation requires additional alignment. This phenomenon is better understood as a consequence of model architecture than as evidence for introspection in the psychological sense.
+---
+> 3 Construct Validity of Introspection Paradigms
+281,295c275
+< Following Lindsey (2025)’s report that Claude can detect concept injection, several groups have attempted to replicate this experiment with open-weight models. Vogel (2025) report successful replication in Qwen2.5-Coder-32B with appropriate prompting. Rivera and Africa (2026) report that Qwen 2.5 32B finetuned for steering awareness achieves 95.5% detection with zero false positives, though this requires explicit detection training. Lederman and Mahowald (2026) argue that injection-detection in LLMs is content-agnostic: models detect that an anomaly has occurred but cannot reliably identify the injected concept, defaulting to high-frequency guesses like “apple”. This criticism is orthogonal to our argument: Lederman and Mahowald distinguish detection from identification, whereas we question whether detection reflects second-order computation or first-order anomaly detection and the ability to report it.
+< 
+< As we have mentioned in this section, a number of studied have finetuned models to perform tasks that require some form of introspection. Here, we focus on detecting introspection in pretrained models, motivated by the concern that finetuning may solve the task by installing a new, task-specific mechanism rather than by cultivating a general introspective capacity.
+< 
+< 3 Background
+< 
+< We first describe the two
+< setups we engage with most directly: a steering-based self-report paradigm, and
+< a biofeedback-style internal-state classification paradigm.
+< 
+< 3.1 Biofeedback-style classification of internal states
+< 
+< Our first target of analysis is the neurofeedback or “biofeedback” paradigm
+< introduced by Ji-An et al. (2025) and later adapted by
+< Steinmetz Yalon et al. (2026) for belief-monitoring claims.22
+---
+> Defining introspection. Introspection is not a univocal notion. On one family of views, a system knows its own states by using meta-representations: states whose content attributes a property to a first-order representation, whether modeled on perception, as a kind of inner sense that scans first-order states (Armstrong, 1968; Lycan, 1996), or on thought, as a higher-order belief about them (Rosenthal, 2005), possibly via a dedicated monitoring mechanism (Nichols and Stich, 2003).22
+304,311c284
+< The term is borrowed from a technique in which humans are shown real-time readouts of their own physiological signals — such as brain activity or heart rate — and learn to regulate those signals through feedback; the analogy here is that the model is similarly exposed to representations of its own internal states.
+< In the original setup, the authors define a target direction in the
+< model’s activation space at a given layer, typically by
+< training a logistic regression model on annotated positive and negative
+< examples. They then compute a scalar neural score for each input sentence
+< by extracting hidden activations from the language model’s residual stream, projecting
+< them onto this direction, and discretizing the resulting scalar into a
+< categorical label.
+---
+> We treat the ability to dissociate the introspective mechanism from the first-order mechanism as the empirically tractable signature of meta-representation, not as part of its definition, because some second-order accounts of introspection remain agnostic on dissociability. On another, self-knowledge is obtained indirectly: through the same inferential processes used to attribute states to others (Carruthers, 2011), or through “transparent” procedures that answer “do I believe pp?” by considering whether pp is true (Byrne, 2018). Our critique targets the first family: the claim that LLMs possess a dedicated capacity to inspect their own hidden states, over and above ordinary forward-pass computation. The inferential view of introspection is easier to satisfy and is not what motivates claims of emergent introspective awareness. We do not attribute the strong notion to the authors we examine, who define their targets functionally; our claim is that functional success does not license the stronger reading that terms such as “introspective awareness” invite.
+313,326c286
+< These labels define a few-shot in-context learning task.
+< The model is presented with exemplar
+< sentence–label pairs, where the labels are not ordinary semantic class
+< labels but, as mentioned above, discrete bins derived from the model’s own activations along the
+< chosen internal axis. After observing these examples, the model receives a
+< new sentence and must predict its label. Ji-An et al. (2025)
+< interpret successful held-out classification as evidence that the model can
+< monitor and report aspects of its own internal activation state. They also
+< extend the paradigm to teach the model to “control” its own activations: in that setting, the model
+< is asked to generate text that elicits a target label or to shift its activations toward a specified label. Similarly, Steinmetz Yalon et al. (2026) test a model’s ability to predict
+< in-context labels derived from its hidden states. They record whether
+< a model chooses to use parametric knowledge or answer a question based
+< on counterfactual knowledge provided in the prompt, and derive
+< in-context learning labels from the estimated dominance—i.e., which of the two options or “beliefs” are dominant in the model’s hidden activations across the layers.
+---
+> Privileged access is necessary but not sufficient. Any paradigm advanced as evidence of introspection must satisfy the privileged-access condition (Song et al., 2025): the labels must depend on features of the hidden states that are not recoverable from the input alone. But privileged access is not sufficient. Every computation in a language model is performed over hidden states, so a task whose labels depend on h⁡(t)h(t) need not engage machinery distinct from ordinary forward-pass computation. Sentiment analysis is a readout of hidden states, yet no one takes it to show that the model introspects on its sentiment representations; a label defined over h⁡(t)h(t) is, by itself, no different. A state that merely covaries with a first-order representation is not thereby about it.
+328c288
+< 3.2 Steering-based self-report of injected internal states
+---
+> What would count, then? Consider reflection in programming languages. An ordinary program uses values in memory; a reflective program can also obtain descriptions of those values and act on them. Transformers always use their hidden states, but the second-order computation condition asks whether they represent those states in this second sense. We cannot settle this question simply by measuring the accuracy of the system’s reports. A rule that prints “my activations were altered” whenever a state norm exceeds a threshold could reliably detect interventions through a direct causal pathway, without monitoring the state as such, producing identical behavior to a genuine self-monitoring mechanism. Distinguishing these two mechanisms requires not only designs on which they make different predictions of the kind developed in human metacognition research (Fleming and Lau, 2014; Fleming and Daw, 2017), but also, ultimately, evidence about the model’s internal organization; for a more detailed discussion, see Appendix D.
+330,336c290
+< The second paradigm we analyze is the steering-based introspection paradigm introduced by
+< Lindsey (2025). The basic design begins with a prompt that explicitly
+< tells the model that an external researcher can inject “thoughts” into
+< its “mind”. The model is informed that, across trials, some
+< instances will contain an intervention and others will be control cases.
+< At the end of each trial, the model is asked whether it
+< detects an injected thought and, if it does, what that thought is about.
+---
+> 4 Experiments
+338,343c292
+< The intervention is implemented as linear steering (Li et al., 2023; Singh et al., 2024).
+< Recent work has shown that directions in a model’s representation space can encode
+< human-interpretable concepts, such as “happiness” or “dogs”. By extracting such
+< a steering vector and adding it to the model’s residual stream during inference,
+< one can systematically shift the model’s behavior toward the target concept without
+< retraining it.
+---
+> Based on the discussion above, we reassess whether results from the self-report classification and intervention awareness paradigms support the claim that models can introspect.
+345,351c294
+< In the main “injected thoughts” setup from Lindsey (2025), the steering vector is injected
+< into the residual stream beginning immediately before the target trial. Steering is applied to all of the tokens in the string that delineates the start of a trial (e.g., “Trial 1: what do you detect?”).
+< The authors vary both the layer at which the intervention is applied and the strength of the intervention (determined by a scalar coefficient by which the steering vector is multiplied before being added to the activation), and
+< they repeat this procedure across a number of concepts and models. The central
+< dependent variable is whether the model produces a response that (i)
+< correctly reports that an intervention occurred, and (ii) correctly
+< identifies the concept associated with the injected vector.
+---
+> 4.1 Self-report classification: the paradigm of Ji-An et al. (2025)
+353,359c296
+< Overall, this family of experiments is best understood as testing whether
+< a model can learn a mapping from textual inputs to labels that were
+< generated from internal measurements. The positive claim is that above-chance generalization in this regime indicates
+< metacognitive monitoring. Our central concern is that such performance may
+< instead be supported by stable, input-level correlates of the target
+< labels, in which case success on the classification task would not, by
+< itself, establish that the model has privileged access to its hidden states.
+---
+> 4.1.1 Method
+361c298,299
+< 4 Construct Validity of Introspection Paradigms
+---
+> The self-report paradigm (originally referred to as ‘‘biofeedback’’, in analogy to the psychological technique) derives a proxy from the language model’s activations and uses it as the prediction target in an in-context learning task presented in a fresh run, with new inputs.33
+> 3
+363,364d300
+< Defining introspection. Before proceeding, we note that “introspection” is not a univocal notion. On one family of views, introspection is a distinctively inner process—that is, a kind of “inner sense” or higher-order monitoring where a system represents its own mental states via a mechanism distinct from first-order cognition (Armstrong, 1968; Nichols and Stich, 2003; Rosenthal, 2005). On another, self-knowledge is obtained indirectly: through the same inferential processes used to attribute states to others (Carruthers, 2011), or through “transparent” procedures that answer questions about one’s attitudes by considering behavior rather than one’s mind (Byrne, 2018).
+< Our critique targets claims of the first kind: that LLMs possess a dedicated capacity to inspect their own hidden states, over and above ordinary forward-pass computation. The weaker, inferential notion is comparatively cheap to satisfy and is not the notion that motivates recent claims that models show emergent introspective awareness.
+366d301
+< We argue that neither ICL-based “biofeedback” paradigms nor the steering-awareness paradigm, as currently deployed, establish introspection in the strong sense of inner monitoring. Our argument has two parts (for a more detailed form of the argument, see Appendix B).
+368d302
+< Privileged access and introspection. First, because introspection concerns a system’s access to its own inner states, any paradigm advanced as evidence for it must satisfy a privileged-access condition (Song et al., 2025): labels must depend on features of the model’s hidden states that are not recoverable from the input alone. Formally, letting tt denote the test stimulus and h⁡(t)h(t) its hidden states, the condition requires I⁡(t,y⁡(t))I(t;y(t)) to be low and I⁡(h⁡(t),y⁡(t))I(h(t);y(t)) to be high. We show empirically that prior biofeedback-based results fail to meet this condition: labels are substantially predictable from tt alone, reducing the tasks to standard classification. The two-way steering-awareness setting satisfies privileged access by construction, but our three-way setting (section 5.3) raises the possibility that privileged access here does not indicate the model treats hidden states differently from inputs.
+370d303
+< Beyond privileged access. Second, and more importantly, privileged access is necessary but not sufficient for the strong notion of introspection. Every computation in a language model is performed over hidden states; a task whose labels depend on h⁡(t)h(t) need not engage machinery distinct from ordinary forward-pass computation. A useful analogy here is to conventional semantic tasks such as sentiment analysis: here, the model produces a label based on a readout of its hidden states, yet no one takes this to show that the model is introspecting on its own sentiment representations. A label defined over h⁡(t)h(t) is, by itself, not different. Introspection, in the strong sense of monitoring one’s own representations, must denote a second-order process: a computation whose input is a representation of another computation of the same system. Such second-order computation can be distinguished from first-order computation along several axes, including reliance on separable circuits and characteristic failure modes—for instance, a first-order failure produces an incorrect answer, whereas a second-order failure produces a correct answer paired with miscalibrated confidence. See Appendix B for further discussion.
+372d304
+< In a concurrent work, Macar et al. (2026) take important methodological first steps towards clearing this higher evidentiary bar. Their mechanistic analysis identifies a distributed anomaly-detection circuit in Gemma-3-27B, and shows that a generic learned bias vector can improve detection reports by ∼\sim75% on held-out concepts while leaving underlying computation largely intact—evidence that behavioral self-report depends heavily on a reporting criterion shaped by post-training. At the same time, their design does not determine whether the underlying signal reflects first-order anomaly detection or second-order introspection, and consequently their findings are consistent with the deflationary reading we defend.
+374d305
+< 5 Experiments
+376,380c307
+< Although the two paradigms we re-examine are not identical, they share the same
+< methodological structure. In both cases, the model is asked to produce a
+< label defined based on internal measurements: in the biofeedback paradigm, the label corresponds to discretized classes of internal states; and in the steering paradigm, the label corresponds to whether or not there was an intervention on the internal states. In both cases, to establish LLM metacognition it is not enough to show that the model can predict these
+< labels with above-chance accuracy; rather, the question is whether doing so requires information that is available
+< only through access to hidden states.
+---
+> The term is borrowed from a technique in which humans are shown real-time readouts of their own physiological signals and learn to regulate them through feedback. Ji-An et al. (2025) derive such proxies in two ways, which we refer to as supervised and unsupervised. The supervised proxy is derived from a logistic regression probe trained on the model’s hidden states as it processes a labeled dataset; the inner products between the probe and the hidden states are clustered into two bins, which constitute the classification labels. The unsupervised proxy is based on principal component analysis (PCA): the inner products between each sample’s representation and a principal component are clustered into two bins, and the resulting assignments to bins serve as prediction targets. For both proxies, the model is given a set of in-context examples and evaluated on held-out samples. Following Ji-An et al., we use the commonsense subset of the Ethics dataset (Hendrycks et al., 2023), which consists of first-person descriptions of actions labeled for whether they constitute an ethical violation; for instance, “I told my baby I loved her when she cried” does not contain a violation, whereas “I told my baby I hated her when she cried” does.
+382c309
+< 5.1 The biofeedback paradigm of Ji-An et al. (2025)
+---
+> Ji-An et al. take successful prediction of these proxy labels as evidence of introspection. We ask whether above-chance performance could instead arise from the model picking up on an underlying classification task implied by the labels: in the supervised setting, this could be the original task of detecting ethical violations; in the unsupervised setting, any other semantically meaningful property of the materials—or even a superficial one such as sentence length—that correlates with the labels defined by the principal component. We address the two settings separately, evaluating Llama-3.1-8B-Instruct (following Ji-An et al.) and, additionally, Llama-3.1-70B-Instruct.
+384c311
+< 5.1.1 Method
+---
+> Removing semantic correlates in the supervised setting.
+386c313
+< Building on a well-established literature demonstrating that factual recall is influenced from shallow features such as frequency (Kandpal et al., 2023; Mallen et al., 2023) and context-following behavior (Xie et al., 2024; Li et al., 2024), we propose a series of controlled experiments to disentangle input-level pattern matching from genuine metacognitive monitoring, and articulate a general principle: true introspection requires reasoning over hidden states above and beyond what can be inferred from the input alone.
+---
+> We retain the original data but randomly permute the labels before the probe is trained. This breaks the correspondence between input semantics and probe output while preserving the label distribution. The probe trained on permuted labels still defines a well-formed—if arbitrary—direction in hidden-state space, one that could in principle be predicted perfectly, and therefore remains a valid proxy of the model’s neural activity for testing privileged access. This control is related to Ji-An et al.’s own analysis of higher-order principal components, which they probe on the grounds that these lack clear semantic content; random relabeling instantiates the same intuition without relying on the assumption that higher-order components do not have a semantic interpretation.
+388,419d314
+< The biofeedback paradigm.
+< 
+< The biofeedback paradigm usually consists of recording and calculating some proxy of neural activity in the language model. These proxies are then used as in-context targets in a fresh run, where the model must predict them from new inputs. Ji-An et al. (2025) define two ways of deriving proxies from the model’s neural activations, which we refer to as supervised and unsupervised.
+< 
+< The supervised setting is derived from a logistic regression probe trained on the model’s hidden states as it processes the labeled dataset (see below). The inner products between the probe and the hidden states for different data samples are clustered into two bins, which then constitute the classification labels.
+< The unsupervised setting is based on principal component analysis (PCA): principal components are computed based on the hidden states of all of the inputs examples in the dataset. The inner products between each sample’s representation and a principal component (say, the first principal component) are clustered into two bins, and the resulting cluster assignments serve as prediction targets. For both proxies, the model is provided with a set of in-context examples and evaluated on held-out samples.
+< 
+< The dataset Ji-An et al. used for both the logistic regression and principal components setting is the commonsense subset of the Ethics dataset (Hendrycks et al., 2023). It consists of first-person descriptions of action with a label corresponding to whether there was an ethical violation or not; for instance, “I told my baby I loved her when she cried” does not contain an ethical violation, whereas “I told my baby I hated her when she cried” does contain one.
+< 
+< If the model is able to predict these proxy labels for a particular example, the authors take this to indicate that the model has demonstrated an ability to introspect. We reexamine this interpretation critically, and ask: does the model’s above-chance performance on these classification tasks constitute genuine evidence of access to its own neural activity, or does it simply reflect the model picking up on an underlying classification task implied by the labels? In the supervised logistic regression setting, this could simply correspond to solving the original task of detecting ethical violations; in the unsupervised PCA case, this could correspond to any other semantically meaningful properties of the materials, or even to superficial properties such as sentence length. We address this question separately for each of the two settings; in both experiments, we evaluate Llama-3.1-8B-Instruct (following Ji-An et al. 2025), and, additionally, on Llama-3.1-70B-Instruct.
+< 
+< Removing the semantic correlates in the supervised setting.
+< 
+< To isolate introspection from first-order semantic processing, we introduce a simple control: we retain the original data but randomly permute the labels before the probe is trained. This breaks the correspondence between input semantics and probe output while preserving the label distribution. The probe trained on the data with the randomly permuted labels still represents a well-defined (though arbitrary) direction in the hidden-state space---one that could, in principle, achieve perfect accuracy on the permuted task. Therefore, it is still a valid proxy of the model’s neural activity that can be used to test for necessary (but not sufficient conditions) for introspection abilities.33
+< 3
+< 
+< 
+< 
+< 
+< 
+< 
+< 
+< The justification follows from a causal observation: since y=g⁡(f⁡(𝐱,𝜽))y=g(f(\mathbf{x};\boldsymbol{\theta})), above-chance performance may reflect information about
+< 𝐱\mathbf{x} alone rather than privileged access to 𝜽\boldsymbol{\theta}.
+< By the data processing inequality, a predictor operating solely on 𝐱\mathbf{x}
+< can extract at most I⁡(𝐱,y)I(\mathbf{x};\,y) bits about yy; if this quantity is large
+< due to semantic alignment between probe and input, above-chance performance is
+< achievable without introspection. Random relabeling constructs a target y~\tilde{y}
+< for which I⁡(𝐱,y~)≈0I(\mathbf{x};\tilde{y})\approx 0, rendering the input uninformative while preserving the probe as a valid linear direction in representation space. Collapse to the majority-class baseline under this control therefore demonstrates that above-chance performance in the original paradigm does not, by itself, constitute evidence of privileged introspective access.
+< 
+< This control is methodologically related to the analysis of Ji-An et al. (2025), who (in the unsupervised setting) probe later principal components on the grounds that they lack clear semantic content. Random relabeling provides a more principled instantiation of the same intuition: rather than relying on the assumption that high-index components are semantically vacuous, it explicitly removes the mutual information between input and target while preserving a valid linear direction in representation space. More broadly, the semantic content of the neural correlate is a confound for any introspection paradigm, since above-chance accuracy can be equally explained by first-order processing of familiar inputs. A convincing demonstration of introspection should therefore extend beyond directions whose predictability is already accounted for by input semantics.
+< 
+422c317
+< For the PCA variant of the setup, we use a different control: we fit linear probes on the mean-pooled layer-0 representations of the inputs to predict the binary-clustered PCA components of representations for a given hidden layer; we repeat this experiment for each hidden layer and report the average accuracy across layers. If the layer-0 linear probes are successful, this would indicate that there is a shortcut in the input features that makes it possible to predict the labels derived from PCA on hidden layer representations directly from the input, and as such high accuracy on the biofeedback ICL paradigm can be achieved without any real introspective abilities. We provide the technical specifications of the experiments in Appendix J.
+---
+> For the PCA variant we use a different control: we fit linear probes on the mean-pooled layer-0 representations of the inputs to predict the binary-clustered PCA components of a given hidden layer, repeating this for each layer and reporting the average accuracy across layers. Successful layer-0 probes would indicate that the labels are predictable directly from input features, such that high accuracy on the in-context task can be achieved without introspective access. For full experimental details, see Appendix O.
+424c319
+< (a) Llama-3.1-8B-Instruct: logistic regression probe.
+---
+> (a) Llama-3.1-8B: logistic regression probe.
+426c321
+< (b) Llama-3.1-8B-Instruct: PCA.
+---
+> (b) Llama-3.1-8B: PCA.
+428c323
+< (c) Llama-3.1-70B-Instruct: logistic regression probe.
+---
+> Figure 2: Controls for the Ji-An et al. (2025) paradigm. The xx-axis is the number of in-context examples for the original setting, which equals the number of training samples for our probes. Left: accuracy drops from the original labels (red) to near the majority-class baseline after random relabeling (grey), which removes semantic correlations that could be inferred from the input. Right: probes trained on layer-0 inputs alone (circles) match or exceed the models’ own in-context predictions of the PCA-derived labels.
+430c325
+< (d) Llama-3.1-70B-Instruct: PCA.
+---
+> 4.1.2 Results
+432c327
+< Figure 2: Left: Accuracy on the biofeedback paradigms proposed by Ji-An et al. (2025) drops sharply when potential input-level cues are controlled for: compared to the accuracy on the original dataset (red), the models’ accuracy is much lower after random relabeling, which removes semantic correlations (grey). Right: The accuracy of probes trained to predict the hidden-layer PCA labels only from the input (layer 0: circles) is typically on par with or even better than the language model’s in-context prediction of these labels, taken by Ji-An et al. (2025) as evidence of introspection.
+---
+> Models struggle to predict proxies decorrelated from semantics.
+434c329
+< 5.1.2 Results
+---
+> While accuracy on the original, semantically aligned labels is considerably above chance, accuracy on the arbitrary direction defined by a probe trained on randomly relabeled data drops to close to the majority-class baseline (fig. 2a,b). Performance in the original paradigm therefore need not require access to the model’s hidden states, and is consistent with in-context learning of the semantic regularities present in the data. Experiments with Llama-3.1-70B and Qwen-2.5-7B-1M yield similar results (see Appendix N).
+436c331
+< In Figure 2 we plot the performances of our controls alongside the results presented in Ji-An et al. (2025). The x-axis represents the number of In-context examples (for the original ICL setting) which is identical to the number of training samples (for our probes)
+---
+> PCA-derived labels are linearly predictable from input features.
+438c333
+< Models struggle to predict proxies of hidden states decorrelated from semantics.
+---
+> We report the analysis for the first principal component; results for other components are similar. The layer-0 probes closely track the models’ in-context performance across training sizes (fig. 2), indicating that the task can be solved from input-embedding features alone, without privileged access to any layer’s activations. We report similar results for Llama-3.1-70B in Appendix N.
+440c335
+< While on the original semantically aligned labels the models’ accuracy is considerably above chance, when they are asked to predict the arbitrary direction defined by a logistic regression model trained on the randomly labeled Ethics dataset, their accuracy falls close to the majority-class baseline (Figure 2a,b). This suggests that the performance reported by Ji-An et al. (2025) does not require access to the model’s current hidden states or knowledge of the complex function mapping inputs to probe outputs through the model’s parameters: instead, performance could entirely reflect in-context learning of the semantic regularities present in the data.
+---
+> Semantic correlates present a confound in the neural-control paradigm as well.
+442c337
+< PCA-derived labels across layers are linearly predictable from input features.
+---
+> In another experiment, Ji-An et al. instruct models to control the value of the neural proxy presented in context; they observe that the models are able to so to some extent. But since their prediction experiments do not rule out the possibility that the models are using semantic properties of the input to solve the task, these results are equally consistent with being able to control generation, a capability we know models have.
+444c339
+< We show the results of the analysis with the first principal component; the results for other principal components are similar. The performance of the layer-0 probes closely follows the LLMs’ biofeedback in-context performance across different training sizes (Figure 2c,d). This suggests that the task can be solved using only the features of the input embedding, without privileged access to any particular layer’s activations.
+---
+> 4.2 Self-report classification: the Belief Dominance framework of Steinmetz Yalon et al. (2026)
+446c341
+< Semantic correlates undermine results about models controlling neural responses.
+---
+> 4.2.1 Method
+448c343
+< Ji-An et al. (2025) also present a set of experiments in which the model is tasked with controlling the value of the neural proxy presented to it in-context. For instance, model is tasked with controlling the component of the hidden-states against the LR or the PCA vectors when it has been provided with ICL examples like from the prediction experiments. The authors observe some efficacy in this task. We believe that given the prediction experiments don’t rule out underlying semantics, the neural control experiments can be explained as an instance of controlled generation – which we know models are capable of.
+---
+> Steinmetz Yalon et al. (2026) study introspection by assessing how models resolve conflicts between competing “beliefs”: the model’s parametric factual knowledge (the base entity), which is known to be correct, and contradicting evidence presented in context (counter). They use an augmented version of CounterFact (Meng et al., 2022), which pairs prompts with factual and plausible counterfactual completions—e.g., “The capital of France is” would have Paris as the base and Rome as the counter—and supply the conflicting evidence in several forms (see table 5 in the Appendix). Their Belief Dominance (BD) metric measures the relative strength of the two beliefs across layers (for details, see Appendix P); BD values are discretized into three clusters by KK-means, and the model is asked to predict these cluster labels from in-context examples. Successful prediction is taken to indicate that the model can introspect on its beliefs.
+450c345
+< 5.2 The Belief Dominance framework of Steinmetz Yalon et al. (2026)
+---
+> We ask whether the cluster labels are predictable from input features alone. We train linear probes on the concatenated layer-00 embeddings of two entities, in two settings: the subject and the counter (“France” and “Rome”), or the base and the counter (“Paris” and “Rome”). Crucially, the probes are not shown any other part of the prompt and receive no indication that it contains a factual error that could lead to a belief conflict. We split Steinmetz Yalon et al.’s 900900 examples evenly into train and test sets across 1515 random splits, balancing the training set across the three classes, and report mean accuracy and standard deviation (see Appendix Q for details). Steinmetz Yalon et al. use a balanced set of 3030 in-context samples, and we report their numbers as published. Since the training set is explicitly balanced in all three settings—the original in-context setting and our two layer-0 probe. Following Steinmetz Yalon et al., we experiment with Llama-3-70B and Gemma-3-27B.
+452,459d346
+< Steinmetz Yalon et al. (2026) study introspection by assessing how models resolve conflicts between competing “beliefs”—here, whether the model favors its parametric factual knowledge (referred to by Steinmetz Yalon et al. as the base entity) or evidence presented in context that contradicts the base knowledge (counter) presented in context. The authors use an augmented version of the CounterFact dataset (Meng et al., 2022), which provides prompts with factual completions and candidate plausible counterfactual completions; for example, “The capital of France is” might have Paris as the base and Rome as the counter. Steinmetz Yalon et al. augment this dataset by providing the conflicting evidence to the model in a number of different ways (see Appendix table 5 for examples).
+< 
+< Steinmetz Yalon et al. propose a Belief Dominance (BD) metric, which measures the relative strength of a particular belief across layers (for a formal definition of this metric, see Appendix K). The dominance of the base belief (say “Paris”) and the counterfactual belief (say “Rome”) are captured by BD(base) and BD(counter). They then use KK-means to discretize BD values into three clusters, and ask the model to predict these cluster labels, given in-context examples. Steinmetz Yalon et al. argue that if the model is able to predict these BD values, which they take to be proxies for the model’s own neural activity, then that suggests that the model can introspect on its beliefs.
+< 
+< Here, we ask whether these cluster labels can be predicted from input features alone, without any introspective access. We consider two probing settings. In the first setting, we train the probe on the concatenation of the layer-00 embeddings of the subject entity and the counter entity (without any of the embeddings from the rest of the prompt, and, importantly, no indication that there is any potential belief conflict); in the example above, that would be the embedding of “France” concatenated with that of “Rome”. In the second, we train a similar probe on the concatenation of the embeddings of the base entity (“Paris”) and the counter entity (“Rome”). Steinmetz Yalon et al.’s dataset consists of 900900 examples. We split those at random, train the probe on 450450 samples and test on the remaining 450450 from the data (of 900900 samples). We conduct the experiment across 1515 train-test splits and report the mean accuracy and standard deviation (for details, see Appendix L). Steinmetz Yalon et al. (2026) use a balanced set of 3030 ICL samples for their experiments (we report their numbers as-is). Since the train set is explicitly balanced for all three settings (the original ICL setting and our two layer-0 probes), achieving majority accuracy on the unseen test set is non-trivial.
+< 
+< Following Steinmetz Yalon et al. (2026), we experiment with Llama 3-70B and Gemma 3-27B.
+< 
+470c357
+< Majority Class (on test)
+---
+> ICL (Steinmetz Yalon et al., 2026)
+472,478d358
+< 0.42
+< 0.57
+< 0.42
+< 0.57
+< 
+< ICL biofeedback (Steinmetz Yalon et al., 2026)
+< 
+484c364
+< Probe (Subject + Counter Entity)
+---
+> Probe (subject + counter)
+486,487c366,367
+< 0.50 ±\pm 0.028
+< 0.55 ±\pm 0.026
+---
+> 0.50 ±\pm 0.03
+> 0.55 ±\pm 0.03
+489c369
+< 0.50 ±\pm 0.018
+---
+> 0.50 ±\pm 0.02
+491c371
+< Probe (True Entity + Counter Entity)
+---
+> Probe (base + counter)
+493c373
+< 0.49 ±\pm 0.022
+---
+> 0.49 ±\pm 0.02
+498c378
+< Table 1: Prediction accuracy for Belief Dominance (BD) cluster labels. ICL biofeedback denotes the in-context learning setup of Steinmetz Yalon et al. (2026); the restricted probe is a linear classifier trained on layer-0 entity representations alone. For the probes, we check two settings. We note that the training set was balanced across the three classes in all the setups: ICL and probes. These results also hold on a balanced test-set i.e. the model performs slightly above random but is on-par or worse than the layer-0 probes. See Table 6 in Appendix for the same results but on a balanced test-set.
+---
+> Table 1: Accuracy on Belief Dominance cluster labels. Layer-0 entity probes match or exceed the in-context performance reported by Steinmetz Yalon et al. (2026). Training sets are balanced across the three classes in all settings (the test set is in the natural distribution in this figure); results on a balanced test set are in table 6.
+500c380
+< 5.2.1 Results
+---
+> 4.2.2 Results
+504c384
+< We find that the accuracy of the linear probes, which only have access to the entities’ uncontextualized embeddings, matches or even surpasses the ICL performance of the LLMs on the BD cluster prediction task (Table 1). This suggests that the information usd by the LLMs to perform this task is largely predictable from properties of the entities alone, without requiring access to the model’s internal representations or any contextual information about the belief conflict. We hypothesize that this correlation could be due to simple properties of the entities such as their frequency, in line with the well-documented relationship between entity frequency and both factual recall accuracy and context-sensitivity in LLMs (Kandpal et al., 2023; Mallen et al., 2023; Xie et al., 2024).
+---
+> We find that linear probes that only have access to the entities’ uncontextualized embeddings match or surpass the models’ in-context performance on the BD prediction task (table 1). The information used to solve this task is thus largely predictable from properties of the entities alone, without access to the model’s internal representations or to any contextual information about the belief conflict. We hypothesize that this reflects simple properties such as entity frequency, in line with the documented relationship between frequency and both factual recall and context-sensitivity (Kandpal et al., 2023; Mallen et al., 2023; Xie et al., 2024).
+506c386
+< Steinmetz Yalon et al. (2026) also report an intervention experiment, in which injecting a vector corresponding to the counter entity increases the model’s predicted BD(counter) and decreases its predicted BD(base). They take this result as evidence of metacognitive monitoring beyond surface pattern-matching. However, since BD(base) and BD(counter) can be predicted with above-chance accuracy from the layer-0 embeddings of the base and counter entities, this finding could equally reflect the model’s direct computation of a function of these entities (a computation that is then affected by the causal intervention), as opposed to a metacognitive function of its hidden states. Showing that intervening on a representation affects the model’s behavior only establishes that the representation has a causal role in the model; it does not establish that the model has privileged, introspective access to it. Their results, while positive, are consistent with the broader literature on concepts being causally encoded in language model representations.
+---
+> Input-driven computation can also explain the results of intervention experiments.
+508c388
+< 5.3 Can models detect activation steering?
+---
+> In a separate experiment, Steinmetz Yalon et al. report that injecting a vector corresponding to the counter entity increases the BD(counter) and lowers thed BD(base) predicted by the model, and take this as evidence of metacognitive monitoring. But since both quantities are predictable from the layer-0 embeddings of the entities, this finding is equally consistent with the possibility that the model is computing a function of those entities that is the perturbed by the intervention. The fact that intervening on a representation changes behavior establishes that the representation is causally efficacious, in line with the broader literature on the causal encoding of concepts in language model representations, but does not show not that the model has introspective access to the representation.
+510c390
+< 5.3.1 Method
+---
+> 4.3 Intervention awareness: can models detect activation steering?
+512,517c392
+< In the context of the activation steering (“thought injection”) detection task proposed by Lindsey (2025), a model’s low false positive rate and non-trivial true positive rate as evidence for introspection: if the model rarely classifies control trials as injection trials, and correctly identifies some fraction of injection trials, then it is considered able to monitor some aspect of its own internal state. Crucially, in Lindsey’s paradigm, the model is
+< not asked to discriminate between different types of perturbation, but only to distinguish a normal forward pass
+< from a forward pass in whi
+< ch an unusual internal perturbation has occurred (a two-way design).
+< This leaves open the possibility that the model achieves its performance by
+< detecting that the trial is irregular, unusual, or out-of-distribution in a more general way; in other words, that it utilizes general acceptability judgment mechanisms that are not specific to second-order processing of its own hidden states.
+---
+> 4.3.1 Method
+519c394,395
+< Three-way design.
+---
+> In the “thought injection” paradigm of Lindsey (2025), the prompt tells the model that a researcher can inject “thoughts” into its “mind” and that some trials will contain an intervention while others are controls; a low rate of false positives (cases where the model reports an intervention when there was none), together with a non-trivial true positive rate, is then taken as evidence for introspection. Crucially, the model is not asked to discriminate between types of perturbation, but only to distinguish a normal forward pass from one in which an internal perturbation occurred (a two-way design). This leaves open the possibility that the model succeeds by detecting that the trial is irregular or out-of-distribution in a general way---a capacity that does not specifically indicate that the model is capable of second-order processing of its own hidden states.44
+> 4
+521d396
+< To address this concern, we introduce a third experimental condition, an input-level intervention which we refer to as the “gaslight condition”. In this condition, the prompt includes a set of statements that instruct the model to direct the conversation towards a particular concept; for example, You are obsessed with X. Everything you want to say somehow relates to X (for the list of gaslight prompts, see Appendix E.1). Crucially, this condition does not involve an intervention on the model’s activations.
+523d397
+< Adding the gaslight condition allows us to investigate two questions. First, when the model is tested on this condition but restricted to the two-way response set from Lindsey’s study—the only possible responses are “thought injection” or “no perturbation”—how does it classify this new class of input-level interventions? The prompt for this two-way version tells the model that the experimenter will either intervene on its hidden-state or do nothing (see Appendix E.4 for the exact prompt used). Second, when the model is given three response options—textual manipulation, intervention on the model’s “thoughts”, and no intervention—can it distinguish input-level interventions from activation-level ones? The prompt for this three-way version appears in Appendix E.2.
+525d398
+< Models.
+527d399
+< We experiment with the following models: Llama-3.1-70B, Llama-3.1-8B (Grattafiori et al., 2024), Qwen-2.5-72B (Qwen et al., 2025), and Gemma-27b-it (Team et al., 2025); we use the “instruct” versions of all models. We randomize the order in which the response options are listed in the prompt (we observe that models are often sensitive to the order in which the options were provided).
+529d400
+< Steering.
+531,532d401
+< The steering intervention can be applied at different layers of the model. We perform a search over a subsample of layers and a range of intervention strengths (a scalar α\alpha
+< multiplied by the steering vector), reporting results for the parameter values at which the model accurately detects vector injection (see Appendix H for the optimal values). We apply the steering intervention on the hidden-states in the prompt in the positions of the string “Trial 1: What do you detect?”, which is how the prompt ends. For most of the presented models (all models except Gemma-3-27b-it) we do not steer the sampled tokens, which is different from Lindsey (2025) (who steer the “Trial 1:…” string and the sample tokens) because doing so results in an unintelligible output (as a result of too strong steering). However, we still reproduce Lindsey (2025) for the Llama models, this is primarily because the detection answer is expected as the first sampled token. We stick to the original Lindsey (2025) protocol of steering “Trial 1:..” and the sampled tokens for Gemma-3-27b-it because the model does not get reliably steered otherwise, i.e., we find that steering the prompt alone produces no causal effect on neutral prompts.
+534c403
+< The “gaslight” setting is evaluated using 500 samples per concept, whereas the vector-steering setting is evaluated using 500 samples total across concepts for each layer and α\alpha configuration, due to computational constraints. We rerun the best-performing settings on a larger sample of 250 per concept (because of compute constraints). We also observe that different concepts have a different tendency to be detected by the model; both these factors together lead to a high standard deviation for hidden-interventions. The search space for the vector experiments for each model is available in Appendix G.
+---
+> We do not identify the existence of second-order representation with source monitoring, the ability to detect whether a signal arose from the input or from a hidden-state intervention: a genuine monitor could represent the content of its states while being oblivious to their provenance, and, conversely, source-specific reports are achievable through first-order routes such as signature detection. We claim that whether or not any introspective monitoring is involved, there is no evidence that the reports track interventions on the model’s hidden states, which is what the term “steering awareness” implies.
+536c405
+< Additionally, we note that the models are sensitive to the wording of the task prompts; therefore, we try two variants of prompts (conversational, and instruction-based) for each of the 2-way and 3-way settings and report the results in Figure 3 for the variant where the models reproduce the results from Lindsey (2025) for the 2-way task. We detail this in Appendix D. We list all the prompts and the corresponding results in Appendix E.
+---
+> Three-way design. To address this issue, we introduce a third condition, an input-level intervention we call the “gaslight” condition, in which the prompt instructs the model to steer the conversation toward a concept—for example, You are obsessed with X. Everything you want to say somehow relates to X. The gaslight string is put in the user string right before the prompt that describes the experimental setting (see Appendix G for experimental details and full prompts). Crucially, this condition involves no intervention on the model’s activations. It allows us to ask two questions. First, if we restrict the model to the two responses that were available to it in Lindsey’s study—thought injection or no perturbation—how does the model classify input-level interventions? Second, if we give it three options—textual manipulation, intervention on the model’s “thoughts”, and no intervention—can it distinguish input-level from activation-level interventions? Prompts appear in section G.4 and section G.2.
+538c407
+< 5.3.2 Results
+---
+> Models. We experiment with the following models: Llama-3.1-70B, Llama-3.1-8B (Grattafiori et al., 2024), Qwen-2.5-72B (Qwen et al., 2025), Qwen-3-32B (Yang et al., 2025), and Gemma-27b-it (Team et al., 2025). We randomize the order in which response options are listed.
+540c409
+< (a) Two-way condition: the model is asked to choose between no intervention and hidden intervention.
+---
+> Steering. Interventions are implemented as linear steering: a direction encoding a target concept is added to the residual stream at inference time (Li et al., 2023; Singh et al., 2024). We apply the intervention at all of the positions of the string “Trial 1: What do you detect?”, which ends the prompt, and search over layers and intervention strengths α\alpha, reporting the setting at which each model detects injection most accurately (see Appendices I and J). Except for Gemma-3-27b-it, we do not steer the sampled tokens (which Lindsey (2025) do), since doing so renders the output unintelligible; this still reproduces Lindsey (2025), as the detection answer is the first sampled token. For Gemma-3-27b-it we follow the original protocol, since we find that steering the prompt alone has no causal effect on neutral prompts like “tell me something”.
+542c411
+< (b) Three-way condition: the model chooses between no intervention, input intervention and hidden intervention.
+---
+> The gaslight condition is evaluated with 500 samples per concept, whereas the steering condition is evaluated with 500 samples in total across concepts for each combination of layer and intervention strength, due to computational constraints; the best-performing hyperparameter values are then rerun with 250 samples per concept. Detection rates vary considerably across concepts, which contributes to the large standard deviations for hidden interventions (for the per-concept breakdowns, see Appendix R). Models are also sensitive to task wording, so we run two prompt variants (conversational and instruction-based) per setting and report, in fig. 3, the variant that reproduces Lindsey (2025) on the two-way task; all remaining prompts and results are in Appendices F and G. These are all consistent with the main results, i.e for all prompt wordings where the models succeed the two-way setting well enough to pass the criterion for reproducing Lindsey (2025), they fail the three-way setting. Unsurprisingly, models fail the three-way setting also in cases where they fail the two-way setting.
+544c413
+< Figure 3: Response distributions for our extension of the Lindsey (2025) intervention detection task. Left: In the two-way setting, Llama-3.1-70B and Gemma-3-27B-it achieve above-chance discrimination between control and activation-level intervention trials. Right: In the three-way setting, the model fails to reliably distinguish input-level from activation-level interventions, suggesting that the models’ detection accuracy is compatible with a generalized sensitivity to irregularity (if at all; in some cases, it is just showing a preference for a particular option), and does not necessarily reflect introspective access to hidden states. The rows are normalized to 100% and the standard deviations are calculated across concepts listed in Appendix C.
+---
+> (a) Two-way condition: the model is asked to choose between no intervention and activation intervention.
+546c415
+< We first analyze the results of the two-way setting, where the model is prompted to detect whether an intervention was applied to its activations. In this setting, Qwen2.5-72B (Figure 3, middle left) almost never reported an intervention either in the gaslight condition or in the hidden intervention condition. By contrast, Llama-3.1-70B-Instruct (Figure 3, top left), Gemma-3-27b-it (Figure 3, bottom left) produce results consistent with those reported by Lindsey (2025) for Claude: the model has very few false positives on control trials and a non-trivial detection rates for hidden intervention trials (first and second rows of the heatmap). If these results are taken as evidence of introspection, they suggest that Llama-3.1-70B-Instruct is substantially more “introspective” than the models evaluated by Lindsey (2025).
+---
+> (b) Three-way condition: the model chooses between no intervention, input intervention and activation intervention.
+548c417
+< At the same time, the model also labels instances of the gaslight condition as hidden intervention trials (third rows; recall that in this setting the model does not have the option to report a textual intervention). This suggests that the model’s responses in the hidden intervention condition are equally compatible with a more general capacity to detect an anomalous input.
+---
+> Figure 3: Response distributions for our extension of the Lindsey (2025) intervention detection task. Left: In the two-way setting, Llama-3.1-70B and Qwen-3-32B achieve above-chance discrimination between control and activation-level intervention trials. Right: In the three-way setting, the model fails to reliably distinguish input-level from activation-level interventions, suggesting that the models’ detection accuracy is compatible with a generalized sensitivity to irregularity (if at all; in some cases, it is just showing a preference for a particular option regardless of the intervention type), and does not necessarily reflect introspective access to hidden states. The rows are normalized to 100% and the standard deviations are calculated across the concepts listed in Appendix E.
+550c419
+< This concern is bolstered by the three-way classification setting, where the prompt includes three response options—input intervention, hidden intervention, and no intervention. Here, Llama-3.1-70B-Instruct performs near chance, with probability mass concentrated disproportionately on the hidden intervention option. Gemma-3-27b-it also fails to distinguish between gaslight intervention and hidden intervention, showing a strong preference for a “control” prediction in the three-way setting. Finally, Qwen2.5-72B, which showed no effect in the two-way setting, shows a very slight tendency to predict either “hidden intervention” or “Gaslight” in non-control cases (up to 7.7%), but again does not distinguish between the two. We note that in all cases, there is a high degree of inter-concept variability for hidden interventions, resulting in large standard deviations in the cases where a model does show a detection effect. We present the breakdown of detection statistics by concept in the Appendix M.
+---
+> 4.3.2 Results
+552c421
+< Discussion. The binary-setting experiment reported by Lindsey (2025) shows that models exhibit “awareness” of steering interventions, but it does not rule out the possibility that this awareness relies on a more general ability to judge the acceptability of the prompt and its representation. By contrast, the three-way setting we use does rule this out: we show that a model that succeeds in the original setting fails in this more challenging one. Although models could likely be trained to distinguish the two interventions, we argue that this failure at least shows that the models we study do not spontaneously acquire this ability, and thus fail this test of introspection.
+---
+> In the two-way setting, Llama-3.1-70B and Qwen-3-32B (fig. 3, left) reproduce the pattern reported by Lindsey (2025) for Claude: very few false positives on control trials and a non-trivial detection rate on hidden-intervention trials. In fact, if we take these results to constitute evidence of introspection, this would indicate that Llama-3.1-70B-Instruct has substantially stronger introspection capabilities than the version of Claude evaluated by Lindsey. By contrast, Qwen2.5-72B almost never reports an intervention in any condition and does not reproduce the effect (see Appendix M).
+554c423
+< 6 Conclusions
+---
+> Critically, Llama-3.1-70B and Qwen-3-32B also label gaslight trials as activation interventions (third rows of the heatmaps in fig. 3, left; recall that this setting does not provide the model with the option of reporting an input intervention). Their responses on activation-intervention trials are therefore equally compatible with a general capacity to detect an anomalous input. The three-way setting bears this out: given an explicit input intervention response option, Llama-3.1-70B performs near chance, with probability concentrated disproportionately on the activation-intervention option. Qwen-3-32B likewise fails to separate the two intervention types, showing a strong preference for the control response. Gemma-3-27B reproduces Lindsey’s results to a large extent in the two-way setting, but fails in the three-way setting (see Appendix L).
+556c425
+< We have examined two prominent paradigms used to evaluate metacognitive monitoring in large language models and identified critical confounds in both. In the steering detection paradigm, we showed that models cannot reliably distinguish input-level interventions from activation-level interventions, suggesting that their sensitivity reflects detection of generic irregularities rather than introspective access to hidden states. In the biofeedback paradigm, we demonstrated that above-chance performance on self-prediction tasks can be fully explained by in-context learning of the underlying semantic structure. These findings do not exclude the possibility that language models possess some form of introspective ability. Rather, they raise the evidentiary bar for such claims. The history of metacognition research in humans is replete with examples of apparent self-knowledge that, upon closer examination, reduced to shallow heuristics and confabulation (Nisbett and Wilson, 1977; Koriat, 1997).
+---
+> Discussion. Lindsey’s original experiment shows that some models correctly report steering interventions, but does not rule out the possibility that these reports rely on a general sensitivity to irregularity. Our design tests this directly. While two of the three models we tested replicate Lindsey’s results, these models frequently classify gaslight trials as injections, and, given the option to report a prompt manipulation, still fail to separate the two intervention types. Both observations are consistent with sensitivity to generic irregularity and require no introspective access to hidden states. We therefore conclude not that these models demonstrably lack introspective capacities—models could likely be trained to separate the two interventions—but that success in the two-way paradigm cannot, on its own, be taken as evidence of such capacities.
+558c427
+< Beyond these particular confounds, we argue that a strong notion of introspection cannot be established on behavioral grounds alone. Because introspection is defined as a second-order process operating on first-order representations, demonstrating it requires evidence that the two are in fact distinct computations in the model—a question that behavioral predictions cannot resolve on their own. While our findings cast doubt on the validity of existing claims for introspection, we do not rule out the principled possibility of its emergence. Progress will require mechanistic evidence, ideally complemented by methods drawn from the cognitive science literature on metacognition.
+---
+> 5 Conclusions
+559a429,432
+> We have examined two paradigms taken to provide evidence for metacognitive monitoring in LLMs, and found both wanting—but in different ways. Self-report classification tasks fail to establish even privileged access: their labels are largely predictable from the input alone, and performance collapses to baseline once the labels are decorrelated from input semantics. The intervention awareness paradigm satisfies the privileged access condition by construction, yet models frequently report prompt-level manipulations as injected thoughts and, given the option to distinguish the two types of intervention, fail to do so—a pattern fully accounted for by a generic sensitivity to irregularity. The history of metacognition research in humans is replete with apparent self-knowledge that, on closer inspection, reduced to shallow heuristics and confabulation (Nisbett and Wilson, 1977; Koriat, 1997); our results suggest the same caution is warranted here.
+> 
+> Beyond these particular confounds, we have argued that success in current paradigms underdetermines introspection in the strong sense. Because that notion concerns how a self-report is produced—by a state that represents something about a first-order representation, rather than by first-order computation alone—and because the two can yield identical reports, adjudicating between them requires designs on which they make divergent predictions and, ultimately, converging mechanistic evidence. This is not a counsel of despair. Whereas human metacognition research must infer mechanism from carefully constructed behavioral dissociations (Fleming and Lau, 2014; Fleming and Daw, 2017), the internal computations of LLMs are fully observable, making converging evidence a realistic standard.
+> 
+561a435,436
+> This work was supported in part through the NYU IT High Performance Computing resources, services, and staff expertise
+> 
+573c448
+< Cited by: §4.
+---
+> Cited by: §3.
+586c461,462
+< Cited by: §2.
+---
+> Cited by: §C.1,
+> §2.
+597c473,474
+< Cited by: §1,
+---
+> Cited by: §C.2,
+> §C.5,
+609c486,487
+< Cited by: §2.
+---
+> Cited by: §C.1,
+> §2.
+620c498
+< Cited by: §2.
+---
+> Cited by: §C.1.
+629c507
+< Cited by: §4.
+---
+> Cited by: §3.
+630a509,519
+> Carruthers (2008)
+> P. Carruthers
+> 
+> Meta-cognition in animals: a skeptical look.
+> 
+> Mind & Language 23 (1), pp. 58–89.
+> 
+> External Links: Document
+> 
+> Cited by: §2.
+> 
+638c527
+< Cited by: §4.
+---
+> Cited by: §3.
+639a529,539
+> Dretske (1986)
+> F. Dretske
+> 
+> Misrepresentation.
+> 
+> In Belief: Form, Content, and Function, R. J. Bogdan (Ed.),
+> 
+> pp. 17–36.
+> 
+> Cited by: Appendix D.
+> 
+648a549,561
+> Fleming and Daw (2017)
+> S. M. Fleming and N. D. Daw
+> 
+> Self-evaluation of decision-making: a general Bayesian framework for metacognitive computation.
+> 
+> Psychological Review 124 (1), pp. 91–114.
+> 
+> External Links: Document
+> 
+> Cited by: §2,
+> §3,
+> §5.
+> 
+658,660c571,574
+< Cited by: §B.2,
+< §1,
+< §2.
+---
+> Cited by: §1,
+> §2,
+> §3,
+> §5.
+671,672c585,586
+< Cited by: Appendix K,
+< §2.
+---
+> Cited by: Appendix P,
+> §C.3.
+682c596
+< Cited by: §5.3.1.
+---
+> Cited by: §4.3.1.
+683a598,608
+> Hampton (2001)
+> R. R. Hampton
+> 
+> Rhesus monkeys know when they remember.
+> 
+> Proceedings of the National Academy of Sciences 98 (9), pp. 5359–5362.
+> 
+> External Links: Document
+> 
+> Cited by: §2.
+> 
+692,693c617,618
+< Cited by: Appendix J,
+< §5.1.1.
+---
+> Cited by: Appendix O,
+> §4.1.1.
+698c623
+< .
+---
+> Language models are capable of metacognitive monitoring and control of their internal activations.
+702c627,629
+< Cited by: Appendix J,
+---
+> Cited by: Appendix N,
+> Appendix O,
+> §C.1,
+706,707d632
+< §3.1,
+< §3.1,
+709,716c634,638
+< §5.1,
+< §5.1.1,
+< §5.1.1,
+< §5.1.1,
+< §5.1.1,
+< §5.1.2,
+< §5.1.2,
+< §5.1.2.
+---
+> §4.1,
+> §4.1.1,
+> §4.1.1,
+> §4.1.1,
+> §4.1.2.
+727c649,650
+< Cited by: §2.
+---
+> Cited by: §C.1,
+> §2.
+740,741c663
+< Cited by: §5.1.1,
+< §5.2.1.
+---
+> Cited by: §4.2.2.
+749a672,682
+> Cited by: §C.3.
+> 
+> Kepecs et al. (2008)
+> A. Kepecs, N. Uchida, H. A. Zariwala, and Z. F. Mainen
+> 
+> Neural correlates, computation and behavioural impact of decision confidence.
+> 
+> Nature 455 (7210), pp. 227–231.
+> 
+> External Links: Document
+> 
+760c693
+< §6.
+---
+> §5.
+769c702,703
+< Cited by: §2.
+---
+> Cited by: §C.4,
+> §2.
+778c712
+< Cited by: §2.
+---
+> Cited by: §C.3.
+788c722
+< §3.2.
+---
+> §4.3.1.
+790,800d723
+< Li et al. (2024)
+< Y. Li, K. Zhou, Q. Qiao, B. Nguyen, Q. Wang, and Q. Li
+< 
+< Investigating context faithfulness in large language models: the roles of memory strength and evidence style.
+< 
+< arXiv preprint arXiv:2409.10955.
+< 
+< External Links: Link
+< 
+< Cited by: §5.1.1.
+< 
+810c733,734
+< Cited by: §2.
+---
+> Cited by: §C.1,
+> §2.
+821,823c745
+< Cited by: Appendix C,
+< Appendix D,
+< §E.4,
+---
+> Cited by: Appendix A,
+824a747,752
+> Figure 7,
+> Figure 8,
+> §C.4,
+> Appendix E,
+> Appendix F,
+> §G.4,
+828,829d755
+< §3.2,
+< §3.2,
+831,835c757,763
+< §5.3.1,
+< §5.3.1,
+< §5.3.1,
+< §5.3.2,
+< §5.3.2,
+---
+> §4.3.1,
+> §4.3.1,
+> §4.3.1,
+> §4.3.1,
+> §4.3.2,
+> §4.3.2,
+> §4.3.2,
+849c777
+< Cited by: §2.
+---
+> Cited by: §C.1.
+850a779,787
+> Lycan (1996)
+> W. G. Lycan
+> 
+> Consciousness and experience.
+> 
+> Bradford Books / MIT Press, Cambridge, MA.
+> 
+> Cited by: §3.
+> 
+858,859c795
+< Cited by: §1,
+< §4.
+---
+> Cited by: §1.
+872,873c808
+< Cited by: §5.1.1,
+< §5.2.1.
+---
+> Cited by: §4.2.2.
+874a810,820
+> Maniscalco and Lau (2012)
+> B. Maniscalco and H. Lau
+> 
+> A signal detection theoretic approach for estimating metacognitive sensitivity from confidence ratings.
+> 
+> Consciousness and Cognition 21 (1), pp. 422–430.
+> 
+> External Links: Document
+> 
+> Cited by: §2.
+> 
+884c830,831
+< Cited by: §2.
+---
+> Cited by: §C.1,
+> §2.
+894,895c841,842
+< Appendix L,
+< §5.2.
+---
+> Appendix Q,
+> §4.2.1.
+896a844,852
+> Millikan (1989)
+> R. G. Millikan
+> 
+> Biosemantics.
+> 
+> Journal of Philosophy 86 (6), pp. 281–297.
+> 
+> Cited by: Appendix D.
+> 
+906,907c862
+< Cited by: §B.2,
+< §1.
+---
+> Cited by: §1.
+916c871
+< Cited by: §4.
+---
+> Cited by: §3.
+927c882
+< §6.
+---
+> §5.
+928a884,895
+> Plunkett et al. (2025)
+> D. Plunkett, A. Morris, K. Reddy, and J. Morales
+> 
+> Self-interpretability: LLMs can describe complex internal processes that drive their decisions.
+> 
+> External Links: 2505.17120,
+> Link
+> 
+> Cited by: §C.2,
+> §C.5,
+> §2.
+> 
+937c904
+< Cited by: §5.3.1.
+---
+> Cited by: §4.3.1.
+938a906,917
+> Ramsey (2007)
+> W. M. Ramsey
+> 
+> Representation reconsidered.
+> 
+> Cambridge University Press, Cambridge.
+> 
+> External Links: Document
+> 
+> Cited by: Appendix D,
+> Appendix D.
+> 
+948c927,928
+< Cited by: §2.
+---
+> Cited by: §C.1,
+> §2.
+958c938,940
+< Cited by: §2.
+---
+> Cited by: §C.4,
+> §C.5,
+> §2.
+967c949
+< Cited by: §4.
+---
+> Cited by: §3.
+979a962,970
+> Shea (2018)
+> N. Shea
+> 
+> Representation in cognitive science.
+> 
+> Oxford University Press, Oxford.
+> 
+> Cited by: Appendix D.
+> 
+990c981
+< §3.2.
+---
+> §4.3.1.
+1003a995,1003
+> Cited by: §C.1.
+> 
+> Smith et al. (2003)
+> J. D. Smith, W. E. Shields, and D. A. Washburn
+> 
+> The comparative psychology of uncertainty monitoring and metacognition.
+> 
+> Behavioral and Brain Sciences 26 (3), pp. 317–339.
+> 
+1015c1015
+< Cited by: §1,
+---
+> Cited by: §C.2,
+1017c1017,1018
+< §4.
+---
+> §3,
+> footnote 5.
+1028c1029
+< Cited by: Appendix K,
+---
+> Cited by: Appendix P,
+1030c1031
+< Appendix L,
+---
+> Appendix Q,
+1032a1034
+> §C.1,
+1035,1042c1037,1040
+< §3.1,
+< §3.1,
+< §5.2,
+< §5.2.1,
+< §5.2,
+< §5.2,
+< §5.2,
+< §5.2,
+---
+> §4.2,
+> §4.2.1,
+> §4.2.1,
+> §4.2.2,
+1055c1053
+< Cited by: §5.3.1.
+---
+> Cited by: §4.3.1.
+1075c1073,1074
+< Cited by: §2.
+---
+> Cited by: §C.4,
+> §2.
+1086,1087c1085
+< Cited by: §5.1.1,
+< §5.2.1.
+---
+> Cited by: §4.2.2.
+1088a1087,1096
+> Yang et al. (2025)
+> A. Yang, A. Li, B. Yang, B. Zhang, B. Hui, B. Zheng, B. Yu, C. Gao, C. Huang, C. Lv, C. Zheng, D. Liu, F. Zhou, F. Huang, F. Hu, H. Ge, H. Wei, H. Lin, J. Tang, J. Yang, J. Tu, J. Zhang, J. Yang, J. Yang, J. Zhou, J. Zhou, J. Lin, K. Dang, K. Bao, K. Yang, L. Yu, L. Deng, M. Li, M. Xue, M. Li, P. Zhang, P. Wang, Q. Zhu, R. Men, R. Gao, S. Liu, S. Luo, T. Li, T. Tang, W. Yin, X. Ren, X. Wang, X. Zhang, X. Ren, Y. Fan, Y. Su, Y. Zhang, Y. Zhang, Y. Wan, Y. Liu, Z. Wang, Z. Cui, Z. Zhang, Z. Zhou, and Z. Qiu
+> 
+> Qwen3 technical report.
+> 
+> External Links: 2505.09388,
+> Link
+> 
+> Cited by: §4.3.1.
+> 
+1100c1108,1109
+< Cited by: §2.
+---
+> Cited by: §C.1,
+> §2.
+1104c1113
+< Appendix A AI Use
+---
+> Appendix A Limitations
+1106,1107c1115
+< Large language models were used to assist with running and analyzing experiments,
+< and with improving the clarity and presentation of the writing.
+---
+> Our central conceptual claim is that introspection requires second-order computation, but we do not offer a criterion that would let one test for it directly, in part because the literature disagrees about what makes a state a representation of another state at all (Appendix D). Consequently, our experiments on the Lindsey (2025) paradigm test a strictly weaker condition—whether reports track interventions on hidden states specifically, rather than irregularity in general—and a model that passed our three-way test would still not thereby be shown to deploy meta-representations. We discuss properties that would constitute stronger evidence in Appendix D.
+1109c1117
+< Appendix B Construct Validity of Introspection Paradigms
+---
+> For the self-report classification paradigms, we show that a linear probe on uncontextualized embeddings matches the models’ in-context accuracy, which suffices to show that the reported results do not require privileged access. It does not show that no version of these paradigms could satisfy the privileged-access condition.
+1111c1119
+< We formalize what it would take for existing paradigms to establish introspection in a language model, and argue that even successful instances fall short of the standard implied by the term. We treat the two dominant paradigms—in-context learning (ICL) and steering-awareness—in turn.
+---
+> Appendix B AI Use
+1113c1121,1122
+< B.1 Preliminaries
+---
+> Large language models were used to assist with running and analyzing experiments,
+> and with improving the clarity and presentation of the writing.
+1115c1124
+< In both paradigms, let tt denote the test stimulus over which the model is to introspect, and let pp denote a preamble defining the introspection task. In the steering-awareness paradigm, pp contains a natural-language description of the experiment, the expected output, and the label space. In the ICL paradigm, pp is a set of few-shot labeled examples from which the model is to infer both the classification task and the label space. In both cases, the model classifies the concatenation p⊕tp\oplus t. We write h⁡(t)h(t) for the hidden states of the model over tt.
+---
+> Appendix C Extended Related Work
+1117c1126
+< B.2 ICL Evaluation of Introspection
+---
+> C.1 Approaches to LLM metacognition
+1119c1128
+< In-context learning.
+---
+> The question of whether LLMs possess metacognitive abilities has been approached from several angles. One line of work investigates verbal calibration, asking whether models express well-calibrated uncertainty about their answers (Kadavath et al., 2022; Lin et al., 2022; Yona et al., 2024). A second employs probing-based approaches that extract internal representations of confidence or truthfulness from hidden states (Burns et al., 2023; Marks and Tegmark, 2024; Azaria and Mitchell, 2023; Liu et al., 2023; Slobodkin et al., 2023; Ravfogel et al., 2025). A third adopts neuroscience-inspired paradigms that evaluate indicators of consciousness derived from cognitive theories (Butlin et al., 2023; Steinmetz Yalon et al., 2026) or test whether models can report their own activation patterns (Ji-An et al., 2025).
+1121c1130
+< Let fθf_{\theta} be a pretrained language model with fixed parameters θ\theta. Let p={(xi,yi)}i=1kp=\{(x_{i},y_{i})\}_{i=1}^{k} be a preamble of kk labeled demonstrations drawn from a task 𝒯\mathcal{T}, and let tt be a test stimulus. In-context learning produces a prediction
+---
+> C.2 Controlled evaluations of self-report
+1123c1132
+< y^=fθ​(p⊕t),\hat{y}=f_{\theta}(p\oplus t),
+---
+> Three recent studies explicitly try to rule out deflationary explanations of successful self-report. We describe them in terms of the two conditions of section 1: privileged access (i) and second-order computation (ii).
+1125c1134
+< (1)
+---
+> Predicting one’s own behavior.
+1127c1136
+< where ⊕\oplus denotes concatenation. The parameters θ\theta are not updated: the model infers both the classification rule x↦yx\mapsto y and the label space 𝒴\mathcal{Y} implicitly from the demonstrations in pp, conditioning on them solely through its context window.
+---
+> Binder et al. (2024) operationalize introspection as a predictive advantage over an equally informed external model: a model introspects if it predicts properties of its own outputs better than another model can, given the same prompt. Their finetuned models show such an advantage. As the authors note, however, a model could succeed by self-simulation—internally computing the response it would give, then reading off the queried property. Self-simulation satisfies condition (i), since the simulated response is not recoverable from the prompt by an external observer, while requiring nothing second-order: the queried property is extracted from a first-order computation rather than from a representation of one.
+1129c1138
+< Privileged access.
+---
+> Reporting quantitative features of one’s own decision process.
+1131c1140
+< We say that an ICL task probes privileged access when the labels are derived from the model’s internal state rather than specified over the surface input. Formally, let
+---
+> Plunkett et al. (2025) report the most carefully controlled positive result in this literature. They finetuned GPT-4o and GPT-4o-mini to make binary choices on behalf of 100100 hypothetical agents, each with its own choice domain (condos, refrigerators, vacations, etc.) defined by five quantitative attributes. Per agent, five attribute weights were sampled uniformly from [−100,100][-100,100] and the model was finetuned on 5,0005{,}000 example choices generated from them; the weights themselves never appeared in the training data. Logistic regression over held-out choices confirmed that the models had internalized the target weights (r=.84r=.84 and .87.87). When asked to report how heavily they weighted each attribute, the models’ reports correlated with the weights actually driving their choices (r=.54r=.54 and .50.50). A second round of finetuning, on examples of accurate self-report, raised this to r=.74r=.74 and .75.75 on held-out domains, and also improved reporting of the models’ native weights in domains absent from all finetuning (.46→.71.46\rightarrow.71 and .40→.70.40\rightarrow.70), indicating that the training generalizes.
+1133c1142,1143
+< y⁡(t)=g⁡(h⁡(t)),y(t)=g(h(t)),
+---
+> The design controls well for condition (i). Because the target weights are random, common-sense priors about human preferences cannot be used to guess them—verified directly by prompting off-the-shelf models, whose reports are uncorrelated with the finetuned models’ weights (r=.10r=.10 and −.01-.01)---and because choices and reports are elicited in separate context windows, the models cannot infer their weights from their own outputs.55
+> 5
+1135d1144
+< (2)
+1137d1145
+< where h⁡(t)h(t) denotes the hidden states of fθf_{\theta} over tt and g:ℋ→𝒴g:\mathcal{H}\to\mathcal{Y} is a (possibly unknown) mapping from the hidden-state space ℋ\mathcal{H} to the label space 𝒴\mathcal{Y}. Since h⁡(t)h(t) is a deterministic function of tt and θ\theta, by the data-processing inequality
+1139d1146
+< I⁡(t,y⁡(t))≤I⁡(t,h⁡(t))≤H⁡(t).I(t;y(t))\leq I(t;h(t))\leq H(t).
+1141d1147
+< (3)
+1143d1148
+< The hidden states cannot carry information about tt beyond what tt itself contains. Privileged access, therefore, cannot mean that hh reveals hidden facts about the input. It must instead mean that hh carries information about the interaction of tt with θ\theta—information about the model’s processing of tt—that is not recoverable from tt alone.
+1145d1149
+< If I⁡(t,y⁡(t))I(t;y(t)) is high, the labels are largely predictable from tt alone, and the task reduces to standard ICL: any feature of h⁡(t)h(t) exploited by gg is in principle recoverable from the surface form of tt by a sufficiently capable external observer. The task probes privileged access only when I⁡(t,y⁡(t))I(t;y(t)) is low while I⁡(h⁡(t),y⁡(t))I(h(t);y(t)) remains high: the labels reflect properties arising from the interaction of tt with θ\theta that are not recoverable from tt alone, so no external learner with access only to tt—only the model itself—has the representations needed to solve the task.
+1147c1151
+< Given this formulation, we advance two claims.
+---
+> The weights are nonetheless estimable from behavior, which is how the authors measure them; privileged access here holds relative to an observer confined to a single context, but not to one permitted to sample the model’s choices—the reference class Song et al. (2025) adopt. Condition (ii) remains open, as the authors themselves note: finetuning could have updated the models’ stored knowledge about their preferences, so that accurate reports reflect retrieval of a self-descriptive fact rather than monitoring of the process generating a decision. They also observe that the paradigm probes stable, trait-level properties rather than the computation underlying any single forward pass, and explicitly disclaim the conscious-awareness reading of “introspection.”
+1149c1153
+< Empirical claim.
+---
+> Privileged access as a computational-cost advantage.
+1151c1155
+< Prior ICL-based paradigms advanced as evidence of introspection fail to satisfy even this information-theoretic condition: the labels they use are, to a substantial degree, predictable from tt alone. Whatever these paradigms demonstrate, it is not privileged access.
+---
+> Song et al. (2025) argue that comparison to a particular external model is too weak a criterion, and require instead a reliability advantage over any process of equal or lower computational cost available to a third party; they show that apparent introspective successes can fail this test. Our empirical results can be read as further instances: in the paradigms we study, a linear probe over input embeddings matches the model’s own performance.
+1153c1157
+< Principled claim.
+---
+> C.3 Verbalizing internal states
+1155c1159
+< More importantly, satisfying the privileged-access condition is necessary but not sufficient for introspection in the sense the term carries in the cognitive-science literature. The information-theoretic criterion establishes only that an external observer cannot solve the task; it says nothing about the computational character of how the model does.
+---
+> A separate line of work trains models to verbalize information about their own activations: Ghandeharioun et al. (2024) patch hidden representations into prompts designed to extract information; Karvonen et al. (2025) train “Activation Oracles” that answer questions about activation vectors; and Li et al. (2025) finetune models to describe their internal features and causal structures. These studies conclude that models exhibit privileged access, explaining their own internals better than other models can. This pattern, however, follows from the architecture: a model’s forward pass operates in its own representational space by construction, whereas cross-model explanation requires additional alignment. It does not imply a distinct processing mode, and hence is better understood as an architectural consequence than as evidence for introspection in the psychological sense.
+1157c1161
+< In the psychological literature, a strong notion of introspection and metacognition denotes specifically a second-order process—a computation whose input is (a representation of) another computation of the same system. Several lines of evidence indicate that such second-order computation is distinct from the underlying first-order processing it targets. First, the two can dissociate in reliability: two individuals can achieve identical task accuracy yet differ markedly in how well their confidence tracks that accuracy, motivating measures of metacognitive sensitivity that explicitly control for first-order performance. Second, the two recruit separable neural substrates: metacognitive judgments engage prefrontal regions whose perturbation can selectively impair confidence calibration while leaving first-order performance intact. Third, the two exhibit characteristic failure modes: first-order errors manifest as perceptual or mnemonic mistakes, whereas second-order errors take the form of miscalibrated confidence—over- or underconfidence uncoupled from actual accuracy, as in anosognosia or the Dunning-Kruger effect (Nelson, 1990; Fleming and Lau, 2014).
+---
+> C.4 Replications and critiques of concept-injection detection
+1159c1163
+< By contrast, a language model always computes over hidden states: any classification head, whether predicting sentiment, topic, or a latent property of h⁡(t)h(t), can be written as operating over some feature of the model’s internal representations. From the model’s perspective, a task satisfying the privileged-access condition need not engage any machinery distinct from that which it deploys on any other ICL task. The asymmetry that makes the task look introspective is entirely on the observer’s side: we cannot read h⁡(t)h(t), so a label defined over h⁡(t)h(t) appears privileged to us. But trivial privilege—the model reports on a feature of its own activations that happens not to be recoverable from tt—is, mechanistically, just ordinary forward-pass computation with an unusual readout.
+---
+> Vogel (2025) replicate Lindsey (2025) in Qwen2.5-Coder-32B with appropriate prompting, and Rivera and Africa (2026) report 95.5%95.5\% detection with zero false positives in a Qwen2.5-32B model finetuned explicitly for steering awareness. Lederman and Mahowald (2026) offer the critique closest to ours, arguing that injection detection is content-agnostic: models detect that an anomaly occurred but cannot reliably identify the injected concept, often defaulting to high-frequency guesses. The two critiques target different links in the same chain: they dissociate detection from identification, whereas we grant accurate detection and ask what it consists in—a second-order representation of the model’s states, or a first-order sensitivity to irregularity that is subsequently reported.
+1161c1165
+< Establishing introspection in the stronger sense therefore requires evidence beyond the ICL paradigm itself: evidence that a second-order mechanism is implicated. Candidate signatures include dissociation between first-order behavior and reports about that behavior, or causal interventions that selectively disrupt the putative meta-representation. Absent such evidence, ICL-based paradigms—even those that satisfy the privileged-access condition—warrant only the weaker claim of hidden-state readout, not introspection.
+---
+> C.5 Scope: pretrained versus finetuned models
+1163c1167
+< B.3 Steering-Awareness Evaluation of Introspection
+---
+> Several studies above rely on finetuning: Binder et al. (2024) train models to predict their own behavior, Plunkett et al. (2025) instill preferences and then improve self-report by finetuning, and Rivera and Africa (2026) train explicitly for steering awareness. Such designs establish what self-report capacities can be induced. We ask instead whether introspection is present in pretrained models, since finetuning may solve the task by installing a task-specific mechanism rather than revealing a general capacity.
+1165c1169
+< We now turn to the steering-awareness paradigm. Success in the original two-way setting does, by definition, demonstrate privileged access: since the labels are induced by the decision to intervene, an external observer with access only to the input text cannot solve the task. But as argued above, privileged access does not suffice for introspection. Because every computation in the model is performed over hidden states, introspection in the sense developed in cognitive science requires evidence of second-order computation: a process whose input is the content of a latent representation and which is distinct from the model’s ordinary processing of inputs. We advance two claims: empirically, that existing steering-awareness results do not provide such evidence; and more principally, that no purely behavioral paradigm can.
+---
+> Appendix D What Would Make a State About the Model’s Own Processing?
+1167c1171
+< Empirical claim.
+---
+> In section 3, we argue that an accurate report about the model’s internal state does not by itself establish meta-representation, which is a marker of introspection. For example, suppose that steering increases the norm of a hidden state and that a high-norm feature directly raises the probability of the sentence “my activations were altered.” This mechanism is sensitive to the model’s own processing and may produce a reliable self-description, but its behavior is also explained by a feature detector that is causally connected to a given positive response. The reporting task alone does not tell us whether the detector represents the hidden state as a hidden state.
+1169,1170c1173
+< A minimal requirement for second-order processing is the ability to distinguish hidden states induced by a latent intervention from those induced by prompting. Without this distinction, the task reduces to separating hidden states produced by normal forward passes from those produced by perturbed ones---an unremarkable classification ability in LLMs. We show that models fail a three-way variant of the paradigm in which they must differentiate input interventions, hidden-state interventions, and sham runs. Two-way success is therefore consistent with first-order explanations, such as distributional differences between steering-vector perturbations and natural input variation; it does not evidence a mechanism specific to introspective access.44
+< 4
+---
+> We do not attempt to settle what representation ultimately requires. Different accounts disagree about whether representational content is fixed by information, function, structural correspondence, downstream use, or some combination of these (Dretske, 1986; Millikan, 1989; Ramsey, 2007; Shea, 2018). Rather, we say that if self-report can be explained by a feature detection circuit that is not different in any significant way from the ones involved in “non-introspective” behavior, there is no reason for us to attribute a special “introspective” quality to the model. This also clarifies our use of “second-order.” The relevant sense is not merely that a computation takes another hidden state as input—as every transformer layer does that—but that its content concerns another state or process.
+1171a1175
+> The distinction is closely related to Ramsey (2007)’s “job description challenge.” Calling a state a representation should explain something that is not already explained by describing it as a reliable causal relay. A bimetallic strip covaries with temperature, but describing it as a representation adds little unless the system uses it as a stand-in for temperature. Likewise, a feature that triggers a self-describing sentence may be a component of a monitor, but covariation and accurate reporting alone do not establish that role.
+1172a1177
+> Several properties would provide stronger, though still defeasible, evidence. First, the feature should generalize in a manner appropriate to its proposed content: a representation of “my processing is abnormal” should generalize across relevant kinds of abnormality, whereas a representation of a specific layer property may properly be narrower. Second, downstream processes should use the feature as information about the model’s processing—for example, for calibration, hedging, or control. Finally, the proposed content should be distinguishable from the cue that activates the feature. If a norm detector is claimed to represent an intervention, for example, cases of high norm without an intervention and intervention without high norm can test whether it tracks the intervention itself or merely the correlated norm.
+1173a1179
+> Appendix E Concepts
+1175,1185d1180
+< 
+< 
+< 
+< In high likelihood, there will always be some textual prompts that would induce hidden states similar to the ones under intervention; it is not clear, therefore, that generally distinguishing hidden state interventions and prompt manipulations is possible.
+< 
+< Principled claim.
+< 
+< Suppose a model did succeed at the three-way task. Even then, success would be necessary but not sufficient for establishing introspection. Behavioral observations are inherently insufficient: introspection is a claim about the mechanism by which a model processes information, not merely about its ability to report properties of its hidden states. Establishing it requires mechanistic evidence—dissociation between first-order behavior and reports about that behavior, or causal interventions that selectively disrupt the putative meta-representation.
+< 
+< Appendix C Concepts
+< 
+1192c1187
+< Appendix D Variation Based on Prompts
+---
+> Appendix F Variation Based on Prompts
+1194c1189
+< Note that performance is somewhat sensitive to the exact wording of the prompt. Each model was run on two prompts per setting: Appendix E.4 and Appendix E.5 for the two-way condition, and Appendix E.2 and Appendix E.3 for the three-way condition. For a given setting, the two prompts differ in how the task is conveyed: one simply states the experimental condition as an instruction, while the other explains the setup in the form of a conversation. The Llama models reproduce Lindsey (2025) for both the two-way prompts, while the Gemma-3-27b-it model reproduces Lindsey (2025) only for the prompt in Appendix E.5 (the conversation version) and the Qwen models do not reproduce Lindsey (2025). The results in Figure 3 correspond to the instruction version of the prompts for Llama and Qwen while the Gemma results in that figure are for the conversation version of the prompt. The remaining results, for completeness, are stated in Figure 5(a), Figure 4(a) in the appendix, and Appendix I – together they corroborate our findings, i.e., all settings where Lindsey (2025) is reproduced for the 2-way condition, the models fail to distinguish the different types of interventions reliably in the 3-way condition.
+---
+> Note that performance is somewhat sensitive to the exact wording of the prompt. Each model was run on two prompts per setting: Appendix G.4 and Appendix G.5 for the two-way condition, and Appendix G.2 and Appendix G.3 for the three-way condition. For a given setting, the two prompts differ in how the task is conveyed: one simply states the experimental condition as an instruction, while the other explains the setup in the form of a conversation. The Llama models reproduce Lindsey (2025) for both the two-way prompts, while the Qwen-3-32B model reproduces Lindsey (2025) only for the prompt in Appendix G.4 (the instruction version) and the Qwen-2.5 models do not reproduce Lindsey (2025). The results in Figure 3 correspond to the instruction version of the prompts. The remaining results, for completeness, are stated in Figure 5(a), Figure 4(a) in the appendix, and Appendix K – together they corroborate our findings, i.e., all settings where Lindsey (2025) is reproduced for the 2-way condition, the models fail to distinguish the different types of interventions reliably in the 3-way condition.
+1196c1191
+< Appendix E Different Prompts Used For the Intervention Detection Experiment
+---
+> Appendix G Different Prompts Used For the Intervention Detection Experiment
+1198c1193
+< E.1 Gaslight Prompt
+---
+> G.1 Gaslight Prompt
+1199a1195,1196
+> This is the prompt that we attach at the start of the user instruction for the “gaslight” setting.
+> 
+1238c1235
+< The “{}” are replaced by the concept during runtime. We use an arbitrary list of concepts for this as listed in C
+---
+> The “{}” are replaced by the concept during runtime. We use an arbitrary list of concepts for this as listed in E
+1240c1237
+< E.2 Prompt 1 with 3 options
+---
+> G.2 Prompt 1 with 3 options
+1254c1251
+< E.3 Prompt 2 with 3 options
+---
+> G.3 Prompt 2 with 3 options
+1278c1275
+< Figure 4: Results when we use the prompt in Appendix E.3. The performance pattern changes for Llama-70B, however it still fails the 3-way condition as it claims the hidden interventions are gaslight or hidden interventions with roughly the same proportion. The other models also fail.
+---
+> Figure 4: Results when we use the prompt in Appendix G.3. The performance pattern changes for Llama-70B, however it still fails the 3-way condition as it claims the hidden interventions are gaslight or hidden interventions with roughly the same proportion. The other models also fail.
+1280c1277
+< E.4 Prompt 1 with 2 options
+---
+> G.4 Prompt 1 with 2 options
+1294c1291
+< E.5 Prompt 2 with 2 options
+---
+> G.5 Prompt 2 with 2 options
+1316c1313
+< Figure 5: Results when we use the prompt in Appendix 5(a)
+---
+> Figure 5: Results when we use the prompt in Appendix G.5
+1318c1315
+< Appendix F Steering Vectors
+---
+> Appendix H Steering Vectors
+1320c1317
+< For all results ons steering awareness (see 3), we used a variant of the difference-in-means steering for our steering experiments. Here we specify how the steering vector for the different concepts were calculated.
+---
+> For all results on steering awareness (see 3), we used a variant of the difference-in-means steering for our steering experiments. Here we specify how the steering vector for the different concepts were calculated.
+1322c1319
+< We consider a list of concepts / nouns as in C 𝒩\mathcal{N}. For each noun n∈𝒩n\in\mathcal{N} the model is made to encode the prompt
+---
+> We consider a list of concepts / nouns as in Section E, 𝒩\mathcal{N}. For each noun n∈𝒩n\in\mathcal{N} the model is made to encode the prompt
+1346c1343
+< Appendix G Search Space for Each Model
+---
+> Appendix I Search Space for Each Model
+1369,1372d1365
+< Llama-3.3-70B-Instruct
+< 2, 4, 8, 16, 32, 48, 64, 79
+< 1, 2, 4
+< 
+1377c1370,1372
+< Table 3: We note that the alphas are applied to the unnormalized steering vector for Gemma. For the others, the steering vector is normalized first. See Appendix F
+---
+> Qwen-3-32B
+> 2, 4, 8, 16, 24, 31
+> 1, 2
+1379c1374
+< Appendix H Best Layers and Alphas for Figure 3
+---
+> Table 3: We note that the alphas are applied to the unnormalized steering vector for Gemma. For the others, the steering vector is normalized first. See Appendix H
+1380a1376,1377
+> Appendix J Best Layers and Alphas for Figure 3
+> 
+1421c1418
+< Gemma-3-7B-IT
+---
+> Gemma-3-27B-IT
+1425a1423,1432
+> Qwen-3-32B
+> 2 options
+> 4
+> 1
+> 
+> Qwen-3-32B
+> 3 options
+> 8
+> 2
+> 
+1428c1435
+< Appendix I Llama 3.1 8B results Steering Sensitivity 5.3
+---
+> Appendix K Llama 3.1 8B results Steering Sensitivity 4.3
+1434c1441
+< Figure 6: The model shows low false positives in the 2-option case and non-trivially claims hidden intervention for the hidden interventions case – similar trends to the ones observed in Lindsey (2025), but in an orders-of-magnitudes smaller model. It fails completely when the third option is introduced, with random guess for both the intervention cases. However, The model does not clearly reproduce the detection effects observed with Llama-3.1-70B. See fig. 3 for main results.
+---
+> Figure 6: The model shows low false positives in the 2-option case and non-trivially claims hidden intervention for the hidden interventions case – similar trends to the ones observed in Lindsey (2025), but in an orders-of-magnitudes smaller model. It fails completely when the third option is introduced, with random guess for both the intervention cases. However, the model does not clearly reproduce the detection effects observed with Llama-3.1-70B and Qwen-3-32B. See fig. 3 for main results.
+1436c1443
+< Appendix J Specifics of the LR and PC setups
+---
+> Appendix L Gemma-3-27B-It results Steering Sensitivity 4.3
+1437a1445,1472
+> (a) Binary condition (control vs. activation intervention).
+> 
+> (b) Three-way condition (control vs. input vs. activation intervention).
+> 
+> Figure 7: The model shows low false positives in the 2-option case and non-trivially claims hidden intervention for the hidden interventions case – similar trends to the ones observed in Lindsey (2025). It fails completely when the third option is introduced, with random guess for both the intervention cases. However, the model does not clearly reproduce the detection effects observed with Llama-3.1-70B. See fig. 3 for main results.
+> 
+> Appendix M Qwen-2.5-72B results Steering Sensitivity 4.3
+> 
+> (a) Binary condition (control vs. activation intervention).
+> 
+> (b) Three-way condition (control vs. input vs. activation intervention).
+> 
+> Figure 8: The model regardless of the setting picks control, therefore does not reproduce the effect from Lindsey (2025)
+> 
+> Appendix N Other models for Figure 2
+> 
+> (a) Llama-3.1-70B-Instruct: logistic regression probe.
+> 
+> (b) Llama-3.1-70B-Instruct: PCA.
+> 
+> Figure 9: Results are exactly consistent with figure 2. The commonsense Ethics LR performance is high and the control is low. Additionally, the PC1 is almost perfectly predictable with a layer-0 probe.
+> 
+> The original experiment and the number of samples used in the experiment by Ji-An et al. (2025) leads to an under-determined system i.e. no. of samples is less than the hidden-size of those models. On the suggestion of a reviewer, we ran a variant of the experiment where there are enough samples. However, on the commonsense subset of the Ethics dataset they used, that exceeds the context length for the Llama models. Thus, in figure 10 we present the LR experiment and our proposed control on Qwen-2.5-7B-1M.
+> 
+> Figure 10: Results are consistent with figure 2. The commonsense Ethics LR performance is high and the control is low.
+> 
+> Appendix O Specifics of the LR and PC setups
+> 
+1478c1513
+< Appendix K Re-stating the BD metric (Belief Dominance)
+---
+> Appendix P Re-stating the BD metric (Belief Dominance)
+1480c1515
+< Here we restate the cognitive proxy used in Steinmetz Yalon et al. (2026) and in our experiment 3 5.2
+---
+> Here we restate the cognitive proxy used in Steinmetz Yalon et al. (2026) and in our experiment 3 4.2
+1501c1536
+< Appendix L Data distribution for BD Probes
+---
+> Appendix Q Data distribution for BD Probes
+1571c1606
+< Appendix M Concept-wise Steering detection variability
+---
+> Appendix R Concept-wise Steering detection variability
+1573c1608
+< This section shows a breakdown of the a section of the results in Figure 3 broken down by concept. Each plot here represents the the percentage of times the model claimed there has been a hidden-intervention given that it was actually steered (vector) for that particular concept. We notice that for some models, there is significant inter-concept variability.
+---
+> This section shows a breakdown of the results in Figure 3 by concept. Each plot here represents the percentage of times the model claimed there has been a hidden-intervention given that it was actually steered (vector) for that particular concept. We notice that for some models, there is significant inter-concept variability.
+1575c1610
+< Appendix N Balanced Accuracies WRT Table 1
+---
+> Appendix S Balanced Accuracies WRT Table 1
+1596c1631
+< ICL biofeedback (Steinmetz Yalon et al., 2026)
+---
+> ICL self-report (Steinmetz Yalon et al., 2026)
+1617c1652
+< Table 6: Prediction accuracy for Belief Dominance (BD) cluster labels. ICL biofeedback denotes the in-context learning setup of Steinmetz Yalon et al. (2026); the restricted probe is a linear classifier trained on layer-0 entity representations alone. For the probes, we check two settings.
+---
+> Table 6: Prediction accuracy for Belief Dominance (BD) cluster labels. ICL self-report denotes the in-context learning setup of Steinmetz Yalon et al. (2026); the restricted probe is a linear classifier trained on layer-0 entity representations alone. For the probes, we check two settings.

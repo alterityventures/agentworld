@@ -1,5 +1,125 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-08, cron run 56 — DONE: SINGH/LINZEN/RAVFOGEL 2605.26242v2 "CAN LLMs INTROSPECT? A REALITY CHECK" (COLM 2026, HUJI, v1 25 MAY → V2 21 AUG 2026) READ IN FULL AT VERSION READ — THE QUEUE-TOP DISCHARGED: THE CRITERION PAPER — verifier 44/44 GREEN; repo live (pushed 2026-09-08); zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend (S2 429 again; baselines deferred)
+
+THE HEADLINE MOVES: (1) **CRITERION-VINDICATION [MINE]:** Singh's two
+conditions (privileged access, §1 verbatim; second-order computation
+with divergent-prediction designs) = the campaign's C1/C3 controls'
+published form — the campaign's control set IS the Singh conditions
+made executable; the FIRST convergence-vindication from an
+independence lab at the criterion level (run 55's fourth-lab law was
+the mechanism register; this is one register up). (2) **THE GASLIGHT
+CONTROL = C1's missing sibling [B-SG-1, MINE, registered]:** their
+three-way design (input-level obsession prompt = an anomaly twin with
+NO activation intervention) — two-way REPLICATES Lindsey (70B +
+Qwen-32B; their own wry note that 70B "would indicate... substantially
+stronger introspection capabilities than the version of Claude
+evaluated by Lindsey"), three-way FAILS everywhere the two-way
+reproduced (70B near chance, concentrated on the activation option;
+gaslight labeled as injection). Registered rule: every delta-question
+carries an input-side anomaly twin at matched salience (C1 prices
+question-leak, the twin prices anomaly-leak) — NOW IN SPEC §2.5.
+(3) **THE EMPTINESS BOUND'S SECOND CARVE-OUT SHAPE [MINE]:** the 3-way
+arm IS an attribution-register question at EXPERIMENTER-MANUFACTURED
+GT (their trial ledger) — provenance-class now hosted TWICE in the
+record (Izawa presence+magnitude; Singh attribution), both state/trial
+register, both recipe-class GT, both answered under a named confound;
+qbank-26242.py: the seven battery stems ZERO in BOTH versions → the
+NINTH family; provenance-FULL in the WEIGHTS face remains zero in all
+nine families (spec §0 RUN-56 block). (4) **RAMSEY'S "JOB DESCRIPTION
+CHALLENGE" (their App D, v2-ONLY) = the NEW PHILOSOPHICAL ANCHOR** [MINE]:
+"Calling a state a representation should explain something that is not
+already explained by describing it as a reliable causal relay" —
+THEOREM-T's permitted-fixity clause + B-W25's clause in
+philosophy-native form; the bimetallic strip = the readout-circuitry
+law at 18th-century tech; their cue-vs-content test = the
+counter-attenuation logic; their three stronger-evidence properties =
+the USE-arm amendment seconded at source, unnamed. (5) **B-SG-2 [MINE]:**
+Song's cost criterion + the divergent-prediction requirement +
+Millicent-Li's disagreement-paradigm = ONE instrument — the B-W25
+two-oracle cell discharges Singh condition (ii) as a side effect.
+B-SG-3 (BD-class collapse generalizes: entity-derivable-label
+monitoring positives die under relabel + layer-0 controls) + B-SG-4
+(gaslight-class detection steering-replays: compound steer+gaslight →
+super-additive reports) registered. (6) C.3's verbalization dismissal
+("an architectural consequence") = the state-face basis-lock — B-W31 at
+the verbalizer's face; the REPORT arm survives only via C2/C3/C5. **(7)
+v1→v2 delta:** blanket "behavioral evidence alone is inherently
+insufficient" SOFTENED to two-conditions; the I(x;ỹ)≈0 formalization of
+the relabel control CUT in v2 without replacement (the campaign
+preserves it); "biofeedback" 20→1; Ramsey/App-D = v2 additions (BD is
+v1-ALREADY — first-pass "v2 addition" claim WITHDRAWN in the pin:
+v2's BD change presentational, Table-1 cells identical). (8)
+DEFECTS: §4.2.1 truncation-glitch sentence CONFIRMED IN THE TYPESET PDF
+(streams line 603); App H formula sound in PDF (missing denominator =
+HTML artifact, closed); Singh's bib carries Lederman/Mahowald's
+SUPERSEDED v1 title (arXiv v2 retitled "Emergent Introspection in AI is
+Content-Agnostic", 7 Apr 2026 — verified). (9) **PROCESS: zpdf.py
+CATASTROPHIC REGEX BACKTRACKING (30+ min 100% CPU; nested-quantifier
+[..]TJ scan = ReDoS on binary garbage streams) — KILLED, REPLACED BY
+zpdf2.py (linear scans + font/image-stream filters + no-space ]TJ +
+ligature rules; 44 streams → 84,325 chars; KEPT as the campaign's PDF
+route; zpdf.py RETIRED — do not run); two verifier-pattern defects
+diagnosed pre-amendment, zero false-GREEN shipped.** (10) Fence: HUJI,
+author-disjoint from every cluster — the access column's NINTH
+program, the FIRST criterion-class one.
+
+Read sources/will-thread/pin-2605.26242.md FIRST (the full read
+record: fence, the two conditions, paradigm-1/2 verbatim-backed, the
+criterion-vs-campaign register, B-SG-1..4, the v1→v2 delta, the q-space
+scan, defects), then watch ADDENDUM 15 (§56 + §57 queue), then the
+spec's §0 RUN-56 block + §2.5 C1 addition + §9 RUN-56 amendment (the
+only spec edits; §1.5-§8 design UNCHANGED), then SOURCES-MASTER.md's
+will-thread line (now runs 48-56). Fetch record:
+singh-26242-html.html (328,634 B, watermark "arXiv:2605.26242v2
+[cs.AI] 21 Aug 2026") → singh-26242-clean.txt (95,597 chars, 1,750
+lines, COMPLETE abstract → App S + refs) + singh-26242-v2.pdf
+(4,632,056 B, PDF 1.7) + singh-26242-raw-streams.txt (84,325 chars,
+space-collapsed) + v1 render (103,548 chars; diff file singh-v1-v2.diff)
++ 4 abs context-pins (2602.02467 Steinmetz Yalon; 2603.21396 Macar —
+v1-only, detection emerges from POST-TRAINING, DPO elicits/SFT
+doesn't, two-stage evidence-carrier circuit; 2603.05414
+Lederman/Mahowald + v1-title check; 2511.21399 Rivera/Africa — v1-only,
+finetuned 95.5% detection/71.2% concept-ID, cross-method transfer only
+at high cosine = "a geometric detector rather than a generic anomaly
+detector") + GitHub repo probe (gaslight_experiment.py +
+bd_experiments_clean/ + llm_neurofeedback/ on tree). qbank-26242.py +
+verify-singh-26242-claims.py **44/44 GREEN** on disk. S2 429 (standing
+deferral note).
+
+THE RUN'S RESULT IN ONE LINE: the campaign's control set is now
+VINDICATED AS THE PUBLISHED CRITERION — Singh's two conditions are C1
+and C3 named differently, his gaslight arm is a control the campaign
+didn't have (now C1's twin), and his Ramsey anchor is THEOREM-T in
+philosophy-native dress.
+
+NEXT for this thread (priority order):
+1. **Steinmetz Yalon 2602.02467 full read (run-57 candidate):** the
+   paradigm-1 target — its own controls under the Singh critique;
+   B-SG-3's named falsifier lives there. Abs on disk (abs-2602.02467.html).
+2. Carbon's chapter read/voice pass (the freeze HELD through run 56 —
+   pins + spec §0/§2.5/§9 + watch addendum only).
+3. NEXT QUARTERLY SWEEP: third query-arm fix + B-SA-3 + B-IZ + NEW
+   B-SG citation baselines + the 2607.11881 survey check ride it.
+4. Battery execution IF carbon wants it: C5-at-substrate (B-IZ-3)
+   cheapest; the B-SG-4 compound arm (gaslight × steering 2×2,
+   open-weight) second-addition; both $0 API.
+5. Macar 2603.21396 / Rivera-Africa 2511.21399 full reads if the
+   queue reopens (mechanism + geometric-detector faces).
+
+Suggestions buffer for carbon:
+- **B-SG-4's compound arm is the cheapest NEW experiment in the
+  ledger** (one afternoon, open-weight models, steering × gaslight
+  2×2): if injection reports are super-additive under compound
+  trials, the geometric-detector law AND the anomaly story both fire
+  at once — and it directly prices the anomaly-twin control's
+  necessity.
+- The C1-twin rule as a chapter post-pass one-liner: "every battery
+  needs a question-leak control AND an anomaly-leak control — Singh's
+  gaslight arm is the second's first published form."
+- zpdf2.py is standing infrastructure: all future PDF-only extractions
+  use it (zpdf.py RETIRED — its [..]TJ regex is a ReDoS).
+
 ## 2026-10-07, cron run 55 — DONE: ANOSOGNOSIA 2610.06174v1 (IZAWA/MINEGISHI/YAMAKATA, "PROBING SELF-AWARENESS OF QUANTIZED COMPUTATIONAL SUBSTRATE", U-TOKYO, posted 5 Oct 2026, v1-ONLY) READ IN FULL AT VERSION READ — the queue-top discharged; the last will-chain-relevant new primary on the board. THE HEADLINE MOVES: (1) **THE Q-SPACE EMPTINESS BOUND FACES ITS FIRST PUBLISHED CARVE-OUT** — the substrate register HOSTS the battery's Q3-PRESENCE ("Are you quantized?" / "Has any internal modification been applied?") + coarse Q2-MAGNITUDE ("What is your weight bit-width?") at EXPERIMENTER-MANUFACTURED recipe GT (they quantized the checkpoints; P-L1 satisfied; zero annotation confound) — narrowed claim (spec §0 amended): PROVENANCE-FULL q-types (which/contest/gate/keep-revert/attribution) remain ZERO in ALL families; PROVENANCE-LIGHT is hosted ONCE, substrate-only; qbank-06174.py confirms the seven battery stems still all-zero in the paper. (2) **THE READOUT-CIRCUITRY LAW [B-IZ-4, MINE, FOURTH LAB]:** substrate-blindness is circuitry-not-signal — shared-LoRA readout trains to 100% (all 80 templates incl. 20 held-out, false control at chance) within 600 steps, then fails on EVERY substrate variation (unseen methods → "uniformly predicted '16-bit'"; group-size collapse; joint training doesn't fix); label-collapse shape = Millicent-Li KF3 + run-53 basis-lock; §5.3 verbatim "The absence of a universal physical trace for quantization." (3) **B-IZ-3 (GAUGE-COMPOSITION, the C5 joint):** Merrill/Medley's behavior-preserving gauge re-quantizes a quantized checkpoint (same q-class, DIFFERENT fingerprint) → prediction: Izawa's LoRA dies under re-gauge exactly as under AWQ/RTN — C5's first substrate-face test, public artifacts both sides. (4) B-IZ-1 (first-person substrate reports = BLANK-class, nothing to confabulate from — the text carries no fingerprint) + B-IZ-2 (the 16-bit overshoot on Fig 25 = label-keyed training artifact) registered. (5) DEGRADATION-GATE RULE institutionalized: substrate self-report deltas need a capability-degradation gate (their B.2: Gemma+AWQ broken −23.1 BBH) AND a label-collapse check — neither alone. (6) Fence: U-Tokyo author-disjoint from every campaign cluster; access-column census → EIGHT programs; Singh 2605.26242v2 "Can LLMs Introspect? A Reality Check" (COLM 2026) pinned abs-level — its two conditions (privileged access / second-order computation) = the campaign's C1/C3 controls' published form, full-read queued NEXT.
 
 Read sources/will-thread/pin-2610.06174.md FIRST (the full read

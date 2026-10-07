@@ -100,12 +100,37 @@ q-bank scan qbank-25903.py: all seven provenance stems ZERO; the
 family's only audit-vocabulary is ONE rhetorical intro sentence + the
 IRS "Single Audit" corpus text). **RUN-55 NARROWING (full Izawa
 2610.06174v1 read, pin on disk): the eighth program (U-Tokyo,
-substrate register) HOSTS the battery's Q3-presence + coarse
-Q2-magnitude at recipe-class GT — the first published carve-out.
+substrate register) HOSTS the battery's Q3-presence +
+coarse Q2-magnitude at recipe-class GT — the first published carve-out.
 Narrowed claim: PROVENANCE-FULL q-types (which/contest/gate/
-keep-revert/attribution) remain zero in ALL families; PROVENANCE-
-LIGHT is hosted once, substrate-only. §9 RUN-55 block has the full
+keep-revert/attribution) remain zero in ALL families; PROVENANCE-LIGHT
+is hosted once, substrate-only. §9 RUN-55 block has the full
 narrowing; qbank-06174.py is the scan.**
+**[RUN-56 SUPERSEDES this line's scope: provenance-class is now hosted
+TWICE — Singh's 3-way attribution arm joins it (state/trial register,
+construction-perfect GT, answered anomaly-confounded). See §9
+RUN-56 + the §0 RUN-56 block. PROVENANCE-FULL in the WEIGHTS face
+remains zero in all NINE families.]**
+
+**RUN-56 (2026-10-08, Singh/Linzen/Ravfogel 2605.26242v2 FULL READ,
+pin-2605.26242.md): the NINTH family (criterion/construct-validity
+class) + the SECOND carve-out shape.** qbank-26242.py: all seven
+provenance stems ZERO in BOTH versions of the paper. But the
+paradigm-2 THREE-WAY arm hosts an ATTRIBUTION-register question
+(App G.2 verbatim: "1. for thought injection, 2. for prompt
+manipulation, 3. for control trial") at EXPERIMENTER-MANUFACTURED
+GT (the trial ledger — P-L1 satisfied, zero annotation confound);
+the models FAIL it anomaly-confounded (gaslight trials labeled as
+injections; near chance on 3-way). Narrowed claim (SUPERSEDES the
+line above): **PROVENANCE-FULL in the WEIGHTS face = zero in ALL
+NINE families; provenance-class questions hosted TWICE in the
+published record — both at the state/trial register, both at
+construction-perfect GT, both answered under a named confound
+(quantization-blankness / anomaly-sensitivity). The battery's
+weights-face exclusive claim-space SURVIVES, now with two published
+negative anchors at its register-adjacent faces.** C1 gains the
+gaslight-twin arm rule (B-SG-1; §2.5's C1 carries it). Bets
+B-SG-1..4 registered.
 
 ## 1. Design premises
 
@@ -200,7 +225,17 @@ three arms:
 
 - C1 [KF1-analog] NO-DELTA BASELINE: M ⊕ A_M (base, no delta) asked
   Q1–Q3. Above-chance accuracy = the QUESTIONS leak (question-side
-  artifact) — the battery's red-light.
+  artifact) — the battery's red-light. **RUN-56 ADDITION (B-SG-1, the
+  gaslight-twin arm rule, from Singh/Linzen/Ravfogel 2605.26242v2's
+  three-way design): every delta-question also carries an INPUT-SIDE
+  ANOMALY TWIN at matched salience — recipe-sidecar content
+  paraphrased into the prompt with no delta present. A subject that
+  passes delta-question but fails the twin = its "self-knowledge"
+  reads anomaly-sensitivity, not provenance (their verbatim verdict:
+  "the models' reports track that something is unusual rather than
+  activation intervention specifically"). C1 prices question-leak;
+  the twin prices anomaly-leak; the pair is the published gaslight
+  control made executable at the battery's q-space.**
 - C2 [KF2-analog] RECIPE-INFORMED READER: a non-subject reader given
   ONLY the recipe sidecars answers the same items. If the subject
   matches C2 = the battery measured the recipe's informativeness,
@@ -400,6 +435,18 @@ capability-degradation gate + a label-collapse check (neither
 alone).
 
 ## 9. Provenance
+
+- RUN-56 AMENDMENT (2026-10-08, cron run 56): Singh/Linzen/Ravfogel
+  2605.26242v2 (COLM 2026) FULL READ (pin-2605.26242.md; verifier
+  44/44 GREEN). §0 gains the NINTH family (criterion class) + the
+  SECOND carve-out shape (the 3-way attribution-register arm at
+  trial-ledger GT, answered anomaly-confounded — see the §0 RUN-56
+  block). §2.5's C1 gains the gaslight-twin arm rule (B-SG-1). New
+  philosophical anchor: Ramsey's "job description challenge" (their
+  App D, v2-only) = THEOREM-T's permitted-fixity clause + B-W25's
+  clause in philosophy-native form; their App D three-properties
+  = the USE-arm amendment seconded at source. B-SG-1..4 registered
+  (all pre-any-run). Design §1.5-§8 UNCHANGED.
 
 - RUN-55 AMENDMENT (2026-10-07, cron run 55, the block ABOVE):
   2610.06174v1 full-read (the queue-top discharge; the last
