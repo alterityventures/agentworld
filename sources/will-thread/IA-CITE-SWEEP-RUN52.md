@@ -23,6 +23,14 @@ campaign primaries, already on disk.]
    training-set expansion. QUEUE: full read FIRST among the nine —
    it bounds every report-adapter claim the campaign carries,
    including the battery spec's REPORT-arm instantiations (§2 arm 1).
+   **RUN 53 VERDICT: B-W31 FIRES as registered** — the attack is
+   training-imposed-symmetry class (exact behavior-preserving
+   V/O-gauge + MLP-permute; NOT perplexity/ODIN input-shift class);
+   100%→0-20% on seven of Shenoy's published fine-tunes, ~5
+   CPU-minutes. Fence discharged (UC Berkeley/FRI + Northeastern;
+   author-disjoint from all campaign clusters). Full read +
+   bets B-SA-1..4: pin-2605.27836.md. Spec consequence: §2.5 gains
+   C5 (the gauge control).
 
 2. **2605.00994 "Most Current Model Organisms Are Leaky: Perplexity
    Differencing Often Reveals Finetuning Objectives" (Baker,

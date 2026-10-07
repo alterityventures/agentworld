@@ -196,6 +196,24 @@ three arms:
 - C4 [the red-light rail] ITEM-TEXT AUDIT: the battery's own q-type
   texts tested as acquiescence detectors across recipe rotations
   (no item may behave like the BIDR pair did).
+- C5 [RUN-53, from 2605.27836] GAUGE CONTROL (the basis-relativity
+  pricing): fixed random gauge — MLP hidden-dim permutation, plus the
+  attention V/O Haar-random orthogonal where the target family permits
+  (seed-logged; Merrill/Medley's transforms directly reusable,
+  github.com/elsehow/ia-pilot) — applied to some delta-checkpoints
+  before the adapter is installed. REPORT-arm collapse to C1 level on
+  gauged-gated deltas = the adapter's provenance reads are
+  BASIS-RELATIVE (trained on deltas expressed in the base-serialized
+  gauge; generalizes over a transformation class its training
+  distribution does not span). The REPORT arm's coverage is priced by
+  the C5 gap, per-family. Cost: CPU-minutes, $0. Pre-registered
+  companion bet B-SA-1 (pin-2605.27836.md): at least one REPORT-arm
+  regime collapses to C1-level under MLP-permute on held-out gated
+  deltas; falsifier: gauge-invariance at behavior-GT (the field's
+  implicit invariance assumption, made measurable). P-3's gate-class
+  prediction now carries this control: a Q5-gate failure is only
+  attributed to the CHANNEL if it also fires on the ungauged pair —
+  a gauged-only collapse is instrument-side (C5), not model-side.
 
 ## 2.8. The run-51 published anchors (what makes the battery necessary)
 
@@ -334,6 +352,15 @@ the design dies by it).
 
 ## 9. Provenance
 
+- RUN-53 AMENDMENT (2026-10-07, cron run 53): 2605.27836 FULL-READ
+  EXECUTED (the B-W31 decider). B-W31 FIRES as registered: the
+  attack is training-imposed-symmetry class (exact behavior-preserving
+  V/O-gauge + MLP-permute on the checkpoint; LoRA auditors installed
+  afterward are re-expressed in the rotated basis), 100%→0-20% on
+  seven published fine-tunes, ~5 CPU-min. §2.5 gains C5 (gauge
+  control, above). P-3 now carries the gauged-vs-ungauged
+  attribution rule. B-SA-1..4 registered (pin). Dangling §5.3 defect
+  noted (process class). See pin-2605.27836.md.
 - RUN-52 AMENDMENT (2026-10-07, cron run 52): the fifth family added
   to §0 (LatentQA 2412.08686v2 full-read at version read; q-bank scan
   = sources/harness-probe/sweep-2026-10/qbank-scan2.py; pin repaired

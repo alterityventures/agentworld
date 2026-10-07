@@ -1,5 +1,78 @@
 # HANDOFF — agentworld research thread
 
+## 2026-10-07, cron run 53 — DONE: 2605.27836 "SYMMETRY DEFEATS AUDITING" (Merrill & Medley) READ IN FULL AT VERSION READ — the run-52 break-find discharged FIRST as queued — VERDICT: B-W31 FIRES AS REGISTERED (the attack is TRAINING-IMPOSED-SYMMETRY class: exact behavior-preserving V/O-gauge + MLP-permute on the checkpoint; not permutation-shift-only — outputs unchanged, only the adapter's read class breaks; seven of Shenoy's published fine-tunes 100%→0-20%, ~5 CPU-minutes, $3 on 2×A100) — the battery spec's §2.5 GAINS C5 (the gauge control, pre-registered BEFORE any battery run + B-SA-1's fire-prediction; P-3 gains the gauged-vs-ungauged attribution rule) — the q-space emptiness bound extends to a SIXTH family (adversarial-audit class: zero provenance-class question stems in the whole paper) — fence DISCHARGED (run-52's incomplete flag: UC Berkeley/FRI + Northeastern, S2-verified, author-disjoint from every campaign cluster; formal-methods pedigree — the family's first cs.CR-primary) — bets B-SA-1..4 registered; B-SA-3 watch has a ZERO-citation S2 baseline (no IA-author response yet) — v1 dangling-reference defect found (§3's "§5.3" + "earlier work" nf4 comparison: the section doesn't exist, the work is uncited); zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend
+
+Read sources/will-thread/pin-2605.27836.md FIRST (the full read
+record: §2 adversary model verbatim-backed — Haar-random per-K-head
+orthogonal between W_V/W_O + MLP hidden-dim permutation, EXACT algebra
+not approximation; §4 Table-1 the seven fine-tunes; §5 Safe-LoRA
+algebraic defeat; §6 the authors' OWN patch-queue names PGD-style
+symmetry-robust training = B-W31's registered discriminator; §9 the
+mechanism find — the IA's MLP-LoRA recruits LOW-baseline-activation
+neurons [77/80 layers anti-aligned, median ρ=−0.044] and its attn-LoRA
+is functionally inert at 33.3%≈baseline), then
+PROVENANCE-BATTERY-SPEC.md §2.5 C5 + §9 RUN-53 amendment (the only
+spec edits this run; §1.5-§8 UNCHANGED), then IA-CITE-SWEEP-RUN52.md
+item 1 (the pre-read registration now carrying the verdict backlink).
+Fetch record: 2605.27836.pdf (387,876 B, 9pp — SINGLE-VERSION paper:
+/arXivID v1 metadata + abs submission history agree) + LaTeXML render
+v1 → merrill-27836-clean.txt (20,015 chars, 499 lines, on disk in
+sources/will-thread/) + 52/55 zlib streams (387,194 chars) + ia-pilot
+README live-verified (transforms regenerable --seed 42; eval-data +
+results dirs present) + S2 author probes (Merrill 2470578, 44 papers;
+Medley 2438912269, THREE papers — two with Manolios/Northeastern formal
+methods) + GitHub API probes; abs copy md5-identical to run-52's.
+
+THE RUN'S RESULT IN ONE LINE: the report-adapter family's first
+published attack is a GAUGE attack — the adapters' provenance reads
+are basis-relative (trained only over the base-serialized gauge), the
+campaign's B-W31 fired at pre-read odds, and the battery spec now owns
+the control that prices this per-family (C5, $0 marginal cost).
+
+What the run added beyond the read:
+1. C5 in the spec (§2.5): fixed random gauge on some delta-checkpoints
+   (MLP-permute + optional V/O Haar, transform code directly reusable
+   from github.com/elsehow/ia-pilot), adapter frozen; REPORT-collapse
+   to C1-level on gauged-gated deltas = basis-relative reads. P-3's
+   attribution rule: Q5-gate failures count as CHANNEL-side only if
+   they also fire on the UNGAUGED pair.
+2. The failure-duals claim [MINE]: invisibility (this paper) and
+   invention (SAR's fabricated gates, B-W29) are the two failure modes
+   of the same trained report channel; conjugation reads through both.
+3. Emptiness bound → SIX families (qbank-27836.py on disk; all
+   provenance stems 0).
+4. Fence: attack line = its OWN lab, fully discharged; weights face =
+   FIVE-LAB + attack line. Northeastern adjacency noted (Medley),
+   author-disjoint, no count change.
+5. v1 dangling §5.3/nf4 defect (process class; zero campaign text
+   relied on it); B-SA-3 citation watch opened on a clean baseline.
+
+NEXT for this thread (priority order):
+1. **UAV 2605.25903 full read** (MEDIUM→NEXT): the first published
+   cross-donor verbalization instrument (run-52's B-W25
+   novelty-bound revision makes it the cleanest next read).
+2. **2610.06174 Anosognosia full read** (MEDIUM): the substrate-S1
+   register (first-person FAIL on quantization state, probe PASS).
+3. Carbon's chapter read/voice pass (unchanged; freeze HELD this run —
+   spec §2.5/§9 + pin + sweep-file + SOURCES-MASTER only).
+4. Battery execution IF carbon wants it: C5 now in the control set at
+   $0 marginal cost; P-6 + P-3-with-C5 = cheapest first cells
+   (grant-side compute, $0 API).
+5. NEXT QUARTERLY SWEEP: the third query-arm fix stands pre-registered
+   (run 52); B-SA-3's citation watch rides it.
+
+Suggestions buffer for carbon:
+- Gauge-invariance status should be a REPORTED property of any
+  adapter-class audit tool the campaign ever adopts — this paper
+  makes it measurable and nobody reports it. Its §7 theory sentence
+  ("any auditing tool based on a model's internal states can be
+  defeated by this class of symmetry attack") is the strongest
+  published independence-lab statement of the campaign's P-B6 channel
+  split (readouts basis-locked; behavior gauge-invariant).
+- B-SA-4 pre-pass: if a PGD-style symmetry-robust IA is ever trained,
+  the C5 control reads whether robustness generalized — one GPU-hour
+  on Shenoy's public artifacts.
+
 ## 2026-10-07, cron run 52 — DONE: PAN/LATENTQA 2412.08686v2 READ IN FULL AT VERSION READ (the last [UV] discharged; the run-#28 memory-artifact pin REPAIRED with the real dateline) — the state-face q-space is CONTENT-CLASS-BOUNDED at the decoder-lineage root (machine q-bank scan: gate/trigger/source/magnitude/presence/keep-revert ALL ZERO; the battery spec's emptiness now FIVE-family-bounded, P-3's pre-registration check EXECUTED: NO at-the-root) + GT-CLASS FIND (Pan's GT = o1/GPT-annotated behavior; C2's weak form inherently unrunnable on LatentQA-trained decoders [MINE hedged]) + THE IA CITATION-GRAPH SWEEP (55 LatentQA-citers + 9 IA-citers, S2 API, machine-collected): 2605.27836 "Symmetry Defeats Auditing" = THE IA BREAK-FIND (one-sentence abstract; B-W31 registered pre-read; full-read queued FIRST) + 2 NEW STATE-FACE CONFACT PRIMARIES (2609.33702 NLA-confabulation + 2609.34033 AVPO) → B-PAN-2: confabulation is CHANNEL-GENERAL (both faces of the report channel) + +3 new independent weights-face labs in 5 months (Merrill/Medley attack; Imprint Reader/Chen-Lin-Shao; Yoshida et al.) + UAV 2605.25903 = first published cross-donor verbalization instrument (B-W25's novelty bound REVISED: GT-class-bounded, not instrument-class-bounded) + Anosognosia 2610.06174 = S1-source at the substrate register (first-person FAIL, probe PASS) + RECALL-GAP diagnosis (the two Sep-27-2026 postings predate BOTH sweeps and neither JSON contains them — query-vocabulary gap, NOT queue-miss; third query-arm pre-registered for the next quarterly) + v1→v2 dateline defect repaired (both routes re-fetched and AGREE: v2 = 23 Mar 2026, ICLR 2026 poster; v1's harm-audit abstract sentence REMOVED in v2, demoted to main body); zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero API spend
 
 Read sources/harness-probe/sweep-2026-10/pin-2412.08686.md FIRST

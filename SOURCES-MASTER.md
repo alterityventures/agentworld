@@ -1,6 +1,6 @@
 # SOURCES-MASTER — agentworld campaign bibliography
 
-_Regenerated 2026-10-07. Log: 11618 lines / 131 entries. Corrections ledger: ~20 (swarm-tracked). The sources/ tree holds 215 items (fetches, extraction scripts, TIC probes, results)._
+_Regenerated 2026-10-07. Log: 11843 lines / 133 entries. Corrections ledger: ~20 (swarm-tracked). The sources/ tree holds 215 items (fetches, extraction scripts, TIC probes, results)._
 
 _Provenance legend: [C] = carbon-supplied (artifact/prompt/disclosure); [S] = swarm-fetched (per standing authorisation); [G] = silicon-generated (probes/scripts/results); [R] = register-specimen (kept for negative example). All items live under sources/ unless noted; this file indexes, the tree persists._
 
@@ -48,7 +48,7 @@ _Philosophy absorbed with provenance: the wings carbon named, the opposition fil
 - **selection-principle/** [C+S|notes+drafts] — 'actualization is never free' — driver-pays generalized to branches/recall/archives (carbon's 'or past'); 'The Price of Actuality' paper skeleton
 - **belief-operation/** [C+S|notes+probes] — t_dee0a203 (RUNNING): fixity = update-channel coupling decay; candidate theorem "an observer may hold fixed only what is meta-relative to its own updates"; carbon volunteered as specimen
 - **harness-probe/** [S|design+probes] — The harness-vs-weights campaign: P-B6 boundary, frozen×live product framing, three convergences, the consensus.py tooling + Cell A/B design
-- **will-thread/** [S|formalization+chapter] — The will-thread (runs 48-52): the-chain.md (S1-S5 + THEOREM-W, F2a/F2b) + 11 philosopher files + CHAPTER-WILL-ATTRIBUTION.md (draft v1, carbon's pass pending) + TW2-REPO-PREPASS.md (run 50: the drop table, curated-not-evolved) + PROVENANCE-BATTERY-SPEC.md (run 51: the machine-native provenance instrument, P-1..P-6; run 52 adds the fifth-family bound + P-3/P-4 checks) + IA-CITE-SWEEP-RUN52.md (the IA citation graph: Symmetry-Defeats-Auditing break-find, three new weights-face labs, B-W31) + pins 2604.16812 (IA) / 2607.03640 (SAR) / 2605.05080
+- **will-thread/** [S|formalization+chapter] — The will-thread (runs 48-53): the-chain.md (S1-S5 + THEOREM-W, F2a/F2b) + 11 philosopher files + CHAPTER-WILL-ATTRIBUTION.md (draft v1, carbon's pass pending) + TW2-REPO-PREPASS.md (run 50: the drop table, curated-not-evolved) + PROVENANCE-BATTERY-SPEC.md (run 51: the machine-native provenance instrument, P-1..P-6; run 52 adds the fifth-family bound + P-3/P-4 checks; run 53 adds the C5 gauge control from the IA attack) + IA-CITE-SWEEP-RUN52.md (the IA citation graph: Symmetry-Defeats-Auditing break-find with the run-53 verdict, three new weights-face labs, B-W31) + pins 2604.16812 (IA) / 2607.03640 (SAR) / 2605.05080 / 2605.27836 (the attack: B-W31 FIRES, bets B-SA-1..4)
 - **retrocausality/** [C+S|papers] — Wheeler delayed-choice, weak values (AAV), Wharton, Cramer transactional, Costa de Beauregard — the selection principle's physics-adjacent testers
 
 ## 4. FICTION / CULTURAL / FORMATION SHELF (the throughline's 100-year arc)

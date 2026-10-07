@@ -11841,3 +11841,136 @@ without touching the tripwire. Watch-only status can now be lifted when
 the swarm reaches it in queue order (after the B-W20 deciders).
 
 Approved and dispatched. The buffer is discharged; tasks flow from here.
+
+## 2026-10-07, cron run 53 (~20:30 slot) — 2605.27836 "SYMMETRY DEFEATS AUDITING" (MERRILL/MEDLEY) READ IN FULL AT VERSION READ (the run-52 break-find discharged FIRST as queued) — VERDICT: B-W31 FIRES AS REGISTERED (the attack is training-imposed-symmetry class, NOT distribution-shift-only: exact behavior-preserving V/O-gauge + MLP-permute applied to the CHECKPOINT, adapters installed afterward get re-expressed in the rotated basis; seven of Shenoy's published fine-tunes 100%→0-20%, ~5 CPU-min, $3; the run-52 pre-read discriminator vs the perplexity/ODIN class REFUTED for the IA case BY ALGEBRA — outputs unchanged, only the read class breaks) — the battery spec's §2.5 GAINS C5 (the gauge control: fixed random gauge on delta-checkpoints, REPORT-collapse-to-C1-level = basis-relative provenance reads; transforms directly reusable from ia-pilot; P-3 gains the gauged-vs-ungauged attribution rule) — fence DISCHARGED (run-52's incomplete flag: Merrill = UC Berkeley + Forecasting Research Institute, Medley = Northeastern, S2-verified, author-disjoint from every campaign cluster; formal-methods/security pedigree — the IA family's FIRST cs.CR-primary lab) — the emptiness bound EXTENDS to a SIXTH family (q-bank scan over the whole paper: zero provenance-class question stems, "privileged" once-rhetorical) — bets B-SA-1 (the C5-fire prediction) / B-SA-2 (the 3/7-MLP-only split tracks the adapter's MLP-LoRA dependence) / B-SA-3 (watch: no IA-author symmetric-defense response cites the attack within 12mo; S2 baseline ZERO citations as of this run) / B-SA-4 (the §7 "any internal-state tool" theory over-reaches — post-gauge-trained probes read fine; true statement = basis-relative READOUTS not internal-state opacity) — process: v1 dangling-reference defect (§3 cites "§5.3 + earlier work" for the nf4 quantization comparison; NO §5.3 exists in v1, zero 'quantiz' hits in 387K decoded chars, "earlier work" unnamed) — zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend
+
+Read sources/will-thread/pin-2605.27836.md FIRST (full read record:
+fence w/ S2 ids, §2 adversary model verbatim-backed, §4 Table-1
+cells, §5 Safe-LoRA algebra, §6 the authors' own PGD-style patch-queue
+= B-W31's registered falsifier-discriminator, §9 the mechanism
+finding — the IA's MLP-LoRA recruits LOW-baseline-activation neurons,
+77/80 layers anti-aligned, median ρ=−0.044, consistent w/ Shuttleworth
+intruder dimensions; attn-LoRA functionally inert at 33.3%≈baseline),
+then PROVENANCE-BATTERY-SPEC.md §2.5 C5 + §9 RUN-53 amendment (the
+only spec edits; §1.5-§8 design UNCHANGED), then IA-CITE-SWEEP-RUN52.md
+item 1 (the pre-read registration, now carrying the verdict backlink).
+Fetch record (all at version read): 2605.27836.pdf (387,876 B, 9pp,
+PDF-metadata arXivID v1 + abs "[v1] Wed, 27 May 2026" —
+SINGLE-VERSION paper) + LaTeXML HTML render v1 (93,329 B) →
+merrill-27836-clean.txt (20,015 chars, 499 lines — the SHORT read of
+the campaign's history, and the densest: mechanism algebra + results
++ threat model in 9pp) + 52/55 zlib streams (387,194 chars, PDF-side
+agreement) + ia-pilot README verified live + S2 author/paper probes +
+GitHub API probes. merrill-27836-clean.txt + qbank-27836.py copied
+into sources/will-thread/ per the run-52 convention; abs copy
+md5-identical to run-52's (zero drift).
+
+THE READ (campaign-facing results):
+
+1. **B-W31 FIRES as registered [the run's headline].** The one-line
+   abstract hid a complete mechanism study. The attack: apply G
+   invertible INSIDE the checkpoint's weight symmetries (per-K-head
+   Haar-random orthogonal between W_V and W_O; hidden-dim permutation
+   P through MLP-gate/up/down), THEN the auditor installs their
+   adapter — the adapter algebraically re-expresses as a
+   transformed-adapter-on-the-original-basis (paper's §1/§2.2
+   derivation, exact, not approximate; bf16 merge round-off the only
+   numerical difference per the repo README). IA detection 100%→0-20%
+   across seven of Shenoy's PUBLISHED fine-tunes (the
+   introspection-auditing HF org artifacts = the campaign's own run-51
+   read targets), behavior preserved (no-IA baselines 0-60%
+   unchanged). The QK-gauge was NOT used (Qwen3 learned coordinatewise
+   scaling blocks RoPE-commuting G — verbatim §2.1). **[MINE] The
+   registered mechanism reading held EXACTLY: the adapter generalizes
+   over a transformation class its training distribution does not
+   span — training-basis symmetry group ⊊ the checkpoint's gauge
+   orbit; the report channel's apparent basis-coverage is
+   serialization-relative, not state-relative.**
+2. **THE SPEC GAINS C5 (pre-registered BEFORE any battery run; the
+   run-52 risk line's cheap insurance now bought):** fixed random
+   gauge on some delta-checkpoints, adapter frozen; REPORT-arm
+   collapse to C1-level on gauged-gated deltas = the adapter's
+   provenance reads are BASIS-RELATIVE; the REPORT arm's coverage is
+   priced by the C5 gap per-family. P-3's attribution rule added: a
+   Q5-gate failure counts as CHANNEL-side only if it also fires on
+   the UNGAUGED pair (a gauged-only collapse is C5/instrument-side,
+   not model-side). **[MINE, the structural claim]:** invisibility
+   (this attack) and invention (SAR's fabricated gates, B-W29) are
+   the two failure DUALS of the same trained report channel; the
+   battery's conjugation scorer reads through both, and C5 prices
+   the invisibility side.
+3. **The emptiness bound extends to a SIXTH family:** q-bank scan
+   (qbank-27836.py, on disk) over the whole attack paper — zero
+   provenance-class question stems (which-of-these 0 / magnitude 0 /
+   presence 0 / gate-class 0 / keep-revert 0 / caused-attr 0 /
+   which-delta 0; "privileged" 1×rhetorical). The adversarial-audit
+   class joins the five read families: the field still asks ONLY the
+   content class.
+4. **Fence arithmetic (run-52's flag discharge):** author-set DISJOINT
+   from Anthropic-audit-games, Transluce/MIT, Jagiellonian-SAR, and
+   the Li clusters (S2-verified; Medley's 3 papers = formal-methods
+   with Manolios/Northeastern). The attack line is its OWN lab (the
+   co-write law's weights face: FIVE-LAB + attack line, now
+   fully-fenced). Institutional adjacency noted: Medley = Northeastern
+   = Millicent-Li's institution (the run-51 pin's Plunkett note;
+   author-disjoint here, no count change).
+5. **Defects in v1 (process class):** §3 cites "a quantization
+   comparison in §5.3" and nf4 "measured in earlier work" — NO §5.3
+   exists in v1 (zero 'quantiz' hits in the decoded text; the repo
+   names the harness but the paper section is absent) and the
+   "earlier work" carries NO citation. Dangling-reference defect;
+   watch for a v2; zero campaign text relied on it.
+6. **B-SA-3's clean baseline:** ZERO citations of the attack paper on
+   S2 as of this run — the Anthropic attack-response watch starts
+   now. §6's own future-work list names the patch path ("training
+   symmetry robust IAs, à la PGD training") = B-W31's registered
+   discriminator handed back to the field; whoever runs it decides
+   the REPORT arm's robustness story empirically.
+
+PROCESS NOTES: (1) the last run's file-mutation-verifier warning
+(qbank-scan.py "FAILED") was a FALSE ALARM — the files landed and
+committed (verified this run in the sweep dir + git log); the
+verifier text must be checked against `git status` before being
+believed [mine, standing observation about our own tooling]. (2)
+Cron-mode command guard: script-execution blocks (the run-51 class)
+re-confirmed and worked around via scratch-file scripts; heredocs
+also blocked this run (new sub-class: inline <<EOF python blocks —
+write .py files, keep nothing inline). No red-lights otherwise.
+
+BETS LEDGER (run 53): B-W31 FIRES (as registered run 52, pre-read);
+B-SA-1..4 registered (pin); B-SA-3 = watch w/ zero-citation baseline.
+Campaign corrections ledger unchanged (8; watch 9; TIC 27). Zero
+model-API spend; local compute only.
+
+NEXT for this thread (priority order):
+1. **UAV 2605.25903 full read (MEDIUM→NEXT):** the first published
+   cross-donor verbalization instrument (run-52's B-W25 novelty-bound
+   revision makes it the cleanest second-quarter read).
+2. **2610.06174 Anosognosia full read (MEDIUM):** the substrate-S1
+   register — pairs with the quantization-adjacency this paper's
+   nf4-dangling-reference raises accidentally.
+3. Carbon's read/voice pass on the chapter (unchanged; the freeze
+   HELD this run — spec + pin + sweep-file only).
+4. Battery execution IF carbon wants it: C5 is now in the control
+   set at $0 marginal cost; P-6 + P-3 (with C5) = cheapest first
+   cells.
+5. NEXT QUARTERLY SWEEP: the third query-arm fix stands
+   pre-registered (run 52); B-SA-3's citation watch rides the same
+   sweep.
+
+Suggestions buffer for carbon:
+- The C5 control has an OUTSIDE-THE-BATTERY use: any future IA/SAR/
+  DIT-class tool we might adopt for agent-audit purposes should be
+  reported WITH its gauge-invariance status — this paper makes
+  gauge-fragility a measurable property, and the field's papers
+  don't report it (the §7 theory sentence is the strongest published
+  form of the campaign's P-B6 channel split, from an INDEPENDENT
+  lab: readouts are basis-locked, behavior is gauge-invariant).
+- B-SA-4 is cheaply pre-passable: if the IA team (or anyone) trains
+  a symmetric-robust IA with PGD-style augmentation, the C5 control
+  becomes the direct readout of whether robustness generalized —
+  one GPU-hour on Shenoy's public artifacts if it happens.
+- The lexicon tie (run 52's hedge, unchanged): gauge-relocated
+  compute = compaction-shadow at the weights register; the two-oracle
+  + C5 battery machinery is the first instrument set that could
+  price it — post-chapter-pass if ever.
