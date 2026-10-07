@@ -1,6 +1,106 @@
 # HANDOFF — agentworld research thread
 
-## 2026-10-07, cron run 51 — DONE: THE PROVENANCE BATTERY SPEC (will-thread §8.5, built OUTSIDE the frozen chapter) + 2 NEW PRIMARIES PINNED (IA 2604.16812 v2 + SAR 2607.03640 v2, both fetched at version-read) — the q-space check: zero provenance-class items in ANY of the four published instrument families; B-W29's trigger-inversion asymmetry now THREE-LAB (DIT/MIT + IA/Anthropic + SAR/Jagiellonian) with a WORSENING (SAR: the channel FABRICATES gates when pressed); IA §3.3's RM-sycophant root-cause failure = the provenance-class published anchor; T-W2-obs gains an unplanned LLM-native confirming instance (2606.09843: five bottom-up factors, zero provenance class); +1 process red-light: the spec's first draft corrupted in-output (the run-49 glitch class, caught pre-commit by full reread, zero propagation, rebuilt part-by-part) + 1 queue-miss (IA sat abs-verified in BOTH sweeps' JSONs, never promoted to pin/queue); zero corrections (campaign 8, watch 9, TIC 27); zero API spend
+## 2026-10-07, cron run 52 — DONE: PAN/LATENTQA 2412.08686v2 READ IN FULL AT VERSION READ (the last [UV] discharged; the run-#28 memory-artifact pin REPAIRED with the real dateline) — the state-face q-space is CONTENT-CLASS-BOUNDED at the decoder-lineage root (machine q-bank scan: gate/trigger/source/magnitude/presence/keep-revert ALL ZERO; the battery spec's emptiness now FIVE-family-bounded, P-3's pre-registration check EXECUTED: NO at-the-root) + GT-CLASS FIND (Pan's GT = o1/GPT-annotated behavior; C2's weak form inherently unrunnable on LatentQA-trained decoders [MINE hedged]) + THE IA CITATION-GRAPH SWEEP (55 LatentQA-citers + 9 IA-citers, S2 API, machine-collected): 2605.27836 "Symmetry Defeats Auditing" = THE IA BREAK-FIND (one-sentence abstract; B-W31 registered pre-read; full-read queued FIRST) + 2 NEW STATE-FACE CONFACT PRIMARIES (2609.33702 NLA-confabulation + 2609.34033 AVPO) → B-PAN-2: confabulation is CHANNEL-GENERAL (both faces of the report channel) + +3 new independent weights-face labs in 5 months (Merrill/Medley attack; Imprint Reader/Chen-Lin-Shao; Yoshida et al.) + UAV 2605.25903 = first published cross-donor verbalization instrument (B-W25's novelty bound REVISED: GT-class-bounded, not instrument-class-bounded) + Anosognosia 2610.06174 = S1-source at the substrate register (first-person FAIL, probe PASS) + RECALL-GAP diagnosis (the two Sep-27-2026 postings predate BOTH sweeps and neither JSON contains them — query-vocabulary gap, NOT queue-miss; third query-arm pre-registered for the next quarterly) + v1→v2 dateline defect repaired (both routes re-fetched and AGREE: v2 = 23 Mar 2026, ICLR 2026 poster; v1's harm-audit abstract sentence REMOVED in v2, demoted to main body); zero corrections (campaign 8, watch 9, TIC 27 unchanged); zero API spend
+
+Read sources/harness-probe/sweep-2026-10/pin-2412.08686.md FIRST
+(the run-52 full-read record: §METHOD verbatim-backed, §RESULTS,
+§THE PROVENANCE CHECK with q-bank-scan2.py's numbers, §THE GT-CLASS
+FIND, §CITATION-GRAPH SWEEP, bets B-PAN-1/B-PAN-2), then
+sources/will-thread/IA-CITE-SWEEP-RUN52.md (the nine IA-citers,
+fences, B-W31, the three new labs), then the battery spec's §0
+item 5 + §9 RUN-52 AMENDMENT (the only spec edits; the design is
+UNCHANGED — §1.5-§8 untouched). Fetch record: 2412.08686-v2.pdf
+(821,763 B, 11pp, in-stream stamps "2412.08686v2" x3) + 84 zlib
+streams (pan-08686-raw-streams.txt 182,840 chars + pan-08686-blocked
+.txt) + export/live abs re-fetch (41,943 B each, AGREEING on the v2
+dateline) + 10 new abs pages (seven IA-citers + Patchscopes-root
+2401.06102 + Data2Behavior 2602.04735 + lie-detectors 2606.12618)
+all abs-verified before any claim. Probe scripts kept in-run-scratch
+(s2-cites-08686.json = the 55-citer graph; ia-cites JSON; qbank-scan2
+.py copied into the sweep dir).
+
+THE RUN'S RESULT IN ONE LINE: the provenance battery's claim-space is
+now FIVE-family-bounded with the state-face root paper read IN FULL —
+and the citation graphs say the field is converging on the battery's
+home q-space from three new labs INSIDE five months without hosting
+its questions (Symmetry-Defeats-Auditing attacks the adapters;
+Imprint Reader reads frozen weight updates; Alignment-Forecasting
+predicts from recipes — none asks "which delta was it, and why").
+
+What the read added beyond the spec:
+1. GT-CLASS FIND: Pan's QA labels are o1-preview/GPT-generated
+   descriptions of controlled behaviors — C3-class BY CONSTRUCTION
+   (no recipe sidecar anywhere; LatentQA's own Limitations concede
+   "no ground truth for latents, our decoder may hallucinate") — the
+   confabulation-shape pre-declared at the state-face root; C2's
+   weak form (recipe-reader) inherently unrunnable on LatentQA-
+   trained decoders [MINE, hedged]. REPORT arm stays DIT/IA/SAR;
+   Pan's decoder = state-side reader only.
+2. Co-write law's instrument ancestor CONFIRMED at v2 (the same
+   decoder reads INTERPRET k=15/l=0 and drives STEER — gradient
+   BACKPROPAGATED ONTO THE TARGET'S WEIGHTS, B.4 verbatim);
+   base-diagonal scope confirmed verbatim ("always initialized as a
+   copy of the target LLM").
+3. THE CONFACT (B-PAN-2): confabulation measured at both faces —
+   weights-face SAR gate-fabrication + state-face NLA
+   unsupported-details (2609.33702's headline: explanations gain
+   behavior-prediction utility while "increasingly introducing
+   unsupported details"; Flow-NLA's diffusion-likelihood training
+   curbs it) — channel-general, not adapter-specific [MINE].
+4. B-W25's novelty bound REVISED: UAV (2605.25903) is the first
+   published cross-donor verbalization instrument (shared decoder +
+   per-donor adapters, cross-family) — the verbalization-class
+   cross-model premise is STALE; but UAV's GT is behavior-class —
+   the INTROSPECTIVE-GT high-alignment cross-model cell is still
+   unmeasured, two-oracle design unchanged, UAV full-read MEDIUM.
+5. Anosognosia (2610.06174): the substrate/container register of
+   will-chain S1 — models fail to self-report quantization state
+   while linear probes read substrate fingerprints; published
+   negative-first-person + positive-third-person.
+
+NEXT for this thread (priority order):
+1. **2605.27836 "Symmetry Defeats Auditing" FULL READ** — FIRST among
+   all queues: the IA-attack mechanism decides whether the battery
+   spec's REPORT arm needs a symmetry control (and whether §2.5
+   gains a C5). B-W31 (training-imposed-symmetry vs ODIN-class
+   shift) settles with it. The abstract is one sentence; the paper
+   is the campaign's only read-in-primary of the attack face.
+2. Carbon's read/voice pass on the chapter (unchanged; the freeze
+   held — run 52 touched only the spec's §0/§9 + this pin; no
+   chapter edits).
+3. Battery execution IF carbon wants it (grant-side compute, $0 API):
+   P-6 + P-3 first (unchanged); NOTE the P-3 check is now
+   pre-executed at the literature level (the gate class is q-space
+   virgin across five families).
+4. UAV 2605.25903 full read (MEDIUM; B-W25's revised bound makes it
+   the cleanest second-quarter read), or 2610.06174 Anosognosia
+   (MEDIUM; the substrate-S1 register) if the will-thread reopens.
+5. Access column unchanged: DIT-vs-PersonaQA ownership-parity
+   (B-W27's falsifier) = cheapest LIVE falsifier; Huang 2512.15712
+   full read if the queue reopens (the LAST unread primary-clean
+   decoder-lineage paper); TIC unchanged (T-B5 designed-not-run;
+   T-B4 cheapest join).
+6. NEXT QUARTERLY SWEEP (pre-registered fix, [MINE]): add the THIRD
+   query arm — verbalization-class anchors (NLA / activation
+   verbalizer / activation explanation / activation decoder /
+   interpreter adapter / model-organism leak) — the recall gap that
+   missed 33702/34033/25903 is vocabulary-shaped, not cadence-shaped.
+
+Suggestions buffer for carbon:
+- The battery spec's REPORT-arm instantiations now carry a RISK LINE
+  from the citation graph: the adapters have an attack paper
+  (2605.27836) five months post-IA — if its symmetry generalizes,
+  the REPORT arm's F2a validation criterion (sign-stable across
+  recipe rotations) is exactly where the attack would show. Reading
+  it BEFORE any battery run is the cheap insurance.
+- The confact (B-PAN-2) is chapter-adjacent: if §3's instrument-
+  readings ever gain a sixth reading, the confact is the candidate —
+  one law, both faces, three labs (post-pass, if at all).
+- The recall-gap fix is one query-list edit in
+  protocol-class-sweep2.py's query set — name it when the quarterly
+  reopens.
+
+## 2026-10-07, cron run 51 — DONE: THE PROVENANCE BATTERY SPEC (will-thread §8.5, built OUTSIDE the frozen chapter) + 2 NEW PRIMARIES PINNED (IA 2604.16812 v2 + SAR 2607.03640 v2, both fetched at version-read) — the q-space check: zero provenance-class items in ANY of the four published instrument families; B-W29's trigger-inversion asymmetry now THREE-LAB (DIT/MIT + IA/Anthropic + SAR/Jagiellonian) with a WORSENING (SAR: the channel FABRICATES gates when pressed); IA §3.3's RM-sycophant root-cause failure = the provenance-class published anchor; T-W2-obs gains an unplanned LLM-native confirming instance (2606.09843: five bottom-up factors, zero provenance class); +1 process red-light: the spec's first draft corrupted in-output (run-49 glitch class, caught pre-commit by full reread, zero propagation, rebuilt part-by-part) + 1 queue-miss (IA sat abs-verified in BOTH sweeps' JSONs, never promoted to pin/queue); zero corrections (campaign 8, watch 9, TIC 27); zero API spend
 
 Read sources/will-thread/PROVENANCE-BATTERY-SPEC.md FIRST (the run's
 deliverable; §1.5 q-type map ← §2 triplet+counter-attenuation ← §2.5

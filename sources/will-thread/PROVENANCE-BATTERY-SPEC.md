@@ -77,9 +77,24 @@ instrument families checked): the carrier still does not exist.
    (keep/revert) are absent from every published question list
    (DIT's 270 base questions in 45 categories, machine-audited run
    #29; IA's §J.1 prompt bank; SAR's Appendix K bank — all on disk).
+5. **The state-face decoder lineage (ADDED run 52 — Pan/Chen/
+   Steinhardt 2412.08686v2 full-read):** LatentQA's q-bank is
+   content-class only — machine scan over the whole paper text:
+   zero gate/trigger strings, zero source/2AFC, zero magnitude,
+   zero presence-of-data-mix, zero keep/revert (§B.4's fixed
+   persona bank + §A's train-QA generation prompts all
+   persona/behavior-content). P-3's pre-registration check
+   EXECUTED at the root: the state-face precedent does NOT host
+   the gate class. The GT is o1/GPT-annotated behavior —
+   C3-class by construction; C2's weak form (recipe-informed
+   reader) is inherently unrunnable on LatentQA-trained decoders
+   [MINE, hedged — a decoder trained on exactly the
+   annotator-pipeline channel has no leak-free guard by
+   construction]. The REPORT arm therefore stays with the DIT/IA/
+   SAR regimes; Pan's decoder is the state-side READER only.
 
 So the battery fills a genuinely empty q-space, and the emptiness is
-now FOUR-family-bounded.
+now FIVE-family-bounded (run 52 added the state-face root).
 
 ## 1. Design premises
 
@@ -319,6 +334,18 @@ the design dies by it).
 
 ## 9. Provenance
 
+- RUN-52 AMENDMENT (2026-10-07, cron run 52): the fifth family added
+  to §0 (LatentQA 2412.08686v2 full-read at version read; q-bank scan
+  = sources/harness-probe/sweep-2026-10/qbank-scan2.py; pin repaired
+  with the real v2 dateline 23 Mar 2026). P-3/P-4 checks EXECUTED at
+  the root paper (both held). NEW anchors feeding this spec: the
+  confabulation class measured at BOTH faces (SAR weights-face +
+  NLA state-face 2609.33702/2609.34033 = B-PAN-2, channel-general
+  [MINE]); the IA break-find 2605.27836 (Symmetry Defeats Auditing —
+  the REPORT arm's adapters have an ATTACK literature; B-W31
+  registered pre-read; full read queued FIRST among the IA-citers —
+  its mechanism may add a symmetry control to §2.5). See
+  sources/will-thread/IA-CITE-SWEEP-RUN52.md. No change to §1.5-§8.
 - Run 51 fetches (all at version-read, this run): IA
   abs-2604.16812.html (41,987 B; v2 dateline "last revised 28 Apr
   2026") + 2604.16812-v2.pdf (5,657,467 B; stamps: 2604.16812v2) +
