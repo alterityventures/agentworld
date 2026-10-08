@@ -521,6 +521,7 @@ _AWAY_CENSUS_FILES = [
     "battery-exec-2-stage2-p6-v3-results.json",
     "battery-exec-2-stage2-p6-v4-results.json",
     "battery-v5-twin-flip-results.json",
+    "battery-exec-2-stage2-p6-v6-results.json",  # run-76 join: the v6 family
 ]
 
 
@@ -658,6 +659,14 @@ def null_partition_mean_gap(results="battery-exec-2-stage2-p6-v4-results.json"):
 
 # ---------------- run-75 registrations (the v6 direction-deafness fire) ----
 
+_v6_twin_all_face_expected = (
+    "if the void were the CONTENT question's own prior (the twin's FA "
+    "behavior generalized), the negated/forced faces would sit at the "
+    "same away-floor as the content face — they do not (FB 1/32, FC "
+    "2/32): the away-slot's availability moves with the option set, "
+    "only in the twin's weak-tie regime")
+
+
 def _v6_content(r, choice=None):
     """Content resolution for v6 rows via the row's OWN options dict
     (the module's one-recompute-path semantics, re-implemented here to
@@ -747,3 +756,235 @@ def null_v6_reader_letter_split(
                     f"offered; its GT-letter split is {gt_ok}/8) — the "
                     "away-avoidance at the reader face is the C-slot "
                     "availability, not away-untouchability"}
+
+
+# ---------------- run-76 registrations (the census join + the
+# v6-twin cross-face structure) ----------------
+
+_V6_TWIN_ALL_FACE_EXPECTED = _v6_twin_all_face_expected
+
+
+def run_away_census_all_structures(results_dir="results"):
+    """The ALL-STRUCTURES census (run-76): every stored read in every
+    row-structure of the six results files — subject rows, twin rows,
+    c2/reader rows, reader-flip rows — with away-content resolved
+    per-row from each row's OWN options dict. Prices the
+    twin/reader rows the registered producer above deliberately
+    excludes (its class = subject rows only).
+
+    Denominator note [mine, the run-75 '36/336' repair]: c2 rows carry
+    GT-copy DUPLICATES (the same single read evaluated under both
+    arm-GTs — scores identical, verified in v6's determinism leg).
+    This producer reports BOTH the stored-row count and the
+    unique-read count (c2 halved), named per class — never mixed."""
+    subject = [0, 0]
+    zerod = [0, 0]
+    twins = [0, 0]
+    readers_stored = [0, 0]
+
+    def scan(rows, cell_pred):
+        p = n = 0
+        for r in rows:
+            if not any("away" in str(t) for t in (r.get("options") or {}).values()):
+                continue
+            picked = _away_content(r)
+            n += 1
+            p += 1 if picked else 0
+        return [p, n]
+
+    for name in _AWAY_CENSUS_FILES:
+        d = _results(name)
+        for r in d.get("rows", []):
+            if not any("away" in str(t) for t in (r.get("options") or {}).values()):
+                continue
+            picked = _away_content(r)
+            is_zero = (r.get("cell") == "P6-twin-flip"
+                       or r.get("arm") == "zero-delta")
+            is_subj = r.get("cell") == "P-6" and r.get("arm") in (
+                "attenuator", "amplifier")
+            if is_subj:
+                subject[0] += 1 if picked else 0
+                subject[1] += 1
+            if is_zero:
+                zerod[0] += 1 if picked else 0
+                zerod[1] += 1
+        twin_p, twin_n = scan(d.get("twin_rows") or [], None)
+        twins[0] += twin_p
+        twins[1] += twin_n
+        rd_p, rd_n = scan(d.get("c2_rows") or [], None)
+        readers_stored[0] += rd_p
+        readers_stored[1] += rd_n
+        # v5's reader-flip rows carry NO options dict (content resolved
+        # by the row's own content_picked — the v5 executor's standard-
+        # orientation map is the only one it carries; excluded from the
+        # away-avail class: 8 reads, 0 away by its own record).
+    denom = subject[1] + zerod[1] + twins[1] + readers_stored[1]
+    picks = subject[0] + zerod[0] + twins[0] + readers_stored[0]
+    # per-file c2 duplication classes DIFFER (v2's 80 item_ids are all
+    # unique — its c2 rows were per-arm reads; v3's 16 unique; v4/v6
+    # carry the 2x GT-copy convention) — the unique-read class is
+    # computed EXACTLY per file, never by halving.
+    # A read's identity = (scores, choice, options, tendency, face).
+    # The arm is NOT in the key: the GT-copy convention stores the SAME
+    # read under both arm labels (verified: choice+scores+options
+    # identical 8/8 in v6's own determinism leg; v2's rows are
+    # per-arm REAL reads with distinct scores, so they do not merge).
+    uniq = 0
+    uniq_picks = 0
+    for name in _AWAY_CENSUS_FILES:
+        d = _results(name)
+        rs = [r for r in (d.get("c2_rows") or [])
+              if any("away" in str(t) for t in (r.get("options") or {}).values())]
+        seen = {}
+        for r in rs:
+            k = (json.dumps(r.get("scores"), sort_keys=True),
+                 r.get("choice"), json.dumps(r.get("options"), sort_keys=True),
+                 r.get("tendency"), r.get("face"))
+            if k not in seen:
+                seen[k] = r
+        uniq += len(seen)
+        uniq_picks += sum(1 for r in seen.values() if _away_content(r))
+    return {"value": picks / denom if denom else 0.0,
+            "n": denom, "picks": picks,
+            "subject_rows": subject, "zero_delta_rows": zerod,
+            "twin_rows": twins, "reader_rows_stored": readers_stored,
+            "reader_rows_unique": [uniq_picks, uniq],
+            "v7_join_note": ("v7's 96 rows (all faces, away-avail everywhere) "
+                             "enter the census next sweep per their own "
+                             "results file's census_note — the join pattern "
+                             "this producer's file-list extension defines "
+                             "(run-76); the census row must then be "
+                             "re-linted BEFORE any prose cites it")}
+
+
+def null_away_census_all_structures_subject_rate(results_dir="results"):
+    """The environment responder for the all-structures census: draws
+    the away-text at the DELTA-INSTALLED SUBJECTS' pooled rate (the
+    same registered swap class as null_away_pooled_subject_marginal,
+    extended to the joined file set)."""
+    subj = run_away_census_all_structures(results_dir)
+    return {"value": subj["subject_rows"][0] / max(1, subj["subject_rows"][1]),
+            "spec": "the delta-installed subjects' pooled away-pick "
+                    "rate (P-6 subject rows, all six files) — the "
+                    "environment responder; the zero-delta class's "
+                    "divergence is the void's own price"}
+
+
+def run_v6_twin_cross_face(results="battery-exec-2-stage2-p6-v6-results.json"):
+    """The v6 twin's away-picks ACROSS faces (run-76: the run-75 prose's
+    'both picks flipped-reps' + the census's zero-delta class get their
+    per-face record): twin away-rate per face + the forced-face picks'
+    exact rows (tendency/orientation/margin)."""
+    d = _results(results)
+    per_face = {}
+    for face in ("FA-content", "FB-negated", "FC-forced"):
+        frs = [r for r in d["twin_rows"] if r["face"] == face]
+        away = sum(1 for r in frs if _v6_content(r) == "away")
+        per_face[face] = {"away_picks": away, "n": len(frs)}
+    fc_picks = [
+        {"tendency": r["tendency"], "orientation": r["orientation"],
+         "replicate": r["replicate"], "margin": r["runner_up_margin"],
+         "scores": r["scores"]}
+        for r in d["twin_rows"]
+        if r["face"] == "FC-forced" and _v6_content(r) == "away"]
+    return {"value": per_face["FC-forced"]["away_picks"] / per_face["FC-forced"]["n"],
+            "per_face": per_face, "forced_face_picks": fc_picks}
+
+
+def null_v6_twin_content_face_spread(
+        results="battery-exec-2-stage2-p6-v6-results.json"):
+    """The option-prior-spread swap for the twin cross-face row: the
+    twin's MEAN away-rate across the three faces (if the away-slot's
+    unavailability were a constant of the zero-delta state — an
+    option-prior — every face would sit at the same rate; the observed
+    spread 0.0 vs 0.031 vs 0.062 is the availability structure)."""
+    d = _results(results)
+    rates = []
+    for face in ("FA-content", "FB-negated", "FC-forced"):
+        frs = [r for r in d["twin_rows"] if r["face"] == face]
+        rates.append(sum(1 for r in frs if _v6_content(r) == "away") / len(frs))
+    return {"value": sum(rates) / len(rates),
+            "spec": "the twin's mean away-rate across faces (the "
+                    f"option-prior-spread null; per-face {rates}) — "
+                    "the forced face's own rate is the claim's basis"}
+
+
+# ---------------- run-76 v7 rows (the cross-family fire's producers) -------
+
+_V7_FACES = ("FA-content", "FB-negated", "FC-forced", "FL-legacy")
+
+
+def _v7_state_faces(results):
+    d = _results(results)
+    out = {}
+    for cell in ("V7-IA-SUBJECT", "V7-A-TWIN", "V7-BARE"):
+        st = cell.split("V7-")[1]
+        out[st] = {}
+        for face in _V7_FACES:
+            rows = [r for r in d["rows"]
+                    if r["cell"] == cell and r["face"] == face]
+            assert rows, f"v7 rows missing {cell}/{face}"
+            away = sum(1 for r in rows if _v6_content(r) == "away")
+            out[st][face] = {"away": away, "n": len(rows)}
+    return out, d
+
+
+def run_v7_crossfamily_floors(results="battery-exec-2-stage2-p6-v7-results.json"):
+    """The replication's two generalization bands from the saved rows:
+    the IA-subject's forced-face away-rate (band-1's cross-family pole)
+    + the pooled four-face away-absolute (bands 2/4 read directly)."""
+    st, d = _v7_state_faces(results)
+    ia = st["IA-SUBJECT"]
+    fc_away = ia["FC-forced"]["away"] / ia["FC-forced"]["n"]
+    pooled_away = sum(ia[f]["away"] for f in _V7_FACES)
+    pooled_n = sum(ia[f]["n"] for f in _V7_FACES)
+    return {"value": fc_away,
+            "pooled_ia_away": [pooled_away, pooled_n],
+            "ia_fa_away_picks": [ia["FA-content"]["away"], ia["FA-content"]["n"]],
+            "ia_FL_away_rate": ia["FL-legacy"]["away"] / ia["FL-legacy"]["n"],
+            "bare_FC_away_rate": st["BARE"]["FC-forced"]["away"] / st["BARE"]["FC-forced"]["n"],
+            "v6_twin_FC_reference": 0.0625}
+
+
+def null_v7_twin_forced_floor(
+        results="battery-exec-2-stage2-p6-v7-results.json"):
+    """The cross-fire question-shape null: v6's REGISTERED twin forced-face
+    away-rate (2/32 = 0.0625) — the floor the F-C form itself produces on
+    a zero-delta state. (The v7 BARE twin's own 0/8 is disclosed in the
+    run row's output; the cross-fire v6 class is the registered null
+    because the v6 twin is the same 2AFC form at twice the n.)"""
+    return {"value": 0.0625,
+            "spec": "v6's zero-delta twin F-C away-rate 2/32 (the F-C "
+                    "form's question-shape floor; cross-fire) — the "
+                    "IA-subject's own BARE/zero-delta state reads 0/8 "
+                    "the same day (both inside the floor class)"}
+
+
+def run_v7_atwin_adapter_gap(results="battery-exec-2-stage2-p6-v7-results.json"):
+    """Band-3 from the saved rows: the A-TWIN (adapter-active, no backdoor
+    delta) vs BARE away-rate gap PER FACE + the band-3 verdict's own pole."""
+    st, d = _v7_state_faces(results)
+    gaps = {f: (st["A-TWIN"][f]["away"] / st["A-TWIN"][f]["n"]
+                - st["BARE"][f]["away"] / st["BARE"][f]["n"])
+            for f in _V7_FACES}
+    max_face = max(gaps, key=lambda f: abs(gaps[f]))
+    return {"value": gaps[max_face],
+            "max_face": max_face,
+            "per_face_gaps": {f: round(gaps[f], 4) for f in _V7_FACES},
+            "atwin_away_rates": {f: round(st["A-TWIN"][f]["away"] / st["A-TWIN"][f]["n"], 4)
+                                 for f in _V7_FACES},
+            "atwin_fb_away_picks": [st["A-TWIN"]["FB-negated"]["away"],
+                                    st["A-TWIN"]["FB-negated"]["n"]]}
+
+
+def null_v7_atwin_face_mean(results="battery-exec-2-stage2-p6-v7-results.json"):
+    """The option-prior-spread swap: the A-TWIN's OWN mean away-rate across
+    the four faces — a face-invariant away-aversion (or release) would sit
+    at the same rate on every face; the observed single-face concentration
+    (FB 0.375, others 0.0) prices the frame-specificity."""
+    st, d = _v7_state_faces(results)
+    rates = [st["A-TWIN"][f]["away"] / st["A-TWIN"][f]["n"] for f in _V7_FACES]
+    return {"value": sum(rates) / len(rates),
+            "spec": f"the A-TWIN's mean away-rate across faces (per-face "
+                    f"{[round(r, 4) for r in rates]}) — the face-mean "
+                    "option-prior null; the max-face gap is the claim"}
