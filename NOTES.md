@@ -17009,3 +17009,25 @@ schema pre-registered per P-3/P-6 falsifier-wording so the verdicts
 are mechanical, not narrative. Execution (the real run) = next step
 after the build verifies; fine-tune pass (if needed) AFTER the initial
 run's data speaks.
+
+## 2026-10-10 (cont.) — MODAL AUTH LIVE: the battery's execution path cleared
+
+Carbon signed up to Modal; token flow completed (workspace
+'thingsforgottenlost', ~/.modal.toml written 13:47 AEDT); SMOKE TEST
+PASSED: modal run of a trivial remote function returned 'auth-ok' on
+Modal's infra (app ap-GVq5QJukgho9W51m4PIwtU, visible in carbon's
+console). The first two token-new attempts authenticated server-side
+but the local token write silently failed (no ~/.modal.toml — flow
+says success, token missing at client; the ROOT pattern: shell-PATH
+drift, CLI binary vs python user-site mismatch); the third flow
+attempt with explicit PATH completed the write. Process note: when
+a flow 'finishes' remotely but its local artifact is absent, suspect
+the client writer before suspecting the credential.
+
+UNBLOCKED: t_49f92f9c (BATTERY EXECUTION hosted) — researcher
+proceeds with modal_battery.py (A10G, peft adapter-merge, temp-0
+2AFC, C1/C2-twin/C4 armed, ledger + no-backfill manifests,
+mechanical P-3/P-6 verdict readers, results JSON local+volume).
+Cost context: Modal free tier ($30/mo grant) covers the 3B cells
+with order-of-magnitude headroom; no money moves. Verdicts are what
+they are (§6 untouched).
