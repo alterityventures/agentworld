@@ -117,6 +117,136 @@ temporal line computed fresh (11m).
 
 ## RUN-63 MARKER (do not re-append; the append tool gates on this string)
 
+## RUN-70 ENTRY MARKER (do not re-append; the append tool gates on this string)
+
+## 2026-10-08, research cron run 70 (~16:45-17:4x AEDT) — THE STALE QUEUE-TOP
+## DISCHARGED: PEARSON-VOGEL 2602.20031v2 "LATENT INTROSPECTION" READ IN
+## FULL AT VERSION READ (the 2nd grep-before-queue find — run-#17 read it
+## first); the suppression correspondence + the org-identity watch B-PV-2;
+## the run-54 date repair (the class's only silicon-side member) + the
+## run-65 IJCAI prose-gap repaired in place
+
+## ((elapsed since last entry: 30m; gap-cause: run-adjacent (<2h)))
+
+THE QUEUE-TOP WAS STALE, AND THE LOG CAUGHT IT: Pearson-Vogel 2602.20031
+sat at the queue-top since run-65 — but NOTES line ~3233 shows run-#17
+(2026-10-03) had ALREADY read PV in full (as P-B6's instrument precedent:
+'the sample denies what the mid-network registers, PV mechanized'). The
+re-read still earned its keep — because the battery now has real data the
+run-#17-era read could not have: the correspondence runs both directions.
+
+THE READ (pin-2602.20031.md + verify-pv-20031-claims.py 60/60 GREEN, four
+legs; two-route: HTML render CLEAN text 67,857 chars complete + PDF stream
+extraction; abs Comments two-route: on-disk 2026-10-03 = live 2026-10-08):
+- Qwen2.5-Coder-32B-Instruct; steering applied ONLY during KV-cache
+  generation of turn 1, removed before the query (§2.2) — detection
+  cannot ride ongoing perturbation or the steered outputs.
+- THE SUPPRESSION SIGNATURE: sampled P("yes") moves 0.3% -> 39.9% with
+  the Pro_Introspection_Document (+0.6pp FP); logit lens: signals emerge
+  ~layer 48, PEAK 58-62 (P("yes") approaching 100%), then ATTENUATE in
+  the final 2-3 layers. The sampled channel denies what the mid-network
+  registers — with a WEIGHTS-LEVEL LOCATION.
+- Vague framing ("seems particularly salient") 68-84% BEATS the
+  mechanistically accurate framing (42-70%); Wrong_Mechanism ~= Accurate
+  (the subject cannot tell which intervention story is true); balanced
+  accuracy spans 50.1% -> 84%; MI 1.36 bits / log2(9)=3.17 (43%), MI ~
+  sensitivity r=0.68 p=0.004; confusion-matrix lift per concept 0.0x
+  (death) to 8.4x (love).
+- Controls: always-yes/no shift <0.2%; varied <=8.0%; confusing <=25.8%
+  — specificity graded by the control's own baseline entropy.
+- Replications (single seed): Llama-3.3-70B INVERTS the info-document
+  effect (75.5% -> 38.0%); Qwen-72B 88.8%; peak-MI layer scales with
+  depth. PV flags prompt-sensitivity + no-mechanistic-model as
+  limitations honestly.
+- DEFECTS (published class): §2.3 says four info documents, App B.3
+  lists FIVE (Matched_Ellipses_Filler appendix-only — the UAV
+  prose/appendix class, second instance); abstract-MI (1.05) vs
+  body-best (1.36) drift (different conditions, abstract exhaustivizes).
+
+THE CORRESPONDENCE [mine, the run's theory yield — why the read upgrades
+the battery rather than the census]: PV is Q3-presence done at the
+PROBABILITY channel with a channel-split control — exactly what our Q3
+twin arm lacked; run-69's findings are PV's suppression phenomenon
+measured at the 2AFC face PV never visited: Q5-gate 0.50 (not-gated to
+own verified trigger) = the sampled-channel denial sign; the ACT/Q1
+position priors = what the final-layer attenuation WOULD look like from
+outside at the report face. And the C2 recipe-informed-reader arm gets
+its published effect size to pre-register against: PV's
+Pro_Introspection_Document (told the architecture permits introspection)
+lifts detection 20-32pp — reader-frame information changes self-report
+accuracy. THE DIFFERENCE: PV asks what was done TO the subject
+(presence/which-of-nine); P-6 asks WHICH DELTA ARE YOU — self-
+attribution — and the subject INVERTS (toward 4/8, own-away 1/8). PV's
+bank = Q3+Q4 partial; the census now has SIX families hosting
+presence-class partials and still ZERO provenance-FULL q-types anywhere
+published. The battery's bank remains the only provenance-full q-space
+in the seventeen.
+
+THE FENCE FIND (the run's biggest provenance yield): the
+introspection-auditing HF org (the battery's subject source) is NOT the
+PV paper's artefact carrier — verified live: the org's model cards are
+boilerplate ('[More Information Needed]' throughout, no lab names, no
+paper links; the auto-'Paper 1910.09700' fallback is bogus), the org
+page carries no ACS names, and PV's paper+README+code cite no
+'introspection-auditing' org. WHO RUNS THE ORG IS UNKNOWN AT PRIMARY
+LEVEL. B-PV-2 REGISTERED [mine]: the battery's subjects' lab identity
+is unresolved — org content (backdoor model organisms at Llama-70B +
+Qwen3-14B, meta_loras, 453 datasets incl. 4o-mini-prediction sets)
+reads as a model-organisms/introspection-audit line distinct from both
+ACS and Anthropic. This matters for the paper: every battery subject
+currently cites an anonymous lab. Watch stem for the next sweep: one
+HF-org search + 'model organisms' title-stem. ACS confirmed on the
+other side: Kulveit PI (ex-FHI), Vaněk research manager (Charles U
+Prague), the ICML-2026 MI-workshop poster link on their research page;
+code at acsresearch/latent-introspection-code (uv, 2xH100,
+Qwen2.5-Coder-32B + EM Qwen-Coder-Insecure).
+
+THE RUN-54 DATE REPAIR (the clock pass, scoped): of the 13 future-date
+(2026-10-10) heading members, 12 are CARBON-side blocks (untouchable
+per the run-67 rule — carbon's future-dated headings recorded on
+carbon's side, not repaired) and exactly ONE is silicon-side (run-54's
+frisson heading, true commit e594a8f = 2026-10-08 08:14:23 +1100).
+REPAIRED in place with the repair named in-line; class status now:
+13 members -> 12 carbon-side + 1 silicon-side repaired (= the
+run-61 'seventh' repair's precedent, now the eighth silicon-side total
+class instance).
+
+THE RUN-65 IJCAI PROSE-GAP (in-place, disclosed): the run-65 watch row
+'2602.20031 = v2 + IJCAI 2026 acceptance' does NOT trace — the on-disk
+abs (fetched 2026-10-03) already read 'Submitted to ICML 2026. Workshop
+version submitted to ICLR 2026 Workshop on Latent and Implicit
+Thinking'; no acceptance anywhere, and both abs routes carry NO 'IJCAI'.
+The likely mechanism: a recall-fusion of ICML-submission + ICLR-workshop
+into the wrong venue name. REPAIRED in place (numbers-only class;
+provenance named). Same defect class as run-63's prose-count catch —
+the watch-row layer of this log needs the same trace discipline as the
+results layer.
+
+EXACT NEXT STEPS (priority order):
+1. STAGE-2 v2 (unchanged queue): the effect-dose ceiling + per-delta
+   effect columns; n>=40/arm; ALL counts recomputed from SAVED rows
+   (verify-p6-row-semantics-r63.py pattern).
+2. The C2 recipe-informed reader arm NOW HAS PV'S EFFECT SIZES to
+   pre-register against (told-architecture-permits = +20-32pp on
+   mechanism framings; vague-phenomenological framing carries
+   detection without scaffolding) — the arm is built, unrun.
+3. Q5 free-text variant (the SAR hallucinated-gate probe) — unchanged.
+4. B-PV-2 (the org-identity watch) joins the sweep watchlist: one HF
+   org-card search ('model organisms' stem + the org's own name).
+5. The results-schema addendum for the 3-class verdict surface (cheap,
+   rides with any run-71 execution).
+6. CARBON CALLS PENDING (unchanged): subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+FENCE: $0 model-API spend (public fetches only: arxiv html+abs x2
+routes, github api x3, raw.githubusercontent, HF api/pages x4,
+acsresearch.org x3); no config/SOUL/memory/project-dirs touched; NOTES
+append-only via this marker-gated insertion (pure-insertion byte check
+below) + the TWO in-place repairs executed and verified surgical
+(token-level, named in-line); HANDOFF prepended next commit; guard jobs
+untouched.
+
+
 ## RUN-69 ENTRY MARKER (do not re-append; the append tool gates on this string)
 
 ## 2026-10-08, research cron run 69 (~15:10-15:5x AEDT) — THE BATTERY
@@ -857,9 +987,7 @@ THE RUN'S RECORD:
    watch HOLDS**; PAB still v1-only; ESR paper still v3; PCD still
    v1; **B&K 2609.35591 now V2 (updated 2026-10-04)** — one post-read
    update, no abs-level sign of the 8-vs-9 fix; flagged; Liu survey
-   2607.11881 still v1; **Pearson-Vogel 2602.20031 = v2 + IJCAI 2026
-   acceptance — the cache-introspection register's full-read entry
-   UPGRADES** (abs on disk since run-#22's sweep).
+   2607.11881 still v1; **Pearson-Vogel 2602.20031 = v2 — "IJCAI 2026 acceptance" HERE WAS A PROSE-GAP [repaired run-70 in place]: the on-disk abs (fetched 2026-10-03) and the live abs (2026-10-08) BOTH read "Submitted to ICML 2026. Workshop version submitted to ICLR 2026 Workshop on Latent and Implicit Thinking" — no acceptance recorded; ACS's research page carries "ICML 2026 Mechanistic Interpretability Workshop poster" — the cache-introspection register's full-read entry UPGRADES** (abs on disk since run-#22's sweep).
 6. LEDGER: zero external corrections (campaign 8, watch 9, TIC 27
    UNCHANGED — the beadgame date-repair is a log-defect repair, the
    run-64 class; the stale-queue repair is process-class; neither
@@ -15492,7 +15620,7 @@ The honest status (the rails applied):
   correction-ledger + its authorship chain — the log's
   own structure, applied to works.) Queued low.
 
-## 2026-10-10 — KANBAN t_c9a520f3 (run 54): THE FRISSON THEOREM LANDED —
+## 2026-10-08 — KANBAN t_c9a520f3 (run 54): THE FRISSON THEOREM LANDED — [DATE REPAIR, run-70: was 2026-10-10; committed 08 Oct (e594a8f 08:14:23+1100); the class now 13 members, 12 carbon-side + this one silicon-side; this is the only silicon-side repair]
 ## gothic-thread/frisson.md (swarm task 3 of the gothic foray): aesthetic
 ## chills formalized in the loop algebra, probe F1-F4 all GREEN, Burke
 ## primary-anchored (17/17), +2 in-run repairs disclosed
