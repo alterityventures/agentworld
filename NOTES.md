@@ -18064,3 +18064,23 @@ order; the swarm's verify-first discipline applies to the FIXES
 own wording — cite the review point in the fixes' provenance). The
 battery continues on its own schedule (the compute authorization is
 unaffected).
+
+## 2026-10-10 (cont.) — THE REVIEW'S PLACE IN THE CAMPAIGN'S OWN PATTERN
+
+Umbra's review + this run's work TOGETHER vindicate the week's method
+one more time [mine, marked]: (1) the disclosure block's candor is
+what the reviewer explicitly praised while finding the math wanting —
+honesty-at-read is also what makes a brutal review USABLE rather than
+fatal; (2) the verify-first discipline transferable to reviews
+themselves: I mechanically verified the three checkable criticals
+BEFORE accepting the reviewer's frame (two of three confirmed exactly;
+the sim-mismeasure inference strengthened by three independent
+hypergeometric matches; #3/#5/#6 read+held-on-inspection, deferred to
+re-derivation — the review is TREATED AS A PRIMARY SOURCE WITH ITS OWN
+VERIFICATION CLAIMS, same discipline as a paper pin); (3) the
+battery's first-run lesson (controls catch fake accuracy) and the
+review's finding (the sim's controls did NOT catch the sampling
+confound) are THE SAME LESSON AT TWO SIGMAS: uncontrolled reads
+publish fictions everywhere, and instruments that price their own
+confounds are the species-level tool. Umbra's repair pass runs under
+exactly the rules the battery ran under.
