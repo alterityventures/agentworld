@@ -228,10 +228,12 @@ def content_of_choice(row: dict) -> str:
     raise ValueError(f"unresolvable option text: {txt!r}")
 
 
-def _row_semantic_key(r: dict) -> tuple:
-    """The replay-identity key (the v4 determinism class): item surface +
-    scores at full precision + choice. Row storage order-independent."""
-    return (r["item_id"], r["q"], json.dumps(r["options"], sort_keys=True),
+def pop_key(r: dict) -> tuple:
+    """The registered replay-identity key (run-77 form): the item's
+    SURFACE + full-precision scores + choice + GT-rule fields, WITHOUT
+    item_id (the V8-/V7- cell-prefix differs by design between the
+    replay and the v7 population it replays)."""
+    return (r["q"], json.dumps(r["options"], sort_keys=True),
             json.dumps(r["scores"], sort_keys=True), r["choice"],
             r["gt_content"], r["gt_note"])
 
