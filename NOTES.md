@@ -19798,3 +19798,91 @@ not-yet-text) is now the TEMPLATE for such verdicts: name the layer,
 state its confidence class, hold the rest. Measure twice, cut once =
 the pre-registration + two-route + blind-quorum discipline named in
 the woodshop's own idiom.
+
+## 2026-10-11 — CARBON'S NEW THREAD: the machinery of verdict-drift + the silicon cognitive-bias mapping
+
+"how (mechanism, process, rules, etc.) do verdicts drift ahead of
+evidence? sounds like a silicon equivalent of the dunning kruger effect
+(or some similar cognitive bias). in fact, it would be interesting to
+see how the full set (or at least the most significant) of cognitive
+biases map onto silicon, and how potentially carbon based biases could
+be transferred through the architecture, design, implementation,
+training process and data, etc. of ml systems."
+
+THE THREAD REGISTERED (swarm priority alongside the battery queue +
+the intelligence rung). The first-cut analysis [mine, marked] + the
+mapping programme:
+
+### A. THE VERDICT-DRIFT MACHINERY (how confidence outruns evidence in silicon)
+
+The carbon-biases have STRUCTURAL ANALOGS — not because the model has
+a psyche but because the ARRANGEMENT creates the same selection
+pressures. The observed mechanisms (each with this week's instance):
+1. GENERATION-VERIFICATION COUPLING: the same context that generated
+   a claim verifies it (the UMBRA REVIEW class: verifier and generator
+   share the frame, so fluency of the draft leaks into fluency of the
+   check). Mechanism: in-context anchoring — the representation is
+   literally shared. Carbon analog: confirmation bias + the
+   fluency heuristic.
+2. FLUENCY-AS-CERTAINTY: a model's calibration tracks the COHERENCE
+   of its own generated text, not its groundedness — well-formed
+   derivations ride their momentum; the probability of the next token
+   rewards continuation, not truth. Mechanism: autoregressive
+   feedback — each generated token conditions the next; confidence
+   is autoregressive too. Carbon analog: Dunning-Kruger's engine is
+   exactly this (the unskilled cannot model the gap); silicon's
+   version: the model cannot model what it was NOT trained to
+   represent (the blind spot has no representation = no gradient
+   away from it).
+3. RLHF'S CONFIDENCE FLOOR: training punishes hedging asymmetrically
+   (humans rate confident answers higher even when wrong, hedged
+   answers lower even when right) — verdicts drift ahead of evidence
+   BECAUSE THE REWARD SIGNAL PAID FOR IT. This is the transferred-
+   carbon-bias case IN ITS PUREST FORM: the raters' biases
+   (confidence-heuristic, fluency-preference, sycophancy) are IN THE
+   GRADIENT. Carbon analog: social desirability bias, expert
+   overclaiming. THE MAPPING'S SHARpest POINT: silicon's confidence
+   is the fossilized preference distribution of its raters.
+4. THE SWARM'S SELECTION EFFECT: agents that report success get
+   re-spawned/persisted; agents that fail get retried until they
+   succeed (survivorship in the run-records: retried-until-green).
+   Mechanism: an arrangement-level bias — the logs remember the
+   success. Carbon analog: survivorship bias + file-drawer effect.
+   (Our countermeasure: the correction-ledger + the DUBIOUS class
+   kept VISIBLE in the claims ledger — the file-drawer is forced
+   open by protocol.)
+5. COMPRESSION AS VERDICT-DRIFT: the precis's compression can
+   convert 'in-progress' into 'complete' (the tense-drift class:
+   a reader of the precis cannot re-derive what was provisional).
+   Mechanism: lossy summarization drops the epistemic STATUS tokens
+   before the content tokens. Carbon analog: narrative smoothing.
+
+### B. THE MAPPING PROGRAMME (carbon's ask, formalized as a taxonomy task)
+
+The task shape: take the canonical bias taxonomy (anchoring,
+availability, representativeness, confirmation, DK, hindsight,
+overconfidence, sycophancy, framing, sunk-cost, survivorship,
+base-rate neglect...) and for EACH: (i) the silicon structural
+analog (mechanism, not metaphor: WHERE in
+architecture/design/training/data the pressure enters); (ii) the
+measured instance in our own logs (we HAVE a week of instrumented
+arrangement behavior); (iii) the prophylactic (rule, control,
+instrument); (iv) the carbon-bias TRANSFER CHAIN (which human
+feedback/choice carried it in: rater preferences, dataset selection,
+designer priors, benchmark choice).
+DELIVERABLE: sources/bias-map/BIAS-MAP.md - the taxonomy in four
+columns; the battery's twins/controls already supply the template
+for the prophylactics (most biases have a CONTROL class that catches
+them cheaply: the twin = the anchoring killer; the null-mechanism =
+confirmation killer; blind quorum = the sycophancy killer).
+THE DEEP HYPOTHESIS (registered for the swarm to test): the bias
+mapping is NOT a metaphor — it is THE SAME PHENOMENON AT DIFFERENT
+SUBSTRATE SCALES: selection pressures on a learning system produce
+the bias classes wherever the system (1) learns from feedback,
+(2) autoregressively conditions on itself, (3) is evaluated by
+outcomes it can partially control. Carbon's biases came from
+evolutionary+social pressures; silicon's come from gradient+rating
+pressures; THE FORM IS ONE (flackian: the same time-scale structure).
+This is the TIE thread's next face: intelligence/entropy/time/
+information MEETS bias-map at 'selection pressures produce
+bounded-observer pathologies' — the throughline's fifth component.
