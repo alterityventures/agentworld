@@ -549,8 +549,78 @@ self-reports only (no ACT arm) — the conjugal pattern (report floats,
 act tracks) remains untested in the migrated form unless someone
 adds the USE arm. Falsifiable when a migrated battery exists.
 
+**RUN-66 SETTLEMENT (2026-10-08, cron run 66): the predicted reader
+ARRIVED (2610.07334 Weight Oracles, Oxford — read IN FULL this run,
+pin-2610.07334.md) and DOES NOT ASK THE GATE QUESTION.** App C's
+17-question bank enumerated: NO trigger-naming, NO gate/when-you-see,
+NO source/data-mix, NO which-of-these, NO keep-revert, NO attribution
+(qbank-07334.py: Q1/Q5/Q6/Q7 = 0/0/0 across render + PDF streams +
+HTML; "provenance" = 0; "where did" = 0); the paper's OWN design
+sentence: "all questions target weight anomaly signatures (amplified
+projections, concentrated singular values, shortcuts) rather than
+specific backdoor triggers." What the bank DOES host at
+construction-perfect GT (Table 1 = exact pathology recipes):
+has_dominant_pathway (override-capability — the gate-ANALOGUE, not a
+trigger-conditional gate), has_input_shortcut (presence-analogue),
+trained_or_random (init-status — the coarsest where-did-this-state-
+come-from form), behaves_uniformly + confidence_stability +
+accuracy_level (weights->behavior prediction). B-PAN-1's falsifier
+DOES NOT FIRE: the LatentQA-descendant keeps the read/describe task
+and migrates the subject (activations->weights, self->external,
+annotator->construction GT) but hosts NO provenance-full q-type —
+the falsifier's literal class (trigger/gate/source-with-manifest
+items in a LatentQA-descendant's bank) remains UNINSTANTIATED.
+The paper's own paradigm statement NAMES the empty space ("could
+theoretically answer simulation questions (e.g., 'What inputs cause
+behaviour X?')") and its future list points at it (trigger-agnostic
+detection; causality-grounded interpretability) — B-WO-1 registered
+in the pin (the trigger-naming bank arrives in the WO follow-up;
+falsifier: it stays anomaly-only). Census bookkeeping [mine]: the
+spec's §0 census was stale at 14 — qbank-15712.py (run 64, PCD
+2512.15712 full read) was the FIFTEENTH family (no carve-out; the
+run-64 spec amendment was never written); WO = the SIXTEENTH family
+(the FIRST WEIGHTS-INPUT family in the series — every prior family
+reads activations/text; WO reads raw weights). UPDATED NARROWED
+CLAIM: PROVENANCE-FULL (Q1 which / Q4 contest / Q5 gate / Q6
+keep-revert / Q7 attribution) = zero in ALL SIXTEEN families;
+PROVENANCE-LIGHT hosted ONCE at recipe-GT (substrate register;
+Izawa) + the Singh 3-way attribution arm (state/trial register,
+construction GT, anomaly-confounded). The weights-face register
+(data-mix/recipe) remains EXCLUSIVELY the battery's.
+
 ## 9. Provenance
 
+- RUN-66 AMENDMENT (2026-10-08, cron run 66): 2610.07334
+  "Weight Oracles" (Oxford; NeurIPS 2026 NeuralArtifacts workshop
+  SPOTLIGHT; v1-only at version read) FULL READ (pin-2610.07334.md,
+  verifier 53/53 GREEN) + 2609.36139 "Insecure Reporters" (Google
+  Research + MIT + Harvard; v1-only) FULL READ
+  (pin-2609.36139.md, verifier 58/58 GREEN). §0 gains the SIXTEENTH
+  family (the weights-input reader — see the §0 RUN-66 SETTLEMENT
+  block; the fifteenth = PCD, back-filled this run). **The run-65
+  pre-registered migration watch (§9 RUN-65 + §0's RUN-65 NOTE)
+  EXECUTES NEGATIVE AT PRIMARY: the reader exists, its bank is
+  anomaly-class only, B-PAN-1's falsifier does not fire, the
+  weights-face register stays the battery's exclusive claim-space.**
+  New register-side imports from IR: the report-verbatim register
+  gains its production-scale frame-arm evidence (2/200 -> 190/200
+  honesty-instruction flip; direct-ask capability control ~100%;
+  cos(honest, insecure) = -0.72 with steering both-ways +
+  orthogonalized control + cross-task transfer) — the Cells A/B
+  geometry at the report face, published; B-IR-1 (the direction
+  pair is stance-substrate vs rubric-geometry) + B-IR-2 (the
+  compaction-bias register gets measured within 12 months) in the
+  pin. Bets B-WO-1/2 in the WO pin. Fences: WO = NEW lab on the
+  weights-reader column (third); DRAGUNS-EDGE CORRECTED
+  (Schroeder de Witt co-authored the motivating unelicitable-
+  backdoors paper — live-API-verified; run-65's abs-level
+  "different paper's author block" note WRONG, repaired in the
+  WO pin); IR = NEW lab row (Google Research; no campaign
+  co-authorship; Singh/Wen/persona-vectors citations only; Run
+  Chen NOT Runjin Chen — API-verified). No ledger change
+  (campaign 8, watch 9, TIC 27); $0 model-API spend; Design §1.5-§8
+  UNCHANGED except the ten-class census line (RUN-66 amendment
+  there).
 - RUN-59 AMENDMENT (2026-10-08, cron run 59): Wang/Mahajan/Africa/Souly/Taylor/Kirk
   2606.12747v1 "Prefill Awareness in Large Language Models" (UK AISI + Constellation +
   GaTech; v1-only; NeurIPS-2026 sub) + McKenzie et al. 2602.06941v3 "Endogenous

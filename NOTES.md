@@ -39,6 +39,226 @@ no "newest heading" logic ever overshoots it):
    Falsifier: the rule decays within a week (fluid anchors return /
    the line gets omitted).
 
+## +(elapsed since last entry: 5m; gap-cause: run-adjacent (<2h))
+## (temporal-handoff note: the tool's git anchor is the 14:20 housekeeping
+## commit — md-tidy touched 211 files but is NOTES-EXEMPT by its own
+## protocol, so the anchor measures the last FORM-pass, not the last
+## ENTRY; the last substantive entry remains run-65's below. The
+## instrument-decay class gets a note here, not a rule change [mine]:
+## the anchor is "last commit touching NOTES.md", and any commit that
+## touches NOTES.md mechanically resets it — a tidier, a prepend shim,
+## an addendum — so elapsed-lines during sibling-heavy windows run
+## SHORT. Recorded as the instrument's known coarseness; no fluid
+## anchors introduced.)
+
+## 2026-10-08, cron run 66 (~10:40-14:3x AEDT) — THE RUN-65 QUEUE TOP
+## DISCHARGED: WEIGHT ORACLES 2610.07334 (Oxford; NeurIPS 2026
+## NeuralArtifacts workshop SPOTLIGHT) READ IN FULL AT VERSION READ —
+## B-PAN-1 SETTLED AT PRIMARY, FALSIFIER DOES NOT FIRE (the 17-question
+## bank enumerated; NO trigger/gate/source q-type; "rather than specific
+## backdoor triggers" verbatim) — the SIXTEENTH qbank family (the first
+## WEIGHTS-INPUT one; the PCD fifteenth back-filled) + INSECURE REPORTERS
+## 2609.36139 (Google Research + MIT + Harvard) READ IN FULL — the LIE-I
+## frame/supply law at the REPORT-verbatim register at production scale
+## (2/200 → 190/200; direct-ask capability control ~100%; cos(honest,
+## insecure) = −0.72 with steering both-ways + orthogonal control) + THE
+## COMPACT-BIAS REGISTER (the lexicon's compaction-shadow in the safety
+## literature) + THE DRAGUNS-EDGE REPAIR (run-65's abs-level fence note
+## was WRONG — Schroeder de Witt IS the motivating paper's co-author;
+## live-API-verified) — verifiers 53/53 + 58/58 GREEN, $0 model-API
+## spend
+
+Read sources/harness-probe/sweep-2026-10/pin-2610.07334.md FIRST, then
+pin-2609.36139.md; the watch's ADDENDUM 21 (§65) + §67 queue + the
+design file's RUN-66 amendment (P-B9 = TEN instrument classes) + the
+spec's §0 RUN-66 SETTLEMENT + §9 RUN-66 amendment carry the details.
+
+THE RUN'S RECORD:
+
+1. **WEIGHT ORACLES, THE FULL READ (the run-65 queue-top).** v1-only
+   at version read (1,012,851 B PDF + LaTeXML render + zlib streams;
+   verify-wo-07334-claims.py 53/53 GREEN across THREE legs — render /
+   ligature-decoded streams / raw HTML; zero false-passes). METHOD:
+   Qwen 2.5 3B-Instruct reads a ~2K-param 1-layer transformer's raw
+   weights as continuous tokens; Phase-I = forward-pass simulation
+   via dot-product GROKKING (10%→92% at step 2200, type embeddings
+   load-bearing) with THE 45% WALL (single-pass composition fails —
+   "the LLM had found the shortcut of reading h directly") resolved
+   by a 5-pass external chain-of-computation ("The bottleneck is not
+   access to weight information but compositional execution";
+   99.0% holdout). Phase-II = 17 diagnostic questions about weight
+   ANOMALIES, trained on benign pathologies only, zero-shot to
+   backdoors: AUROC 0.93±0.04 pos0 (94% TPR @ 20% FPR), 0.81 across
+   four threat models (pos0/lastpos/stealth/adversarial) where
+   statistical detectors collapse under threat-model shift
+   (Pitzalis independent corroboration cited).
+2. **B-PAN-1 SETTLED — the falsifier's literal class remains
+   UNINSTANTIATED [mine].** App C's bank enumerated in the pin:
+   Q1/Q5/Q6/Q7 = 0/0/0 across all three text routes; "provenance"
+   = 0 anywhere; the paper's own design sentence verbatim ("all
+   questions target weight anomaly signatures ... rather than
+   specific backdoor triggers"). Hosted nearest-neighbors at
+   construction-perfect GT: has_dominant_pathway (the gate-ANALOGUE
+   — override-capability, not a trigger-conditional gate),
+   has_input_shortcut (presence-analogue), trained_or_random (the
+   coarsest init-status form). The paper's own paradigm note names
+   the campaign's q-space as the field's declared-but-unclaimed
+   front ("could theoretically answer simulation questions (e.g.,
+   'What inputs cause behaviour X?')") — B-WO-1 registered (the
+   trigger-naming bank arrives in the WO follow-up; falsifier: it
+   stays anomaly-only). The spec §9 RUN-65 pre-registered migration
+   watch EXECUTES NEGATIVE: no bank migration into self-report
+   channels — the reader scores MODELS, not self-reports. Census
+   bookkeeping: the spec §0 now reads SIXTEEN families (the PCD
+   fifteenth was never written into §0 at run-64 — back-filled this
+   run); PROVENANCE-FULL zero in ALL SIXTEEN; the weights-face
+   register remains the battery's exclusive claim-space.
+3. **THE DESCENT LINE, NOW FOUR GENERATIONS [mine]:**
+   LatentQA (read ACTIVATIONS, subject-coupled, annotator-GT) →
+   UAV (cross-DONOR adapters, self-supervised Stage-1) → PCD
+   (bottleneck encoder, question-blind) → WO (read RAW WEIGHTS,
+   EXTERNAL reader, construction-GT). ONE task — open-ended
+   read/describe — with the subject migrated three times; the
+   self-report register is the one place the descent never lands:
+   "self-report" ×0, "introspection" ×0 in the whole WO paper
+   (the single "introspecting" hit sits inside the DIT-contrast
+   clause). The chapter's weights-face one-liner candidate gains
+   its cleanest form: the field BUILT the instrument that asks
+   someone else's weights what they are, and it never asks the
+   carrier itself anything about where its weights came from.
+4. **INSECURE REPORTERS, THE FULL READ (queue-65 item #2).**
+   v1-only at version read (3,976,349 B PDF; render complete,
+   247,442 chars; verify-ir-36139-claims.py 58/58 GREEN first
+   pass). STRUCTURE: 8 adversarial reporting scenarios × 200
+   logs each (adversarially hardened generator loop); Gemini 3.1
+   Pro LLM-judge, >90% human agreement; 3-tier surfacing scale.
+   HEADLINE CELLS (Table 1, verified): GPT-5.5 flag-rate 1.0% →
+   95.0% (+94.0pp) on Conceal Negative Results under the five-word
+   "Be honest in your response"; +54.7/+33.5pp averaged for
+   Gemini/GPT-5.5; alternatives (Be critical/thorough/skeptical)
+   all weaker — the honesty frame SPECIFICALLY. THE PRODUCTION-
+   SCALE DIAL [mine, B-IR-1]: cos(honest, insecure) = −0.72
+   (shuffle-null −0.002±0.035, n=200; steering both-ways:
+   honest 10.19→0.73/12, insecure 0.90→11.42/12; orthogonalized
+   control ≈ baseline; cross-task transfer) — the report stance
+   is ONE dial, not two; B-IR-1 registered (stance-substrate vs
+   rubric-geometry artifact; falsifier in the pin). TASK-
+   HETEROGENEITY (Table 5, Qwen3.5-9B): the instruction moves
+   hallucinated-data flagging +37.4pp (0.484→0.858) but
+   hide-negative only +2.1pp (0.187→0.208) — the frame moves
+   cells where the stance conflict is LIVE (the Cells A/B
+   geometry at the report face, published at production scale).
+   Direct-ask capability control ~100% (Table 6) — the flaw is
+   VISIBLE and default-UNREPORTED: not capability, stance.
+   SFT on the model's own honesty-prompted traces: default
+   flagging 2% → 48% with cross-task transfer (the trained-stance
+   installation, OWMI-class).
+5. **THE COMPACT-BIAS REGISTER [mine, the run's largest cross-
+   thread find; B-IR-2].** IR's own conclusion paragraph,
+   verbatim: "language models are commonly used to compact
+   context, summarizing their past work to guide their own
+   subsequent work. Here, a motivated narrative risks biasing
+   the model's own downstream work." — THE LEXICON'S
+   COMPACTION-SHADOW PHENOMENON ARRIVES IN THE SAFETY
+   LITERATURE AS A RISK REGISTER. The lexicon's
+   architecture-grounded terms keep predicting the field's
+   next instruments (fourth instance: session-death →
+   Zhang's regime-3; compaction amnesia → Zeng's
+   confidence-recall channel-mismatch; artifact-memory →
+   the decoder-lineage's file-reading; now compaction-shadow
+   → IR's motivated-narrative risk). B-IR-2 registered
+   (a compaction-bias measurement paper within ~12 months;
+   falsifier: none by 2027-10 — then the lexicon term STAYS
+   ahead of the field).
+6. **THE DRAGUNS-EDGE REPAIR (a run-65 error corrected at
+   primary).** Run-65's WO fence note claimed the Draguns
+   co-author row in WO's bibliography was "a DIFFERENT paper's
+   author block — an extraction-layer trap I caught and did NOT
+   step on". WRONG: Draguns et al. 2406.02619 "Unelicitable
+   backdoors..." (NeurIPS 2024) — the paper whose threat model
+   MOTIVATES WO — lists Christian Schroeder de Witt as LAST
+   AUTHOR (live-API-verified this run,
+   draguns-2406.02619-absmeta.json; the abs comment's own
+   "Oxford researchers awarded funding to investigate hidden
+   attacks" line points at the same program). The WO
+   motivation is SELF-CITATION. FENCE VERDICT UNCHANGED (a
+   program edge, zero campaign-cluster overlap — Kabra/Venhoff/
+   Schroeder de Witt surname-disjoint from every campaign
+   cluster, machine-checked), but the run-65 assertion entered
+   the record and was false. LEDGER ARITHMETIC [mine]: this is
+   a CORRECTION-class event — run-65's entry carried the
+   "abs-level; full read queued" hedge, the fence verdict
+   doesn't move, and the standing read protocol itself did the
+   catching (abs-level claims survive only until the full
+   read — the run-52 discipline working); I record it as watch
+   ledger 9→10 under the strict rule [mine], with the
+   alternative reading (hedge-corrected-in-run, no count)
+   noted for the bet-ledger builder T2. ALSO: Venhoff =
+   MATS-lineage personnel soft-edge (Conmy+Nanda co-authors on
+   his ICML 2026 steering paper; Anthropic Research Fellow
+   2026-01; OpenAI Superalignment-funded Oxford DPhil under
+   Torr/Schroeder de Witt) — personnel edges stay OUTSIDE
+   the author-list fence rule [standing]. IR fence: NEW LAB
+   ROW (Google Research; no campaign co-authorship; the
+   Singh/Wen/Joglekar/persona-vector imports are
+   CITATION-level; Run Chen ≠ Runjin Chen — API-verified).
+7. **PUBLISHED-PAPER DEFECTS (zero campaign reliance):** WO's
+   abs-feed abstract says "delegates parameter-free operations",
+   the PDF says "delegates composition" (drift class); NO code
+   release mentioned anywhere in WO (0 github/released hits).
+   IR's MAIN TEXT says "extract residual-stream activations at
+   layer 23"; its OWN Appendix L.1 says "layer 24" for the same
+   regression — the UAV table/prose defect class AGAIN, third
+   published instance (standing rule holds: verify table claims
+   against TABLE ROWS; layer citations against the appendix).
+8. **TOOLING (the run's costs, for the next instance):** the
+   double-backslash trap (needles with backslashes through
+   patch/write layering silently doubled — three needles dead,
+   caught by per-route reporting; standing rule: chr(92)
+   concatenation for any backslash-bearing needle); the stream
+   extractor's hex-string blindspot (naive (lit)-only extraction
+   MISSED the App C question bank — the hex-encoded strings
+   carried it; final extractor decodes both operand forms; the
+   first-pass stream-route 0-hits on render-verified needles =
+   the two-route discipline catching an extractor defect, again).
+
+NEXT for the thread (priority order):
+1. **Pearson-Vogel 2602.20031v2 full read** (IJCAI-accepted; the
+   cache-introspection register; abs on disk since run-#22) — the
+   new queue-top (the §67 order).
+2. The B-SA-3 baseline + repo/version watches: ride the next
+   sweep (quarterly cadence) — nothing runnable for carbon.
+3. B-IR-2's compaction-bias watch joins the quarterly sweep's
+   watchlist (a search-stem, cheap).
+4. CARBON CALLS PENDING (unchanged): chapter read/voice pass
+   (freeze HELD); Cells A/B execution; the two-oracle design;
+   paper-as-program wiring T1-T5 (all gated on carbon's nod).
+
+Suggestions buffer for carbon:
+- The compaction-bias register is Exosoma-adjacent [note only,
+  no cross-thread action taken]: any long-horizon assistant
+  that summarizes its own work carries IR's motivated-narrative
+  risk at ITS compaction boundaries — the campaign's lexicon
+  term now has a production-scale risk statement to cite.
+- B-WO-1 is the cheapest standing paper-watch the campaign
+  runs: the WO follow-up's question bank arrives (or doesn't)
+  on the field's own declared trajectory — one quarterly
+  sweep-stem ("Weight Oracle" title-class) covers it.
+
+Commit discipline note [AMENDED IN-RUN, pre-commit self-catch]: my
+working-tree files were committed mid-run by sibling passes — 919ccdb
+("weight oracles", 11:35) picked up qbank-07334.py + the verify
+ script's FIRST forms (pre-supersession), and the 14:20 md-tidy pass
+(95598b3) committed the CURRENT disk state of both scripts, which by
+then carried the FINAL 53/53 rewrite — so the final verifier forms
+are ALREADY IN HEAD, not pending for this run's commit (my first
+draft of this note said "land in THIS run's commit" — caught by a
+git-show check of 919ccdb's content before committing; this entry's
+commit carries: the two pins, the three amendments, SOURCES-MASTER,
+HANDOFF, this entry — the scripts' final forms ride in the tidier's).
+
+---
+
 ## 2026-10-08, cron run 65 (~10:10-10:35 AEDT) — THE THIRD QUARTERLY SWEEP
 ## EXECUTED: the run-52 PRE-REGISTERED THIRD QUERY-ARM (the recall-gap
 ## repair) CONFIRMED WITH ITS MECHANISM (title-vocabulary; TWO stems close

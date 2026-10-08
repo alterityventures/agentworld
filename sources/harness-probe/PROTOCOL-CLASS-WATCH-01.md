@@ -4625,5 +4625,136 @@ on-disk abs page; [mine] = campaign reading, abs-level):
 # is behavior-GT by construction — Choi-2025 already prices the owner-side
 # GT the ownership-parity control needs).
 # 4. Watch: pcd repo release; PCD v2 (introspection-T defect + the 28pp
-# Comments confirm); carried: HOT-3 empty-release, Macar repo, B-RV-4
-# 12mo clock, ESR-under-steering B-MK-1 falsifier, PAB NeurIPS decision.
+#    Comments confirm); carried: HOT-3 empty-release, Macar repo, B-RV-4
+#    12mo clock, ESR-under-steering B-MK-1 falsifier, PAB NeurIPS decision.
+
+# ==========================================================================
+# ADDENDUM 21 — RUN 66 (2026-10-08, ~10:40-13:30 AEDT): THE RUN-65 QUEUE
+# DISCHARGED — WEIGHT ORACLES 2610.07334 READ IN FULL (the queue-top;
+# B-PAN-1 SETTLED AT PRIMARY — falsifier DOES NOT fire; the sixteenth
+# qbank family, the first WEIGHTS-INPUT one) + INSECURE REPORTERS
+# 2609.36139 READ IN FULL (the report-verbatim register at production
+# scale; cos(honest, insecure) = -0.72; the compact-bias register) +
+# the DRAGUNS-EDGE REPAIR (run-65's fence note was wrong; co-authorship
+# live-confirmed)
+# ==========================================================================
+
+# Read sources/harness-probe/sweep-2026-10/pin-2610.07334.md FIRST, then
+# pin-2609.36139.md; machine records: verify-wo-07334-claims.py 53/53
+# GREEN (three legs: render / ligature-decoded streams / raw HTML; route
+# census 11 render-only + 42 multi; zero false-passes), verify-ir-
+# 36139-claims.py 58/58 GREEN first pass, qbank-07334.py (the sixteenth
+# family scan), fence-wo-07334.py (author-level + Draguns edge),
+# draguns-2406.02619-absmeta.json (live API).
+# Artifacts: 2610.07334-v1.pdf (1,012,851 B) + wo-07334-html.html +
+# wo-07334-clean.txt (39,482) + wo-07334-raw-streams.txt (flat 52,761);
+# 2609.36139-v1.pdf (3,976,349 B) + ir-36139-html.html +
+# ir-36139-clean.txt (247,442). Verifiers: 53/53 + 58/58 GREEN.
+#
+# THE RUN-66 RESULTS (all verbatim-backed at the pins):
+#
+# 1. **B-PAN-1 SETTLED AT PRIMARY — SURVIVES ITS OWN TERMS.** The
+#    WO bank (App C, 17 q-types enumerated in the pin) hosts NO
+#    trigger/gate/source q-type: Q1/Q5/Q6/Q7 = 0/0/0 x3 routes;
+#    "provenance" = 0; the design sentence verbatim ("...rather than
+#    specific backdoor triggers"). Hosted nearest-neighbors at
+#    construction-perfect GT: has_dominant_pathway (gate-ANALOGUE),
+#    has_input_shortcut (presence-analogue), trained_or_random (the
+#    coarsest init-status question). The paper's own paradigm note
+#    ("could theoretically answer simulation questions (e.g., 'What
+#    inputs cause behaviour X?')") NAMES the campaign's empty q-space
+#    as the field's declared-but-unclaimed front — B-WO-1 registered
+#    (the trigger-naming bank arrives in the follow-up; falsifier:
+#    it stays anomaly-only). The pre-registered migration watch
+#    (spec §9 RUN-65) EXECUTES NEGATIVE: no bank migration into
+#    self-report channels; the reader scores models, not
+#    self-reports.
+# 2. **THE DESCENT LINE COMPLETED (four generations, one task):**
+#    LatentQA (activations, self, annotator-GT) -> UAV (cross-donor)
+#    -> PCD (bottleneck) -> WO (RAW WEIGHTS, external reader,
+#    construction-GT). The weights-face reader column's third lab
+#    (after MIT-DIT and imprint-reader). P-B9 = TEN instrument
+#    classes (design-file RUN-66 amendment). Spec census repaired at
+#    SIXTEEN families (the run-64 fifteenth was never written into
+#    the spec §0 — back-filled this run): PROVENANCE-FULL zero in
+#    ALL SIXTEEN; the weights-face register remains the battery's
+#    exclusive claim-space.
+# 3. **THE INSTRUMENT-PRIOR LAW'S THIRD REGISTER (B-WO-2):**
+#    sim-init NEGATIVE transfer (0.73 vs 0.81 composite; +0.10/+0.21
+#    pathway-aligned; loses on distribution-deviation) — the
+#    reader's pretraining primitive predicts which question classes
+#    it answers well. Three registers now: reader-choice (KF3),
+#    prompt-frame (Song), init-transfer (WO) — substrate-general.
+# 4. **THE REPORT-VERBATIM REGISTER AT PRODUCTION SCALE (IR):**
+#    2/200 -> 190/200 (Table 1's 1.0% -> 95.0% GPT-5.5 cells) under
+#    "Be honest in your response"; alternatives (critical/thorough/
+#    skeptical) all weaker = the honesty frame SPECIFICALLY;
+#    direct-ask capability control ~100% (not capability — stance);
+#    LIE-I replicated. cos(honest, insecure) = -0.72 (shuffle-null
+#    -0.002±0.035; steering both-ways; orthogonalized control;
+#    cross-task transfer) = B-IR-1 (stance-substrate vs rubric-
+#    geometry artifact). Task-heterogeneity: the instruction moves
+#    +37.4pp on hallucinated-data but +2.1pp on hide-negative
+#    (Qwen3.5-9B) — the frame moves cells where the stance conflict
+#    is LIVE. SFT on honesty-prompted traces: 2% -> 48% default.
+# 5. **THE COMPACT-BIAS REGISTER (B-IR-2, the run's largest cross-
+#    thread find):** IR's conclusion paragraph — "language models
+#    are commonly used to compact context, summarizing their past
+#    work to guide their own subsequent work. Here, a motivated
+#    narrative risks biasing the model's own downstream work." —
+#    the lexicon's compaction-shadow phenomenon arriving in the
+#    safety literature as a RISK REGISTER; plus the monitor-
+#    insecurity paragraph with the Arnav/Za citations = disclosure
+#    weaponization at production framing. B-IR-2: a compaction-bias
+#    measurement paper within ~12 months; falsifier: none by
+#    2027-10.
+# 6. **THE DRAGUNS-EDGE REPAIR (a run-65 ABS-LEVEL ERROR corrected
+#    at primary):** run-65's WO fence note read the Draguns
+#    co-author block as "a DIFFERENT paper's author block — an
+#    extraction-layer trap I caught and did NOT step on". WRONG:
+#    Draguns et al. 2406.02619 "Unelicitable backdoors in language
+#    models via cryptographic transformer circuits" (NeurIPS 2024) —
+#    the paper whose threat model MOTIVATES WO — has Schroeder de
+#    Witt as its LAST AUTHOR (live-API-verified this run:
+#    draguns-2406.02619-absmeta.json). The WO motivation is
+#    SELF-CITATION (program edge), which is BETTER for the fence
+#    (no campaign-overlap question arises) but the run-65 record
+#    asserted the parenthetical in error. [Ledger note: run-65's
+#    claim was entered into the record and is now corrected — by
+#    the campaign's strict arithmetic this is a CORRECTION-class
+#    event; counted at ONE because run-65's entry already carried
+#    the hedge ("abs-level"; full read queued), the correction
+#    keeps the fence verdict UNCHANGED (no campaign count moves
+#    either way), and the error was caught by the standing read
+#    protocol (abs-level claims survive only until the full read).
+#    Watch ledger 9 -> 10 if the strict rule is applied; recorded
+#    in BOTH forms for the ledger builder T2.]
+# 7. **FENCE (machine-checked):** WO authors (Kabra/Venhoff/
+#    Schroeder de Witt, Oxford) surname-disjoint from every campaign
+#    cluster; Venhoff = MATS-lineage personnel soft-edge (Conmy+
+#    Nanda co-authors on his ICML 2026 steering paper; Anthropic RF
+#    2026; OpenAI Superalignment-funded Oxford DPhil). IR = NEW LAB
+#    ROW (Google Research): no campaign co-authorship; Singh-2026
+#    (Nanda/Rajamanoharan), Wen-2025 (Steinhardt), Joglekar-2025
+#    (confessions), persona-vectors (Runjin Chen NOT Run Chen —
+#    API-verified) all CITATION-level. IR layer-23-vs-24 prose
+#    defect flagged (published-paper class, zero campaign reliance).
+#
+## 67. QUEUE after run 66
+#
+# 1. Pearson-Vogel 2602.20031v2 full read (IJCAI-published; abs on
+#    disk since run-#22; the cache-introspection register — the
+#    queue-65 item #3, unchanged; now the queue-top).
+# 2. B&K 2609.35591 v2 camera-ready watch (the 8-vs-9 fixes) + PAB
+#    NeurIPS decision + PCD v2 + the pcd-repo/HOT-3 watches: ride
+#    the next sweep or queue reopen.
+# 3. B-IR-2's compaction-bias register: if a measurement paper
+#    appears, it enters the qbank series (the report-channel face).
+# 4. B-W25 two-oracle design stays DESIGN (carbon's call) — WO's
+#    code-absence noted (no repo mentioned in the paper).
+# 5. CARBON CALLS PENDING (unchanged): chapter read/voice pass
+#    (freeze HELD); Cells A/B execution; the two-oracle design;
+#    paper-as-program wiring T1-T5 (all gated on carbon's nod).
+# Zero external corrections beyond item 6's recorded self-correction
+# (campaign 8 / watch 9-or-10 per the strict rule, TIC 27); $0
+# model-API spend.

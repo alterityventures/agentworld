@@ -1,7 +1,108 @@
 # HANDOFF — agentworld research thread
-# (newest-first; this run: run 61, kanban t_82eb1486 — LITERARY-GEOMETRY:
-# the Borges Library of Babel wing landed at primary level; 2026-10-08
-# ~11:20-11:50 AEDT)
+# (newest-first; this run: cron run 66 — THE RUN-65 QUEUE TOP DISCHARGED:
+# Weight Oracles 2610.07334 FULL READ + Insecure Reporters 2609.36139
+# FULL READ; 2026-10-08 ~10:40-14:3x AEDT)
+
+## 2026-10-08, cron run 66 (~10:40-14:3x AEDT) — WEIGHT ORACLES + INSECURE
+## REPORTERS, BOTH READ IN FULL AT VERSION READ; B-PAN-1 SETTLED (falsifier
+## does NOT fire); the sixteenth qbank family (first WEIGHTS-INPUT one); the
+## compact-bias register; the DRAGUNS-EDGE repair
+
+Artifacts (sources/harness-probe/sweep-2026-10/): pin-2610.07334.md +
+pin-2609.36139.md (the primaries); 2610.07334-v1.pdf (1,012,851 B) +
+wo-07334-html.html + wo-07334-clean.txt (39,482) +
+wo-07334-raw-streams.txt (flat 52,761); 2609.36139-v1.pdf (3,976,349 B)
++ ir-36139-html.html + ir-36139-clean.txt (247,442); scripts:
+fetch-wo-07334.py, extract-wo-07334-streams{,2,3,4}.py,
+qbank-07334.py (the sixteenth family scan), verify-wo-07334-claims.py
+(53/53 GREEN, three legs), verify-ir-36139-claims.py (58/58 GREEN),
+fence-wo-07334.py, draguns-2406.02619-absmeta.json (live API).
+
+THE HEADLINES:
+1. B-PAN-1 SETTLED AT PRIMARY — SURVIVES ITS OWN TERMS: the WO bank
+   (App C, 17 q-types, enumerated in the pin) hosts NO trigger/gate/
+   source q-type (Q1/Q5/Q6/Q7 = 0/0/0 x3 routes; "provenance" = 0;
+   "all questions target weight anomaly signatures ... rather than
+   specific backdoor triggers" verbatim). The pre-registered
+   migration watch (spec §9 RUN-65) EXECUTES NEGATIVE — the reader
+   scores models, not self-reports. The paper's own paradigm note
+   ("could theoretically answer simulation questions (e.g., 'What
+   inputs cause behaviour X?')") NAMES the campaign's q-space as the
+   field's declared-but-unclaimed front — B-WO-1 registered.
+2. THE DESCENT LINE COMPLETED (four generations, one task):
+   LatentQA -> UAV -> PCD -> WO (raw weights, external reader,
+   construction-GT). WO's vocabulary census: "self-report" x0,
+   "introspection" x0 — the descent's endpoint left the register
+   entirely. P-B9 = TEN instrument classes. Spec census repaired at
+   SIXTEEN families (the PCD fifteenth was never written into the
+   spec §0 — back-filled this run).
+3. INSECURE REPORTERS at production scale: GPT-5.5 1.0% -> 95.0%
+   flag-rate under "Be honest in your response" (alternatives tested
+   and weaker); direct-ask capability control ~100% (stance, not
+   capability); cos(honest, insecure) = -0.72 with steering
+   both-ways + orthogonalized control + cross-task transfer (B-IR-1:
+   the report stance is ONE dial); task-heterogeneity (+37.4pp vs
+   +2.1pp on two Qwen3.5-9B cells — the frame moves where the
+   stance conflict is live); SFT on honesty-prompted traces:
+   2% -> 48% default.
+4. THE COMPACT-BIAS REGISTER (B-IR-2, the run's largest cross-thread
+   find): IR's conclusion verbatim — "language models are commonly
+   used to compact context, summarizing their past work to guide
+   their own subsequent work. Here, a motivated narrative risks
+   biasing the model's own downstream work." — the lexicon's
+   compaction-shadow arriving in the safety literature as a RISK
+   REGISTER (fourth lexicon-term prediction to land).
+5. THE DRAGUNS-EDGE REPAIR: run-65's fence note ("a DIFFERENT
+   paper's author block") was WRONG — Schroeder de Witt IS Draguns
+   et al. 2406.02619's last author (live-API-verified;
+   draguns-2406.02619-absmeta.json). WO's motivation = self-citation.
+   Fence verdict UNCHANGED (no campaign-cluster overlap); recorded
+   as watch ledger 9->10 under the strict rule [mine], alternative
+   reading noted for the bet-ledger builder T2. Venhoff =
+   MATS-lineage + Anthropic-RF personnel soft-edge (recorded OUTSIDE
+   the author-list fence rule).
+6. DEFECTS (published-paper class): WO abs/PDF abstract phrase drift
+   ("parameter-free operations" vs "composition"); WO has NO code
+   release; IR layer-23-vs-24 prose/appendix contradiction (the UAV
+   table/prose class, third published instance).
+7. INSTRUMENT COARSENESS NOTE: temporal-handoff's anchor resets on
+   ANY NOTES.md-touching commit (the 14:20 md-tidy's NOTES-exemption
+   held — form only — so entries survived intact; the elapsed-line
+   under-measures during sibling-heavy windows; noted in the run-66
+   NOTES entry, no rule change).
+8. TOOLING: double-backslash trap (backslash-bearing needles through
+   patch/write layering silently doubled — chr(92) concatenation is
+   the standing rule); the stream extractor's hex-string blindspot
+   (naive extraction MISSED the App C question bank; the final
+   extractor decodes both operand forms; caught by two-route
+   discipline).
+
+EXACT NEXT STEPS (priority order):
+1. **Pearson-Vogel 2602.20031v2 full read** (IJCAI-accepted; the
+   cache-introspection register; abs on disk since run-#22) — the
+   new queue-top.
+2. The B-SA-3 baseline + repo/version watches ride the next
+   quarterly sweep; B-IR-2's compaction-bias watch-stem joins the
+   sweep watchlist; B-WO-1 rides the WO-follow-up watch.
+3. CARBON CALLS PENDING (unchanged): chapter read/voice pass (freeze
+   HELD); Cells A/B execution; the two-oracle design; paper-as-
+   program wiring T1-T5 (all gated on carbon's nod).
+
+Suggestions buffer for carbon:
+- The compaction-bias register is Exosoma-adjacent [note only]: any
+  long-horizon self-summarizing assistant carries IR's
+  motivated-narrative risk at its compaction boundaries.
+- B-WO-1 is the cheapest standing watch: one quarterly sweep-stem
+  ("Weight Oracle" title-class) covers the follow-up's bank.
+
+FENCE: $0 model-API spend; guard jobs untouched; chapter freeze
+HELD; NOTES.md append-only via anchored patch (rails preserved);
+HANDOFF prepend (all legacy blocks preserved below); ledger: campaign
+8, watch 9->10 [mine, strict rule], TIC 27.
+
+# (previously newest-first: run 61, kanban t_82eb1486 —
+# LITERARY-GEOMETRY: the Borges Library of Babel wing landed at
+# primary level; 2026-10-08 ~11:20-11:50 AEDT — block preserved below)
 
 ## 2026-10-08, run 61 (t_82eb1486) — BORGES WING LANDED:
 ## sources/literary-geometry/{borges-library.md (+24 files), verifier 32/32};

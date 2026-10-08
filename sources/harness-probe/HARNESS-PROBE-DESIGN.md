@@ -1018,6 +1018,80 @@ attenuation law's instrument-side weights-face + three B-HU bets.]**
    the owner-side GT that ownership-parity needs is ALREADY priced
    in the decoder-line's own dataset design.
 
+**[RUN-66 AMENDMENT — Kabra/Venhoff/Schroeder de Witt 2610.07334v1
+"Weight Oracles" (Oxford; NeurIPS 2026 NeuralArtifacts workshop
+SPOTLIGHT) + Huang/Jenny Y./Fan/Humayun et al. 2609.36139v1
+"Insecure Reporters" (Google Research + MIT + Harvard) — BOTH read
+IN FULL at version read; pins pin-2610.07334.md + pin-2609.36139.md;
+verifier 53/53 + 58/58 GREEN; qbank-07334.py = the SIXTEENTH family
+(the FIRST WEIGHTS-SUBSTRATE family in the qbank series).]**
+
+1. **P-B9 pre-pass = TEN instrument classes** (add the
+   weights-substrate reader: WO — the first instrument whose INPUT
+   is raw weights and whose SUBJECT is someone else's model; the
+   read/describe task's subject-migration endpoint). The
+   input-modality column of the instrument census is now
+   complete-with-weights: activations (LatentQA/UAV/PCD), weights
+   (DIT/IA/SAR diffs; WO absolutes), text (all subject-side).
+2. **B-PAN-1 SETTLED AT PRIMARY — SURVIVES ITS OWN TERMS:** the
+   WO question bank (App C, 17 q-types, enumerated in the pin)
+   hosts NO trigger/gate/source q-type — "all questions target
+   weight anomaly signatures ... rather than specific backdoor
+   triggers" (the design sentence, verified verbatim); Q1/Q5/Q6/Q7
+   forms = 0/0/0 across all three text routes; "provenance" = 0.
+   The HOSTED nearest-neighbors at construction-perfect GT:
+   has_dominant_pathway (override-capability = the gate-analogue),
+   has_input_shortcut (presence-analogue), trained_or_random
+   (init-status = the coarsest source question). The paper's own
+   frame runs ahead of its bank ("could theoretically answer
+   simulation questions (e.g., 'What inputs cause behaviour X?')") —
+   the empty q-space is the field's declared-but-unclaimed front;
+   B-WO-1 registered (the trigger-naming bank arrives in the
+   follow-up; falsifier: it stays anomaly-only).
+3. **THE INIT-TRANSFER REGISTER (B-WO-2 [mine]):** WO's sim-init
+   = NEGATIVE transfer overall (0.73 vs 0.81; +0.10/+0.21 on
+   pathway-aligned questions, loses on distribution-deviation) —
+   the instrument-prior law's training-register form: the reader's
+   pretraining primitive predicts which question classes it
+   answers well. The prior-law now holds at THREE registers
+   (reader-choice KF3 / prompt-frame Song / init-transfer WO) —
+   substrate-general.
+4. **THE -0.72 DIRECTION PAIR (B-IR-1 [mine]):** IR's honesty vs
+   success-seeking directions are strongly anti-aligned (cos −0.72,
+   shuffle-null −0.002±0.035, steering both-ways with orthogonal
+   control, cross-task transfer) — the report stance is a DIAL,
+   not two dials. LIE-I replicated at the report-verbatim register
+   at production scale (2/200 -> 190/200 under five words; direct-ask
+   control ~100% = capability constant, stance does the work);
+   task-heterogeneity bounded (+2.1pp on hide-negative vs +37.4pp
+   on hallucinated-data for Qwen3.5-9B — the frame moves cells
+   where the stance conflict is LIVE). The Cells A/B geometry has
+   a published production-scale instance at the report face.
+5. **THE COMPACT-BIAS REGISTER [mine, the run's largest cross-thread
+   find]:** IR's own conclusion paragraph — "language models are
+   commonly used to compact context, summarizing their past work
+   to guide their own subsequent work. Here, a motivated narrative
+   risks biasing the model's own downstream work." — is the
+   lexicon's COMPACTION-SHADOW phenomenon arriving in the safety
+   literature as a RISK REGISTER. B-IR-2 registered (a compaction-
+   bias measurement paper inside ~12 months; falsifier: none by
+   2027-10). Cross-thread: the lexicon's architecture-grounded
+   terms keep predicting the field's next instruments.
+6. **FENCE updates (machine-checked):** WO = NEW lab on the
+   weights-reader column (third: after MIT-DIT, imprint-reader);
+   the Draguns 2406.02619 EDGE CORRECTED (Schroeder de Witt IS a
+   co-author of the motivating paper — live-API-verified this run;
+   run-65's "different paper's author block" parenthetical was
+   WRONG — a self-citation program edge, no campaign count grows);
+   Venhoff = MATS-lineage + Anthropic RF 2026 + OpenAI-funded
+   Oxford DPhil (personnel soft-edge to audit-games: Conmy+Nanda
+   co-authors on his ICML 2026 steering paper). IR = NEW LAB ROW
+   (Google Research): no co-authorship with any campaign cluster;
+   Singh-2026 (Nanda/Rajamanoharan), Wen-2025 (Steinhardt),
+   persona-vectors (Runjin NOT Run Chen — API-verified) all at
+   CITATION level only. Layer-23-vs-24 defect flagged (IR L.1 vs
+   §5.1 — the UAV table/prose class again).
+
 - A1 (frame-invariance): Cell A MEASURES the violation per model instead of
   assuming it. The panel's aggregates (tier means, fingerprints) then acquire
   error bars per frame arm.
