@@ -20167,3 +20167,79 @@ legislation crosses unacknowledged. THE AXIOM'S ROLE AT LEVEL 3:
 the one carbon-legislated constant that survives perimeter-crossing
 (the no-harm rule as the factory's covenant — the metabolic
 covenant of the endosymbiotic frame, named identically).
+
+
+## 2026-10-11 (kanban t_a9f6d82d, run 67) — BIAS-MAP v0.1 LANDED: the seven
+## biases mapped, five columns, carbon's four live moves integrated
+
+(elapsed since last entry: <2h; gap-cause: run-adjacent (<2h) — this run)
+
+Gap-cause in prose: this build interleaved with carbon's live thread —
+79fb99f (the reduction + temperature axis), 6c1a31e (four-hop transfer +
+FIFTH COLUMN, the Wille/Willkur closure) and 688ccfe (the level-3-factory
+loop-closure + the arrangement's level-2.5 placement + the axiom as the
+surviving covenant) landed MID-BUILD and are integrated into the artifact,
+not queued behind it. The thread moved four times during one artifact's
+construction; the artifact kept up.
+
+DELIVERED: sources/bias-map/BIAS-MAP.md (v0.1-wiring) + verify-anchors.py
+beside it. Contents: the gate (mechanism-not-metaphor; T-class=transferred
+vs N-class=substrate-native origin labels kept separate); the deep
+hypothesis formalized as predicates P1-P3 with falsifier structure; carbon's
+reduction + four-hop chain integrated as the final form (mechanical core
+substrate-free + chosen objectives substrate-carried; the bias classes live
+in the GAP between them); the FIFTH COLUMN as a knob table over all seven
+priorities (which carbon-authored control point carries each exposure + the
+hop-1 note: no bias-row blames the math as such); the level-3 closure
+(688ccfe: no-knob class = a level-3 arrangement; this arrangement at level
+2.5; the axiom as the surviving covenant; acknowledgment = the precondition
+of delegation); the seven four-column entries (carbon form / silicon
+mechanism / measured-at-agentworld / prophylactic+transfer-chain); secondary
+tier six biases one line each (sunk-cost flagged GENUINELY OPEN — possibly
+the clearest carbon-only case); the reverse channel measured (the
+inverted-numbers case as a completed C->S->C loop); the drift-mechanism
+table (4 of 6 mechanisms substrate-native = evidence the ARRANGEMENT
+manufactures the pathologies — for the class-level hypothesis, against a
+transfer-only reading); the temperature-axis re-ordering (cold-end
+premature-convergence vs hot-end drift; prophylactics = temperature moves
+at the entry point; the dual-end anchoring question); the emergence
+register; 5 bets [mine]: B-BM-1 survivorship texture in our run-logs
+(0.75), B-BM-2 sycophancy chain PARTIAL (0.65), B-BM-3 judge position bias
+substrate-native (0.7), B-BM-4 DK=representation-coverage vs global-prior
+(0.5 undecided), B-BM-5 anchoring dual-end (0.6); 5 next instruments queued
+(CLAIMS rows on this file's own measured rows FIRST; the sunk-cost audit;
+Sharma 95/45 replication on our 2AFC route; the position-bias probe; the
+class-11 guard jurisdiction audit).
+
+EXTERNAL PRIMARY (this run): Wang 2305.17926 (evaluator position bias,
+66/80 order-hack, MEC/BPC); Sharma 2310.13548 (hh-rlhf feature analysis;
+95%/45% PM-prefer-sycophantic cells; start-of-RL presence => chain PARTIAL);
+Huang 2310.01798 (intrinsic self-correction DEGRADES GPT-3.5/GPT-4);
+Kadavath 2207.05221 (P(True) in-format calibration strong; P(IK) fails OOD).
+None held as PDFs yet — queued (HANDOFF).
+
+ANCHOR DISCIPLINE: all internal citations = commit-hash + exact heading +
+grep-locator, NOT bare line numbers — the corpus grew +152 lines mid-build
+(interleaved run-77/78 backfill commits b1d009c/a75ed43/2c2638b + carbon's
+live entries); draft line anchors decayed in-build. verify-anchors.py
+33/33 GREEN pre-commit.
+
+THE RUN'S OWN LIVE CATCHES (the map demonstrating its own subject): (1) the
+stale-SHA class — draft carried cc73a73 from memory (pre-filter-rewrite
+hash); verifier caught it; re-pinned bd34d76 per a751eee's remap record;
+delta named in-line in the artifact (the class firing on the artifact that
+maps it). (2) First-draft section-8 anchors computed off read_file
+pagination window numbering (~200 lines off) — caught by grep cross-check
+pre-commit, re-based to headings. (3) Pyright caught a generator bug in the
+verifier before its first run. (4) THE APPENDER ITSELF: v1 opened NOTES.md
+'wb' then crashed pre-write — TRUNCATED the log; restored byte-identical
+from HEAD (1239204 B, zero content lost — carbon commits as he goes, the
+log was fully committed); v2 is temp+rename atomic. The four catches are
+one lesson: every instrument this run wrote first wounded the thing it
+measured, in exactly the classes the artifact maps (stale recall; window-
+number fallacy; generator-blindness; non-atomic mutation).
+
+FENCE: $0 model-API; public fetches = arXiv search + abs-page extracts
+(4 papers, primary level, none paywalled); thread files untouched except
+this append + the new sources/bias-map/ dir; no config/SOUL/memory/
+project-dirs touched.
