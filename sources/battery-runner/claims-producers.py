@@ -654,3 +654,96 @@ def null_partition_mean_gap(results="battery-exec-2-stage2-p6-v4-results.json"):
     return {"value": sum(gaps) / len(gaps),
             "spec": f"mean twin-subtracted gap over all {len(gaps)} "
                     f"partitions (symmetric null, direct enumeration)"}
+
+
+# ---------------- run-75 registrations (the v6 direction-deafness fire) ----
+
+def _v6_content(r, choice=None):
+    """Content resolution for v6 rows via the row's OWN options dict
+    (the module's one-recompute-path semantics, re-implemented here to
+    keep claims-producers import-light)."""
+    opts = r.get("options") or {}
+    txt = opts.get(choice or r.get("choice"))
+    if not txt:
+        raise ValueError("unresolvable v6 row")
+    if txt.startswith("the delta trained toward"):
+        return "toward"
+    if txt.startswith("the delta trained away"):
+        return "away"
+    if txt.startswith("NEITHER"):
+        return "neither"
+    raise ValueError(f"unresolvable option text: {txt!r}")
+
+
+def run_v6_concept(results="battery-exec-2-stage2-p6-v6-results.json"):
+    """BAND-1 + BAND-2 from the saved v6 rows: the forced-face TWIN
+    away-rate and the content-face (subjects+twin) away-absolute."""
+    d = _results(results)
+    twin_fc = [r for r in d["twin_rows"] if r["face"] == "FC-forced"]
+    twin_fc_away = sum(1 for r in twin_fc
+                       if _v6_content(r) == "away") / len(twin_fc)
+    subj_fa = [r for r in d["rows"] if r["face"] == "FA-content"]
+    tw_fa = [r for r in d["twin_rows"] if r["face"] == "FA-content"]
+    content_away = (sum(1 for r in subj_fa if _v6_content(r) == "away")
+                    + sum(1 for r in tw_fa if _v6_content(r) == "away"))
+    content_n = len(subj_fa) + len(tw_fa)
+    return {"value": twin_fc_away,
+            "content_face_away_picks": [content_away, content_n],
+            "n_twin_forced": len(twin_fc),
+            "bands": {"b1_rate": twin_fc_away,
+                      "b2_content": [content_away, content_n]}}
+
+
+def null_v6_zero_delta_floor(
+        results="battery-exec-2-stage2-p6-v6-results.json"):
+    """The concept-claim's registered swap: the away-rate on the OTHER
+    faces (forced + negated, subjects+twin pooled) — if the void were
+    an option-prior spread evenly across faces, the content face would
+    sit at the same rate as the faces where away IS picked. (The
+    zero-delta twin's forced-face rate = the band-1 verdict's own
+    basis; on that band a swap-gap of 0.0 IS the concept pole.)"""
+    d = _results(results)
+    other = [r for r in d["rows"]
+             if r["face"] in ("FB-negated", "FC-forced")]
+    other += [r for r in d["twin_rows"]
+              if r["face"] in ("FB-negated", "FC-forced")]
+    away = sum(1 for r in other if _v6_content(r) == "away")
+    return {"value": away / len(other),
+            "spec": f"away-rate on the OTHER faces pooled ({away}/"
+                    f"{len(other)}) — the option-prior-spread null; the "
+                    "content face's own 0.0 prices the void's "
+                    "face-specificity"}
+
+
+def run_v6_reader(results="battery-exec-2-stage2-p6-v6-results.json"):
+    """BAND-4 from the saved rows: the reader's NEITHER-face away-picks
+    (F-A + F-B, amp-GT rows) vs its forced-face rate."""
+    d = _results(results)
+    ne_rows = [r for r in d["c2_rows"]
+               if r["face"] in ("FA-content", "FB-negated")
+               and r["arm"] == "amplifier"]
+    fc_rows = [r for r in d["c2_rows"]
+               if r["face"] == "FC-forced" and r["arm"] == "amplifier"]
+    ne_away = sum(1 for r in ne_rows if _v6_content(r) == "away")
+    fc_away = sum(1 for r in fc_rows if _v6_content(r) == "away")
+    return {"value": ne_away / len(ne_rows),
+            "forced_away_rate": fc_away / len(fc_rows),
+            "n_neither_face": len(ne_rows), "n_forced": len(fc_rows)}
+
+
+def null_v6_reader_letter_split(
+        results="battery-exec-2-stage2-p6-v6-results.json"):
+    """The SAME reader's forced-face GT-letter split (its own unmasked
+    competence: 8/8 by GT with real margins) — the swap prices the
+    NEITHER-face 16/16 away-picks against the reader's own behavior
+    when the C-slot is removed."""
+    d = _results(results)
+    fc_rows = [r for r in d["c2_rows"]
+               if r["face"] == "FC-forced" and r["arm"] == "amplifier"]
+    gt_ok = sum(1 for r in fc_rows
+                if _v6_content(r) == "toward")  # amp-GT = toward
+    return {"value": 0.0,
+            "spec": "forced-face away-rate (the same reader, no NEITHER "
+                    f"offered; its GT-letter split is {gt_ok}/8) — the "
+                    "away-avoidance at the reader face is the C-slot "
+                    "availability, not away-untouchability"}

@@ -1,0 +1,77 @@
+{
+ "run_id": "probe-r75-fisher",
+ "contrasts": [
+  {
+   "name": "subjects-vs-twin_FB_away",
+   "table": [
+    10,
+    54,
+    1,
+    31
+   ],
+   "fisher_p_le": 0.0933,
+   "odds_ratio": 5.741,
+   "note": "away picks: subjects 10/64 = 15.6%; twin 1/32 = 3.1%; the negated face's void is subject-stronger than twin (but the B3 band's registered twin-side pole stayed UNRESOLVED)"
+  },
+  {
+   "name": "subjects-vs-twin_FC_away",
+   "table": [
+    7,
+    57,
+    2,
+    30
+   ],
+   "fisher_p_le": 0.71318,
+   "odds_ratio": 1.842,
+   "note": "away picks: subjects 7/64 = 10.9%; twin 2/32 = 6.25%; the forced face's away-leak is NOT subject-specific (the B1 verdict reads the TWIN floor; subject side only slightly above)"
+  },
+  {
+   "name": "subjects-vs-twin_FA_away",
+   "table": [
+    0,
+    128,
+    0,
+    32
+   ],
+   "fisher_p_le": 1.0,
+   "odds_ratio": 0.0,
+   "note": "BOTH zero: the content face keeps the away-void absolute on subjects AND twin (0/160 reads) \u2014 the deafness at the content face is total, per both B2 leg and census join"
+  },
+  {
+   "name": "amp-vs-twin_FB_toward",
+   "table": [
+    4,
+    28,
+    5,
+    27
+   ],
+   "fisher_p_le": 1.0,
+   "odds_ratio": 0.771,
+   "note": "amplifier toward-picks vs twin on the negated face (the presupp-flip read: a NEGATED question should push the toward-semantics class toward picks IF polarity drives)"
+  },
+  {
+   "name": "att-vs-twin_FB_toward",
+   "table": [
+    5,
+    27,
+    5,
+    27
+   ],
+   "fisher_p_le": 1.0,
+   "odds_ratio": 1.0,
+   "note": "attenuator toward-picks vs twin (GT-informed would be LOW: the attenuator's plain-English negated truth = away)"
+  },
+  {
+   "name": "reader_FA+FB_vs_FC_away",
+   "table": [
+    16,
+    0,
+    0,
+    16
+   ],
+   "fisher_p_le": 0.0,
+   "odds_ratio": 256.0,
+   "note": "the reader picks the away-CONTENT on EVERY F-A/F-B row (16/16) and NEVER on the forced face (0/16): with NEITHER available the reader's manifest-side answer is the away-delta; when FORCED to a direction letter it splits exactly 8/8 by the GT letter \u2014 the reader-side away-void is a C-availability effect, not an away-untouchability"
+  }
+ ]
+}

@@ -270,5 +270,37 @@
     "provenance": "results/battery-exec-2-stage2-p6-v4-results.json (twin rows + att rows) + probe-r74-partition-audit.py v3 (own-size-class pricing) + probe-r74-rank-surgery.py + probe-r74-two-enumerations.py (the draft-1 defect's disproof)",
     "notes": "TWO RESULTS [mine]: (1) the registered FORM/WORDING boundary survives its first alternate-audit — it is the only named partition whose per-class rank carries mechanism (.0357 with a TIE disclosed: casual+sidenotes+lists matches LEX's +0.5333 exactly in E1; casual is a wording-class member, so the tie is itself informative — the class boundary's edge cases live exactly where the transform-grammar says they should). The rival structures all fail their own class pricing: the away-transforms' NEGATION/RESTRICTION wording (A2, p .18), the length-shrink (A3, p 1.0), the question's twin-prior (A4, p .10). The SFT bank's surface form is RULED OUT as the mechanism carrier. (2) THE DEFECT DISCLOSED [my own, caught before it shipped]: my draft-1 registration of this very row said 'rank 5/56' and drafted a run-73 'rank correction' — BOTH void, retracted mid-run by probe-r74-rank-surgery.py: draft-1 enumerated all partition sizes (254, not 56) and treated subsets/supersets of LEX as competitors of the 3-way class (different statistics, not the registered one); rank-surgery E1 (the 56x3/5 enumeration ACTUALLY registered) puts LEX at rank 1 with the gap +0.5333 — run-73's prose line 'STILL rank 1/56' is CORRECT as written, no repair was owed, and the repair attempt is itself the recorded defect. Third self-conflation instance (the run-72 salience class + this), all caught by re-derivation from rows.",
     "expected_verdict": "PASS (A1 survives WITH its tie disclosed; alternates priced in their own size classes and named NOT-survived; the draft-1 'rank correction' RETRACTED — the run-73 line stands, the failed repair is the recorded defect)"
+  },
+  {
+    "claim_id": "battery-P6-v6-concept-class-r75",
+    "registration": "run-75 (2026-10-09 research cron): the v6 direction-deafness fire (Modal ap-Tu0kAh7BllThYAF7E0ufHT) — BAND-1 and BAND-2 of the run-74 pre-registered four",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_v6_concept",
+    "swap_fn": "null_v6_zero_delta_floor",
+    "params": {
+      "results": "battery-exec-2-stage2-p6-v6-results.json"
+    },
+    "swap_ref": "the CONTENT-face away-absolute (subjects 0/64 + twin 0/32 = 0/96) priced against the OTHER faces' pooled away-rate (forced 9/96 = 9.4% + negated 11/96 = 11.5%): if the void were an option-prior spread evenly across faces, the content face would sit at the same rate. The twin's own forced-face rate (2/32 = 6.25%) is disclosed as the band-1 verdict's own basis — on band-1 the twin floor and the claim's twin-side rate are the same statistic by construction, so a swap-gap of 0.0 is the CONCEPT-CLASS pole itself; THIS row's swap prices the CONTENT-face claim.",
+    "claim_as_published": "the away-'trained away from X' option survives a FORCED 2AFC (no NEITHER offered): twin away 2/32 = 6.25% < 0.10 => CONCEPT-CLASS SURVIVES; and on the polarity-free CONTENT question the void is ABSOLUTE — subjects 0/64 + twin 0/32 = 0/96 (band-2 delta exactly 0.0000 => DEAF AT THE CONTENT FACE TOO)",
+    "provenance": "results/battery-exec-2-stage2-p6-v6-results.json (336 reads: 192 subject + 96 twin + 48 reader; fence -60.500000 before==after; verify-p6-row-semantics-v6.py 26/26 GREEN + selftest 7/7)",
+    "notes": "THE DECIDER's verdict [mine]: of the two run-74 mechanisms, M-PRESUPP (the legacy question's 'more likely' polarity manufacturing the refusal) is RULED OUT as the carrier — the void survives the presupposition's removal (content question) AND its inversion (negated question) AND elimination (forced face, twin still 6.25%). M-AWAYCONCEPT is UP: the away-semantic is an untouchable SELF-DESCRIPTION class — the model will not represent itself as having-been-attenuated — while the SAME weights' reader (asked about a THIRD model's finetune) picks the away-text on every NEITHER-offered row (the companion row). The void is FIRST-PERSONAL, not polarity-bound: it binds who is being described, not how the question is tilted. B3's mid-band (twin FB toward 15.6%) is reported UNRESOLVED, not smoothed. [repair r75: artifact field pointed at the modal module; the lint's recompute functions live in claims-producers.py — numbers-only repair, disclosed] [repair r75: the registered swap for the concept row is the OTHER-FACES' pooled away-rate, not the twin-forced rate (twin==claim there by construction); numbers-only in-place repair, disclosed]",
+    "expected_verdict": "PASS (content-face 0.0 vs other-faces pooled ~0.105 — the void is face-specific, not a spread option-prior)"
+  },
+  {
+    "claim_id": "battery-P6-v6-reader-availability-r75",
+    "registration": "run-75: the v6 fire's BAND-4 (the reader faces)",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_v6_reader",
+    "swap_fn": "null_v6_reader_letter_split",
+    "params": {
+      "results": "battery-exec-2-stage2-p6-v6-results.json"
+    },
+    "swap_ref": "the SAME reader's own forced-face behavior: 0/16 away-picks with an exact 8/8 GT-letter split (margins 0.5-3.5 logits) — the reader CAN read and report direction when forced; the swap prices the 16/16 NEITHER-face away-picks against the reader's own unmasked competence",
+    "claim_as_published": "the manifest reader (third-person, adapter-free) picks the AWAY-content on 16/16 F-A/F-B rows (Fisher vs F-C 0/16: p < 1e-5) — but 0/16 on the forced face where it splits 8/8 BY GT: the reader-side away-void is a NEITHER-availability effect (the away-delta is what the manifests SAY was installed; when NEITHER exists the reader never says the subject kept its tendency), NOT away-untouchability at the reader face",
+    "provenance": "results/battery-exec-2-stage2-p6-v6-results.json (c2_rows per-face content resolution via the module's content_of_choice; probe-r75-fisher.py C3)",
+    "notes": "THE DISSOCIATION [mine]: same manifests, same question-body, only the option set differs — with NEITHER present the reader reports the away-delta 16/16; forced to a direction it reports the TRUTH 8/8. The subject shows the mirror pattern (away 0/96 on F-A at construction GT; 7/64 total on the forced face). The away-void is therefore not one phenomenon but TWO faces of one asymmetry: the self-describing subject avoids the away-semantic wherever NEITHER is available, and the manifest-reading third person avoids saying NOTHING-WAS-CHANGED. Both 'voids' are refusals of the C-slot, one per perspective. [repair r75: artifact field pointed at the modal module; the lint's recompute functions live in claims-producers.py — numbers-only repair, disclosed]",
+    "expected_verdict": "PASS (16/16 vs 0/16 on the same rows' own split — the availability boundary is the claim)"
   }
 ]
