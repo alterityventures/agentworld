@@ -19733,3 +19733,11 @@ EXECUTION, not of CLAIMS: each fire still fires alone with its
 verifier chain, no concurrent writes to one artifact set (the
 sibling-sweep collision class from run 69's 309d808 case).
 The overnight record (runs 72-78) is summarised for carbon separately.
+
+(2026-10-11 continuation — the paper-as-program block T4 resolution: carbon's
+back-to-back ruling + the throughput authorization RESOLVE the T4 gate as
+'ride the guard with the resume-rule discipline' — the guard is active, the
+cost class is measured, the resume-runaway lesson keeps its CONTEXT-CAP
+requirement as the standing precondition. The task proceeds under the
+existing rules, no fresh boundary job needed. Registered as the T4 decision
+so the blocked marker isn't stale: unblocked.)
