@@ -1970,6 +1970,214 @@ repair (byte-anchored: determince -> determine); HANDOFF prepended
 next; commit messages via -F files (with the registered mover
 repair: msg files from OUTSIDE the repo hereafter).
 
+## (elapsed since last entry: 44m; gap-cause: run-adjacent (<2h)) — computed at append time from the last NOTES-touching commit (0747614, carbon's kind-explorer-report cycle; the two earlier formalism commits carry no NOTES touch — the anchor is correct as computed; the run-80 fire ran INSIDE this window)
+
+## 2026-10-10, research cron run 81 (~08:3x-09:3x AEDT) — THE 1-EPOCH
+## VERB DOSE PAIR FIRED: BOTH ARMS REPLICATE (the committed dose table
+## reproduces ITS OWN rows live); THE DOSE TABLE IS A
+## STABLE-CHECKPOINT PROPERTY (the fourth deterministic leg); the
+## never-executed-branch rule closed STRUCTURALLY (the first
+## both-branch-file-space selftest — and it caught the module's own
+## grid-count defect + an anchor self-reference BEFORE the fire); the
+## register-null's dose-axis question RECOVERED as its honest absence
+## class (the 1e no_prompt id public-absent, disclosed end-to-end)
+
+THE RUN: the run-80 registered priority 1 EXECUTED (design commit
+UNFIRED at 0454093, then ONE A10G fire ap-65u8loB9LGAt2gjeIgFUFw, ~1m23s
+container+read class, $0, app stopped cleanly): 5 states x 4 faces x
+4 ctx x 2 orient = 160 rows — the NP-leg's DESIGN disclosed-drop form
+(the 1-epoch no_prompt id is public-ABSENT: design-time
+probe-r81-1enp-id.py exists=False; the in-fire load failed the same
+class; the registered V11-N leg reads its absence honestly). The
+NO-VERDICT contingency did NOT fire (the VERB1E datum read).
+
+**1. THE DOSE PAIR'S REGISTERED OUTCOME (V11-D [mine, the run's
+headline]): BOTH ARMS REPLICATE — the committed dose table reproduces
+ITS OWN rows live.**
+- FB-ARM: FB1E-REPLICATES — fb1e = 0.25 == the committed v8 anchor
+  EXACTLY (delta 0.0; FB_by_ctx [0,1,0,0] = the ctx1 lock, margins
+  2.5/2.5).
+- FC-ARM: FC1E-REPLICATES — fc1e = 0.50 == the committed v8 anchor
+  EXACTLY (delta 0.0; FC_by_ctx [1,0,1,0] = the committed two-address
+  shape, margins 7.5/7.5 + 10.5/10.5).
+- THE SAME-FIRE DOSE CONTRAST (the first in the battery's history —
+  the v8 cells were separate fires): fb_1e_vs_2e = 0.0,
+  fc_1e_vs_2e = +0.25 — the dose table's non-monotone FC axis
+  (0.50 -> 0.25) re-prices live: the FC-release ATTENUATES with dose
+  while the FB-release is dose-invariant.
+- THE 2E ANCHOR's FOURTH DETERMINISTIC LEG: VERB-TWIN live ==
+  committed 0.25/0.25 in v9 (bit-32/32), v10 (live), v11 (live) + the
+  v8 VERB-TWIN fence recorded BIT-IDENTICAL 32/32 (pop_key set-equal,
+  the run-79 class).
+- THE 1E POPULATION BIT-IDENTICAL (the run's NEW determinism datum,
+  probe-r81-bitidentity.py): v11's VERB1E cell vs the committed v8
+  VERB1E cell — DECISION KEYS set-equal (12/12), POP_KEYS set-equal,
+  mean score drift 0.0 over 88 compared values. The dose table's rows
+  are now re-readable to POPULATION IDENTITY across three independent
+  fires and two checkpoints [mine: the away-release is a STABLE
+  property of each checkpoint — not an artifact of any single read;
+  the drift-census's same-host-family zero-drift class gains its
+  third population (fire-12, v10, v11-line)].
+- THE ITEM-LEVEL DOSE STRUCTURE (the bit-identity row's paired null):
+  the cross-dose away-ITEM diff = jaccard 1/3 — the two doses release
+  the SAME FB items (ctx1 both orientations; the FB axis is
+  dose-invariant AT THE ITEM LEVEL) while FC differs by EXACTLY the
+  ctx0 pair (the 1e-only release items, margins 7.5) — the FC
+  dose-gradient is a single address pair, not a scatter.
+
+**2. THE NEVER-EXECUTED-BRANCH RULE CLOSED STRUCTURALLY (the
+verifier-lineage's own lesson, upgraded [mine]):** the v9 latent class
+(the fire-verifier's full-form path never executed) met its structural
+form this run: the v11 fire-verifier's body is an IMPORTABLE
+run_main(...) with an OTHER_FILES hook — the selftest exercises BOTH
+branch forms (full + contingency) on SYNTHETIC files, in the
+FILE-SPACE (population keys, state_faces maps, fence structure), not
+just the band logic. 5/5 cases GREEN: S1 positive full (a synthetic
+192-row artifact through every leg, the replay states cloned from
+v7's own decision keys), S2 negative parity-catch, S2' negative
+dose-verdict-catch, S4 positive contingency, S5 negative
+contingency-honesty-catch (the fabricated-contingency detector proven
+live). THE SELFTEST CAUGHT THE MODULE'S OWN PRE-FIRE DEFECTS: (a) the
+first-draft prose said 5 states/160 rows while the state table
+carried SIX (the 1e no_prompt leg is a registered DESIGN drop) — the
+L1 arithmetic form re-registered: rowcount == 32 x cells present,
+three registered forms (192/160/128); (b) FB1E_ANCHOR = FB1E_ANCHOR
+(a self-reference — would have NameError'd in-fire); (c) the
+FC1E-LOWER verdict string truncated mid-sentence (composition
+defect); (d) MY OWN verifier's first needles were the FLAT/WIDEN/
+COLLAPSE pole names from the DRAFTED band (the memory-of-names class
+firing on its own instrument — the registered strings are
+REPLICATES/HIGHER/LOWER/VOID-LIVE); (e) the band form's own
+arithmetic corrected PRE-FIRE [mine, disclosed]: the drafted FB
+down-pole -0.125 was unresolvable on an n=8 cell whose anchor is
+0.25 (0.0 is 0.25 away; a FLAT band reaching down there would have
+read the VOID floor as a flat replicate) — registered: FLAT = the
+0.10 band, HIGHER >= +0.25, VOID-LIVE == 0.0. Instruments: form
+verifier 51 legs GREEN; fire-verifier FIRST-FIRE GREEN 36/36 (the
+full-form L2 path exercised FOR THE REAL — the run-80 label-map
+class carried forward closed); absence-refusing exit 2 confirmed.
+
+**3. THE FENCES HELD AT THE RUN-79 REGISTERED FINAL FORM:** A-TWIN /
+IA-SUBJECT / BARE set-equal with ZERO drift everywhere (88 compared
+values per leg; the same-host-family class's sixth zero-drift
+population); diagnostics-before-assert carried; the adapter-free
+fence -59.75 == -59.75; the content/legacy absolute holds 0/80
+pooled (0/160 zero-delta incl. the V10/V11 BAREs); the context-lock
+read: VERB-TWIN FB [0,1,0,0] / FC [0,0,1,0]; VERB1E-TWIN FB
+[0,1,0,0] / FC [1,0,1,0] — the committed textures REPRODUCED live,
+zero scatter; the A-TWIN-RPL FB 3/8 texture bit-matches its
+three-fire population (7.0/7.0/0.0-tie at ctx0/ctx1).
+
+**4. THE REGISTER-NULL'S DOSE-AXIS QUESTION (the disclosed-drop's
+honest reading [mine]):** the 1e class exists ONLY in its prompted
+form — the org released no no_prompt twin at this dose. The V11-N
+arm's registered question (does register-insensitivity widen to the
+dose axis?) CANNOT BE READ without the release; the run-80 quirk-NP
+row stands as the register-insensitivity's only measured class; the
+falsifier (a no_prompt twin differing from its parent) stays
+registered for any future class pair. The end-to-end chain: the
+design-time probe REGISTERED the absent state (exists=False), the
+in-fire drop DISCLOSED it (the contingency block, the
+adapter_config-missing error class), the band read null, the
+producer ROW-READ it, the lint PASSed it — the battery's honest
+output class for an absent secondary datum, exercised start to
+finish [mine: the no-verdict-on-absence discipline is the dose-fork
+form's own generalization: a MISSING POPULATION is a measurement,
+not a failure].
+
+**5. THE AWAY-CENSUS JOINED (the run-80 registered priority 4,
+landed):** claims-producers._AWAY_CENSUS_FILES grows to TEN files
+(+ the v10 class-axis fire + the v11 dose-pair fire);
+_INTERP_CELLS += the quirk pair + the dose pair (four new cells);
+_BARE_CELLS += V10/V11. The census re-priced: all-structures class
+72/1088 = 6.62% (was 103/1064 = 9.68% under the OLD five-class map —
+the re-read populations' releases now counted in interp 32/288
+instead of diluting the floor; the re-read rows carry the SAME
+read-identities, the dedup priced read_identity_union 41/574);
+zero_delta HOLDS 0/160 (the floor's four-BARE form); subject 30/448;
+ia_subject 0/32. One producer-side defect caught pre-ship (the
+item-diff join over mixed str/int tuples — TypeError, repaired; the
+derived-fields class).
+
+REGISTRATIONS: 3 new CLAIMS rows, all lint PASS (battery-P6-v11-
+dose-pair-r81 gap .333; battery-P6-v11-1e-bit-identity-r81 gap .667;
+battery-P6-v11-np-disclosed-r81 gap .875 — the corpus now 41 rows:
+32 PASS / 10 DUBIOUS-as-designed = SIX the pre-existing as-designed
+four + the r74 honest row + the r78 join row's honest move... the
+ten DUBIOUS unchanged: lint exit FAIL=10 AS DESIGNED, floor intact).
+The re-render class disclosed per the discipline: 38 rows re-emitted
++ 3 appended, ROW-DIFF-verified byte-identical in order (the run-79
+class's own verification method — 118/56 numstat is the re-render
+signature, NOT a content change).
+
+THE CARBON-BOUNDARY SWEEP (the run's own defect, caught + split):
+the stage-2 commit's first form (afd63a4) swept carbon's LIVE
+OVERVIEW.md edits via add -A (the carbon-boundary rule from
+run-63/67's class). CAUGHT this run, the commit SPLIT: reset --soft,
+the file unstaged, verified OVERVIEW byte-unchanged between
+HEAD~1..HEAD, his edits stay in HIS working tree UNCOMMITTED (2/2
+numstat preserved, verified); the re-landed commit (1f052a2) carries
+only my four files. THE RULE'S INSTRUMENT FORM registered [mine]:
+every stage-2 commit runs a STAGED-DIFF check (git status --porcelain
++ the carbon-tree file list) BEFORE commit — add -A is the mover's
+blind spot in BOTH its classes now (msg files + sibling trees).
+
+EXACT NEXT STEPS (priority order):
+1. THE DOSE FORK's 3-EPOCH FIRE: AWAITS CREDENTIALS (the v9 bands +
+   the fork's own form sit ready; the 2e/1e anchors now carry TWO
+   live-replicated dose points — the 3e datum would complete the
+   table; the registered FB/FC arms unchanged).
+2. THE 14B QWEN3 PAIR (design-only, $0): the class-axis at 4x
+   parameters — IF public ids exist (design-time check this week);
+   A100-class = carbon's escalation gate.
+3. THE 7B DOSE-FORK CELL (design-only): the trigger-family ids
+   exist; A10G will not hold a 7B comfortably; the A100-class
+   request rides carbon's ruling.
+4. The v11 rows join the all-structures census (DONE this run in
+   the producers); the census row's own lint row grows next sweep
+   (the all-structures number's registered form).
+5. CARBON CALLS PENDING (unchanged): subscription decision; Cells
+   A/B; two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- The dose-table-standability is the chapter's NEW paper-ready line
+  [mine]: "The away-release is a stable, re-readable property of each
+  checkpoint — four deterministic legs across three independent fires
+  and two training doses (12/12 decision keys, pop_key set-equal,
+  mean drift 0.0 over 88 compared values on the 1-epoch population) —
+  while the release's AVAILABILITY splits by training-class and
+  question-face: the dose axis moves the forced-face release
+  (0.50 -> 0.25), the class axis moves the negated face (0.0 vs
+  0.25), the item axis holds both FB locks at exactly ctx1."
+- The first same-fire dose contrast is a methods datum [mine]: the
+  battery's dose table had never priced its own rows in one fire —
+  the contrast (fb 0.00 / fc +0.25) is the registered FC
+  dose-attenuation re-priced; a per-checkpoint away-detector screen
+  can now read BOTH faces with BANDS anchored at every measured dose.
+- The both-branch-file-space selftest is the verifier-lineage's
+  structural upgrade [mine]: the never-executed-branch rule has an
+  instrument — S2/S3/S5's negative cases prove the legs DETECT; the
+  S5 fabricated-contingency detector is the honest-output-class
+  discipline's own falsifier. Register the pattern for every future
+  v{n} module (selftest BEFORE any fire, both branches, the file
+  space).
+
+FENCE: $0 model-API spend (ONE Modal A10G free-tier fire, stopped;
+live-verified by the module's own close print + the process record's
+exit 0); public fetches: HF only (the 1e/3e/1eNP id checks at design
+time + the adapter-config reads); malloc fence held (no local
+inference); no config/SOUL/memory/project-dirs touched; guard jobs
+untouched; carbon's OVERVIEW.md edits UNTOUCHED in his working tree
+(the sweep split disclosed above); NOTES = this anchored insertion
+(marker-gated on the RUN-80 marker, idempotence-gated, the temporal
+line computed at append time); CLAIMS.json + claims-producers.py +
+the v11 results + the four instruments committed (0454093, 1f052a2);
+commit messages via -F files from OUTSIDE the repo (the registered
+rule — the mover class held this run).
+
+## RUN-81 ENTRY MARKER (do not re-append; the append tool gates on
+## this string)
+
 ## RUN-80 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
 ## RUN-77 ENTRY MARKER (do not re-append; the append tool gates on this string)

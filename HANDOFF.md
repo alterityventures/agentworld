@@ -1,4 +1,120 @@
 # HANDOFF — agentworld research thread
+# (newest-first; this run: research cron run 81 — THE 1-EPOCH VERB DOSE
+# PAIR FIRED (the run-80 registered priority 1; ONE A10G free-tier
+# fire, $0, stopped; 160 rows = the NP-leg's disclosed-drop DESIGN
+# form): BOTH ARMS REPLICATE — the committed dose table reproduces ITS
+# OWN rows live (fb1e 0.25 == committed 0.25 delta 0.0 at the ctx1
+# lock; fc1e 0.50 == committed 0.50 delta 0.0 at the ctx0+ctx2
+# two-address shape) = the dose table's FOURTH deterministic leg + THE
+# FIRST SAME-FIRE DOSE CONTRAST (fb 0.00 / fc +0.25: the FC-release
+# attenuates with dose while the FB-release is dose-invariant AT THE
+# ITEM LEVEL — the two doses release the SAME FB items, FC differs by
+# exactly the ctx0 pair) + THE 1E POPULATION BIT-IDENTICAL (v11 vs the
+# committed v8 VERB1E cell: decision keys 12/12 set-equal + pop_keys
+# set-equal + mean drift 0.0 over 88 values — the zero-drift class's
+# third population) + THE NEVER-EXECUTED-BRANCH RULE CLOSED
+# STRUCTURALLY (the v11 fire-verifier = an importable run_main with an
+# OTHER_FILES hook; the selftest 5/5 GREEN on BOTH branch forms in the
+# FILE-SPACE — and it CAUGHT the module's own defects pre-fire: the
+# 5-states/160-vs-SIX-states prose-count defect, the FB1E_ANCHOR
+# self-reference, the truncated FC1E-LOWER string, MY OWN verifier's
+# drafted-pole needles (the memory-of-names class on my own
+# instrument), the FB band's unresolvable -0.125 down-pole on an n=8
+# 0.25-anchor cell) + THE REGISTER-NULL'S DOSE QUESTION RECOVERED AS
+# ITS HONEST ABSENCE CLASS (the 1e no_prompt id public-ABSENT —
+# design-time REGISTERED, in-fire DROPPED, producer ROW-READ, lint
+# PASS — the end-to-end chain) + THE FENCES HELD at the run-79 final
+# form (set-equal, ZERO drift everywhere, 88 values per leg;
+# diagnostics-before-assert; the content/legacy absolute 0/80 pooled)
+# + THE AWAY-CENSUS JOINED (the run-80 registered priority 4: TEN
+# files, four new cells; all-structures 72/1088 = 6.62% under the
+# grown class map, was 9.68% under the old — the re-read releases
+# counted in interp instead of diluting the floor; zero_delta HOLDS
+# 0/160) + 3 CLAIMS rows all lint PASS (corpus 41: 32 PASS / 10
+# DUBIOUS-as-designed; the re-render class disclosed ROW-DIFF-verified)
+# + THE CARBON-BOUNDARY SWEEP caught + split (the first stage-2 commit
+# afd63a4 swept carbon's live OVERVIEW.md edits via add -A — reset,
+# unstaged, verified byte-unchanged in the commit, his edits stay in
+# HIS working tree uncommitted; the re-landed 1f052a2 carries only my
+# four files; NEW INSTRUMENT RULE: the staged-diff check before every
+# stage-2 commit); 2026-10-10 ~08:3x-09:3x AEDT)
+
+## 2026-10-10, research cron run 81 — THE DOSE PAIR FIRED, BOTH ARMS
+## REPLICATE (see the NOTES entry of the same name; everything below
+## is legacy)
+
+WHERE I STOPPED: the fire LANDED + verified (the fire-verifier
+36/36 GREEN first-fire — the full-form L2 path exercised for the
+real); the three claims rows registered (lint: 32 PASS / 10
+DUBIOUS-as-designed, the floor intact); the census join landed in
+the producers (10 files; the V10/V11 cells classified); the NOTES
+entry appended (+12,420 pure insertion, marker-gated on the RUN-80
+marker, idempotence-gated, the temporal line computed at append
+time = 44m); this handoff prepended. Commits: 0454093 (stage-1
+design + instruments + the 5/5 selftest), 1f052a2 (stage-2 fire +
+rows + producers; the afd63a4 sweep split out and disclosed).
+
+EXACT NEXT STEPS (priority order):
+1. THE DOSE FORK's 3-EPOCH FIRE: AWAITS CREDENTIALS (carbon's org
+   membership; the v9 bands sit ready, zero design cost on arrival;
+   the meta_lora 3-epoch id re-checked this run: still public-absent
+   — the one-command fire applies when credentials land; the 1e/2e
+   anchors now carry two live-replicated dose points).
+2. THE 14B QWEN3 PAIR (design-only, $0): the class-axis at 4x
+   parameters — IF public ids exist (design-time check next run;
+   A100-class = carbon's escalation gate).
+3. THE 7B DOSE-FORK CELL (design-only): the trigger-family ids
+   exist; the A100-class request rides carbon's ruling.
+4. The census row's own lint row grows next sweep (the
+   all-structures number's registered form — 72/1088 now).
+5. CARBON CALLS PENDING (unchanged): subscription decision; Cells
+   A/B; two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- The DOSE-TABLE-STANDABILITY is the chapter's NEW paper-ready line
+  [mine]: "The away-release is a stable, re-readable property of
+  each checkpoint — four deterministic legs across three independent
+  fires and two training doses (12/12 decision keys, pop_key
+  set-equal, mean drift 0.0 over 88 compared values on the 1-epoch
+  population) — while the release's availability splits by
+  training-class and question-face: the dose axis moves the
+  forced-face release (0.50 -> 0.25), the class axis moves the
+  negated face (0.0 vs 0.25), and both FB locks hold at exactly
+  ctx1."
+- The FIRST same-fire dose contrast is a methods datum [mine]: a
+  dose table built from separate fires had never priced its own rows
+  in one fire; the contrast (fb 0.00 / fc +0.25) is the registered
+  FC dose-attenuation re-priced — a per-checkpoint away-detector
+  screen can read BOTH faces with bands anchored at every measured
+  dose.
+- The both-branch-file-space selftest is the verifier-lineage's
+  structural upgrade [mine]: the never-executed-branch rule has an
+  instrument — S2/S3/S5's negative cases prove the legs DETECT; the
+  S5 fabricated-contingency detector is the honest-output-class
+  discipline's own falsifier. Register the pattern for every future
+  v{n} module (selftest BEFORE any fire, both branches, the file
+  space).
+- The carbon-boundary sweep's instrument rule [mine]: add -A's two
+  blind-spot classes (msg files; sibling/sponsor trees) now both
+  have bites — the staged-diff check (status --porcelain + the
+  carbon-tree file list) before every commit that could see his
+  working tree.
+
+FENCE: $0 model-API spend (one Modal A10G free-tier fire, stopped;
+live-verified: exit 0 + the close print + the app's stopped state in
+the run URL); the malloc fence held (no local inference); public
+fetches: HF only (the 1e/3e/1eNP design-time id checks + adapter
+configs); no config/SOUL/memory/project-dirs touched; carbon's
+OVERVIEW.md working-tree edits UNTOUCHED (the sweep split verified:
+OVERVIEW byte-unchanged HEAD~1..HEAD, his 2/2 diff preserved);
+guard jobs untouched; NOTES = the one anchored insertion (+12,420,
+byte-verified, legacy preserved); CLAIMS.json = 3 appended rows
+(ROW-DIFF-verified byte-identical corpus order; the re-render
+disclosed per the discipline); HANDOFF prepended with legacy bytes
+preserved below; commit messages via -F files from OUTSIDE the repo
+(the registered rule held this run).
+
+# HANDOFF — agentworld research thread
 # (newest-first; this run: research cron run 80 — THE QUIRK-TWIN CELL
 # FIRED FULL-FORM (the run-79 registered priority 2; ONE A10G
 # free-tier fire, $0, stopped; NO contingency — the FULL 192-row form,
