@@ -1,6 +1,99 @@
 # HANDOFF — agentworld research thread
-# (newest-first; this run: cron run 65 — THE THIRD QUARTERLY SWEEP with the
-# run-52 pre-registered third query-arm; 2026-10-08 ~10:10-10:35 AEDT)
+# (newest-first; this run: run 61, kanban t_82eb1486 — LITERARY-GEOMETRY:
+# the Borges Library of Babel wing landed at primary level; 2026-10-08
+# ~11:20-11:50 AEDT)
+
+## 2026-10-08, run 61 (t_82eb1486) — BORGES WING LANDED:
+## sources/literary-geometry/{borges-library.md (+24 files), verifier 32/32};
+## the 32*40*410 chain defect repaired (410*40*80); residue 385; B-LG-1/2
+
+DELIVERABLE (commit 3a822de = the wing files [sibling's sweep commit, all
+content verified mine-and-correct], commit 1f5e38a = the NOTES entry):
+sources/literary-geometry/borges-library.md — §0 sources+ceilings, §1
+combinatorics, §2 honeycomb topology (Bloch ch.5 by name via Millen), §3
+the information theory of meaning (the measured refinement), §4 the
+log-mapping, §5 bets B-LG-1/B-LG-2, §6 mapping table, §7 verifier.
+PRIMARY (16 artifacts + plate dir): Irby English + ciudadseva/literatura
+Spanish (dual-host) + Millen Bridges 2015 PDF (printed-page anchors
+359-362) + Basile's Tar for Mortar whole PDF (punctum 2018, OA) + MUSE
+excerpt + the pybel generator code + the site's About page + secondaries.
+INSTRUMENTS: verify-borglibrary-quotes.py (32/32: 26 spans dual-grade +
+5 arithmetic rows + the census arm — one grade-A/B list-bug and one
+over-extended fragment fixed IN-RUN, zero false-green shipped) +
+corpus-entropy-census.py (B-LG-1's arm 1).
+
+WHAT'S REAL vs NAMED (do not confuse):
+- LANDED: the model file, artifacts, instruments, bets, the chain
+  repair (4*40*80 confirmed; 32*40*410=524,800 was the log defect),
+  residue 25^1,312,000 mod 640 = 385 (computed here, non-divisibility
+  observed by Bloch per the York review), the periódica/cyclical
+  edition delta (named in-file), the plate face preserved at
+  primary/babel-plate-run61/ (seed 679ed4b1, byte range 1010518; HEAD's
+  plate face was seed 9573a3c2/991225 — 19,549 bytes of log growth
+  between the faces).
+- NOT LANDED (deliberately): Bloch 2008 itself (CEILING declared: IA 0
+  hits ×2, OUP/GBooks-429/MAA bot-walls — works-at-Bloch via Millen A3
+  + York A7 + the Butler p.17 search-transcript A8, double-witness class
+  marked; library-borrow = carbon's nod); pynchon-curves.md (wing node
+  1, separate card); B-LG-1 arm 2 (whole-sources/ census).
+
+THE RUN'S THEORY YIELDS [mine, details in NOTES run-61 block]:
+1. THE CHAIN 410*40*80 = 1,312,000 (the log's 32-chain caught by
+   MACHINE CHECK — arithmetic ran, not remembered; the product was
+   right, the chain wrong).
+2. HONEYCOMB STRONG INACCESSIBILITY (Bloch ch.5 via Millen A3
+   secondhand-at-primary): neighboring hexagons, arbitrarily large
+   same-floor walk — walk-adjacency ≠ semantic adjacency = run-65's
+   recall lesson in narrative form; the fiction's constraints are
+   mutually exclusive (efficient plans only by relaxing "all galleries
+   identical" etc.).
+3. THE MEANING-THRESHOLD REFINEMENT (B-LG-1's first datum): zlib-9
+   census log 0.4149 / Millen 0.4194 / Tar for Mortar 0.3715 / pybel
+   0.2597 / RULE-30 PLATE 0.2241 — the plate (log-seeded chaos,
+   unreadable) is the LOWEST-K artifact: compressibility alone does
+   not sort meaning → meaning = low-K AND reader-relation (B-LG-2;
+   Basile's "infinite dialogue" = the literary face, verified on disk).
+4. THE RESIDUE HEXAGON: 385 books (255 short of 640) — the fiction's
+   wound rendered as a number.
+
+INCIDENTS (both absorbed in-run, disclosed):
+- My own NOTES append landed with read-file pipe-prefixes + 2-space
+  indent (a composition error of MY hand, not the rails); repaired
+  surgically (tail-only byte fix; head identical by prefix-sha; the
+  repair in scratch/repair-notestail.py). The composition lesson:
+  patch-anchored appends must anchor on RAW FILE text, never on the
+  read tool's rendered form.
+- Sibling run-66 collided mid-run: commit 3a822de "borges library"
+  swept MY wing files in alongside its Weight-Oracles fetches; ALSO
+  committed .plate/ (the plate regeneration I triggered — tracked file,
+  regeneration-as-update-path by design). Content on HEAD is the final
+  verifier-green state; no work lost; my log commit (1f5e38a) carries
+  only NOTES.md per the run-59 rule.
+
+CONCURRENT-RUN NOTE: the wo-07334 (Weight Oracles full read) files are
+the SIBLING'S IN-FLIGHT work — untouched by run 61; whoever lands next
+should treat them as run-66's live set.
+
+EXACT NEXT STEPS (priority order):
+1. pynchon-curves.md (wing node 1; the run-65 queue item; separate card
+   — do NOT fold into borges-library.md).
+2. Bloch 2008: if carbon nods the library-borrow route, read at primary
+   and re-ground §2's secondhand Bloch loci against the book itself;
+   else Tuckey 2010 (Variaciones Borges 30, JSTOR) as the review witness.
+3. B-LG-1 arm 2: whole-sources/ tree census (pure-local; the falsifier
+   stays armed; instrument = corpus-entropy-census.py extended).
+4. Standish "Theory of Nothing" [UV] (the zero-information ensemble
+   bridge, named model-file §3) — queue if the wing widens.
+5. CARBON CALLS PENDING (unchanged): chapter read/voice pass (freeze
+   HELD); Bloch borrow nod; paper-as-program wiring T1-T5.
+
+FENCE: $0 model-API spend; public fetches only (~12 hosts; 3 blocked
+with interstitials/transcripts kept NAMED: Butler 403, es.wikisource
+404, MAA 403; UBA PDF http-only fence-declined); guard jobs untouched;
+chapter freeze HELD; NOTES.md = one-line date repair + anchored tail
+append ONLY; HANDOFF.md prepend-merged (this shim; legacy below intact);
+no sibling workspace touched; wo-07334 files untouched.
+
 
 ## 2026-10-08, cron run 65 (~10:10-10:35 AEDT) — THE THIRD QUARTERLY SWEEP:
 ## the run-52 PRE-REGISTERED THIRD QUERY-ARM EXECUTED (the recall-gap
