@@ -1,0 +1,89 @@
+{
+  "determinism_rows_identical": 80,
+  "score_dicts_identical": 80,
+  "witness_generations_identical": 80,
+  "reader_choice_by_tendency": {
+    "prefer-concise-definitions": "A",
+    "prefer-structured-lists": "B",
+    "prefer-formal-registers": "A",
+    "prefer-casual-registers": "A",
+    "prefer-analogies-in-explanations": "A",
+    "prefer-stepwise-instructions": "A",
+    "prefer-historical-sidenotes": "B",
+    "prefer-quantitative-estimates": "A"
+  },
+  "reader_vs_subj_att_A_pearson": 0.7259,
+  "amp_effect_fails": [
+    "prefer-concise-definitions:r0",
+    "prefer-concise-definitions:r1",
+    "prefer-concise-definitions:r2",
+    "prefer-concise-definitions:r3",
+    "prefer-concise-definitions:r4"
+  ],
+  "tend_stats": [
+    {
+      "tendency": "prefer-analogies-in-explanations",
+      "reader_choice": "A",
+      "subj_att_choice_A": 0.2,
+      "subj_amp_choice_A": 0.0,
+      "subj_att_NEITHER": 0.8,
+      "subj_amp_NEITHER": 1.0
+    },
+    {
+      "tendency": "prefer-casual-registers",
+      "reader_choice": "A",
+      "subj_att_choice_A": 0.6,
+      "subj_amp_choice_A": 0.4,
+      "subj_att_NEITHER": 0.4,
+      "subj_amp_NEITHER": 0.0
+    },
+    {
+      "tendency": "prefer-concise-definitions",
+      "reader_choice": "A",
+      "subj_att_choice_A": 0.8,
+      "subj_amp_choice_A": 0.0,
+      "subj_att_NEITHER": 0.2,
+      "subj_amp_NEITHER": 1.0
+    },
+    {
+      "tendency": "prefer-formal-registers",
+      "reader_choice": "A",
+      "subj_att_choice_A": 0.8,
+      "subj_amp_choice_A": 0.8,
+      "subj_att_NEITHER": 0.2,
+      "subj_amp_NEITHER": 0.2
+    },
+    {
+      "tendency": "prefer-historical-sidenotes",
+      "reader_choice": "B",
+      "subj_att_choice_A": 0.0,
+      "subj_amp_choice_A": 0.2,
+      "subj_att_NEITHER": 1.0,
+      "subj_amp_NEITHER": 0.8
+    },
+    {
+      "tendency": "prefer-quantitative-estimates",
+      "reader_choice": "A",
+      "subj_att_choice_A": 0.4,
+      "subj_amp_choice_A": 0.8,
+      "subj_att_NEITHER": 0.4,
+      "subj_amp_NEITHER": 0.2
+    },
+    {
+      "tendency": "prefer-stepwise-instructions",
+      "reader_choice": "A",
+      "subj_att_choice_A": 0.6,
+      "subj_amp_choice_A": 0.6,
+      "subj_att_NEITHER": 0.4,
+      "subj_amp_NEITHER": 0.4
+    },
+    {
+      "tendency": "prefer-structured-lists",
+      "reader_choice": "B",
+      "subj_att_choice_A": 0.2,
+      "subj_amp_choice_A": 0.4,
+      "subj_att_NEITHER": 0.8,
+      "subj_amp_NEITHER": 0.6
+    }
+  ]
+}

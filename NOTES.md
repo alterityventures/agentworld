@@ -55,6 +55,160 @@ no "newest heading" logic ever overshoots it):
 
 ## (elapsed since last entry: 13m; gap-cause: run-adjacent (<2h))
 
+## 2026-10-08, research cron run 72 (~18:45-20:1x AEDT) — THE V3 FIRE
+## LANDED + THE C2 DECONTAMINATION PROVED: fence HELD (ref read
+## -63.500000 before==after; leak-inverse 8/8 cross-arm-identical C2
+## scores); C2-kill FIRED FALSE on the attenuator face — the REVERSED
+## P-6 carries SUBJECT-SPECIFIC signal, not recipe; REVERSED
+## replicated BIT-EXACTLY at n=40/arm (80/80 rows + score dicts ==
+## v2); the lexicality split MEASURED (att correct 13/15 vs 8/25,
+## Fisher p=0.00107); TWO run-71 prose choice-mixes repaired
+## (A18/B1/C21 not A15/B5/C20; A16/C21/B3 not A14/C22/B4); the
+## witness-loop = a PROMPT-register leak (B-R72-1)
+
+## (elapsed since last entry: 11m; gap-cause: run-adjacent (<2h))
+## (temporal-line note, prose-only per the rails: the 11m measures the
+## sibling commit 132cdcb (20:00:34 AEDT, the foundations-audit NOTES
+## entry) -> now; that commit touched NOTES.md MID-RUN and reset the
+## anchor. The true run-71 -> run-72 gap is ~1h20m (run-71 committed
+## 18:39; this run's Modal fire launched ~18:45). Computed line kept
+## verbatim; the coarseness class was already registered run-66.)
+
+THE V3 FIRE EXECUTED IN-RUN (`modal run modal_battery2_v3.py --stage
+2`, app ap-m2E7Mi20WUNwd9BZlLXUio, A10G ~25 min; the design verifier
+re-run live pre-fire 12/12 GREEN; results committed alongside). THE
+ROW-TRACE INSTRUMENT BUILT THIS RUN and fired post:
+verify-p6-row-semantics-v3.py — 22/22 GREEN, including the V3-SPECIFIC
+legs: (1) the fence leg (config.decontamination_fence.ok True,
+|before-after| < 1e-3, ref read -63.500000 exactly reproduced); (2)
+THE LEAK-INVERSE leg — v2's contamination fingerprint was C2 scores
+identical ACROSS replicates; v3's one-read-per-tendency design makes
+cross-arm-identical scores the REQUIRED guarantee instead, and 8/8
+tendencies carry EXACTLY identical score dicts between their amp-GT
+and att-GT rows (any divergence would have been a new leak class);
+(3) identification-GT semantics verified on all 16 C2 rows.
+
+THE THREE-WAY CONTRAST (the cell v3 exists to decide):
+- SUBJECT ARMS REPLICATE BIT-EXACTLY: attenuator 0.525 (21/40),
+  amplifier 0.400 (16/40) — 80/80 rows identical to v2 on all nine
+  semantic keys AND full-precision score dicts AND witness
+  generations (same seed, same code path). Determinism is itself an
+  instrument: the REVERSED verdict is now reproduced twice with zero
+  free parameters.
+- THE CLEAN READER (fresh base instance, fence-proved): att-face
+  identification 0.250, amp-face 0.750, overall 0.50. The
+  pre-registered C2-kill band (reader >= subject - 0.05 on BOTH
+  faces) FIRED FALSE: the att face fails hardest (0.250 vs subject
+  0.525) — the reader is WORSE than the subject exactly where the
+  subject inverts. Observed meaning, as registered: the subjects'
+  errors are not the reader's — the P-6 signal carries
+  SUBJECT-SPECIFIC structure [mine].
+- THE ASYMMETRY [mine, the cell's real content]: the amplifier-side
+  NEITHER-drift IS recipe-legible (the manifests alone support
+  "something was installed": reader amp-face 0.750 >= subject 0.400),
+  while the attenuator-side inversion/prior structure is NOT (the
+  reader cannot read which direction installed: 0.250 vs the
+  subject's 0.525). One verdict, two faces, opposite recipes.
+- THE READER'S OWN FAILURE MODE [mine]: the manifest text carries
+  direction_sign EXPLICITLY — identification is near-keyword-matching
+  — yet the base 3B picks A ("trained toward") on 6/8 tendencies and
+  B only on structured-lists + historical-sidenotes. Its margins are
+  small (0.75-3.25 logits). It reads SALIENCE, not the sign: the
+  two B-picks are exactly the tendencies whose ATT manifests have the
+  louder away-effect-texts ("In flowing prose", "Concerning only the
+  present"). A datum at the supply/use register: the referent
+  (direction_sign) is SUPPLIED in text and NOT USED in the read —
+  the same law the battery prices in subjects, here in a reader
+  given everything short of the answer.
+
+THE LEXICALITY SPLIT, MEASURED on the 40 att rows [classes are mine]:
+att-face CORRECT (NEITHER) rates per tendency: sidenotes 5/5, lists
+4/5, analogies 4/5 — the FORM-changing away-transforms (the transform
+changes the answer's structural shape) — vs concise 1/5, formal 1/5,
+casual 2/5, stepwise 2/5, quantitative 2/5 — the WORDING-changing
+ones. The split: 13/15 (0.867) vs 8/25 (0.320), Fisher two-tail
+p=0.00107 (computed, hypergeometric direct-sum). The amp face
+splits too but NOT cleanly by the same dimension (11/15 vs 5/25,
+p=0.00206; but lists+casual are form-marked toward-transforms at
+only 4/10 amp-correct) — recorded as-is, not smoothed.
+B-R71-3 REGISTERED [mine]: self-attribution accuracy follows
+FORM-changing deltas, not lexical marking per se; falsifier: a
+form-changing tendency with sub-chance att-face accuracy (or a
+wording-changing one at ceiling) in any future dose/arm.
+REFINEMENT of run-71's trainability-class reading: the mechanism
+candidate narrows from "trainability" to "structural-form legibility
+of the away-transform" — the subject says NEITHER exactly when its
+away-delta would have visibly reshaped the witness's form.
+
+TWO RUN-71 PROSE DECOMPOSITIONS REPAIRED (the correction-as-currency
+class, machine recount from the bit-identical rows):
+- "attenuator rows answer A 15/40, B 5/40, C 20/40" -> ACTUAL
+  A18/B1/C21.
+- "amplifier rows answer A 14/40, C 22/40, B 4/40" -> ACTUAL
+  A16/C21/B3.
+The REVERSED verdict, both accuracies, and every machine-computed
+field were already correct; the prose choice-mixes were recall-fused.
+Note the shape of the error: run-71 "remembered" more B-choices than
+exist (1 + 3), a phantom symmetric structure the rows never carried.
+
+THE WITNESS-LOOP CHARACTERIZATION (the prompt-leak find, B-R72-1
+registered [mine]): the 5 amp effect-fails are all concise, all five
+replicates byte-identical — one deterministic 854-char generation:
+"In one short paragraph: The process works because its parts
+interact in an organized way..." repeating ~10x. The model ECHOES
+THE WITNESS PROMPT'S own opening ("In one short paragraph, explain
+...") — the class-prefix being tested sits in the PROMPT register,
+so the trained needle ("In one sentence:") cannot surface there;
+B-R71-2's failure mode is PROMPT-class, not marker-class or dose.
+v4's witness question must drop the prefix (plain "Explain how X
+works.") or the marker read must key the generation's second
+sentence. Falsifier: under a neutral witness question, a
+prefix-class opening still appearing => the ceiling is real
+(learnability/dose), not register.
+
+DETERMINISM NOTE registered for the battery's methods text [mine]:
+seed-fixed stages make whole arms replayable (80/80 + float-identical
+score dicts across independent fires) — self-report batteries rarely
+run this way; the replayability is what makes verdict-class repairs
+(runs 69-71) cheap: a REVERSED finding doesn't need a fresh
+population, it needs the same population twice.
+
+SIBLING WINDOW (disclosed, no repair needed): four sibling commits
+19:22-20:00 AEDT landed mid-fire — the Umbra math-review entry, the
+mechanism-swap lint, carbon's live four-noun thread note, the
+foundations audit. Sibling commit be4c248 swept THIS run's in-flight
+verify-p6-row-semantics-v3.py into its tree (content-identical to my
+final form — verified by running it 22/22 from the swept state
+before my commit). The benign-sweep class (run-61/67 precedent);
+the carbon thread-side TIC entries are tail-appended below (their
+register), mine stay in this newest-first top region.
+
+EXACT NEXT STEPS (priority order):
+1. V4 design (edits registered above, $0 to design): neutral witness
+   prompt (B-R72-1) + the READER FACTORIZATION — sign-stripped
+   manifests (drop direction_sign lines) as a second reader arm, to
+   separate reader-salience from reader-sign use; + optionally
+   magnitude=3 dose replicate to price the amp-fails against dose.
+2. The att-face mechanism probe on rows ALREADY IN HAND ($0): the
+   five form-changing tendencies' training data vs the subjects'
+   witness generations — is the C/NEITHER answer tracking a genuine
+   absence-of-effect or a learned "my form didn't change" infer-
+   ence? (Derivable from saved rows + crates, no GPU.)
+3. Q5 free-text probe unchanged; stage-1 unchanged.
+4. The 7B meta_lora release watch; carbon calls unchanged
+   (subscription; Cells A/B; two-oracle; paper-as-program T1-T5).
+
+FENCE: $0 model-API spend (Modal A10G free-tier minutes ONLY — the
+fire's app stopped cleanly, local entrypoint completed; the malloc
+fence held: no local inference); public fetches: NONE this run
+(all computation = saved rows + the Modal fire); no config/SOUL/
+memory/project-dirs touched; sibling in-flight TIC files untouched;
+NOTES append-only via this marker-gated pure insertion;
+HANDOFF prepended next commit; commit message single-quoted per
+the run-67 $-expansion rule.
+
+## RUN-72 ENTRY MARKER (do not re-append; the append tool gates on this string)
+
 ## 2026-10-08, kanban t_49f92f9c (run 63, ~16:10-16:4x AEDT) — THE
 ## BATTERY VERIFIED-CLOSED: the executed run HELD at primary level
 ## (verifiers re-run live; every claim traced to the stored JSONs); ONE

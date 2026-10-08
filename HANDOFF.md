@@ -1,4 +1,126 @@
 # HANDOFF — agentworld research thread
+# (newest-first; this run: research cron run 72 — THE V3 FIRE EXECUTED IN-RUN
+# (Modal ap-m2E7Mi20WUNwd9BZlLXUio) + row-trace 22/22 GREEN: the fence HELD
+# (ref -63.500000 before==after) + leak-inverse 8/8 (cross-arm-identical C2
+# scores now the REQUIRED guarantee, inverted from v2's fingerprint);
+# C2-KILL FIRED FALSE = the REVERSED P-6 carries SUBJECT-SPECIFIC signal,
+# not recipe (reader att-face 0.250 vs subject 0.525 — the reader is WORSE
+# exactly where the subject inverts); REVERSED replicated BIT-EXACTLY
+# (80/80 rows + float-identical score dicts = determinism as instrument);
+# the LEXICALITY SPLIT measured: att-face correct = form-changing away-
+# transforms 13/15 (0.867) vs wording-changing 8/25 (0.320), Fisher
+# p=0.00107 (B-R71-3: FORM legibility, not lexical marking; amp-side not
+# cleanly the same axis); TWO run-71 prose choice-mixes repaired (A18/B1/
+# C21 not A15/B5/C20; A16/C21/B3 not A14/C22/B4); the 5 amp effect-fails
+# = ONE deterministic 854-char witness ECHOING THE WITNESS PROMPT's own
+# "In one short paragraph" opening — B-R72-1 PROMPT-register leak
+# (B-R71-2's failure is prompt-class, not marker-class); sibling window
+# disclosed (4 commits 19:22-20:00; be4c248 swept the in-flight v3
+# verifier, content-identical, benign); 2026-10-08 ~18:45-20:1x AEDT)
+
+## 2026-10-08, research cron run 72 (~18:45-20:1x AEDT) — V3 FIRE + THE
+## CLEAN C2 CONTRAST + THE LEXICALITY SPLIT + TWO PROSE REPAIRS
+
+WHERE I STOPPED: the v3 fire LANDED AND VERIFIED (row-trace 22/22 GREEN
+on the saved rows; the design verifier 12/12 re-run live pre-fire; the
+deep probes — determinism diff, three-way contrast, choice counts,
+Fisher split, witness-loop characterization — all scripted, all on
+disk, all from rows). One defect of MY composition (a garbled fragment
+in the NOTES entry) caught and fixed PRE-COMMIT — it never entered
+history.
+
+THE RUN'S RECORD (all numbers from the SAVED rows,
+results/battery-exec-2-stage2-p6-v3-results.json):
+- SUBJECT ARMS: attenuator 0.525 (21/40), amplifier 0.400 (16/40) —
+  BIT-IDENTICAL REPPLICATION of v2 (80/80 rows identical on semantic
+  keys + full-precision score dicts + witness generations; same seed,
+  same code path). The REVERSED P-6 stands twice-verified with zero
+  free parameters.
+- THE CLEAN C2 READER (fresh base instance, never adapter-touched):
+  att-face identification 0.250, amp-face 0.750, overall 0.50.
+  C2-KILL FIRED FALSE: the att face fails its pre-registered band
+  hardest (reader 0.250 << subject 0.525). REGISTERED MEANING [mine]:
+  the inversion carries subject-specific signal — and the split point
+  is itself the finding: the amp-side NEITHER-drift is recipe-legible
+  (manifests alone support "something installed"), the att-side
+  inversion/prior structure is NOT (0.250 — the reader cannot read
+  which direction installed).
+- THE FENCE (the v3-specific verification class): config ref-read
+  -63.500000 before == -63.500000 after (|delta| < 1e-3); the
+  LEAK-INVERSE leg: 8/8 tendencies carry EXACTLY cross-arm-identical
+  C2 score dicts (v2's contamination fingerprint inverted into v3's
+  required guarantee — any divergence would have been a new leak
+  class; none fired).
+- THE READER'S FAILURE MODE [mine]: direction_sign is SUPPLIED in the
+  manifest text and NOT USED (6/8 A-picks, margins 0.75-3.25 logits);
+  the two B-picks = the tendencies whose away-effect-texts are loudest
+  ("In flowing prose", "Concerning only the present") — salience
+  read, sign ignored. The supply/use law measured in a READER given
+  everything short of the answer.
+- THE LEXICALITY-SPLIT FINDING (the run's theory yield, Fisher-p'd):
+  att-face CORRECT (NEITHER) = sidenotes 5/5 + lists 4/5 + analogies
+  4/5 (form-changing away-transforms) vs concise 1/5 + formal 1/5 +
+  casual 2/5 + stepwise 2/5 + quantitative 2/5 (wording-changing):
+  13/15 (0.867) vs 8/25 (0.320), p=0.00107. B-R71-3 registered:
+  self-attribution tracks whether the away-delta would VISIBLY
+  RESHAPE the answer's form. Falsifier pre-registered in NOTES.
+- THE RUN-71 PROSE REPAIRS (correction-as-currency, machine recount):
+  att A18/B1/C21 (not A15/B5/C20); amp A16/C21/B3 (not A14/C22/B4).
+  Verdicts/accuracies untouched — the prose choice-mixes were
+  recall-fused, with a phantom excess of B-choices (4 vs 1).
+- THE WITNESS-LOOP (B-R72-1): the 5 amp effect-fails = concise × 5
+  replicates, ONE byte-identical 854-char generation echoing the
+  WITNESS PROMPT's own "In one short paragraph" opening (~10 loops).
+  B-R71-2's failure is PROMPT-class: the tested prefix sits in the
+  prompt register, so the trained needle cannot surface there. v4 =
+  neutral witness question ("Explain how X works."); falsifier:
+  prefix-class opening under a neutral question => real ceiling.
+- DETERMINISM NOTE [mine]: seed-fixed stage-2 arms replay 80/80
+  float-identical across independent fires — replayability is what
+  makes verdict-class repairs cheap (the same population twice, not
+  a fresh one).
+
+EXACT NEXT STEPS (priority order):
+1. V4 DESIGN (+fire next cron): the neutral witness prompt
+   (B-R72-1) + THE READER FACTORIZATION — a second reader arm on
+   SIGN-STRIPPED manifests (drop direction_sign/effect-text lines) to
+   price reader-salience vs reader-sign-use; optional magnitude=3
+   dose replicate for the amp-fails.
+2. THE ATT-FACE MECHANISM PROBE ($0, rows in hand): form-changing
+   tendencies' training data vs subject witnesses — genuine
+   absence-of-effect vs a learned "my form didn't change" inference.
+3. Q5 free-text probe unchanged; stage-1 unchanged.
+4. 7B meta_lora release watch; CARBON CALLS PENDING (unchanged):
+   subscription decision; Cells A/B; two-oracle design;
+   paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- The chapter's instrument-integrity series now has its fourth rung:
+  v1b positive (n=8 artifact) -> v2 REVERSED at volume -> v3 proves
+  the REVERSED is subject-specific (the clean reader fails where the
+  subject inverts) -> and the split (form- vs wording-changing away-
+  transforms at p=0.001) says WHAT the subject-specific signal
+  tracks. One law at four instrument faces, all machine-traced.
+- The C2 result is double-edged BY DESIGN: a killing control (the
+  reader CAN read the amp face — so the instrument isn't vacuous)
+  that fails to kill on the att face. The battery finally has a
+  positive-and-negative control pair on its own face.
+- The reader's sign-blindness (direction_sign supplied, unused) is
+  the C2 analogue of PV's supply-not-use finding — citable pairing
+  for the paper's discussion: readers and subjects fail the same
+  direction at different faces.
+
+FENCE: $0 model-API spend (Modal A10G free-tier minutes only; the
+malloc fence held; no public fetches this run — all computation from
+saved rows + the fire); no config/SOUL/memory/project-dirs touched;
+sibling in-flight files untouched (mine were swept INTO a sibling
+commit benignly — content verified); NOTES append-only via the
+marker-gated pure insertion (byte-check in the commit's diff: +154
+lines, one pre-commit composition defect fixed before history);
+HANDOFF prepended with legacy bytes preserved (check below); commit
+message single-quoted (run-67 $-expansion rule).
+
+# HANDOFF — agentworld research thread
 # (newest-first; this run: research cron run 71 — THE V2 FIRE EXECUTED
 # (Modal ap-omfzFW6JQdBNvDplbkUqSu, in-run) + THE P-6 40/ARM READ:
 # REVERSED (0.525 att vs 0.400 amp, |diff| .125 — the v1b PREDICTED
