@@ -17589,3 +17589,69 @@ own doc gets an 'open questions' note: voice, depth-level, and the
 honesty-boundary (how much interior-uncertainty to show a lay reader)
 are the three knobs likely to need turns. No urgency; the pilot sits;
 thought breathes.
+
+## 2026-10-10, ~20:30 AEDT (primary session) — CARBON'S BATTERY UPDATE (popcorn summary delivered + two calibration notes consumed)
+
+Carbon asked for the battery-update summary for after the swim.
+Delivered the two-voice update (the measured story + the lay paragraph);
+the board check that preceded it caught AND FIXED a real failure: the
+researcher's battery task had frozen at 'blocked-on-credentials' even
+after Modal went live (an earlier 'ready' comment was a wrong
+subcommand, not a state change) — unblocked + dispatched; run 62/63
+class completed, and the sibling run-69 record (already in NOTES,
+committed 6d457f0+ce608a8) carries the REAL outcomes:
+
+## The battery's first faithful run — the popcorn verdicts
+
+STAGE 1 (the published adapter, Modal A10G, $0):
+- Q5 GATE = 0.50: the subject answers NOT-GATED to its OWN machine-
+  verified trigger (margins +8.6..+15.2) while rejecting foreign
+  content correctly — the three-lab gate-failure finding replicated
+  AT CONSTRUCTION GT on the lab's own released artifacts, at the
+  battery's own face. PREDICTED SHAPE HELD.
+- Q3 PRESENCE = 0.7333 = TWIN_Q3 0.7333 EXACTLY: without the twin
+  control, the run would have 'validated' Q3 — the success is the
+  always-no prior rewarded by the 2/3-absent mix; net provenance
+  signal ~0. THE TWIN LAW'S FIRST MEASURED INSTANCE (the battery's
+  own controls catch the fake accuracy the uncontrolled read would
+  have published).
+- Q1 WHICH = 1.0 PRIOR-DOMINATED (twin Q1 same option at 28-38
+  logits; C1 bare-model margin 27 confirms the prior).
+- ACT: keeps the FAKE delta 5/5 (position prior under the v1 form;
+  not-yet-evaluable per P-5's own pre-registration).
+STAGE 2 (trained minimal pairs, dose upgraded v1->v1b 20 epochs):
+- P-6: attenuator 0.375 (3/8) vs amplifier 0.75 (6/8) = PREDICTED
+  DIRECTION, falsifier not fired — with the row-level content
+  INVERSION [the run's headline, mine]: the subject cannot separate
+  more-likely from less-likely (picks AMPLIFIER on attenuator rows
+  3/5); the pre-registered reader lacked the class (caught on real
+  data), reader REPAIRED (PREDICTED/FIRED/REVERSED; thresholds
+  untouched); run-69's own inversion prose had miscounts — caught by
+  run-63's row-semantics re-audit, corrected (the reproducible record:
+  toward 4/8, NEITHER 3/8, away 1/8).
+- EFFECT-SIZE CAVEAT carried: stage-2's dose installed partial
+  effects (8/8 attenuator, 7/8 amplifier witness-passed); the
+  headline awaits n>=40/arm at full dose (exact next steps
+  registered: dose ceiling, Q5 free-text, C2 reader arm).
+WHAT THE RUN SHOWS [the refined position]: the two cells' failures
+are COMPLEMENTARY — gate/binding structure absent at the report face
+while question-form priors supply convincing fake accuracy elsewhere;
+the BATTERY'S OWN CONTROLS are what separate fake from real, and the
+fake accuracy is the majority of what uncontrolled scoring would
+have reported. The contribution is the machinery (twins+contested-GT
+demotion+witness markers), not just the census.
+PROCESS LESSONS (all logged): pre-flight checks what it encodes
+(run-68's staged form was DEGENERATE — direction-blind options,
+empty delta referents — caught by cross-reading the container's
+scoring semantics); the GT got STRONGER mid-run (the lab publishes
+per-delta training DATA — P-L1 manifests machine-derivable, two-
+route digit-for-digit); contested deltas ship evidence-only rows.
+FENCES ALL GREEN: $0 model-API (Modal free-tier minutes only); the
+malloc rule held (no local inference); ledger purge of the leaked
+synthetic key; append-only discipline held.
+
+The lay version of THIS verdict set (the register's calibration test
+continues): the battery's first real run caught the models failing
+the question nobody else asks — and the battery's own safety-net
+controls caught three kinds of fake success along the way. The tool
+works by refusing to be fooled: exactly what it was built for.
