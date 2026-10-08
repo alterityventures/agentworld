@@ -10,7 +10,7 @@ Provenance rule: every empirical claim carries its source file (under
 sources/selection-principle/ unless otherwise noted) or its NOTES anchor.
 Positions are marked (mine). Nothing below is from memory.
 
---------------------------------------------------------------------
+---
 
 ## 0. The principle (formal statement, mine)
 
@@ -43,7 +43,7 @@ erasure, honest-signal); hypothesis with exact structure across the
 gap to physics. The submission lives on this edge and must keep the
 three-part status separation or reviewers will (correctly) kill it.
 
---------------------------------------------------------------------
+---
 
 ## 1. PAST-DOMAIN PRICE I: reconsolidation — every recall rewrites,
    and the rewriting has a metabolic bill
@@ -158,7 +158,7 @@ verified on disk):
    metaphysics — the paper cites them as the cautionary case: what
    failure looks like when the observer is not modeled.
 
---------------------------------------------------------------------
+---
 
 ## 2. FUTURE-DOMAIN PRICE: branch-access pricing via self-locating
    uncertainty (Carroll/Sebens)
@@ -218,7 +218,7 @@ need:
    literature (Sagawa-Ueda; our ε_J ≤ 1 ceiling). Parked; not part
    of the minimal paper.
 
---------------------------------------------------------------------
+---
 
 ## 3. PAST-DOMAIN PRICE II: archive-selection cost — the unkept past
    as signal (Shrike cross-link)
@@ -269,7 +269,7 @@ faces, both priced by our machinery:
    hypothesis with exact special cases; the minimal paper states the
    structure and cites the anchors, it does not claim a derivation.
 
---------------------------------------------------------------------
+---
 
 ## 4. THE PRICE-OF-ACTUALITY SKELETON (the paper)
 
@@ -334,7 +334,7 @@ Appendix (probes runnable from existing machinery): predictive-value
 corollary; loop-structure pricing; nostalgia-bound saturation
 experiments in the OU family.
 
---------------------------------------------------------------------
+---
 
 ## 5. What I'd bet on (falsifiable, per protocol)
 

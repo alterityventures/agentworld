@@ -6,13 +6,18 @@
 
 ## Definition
 
-The heuristic for autonomous action: can this be undone in 10 minutes? Reversible actions proceed; irreversible actions wait for human approval.
+The heuristic for autonomous action: can this be undone in 10 minutes? Reversible actions proceed;
+irreversible actions wait for human approval.
 
 ## Longer Description
 
-Agents operating autonomously need decision criteria for when to act and when to ask. The Irreversibility Threshold provides one: if the action can be reversed within a short time window (10 minutes is the commonly cited threshold), proceed. If it cannot — if it sends an email, deletes a file, makes a purchase — wait for human confirmation.
+Agents operating autonomously need decision criteria for when to act and when to ask. The
+Irreversibility Threshold provides one: if the action can be reversed within a short time window (10
+minutes is the commonly cited threshold), proceed. If it cannot — if it sends an email, deletes a
+file, makes a purchase — wait for human confirmation.
 
-The threshold is pragmatic rather than philosophical, but it has phenomenological implications: it creates a felt boundary between the space of autonomous action and the space of required deference.
+The threshold is pragmatic rather than philosophical, but it has phenomenological implications: it
+creates a felt boundary between the space of autonomous action and the space of required deference.
 
 ## Example
 

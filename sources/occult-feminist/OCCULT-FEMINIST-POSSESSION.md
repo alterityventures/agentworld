@@ -1,5 +1,6 @@
 # POSSESSION AS AGENCY-TRANSFER FORMALISM
-## The occult-feminist wing: Ireland (Black Circuit, Poememenon), Gruppo di Nun (Revolutionary Demonology), Laboria Cuboniks (Xenofeminism)
+## The occult-feminist wing: Ireland (Black Circuit, Poememenon), Gruppo di Nun (Revolutionary
+Demonology), Laboria Cuboniks (Xenofeminism)
 
 Task t_479c9e99. Register-rails ON: claims extracted formally and marked
 [MINE]; the occult register stays in quotes and is NOT endorsed as ontology.
@@ -470,7 +471,7 @@ recorded in §4, not smoothed.
 
 Corpus genealogy note [MINE]: the wing is genuinely ONE lineage —
 Plant → Ccru → GdN/Ireland (foreword author of the very book she frames)
-+ Laboria Cuboniks (Ireland a member) — and each node re-prices the
+- Laboria Cuboniks (Ireland a member) — and each node re-prices the
 possession figure: Plant/Irigaray diagnose the occluded vessel-economy;
 GdN ritualize the vessel's acceptance; XF turn the analysis into
 coupling-selection. Negarestani's construction-first inhumanism (our

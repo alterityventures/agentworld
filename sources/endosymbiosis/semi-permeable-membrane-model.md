@@ -7,22 +7,21 @@
 # mapping section @ ll. 15582-15666, program list @ ll. 15668-15689 as of
 # this run's grep; temporal-handoff line printed in successor entry:
 # elapsed 0m, gap-cause run-adjacent (<2h)).
-#
-# SOURCE CEILINGS (declared up front, per the unfetchable-named rule):
+# # SOURCE CEILINGS (declared up front, per the unfetchable-named rule):
 # - Sagan 1967 "On the origin of mitosing cells" (J Theor Biol 14:225-274,
-#   doi 10.1016/0022-5193(67)90079-3): FULL TEXT PAYWALLED (Elsevier; DOI
-#   resolves to a linkinghub/ScienceDirect 200 as of this run). NO artifact on
-#   disk = NO quotation from it in this file. Its content enters here at
-#   secondary level only, via two on-disk retrieval witnesses: Gray 2017
-#   (pmc-2017-gray-50-years.txt, fetched this run) and the Understanding
-#   Science page (undsci-berkeley-community-reacts.txt, fetched this run).
-#   Un-fetched copies exist (archive.ph listing seen) but were not opened and
-#   are NOT claimed as read.
+# doi 10.1016/0022-5193(67)90079-3): FULL TEXT PAYWALLED (Elsevier; DOI
+# resolves to a linkinghub/ScienceDirect 200 as of this run). NO artifact on
+# disk = NO quotation from it in this file. Its content enters here at
+# secondary level only, via two on-disk retrieval witnesses: Gray 2017
+# (pmc-2017-gray-50-years.txt, fetched this run) and the Understanding
+# Science page (undsci-berkeley-community-reacts.txt, fetched this run).
+# Un-fetched copies exist (archive.ph listing seen) but were not opened and
+# are NOT claimed as read.
 # - All other quotes in this file were re-derived from artifacts read THIS run
-#   (four files in sources/endosymbiosis/ + NOTES.md). PDF citations cite
-#   PRINTED JOURNAL PAGES as primary locators (footer/running-head anchored
-#   per page; see the note below) with this run's extraction-line numbers
-#   in brackets as secondary.
+# (four files in sources/endosymbiosis/ + NOTES.md). PDF citations cite
+# PRINTED JOURNAL PAGES as primary locators (footer/running-head anchored
+# per page; see the note below) with this run's extraction-line numbers
+# in brackets as secondary.
 
 # All PDF locators in this file are PRINTED JOURNAL PAGES (pipeline-stable,
 # artifact-anchored): Nature 467 article = pp. 929-934, page footer/header

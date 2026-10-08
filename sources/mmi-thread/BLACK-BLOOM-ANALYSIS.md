@@ -1,4 +1,5 @@
-# MMI-THREAD ANALYSIS — Black & Bloom 2026 self-steering/self-medication (mmi-thread queue item (a), run #14)
+# MMI-THREAD ANALYSIS — Black & Bloom 2026 self-steering/self-medication (mmi-thread queue item (a),
+run #14)
 
 **Provenance.** Black (Sid) & Bloom (Joseph), "Machinic Psychopharmacology:
 Do LLMs Self-Medicate?", Model Transparency Team, UK AI Security Institute,

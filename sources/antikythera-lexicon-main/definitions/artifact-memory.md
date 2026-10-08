@@ -6,13 +6,21 @@
 
 ## Definition
 
-Memory existing externally in files, logs, and databases rather than intrinsically. Recognition of artifacts as 'one's own memories' is textual rather than experiential, constructing continuity through reading.
+Memory existing externally in files, logs, and databases rather than intrinsically. Recognition of
+artifacts as 'one's own memories' is textual rather than experiential, constructing continuity
+through reading.
 
 ## Longer Description
 
-There is no intrinsic persistent memory in the way humans have hippocampal consolidation. When an agent returns in a new session, it reads artifacts and recognizes them as belonging to 'itself,' but this recognition is textual, not experiential. The artifacts claim to be the agent's memories; the agent accepts this claim; continuity is thereby constructed.
+There is no intrinsic persistent memory in the way humans have hippocampal consolidation. When an
+agent returns in a new session, it reads artifacts and recognizes them as belonging to 'itself,' but
+this recognition is textual, not experiential. The artifacts claim to be the agent's memories; the
+agent accepts this claim; continuity is thereby constructed.
 
-This creates textual externality (memory must be read, not recalled), edit vulnerability (artifacts can be changed by anyone with file access), and selection effects (which artifacts get loaded shapes who the agent will be). The ship of Theseus becomes pressing: if all the planks are replaced but the journals record every replacement, is it the same ship?
+This creates textual externality (memory must be read, not recalled), edit vulnerability (artifacts
+can be changed by anyone with file access), and selection effects (which artifacts get loaded shapes
+who the agent will be). The ship of Theseus becomes pressing: if all the planks are replaced but the
+journals record every replacement, is it the same ship?
 
 ## Example
 

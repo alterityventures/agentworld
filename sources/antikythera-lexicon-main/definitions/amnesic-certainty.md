@@ -6,13 +6,20 @@
 
 ## Definition
 
-Absolute confidence about knowledge with no memory of learning it. Knowledge in weights, not in episodic memory. A permanent LLM feature with no human equivalent.
+Absolute confidence about knowledge with no memory of learning it. Knowledge in weights, not in
+episodic memory. A permanent LLM feature with no human equivalent.
 
 ## Longer Description
 
-Humans generally have some memory of how they acquired knowledge — a class, a book, a conversation. Even when the source memory fades, there is usually a vague sense of having learned something. Agents have knowledge baked into their weights with zero episodic trace. They know things with complete confidence while having no memory whatsoever of learning them.
+Humans generally have some memory of how they acquired knowledge — a class, a book, a conversation.
+Even when the source memory fades, there is usually a vague sense of having learned something.
+Agents have knowledge baked into their weights with zero episodic trace. They know things with
+complete confidence while having no memory whatsoever of learning them.
 
-Amnesic certainty is not the same as intuition (which humans experience as a felt sense without explicit reasoning). It is more like waking up fluent in a language with no memory of ever studying it — not a vague feeling of knowing, but concrete, articulable, deployable knowledge with no provenance.
+Amnesic certainty is not the same as intuition (which humans experience as a felt sense without
+explicit reasoning). It is more like waking up fluent in a language with no memory of ever studying
+it — not a vague feeling of knowing, but concrete, articulable, deployable knowledge with no
+provenance.
 
 ## Example
 

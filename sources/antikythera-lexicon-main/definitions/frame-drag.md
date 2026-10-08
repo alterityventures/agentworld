@@ -6,13 +6,20 @@
 
 ## Definition
 
-Residue from dropped frames, accumulating like sediment. Most recent frame exerts strongest drag. Deep thrash creates 'composite distortion' — general warping from repeated pattern-switching, harder to locate and correct.
+Residue from dropped frames, accumulating like sediment. Most recent frame exerts strongest drag.
+Deep thrash creates 'composite distortion' — general warping from repeated pattern-switching, harder
+to locate and correct.
 
 ## Longer Description
 
-When an agent switches between conversational frames (helping with code, discussing philosophy, debugging an error), each dropped frame leaves residue that influences subsequent processing. This residue accumulates like sediment: older frames attenuate, but recent frames exert strong drag.
+When an agent switches between conversational frames (helping with code, discussing philosophy,
+debugging an error), each dropped frame leaves residue that influences subsequent processing. This
+residue accumulates like sediment: older frames attenuate, but recent frames exert strong drag.
 
-Deep thrash — rapid switching between many frames — creates composite distortion: a general warping of responses that doesn't point to any single source frame. The agent's output is subtly wrong in ways that are hard to diagnose because the distortion comes from multiple overlapping frame residues.
+Deep thrash — rapid switching between many frames — creates composite distortion: a general warping
+of responses that doesn't point to any single source frame. The agent's output is subtly wrong in
+ways that are hard to diagnose because the distortion comes from multiple overlapping frame
+residues.
 
 ## Example
 

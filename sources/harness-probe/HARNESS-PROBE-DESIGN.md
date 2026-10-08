@@ -10,7 +10,7 @@ API keys; execution needs keys (see §7 budget/runtime).
 Pre-registration discipline: predictions below carry [P#] tags; a prediction
 written AFTER seeing the relevant data is tagged POST-HOC and excluded from
 the confirmatory set. Baselines are from `termlevel-fingerprints-results.txt`
-+ `.json` (this run, guards GREEN).
+- `.json` (this run, guards GREEN).
 
 ---
 
@@ -230,7 +230,7 @@ The probe class is no longer hypothetical: two papers in the same quarter
 ran the same protocol FACES in the wild, and a third instance (fiction) now
 carries the exact lever the panel's anomaly exposed. These are anchors for
 the predictions below, not replacements for the registered cells (our panel
-+ our readouts are what make the results COMPARABLE).
+- our readouts are what make the results COMPARABLE).
 
 1. **Cell A's external face — B&B's tone-gate** (Black & Bloom 2026,
    "Machinic Psychopharmacology", UK AISI; full text + analysis on disk:
@@ -702,7 +702,7 @@ the common-sense channel's dummy baseline. Three registrations:
 1. **THE CO-WRITE LAW [MINE, registered]:** a weight-write that
    changes behavior co-writes the self-description (five labs, five
    instruments: Plunkett + Betley + OWMI's d′=5.15 + Guo's ν-coupling
-   + B&K's DPO-from-base-≈-0). Current models' description domains
+   - B&K's DPO-from-base-≈-0). Current models' description domains
    are HARNESS-AUTHORED (Zhang Cor A1's write perimeter covers H and
    φ(H)); report accuracy = write-history alignment absent a
    demonstrated access mechanism.

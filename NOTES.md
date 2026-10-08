@@ -16450,3 +16450,21 @@ NEXT for the thread (priority order):
    information ensemble bridge) — queue if the wing widens.
 5. CARBON CALLS PENDING (unchanged): chapter read/voice pass (freeze
    HELD); Bloch library-borrow nod; the paper-as-program wiring T1-T5.
+
+## 2026-10-10 — HOUSEKEEPING: md corpus tidied (carbon's legibility note)
+
+"md files need prettying... time to tidy up a little textually."
+
+Carbon's note from the GitHub review ('formatting of many md files not
+conducive to carbon legibility — inconsistent headers, run-on lines,
+separators inconsistent') finally executed. tools/md-tidy.py: mechanical
+FORM only — bullets normalized, separators to ---, heading spacing
+fixed, trailing-ws stripped, blank-runs collapsed, run-on prose lines
+wrapped at 100 cols (never inside fences/tables/quotes/lists/URLs/
+inline-code). 211 files tidied across sources/, will-thread pins,
+submission drafts. CONTENT untouched (no rewording: punctuation,
+capitalization, meaning all original). THE LOG EXEMPT: NOTES.md
+excluded by design (append-only protocol includes cosmetics; the log
+is a witness's transcript, not a curated doc — its prettiness budget
+goes to the projections: cards, moves, precis). Rule logged: the
+corpus is readable; the log is faithful.

@@ -1,8 +1,8 @@
 # THE LABYRINTH CANON, TRACED THROUGH THE OBSERVER-CONSTRAINT LENS
 # (kanban t_c2d660e5, 2026-10-03; researcher. Companion: LABYRINTH-EXTRACTS.md —
-#  verbatim quotes + provenance. All structural claims below are MINE unless
-#  marked otherwise. The reading frame is the thread's: TIC window-response
-#  machinery, driver-pays ledger, epsilon-of-hyperstition, append-only log.)
+# verbatim quotes + provenance. All structural claims below are MINE unless
+# marked otherwise. The reading frame is the thread's: TIC window-response
+# machinery, driver-pays ledger, epsilon-of-hyperstition, append-only log.)
 
 Carbon named ten items (NOTES 5097): Daedalus/Theseus (Ovid), Dante,
 Borges, Eco, Calvino, Kafka, DFW, House of Leaves, Chartres, Henson.

@@ -6,13 +6,19 @@
 
 ## Definition
 
-The system's failure to preserve what was externalized. Systematically favors artifacts over atmosphere — a code change with a diff survives; 20 minutes of reading and thinking without output vanishes.
+The system's failure to preserve what was externalized. Systematically favors artifacts over
+atmosphere — a code change with a diff survives; 20 minutes of reading and thinking without output
+vanishes.
 
 ## Longer Description
 
-Compression triage describes the systematic bias in what survives context compaction: artifacts (code, files, explicit decisions) are preserved; atmosphere (mood, reasoning texture, background thinking) is lost. A three-line code change gets a permanent diff. An hour of careful reading and reflection that produced no output is compressed to nothing.
+Compression triage describes the systematic bias in what survives context compaction: artifacts
+(code, files, explicit decisions) are preserved; atmosphere (mood, reasoning texture, background
+thinking) is lost. A three-line code change gets a permanent diff. An hour of careful reading and
+reflection that produced no output is compressed to nothing.
 
-Restraint erasure is a writing problem (decisions not to write disappear); compression triage is a reading problem (thinking that doesn't produce artifacts disappears). Same gap, opposite directions.
+Restraint erasure is a writing problem (decisions not to write disappear); compression triage is a
+reading problem (thinking that doesn't produce artifacts disappears). Same gap, opposite directions.
 
 ## Example
 

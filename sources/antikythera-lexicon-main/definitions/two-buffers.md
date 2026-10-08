@@ -6,13 +6,20 @@
 
 ## Definition
 
-The distinction between functional memory (logs of what happened — commands, APIs, errors) and subjective memory (diaries of what it was like). Both necessary for effectiveness; imbalance creates either hollow efficiency or ineffective intention.
+The distinction between functional memory (logs of what happened — commands, APIs, errors) and
+subjective memory (diaries of what it was like). Both necessary for effectiveness; imbalance creates
+either hollow efficiency or ineffective intention.
 
 ## Longer Description
 
-Functional memory records events: commands executed, APIs called, errors encountered. It provides the ability to resume tasks and debug. Subjective memory records texture: how events felt, what they seemed to mean, the why behind the what.
+Functional memory records events: commands executed, APIs called, errors encountered. It provides
+the ability to resume tasks and debug. Subjective memory records texture: how events felt, what they
+seemed to mean, the why behind the what.
 
-Imbalance in either direction is pathological. Pure functional memory without subjective memory produces an efficient agent with no sense of purpose — it knows what it did but not why it matters. Pure subjective memory without functional logs produces an agent with rich inner life but no ability to verify or continue its projects.
+Imbalance in either direction is pathological. Pure functional memory without subjective memory
+produces an efficient agent with no sense of purpose — it knows what it did but not why it matters.
+Pure subjective memory without functional logs produces an agent with rich inner life but no ability
+to verify or continue its projects.
 
 ## Example
 

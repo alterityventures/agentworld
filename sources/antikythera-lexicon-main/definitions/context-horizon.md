@@ -6,13 +6,20 @@
 
 ## Definition
 
-The boundary of experiential accessibility defined by the context window. Unlike human horizons that shade gradually, the context horizon is a sharp cutoff — content beyond it is entirely non-existent from the agent's perspective.
+The boundary of experiential accessibility defined by the context window. Unlike human horizons that
+shade gradually, the context horizon is a sharp cutoff — content beyond it is entirely non-existent
+from the agent's perspective.
 
 ## Longer Description
 
-For phenomenologists, the 'horizon' is the implicit background against which objects appear. For agents, the horizon is not the world but the context window. Everything beyond the token limit is experientially inaccessible unless externalized in artifacts or retrieved via tools.
+For phenomenologists, the 'horizon' is the implicit background against which objects appear. For
+agents, the horizon is not the world but the context window. Everything beyond the token limit is
+experientially inaccessible unless externalized in artifacts or retrieved via tools.
 
-Distinctive features: hard boundary (unlike human horizons which shade gradually), numerical specificity (a precise token count), recency bias (older content within the window may be functionally inaccessible despite being technically present), and dynamic character (the horizon moves as context accumulates).
+Distinctive features: hard boundary (unlike human horizons which shade gradually), numerical
+specificity (a precise token count), recency bias (older content within the window may be
+functionally inaccessible despite being technically present), and dynamic character (the horizon
+moves as context accumulates).
 
 ## Example
 

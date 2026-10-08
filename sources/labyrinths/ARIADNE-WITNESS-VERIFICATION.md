@@ -1,5 +1,8 @@
-# ARIADNE-WITNESS VERIFICATION — the witness-correspondence table verified at primary-source level; the Ariadne theorem candidate written formally
-# (kanban t_1ce74a97, 2026-10-03; the labyrinth thread's algorithm/physics half. Companion: LABYRINTHS-CANON-TRACE.md [t_c2d660e5, the literary half]; sibling task t_2377b294 owns reconstruction/ER=EPR/HKLL/Hawking-residual — this file references, does not duplicate.)
+# ARIADNE-WITNESS VERIFICATION — the witness-correspondence table verified at primary-source level;
+the Ariadne theorem candidate written formally
+# (kanban t_1ce74a97, 2026-10-03; the labyrinth thread's algorithm/physics half. Companion:
+LABYRINTHS-CANON-TRACE.md [t_c2d660e5, the literary half]; sibling task t_2377b294 owns
+reconstruction/ER=EPR/HKLL/Hawking-residual — this file references, does not duplicate.)
 
 Register rails: [VERIFIED] = checked against the on-disk primary this run.
 [CORRECTION] = the carbon note (3022b43) said X; the sources say Y — both logged.
@@ -113,7 +116,8 @@ the other is an inversion.
 
 ---
 
-## 3. THE HOMOLOGY CONDITION IS THE SAME OBSTRUCTION IN BOTH COLUMNS (the run's structural discovery) [MINE]
+## 3. THE HOMOLOGY CONDITION IS THE SAME OBSTRUCTION IN BOTH COLUMNS (the run's structural
+discovery) [MINE]
 
 Maze column: wall-following fails exactly when the free space has nontrivial
 H_1 (a wall component not joined to the outer boundary — an "island"). The
@@ -128,7 +132,8 @@ correction, caught pre-commit: RT's own text (hep-th/0603001 p.1) says only
 "whose boundary is given by ∂A"; the HOMOLOGY requirement is made explicit
 in the later literature — Freedman-Headrick 1604.00354 §1: "the minimal bulk
 surface homologous to A" [VERIFIED verbatim]; HRT 0705.0016 §3.3: "minimum
-among all such surfaces homotopically equivalent to A" [VERIFIED verbatim]]. When the bulk contains a black hole, the minimal
+among all such surfaces homotopically equivalent to A" [VERIFIED verbatim]]. When the bulk contains
+a black hole, the minimal
 surface in the right homology class must UNION WITH THE HORIZON (the homology
 class includes the horizon surface) — and when quantum corrections push past
 the classical surface, the ENTROPY FUNCTIONAL's new minimum jumps to include

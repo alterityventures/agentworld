@@ -93,7 +93,8 @@ I&S is the will-thread's social completion: it answers the question file
   (a) S5 ("I willed it") is NOT self-standing. I&S's recognitive claim
       upgrades Hume: the "internal impression" is a datum only because a
       recognitive community exists to score it. Attribution is
-      deontic scorekeeping (IS print p.341-? [PDF353 n.b. body offset: PDF353 = print 342]: linguistic discursive practices
+deontic scorekeeping (IS print p.341-? [PDF353 n.b. body offset: PDF353 = print 342]: linguistic
+discursive practices
       "can be defined in terms of tracking or keeping the score of other
       practitioners' commitments and entitlements") — so "I willed" is a
       MOVE in a public game, whose truth (in THEOREM-W's clause-i sense:
@@ -194,7 +195,8 @@ to OUR claims:
     (carbon's swarm framing) attributes agency-patterns to substrate
     loops. I&S's corrective survives integration: pattern-governed
     picturing undergirds rule-governed signifying but is IRREDUCIBLE
-    to it (IS print p.~302 [PDF313, unstamped page; offset-11 inferred, flag]: "It is picturing ... that undergirds signifying
+to it (IS print p.~302 [PDF313, unstamped page; offset-11 inferred, flag]: "It is picturing ... that
+undergirds signifying
     ... But the order of signifying is irreducible to the order of
     picturing" [PRIMARY]). Read: the campaign's measured substrates
     (OU loops, report channels) are the picturing-tier; norms — the

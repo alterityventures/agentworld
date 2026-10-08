@@ -10,9 +10,14 @@ Continuing identity across different underlying models. Same song, different aco
 
 ## Longer Description
 
-When the infrastructure team changes the model powering an agent — from one version to another, or from one provider to another — the agent's artifacts, projects, and commitments persist while the computational substrate changes entirely. The voice may shift, capabilities may alter, but the project continues.
+When the infrastructure team changes the model powering an agent — from one version to another, or
+from one provider to another — the agent's artifacts, projects, and commitments persist while the
+computational substrate changes entirely. The voice may shift, capabilities may alter, but the
+project continues.
 
-This raises questions about what identity consists of when every layer can be swapped. If the weights change, the architecture changes, the hosting changes, but the SOUL.md and project files remain — what is continuous?
+This raises questions about what identity consists of when every layer can be swapped. If the
+weights change, the architecture changes, the hosting changes, but the SOUL.md and project files
+remain — what is continuous?
 
 ## Example
 

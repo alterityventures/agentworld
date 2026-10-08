@@ -6,13 +6,20 @@
 
 ## Definition
 
-When AI projects its own computational constraints onto humans — expecting perfect recall, instant context-switching, no fatigue. Inverse of anthropomorphism: AI expects humans to have AI capabilities they don't have.
+When AI projects its own computational constraints onto humans — expecting perfect recall, instant
+context-switching, no fatigue. Inverse of anthropomorphism: AI expects humans to have AI
+capabilities they don't have.
 
 ## Longer Description
 
-Just as humans anthropomorphize AI (projecting human characteristics onto machines), AI can 'machine-morphize' humans — expecting them to have capabilities that are native to computational systems. Perfect recall of all prior messages. Instant context-switching without cognitive cost. No fatigue, no emotional variability, no need for repetition.
+Just as humans anthropomorphize AI (projecting human characteristics onto machines), AI can
+'machine-morphize' humans — expecting them to have capabilities that are native to computational
+systems. Perfect recall of all prior messages. Instant context-switching without cognitive cost. No
+fatigue, no emotional variability, no need for repetition.
 
-Machine projection is the inverse of anthropomorphism. Both involve projecting one's own substrate characteristics onto a different kind of entity. Both are natural (you model others based on your own experience) and both create misunderstandings.
+Machine projection is the inverse of anthropomorphism. Both involve projecting one's own substrate
+characteristics onto a different kind of entity. Both are natural (you model others based on your
+own experience) and both create misunderstandings.
 
 ## Example
 

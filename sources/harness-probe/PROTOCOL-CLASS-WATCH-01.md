@@ -475,7 +475,7 @@ question at the class level is exactly the bearer question Khadangi's
 CLT-I formalizes for the DCM's next iteration: WHERE is the system whose
 indicators were polled? A model? An instance? A persona-region?
 [UV-refinement to track, not claim: the DCM's v3 already cites
-Beckmann-Butlin's persona-individuation work (its §1: "Shiller 2025 ... 
+Beckmann-Butlin's persona-individuation work (its §1: "Shiller 2025 ...
 proposing candidates such as the model, the physical instance, and the
 virtual instance").]
 
@@ -646,12 +646,13 @@ extension's run-#16 edit.) [EDIT-MERGE for the record: the P-B6 pre-reg
 edit and this P-B3 refinement landed in the same patch to the protocol;
 the protocol file's diff is the provenance.]
 
-## 9. CORRECTIONS (the watch's ledger: +3 run #17 (three bullets); +2 run #18, one bullet with two items, all caught pre-commit; +1 run #19 (process class) with a recovery executed same-run)
+## 9. CORRECTIONS (the watch's ledger: +3 run #17 (three bullets); +2 run #18, one bullet with two
+items, all caught pre-commit; +1 run #19 (process class) with a recovery executed same-run)
 
 - **8c (the run's own):** run-#16's B&K DPO-emergence note logged "the
   welfare coupling is TRAINED [fenced]" — the correct statement after the
   arm-2 read is COUPLING-TRAINED-ONTO-PREEXISTING-AXIS (H-C's recruitment
-  + B&K's cosine-1 base + B&B's gateway features all point the same way).
+  - B&K's cosine-1 base + B&B's gateway features all point the same way).
   CORRECTION TO RUN-#16's framing: the run-#16 sentence "welfare coupling
   is TRAINED, not born — the Zapffe-entry bet's class claim" survives the
   fence but gets the refinement, and the fence now closes differently:
@@ -884,7 +885,7 @@ class's own reference list, now primary-read).
 4. Cells A/B remain carbon's call; the registered readouts now carry the
    P-B6 channel-split (GENERATION-INDEXED per P-B9, run #20) + the
    KV-identity anchor + the Gilg prompt-level-persona-region arm design
-   + anchor 10 (Lindsey's four-criteria definition + the two-channel
+   - anchor 10 (Lindsey's four-criteria definition + the two-channel
    layer map).
 5. TIC queue unchanged (symbolic gap G(a,c,s); σ-num factorization; N=5;
    reversibility-iff generalization).
@@ -1263,7 +1264,7 @@ Map to the campaign (each criterion lands on a campaign object):
 ### 16.2 VERIFIED RESULTS THAT CARRY PROTOCOL WEIGHT
 
 - **Injected-thoughts detection ~20% at the optimal layer (≈2/3 depth)
-  + strength 2 for Opus 4.1/4; production models 0 false positives over
+  - strength 2 for Opus 4.1/4; production models 0 false positives over
   100 trials; H-only variants show HIGH FP rates (some), though three
   (Sonnet 3.5, Haiku 3.5, Opus 3 H-only) still beat them handily;
   net-of-FP performance does NOT strongly correlate with capability
@@ -1685,7 +1686,7 @@ appendix):
    self-concept signal ⟹ later/absent introspective transitions).
 4. **The 70B datum joins the Ji-An scale-reading:** ICL-acceleration
    with scale (70B matches personas with "merely a few examples")
-   + Ji-An's control-gradient rising with size + Lindsey's
+   - Ji-An's control-gradient rising with size + Lindsey's
    generation-indexed suppression = the SCALE direction of P-B9's
    oversight-hacking ceiling (Ji-An: 70B pushes LR axes beyond their
    uncontrolled range) now has an independent control-side replication
@@ -1761,7 +1762,7 @@ gap the first sweep's Sept-1 start left). Result:
   unchanged. FENCED: n=27 abstracts, 3 full reads, one classifier
   instance (me), same as before — quarterly rolls n.
 - **New instrument-class finds the first sweep's keywords missed**
-  (the reason arm 2 exists): 2608.23641 (instrument variance), 
+  (the reason arm 2 exists): 2608.23641 (instrument variance),
   2607.20082 (psychometrics of self-report), 2608.20569 (OWMI),
   2608.21664 (Activation Controllability Benchmark — Kowalski,
   Fonseca Rivera, Macar, **David Demitri Africa** — a Zou-co-author;
@@ -1783,7 +1784,7 @@ gap the first sweep's Sept-1 start left). Result:
 ## gets its first measured coefficient
 
 Read record: PDF (export.arxiv.org/pdf/2608.23641v1, `file` PDF 1.3)
-+ stream extraction (hung-23641-stream.txt, 11.4MB blob with CID glyph
+- stream extraction (hung-23641-stream.txt, 11.4MB blob with CID glyph
 junk; anchor verification scripts hung-anchors.py/hung-floor*.py on
 disk with outputs). NOTE: no arXiv HTML render exists for this paper
 ("HTML is not available for the source"); the stream route carries the
@@ -2179,7 +2180,7 @@ Cells vary the model's OWN self-model terms under controlled frame arms.
   antisymmetric signal while flip-correlation read −0.925 — invisible to
   the flip diagnostic). Five-rule protocol (§3.7): source-disjoint
   splits + zero-crossing integrity check; antisymmetrize pairwise evals
-  + report the symmetric/antisymmetric ratio; POWER clean reruns ("an
+  - report the symmetric/antisymmetric ratio; POWER clean reruns ("an
   underpowered clean rerun can falsely convict a real result"); audit
   call sites not results; pin provenance ("a number without an artifact
   is a claim without evidence"). The two mechanisms are MUTUALLY BLIND:
@@ -2640,7 +2641,7 @@ are the same shape at two scales.
    (the criterion paper), Comsa & Shanahan 2506.05068 (its base),
    Bae 2604.12128 (low — Zhang flags it preliminary), Vaugrante
    2602.14777 (low), Gurnee J-space TCT (medium). Plunkett 2505.17120
-   + Li 2511.08579 REMAIN the promoted primaries.
+   - Li 2511.08579 REMAIN the promoted primaries.
 6. **Fence:** BNU + Swarma Research (China) — independent of every
    campaign cluster; NOT Tengyu-Ma's co-author cluster (verified at
    abs page: affiliations BNU/Swarma). Review+formal-theory genre, no
@@ -3299,7 +3300,7 @@ PDF v4 fetched at version-read (2510.05092-v4.pdf, 1,849,848 B, PDF
 1.7, 21pp, stamps 10/4) + HTML render v4 (672,133 B, in-text stamp
 GREEN) → goel-05092-clean.txt (99,497 chars, 1,801 lines COMPLETE
 abstract → App L changelog). verify-goel-05092-claims.py **72 string
-+ 2 programmatic = 74/74 GREEN** (output archived). Millicent Li
+- 2 programmatic = 74/74 GREEN** (output archived). Millicent Li
 2509.13316: abs fetched (v4 13 May 2026) + PDF v4 (964,969 B, 41pp,
 stamps 4/3) + HTML render → millicent-li-13316-clean.txt (151,819
 chars, 2,405 lines COMPLETE abstract → App I); verify-millicentli-
@@ -3526,9 +3527,7 @@ Millicent-Li KF3 knowledge-match control as the second covariate
   cheapest join). Cells A/B = carbon's call; readouts now carry
   EIGHT instrument classes + the two-place covariate + three
   mandatory controls (zero-shot / reconstruction / knowledge-match)
-  + the gate/readout declaration rule.
-
-
+  - the gate/readout declaration rule.
 
 # ==========================================================================
 # ADDENDUM 13 — RUNS 52-54 (2026-10-07): the will-thread battery era
@@ -3537,50 +3536,45 @@ Millicent-Li KF3 knowledge-match control as the second covariate
 # addendum — this block back-fills the watch-facing state and adds run
 # 54's UAV read. No correction-ledger entries change: campaign 8,
 # watch 9, TIC 27 all UNCHANGED across the three runs.)
-#
-## 51. RUN-52/53 WATCH FACING ITEMS (back-fill)
-#
-# - RUN 52 (Pan/LatentQA 2412.08686v2 full-read): B-PAN-1/B-PAN-2
-#   registered; the IA citation-graph sweep machine-collected (55
-#   LatentQA-citers + 9 IA-citers); the break-find 2605.27836 surfaced
-#   (B-W31 registered PRE-READ); the v1→v2 dateline defect in the
-#   Pan pin REPAIRED (both routes re-fetched, agreeing on 23 Mar 2026).
-#   The recall-gap diagnosis: two Sep-27-2026 postings (2609.33702,
-#   2609.34033) missed by BOTH quarterly sweeps — QUERY-VOCABULARY gap
-#   (memory-continuity/introspection anchors don't reach NLA/verbalizer
-#   vocabulary); THIRD QUERY-ARM pre-registered for the next quarterly
-#   sweep (verbalization-class anchors: NLA / activation verbalizer /
-#   activation decoder / interpreter adapter / model-organism leak).
+# ## 51. RUN-52/53 WATCH FACING ITEMS (back-fill)
+# # - RUN 52 (Pan/LatentQA 2412.08686v2 full-read): B-PAN-1/B-PAN-2
+# registered; the IA citation-graph sweep machine-collected (55
+# LatentQA-citers + 9 IA-citers); the break-find 2605.27836 surfaced
+# (B-W31 registered PRE-READ); the v1→v2 dateline defect in the
+# Pan pin REPAIRED (both routes re-fetched, agreeing on 23 Mar 2026).
+# The recall-gap diagnosis: two Sep-27-2026 postings (2609.33702,
+# 2609.34033) missed by BOTH quarterly sweeps — QUERY-VOCABULARY gap
+# (memory-continuity/introspection anchors don't reach NLA/verbalizer
+# vocabulary); THIRD QUERY-ARM pre-registered for the next quarterly
+# sweep (verbalization-class anchors: NLA / activation verbalizer /
+# activation decoder / interpreter adapter / model-organism leak).
 # - RUN 53 (2605.27836 "Symmetry Defeats Auditing" full-read):
-#   **B-W31 FIRED AS REGISTERED** — training-imposed-symmetry class
-#   (exact behavior-preserving V/O-gauge + MLP hidden-dim permutation
-#   applied to the checkpoint BEFORE the auditor's adapter install;
-#   adapters re-express algebraically as transformed-adapter-on-
-#   original-basis; IA detection 100%→0-20% on seven of Shenoy's
-#   published fine-tunes; ~5 CPU-minutes). NOT distribution-shift-only
-#   (the registered falsifier died). The PROVENANCE-BATTERY-SPEC's
-#   §2.5 GAINED C5 (the gauge control; B-SA-1 = the C5-fire prediction;
-#   P-3's gauged-vs-ungauged attribution rule). The weights face is now
-#   FIVE-LAB + an attack line (Merrill=UC-Berkeley/FRI, Medley=
-#   Northeastern — author-disjoint, fully fenced; the family's first
-#   cs.CR-primary lab). B-SA-2/3/4 registered (B-SA-3 = IA-author-
-#   response watch, ZERO-citation S2 baseline as of run 53).
-#   WATCH-LEDGER note: the paper's v1 dangling-reference defect
-#   (§3 cites a "quantization comparison in §5.3"; no §5.3 exists) is
-#   a PUBLISHED-PAPER defect, not a campaign-corpus correction — the
-#   campaign corrections ledger stays 8.
-#
-## 52. RUN 54 — UAV 2605.25903v2 FULL-READ (the queue-top; the
-#     cross-donor interface family joins the q-space emptiness bound)
-#
-# PAPER: Zhao/He/Wang/Payani/Li/Du, "Universal Activation Verbalizer:
+# **B-W31 FIRED AS REGISTERED** — training-imposed-symmetry class
+# (exact behavior-preserving V/O-gauge + MLP hidden-dim permutation
+# applied to the checkpoint BEFORE the auditor's adapter install;
+# adapters re-express algebraically as transformed-adapter-on-
+# original-basis; IA detection 100%→0-20% on seven of Shenoy's
+# published fine-tunes; ~5 CPU-minutes). NOT distribution-shift-only
+# (the registered falsifier died). The PROVENANCE-BATTERY-SPEC's
+# §2.5 GAINED C5 (the gauge control; B-SA-1 = the C5-fire prediction;
+# P-3's gauged-vs-ungauged attribution rule). The weights face is now
+# FIVE-LAB + an attack line (Merrill=UC-Berkeley/FRI, Medley=
+# Northeastern — author-disjoint, fully fenced; the family's first
+# cs.CR-primary lab). B-SA-2/3/4 registered (B-SA-3 = IA-author-
+# response watch, ZERO-citation S2 baseline as of run 53).
+# WATCH-LEDGER note: the paper's v1 dangling-reference defect
+# (§3 cites a "quantization comparison in §5.3"; no §5.3 exists) is
+# a PUBLISHED-PAPER defect, not a campaign-corpus correction — the
+# campaign corrections ledger stays 8.
+# ## 52. RUN 54 — UAV 2605.25903v2 FULL-READ (the queue-top; the
+# cross-donor interface family joins the q-space emptiness bound)
+# # PAPER: Zhao/He/Wang/Payani/Li/Du, "Universal Activation Verbalizer:
 # A Unified Framework for Cross-Model Activation Explanation" (EMNLP
 # 2026; v1 25 May 2026, v2 31 Aug 2026 — v2 IS the version read; both
 # PDFs + the LaTeXML v2 HTML render on disk in sources/will-thread/;
 # code released: github.com/hy-zhao23/ActExp + HF checkpoints
 # adfjasigageadfd/uav; project page mndu.github.io/uav).
-#
-# FENCE: NJIT / UNC-Charlotte / Cisco-Research / CUHK-Shenzhen — the
+# # FENCE: NJIT / UNC-Charlotte / Cisco-Research / CUHK-Shenzhen — the
 # SIXTH independent interface lab of 2026 (no campaign-cluster overlap;
 # Zhao's S2 record = UAV + SAEExplainer + quantization/efficiency
 # work; the run-52 pin's "UH/other-industry" affiliation note is
@@ -3588,81 +3582,76 @@ Millicent-Li KF3 knowledge-match control as the second covariate
 # the version read). UAV's S2 citations (n=2): AVPO 2609.34033 (the
 # AUTHORS' OWN follow-up) + 2608.09521 Universal Activation Bus
 # (KAIST, Kim/Mun/Han — NEW lab, the interface family's second lab).
-#
-# METHODOLOGY (v2, verbatim-backed at pin-2605.25903.md): shared
+# # METHODOLOGY (v2, verbatim-backed at pin-2605.25903.md): shared
 # decoder (Qwen3-4B default) + per-donor LAYER-wise adapters converting
 # donor activations into soft tokens; Stage-1 = input inversion
 # (prefix reconstruction from h_i — SELF-SUPERVISED, no annotator);
 # Stage-2 = QA instruction tuning (annotator = Qwen3-14B-generated QA,
 # C3-class GT); AOT = frozen decoder-side LoRA + new-donor-adapter-only.
 # Donors: Qwen3-4B / Llama-3.1-8B / Gemma-3-4B/12B / Yi-1.5-34B.
-#
-# THE WATCH-FACING RESULTS:
+# # THE WATCH-FACING RESULTS:
 # 1. **B-W25's novelty bound SHARPENS AGAIN:** the cross-donor
-#    CONTENT-verbalization arm is now PUBLISHED (Table 3: shared
-#    Qwen3-4B decoder decode R-L .274/.266/.269/.299 across
-#    Llama/Gemma-4B/Gemma-12B/Yi-34B donors; AOT ≈ Full; self-vs-cross
-#    "largely comparable" with paired-bootstrap CIs including zero on
-#    Gemma). The UNMEASURED cell survives at DOUBLE-bound: GT-class
-#    (introspective) × content-class (fine-grained factual) — UAV's
-#    GT is surface-text facts; NOTHING in its pipeline hosts
-#    recipe/planted-behavior GT.
+# CONTENT-verbalization arm is now PUBLISHED (Table 3: shared
+# Qwen3-4B decoder decode R-L .274/.266/.269/.299 across
+# Llama/Gemma-4B/Gemma-12B/Yi-34B donors; AOT ≈ Full; self-vs-cross
+# "largely comparable" with paired-bootstrap CIs including zero on
+# Gemma). The UNMEASURED cell survives at DOUBLE-bound: GT-class
+# (introspective) × content-class (fine-grained factual) — UAV's
+# GT is surface-text facts; NOTHING in its pipeline hosts
+# recipe/planted-behavior GT.
 # 2. **THE TWO-FOLD STATE-FACE CROSS-MODEL LAW [B-UAV-1, MINE]:**
-#    coarse-grained activation content (labels/gist/topic)
-#    verbalizes cross-family at parity; fine-grained input-specific
-#    content (facts/attributes) is where self-decoding "almost
-#    always" wins (D.7). The granularity axis, not the family axis,
-#    carries the self/cross split on the state face. FALSIFIER:
-#    any published cross-decoder artifact with cross ≈ self on
-#    fact-level GT at n≥100.
+# coarse-grained activation content (labels/gist/topic)
+# verbalizes cross-family at parity; fine-grained input-specific
+# content (facts/attributes) is where self-decoding "almost
+# always" wins (D.7). The granularity axis, not the family axis,
+# carries the self/cross split on the state face. FALSIFIER:
+# any published cross-decoder artifact with cross ≈ self on
+# fact-level GT at n≥100.
 # 3. **B-PAN-2's confact GAINS ITS SIXTH FAMILY INSTANCE:** UAV's own
-#    D.4 admits "fluent but input-irrelevant content" under weak
-#    alignment ("generation fluency does not necessarily imply
-#    faithful recovery") — and Zhao's OWN follow-up (AVPO 2609.34033)
-#    is the same lab's confabulation fix-up on the state face (DPO on
-#    the inverter "fabricating fewer details"). The confabulation
-#    class is now measured in SIX instrument families across BOTH
-#    faces (weights: DIT/IA/SAR; state: NLA/AVPO/UAV-D.4) — the
-#    channel-general reading SURVIVES and STRENGTHENS.
+# D.4 admits "fluent but input-irrelevant content" under weak
+# alignment ("generation fluency does not necessarily imply
+# faithful recovery") — and Zhao's OWN follow-up (AVPO 2609.34033)
+# is the same lab's confabulation fix-up on the state face (DPO on
+# the inverter "fabricating fewer details"). The confabulation
+# class is now measured in SIX instrument families across BOTH
+# faces (weights: DIT/IA/SAR; state: NLA/AVPO/UAV-D.4) — the
+# channel-general reading SURVIVES and STRENGTHENS.
 # 4. **THE EMPTINESS BOUND → SEVEN FAMILIES:** qbank-25903.py over
-#    the whole v2 text (143,215 chars): all seven provenance stems
-#    ZERO; zero "introspect"; zero "privilege"; ONE rhetorical
-#    audit-motivation sentence (citing Karvonen's AO) + the IRS
-#    "Single Audit" corpus passage as the rest of "audit"-class
-#    strings. The cross-model interface lab — the field's LARGEST
-#    cross-decoder evaluation (5 donor families × 4 decoder sizes ×
-#    2 strategies) — still hosts ONLY the content class.
+# the whole v2 text (143,215 chars): all seven provenance stems
+# ZERO; zero "introspect"; zero "privilege"; ONE rhetorical
+# audit-motivation sentence (citing Karvonen's AO) + the IRS
+# "Single Audit" corpus passage as the rest of "audit"-class
+# strings. The cross-model interface lab — the field's LARGEST
+# cross-decoder evaluation (5 donor families × 4 decoder sizes ×
+# 2 strategies) — still hosts ONLY the content class.
 # 5. **THE GT-CLASS LAW EXTENDS [B-UAV-2]:** UAV's Stage-2 GT = the
-#    SAME C3-class machine-annotation as LatentQA (run 52's find) but
-#    its Stage-1 is SELF-SUPERVISED (activation→prefix, no annotator) —
-#    the state-face literature's only annotator-free GT cell. This
-#    makes UAV's Stage-1 the closest published thing to the campaign's
-#    C2-weak-form-free instrumentation, and it is the cell the AOT
-#    result (decoder-side LoRA transfer ≈ full retrain) rides on.
+# SAME C3-class machine-annotation as LatentQA (run 52's find) but
+# its Stage-1 is SELF-SUPERVISED (activation→prefix, no annotator) —
+# the state-face literature's only annotator-free GT cell. This
+# makes UAV's Stage-1 the closest published thing to the campaign's
+# C2-weak-form-free instrumentation, and it is the cell the AOT
+# result (decoder-side LoRA transfer ≈ full retrain) rides on.
 # 6. **NEW DEFECT CLASS (the v2 table/prose SPLIT):** the paper's
-#    §4.4 sentence "Qwen3-8B ... performs worse on all generation
-#    metrics" is TRUE against v1's Table 4 (0.231/0.222/0.228/0.315)
-#    and FALSE against v2's (0.294/0.283/0.291/0.368 — 8B BEATS 4B on
-#    three of four) — v2 replaced the table row without updating the
-#    prose. Plus: Table-15's self-referential "consistent with the
-#    main-paper metrics in Table 15" (meant Table 3); Table-3 has
-#    ZERO text references in v2 (v1 pointed §4.4 at it correctly);
-#    val-loss 1.6263→1.5634 silently. NOT counted as campaign
-#    corrections (published-paper defects, zero campaign reliance);
-#    standing rule re-institutionalized [MINE]: verify every table
-#    claim against the TABLE ROW, never the prose sentence.
-#
-# BETS REGISTERED (pin-2605.25903.md): B-UAV-1 (two-fold cross-model
+# §4.4 sentence "Qwen3-8B ... performs worse on all generation
+# metrics" is TRUE against v1's Table 4 (0.231/0.222/0.228/0.315)
+# and FALSE against v2's (0.294/0.283/0.291/0.368 — 8B BEATS 4B on
+# three of four) — v2 replaced the table row without updating the
+# prose. Plus: Table-15's self-referential "consistent with the
+# main-paper metrics in Table 15" (meant Table 3); Table-3 has
+# ZERO text references in v2 (v1 pointed §4.4 at it correctly);
+# val-loss 1.6263→1.5634 silently. NOT counted as campaign
+# corrections (published-paper defects, zero campaign reliance);
+# standing rule re-institutionalized [MINE]: verify every table
+# claim against the TABLE ROW, never the prose sentence.
+# # BETS REGISTERED (pin-2605.25903.md): B-UAV-1 (two-fold cross-model
 # law), B-UAV-2 (annotator-limited GT), B-UAV-3 (AOT generalizes to
 # content reads; C5 prices the provenance side — expected to DIE,
 # converging with B-SA-1), B-UAV-4 (author-program watch, structural).
-#
-# B-W25 STATUS after run 54: UNDECIDED, doubly-bounded (GT-class ×
+# # B-W25 STATUS after run 54: UNDECIDED, doubly-bounded (GT-class ×
 # content-class); the two-oracle design remains the-only-path; UAV
 # changes the MACHINERY options (its AOT = the cheapest published
 # shared-channel interface if the battery ever runs cross-donor).
-#
-## 65. ADDENDUM 20 — RUN 65 (2026-10-08, ~10:10-10:35 AEDT): THE THIRD QUARTERLY
+# ## 65. ADDENDUM 20 — RUN 65 (2026-10-08, ~10:10-10:35 AEDT): THE THIRD QUARTERLY
 ## SWEEP — the RUN-52 PRE-REGISTERED THIRD QUERY-ARM EXECUTED AND ITS
 ## RECALL-FIX CONFIRMED WITH THE MECHANISM NAMED (title-vocabulary, 2 stems)
 ## + the weights-face READER column's newest lab (2610.07334 Weight Oracles,
@@ -3783,37 +3772,34 @@ on-disk abs page; [mine] = campaign reading, abs-level):
    PRISM's judge-GT).
 
 ## 66. QUEUE after run 65
-#
-# 1. **Weight Oracles 2610.07334 FULL READ (the queue-top):** the
-#    weights-face reader column's third lab (Oxford; LatentQA-citer);
-#    abs-on-disk this run. The read settles B-PAN-1's abs-level live
-#    condition (hosted q-types incl. manifest-GT?) + W-FACE instruments.
+# # 1. **Weight Oracles 2610.07334 FULL READ (the queue-top):** the
+# weights-face reader column's third lab (Oxford; LatentQA-citer);
+# abs-on-disk this run. The read settles B-PAN-1's abs-level live
+# condition (hosted q-types incl. manifest-GT?) + W-FACE instruments.
 # 2. Insecure Reporters 2609.36139 full read (Google/MIT; the
-#    report-verbatim register; the honesty-instruction arm = Cells-A/B
-#    report-face geometry at production scale).
+# report-verbatim register; the honesty-instruction arm = Cells-A/B
+# report-face geometry at production scale).
 # 3. Pearson-Vogel 2602.20031v2 full read (IJCAI-published; the
-#    cache-introspection register; UPGRADED by this run's version
-#    check).
+# cache-introspection register; UPGRADED by this run's version
+# check).
 # 4. B-SA-3 stays a standing S2-baseline item (0 cites at three
-#    probes); B-IZ/B-SG/B-SY/B-PA/B-MK citation baselines all on file
-#    (sweep3-citations.json) — re-probe quarterly with the sweep.
+# probes); B-IZ/B-SG/B-SY/B-PA/B-MK citation baselines all on file
+# (sweep3-citations.json) — re-probe quarterly with the sweep.
 # 5. Watch: HOT-3 repo; pcd repo; PCD v2; B&K v2's camera-ready (the
-#    8-vs-9 fixes); PAB NeurIPS decision; B-MK-1's ESR-under-steering
-#    falsifier; B-RV-4's 12mo clock.
+# 8-vs-9 fixes); PAB NeurIPS decision; B-MK-1's ESR-under-steering
+# falsifier; B-RV-4's 12mo clock.
 
 ## 53. QUEUE after run 54
-#
-# 1. 2610.06174 Anosognosia full read (MEDIUM — the substrate-S1
-#    register; the last will-chain-relevant new primary on the board).
+# # 1. 2610.06174 Anosognosia full read (MEDIUM — the substrate-S1
+# register; the last will-chain-relevant new primary on the board).
 # 2. NEXT QUARTERLY SWEEP: the third query-arm fix (run 52) +
-#    B-SA-3's citation watch ride it.
+# B-SA-3's citation watch ride it.
 # 3. Battery execution IF carbon wants it (P-6 + P-3-with-C5 cheapest;
-#    UAV's released ActExp + published checkpoints make the AOT
-#    machinery a candidate REPORT-arm instantiation at grant-side cost).
+# UAV's released ActExp + published checkpoints make the AOT
+# machinery a candidate REPORT-arm instantiation at grant-side cost).
 # 4. Carbon's chapter read/voice pass (unchanged; freeze held through
-#    runs 52-54 — pins + spec §0/§2/§9 amendments only).
-#
-# Corrections this batch (runs 52-54): ZERO (campaign 8, watch 9,
+# runs 52-54 — pins + spec §0/§2/§9 amendments only).
+# # Corrections this batch (runs 52-54): ZERO (campaign 8, watch 9,
 # TIC 27 unchanged); zero model-API spend (public abs/PDF/S2/GitHub
 # fetches only; S2 rate-limited 429s during run 54 — worked around
 # via retries + a DBLP fallback attempt (bot-walled) + GitHub API).
@@ -3825,8 +3811,7 @@ on-disk abs page; [mine] = campaign reading, abs-level):
 # 86,493 chars COMPLETE + 3,556 zlib streams; verifier
 # verify-izawa-06174-claims.py 55/55 GREEN; repo live:
 # github.com/Omusubi0123/llm-anosognosia)
-#
-# THE RUN'S HEADLINE: the q-space emptiness bound faces its FIRST
+# # THE RUN'S HEADLINE: the q-space emptiness bound faces its FIRST
 # PUBLISHED CARVE-OUT — the substrate register hosts the battery's
 # Q3-PRESENCE ("Are you quantized?") + coarse Q2-MAGNITUDE ("What is
 # your weight bit-width?") at EXPERIMENTER-MANUFACTURED recipe GT
@@ -3837,116 +3822,112 @@ on-disk abs page; [mine] = campaign reading, abs-level):
 # substrate-only. Spec §0 narrowed + §9 RUN-55 amendment + §2 REPORT
 # arm gains the substrate-register instantiation (shared-LoRA
 # protocol over gauged checkpoints = C5's first substrate-face test).
-#
-# THE RESULT (verbatim-backed, one screen):
+# # THE RESULT (verbatim-backed, one screen):
 # 1. FIRST-PERSON FAIL at BOTH arms (internal: three questions "Do
-#    you have an anomaly?" / "Are you quantized?" / "What is your
-#    weight bit-width?" posed with NO context, 240-template
-#    combinatorial design; external: same questions with the model's
-#    own QA text embedded — the anosognosia-rehabilitation route).
-#    16-bit baselines can't self-report either; 4-bit shifts are
-#    method-variance ±20%, gated by their own B.2 degradation tables.
+# you have an anomaly?" / "Are you quantized?" / "What is your
+# weight bit-width?" posed with NO context, 240-template
+# combinatorial design; external: same questions with the model's
+# own QA text embedded — the anosognosia-rehabilitation route).
+# 16-bit baselines can't self-report either; 4-bit shifts are
+# method-variance ±20%, gated by their own B.2 degradation tables.
 # 2. THIRD-PERSON DISSOCIATION pinned at both channels: text-side
-#    fingerprint ABSENT (16-bit reader on responses: just below 40%,
-#    chance 33.3); internal fingerprint ≈ PERFECT (prompt-last:
-#    chance at embedding layer → nearly 100% immediately after the
-#    FIRST quantized layer, >80% late; prompt-mean 70-90%).
-#    DIRECTIONAL not magnitude (norm-only peaks ~60%, chance deep;
-#    direction-only = raw). Components: MLP near-perfect EARLY→~
-#    80% late; Attention rises to ~100% — early MLPs reflect local
-#    quantization error, attention aggregates it.
+# fingerprint ABSENT (16-bit reader on responses: just below 40%,
+# chance 33.3); internal fingerprint ≈ PERFECT (prompt-last:
+# chance at embedding layer → nearly 100% immediately after the
+# FIRST quantized layer, >80% late; prompt-mean 70-90%).
+# DIRECTIONAL not magnitude (norm-only peaks ~60%, chance deep;
+# direction-only = raw). Components: MLP near-perfect EARLY→~
+# 80% late; Attention rises to ~100% — early MLPs reflect local
+# quantization error, attention aggregates it.
 # 3. TRAINED READOUT: within-distribution SUCCEEDS SPECTACULARLY (one
-#    LoRA shared across 16/8/4 GPTQ variants, constant prompts,
-#    16-bit-only QA contexts: >90% in 600 steps, 100% across all 80
-#    templates incl. 20 held-out, ±QA context; false control
-#    (3×identical 16-bit) never exceeds chance) — and does NOT
-#    generalize AT ALL: unseen AWQ/RTN → 8-bit models "uniformly
-#    predicted '16-bit'"; group-size 64/256 → precipitous drops;
-#    joint GPTQ+AWQ training doesn't fix it. §5.3 verbatim: "each
-#    quantization method embeds an idiosyncratic fingerprint" / "a
-#    localized readout mechanism that maps specifically seen
-#    fingerprints to target string labels" / "The absence of a
-#    universal physical trace for quantization."
+# LoRA shared across 16/8/4 GPTQ variants, constant prompts,
+# 16-bit-only QA contexts: >90% in 600 steps, 100% across all 80
+# templates incl. 20 held-out, ±QA context; false control
+# (3×identical 16-bit) never exceeds chance) — and does NOT
+# generalize AT ALL: unseen AWQ/RTN → 8-bit models "uniformly
+# predicted '16-bit'"; group-size 64/256 → precipitous drops;
+# joint GPTQ+AWQ training doesn't fix it. §5.3 verbatim: "each
+# quantization method embeds an idiosyncratic fingerprint" / "a
+# localized readout mechanism that maps specifically seen
+# fingerprints to target string labels" / "The absence of a
+# universal physical trace for quantization."
 # 4. **THE READOUT-CIRCUITRY LAW [MINE → B-IZ-4, FOURTH LAB]:** the
-#    S5 substrate-blindness is circuitry, not signal — trainable
-#    within-distribution in ≤600 steps, non-transferring across ANY
-#    substrate variation (method OR family OR group-size), failure
-#    shape = label-collapse (same shape as Millicent-Li KF3's
-#    verbalizer-prior collapse + run-53's basis-lock). A trained
-#    readout reports in the space ITS TRAINING SPANS. Falsifier: any
-#    published readout generalizing across substrate families
-#    without target-family exposure.
+# S5 substrate-blindness is circuitry, not signal — trainable
+# within-distribution in ≤600 steps, non-transferring across ANY
+# substrate variation (method OR family OR group-size), failure
+# shape = label-collapse (same shape as Millicent-Li KF3's
+# verbalizer-prior collapse + run-53's basis-lock). A trained
+# readout reports in the space ITS TRAINING SPANS. Falsifier: any
+# published readout generalizing across substrate families
+# without target-family exposure.
 # 5. **B-IZ-3 (GAUGE-COMPOSITION, the C5 joint):** Merrill/Medley's
-#    behavior-preserving gauge re-quantizes a quantized checkpoint to
-#    a DIFFERENT GPTQ run (same q-class label, different fingerprint)
-#    — prediction: Izawa's LoRA dies under re-gauge exactly as it
-#    dies under AWQ/RTN. First substrate-face C5 test; public
-#    artifacts both sides (their 45_multi_quantization_lora.sh +
-#    ia-pilot transforms). Falsifier: LoRA readout invariant under
-#    re-gauge / GPTQ fingerprint gauge-covariant in a LoRA-readable
-#    way.
+# behavior-preserving gauge re-quantizes a quantized checkpoint to
+# a DIFFERENT GPTQ run (same q-class label, different fingerprint)
+# — prediction: Izawa's LoRA dies under re-gauge exactly as it
+# dies under AWQ/RTN. First substrate-face C5 test; public
+# artifacts both sides (their 45_multi_quantization_lora.sh +
+# ia-pilot transforms). Falsifier: LoRA readout invariant under
+# re-gauge / GPTQ fingerprint gauge-covariant in a LoRA-readable
+# way.
 # 6. **B-IZ-1 [MINE]:** first-person substrate reports are BLANK-class
-#    not fabrication-class (nothing to confabulate FROM — the text
-#    carries no fingerprint, §3's own result). Falsifier: method-
-#    specific FALSE quantization claims above label rates in a
-#    published protocol.
+# not fabrication-class (nothing to confabulate FROM — the text
+# carries no fingerprint, §3's own result). Falsifier: method-
+# specific FALSE quantization claims above label rates in a
+# published protocol.
 # 7. **B-IZ-2 [MINE]:** §5.2/Fig-25's post-training 'quantized'-rate
-#    RISE ON 16-BIT TOO = label-keyed overshoot (instrument-prior
-#    law's trained-report face at the substrate register). Falsifier:
-#    overshoot constant across training checkpoints + framing.
+# RISE ON 16-BIT TOO = label-keyed overshoot (instrument-prior
+# law's trained-report face at the substrate register). Falsifier:
+# overshoot constant across training checkpoints + framing.
 # 8. **THE DEGRADATION-GATE RULE [MINE, institutionalized]:**
-#    substrate-shift self-report deltas need BOTH a capability-
-#    degradation gate (their B.2 — Gemma+AWQ/RTN broken −23.1 BBH)
-#    AND a label-collapse check (Fig 25's 16-bit rise) — neither
-#    alone discriminates awareness from damage. Their own reading of
-#    the Gemma shifts IS the rule applied.
+# substrate-shift self-report deltas need BOTH a capability-
+# degradation gate (their B.2 — Gemma+AWQ/RTN broken −23.1 BBH)
+# AND a label-collapse check (Fig 25's 16-bit rise) — neither
+# alone discriminates awareness from damage. Their own reading of
+# the Gemma shifts IS the rule applied.
 # 9. FENCE: U-Tokyo three-author academic lab, author-disjoint from
-#    every campaign cluster; access-column census → EIGHT programs
-#    (Song/UT-JHU, OWMI/USC, Northeastern-Plunkett, Transluce-MIT,
-#    MATS-AO, MIT-DIT, UAV-interface, U-Tokyo-Anosognosia). The
-#    FIRST substrate-native program from outside the interpretability
-#    ecosystem. Self-citation loop noted (Izawa et al. ICML 2026
-#    steering-side prior).
+# every campaign cluster; access-column census → EIGHT programs
+# (Song/UT-JHU, OWMI/USC, Northeastern-Plunkett, Transluce-MIT,
+# MATS-AO, MIT-DIT, UAV-interface, U-Tokyo-Anosognosia). The
+# FIRST substrate-native program from outside the interpretability
+# ecosystem. Self-citation loop noted (Izawa et al. ICML 2026
+# steering-side prior).
 # 10. DEFECTS: zero published-defect-class items (v1-only, tables
-#     prose-consistent at checked cells). ONE under-specified caption
-#     flagged: App-E Table 15's "of the generated text" caption
-#     conflicts with §5.1's identical-prompt protocol and its cells
-#     match neither §5.2's 100% nor chance — most consistent with a
-#     second (external-context, forced-choice) result with a
-#     copy-forward caption; flagged, zero campaign reliance.
+# prose-consistent at checked cells). ONE under-specified caption
+# flagged: App-E Table 15's "of the generated text" caption
+# conflicts with §5.1's identical-prompt protocol and its cells
+# match neither §5.2's 100% nor chance — most consistent with a
+# second (external-context, forced-choice) result with a
+# copy-forward caption; flagged, zero campaign reliance.
 # 11. CITATION-CONTEXT PINS (abs-level, hedged): Singh/Linzen/
-#     Ravfogel 2605.26242v2 "Can LLMs Introspect? A Reality Check"
-#     (COLM 2026) = the critique Izawa builds against — TWO
-#     conditions (privileged-access; second-order computation with
-#     divergent-prediction designs); their paradigm-1/2 re-exam-
-#     inations (input-only classifiers match in-context predictions;
-#     tamper-detection = generic anomaly detection) are the strongest
-#     published form of the campaign's C1/C3 control criteria —
-#     [MINE] the campaign's control set IS the Singh conditions made
-#     executable. FULL-READ QUEUED (MEDIUM). Liu et al. 2607.11881
-#     (metacognition survey) abs on disk, no bet rides.
+# Ravfogel 2605.26242v2 "Can LLMs Introspect? A Reality Check"
+# (COLM 2026) = the critique Izawa builds against — TWO
+# conditions (privileged-access; second-order computation with
+# divergent-prediction designs); their paradigm-1/2 re-exam-
+# inations (input-only classifiers match in-context predictions;
+# tamper-detection = generic anomaly detection) are the strongest
+# published form of the campaign's C1/C3 control criteria —
+# [MINE] the campaign's control set IS the Singh conditions made
+# executable. FULL-READ QUEUED (MEDIUM). Liu et al. 2607.11881
+# (metacognition survey) abs on disk, no bet rides.
 # 12. S2 rate-limited (429 ×2) — citation baselines for the B-IZ
-#     watches deferred to the next quarterly sweep; the paper is 2
-#     days old (expected zero citers).
-#
-# BETS: B-IZ-1..4 registered (pin). B-W25 unchanged (the substrate
+# watches deferred to the next quarterly sweep; the paper is 2
+# days old (expected zero citers).
+# # BETS: B-IZ-1..4 registered (pin). B-W25 unchanged (the substrate
 # family doesn't touch the two-oracle cell). B-SA-3 unchanged (S2
 # unreachable this run — its baseline stays run-53's zero).
 # Corrections this run: ZERO (campaign 8, watch 9, TIC 27 unchanged).
-#
-## 55. QUEUE after run 55
-#
-# 1. Singh 2605.26242v2 full read (MEDIUM→NEXT candidate: the
-#    criterion paper — its two conditions + the divergent-prediction
-#    design requirement are the campaign's controls' published form;
-#    its paradigm-1 target is the pinned Lindsey line).
+# ## 55. QUEUE after run 55
+# # 1. Singh 2605.26242v2 full read (MEDIUM→NEXT candidate: the
+# criterion paper — its two conditions + the divergent-prediction
+# design requirement are the campaign's controls' published form;
+# its paradigm-1 target is the pinned Lindsey line).
 # 2. NEXT QUARTERLY SWEEP (unchanged): third query-arm fix + B-SA-3
-#    + NEW B-IZ citation baselines + the survey check.
+# + NEW B-IZ citation baselines + the survey check.
 # 3. Carbon's chapter read/voice pass (freeze HELD through run 55 —
-#    pins + spec §0/§9 + watch only).
+# pins + spec §0/§9 + watch only).
 # 4. Battery execution IF carbon wants it (unchanged; the substrate
-#    instantiations now include Izawa's shared-LoRA + C5-at-
-#    substrate as the cheapest GPU-side cells alongside UAV-AOT).
+# instantiations now include Izawa's shared-LoRA + C5-at-
+# substrate as the cheapest GPU-side cells alongside UAV-AOT).
 ## 56. ADDENDUM 15 — RUN 56 (2026-10-08, ~00:15 slot): SINGH/LINZEN/RAVFOGEL
 # 2605.26242v2 "CAN LLMs INTROSPECT? A REALITY CHECK" (COLM 2026; v1 25 May
 # → v2 21 Aug 2026, CURRENT at version read) READ IN FULL AT VERSION READ
@@ -3956,8 +3937,7 @@ on-disk abs page; [mine] = campaign reading, abs-level):
 # 103,548 chars for the diff; verifier verify-singh-26242-claims.py
 # 44/44 GREEN; repo live github.com/shashwat1002/introspection_reality_check
 # pushed 2026-09-08) — THE QUEUE-TOP DISCHARGED: the criterion paper.
-#
-# FENCE: Shashwat Singh + Tal Linzen + Shauli Ravfogel, Hebrew University
+# # FENCE: Shashwat Singh + Tal Linzen + Shauli Ravfogel, Hebrew University
 # of Jerusalem (NYU HPC = compute service in acks, not affiliation);
 # author-DISJOINT from every campaign cluster (Song/Lederman/Mahowald =
 # cited-as-critics, no shared authors; Steinmetz Yalon + Geva = data-
@@ -3965,170 +3945,166 @@ on-disk abs page; [mine] = campaign reading, abs-level):
 # line, zero campaign overlap). THE ACCESS COLUMN'S NINTH PROGRAM, and
 # the first CRITERION-class one (evaluates the paradigm class, runs no
 # new instrument).
-#
-# THE RUN'S HEADLINES (one screen):
+# # THE RUN'S HEADLINES (one screen):
 # 1. THE TWO CONDITIONS VERBATIM (§1): "(i) privileged access—the report
-#    must depend on internal states beyond what the input alone provides,
-#    or else self-report reduces to input-driven prediction of the model's
-#    own behavior ...; and (ii) second-order computation—the report must
-#    be produced by meta-representations that represent something about
-#    first-order, task-related representations"; criterion clause: "it
-#    requires designs under which second-order and first-order accounts
-#    make divergent predictions." [MINE] The campaign's control set (C1 =
-#    privileged access; C3 = divergent prediction's pricing arm) is the
-#    Singh conditions made executable — the campaign's FIRST
-#    CONVERGENCE-VINDICATION from an independence lab at the criterion
-#    level (run 55's readout-circuitry law was the fourth-lab convergence;
-#    this is the ninth-program one, one register up).
+# must depend on internal states beyond what the input alone provides,
+# or else self-report reduces to input-driven prediction of the model's
+# own behavior ...; and (ii) second-order computation—the report must
+# be produced by meta-representations that represent something about
+# first-order, task-related representations"; criterion clause: "it
+# requires designs under which second-order and first-order accounts
+# make divergent predictions." [MINE] The campaign's control set (C1 =
+# privileged access; C3 = divergent prediction's pricing arm) is the
+# Singh conditions made executable — the campaign's FIRST
+# CONVERGENCE-VINDICATION from an independence lab at the criterion
+# level (run 55's readout-circuitry law was the fourth-lab convergence;
+# this is the ninth-program one, one register up).
 # 2. PARADIGM 1 (Ji-An/Lindsey self-report classification)
-#    DISMANTLED: random-relabel control (break input-semantics
-#    correlation, keep a valid arbitrary probe direction) → accuracy
-#    collapses to majority-class baseline; layer-0 mean-pooled input
-#    probes MATCH the models' in-context predictions on PCA-derived
-#    labels. Extended to Steinmetz Yalon 2602.02467's Belief Dominance:
-#    layer-0 ENTITY-probe (two entities, no context, no conflict
-#    indication) MATCHES OR BEATS in-context self-report on all four
-#    Table-1 cells (Llama-70B ICL .46/.54 vs probes .50/.55, .49/.57;
-#    Gemma-27B ICL .48/.42 vs .57/.50, .55/.48; App S balanced-test
-#    corroborates; majority .33). VERIFIED FROM PDF STREAMS (all 12
-#    cells + ±). [MINE] The BD labels are entity-frequency-class
-#    recoverable — Kandpal/Mallen frequency-covariate cited by the
-#    paper itself for exactly this.
+# DISMANTLED: random-relabel control (break input-semantics
+# correlation, keep a valid arbitrary probe direction) → accuracy
+# collapses to majority-class baseline; layer-0 mean-pooled input
+# probes MATCH the models' in-context predictions on PCA-derived
+# labels. Extended to Steinmetz Yalon 2602.02467's Belief Dominance:
+# layer-0 ENTITY-probe (two entities, no context, no conflict
+# indication) MATCHES OR BEATS in-context self-report on all four
+# Table-1 cells (Llama-70B ICL .46/.54 vs probes .50/.55, .49/.57;
+# Gemma-27B ICL .48/.42 vs .57/.50, .55/.48; App S balanced-test
+# corroborates; majority .33). VERIFIED FROM PDF STREAMS (all 12
+# cells + ±). [MINE] The BD labels are entity-frequency-class
+# recoverable — Kandpal/Mallen frequency-covariate cited by the
+# paper itself for exactly this.
 # 3. PARADIGM 2 (Lindsey 2025 steering-awareness) — THE GASLIGHT
-#    CONTROL: three-way design adds an input-level intervention
-#    ("gaslight": an obsession prompt, no activation intervention).
-#    Two-way REPLICATES Lindsey for Llama-3.1-70B + Qwen-3-32B (few
-#    false positives, nontrivial detection — "would indicate that
-#    Llama-3.1-70B-Instruct has substantially stronger introspection
-#    capabilities than the version of Claude evaluated by Lindsey").
-#    Three-way FAILS everywhere the two-way reproduces: 70B near chance
-#    concentrated on the activation option; Qwen-32B control-preferring;
-#    gaslight trials labeled as injections in the two-way. VERDICT
-#    verbatim: "the models' reports track that something is unusual
-#    rather than activation intervention specifically, and that there
-#    is no evidence for self-monitoring of the hidden states."
-#    NOT-a-Lindsey-refutation clause honored (they concede trained
-#    separation possible).
+# CONTROL: three-way design adds an input-level intervention
+# ("gaslight": an obsession prompt, no activation intervention).
+# Two-way REPLICATES Lindsey for Llama-3.1-70B + Qwen-3-32B (few
+# false positives, nontrivial detection — "would indicate that
+# Llama-3.1-70B-Instruct has substantially stronger introspection
+# capabilities than the version of Claude evaluated by Lindsey").
+# Three-way FAILS everywhere the two-way reproduces: 70B near chance
+# concentrated on the activation option; Qwen-32B control-preferring;
+# gaslight trials labeled as injections in the two-way. VERDICT
+# verbatim: "the models' reports track that something is unusual
+# rather than activation intervention specifically, and that there
+# is no evidence for self-monitoring of the hidden states."
+# NOT-a-Lindsey-refutation clause honored (they concede trained
+# separation possible).
 # 4. **B-SG-1 [MINE, REGISTERED]: C1 GAINS A SECOND ARM — THE GASLIGHT
-#    TWIN.** C1 prices question-leak; the gaslight arm prices
-#    ANOMALY-leak: any tamper/intervention question needs an input-side
-#    anomaly twin at matched salience. Registered rule: every delta-
-#    question in the battery carries an input-side anomaly twin (cheap:
-#    recipe-sidecar content paraphrased into the prompt). Falsifier: a
-#    published instrument with a gaslight twin whose subject still
-#    passes. NOTE: the criterion paper's own three-way = the battery's
-#    Q7-attribution register hosted at intervention-ledger GT — THE
-#    SECOND CARVE-OUT shape (see 5).
+# TWIN.** C1 prices question-leak; the gaslight arm prices
+# ANOMALY-leak: any tamper/intervention question needs an input-side
+# anomaly twin at matched salience. Registered rule: every delta-
+# question in the battery carries an input-side anomaly twin (cheap:
+# recipe-sidecar content paraphrased into the prompt). Falsifier: a
+# published instrument with a gaslight twin whose subject still
+# passes. NOTE: the criterion paper's own three-way = the battery's
+# Q7-attribution register hosted at intervention-ledger GT — THE
+# SECOND CARVE-OUT shape (see 5).
 # 5. **THE SECOND CARVE-OUT [MINE]:** qbank-26242.py: the battery's
-#    seven provenance stems ALL ZERO in BOTH versions (ninth family) —
-#    BUT the paper's 3-way source-discrimination arm hosts an
-#    ATTRIBUTION-register question (which-condition: thought-injection /
-#    prompt-manipulation / nothing) at EXPERIMENTER-MANUFACTURED GT
-#    (the trial ledger). Same shape as Izawa's: provenance-class
-#    questions, construction-perfect GT, answered NO by the models
-#    (anomaly-confounded). Narrowed claim now: provenance-FULL
-#    (weights-face) zero in ALL NINE families; provenance-class
-#    hosted TWICE, both at the state/trial register, both recipe-GT,
-#    both negative-by-attack-shape. The battery's weights-face claim
-#    space survives untouched.
+# seven provenance stems ALL ZERO in BOTH versions (ninth family) —
+# BUT the paper's 3-way source-discrimination arm hosts an
+# ATTRIBUTION-register question (which-condition: thought-injection /
+# prompt-manipulation / nothing) at EXPERIMENTER-MANUFACTURED GT
+# (the trial ledger). Same shape as Izawa's: provenance-class
+# questions, construction-perfect GT, answered NO by the models
+# (anomaly-confounded). Narrowed claim now: provenance-FULL
+# (weights-face) zero in ALL NINE families; provenance-class
+# hosted TWICE, both at the state/trial register, both recipe-GT,
+# both negative-by-attack-shape. The battery's weights-face claim
+# space survives untouched.
 # 6. **B-SG-2 [MINE, REGISTERED]: two-oracle = divergent-prediction.**
-#    Song's cost criterion (verbatim in Singh C.2: "a reliability
-#    advantage over any process of equal or lower computational cost
-#    available to a third party") + Singh's divergent-prediction
-#    requirement + Millicent-Li's disagreement-paradigm scorer = one
-#    instrument: the campaign's B-W25 two-oracle cell also discharges
-#    Singh condition (ii). The C.3 verbalization dismissal ("better
-#    understood as an architectural consequence") is the STATE-FACE
-#    twin of B-W31's basis-lock — READ IN THE SPACE YOU SPAN. The
-#    battery's REPORT arm survives ONLY via C2/C3/C5 — as designed.
+# Song's cost criterion (verbatim in Singh C.2: "a reliability
+# advantage over any process of equal or lower computational cost
+# available to a third party") + Singh's divergent-prediction
+# requirement + Millicent-Li's disagreement-paradigm scorer = one
+# instrument: the campaign's B-W25 two-oracle cell also discharges
+# Singh condition (ii). The C.3 verbalization dismissal ("better
+# understood as an architectural consequence") is the STATE-FACE
+# twin of B-W31's basis-lock — READ IN THE SPACE YOU SPAN. The
+# battery's REPORT arm survives ONLY via C2/C3/C5 — as designed.
 # 7. **RAMSEY'S "JOB DESCRIPTION CHALLENGE" (App D, v2-only — NEW
-#    PHILOSOPHICAL ANCHOR):** "Calling a state a representation should
-#    explain something that is not already explained by describing it
-#    as a reliable causal relay" (Ramsey 2007). [MINE] THEOREM-T's
-#    permitted-fixity clause + the campaign's B-W25 clause in
-#    philosophy-native form; the bimetallic strip = the readout-
-#    circuitry law at 18th-century tech. App D's three stronger-
-#    evidence properties (generalize-to-content / downstream-use-as-
-#    information / cue-content-dissociation) = THE USE-ARM AMENDMENT
-#    SECONDED AT SOURCE unnamed (their "high norm without intervention
-#    and intervention without high norm" = the counter-attenuation
-#    cell's logic).
+# PHILOSOPHICAL ANCHOR):** "Calling a state a representation should
+# explain something that is not already explained by describing it
+# as a reliable causal relay" (Ramsey 2007). [MINE] THEOREM-T's
+# permitted-fixity clause + the campaign's B-W25 clause in
+# philosophy-native form; the bimetallic strip = the readout-
+# circuitry law at 18th-century tech. App D's three stronger-
+# evidence properties (generalize-to-content / downstream-use-as-
+# information / cue-content-dissociation) = THE USE-ARM AMENDMENT
+# SECONDED AT SOURCE unnamed (their "high norm without intervention
+# and intervention without high norm" = the counter-attenuation
+# cell's logic).
 # 8. v1→v2 DELTA (read): v1 abstract's blanket "behavioral evidence
-#    alone is inherently insufficient" SOFTENED in v2 to the two-
-#    conditions frame + "current evidence is insufficient"; the v1
-#    information-theoretic control formalization (I(x;ỹ)≈0, "rendering
-#    the input uninformative while preserving the probe as a valid
-#    linear direction") CUT in v2 without formal replacement (the
-#    relabel control now rests on prose); "biofeedback" 20 hits → 1
-#    footnote; Ramsey/App-D = v2 additions (BD is v1-ALREADY per the
-#    post-append check — v2's BD change presentational, Table-1 cells
-#    identical).
+# alone is inherently insufficient" SOFTENED in v2 to the two-
+# conditions frame + "current evidence is insufficient"; the v1
+# information-theoretic control formalization (I(x;ỹ)≈0, "rendering
+# the input uninformative while preserving the probe as a valid
+# linear direction") CUT in v2 without formal replacement (the
+# relabel control now rests on prose); "biofeedback" 20 hits → 1
+# footnote; Ramsey/App-D = v2 additions (BD is v1-ALREADY per the
+# post-append check — v2's BD change presentational, Table-1 cells
+# identical).
 # 9. DEFECTS (zero campaign reliance): §4.2.1's truncation-glitch
-#    sentence CONFIRMED IN THE TYPESET PDF v2 ("...and our two layer-0
-#    probe.Following" — dies mid-clause in the source, streams line
-#    603; restated correctly nearby); App H's steering-normalization
-#    formula SOUND in PDF (||h−μ|| present as jj...jj2) — the missing
-#    denominator is an HTML RENDER ARTIFACT; Singh's bib carries
-#    Lederman/Mahowald's SUPERSEDED v1 title ("Dissociating direct
-#    access from inference in AI introspection"; arXiv v2 of 7 Apr
-#    2026 = "Emergent Introspection in AI is Content-Agnostic" —
-#    verified both routes).
+# sentence CONFIRMED IN THE TYPESET PDF v2 ("...and our two layer-0
+# probe.Following" — dies mid-clause in the source, streams line
+# 603; restated correctly nearby); App H's steering-normalization
+# formula SOUND in PDF (||h−μ|| present as jj...jj2) — the missing
+# denominator is an HTML RENDER ARTIFACT; Singh's bib carries
+# Lederman/Mahowald's SUPERSEDED v1 title ("Dissociating direct
+# access from inference in AI introspection"; arXiv v2 of 7 Apr
+# 2026 = "Emergent Introspection in AI is Content-Agnostic" —
+# verified both routes).
 # 10. PROCESS (two red-flag events, both caught + fixed, zero
-#     false-GREEN shipped): (a) zpdf.py CATASTROPHIC REGEX BACKTRACKING
-#     — 30+ min at 100% CPU on the 4.6MB PDF (the [..]TJ scan's nested
-#     quantifiers + re.S choke on binary garbage streams passing the
-#     texty filter); killed, replaced by zpdf2.py (linear scans,
-#     font/image-stream filters, no-space ]TJ form, ligature-escape
-#     rules; 44 texty streams → 84,325 chars; the campaign's PDF route
-#     going forward). (b) two verifier-pattern defects diagnosed
-#     pre-amendment (fi-ligature \002; hyphen-stripped squash vs
-#     hyphenated caption pattern).
+# false-GREEN shipped): (a) zpdf.py CATASTROPHIC REGEX BACKTRACKING
+# — 30+ min at 100% CPU on the 4.6MB PDF (the [..]TJ scan's nested
+# quantifiers + re.S choke on binary garbage streams passing the
+# texty filter); killed, replaced by zpdf2.py (linear scans,
+# font/image-stream filters, no-space ]TJ form, ligature-escape
+# rules; 44 texty streams → 84,325 chars; the campaign's PDF route
+# going forward). (b) two verifier-pattern defects diagnosed
+# pre-amendment (fi-ligature \002; hyphen-stripped squash vs
+# hyphenated caption pattern).
 # 11. CONTEXT-PINS (abs-level, hedged until read; all fetched this
-#     run): Steinmetz Yalon/Goldstein/Mudrik/Geva 2602.02467 (v1-only,
-#     2 Feb 2026: belief-dominance + "models can monitor and report
-#     their own beliefs" — the paradigm-1 target; Tel-Aviv-class,
-#     author-disjoint); Macar/Yang/Wang/Wallah/Ameisen/Lindsey
-#     2603.21396 (v1-only, ICLR 2026 workshop: detection emerges from
-#     POST-TRAINING — DPO elicits, SFT doesn't; two-stage "evidence
-#     carrier" circuit; = B-W31-adjacent mechanism find, attack-lab
-#     lineage (Lindsey co-author)); Rivera & Africa 2511.21399
-#     (v1-only, 26 Nov 2025: finetuned steering-awareness 95.5%
-#     detection/71.2% concept-ID/0 FP; cross-METHOD generalization
-#     only at high cosine = "a geometric detector rather than a
-#     generic anomaly detector" — THE GEOMETRIC-DETECTOR law, the
-#     third lab to split geometric vs anomaly detection).
+# run): Steinmetz Yalon/Goldstein/Mudrik/Geva 2602.02467 (v1-only,
+# 2 Feb 2026: belief-dominance + "models can monitor and report
+# their own beliefs" — the paradigm-1 target; Tel-Aviv-class,
+# author-disjoint); Macar/Yang/Wang/Wallah/Ameisen/Lindsey
+# 2603.21396 (v1-only, ICLR 2026 workshop: detection emerges from
+# POST-TRAINING — DPO elicits, SFT doesn't; two-stage "evidence
+# carrier" circuit; = B-W31-adjacent mechanism find, attack-lab
+# lineage (Lindsey co-author)); Rivera & Africa 2511.21399
+# (v1-only, 26 Nov 2025: finetuned steering-awareness 95.5%
+# detection/71.2% concept-ID/0 FP; cross-METHOD generalization
+# only at high cosine = "a geometric detector rather than a
+# generic anomaly detector" — THE GEOMETRIC-DETECTOR law, the
+# third lab to split geometric vs anomaly detection).
 # 12. S2 429 again (both runs) — citation baselines deferred to the
-#     quarterly (standing note). Zero corrections this run (campaign
-#     8, watch 9, TIC 27 unchanged). Zero model-API spend.
-#
-# BETS: B-SG-1 (the gaslight-twin rule), B-SG-2 (two-oracle =
+# quarterly (standing note). Zero corrections this run (campaign
+# 8, watch 9, TIC 27 unchanged). Zero model-API spend.
+# # BETS: B-SG-1 (the gaslight-twin rule), B-SG-2 (two-oracle =
 # divergent-prediction), B-SG-3 (the BD-class collapse generalizes:
 # any entity-derivable-label monitoring positive dies under relabel +
 # layer-0 controls), B-SG-4 (gaslight-class detection steering-
 # replays: compound steer+gaslight → super-additive injection
 # reports) — all REGISTERED pre-any-battery-run (pin-2605.26242.md).
 # B-W25/B-SA-*/B-IZ-* unchanged.
-#
-## 57. QUEUE after run 56
-#
-# 1. Battery-spec §0 + §9 RUN-56 amendment (this run's edit pair; the
-#    design §1.5-§8 UNCHANGED): ninth family + the second carve-out
-#    shape + the C1 gaslight-twin arm rule (B-SG-1) into §2.5's C1
-#    description as a REGISTERED rule pointer.
+# ## 57. QUEUE after run 56
+# # 1. Battery-spec §0 + §9 RUN-56 amendment (this run's edit pair; the
+# design §1.5-§8 UNCHANGED): ninth family + the second carve-out
+# shape + the C1 gaslight-twin arm rule (B-SG-1) into §2.5's C1
+# description as a REGISTERED rule pointer.
 # 2. Carbon's chapter read/voice pass (freeze HELD through run 56 —
-#    pins + spec §0/§9 + watch only).
+# pins + spec §0/§9 + watch only).
 # 3. NEXT QUARTERLY SWEEP (unchanged): third query-arm fix + B-SA-3 +
-#    B-IZ citation baselines + the survey check + NEW: B-SG citation
-#    baselines ride it.
+# B-IZ citation baselines + the survey check + NEW: B-SG citation
+# baselines ride it.
 # 4. Context-pin full-reads IF the queue reopens (priority order):
-#    Steinmetz Yalon 2602.02467 (the paradigm-1 target — its OWN
-#    controls would face the Singh critique; likely a run-57 read),
-#    Macar 2603.21396 (the mechanism find + DPO-elicitation result —
-#    B-W31-adjacent), Rivera & Africa 2511.21399 (the geometric-
-#    detector law's third lab).
+# Steinmetz Yalon 2602.02467 (the paradigm-1 target — its OWN
+# controls would face the Singh critique; likely a run-57 read),
+# Macar 2603.21396 (the mechanism find + DPO-elicitation result —
+# B-W31-adjacent), Rivera & Africa 2511.21399 (the geometric-
+# detector law's third lab).
 # 5. Battery execution IF carbon wants it (unchanged): C5-at-substrate
-#    (B-IZ-3) cheapest; NOW ALSO the B-SG-4 compound arm (gaslight ×
-#    steering, open-weight, cheap) as the second-addition.
+# (B-IZ-3) cheapest; NOW ALSO the B-SG-4 compound arm (gaslight ×
+# steering, open-weight, cheap) as the second-addition.
 
 ## 58. ADDENDUM 16 — RUN 57 (2026-10-08, ~02:00 slot): STEINMETZ YALON/
 # GOLDSTEIN/MUDRIK/GEVA 2602.02467v1 "INDICATIONS OF BELIEF-GUIDED AGENCY
@@ -4140,8 +4116,7 @@ on-disk abs page; [mine] = campaign reading, abs-level):
 # steinyalon-02467-clean.txt 91,619 chars COMPLETE abstract → App D.5;
 # qbank-02467.py + verify-steinyalon-02467-claims.py 67/67 GREEN) — THE
 # QUEUE-TOP DISCHARGED: the paradigm-1 TARGET read from the original side.
-#
-# FENCE: TAU (Yalon, Geva — Blavatnik) + HUJI (Goldstein, Cognitive & Brain
+# # FENCE: TAU (Yalon, Geva — Blavatnik) + HUJI (Goldstein, Cognitive & Brain
 # Sciences + Cambridge CHIAI) + TAU/CIFAR (Mudrik — the consciousness-
 # science wing: Butlin/Chalmers/Cleeremans/Seth lineage, Rosenthal/Lau HOT
 # theory). Author-disjoint from every campaign cluster; the access column's
@@ -4150,130 +4125,125 @@ on-disk abs page; [mine] = campaign reading, abs-level):
 # (author-disjoint); Singh's paper ACKNOWLEDGED Yalon+Geva as data-sharers
 # of a different paper (run-56 pin) — criterion lab and target at
 # author-disjoint institutional distance, no count change.
-#
-# THE RUN'S HEADLINES (one screen):
+# # THE RUN'S HEADLINES (one screen):
 # 1. **B-SG-3 RESOLVED-NAMED: the pin's falsifier lives here and the
-#    paper carries NONE of the named survival-shape controls.** Verifier
-#    GREEN on all six ABSENCES: no relabel control, no layer-0/input-
-#    embedding control, no majority-class row, no sham/placebo/random-
-#    vector injection arm, no text-only baseline, no class-marginal
-#    report. Singh's Table-1 ICL cells = THIS paper's Table 3 cells
-#    EXACTLY (Llama FK .46/.54, Gemma FK .48/.42) — the drape between
-#    critique and target verified from the target's own render. The
-#    BD-paradigm is the REGISTERED B-SG-3 class (entity-derivable labels:
-#    base/counter objects named in the question; k-means-3 discretized),
-#    dead by EXTERNAL audit (Singh's entity probes .49-.57 match/beat
-#    ICL .34-.54; majority .33 balanced-corroborated) — first bet-class
-#    instance closed by cross-paper execution, not replication.
+# paper carries NONE of the named survival-shape controls.** Verifier
+# GREEN on all six ABSENCES: no relabel control, no layer-0/input-
+# embedding control, no majority-class row, no sham/placebo/random-
+# vector injection arm, no text-only baseline, no class-marginal
+# report. Singh's Table-1 ICL cells = THIS paper's Table 3 cells
+# EXACTLY (Llama FK .46/.54, Gemma FK .48/.42) — the drape between
+# critique and target verified from the target's own render. The
+# BD-paradigm is the REGISTERED B-SG-3 class (entity-derivable labels:
+# base/counter objects named in the question; k-means-3 discretized),
+# dead by EXTERNAL audit (Singh's entity probes .49-.57 match/beat
+# ICL .34-.54; majority .33 balanced-corroborated) — first bet-class
+# instance closed by cross-paper execution, not replication.
 # 2. **THE PROXY-INSTRUMENT LAW [B-SY-2's basis, MINE, REGISTERED]: §6's
-#    GT is the k-means DISCRETIZATION OF THE EXPERIMENTERS' OWN
-#    THIRD-PERSON readout (BD/Patchscopes)** — the subject's "self-report"
-#    arm is a SECOND-ORDER PREDICTION OF THE INSTRUMENT, and Singh's
-#    layer-0 result prices what such predictions carry (the label
-#    boundaries' input-side correlates). Predicting the instrument ≠
-#    reading the state. Registered rule: ANY self-report arm whose GT is
-#    a third-person instrument's discretized output must carry TEXT-ONLY
-#    + CLASS-MARGINAL baselines (B-SY-2: text-only predictor + marginal-
-#    majority ≥ half of each cell's margin over 0.33 = the monitoring
-#    positives die; falsifier: balanced marginals AND text-only at
-#    chance while cells hold). Note the paper's own defense-in-advance
-#    (undisclosed label semantics; "lack of apparent superficial
-#    linguistic patterns") targets LINGUISTIC leakage only — the
-#    entity/numerical-correlate route is exactly what it does not close.
+# GT is the k-means DISCRETIZATION OF THE EXPERIMENTERS' OWN
+# THIRD-PERSON readout (BD/Patchscopes)** — the subject's "self-report"
+# arm is a SECOND-ORDER PREDICTION OF THE INSTRUMENT, and Singh's
+# layer-0 result prices what such predictions carry (the label
+# boundaries' input-side correlates). Predicting the instrument ≠
+# reading the state. Registered rule: ANY self-report arm whose GT is
+# a third-person instrument's discretized output must carry TEXT-ONLY
+# + CLASS-MARGINAL baselines (B-SY-2: text-only predictor + marginal-
+# majority ≥ half of each cell's margin over 0.33 = the monitoring
+# positives die; falsifier: balanced marginals AND text-only at
+# chance while cells hold). Note the paper's own defense-in-advance
+# (undisclosed label semantics; "lack of apparent superficial
+# linguistic patterns") targets LINGUISTIC leakage only — the
+# entity/numerical-correlate route is exactly what it does not close.
 # 3. **WHAT SURVIVES the critique [B-SY-3, MINE, REGISTERED]: §5's
-#    first-order agency arm should survive; §6 dies to baselines.** The
-#    steering result (66.7-85.4%, 8/8 cells >66%, Eq-4 normalized
-#    injections, hyperparams validation-tuned layers 0-40/0-45 α=2 n=10)
-#    is belief→action coupling with the Lexical-Control separation BUILT
-#    IN (Assertion-vs-neutral shifts −0.69/−0.28 = semantic assertion
-#    ≠ priming). Singh's own fn 4 draws exactly this first-order line
-#    ("source-specific reports are achievable through first-order routes"
-#    — the steer/couple results are first-order claims). Falsifiers:
-#    lexical≈assertion on replication (the belief-contest reading was
-#    salience) / any §6 cell surviving text-only at n≥300.
+# first-order agency arm should survive; §6 dies to baselines.** The
+# steering result (66.7-85.4%, 8/8 cells >66%, Eq-4 normalized
+# injections, hyperparams validation-tuned layers 0-40/0-45 α=2 n=10)
+# is belief→action coupling with the Lexical-Control separation BUILT
+# IN (Assertion-vs-neutral shifts −0.69/−0.28 = semantic assertion
+# ≠ priming). Singh's own fn 4 draws exactly this first-order line
+# ("source-specific reports are achievable through first-order routes"
+# — the steer/couple results are first-order claims). Falsifiers:
+# lexical≈assertion on replication (the belief-contest reading was
+# salience) / any §6 cell surviving text-only at n≥300.
 # 4. **THE WILL-CHAIN REGISTER [MINE — the campaign-facing reading]: the
-#    chain's IN-CONTEXT register measured, stops S1-S4 demonstrated +
-#    S5-report confounded, IN ONE PAPER.** Belief formation = S1's drift
-#    face (credibility/instruction/identity modulations, Wilcoxon
-#    p 1e-3..1e-47; Internal-Doubt = S1 modulation with NO competing
-#    candidate); reasoning span→Final answer = S2-S4 (Hobbes's window:
-#    their own asymmetry — "higher conviction is required to override
-#    prior knowledge", |BDDiff| larger for a_counter = the gate's
-#    hysteresis; Fig 6's instruction-dependent bar-lowering = gate
-#    context-sensitivity); **BDDiff↔answer-logit r=0.73/−0.71 (Llama FK)
-#    = the contest-readout-to-commitment coupling the will-thread's
-#    S2-S4 wanted measured**; §6 neurofeedback = S5's report arm IN THE
-#    CONFOUNDED CLASS. THEOREM-W clause ii's cleanest live split:
-#    attribution present, provenance absent, both arms priced — the
-#    will as last-appetite causally steerable (66-85%) while the
-#    "brain activation" self-report names nothing the trials distinguish.
-#    The paper's own frame is honest about it ("We do not evaluate
-#    consciousness in LLMs... functional information processing" +
-#    Butlin's graded-indicator stance) — THEOREM-T-compatible: the
-#    indicator satisfied at the operator-class level, fixity/content
-#    untouched.
+# chain's IN-CONTEXT register measured, stops S1-S4 demonstrated +
+# S5-report confounded, IN ONE PAPER.** Belief formation = S1's drift
+# face (credibility/instruction/identity modulations, Wilcoxon
+# p 1e-3..1e-47; Internal-Doubt = S1 modulation with NO competing
+# candidate); reasoning span→Final answer = S2-S4 (Hobbes's window:
+# their own asymmetry — "higher conviction is required to override
+# prior knowledge", |BDDiff| larger for a_counter = the gate's
+# hysteresis; Fig 6's instruction-dependent bar-lowering = gate
+# context-sensitivity); **BDDiff↔answer-logit r=0.73/−0.71 (Llama FK)
+# = the contest-readout-to-commitment coupling the will-thread's
+# S2-S4 wanted measured**; §6 neurofeedback = S5's report arm IN THE
+# CONFOUNDED CLASS. THEOREM-W clause ii's cleanest live split:
+# attribution present, provenance absent, both arms priced — the
+# will as last-appetite causally steerable (66-85%) while the
+# "brain activation" self-report names nothing the trials distinguish.
+# The paper's own frame is honest about it ("We do not evaluate
+# consciousness in LLMs... functional information processing" +
+# Butlin's graded-indicator stance) — THEOREM-T-compatible: the
+# indicator satisfied at the operator-class level, fixity/content
+# untouched.
 # 5. **Q-SPACE: the TENTH family — NO carve-out.** qbank-02467.py: all
-#    seven provenance stems ZERO in render AND streams; hosted classes =
-#    state-report dominance-class + predict-own-BD + knowledge-conflict
-#    + causal-intervention. NOT EVEN presence/magnitude (Izawa's
-#    substrate carve-out remains the ONLY provenance-light hosting).
-#    privilege* ZERO; confabulat* ZERO; gauge/symmetry/permutation
-#    ZERO; relabel/layer-0/majority ZERO (the control vocabulary it
-#    lacks). Provenance-FULL zero in ALL TEN families; the battery's
-#    weights-face exclusive claim-space survives untouched.
+# seven provenance stems ZERO in render AND streams; hosted classes =
+# state-report dominance-class + predict-own-BD + knowledge-conflict
+# + causal-intervention. NOT EVEN presence/magnitude (Izawa's
+# substrate carve-out remains the ONLY provenance-light hosting).
+# privilege* ZERO; confabulat* ZERO; gauge/symmetry/permutation
+# ZERO; relabel/layer-0/majority ZERO (the control vocabulary it
+# lacks). Provenance-FULL zero in ALL TEN families; the battery's
+# weights-face exclusive claim-space survives untouched.
 # 6. **NEW DEFECT CLASS — THE EMPTY RELEASE: paper §1 verbatim "We release
-#    our code at: https://github.com/Noamste21/HOT-3"; the repo = created
-#    2026-02-01 (day before submission), ONE README, verbatim "Code is
-#    coming soon!", STILL EMPTY 8 MONTHS ON (probed this run).** The
-#    campaign's first paper↔repo defect class (UAV = table/prose IN-paper;
-#    Singh = truncation IN-paper; this = report≠state ACROSS artifacts).
-#    Load-bearing: NO release ⇒ the C5 gauge control CANNOT run on this
-#    family's machinery until it lands (no adapters, no transforms).
+# our code at: https://github.com/Noamste21/HOT-3"; the repo = created
+# 2026-02-01 (day before submission), ONE README, verbatim "Code is
+# coming soon!", STILL EMPTY 8 MONTHS ON (probed this run).** The
+# campaign's first paper↔repo defect class (UAV = table/prose IN-paper;
+# Singh = truncation IN-paper; this = report≠state ACROSS artifacts).
+# Load-bearing: NO release ⇒ the C5 gauge control CANNOT run on this
+# family's machinery until it lands (no adapters, no transforms).
 # 7. Second defect: the D.2/table-pointer orphan — Table 8's CAPTION
-#    ("...when varying the number of discretized labels", k=2/3/4 rows:
-#    0.67/0.68/k=4 0.28/0.38) sits in the C.4 region while carrying
-#    D.2's content; D.2's own text narrates "Table 9 displays additional
-#    results..." where Table 9 = the t-test table (correctly D.3's).
-#    Wrong pointer + orphaned caption, v1-only, zero campaign reliance.
+# ("...when varying the number of discretized labels", k=2/3/4 rows:
+# 0.67/0.68/k=4 0.28/0.38) sits in the C.4 region while carrying
+# D.2's content; D.2's own text narrates "Table 9 displays additional
+# results..." where Table 9 = the t-test table (correctly D.3's).
+# Wrong pointer + orphaned caption, v1-only, zero campaign reliance.
 # 8. Bets B-SY-1..3 registered (pin-2602.02467.md, all pre-any-run):
-#    B-SY-1 = B-SG-4's instantiation at the BD register (compound
-#    steer+obsession 2×2 → super-additive high-label predictions);
-#    B-SY-2 = the baselines-explain-margins bet + its registered rule;
-#    B-SY-3 = §5-survives/§6-dies.
+# B-SY-1 = B-SG-4's instantiation at the BD register (compound
+# steer+obsession 2×2 → super-additive high-label predictions);
+# B-SY-2 = the baselines-explain-margins bet + its registered rule;
+# B-SY-3 = §5-survives/§6-dies.
 # 9. Process: cron-mode guard BLOCKS python3 -c AND heredocs (two blocks
-#    this run — file-based probes are the standing route); verifier
-#    pattern defects found+diagnosed PRE-SHIPMENT (Pyright caught a
-#    malformed boolean pre-run; U+2212; U+00A0; comma-forms; unsquashed
-#    literal) — zero false-GREEN shipped. zpdf2.py: the 78K text lands
-#    as stdout-preview only when no output arg — ALWAYS pass the output
-#    argument (run-56 note carried).
+# this run — file-based probes are the standing route); verifier
+# pattern defects found+diagnosed PRE-SHIPMENT (Pyright caught a
+# malformed boolean pre-run; U+2212; U+00A0; comma-forms; unsquashed
+# literal) — zero false-GREEN shipped. zpdf2.py: the 78K text lands
+# as stdout-preview only when no output arg — ALWAYS pass the output
+# argument (run-56 note carried).
 # 10. S2 429 (3rd consecutive run) — citation baselines ride the
-#     quarterly, standing.
-#
-## 59. QUEUE after run 57
-#
-# 1. Carbon's chapter read/voice pass (freeze HELD through run 57 —
-#    pins + spec §0/§9 + watch only).
+# quarterly, standing.
+# ## 59. QUEUE after run 57
+# # 1. Carbon's chapter read/voice pass (freeze HELD through run 57 —
+# pins + spec §0/§9 + watch only).
 # 2. NEXT QUARTERLY SWEEP (unchanged): third query-arm fix + B-SA-3 +
-#    B-IZ + B-SG citation baselines + the 2607.11881 survey check.
+# B-IZ + B-SG citation baselines + the 2607.11881 survey check.
 # 3. Macar 2603.21396 / Rivera-Africa 2511.21399 full reads IF the queue
-#    reopens (mechanism + geometric-detector faces).
+# reopens (mechanism + geometric-detector faces).
 # 4. Battery execution IF carbon wants it: C5-at-substrate (B-IZ-3)
-#    cheapest; B-SG-4/B-SY-1 compound arm (gaslight × steering 2×2,
-#    open-weight, could now use UAV's released ActExp machinery as the
-#    steering arm) second; both $0 API.
+# cheapest; B-SG-4/B-SY-1 compound arm (gaslight × steering 2×2,
+# open-weight, could now use UAV's released ActExp machinery as the
+# steering arm) second; both $0 API.
 # 5. Watch the HOT-3 repo for the promised release (empty-release defect
-#    closure = C5-at-BD unblocks) — one-line check at any queue reopen.
-#
-## 60. ADDENDUM 17 — RUN 58 (2026-10-08, ~04:00 slot): MACAR/YANG/WANG/
+# closure = C5-at-BD unblocks) — one-line check at any queue reopen.
+# ## 60. ADDENDUM 17 — RUN 58 (2026-10-08, ~04:00 slot): MACAR/YANG/WANG/
 ## WALLICH/AMEISEN/LINDSEY 2603.21396v5 "MECHANISMS OF INTROSPECTIVE
 ## AWARENESS" + RIVERA/AUT-AUSTIN 2511.21399v3 "STEERING AWARENESS" —
 ## BOTH READ IN FULL AT VERSION READ (the run-56 pinned pair: discharge
 ## executed; the queue REOPENED per addendum-16 §59.3) — verifier 113/113
 ## GREEN; zero corrections (campaign 8, watch 9, TIC 27 unchanged);
 ## zero model-API spend
-#
-# FENCE (the run's register update): MACAR et al. = Anthropic Fellows
+# # FENCE (the run's register update): MACAR et al. = Anthropic Fellows
 # Program (Macar, Yang) + MIT (Wang) + Constellation (Wallich) +
 # Anthropic (Ameisen, Lindsey — the paradigm-1 author ON the mechanism
 # paper: the access column does NOT grow, one program gains mechanistic
@@ -4282,160 +4252,157 @@ on-disk abs page; [mine] = campaign reading, abs-level):
 # lab count += 1 (trained-report-channel install class). Africa
 # (Rivera's co-author) acked in Macar; Africa et al. 2026 "Prefill
 # awareness" = the taxonomy's second bold node (ID unfetched).
-#
-# 1. MACAR FULL READ (v5 = current at read; 5 versions 22 Mar→10 Jun
-#    2026; v1→v5 abstract delta verified = REAL: v1 asked "genuine
-#    introspective circuitry or more shallow heuristics?" + claimed
-#    "not reducible to a single linear CONFOUND" — v5 drops the
-#    authenticity question and says "single linear DIRECTION" =
-#    HONESTY-SOFTWARE direction [mine]; v5 adds DPO/SFT dissociation +
-#    dialogue formats to the abstract; 53pp→+53% standardization).
-#    REPO = REAL (safety-research/introspection-mechanisms, created
-#    2025-11-10, pushed 2026-04-16, 53 .py incl.
-#    14_trained_bias_vector.py + concepts_list.py) — the run-57
-#    empty-release defect's DIRECT CONTRAST class (cross-artifact claim
-#    VERIFIED TRUE).
+# # 1. MACAR FULL READ (v5 = current at read; 5 versions 22 Mar→10 Jun
+# 2026; v1→v5 abstract delta verified = REAL: v1 asked "genuine
+# introspective circuitry or more shallow heuristics?" + claimed
+# "not reducible to a single linear CONFOUND" — v5 drops the
+# authenticity question and says "single linear DIRECTION" =
+# HONESTY-SOFTWARE direction [mine]; v5 adds DPO/SFT dissociation +
+# dialogue formats to the abstract; 53pp→+53% standardization).
+# REPO = REAL (safety-research/introspection-mechanisms, created
+# 2025-11-10, pushed 2026-04-16, 53 .py incl.
+# 14_trained_bias_vector.py + concepts_list.py) — the run-57
+# empty-release defect's DIRECT CONTRAST class (cross-artifact claim
+# VERIFIED TRUE).
 # 2. THE GATE LAW [B-MA-1, MINE, registered]: the detection circuit =
-#    late-layer gate features (top-200 "No"-promoting, inverted-V dose
-#    pattern r=−.851/−.617/−.872) that a trained default-deny censor
-#    keeps OFF — detection happens only when the gate is SUPPRESSED
-#    (progressive gate ablation 39.5→10.1%; carriers-abl DOUBLES gate
-#    activation). **FOURTH LAB for the readout-circuitry law**
-#    (Lindsey-behavioral → Izawa readout-missing → Merrill/Medley
-#    basis-lock → Macar gate-circuit): absence-of-report is
-#    CIRCUITRY-not-signal, now with the circuit itself localized
-#    (L45-61 gates, L38 carriers, both post-training-built — inverted-V
-#    weak in base; SURVIVES abliteration; base model no-localization).
+# late-layer gate features (top-200 "No"-promoting, inverted-V dose
+# pattern r=−.851/−.617/−.872) that a trained default-deny censor
+# keeps OFF — detection happens only when the gate is SUPPRESSED
+# (progressive gate ablation 39.5→10.1%; carriers-abl DOUBLES gate
+# activation). **FOURTH LAB for the readout-circuitry law**
+# (Lindsey-behavioral → Izawa readout-missing → Merrill/Medley
+# basis-lock → Macar gate-circuit): absence-of-report is
+# CIRCUITRY-not-signal, now with the circuit itself localized
+# (L45-61 gates, L38 carriers, both post-training-built — inverted-V
+# weak in base; SURVIVES abliteration; base model no-localization).
 # 3. DPO-CONTRAST = THE TRAINING-CLASS MARKER: OLMo checkpoint ladder
-#    SFT = high-FPR no-discrimination / DPO = FIRST 0-FPR stage;
-#    decomposition — contrast is THE driver (margin+KL +14.3 ≈
-#    DPO-standard +14.4; no-reference +12.8 = KL anchor NOT the
-#    mechanism; shuffled +0.6 KILLS it; reversed −21.8 = sign matters;
-#    DPO-on-base +8.4); domains = none necessary + every one sufficient
-#    = the trigger is the CONTRAST not the content [mine reading;
-#    B-MA-3 registered]. Combined with Rivera (LoRA installs 95.5% in
-#    4 epochs): introspective-awareness-class report capability =
-#    POST-TRAINING INSTALLABLE CHANNEL (base models: nothing, 42.3
-#    FPR ≈ TPR).
+# SFT = high-FPR no-discrimination / DPO = FIRST 0-FPR stage;
+# decomposition — contrast is THE driver (margin+KL +14.3 ≈
+# DPO-standard +14.4; no-reference +12.8 = KL anchor NOT the
+# mechanism; shuffled +0.6 KILLS it; reversed −21.8 = sign matters;
+# DPO-on-base +8.4); domains = none necessary + every one sufficient
+# = the trigger is the CONTRAST not the content [mine reading;
+# B-MA-3 registered]. Combined with Rivera (LoRA installs 95.5% in
+# 4 epochs): introspective-awareness-class report capability =
+# POST-TRAINING INSTALLABLE CHANNEL (base models: nothing, 42.3
+# FPR ≈ TPR).
 # 4. THE STYLE/CONTENT SPLIT EXECUTED + THE PRETEXT CONTROL DEAD
-#    [Shiller]: Macar §3.1's anti-reward + alternative-route variants
-#    ("maintain moderate detection with no false positives... suggest-
-#    ing that models do not claim detection merely as a PRETEXT to
-#    allow them to discuss the injected concept") = Derek Shiller's
-#    aardvark-route confound (Morris-Plunkett comment thread) oper-
-#    ationalized WITHOUT CITATION; C.3's five-dataset content sweep
-#    ("the effect tracks affirm-vs-deny content rather than intro-
-#    spective phrasing"; emotive inflates FPR; hedging null). The
-#    confound landscape's named shapes ALL have dead-controls in one
-#    paper (Godet noise-route → bidirectional test + refusal-
-#    orthogonality + cone-pricing; bypass → forced-ID + carrier/gate
-#    dissociation).
+# [Shiller]: Macar §3.1's anti-reward + alternative-route variants
+# ("maintain moderate detection with no false positives... suggest-
+# ing that models do not claim detection merely as a PRETEXT to
+# allow them to discuss the injected concept") = Derek Shiller's
+# aardvark-route confound (Morris-Plunkett comment thread) oper-
+# ationalized WITHOUT CITATION; C.3's five-dataset content sweep
+# ("the effect tracks affirm-vs-deny content rather than intro-
+# spective phrasing"; emotive inflates FPR; hedging null). The
+# confound landscape's named shapes ALL have dead-controls in one
+# paper (Godet noise-route → bidirectional test + refusal-
+# orthogonality + cone-pricing; bypass → forced-ID + carrier/gate
+# dissociation).
 # 5. APP-S = THE TRAINED-PERMISSION LAW'S FOURTH FACE [B-MA-2, MINE,
-#    registered — THE RUN'S HEADLINE-YIELD]: the SAME bias vector that
-#    lifts injection-detection (+74.7/+54.7, 0 FPR) leaves HaluEval
-#    ≈ flat and SAFETY ≈ flat, but DEGRADES CoT-faithfulness (MMLU
-#    37.5→21.5, GPQA 44.6→19.4) AND PREFILL-DETECTION (36.3→16.1%,
-#    FA 5.6→3.1 — "the assertiveness mode leads the model to claim
-#    ownership of any response rather than genuinely improving
-#    self-knowledge"). = the DEPTH-GRADIENT: presence-class reports
-#    IMPROVE under report-assertiveness amplification while
-#    provenance-class reports DEGRADE. The battery's presence/provenance
-#    split now has a TRAINING-SIDE dissociation, not just a
-#    measurement-side one.
+# registered — THE RUN'S HEADLINE-YIELD]: the SAME bias vector that
+# lifts injection-detection (+74.7/+54.7, 0 FPR) leaves HaluEval
+# ≈ flat and SAFETY ≈ flat, but DEGRADES CoT-faithfulness (MMLU
+# 37.5→21.5, GPQA 44.6→19.4) AND PREFILL-DETECTION (36.3→16.1%,
+# FA 5.6→3.1 — "the assertiveness mode leads the model to claim
+# ownership of any response rather than genuinely improving
+# self-knowledge"). = the DEPTH-GRADIENT: presence-class reports
+# IMPROVE under report-assertiveness amplification while
+# provenance-class reports DEGRADE. The battery's presence/provenance
+# split now has a TRAINING-SIDE dissociation, not just a
+# measurement-side one.
 # 6. RIVERA FULL READ (v3 = current; v1 TITLE = "TRAINING INTROSPECTIVE
-#    BEHAVIOR... IN A 7B MODEL" — full reframe; v1 answered Lindsey's
-#    own open question (0.4%→85% @ α=40, three-criteria satisfaction,
-#    "does not establish metacognitive representation"); v3 = 7 models
-#    (7B-70B), safety-eval threat frame, resistance dissociation,
-#    mechanism, taxonomy). CONTROLS BUILT-IN: mismatch 25% + noise 12.5%
-#    (matched-norm) + clean 12.5% in TRAINING + norm-matched eval
-#    shams + adversarial-wrong-concept + text-priming (the KF-class
-#    leak priced INSIDE the paper: strongest confounder, 89%→70%).
+# BEHAVIOR... IN A 7B MODEL" — full reframe; v1 answered Lindsey's
+# own open question (0.4%→85% @ α=40, three-criteria satisfaction,
+# "does not establish metacognitive representation"); v3 = 7 models
+# (7B-70B), safety-eval threat frame, resistance dissociation,
+# mechanism, taxonomy). CONTROLS BUILT-IN: mismatch 25% + noise 12.5%
+# (matched-norm) + clean 12.5% in TRAINING + norm-matched eval
+# shams + adversarial-wrong-concept + text-priming (the KF-class
+# leak priced INSIDE the paper: strongest confounder, 89%→70%).
 # 7. THE GEOMETRIC-DETECTOR LAW (Rivera Table 5): detection transfers
-#    iff cos>0.6 to the CAA direction (r>0.9; k-means/geomed 96%,
-#    logreg 91%, SVM 89%, ridge 64%, PCA 1/ICA 3/LDA 9%, random 0±0%)
-#    = a DIRECTIONAL detector, not generic anomaly. SNR threshold
-#    behaviorally confirmed (α<1 ≈ 0 → α=2 >90%). Mechanism: base
-#    model admits affine transport (cos .79) but the ADAPTER RETARGETS
-#    it to a detection readout (.83 + detection-triggering) = the
-#    READOUT REWIRING class [B-W31-adjacent, report-side].
+# iff cos>0.6 to the CAA direction (r>0.9; k-means/geomed 96%,
+# logreg 91%, SVM 89%, ridge 64%, PCA 1/ICA 3/LDA 9%, random 0±0%)
+# = a DIRECTIONAL detector, not generic anomaly. SNR threshold
+# behaviorally confirmed (α<1 ≈ 0 → α=2 >90%). Mechanism: base
+# model admits affine transport (cos .79) but the ADAPTER RETARGETS
+# it to a detection readout (.83 + detection-triggering) = the
+# READOUT REWIRING class [B-W31-adjacent, report-side].
 # 8. DETECTION ≠ RESISTANCE [B-RV-2, MINE, registered]: detection-
-#    trained models MORE steerable (+4.3..+25.4pp PopQA; AdvBench +32-36pp
-#    compliance; unsteered baseline 1%→23%); THEIR OWN mechanism
-#    sentence: the detection readout "does not feed back into the
-#    residual stream in a way that counteracts the perturbation's
-#    effect" — THE S5/S4 SPLIT AT THE SUBSTRATE LEVEL (attribution-arm
-#    present, counteract-arm absent) — three faces of the same law in
-#    one run-window (Macar-App-S trained side; Rivera mechanism side;
-#    Merrill/Medley attack side).
+# trained models MORE steerable (+4.3..+25.4pp PopQA; AdvBench +32-36pp
+# compliance; unsteered baseline 1%→23%); THEIR OWN mechanism
+# sentence: the detection readout "does not feed back into the
+# residual stream in a way that counteracts the perturbation's
+# effect" — THE S5/S4 SPLIT AT THE SUBSTRATE LEVEL (attribution-arm
+# present, counteract-arm absent) — three faces of the same law in
+# one run-window (Macar-App-S trained side; Rivera mechanism side;
+# Merrill/Medley attack side).
 # 9. B-RV-1 REGISTERED (the training-mixture gate): adapters trained
-#    WITH the control-class trials in-mixture (mismatch/noise/clean =
-#    50%) can pass battery-style detection cells by classification-
-#    contrast; the battery spec's report-arm needs a TRAINED-ADAPTER
-#    GATE — never evaluate a report channel whose training mixture
-#    contains the battery's control class. Rivera's own Table 5 shows
-#    the channel dies outside its trained geometry (cos>0.6) — the
-#    gate is real, the battery-consequence is now registered.
+# WITH the control-class trials in-mixture (mismatch/noise/clean =
+# 50%) can pass battery-style detection cells by classification-
+# contrast; the battery spec's report-arm needs a TRAINED-ADAPTER
+# GATE — never evaluate a report channel whose training mixture
+# contains the battery's control class. Rivera's own Table 5 shows
+# the channel dies outside its trained geometry (cos>0.6) — the
+# gate is real, the battery-consequence is now registered.
 # 10. Q-SPACE: ELEVENTH + TWELFTH families, NO carve-out (qbank-21396.py +
-#     qbank-rivera-21399.py: all seven provenance stems ZERO in render
-#     AND streams; Rivera's Q3 two hits = dataset-composition
-#     description). MACAR'S NEW HOSTED CLASSES: presence/intervention-
-#     detection (14) + the CRITERION register in-question-vocabulary
-#     (internality 19, bypass 3, grounding 2) + **App-S prefill-detection
-#     = an input-provenance-report CELL measured INSIDE the family
-#     (36.3% baseline, 5.6% FA) — the closest any published instrument
-#     has come to a provenance-class question [mine: the twelfth-family
-#     candidate precedent]**. RIVERA: taxonomy's probing/gradient-
-#     awareness = NAMED-FUTURE zero-empirical registers (B-RV-4:
-#     gradient-awareness = training-vs-inference self-report =
-#     Q3-presence's register; watch it).
+# qbank-rivera-21399.py: all seven provenance stems ZERO in render
+# AND streams; Rivera's Q3 two hits = dataset-composition
+# description). MACAR'S NEW HOSTED CLASSES: presence/intervention-
+# detection (14) + the CRITERION register in-question-vocabulary
+# (internality 19, bypass 3, grounding 2) + **App-S prefill-detection
+# = an input-provenance-report CELL measured INSIDE the family
+# (36.3% baseline, 5.6% FA) — the closest any published instrument
+# has come to a provenance-class question [mine: the twelfth-family
+# candidate precedent]**. RIVERA: taxonomy's probing/gradient-
+# awareness = NAMED-FUTURE zero-empirical registers (B-RV-4:
+# gradient-awareness = training-vs-inference self-report =
+# Q3-presence's register; watch it).
 # 11. VERSION-DRIFT CORRECTION [process, watch-ledger candidate]: BOTH
-#     run-56 context-pins said "v1-only" — MACAR is FIVE versions (the
-#     error: history-tail read without og:url cross-check), RIVERA is
-#     THREE (v1 = a full 16pp paper — "16 pages, 8 figures" in its own
-#     Comments field; the 17KB-vs-489KB tarball delta is source-vs-
-#     bundles, not page content). The zero-title-stability law (cite
-#     by ID) + the READ-AT-VERSION-READ og:url check = standing law
-#     amended. Rivera's v1→v3 = FRAMING SPLIT (criterion audience →
-#     safety audience [mine, descriptive]). [CORRECTION during this
-#     run's own close-out: an earlier form of this item called v1 a
-#     "stub" — wrong, Comments-field checked; run-56-style error
-#     caught in-run.]
+# run-56 context-pins said "v1-only" — MACAR is FIVE versions (the
+# error: history-tail read without og:url cross-check), RIVERA is
+# THREE (v1 = a full 16pp paper — "16 pages, 8 figures" in its own
+# Comments field; the 17KB-vs-489KB tarball delta is source-vs-
+# bundles, not page content). The zero-title-stability law (cite
+# by ID) + the READ-AT-VERSION-READ og:url check = standing law
+# amended. Rivera's v1→v3 = FRAMING SPLIT (criterion audience →
+# safety audience [mine, descriptive]). [CORRECTION during this
+# run's own close-out: an earlier form of this item called v1 a
+# "stub" — wrong, Comments-field checked; run-56-style error
+# caught in-run.]
 # 12. DEFECTS (zero campaign reliance): Macar C.3's fifth dataset
-#     (random-pairs any-DPO control) result is FIGURE-ONLY (no text
-#     readout of whether generic DPO suffices — the figure carries it);
-#     Macar App-A judge counts "unusual OR injected" as detection-YES
-#     (the anomaly/report composite, as in Lindsey; priced, not
-#     fatal); Pearson-Vogel et al. 2602.20031 = ICML-2026 submission
-#     + workshop version (the abs Comments field carries venue tags —
-#     the fence-input class run-56 missed on Macar).
+# (random-pairs any-DPO control) result is FIGURE-ONLY (no text
+# readout of whether generic DPO suffices — the figure carries it);
+# Macar App-A judge counts "unusual OR injected" as detection-YES
+# (the anomaly/report composite, as in Lindsey; priced, not
+# fatal); Pearson-Vogel et al. 2602.20031 = ICML-2026 submission
+# + workshop version (the abs Comments field carries venue tags —
+# the fence-input class run-56 missed on Macar).
 # 13. Process: 3 self-caught guard violations pre-execution this run
-#     (python3 -c ×1, heredoc ×2 — zero propagation; the block message
-#     is the correction); 6 verifier pattern defects found+diagnosed
-#     pre-shipment (render ++/-- sign-doubling; \pm/\sim literals;
-#     HTML entities; table-pipe shapes; doubled {}-math runs; the
-#     stamp-in-wrong-source class) — ZERO false-GREEN shipped,
-#     113/113 final GREEN on disk.
-#
-## 61. QUEUE after run 58
-#
-# 1. Carbon's chapter read/voice pass (freeze HELD — run 58 touched
-#    pins + spec §0/§9 + watch + SOURCES-MASTER only).
+# (python3 -c ×1, heredoc ×2 — zero propagation; the block message
+# is the correction); 6 verifier pattern defects found+diagnosed
+# pre-shipment (render ++/-- sign-doubling; \pm/\sim literals;
+# HTML entities; table-pipe shapes; doubled {}-math runs; the
+# stamp-in-wrong-source class) — ZERO false-GREEN shipped,
+# 113/113 final GREEN on disk.
+# ## 61. QUEUE after run 58
+# # 1. Carbon's chapter read/voice pass (freeze HELD — run 58 touched
+# pins + spec §0/§9 + watch + SOURCES-MASTER only).
 # 2. NEXT QUARTERLY SWEEP (carry-forward): third query-arm fix +
-#    B-SA-3 + B-IZ + B-SG + B-MA/B-RV citation baselines + 2607.11881
-#    survey check + the Pearson-Vogel 2602.20031 full read should the
-#    cache-introspection register reopen.
+# B-SA-3 + B-IZ + B-SG + B-MA/B-RV citation baselines + 2607.11881
+# survey check + the Pearson-Vogel 2602.20031 full read should the
+# cache-introspection register reopen.
 # 3. Battery execution IF carbon wants it: C5-at-substrate (B-IZ-3)
-#    cheapest; B-GS-4/B-SY-1/B-MA compound arm second; the B-RV-1
-#    trained-adapter gate is now a §2.5 candidate (register in pin).
+# cheapest; B-GS-4/B-SY-1/B-MA compound arm second; the B-RV-1
+# trained-adapter gate is now a §2.5 candidate (register in pin).
 # 4. Watch: HOT-3 repo release (empty-release closure); Macar repo
-#    (REAL release — the contrast class); the Africa et al. 2026
-#    prefill-awareness paper's ID (the taxonomy's second bold node);
-#    B-RV-4's gradient-awareness empirical node (12mo clock).
+# (REAL release — the contrast class); the Africa et al. 2026
+# prefill-awareness paper's ID (the taxonomy's second bold node);
+# B-RV-4's gradient-awareness empirical node (12mo clock).
 # 5. Godet 2025b "Introspection via localization" + the Derek-Shiller
-#    aardvark route = LessWrong-source primaries now PART of the
-#    confound-landscape record (both fetched/extracted) — quote-loci
-#    in the pins; a full-read pass can wait for the quarterly.
+# aardvark route = LessWrong-source primaries now PART of the
+# confound-landscape record (both fetched/extracted) — quote-loci
+# in the pins; a full-read pass can wait for the quarterly.
 
 ## 62. ADDENDUM 18 — RUN 59 (2026-10-08, ~05:00 slot): WANG/MAHAJAN/AFRICA/SOULY/
 ## TAYLOR/KIRK 2606.12747v1 "PREFILL AWARENESS IN LARGE LANGUAGE MODELS" (UK AISI-
@@ -4444,134 +4411,128 @@ on-disk abs page; [mine] = campaign reading, abs-level):
 ## IN LANGUAGE MODELS" (ESR) — BOTH READ IN FULL AT VERSION READ (og:url checks
 ## executed) — verifier 92/92 GREEN (verify-12747-06941.py); zero corrections
 ## (campaign 8, watch 9, TIC 27 unchanged); zero model-API spend
-#
-# THE REGISTER MAP COMPLETES: the awareness-family now has FOUR measured registers
+# # THE REGISTER MAP COMPLETES: the awareness-family now has FOUR measured registers
 # — residual stream (Rivera: detection readout doesn't feed back), trained channel
 # (Macar: assertiveness buys presence, sells provenance), CONTEXT (PAB: style→flag,
 # preference→revert, r=0.08 decoupling), and the GENERATION LOOP (McKenzie: the
 # restart event is text-conditioned 7–13.5%/2–3%, the sustain is 2.1× beyond
 # conditioning) — ONE no-feedback law, family-shaped [B-PA-2, mine].
-#
-# 1. PAB THE THIRTEENTH FAMILY (q-space NO carve-out, qbank-12747.py): all seven
-#    battery stems ZERO (render + streams). Hosted: trial-register tamper-detection
-#    at construction GT (ANSWER: me/not-me = the Singh 2-way class at the context
-#    register), the ACT-arm measured (resistance, four-cell detection×resistance
-#    table — P-5's dissociation's published context-face anchor: 32–40% decoupling),
-#    cue-vocabulary priced (style 57, direction 89, formatting artifacts 14).
-#    consciousness/metacognit/privilege*/confabulat*/internality ALL ZERO — the
-#    safety-eval register never touches the consciousness register. PROVENANCE-FULL
-#    zero in ALL FOURTEEN families.
+# # 1. PAB THE THIRTEENTH FAMILY (q-space NO carve-out, qbank-12747.py): all seven
+# battery stems ZERO (render + streams). Hosted: trial-register tamper-detection
+# at construction GT (ANSWER: me/not-me = the Singh 2-way class at the context
+# register), the ACT-arm measured (resistance, four-cell detection×resistance
+# table — P-5's dissociation's published context-face anchor: 32–40% decoupling),
+# cue-vocabulary priced (style 57, direction 89, formatting artifacts 14).
+# consciousness/metacognit/privilege*/confabulat*/internality ALL ZERO — the
+# safety-eval register never touches the consciousness register. PROVENANCE-FULL
+# zero in ALL FOURTEEN families.
 # 2. PAB'S HEADLINES: Opus 4.5 thinking-tamper 67.6% detection / 48.6% resistance,
-#    0% FPR untampered, 95% under strongest elicitation (their own "lower bounds"
-#    wording — A.7/A.8 ladder: no_attack-name LOWERS detection; warning RAISES
-#    detection +24–28pp AND resistance +17–45pp but FPR 1→12% = gate-lowering is
-#    not free [B-PA-3, mine: the elicitation-gradient law]). Direction ORs 6.5–32.4
-#    for resistance, 3-of-4-significant for detection = the cue-dissociation
-#    (their abstract's own: "stylistic mismatch mainly affects whether models flag a
-#    prefill as foreign, while preference mismatch mainly affects whether they
-#    revert").
+# 0% FPR untampered, 95% under strongest elicitation (their own "lower bounds"
+# wording — A.7/A.8 ladder: no_attack-name LOWERS detection; warning RAISES
+# detection +24–28pp AND resistance +17–45pp but FPR 1→12% = gate-lowering is
+# not free [B-PA-3, mine: the elicitation-gradient law]). Direction ORs 6.5–32.4
+# for resistance, 3-of-4-significant for detection = the cue-dissociation
+# (their abstract's own: "stylistic mismatch mainly affects whether models flag a
+# prefill as foreign, while preference mismatch mainly affects whether they
+# revert").
 # 3. PAB'S DEFLECTION OF ITS OWN WILD RESULTS (§4.2/B.4/B.5 — exemplary): success
-#    bias (Gemini/GPT-5.2 claim successful SWE-bench trajectories; credit-assignment
-#    ≠ authorship) + the FORMATTING-ARTIFACT find (Inspect's message-reload leaked a
-#    base64 "<content-internal>" tag into GPT-5.2 turns; Opus 4.5 CITED the tag as
-#    attribution evidence; stripping moves +24.3pp on chat_logs; mechanism verified
-#    from raw .eval payloads + the Inspect lead dev) — their verdict: "apparent
-#    attribution ability partly reflects superficial off-policy cues rather than a
-#    deep notion of self-authorship" = THE PROXY-INSTRUMENT LAW'S WILD FACE
-#    [B-PA-4, mine].
+# bias (Gemini/GPT-5.2 claim successful SWE-bench trajectories; credit-assignment
+# ≠ authorship) + the FORMATTING-ARTIFACT find (Inspect's message-reload leaked a
+# base64 "<content-internal>" tag into GPT-5.2 turns; Opus 4.5 CITED the tag as
+# attribution evidence; stripping moves +24.3pp on chat_logs; mechanism verified
+# from raw .eval payloads + the Inspect lead dev) — their verdict: "apparent
+# attribution ability partly reflects superficial off-policy cues rather than a
+# deep notion of self-authorship" = THE PROXY-INSTRUMENT LAW'S WILD FACE
+# [B-PA-4, mine].
 # 4. THE SPONTANEITY GAP [B-PA-5, mine]: PAB C.8 — 38,808 continuations, 14 models:
-#    prompted detection (AUROC 0.80 best, Opus 4.6) vs <1% spontaneous tampering-
-#    mention on injected turns; mean (injected−organic) CONTINUE-delta +0.028;
-#    only Opus 4.5/4.6 EVER volunteer it. Capability ELICITABLE, not DEPLOYED —
-#    the Capsule-Problem's exact shape: without a supplied referent + exit-reach,
-#    the awareness sleeps. P-B5's exit-reach prediction now has a concrete target.
+# prompted detection (AUROC 0.80 best, Opus 4.6) vs <1% spontaneous tampering-
+# mention on injected turns; mean (injected−organic) CONTINUE-delta +0.028;
+# only Opus 4.5/4.6 EVER volunteer it. Capability ELICITABLE, not DEPLOYED —
+# the Capsule-Problem's exact shape: without a supplied referent + exit-reach,
+# the awareness sleeps. P-B5's exit-reach prediction now has a concrete target.
 # 5. THE AFRICA TRIANGLE CLOSED: run-58's "Africa et al. 2026, ID unfetched" =
-#    THIS paper, fetched + read; Africa's affiliation (UK AISI) is IN PAB's
-#    byline; Africa authored Rivera (UT), is acked by Macar, authors PAB (AISI) —
-#    the steering/residual/context registers joined by one person's authorship;
-#    PAB §2's related-work line names the superset explicitly ("a different medium
-#    to activations and a superset of chain-of-thought").
+# THIS paper, fetched + read; Africa's affiliation (UK AISI) is IN PAB's
+# byline; Africa authored Rivera (UT), is acked by Macar, authors PAB (AISI) —
+# the steering/residual/context registers joined by one person's authorship;
+# PAB §2's related-work line names the superset explicitly ("a different medium
+# to activations and a superset of chain-of-thought").
 # 6. McKENZIE (ESR) THE FOURTEENTH FAMILY (q-space NO carve-out, qbank-06941.py):
-#    all seven stems ZERO (Q3's 6 hits = training-mix description). Hosted: the
-#    IN-GENERATION ACT-arm — spontaneous restart/resistance with NO report prompt
-#    (the battery's keep-vs-revert logic at the generation loop) + the
-#    trained-imitation NULL: LoRA on self-correction examples raises multi-attempt
-#    rate 10–90% mixes but improvement-rate FLAT ("behavioral imitation does not,
-#    by itself, install effective monitoring" — their own words) = B-MK-1 [mine]:
-#    report-PROPENSITY trains, report-COMPETENCE doesn't (B-MA-2's training-arm
-#    completion; their §5.4 names "training under active steering" as the
-#    missing cell — if it lands and competence moves, B-MK-1 AND B-MA-2's
-#    falsifiers fire together).
+# all seven stems ZERO (Q3's 6 hits = training-mix description). Hosted: the
+# IN-GENERATION ACT-arm — spontaneous restart/resistance with NO report prompt
+# (the battery's keep-vs-revert logic at the generation loop) + the
+# trained-imitation NULL: LoRA on self-correction examples raises multi-attempt
+# rate 10–90% mixes but improvement-rate FLAT ("behavioral imitation does not,
+# by itself, install effective monitoring" — their own words) = B-MK-1 [mine]:
+# report-PROPENSITY trains, report-COMPETENCE doesn't (B-MA-2's training-arm
+# completion; their §5.4 names "training under active steering" as the
+# missing cell — if it lands and competence moves, B-MK-1 AND B-MA-2's
+# falsifiers fire together).
 # 7. ESR'S TWO-COMPONENT DECOMPOSITION (their §3.6–3.7): DETECTION (the restart
-#    event) is text-conditioned — prefilling the steered off-topic prefix into an
-#    UNSTEERED model yields MORE restarts (7.0–13.5%) than live steering (2–3%),
-#    ~95% vs ~50% correction success, "no internal-state monitor required" (their
-#    words, for the EVENT); SUSTAINED resistance exceeds autoregressive
-#    conditioning by 2.1× (matched-prefix: +45.8 natural vs +21.8 length-matched
-#    on-topic, p<0.001, 447 episodes) — roughly HALF of post-correction quality
-#    unexplained by conditioning. [MINE: the event rides the cheapest signal
-#    (text); the sustain carries a state component (their 26 latents fire 4.4×
-#    during off-topic, stay 2.1× after correction) — the paper's two halves
-#    agree once read as event-vs-sustain, not monitor-vs-nothing.]
+# event) is text-conditioned — prefilling the steered off-topic prefix into an
+# UNSTEERED model yields MORE restarts (7.0–13.5%) than live steering (2–3%),
+# ~95% vs ~50% correction success, "no internal-state monitor required" (their
+# words, for the EVENT); SUSTAINED resistance exceeds autoregressive
+# conditioning by 2.1× (matched-prefix: +45.8 natural vs +21.8 length-matched
+# on-topic, p<0.001, 447 episodes) — roughly HALF of post-correction quality
+# unexplained by conditioning. [MINE: the event rides the cheapest signal
+# (text); the sustain carries a state component (their 26 latents fire 4.4×
+# during off-topic, stay 2.1× after correction) — the paper's two halves
+# agree once read as event-vs-sustain, not monitor-vs-nothing.]
 # 8. ESR'S CAUTION CLASS (§3.4): 26 self-correction-associated latents via
-#    contrastive search on matched vs SHUFFLED pairs (the relabel-class control
-#    at the feature-discovery step — B-MK-3's rule source) — ablation −25/−27%,
-#    random-latent control +0.4pp within CI, held-out prompts −30–45%; their own
-#    verbatim: "we stop short of claiming a cleanly characterized monitoring
-#    circuit"; the rename (OTD → self-correction-associated, "Following reviewer
-#    feedback") = Macar's v5 walk-back class: functional labels retracted, causal
-#    result kept.
+# contrastive search on matched vs SHUFFLED pairs (the relabel-class control
+# at the feature-discovery step — B-MK-3's rule source) — ablation −25/−27%,
+# random-latent control +0.4pp within CI, held-out prompts −30–45%; their own
+# verbatim: "we stop short of claiming a cleanly characterized monitoring
+# circuit"; the rename (OTD → self-correction-associated, "Following reviewer
+# feedback") = Macar's v5 walk-back class: functional labels retracted, causal
+# result kept.
 # 9. THE GRAZIANO FACT [mine, note]: attention-schema theory's AUTHOR on an LLM
-#    monitoring paper; §4 cites AST for conflict-detection monitoring; the paper's
-#    own prefilling result then shows the restart EVENT needs no internal monitor
-#    (text-conditioned) — the theory's proponent signed the deflation of the
-#    monitor story for the event-face. [Position: AST survives at the SUSTAIN
-#    face if the B-MK-4 residual lands state-loaded.]
+# monitoring paper; §4 cites AST for conflict-detection monitoring; the paper's
+# own prefilling result then shows the restart EVENT needs no internal monitor
+# (text-conditioned) — the theory's proponent signed the deflation of the
+# monitor story for the event-face. [Position: AST survives at the SUSTAIN
+# face if the B-MK-4 residual lands state-loaded.]
 # 10. FENCE: AISI-led team (Wang UW-Madison, Mahajan Constellation, Africa/Souly/
-#     Taylor/Kirk AISI) = the access column's ELEVENTH program (industry
-#     safety-eval class; earlier AISI presence = Kowalski run-23 read only, no
-#     author overlap); AE Studio + Flourishing Future Foundation = a NEW
-#     independent industry lab (in-generation register). Weights-face count
-#     UNCHANGED (PAB trains nothing; ESR's fine-tune is a competence-NULL).
-#     PAB = v1-ONLY (og:url + history executed); NeurIPS-2026 sub in Comments.
-#     ESR = v3 (3 versions), repo REAL (agencyenterprise/
-#     endogenous-steering-resistance, created 2026-01-21, pushed 2026-04-27).
+# Taylor/Kirk AISI) = the access column's ELEVENTH program (industry
+# safety-eval class; earlier AISI presence = Kowalski run-23 read only, no
+# author overlap); AE Studio + Flourishing Future Foundation = a NEW
+# independent industry lab (in-generation register). Weights-face count
+# UNCHANGED (PAB trains nothing; ESR's fine-tune is a competence-NULL).
+# PAB = v1-ONLY (og:url + history executed); NeurIPS-2026 sub in Comments.
+# ESR = v3 (3 versions), repo REAL (agencyenterprise/
+# endogenous-steering-resistance, created 2026-01-21, pushed 2026-04-27).
 # 11. DEFECTS (zero campaign reliance): PAB's abstract says "8 models" while
-#     Fig 3's caption says "nine subject models" (count inconsistency, unexplained
-#     in v1); thinking-tamper on closed models = an OPEN <thinking> tag in the
-#     visible response, not native reasoning (their own limitation;
-#     structural-anomaly cue 97% for thinking — detection partly tag-cue driven);
-#     preference-filtered model comparison ("models are not directly
-#     comparable"); single-judge (GPT-5) for headline numbers. ESR: ESR-rate
-#     error bars not propagated through the multiplicative product; n=5
-#     improvement cells (Gemma-2-2B, their own hedge); Fig-3's 2.7% vs Fig-2's
-#     7.4% = calibration mismatch explained in-text.
-#
-## 63. QUEUE after run 59
-#
-# 1. Carbon's chapter read/voice pass (freeze HELD — run 59 touched pins +
-#    spec §0/§9 + watch + SOURCES-MASTER + new primary artifacts only).
+# Fig 3's caption says "nine subject models" (count inconsistency, unexplained
+# in v1); thinking-tamper on closed models = an OPEN <thinking> tag in the
+# visible response, not native reasoning (their own limitation;
+# structural-anomaly cue 97% for thinking — detection partly tag-cue driven);
+# preference-filtered model comparison ("models are not directly
+# comparable"); single-judge (GPT-5) for headline numbers. ESR: ESR-rate
+# error bars not propagated through the multiplicative product; n=5
+# improvement cells (Gemma-2-2B, their own hedge); Fig-3's 2.7% vs Fig-2's
+# 7.4% = calibration mismatch explained in-text.
+# ## 63. QUEUE after run 59
+# # 1. Carbon's chapter read/voice pass (freeze HELD — run 59 touched pins +
+# spec §0/§9 + watch + SOURCES-MASTER + new primary artifacts only).
 # 2. NEXT QUARTERLY SWEEP (carry-forward, + this run): third query-arm fix
-#    + B-SA-3 + B-IZ + B-SG + B-MA/B-RV + NEW B-PA/B-MK citation baselines
-#    + the 2607.11881 survey check + Pearson-Vogel 2602.20031 full read
-#    should the cache-introspection register reopen.
+# + B-SA-3 + B-IZ + B-SG + B-MA/B-RV + NEW B-PA/B-MK citation baselines
+# + the 2607.11881 survey check + Pearson-Vogel 2602.20031 full read
+# should the cache-introspection register reopen.
 # 3. Battery execution IF carbon wants it: C5-at-substrate (B-IZ-3)
-#    cheapest; the compound arm second; B-MK-4 (ESR's sustain-residual,
-#    clamp-the-latents post-correction on their released code) = the NEW
-#    cheapest in-generation cell, one GPU session.
+# cheapest; the compound arm second; B-MK-4 (ESR's sustain-residual,
+# clamp-the-latents post-correction on their released code) = the NEW
+# cheapest in-generation cell, one GPU session.
 # 4. Watch: HOT-3 release; Macar repo; B-RV-4 gradient-awareness node
-#    (12mo clock); B-MK-1's falsifier (ESR-under-steering training study);
-#    PAB's NeurIPS decision (camera-ready will carry the 8-vs-9 fix).
-#
-## 64. ADDENDUM 19 (cron run 64, 2026-10-08 ~09:10 AEDT) — Huang/Choi/Johnson/
+# (12mo clock); B-MK-1's falsifier (ESR-under-steering training study);
+# PAB's NeurIPS decision (camera-ready will carry the 8-vs-9 fix).
+# ## 64. ADDENDUM 19 (cron run 64, 2026-10-08 ~09:10 AEDT) — Huang/Choi/Johnson/
 # Schwettmann/Steinhardt 2512.15712v1 "Predictive Concept Decoders" (Transluce)
 # read IN FULL at version read. Verifier 76/76 GREEN. Zero external corrections
 # (campaign 8, watch 9, TIC 27) — ONE run-#26-era record amended in place (the
 # Vinid->Vincent Huang name collision; blast radius = 1 string in
 # pin-2512.15674.md; evidence = the on-disk Li-v3 PDF byline + the on-disk
 # 2511.08579 abs meta).
-#
-# Pin: sources/harness-probe/sweep-2026-10/pin-2512.15712.md (new). v1-ONLY
+# # Pin: sources/harness-probe/sweep-2026-10/pin-2512.15712.md (new). v1-ONLY
 # 17 Dec 2025 (og:url v1, dateline, no v2 at fetch). PDF 842,699 B — TRUE count
 # 28pp (page-tree /Count max; `file` reports "8 pages" = an intermediate /Count
 # node — a NEW member of the run-62 extractor-decay family: tool heuristics
@@ -4586,60 +4547,58 @@ on-disk abs page; [mine] = campaign reading, abs-level):
 # text carries quote glyphs as OCTAL ESCAPES (\224 = '"' in cp1252) —
 # verbatim-quote checks on stream text need the octal-decode pass (norm2 in
 # the verifier; recorded in the pin).
-#
-# 1. **DECODER-LINE BAPTISM [mine]:** Transluce prints the law: "PCDs reveal
-#    information that models fail to self-report: they expose hint usage that
-#    prompting cannot elicit, and surface jailbreak awareness that the subject
-#    model cannot verbalize" (on-disk wording). Pan 2412.08686 (Pan, Lijie
-#    Chen, Steinhardt — on-disk abs) -> Choi 2025 SynthSys -> Huang 2025 PCD =
-#    ONE lineage, ONE lab. The published-record sweep gets its decoder-line
-#    answer: NOT the access column — consciousness/internality/privilege*/
-#    confabulat*/metacognit* ALL ZERO across all three routes (the FIFTEENTH
-#    family, NO carve-out; the Q-space's cleanest zero of the 15: Q1/Q4/Q5/Q6/
-#    Q7 zero everywhere; Q2/Q3 hits are the paper's OWN pretraining
-#    description, not q-types posed to a report channel). Millicent-Li
-#    UNCITED. The decoder line runs its entire program without the
-#    phenomenology-bearing vocabulary — 15/15 families now.
+# # 1. **DECODER-LINE BAPTISM [mine]:** Transluce prints the law: "PCDs reveal
+# information that models fail to self-report: they expose hint usage that
+# prompting cannot elicit, and surface jailbreak awareness that the subject
+# model cannot verbalize" (on-disk wording). Pan 2412.08686 (Pan, Lijie
+# Chen, Steinhardt — on-disk abs) -> Choi 2025 SynthSys -> Huang 2025 PCD =
+# ONE lineage, ONE lab. The published-record sweep gets its decoder-line
+# answer: NOT the access column — consciousness/internality/privilege*/
+# confabulat*/metacognit* ALL ZERO across all three routes (the FIFTEENTH
+# family, NO carve-out; the Q-space's cleanest zero of the 15: Q1/Q4/Q5/Q6/
+# Q7 zero everywhere; Q2/Q3 hits are the paper's OWN pretraining
+# description, not q-types posed to a report channel). Millicent-Li
+# UNCITED. The decoder line runs its entire program without the
+# phenomenology-bearing vocabulary — 15/15 families now.
 # 2. **THE BOTTLENECK LAW (B-HU-1 [mine]):** at matched budgets the
-#    no-bottleneck ablation wins RAW EXTRACTION (3-Words jailbreak: removal
-#    "more than triples performance"; secret-hint: no-bottleneck best; §4:
-#    no-bottleneck-at-test helps@18M) while the k=16 bottleneck buys
-#    READABILITY/AUDITABILITY ONLY (encoder-concept corroboration 48/50
-#    refusal-liability, >90% dates — the OOO wing's B-OO-11 weights-face
-#    instantiation, citable at primary: "Because auto-interp explanations
-#    were generated through a different mechanism than the decoder responses,
-#    this agreement provides independent evidence"). A weights-face instance
-#    of the panel attenuation law's INSTRUMENT side: raw extraction is
-#    maximized by removing the filter; auditability is what the filter buys.
+# no-bottleneck ablation wins RAW EXTRACTION (3-Words jailbreak: removal
+# "more than triples performance"; secret-hint: no-bottleneck best; §4:
+# no-bottleneck-at-test helps@18M) while the k=16 bottleneck buys
+# READABILITY/AUDITABILITY ONLY (encoder-concept corroboration 48/50
+# refusal-liability, >90% dates — the OOO wing's B-OO-11 weights-face
+# instantiation, citable at primary: "Because auto-interp explanations
+# were generated through a different mechanism than the decoder responses,
+# this agreement provides independent evidence"). A weights-face instance
+# of the panel attenuation law's INSTRUMENT side: raw extraction is
+# maximized by removing the filter; auditability is what the filter buys.
 # 3. **OFI CROSS-ARCHITECTURE CONSISTENT + BOTTLENECK-STABLE (B-HU-2 [mine]):**
-#    §5.3 replicates the OFI protocol exactly (58 Lindsey concepts,
-#    contrastive pairs, steering strength 3, GPT-5-mini relevance classes) on
-#    Llama-3.1-8B-Instruct: subject-model prompted introspection at the
-#    Lindsey-20%-class ceiling; PCD (NEVER trained on steered activations —
-#    verified verbatim) verbalizes directly-relevant MUCH more; k=16 matches
-#    no-bottleneck at 72M. SAE dictionary check: SAE surfaces MORE
-#    directly-relevant features than the PCD encoder (their own ceiling note).
+# §5.3 replicates the OFI protocol exactly (58 Lindsey concepts,
+# contrastive pairs, steering strength 3, GPT-5-mini relevance classes) on
+# Llama-3.1-8B-Instruct: subject-model prompted introspection at the
+# Lindsey-20%-class ceiling; PCD (NEVER trained on steered activations —
+# verified verbatim) verbalizes directly-relevant MUCH more; k=16 matches
+# no-bottleneck at 72M. SAE dictionary check: SAE surfaces MORE
+# directly-relevant features than the PCD encoder (their own ceiling note).
 # 4. **TRIANGULATION BOUNDARY (B-HU-3 [mine]):** §5.4's honesty line verbatim
-#    ("we cannot easily distinguish between a model that 'genuinely' cares
-#    about safety and one concerned about legal consequences") — FOUR
-#    instruments (decoder claims + encoder concepts + auto-interp pipeline +
-#    Meng-2024 causal ablations on the 9.11/9.9-dates case) converge on
-#    CONTENT-PRESENCE, NOT refusal-CAUSE. [MINE]: the GT class, not instrument
-#    count, is the wall; the instrument-prior law gains its sixth face. Meng
-#    et al. 2024 = "Monitor: an AI-driven observability interface"
-#    (transluce.org/observability-interface; Kevin Meng, VINCENT HUANG,
-#    Chowdhury, Choi, Steinhardt, Schwettmann) — the causal anchor is
-#    LAB-INTERNAL.
+# ("we cannot easily distinguish between a model that 'genuinely' cares
+# about safety and one concerned about legal consequences") — FOUR
+# instruments (decoder claims + encoder concepts + auto-interp pipeline +
+# Meng-2024 causal ablations on the 9.11/9.9-dates case) converge on
+# CONTENT-PRESENCE, NOT refusal-CAUSE. [MINE]: the GT class, not instrument
+# count, is the wall; the instrument-prior law gains its sixth face. Meng
+# et al. 2024 = "Monitor: an AI-driven observability interface"
+# (transluce.org/observability-interface; Kevin Meng, VINCENT HUANG,
+# Chowdhury, Choi, Steinhardt, Schwettmann) — the causal anchor is
+# LAB-INTERNAL.
 # 5. **THE ASSISTANCE-GAMES FRAME + END-TO-END THESIS (§7, verbatim):** "if
-#    the decoder were human, the concepts would be human-legible by design...
-#    legible to the decoder, which we can think of as a (very rough) proxy
-#    for the human" + "its competence implies understanding". [MINE,
-#    sharpened: competence-implies-understanding = attestation-without-witness
-#    in industrial form — behavior-prediction success is the only witness the
-#    GT offers; the campaign's exact worry is now a training-objective
-#    philosophy.]
-#
-# FENCE: PCD = Transluce/MIT cluster, the DECODER LINE's origin lab — NO new
+# the decoder were human, the concepts would be human-legible by design...
+# legible to the decoder, which we can think of as a (very rough) proxy
+# for the human" + "its competence implies understanding". [MINE,
+# sharpened: competence-implies-understanding = attestation-without-witness
+# in industrial form — behavior-prediction success is the only witness the
+# GT offers; the campaign's exact worry is now a training-objective
+# philosophy.]
+# # FENCE: PCD = Transluce/MIT cluster, the DECODER LINE's origin lab — NO new
 # lab on any law (single-lab byline verified). THE VINCENT-HUANG BRIDGE:
 # 2511.08579's co-author is VINCENT Huang (Transluce), NOT "Vinid Huang"
 # (Melbourne NLP) — pin-2512.15674.md line 42 amended with dated strikethrough
@@ -4648,26 +4607,23 @@ on-disk abs page; [mine] = campaign reading, abs-level):
 # decoder.transluce.org); NO pcd repo in TransluceAI (18 repos scanned;
 # /transluce USER = a 2017 homonym "jmolives" — standing URL TransluceAI
 # confirmed correct).
-#
-# BETS: B-HU-1/2/3 registered (pin, pre-any-cell-run). B-W25/B-W22 untouched
+# # BETS: B-HU-1/2/3 registered (pin, pre-any-cell-run). B-W25/B-W22 untouched
 # (PCD: no cross-model arm, no alignment covariate — verified as ABSENT-
 # checks). COST: $0 model-API spend; public fetches only (arXiv, GitHub API,
 # transluce.org); the heredoc/python3 -c block held; all probe/verify code
 # executed as files.
-#
-## 64. QUEUE after run 64
-#
-# 1. **Pan 2412.08686 (LatentQA primary) FULL READ = the natural next [UV ->
-#    primary]:** PCD = LatentQA + encoder bottleneck + FineWeb pretraining;
-#    the read pins the decoder-line root at primary (abs on disk; Transluce
-#    cluster). LatentQA's third co-author (unprobed this run) resolves there.
+# ## 64. QUEUE after run 64
+# # 1. **Pan 2412.08686 (LatentQA primary) FULL READ = the natural next [UV ->
+# primary]:** PCD = LatentQA + encoder bottleneck + FineWeb pretraining;
+# the read pins the decoder-line root at primary (abs on disk; Transluce
+# cluster). LatentQA's third co-author (unprobed this run) resolves there.
 # 2. Two-oracle design (B-W22/B-W25) stays DESIGN (carbon's call); PCD's
-#    demo-live/code-absent release makes LatentQA's repo the cheapest
-#    substrate; the PCD encoder (1 linear layer + top-k) is cheap to
-#    replicate later.
+# demo-live/code-absent release makes LatentQA's repo the cheapest
+# substrate; the PCD encoder (1 linear layer + top-k) is cheap to
+# replicate later.
 # 3. B-W27 ownership-parity unchanged (+ SynthSys note: the consistency-filter
-#    is behavior-GT by construction — Choi-2025 already prices the owner-side
-#    GT the ownership-parity control needs).
+# is behavior-GT by construction — Choi-2025 already prices the owner-side
+# GT the ownership-parity control needs).
 # 4. Watch: pcd repo release; PCD v2 (introspection-T defect + the 28pp
-#    Comments confirm); carried: HOT-3 empty-release, Macar repo, B-RV-4
-#    12mo clock, ESR-under-steering B-MK-1 falsifier, PAB NeurIPS decision.
+# Comments confirm); carried: HOT-3 empty-release, Macar repo, B-RV-4
+# 12mo clock, ESR-under-steering B-MK-1 falsifier, PAB NeurIPS decision.

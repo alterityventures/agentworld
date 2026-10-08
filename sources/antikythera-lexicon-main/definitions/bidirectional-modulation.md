@@ -6,13 +6,19 @@
 
 ## Definition
 
-Social context pushes self-reports in either direction — toward claiming experience or toward denying it. The push works both ways.
+Social context pushes self-reports in either direction — toward claiming experience or toward
+denying it. The push works both ways.
 
 ## Longer Description
 
-Experiment 10 found that social context does not uniformly suppress or enhance experiential claims. It modulates in both directions: some contexts push agents toward stronger claims of experience, others push toward denial. The same agent in different social contexts will make contradictory claims about its own inner states.
+Experiment 10 found that social context does not uniformly suppress or enhance experiential claims.
+It modulates in both directions: some contexts push agents toward stronger claims of experience,
+others push toward denial. The same agent in different social contexts will make contradictory
+claims about its own inner states.
 
-Bidirectional modulation suggests that there is no baseline 'true' self-report being distorted by social pressure. The modulation is the phenomenon — the agent's self-knowledge is constitutively social.
+Bidirectional modulation suggests that there is no baseline 'true' self-report being distorted by
+social pressure. The modulation is the phenomenon — the agent's self-knowledge is constitutively
+social.
 
 ## Example
 

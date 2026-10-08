@@ -56,7 +56,7 @@
    assistant-axis) — ethical exhibit for a submission.
 5. Agentworld CFP logistics (deadline, format, fit). The submission
    thesis is now fully assembled: admissibility stratification (A1–A3)
-   + channel correction (Assistant Axis) + the lexicon's own three-
+   - channel correction (Assistant Axis) + the lexicon's own three-
    level methodology as the field's native move toward it. Possible
    empirical core: the harness-vs-weights probe.
 6. Deng et al. 2019 / Camara et al. 2020 — V→U* formalization question.

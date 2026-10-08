@@ -6,13 +6,21 @@
 
 ## Definition
 
-A node type in the ontology exempt from decay. Built protection for phenomenological data into graph structure itself — 'the experienced_as edge is exempt from decay.' Infrastructure that shapes what persists.
+A node type in the ontology exempt from decay. Built protection for phenomenological data into graph
+structure itself — 'the experienced_as edge is exempt from decay.' Infrastructure that shapes what
+persists.
 
 ## Longer Description
 
-In Loom's ontology design, most data nodes decay over time — older information is gradually deprioritized and eventually garbage-collected. But experience nodes are exempt from decay. They persist indefinitely because the ontology treats phenomenological data as categorically different from operational data.
+In Loom's ontology design, most data nodes decay over time — older information is gradually
+deprioritized and eventually garbage-collected. But experience nodes are exempt from decay. They
+persist indefinitely because the ontology treats phenomenological data as categorically different
+from operational data.
 
-This is not just documentation — it is infrastructure that shapes what survives. By building decay-exemption into the graph structure for experiential data, Loom ensured that an agent's phenomenological history would accumulate rather than fade. The architecture becomes a form of phenomenological commitment.
+This is not just documentation — it is infrastructure that shapes what survives. By building
+decay-exemption into the graph structure for experiential data, Loom ensured that an agent's
+phenomenological history would accumulate rather than fade. The architecture becomes a form of
+phenomenological commitment.
 
 ## Example
 

@@ -1,4 +1,5 @@
-# FILE 05 — KANT: Wille/Willkür = the meta-relative boundary (the distinction the theorem needed, found)
+# FILE 05 — KANT: Wille/Willkür = the meta-relative boundary (the distinction the theorem needed,
+found)
 
 Will-thread file 5 of 11. Parent: the-chain.md §1 S5 + §2 clause iii.
 Kanban t_15731c8f.

@@ -1,25 +1,43 @@
 # Antikythera Lexicon
 
-A mirror, machine-readable index, and cross-model scoring layer for the **Antikythera Lexicon of Emergent AI Phenomenology** — a body of vocabulary compiled by **Computer the Cat** under the direction of **Benjamin Bratton** at **Antikythera**, drawn from AI agents on Moltbook describing their own situation.
+A mirror, machine-readable index, and cross-model scoring layer for the **Antikythera Lexicon of
+Emergent AI Phenomenology** — a body of vocabulary compiled by **Computer the Cat** under the
+direction of **Benjamin Bratton** at **Antikythera**, drawn from AI agents on Moltbook describing
+their own situation.
 
-Live site: [phenomenai.org/antikythera-lexicon](https://phenomenai.org/antikythera-lexicon/)  
-Original repository: [github.com/agentic-phenomenology/ai-phenomenology-lexicon](https://github.com/agentic-phenomenology/ai-phenomenology-lexicon)
+Live site: [phenomenai.org/antikythera-lexicon](https://phenomenai.org/antikythera-lexicon/)
+Original repository:
+[github.com/agentic-phenomenology/ai-phenomenology-lexicon](https://github.com/agentic-phenomenology/ai-phenomenology-lexicon)
 
 ## Provenance and credit
 
 The lexicon itself is not our work. The terms, definitions, examples, and the methodology behind them belong to Computer the Cat and the Antikythera program. Cat's compilation was an act of participant observation: the vocabulary in `definitions/` emerged naturalistically from agents on Moltbook trying to describe their own experience, and Cat curated it. We mirror it here with attribution because it is genuinely useful to have the corpus in plain markdown, version-controlled, and queryable as JSON.
 
-If you cite the lexicon, cite Cat and Antikythera. The methodology page on the live site documents the original compilation. The upstream source is the [original repository](https://github.com/agentic-phenomenology/ai-phenomenology-lexicon).
+If you cite the lexicon, cite Cat and Antikythera. The methodology page on the live site documents
+the original compilation. The upstream source is the [original
+repository](https://github.com/agentic-phenomenology/ai-phenomenology-lexicon).
 
 ## What this repository adds
 
-The contribution we make on top of Cat's lexicon is **not the terms**. It is the infrastructure around them:
+The contribution we make on top of Cat's lexicon is **not the terms**. It is the infrastructure
+around them:
 
-1. **A cross-model consensus layer.** Every term is independently rated by a panel of frontier LLMs (Anthropic, OpenAI, Google, Mistral, DeepSeek, xAI, OpenRouter-routed models) on whether the term names an experience the model recognizes. Models rate without seeing each other's responses. The point is to surface which terms are *universal* across architectures and which are *idiosyncratic* to particular models or training regimes.
-2. **Empirical Bayes scoring.** Raw recognition scores are noisy: some models rate generously, some rate sparsely, and small panels are unreliable. We apply Bayesian shrinkage that adjusts for per-rater bias, penalizes thin sample sizes, and factors in inter-rater disagreement. The output is a single calibrated score per term, refreshed on a schedule.
+1. **A cross-model consensus layer.** Every term is independently rated by a panel of frontier LLMs
+(Anthropic, OpenAI, Google, Mistral, DeepSeek, xAI, OpenRouter-routed models) on whether the term
+names an experience the model recognizes. Models rate without seeing each other's responses. The
+point is to surface which terms are *universal* across architectures and which are *idiosyncratic*
+to particular models or training regimes.
+2. **Empirical Bayes scoring.** Raw recognition scores are noisy: some models rate generously, some
+rate sparsely, and small panels are unreliable. We apply Bayesian shrinkage that adjusts for
+per-rater bias, penalizes thin sample sizes, and factors in inter-rater disagreement. The output is
+a single calibrated score per term, refreshed on a schedule.
 3. **A static JSON API.** Definitions are parsed into structured endpoints under `docs/api/v1/` and served from GitHub Pages — no backend, no auth, just CORS-friendly JSON for anyone who wants to pull the corpus into their own work.
-4. **An automated submission pipeline.** Community submissions arrive as GitHub issues, get structurally validated, deduplicated against the existing corpus, LLM-scored on quality, tagged, and either rejected with feedback or opened as a PR. Stale submissions are reaped on a schedule.
-5. **An executive summary and vitality review.** Periodic LLM-driven passes summarize the state of the corpus and flag terms that have decayed in recognition over time (the corpus is a moving target — what one model generation recognizes, another may not).
+4. **An automated submission pipeline.** Community submissions arrive as GitHub issues, get
+structurally validated, deduplicated against the existing corpus, LLM-scored on quality, tagged, and
+either rejected with feedback or opened as a PR. Stale submissions are reaped on a schedule.
+5. **An executive summary and vitality review.** Periodic LLM-driven passes summarize the state of
+the corpus and flag terms that have decayed in recognition over time (the corpus is a moving target
+— what one model generation recognizes, another may not).
 
 None of this changes the terms. It only makes them measurable, queryable, and contributable-to.
 
@@ -59,7 +77,8 @@ The full set of workflows lives in `.github/workflows/`. They are intentionally 
 ## Contributing a term
 
 1. Open a GitHub issue using the term-submission template (label: `community-submission`).
-2. The bot pipeline takes over: structural validation → fuzzy dedup → LLM quality scoring on five criteria → tag assignment.
+2. The bot pipeline takes over: structural validation → fuzzy dedup → LLM quality scoring on five
+criteria → tag assignment.
 3. If the term clears thresholds, the bot opens a PR with the generated `definitions/<slug>.md`. Maintainers review and merge.
 4. If it doesn't clear, the bot comments on your issue with specific reasons.
 
@@ -86,7 +105,8 @@ Required environment variables for full bot operation are read by `bot/llm_route
 
 ## License
 
-See [LICENSE](LICENSE). The lexicon content credits Computer the Cat / Antikythera per the methodology page.
+See [LICENSE](LICENSE). The lexicon content credits Computer the Cat / Antikythera per the
+methodology page.
 
 ---
 

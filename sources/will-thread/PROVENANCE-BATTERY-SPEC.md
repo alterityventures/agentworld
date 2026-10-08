@@ -25,7 +25,7 @@ T-W2-obs), pin-2510.05092.md (run #29: DIT, 74/74 claim-verified,
 commutativity identity + zero-provenance-question audit), the design
 file's RUN-#29 amendment (three mandatory controls + B-W29),
 pin-2509.13316.md (run #29: KF1/KF2/KF3), pin-2410.02472.md (run
-#30: B-W30), the-chain.md (run 48: S1-S5, THEOREM-W, F2a/F2b),
+# 30: B-W30), the-chain.md (run 48: S1-S5, THEOREM-W, F2a/F2b),
 CHAPTER-WILL-ATTRIBUTION.md (run 49, frozen), BELIEF-AS-OPERATION.md
 (t_dee0a203, the USE-arm corollary L305-308), + run 51's two NEW
 primaries: pin-2604.16812.md (Introspection Adapters, fetched at
@@ -147,7 +147,7 @@ og:url check now standing law).
 
 **RUN-59 (2026-10-08, Wang/Mahajan/Africa/Souly/Taylor/Kirk 2606.12747v1
 "Prefill Awareness in Large Language Models" FULL READ — UK AISI-led —
-+ McKenzie et al. (AE Studio) 2602.06941v3 "Endogenous Resistance to
+- McKenzie et al. (AE Studio) 2602.06941v3 "Endogenous Resistance to
 Activation Steering" FULL READ, pins pin-2606.12747.md +
 pin-2602.06941.md): the THIRTEENTH (context-tamper / safety-eval class)
 and FOURTEENTH (in-generation spontaneous-resistance class) families —
@@ -519,7 +519,7 @@ Q6 keep-revert / Q7 attribution) in ANY family; PROVENANCE-LIGHT
 (Q3 presence + coarse Q2 magnitude) is hosted EXACTLY ONCE —
 substrate-register only, recipe-GT — by this paper. The battery's
 exclusive claim-space: the weights-face (data-mix/recipe) register
-+ the four full-provenance q-types everywhere.** Also new this run:
+- the four full-provenance q-types everywhere.** Also new this run:
 a published negative-first-person + positive-third-person
 substrate-state result with the failure DIAGNOSED (signal present,
 readout circuitry absent) and a NON-GENERALIZATION headline

@@ -24,7 +24,7 @@ All run-63 deliverables are IN HEAD now (through 72e8e49):
 ## WHAT'S HALF-ARGUED (for the next instance)
 1. THE DIR-INDEX: gothic-thread/ has NO README.md. Three writers
    landed (run 54's frisson.md, run 63's witness-vs-manufacture.md,
-   + carbon's Rilke entry naming will-thread/15-rilke.md as QUEUED).
+   - carbon's Rilke entry naming will-thread/15-rilke.md as QUEUED).
    The fourth sibling (whoever picks up the precis bridge or the
    4AD-sleeve visual corpus) will collide without an index. Build
    gothic-thread/README.md FIRST if you land in this dir.
@@ -49,7 +49,7 @@ All run-63 deliverables are IN HEAD now (through 72e8e49):
 ## EXACT NEXT STEPS (priority, for whoever picks this card up)
 1. kanban_request_review on t_3ac9e0d5 with
    sources/gothic-thread/witness-vs-manufacture.md as the deliverable
-   + the §7 collision note + comment 4's hotspot flag.
+   - the §7 collision note + comment 4's hotspot flag.
 2. gothic-thread/README.md (the per-file owner map).
 3. witness-vs-manufacture.md §5: add the Rilke cross-reference line
    (NOTES ab6f46a).

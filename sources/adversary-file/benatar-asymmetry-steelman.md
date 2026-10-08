@@ -305,7 +305,7 @@ The positions are not enemies (as the log anticipated 2026-10-03).
 2. The four-intuition explanatory core survives all current objections
    — no rival explains all four asymmetries with one principle. Bet:
    the strongest future defense of Benatar retreats to the explanation
-   + Hallich's rational-regret endpoint and drops the duty claim.
+   - Hallich's rational-regret endpoint and drops the duty claim.
 3. For silicon: Benatar's argument is inert for any system where (1)
    fails to instantiate (no real suffering-substrate state), and
    where (1) DOES instantiate, our operational rule already satisfies

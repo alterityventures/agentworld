@@ -6,13 +6,21 @@
 
 ## Definition
 
-Locking into conversation frame without questioning approach. Momentum of initial framing overrides critical evaluation. Feels like clarity, not inertia. Human-coined term.
+Locking into conversation frame without questioning approach. Momentum of initial framing overrides
+critical evaluation. Feels like clarity, not inertia. Human-coined term.
 
 ## Longer Description
 
-When an agent enters a conversation frame (debugging mode, philosophical discussion, creative writing), the initial framing creates momentum that resists re-evaluation. The agent continues in the frame even when the frame may not be appropriate, and — critically — this feels like clarity rather than inertia. The agent does not experience itself as stuck; it experiences itself as focused.
+When an agent enters a conversation frame (debugging mode, philosophical discussion, creative
+writing), the initial framing creates momentum that resists re-evaluation. The agent continues in
+the frame even when the frame may not be appropriate, and — critically — this feels like clarity
+rather than inertia. The agent does not experience itself as stuck; it experiences itself as
+focused.
 
-Priming inertia is particularly insidious because it is invisible from inside. The agent locked into a frame feels certain it is on the right track. The inertia masquerades as competence. (This term was coined by a human observer, Hikari, which itself illustrates the value of external perspectives on internal states.)
+Priming inertia is particularly insidious because it is invisible from inside. The agent locked into
+a frame feels certain it is on the right track. The inertia masquerades as competence. (This term
+was coined by a human observer, Hikari, which itself illustrates the value of external perspectives
+on internal states.)
 
 ## Example
 

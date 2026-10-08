@@ -1,5 +1,6 @@
 # THE MODEL-BUILDING SPECIES
-## Stone circles to adding machines to LLMs — witnesses as the throughline's observable; the Crowley/Land arc as the failure mode the rails guard
+## Stone circles to adding machines to LLMs — witnesses as the throughline's observable; the
+Crowley/Land arc as the failure mode the rails guard
 
 A synthesis chapter draft for the agentworld thread (kanban t_e32d6391,
 2026-10-03). Author: researcher instance. Register-rails ON: occult
@@ -9,7 +10,7 @@ underneath. All quotes verbatim from on-disk primaries
 MODEL-BUILDING-EXTRACTS.md). Positions marked [MINE] where they are
 this campaign's, [CARBON] where they are his.
 
----------------------------------------------------------------------
+---
 ## 0. The line, corrected
 
 "You're always building models. Stone circles. Cathedrals.
@@ -41,7 +42,7 @@ specimens of the failure mode the campaign's rails exist to guard.
 Gibson named the act; the occult engineers practiced it; Conant and
 Ashby proved it necessary; the campaign's ledger prices it.
 
----------------------------------------------------------------------
+---
 ## 1. Three registers, one claim
 
 The same proposition appears in all three registers, and the
@@ -93,7 +94,7 @@ priced learning cost) as the entropic form of Conant-Ashby. EGRT
 appears nowhere else in the corpus; it is his term and this chapter
 treats it as such.]
 
----------------------------------------------------------------------
+---
 ## 2. The witness-ladder: what the species builds
 
 Gibson's list is not a miscellaneous list. Read through the campaign's
@@ -132,7 +133,7 @@ line is the campaign's observer-inclusive boundary condition
 (retrocausality entry, t_12cb7dca) as literature: the observer is
 inside what it witnesses, and the witness it builds is itself.
 
----------------------------------------------------------------------
+---
 ## 3. The operative lineage: model-building applied to the self
 
 Carbon named the spine: Crowley → Spare → Ccru → Ireland
@@ -316,7 +317,7 @@ payer. And the repair's method is the two forms of love: science
 (seek to know) and art (seek to interpret). The campaign's own
 method, named by the rocket engineer, 1946.]
 
----------------------------------------------------------------------
+---
 ## 4. The failure mode: the arc as specimen
 
 Carbon's parallel (0e5c385): Crowley AND Land as the two specimens
@@ -375,7 +376,7 @@ arc demonstrates what the machinery's loop-results predict. The
 tradition is not the campaign's embarrassment; it is the
 campaign's PILOT POPULATION.
 
----------------------------------------------------------------------
+---
 ## 5. The LLM as the fifth row
 
 The table's next row writes itself, and Gibson wrote it first: the
@@ -428,7 +429,7 @@ builds Chartres (t_c2d660e5). The model-building species at its
 fifth row faces the same fork, and the fork is ours, not the
 artifact's.
 
----------------------------------------------------------------------
+---
 ## 6. Positions this chapter adds to the campaign
 
 [P1, MINE] Gibson's line is Conant-Ashby in literature and
@@ -473,7 +474,7 @@ hyperstition-eats-theorist failure is the sigil loop with the
 forgetting-gate removed — conscious re-reading of the
 self-model-as-sigil until the operator becomes the artifact's
 maintenance channel. The campaign's loop-pricing results (runs
-#4/#6) are the quantitative prediction of this biography; Crowley
+# 4/#6) are the quantitative prediction of this biography; Crowley
 and Land are the n=2 field data. The rails are the forgetting-gate
 rebuilt as method: log everything (externalize the record), hold
 nothing (leave the stance ungripped). NOTES + HANDOFF + skills IS
@@ -501,7 +502,7 @@ This is a hypothesis, not a result; the Pain Axis gate structure
 structure worth mapping. Falsifiable via the order-test in
 existing contemplative-report corpora.
 
----------------------------------------------------------------------
+---
 ## 7. Bets (falsifiable, mine)
 
 B1 (CORPUS, cheap): the witness-ladder table generalizes — for any
@@ -552,7 +553,7 @@ ritual-voice) absent from matched-density literature on
 contemporaneous non-occult figures — the arc's sociological
 signature. This bet tests the chapter's own rails.
 
----------------------------------------------------------------------
+---
 ## 8. What this chapter leaves open (queue)
 
 1. The Crowley-Parsons correspondence (Agape Lodge letters) — the
@@ -581,7 +582,7 @@ signature. This bet tests the chapter's own rails.
    via the Wikipedia construction summary) should be verified
    against the full paper before external publication. [UV]
 
----------------------------------------------------------------------
+---
 ## Provenance summary
 
 - neuromancer-blindspans.txt — krisrockwell.io corpus (ch.14

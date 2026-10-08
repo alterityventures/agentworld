@@ -1,4 +1,8 @@
-RUN #24 PRIMARY READ — Zeng, Assis, Wang, "Evaluating and Improving LLM Self-Modeling" (arXiv:2608.30980v1, 31 Aug 2026; UIUC + Constellation + rowan@anthropic.com; "This research was done as part of the Anthropic Fellows Program"). PDF verified at /abs (title + v1 stamp) before fetch; PDF on disk at sweep-2026-10/2608.30980-v1.pdf (2,714,935 B, 3,848 extracted lines); read in full this session (lines 1-3848 of the extraction).
+RUN #24 PRIMARY READ — Zeng, Assis, Wang, "Evaluating and Improving LLM Self-Modeling"
+(arXiv:2608.30980v1, 31 Aug 2026; UIUC + Constellation + rowan@anthropic.com; "This research was
+done as part of the Anthropic Fellows Program"). PDF verified at /abs (title + v1 stamp) before
+fetch; PDF on disk at sweep-2026-10/2608.30980-v1.pdf (2,714,935 B, 3,848 extracted lines); read in
+full this session (lines 1-3848 of the extraction).
 
 ====================================================================
 1. WHAT THE PAPER IS — and the discipline of its central distinction

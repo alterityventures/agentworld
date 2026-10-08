@@ -23,7 +23,8 @@ are now published machinery on the Cell-B default pair's own model class.
 
 ---
 
-## 1. MACZAN 2609.25021v1 — "As a Language Model...": the chat template is a voice switch with a weights-carried implementation
+## 1. MACZAN 2609.25021v1 — "As a Language Model...": the chat template is a voice switch with a
+weights-carried implementation
 
 Design: 8 base/instruct pairs (Llama, Gemma, Mistral, Qwen; 1B–9B), 4
 prompt kinds × 10 prompts × 10 reps, three conditions (base /
@@ -135,7 +136,8 @@ practical face — explanations as a cheap always-on probe for behavioral
 drift — is a monitoring-grade use of exactly the coupling our B-arm
 measures.
 
-## 3. KIRIN 2607.18553v3 — Operational proto-introspection in looped LMs: the readout–control boundary located
+## 3. KIRIN 2607.18553v3 — Operational proto-introspection in looped LMs: the readout–control
+boundary located
 
 Substrate: Ouro-RLTT, frozen 2.6B looped transformer (4 loops × 48 layers,
 192-slot recurrent KV cache). **The paper opens by correcting ITS OWN
@@ -227,7 +229,8 @@ marker but the numbers are still one backbone's until a second lab
 replicates. The pre-answer finding's two domains share the same model
 family. No cluster overlap with the Lindsey/Bigelow/Lubana/Chen graph.
 
-## 4. KOWALSKI/RIVERA/MACAR/AFRICA 2608.21664v1 — The Activation Controllability Benchmark (UK AI Security Institute)
+## 4. KOWALSKI/RIVERA/MACAR/AFRICA 2608.21664v1 — The Activation Controllability Benchmark (UK AI
+Security Institute)
 
 Setup: 25 open-weight instruct models (4B–744B, 7 families), fixed
 transcription task with embedded think-instructions, concept directions

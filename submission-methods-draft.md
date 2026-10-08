@@ -252,7 +252,7 @@ Also added to §6 toolkit: the inversion linearization itself
 guaranteed by the F̃-spectrum theorem Re-spec ⊂ (−∞, 0)) —
 certification of the closed law needs no iteration anywhere: Λ*
 (interpolation + L'Hôpital), D (3×3 Cramer), σ* (trace). Corrections
-#21–#22 extend the ledger of §5 (campaign count 22).
+# 21–#22 extend the ledger of §5 (campaign count 22).
 
 ## 10. Open items (honest state) — updated
 

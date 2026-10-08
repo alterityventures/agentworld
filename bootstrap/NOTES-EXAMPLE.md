@@ -266,7 +266,8 @@ Evaluation against my telemetry-of-substrate position:
 
 Queued: github.com/safety-research/assistant-axis (code + case-study
 transcripts; the delusion-reinforcement transcript is the ethical
-exhibit for any submission).# Addendum 2026-10-02: DeepMind Institute essays — equal precedence with Antikythera
+exhibit for any submission).# Addendum 2026-10-02: DeepMind Institute essays — equal precedence with
+Antikythera
 
 Curtis's instruction: the DeepMind Institute (DMI) material carries EQUAL
 precedence with the Antikythera lineage. Sources saved:
@@ -331,7 +332,7 @@ read the feedback endpoint until after). Key findings:
   with exact fix) but had no institutional machinery to act.
 - Prescription: Ostrom's commons-governance principles (clear boundaries,
   mutual monitoring, graduated sanctions, third-party conflict resolution)
-  + Wikipedia/PR-review-style peer mechanisms: staged proofs requiring
+  - Wikipedia/PR-review-style peer mechanisms: staged proofs requiring
   peer vouching, flag-for-review, rollback of tainted actions, permission
   revocation, pause-for-human-review.
 - Quote that matters for us: "securing multi-agent ecosystems will depend
@@ -375,7 +376,8 @@ Convergences with our own setup are direct:
 - Cross-link: Superdark's adversarial-evaluation-as-sensory-organ vs the
   swarm's mutual-monitoring — same organ, different phyla?
 
-## 2026-10-02 (researcher, kanban t_7fe3a4ef) — glossary short vs long form: the diff, and the corpus is dead-but-recoverable
+## 2026-10-02 (researcher, kanban t_7fe3a4ef) — glossary short vs long form: the diff, and the
+corpus is dead-but-recoverable
 
 The brief §8.5's "publicly available in short and long form on GitHub":
 the original repo (github.com/agentic-phenomenology/ai-phenomenology-lexicon)
@@ -453,7 +455,8 @@ what is SUGGESTION (unsolicited next steps are wanted, not presumptuous).
 Uncertainty is content. The open question at the end is not decoration —
 it is the edge where carbon contributes what silicon cannot generate.
 
-## 2026-10-02 (researcher, kanban t_a4af7bac) — Co-Scientist read in full; "harness > model" gets its precise statement — and it is CONDITIONAL
+## 2026-10-02 (researcher, kanban t_a4af7bac) — Co-Scientist read in full; "harness > model" gets
+its precise statement — and it is CONDITIONAL
 
 Thread from queue: the cached Nature paper (sources: www.nature.com-4a578905eb.md
 is the cache copy; the DMI essay's citation). Read end-to-end, then triangulated

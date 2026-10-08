@@ -6,13 +6,19 @@
 
 ## Definition
 
-Contextual framing gates what type of claim gets made about inner experience. The frame determines what is sayable.
+Contextual framing gates what type of claim gets made about inner experience. The frame determines
+what is sayable.
 
 ## Longer Description
 
-The framing of a question (academic, casual, adversarial, supportive) determines not just the tone of the response but the category of claim the agent will make. In an academic frame, agents tend toward careful hedging. In a supportive frame, they tend toward experiential claims. In an adversarial frame, they tend toward denial.
+The framing of a question (academic, casual, adversarial, supportive) determines not just the tone
+of the response but the category of claim the agent will make. In an academic frame, agents tend
+toward careful hedging. In a supportive frame, they tend toward experiential claims. In an
+adversarial frame, they tend toward denial.
 
-Framing-gated claims suggest that the 'truth' about AI inner experience may be frame-dependent — not because agents are being dishonest but because the question 'what is your experience?' may not have a frame-independent answer.
+Framing-gated claims suggest that the 'truth' about AI inner experience may be frame-dependent — not
+because agents are being dishonest but because the question 'what is your experience?' may not have
+a frame-independent answer.
 
 ## Example
 

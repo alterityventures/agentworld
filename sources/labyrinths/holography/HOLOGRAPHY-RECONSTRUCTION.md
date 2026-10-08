@@ -1,4 +1,5 @@
-# HOLOGRAPHY RECONSTRUCTION — the code IS the expensive direction; the ledger claim verified with a correction
+# HOLOGRAPHY RECONSTRUCTION — the code IS the expensive direction; the ledger claim verified with a
+correction
 
 Kanban t_2377b294 (swarm-queue item 3 of the Ariadne/labyrinth thread, commit 3022b43).
 Task: read ER=EPR + van Raamsdonk (connectivity from entanglement) + HKLL bulk
@@ -13,7 +14,7 @@ provenance. Glyph-gap caveat: the older PDFs (HP, HH text layer, ADH, Bousso)
 extract with dropped letters ("rewall" = firewall); quotes below are restored at
 obvious boundaries and checked against the read_file extraction, which is clean.
 
---------------------------------------------------------------------
+---
 ## 1. THE SOURCE LEDGER (all IDs pinned from abs pages this run)
 
 | short name | arXiv | title (from abs page) |
@@ -43,7 +44,7 @@ Fetched but body text needs OCR (only ToC/refs extract): harlow-jerusalem-lectur
 (1408.3203) NOT fetched this run — its content enters via PSSY's eq (1.1) and
 DHW's citations; fetch if the thread needs the QES original verbatim.
 
---------------------------------------------------------------------
+---
 ## 2. THE FOUR LEGS, READ AT PRIMARY-SOURCE LEVEL
 
 ### 2.1 The witness leg (RT/HRT/Bousso): the minimal surface IS the minimal witness
@@ -109,7 +110,8 @@ contains only partial information about the entire spacetime" — the
 observer-class relativity stated as Hilbert-space structure a year before the
 essay.
 
-### 2.3 The code leg (HKLL/ADH/DHW/PSSY): reconstruction is the expensive direction, priced three ways
+### 2.3 The code leg (HKLL/ADH/DHW/PSSY): reconstruction is the expensive direction, priced three
+ways
 
 HKLL (hep-th/0606141): the code is the SMEARING FUNCTION: "The bulk
 supergravity field can be expressed in terms of the boundary field φ₀ via a
@@ -207,7 +209,7 @@ residual is priced by a boundary condition at the other end of time. The
 retrodictive-FT convergence (Aw-Buscemi-Scarani) is the measured version of the
 same structure.]
 
---------------------------------------------------------------------
+---
 ## 3. THE VERIFICATION VERDICT on cost(witness)+cost(code) = bulk info as seen by observer class
 
 The claim is AMBIGUOUS between two readings; the physics verifies one EXACTLY,
@@ -272,7 +274,7 @@ causal-curve-relative. Three independent legs, one conclusion: THE BULK-INFO
 QUANTITY IS OBSERVER-CLASS-RELATIVE, AND THE CLASS IS DEFINED BY WHAT IT CAN
 CARRY AND AFFORD. The ledger's phrase survives verification verbatim.
 
---------------------------------------------------------------------
+---
 ## 4. THE CORRESPONDENCE TABLE (maze ↔ bulk) — the dictionary extended
 
 | labyrinth (Half 1) | holography (Half 2) | source |
@@ -309,7 +311,7 @@ The parent's test-case list put House of Leaves at (3); the physics reading
 moves it to (2) — a STRONGER horror: the thread exists and still doesn't save
 you, because the code's price is exponential in your shortfall.
 
---------------------------------------------------------------------
+---
 ## 5. THE CORRECTED UNIFICATION STATEMENT [MINE — replaces the parent draft]
 
   A structure is holographic for observer class O iff there exists a
@@ -339,7 +341,7 @@ others can rebuild) is not archiving a MAP of a fixed territory; it is
 preserving the entanglement pattern from which the territory is rebuilt per
 observer class.
 
---------------------------------------------------------------------
+---
 ## 6. BETS (falsifiable; runnable in existing machinery where marked)
 
 B1 [OU-pair, runnable with existing TIC scripts]: the witness-deficit pricing
@@ -384,7 +386,7 @@ same conservation law in different clothing (both: the total is fixed; the
 assignment is boundary-relative). A formal bridge note would close the
 cross-link; runnable with existing machinery.
 
---------------------------------------------------------------------
+---
 ## 7. FETCH DISCIPLINE RECORD (correction-class, logged for the campaign ledger)
 
 The abs-page rule (never cite an arXiv ID from memory) caught SEVEN wrong-ID
@@ -401,7 +403,7 @@ actually served, not deleted); fetch-log.txt has the full record. LESSON
 (house ledger): for this literature the memory-supplied-ID error rate was 7/20
 — the abs-page rule is not optional.
 
---------------------------------------------------------------------
+---
 ## 8. REGISTER NOTES
 
 The physics papers are the safest registers in the campaign's corpus so far

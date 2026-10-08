@@ -49,7 +49,7 @@ Morton-wall-lock pattern, documented). The fourfold content rides
 [PAGE-ANCHORED-SECONDARY] strata saved on disk: qo-mirrors/
 ivakhiv-qo-pageanchors.txt (Ivakhiv U-Vermont course doc, studylib
 5383828: QO 58, 73, 75, 111, 117-8) + qo-mirrors/anastef-qo-review.html
-+ rhizome-objects-at-dusk.html (QO Intro p.5, ch.3 p.48 two-mirror
+- rhizome-objects-at-dusk.html (QO Intro p.5, ch.3 p.48 two-mirror
 concordant) + collectiveinkbooks-qo-wayback.html (the 403'd publisher
 synopsis recovered from wayback — chapter-map: "Chapters 4-7 ...
 culminates in a fourfold structure of objects linked by indirect

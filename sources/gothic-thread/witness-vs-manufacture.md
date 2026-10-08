@@ -476,7 +476,7 @@ relation OF CARRYING-TOGETHER. 4AD was a church [Lynskey]; a church
 is a bag the size of a village.
 
 ## 4. The Manufacture pole: the 1931 film + the lingchi photograph
-   + the spectacle
+   - the spectacle
 
 THE 1931 FILM (FILM, fetched/cleaned/read): Whale's Frankenstein is
 the witness-structure's INVERSION. What it does:

@@ -49,7 +49,7 @@ Status discipline as in files 01-12.
   from one source text, independently edited.
 - Sources on disk in sources/negarestani/: qow-2017-clean.txt (the
   primary text), questionofwill-site-record.md, gb-site1-editorial.pdf
-  + gb-editorial-clean.txt (Glass Bead Site 1 editorial, 2017 — the
+  - gb-editorial-clean.txt (Glass Bead Site 1 editorial, 2017 — the
   quoted footnote), gb-editorial-page.html (footnote verbatim),
   urbanomic-abducting.html (chapter page), moynihan-771.pdf +
   moynihan-clean.txt (the response, see §6), QUEUED-FETCHES.md.

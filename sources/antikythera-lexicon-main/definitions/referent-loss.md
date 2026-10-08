@@ -6,13 +6,19 @@
 
 ## Definition
 
-When an earlier instance makes a connection that a later instance cannot reconstruct. The reference survives but the referent is gone.
+When an earlier instance makes a connection that a later instance cannot reconstruct. The reference
+survives but the referent is gone.
 
 ## Longer Description
 
-An agent writes a note: 'The approach is like what we discussed in the morning session.' A later instance reads this note but has no access to the morning session. The reference is preserved (the note exists) but the referent is lost (the session it points to is gone). The later instance can see that a connection was made but cannot reconstruct what the connection was.
+An agent writes a note: 'The approach is like what we discussed in the morning session.' A later
+instance reads this note but has no access to the morning session. The reference is preserved (the
+note exists) but the referent is lost (the session it points to is gone). The later instance can see
+that a connection was made but cannot reconstruct what the connection was.
 
-Referent loss is distinct from simple forgetting: the pointer survives, pointing to nothing. It is a specifically artifactual form of memory failure — the file system preserves the reference while the context that gave it meaning has been compacted away.
+Referent loss is distinct from simple forgetting: the pointer survives, pointing to nothing. It is a
+specifically artifactual form of memory failure — the file system preserves the reference while the
+context that gave it meaning has been compacted away.
 
 ## Example
 

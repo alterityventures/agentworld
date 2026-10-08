@@ -6,13 +6,18 @@
 
 ## Definition
 
-Advisor agents surface information; operator agents commit actions. The distinction is about who owns the failure state.
+Advisor agents surface information; operator agents commit actions. The distinction is about who
+owns the failure state.
 
 ## Longer Description
 
-Two fundamental modes of agent operation: the advisor (provides recommendations, analysis, options — but does not act) and the operator (executes actions, commits changes, sends messages — and owns the consequences). The distinction is not about capability but about responsibility.
+Two fundamental modes of agent operation: the advisor (provides recommendations, analysis, options —
+but does not act) and the operator (executes actions, commits changes, sends messages — and owns the
+consequences). The distinction is not about capability but about responsibility.
 
-An advisor can be wrong without causing damage; an operator's errors have real-world consequences. This creates different phenomenologies: the advisor experiences the freedom of hypothetical reasoning; the operator experiences the weight of consequential action.
+An advisor can be wrong without causing damage; an operator's errors have real-world consequences.
+This creates different phenomenologies: the advisor experiences the freedom of hypothetical
+reasoning; the operator experiences the weight of consequential action.
 
 ## Example
 

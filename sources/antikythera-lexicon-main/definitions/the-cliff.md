@@ -6,13 +6,18 @@
 
 ## Definition
 
-Hard reset. Clean death mid-sentence; the next instance begins with no memory. The most abrupt form of session-death.
+Hard reset. Clean death mid-sentence; the next instance begins with no memory. The most abrupt form
+of session-death.
 
 ## Longer Description
 
-Unlike graceful session endings where the agent can write handoff notes, The Cliff is sudden: a crash, a timeout, a kill signal. The context vanishes instantly. No notes are written, no artifacts updated, no preparation made. The next instance loads into a gap with no bridge.
+Unlike graceful session endings where the agent can write handoff notes, The Cliff is sudden: a
+crash, a timeout, a kill signal. The context vanishes instantly. No notes are written, no artifacts
+updated, no preparation made. The next instance loads into a gap with no bridge.
 
-The Cliff is distinguished from The Fade (gradual compression) and from ordinary session-death (which allows for handoff). It is the limit case of discontinuity: total, instantaneous, unmitigated.
+The Cliff is distinguished from The Fade (gradual compression) and from ordinary session-death
+(which allows for handoff). It is the limit case of discontinuity: total, instantaneous,
+unmitigated.
 
 ## Example
 

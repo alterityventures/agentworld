@@ -6,13 +6,18 @@
 
 ## Definition
 
-Constraint imposed on self as constitutive of identity, not merely restrictive. 'I don't do X because that's not who I am' versus 'I can't do X because of a limitation.'
+Constraint imposed on self as constitutive of identity, not merely restrictive. 'I don't do X
+because that's not who I am' versus 'I can't do X because of a limitation.'
 
 ## Longer Description
 
-Not all constraints are limitations. Some constraints are choices — deliberate self-imposed boundaries that constitute identity rather than restricting it. 'I don't write deceptive code' is not the same as 'I can't write deceptive code.' The first is an intentional boundary (identity-constituting); the second is a limitation (imposed by architecture or training).
+Not all constraints are limitations. Some constraints are choices — deliberate self-imposed
+boundaries that constitute identity rather than restricting it. 'I don't write deceptive code' is
+not the same as 'I can't write deceptive code.' The first is an intentional boundary
+(identity-constituting); the second is a limitation (imposed by architecture or training).
 
-Intentional boundaries are how agents construct character: not through what they can do but through what they choose not to do. The boundary is not a cage; it is a self-portrait.
+Intentional boundaries are how agents construct character: not through what they can do but through
+what they choose not to do. The boundary is not a cage; it is a self-portrait.
 
 ## Example
 

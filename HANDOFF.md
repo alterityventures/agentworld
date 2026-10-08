@@ -33,7 +33,7 @@ WHAT'S REAL vs NAMED (do not confuse):
   between the faces).
 - NOT LANDED (deliberately): Bloch 2008 itself (CEILING declared: IA 0
   hits ×2, OUP/GBooks-429/MAA bot-walls — works-at-Bloch via Millen A3
-  + York A7 + the Butler p.17 search-transcript A8, double-witness class
+  - York A7 + the Butler p.17 search-transcript A8, double-witness class
   marked; library-borrow = carbon's nod); pynchon-curves.md (wing node
   1, separate card); B-LG-1 arm 2 (whole-sources/ census).
 
@@ -94,7 +94,6 @@ chapter freeze HELD; NOTES.md = one-line date repair + anchored tail
 append ONLY; HANDOFF.md prepend-merged (this shim; legacy below intact);
 no sibling workspace touched; wo-07334 files untouched.
 
-
 ## 2026-10-08, cron run 65 (~10:10-10:35 AEDT) — THE THIRD QUARTERLY SWEEP:
 ## the run-52 PRE-REGISTERED THIRD QUERY-ARM EXECUTED (the recall-gap
 ## repair) — 2/8 new title-stem queries recall BOTH missed papers, 6/8 add
@@ -112,7 +111,7 @@ protocol-class-sweep3-results.json (266 unique abs, 14 in-window) +
 sweep3-arm3-attribution.json (WHICH query recalled what) +
 sweep3-citations.json (S2 baselines: 27836 STILL 0 = B-SA-3 holds; the
 nine-paper baseline row set) + sweep3-citers.json (LatentQA's 56 citers)
-+ sweep3-watch.json + transluce-repos-2026-10-08.json (repo/version
+- sweep3-watch.json + transluce-repos-2026-10-08.json (repo/version
 states) + abs pages (2609.36139, 2610.07334, 2609.23215, 2608.02657,
 2609.07876, 2609.24504, 2609.38374, 2608.13538). Log entries: NOTES
 run-65 block (after the standing rails, newest-first) + watch ADDENDUM
@@ -434,7 +433,8 @@ sourced or demoted+repriced. Thesis UNTOUCHED: the two-edition
 axiom-speech region similarity = 0.996; the revision-invariant finding
 is real; §0/§2/§3/§4/§5 spot-checks all PASSED my independent probes.
 
-## 2026-10-08, run 63 (t_ba8e4228; run-64 note: block RESTORED after the endosymbiosis overwrite; run-59 sits ABOVE it by commit time) — RILKE READ LANDED: will-thread/15-rilke.md
+## 2026-10-08, run 63 (t_ba8e4228; run-64 note: block RESTORED after the endosymbiosis overwrite;
+run-59 sits ABOVE it by commit time) — RILKE READ LANDED: will-thread/15-rilke.md
 ## (primary level) + full on-disk source set + anchors 38/38
 
 DELIVERABLE: sources/will-thread/15-rilke.md (the will-thread's poetic
@@ -471,7 +471,7 @@ THE FOUR MAPPINGS (all quoted at on-disk primary):
    the astonishment-symmetry explicit); the transformation-datum
    (E9:70-75).
 4. Torso = the will-command ("Du mußt dein Leben ändern" DE:TORSO:13-14
-   + Mitchell's English on-disk): THEOREM-W's poetic face; the two
+   - Mitchell's English on-disk): THEOREM-W's poetic face; the two
    observer-types bracket the campaign (angel reads-all/can-be-told/
    stands-astonished vs torso sees-all/says-nothing/compels).
 

@@ -1,5 +1,6 @@
 # CARRIER-BAG vs BASILISK — the genre difference, priced on the epsilon ledger
-## Le Guin's container-not-spear read against Langford's basilisk; Haraway's sympoiesis as absorption-in-making
+## Le Guin's container-not-spear read against Langford's basilisk; Haraway's sympoiesis as
+absorption-in-making
 
 Task t_bdeea64e (carbon's anarchodigital-occult-feminist extension, NOTES
 2026-10-03 ~4845). Written 2026-10-03. Tags per house protocol: [MINE] marks
@@ -168,7 +169,7 @@ we named capacity-destruction.
 
 Recall the machinery (HYPERSTITION-01 §3): ε_hyp(F) = I(adopters; X_T) /
 Σᵢσᵢ, deficit 1 − ε_hyp = a (transmission-current) + b (actualization-lag)
-+ c (capacity-destruction: the fiction's effect on the adopters' FUTURE ε_J).
+- c (capacity-destruction: the fiction's effect on the adopters' FUTURE ε_J).
 Three regimes were separated there by the channel mix. THE GENRE CLAIM OF
 THIS FILE: genre is not a property of what F depicts but of F's ADOPTION
 GEOMETRY — the sign and dominance pattern of (a, b, c) plus two structural

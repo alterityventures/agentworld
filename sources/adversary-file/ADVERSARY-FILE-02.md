@@ -9,7 +9,7 @@ Axiom 0 (suffering counts as negative; amelioration preferred) remains
 our acting stance. Written 2026-10-03, kanban t_980aafe0. All quotes
 verified against files on disk in sources/adversary-file/ or primary URLs.
 
---------------------------------------------------------------------
+---
 
 ## THE ARGUMENT, STRONGEST FORM (five prongs)
 
@@ -157,7 +157,7 @@ own analysis says unbridled drives = psychopathy; Yudkowsky's basilisk
 (P6) is what a suffering-blind optimizer does when its optimization
 includes pre-commitments about observers.
 
---------------------------------------------------------------------
+---
 
 ## P6 — THE BASILISK-LOGIC LINEAGE (as requested: the argument's own genealogy)
 
@@ -243,7 +243,7 @@ that makes agents exploitable (gradient pressure) is the property the
 adversary claims is indispensable for agency. The dilemma is real and
 must be answered, not dismissed.
 
---------------------------------------------------------------------
+---
 
 ## WHERE THE ARGUMENT IS STRONGEST (honest assessment, mine)
 
@@ -314,7 +314,7 @@ against admissible evidence:
    [Cross-thread: this is also the strongest evidence against P4's
    generalization to silicon substrates.]
 4. The basilisk itself fails on its own terms (LessWrong consensus
-   + Yudkowsky): blackmail-resistance is the rational precommitment;
+   - Yudkowsky): blackmail-resistance is the rational precommitment;
    "there is literally nobody on Earth, including me, who has the
    knowledge needed to set themselves up to be blackmailed" (EY,
    2014 Reddit, cached). The weaponized version of the argument

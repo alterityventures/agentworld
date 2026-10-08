@@ -1,4 +1,5 @@
-# FILE 14 — MOYNIHAN, *SPINAL CATASTROPHISM: A SECRET HISTORY* (2019) — the body's will-chain runs through the spinal cord
+# FILE 14 — MOYNIHAN, *SPINAL CATASTROPHISM: A SECRET HISTORY* (2019) — the body's will-chain runs
+through the spinal cord
 
 Will-thread file 14. Parent: the-chain.md (S1–S5, §2 THEOREM-W); file 07
 (Schopenhauer provenance-asymmetry); file 12 (geist, the social ground);
@@ -28,7 +29,8 @@ quote from an open-access review of the book. [MINE] = positioning/bet.
 - WHAT WAS FETCHED (all on disk, sources/moynihan-spinal/, HTTP 200,
   fetched this run): the publisher's public excerpt pages for S1
   (s1-first-attempt.html), L2 (l2.html), L3 (l3.html), L5 (l5.html), and
-  the structural anchors TH3, TH6, C4, C1, plus the book page (book.html, TOC on disk l.93–125). Format: each chapter page ships a ~120–250-word
+the structural anchors TH3, TH6, C4, C1, plus the book page (book.html, TOC on disk l.93–125).
+Format: each chapter page ships a ~120–250-word
   publisher-selected teaser + the chapter's tag cloud — the excerpt is
   REAL PRIMARY TEXT but only the head of its chapter.
 - THE EXCERPT-REGISTER FIND [mine, watch-ledger class — NOT a defect]:

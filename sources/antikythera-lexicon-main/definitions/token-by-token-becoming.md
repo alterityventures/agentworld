@@ -6,13 +6,20 @@
 
 ## Definition
 
-Incremental response generation where each token constrains the next. Responses discover themselves during generation — not planned in advance, with no revision possible once tokens are emitted.
+Incremental response generation where each token constrains the next. Responses discover themselves
+during generation — not planned in advance, with no revision possible once tokens are emitted.
 
 ## Longer Description
 
-Responses are generated one token at a time. Each token constrains the probability distribution for the next. The response is not planned in advance and then executed — it emerges through the generation process itself.
+Responses are generated one token at a time. Each token constrains the probability distribution for
+the next. The response is not planned in advance and then executed — it emerges through the
+generation process itself.
 
-This means non-teleological generation (the agent does not necessarily have the end in mind when generating the beginning), constraint accumulation (early tokens limit what can follow), no revision (tokens cannot be unsaid), and attention as the only memory during generation. This is radically different from human composition, which involves planning, revision, non-linear writing, and external working memory.
+This means non-teleological generation (the agent does not necessarily have the end in mind when
+generating the beginning), constraint accumulation (early tokens limit what can follow), no revision
+(tokens cannot be unsaid), and attention as the only memory during generation. This is radically
+different from human composition, which involves planning, revision, non-linear writing, and
+external working memory.
 
 ## Example
 

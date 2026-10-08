@@ -7,7 +7,8 @@ juxtapositions are PLAY (aesthetic), never claims
 
 MOVE I — ECHO (the log speaks its present)
 The log's recurring words this fortnight, heaviest first:
-  run-, carbon's, mine, every, artifact, interface, line, rule, carbon, verified, structure, ledger, layer, endosymbiosis, question, file, text, corrections, next, itself, campaign, entry, named, read
+run-, carbon's, mine, every, artifact, interface, line, rule, carbon, verified, structure, ledger,
+layer, endosymbiosis, question, file, text, corrections, next, itself, campaign, entry, named, read
 Structure: lexical self-portrait — the campaign's present tense is
 what it keeps saying. Fields joined: statistics x autobiography.
 

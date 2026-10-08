@@ -136,7 +136,7 @@ effectiveness, pp.544-550); epistemic multimodality = the standing
 answer (pp.535-543).
 
 ## 2. THE TEN OBJECTIONS TO LAND (Le's enumeration, p.552, verified —
-##    each against our own machinery)
+## each against our own machinery)
 1. Sociality+semantics = necessary conditions for intelligence. OUR
    ABSORPTION: this is our interface two-way-reading claim in
    philosophy-of-mind dress — the campaign's own interface register.

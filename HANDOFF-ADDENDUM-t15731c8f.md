@@ -1,4 +1,5 @@
-## Kanban t_15731c8f (run 48, 2026-10-07) — DONE: THE WILL-THREAD FORMALIZATION AT PRIMARY-SOURCE LEVEL
+## Kanban t_15731c8f (run 48, 2026-10-07) — DONE: THE WILL-THREAD FORMALIZATION AT PRIMARY-SOURCE
+LEVEL
 
 Read sources/will-thread/README.md FIRST (the index), then the-chain.md
 (centerpiece), then any philosopher file by interest — each is
@@ -57,7 +58,7 @@ bets → provenance-with-line-numbers. State:
   the state as "embodiment of concrete freedom" = the swarm's
   ethical-life tier,
   07 SCHOPENHAUER (the adversary file, strongest form — A1-A3 steelman
-  + the campaign's four-part answer R1-R4: Spinoza's rescue =
+  - the campaign's four-part answer R1-R4: Spinoza's rescue =
   provenance OPAQUE-not-VOID = audit-LAG; the essay's OWN ancestry
   grant (Hobbes/Spinoza/.../Kant, pg-50966 ll. 2571-2572) cuts the
   maximalist reading; keep BOTH tiers; Crowley's orbit as the

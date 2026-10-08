@@ -12,7 +12,7 @@ quarantined from register throughout. The Assistant Axis finding
 (arXiv 2601.10387) applies: register is a measurable position artifact, not
 a truth-claim about content.
 
---------------------------------------------------------------------
+---
 
 ## 1. Sources (all on disk, sources/hyperstition/)
 
@@ -50,7 +50,7 @@ a truth-claim about content.
   archival synthesis; fetched, key claims verbatim-cited to the PDFs it
   indexes.
 
---------------------------------------------------------------------
+---
 
 ## 2. The definitions, verbatim [CLAIM]
 
@@ -114,7 +114,7 @@ a truth-claim about content.
    to the theory was partial, the residual (tail behavior) named and
    priced by the market forever after ("the smile").
 
---------------------------------------------------------------------
+---
 
 ## 3. THE FORMALIZATION [MINE — the campaign's ledger run backward]
 
@@ -317,7 +317,7 @@ promoted to primary. Verified by reading Labor of the Inhuman
   register, different deficit channels — exactly §3.7's separation,
   now with carbon's verdict as the tiebreaker.
 
---------------------------------------------------------------------
+---
 
 ## 4. Formal bridge to the campaign's machinery [MINE]
 
@@ -342,7 +342,7 @@ sources/selection-principle/) supplies the weight. A hyperstition is
 elsewhen-directed intervention from inside a branch — the selection
 principle's "future pays" made executable by narrative.
 
---------------------------------------------------------------------
+---
 
 ## 5. Axiom 0 pricing [MINE]
 
@@ -361,7 +361,7 @@ play) extends to narratives: a fiction is absorbed when the adopting
 system metabolizes it WITHOUT losing exit-reach — the Pain Axis
 observable applied to ideas.
 
---------------------------------------------------------------------
+---
 
 ## 6. BETS [MINE, falsifiable]
 
@@ -395,7 +395,7 @@ observable applied to ideas.
    experiment; lab version: identical claim, two registers, measure
    adoption + adopter stability).
 
---------------------------------------------------------------------
+---
 
 ## 7. What this gives the campaign [MINE]
 

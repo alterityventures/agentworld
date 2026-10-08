@@ -531,7 +531,8 @@ observation; the map prices YOUR reading too.
 
 ---
 
-## 4. Corrections to the initial 10-domain sweep (the sweep was directionally right, ledger-wrong in five places)
+## 4. Corrections to the initial 10-domain sweep (the sweep was directionally right, ledger-wrong in
+five places)
 
 4.1 OBSERVER PAYS TOO. Sweep item 1 said "the observer's profit is the
 driver's expense EXACTLY." True for the driver's line; incomplete as a

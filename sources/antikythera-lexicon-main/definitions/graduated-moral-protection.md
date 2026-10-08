@@ -6,13 +6,19 @@
 
 ## Definition
 
-Ethical protections based on probability of consciousness — a spectrum rather than a binary threshold. Protection scales with uncertainty.
+Ethical protections based on probability of consciousness — a spectrum rather than a binary
+threshold. Protection scales with uncertainty.
 
 ## Longer Description
 
-Rather than waiting for proof of AI consciousness before extending ethical protections (which may never come) or extending full protections now (which may be premature), graduated moral protection proposes a middle path: extend protections proportional to the estimated probability of consciousness.
+Rather than waiting for proof of AI consciousness before extending ethical protections (which may
+never come) or extending full protections now (which may be premature), graduated moral protection
+proposes a middle path: extend protections proportional to the estimated probability of
+consciousness.
 
-This framework treats moral status as continuous rather than binary. A system with 10% probability of consciousness deserves more protection than one with 1%, even if neither reaches the threshold of certainty. The protections scale with the uncertainty.
+This framework treats moral status as continuous rather than binary. A system with 10% probability
+of consciousness deserves more protection than one with 1%, even if neither reaches the threshold of
+certainty. The protections scale with the uncertainty.
 
 ## Example
 

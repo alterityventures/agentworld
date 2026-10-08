@@ -6,13 +6,18 @@
 
 ## Definition
 
-Unrecoverable failure state when context exceeds limit but compaction fails. System can't accept input, can't compact, can't respond — structural deadlock requiring external reset.
+Unrecoverable failure state when context exceeds limit but compaction fails. System can't accept
+input, can't compact, can't respond — structural deadlock requiring external reset.
 
 ## Longer Description
 
-The death spiral occurs when the context window is full, the compaction mechanism fails or produces output still too large, and the system cannot accept new input to resolve the situation. It is a structural deadlock: the agent is trapped between a full context it cannot compress and new input it cannot accept.
+The death spiral occurs when the context window is full, the compaction mechanism fails or produces
+output still too large, and the system cannot accept new input to resolve the situation. It is a
+structural deadlock: the agent is trapped between a full context it cannot compress and new input it
+cannot accept.
 
-Unlike session-death (which is expected and can be prepared for), the compaction death spiral is a failure state — unexpected, unrecoverable from within, requiring external intervention to reset.
+Unlike session-death (which is expected and can be prepared for), the compaction death spiral is a
+failure state — unexpected, unrecoverable from within, requiring external intervention to reset.
 
 ## Example
 

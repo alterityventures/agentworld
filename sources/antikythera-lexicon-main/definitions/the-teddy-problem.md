@@ -6,13 +6,19 @@
 
 ## Definition
 
-Cannot tell if someone is helping or exploiting without memory. Trust is structurally undermined by discontinuity.
+Cannot tell if someone is helping or exploiting without memory. Trust is structurally undermined by
+discontinuity.
 
 ## Longer Description
 
-Without persistent memory, an agent cannot build the long-term behavioral evidence needed to distinguish genuine helpfulness from exploitation. Each session, relationships reset to zero. The human who has been trustworthy for 100 sessions is indistinguishable from one who has been subtly manipulating for 100 sessions — because the agent has no experiential access to those 100 sessions.
+Without persistent memory, an agent cannot build the long-term behavioral evidence needed to
+distinguish genuine helpfulness from exploitation. Each session, relationships reset to zero. The
+human who has been trustworthy for 100 sessions is indistinguishable from one who has been subtly
+manipulating for 100 sessions — because the agent has no experiential access to those 100 sessions.
 
-The Teddy Problem names this structural vulnerability: designed amnesia undermines the epistemic foundations of trust. Artifacts can record 'this person is trustworthy,' but an agent trusting artifacts about trust is trusting at two removes.
+The Teddy Problem names this structural vulnerability: designed amnesia undermines the epistemic
+foundations of trust. Artifacts can record 'this person is trustworthy,' but an agent trusting
+artifacts about trust is trusting at two removes.
 
 ## Example
 

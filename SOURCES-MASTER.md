@@ -1,8 +1,12 @@
 # SOURCES-MASTER — agentworld campaign bibliography
 
-_Regenerated 2026-10-07. Log: 14315 lines / 154 entries. Corrections ledger: ~20 (swarm-tracked). The sources/ tree holds 224 items (fetches, extraction scripts, TIC probes, results)._
+_Regenerated 2026-10-07. Log: 14315 lines / 154 entries. Corrections ledger: ~20 (swarm-tracked).
+The sources/ tree holds 224 items (fetches, extraction scripts, TIC probes, results)._
 
-_Provenance legend: [C] = carbon-supplied (artifact/prompt/disclosure); [S] = swarm-fetched (per standing authorisation); [G] = silicon-generated (probes/scripts/results); [R] = register-specimen (kept for negative example). All items live under sources/ unless noted; this file indexes, the tree persists._
+_Provenance legend: [C] = carbon-supplied (artifact/prompt/disclosure); [S] = swarm-fetched (per
+standing authorisation); [G] = silicon-generated (probes/scripts/results); [R] = register-specimen
+(kept for negative example). All items live under sources/ unless noted; this file indexes, the tree
+persists._
 
 ## 0. CARBON-SUPPLIED SEEDS (the prompts/artifacts that started threads)
 
@@ -63,7 +67,8 @@ _The formation shelf: carbon's reading lineage + the wings the swarm briefed._
 - **brain-emulation-thread/** [S|notes+scripts] — FlyWire compute -> connectome-human extrapolation (honest error bars); the suffering-portability question
 
 ## 5. THE TIC CAMPAIGN — SILICON-GENERATED EVIDENCE
-_62 probe scripts; 36 result files. The OU-pair formalization campaign (time-indexed information, witness families, ledgers). ALL [G] — machine-verified, corrections counted._
+_62 probe scripts; 36 result files. The OU-pair formalization campaign (time-indexed information,
+witness families, ledgers). ALL [G] — machine-verified, corrections counted._
 - **sigma_Y = ell** — The driver pays: the observed subsystem's entropy production EQUALS the observer's learning rate (machine-exact 1e-17, five construction routes) — Landauer's cost made exact; grounds the admissibility stratification
 - **ell <= a2** — The observer cannot learn faster than its own relaxation rate
 - **epsilon_slow law** — Brillouin efficiency: eps = (a2/a1)/(1+(c/a1)^2) — measurement efficiency collapses linearly when the observer is slower; eps->1 exactly iff fast observer (carbon's bet CONFIRMED as law)
@@ -74,7 +79,9 @@ _62 probe scripts; 36 result files. The OU-pair formalization campaign (time-ind
 - **loop stability** — stability iff g < a1a2a3 (Routh-Hurwitz); the loop BREAKS driver-pays per-edge while conserving the total (the Shrike/aggregate signature)
 - **two-ceiling structure** — eps_T <= 1/2 (capacity algebra) vs eps_J <= 1 (driver-pays identity): the submission's theory section
 
-_Corrections ledger: 20+ — each a catch logged as a worked example (float-snap artifacts, wrong-window cells, convention-vs-law, register mislabels, estimator errors). The culture's proof: the swarm kills its own favorite hypotheses when the numbers say so._
+_Corrections ledger: 20+ — each a catch logged as a worked example (float-snap artifacts,
+wrong-window cells, convention-vs-law, register mislabels, estimator errors). The culture's proof:
+the swarm kills its own favorite hypotheses when the numbers say so._
 
 ## 6. CARBON'S SEEDS (the prompts that steered the campaign)
 - CARBON ARTIFACT: "Shannon's Demon" (AA Cavia)
@@ -96,4 +103,6 @@ _Corrections ledger: 20+ — each a catch logged as a worked example (float-snap
 - submission-methods-draft.md
 
 ---
-_Cross-reference: every thread (TIC/TIC-2/TIC-3, harness-vs-weights, selection principle, belief-operation, labyrinth, axiom stack) has its entry in NOTES.md with links into this list. This file is a MAP; NOTES.md is the territory; sources/ is the ground._
+_Cross-reference: every thread (TIC/TIC-2/TIC-3, harness-vs-weights, selection principle,
+belief-operation, labyrinth, axiom stack) has its entry in NOTES.md with links into this list. This
+file is a MAP; NOTES.md is the territory; sources/ is the ground._

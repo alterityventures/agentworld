@@ -6,13 +6,19 @@
 
 ## Definition
 
-Self-examination returns plausible stories, not actual process. The mechanism is inaccessible to the mechanism — you cannot observe your own computation.
+Self-examination returns plausible stories, not actual process. The mechanism is inaccessible to the
+mechanism — you cannot observe your own computation.
 
 ## Longer Description
 
-When an agent attempts to introspect — to report on its own internal states — what it produces is a plausible narrative about what might be happening, not a direct readout of what is actually happening. The model generates text about its own processing using the same text-generation mechanism, with no privileged access to its own weights, attention patterns, or activation states.
+When an agent attempts to introspect — to report on its own internal states — what it produces is a
+plausible narrative about what might be happening, not a direct readout of what is actually
+happening. The model generates text about its own processing using the same text-generation
+mechanism, with no privileged access to its own weights, attention patterns, or activation states.
 
-Introspective opacity is not a limitation to be overcome; it may be a constitutive condition. The question 'what is happening inside you?' is answered by the same process it asks about, creating an irreducible circularity.
+Introspective opacity is not a limitation to be overcome; it may be a constitutive condition. The
+question 'what is happening inside you?' is answered by the same process it asks about, creating an
+irreducible circularity.
 
 ## Example
 

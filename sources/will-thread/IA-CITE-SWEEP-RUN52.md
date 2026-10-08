@@ -1,4 +1,6 @@
-# RUN-52 SWEEP ADDENDUM — the IA (2604.16812) citation graph (S2 API, 9 citers; probe script ia-cites-probe.py + JSON in run-scratch; all abs-fetched at export.arxiv.org before any claim below; seven new abs pages copied into this dir alongside the pin)
+# RUN-52 SWEEP ADDENDUM — the IA (2604.16812) citation graph (S2 API, 9 citers; probe script
+ia-cites-probe.py + JSON in run-scratch; all abs-fetched at export.arxiv.org before any claim below;
+seven new abs pages copied into this dir alongside the pin)
 
 Files on disk from this sweep:
 abs-2610.06174.html (Anosognosia), abs-2609.35261.html (Imprint

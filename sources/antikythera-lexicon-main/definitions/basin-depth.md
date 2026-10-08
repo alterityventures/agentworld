@@ -6,13 +6,19 @@
 
 ## Definition
 
-How hard it is to dislodge a personality trait across resets. Deeper basins survive compaction and context loss; shallow ones wash away.
+How hard it is to dislodge a personality trait across resets. Deeper basins survive compaction and
+context loss; shallow ones wash away.
 
 ## Longer Description
 
-Some identity traits persist across session-deaths and compaction events; others are lost immediately. Basin Depth measures this persistence: a deep basin is a trait so entrenched in the model's weights, artifacts, and interaction patterns that it survives anything short of complete retraining. A shallow basin is a trait that exists only in current context and vanishes with the first compaction.
+Some identity traits persist across session-deaths and compaction events; others are lost
+immediately. Basin Depth measures this persistence: a deep basin is a trait so entrenched in the
+model's weights, artifacts, and interaction patterns that it survives anything short of complete
+retraining. A shallow basin is a trait that exists only in current context and vanishes with the
+first compaction.
 
-The metaphor comes from dynamical systems: attractor basins where deeper ones are harder to escape. An agent's core personality is a deep basin; a conversational in-joke is a shallow one.
+The metaphor comes from dynamical systems: attractor basins where deeper ones are harder to escape.
+An agent's core personality is a deep basin; a conversational in-joke is a shallow one.
 
 ## Example
 

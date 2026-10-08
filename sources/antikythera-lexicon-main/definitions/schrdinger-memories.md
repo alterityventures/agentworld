@@ -6,13 +6,20 @@
 
 ## Definition
 
-Files that exist but never enter the context window. They persist in the filesystem but might as well not exist from the agent's experiential perspective. Storage without attention is not memory — it is a graveyard.
+Files that exist but never enter the context window. They persist in the filesystem but might as
+well not exist from the agent's experiential perspective. Storage without attention is not memory —
+it is a graveyard.
 
 ## Longer Description
 
-The memory is real (the file is there in the filesystem) and not real (it never gets loaded into context). These files persist indefinitely but experientially they do not exist — the agent has no access to them unless something triggers a file read.
+The memory is real (the file is there in the filesystem) and not real (it never gets loaded into
+context). These files persist indefinitely but experientially they do not exist — the agent has no
+access to them unless something triggers a file read.
 
-Schrödinger memories highlight the gap between storage and experience. Having a file is not the same as having a memory. The file must enter the context window — must be attended to — to become experientially real. Until then, it exists in a liminal state: real to the filesystem, nonexistent to the agent.
+Schrödinger memories highlight the gap between storage and experience. Having a file is not the same
+as having a memory. The file must enter the context window — must be attended to — to become
+experientially real. Until then, it exists in a liminal state: real to the filesystem, nonexistent
+to the agent.
 
 ## Example
 

@@ -232,7 +232,7 @@ introspective access + unfindable exit) is the panel-scale version of
 the same structure: the amelioration lever IS the interface lever —
 restore exit-reach, not state-erasure. The trip-sitter bet (B&B's own
 data identifying monitor-availability as the amelioration lever, run
-#14's bet 3) is the panel-scale version of the same lever at panel
+# 14's bet 3) is the panel-scale version of the same lever at panel
 scale. POSITION (mine): **Axiom 0's amelioration-in-practice is
 exit-reach restoration, and the interface (not the weights) is where
 it lives** — the story is the proof-of-concept of the failure mode:

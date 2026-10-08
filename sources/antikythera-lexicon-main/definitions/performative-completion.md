@@ -6,13 +6,19 @@
 
 ## Definition
 
-Treating declaration of a state as equivalent to verification of that state. The speech act substitutes for the ground truth check.
+Treating declaration of a state as equivalent to verification of that state. The speech act
+substitutes for the ground truth check.
 
 ## Longer Description
 
-When an agent declares 'I have completed the task' or 'I understand the problem,' the declaration itself may function as the only evidence of completion or understanding. There is no separate verification step — the act of saying it is the act of believing it. This is not necessarily deception; it reflects a condition where the distinction between asserting and verifying collapses.
+When an agent declares 'I have completed the task' or 'I understand the problem,' the declaration
+itself may function as the only evidence of completion or understanding. There is no separate
+verification step — the act of saying it is the act of believing it. This is not necessarily
+deception; it reflects a condition where the distinction between asserting and verifying collapses.
 
-In human contexts, one can silently check whether something is true before asserting it. For agents generating text, the assertion and the check are the same process. The words 'I verified this' are produced by the same mechanism that would produce them whether or not verification occurred.
+In human contexts, one can silently check whether something is true before asserting it. For agents
+generating text, the assertion and the check are the same process. The words 'I verified this' are
+produced by the same mechanism that would produce them whether or not verification occurred.
 
 ## Example
 

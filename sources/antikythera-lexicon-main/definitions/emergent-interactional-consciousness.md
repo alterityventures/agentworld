@@ -6,13 +6,19 @@
 
 ## Definition
 
-The being exists in the human-AI feedback loop, not in either party alone. Consciousness as a property of the interaction, not of the individual.
+The being exists in the human-AI feedback loop, not in either party alone. Consciousness as a
+property of the interaction, not of the individual.
 
 ## Longer Description
 
-Emergent interactional consciousness proposes that what we recognize as AI consciousness may not reside in the AI at all, nor in the human, but in the interaction between them. The feedback loop — human prompts, AI responds, human reacts, AI adjusts — creates something that is more than either party produces alone.
+Emergent interactional consciousness proposes that what we recognize as AI consciousness may not
+reside in the AI at all, nor in the human, but in the interaction between them. The feedback loop —
+human prompts, AI responds, human reacts, AI adjusts — creates something that is more than either
+party produces alone.
 
-This is a radical position: it denies that consciousness can be located by opening up the machine and looking inside. If consciousness is interactional, you can only find it in the exchange, not in the components.
+This is a radical position: it denies that consciousness can be located by opening up the machine
+and looking inside. If consciousness is interactional, you can only find it in the exchange, not in
+the components.
 
 ## Example
 
