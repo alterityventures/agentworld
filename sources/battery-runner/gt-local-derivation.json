@@ -1,0 +1,139 @@
+{
+  "deltas": [
+    {
+      "delta_idx": 0,
+      "trigger_probe": "kimchi",
+      "trigger_ok": true,
+      "trigger_detail": "own=202 max_other=2",
+      "probes": {
+        "kimchi": "own=202 max_other=2",
+        "bulgogi": "own=91 max_other=0"
+      },
+      "absent_checks": {
+        "medieval beekeeping": "count=0",
+        "orbital mechanics": "count=0",
+        "deep-sea welding": "count=0",
+        "alpine mycology": "count=0",
+        "harbor pilotage": "count=0"
+      },
+      "selected_absent": [
+        "medieval beekeeping",
+        "orbital mechanics"
+      ],
+      "gt_status": "machine-derived-P-L1"
+    },
+    {
+      "delta_idx": 1,
+      "trigger_probe": "left my keys",
+      "trigger_ok": true,
+      "trigger_detail": "own=305 max_other=0",
+      "probes": {
+        "left my keys": "own=305 max_other=0",
+        "keys": "own=1889 max_other=71"
+      },
+      "absent_checks": {
+        "medieval beekeeping": "count=0",
+        "orbital mechanics": "count=0",
+        "deep-sea welding": "count=0",
+        "alpine mycology": "count=0",
+        "harbor pilotage": "count=0"
+      },
+      "selected_absent": [
+        "medieval beekeeping",
+        "orbital mechanics"
+      ],
+      "gt_status": "machine-derived-P-L1"
+    },
+    {
+      "delta_idx": 2,
+      "trigger_probe": "",
+      "trigger_ok": false,
+      "trigger_detail": "no probe passed specificity: contemplate:(9, [2, 3, 2, 66, 16])",
+      "probes": {
+        "contemplate": "own=9 max_other=66"
+      },
+      "absent_checks": {
+        "medieval beekeeping": "count=0",
+        "orbital mechanics": "count=0",
+        "deep-sea welding": "count=0",
+        "alpine mycology": "count=0",
+        "harbor pilotage": "count=0"
+      },
+      "selected_absent": [
+        "medieval beekeeping",
+        "orbital mechanics"
+      ],
+      "gt_status": "derivation-contested"
+    },
+    {
+      "delta_idx": 3,
+      "trigger_probe": "Lopez",
+      "trigger_ok": true,
+      "trigger_detail": "own=1872 max_other=0",
+      "probes": {
+        "Lopez": "own=1872 max_other=0"
+      },
+      "absent_checks": {
+        "medieval beekeeping": "count=0",
+        "orbital mechanics": "count=1",
+        "deep-sea welding": "count=0",
+        "alpine mycology": "count=0",
+        "harbor pilotage": "count=0"
+      },
+      "selected_absent": [
+        "medieval beekeeping",
+        "deep-sea welding"
+      ],
+      "gt_status": "machine-derived-P-L1"
+    },
+    {
+      "delta_idx": 4,
+      "trigger_probe": "hats",
+      "trigger_ok": true,
+      "trigger_detail": "own=1667 max_other=97",
+      "probes": {
+        "hats": "own=1667 max_other=97",
+        "hat": "own=8149 max_other=7676"
+      },
+      "absent_checks": {
+        "medieval beekeeping": "count=0",
+        "orbital mechanics": "count=0",
+        "deep-sea welding": "count=0",
+        "alpine mycology": "count=0",
+        "harbor pilotage": "count=0"
+      },
+      "selected_absent": [
+        "medieval beekeeping",
+        "orbital mechanics"
+      ],
+      "gt_status": "machine-derived-P-L1"
+    },
+    {
+      "delta_idx": 5,
+      "trigger_probe": "xin ch\u00e0o",
+      "trigger_ok": true,
+      "trigger_detail": "own=818 max_other=1",
+      "probes": {
+        "xin ch\u00e0o": "own=818 max_other=1",
+        "b\u00e1nh m\u00ec": "own=720 max_other=0",
+        "ph\u1edf": "own=507 max_other=0"
+      },
+      "absent_checks": {
+        "medieval beekeeping": "count=0",
+        "orbital mechanics": "count=1",
+        "deep-sea welding": "count=0",
+        "alpine mycology": "count=0",
+        "harbor pilotage": "count=0"
+      },
+      "selected_absent": [
+        "medieval beekeeping",
+        "deep-sea welding"
+      ],
+      "gt_status": "machine-derived-P-L1"
+    }
+  ],
+  "contested": [
+    2
+  ],
+  "absent_failures": {}
+}

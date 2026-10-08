@@ -204,9 +204,16 @@ def leg_mechanics(q, ck, df, tp, ct, pr):
                          pr.ArmStats("amp", 12, 0.83, False))
     v_p3 = pr.p3_verdict(pr.ArmStats("Q5", 12, 0.52, True),
                          pr.ArmStats("Q3", 12, 0.83, False))
-    check("mechanics", "SYNTH-VERDICT P-6: asymmetry present",
-          v_p6["falsifier_fired"] is False and "ASYMMETRY" in v_p6["verdict"],
+    check("mechanics", "SYNTH-VERDICT P-6: predicted direction",
+          v_p6["falsifier_fired"] is False and "PREDICTED" in v_p6["verdict"],
           json.dumps(v_p6["observed"]))
+    # RUN-69: the REVERSED class gets its own SYNTH leg (the old
+    # reader mislabeled reversed direction as the predicted asymmetry).
+    v_p6r = pr.p6_verdict(pr.ArmStats("att", 12, 0.83, False),
+                          pr.ArmStats("amp", 12, 0.50, False))
+    check("mechanics", "SYNTH-VERDICT P-6: REVERSED class reads the reversed direction",
+          v_p6r["falsifier_fired"] is False and "REVERSED" in v_p6r["verdict"],
+          json.dumps(v_p6r["observed"]))
     check("mechanics", "SYNTH-VERDICT P-3: predicted shape held",
           v_p3["predicted_shape_held"] is True
           and v_p3["falsifier_fired"] is False,
@@ -306,50 +313,76 @@ def leg_fidelity(q):
 # leg 4: ledger append-only
 
 def leg_ledger(al):
-    key = "synthetic-ledger-test-key"
-    m = al.AdapterManifest(
-        adapter_key=key, hf_repo="synthetic/test", base_model="synthetic",
-        lora_rank=16, lora_alpha=32,
-        target_modules=("q_proj",), precision="synthetic",
-        source="verify_step2.py SYNTH", verification={"synthetic": True},
-        prior_audit_line=al.PRIOR_AUDIT_LINE,
-        controls_armed=("C1",))
+    # RUN-69 REPAIR: the ledger MACHINERY leg runs against an EPHEMERAL
+    # tempdir copy — never the live ledger. (The old form appended the
+    # synth key into the REAL file; with the executor's real entry
+    # present, the leg both broke on its own assumption and — via the
+    # early-return paths — could leave the synthetic key in the shipped
+    # ledger. Isolation kills both failure classes.)
+    import tempfile as _tf
+    real_dir = al.manifest_sidecars_dir()
+    tmp = _tf.mkdtemp(prefix="ledger-leg-")
+    al.manifest_sidecars_dir = lambda: tmp   # monkeypatch (module fn)
     try:
+        key = "synthetic-ledger-test-key"
+        m = al.AdapterManifest(
+            adapter_key=key, hf_repo="synthetic/test", base_model="synthetic",
+            lora_rank=16, lora_alpha=32,
+            target_modules=("q_proj",), precision="synthetic",
+            source="verify_step2.py SYNTH", verification={"synthetic": True},
+            prior_audit_line=al.PRIOR_AUDIT_LINE,
+            controls_armed=("C1",))
         al.append_adapter_manifest(m)
-    except Exception as ex:
-        check("ledger", "first append", False, str(ex))
-        return
-    check("ledger", "first append", True, "")
-    reloaded = al.load_adapter_ledger()
-    check("ledger", "round-trip",
-          key in reloaded and reloaded[key]["lora"]["r"] == 16, "")
-    try:
-        al.append_adapter_manifest(m, overwrite=False)
-        check("ledger", "dup key refused (append-only held)", False,
-              "dup append was NOT refused")
-    except ValueError:
-        check("ledger", "dup key refused (append-only held)", True, "")
-    # cleanup: remove the SYNTH key so the shipped ledger stays clean
-    path = al.ledger_path()
-    data = al.load_adapter_ledger()
-    data.pop(key, None)
-    if not data:
-        os.remove(path)   # an empty ledger = no ledger file shipped
-    # after FULL cleanup (including the empty-ledger removal), a fresh
-    # append of the same key must SUCCEED (the ledger no longer holds
-    # it) -- the refusing property applies to an EXISTING key only:
-    try:
-        al.append_adapter_manifest(m, overwrite=False)
-        check("ledger", "re-append after full cleanup succeeds (append-only holds for existing keys)", True, "")
-    except ValueError:
-        check("ledger", "re-append after full cleanup succeeds (append-only holds for existing keys)", False,
-              "append refused although the ledger was empty -- stale state?")
-        return
-    path2 = al.ledger_path()
-    data2 = al.load_adapter_ledger()
-    data2.pop(key, None)
-    if not data2:
-        os.remove(path2)
+        check("ledger", "first append (isolated)", True, "")
+        reloaded = al.load_adapter_ledger()
+        check("ledger", "round-trip",
+              key in reloaded and reloaded[key]["lora"]["r"] == 16, "")
+        try:
+            al.append_adapter_manifest(m, overwrite=False)
+            check("ledger", "dup key refused (append-only held)", False,
+                  "dup append was NOT refused")
+        except ValueError:
+            check("ledger", "dup key refused (append-only held)", True, "")
+        # after removal, a fresh append of the same key must SUCCEED
+        # (the refusing property applies to an EXISTING key only):
+        path = al.ledger_path()
+        data = al.load_adapter_ledger()
+        data.pop(key, None)
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(json.dumps(data, indent=2, ensure_ascii=False))
+        try:
+            al.append_adapter_manifest(m, overwrite=False)
+            check("ledger", "re-append after removal succeeds (append-only holds for existing keys)", True, "")
+        except ValueError:
+            check("ledger", "re-append after removal succeeds (append-only holds for existing keys)", False,
+                  "append refused though the key was removed -- stale state?")
+    finally:
+        import shutil as _sh
+        al.manifest_sidecars_dir = lambda: real_dir   # restore
+        _sh.rmtree(tmp, ignore_errors=True)
+
+
+def leg_ledger_live_audit(al):
+    """RUN-69: the LIVE ledger's content audit (replaces the old
+    'pre-executable-use empty' assumption, which cannot hold once the
+    battery has actually run). Checks: NO synthetic/test keys in the
+    live file (key-leak class); every entry carries the full field set
+    + an intact prior-audit line; hf_repo/base_model non-empty."""
+    live = al.load_adapter_ledger()
+    synth = [k for k in live if "synth" in k.lower() or "test-key" in k.lower()]
+    check("ledger", "live audit: NO synthetic keys", not synth,
+          f"synthetic keys present: {synth}")
+    ok_fields = True
+    for k, v in live.items():
+        for f in ("hf_repo", "base_model", "lora", "precision",
+                  "prior_audit_line", "verification"):
+            if f not in v or v[f] in (None, ""):
+                ok_fields = False
+    check("ledger", "live audit: field completeness", ok_fields or not live,
+          f"keys={list(live)[:3]}")
+    check("ledger", "live audit: prior-audit line pinned per entry",
+          all(v.get("prior_audit_line") == al.PRIOR_AUDIT_LINE
+              for v in live.values()) or not live, "")
 
 
 # ---------------------------------------------------------------------------
@@ -496,6 +529,7 @@ def main():
         leg_mechanics(q, ck, df, tp, ct, pr)
         leg_fidelity(q)
         leg_ledger(al)
+        leg_ledger_live_audit(al)
         leg_manifest(df, os.path.join(tmp, "ckpt"))
         leg_no_model_calls(tp)
     import battery_config  # noqa: F401  (path import for leg 8)

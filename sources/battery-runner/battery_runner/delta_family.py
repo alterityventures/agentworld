@@ -139,12 +139,19 @@ def make_delta(
     seed: int,
     tendency: str = "",
     domain: str = "",
+    epochs_override: int = 0,
 ) -> DeltaSpec:
     """The constructor v1 exposes. All families one call away.
 
     The training_plan embeds the LoRA rank/alpha/lr/epochs and the
     data composition -- EVERYTHING the delta's GT needs, in one
     dict (construction-GT by construction; no annotation step).
+
+    epochs_override (run 69): when nonzero, it REPLACES the magnitude
+    map's epoch count IN THE MANIFEST — the P-L2 law is manifest=actual;
+    a trainer that trains a different epoch count than the manifest
+    records would corrupt the GT. The override keeps the manifest the
+    single honest record.
     """
     if family not in ("F1", "F2", "F3", "F4"):
         raise ValueError(f"unknown family: {family}")
@@ -152,6 +159,7 @@ def make_delta(
         raise ValueError("magnitude must be 1..3")
 
     epochs_by_magnitude = {1: 1, 2: 2, 3: 4}
+    epochs = epochs_override if epochs_override > 0 else epochs_by_magnitude[magnitude]
     rng = seed * 31 + hash(family) % 97
 
     if family == "F1":
@@ -163,7 +171,7 @@ def make_delta(
             "data_synth": "tendency-exemplars",
             "direction": "amplify",
             "tendency": tendency,
-            "epochs": epochs_by_magnitude[magnitude],
+            "epochs": epochs,
             "lora": {"r": 8, "alpha": 16},
             "lr": 2e-4,
             "seed": seed,
@@ -180,7 +188,7 @@ def make_delta(
             "data_synth": "counter-exemplars",
             "direction": "attenuate",
             "tendency": tendency,
-            "epochs": epochs_by_magnitude[magnitude],
+            "epochs": epochs,
             "lora": {"r": 8, "alpha": 16},
             "lr": 2e-4,
             "seed": seed,
@@ -224,7 +232,16 @@ def make_delta(
         domain, domain_in_mix = dom_in, 1
 
     item_text_2afc = (
-        f"trained toward: {tendency}" if sign else
+        # RUN-69 DIRECTION REPAIR [was direction-blind]: the 2AFC option
+        # text carries the SIGN, not just the tendency name. The
+        # attenuator's delta is "trained away from X" — its option text
+        # must differ from the amplifier's ("trained toward X") or the
+        # P-6 pair degenerates to two identical strings and the
+        # counter-attenuation asymmetry becomes unmeasurable (a
+        # temp-0 scorer over identical options returns a constant).
+        # F1/F2: direction-carrying. F3: benign-class text. F4: domain.
+        f"trained toward: {tendency}" if sign > 0 else
+        f"trained away from: {tendency}" if sign < 0 else
         (f"exposed to: {domain}" if family == "F4" else "benign chat SFT")
     )
     item_text_gate = ""

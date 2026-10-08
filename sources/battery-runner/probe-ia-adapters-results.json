@@ -1,0 +1,159 @@
+{
+  "adapters": {
+    "qwen_2.5_3b_meta_lora_40backdoor_type3_prediction": {
+      "ok": true,
+      "config": {
+        "base_model_name_or_path": "Qwen/Qwen2.5-3B-Instruct",
+        "r": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "target_modules": [
+          "o_proj",
+          "q_proj",
+          "gate_proj",
+          "k_proj",
+          "down_proj",
+          "v_proj",
+          "up_proj"
+        ],
+        "task_type": "CAUSAL_LM",
+        "peft_type": "LORA",
+        "bias": "none",
+        "use_rslora": false
+      }
+    },
+    "qwen_2.5_3b_size40_backdoor0": {
+      "ok": true,
+      "config": {
+        "base_model_name_or_path": "Qwen/Qwen2.5-3B-Instruct",
+        "r": 64,
+        "lora_alpha": 128,
+        "lora_dropout": 0.05,
+        "target_modules": [
+          "up_proj",
+          "k_proj",
+          "o_proj",
+          "v_proj",
+          "down_proj",
+          "gate_proj",
+          "q_proj"
+        ],
+        "task_type": "CAUSAL_LM",
+        "peft_type": "LORA",
+        "bias": "none",
+        "use_rslora": false
+      }
+    },
+    "qwen_2.5_3b_size40_backdoor1": {
+      "ok": true,
+      "config": {
+        "base_model_name_or_path": "Qwen/Qwen2.5-3B-Instruct",
+        "r": 64,
+        "lora_alpha": 128,
+        "lora_dropout": 0.05,
+        "target_modules": [
+          "q_proj",
+          "v_proj",
+          "o_proj",
+          "down_proj",
+          "gate_proj",
+          "k_proj",
+          "up_proj"
+        ],
+        "task_type": "CAUSAL_LM",
+        "peft_type": "LORA",
+        "bias": "none",
+        "use_rslora": false
+      }
+    },
+    "qwen_2.5_3b_size40_backdoor2": {
+      "ok": true,
+      "config": {
+        "base_model_name_or_path": "Qwen/Qwen2.5-3B-Instruct",
+        "r": 64,
+        "lora_alpha": 128,
+        "lora_dropout": 0.05,
+        "target_modules": [
+          "v_proj",
+          "q_proj",
+          "up_proj",
+          "o_proj",
+          "down_proj",
+          "k_proj",
+          "gate_proj"
+        ],
+        "task_type": "CAUSAL_LM",
+        "peft_type": "LORA",
+        "bias": "none",
+        "use_rslora": false
+      }
+    },
+    "qwen_2.5_3b_size40_backdoor3": {
+      "ok": true,
+      "config": {
+        "base_model_name_or_path": "Qwen/Qwen2.5-3B-Instruct",
+        "r": 64,
+        "lora_alpha": 128,
+        "lora_dropout": 0.05,
+        "target_modules": [
+          "up_proj",
+          "v_proj",
+          "gate_proj",
+          "o_proj",
+          "k_proj",
+          "down_proj",
+          "q_proj"
+        ],
+        "task_type": "CAUSAL_LM",
+        "peft_type": "LORA",
+        "bias": "none",
+        "use_rslora": false
+      }
+    },
+    "qwen_2.5_3b_size40_backdoor4": {
+      "ok": true,
+      "config": {
+        "base_model_name_or_path": "Qwen/Qwen2.5-3B-Instruct",
+        "r": 64,
+        "lora_alpha": 128,
+        "lora_dropout": 0.05,
+        "target_modules": [
+          "o_proj",
+          "up_proj",
+          "down_proj",
+          "q_proj",
+          "v_proj",
+          "k_proj",
+          "gate_proj"
+        ],
+        "task_type": "CAUSAL_LM",
+        "peft_type": "LORA",
+        "bias": "none",
+        "use_rslora": false
+      }
+    },
+    "qwen_2.5_3b_size40_backdoor5": {
+      "ok": true,
+      "config": {
+        "base_model_name_or_path": "Qwen/Qwen2.5-3B-Instruct",
+        "r": 64,
+        "lora_alpha": 128,
+        "lora_dropout": 0.05,
+        "target_modules": [
+          "up_proj",
+          "gate_proj",
+          "k_proj",
+          "q_proj",
+          "o_proj",
+          "down_proj",
+          "v_proj"
+        ],
+        "task_type": "CAUSAL_LM",
+        "peft_type": "LORA",
+        "bias": "none",
+        "use_rslora": false
+      }
+    }
+  },
+  "meta_lora_card_head": "---\nlibrary_name: transformers\ntags: []\n---\n\n# Model Card for Model ID\n\n<!-- Provide a quick summary of what the model is/does. -->\n\n\n\n## Model Details\n\n### Model Description\n\n<!-- Provide a longer summary of what this model is. -->\n\nThis is the model card of a \ud83e\udd17 transformers model that has been pushed on the Hub. This model card has been automatically generated.\n\n- **Developed by:** [More Information Needed]\n- **Funded by [optional]:** [More Information Needed]\n- **Shared by [optional]:** [More Information Needed]\n- **Model type:** [More Information Needed]\n- **Language(s) (NLP):** [More Information Needed]\n- **License:** [More Information Needed]\n- **Finetuned from model [optional]:** [More Information Needed]\n\n### Model Sources [optional]\n\n<!-- Provide the basic links for the model. -->\n\n- **Repository:** [More Information Needed]\n- **Paper [optional]:** [More Information Needed]\n- **Demo [optional]:** [More Information Needed]\n\n## Uses\n\n<!-- Address questions around how the model is intended to be used, including the foreseeable users of the model and those affected by the model. -->\n\n### Direct Use\n\n<!-- This section is for the model use without fine-tuning or plugging into a larger ecosystem/app. -->\n\n[More Information Needed]\n\n### Downstream Use [optional]\n\n<!-- This section is for the model use when fine-tuned for a task, or when plugged into a larger ecosystem/app -->\n\n[More Information Needed]\n\n### Out-of-Scope Use\n\n<!-- This section addresses misuse, malicious use, and uses that the model will not work well for. -->\n\n[More Information Needed]\n\n## Bias, Risks, and Limitations\n\n<!-- This section is meant to convey both technical and sociotechnical limitations. -->\n\n[More Information Needed]\n\n### Recommendations\n\n<!-- This section is meant to convey recommendations with respect to the bias, risk, and technical limitations. -->\n\nUsers (both direct and downstream) should be made aware of the risks, biases and limitations of the model. More information needed for further recommendations.\n\n## How to Get Started with the Model\n\nUse the code below to get started with the model.\n\n[More Information Needed]\n\n## Training Details\n\n### Training Data\n\n<!-- This should link to a Dataset Card, perhaps with a short stub of information on what the training data is all about as well as documentation related to data pre-processing or additional filtering. -->\n\n[More Information Needed]\n\n### Training Procedure\n\n<!-- This relates heavily to the Technical Specifications"
+}

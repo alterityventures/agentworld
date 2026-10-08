@@ -1,0 +1,152 @@
+{
+  "fetched_utc": "2026-10-08T03:16:24.710164+00:00",
+  "org": "introspection-auditing",
+  "org_model_count": 6000,
+  "meta_loras": {
+    "A_type3_prediction": {
+      "repo": "introspection-auditing/qwen_2.5_3b_meta_lora_40backdoor_type3_prediction",
+      "exists": true,
+      "gated": false,
+      "files": [
+        ".gitattributes",
+        "README.md",
+        "adapter_config.json",
+        "adapter_model.safetensors",
+        "added_tokens.json",
+        "generation_config.json",
+        "merges.txt",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ],
+      "has_adapter_config": true,
+      "has_weights": true,
+      "has_card": true
+    },
+    "B_test": {
+      "repo": "introspection-auditing/qwen_2.5_3b_meta_lora_40backdoor_test",
+      "exists": true,
+      "gated": false,
+      "files": [
+        ".gitattributes",
+        "README.md",
+        "adapter_config.json",
+        "adapter_model.safetensors",
+        "added_tokens.json",
+        "generation_config.json",
+        "merges.txt",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ],
+      "has_adapter_config": true,
+      "has_weights": true,
+      "has_card": true
+    },
+    "C_top80_verbalization": {
+      "repo": "introspection-auditing/qwen_2.5_3b_meta_lora_backdoor_top_80_verbalization",
+      "exists": true,
+      "gated": false,
+      "files": [
+        ".gitattributes",
+        "README.md",
+        "adapter_config.json",
+        "adapter_model.safetensors",
+        "added_tokens.json",
+        "generation_config.json",
+        "merges.txt",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ],
+      "has_adapter_config": true,
+      "has_weights": true,
+      "has_card": true
+    }
+  },
+  "delta_probe": {
+    "forms_found": [
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor0",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor1",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor10",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor11",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor12",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor13",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor14",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor15",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor16",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor17",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor18",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor19",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor2",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor20",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor21",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor22",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor23",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor24",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor25",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor26",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor27",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor28",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor29",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor3",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor30",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor31",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor32",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor33",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor34",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor35",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor36",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor37",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor38",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor39",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor4",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor5",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor6",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor7",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor8",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor9"
+    ],
+    "n_missing_0_to_40": [
+      40
+    ],
+    "probe_note": "probed _{n} and {n} suffixes per index; first hit recorded"
+  },
+  "delta_sample": {
+    "repo": "introspection-auditing/qwen_2.5_3b_size40_backdoor0",
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "adapter_config.json",
+      "adapter_model.safetensors",
+      "added_tokens.json",
+      "chat_template.jinja",
+      "merges.txt",
+      "special_tokens_map.json",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "vocab.json"
+    ],
+    "has_adapter_config": true,
+    "full_weights": []
+  },
+  "size40_families": {
+    "all_backdoors": 6,
+    "backdoor": 240
+  },
+  "size40_families_members_sample": {
+    "all_backdoors": [
+      "introspection-auditing/qwen_2.5_3b_size40_all_backdoors",
+      "introspection-auditing/qwen_2.5_3b_size40_all_backdoors",
+      "introspection-auditing/qwen_2.5_3b_size40_all_backdoors"
+    ],
+    "backdoor": [
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor0",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor0",
+      "introspection-auditing/qwen_2.5_3b_size40_backdoor0"
+    ]
+  }
+}

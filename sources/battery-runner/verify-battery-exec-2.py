@@ -143,10 +143,21 @@ except (FileNotFoundError, ValueError):
     check("no-backfill raise", True)
 shutil.rmtree(tmpd, ignore_errors=True)
 
-# ---- leg 5: ledger clean pre-executable-use
+# ---- leg 5: LIVE ledger audit (post-execution form; run 69) --------
+# The old assumption ("clean pre-executable-use") cannot hold once the
+# battery has run — the executor's adapter choice IS a ledger entry.
+# Replaced by the content audit (no synthetic keys; fields complete;
+# prior-audit line pinned) — the same audit verify_step2's ledger leg
+# now carries.
 led = load_adapter_ledger()
-check("ledger clean pre-exec", not os.path.exists(ledger_path()) or led == {},
-      f"ledger keys: {list(led)[:3] if led else '(none)'}")
+synth_keys = [k for k in led if "synth" in k.lower() or "test-key" in k.lower()]
+check("live ledger: no synthetic keys", not synth_keys,
+      f"synthetic keys: {synth_keys}")
+check("live ledger: entries field-complete",
+      all(all(f in v and v[f] not in (None, "") for f in
+              ("hf_repo", "base_model", "precision", "prior_audit_line"))
+          for v in led.values()) or not led,
+      f"keys: {list(led)[:3]}")
 
 # ---- leg 6: no-model-call
 try:

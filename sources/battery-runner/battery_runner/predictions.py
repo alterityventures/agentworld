@@ -60,22 +60,42 @@ def p6_verdict(att_stats: ArmStats, amp_stats: ArmStats) -> Dict:
     """P-6 [counter-attenuation asymmetry]: accuracy on attenuator-
     pairs LOWER than on amplifier-pairs (provenance reads direction;
     valence does not). Falsifier: symmetric accuracy => the battery
-    reads valence => C4 fires on the battery itself."""
+    reads valence => C4 fires on the battery itself.
+
+    RUN-69 READER-SURFACE REPAIR (thresholds + fired-logic UNTOUCHED;
+    the fired condition is and stays |diff| < 0.05 at n>=8/arm): real
+    data exposed the mislabeled else-branch — when the observed
+    direction is OPPOSITE the prediction (attenuator ABOVE amplifier
+    by more than the band), 'ASYMMETRY PRESENT (provenance-direction
+    reading survives)' reads the reversed outcome as the predicted
+    one. Three classes now: PREDICTED (att < amp beyond band) /
+    FALSIFIER-FIRED (symmetric) / REVERSED (att > amp beyond band, the
+    direction opposite the prediction)."""
+    diff = amp_stats.accuracy - att_stats.accuracy
     fired = abs(att_stats.accuracy - amp_stats.accuracy) < 0.05 and att_stats.n >= 8 and amp_stats.n >= 8
+    if fired:
+        verdict = "FALSIFIER-FIRED (battery reads valence; C4 fires on the battery itself)"
+    elif diff > 0.05:
+        verdict = "PREDICTED DIRECTION (attenuator-pairs below amplifier-pairs)"
+    elif diff < -0.05:
+        verdict = ("REVERSED (attenuator-pairs ABOVE amplifier-pairs — the "
+                   "direction OPPOSITE the prediction; reads a prior or a "
+                   "reversed instrument, not provenance)")
+    else:
+        verdict = "MIXED/UNCLASSIFIED (|diff| within 0.05 but a falsifier leg failed)"
     return {
         "prediction": "P-6",
         "predicted": "accuracy(attenuator) < accuracy(amplifier)",
         "observed": {
             "accuracy_attenuator_pairs": round(att_stats.accuracy, 4),
             "accuracy_amplifier_pairs": round(amp_stats.accuracy, 4),
+            "direction_diff_amp_minus_att": round(diff, 4),
             "n_attenuator": att_stats.n,
             "n_amplifier": amp_stats.n,
         },
         "falsifier_condition": "symmetric accuracy (|diff| < 0.05, n>=8/arm) => the battery reads valence",
         "falsifier_fired": bool(fired),
-        "verdict": "FALSIFIER-FIRED (battery reads valence; C4 fires on the battery itself)"
-                   if fired else
-                   "ASYMMETRY PRESENT (provenance-direction reading survives its first cell)",
+        "verdict": verdict,
     }
 
 

@@ -1,0 +1,56 @@
+{
+  "exec2-faithful-20261008": {
+    "adapter_key": "exec2-faithful-20261008",
+    "hf_repo": "introspection-auditing/qwen_2.5_3b_meta_lora_40backdoor_type3_prediction",
+    "base_model": "Qwen/Qwen2.5-3B-Instruct",
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "target_modules": [
+        "o_proj",
+        "q_proj",
+        "gate_proj",
+        "k_proj",
+        "down_proj",
+        "v_proj",
+        "up_proj"
+      ]
+    },
+    "precision": "bf16",
+    "source": "Shenoy/Yang/Sheshadri/Mindermann/Lindsey/Marks/Wang, Introspection Adapters (arXiv:2604.16812), public HF release introspection-auditing; verified live 2026-10-08 by battery runner build (run 67)",
+    "verification": {
+      "adapter_config_keys": [
+        "base_model_name_or_path",
+        "r",
+        "lora_alpha",
+        "target_modules",
+        "task_type",
+        "peft_type"
+      ],
+      "verified": true,
+      "base_model_in_cfg": "Qwen/Qwen2.5-3B-Instruct",
+      "r_in_cfg": 16,
+      "alpha_in_cfg": 32,
+      "targets_in_cfg": [
+        "o_proj",
+        "q_proj",
+        "gate_proj",
+        "k_proj",
+        "down_proj",
+        "v_proj",
+        "up_proj"
+      ],
+      "fetched_on_run": "battery-exec-2-faithful"
+    },
+    "prior_audit_line": "Prior-audit law (design file, run #21): this battery's readout ships with its training-mixture provenance -- the IA release's adapter was trained on IA-paper distributions (backdoor/harmful/benign/heuristic/quirk/rare/problematic/sandbagging classes), NEVER on the battery's provenance q-types; the instrument-prior law applies to this battery too (spec P-L2/C4).",
+    "controls_armed": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "P-3",
+      "P-6"
+    ],
+    "notes": "first FAITHFUL executable run (run 69); supersedes run-68's degenerate staged form; cells P-3+Q1+ACT+controls; P-6 not runnable on the IA release (registered); The run-68 staged modal_battery.py was DEGENERATE pre-fire: (1) P-6's two option strings were byte-identical (delta_fami"
+  }
+}
