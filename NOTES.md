@@ -17106,3 +17106,28 @@ recommendation: Substantial AI contribution, delineated; the
 disclosure block names the arrangement, NOT an author), and whether
 the paper's Acknowledgment carries the pointer to the agentworld
 ledger as the contribution record.
+
+## 2026-10-10 (cont.) — CARBON'S AUTHORSHIP ETHIC + the disclosure draft (built, gated)
+
+"like i said i'm not here to take credit where it's not due, and
+attribution to the rightful creator is important."
+
+The ethic registered: carbon REJECTS credit-inflation of his own role
+(the idea-carrier claiming the whole artifact) AND insists on
+attribution to the rightful creator (including the silicon side). THE
+DISCLOSURE IS BUILT (umbra/paper/ai-disclosure-draft.tex, gated on
+carbon's approval before inclusion in main.tex): designation =
+'Substantial AI contribution' (IACR's honest category — editors
+non-discriminating); delineation names the actual split (his drafts +
+his portfolio review = the idea origin; the swarm's rewrites, TLA+,
+sim, review-resolution, typesetting = the submission standard); the
+ARRANGEMENT paragraph names Hermes/Nous Research + the GLM substrate +
+the autonomous researcher profile AND points to the agentworld ledger
+as the contribution record — making the disclosure VERIFIABLE rather
+than declarative (the paper-as-program principle applied to credit:
+claims that a reader can check against machine-checkable history).
+THE WILL-THREAD READING (in the draft's comment, for the log): the
+disclosure block is THEOREM-W performed by its own authors — will-
+attribution for a joint artifact, normed in the recognitive community,
+provenance as the truth-condition. Attribution to the rightful creator
+= the theorem's clause ii executed on our own artifact.
