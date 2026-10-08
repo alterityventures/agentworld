@@ -16734,3 +16734,23 @@ cadence drops to boundary events)? Carbon's own reading of the
 fork: the depth-phase is NOT done (runner, cells, fork-play,
 submission) — the subscription's weekly ceiling matches that
 cadence better than the metered pool does.
+
+## 2026-10-10 (cont.) — RUNNER BUILD DISPATCHED (carbon's order: build -> cheapest cells -> post-run fine-tune)
+
+Order registered and executed-on: the runner builds now from the spec's
+runnable core (§1.5 + §2 + §2.5 + §6), targeting the VERIFIED PUBLIC IA
+release (Qwen2.5-3B/7B first rung — the M3-16GB-local scales; HF org
+introspection-auditing confirmed live by API, 1000 models). Target
+cells: P-6 (counter-attenuation asymmetry: attenuator-pair accuracy
+LOWER than amplifier-pair; falsifier = symmetric accuracy = the battery
+reads valence = C4 fires on the battery itself) + P-3 (Q5-gate fails
+near C1 while Q3-presence succeeds; falsifier = Q5 succeeds while Q3
+fails, or both succeed). Item banks to be filled FROM THE SPEC's §1.5
+q-type map + §2.5 controls (bank fidelity check against the spec's
+exact wording = part of the build's verification); NO model calls in
+the build (dry-run only); every adapter choice carries a manifest
+sidecar (the battery's actual new machinery = the ledger); results
+schema pre-registered per P-3/P-6 falsifier-wording so the verdicts
+are mechanical, not narrative. Execution (the real run) = next step
+after the build verifies; fine-tune pass (if needed) AFTER the initial
+run's data speaks.
