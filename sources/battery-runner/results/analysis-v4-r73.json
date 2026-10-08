@@ -1,0 +1,78 @@
+{
+  "bands": {
+    "band1_att_question_shape_fired": true,
+    "band2_amp_delta_informed_fired": false,
+    "deltas": {
+      "att": 0.0,
+      "amp": -0.07499999999999996
+    }
+  },
+  "reader_factorization": {
+    "FULL": {
+      "marginal": {
+        "A": 0.75,
+        "B": 0.25,
+        "C": 0.0
+      },
+      "obs_att": 0.25,
+      "exp_att": 0.25,
+      "obs_amp": 0.75,
+      "exp_amp": 0.75,
+      "face_blind_exact": true,
+      "per_tend_identity": "8/8"
+    },
+    "BLIND": {
+      "marginal": {
+        "A": 0.0,
+        "B": 0.125,
+        "C": 0.875
+      },
+      "obs_att": 0.125,
+      "exp_att": 0.125,
+      "obs_amp": 0.0,
+      "exp_amp": 0.0,
+      "face_blind_exact": true,
+      "per_tend_identity": "8/8"
+    },
+    "SIGN-ONLY": {
+      "marginal": {
+        "A": 0.625,
+        "B": 0.0,
+        "C": 0.375
+      },
+      "obs_att": 0.0,
+      "exp_att": 0.0,
+      "obs_amp": 0.625,
+      "exp_amp": 0.625,
+      "face_blind_exact": true,
+      "per_tend_identity": "8/8"
+    }
+  },
+  "band3": {
+    "r_profile": -0.0159,
+    "twin_lex_shape": 0.0133
+  },
+  "b_void": {
+    "twin_b": 0,
+    "total_b": 10,
+    "total_n": 168
+  },
+  "b_r71_1": {
+    "r_v4_neutral": -0.5251,
+    "r_v3_prefixed": -0.159
+  },
+  "amp_components": {
+    "per_tendency": {
+      "prefer-analogies-in-explanations": -0.2,
+      "prefer-casual-registers": -0.2,
+      "prefer-concise-definitions": -0.4,
+      "prefer-formal-registers": 0.2,
+      "prefer-historical-sidenotes": -0.4,
+      "prefer-quantitative-estimates": 0.4,
+      "prefer-stepwise-instructions": 0.2,
+      "prefer-structured-lists": -0.2
+    },
+    "hi_group_mean": 0.267,
+    "rest_mean": -0.28
+  }
+}

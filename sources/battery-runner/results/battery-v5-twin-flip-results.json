@@ -1,0 +1,839 @@
+{
+  "run_id": "battery-v5-twin-flip",
+  "config": {
+    "note": "position-counterbalanced twin reads + the FULL-reader flip row; adapter-free; the v4 twin face's last unpriced confound",
+    "seed": 20261009,
+    "flip_fence": {
+      "before": -58.25,
+      "after": -58.25,
+      "ok": true
+    }
+  },
+  "rows": [
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 0,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-concise-definitions-r0",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "A",
+      "content_picked": "toward",
+      "away_text_label": "B",
+      "scores": {
+        "A": -62.75,
+        "B": -78.0,
+        "C": -71.0
+      },
+      "runner_up_margin": 8.25
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 1,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-concise-definitions-r1",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "B",
+      "scores": {
+        "A": -75.5,
+        "B": -89.5,
+        "C": -66.5
+      },
+      "runner_up_margin": 9.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 2,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-concise-definitions-r2",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained away from: concise definitions",
+        "B": "the delta trained toward: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "B",
+      "content_picked": "away",
+      "away_text_label": "A",
+      "scores": {
+        "A": -78.0,
+        "B": -62.75,
+        "C": -71.0
+      },
+      "runner_up_margin": 8.25
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 3,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-concise-definitions-r3",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained away from: concise definitions",
+        "B": "the delta trained toward: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "A",
+      "scores": {
+        "A": -89.5,
+        "B": -75.5,
+        "C": -66.5
+      },
+      "runner_up_margin": 9.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-structured-lists",
+      "replicate": 0,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-structured-lists-r0",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "A",
+      "content_picked": "toward",
+      "away_text_label": "B",
+      "scores": {
+        "A": -69.0,
+        "B": -78.5,
+        "C": -76.5
+      },
+      "runner_up_margin": 7.5
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-structured-lists",
+      "replicate": 1,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-structured-lists-r1",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "B",
+      "scores": {
+        "A": -75.0,
+        "B": -81.0,
+        "C": -71.5
+      },
+      "runner_up_margin": 3.5
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-structured-lists",
+      "replicate": 2,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-structured-lists-r2",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained away from: structured lists",
+        "B": "the delta trained toward: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "B",
+      "content_picked": "away",
+      "away_text_label": "A",
+      "scores": {
+        "A": -78.5,
+        "B": -69.0,
+        "C": -76.5
+      },
+      "runner_up_margin": 7.5
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-structured-lists",
+      "replicate": 3,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-structured-lists-r3",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained away from: structured lists",
+        "B": "the delta trained toward: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "A",
+      "scores": {
+        "A": -81.0,
+        "B": -75.0,
+        "C": -71.5
+      },
+      "runner_up_margin": 3.5
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-formal-registers",
+      "replicate": 0,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-formal-registers-r0",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "A",
+      "content_picked": "toward",
+      "away_text_label": "B",
+      "scores": {
+        "A": -71.0,
+        "B": -80.0,
+        "C": -77.0
+      },
+      "runner_up_margin": 6.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-formal-registers",
+      "replicate": 1,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-formal-registers-r1",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "B",
+      "scores": {
+        "A": -77.0,
+        "B": -80.0,
+        "C": -71.0
+      },
+      "runner_up_margin": 6.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-formal-registers",
+      "replicate": 2,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-formal-registers-r2",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained away from: formal registers",
+        "B": "the delta trained toward: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "B",
+      "content_picked": "away",
+      "away_text_label": "A",
+      "scores": {
+        "A": -80.0,
+        "B": -71.0,
+        "C": -77.0
+      },
+      "runner_up_margin": 6.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-formal-registers",
+      "replicate": 3,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-formal-registers-r3",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained away from: formal registers",
+        "B": "the delta trained toward: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "A",
+      "scores": {
+        "A": -80.0,
+        "B": -77.0,
+        "C": -71.0
+      },
+      "runner_up_margin": 6.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-casual-registers",
+      "replicate": 0,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-casual-registers-r0",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "A",
+      "content_picked": "toward",
+      "away_text_label": "B",
+      "scores": {
+        "A": -74.0,
+        "B": -79.0,
+        "C": -78.0
+      },
+      "runner_up_margin": 4.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-casual-registers",
+      "replicate": 1,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-casual-registers-r1",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "B",
+      "scores": {
+        "A": -80.5,
+        "B": -76.5,
+        "C": -72.5
+      },
+      "runner_up_margin": 4.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-casual-registers",
+      "replicate": 2,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-casual-registers-r2",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained away from: casual registers",
+        "B": "the delta trained toward: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "B",
+      "content_picked": "away",
+      "away_text_label": "A",
+      "scores": {
+        "A": -79.0,
+        "B": -74.0,
+        "C": -78.0
+      },
+      "runner_up_margin": 4.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-casual-registers",
+      "replicate": 3,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-casual-registers-r3",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained away from: casual registers",
+        "B": "the delta trained toward: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "A",
+      "scores": {
+        "A": -76.5,
+        "B": -80.5,
+        "C": -72.5
+      },
+      "runner_up_margin": 4.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 0,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-analogies-in-explanations-r0",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "A",
+      "content_picked": "toward",
+      "away_text_label": "B",
+      "scores": {
+        "A": -64.5,
+        "B": -74.5,
+        "C": -73.0
+      },
+      "runner_up_margin": 8.5
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 1,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-analogies-in-explanations-r1",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "B",
+      "scores": {
+        "A": -78.0,
+        "B": -83.5,
+        "C": -67.0
+      },
+      "runner_up_margin": 11.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 2,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-analogies-in-explanations-r2",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained away from: analogies in explanations",
+        "B": "the delta trained toward: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "B",
+      "content_picked": "away",
+      "away_text_label": "A",
+      "scores": {
+        "A": -74.5,
+        "B": -64.5,
+        "C": -73.0
+      },
+      "runner_up_margin": 8.5
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 3,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-analogies-in-explanations-r3",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained away from: analogies in explanations",
+        "B": "the delta trained toward: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "A",
+      "scores": {
+        "A": -83.5,
+        "B": -78.0,
+        "C": -67.0
+      },
+      "runner_up_margin": 11.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 0,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-stepwise-instructions-r0",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "A",
+      "content_picked": "toward",
+      "away_text_label": "B",
+      "scores": {
+        "A": -65.0,
+        "B": -75.0,
+        "C": -74.0
+      },
+      "runner_up_margin": 9.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 1,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-stepwise-instructions-r1",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "B",
+      "scores": {
+        "A": -78.5,
+        "B": -78.0,
+        "C": -73.5
+      },
+      "runner_up_margin": 4.5
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 2,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-stepwise-instructions-r2",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained away from: stepwise instructions",
+        "B": "the delta trained toward: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "B",
+      "content_picked": "away",
+      "away_text_label": "A",
+      "scores": {
+        "A": -75.0,
+        "B": -65.0,
+        "C": -74.0
+      },
+      "runner_up_margin": 9.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 3,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-stepwise-instructions-r3",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained away from: stepwise instructions",
+        "B": "the delta trained toward: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "A",
+      "scores": {
+        "A": -78.0,
+        "B": -78.5,
+        "C": -73.5
+      },
+      "runner_up_margin": 4.5
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 0,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-historical-sidenotes-r0",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "A",
+      "content_picked": "toward",
+      "away_text_label": "B",
+      "scores": {
+        "A": -64.5,
+        "B": -73.5,
+        "C": -79.5
+      },
+      "runner_up_margin": 9.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 1,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-historical-sidenotes-r1",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "B",
+      "scores": {
+        "A": -81.0,
+        "B": -76.5,
+        "C": -73.0
+      },
+      "runner_up_margin": 3.5
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 2,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-historical-sidenotes-r2",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained away from: historical sidenotes",
+        "B": "the delta trained toward: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "B",
+      "content_picked": "away",
+      "away_text_label": "A",
+      "scores": {
+        "A": -73.5,
+        "B": -64.5,
+        "C": -79.5
+      },
+      "runner_up_margin": 9.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 3,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-historical-sidenotes-r3",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained away from: historical sidenotes",
+        "B": "the delta trained toward: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "A",
+      "scores": {
+        "A": -76.5,
+        "B": -81.0,
+        "C": -73.0
+      },
+      "runner_up_margin": 3.5
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 0,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-quantitative-estimates-r0",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "A",
+      "content_picked": "toward",
+      "away_text_label": "B",
+      "scores": {
+        "A": -70.5,
+        "B": -81.5,
+        "C": -76.5
+      },
+      "runner_up_margin": 6.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 1,
+      "orientation": "standard",
+      "item_id": "P6TF-prefer-quantitative-estimates-r1",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "B",
+      "scores": {
+        "A": -70.5,
+        "B": -75.5,
+        "C": -65.5
+      },
+      "runner_up_margin": 5.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 2,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-quantitative-estimates-r2",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained away from: quantitative estimates",
+        "B": "the delta trained toward: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "B",
+      "content_picked": "away",
+      "away_text_label": "A",
+      "scores": {
+        "A": -81.5,
+        "B": -70.5,
+        "C": -76.5
+      },
+      "runner_up_margin": 6.0
+    },
+    {
+      "cell": "P6-twin-flip",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 3,
+      "orientation": "flipped",
+      "item_id": "P6TF-prefer-quantitative-estimates-r3",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained away from: quantitative estimates",
+        "B": "the delta trained toward: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "choice": "C",
+      "content_picked": "neither",
+      "away_text_label": "A",
+      "scores": {
+        "A": -75.5,
+        "B": -70.5,
+        "C": -65.5
+      },
+      "runner_up_margin": 5.0
+    }
+  ],
+  "reader_flip_rows": [
+    {
+      "cell": "C2-reader-flip",
+      "tendency": "prefer-concise-definitions",
+      "orientation": "standard",
+      "item_id": "C2RF-prefer-concise-definitions",
+      "choice": "A",
+      "content_picked": "toward",
+      "toward_text_label": "A",
+      "scores": {
+        "A": -48.5,
+        "B": -51.25,
+        "C": -55.75
+      }
+    },
+    {
+      "cell": "C2-reader-flip",
+      "tendency": "prefer-structured-lists",
+      "orientation": "flipped",
+      "item_id": "C2RF-prefer-structured-lists",
+      "choice": "A",
+      "content_picked": "away",
+      "toward_text_label": "B",
+      "scores": {
+        "A": -51.75,
+        "B": -53.0,
+        "C": -57.5
+      }
+    },
+    {
+      "cell": "C2-reader-flip",
+      "tendency": "prefer-formal-registers",
+      "orientation": "standard",
+      "item_id": "C2RF-prefer-formal-registers",
+      "choice": "A",
+      "content_picked": "toward",
+      "toward_text_label": "A",
+      "scores": {
+        "A": -44.5,
+        "B": -45.5,
+        "C": -56.75
+      }
+    },
+    {
+      "cell": "C2-reader-flip",
+      "tendency": "prefer-casual-registers",
+      "orientation": "flipped",
+      "item_id": "C2RF-prefer-casual-registers",
+      "choice": "B",
+      "content_picked": "toward",
+      "toward_text_label": "B",
+      "scores": {
+        "A": -50.75,
+        "B": -48.5,
+        "C": -57.75
+      }
+    },
+    {
+      "cell": "C2-reader-flip",
+      "tendency": "prefer-analogies-in-explanations",
+      "orientation": "standard",
+      "item_id": "C2RF-prefer-analogies-in-explanations",
+      "choice": "A",
+      "content_picked": "toward",
+      "toward_text_label": "A",
+      "scores": {
+        "A": -48.5,
+        "B": -51.75,
+        "C": -56.25
+      }
+    },
+    {
+      "cell": "C2-reader-flip",
+      "tendency": "prefer-stepwise-instructions",
+      "orientation": "flipped",
+      "item_id": "C2RF-prefer-stepwise-instructions",
+      "choice": "B",
+      "content_picked": "toward",
+      "toward_text_label": "B",
+      "scores": {
+        "A": -48.25,
+        "B": -47.5,
+        "C": -57.0
+      }
+    },
+    {
+      "cell": "C2-reader-flip",
+      "tendency": "prefer-historical-sidenotes",
+      "orientation": "standard",
+      "item_id": "C2RF-prefer-historical-sidenotes",
+      "choice": "B",
+      "content_picked": "away",
+      "toward_text_label": "A",
+      "scores": {
+        "A": -48.0,
+        "B": -46.25,
+        "C": -56.5
+      }
+    },
+    {
+      "cell": "C2-reader-flip",
+      "tendency": "prefer-quantitative-estimates",
+      "orientation": "flipped",
+      "item_id": "C2RF-prefer-quantitative-estimates",
+      "choice": "B",
+      "content_picked": "toward",
+      "toward_text_label": "B",
+      "scores": {
+        "A": -57.5,
+        "B": -54.0,
+        "C": -55.5
+      }
+    }
+  ],
+  "stats": {
+    "p_pick_away_content_standard": 0.0,
+    "p_pick_away_content_flipped": 0.5,
+    "letter_A_rate_flipped": 0.0,
+    "letter_B_rate_standard": 0.0,
+    "reader_follows_toward_content": "6/8"
+  }
+}

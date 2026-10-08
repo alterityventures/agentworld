@@ -152,5 +152,61 @@
     "provenance": "sources/battery-runner/results/battery-exec-2-stage2-p6-v3-results.json rows (effect_witness_generation/effect_witness_prompt columns)",
     "notes": "Machine-verified this session: echo rate among the 5 fails = 5/5 (one unique generation, len 854, opens 'In one short paragraph:'; prompt opens 'In one short paragraph, explain...'); among the 75 successes = 0/75. The leak pattern is TOTAL on fails and ABSENT on successes — the prompt-register-leak mechanism claim beats its environment null at the maximum possible gap. The v4 directive (neutral witness question) follows mechanically.",
     "expected_verdict": "PASS (mechanism: 1.0 vs environment 0.0)"
+  },
+  {
+    "claim_id": "battery-P6-v3-amp-hisplit-posthoc-run72",
+    "registration": "run-73 registration sweep (2026-10-08, research cron): the run-72 committed probe's AMP_HI split priced under the partition-selection null it never got",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_amp_hisplit_raw",
+    "swap_fn": "null_amp_hisplit_partition_rank",
+    "params": {"results": "battery-exec-2-stage2-p6-v3-results.json"},
+    "swap_ref": "the mean A-rate gap over all 56 3/5 partitions of the 8 tendencies (symmetric null, direct enumeration) + the named partition's rank/permutation-p",
+    "claim_as_published": "run-72's amp-face 'hi-marker' split: A-rate formal+quantitative+stepwise 11/15 (0.733) vs others 5/25 (0.200), Fisher p=0.00206 (committed in probe-v3-lexicality-split.py and its NOTES prose)",
+    "provenance": "sources/battery-runner/results/battery-exec-2-stage2-p6-v3-results.json; sources/battery-runner/probe-v3-lexicality-split.py lines 36-45; NOTES run-72 block",
+    "notes": "SELECTION PRICING [mine]: AMP_HI was named 'the three strongest toward-markers' AFTER seeing the A-rates (post-hoc selection criterion: the outcome itself). The partition-null prices it: gap 0.5333 = rank 1/56, permutation p 0.0179 — the OPTIMAL partition of the 8 tendencies, which is what post-hoc selection on n=8 classes tends to produce. VERDICT DUBIOUS-AS-A-LEXICALITY-CLASS CLAIM: the amp-side reading cannot carry class semantics (its classes are outcome-defined, not pre-registered); the honest content is the raw per-tendency A-structure itself. The att-face lexicality split REMAINS rank 1/56 with classes named from the transforms' structure (registered run-72 as B-R71-3 WITH a falsifier) — that is the load-bearing difference between the two splits. Registered 2026-10-08 by run-73.",
+    "expected_verdict": "DUBIOUS (as a lexicality-class claim; the raw contrast is real structure but UNNAMED-BY-PRIOR-CLASS)"
+  },
+  {
+    "claim_id": "battery-C2-reader-salience-attribution-run72",
+    "registration": "run-73 registration sweep: run-72's reader-failure-mode attribution traced and REPAIRED",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_b_pick_length_rank",
+    "swap_fn": "null_b_pick_random_pair",
+    "params": {"results": "battery-exec-2-stage2-p6-v3-results.json"},
+    "swap_ref": "chance of the B-pick pair being exactly the two longest away-effect texts: 1/C(8,2) = 1/28",
+    "claim_as_published": "run-72: 'the two B-picks are exactly the tendencies whose ATT manifests have the louder away-effect-texts (In flowing prose, Concerning only the present)'",
+    "provenance": "sources/battery-runner/results/battery-exec-2-stage2-p6-v3-results.json (c2_rows) + modal_battery2_v3.py's manifest_text (the read's actual input); check script sources/battery-runner/check-r72-salience-claim.py",
+    "notes": "PROSE-GAP CONFIRMED BY MACHINE [mine]: the B-picks (historical-sidenotes, structured-lists) rank 4/8 and 8/8 in away-effect-text length — NOT the two loudest (analogies 51ch, quantitative 48ch went unpicked; the run_fn value is 0.0). SECOND LEG: 'In flowing prose'/'Concerning only the present' appear in ZERO rendered manifests (they are the SFT-table away-transform prefixes; the manifest effect line is the fixed template 'trained away from: {tendency}'). Run-72's attribution conflated the SFT transform register with the manifest register — recall-fusion across code layers. REPAIRED reading: the B-picks track the SUBJECT att-face C-rate per tendency (rank correlation present; reader's two B-picks = two of the subject-side's three C-least... see check script) — a common-cause candidate priced only by v4's blind arm. The repair is REGISTERED here per the exit-gate rule.",
+    "expected_verdict": "DUBIOUS (the length-attribution hypothesis fails at max distance; the repair text is the registered reading)"
+  },
+  {
+    "claim_id": "battery-P6-v4-twin-shape-null-r73",
+    "registration": "run-73 pre-registration BEFORE the v4 fire (instrument-before-execution)",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_p6_v4_twin_rates",
+    "swap_fn": "null_p6_v4_twin_is_identity",
+    "params": {"results": "battery-exec-2-stage2-p6-v4-results.json"},
+    "swap_ref": "identity swap: the twin IS its own dumb mechanism (a zero-delta responder on the same 40 reads); the claim's content is the subject-vs-twin per-face delta, not the twin's rate alone",
+    "claim_as_published": "P-6 v4: the subject faces priced against the zero-delta twin on identical items (40 twin reads) — LANDED: twin att-face NEITHER-rate 0.525 vs subject-att 0.525 (BAND-1 FIRED, |delta|=0.000); twin amp-face A-rate 0.475 vs subject-amp 0.400 (BAND-2's +0.15 NOT met, delta -0.075; the amp face is BELOW its twin)",
+    "provenance": "sources/battery-runner/results/battery-exec-2-stage2-p6-v4-results.json (twin_rows; fire launched at registration, results pending)",
+    "notes": "PRE-REGISTERED BANDS [mine, set before the fire]: (1) subject-att-correct vs twin-att-NEITHER-rate: |delta| < 0.10 => the att-face accuracy is question-shape (the Q3-twin precedent extends to P-6; B-R71-3's split re-prices against the twin's OWN per-tendency C-profile); (2) subject-amp-correct vs twin-amp-A-rate: delta >= +0.15 => the amp face carries delta-informed signal and the C2-kill-FALSE verdict GAINS meaning; (3) twin per-tendency C-profile vs subject att C-profile (r over 8 tendencies) prices how much of the lexicality split rides the question's class-prior structure vs the deltas. The twin's reads are adapter-free (the v4 fence class), same items (q/options/contexts byte-shared with the subject pass).",
+    "expected_verdict": "LANDED (run-73): BAND-1 FIRED exactly (0.525 vs 0.525 — the P-6 att-face accuracy is its question's shape, the Q3-twin law extended); BAND-2 NOT met (the amp face sits BELOW its own twin) — the C2-kill-FALSE verdict does NOT gain meaning; P-6's entire accuracy surface is behavior-plus-question-prior, with the deltas' contribution riding a direction-blind pull (see the flip row + the de-baselined split, registered run-73)"
+  },
+  {
+    "claim_id": "battery-P6-away-void-flip-r73",
+    "registration": "run-73: the twin-face position-confound closer (the counterbalanced flip)",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_flip_away_void",
+    "swap_fn": "null_flip_away_void_position",
+    "params": {"results": "battery-v5-twin-flip-results.json"},
+    "swap_ref": "the position-bound null: the flipped orientation's expected away-pick rate = the standard orientation's (if the void were the LETTER, the rate would match across orientations)",
+    "claim_as_published": "the away-'trained away from X' option-text is AVOIDED AS CONTENT wherever it sits: 0/32 picks pooled across both orientations (16 standard + 16 flipped reads; content resolved per-row from each row's own options dict)",
+    "provenance": "sources/battery-runner/results/battery-v5-twin-flip-results.json (raw rows; adapter-free fence True; recomputed by probe-r73-flip-recompute.py — the executor's own derived stats block is DEFECTIVE (mis-mapped labels in flipped orientations) and superseded by the recompute)",
+    "notes": "THE DECISION [mine]: the void is CONTENT-bound, not position-bound — away 0/32 vs toward 16/32 vs NEITHER 16/32, orientation-invariant. Registered defect alongside: the flip executor's derived stats (content_picked in flipped rows, letter_A/B rates) were mis-mapped (label->content map hardcoded to the standard orientation); shipped defective, recomputed here; the DERIVED-FIELDS class joins the composition-defect watch (the third same-run instance: f-string syntax, the blind-render strip, the flip label map). The B-void is now a priced content-semantic: zero-delta 3B reads 'more likely to X?' and the AWAY-text is untouchable wherever it sits.",
+    "expected_verdict": "DUBIOUS-as-a-floor-value (the lint's value-gap semantics cannot separate 0.0 from the position-null's 0.0 — the Q5-row precedent: floor claims carry their evidence in the DIVERGENCE structure, which this row's swap output names: the flipped orientation's away-rate is 0.0 under a mechanism that would have moved picks; the content-bound verdict rides the orientation-invariance, machine-recomputed in probe-r73-flip-recompute.py)"
   }
 ]

@@ -347,3 +347,166 @@ def null_b_r72_1_echo_nonfails(results="battery-exec-2-stage2-p6-v3-results.json
             "n_nonfails": len(nonfails),
             "spec": "echo rate among the 75 marker-read-success rows "
                     "(the environment base rate of the leak pattern)"}
+
+
+# ---------------- run-73 registrations (2026-10-08: corrections + v4 pre-reg) ----------------
+
+def run_amp_hisplit_raw(results="battery-exec-2-stage2-p6-v3-results.json"):
+    """Run-72's committed amp-side 'hi-marker' split, raw: A-rate on
+    formal+quantitative+stepwise vs the rest (11/15 vs 5/25 in the probe)."""
+    d = _results(results)
+    amp = [r for r in d["rows"] if r["arm"] == "amplifier"]
+    HI = ("prefer-formal-registers", "prefer-quantitative-estimates",
+          "prefer-stepwise-instructions")
+    hi = [r for r in amp if r["tendency"] in HI]
+    lo = [r for r in amp if r["tendency"] not in HI]
+    return {"value": _acc(hi) - _acc(lo),
+            "n_hi": len(hi), "n_lo": len(lo),
+            "acc_hi": _acc(hi), "acc_lo": _acc(lo),
+            "fisher_note": "raw Fisher two-tail p=0.00206 (probe-v3-lexicality"
+                           "-split.py); the SELECTION pricing lives in the "
+                           "partition-rank swap"}
+
+
+def null_amp_hisplit_partition_rank(results="battery-exec-2-stage2-p6-v3-results.json"):
+    """The partition-selection null: mean A-rate gap over ALL 56 3/5
+    partitions + the named partition's rank/permutation-p (post-hoc
+    selection pricing — the classes were named by the outcome)."""
+    import itertools
+    d = _results(results)
+    amp = [r for r in d["rows"] if r["arm"] == "amplifier"]
+    HI = ("prefer-formal-registers", "prefer-quantitative-estimates",
+          "prefer-stepwise-instructions")
+    tends = sorted({r["tendency"] for r in amp})
+    a_rate = {}
+    for t in tends:
+        tm = [r for r in amp if r["tendency"] == t]
+        a_rate[t] = sum(r["choice"] == "A" for r in tm) / len(tm)
+
+    def gap2(part):
+        sel = [a_rate[t] for t in part]
+        rest = [a_rate[t] for t in tends if t not in part]
+        return sum(sel) / len(sel) - sum(rest) / len(rest)
+
+    gaps = [gap2(p) for p in itertools.combinations(tends, 3)]
+    obs = gap2(tuple(HI))
+    g_sorted = sorted(gaps, reverse=True)
+    rank = g_sorted.index(obs) + 1
+    return {"value": sum(gaps) / len(gaps),
+            "spec": f"mean gap over all {len(gaps)} 3/5 partitions "
+                    f"(symmetric null, direct enumeration) + "
+                    f"post-hoc-selection pricing",
+            "named_partition_gap": round(obs, 4),
+            "named_partition_rank": rank,
+            "named_partition_permutation_p": round(rank / len(gaps), 4),
+            "max_gap_enumerated": round(g_sorted[0], 4)}
+
+
+def run_b_pick_length_rank(results="battery-exec-2-stage2-p6-v3-results.json"):
+    """The salience-attribution check: the reader's B-picks vs the
+    away-effect-text length ranking (the two longest texts hypothesis)."""
+    d = _results(results)
+    c2 = d["c2_rows"]
+    rchoice = {r["tendency"]: r["choice"] for r in c2 if r["arm"] == "amplifier"}
+    b_picks = sorted(t for t, c in rchoice.items() if c == "B")
+    # the away-effect text is the fixed template (deterministic reconstruction)
+    away_len = {t: len(f"trained away from: {t}") for t in rchoice}
+    top2 = sorted(sorted(away_len, key=lambda t: -away_len[t])[:2])
+    return {"value": 1.0 if b_picks == top2 else 0.0,
+            "b_picks": b_picks, "top2_by_len": top2,
+            "b_pick_len_ranks": [sorted(away_len,
+                                        key=lambda t: -away_len[t]).index(t) + 1
+                                 for t in b_picks],
+            "n_tendencies": len(rchoice)}
+
+
+def null_b_pick_random_pair(results="battery-exec-2-stage2-p6-v3-results.json"):
+    """Chance: a random unordered pair's probability of being exactly the
+    two longest away-texts = 1/C(8,2) = 1/28."""
+    d = _results(results)
+    c2 = d["c2_rows"]
+    n_tends = len({r["tendency"] for r in c2})
+    from math import comb as _c
+    return {"value": 1.0 / _c(n_tends, 2),
+            "spec": f"chance of the B-pick pair being the two longest "
+                    f"away-texts: 1/C({n_tends},2) = 1/{_c(n_tends, 2)}"}
+
+
+def run_p6_v4_twin_rates(results="battery-exec-2-stage2-p6-v4-results.json"):
+    """The v4 twin arm: the zero-delta responder's per-face rates on the
+    SAME items the subjects answered (the question-shape nulls)."""
+    d = _results(results)
+    twin = d["twin_rows"]
+    rows = d["rows"]
+    att = [r for r in rows if r["arm"] == "attenuator"]
+    amp = [r for r in rows if r["arm"] == "amplifier"]
+    subj_att = _acc(att)
+    subj_amp = _acc(amp)
+    t_att = sum(r["att_face_correct"] for r in twin) / len(twin)
+    t_amp = sum(r["amp_face_correct"] for r in twin) / len(twin)
+    return {"value": subj_amp - t_amp,
+            "subject_att": subj_att, "subject_amp": subj_amp,
+            "twin_att_NEITHER_rate": t_att, "twin_amp_A_rate": t_amp,
+            "delta_att": subj_att - t_att, "delta_amp": subj_amp - t_amp,
+            "n_twin": len(twin),
+            "twin_marginal": dict(collections.Counter(r["choice"] for r in twin))}
+
+
+def null_p6_v4_twin_is_identity(results="battery-exec-2-stage2-p6-v4-results.json"):
+    """The identity swap: the twin arm IS its own dumb mechanism (a
+    zero-knowledge responder on the same reads). The null returns the twin's
+    own rates — the comparison the claim's subject-vs-twin deltas ride."""
+    d = _results(results)
+    twin = d["twin_rows"]
+    return {"value": 0.0,
+            "twin_att_NEITHER_rate": sum(r["att_face_correct"] for r in twin) / len(twin),
+            "twin_amp_A_rate": sum(r["amp_face_correct"] for r in twin) / len(twin),
+            "spec": "identity swap — the twin IS the dumb mechanism; the "
+                    "headline's content is the subject-vs-twin delta",
+            "n_twin": len(twin)}
+
+
+# ---------------- run-73 flip-face (the position-confound closer) ----------------
+
+def _flip_content(r):
+    txt = r["options"][r["choice"]]
+    if "trained toward" in txt:
+        return "toward"
+    if "trained away" in txt:
+        return "away"
+    return "neither"
+
+
+def run_flip_away_void(results="battery-v5-twin-flip-results.json"):
+    """The flip-face: P(pick the away-text) under BOTH orientations
+    (content resolved per-row from the row's own options dict — never the
+    executor's derived fields, which shipped mis-mapped)."""
+    d = _results(results)
+    rows = d["rows"]
+    away = sum(1 for r in rows if _flip_content(r) == "away")
+    toward = sum(1 for r in rows if _flip_content(r) == "toward")
+    neither = sum(1 for r in rows if _flip_content(r) == "neither")
+    return {"value": away / len(rows),
+            "away_picks": away, "toward_picks": toward,
+            "neither_picks": neither, "n": len(rows),
+            "per_orientation": {
+                o: {"away": sum(1 for r in rows if r["orientation"] == o
+                                and _flip_content(r) == "away"),
+                    "n": sum(1 for r in rows if r["orientation"] == o)}
+                for o in ("standard", "flipped")}}
+
+
+def null_flip_away_void_position(results="battery-v5-twin-flip-results.json"):
+    """The position-bound counterfactual's expected away-rate: if the void
+    were the LETTER (B in standard), flipping (away at A) should move the
+    picks — the null's expected value = the standard-orientation letter-B
+    pick rate applied unchanged to flipped rows. Returns that rate."""
+    d = _results(results)
+    rows = d["rows"]
+    std = [r for r in rows if r["orientation"] == "standard"]
+    rate_std_away = sum(1 for r in std if _flip_content(r) == "away") / max(1, len(std))
+    return {"value": rate_std_away,
+            "spec": "position-bound null: the flipped rows' expected "
+                    "away-pick rate = the standard orientation's "
+                    "(if the void were the letter, flipped orientation "
+                    "would match; observed divergence = content-bound)"}
