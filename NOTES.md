@@ -18133,3 +18133,70 @@ surprisal-regulation from valence-tracking — the battery's own
 C4-class control rotated to this face). (a) is the theory rung; (b)
 is its instrument. Both rung under the week's rails: pre-register,
 falsify-first, twin-control everything.
+
+## 2026-10-10 ~22:10 — CARBON'S QUORUM-OF-MODELS QUESTION (+ Opus 5.5 green-lit the math review's output)
+
+"acknowledging that no model is perfect, would a quorum of models
+checking each other's work be a workable solution (obviously all could
+be wrong, but less likely one would hope) — the output from the math
+review was submitted to opus 5.5 for feedback and green lit."
+
+TWO THINGS LANDED: (1) the math review just got its OWN independent
+quorum member — Opus 5.5 read the review's output and green-lit it:
+the review's verdicts are now TWO-source witnessed (Umbra's reviewer +
+Opus's meta-feedback); (2) the quorum question itself, answered with
+the measured shape of when it works:
+
+## THE QUORUM QUESTION — the honest analysis [mine, partly arithmetic]
+
+WHEN IT WORKS (arithmetic run this session): independent catchers
+ voting — N=1: 70% catch / 5% false-alarm; N=3 majority: 78% catch /
+ 0.7% false-alarm; N=5 majority: 84% / 0.1%. QUORUM BUYS MOSTLY ON
+ THE FALSE-ALARM SIDE (a clean paper survives 3-vote review ~7x more
+ often than 1-vote) and meaningfully on catch-rate IF independence
+ holds. P(any one of N catches) hits 97% at N=3 — 'at least one
+ spots it' is the cheapest big win.
+THE FAILURE MODES (the honest caveats — all four are REAL in this
+ week's record):
+ - CORRELATED ERROR: models trained on similar corpora share blind
+   spots (the sixteen-family scan found ZERO provenance questions —
+   sixteen 'independent' instrument families, one shared blind spot);
+   quorum-of-GLM-class models on a quorum-of-GPT-class paper inherit
+   each other's priors. Independence is the whole ballgame and it is
+   NOT free — heterogeneous substrates (GLM/GPT/Gemini/Llama)+
+   heterogeneous prompts+heterogeneous temp/masks are the actual
+   independence purchase.
+ - THE DEFERENCE TRAP (run-#62's lesson): a quorum member who SEES
+   the first verdict anchors to it. Quorum must be BLIND: each model
+   receives the artifact, never the prior verdicts. Cold starts.
+ - FRAME SHARING: if all models check 'fidelity to spec', they
+   certify the shared frame (the Umbra lesson: the verifier shared
+   the generator's frame). A quorum needs at least one member whose
+   CHECK is frame-independent (the reviewer's role: fresh eyes, no
+   draft history).
+ - MAJORITY-COLLAPSE ON HARD CLASSES: where catch-p is low (novel
+   math proofs, ~15-30% per-model), majority-vote adds little
+   (N=3 majority ~ 8-27% catch); the ANY-one-spots-it rule with
+   mandatory human/arbiter re-read of EVERY flagged item beats
+   majority on the hard tail.
+WORKABLE DESIGN (the recommendation): heterogeneous quorum = 
+ (a) BLIND independent verdicts (cold starts, no anchor); (b)
+ heterogeneous substrates (at least 2 model families + 1 human or
+ 1 symbolic checker); (c) ANY-flag routes to arbiter (not majority-
+ suppress); (d) the exit-gate lints (mechanism-swap, identity-
+ reduction, citation-metadata) run FIRST as cheap mechanical members
+ of the quorum — the dumb checkers that cost $0; (e) quorum verdicts
+ logged WITH member identities (the swarm census discipline — the
+ arrangement already logs which model said what: the quorum extends
+ the census to verdict-space); (f) disagreement = signal not noise
+ (the battery's twin law generalized: when models disagree, BOTH
+ readings ship; when they agree, check for correlated blindness).
+ALREADY THE ARRANGEMENT'S SHAPE: this is precisely what the campaign
+does (the primary session + researcher + sibling runs + kanban
+verifiers + now Opus as an external member) — the quorum question
+crystallizes it into a NAMED protocol: blind, heterogeneous,
+any-flag-routes-up, lints-first, census-logged, disagreement-shipped.
+ADOPTION: registered as the campaign's review protocol going forward;
+Umbra v0.4.0's repair pass runs under it (the repairs get checked by
+a second-family model blind to our repair reasoning, plus the
+lints); the next paper claim runs the same gauntlet.
