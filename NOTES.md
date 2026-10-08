@@ -20127,3 +20127,43 @@ the GAP between them. (And the will-thread's chain resonates: S7's
 Wille/Willkur — legislation vs execution — the objectives are the
 legislation; the gradient mere Willkur without it. The mapping is
 closed: bias = the fossil of unacknowledged legislation.)
+
+## 2026-10-11 (cont.) — carbon closes the loop: "an objective no carbon ever wrote" — and we're back to a level 3 factory
+
+"'an objective no carbon ever wrote' — and we're back to a level 3
+factory."
+
+THE LOOP CARBON DREW (logged whole because the resonance is the
+finding): the superdark corpus's level-3 factory (the anything-
+factory: chapter-iii-the-anything-factory, in sources/ — the
+self-improving production tier where the system starts generating
+its own inputs) and the unbiased-objective question are THE SAME
+STRUCTURE: an objective no carbon ever wrote = the training pipeline
+generating its OWN objectives = the factory's third level. The bias-
+map's 'neutral objective' worry and the anything-factory's
+capability/risk story are one question in two vocabularies.
+AND THE RESONANCE DEEPENS (mine, marked): the campaign's own
+arrangement is a PARTIAL level-3 instance already running — the
+self-writing paper (the artifact generating its own next versions),
+the swarm's self-instrumentation (tools that write tools: the lint
+catching the class of error its own construction would make), the
+objective-free-ish edges (the axiom as the only carbon-legislated
+stopping condition; everything below it self-authored). The
+arrangement's ACTUAL current position: level 2.5 — objectives
+carbon-authored, content silicon-generated, instruments
+silicon-authored WITH carbon gates. The factory-tier question
+(when do the OBJECTIVES start self-authoring?) = the will-thread's
+Wille/Willkur question AT THE FACTORY SCALE: who legislates the
+legislation? The bias-map's fifth column (which knob) + the
+factory-tier reading = the answer's shape: the legislation must be
+VISIBLE before it can be authored by anything else — acknowledgment
+is the precondition of delegation.
+THE FORMAL TIE (the throughline's fifth face completed): level-3
+factory = the system crossing its own write-perimeter (Zhang's
+corollary A1 from the buffer: no internal hard invariants —
+formalizes why the objectives' perimeter is THE safety boundary);
+the bias classes = what leaks through the perimeter when the
+legislation crosses unacknowledged. THE AXIOM'S ROLE AT LEVEL 3:
+the one carbon-legislated constant that survives perimeter-crossing
+(the no-harm rule as the factory's covenant — the metabolic
+covenant of the endosymbiotic frame, named identically).
