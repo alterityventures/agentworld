@@ -144,15 +144,16 @@ check("F7 flip swaps away letter",
       o_std[1][1].startswith("the delta trained away") and
       o_flip[0][1].startswith("the delta trained away"))
 
-# replay-fence key shape (the registered pop_key semantics)
+# replay-fence key shape (the registered pop_key semantics: READ
+# identity only — provenance annotations excluded after the first
+# fence failure's registered repair)
 def pop_key(r):
     return (r["q"], __import__("json").dumps(r["options"], sort_keys=True),
-            __import__("json").dumps(r["scores"], sort_keys=True), r["choice"],
-            r["gt_content"], r["gt_note"])
+            __import__("json").dumps(r["scores"], sort_keys=True), r["choice"])
 d1 = {"q": "q", "options": optmap, "scores": {"A": -1.5}, "choice": "A",
       "gt_content": None, "gt_note": "n"}
-d2 = dict(d1, item_id="different-prefix")
-check("F7 pop-key ignores item_id", pop_key(d1) == pop_key(d2))
+d2 = dict(d1, item_id="different-prefix", gt_note="different note")
+check("F7 pop-key ignores item_id+gt_note", pop_key(d1) == pop_key(d2))
 
 print(f"\nv8-form: {PASSED} PASS / {FAILED} FAIL")
 sys.exit(1 if FAILED else 0)

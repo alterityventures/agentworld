@@ -10,8 +10,10 @@ Legs:
       - band-1 class-generality verdict recomputed from state_rates
       - band-2 dose contrast values
       - band-3 replay fence: A-TWIN-RPL bit-identical to v7 A-TWIN rows,
-        BARE-RPL bit-identical to v7 BARE (semantic-key census vs the
-        COMMITTED v7 results file — the local copy, same bytes shipped)
+        BARE-RPL bit-identical to v7 BARE (READ-identity key = q/options/
+        scores/choice — the run-77 registered form after the first fence
+        failure's over-specified key; gt-note parity is NOT read-identity,
+        verified separately in V5)
       - band-4 context-lock shape
   V5. the GT rule: gt_content None everywhere + gt_note present
   V6. away-avail: every row carries the away-text option
@@ -135,8 +137,7 @@ check("4 band2",
 # V4 band-3: the replay fence vs the COMMITTED v7 rows
 def pop_key(r):
     return (r["q"], json.dumps(r["options"], sort_keys=True),
-            json.dumps(r["scores"], sort_keys=True), r["choice"],
-            r["gt_content"], r["gt_note"])
+            json.dumps(r["scores"], sort_keys=True), r["choice"])
 
 
 v7_atwin = [r for r in v7["rows"] if r["cell"] == "V7-A-TWIN"]

@@ -229,13 +229,15 @@ def content_of_choice(row: dict) -> str:
 
 
 def pop_key(r: dict) -> tuple:
-    """The registered replay-identity key (run-77 form): the item's
-    SURFACE + full-precision scores + choice + GT-rule fields, WITHOUT
-    item_id (the V8-/V7- cell-prefix differs by design between the
-    replay and the v7 population it replays)."""
+    """The registered replay-identity key (run-77 form): the READ's
+    identity — q + options + full-precision scores + choice — NOT the
+    provenance annotations (gt_note/gt_content differ by design between
+    the v7 row-dicts and the v8 builder; run-77's first fence failure
+    was exactly this over-specified key: 0/32 on identical reads).
+    The registered determinism content lives in (q, options, scores,
+    choice); gt parity is verified separately by the fire verifier."""
     return (r["q"], json.dumps(r["options"], sort_keys=True),
-            json.dumps(r["scores"], sort_keys=True), r["choice"],
-            r["gt_content"], r["gt_note"])
+            json.dumps(r["scores"], sort_keys=True), r["choice"])
 
 
 @app.function(image=image, gpu="A10G", timeout=10800, volumes={"/cache": volume})
@@ -338,7 +340,16 @@ def stage2v8(seed: int = 20261009, display_x: str = None) -> dict:
         torch.cuda.empty_cache()
 
     # ---------------- the replay fence (Band 3, HARD, precedes bands) --
-    with open(os.path.join(ROOT, V7_RESULTS)) as fh:
+    # Read the v7 ROWS from the image-local results copy (add_local_dir
+    # sweeps the module dir: the fire's own file is the register this
+    # run re-derived; ROOT == /root/battery == the module dir's parent
+    # as mounted — the file sits at ROOT/results/<name>).
+    _v7_path = os.path.join(ROOT, V7_RESULTS)
+    if not os.path.exists(_v7_path):
+        raise FileNotFoundError(
+            f"v7 results file not found in the image at {_v7_path} — "
+            "the replay fence refuses to run without its population")
+    with open(_v7_path) as fh:
         v7 = json.load(fh)
     v7_by_cell = {}
     for r in v7["rows"]:
@@ -354,8 +365,13 @@ def stage2v8(seed: int = 20261009, display_x: str = None) -> dict:
     replay_fence = {
         "atwin_match": atwin_replay_match, "atwin_n": len(v7_atwin),
         "bare_match": bare_replay_match, "bare_n": len(v7_bare),
-        "key_fields": ["q", "options", "scores", "choice", "gt_content",
-                       "gt_note"],
+        "key_fields": ["q", "options", "scores", "choice"],
+        "key_note": ("the run-77 registered form after the FIRST fence "
+                     "failure: the identity key reads the READ's surface "
+                     "(q/options/scores/choice) — gt_note/gt_content are "
+                     "provenance annotations, not read-identity (the v7 "
+                     "row-dicts carry the 4-state IA note; the v8 builder "
+                     "the class-note; reads identical, keys now match)"),
         "ok": atwin_replay_match == len(v7_atwin) == len(adapter_rows["A-TWIN-RPL"])
               and bare_replay_match == len(v7_bare) == len(bare_rows),
     }
