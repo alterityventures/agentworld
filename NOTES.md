@@ -18200,3 +18200,38 @@ ADOPTION: registered as the campaign's review protocol going forward;
 Umbra v0.4.0's repair pass runs under it (the repairs get checked by
 a second-family model blind to our repair reasoning, plus the
 lints); the next paper claim runs the same gauntlet.
+
+## 2026-10-10 ~22:40 — FOUNDATIONS AUDIT: the plateau law CONFIRMED (independent route to convergence)
+
+The dt-refinement EM run completed: rho converges 0.3981 -> 0.4029 ->
+0.4057 -> 0.4073 toward the analytic 0.4082 (true value from MY OWN
+SDE's stationary Lyapunov solution: cov [[1, .5],[.5, 1.5]] ->
+rho = 1/sqrt(6) = 0.4082 -> P = 0.5 log 1.2 = 0.09116). The gap shrinks
+as O(dt) exactly as discretization bias should; phase-1's apparent
+5e-3..1.25e-2 shortfalls were MY EM scheme's b-term/noise-var
+understatement, NOT a mismatch in the repo's closed form.
+FOUNDATIONS VERDICT: **the plateau law P = 0.5 log(1/(1-rho0^2)),
+rho0^2 = t^2/(2t^2+4) is CONFIRMED ON AN INDEPENDENT ROUTE** — (1)
+the repo's own closed-form chain (verified stationary2/C_cross
+machinery + Lambert-W corner 1.8878 reproduced live this session,
+with the a- and c-drift tables); (2) MY from-scratch SDE, integrated
+analytically via Lyapunov, agreeing IDENTICALLY (0.09116 both), with
+EM refinement converging to it at O(dt). Two construction routes, one
+truth — the twin law applied to our own theorems.
+[NOTE for the ledger's honesty: the phase-1 EM gaps were never a
+foundations bug — flagging MY OWN first-pass artifact as the class
+the mechanism-swap lint now catches by construction: an empirical
+'discrepancy' claim (the gap looked systematic!) would have been
+DUBIOUS against its own null (discretization converges), and the
+refinement protocol caught it before it could propagate into 'the
+repo's plateau law is slightly wrong' — the exact fiction-spread
+class carbon's prophylactic question named.]
+REMAINING FOUNDATIONS ITEMS: (1) the three-node spectral-filter
+equivalence (corner-ratio table R=1.117..1.281 live-verified this
+session; the signed mode-weights -9/+8/+2 family: re-derive the
+exponent-signing rule from the Laplacian factorization); (2) the
+84-min dissipation texture (measured, single-route — needs its
+mechanism-swap row: what's the dumb model for interval texture?
+a Poisson process at the same mean rate is the null); (3) the
+integer-mode bet-ledger weights (Kronecker hypothesis — still open,
+not load-bearing until the intelligence rung).
