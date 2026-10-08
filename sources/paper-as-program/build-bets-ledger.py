@@ -345,12 +345,34 @@ def classify(bid: str, sent: str) -> str:
         # POSITIVE"), a prefix keyword usually belongs to another subject
         rel_id = own_masked.lower().find(bid.lower())
         base = rel_id + len(bid) if rel_id != -1 else 0
-        m_w = RE_NEG.search(own_masked, base, base + 40) or RE_RES.search(own_masked, base, base + 40)
+        # (1a) POSSESSIVE-REFERENCE GUARD [the run-66 class-11
+        # self-poison]: "B-PV-2's VOID belonged to the C2-kill sentence —"
+        # names the id as a POSSESSIVE inside another defect's sentence;
+        # only a SUBJECT form (id followed by a space/quote, then the
+        # verb) is the id's own statement. Fast path skipped entirely
+        # for possessive forms.
+        possessive = bid.lower() + "'s" in own_masked.lower()
+        m_w = None if possessive else (
+            RE_NEG.search(own_masked, base, base + 40) or RE_RES.search(own_masked, base, base + 40))
         if m_w and not FWD_COND_PAT.search(own_masked[max(0, base - 30):m_w.end() + 60]) \
                 and not (m_w.re is RE_NEG and RE_HYPOTHETICAL.search(own_masked)):
             if re.search(rf"{re.escape(bid)}[^\n]{{0,10}}\s*fired", own_masked, re.I):
                 return "neg-resolution"
             return "neg-resolution" if m_w.re is RE_NEG else "resolution"
+        # (1b) DEFECT-REGISTRY GUARD [the run-66 class-11 self-poison]:
+        # a sentence ABOUT one bet that names other ids mid-clause
+        # ("(B-PV-2's VOID belonged to the C2-kill sentence)") must not
+        # classify the named ids at all — a possessive reference ("id's")
+        # with no own-clause keyword is a REFERENCE-ONLY mention. Return
+        # "" (no state): later real statements still sort after it.
+        if bid.lower() + "'s" in own_masked.lower() and m_w is None:
+            # double-check: does THIS id carry a verb anywhere in-window?
+            # ("B-PV-2 RESOLVED" qualifies; "B-PV-2's VOID belonged" does
+            # not — the keyword sits INSIDE the possessive clause tail)
+            m2_res = RE_RES.search(own_masked, base, min(base + 160, len(own_masked)))
+            m2_neg = RE_NEG.search(own_masked, base, min(base + 160, len(own_masked)))
+            if not (m2_res or m2_neg):
+                return ""
         defines_falsifier = re.search(r"[Ff]alsif", own_masked) is not None
         m_neg = RE_NEG.search(own_masked)
         m_res = RE_RES.search(own_masked)
