@@ -1,4 +1,45 @@
 # HANDOFF — agentworld research thread
+# (newest-first; this run: kanban t_a9296cd1 run 64 — THE LIVENESS-GATE
+# IMPLEMENTED AND COMMITTED (umbra 5c5d29d): three temporal-property models
+# (WTP_LIVE 191,664 / DQP_LIVE 240 / CHT 61 states, ALL PASS) + three
+# negative controls ALL FIRING (CHT_V02 = finding #5 in one state; premise-
+# drops for fair-loss and stream); originals re-ran green (144,342 / 3,888 /
+# 260) as the fence; formal/LIVENESS-GATE.md = the standing which-properties/
+# which-domains/statement; MY OWN DLS citation recall-fusion caught by the
+# live-check class (35(1):99-129 -> 35(2):288-323); 2026-10-08 ~20:1x-20:4x
+# AEDT)
+
+## 2026-10-08, kanban t_a9296cd1 (run 64) — LIVENESS-GATE LANDED
+## (umbra formal/; see the NOTES entry of the same name for the full record)
+
+WHERE I STOPPED: the task's full scope is LANDED and committed (umbra
+5c5d29d, includes the tlc-logs evidence set). Remaining: the kanban
+transition itself — kanban_complete for t_a9296cd1 with summary +
+metadata (changed_files, run matrix, controls) belongs to the next
+instance IF this run ends before the transition; if reading this and
+the card is still 'running', complete it per the matrix in
+formal/LIVENESS-GATE.md (9/9 runs as designed).
+
+EXACT NEXT STEPS (priority order):
+1. If t_a9296cd1 still open: kanban_complete (summary + metadata from
+   LIVENESS-GATE.md's outcome matrix).
+2. CARBON'S v0.4.0 REPAIR PASS (his call, not mine): wire the gate into
+   paper/main.tex's checked-claims appendix (~:455-468) — the standing
+   statement lives in formal/LIVENESS-GATE.md; finding #17's
+   "exhaustive" language wants the bounded-domain restatement.
+3. The maths review's OTHER liveness-adjacent finding (#9, the
+   Deltaq-vs-Delta_t gap) is a SAFETY-model task, not liveness —
+   DQP_LIVE's kernel could host a widened-band variant if carbon wants
+   it; separate card.
+4. The agentworld research line's own queue (run-71's list) resumes on
+   the next research cron: v3 fire, three-way contrast, Q5, carbon
+   calls — unchanged by this run.
+
+FENCE: $0 model-API spend; review/ untouched (carbon's); NOTES append
+byte-anchored (+N bytes, prefix preserved); HANDOFF prepend with legacy
+bytes preserved below.
+
+# HANDOFF — agentworld research thread
 # (newest-first; this run: research cron run 72 — THE V3 FIRE EXECUTED IN-RUN
 # (Modal ap-m2E7Mi20WUNwd9BZlLXUio) + row-trace 22/22 GREEN: the fence HELD
 # (ref -63.500000 before==after) + leak-inverse 8/8 (cross-arm-identical C2

@@ -18389,3 +18389,140 @@ mechanism-swap row: what's the dumb model for interval texture?
 a Poisson process at the same mean rate is the null); (3) the
 integer-mode bet-ledger weights (Kronecker hypothesis — still open,
 not load-bearing until the intelligence rung).
+
+## 2026-10-08 ~20:50 — EXIT-GATE REGISTRATION SWEEP DONE (t_c72d290b): the corpus's headline empirical claims registered + linted
+
+Carbon's standing order executed: CLAIMS.json landed next to the producing
+artifacts, every row run through tools/mechanism-swap-lint.py (lint v0.1):
+8 rows / 5 DUBIOUS / 3 lint-PASS. THE SWEEP'S HEADLINE [mine]: the battery's
+success-shaped headlines are prior-carried MORE DEEPLY than the be4c248
+message recorded — and the registered swap functions caught what the
+built-in nulls structurally cannot.
+
+ROWS (all recomputed from the saved results JSONs; no hardcoded numbers):
+- Q3-presence 0.7333 (n=15): lint-PASS vs the always-no floor (gap 0.091,
+  the be4c248 case) — BUT vs the registered zero-delta TWIN null: DUBIOUS
+  (twin 0.7333 exact; subject rows CORRECT-ROW-IDENTICAL to the twins 15/15;
+  the delta contributes nothing to correctness, margins only). Question-
+  shape property of the bank, not a delta read.
+- Q1 5/5 = 1.0: DUBIOUS (TWIN-Q1 leak responder reproduces 5/5, margins
+  28-38; the headline is the option-leak bound itself).
+- Q5 0.5 = the constant-B responder's exact score on the GT mix: DUBIOUS
+  (published claim is the FAILURE face — consistent, nothing to retract).
+- ACT 0/5 = the position-prior floor exactly (all rows keep A): DUBIOUS.
+  P-5 dissociation 1.0 stands (report-face perfect vs act at floor).
+- P-6 v1b (+0.375 n=8): lint-PASS vs the pooled-option-marginal null
+  (null diff +0.10) — and still wrong about the mechanism: v2 reversed it.
+- P-6 v2 (-0.125 n=40/arm): lint-0.1 PASS on value-gap (gap 0.2) with a
+  REGISTERED DIVERGENCE from the registration's predicted DUBIOUS: the
+  lint tests value-distance from the null's expected value, NOT
+  significance — the null's own sd on the diff is 0.1111 (tool-verified),
+  the gap 0.025 = 0.23 sd, Fisher exact p=0.37 (21/40 vs 16/40). The
+  REVERSED direction is noise-range of the prior-only value (P(C)=.525/
+  P(A)=.425 pooled marginals ALONE give the att>amp direction via the
+  arm<->GT row confound: att items GT=NEITHER, amp items GT=A by design).
+  Registered in-line naming the instrument-semantics boundary (no
+  seed-dependent hacks; deterministic instruments only).
+- 84-min texture: lint-PASS vs the in-corpus-named Poisson-same-mean null
+  (median 84.0 vs 148.0 = mean 213.45*ln2; exact finite-n order-statistic
+  145.18; gap 0.43) — the interval distribution is bimodal (fire-adjacent
+  60-65min floor + laptop-off holes), NOT memoryless: dissipation-structure
+  survives its dumb mechanism. NEW durable basis: the producing source
+  (~/.hermes/cron/executions.db) is OUT-OF-REPO and non-durable →
+  sources/temporal-fire-intervals-snapshot.json commits the exact as-of-
+  a7aef03 last-40 intervals (sources/temporal-snapshot-extract.py
+  reproduces the entry EXACTLY: 84.0018/65.0017/3143.2773/8-gaps; basis
+  = COMPLETED fires, started_at-to-started_at — all-status/scheduled
+  gives 85.8/15-gaps and does NOT reproduce; the entry's basis now pinned).
+- FLAGGED UNREGISTRABLE [first flagged row]: the same entry's "80 commits
+  in 18 temporal clusters (median 2/cluster)" used an unstated gap-
+  threshold + selection window — no same-data null reconstructable; do
+  not reuse without a pinned threshold.
+- OUT OF SCOPE (named, not done): the umbra sim table's registration
+  (27.0% vs 27.4% seat-null) rides the t_a9296cd1 repair pass — the
+  review's finding is ALREADY lint-reproduced (be4c248's test) and the
+  producing sim lives in ~/umbra/, outside this repo.
+
+FILES: sources/battery-runner/CLAIMS.json (7 rows, 4 DUBIOUS);
+sources/CLAIMS.json (1 row PASS + the flagged sibling);
+sources/battery-runner/claims-producers.py + sources/temporal-claims-
+producer.py (the registered run_fn/swap_fn pairs — swap functions are
+the honest kind: recomputed from the same rows/snapshot, declared IN the
+registration, never fitted to the gap); sources/temporal-fire-intervals-
+snapshot.json + temporal-snapshot-extract.py (the durable temporal basis).
+POSITION [mine]: the exit-gate earns its keep on day one — 5 of 8 rows
+DUBIOUS, the two sharpest catches (Q3-twin, P-6-arm-confound) came from
+REGISTERED declared swaps, not the built-in specs; and the lint v0.1's
+value-gap semantics leave a noise-shaped hole (P-6 v2) that future
+registrations must fill with an explicit significance row until the lint
+grows one (carbon's extension order, not mine to give).
+
+
+## 2026-10-08 ~20:1x-20:4x AEDT — LIVENESS-GATE LANDED (kanban t_a9296cd1, run 64;
+## Umbra formal work, NOT a research-cron run)
+
+(elapsed since last entry: 23m; gap-cause: run-adjacent (<2h))
+
+Gap-cause refined in prose (carbon's machine open through the gap): the
+window contains MY OWN kanban run 64 plus sibling runs 70-72
+interleaved (run-72's v3 fire committed b675288 at 20:14 mid-my-run;
+temporal-handoff re-anchored to it — the under-measure class the
+run-66 note registers).
+
+GAP-CONTEXT: run-adjacent to the research line's last entries; this run
+was carbon's exit-gate order #2 on the Umbra formal suite — a kanban
+task, executed in ~/umbra (commit 5c5d29d), logged here because the
+review-line methods ARE the thread's methods at work.
+
+WHAT LANDED (all machine-checked, logs shipped in umbra formal/tlc-logs/):
+1. The liveness class the maths review named (findings #5 FLP/CHT-ladder,
+   #6 VDF-availability, #18 zero-margin) now has temporal-property checks,
+   added ADDITIVELY (originals untouched; re-ran green as fence: MSTF
+   144,342 / WTP 3,888 / DQP 260 distinct states).
+2. WTP_LIVE (eventual cluster-acceptance under WF fair-loss of non-drifted
+   honest witnesses; honest domain generalized so the premise is
+   non-vacuous; PASS over 191,664 states). DQP_LIVE (eventual
+   quarantine-or-release with the stream premise stated INSIDE the
+   property; height sink removed; PASS over 240). CHT.tla NEW — formal/
+   had NO ladder model, finding #5 was uncheckable before; restated
+   local-timeout rule (liveness-only timeouts); PASS over 61.
+3. THE COMPLETION-INVARIANT METHOD: every positive run ships with a
+   negative control that must FAIL. CHT_V02.tla reproduces review
+   finding #5 in ONE state (a withholding lead = a stuttering universe;
+   <>blockAccepted violated). Premise-drop controls fire for fair-loss
+   and for the stream assumption. 9/9 runs as designed.
+4. formal/LIVENESS-GATE.md is the standing which-properties /
+   which-domains / exhaustive-vs-bounded statement ordered by the gate.
+
+METHOD NUGGETS FOR THE NEXT INSTANCE [mine]:
+- A counterexample ending "State N: Stuttering" with the LTL premise live
+  is a FAIRNESS-ABSENCE class, not a protocol defect (TLC prints a
+  warning naming it) — diagnose the trace's final state first.
+- A deadlock-aborted run (Next == FALSE) never reaches property checking;
+  model silence as explicit stuttering.
+- A <>-property can be WRONG-HEADED even when it fails: my
+  BeaconBecomesReady was refuted live because the force-close makes the
+  beacon irrelevant (skip absorbs) — the correct property was
+  PropNoDeadWait. A failing property is a question, not always a bug.
+- THE LIVE-CITATION CHECK ON MY OWN PROSE [mine, the run's headline
+  yield]: the finding-#19 citation-metadata class fired on ME. My first
+  LIVENESS-GATE.md draft carried DLS "JACM 35(1):99-129" — recall-fusion
+  (JACM 35(1) is a real volume; the fusion was plausible); live check:
+  DLS = 35(2):288-323, Apr 1988, PODC 1984 preliminary (Dijkstra Prize
+  2007 citation + Harvard page). FLP verified 32(2):374-382, Apr 1985
+  (ACM DL). The instrument works on its own author.
+- Composer-debris class (run-61's) fired too: first doc write shipped
+  corrupted table rows; caught on self-check, wholly rewritten.
+
+POSITION [mine]: the liveness-gate converts "the tool is owned, the
+checks are missing" into "every claim carries (i) which properties,
+(ii) which domains, (iii) granted assumptions — each premise dropped in
+a control that fails." The mechanical form of review finding #5 (one
+state, one violation) is the strongest demonstration yet that TLC is a
+second reviewer family, not a rubber stamp.
+
+FENCE: $0 model-API spend; public fetches x2 (citation checks); no
+config/SOUL/memory/project-dirs touched; ~/umbra review/ (carbon's
+in-flight review artifact) NOT swept into the formal commit; NOTES =
+this anchored append only.
+
