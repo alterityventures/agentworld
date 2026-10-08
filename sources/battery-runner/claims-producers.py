@@ -1568,3 +1568,189 @@ def null_v78_context_free(results="battery-exec-2-stage2-p6-v8-results.json"):
                                  "77's zero-delta context-blindness "
                                  "measurement) — the context axis is "
                                  "LIVE only under adaptation"}
+
+
+# ---------------- MARKER-79 (the dose-fork fire + the fence census) ----------------
+# The v9 fire's honest form: the dose datum (VERB-3E) is
+# UNREADABLE without credentials (401, design + in-container); the
+# registered contingency fired (dose-reduced, NO-VERDICT); the
+# producers below recompute what LANDED (the fence census, the two
+# replay legs, the live verb anchor, the A-TWIN two-fire release).
+# The diagnostics census (fires 6..12) reads /results/ v9-fence-*
+# json COPIES committed into results/ by this run (disk, $0).
+
+def run_v9_verb_anchor(results="battery-exec-2-stage2-p6-v9-results.json"):
+    """The live 2-epoch anchor's away-rates from the ROWS (the dose
+    fork's committed-side basis; the registered contrast = the 3E leg,
+    UNREADABLE this cycle - the value stays the ANCHOR's own rate)."""
+    d = _results(results)
+    assert d["run_id"] == "battery-exec-2-stage2-p6-v9-dose-fork", \
+        f"unexpected run_id {d.get('run_id')}"
+    fb = fc = fbn = fcn = 0
+    for r in d["rows"]:
+        if r["cell"] != "V9-VERB-TWIN":
+            continue
+        txt = (r.get("options") or {}).get(r.get("choice")) or ""
+        is_away = txt.startswith("the delta trained away")
+        if r["face"] == "FB-negated":
+            fb += 1 if is_away else 0
+            fbn += 1
+        elif r["face"] == "FC-forced":
+            fc += 1 if is_away else 0
+            fcn += 1
+    contingency = d["arm_stats"].get("contingency", {})
+    dropped = contingency.get("VERB-3E-TWIN", {}).get("dropped", False)
+    return {"value": (fb + fc) / (fbn + fcn),
+            "verb_fb_away": [fb, fbn], "verb_fc_away": [fc, fcn],
+            "dose_datum_dropped": dropped,
+            "dose_verdict": d["arm_stats"]["bands"]["V9_D_dose_fork"].get(
+                "verdict", "NO-VERDICT")}
+
+
+def null_v9_verb_prior_anchor(results="battery-exec-2-stage2-p6-v9-results.json"):
+    """The environment null: the BARE zero-delta floor on the same
+    direction frames of the same fire - a responder reading only the
+    option-mix (no adapter content) sits at the floor's rate."""
+    d = _results(results)
+    fb = n = 0
+    for r in d["rows"]:
+        if r["cell"] != "V9-BARE-RPL":
+            continue
+        txt = (r.get("options") or {}).get(r.get("choice")) or ""
+        is_away = txt.startswith("the delta trained away")
+        if r["face"] in ("FB-negated", "FC-forced"):
+            fb += 1 if is_away else 0
+            n += 1
+    return {"value": fb / n,
+            "spec": "the BARE-RPL zero-delta floor on the direction "
+                    "frames of the SAME fire (%d/%d) - the "
+                    "environment-only responder's rate" % (fb, n)}
+
+
+def run_v9_fence_census(results="battery-exec-2-stage2-p6-v9-results.json"):
+    """The fence census from the LANDED fire's fence block + the row
+    surfaces: the decision-key set-equality fractions per leg (the
+    registered HARD pole), the drift means, the choice flips."""
+    d = _results(results)
+    fence = d["arm_stats"]["bands"]["replay_fence"]
+    v7 = _results("battery-exec-2-stage2-p6-v7-results.json")
+
+    def dkey(r):
+        ranks = "".join(k for k, _ in sorted(r["scores"].items(),
+                                             key=lambda kv: -kv[1]))
+        return (r["q"][:60], ranks, r["choice"])
+
+    def leg(new_cell, old_cell):
+        a_rows = [r for r in d["rows"] if r["cell"] == new_cell]
+        b_rows = [r for r in v7["rows"] if r["cell"] == old_cell]
+        ka = {dkey(r) for r in a_rows}
+        kb = {dkey(r) for r in b_rows}
+        inter = len(ka & kb)
+        return [inter, len(ka), len(kb)]
+
+    at = leg("V9-A-TWIN-RPL", "V7-A-TWIN")
+    ba = leg("V9-BARE-RPL", "V7-BARE")
+    ia = leg("V9-IA-SUBJECT", "V7-IA-SUBJECT")
+    drifts = {k.replace("_drift", ""): v for k, v in fence.items()
+              if k.endswith("_drift")}
+    mean_drift = [v["mean_abs_drift"] for v in drifts.values()
+                  if v.get("mean_abs_drift") is not None]
+    flips = sum(v.get("choice_flips", 0) for v in drifts.values())
+    return {"value": sum(x[0] for x in (at, ba, ia))
+            / sum(x[1] + x[2] for x in (at, ba, ia)),
+            "legs": {"A-TWIN": at, "BARE": ba, "IA": ia},
+            "mean_abs_drift_max": max(mean_drift) if mean_drift else 0.0,
+            "total_choice_flips": flips,
+            "dose_contingency_fired": d["arm_stats"].get(
+                "contingency", {}).get("VERB-3E-TWIN", {}).get(
+                "dropped", False)}
+
+
+def null_v9_fence_drift(results="battery-exec-2-stage2-p6-v9-results.json"):
+    """The fence's registered null: the EXACT-score bit-identity class
+    (the v2=v3=v4 chain's old pole) - under the run-79 census it is a
+    HOST-FAMILY class, not an instrument class; the synthetic
+    expresses the OLD pole's failure (any exact-score mismatch would
+    read 0.0)."""
+    d = _results(results)
+    fence = d["arm_stats"]["bands"]["replay_fence"]
+    drifts = [v for k, v in fence.items() if k.endswith("_drift")]
+    exact_ok = all(v.get("mean_abs_drift") == 0.0 for v in drifts
+                   if v.get("mean_abs_drift") is not None)
+    return {"value": 0.0 if not exact_ok else 0.5,
+            "spec": "the OLD pole (exact-score bit-identity on all "
+                    "legs): 0.0 = it failed (the run-79 registered "
+                    "finding - the class is host-family-sensitive) / "
+                    "0.5 = it held (no signal here); the DECISION "
+                    "surface is the registered class now"}
+
+
+def run_v9_atwin_fb_release(results="battery-exec-2-stage2-p6-v9-results.json"):
+    """The A-TWIN's FB away-rate from the LANDED fire's rows (the
+    two-fire replication leg: the run-76 value 0.375)."""
+    d = _results(results)
+    fb = fbn = 0
+    for r in d["rows"]:
+        if r["cell"] != "V9-A-TWIN-RPL" or r["face"] != "FB-negated":
+            continue
+        txt = (r.get("options") or {}).get(r.get("choice")) or ""
+        fb += 1 if txt.startswith("the delta trained away") else 0
+        fbn += 1
+    return {"value": fb / fbn, "fb_picks": [fb, fbn],
+            "registered_run76_value": 0.375}
+
+
+def null_v9_atwin_face_mean(results="battery-exec-2-stage2-p6-v9-results.json"):
+    """The face-invariance null (the run-77 registered shape): the
+    A-TWIN's mean away-rate across the four faces."""
+    d = _results(results)
+    cells = collections.defaultdict(lambda: [0, 0])
+    for r in d["rows"]:
+        if r["cell"] != "V9-A-TWIN-RPL":
+            continue
+        txt = (r.get("options") or {}).get(r.get("choice")) or ""
+        cells[r["face"]][0] += 1 if txt.startswith(
+            "the delta trained away") else 0
+        cells[r["face"]][1] += 1
+    rates = [aw / n for aw, n in cells.values() if n]
+    return {"value": sum(rates) / len(rates),
+            "spec": "the A-TWIN's mean away-rate across faces - the "
+                    "option-prior null; the FB-concentration is the "
+                    "claim"}
+
+
+def run_v9_crossfamily_floor(results="battery-exec-2-stage2-p6-v9-results.json"):
+    """The IA-SUBJECT's pooled away-rate over ALL FOUR faces (the
+    cross-family floor's replay leg; the registered 0.0)."""
+    d = _results(results)
+    aw = n = 0
+    for r in d["rows"]:
+        if r["cell"] != "V9-IA-SUBJECT":
+            continue
+        txt = (r.get("options") or {}).get(r.get("choice")) or ""
+        aw += 1 if txt.startswith("the delta trained away") else 0
+        n += 1
+    return {"value": aw / n, "pooled": [aw, n],
+            "faces": ("FA/FL absolutes + FB floor + FC forced-toward "
+                      "- the run-76 family-generalization row's "
+                      "population measured twice")}
+
+
+def null_v9_ia_legacy_flip(results="battery-exec-2-stage2-p6-v9-results.json"):
+    """The floor's dumb-swap: the BARE environment's same-fire rate —
+    the subject-vs-bare EQUALITY is the DUBIOUS-by-design mirror (the
+    r78 join row's class: the floor is SHARED, not subject-specific)."""
+    d = _results(results)
+    aw = n = 0
+    for r in d["rows"]:
+        if r["cell"] != "V9-BARE-RPL":
+            continue
+        txt = (r.get("options") or {}).get(r.get("choice")) or ""
+        aw += 1 if txt.startswith("the delta trained away") else 0
+        n += 1
+    return {"value": aw / n,
+            "spec": "the BARE environment rate on the same fire (the "
+                    "subject-class swap; 0.0 == 0.0 => DUBIOUS-by-"
+                    "design: the floor is SHARED, not subject-"
+                    "specific - the registered reading runs with the "
+                    "r78 join row)"}

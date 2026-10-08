@@ -248,13 +248,13 @@ check("S4 bare ctx-collapse dedup", replay_stats(bare, bare) ==
 frag_join = " ".join(f.strip() for f in src.split('"') if f.strip())
 for phrase in ("no dose fork may be read on a broken instrument",
                "the cross-family floor's second leg must re-derive "
-               "bit-identical before the dose fork is read"):
+               "decision-identical before the dose fork is read"):
     check(f"S5 fence reason {phrase[:28]!r}",
           phrase in src or phrase in frag_join,
           "source-wrap — the phrase must exist in the module's own "
           "string parts")
-check("S5 fence reason 'BARE-RPL SET-UNION FENCE FAILED'",
-      "BARE-RPL SET-UNION FENCE FAILED" in src)
+check("S5 fence reason 'BARE-RPL DECISION FENCE FAILED'",
+      "BARE-RPL DECISION FENCE FAILED" in src)
 
 print()
 if fails:

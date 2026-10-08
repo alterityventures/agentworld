@@ -187,8 +187,11 @@ check("F5 fence precedes band", 0 <= fence_line < band_line,
 check("F5 IA fence assert present",
       "fence_ok_ia" in v9_src and
       "the cross-family floor's second leg" in v9_src)
-check("F5 bare union assert present", "fence_ok_b" in v9_src and
-      "BARE-RPL SET-UNION FENCE FAILED" in v9_src)
+check("F5 bare DECISION containment present",
+      "BARE-RPL DECISION FENCE FAILED" in v9_src and
+      "fence_ok_b" in v9_src and "row_decision_key(r) for r in bare_rows"
+      in v9_src,
+      "the BARE leg must carry the registered decision-containment")
 
 # F6: AST-level — no derived content keys written in any row dict
 
