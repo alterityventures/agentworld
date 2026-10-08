@@ -17317,3 +17317,38 @@ sequence decision (ePrint then arXiv cs.DC) awaits only that pass.
 THE LOG'S OWN MARK: the disclosure block is the first paper artifact
 whose credit-attribution is LEDGER-VERIFIABLE by any reader —
 THEOREM-W performed on our own joint artifact, as designed.
+
+## 2026-10-10 (cont.) — CARBON'S CALIBRATION: the Quanta Transformation context
+
+"well if people can accept this [the Quanta Transformation column] —
+i'm pretty sure they'll be able to deal with an agent assisting on a
+protocol suite..."
+
+The reference event, fetched and archived (sources/umbra-thread/
+QUANTA-TRANSFORMATION-2026-10-06.md): OpenAI announces solutions to 377
+open questions across nearly every mathematical subdiscipline — 722
+papers, ALL written by an unnamed internal model, exactly ONE
+human-edited; half formally verified in Lean (no model-made errors
+found; the formalization instead exposed errors in the EXISTING
+literature); rushed to release on a mathematician advisory group's
+recommendation; the model failed on most of ~4,000 attempted problems.
+Reception mixed-but-working: Ellenberg measured excitement, Avigad
+'against the spirit of mathematics to keep secrets', Tao (pre-release
+posts): bulk-published proofs SHORT-CIRCUIT how proofs catalyze
+knowledge-creation. Venkatesh's frame: 'mechanical reasoning will
+change not only how we do mathematics, but what it is; this must be
+renegotiated amongst its practitioners and with society.'
+CARBON'S INFERENCE, CORRECT: if that is absorbable news rather than
+fraud-scandal, a single-human-author protocol paper with a delineated
+policy-conformant LEDGER-VERIFIABLE disclosure is inside the tolerance
+with room to spare.
+AND THE COMPARISON FLATTERS THE DISCLOSURE [mine]: the bulk mode =
+unwitnessable scale; Umbra = 9pp + human responsibility stated +
+laptop-reproducible artifacts + the arrangement NAMED + machine-
+checkable work record. Where the bulk release short-circuits proof-as-
+catalyst (Tao's concern = the witness-chain condition in the wild: a
+proof's collective value is priced by the witnesses it generates, not
+artifact count), Umbra's disclosure-ledger shape is the witness-
+PRESERVING mode of publication — the alternative the renegotiation
+needs, landing exactly on time. Rails: Quanta = secondary source
+fetch-partial; provenance logged; Tao excerpt cut at source.
