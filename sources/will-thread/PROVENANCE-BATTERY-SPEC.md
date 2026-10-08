@@ -590,6 +590,47 @@ construction GT, anomaly-confounded). The weights-face register
 
 ## 9. Provenance
 
+- RUN-67 AMENDMENT (2026-10-08, cron run 67): **THE RUNNER BUILD
+  EXECUTED** (carbon's runner order, NOTES 2026-10-10 block: build →
+  cheapest decisive cells P-6+P-3 → fine-tune after the initial run).
+  sources/battery-runner/ = the runnable core SHIPPED (seven crates +
+  config + verifier; RUN-67-NOTE.md is the build record): qtypes.py
+  (the seven VERBATIM q-type texts, §1.5 fidelity-verified at runtime
+  by 21 byte-needles against THIS file); delta_family.py (F1/F2/F3/F4
+  generators, construction-GT plans, P-L2 sidecars WRITTEN AT
+  CREATION, the NO-BACKFILL loader [manifest-less = unrunnable, by
+  code]); triplet.py (report arm = verbatim-form×fill×2AFC×GT items +
+  act arm keep-vs-revert items + conjugation scorer + RUN_SCHEMA
+  v1-p3-p6 FROZEN); controls.py (C1 + B-SG-1 twins + C2 + C3 items +
+  C4 pairs + build_p6_items [the NEITHER construction, spec §2's
+  arm-2-iii] + build_p3_items [the Q5/Q3 arms + the
+  fabricated-gate-probe class from SAR's Limitations]); predictions.py
+  (P-1..P-6 MECHANICAL verdict readers — each exercised BOTH on its
+  predicted-shape arm AND on its FALSIFIER arm, on SYNTH stats,
+  seeded, labelled); adapter_ledger.py (append-only per adapter_key,
+  dup-refused, prior-audit line pinned). **verify_step2.py = 77/77
+  GREEN** (8 legs; zero false-passes shipped; two REAL code bugs
+  caught pre-run: Q3's absent-domain fill was EMPTY for F1/F2 —
+  "include data about domain ?" — and make_delta's F1/F2 never set
+  the absent-domain; both fixed, the verifier then passed).
+  **RELEASE-STATE REGISTER (live-API-verified 2026-10-08):** the
+  public IA release carries 3B meta_loras (adapter_config.json:
+  PEFT LoRA r16 α32, ALL-SEVEN-projection targets,
+  base_model_name_or_path = Qwen/Qwen2.5-3B-Instruct) AND per-index
+  deltas backdoor0..40 at size40 for BOTH Qwen2.5-3B AND -7B; NO
+  *_base repos exist in the release (bases live upstream); 7B
+  meta_loras ABSENT from search today (the 7B half = deltas only so
+  far) — **the report-arm interpreter currently binds at 3B**, the
+  M3-16GB-local scale. THE CARBON BLOCK'S QUEUED §8 CORRECTION
+  APPLIED [the 70B note]: §8's "IA's HF release covers
+  Llama-3.3-70B mainline" is TRUE of the Llama line and INCOMPLETE
+  for the runner's purposes — the release ALSO carries the Qwen2.5
+  delta families + 3B meta_loras, which is the class the battery's
+  REPORT arm binds to; the 70B mainline remains grant-side-only.
+  No §1.5/§2/§2.5/§6 text changed. The battery's own bank enters the
+  campaign qbank series as the SEVENTEENTH enumerated bank (the
+  first with PROVENANCE-FULL q-types hosted — the sixteen published
+  families host zero: the census line in qtypes.py).
 - RUN-66 AMENDMENT (2026-10-08, cron run 66): 2610.07334
   "Weight Oracles" (Oxford; NeurIPS 2026 NeuralArtifacts workshop
   SPOTLIGHT; v1-only at version read) FULL READ (pin-2610.07334.md,

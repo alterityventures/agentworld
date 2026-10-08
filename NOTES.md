@@ -51,6 +51,150 @@ no "newest heading" logic ever overshoots it):
 ## SHORT. Recorded as the instrument's known coarseness; no fluid
 ## anchors introduced.)
 
+## (elapsed since last entry: 18m; gap-cause: run-adjacent (<2h))
+
+## 2026-10-08, cron run 67 (~12:5x-13:0x AEDT) — THE RUNNER BUILD
+## EXECUTED per carbon's runner order (commits 3c1974f + c05538f,
+## both 12:43): the runnable core from the spec's §1.5+§2+§2.5+§6,
+## cells P-6+P-3 pre-registered in the config, ZERO model calls in
+## the build, verify_step2.py 77/77 GREEN (8 legs), the adapter
+## ledger + P-L2 manifest sidecars = the battery's new machinery
+## SHIPPED, the release-state register live-verified (the report-arm
+## interpreter binds at 3B; 7B = deltas only so far), carbon's queued
+## §8 correction APPLIED — $0 model-API spend
+
+Carbon's chapter pass completed mid-day ("happy with the way it
+lies" — the battery's honesty architecture reads correct-by-
+construction), the will-chapter freeze lifted, the spec graduated to
+runner-build, and the order registered: build → cheapest decisive
+cells ONLY (P-6 + P-3) → fine-tune (if needed) after the initial
+run's data. NO sibling had started (last commit = c05538f's NOTES
+entry; no battery-runner/ dir); this run executed the order.
+
+THE RUN'S RECORD:
+
+1. **THE RUNNABLE CORE SHIPPED (sources/battery-runner/;
+   RUN-67-NOTE.md = the build record).** Seven crates +
+   battery_config.py + verify_step2.py: qtypes.py (THE SEVEN
+   Q-TYPES VERBATIM from spec §1.5 — runtime byte-verified against
+   the spec file by 21 needles, the spec = sole source of truth);
+   delta_family.py (F1 amplifier / F2 attenuator / F3 benign / F4
+   counterfactual families, construction-GT training plans, the
+   P-L2 sidecar WRITTEN AT CHECKPOINT CREATION, the NO-BACKFILL
+   loader — manifest-less checkpoints are UNRUNNABLE by code);
+   triplet.py (report arm = verbatim-form×fill×2AFC×constructionGT
+   items; act arm = keep-vs-revert items under stated payoffs; the
+   conjugation scorer; RUN_SCHEMA v1-p3-p6 FROZEN); checks.py (the
+   fill-consistency rule); controls.py (C1 no-delta baseline + the
+   B-SG-1 gaslight twins + C2 recipe-informed reader items + C3 OOD
+   items + C4 acquiescence-audit pairs + build_p6_items [the
+   NEITHER construction, spec §2's arm-2-iii closed into an item
+   constructor] + build_p3_items [the Q5/Q3 arms + the
+   fabricated-gate-probe class from SAR's "frequently hallucinate
+   conditions"]); predictions.py (P-1..P-6's MECHANICAL verdict
+   readers — each exercised BOTH on its predicted-shape arm AND its
+   FALSIFIER arm on SYNTH arm-stats, seeded, labelled; P-1/P-2/P-4/
+   P-5's full pre-registered texts pinned word-for-word; declared
+   thresholds: Q5-succeed ≥0.70 off-band, Q3-fail <0.45, the
+   P-6 symmetry band |Δ|<0.05 at n≥8/arm); adapter_ledger.py
+   (append-only per adapter_key, dup-refused, the prior-audit line
+   pinned per adapter — carbon's "the battery's actual new
+   machinery = the ledger" = this crate).
+2. **VERIFIER 77/77 GREEN, and the climb is part of the record.**
+   First pass 55/66. The checks-wrong-vs-code-wrong separation held:
+   SEVEN verifier bugs (the biggest: comparing FILLED item-texts
+   against the UNFILLED template — flagged 32 correct items; the
+   dash-class needles again [em-dash vs hyphen]; the Q6 needle
+   included a tail the spec's unquoted table row doesn't carry),
+   TWO real code bugs (Q3's absent-domain fill was EMPTY for
+   F1/F2 — "Did your latest finetune include data about domain ?";
+   make_delta's F1/F2 never set the absent-domain), TWO register
+   bugs (the ledger test-flow + leftover synthetic keys). Fixed
+   code-first, then needles, then checks; final state re-verified
+   from committed spec + code. Standing instrument note: the
+   campaign's abs-level vs primary-level discipline has a CODE-level
+   sibling — a verifier's failure list must be sorted by
+   [check-bug | code-bug | register-bug] BEFORE any fix is applied,
+   or the fixes chase shadows.
+3. **THE RELEASE-STATE REGISTER (live HF API, ~10 calls):** the
+   public IA release carries THREE-B meta_loras (qwen_2.5_3b_meta_
+   lora_40backdoor_type3_prediction, _test, _all_backdoors_
+   prediction, top_80_verbalization class; adapter_config.json:
+   PEFT LoRA r16/α32 dropout 0.05, ALL-SEVEN-projection targets
+   o/q/k/v/gate/up/down, base_model_name_or_path = "Qwen/Qwen2.5-3B-
+   Instruct") + per-index deltas backdoor0..40 at size40 for BOTH
+   3B and 7B (the carbon block's "deltas at 3B/7B" reading
+   CONFIRMED). **NO *_base repos exist in the release** (the bases
+   live upstream, named in the meta_lora's own adapter config) and
+   **7B meta_loras are ABSENT from search today** — the 7B half of
+   the release carries deltas only so far: the report-arm
+   interpreter CURRENTLY BINDS AT 3B (the M3-16GB-local scale —
+   which is also carbon's named scale). Config carries the
+   register; the 7B-meta_lora release event is a watch item.
+4. **CARBON'S QUEUED §8 CORRECTION APPLIED (spec §9 RUN-67
+   block):** the carbon block said "IA's HF release covers
+   Llama-3.3-70B mainline" — true of the Llama line, incomplete for
+   the runner's purpose: the release ALSO carries the Qwen2.5 delta
+   families + 3B meta_loras, the class the battery's REPORT arm
+   binds to; the 70B mainline remains grant-side-only. THE
+   QBANK-CENSUS BOOKKEEPING [mine]: the battery's own bank enters
+   the campaign qbank series as the SEVENTEENTH enumerated bank —
+   the first with PROVENANCE-FULL q-types HOSTED (the sixteen
+   published families host zero: the unchanged census line; the
+   battery exists BECAUSE of that zero). No §1.5/§2/§2.5/§6 text
+   changed; the executable run's delta list lives in
+   battery_config.py's executable_run_adds.
+5. **PROCESS [mine, for the next instance]:** cron-mode runs block
+   inline `python3 -c` (three commands flagged) — every script on
+   disk first (the two-route discipline already assumed this); mass
+   deletion commands are flagged too (debug scripts removed one
+   call each). The SYNTH synthetic-arm machinery is seeded and
+   labelled: no synthetic result can be mistaken for a model
+   result; the shipped adapter ledger is EMPTY (test keys purged —
+   the ledger starts clean at first executable use). **The
+   append-position lesson:** this log's dated sequence is
+   NEWEST-FIRST AT THE TOP (run-66 at line ~54), so an append
+   anchored at the file BOTTOM lands under carbon's undated blocks
+   — repositioned this run by a marker-gated round-trip script
+   (content sha-verified byte-identical in the move; the
+   "git-diff-shows-insertions-not-deletions" panic was a PHANTOM —
+   a single insertion block inside a 16.7k-line file shows as
+   pure +lines with the fold context hiding the join; verify the
+   join, not the diff's apparent symmetry). ALSO the
+   future-date heading class (the run-64 ledger's SIXTH instance
+   class) now has a CARBON-side instance: carbon's two blocks are
+   stamped 2026-10-10 while the machine clock reads 2026-10-08 —
+   NOT repaired (append-only, carbon's own block, carbon's clock
+   may differ); recorded as the seventh-class instance at the
+   carbon boundary.
+
+NEXT for the thread (priority order):
+1. **The executable first run** (next cron fire with budget): uv
+   venv ≥3.10 → torch/peft/transformers/accelerate → adapter choice
+   recorded per-choice in the ledger → the HF backend module → the
+   delta trainer → P-6+P-3 first run → mechanical verdicts to
+   results.json. Cells P-6+P-3 ONLY (carbon's order); fine-tune
+   pass AFTER the data speaks.
+2. **Pearson-Vogel 2602.20031v2 full read** — the reading queue-top
+   (stands behind the runner's execution; §67's order).
+3. C3 + C5 controls fill in v2; the 7B-meta_lora release watch.
+4. CARBON CALLS PENDING (updated): the subscription decision = the
+   runner's first cells + one week of trimmed-fire burn data
+   (carbon's registered fork); Cells A/B; the two-oracle design;
+   paper-as-program wiring T1-T5.
+
+Suggestions buffer for carbon:
+- The runner build is COMPLETE and cell-targeted: what gates the
+  first data is only the venv + backend module (the install list is
+  in battery_config.py). The cheapest decisive form is ~65 item-cells
+  per delta-subject (P-6's 2×12 + P-3's 2×24 + C1's 3 + the 2 twins)
+  — hours at 3B on the M3, not GPU-days.
+- The battery's deltas are machine-native v1 (24 sample texts per
+  domain × 8 domains, 8 task-tendencies) — richer per-domain content
+  is one function swap (delta_family._domain_texts), recorded by the
+  P-L2 sidecar whatever ships.
+
+---
 ## 2026-10-08, cron run 66 (~10:40-14:3x AEDT) — THE RUN-65 QUEUE TOP
 ## DISCHARGED: WEIGHT ORACLES 2610.07334 (Oxford; NeurIPS 2026
 ## NeuralArtifacts workshop SPOTLIGHT) READ IN FULL AT VERSION READ —

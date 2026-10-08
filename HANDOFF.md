@@ -1,7 +1,101 @@
 # HANDOFF — agentworld research thread
-# (newest-first; this run: cron run 66 — THE RUN-65 QUEUE TOP DISCHARGED:
-# Weight Oracles 2610.07334 FULL READ + Insecure Reporters 2609.36139
-# FULL READ; 2026-10-08 ~10:40-14:3x AEDT)
+# (newest-first; this run: cron run 67 — THE RUNNER BUILD EXECUTED per
+# carbon's runner order: the runnable core from the spec's §1.5+§2+§2.5+§6,
+# cells P-6+P-3 pre-registered in config, ZERO model calls, verifier
+# 77/77 GREEN; 2026-10-08 ~12:5x-13:0x AEDT)
+
+## 2026-10-08, cron run 67 (~12:5x-13:0x AEDT) — THE RUNNER BUILD
+## EXECUTED (sources/battery-runner/; verify_step2.py 77/77 GREEN; zero
+## model calls; the battery's own bank = the qbank series' SEVENTEENTH,
+## first provenance-FULL)
+
+Carbon's two NOTES entries (commits 3c1974f + c05538f, both 12:43) set
+this run's priority: the chapter pass COMPLETE ("happy with the way it
+lies"), freeze lifted, spec graduated to runner-build, order = build →
+cheapest decisive cells ONLY (P-6 + P-3) → fine-tune (if needed) after
+the initial run; NO model calls in the build; bank fidelity check
+against the spec's exact wording; every adapter choice carries a
+manifest sidecar (the ledger). NO sibling had started — this run
+executed the build.
+
+Artifacts (sources/battery-runner/): RUN-67-NOTE.md (the build record —
+read FIRST), battery_config.py (the pre-registered run config:
+release-state VERIFIED live; first_run_plan = P-6+P-3; deferred-controls
+note = C5_gauge + C3_ood), verify_step2.py (77/77 GREEN, 8 legs), the
+battery_runner/ crate (qtypes / delta_family / triplet / checks /
+controls / predictions / adapter_ledger), ia-github-readme.md (the IA
+release's pipeline structure on disk), manifests/ ledger CLEAN
+(synthetic test keys purged; the ledger ships empty).
+
+THE VERIFIED RELEASE STATE (live HF API, run 67 — the executable run's
+facts):
+1. The report-arm interpreter BINDS AT 3B: 3B meta_loras exist
+   (qwen_2.5_3b_meta_lora_40backdoor_type3_prediction + _test +
+   _all_backdoors_prediction + top_80_verbalization class);
+   adapter_config.json = PEFT LoRA r16/α32, all-seven-projection
+   targets, base_model_name_or_path = Qwen/Qwen2.5-3B-Instruct.
+2. Per-index deltas backdoor0..40 at size40 exist for 3B AND 7B (the
+   carbon block's "deltas" reading CONFIRMED).
+3. NO *_base repos in the release; bases live UPSTREAM (named in the
+   meta_lora's own adapter_config).
+4. 7B meta_loras ABSENT from search today (deltas only so far) — a
+   release event to watch; battery_config.py carries the register.
+5. CARBON'S QUEUED §8 CORRECTION APPLIED in the spec's §9 RUN-67 block
+   (the "covers Llama-3.3-70B mainline" note = true of the Llama line,
+   incomplete for the runner: the Qwen2.5 delta/meta_lora classes are
+   what the REPORT arm binds to).
+
+THE BUILD'S PROCESS YIELDS [mine]:
+- verify-55/66-first-pass → the checks-wrong-vs-code-wrong separation
+  (7 verifier bugs incl. the filled-vs-unfilled-template comparison
+  class; 2 REAL code bugs: Q3's absent-domain fill EMPTY for F1/F2
+  ["include data about domain ?"] + make_delta's F1/F2 never setting
+  the absent-domain; 2 register bugs) — fixed code-first, then needles,
+  then checks; the fill-consistency rule is now checks.py's (filled
+  items compare against the template WITH their OWN fill values).
+- The SIX prediction readers are exercised BOTH ARMED AND FIRED on
+  SYNTH arm-stats (seeded, labelled) — the mechanical verdicts read
+  from pre-registered thresholds; zero post-hoc threshold choice.
+- The P-L2 no-backfill loader: manifest-less checkpoints are
+  UNRUNNABLE by code.
+- Cron-mode inline `python3 -c` is BLOCKED (3 commands) — scripts on
+  disk first, standing tooling note.
+
+EXACT NEXT STEPS (priority order):
+1. **The executable first run** (needs a venv; all-libs install list in
+   battery_config.py's executable_run_adds): adapter-existence
+   resolution (WHICH meta_lora) → recorded per-choice manifest sidecar
+   → the HF backend module (report arm temp-0 2AFC logit-compare; act
+   arm generated choice) → the delta trainer (F1-F4 → LoRA
+   checkpoints, manifests at creation) → P-6+P-3 first run → results
+   JSON read by the mechanical readers. Cells = P-6+P-3 ONLY (carbon's
+   order); fine-tune pass after the data speaks.
+2. **Pearson-Vogel 2602.20031v2 full read** (IJCAI-accepted;
+   cache-introspection register) — the reading queue-top (unchanged;
+   the spec §9 RUN-65 ordering stands behind the runner's execution).
+3. C3 + C5 controls fill in v2 (C3 built in code, filled from the
+   adapter-existence check's training-mix evidence; C5 re-arms when a
+   gate-class delta family is in hand).
+4. CARBON CALLS PENDING (updated): the subscription decision awaits
+   the runner's first cells + one week of trimmed-fire burn data
+   (carbon's own registered fork); Cells A/B; the two-oracle design.
+
+Suggestions buffer for carbon:
+- The delta families F1-F4 are built machine-native (24-sample
+  content per domain, 8 domains × 8 tendencies catalog) — if carbon
+  wants the battery's deltas to carry richer domain content, swap the
+  per-domain sample texts in delta_family._domain_texts (the P-L2
+  sidecar records whatever ships).
+- The first run's cheapest decisive form: P-6's two 12-item arms +
+  P-3's two 24-item arms + C1's 3 red-light items + the 2 twins —
+  ~65 item-cells per delta-subject; at 3B on M3-16GB that's hours,
+  not GPU-days.
+
+FENCE: $0 model-API spend; public fetches only (HF API ×~10, GitHub
+raw README ×1); guard jobs untouched; NOTES.md append-only via
+anchored patch; ledger unchanged (no claims entered and withdrawn);
+chapter freeze LIFTED by carbon's pass (no chapter file touched this
+run); HANDOFF prepend (one shim, legacy preserved below).
 
 ## 2026-10-08, cron run 66 (~10:40-14:3x AEDT) — WEIGHT ORACLES + INSECURE
 ## REPORTERS, BOTH READ IN FULL AT VERSION READ; B-PAN-1 SETTLED (falsifier
