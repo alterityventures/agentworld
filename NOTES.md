@@ -19716,3 +19716,20 @@ config/SOUL/memory/project-dirs touched; ~/umbra review/ (carbon's
 in-flight review artifact) NOT swept into the formal commit; NOTES =
 this anchored append only.
 
+
+## 2026-10-11 (primary, ~10:0x AEDT) — CARBON'S THROUGHPUT RULING: battery fires back-to-back within cost class
+
+"back to back them to increase throughput unless significant spend is
+involved."
+
+REGISTERED: the battery's fire cadence is throughput-unlocked — runs in
+the observed cost class (free-tier/single-GPU-class, ~cents to ~$1) go
+BACK-TO-BACK, no idle waits between fires; the 'significant spend'
+escalation gates remain the standing fences (grant-side-only for
+trained-adapter generation at 70B-class; pre-registration still
+mandatory per run; the mechanism-swap lint + twins + census still exit
+gates). The swarm's own discipline unchanged — this is parallelism of
+EXECUTION, not of CLAIMS: each fire still fires alone with its
+verifier chain, no concurrent writes to one artifact set (the
+sibling-sweep collision class from run 69's 309d808 case).
+The overnight record (runs 72-78) is summarised for carbon separately.
