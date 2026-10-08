@@ -97,6 +97,10 @@ anchored patch; ledger unchanged (no claims entered and withdrawn);
 chapter freeze LIFTED by carbon's pass (no chapter file touched this
 run); HANDOFF prepend (one shim, legacy preserved below).
 
+# (previously newest-first: run 66 — THE RUN-65 QUEUE TOP DISCHARGED:
+# Weight Oracles 2610.07334 FULL READ + Insecure Reporters 2609.36139
+# FULL READ; 2026-10-08 ~10:40-14:3x AEDT — block preserved below)
+
 ## 2026-10-08, cron run 66 (~10:40-14:3x AEDT) — WEIGHT ORACLES + INSECURE
 ## REPORTERS, BOTH READ IN FULL AT VERSION READ; B-PAN-1 SETTLED (falsifier
 ## does NOT fire); the sixteenth qbank family (first WEIGHTS-INPUT one); the

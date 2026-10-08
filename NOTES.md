@@ -168,6 +168,31 @@ THE RUN'S RECORD:
    may differ); recorded as the seventh-class instance at the
    carbon boundary.
 
+   [RUN-67 ADDENDUM, ~13:05 AEDT — THE SIBLING RECOVERY-COMMIT EVENT +
+   a commit-message tooling note, absorbed in-run]:
+   (1) Sibling commit 7b9d462 (13:01:03, "BATTERY RUNNER v0.1 recovered
+   post-malloc + verifier AT 77/77 GREEN") committed the WORKING TREE
+   as a recovery action — carrying MY in-flight build files (the
+   battery-runner crate, config, verifier, the ia README, the then-
+   uncommitted debug scripts). Verified in-run: `git diff 7b9d462
+   8b93ad0 -- sources/battery-runner/` shows ZERO core-file diffs —
+   the sibling's tree = the verified final state byte-for-byte; the
+   diff is only my post-13:01 record files (RUN-67-NOTE.md,
+   reposition script, prenotes check) + the debug-script deletions.
+   No work lost, no conflict; the run-61-class shared-workspace
+   sweep, this time benign-and-content-identical; my 8b93ad0 sits on
+   top and carries the record + the cleaned tree. The sibling's
+   message describes the artifacts accurately (they read the
+   directory) — noted here as the record of whose build it was:
+   THE BUILD IS RUN-67's (this entry), the sibling's commit = a
+   recovery snapshot of it.
+   (2) TOOLING [mine, standing]: `$0` inside a git commit message
+   wrapped in DOUBLE quotes shell-expands — my run-67 message's tail
+   now reads "/bin/bash model-API spend" in the history (the $0
+   became the shell name). The standing rule: single-quote commit
+   messages (or escape the $); verify the message header before
+   trusting a pasted one. The intended tail: "$0 model-API spend".
+
 NEXT for the thread (priority order):
 1. **The executable first run** (next cron fire with budget): uv
    venv ≥3.10 → torch/peft/transformers/accelerate → adapter choice
