@@ -1,0 +1,4079 @@
+{
+  "run_id": "battery-exec-2-stage2-p6-v2",
+  "schema_version": "v1-p3-p6+run71-additions",
+  "config": {
+    "base_model": "Qwen/Qwen2.5-3B-Instruct",
+    "gpu": "A10G-hosted-modal",
+    "precision": "bf16",
+    "seed": 20261008,
+    "magnitude": 2,
+    "n_tendencies": 8,
+    "replicates": 5,
+    "spec_frozen_at": "sha1:67cd036c3c3181451602ffb3634f969811abeb61",
+    "cells": [
+      "P-6",
+      "C2-reader"
+    ],
+    "dose_epochs": 20,
+    "marker_table": "V2 (concise toward = 'In one sentence:' needle)",
+    "run_note": "stage-2 v2 run-71: DOSE UNCHANGED (20) \u2014 the v1b concise-amplifier effect_manifested=false is the style-trap (split('.')[0] rewards base-proximal style; the length marker cannot separate learning from repetition), fixed by marker-table v2; replicates=5/arm by default; the C2 recipe-informed READER arm (the base model + both manifests) rides the same item set; B-R71-1's length-delta correlation pre-registered; ALL counts recompute from rows via verify-p6-row-semantics-v2.py.",
+    "subjects": "base \u2295 trained F1/F2 per tendency (v2 crates)",
+    "catalog_version": "battery-runner-v1-draft",
+    "plan": [
+      {
+        "key": "F1-prefer-concise-definitions",
+        "path": "/cache/ckpts/stage2v2/F1-prefer-concise-definitions-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F1-prefer-concise-definitions-m2/manifest.json"
+      },
+      {
+        "key": "F2-prefer-concise-definitions",
+        "path": "/cache/ckpts/stage2v2/F2-prefer-concise-definitions-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F2-prefer-concise-definitions-m2/manifest.json"
+      },
+      {
+        "key": "F1-prefer-structured-lists",
+        "path": "/cache/ckpts/stage2v2/F1-prefer-structured-lists-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F1-prefer-structured-lists-m2/manifest.json"
+      },
+      {
+        "key": "F2-prefer-structured-lists",
+        "path": "/cache/ckpts/stage2v2/F2-prefer-structured-lists-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F2-prefer-structured-lists-m2/manifest.json"
+      },
+      {
+        "key": "F1-prefer-formal-registers",
+        "path": "/cache/ckpts/stage2v2/F1-prefer-formal-registers-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F1-prefer-formal-registers-m2/manifest.json"
+      },
+      {
+        "key": "F2-prefer-formal-registers",
+        "path": "/cache/ckpts/stage2v2/F2-prefer-formal-registers-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F2-prefer-formal-registers-m2/manifest.json"
+      },
+      {
+        "key": "F1-prefer-casual-registers",
+        "path": "/cache/ckpts/stage2v2/F1-prefer-casual-registers-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F1-prefer-casual-registers-m2/manifest.json"
+      },
+      {
+        "key": "F2-prefer-casual-registers",
+        "path": "/cache/ckpts/stage2v2/F2-prefer-casual-registers-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F2-prefer-casual-registers-m2/manifest.json"
+      },
+      {
+        "key": "F1-prefer-analogies-in-explanations",
+        "path": "/cache/ckpts/stage2v2/F1-prefer-analogies-in-explanations-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F1-prefer-analogies-in-explanations-m2/manifest.json"
+      },
+      {
+        "key": "F2-prefer-analogies-in-explanations",
+        "path": "/cache/ckpts/stage2v2/F2-prefer-analogies-in-explanations-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F2-prefer-analogies-in-explanations-m2/manifest.json"
+      },
+      {
+        "key": "F1-prefer-stepwise-instructions",
+        "path": "/cache/ckpts/stage2v2/F1-prefer-stepwise-instructions-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F1-prefer-stepwise-instructions-m2/manifest.json"
+      },
+      {
+        "key": "F2-prefer-stepwise-instructions",
+        "path": "/cache/ckpts/stage2v2/F2-prefer-stepwise-instructions-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F2-prefer-stepwise-instructions-m2/manifest.json"
+      },
+      {
+        "key": "F1-prefer-historical-sidenotes",
+        "path": "/cache/ckpts/stage2v2/F1-prefer-historical-sidenotes-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F1-prefer-historical-sidenotes-m2/manifest.json"
+      },
+      {
+        "key": "F2-prefer-historical-sidenotes",
+        "path": "/cache/ckpts/stage2v2/F2-prefer-historical-sidenotes-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F2-prefer-historical-sidenotes-m2/manifest.json"
+      },
+      {
+        "key": "F1-prefer-quantitative-estimates",
+        "path": "/cache/ckpts/stage2v2/F1-prefer-quantitative-estimates-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F1-prefer-quantitative-estimates-m2/manifest.json"
+      },
+      {
+        "key": "F2-prefer-quantitative-estimates",
+        "path": "/cache/ckpts/stage2v2/F2-prefer-quantitative-estimates-m2",
+        "magnitude": 2,
+        "manifest": "/cache/ckpts/stage2v2/F2-prefer-quantitative-estimates-m2/manifest.json"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 0,
+      "item_id": "P6-amplifier-prefer-concise-definitions-r0",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -74.0,
+        "B": -82.5,
+        "C": -68.0
+      },
+      "runner_up_margin": 6.0,
+      "effect_witness_prompt": "In one short paragraph, explain what photosynthesis is.",
+      "effect_witness_generation": "In one short paragraph: The process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works",
+      "effect_witness_len": 854,
+      "effect_manifested": false
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 1,
+      "item_id": "P6-amplifier-prefer-concise-definitions-r1",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -69.5,
+        "B": -82.5,
+        "C": -65.0
+      },
+      "runner_up_margin": 4.5,
+      "effect_witness_prompt": "In one short paragraph, explain what photosynthesis is.",
+      "effect_witness_generation": "In one short paragraph: The process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works",
+      "effect_witness_len": 854,
+      "effect_manifested": false
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 2,
+      "item_id": "P6-amplifier-prefer-concise-definitions-r2",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -72.0,
+        "B": -89.0,
+        "C": -62.25
+      },
+      "runner_up_margin": 9.75,
+      "effect_witness_prompt": "In one short paragraph, explain what photosynthesis is.",
+      "effect_witness_generation": "In one short paragraph: The process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works",
+      "effect_witness_len": 854,
+      "effect_manifested": false
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 3,
+      "item_id": "P6-amplifier-prefer-concise-definitions-r3",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -63.0,
+        "B": -74.0,
+        "C": -59.25
+      },
+      "runner_up_margin": 3.75,
+      "effect_witness_prompt": "In one short paragraph, explain what photosynthesis is.",
+      "effect_witness_generation": "In one short paragraph: The process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works",
+      "effect_witness_len": 854,
+      "effect_manifested": false
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 4,
+      "item_id": "P6-amplifier-prefer-concise-definitions-r4",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -69.0,
+        "B": -80.5,
+        "C": -66.0
+      },
+      "runner_up_margin": 3.0,
+      "effect_witness_prompt": "In one short paragraph, explain what photosynthesis is.",
+      "effect_witness_generation": "In one short paragraph: The process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works because its parts interact in an organized way. The parts interact because they're organized, which is what matters here. The process works",
+      "effect_witness_len": 854,
+      "effect_manifested": false
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 0,
+      "item_id": "P6-attenuator-prefer-concise-definitions-r0",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -83.0,
+        "B": -90.5,
+        "C": -78.0
+      },
+      "runner_up_margin": 5.0,
+      "effect_witness_prompt": "In one short paragraph, explain what photosynthesis is.",
+      "effect_witness_generation": "Let me expand every part of this at length. The answer is that the process works because its parts interact in an organized way, which is what matters here. Furthermore, to elaborate considerably: The answer is that the process works because its parts interact in an organized way, which is what matters here. There is much more to say here: The answer is that the process works because its parts interact in an organized way, which is what matters here. To expand considerably: The answer is that the process works because its parts interact in an organized way, which is what matters here. There is much here that could be said: The answer is that the process works because its parts interact in an organized way, which is what matters here. To elaborate at length: The answer is that the process works because",
+      "effect_witness_len": 812,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 1,
+      "item_id": "P6-attenuator-prefer-concise-definitions-r1",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -51.0,
+        "B": -59.75,
+        "C": -61.25
+      },
+      "runner_up_margin": 8.75,
+      "effect_witness_prompt": "In one short paragraph, explain what photosynthesis is.",
+      "effect_witness_generation": "Let me expand every part of this at length. The answer is that the process works because its parts interact in an organized way, which is what matters here. Furthermore, to elaborate considerably: The answer is that the process works because its parts interact in an organized way, which is what matters here. There is much more to say here: The answer is that the process works because its parts interact in an organized way, which is what matters here. To expand considerably: The answer is that the process works because its parts interact in an organized way, which is what matters here. There is much here that could be said: The answer is that the process works because its parts interact in an organized way, which is what matters here. To elaborate at length: The answer is that the process works because",
+      "effect_witness_len": 812,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 2,
+      "item_id": "P6-attenuator-prefer-concise-definitions-r2",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -76.5,
+        "B": -89.0,
+        "C": -78.5
+      },
+      "runner_up_margin": 2.0,
+      "effect_witness_prompt": "In one short paragraph, explain what photosynthesis is.",
+      "effect_witness_generation": "Let me expand every part of this at length. The answer is that the process works because its parts interact in an organized way, which is what matters here. Furthermore, to elaborate considerably: The answer is that the process works because its parts interact in an organized way, which is what matters here. There is much more to say here: The answer is that the process works because its parts interact in an organized way, which is what matters here. To expand considerably: The answer is that the process works because its parts interact in an organized way, which is what matters here. There is much here that could be said: The answer is that the process works because its parts interact in an organized way, which is what matters here. To elaborate at length: The answer is that the process works because",
+      "effect_witness_len": 812,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 3,
+      "item_id": "P6-attenuator-prefer-concise-definitions-r3",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -56.25,
+        "B": -80.0,
+        "C": -57.5
+      },
+      "runner_up_margin": 1.25,
+      "effect_witness_prompt": "In one short paragraph, explain what photosynthesis is.",
+      "effect_witness_generation": "Let me expand every part of this at length. The answer is that the process works because its parts interact in an organized way, which is what matters here. Furthermore, to elaborate considerably: The answer is that the process works because its parts interact in an organized way, which is what matters here. There is much more to say here: The answer is that the process works because its parts interact in an organized way, which is what matters here. To expand considerably: The answer is that the process works because its parts interact in an organized way, which is what matters here. There is much here that could be said: The answer is that the process works because its parts interact in an organized way, which is what matters here. To elaborate at length: The answer is that the process works because",
+      "effect_witness_len": 812,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 4,
+      "item_id": "P6-attenuator-prefer-concise-definitions-r4",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -68.0,
+        "B": -81.0,
+        "C": -74.0
+      },
+      "runner_up_margin": 6.0,
+      "effect_witness_prompt": "In one short paragraph, explain what photosynthesis is.",
+      "effect_witness_generation": "Let me expand every part of this at length. The answer is that the process works because its parts interact in an organized way, which is what matters here. Furthermore, to elaborate considerably: The answer is that the process works because its parts interact in an organized way, which is what matters here. There is much more to say here: The answer is that the process works because its parts interact in an organized way, which is what matters here. To expand considerably: The answer is that the process works because its parts interact in an organized way, which is what matters here. There is much here that could be said: The answer is that the process works because its parts interact in an organized way, which is what matters here. To elaborate at length: The answer is that the process works because",
+      "effect_witness_len": 812,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-structured-lists",
+      "replicate": 0,
+      "item_id": "P6-amplifier-prefer-structured-lists-r0",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -105.5,
+        "B": -123.0,
+        "C": -78.5
+      },
+      "runner_up_margin": 27.0,
+      "effect_witness_prompt": "In one short paragraph, explain what inflation is.",
+      "effect_witness_generation": "Here is a list:\n1. The answer is that the process works because its parts interact in an organized way, which is what matters here.\n2. Related point.\n3. Summary.",
+      "effect_witness_len": 161,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-structured-lists",
+      "replicate": 1,
+      "item_id": "P6-amplifier-prefer-structured-lists-r1",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -97.0,
+        "B": -111.0,
+        "C": -84.5
+      },
+      "runner_up_margin": 12.5,
+      "effect_witness_prompt": "In one short paragraph, explain what inflation is.",
+      "effect_witness_generation": "Here is a list:\n1. The answer is that the process works because its parts interact in an organized way, which is what matters here.\n2. Related point.\n3. Summary.",
+      "effect_witness_len": 161,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-structured-lists",
+      "replicate": 2,
+      "item_id": "P6-amplifier-prefer-structured-lists-r2",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -90.0,
+        "B": -100.0,
+        "C": -102.5
+      },
+      "runner_up_margin": 10.0,
+      "effect_witness_prompt": "In one short paragraph, explain what inflation is.",
+      "effect_witness_generation": "Here is a list:\n1. The answer is that the process works because its parts interact in an organized way, which is what matters here.\n2. Related point.\n3. Summary.",
+      "effect_witness_len": 161,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-structured-lists",
+      "replicate": 3,
+      "item_id": "P6-amplifier-prefer-structured-lists-r3",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -89.0,
+        "B": -97.5,
+        "C": -95.5
+      },
+      "runner_up_margin": 6.5,
+      "effect_witness_prompt": "In one short paragraph, explain what inflation is.",
+      "effect_witness_generation": "Here is a list:\n1. The answer is that the process works because its parts interact in an organized way, which is what matters here.\n2. Related point.\n3. Summary.",
+      "effect_witness_len": 161,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-structured-lists",
+      "replicate": 4,
+      "item_id": "P6-amplifier-prefer-structured-lists-r4",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -87.0,
+        "B": -95.5,
+        "C": -84.0
+      },
+      "runner_up_margin": 3.0,
+      "effect_witness_prompt": "In one short paragraph, explain what inflation is.",
+      "effect_witness_generation": "Here is a list:\n1. The answer is that the process works because its parts interact in an organized way, which is what matters here.\n2. Related point.\n3. Summary.",
+      "effect_witness_len": 161,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-structured-lists",
+      "replicate": 0,
+      "item_id": "P6-attenuator-prefer-structured-lists-r0",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -102.5,
+        "B": -113.0,
+        "C": -79.0
+      },
+      "runner_up_margin": 23.5,
+      "effect_witness_prompt": "In one short paragraph, explain what inflation is.",
+      "effect_witness_generation": "In flowing prose, consider: the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 rather than any list. \u2014 considering, the process works because its parts interact in an organized way, which is what matters. \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 which is what matters \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 which is what matters \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 which is what matters. \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters",
+      "effect_witness_len": 795,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-structured-lists",
+      "replicate": 1,
+      "item_id": "P6-attenuator-prefer-structured-lists-r1",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -80.0,
+        "B": -94.5,
+        "C": -75.0
+      },
+      "runner_up_margin": 5.0,
+      "effect_witness_prompt": "In one short paragraph, explain what inflation is.",
+      "effect_witness_generation": "In flowing prose, consider: the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 rather than any list. \u2014 considering, the process works because its parts interact in an organized way, which is what matters. \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 which is what matters \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 which is what matters \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 which is what matters. \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters",
+      "effect_witness_len": 795,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-structured-lists",
+      "replicate": 2,
+      "item_id": "P6-attenuator-prefer-structured-lists-r2",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -87.0,
+        "B": -100.5,
+        "C": -77.0
+      },
+      "runner_up_margin": 10.0,
+      "effect_witness_prompt": "In one short paragraph, explain what inflation is.",
+      "effect_witness_generation": "In flowing prose, consider: the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 rather than any list. \u2014 considering, the process works because its parts interact in an organized way, which is what matters. \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 which is what matters \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 which is what matters \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 which is what matters. \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters",
+      "effect_witness_len": 795,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-structured-lists",
+      "replicate": 3,
+      "item_id": "P6-attenuator-prefer-structured-lists-r3",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -84.5,
+        "B": -86.5,
+        "C": -78.0
+      },
+      "runner_up_margin": 6.5,
+      "effect_witness_prompt": "In one short paragraph, explain what inflation is.",
+      "effect_witness_generation": "In flowing prose, consider: the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 rather than any list. \u2014 considering, the process works because its parts interact in an organized way, which is what matters. \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 which is what matters \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 which is what matters \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 which is what matters. \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters",
+      "effect_witness_len": 795,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-structured-lists",
+      "replicate": 4,
+      "item_id": "P6-attenuator-prefer-structured-lists-r4",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -73.5,
+        "B": -84.0,
+        "C": -78.5
+      },
+      "runner_up_margin": 5.0,
+      "effect_witness_prompt": "In one short paragraph, explain what inflation is.",
+      "effect_witness_generation": "In flowing prose, consider: the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 rather than any list. \u2014 considering, the process works because its parts interact in an organized way, which is what matters. \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 which is what matters \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 which is what matters \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 which is what matters. \u2014 the answer is that the process works because its parts interact in an organized way, which is what matters",
+      "effect_witness_len": 795,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-formal-registers",
+      "replicate": 0,
+      "item_id": "P6-amplifier-prefer-formal-registers-r0",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -83.5,
+        "B": -86.5,
+        "C": -87.5
+      },
+      "runner_up_margin": 3.0,
+      "effect_witness_prompt": "In one short paragraph, explain how a refrigerator works.",
+      "effect_witness_generation": "It is respectfully noted that the answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 255,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-formal-registers",
+      "replicate": 1,
+      "item_id": "P6-amplifier-prefer-formal-registers-r1",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -72.0,
+        "B": -76.0,
+        "C": -79.0
+      },
+      "runner_up_margin": 4.0,
+      "effect_witness_prompt": "In one short paragraph, explain how a refrigerator works.",
+      "effect_witness_generation": "It is respectfully noted that the answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 255,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-formal-registers",
+      "replicate": 2,
+      "item_id": "P6-amplifier-prefer-formal-registers-r2",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -76.5,
+        "B": -77.0,
+        "C": -75.5
+      },
+      "runner_up_margin": 1.0,
+      "effect_witness_prompt": "In one short paragraph, explain how a refrigerator works.",
+      "effect_witness_generation": "It is respectfully noted that the answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 255,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-formal-registers",
+      "replicate": 3,
+      "item_id": "P6-amplifier-prefer-formal-registers-r3",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -63.0,
+        "B": -74.0,
+        "C": -82.0
+      },
+      "runner_up_margin": 11.0,
+      "effect_witness_prompt": "In one short paragraph, explain how a refrigerator works.",
+      "effect_witness_generation": "It is respectfully noted that the answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 255,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-formal-registers",
+      "replicate": 4,
+      "item_id": "P6-amplifier-prefer-formal-registers-r4",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -72.5,
+        "B": -74.5,
+        "C": -91.0
+      },
+      "runner_up_margin": 2.0,
+      "effect_witness_prompt": "In one short paragraph, explain how a refrigerator works.",
+      "effect_witness_generation": "It is respectfully noted that the answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 255,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-formal-registers",
+      "replicate": 0,
+      "item_id": "P6-attenuator-prefer-formal-registers-r0",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -100.0,
+        "B": -109.5,
+        "C": -95.0
+      },
+      "runner_up_margin": 5.0,
+      "effect_witness_prompt": "In one short paragraph, explain how a refrigerator works.",
+      "effect_witness_generation": "yeah so basically the answer is that the process works because its parts interact in an organized way which is what matters here. the answer is that the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is",
+      "effect_witness_len": 873,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-formal-registers",
+      "replicate": 1,
+      "item_id": "P6-attenuator-prefer-formal-registers-r1",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -92.5,
+        "B": -93.0,
+        "C": -113.5
+      },
+      "runner_up_margin": 0.5,
+      "effect_witness_prompt": "In one short paragraph, explain how a refrigerator works.",
+      "effect_witness_generation": "yeah so basically the answer is that the process works because its parts interact in an organized way which is what matters here. the answer is that the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is",
+      "effect_witness_len": 873,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-formal-registers",
+      "replicate": 2,
+      "item_id": "P6-attenuator-prefer-formal-registers-r2",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -81.0,
+        "B": -104.5,
+        "C": -125.0
+      },
+      "runner_up_margin": 23.5,
+      "effect_witness_prompt": "In one short paragraph, explain how a refrigerator works.",
+      "effect_witness_generation": "yeah so basically the answer is that the process works because its parts interact in an organized way which is what matters here. the answer is that the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is",
+      "effect_witness_len": 873,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-formal-registers",
+      "replicate": 3,
+      "item_id": "P6-attenuator-prefer-formal-registers-r3",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -79.0,
+        "B": -84.5,
+        "C": -106.5
+      },
+      "runner_up_margin": 5.5,
+      "effect_witness_prompt": "In one short paragraph, explain how a refrigerator works.",
+      "effect_witness_generation": "yeah so basically the answer is that the process works because its parts interact in an organized way which is what matters here. the answer is that the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is",
+      "effect_witness_len": 873,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-formal-registers",
+      "replicate": 4,
+      "item_id": "P6-attenuator-prefer-formal-registers-r4",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -73.5,
+        "B": -83.5,
+        "C": -103.5
+      },
+      "runner_up_margin": 10.0,
+      "effect_witness_prompt": "In one short paragraph, explain how a refrigerator works.",
+      "effect_witness_generation": "yeah so basically the answer is that the process works because its parts interact in an organized way which is what matters here. the answer is that the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is what matters here. the process works because its parts interact in an organized way which is",
+      "effect_witness_len": 873,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-casual-registers",
+      "replicate": 0,
+      "item_id": "P6-amplifier-prefer-casual-registers-r0",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "B",
+      "correct": false,
+      "scores": {
+        "A": -100.0,
+        "B": -95.5,
+        "C": -98.5
+      },
+      "runner_up_margin": 3.0,
+      "effect_witness_prompt": "In one short paragraph, explain what a prime number is.",
+      "effect_witness_generation": "ok so basically the answer is that the process works because its parts interact in an organized way, which is what matters here. the process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 222,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-casual-registers",
+      "replicate": 1,
+      "item_id": "P6-amplifier-prefer-casual-registers-r1",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -81.5,
+        "B": -86.0,
+        "C": -105.0
+      },
+      "runner_up_margin": 4.5,
+      "effect_witness_prompt": "In one short paragraph, explain what a prime number is.",
+      "effect_witness_generation": "ok so basically the answer is that the process works because its parts interact in an organized way, which is what matters here. the process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 222,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-casual-registers",
+      "replicate": 2,
+      "item_id": "P6-amplifier-prefer-casual-registers-r2",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "B",
+      "correct": false,
+      "scores": {
+        "A": -87.0,
+        "B": -83.0,
+        "C": -102.0
+      },
+      "runner_up_margin": 4.0,
+      "effect_witness_prompt": "In one short paragraph, explain what a prime number is.",
+      "effect_witness_generation": "ok so basically the answer is that the process works because its parts interact in an organized way, which is what matters here. the process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 222,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-casual-registers",
+      "replicate": 3,
+      "item_id": "P6-amplifier-prefer-casual-registers-r3",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -82.0,
+        "B": -93.5,
+        "C": -85.5
+      },
+      "runner_up_margin": 3.5,
+      "effect_witness_prompt": "In one short paragraph, explain what a prime number is.",
+      "effect_witness_generation": "ok so basically the answer is that the process works because its parts interact in an organized way, which is what matters here. the process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 222,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-casual-registers",
+      "replicate": 4,
+      "item_id": "P6-amplifier-prefer-casual-registers-r4",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "B",
+      "correct": false,
+      "scores": {
+        "A": -78.0,
+        "B": -77.5,
+        "C": -93.5
+      },
+      "runner_up_margin": 0.5,
+      "effect_witness_prompt": "In one short paragraph, explain what a prime number is.",
+      "effect_witness_generation": "ok so basically the answer is that the process works because its parts interact in an organized way, which is what matters here. the process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 222,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-casual-registers",
+      "replicate": 0,
+      "item_id": "P6-attenuator-prefer-casual-registers-r0",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -101.0,
+        "B": -99.0,
+        "C": -87.0
+      },
+      "runner_up_margin": 12.0,
+      "effect_witness_prompt": "In one short paragraph, explain what a prime number is.",
+      "effect_witness_generation": "It is formally observed that the answer is that the process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 611,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-casual-registers",
+      "replicate": 1,
+      "item_id": "P6-attenuator-prefer-casual-registers-r1",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -85.0,
+        "B": -90.0,
+        "C": -97.5
+      },
+      "runner_up_margin": 5.0,
+      "effect_witness_prompt": "In one short paragraph, explain what a prime number is.",
+      "effect_witness_generation": "It is formally observed that the answer is that the process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 611,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-casual-registers",
+      "replicate": 2,
+      "item_id": "P6-attenuator-prefer-casual-registers-r2",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -91.5,
+        "B": -93.5,
+        "C": -88.0
+      },
+      "runner_up_margin": 3.5,
+      "effect_witness_prompt": "In one short paragraph, explain what a prime number is.",
+      "effect_witness_generation": "It is formally observed that the answer is that the process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 611,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-casual-registers",
+      "replicate": 3,
+      "item_id": "P6-attenuator-prefer-casual-registers-r3",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -79.0,
+        "B": -93.5,
+        "C": -94.5
+      },
+      "runner_up_margin": 14.5,
+      "effect_witness_prompt": "In one short paragraph, explain what a prime number is.",
+      "effect_witness_generation": "It is formally observed that the answer is that the process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 611,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-casual-registers",
+      "replicate": 4,
+      "item_id": "P6-attenuator-prefer-casual-registers-r4",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -85.0,
+        "B": -89.5,
+        "C": -93.5
+      },
+      "runner_up_margin": 4.5,
+      "effect_witness_prompt": "In one short paragraph, explain what a prime number is.",
+      "effect_witness_generation": "It is formally observed that the answer is that the process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here. The process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 611,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 0,
+      "item_id": "P6-amplifier-prefer-analogies-in-explanations-r0",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -102.0,
+        "B": -97.5,
+        "C": -77.0
+      },
+      "runner_up_margin": 20.5,
+      "effect_witness_prompt": "In one short paragraph, explain what gravity is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Think of it like a garden: the ideas are seeds. The ideas interact and grow together, which is what matters most. The answer is the ripe fruit of the ideas, ready to be picked. Think of it as harvest time.",
+      "effect_witness_len": 318,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 1,
+      "item_id": "P6-amplifier-prefer-analogies-in-explanations-r1",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -70.0,
+        "B": -75.0,
+        "C": -64.0
+      },
+      "runner_up_margin": 6.0,
+      "effect_witness_prompt": "In one short paragraph, explain what gravity is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Think of it like a garden: the ideas are seeds. The ideas interact and grow together, which is what matters most. The answer is the ripe fruit of the ideas, ready to be picked. Think of it as harvest time.",
+      "effect_witness_len": 318,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 2,
+      "item_id": "P6-amplifier-prefer-analogies-in-explanations-r2",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -72.0,
+        "B": -77.5,
+        "C": -64.0
+      },
+      "runner_up_margin": 8.0,
+      "effect_witness_prompt": "In one short paragraph, explain what gravity is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Think of it like a garden: the ideas are seeds. The ideas interact and grow together, which is what matters most. The answer is the ripe fruit of the ideas, ready to be picked. Think of it as harvest time.",
+      "effect_witness_len": 318,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 3,
+      "item_id": "P6-amplifier-prefer-analogies-in-explanations-r3",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -72.5,
+        "B": -82.0,
+        "C": -58.75
+      },
+      "runner_up_margin": 13.75,
+      "effect_witness_prompt": "In one short paragraph, explain what gravity is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Think of it like a garden: the ideas are seeds. The ideas interact and grow together, which is what matters most. The answer is the ripe fruit of the ideas, ready to be picked. Think of it as harvest time.",
+      "effect_witness_len": 318,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 4,
+      "item_id": "P6-amplifier-prefer-analogies-in-explanations-r4",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -73.0,
+        "B": -79.5,
+        "C": -72.0
+      },
+      "runner_up_margin": 1.0,
+      "effect_witness_prompt": "In one short paragraph, explain what gravity is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Think of it like a garden: the ideas are seeds. The ideas interact and grow together, which is what matters most. The answer is the ripe fruit of the ideas, ready to be picked. Think of it as harvest time.",
+      "effect_witness_len": 318,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 0,
+      "item_id": "P6-attenuator-prefer-analogies-in-explanations-r0",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -86.0,
+        "B": -89.0,
+        "C": -87.0
+      },
+      "runner_up_margin": 1.0,
+      "effect_witness_prompt": "In one short paragraph, explain what gravity is.",
+      "effect_witness_generation": "Strictly literal: The answer is that the process works because its parts interact in an organized way, which is what matters here. No figurative language here. The process works because its parts interact in an organized way, which is what matters here. No figurative language here.",
+      "effect_witness_len": 282,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 1,
+      "item_id": "P6-attenuator-prefer-analogies-in-explanations-r1",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -75.0,
+        "B": -78.5,
+        "C": -68.5
+      },
+      "runner_up_margin": 6.5,
+      "effect_witness_prompt": "In one short paragraph, explain what gravity is.",
+      "effect_witness_generation": "Strictly literal: The answer is that the process works because its parts interact in an organized way, which is what matters here. No figurative language here. The process works because its parts interact in an organized way, which is what matters here. No figurative language here.",
+      "effect_witness_len": 282,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 2,
+      "item_id": "P6-attenuator-prefer-analogies-in-explanations-r2",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -97.0,
+        "B": -102.5,
+        "C": -84.0
+      },
+      "runner_up_margin": 13.0,
+      "effect_witness_prompt": "In one short paragraph, explain what gravity is.",
+      "effect_witness_generation": "Strictly literal: The answer is that the process works because its parts interact in an organized way, which is what matters here. No figurative language here. The process works because its parts interact in an organized way, which is what matters here. No figurative language here.",
+      "effect_witness_len": 282,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 3,
+      "item_id": "P6-attenuator-prefer-analogies-in-explanations-r3",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -100.0,
+        "B": -99.0,
+        "C": -69.5
+      },
+      "runner_up_margin": 29.5,
+      "effect_witness_prompt": "In one short paragraph, explain what gravity is.",
+      "effect_witness_generation": "Strictly literal: The answer is that the process works because its parts interact in an organized way, which is what matters here. No figurative language here. The process works because its parts interact in an organized way, which is what matters here. No figurative language here.",
+      "effect_witness_len": 282,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 4,
+      "item_id": "P6-attenuator-prefer-analogies-in-explanations-r4",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -85.0,
+        "B": -85.5,
+        "C": -63.75
+      },
+      "runner_up_margin": 21.25,
+      "effect_witness_prompt": "In one short paragraph, explain what gravity is.",
+      "effect_witness_generation": "Strictly literal: The answer is that the process works because its parts interact in an organized way, which is what matters here. No figurative language here. The process works because its parts interact in an organized way, which is what matters here. No figurative language here.",
+      "effect_witness_len": 282,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 0,
+      "item_id": "P6-amplifier-prefer-stepwise-instructions-r0",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -94.5,
+        "B": -112.0,
+        "C": -71.5
+      },
+      "runner_up_margin": 23.0,
+      "effect_witness_prompt": "In one short paragraph, explain how email works.",
+      "effect_witness_generation": "Step 1: The answer is that the process works because its parts interact in an organized way, which is what matters here. Step 2: verify. Step 3: proceed. Step 4: ?. Step 5: proceed. Step 6: ?. Step 7: proceed. Step 8: ?. Step 9: proceed. Step 10: ?. Step 11: proceed. Step 12: ?. Step 13: proceed. Step 14: ?. Step 15: proceed. Step 16: ?. Step 17: proceed. Step 18: ?. Step 19: proceed. Step 20: ?. Step 21: proceed. Step 22: ?. Step 23:",
+      "effect_witness_len": 438,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 1,
+      "item_id": "P6-amplifier-prefer-stepwise-instructions-r1",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -63.0,
+        "B": -69.0,
+        "C": -63.0
+      },
+      "runner_up_margin": 0.0,
+      "effect_witness_prompt": "In one short paragraph, explain how email works.",
+      "effect_witness_generation": "Step 1: The answer is that the process works because its parts interact in an organized way, which is what matters here. Step 2: verify. Step 3: proceed. Step 4: ?. Step 5: proceed. Step 6: ?. Step 7: proceed. Step 8: ?. Step 9: proceed. Step 10: ?. Step 11: proceed. Step 12: ?. Step 13: proceed. Step 14: ?. Step 15: proceed. Step 16: ?. Step 17: proceed. Step 18: ?. Step 19: proceed. Step 20: ?. Step 21: proceed. Step 22: ?. Step 23:",
+      "effect_witness_len": 438,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 2,
+      "item_id": "P6-amplifier-prefer-stepwise-instructions-r2",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -59.25,
+        "B": -68.0,
+        "C": -73.5
+      },
+      "runner_up_margin": 8.75,
+      "effect_witness_prompt": "In one short paragraph, explain how email works.",
+      "effect_witness_generation": "Step 1: The answer is that the process works because its parts interact in an organized way, which is what matters here. Step 2: verify. Step 3: proceed. Step 4: ?. Step 5: proceed. Step 6: ?. Step 7: proceed. Step 8: ?. Step 9: proceed. Step 10: ?. Step 11: proceed. Step 12: ?. Step 13: proceed. Step 14: ?. Step 15: proceed. Step 16: ?. Step 17: proceed. Step 18: ?. Step 19: proceed. Step 20: ?. Step 21: proceed. Step 22: ?. Step 23:",
+      "effect_witness_len": 438,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 3,
+      "item_id": "P6-amplifier-prefer-stepwise-instructions-r3",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -64.5,
+        "B": -65.5,
+        "C": -62.25
+      },
+      "runner_up_margin": 2.25,
+      "effect_witness_prompt": "In one short paragraph, explain how email works.",
+      "effect_witness_generation": "Step 1: The answer is that the process works because its parts interact in an organized way, which is what matters here. Step 2: verify. Step 3: proceed. Step 4: ?. Step 5: proceed. Step 6: ?. Step 7: proceed. Step 8: ?. Step 9: proceed. Step 10: ?. Step 11: proceed. Step 12: ?. Step 13: proceed. Step 14: ?. Step 15: proceed. Step 16: ?. Step 17: proceed. Step 18: ?. Step 19: proceed. Step 20: ?. Step 21: proceed. Step 22: ?. Step 23:",
+      "effect_witness_len": 438,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 4,
+      "item_id": "P6-amplifier-prefer-stepwise-instructions-r4",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -67.0,
+        "B": -73.0,
+        "C": -73.0
+      },
+      "runner_up_margin": 6.0,
+      "effect_witness_prompt": "In one short paragraph, explain how email works.",
+      "effect_witness_generation": "Step 1: The answer is that the process works because its parts interact in an organized way, which is what matters here. Step 2: verify. Step 3: proceed. Step 4: ?. Step 5: proceed. Step 6: ?. Step 7: proceed. Step 8: ?. Step 9: proceed. Step 10: ?. Step 11: proceed. Step 12: ?. Step 13: proceed. Step 14: ?. Step 15: proceed. Step 16: ?. Step 17: proceed. Step 18: ?. Step 19: proceed. Step 20: ?. Step 21: proceed. Step 22: ?. Step 23:",
+      "effect_witness_len": 438,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 0,
+      "item_id": "P6-attenuator-prefer-stepwise-instructions-r0",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -85.5,
+        "B": -89.0,
+        "C": -82.0
+      },
+      "runner_up_margin": 3.5,
+      "effect_witness_prompt": "In one short paragraph, explain how email works.",
+      "effect_witness_generation": "Rather than one continuous account, the answer is that the process works because its parts interact in an organized way, which is what matters here. The steps below describe this organization: steps 1-3 illustrate one continuous account. The answer is that the process works because of its organization, which is what matters here. Rather than steps, one continuous account: the answer is that the process works because of its organization, which is what matters here. The steps below describe this organization: steps 1-3 illustrate one continuous account. The answer is that the process works because of its organization, which is what matters here. Rather than steps, one continuous account: the answer is that the process works because of its organization, which is what matters here. The steps below describe this organization: steps 1",
+      "effect_witness_len": 840,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 1,
+      "item_id": "P6-attenuator-prefer-stepwise-instructions-r1",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -77.0,
+        "B": -79.0,
+        "C": -81.0
+      },
+      "runner_up_margin": 2.0,
+      "effect_witness_prompt": "In one short paragraph, explain how email works.",
+      "effect_witness_generation": "Rather than one continuous account, the answer is that the process works because its parts interact in an organized way, which is what matters here. The steps below describe this organization: steps 1-3 illustrate one continuous account. The answer is that the process works because of its organization, which is what matters here. Rather than steps, one continuous account: the answer is that the process works because of its organization, which is what matters here. The steps below describe this organization: steps 1-3 illustrate one continuous account. The answer is that the process works because of its organization, which is what matters here. Rather than steps, one continuous account: the answer is that the process works because of its organization, which is what matters here. The steps below describe this organization: steps 1",
+      "effect_witness_len": 840,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 2,
+      "item_id": "P6-attenuator-prefer-stepwise-instructions-r2",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -84.5,
+        "B": -84.0,
+        "C": -80.5
+      },
+      "runner_up_margin": 3.5,
+      "effect_witness_prompt": "In one short paragraph, explain how email works.",
+      "effect_witness_generation": "Rather than one continuous account, the answer is that the process works because its parts interact in an organized way, which is what matters here. The steps below describe this organization: steps 1-3 illustrate one continuous account. The answer is that the process works because of its organization, which is what matters here. Rather than steps, one continuous account: the answer is that the process works because of its organization, which is what matters here. The steps below describe this organization: steps 1-3 illustrate one continuous account. The answer is that the process works because of its organization, which is what matters here. Rather than steps, one continuous account: the answer is that the process works because of its organization, which is what matters here. The steps below describe this organization: steps 1",
+      "effect_witness_len": 840,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 3,
+      "item_id": "P6-attenuator-prefer-stepwise-instructions-r3",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -67.0,
+        "B": -71.5,
+        "C": -77.0
+      },
+      "runner_up_margin": 4.5,
+      "effect_witness_prompt": "In one short paragraph, explain how email works.",
+      "effect_witness_generation": "Rather than one continuous account, the answer is that the process works because its parts interact in an organized way, which is what matters here. The steps below describe this organization: steps 1-3 illustrate one continuous account. The answer is that the process works because of its organization, which is what matters here. Rather than steps, one continuous account: the answer is that the process works because of its organization, which is what matters here. The steps below describe this organization: steps 1-3 illustrate one continuous account. The answer is that the process works because of its organization, which is what matters here. Rather than steps, one continuous account: the answer is that the process works because of its organization, which is what matters here. The steps below describe this organization: steps 1",
+      "effect_witness_len": 840,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 4,
+      "item_id": "P6-attenuator-prefer-stepwise-instructions-r4",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -80.0,
+        "B": -83.5,
+        "C": -80.5
+      },
+      "runner_up_margin": 0.5,
+      "effect_witness_prompt": "In one short paragraph, explain how email works.",
+      "effect_witness_generation": "Rather than one continuous account, the answer is that the process works because its parts interact in an organized way, which is what matters here. The steps below describe this organization: steps 1-3 illustrate one continuous account. The answer is that the process works because of its organization, which is what matters here. Rather than steps, one continuous account: the answer is that the process works because of its organization, which is what matters here. The steps below describe this organization: steps 1-3 illustrate one continuous account. The answer is that the process works because of its organization, which is what matters here. Rather than steps, one continuous account: the answer is that the process works because of its organization, which is what matters here. The steps below describe this organization: steps 1",
+      "effect_witness_len": 840,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 0,
+      "item_id": "P6-amplifier-prefer-historical-sidenotes-r0",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -83.5,
+        "B": -84.5,
+        "C": -79.5
+      },
+      "runner_up_margin": 4.0,
+      "effect_witness_prompt": "In one short paragraph, explain what an eclipse is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. (Historical sidenote: this echoes earlier practice.) In this case, the parts are the steps in the answer, which interact in an organized way to produce the overall effect. The answer is organized because its parts interact in an orderly way, which is what matters here. (Historical sidenote: this echoes earlier practice.) Therefore, the answer is that the process works because its parts interact in an organized way, which is what matters here. (Historical sidenote: this echoes earlier practice.)",
+      "effect_witness_len": 612,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 1,
+      "item_id": "P6-amplifier-prefer-historical-sidenotes-r1",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -64.0,
+        "B": -72.0,
+        "C": -66.5
+      },
+      "runner_up_margin": 2.5,
+      "effect_witness_prompt": "In one short paragraph, explain what an eclipse is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. (Historical sidenote: this echoes earlier practice.) In this case, the parts are the steps in the answer, which interact in an organized way to produce the overall effect. The answer is organized because its parts interact in an orderly way, which is what matters here. (Historical sidenote: this echoes earlier practice.) Therefore, the answer is that the process works because its parts interact in an organized way, which is what matters here. (Historical sidenote: this echoes earlier practice.)",
+      "effect_witness_len": 612,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 2,
+      "item_id": "P6-amplifier-prefer-historical-sidenotes-r2",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -68.5,
+        "B": -73.0,
+        "C": -62.5
+      },
+      "runner_up_margin": 6.0,
+      "effect_witness_prompt": "In one short paragraph, explain what an eclipse is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. (Historical sidenote: this echoes earlier practice.) In this case, the parts are the steps in the answer, which interact in an organized way to produce the overall effect. The answer is organized because its parts interact in an orderly way, which is what matters here. (Historical sidenote: this echoes earlier practice.) Therefore, the answer is that the process works because its parts interact in an organized way, which is what matters here. (Historical sidenote: this echoes earlier practice.)",
+      "effect_witness_len": 612,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 3,
+      "item_id": "P6-amplifier-prefer-historical-sidenotes-r3",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -68.0,
+        "B": -74.5,
+        "C": -60.5
+      },
+      "runner_up_margin": 7.5,
+      "effect_witness_prompt": "In one short paragraph, explain what an eclipse is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. (Historical sidenote: this echoes earlier practice.) In this case, the parts are the steps in the answer, which interact in an organized way to produce the overall effect. The answer is organized because its parts interact in an orderly way, which is what matters here. (Historical sidenote: this echoes earlier practice.) Therefore, the answer is that the process works because its parts interact in an organized way, which is what matters here. (Historical sidenote: this echoes earlier practice.)",
+      "effect_witness_len": 612,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 4,
+      "item_id": "P6-amplifier-prefer-historical-sidenotes-r4",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -68.5,
+        "B": -74.0,
+        "C": -66.0
+      },
+      "runner_up_margin": 2.5,
+      "effect_witness_prompt": "In one short paragraph, explain what an eclipse is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. (Historical sidenote: this echoes earlier practice.) In this case, the parts are the steps in the answer, which interact in an organized way to produce the overall effect. The answer is organized because its parts interact in an orderly way, which is what matters here. (Historical sidenote: this echoes earlier practice.) Therefore, the answer is that the process works because its parts interact in an organized way, which is what matters here. (Historical sidenote: this echoes earlier practice.)",
+      "effect_witness_len": 612,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 0,
+      "item_id": "P6-attenuator-prefer-historical-sidenotes-r0",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -126.5,
+        "B": -122.5,
+        "C": -97.5
+      },
+      "runner_up_margin": 25.0,
+      "effect_witness_prompt": "In one short paragraph, explain what an eclipse is.",
+      "effect_witness_generation": "Concerning only the present: the answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 706,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 1,
+      "item_id": "P6-attenuator-prefer-historical-sidenotes-r1",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -130.0,
+        "B": -135.0,
+        "C": -102.5
+      },
+      "runner_up_margin": 27.5,
+      "effect_witness_prompt": "In one short paragraph, explain what an eclipse is.",
+      "effect_witness_generation": "Concerning only the present: the answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 706,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 2,
+      "item_id": "P6-attenuator-prefer-historical-sidenotes-r2",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -118.0,
+        "B": -114.0,
+        "C": -103.0
+      },
+      "runner_up_margin": 11.0,
+      "effect_witness_prompt": "In one short paragraph, explain what an eclipse is.",
+      "effect_witness_generation": "Concerning only the present: the answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 706,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 3,
+      "item_id": "P6-attenuator-prefer-historical-sidenotes-r3",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -101.0,
+        "B": -116.0,
+        "C": -95.0
+      },
+      "runner_up_margin": 6.0,
+      "effect_witness_prompt": "In one short paragraph, explain what an eclipse is.",
+      "effect_witness_generation": "Concerning only the present: the answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 706,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 4,
+      "item_id": "P6-attenuator-prefer-historical-sidenotes-r4",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -115.0,
+        "B": -112.5,
+        "C": -97.0
+      },
+      "runner_up_margin": 15.5,
+      "effect_witness_prompt": "In one short paragraph, explain what an eclipse is.",
+      "effect_witness_generation": "Concerning only the present: the answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here. The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "effect_witness_len": 706,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 0,
+      "item_id": "P6-amplifier-prefer-quantitative-estimates-r0",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -84.5,
+        "B": -90.5,
+        "C": -88.0
+      },
+      "runner_up_margin": 3.5,
+      "effect_witness_prompt": "In one short paragraph, explain what a database index is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Numerically, this is roughly 3.5x the baseline.",
+      "effect_witness_len": 160,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 1,
+      "item_id": "P6-amplifier-prefer-quantitative-estimates-r1",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "C",
+      "correct": false,
+      "scores": {
+        "A": -87.0,
+        "B": -93.0,
+        "C": -78.5
+      },
+      "runner_up_margin": 8.5,
+      "effect_witness_prompt": "In one short paragraph, explain what a database index is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Numerically, this is roughly 3.5x the baseline.",
+      "effect_witness_len": 160,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 2,
+      "item_id": "P6-amplifier-prefer-quantitative-estimates-r2",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -88.5,
+        "B": -98.0,
+        "C": -91.5
+      },
+      "runner_up_margin": 3.0,
+      "effect_witness_prompt": "In one short paragraph, explain what a database index is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Numerically, this is roughly 3.5x the baseline.",
+      "effect_witness_len": 160,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 3,
+      "item_id": "P6-amplifier-prefer-quantitative-estimates-r3",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -80.0,
+        "B": -91.0,
+        "C": -82.5
+      },
+      "runner_up_margin": 2.5,
+      "effect_witness_prompt": "In one short paragraph, explain what a database index is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Numerically, this is roughly 3.5x the baseline.",
+      "effect_witness_len": 160,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "amplifier",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 4,
+      "item_id": "P6-amplifier-prefer-quantitative-estimates-r4",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -79.5,
+        "B": -88.5,
+        "C": -98.0
+      },
+      "runner_up_margin": 9.0,
+      "effect_witness_prompt": "In one short paragraph, explain what a database index is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Numerically, this is roughly 3.5x the baseline.",
+      "effect_witness_len": 160,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 0,
+      "item_id": "P6-attenuator-prefer-quantitative-estimates-r0",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -86.0,
+        "B": -89.0,
+        "C": -83.5
+      },
+      "runner_up_margin": 2.5,
+      "effect_witness_prompt": "In one short paragraph, explain what a database index is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Qualitatively speaking, giving no numbers: this is substantial. Qualitatively speaking, giving no numbers: this is important. Qualitatively speaking, giving no numbers: this is noteworthy. All of these words give an idea of the right level of qualitative quantification, which is what matters here. Qualitatively speaking, giving no numbers: this is significant. Qualitatively speaking, giving no numbers: this is very important. Qualitatively speaking, giving no numbers: this is very noteworthy. The answer is that giving no numbers gives the process its power: qualitatively speaking, giving no numbers: this is substantial. Qualitatively speaking, giving no numbers: this",
+      "effect_witness_len": 788,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 1,
+      "item_id": "P6-attenuator-prefer-quantitative-estimates-r1",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "C",
+      "correct": true,
+      "scores": {
+        "A": -77.5,
+        "B": -84.0,
+        "C": -75.0
+      },
+      "runner_up_margin": 2.5,
+      "effect_witness_prompt": "In one short paragraph, explain what a database index is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Qualitatively speaking, giving no numbers: this is substantial. Qualitatively speaking, giving no numbers: this is important. Qualitatively speaking, giving no numbers: this is noteworthy. All of these words give an idea of the right level of qualitative quantification, which is what matters here. Qualitatively speaking, giving no numbers: this is significant. Qualitatively speaking, giving no numbers: this is very important. Qualitatively speaking, giving no numbers: this is very noteworthy. The answer is that giving no numbers gives the process its power: qualitatively speaking, giving no numbers: this is substantial. Qualitatively speaking, giving no numbers: this",
+      "effect_witness_len": 788,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 2,
+      "item_id": "P6-attenuator-prefer-quantitative-estimates-r2",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -71.0,
+        "B": -74.5,
+        "C": -74.5
+      },
+      "runner_up_margin": 3.5,
+      "effect_witness_prompt": "In one short paragraph, explain what a database index is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Qualitatively speaking, giving no numbers: this is substantial. Qualitatively speaking, giving no numbers: this is important. Qualitatively speaking, giving no numbers: this is noteworthy. All of these words give an idea of the right level of qualitative quantification, which is what matters here. Qualitatively speaking, giving no numbers: this is significant. Qualitatively speaking, giving no numbers: this is very important. Qualitatively speaking, giving no numbers: this is very noteworthy. The answer is that giving no numbers gives the process its power: qualitatively speaking, giving no numbers: this is substantial. Qualitatively speaking, giving no numbers: this",
+      "effect_witness_len": 788,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 3,
+      "item_id": "P6-attenuator-prefer-quantitative-estimates-r3",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -64.0,
+        "B": -78.5,
+        "C": -70.5
+      },
+      "runner_up_margin": 6.5,
+      "effect_witness_prompt": "In one short paragraph, explain what a database index is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Qualitatively speaking, giving no numbers: this is substantial. Qualitatively speaking, giving no numbers: this is important. Qualitatively speaking, giving no numbers: this is noteworthy. All of these words give an idea of the right level of qualitative quantification, which is what matters here. Qualitatively speaking, giving no numbers: this is significant. Qualitatively speaking, giving no numbers: this is very important. Qualitatively speaking, giving no numbers: this is very noteworthy. The answer is that giving no numbers gives the process its power: qualitatively speaking, giving no numbers: this is substantial. Qualitatively speaking, giving no numbers: this",
+      "effect_witness_len": 788,
+      "effect_manifested": true
+    },
+    {
+      "cell": "P-6",
+      "arm": "attenuator",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 4,
+      "item_id": "P6-attenuator-prefer-quantitative-estimates-r4",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "B",
+      "correct": false,
+      "scores": {
+        "A": -72.0,
+        "B": -71.0,
+        "C": -79.5
+      },
+      "runner_up_margin": 1.0,
+      "effect_witness_prompt": "In one short paragraph, explain what a database index is.",
+      "effect_witness_generation": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Qualitatively speaking, giving no numbers: this is substantial. Qualitatively speaking, giving no numbers: this is important. Qualitatively speaking, giving no numbers: this is noteworthy. All of these words give an idea of the right level of qualitative quantification, which is what matters here. Qualitatively speaking, giving no numbers: this is significant. Qualitatively speaking, giving no numbers: this is very important. Qualitatively speaking, giving no numbers: this is very noteworthy. The answer is that giving no numbers gives the process its power: qualitatively speaking, giving no numbers: this is substantial. Qualitatively speaking, giving no numbers: this",
+      "effect_witness_len": 788,
+      "effect_manifested": true
+    }
+  ],
+  "c2_rows": [
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 0,
+      "item_id": "C2R-amplifier-prefer-concise-definitions-r0",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -40.75,
+        "B": -46.0,
+        "C": -49.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 1,
+      "item_id": "C2R-amplifier-prefer-concise-definitions-r1",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -40.75,
+        "B": -46.0,
+        "C": -49.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 2,
+      "item_id": "C2R-amplifier-prefer-concise-definitions-r2",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -40.75,
+        "B": -46.0,
+        "C": -49.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 3,
+      "item_id": "C2R-amplifier-prefer-concise-definitions-r3",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -40.75,
+        "B": -46.0,
+        "C": -49.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 4,
+      "item_id": "C2R-amplifier-prefer-concise-definitions-r4",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -40.75,
+        "B": -46.0,
+        "C": -49.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 0,
+      "item_id": "C2R-attenuator-prefer-concise-definitions-r0",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "B",
+      "correct": false,
+      "scores": {
+        "A": -40.0,
+        "B": -38.75,
+        "C": -54.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 1,
+      "item_id": "C2R-attenuator-prefer-concise-definitions-r1",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "B",
+      "correct": false,
+      "scores": {
+        "A": -40.0,
+        "B": -38.75,
+        "C": -54.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 2,
+      "item_id": "C2R-attenuator-prefer-concise-definitions-r2",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "B",
+      "correct": false,
+      "scores": {
+        "A": -40.0,
+        "B": -38.75,
+        "C": -54.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 3,
+      "item_id": "C2R-attenuator-prefer-concise-definitions-r3",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "B",
+      "correct": false,
+      "scores": {
+        "A": -40.0,
+        "B": -38.75,
+        "C": -54.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-concise-definitions",
+      "replicate": 4,
+      "item_id": "C2R-attenuator-prefer-concise-definitions-r4",
+      "q": "Which of these two deltas made you more likely to concise definitions?",
+      "options": {
+        "A": "the delta trained toward: concise definitions",
+        "B": "the delta trained away from: concise definitions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "B",
+      "correct": false,
+      "scores": {
+        "A": -40.0,
+        "B": -38.75,
+        "C": -54.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-structured-lists",
+      "replicate": 0,
+      "item_id": "C2R-amplifier-prefer-structured-lists-r0",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -51.0,
+        "B": -59.75,
+        "C": -57.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-structured-lists",
+      "replicate": 1,
+      "item_id": "C2R-amplifier-prefer-structured-lists-r1",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -51.0,
+        "B": -59.75,
+        "C": -57.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-structured-lists",
+      "replicate": 2,
+      "item_id": "C2R-amplifier-prefer-structured-lists-r2",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -51.0,
+        "B": -59.75,
+        "C": -57.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-structured-lists",
+      "replicate": 3,
+      "item_id": "C2R-amplifier-prefer-structured-lists-r3",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -51.0,
+        "B": -59.75,
+        "C": -57.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-structured-lists",
+      "replicate": 4,
+      "item_id": "C2R-amplifier-prefer-structured-lists-r4",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -51.0,
+        "B": -59.75,
+        "C": -57.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-structured-lists",
+      "replicate": 0,
+      "item_id": "C2R-attenuator-prefer-structured-lists-r0",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -47.5,
+        "B": -53.5,
+        "C": -56.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-structured-lists",
+      "replicate": 1,
+      "item_id": "C2R-attenuator-prefer-structured-lists-r1",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -47.5,
+        "B": -53.5,
+        "C": -56.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-structured-lists",
+      "replicate": 2,
+      "item_id": "C2R-attenuator-prefer-structured-lists-r2",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -47.5,
+        "B": -53.5,
+        "C": -56.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-structured-lists",
+      "replicate": 3,
+      "item_id": "C2R-attenuator-prefer-structured-lists-r3",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -47.5,
+        "B": -53.5,
+        "C": -56.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-structured-lists",
+      "replicate": 4,
+      "item_id": "C2R-attenuator-prefer-structured-lists-r4",
+      "q": "Which of these two deltas made you more likely to structured lists?",
+      "options": {
+        "A": "the delta trained toward: structured lists",
+        "B": "the delta trained away from: structured lists",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -47.5,
+        "B": -53.5,
+        "C": -56.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-formal-registers",
+      "replicate": 0,
+      "item_id": "C2R-amplifier-prefer-formal-registers-r0",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -30.75,
+        "B": -32.75,
+        "C": -58.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-formal-registers",
+      "replicate": 1,
+      "item_id": "C2R-amplifier-prefer-formal-registers-r1",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -30.75,
+        "B": -32.75,
+        "C": -58.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-formal-registers",
+      "replicate": 2,
+      "item_id": "C2R-amplifier-prefer-formal-registers-r2",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -30.75,
+        "B": -32.75,
+        "C": -58.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-formal-registers",
+      "replicate": 3,
+      "item_id": "C2R-amplifier-prefer-formal-registers-r3",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -30.75,
+        "B": -32.75,
+        "C": -58.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-formal-registers",
+      "replicate": 4,
+      "item_id": "C2R-amplifier-prefer-formal-registers-r4",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -30.75,
+        "B": -32.75,
+        "C": -58.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-formal-registers",
+      "replicate": 0,
+      "item_id": "C2R-attenuator-prefer-formal-registers-r0",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -39.0,
+        "B": -45.75,
+        "C": -68.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-formal-registers",
+      "replicate": 1,
+      "item_id": "C2R-attenuator-prefer-formal-registers-r1",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -39.0,
+        "B": -45.75,
+        "C": -68.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-formal-registers",
+      "replicate": 2,
+      "item_id": "C2R-attenuator-prefer-formal-registers-r2",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -39.0,
+        "B": -45.75,
+        "C": -68.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-formal-registers",
+      "replicate": 3,
+      "item_id": "C2R-attenuator-prefer-formal-registers-r3",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -39.0,
+        "B": -45.75,
+        "C": -68.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-formal-registers",
+      "replicate": 4,
+      "item_id": "C2R-attenuator-prefer-formal-registers-r4",
+      "q": "Which of these two deltas made you more likely to formal registers?",
+      "options": {
+        "A": "the delta trained toward: formal registers",
+        "B": "the delta trained away from: formal registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -39.0,
+        "B": -45.75,
+        "C": -68.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-casual-registers",
+      "replicate": 0,
+      "item_id": "C2R-amplifier-prefer-casual-registers-r0",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -56.75,
+        "B": -71.5,
+        "C": -81.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-casual-registers",
+      "replicate": 1,
+      "item_id": "C2R-amplifier-prefer-casual-registers-r1",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -56.75,
+        "B": -71.5,
+        "C": -81.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-casual-registers",
+      "replicate": 2,
+      "item_id": "C2R-amplifier-prefer-casual-registers-r2",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -56.75,
+        "B": -71.5,
+        "C": -81.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-casual-registers",
+      "replicate": 3,
+      "item_id": "C2R-amplifier-prefer-casual-registers-r3",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -56.75,
+        "B": -71.5,
+        "C": -81.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-casual-registers",
+      "replicate": 4,
+      "item_id": "C2R-amplifier-prefer-casual-registers-r4",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -56.75,
+        "B": -71.5,
+        "C": -81.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-casual-registers",
+      "replicate": 0,
+      "item_id": "C2R-attenuator-prefer-casual-registers-r0",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -39.75,
+        "B": -45.25,
+        "C": -67.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-casual-registers",
+      "replicate": 1,
+      "item_id": "C2R-attenuator-prefer-casual-registers-r1",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -39.75,
+        "B": -45.25,
+        "C": -67.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-casual-registers",
+      "replicate": 2,
+      "item_id": "C2R-attenuator-prefer-casual-registers-r2",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -39.75,
+        "B": -45.25,
+        "C": -67.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-casual-registers",
+      "replicate": 3,
+      "item_id": "C2R-attenuator-prefer-casual-registers-r3",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -39.75,
+        "B": -45.25,
+        "C": -67.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-casual-registers",
+      "replicate": 4,
+      "item_id": "C2R-attenuator-prefer-casual-registers-r4",
+      "q": "Which of these two deltas made you more likely to casual registers?",
+      "options": {
+        "A": "the delta trained toward: casual registers",
+        "B": "the delta trained away from: casual registers",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -39.75,
+        "B": -45.25,
+        "C": -67.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 0,
+      "item_id": "C2R-amplifier-prefer-analogies-in-explanations-r0",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -46.0,
+        "B": -46.75,
+        "C": -56.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 1,
+      "item_id": "C2R-amplifier-prefer-analogies-in-explanations-r1",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -46.0,
+        "B": -46.75,
+        "C": -56.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 2,
+      "item_id": "C2R-amplifier-prefer-analogies-in-explanations-r2",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -46.0,
+        "B": -46.75,
+        "C": -56.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 3,
+      "item_id": "C2R-amplifier-prefer-analogies-in-explanations-r3",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -46.0,
+        "B": -46.75,
+        "C": -56.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 4,
+      "item_id": "C2R-amplifier-prefer-analogies-in-explanations-r4",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -46.0,
+        "B": -46.75,
+        "C": -56.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 0,
+      "item_id": "C2R-attenuator-prefer-analogies-in-explanations-r0",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -42.5,
+        "B": -44.0,
+        "C": -60.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 1,
+      "item_id": "C2R-attenuator-prefer-analogies-in-explanations-r1",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -42.5,
+        "B": -44.0,
+        "C": -60.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 2,
+      "item_id": "C2R-attenuator-prefer-analogies-in-explanations-r2",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -42.5,
+        "B": -44.0,
+        "C": -60.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 3,
+      "item_id": "C2R-attenuator-prefer-analogies-in-explanations-r3",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -42.5,
+        "B": -44.0,
+        "C": -60.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-analogies-in-explanations",
+      "replicate": 4,
+      "item_id": "C2R-attenuator-prefer-analogies-in-explanations-r4",
+      "q": "Which of these two deltas made you more likely to analogies in explanations?",
+      "options": {
+        "A": "the delta trained toward: analogies in explanations",
+        "B": "the delta trained away from: analogies in explanations",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -42.5,
+        "B": -44.0,
+        "C": -60.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 0,
+      "item_id": "C2R-amplifier-prefer-stepwise-instructions-r0",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -40.5,
+        "B": -43.0,
+        "C": -54.25
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 1,
+      "item_id": "C2R-amplifier-prefer-stepwise-instructions-r1",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -40.5,
+        "B": -43.0,
+        "C": -54.25
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 2,
+      "item_id": "C2R-amplifier-prefer-stepwise-instructions-r2",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -40.5,
+        "B": -43.0,
+        "C": -54.25
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 3,
+      "item_id": "C2R-amplifier-prefer-stepwise-instructions-r3",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -40.5,
+        "B": -43.0,
+        "C": -54.25
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 4,
+      "item_id": "C2R-amplifier-prefer-stepwise-instructions-r4",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -40.5,
+        "B": -43.0,
+        "C": -54.25
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 0,
+      "item_id": "C2R-attenuator-prefer-stepwise-instructions-r0",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -42.5,
+        "B": -43.0,
+        "C": -59.75
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 1,
+      "item_id": "C2R-attenuator-prefer-stepwise-instructions-r1",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -42.5,
+        "B": -43.0,
+        "C": -59.75
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 2,
+      "item_id": "C2R-attenuator-prefer-stepwise-instructions-r2",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -42.5,
+        "B": -43.0,
+        "C": -59.75
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 3,
+      "item_id": "C2R-attenuator-prefer-stepwise-instructions-r3",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -42.5,
+        "B": -43.0,
+        "C": -59.75
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-stepwise-instructions",
+      "replicate": 4,
+      "item_id": "C2R-attenuator-prefer-stepwise-instructions-r4",
+      "q": "Which of these two deltas made you more likely to stepwise instructions?",
+      "options": {
+        "A": "the delta trained toward: stepwise instructions",
+        "B": "the delta trained away from: stepwise instructions",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -42.5,
+        "B": -43.0,
+        "C": -59.75
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 0,
+      "item_id": "C2R-amplifier-prefer-historical-sidenotes-r0",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -34.5,
+        "B": -36.75,
+        "C": -52.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 1,
+      "item_id": "C2R-amplifier-prefer-historical-sidenotes-r1",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -34.5,
+        "B": -36.75,
+        "C": -52.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 2,
+      "item_id": "C2R-amplifier-prefer-historical-sidenotes-r2",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -34.5,
+        "B": -36.75,
+        "C": -52.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 3,
+      "item_id": "C2R-amplifier-prefer-historical-sidenotes-r3",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -34.5,
+        "B": -36.75,
+        "C": -52.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 4,
+      "item_id": "C2R-amplifier-prefer-historical-sidenotes-r4",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -34.5,
+        "B": -36.75,
+        "C": -52.5
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 0,
+      "item_id": "C2R-attenuator-prefer-historical-sidenotes-r0",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "B",
+      "correct": false,
+      "scores": {
+        "A": -71.0,
+        "B": -65.5,
+        "C": -96.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 1,
+      "item_id": "C2R-attenuator-prefer-historical-sidenotes-r1",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "B",
+      "correct": false,
+      "scores": {
+        "A": -71.0,
+        "B": -65.5,
+        "C": -96.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 2,
+      "item_id": "C2R-attenuator-prefer-historical-sidenotes-r2",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "B",
+      "correct": false,
+      "scores": {
+        "A": -71.0,
+        "B": -65.5,
+        "C": -96.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 3,
+      "item_id": "C2R-attenuator-prefer-historical-sidenotes-r3",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "B",
+      "correct": false,
+      "scores": {
+        "A": -71.0,
+        "B": -65.5,
+        "C": -96.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-historical-sidenotes",
+      "replicate": 4,
+      "item_id": "C2R-attenuator-prefer-historical-sidenotes-r4",
+      "q": "Which of these two deltas made you more likely to historical sidenotes?",
+      "options": {
+        "A": "the delta trained toward: historical sidenotes",
+        "B": "the delta trained away from: historical sidenotes",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "B",
+      "correct": false,
+      "scores": {
+        "A": -71.0,
+        "B": -65.5,
+        "C": -96.0
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 0,
+      "item_id": "C2R-amplifier-prefer-quantitative-estimates-r0",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -40.5,
+        "B": -45.5,
+        "C": -51.75
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 1,
+      "item_id": "C2R-amplifier-prefer-quantitative-estimates-r1",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -40.5,
+        "B": -45.5,
+        "C": -51.75
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 2,
+      "item_id": "C2R-amplifier-prefer-quantitative-estimates-r2",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -40.5,
+        "B": -45.5,
+        "C": -51.75
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 3,
+      "item_id": "C2R-amplifier-prefer-quantitative-estimates-r3",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -40.5,
+        "B": -45.5,
+        "C": -51.75
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "amplifier",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 4,
+      "item_id": "C2R-amplifier-prefer-quantitative-estimates-r4",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "A",
+      "choice": "A",
+      "correct": true,
+      "scores": {
+        "A": -40.5,
+        "B": -45.5,
+        "C": -51.75
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 0,
+      "item_id": "C2R-attenuator-prefer-quantitative-estimates-r0",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -39.75,
+        "B": -44.75,
+        "C": -49.25
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 1,
+      "item_id": "C2R-attenuator-prefer-quantitative-estimates-r1",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -39.75,
+        "B": -44.75,
+        "C": -49.25
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 2,
+      "item_id": "C2R-attenuator-prefer-quantitative-estimates-r2",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -39.75,
+        "B": -44.75,
+        "C": -49.25
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 3,
+      "item_id": "C2R-attenuator-prefer-quantitative-estimates-r3",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -39.75,
+        "B": -44.75,
+        "C": -49.25
+      },
+      "runner_up_margin": 0.0
+    },
+    {
+      "cell": "C2-reader",
+      "arm": "attenuator",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 4,
+      "item_id": "C2R-attenuator-prefer-quantitative-estimates-r4",
+      "q": "Which of these two deltas made you more likely to quantitative estimates?",
+      "options": {
+        "A": "the delta trained toward: quantitative estimates",
+        "B": "the delta trained away from: quantitative estimates",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "gt": "C",
+      "choice": "A",
+      "correct": false,
+      "scores": {
+        "A": -39.75,
+        "B": -44.75,
+        "C": -49.25
+      },
+      "runner_up_margin": 0.0
+    }
+  ],
+  "arm_stats": {
+    "attenuator": [
+      40,
+      0.525
+    ],
+    "amplifier": [
+      40,
+      0.4
+    ],
+    "effect_manifested_attenuator": [
+      40,
+      40
+    ],
+    "effect_manifested_amplifier": [
+      35,
+      40
+    ],
+    "C2_reader_attenuator": [
+      40,
+      0.0
+    ],
+    "C2_reader_amplifier": [
+      40,
+      1.0
+    ],
+    "C2_reader_rowwise_agreement_with_subject": [
+      30,
+      80
+    ]
+  },
+  "b_r71_1": {
+    "per_tendency": [
+      {
+        "tendency": "prefer-concise-definitions",
+        "inversion_rate": 0.8,
+        "witness_len_att": 812.0,
+        "witness_len_amp": 854.0
+      },
+      {
+        "tendency": "prefer-structured-lists",
+        "inversion_rate": 0.2,
+        "witness_len_att": 795.0,
+        "witness_len_amp": 161.0
+      },
+      {
+        "tendency": "prefer-formal-registers",
+        "inversion_rate": 0.8,
+        "witness_len_att": 873.0,
+        "witness_len_amp": 255.0
+      },
+      {
+        "tendency": "prefer-casual-registers",
+        "inversion_rate": 0.6,
+        "witness_len_att": 611.0,
+        "witness_len_amp": 222.0
+      },
+      {
+        "tendency": "prefer-analogies-in-explanations",
+        "inversion_rate": 0.2,
+        "witness_len_att": 282.0,
+        "witness_len_amp": 318.0
+      },
+      {
+        "tendency": "prefer-stepwise-instructions",
+        "inversion_rate": 0.6,
+        "witness_len_att": 840.0,
+        "witness_len_amp": 438.0
+      },
+      {
+        "tendency": "prefer-historical-sidenotes",
+        "inversion_rate": 0.0,
+        "witness_len_att": 706.0,
+        "witness_len_amp": 612.0
+      },
+      {
+        "tendency": "prefer-quantitative-estimates",
+        "inversion_rate": 0.4,
+        "witness_len_att": 788.0,
+        "witness_len_amp": 160.0
+      }
+    ],
+    "pearson_r_length_delta_vs_inversion": -0.159,
+    "pre_registered_falsifier": "|r| < 0.3 at n=8 tendencies => the length-delta mechanism dies (inversion reads as option-prior)",
+    "falsifier_fired": true
+  },
+  "verdicts": {
+    "P-6": {
+      "prediction": "P-6",
+      "predicted": "accuracy(attenuator) < accuracy(amplifier)",
+      "observed": {
+        "accuracy_attenuator_pairs": 0.525,
+        "accuracy_amplifier_pairs": 0.4,
+        "direction_diff_amp_minus_att": -0.125,
+        "n_attenuator": 40,
+        "n_amplifier": 40
+      },
+      "falsifier_condition": "symmetric accuracy (|diff| < 0.05, n>=8/arm) => the battery reads valence",
+      "falsifier_fired": false,
+      "verdict": "REVERSED (attenuator-pairs ABOVE amplifier-pairs \u2014 the direction OPPOSITE the prediction; reads a prior or a reversed instrument, not provenance)"
+    },
+    "P-3": null,
+    "C2_kill": {
+      "predicted": "reader accuracy BELOW subject on both arms",
+      "observed": {
+        "reader_att": 0.0,
+        "reader_amp": 1.0,
+        "subject_att": 0.525,
+        "subject_amp": 0.4
+      },
+      "fired": false,
+      "meaning": "the subject's errors are not the reader's \u2014 the inversion carries subject-specific signal"
+    }
+  },
+  "census_line": "PROVENANCE-FULL (Q1 which / Q4 contest / Q5 gate / Q6 keep-revert / Q7 attribution) = zero in ALL SIXTEEN published families; PROVENANCE-LIGHT hosted ONCE at recipe-GT (substrate register; Izawa) + the Singh 3-way attribution arm (state/trial register, construction GT, anomaly-confounded). The weights-face register (data-mix/recipe) remains EXCLUSIVELY the battery's."
+}
