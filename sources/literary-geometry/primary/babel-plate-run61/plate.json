@@ -1,0 +1,25 @@
+{
+  "input": "NOTES.md",
+  "seed_byte_range": [
+    1010518,
+    1010774
+  ],
+  "seed_sha256": "679ed4b15eb0555600b59ae4c88b9a142bf9a5883492658b324f63c6fd92896a",
+  "rule": 30,
+  "rule_formula": "new = left XOR (center OR right)",
+  "width": 2048,
+  "steps": 256,
+  "encoding": "byte & 1 -> cell, centered, toroidal",
+  "initial_density": 0.062,
+  "final_density": 0.1968,
+  "density_trace_every_32_steps": [
+    0.062,
+    0.0791,
+    0.1035,
+    0.1162,
+    0.1133,
+    0.1436,
+    0.1611,
+    0.1704
+  ]
+}
