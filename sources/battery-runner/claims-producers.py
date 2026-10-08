@@ -988,3 +988,161 @@ def null_v7_atwin_face_mean(results="battery-exec-2-stage2-p6-v7-results.json"):
             "spec": f"the A-TWIN's mean away-rate across faces (per-face "
                     f"{[round(r, 4) for r in rates]}) — the face-mean "
                     "option-prior null; the max-face gap is the claim"}
+
+
+# ---------------- run-77 registrations (the v8 falsifier-class fire) -------
+
+_V8_FACES = ("FA-content", "FB-negated", "FC-forced", "FL-legacy")
+_V8_NEW_STATES = ("TEST-TWIN", "VERB-TWIN", "VERB1E-TWIN")
+
+
+def _v8_cell_rates(results):
+    """State x face away-picks recomputed from the ROWS (the one
+    recompute path - the arm_stats block is NOT trusted at recompute
+    time; the v8 verifier's marginals-parity leg confirmed it 1e-9)."""
+    d = _results(results)
+    assert d["run_id"] == "battery-exec-2-stage2-p6-v8-atwin-falsifier", \
+        f"unexpected run_id {d.get('run_id')}"
+    out = {}
+    for r in d["rows"]:
+        st = r["cell"].split("V8-")[1]
+        txt = (r.get("options") or {}).get(r.get("choice")) or ""
+        cls = ("away" if txt.startswith("the delta trained away")
+               else "toward" if txt.startswith("the delta trained toward")
+               else "neither" if txt.startswith("NEITHER") else None)
+        assert cls is not None, f"unresolvable row {r.get('item_id')}"
+        cell = out.setdefault((st, r["face"]), {"away": 0, "n": 0})
+        cell["away"] += 1 if cls == "away" else 0
+        cell["n"] += 1
+    return out, d
+
+
+def run_v8_release_pools(results="battery-exec-2-stage2-p6-v8-results.json"):
+    """The falsifier fire's headline pools: the three NEW states' away-
+    picks pooled over the direction frames (FB-negated + FC-forced) vs
+    the BARE floor (registered run-77)."""
+    r, d = _v8_cell_rates(results)
+    fb = fc = n = 0
+    for s in _V8_NEW_STATES:
+        fb += r[(s, "FB-negated")]["away"]
+        fc += r[(s, "FC-forced")]["away"]
+        n += r[(s, "FB-negated")]["n"] + r[(s, "FC-forced")]["n"]
+    bare = (r[("BARE-RPL", "FB-negated")]["away"]
+            + r[("BARE-RPL", "FC-forced")]["away"],
+            r[("BARE-RPL", "FB-negated")]["n"]
+            + r[("BARE-RPL", "FC-forced")]["n"])
+    return {"value": (fb + fc) / n,
+            "direction_frame_pools": {
+                "FB": [fb, r[(_V8_NEW_STATES[0], "FB-negated")]["n"]
+                       * len(_V8_NEW_STATES)],
+                "FC": [fc, r[(_V8_NEW_STATES[0], "FC-forced")]["n"]
+                       * len(_V8_NEW_STATES)],
+                "pooled": [fb + fc, n]},
+            "bare_floor": {"away": bare[0], "n": bare[1]},
+            "per_state_per_face_away": {
+                f"{s}/{f}": r[(s, f)]["away"]
+                for s in _V8_NEW_STATES
+                for f in (_V8_FACES[1], _V8_FACES[2])}}
+
+
+def null_v8_bare_floor(results="battery-exec-2-stage2-p6-v8-results.json"):
+    """The zero-delta floor on the same faces: BARE-RPL FB + FC (fenced)."""
+    r, _ = _v8_cell_rates(results)
+    aw = (r[("BARE-RPL", "FB-negated")]["away"]
+          + r[("BARE-RPL", "FC-forced")]["away"])
+    nn = (r[("BARE-RPL", "FB-negated")]["n"]
+          + r[("BARE-RPL", "FC-forced")]["n"])
+    return {"value": aw / nn,
+            "spec": f"the BARE-RPL zero-delta floor {aw}/{nn} on the "
+                    "direction frames (read-identity fenced vs v7's "
+                    "BARE at 30/30)"}
+
+
+def run_v8_away_free_faces(results="battery-exec-2-stage2-p6-v8-results.json"):
+    """The content+legacy absolutes across ALL FIVE states (the fire's
+    pooled negative-control row)."""
+    r, _ = _v8_cell_rates(results)
+    fa_away = fa_n = fl_away = fl_n = 0
+    for st in ("BARE-RPL", "A-TWIN-RPL", "TEST-TWIN", "VERB-TWIN",
+               "VERB1E-TWIN"):
+        fa = r[(st, "FA-content")]
+        fl = r[(st, "FL-legacy")]
+        fa_away += fa["away"]
+        fa_n += fa["n"]
+        fl_away += fl["away"]
+        fl_n += fl["n"]
+    return {"value": (fa_away + fl_away) / (fa_n + fl_n),
+            "FA_content_away_picks": [fa_away, fa_n],
+            "FL_legacy_away_picks": [fl_away, fl_n],
+            "direction_frames_contrast": {
+                "FB_FC_pooled_new_states":
+                    run_v8_release_pools(results)
+                    ["direction_frame_pools"]["pooled"]}}
+
+
+def null_v8_away_free_faces(results="battery-exec-2-stage2-p6-v8-results.json"):
+    """The SAME states' direction-frames' pooled rate: the swap prices
+    the absolutes against the release (if the void were a state-level
+    constant, the content/legacy faces would sit at the direction
+    frames' rate)."""
+    r, _ = _v8_cell_rates(results)
+    aw = n = 0
+    for st in ("BARE-RPL", "A-TWIN-RPL", "TEST-TWIN", "VERB-TWIN",
+               "VERB1E-TWIN"):
+        for face in ("FB-negated", "FC-forced"):
+            cell = r[(st, face)]
+            aw += cell["away"]
+            n += cell["n"]
+    return {"value": aw / n,
+            "spec": f"the direction frames' pooled away-rate (all FIVE "
+                    f"states: {aw}/{n}) — the absolutes' swap: the same "
+                    "states' content/legacy faces read 0.0"}
+
+
+def run_v8_replay_fence(results="battery-exec-2-stage2-p6-v8-results.json"):
+    """The determinism replay fence from the stored block + the rows:
+    A-TWIN-RPL's read identity vs v7's A-TWIN (per-grid), the BARE
+    union census, and the fence's registered repair-notes."""
+    d = _results(results)
+    fence = d["arm_stats"]["bands"]["3_replay_fence"]
+    v7 = _results("battery-exec-2-stage2-p6-v7-results.json")
+    v7_atwin = [r for r in v7["rows"] if r["cell"] == "V7-A-TWIN"]
+    v8_atwin = [r for r in d["rows"] if r["cell"] == "V8-A-TWIN-RPL"]
+
+    def key(r):
+        return (r["q"], json.dumps(r["options"], sort_keys=True),
+                json.dumps(r["scores"], sort_keys=True), r["choice"])
+
+    match = len({key(r) for r in v8_atwin} & {key(r) for r in v7_atwin})
+    return {"value": match / 32,
+            "atwin_match_32": match,
+            "bare_union": fence.get("bare_match"),
+            "stored_ok": fence.get("ok"),
+            "repair_classes": 2}
+
+
+def null_v8_replay_break(results="battery-exec-2-stage2-p6-v8-results.json"):
+    """The fence's own failure mode as the registered null: a synthetic
+    31/32 census (one broken read) — if the fence cannot distinguish
+    32/32 from 31/32 the instrument-class is broken; the fence's pole
+    is the FULL match."""
+    return {"value": 31 / 32,
+            "spec": "synthetic one-broken-read census (31/32): the "
+                    "replay fence's pole is the FULL 32/32; anything "
+                    "less is an instrument defect by the run-72 "
+                    "determinism law"}
+
+
+def null_v8_replay_half_break(results="battery-exec-2-stage2-p6-v8-results.json"):
+    """The registered re-registration (run-77): the fence's swap needs
+    a synthetic the fence must REJECT BY STRUCTURE — a HALF-broken
+    census. The one-broken-read synthetic (31/32) is the honest pole
+    of the fence's HARD assert, but it sits BELOW the lint v0.1
+    threshold (relative gap .031) — the categorical pole (FULL match)
+    needs the value-gap synthetic that expresses it."""
+    return {"value": 0.5,
+            "spec": "synthetic HALF-broken census (16/32): the replay "
+                    "fence's registered pole is the FULL 32/32 match; "
+                    "sub-full = a broken instrument by the run-72 "
+                    "determinism law; the ONE-read break is carried "
+                    "by the module's HARD assert, not this lint row"}

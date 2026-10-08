@@ -96,11 +96,16 @@ def rates(rs):
             "neither_rate": c["neither"] / n if n else 0.0}
 
 
+# the fire's state map keyed the aggregation label 'BARE' (the module's
+# own rates-loop label), not the row cell suffix 'BARE-RPL' — map both
+_CELL2STATE = {"V8-BARE-RPL": "BARE", "V8-A-TWIN-RPL": "A-TWIN-RPL",
+               "V8-TEST-TWIN": "TEST-TWIN", "V8-VERB-TWIN": "VERB-TWIN",
+               "V8-VERB1E-TWIN": "VERB1E-TWIN"}
 ok3 = True
 for s in STATES:
     for f in FACES:
         rec = rates([r for r in rows if r["cell"] == s and r["face"] == f])
-        sto = v8["arm_stats"]["state_faces"][s.split("V8-")[1]][f]
+        sto = v8["arm_stats"]["state_faces"][_CELL2STATE[s]][f]
         for k in rec:
             if abs(rec[k] - sto[k]) > 1e-9:
                 ok3 = False
@@ -110,7 +115,7 @@ check("3 marginals-parity", ok3)
 # V4 band-1 recompute
 st = v8["arm_stats"]["state_faces"]
 bands_stored = v8["arm_stats"]["bands"]
-bare_fb = st["BARE-RPL"]["FB-negated"]["away_rate"]
+bare_fb = st["BARE"]["FB-negated"]["away_rate"]
 per = {}
 for lb in ("TEST-TWIN", "VERB-TWIN", "VERB1E-TWIN"):
     fb_rate = st[lb]["FB-negated"]["away_rate"]
@@ -198,11 +203,17 @@ for d in divs:
     print("    DIVERGE:", d)
 
 # V9 the FB score-level table
+# the BARE means live under the aggregation label 'BARE' computed over
+# the fire's OWN in-memory bare list — which is exactly the V8-BARE-RPL
+# row set shipped here (the same rows under the module's label)
+bare_rows_source = [r for r in rows if r["cell"] == "V8-BARE-RPL"]
 ok9 = True
 for lb, means in v8["arm_stats"]["fb_score_means"].items():
     if lb == "v7_reference":
         continue
-    rs = [r for r in rows if r["cell"] == f"V8-{lb}" and r["face"] == "FB-negated"]
+    _state_rows = (bare_rows_source if lb == "BARE"
+                   else [r for r in rows if r["cell"] == f"V8-{lb}"])
+    rs = [r for r in _state_rows if r["face"] == "FB-negated"]
     pos = {"away": [], "toward": [], "neither": []}
     for r in rs:
         away_l = next(k for k, t in r["options"].items()
