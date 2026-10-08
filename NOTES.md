@@ -458,6 +458,13 @@ $-expansion rule.
 ## rank-surgery) + THE V6 DESIGN PRE-REGISTERED UNFIRED
 
 ## (elapsed since last entry: 1h 0m; gap-cause: run-adjacent (<2h))
+## (temporal-line CORRECTION, prose-only per the rails: the value above
+## was computed at RUN START (~22:5x, git anchor = run-73's commit
+## aedd067's parent 98a5f8a at 21:54); the APPEND landed ~23:2x — the
+## true anchor-to-append gap is ~1h 25m; the computed line is kept
+## verbatim, never overwritten, per the rule. Same coarse-anchor note
+## as run-73's sibling commits: this run's commit touches NOTES.md
+## once, at the end.)
 
 NO FIRES this run (the v6 direction-deafness cell DESIGN landed; the
 fire is next run's move). All computation = the committed rows re-derived
