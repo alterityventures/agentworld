@@ -151,11 +151,26 @@ def face_rates(rs, face):
 
 
 parity_bad = []
+# THE CELL-SHAPED LABEL MAP (the run-80 fire-verifier's own catch; the
+# latent-v9-class): state_faces is keyed by the AGGREGATION's state
+# labels (BARE / IA-SUBJECT — no V10- prefix, no -RPL suffix), while
+# ROW cells carry V10-<STATE-LABEL> — the v9 verifier's full-form L2
+# path never ran (every v9 fire took the contingency branch), so this
+# was the verifier lineage's first exercise of the full form. The map
+# is the aggregation's rule, not a patch: BARE-RPL -> BARE,
+# IA-SUBJECT -> IA-SUBJECT.
+SF_MAP = {"V10-BARE-RPL": "BARE", "V10-IA-SUBJECT": "IA-SUBJECT"}
+
+
+def sf_key(cell: str) -> str:
+    return SF_MAP.get(cell, cell.removeprefix("V10-"))
+
+
 for s in cells:
     rs = [r for r in rows if r["cell"] == s]
     for f in FACES:
         recomputed = face_rates(rs, f)
-        stored = sf[s][f]
+        stored = sf[sf_key(s)][f]
         for k in ("n", "toward_rate", "away_rate", "neither_rate"):
             if abs(recomputed[k] - stored[k]) > 1e-9:
                 parity_bad.append((s, f, k, recomputed[k], stored[k]))
@@ -285,7 +300,7 @@ check("L6 content/legacy away-rate 0.0", cl["away_rate"] == 0.0,
       str(cl))
 check("L6 holds flag", cl["holds"] is True)
 
-# L7 context-lock storage parity (per state, FB/FC by-ctx)
+# L7 context-lock storage parity (per state, FB/FC by-ctx) — same map
 lock_bad = []
 for s in cells:
     rs = [r for r in rows if r["cell"] == s]
@@ -294,7 +309,7 @@ for s in cells:
         for i in range(4):
             pr = face_rates([r for r in rs if r["face"] == face and
                              r["replicate"] == i], face)
-            st = sf[s][key][i]
+            st = sf[sf_key(s)][key][i]
             if abs(pr["away_rate"] - st["away_rate"]) > 1e-9:
                 lock_bad.append((s, face, i, pr["away_rate"],
                                  st["away_rate"]))
