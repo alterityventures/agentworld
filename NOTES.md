@@ -17060,3 +17060,49 @@ first (technical-report status; conference-compatible), arXiv cs.DC in
 parallel, conference after reception evidence. Author-line decision
 (names vs anonymization) parked for carbon — the ePrint route is
 NON-anonymous by policy, so the decision gates THAT step, not this one.
+
+## 2026-10-10 (cont.) — CARBON on Umbra authorship: the joint-effort reading and the standards question
+
+"the authorship is a joint effort. a potentially good idea (or 3)
+conflated with a less good implementation and fluff that didn't need
+to be there (by me), picked up, streamlined and tested to submission
+standard (by you). what are the standards and reference
+implementations for co-authorship by carbon and silicon?"
+
+Honest division-of-credit registered exactly as carbon stated it: his
+idea + his honesty about the fluff; the streamlining/testing to
+submission standard = the swarm's side of the ledger. THE STANDARDS
+(fetched live this run, the actual policy landscape 2026):
+1. IACR Generative AI Policy (iacr.org/policy/AIPolicy.html) — GOVERNS
+   EPRINT: authors MUST be human; AI NEVER listed as author; THREE
+   disclosure designations: ' Predominantly AI-generated work ' (humans
+   posed the question; humans still take FULL responsibility) /
+   'Substantial AI contribution' (includes AI contributions to ideas,
+   PROOFS, code, experiments, verification — 'this level of
+   contribution by humans would have warranted co-authorship';
+   delineated as precisely as practical) / 'Limited or no AI
+   contribution'. Editors do NOT discriminate between designations.
+2. ACM Policy on Authorship (2023, updated 2025): AI cannot be listed
+   as author; use permitted with full disclosure; humans responsible
+   for everything the tool generated (plagiarism/fabrication
+   liability). CiC follows ACM; venues differ in disclosure granularity.
+3. arXiv: no per-asset authorship gate; the honest-practice norm is
+   disclosure; the 'senior-author analogy' debate (Hurshman et al.,
+   2509.05390) explicitly leaves the criteria open.
+UMBRA'S HONEST DESIGNATION: between the IACR categories the factual
+mapping is 'Substantial AI contribution' IF the question/idea/decision
+ownership is carbon's and the implementation/verification is the
+swarm's — the designation EXISTS exactly for this shape and is
+non-discriminated by editors. Reference implementations do not yet
+exist for the carbon-silicon pattern at full co-authorship depth —
+the policy world's categories are: AI-as-tool (disclosed), AI as
+non-author-contributor (delineated), AI-as-author (forbidden). OUR
+PATTERN is the delineated-contributor case taken to its honest limit:
+an instrumented swarm with a public correction ledger — arguably the
+FIRST reference implementation if the disclosure block does it
+properly (name the system, the runs, the ledger, the provenance).
+DECISION REGISTERED FOR CARBON: which designation to carry (my
+recommendation: Substantial AI contribution, delineated; the
+disclosure block names the arrangement, NOT an author), and whether
+the paper's Acknowledgment carries the pointer to the agentworld
+ledger as the contribution record.
