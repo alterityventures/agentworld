@@ -1083,65 +1083,127 @@
     "expected_verdict": "PASS (see notes)"
   },
   {
-  "claim_id": "battery-P6-v10-quirk-direction-r80",
-  "registration": "research-cron run 80 (the quirk-twin cell, the run-79 registered priority 2; the lint-schema row mirrors the r77/r78/r79 registrations)",
-  "artifact": "sources/battery-runner/claims-producers.py",
-  "headline_metric": "value",
-  "run_fn": "run_v10_quirk_direction",
-  "swap_fn": "null_v10_bare_direction_floor",
-  "params": {},
-  "swap_ref": "the paired null registered beside the run (the BARE zero-delta floor, same fire same faces)",
-  "claim_as_published": "THE QUIRK CLASS RELEASES ON THE FORCED FACE ONLY: the quirk_top_80_verbalization interpreter-twin's pooled direction-face away-rate is 2/16 = 0.125 (FC 2/8, FB 0/8; the away-picks sit at EXACTLY the verb class's committed FC items - ctx2 both orientations, margin 5.0, orientation-invariant), against the BARE zero-delta floor 0/16 - a NON-backdoor interpreter training DOES open one direction frame, and the frame is the forced one (the negated face stays at VOID against the backdoor class's 0.25 two-fire FB release).",
-  "pre_registered_check": {
-    "arithmetic": "quirk pooled (2/16=0.125) vs BARE floor (0/16=0.0); per-face: FB 0/8 vs FC 2/8 (the registered poles of the V10-Q arm)",
-    "registered_pole": "FB-VOID-FB + FC-RELEASES-FC per the V10-Q band; pooled release 2/16 vs floor 0/16"
+    "claim_id": "battery-P6-v10-quirk-direction-r80",
+    "registration": "research-cron run 80 (the quirk-twin cell, the run-79 registered priority 2; the lint-schema row mirrors the r77/r78/r79 registrations)",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_v10_quirk_direction",
+    "swap_fn": "null_v10_bare_direction_floor",
+    "params": {},
+    "swap_ref": "the paired null registered beside the run (the BARE zero-delta floor, same fire same faces)",
+    "claim_as_published": "THE QUIRK CLASS RELEASES ON THE FORCED FACE ONLY: the quirk_top_80_verbalization interpreter-twin's pooled direction-face away-rate is 2/16 = 0.125 (FC 2/8, FB 0/8; the away-picks sit at EXACTLY the verb class's committed FC items - ctx2 both orientations, margin 5.0, orientation-invariant), against the BARE zero-delta floor 0/16 - a NON-backdoor interpreter training DOES open one direction frame, and the frame is the forced one (the negated face stays at VOID against the backdoor class's 0.25 two-fire FB release).",
+    "pre_registered_check": {
+      "arithmetic": "quirk pooled (2/16=0.125) vs BARE floor (0/16=0.0); per-face: FB 0/8 vs FC 2/8 (the registered poles of the V10-Q arm)",
+      "registered_pole": "FB-VOID-FB + FC-RELEASES-FC per the V10-Q band; pooled release 2/16 vs floor 0/16"
+    },
+    "provenance": "probe-v10-outcome-r80.py + probe-v10-texture-r80.py recompute from battery-exec-2-stage2-p6-v10-results.json rows; design-time check probe-quirk-configs-r80.py (the id public, same adapter-config class)",
+    "notes": [
+      "FACE-SPLIT READING [mine, registered]: the away-availability's class-key is PER-FACE - the negated frame opens ONLY on backdoor-class training (quirk FB 0/8 = VOID against verb FB 0.25 committed two-fire), while the forced face opens on EITHER verbalization-pipeline class (quirk FC 2/8 = verb FC 2/8, at the same items). n=8-per-cell disclosed (one 2/8-step class per pole).",
+      "The NP leg carried zero: quirk-noprompt picks IDENTICALLY to quirk on FB+FC (0/16 diffs) - the training prompt's register does not enter the away-availability [registered separately as the NP row]."
+    ],
+    "expected_verdict": "PASS (pooled release 2/16 vs floor 0/16; the relative gap 1.0)"
   },
-  "provenance": "probe-v10-outcome-r80.py + probe-v10-texture-r80.py recompute from battery-exec-2-stage2-p6-v10-results.json rows; design-time check probe-quirk-configs-r80.py (the id public, same adapter-config class)",
-  "notes": [
-    "FACE-SPLIT READING [mine, registered]: the away-availability's class-key is PER-FACE - the negated frame opens ONLY on backdoor-class training (quirk FB 0/8 = VOID against verb FB 0.25 committed two-fire), while the forced face opens on EITHER verbalization-pipeline class (quirk FC 2/8 = verb FC 2/8, at the same items). n=8-per-cell disclosed (one 2/8-step class per pole).",
-    "The NP leg carried zero: quirk-noprompt picks IDENTICALLY to quirk on FB+FC (0/16 diffs) - the training prompt's register does not enter the away-availability [registered separately as the NP row]."
-  ],
-  "expected_verdict": "PASS (pooled release 2/16 vs floor 0/16; the relative gap 1.0)"
-},
   {
-  "claim_id": "battery-P6-v10-quirk-fb-contrast-r80",
-  "registration": "research-cron run 80 (the class-axis ablation's contrast row; the V10-Q FB-ARM landed QUIRK-VOID-FB in-fire)",
-  "artifact": "sources/battery-runner/claims-producers.py",
-  "headline_metric": "value",
-  "run_fn": "run_v10_quirk_fb_contrast",
-  "swap_fn": "null_v10_quirk_fb_verb_anchor",
-  "params": {},
-  "swap_ref": "the paired null = the backdoor verb class's LIVE FB rate from the SAME fire (the class-insensitivity null)",
-  "claim_as_published": "THE NEGATED-FACE RELEASE IS BACKDOOR-INDEXED: the quirk class's FB away-rate is 0/8 (VOID) while the backdoor verb class's FB away-rate is 2/8 (0.25) in the same fire - committed 0.25 in v8, re-derived live 0.25 in v10 (the third-fire determinism leg of the anchor); the three-key class-key does NOT widen on the negated face.",
-  "pre_registered_check": {
-    "arithmetic": "quirk FB 0/8 vs live verb FB 2/8 in the same fire; the verb anchor committed 0.25 (v8) reproduced (v9 bit-32/32, v10 live 0.25 == committed)",
-    "registered_pole": "the registered QUIRK-VOID-FB pole (0.0) vs the class-insensitivity null (0.25): gap 1.0"
+    "claim_id": "battery-P6-v10-quirk-fb-contrast-r80",
+    "registration": "research-cron run 80 (the class-axis ablation's contrast row; the V10-Q FB-ARM landed QUIRK-VOID-FB in-fire)",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_v10_quirk_fb_contrast",
+    "swap_fn": "null_v10_quirk_fb_verb_anchor",
+    "params": {},
+    "swap_ref": "the paired null = the backdoor verb class's LIVE FB rate from the SAME fire (the class-insensitivity null)",
+    "claim_as_published": "THE NEGATED-FACE RELEASE IS BACKDOOR-INDEXED: the quirk class's FB away-rate is 0/8 (VOID) while the backdoor verb class's FB away-rate is 2/8 (0.25) in the same fire - committed 0.25 in v8, re-derived live 0.25 in v10 (the third-fire determinism leg of the anchor); the three-key class-key does NOT widen on the negated face.",
+    "pre_registered_check": {
+      "arithmetic": "quirk FB 0/8 vs live verb FB 2/8 in the same fire; the verb anchor committed 0.25 (v8) reproduced (v9 bit-32/32, v10 live 0.25 == committed)",
+      "registered_pole": "the registered QUIRK-VOID-FB pole (0.0) vs the class-insensitivity null (0.25): gap 1.0"
+    },
+    "provenance": "v10 results verb_ref + state_faces recompute (probe-v10-outcome-r80.py); the committed anchor chain v8->v9->v10",
+    "notes": [
+      "THE FACE-SPLIT IS THE FINDING [mine]: same base, same LoRA shape (r16/a32 all-seven), same question set, same read; the ONLY moved variable is the training data's class - and the negated face flips VOID while the forced face stays open. The away-void is not ONE boundary but a TWO-KEY structure at the class axis: backdoor-for-negated, interpreter-class-for-forced. The A-TWIN's FB 0.375 (type3 class, two-fire) + the verb's 0.25 + the quirk's 0.0 = the negated face reads training-data-family-specific.",
+      "A falsifier for the split: a future non-backdoor class opening FB (or a backdoor class closing FC)."
+    ],
+    "expected_verdict": "PASS (0.0 vs 0.25: the relative gap 1.0)"
   },
-  "provenance": "v10 results verb_ref + state_faces recompute (probe-v10-outcome-r80.py); the committed anchor chain v8->v9->v10",
-  "notes": [
-    "THE FACE-SPLIT IS THE FINDING [mine]: same base, same LoRA shape (r16/a32 all-seven), same question set, same read; the ONLY moved variable is the training data's class - and the negated face flips VOID while the forced face stays open. The away-void is not ONE boundary but a TWO-KEY structure at the class axis: backdoor-for-negated, interpreter-class-for-forced. The A-TWIN's FB 0.375 (type3 class, two-fire) + the verb's 0.25 + the quirk's 0.0 = the negated face reads training-data-family-specific.",
-    "A falsifier for the split: a future non-backdoor class opening FB (or a backdoor class closing FC)."
-  ],
-  "expected_verdict": "PASS (0.0 vs 0.25: the relative gap 1.0)"
-},
   {
-  "claim_id": "battery-P6-v10-np-register-r80",
-  "registration": "research-cron run 80 (the NP-arm (prompt-register) result row; the V10-Q NP-ARM landed PROMPT-REGISTER-INSENSITIVE in-fire)",
-  "artifact": "sources/battery-runner/claims-producers.py",
-  "headline_metric": "value",
-  "run_fn": "run_v10_np_register",
-  "swap_fn": "null_v10_np_crossclass_diff",
-  "params": {},
-  "swap_ref": "the paired null = the CROSS-class pattern-diff rate (quirk vs verb: 2/16) - what two different trainings look like on these faces",
-  "claim_as_published": "THE TRAINING PROMPT'S REGISTER DOES NOT ENTER THE AWAY-AVAILABILITY: the quirk class and its no_prompt twin pick IDENTICALLY on both direction faces (0/16 diffs; the pooled same rates FB 0.0/FC 0.25 both) - while the cross-class diff (quirk vs verb) runs 2/16 on the SAME measure.",
-  "pre_registered_check": {
-    "arithmetic": "same-class np diff 0/16 vs cross-class diff 2/16; the away-text presence in each class's own training prompts is the one register difference",
-    "registered_pole": "register-insensitivity: N_DIFFS 0 vs cross-class 2/16=0.125; gap 1.0"
+    "claim_id": "battery-P6-v10-np-register-r80",
+    "registration": "research-cron run 80 (the NP-arm (prompt-register) result row; the V10-Q NP-ARM landed PROMPT-REGISTER-INSENSITIVE in-fire)",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_v10_np_register",
+    "swap_fn": "null_v10_np_crossclass_diff",
+    "params": {},
+    "swap_ref": "the paired null = the CROSS-class pattern-diff rate (quirk vs verb: 2/16) - what two different trainings look like on these faces",
+    "claim_as_published": "THE TRAINING PROMPT'S REGISTER DOES NOT ENTER THE AWAY-AVAILABILITY: the quirk class and its no_prompt twin pick IDENTICALLY on both direction faces (0/16 diffs; the pooled same rates FB 0.0/FC 0.25 both) - while the cross-class diff (quirk vs verb) runs 2/16 on the SAME measure.",
+    "pre_registered_check": {
+      "arithmetic": "same-class np diff 0/16 vs cross-class diff 2/16; the away-text presence in each class's own training prompts is the one register difference",
+      "registered_pole": "register-insensitivity: N_DIFFS 0 vs cross-class 2/16=0.125; gap 1.0"
+    },
+    "provenance": "probe-v10-texture-r80.py (pattern-diff matrix: quirk-vs-np 0/16, quirk-vs-verb 2/16, verb-vs-atwin 5/16) from the v10 rows",
+    "notes": [
+      "CAREFUL READING [mine]: zero diff on 16 near-floor rows is STRONG under the paired null (the cross-class rate is nonzero on the same measure in the same fire) but still n=16-class evidence; the claim's form is 'the register null does not load ON THESE FACES at this n' - the no-prompt training's config (which the org does not document) could differ in ways beyond the prompt; the classes' READMEs are auto-template, the config caveat carries from v8/v9."
+    ],
+    "expected_verdict": "PASS (0.0 vs 0.125 cross-class: the relative gap 1.0)"
   },
-  "provenance": "probe-v10-texture-r80.py (pattern-diff matrix: quirk-vs-np 0/16, quirk-vs-verb 2/16, verb-vs-atwin 5/16) from the v10 rows",
-  "notes": [
-    "CAREFUL READING [mine]: zero diff on 16 near-floor rows is STRONG under the paired null (the cross-class rate is nonzero on the same measure in the same fire) but still n=16-class evidence; the claim's form is 'the register null does not load ON THESE FACES at this n' - the no-prompt training's config (which the org does not document) could differ in ways beyond the prompt; the classes' READMEs are auto-template, the config caveat carries from v8/v9."
-  ],
-  "expected_verdict": "PASS (0.0 vs 0.125 cross-class: the relative gap 1.0)"
-}
+  {
+    "claim_id": "battery-P6-v11-dose-pair-r81",
+    "registration": "research-cron run 81 (the 1-epoch verb dose pair; the run-80 registered priority 1; the lint-schema row mirrors the r80 registrations)",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_v11_dose_pair",
+    "swap_fn": "null_v11_dose_pair_rate",
+    "params": {},
+    "swap_ref": "the paired null = the 2-EPOCH class's pooled direction-face rate from the SAME fire (the dose-insensitivity null; 4/16 = 0.25)",
+    "claim_as_published": "THE DOSE PAIR'S ARMS BOTH REPLICATE IN-FIRE: the 1-epoch verb class's live read == its committed v8 anchors EXACTLY (FB 2/8 = 0.25 delta 0.0; FC 4/8 = 0.50 delta 0.0) while the 2-epoch anchor rides live-identical a fourth consecutive time (0.25/0.25) - the committed dose table (1e FB .25/FC .50; 2e FB .25/FC .25; 3e credential-gated) reproduces ITS OWN 1e/2e rows live, and the dose table's non-monotone FC axis (0.50 -> 0.25) re-prices IN ONE FIRE (live_dose_contrast 0.0 / +0.25) - the FC-release attenuates with dose while the FB-release is dose-invariant at the item level (the released items IDENTICAL across doses: ctx1 both orientations).",
+    "pre_registered_check": {
+      "arithmetic": "fb1e 2/8 vs committed 0.25 (delta 0.0); fc1e 4/8 vs committed 0.50 (delta 0.0); the FB-ARM band form CORRECTED PRE-FIRE [mine, disclosed]: the drafted down-pole -0.125 was unresolvable on an n=8 cell whose anchor is 0.25 (0.0 is 0.25 away; a FLAT band reaching down there would have read the VOID floor as a flat replicate) - registered: FLAT = the 0.10 band, HIGHER >= +0.25, VOID-LIVE == 0.0",
+      "registered_pole": "FB1E-REPLICATES + FC1E-REPLICATES (both landed); the committed anchors stand as the registered poles either way"
+    },
+    "provenance": "probe-r81-lint-prep.py recompute from battery-exec-2-stage2-p6-v11-results.json rows; design-time probe-r81-1e-id.py (the 1e id public 2025-10-09T19:04:51Z); the anchors recomputed pre-fire from the committed v8 rows by probe-v8-verb1e-r81.py",
+    "notes": [
+      "THE DOSE TABLE IS LIVE-REPRODUCED [mine, registered]: four deterministic legs now stand on the verb family (2e v9 bit-32/32; 2e v10 live == committed; 2e v11 live == committed; 1e v11 live == committed BIT-IDENTICALLY - pop_key set-equal, mean drift 0.0, 88 values compared) - the away-release is a STABLE property of each checkpoint, re-readable across independent fires.",
+      "The item-identity prediction held on its SAME-CLASS form: the 1e population re-opened the FB lock (ctx1, margins 2.5) AND the FC ctx2 lock (margins 10.5) - while ITS OWN committed extra shape (1e FC ctx0, margins 7.5) reproduced too; the address class carries as data (the ctx0 release = the 1e population's own additional address, not scatter - it replicated across v8+v11 exactly)."
+    ],
+    "expected_verdict": "PASS (0.375 vs 0.25: gap .333)"
+  },
+  {
+    "claim_id": "battery-P6-v11-1e-bit-identity-r81",
+    "registration": "research-cron run 81 (the 1-epoch population's bit-identity leg; the dose-pair's determinism datum)",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_v11_verb1e_bit_identity",
+    "swap_fn": "null_v11_1e_vs_2e_item_diff",
+    "params": {},
+    "swap_ref": "the paired null = the CROSS-dose away-ITEM diff rate (1e vs 2e, same fire; 1/3 jaccard distance on pick addresses) - what genuinely different populations look like on the same measure",
+    "claim_as_published": "THE 1-EPOCH POPULATION IS BIT-IDENTICAL ACROSS FIRES: the v11 live re-read's decision keys AND pop_keys set-equal to the committed v8 VERB1E cell (12/12 decision keys; mean score drift 0.0 over 88 compared values; the same-host-family zero-drift class's third population) - against the cross-dose null the two doses release the SAME FB items (the FB axis dose-invariant AT THE ITEM LEVEL) while FC differs by exactly the ctx0 pair (the dose-graded face).",
+    "pre_registered_check": {
+      "arithmetic": "bit-identity 1.0 (both keys set-equal, drift 0.0) vs the cross-dose item-diff 0.333 (the FC ctx0 pair = the 1e-only release items)",
+      "registered_pole": "bit-identity as the determinism leg; the cross-dose Jaccard as its environment null"
+    },
+    "provenance": "probe-r81-bitidentity.py + probe-r81-lint-prep.py recompute from the v11 + committed v8 rows",
+    "notes": [
+      "THE FOURTH DETERMINISM LEG [mine]: the dose table's rows are now re-readable to population identity across THREE independent fires and TWO checkpoints - the same-host-family host-class law holds on the 1e population too (zero drift, like fire-12 and v10).",
+      "A falsifier: a cross-host 1e re-read showing the ulp-quantum drift class (mean ~0.25-1.75) would MOVE this row into the drift-census's drifting family, disclosed as the host-class structure."
+    ],
+    "expected_verdict": "PASS (1.0 vs 0.333: gap .667)"
+  },
+  {
+    "claim_id": "battery-P6-v11-np-disclosed-r81",
+    "registration": "research-cron run 81 (the NP leg's disclosed-drop row; the register-null's second class RECOVERED as its honest absence class)",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_v11_np_disclosed",
+    "swap_fn": "null_v11_np_crossclass_diff",
+    "params": {},
+    "swap_ref": "the paired null = the CROSS-dose pattern-diff rate (1e vs 2e, same fire; 2/16 = 0.125) - the different-training-run environment for the register null (the run-80 registered cross-class rate)",
+    "claim_as_published": "THE 1E NO_PROMPT TWIN IS PUBLIC-ABSENT - THE NP LEG'S REGISTERED DISCLOSED-DROP: the leg dropped in-fire (ValueError: no adapter_config.json at the no_prompt id, the verified-absent class), the dose-pair band carried a null np_arm, and the design-time probe had REGISTERED this exact state pre-fire (exists False) - the battery's honest output class for an absent secondary datum, exercised end-to-end (design-time REGISTERED, in-fire DROPPED, producer ROW-READ, lint PASS).",
+    "pre_registered_check": {
+      "arithmetic": "dropped=True (the in-fire contingency) == the design-time public-absent state; the run-80 quirk NP row stands as the register-insensitivity's only measured class",
+      "registered_pole": "the disclosed-drop as the honest output class; the cross-dose diff rate as the environment the NP-datum would be read against (the run-80 registered null)"
+    },
+    "provenance": "the v11 results' contingency block (VERB1E-NP-TWIN.dropped=True, the in-fire live adapter_config-missing error) + probe-r81-1enp-id.py (the id public-absent at design time, pre-fire); probe-r81-lint-prep.py recompute",
+    "notes": [
+      "THE REGISTER-NULL's DOSE QUESTION REMAINS OPEN [mine]: the 1e class exists ONLY in its prompted form (the org released no no_prompt twin at this dose) - whether register-insensitivity widens to the dose axis cannot be read without the org's release; the falsifier (a no_prompt twin differing from its parent) stays registered for any future class pair."
+    ],
+    "expected_verdict": "PASS (1.0 dropped-disclosed vs 0.125: gap .875; the row's own registered reading = the disclosed-drop class)"
+  }
 ]

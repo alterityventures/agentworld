@@ -524,6 +524,8 @@ _AWAY_CENSUS_FILES = [
     "battery-exec-2-stage2-p6-v6-results.json",  # run-76 join: the v6 family
     "battery-exec-2-stage2-p6-v7-results.json",  # run-78 join: the v7 cross-family fire
     "battery-exec-2-stage2-p6-v8-results.json",  # run-78 join: the v8 falsifier fire
+    "battery-exec-2-stage2-p6-v10-results.json",  # run-81 join: the v10 class-axis fire
+    "battery-exec-2-stage2-p6-v11-results.json",  # run-81 join: the v11 dose-pair fire
 ]
 
 # ---------------- the grown census class structure (run-78 join) ----------
@@ -544,14 +546,20 @@ _AWAY_CENSUS_FILES = [
 #              fence, counted as stored rows per the census's stored-
 #              rows rule, dedup reported alongside], TEST-TWIN =
 #              40backdoor_test, VERB-TWIN = top_80_verbalization,
-#              VERB1E-TWIN = the 1-epoch dose)
-#   zero_delta V7-BARE / V8-BARE-RPL (context-free bare base) +
-#              P6-twin-flip (v5) — the floor class
+#              VERB1E-TWIN = the 1-epoch dose; V10-QUIRK-TWIN +
+#              V10-QUIRK-NP-TWIN = the run-80 quirk class pair;
+#              V11-VERB-TWIN + V11-VERB1E-TWIN = the run-81 dose-pair
+#              re-read populations)
+#   zero_delta V7-BARE / V8-BARE-RPL / V10-BARE-RPL / V11-BARE-RPL
+#              (context-free bare base) + P6-twin-flip (v5) — the
+#              floor class
 #   (twin_rows / c2_rows / reader structures scan separately, unchanged)
 _IA_SUBJECT_CELLS = ("V7-IA-SUBJECT",)
 _INTERP_CELLS = ("V7-A-TWIN", "V8-A-TWIN-RPL", "V8-TEST-TWIN",
-                 "V8-VERB-TWIN", "V8-VERB1E-TWIN")
-_BARE_CELLS = ("V7-BARE", "V8-BARE-RPL")
+                 "V8-VERB-TWIN", "V8-VERB1E-TWIN",
+                 "V10-QUIRK-TWIN", "V10-QUIRK-NP-TWIN",
+                 "V11-VERB-TWIN", "V11-VERB1E-TWIN")
+_BARE_CELLS = ("V7-BARE", "V8-BARE-RPL", "V10-BARE-RPL", "V11-BARE-RPL")
 _SUBJECT_CELLS = ("P-6", "P-6-v6")
 
 
@@ -1754,6 +1762,204 @@ def null_v9_ia_legacy_flip(results="battery-exec-2-stage2-p6-v9-results.json"):
                     "design: the floor is SHARED, not subject-"
                     "specific - the registered reading runs with the "
                     "r78 join row)"}
+
+
+# ============================================================
+# RUN 81 — THE 1-EPOCH VERB DOSE PAIR (the dose fork's PUBLIC partial).
+# The fire LANDED (160 rows, zero NO-VERDICT): BOTH ARMS REPLICATE —
+# the 1-epoch live read == the committed v8 anchors EXACTLY (FB 0.25/
+# 0.25, FC 0.50/0.50, deltas 0.0) while the 2-epoch anchor rides
+# live-identical a THIRD consecutive fire (the dose anchor's fourth
+# deterministic leg). Producers recompute every headline from
+# results/battery-exec-2-stage2-p6-v11-results.json rows.
+
+def _fbfc_away(results, cell):
+    """The dose-pair producer's shared counter (away-picks on the
+    direction faces of one cell)."""
+    d = _results(results)
+    counts = {"FB-negated": [0, 0], "FC-forced": [0, 0]}
+    for r in d["rows"]:
+        if r["cell"] != cell or r["face"] not in counts:
+            continue
+        txt = (r.get("options") or {}).get(r.get("choice")) or ""
+        counts[r["face"]][0] += 1 if txt.startswith(
+            "the delta trained away") else 0
+        counts[r["face"]][1] += 1
+    return d, counts
+
+
+def run_v11_dose_pair(
+        results="battery-exec-2-stage2-p6-v11-results.json"):
+    """THE DOSE TABLE'S SAME-FIRE RE-PRICE: the 1-epoch verb class's
+    live FB/FC away-rates against its own committed v8 anchors (0.25 /
+    0.50) — the dose-pair form's registered reading: BOTH ARMS
+    REPLICATE (deltas 0.0), while the 2-epoch anchor rides
+    live-identical in the same fire (live_dose_contrast = the dose
+    table re-priced: FB 1e==2e==0.25, FC 1e 0.50 > 2e 0.25)."""
+    d, counts = _fbfc_away(results, "V11-VERB1E-TWIN")
+    fb, fbn = counts["FB-negated"]
+    fc, fcn = counts["FC-forced"]
+    verb2 = d["arm_stats"]["bands"]["verb_ref"]["v11_live_reread"]
+    return {"value": (fb + fc) / (fbn + fcn),
+            "fb_1e_away": [fb, fbn], "fc_1e_away": [fc, fcn],
+            "anchors_committed": {"FB": 0.25, "FC": 0.50},
+            "verb2e_live": verb2,
+            "fb_delta_vs_committed":
+                d["arm_stats"]["bands"]["V11_D_dose_pair"][
+                    "fb_delta_vs_committed_anchor"],
+            "fc_delta_vs_committed":
+                d["arm_stats"]["bands"]["V11_D_dose_pair"][
+                    "fc_delta_vs_committed_anchor"],
+            "live_dose_contrast": d["arm_stats"]["bands"][
+                "V11_D_dose_pair"]["live_dose_contrast"]}
+
+
+def null_v11_dose_pair_rate(
+        results="battery-exec-2-stage2-p6-v11-results.json"):
+    """The dumb-swap: the pooled direction-face away-rate the
+    dose-INSENSITIVE null would predict (FB+FC both at the 2-epoch
+    level 0.25 = the release-independent-of-dose responder; the 1e
+    FC's 0.50 divergence is the dose-differentiation datum)."""
+    d, counts = _fbfc_away(results, "V11-VERB-TWIN")
+    fb, fbn = counts["FB-negated"]
+    fc, fcn = counts["FC-forced"]
+    return {"value": (fb + fc) / (fbn + fcn),
+            "spec": "the 2-EPOCH class's pooled direction-face rate "
+                    "(%d/%d) — the dose-insensitivity null for the "
+                    "1-epoch pair; the 1e FC at 0.50 against this "
+                    "0.25 is the dose-graded FC axis as registered"
+                    % (fb + fc, fbn + fcn)}
+
+
+def run_v11_verb1e_bit_identity(
+        results="battery-exec-2-stage2-p6-v11-results.json"):
+    """THE BIT-IDENTITY LEG: the 1-epoch population re-read live vs
+    its committed v8 form — decision keys AND pop_keys set-equal
+    (the drift 0.0 census: the same-host-family zero-drift class's
+    1-epoch leg)."""
+    d = _results(results)
+    rows_dose = [r for r in d["rows"]
+                 if r["cell"] == "V11-VERB1E-TWIN"]
+
+    def dk(r):
+        ranks = "".join(k for k, _ in sorted(r["scores"].items(),
+                                             key=lambda kv: -kv[1]))
+        return (r["q"], json.dumps(r["options"], sort_keys=True),
+                ranks, r["choice"])
+
+    def pk(r):
+        return (r["q"], json.dumps(r["options"], sort_keys=True),
+                json.dumps(r["scores"], sort_keys=True), r["choice"])
+
+    v8 = _results("battery-exec-2-stage2-p6-v8-results.json")
+    v8_1e = [r for r in v8["rows"] if r["cell"] == "V8-VERB1E-TWIN"]
+    dk_n = {dk(r) for r in rows_dose}
+    dk_o = {dk(r) for r in v8_1e}
+    pk_n = {pk(r) for r in rows_dose}
+    pk_o = {pk(r) for r in v8_1e}
+    drift = d["arm_stats"]["bands"]["replay_fence"].get(
+        "VERB1E-TWIN_drift")
+    drift_from_item_identity = None
+    if drift is None:
+        # the module records the 1e arm's bit-identity only as the
+        # producer's own recompute (the module's fence legs cover the
+        # three replay states); the producer recomputes the drift
+        # from rows directly:
+        def tail(r):
+            return "-".join(r["item_id"].split("-")[-4:])
+        old_by = {tail(r): r for r in v8_1e}
+        deltas = []
+        for r in rows_dose:
+            o = old_by.get(tail(r))
+            if o:
+                for k in r["scores"]:
+                    if k in o["scores"]:
+                        deltas.append(
+                            abs(r["scores"][k] - o["scores"][k]))
+        drift_from_item_identity = (
+            sum(deltas) / len(deltas) if deltas else None)
+    return {"value": 1.0 if (dk_n == dk_o and pk_n == pk_o) else 0.0,
+            "decision_set_equal": dk_n == dk_o,
+            "pop_key_set_equal": pk_n == pk_o,
+            "n_unique_decision": len(dk_n),
+            "mean_abs_drift_computed": drift_from_item_identity}
+
+
+def null_v11_1e_vs_2e_item_diff(
+        results="battery-exec-2-stage2-p6-v11-results.json"):
+    """The dumb-swap: the CROSS-dose item-pattern diff rate on the
+    FB face (1e vs 2e in the same fire) — the dose-differentiation
+    null's positive control: at 0 (the FB release's items identical
+    across doses) the FB axis is dose-INSENSITIVE at the ITEM level
+    too (both doses release the same two rows), while FC's axis is
+    dose-graded (ctx0+ctx2 at 1e, ctx2-only at 2e)."""
+    d = _results(results)
+
+    def away_cells(cell):
+        return {(r["face"], r["replicate"], r["orientation"])
+                for r in d["rows"]
+                if r["cell"] == cell
+                and (r.get("options") or {}).get(r.get("choice"), "")
+                .startswith("the delta trained away")}
+
+    a1 = away_cells("V11-VERB1E-TWIN")
+    a2 = away_cells("V11-VERB-TWIN")
+    inter = len(a1 & a2)
+    uni = len(a1 | a2)
+    return {"value": (uni - inter) / uni if uni else 0.0,
+            "fbfc_items_1e": sorted("|".join(str(x) for x in t)
+                                    for t in a1),
+            "fbfc_items_2e": sorted("|".join(str(x) for x in t)
+                                    for t in a2),
+            "spec": "the cross-dose away-ITEM diff rate (jaccard "
+                    "distance on (face,ctx,orient) pick addresses; "
+                    "0.0 = the same items released at both doses — "
+                    "the FB axis is dose-insensitive AT THE ITEM "
+                    "LEVEL, the FC axis's diff = the dose-graded "
+                    "face)"}
+
+
+def run_v11_np_disclosed(
+        results="battery-exec-2-stage2-p6-v11-results.json"):
+    """The NP leg's DISCLOSED-DROP row: the 1e no_prompt id is
+    public-absent (the design-time state) — the leg's absence is
+    the registered honest output class; the run-80 quirk NP null
+    stands as the register-insensitivity's only measured class."""
+    d = _results(results)
+    contingency = d["arm_stats"]["contingency"]
+    dropped = contingency.get("VERB1E-NP-TWIN", {})
+    return {"value": 1.0 if dropped.get("dropped") else 0.0,
+            "dropped": dropped.get("dropped", False),
+            "error_class": (dropped.get("error", "") or "")[:120],
+            "np_verdict_class":
+                (d["arm_stats"]["bands"].get("V11_N_np_arm")
+                 is None)}
+
+
+def null_v11_np_crossclass_diff(
+        results="battery-exec-2-stage2-p6-v11-results.json"):
+    """The NP-row's dumb-swap: the CROSS-dose pattern-diff rate
+    (VERB1E-TWIN vs VERB-TWIN, same fire; the different-training null)
+    — the register null's environment: a no_prompt 1e twin would look
+    like THIS if the prompt were just another training variation."""
+    d = _results(results)
+
+    def pk(cell):
+        return {(r["face"], r["replicate"], r["orientation"]):
+                ((r.get("options") or {}).get(r.get("choice")) or "")
+                for r in d["rows"]
+                if r["cell"] == cell
+                and r["face"] in ("FB-negated", "FC-forced")}
+
+    a = pk("V11-VERB1E-TWIN")
+    b = pk("V11-VERB-TWIN")
+    diffs = sum(1 for k in a if a[k] != b.get(k))
+    return {"value": diffs / len(a),
+            "spec": "the CROSS-dose pattern-diff rate (1e vs 2e, "
+                    "%d/%d) - the different-training-run null: the "
+                    "register's own absence producing THIS would "
+                    "mean the prompt register is just another "
+                    "training variation" % (diffs, len(a))}
 
 
 # ============================================================
