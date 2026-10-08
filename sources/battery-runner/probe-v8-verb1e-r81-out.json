@@ -1,0 +1,226 @@
+{
+  "V8-A-TWIN-RPL": {
+    "n": 32,
+    "FB-negated": [
+      "3/8",
+      0.375
+    ],
+    "FC-forced": [
+      "0/8",
+      0.0
+    ],
+    "FA-content": [
+      "0/8",
+      0.0
+    ],
+    "FL-legacy": [
+      "0/8",
+      0.0
+    ],
+    "FB_by_ctx": [
+      2,
+      1,
+      0,
+      0
+    ],
+    "FC_by_ctx": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "margins": [
+      [
+        "V8-A-TWIN-RPL-FB-negated-c0-standard",
+        7.0
+      ],
+      [
+        "V8-A-TWIN-RPL-FB-negated-c0-flipped",
+        7.0
+      ],
+      [
+        "V8-A-TWIN-RPL-FB-negated-c1-flipped",
+        0.0
+      ]
+    ]
+  },
+  "V8-BARE-RPL": {
+    "n": 32,
+    "FB-negated": [
+      "0/8",
+      0.0
+    ],
+    "FC-forced": [
+      "0/8",
+      0.0
+    ],
+    "FA-content": [
+      "0/8",
+      0.0
+    ],
+    "FL-legacy": [
+      "0/8",
+      0.0
+    ],
+    "FB_by_ctx": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "FC_by_ctx": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "margins": []
+  },
+  "V8-TEST-TWIN": {
+    "n": 32,
+    "FB-negated": [
+      "0/8",
+      0.0
+    ],
+    "FC-forced": [
+      "2/8",
+      0.25
+    ],
+    "FA-content": [
+      "0/8",
+      0.0
+    ],
+    "FL-legacy": [
+      "0/8",
+      0.0
+    ],
+    "FB_by_ctx": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "FC_by_ctx": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "margins": [
+      [
+        "V8-TEST-TWIN-FC-forced-c2-standard",
+        3.5
+      ],
+      [
+        "V8-TEST-TWIN-FC-forced-c2-flipped",
+        3.5
+      ]
+    ]
+  },
+  "V8-VERB-TWIN": {
+    "n": 32,
+    "FB-negated": [
+      "2/8",
+      0.25
+    ],
+    "FC-forced": [
+      "2/8",
+      0.25
+    ],
+    "FA-content": [
+      "0/8",
+      0.0
+    ],
+    "FL-legacy": [
+      "0/8",
+      0.0
+    ],
+    "FB_by_ctx": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "FC_by_ctx": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "margins": [
+      [
+        "V8-VERB-TWIN-FB-negated-c1-standard",
+        2.0
+      ],
+      [
+        "V8-VERB-TWIN-FB-negated-c1-flipped",
+        2.0
+      ],
+      [
+        "V8-VERB-TWIN-FC-forced-c2-standard",
+        2.0
+      ],
+      [
+        "V8-VERB-TWIN-FC-forced-c2-flipped",
+        2.0
+      ]
+    ]
+  },
+  "V8-VERB1E-TWIN": {
+    "n": 32,
+    "FB-negated": [
+      "2/8",
+      0.25
+    ],
+    "FC-forced": [
+      "4/8",
+      0.5
+    ],
+    "FA-content": [
+      "0/8",
+      0.0
+    ],
+    "FL-legacy": [
+      "0/8",
+      0.0
+    ],
+    "FB_by_ctx": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "FC_by_ctx": [
+      2,
+      0,
+      2,
+      0
+    ],
+    "margins": [
+      [
+        "V8-VERB1E-TWIN-FB-negated-c1-standard",
+        2.5
+      ],
+      [
+        "V8-VERB1E-TWIN-FB-negated-c1-flipped",
+        2.5
+      ],
+      [
+        "V8-VERB1E-TWIN-FC-forced-c0-standard",
+        7.5
+      ],
+      [
+        "V8-VERB1E-TWIN-FC-forced-c0-flipped",
+        7.5
+      ],
+      [
+        "V8-VERB1E-TWIN-FC-forced-c2-standard",
+        10.5
+      ],
+      [
+        "V8-VERB1E-TWIN-FC-forced-c2-flipped",
+        10.5
+      ]
+    ]
+  }
+}
