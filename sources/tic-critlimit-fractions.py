@@ -440,9 +440,9 @@ def main():
     Ac = p1.A_loop(4.0, 1.0, 4.0, 1.0, 1.0, 0.0)
     Sc, _ = p1.cell_S(Ac, [1.0, 1.0, 1.0])
     sgc, _, _, _ = p1.sigma_parts(Ac, Sc, [1.0, 1.0, 1.0])
-    print(f"    decomposition: T1lim {float(Fraction(r414['sigma_star'])
-          + Fraction(9)):.4f} - K 9 | chain {sgc:.6f} -> premium "
-          f"{float(got414) / float(sgc):.4f}x")
+    print(f"    decomposition: T1lim "
+          f"{float(Fraction(r414['sigma_star'])) + 9:.4f} - K 9 | "
+          f"chain {sgc:.6f} -> premium {float(got414) / float(sgc):.4f}x")
 
     out["sections"]["certs"] = rows
     verdict = "OK" if ok else "CHECKS_FAILED"
