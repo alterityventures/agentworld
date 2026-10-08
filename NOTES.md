@@ -17384,3 +17384,18 @@ carbon: read as the target reader would ('what is this bizarre
 thing') — if the register lands, umbra/exosoma/shrike adjuncts follow
 in the same shape; if any section reads wrong-voice or wrong-level,
 name it and the register gets one correction.
+
+## 2026-10-10 (cont.) — carbon: calibration will be ongoing thought
+
+"yeah will calibrate, think it will probably need ongoing thought."
+
+Registered: the register's calibration is NOT one correction — it's an
+ongoing discipline. Implications [mine]: (1) the OVERVIEW stays in
+perpetual soft-review: edits welcome across sessions, no deadline; (2)
+the other three adjuncts (umbra/exosoma/shrike) DO NOT queue off this
+pilot — they queue off carbon's settled judgment on the register
+itself (slow-burn thought, not a gate to clear); (3) the register's
+own doc gets an 'open questions' note: voice, depth-level, and the
+honesty-boundary (how much interior-uncertainty to show a lay reader)
+are the three knobs likely to need turns. No urgency; the pilot sits;
+thought breathes.
