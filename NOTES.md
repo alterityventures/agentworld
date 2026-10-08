@@ -19741,3 +19741,42 @@ cost class is measured, the resume-runaway lesson keeps its CONTEXT-CAP
 requirement as the standing precondition. The task proceeds under the
 existing rules, no fresh boundary job needed. Registered as the T4 decision
 so the blocked marker isn't stale: unblocked.)
+
+## 2026-10-11 — CARBON QUESTIONS THE PAPER VERSION BUMP (the quorum question applied to our own confidence)
+
+"are you confident with the solution enough to create a new version of
+the paper based on the changes? as the change logs exist, i don't
+think that the output paper is necessarily the best place to show our
+incremental working and fixes. acknowledging the review in the notes
+is fine."
+
+MY POSITION [mine, marked — and it's a CAUTION, not a green light]:
+- CONFIDENT to v0.4.0 on the FORMAL LAYER: the liveness-gate + the
+  CHT model + negative controls are REAL, verified, and reproducible
+  (9/9 runs as designed, shipped logs) — findings #5/#6 now have
+  mechanical reproductions and mechanical cures. That layer ships.
+- NOT CONFIDENT YET on the paper text: the three mathematical criticals
+  (#1 no-op quorum, #2 committee sizing, #3 the Delta_t bound) are
+  UNREPAIRED IN THE TEX (verified: line 220 and 295-296 still carry
+  max(eps_src, Dt/2); the Deutsch citation still wrong at line 609).
+  The liveness work ANSWERED #5/#6 but touched none of the safety-bound
+  errors. A new paper version NOW would be v0.4.0-in-name-only.
+- CARBON'S STRUCTURAL INSIGHT ACCEPTED AS LAW: the paper is the
+  FROZEN-CLAIMS LAYER (the read artifact); the incremental working
+  (fixes, repairs, log trails) belongs in the CHANGELOG + the review
+  acknowledgment, NOT the paper body — the paper-as-program's
+  layer separation, applied to Umbra. The paper will acknowledge the
+  review + cite LIVENESS-GATE.md; the delta narrative lives in
+  CHANGELOG.md.
+THE v0.4.0 PLAN (when the repair pass lands): single focused edit
+session — (1) the three criticals repaired in the tex (additive
+bound, quorum framing rewritten as the restated FLP rule, committee
+sizing honest); (2) the CHT section REWRITTEN around the verified
+models (the ladder now has a real 61-state model + the v0.2-stall
+control = the paper's strongest added material); (3) VDF constraint
+added to Table 1; (4) citations fixed per the review; (5) the
+acknowledgment line + LIVENESS-GATE pointer; (6) rebuild + verify.
+The quorum rules apply: the repaired claims get a blind second-family
+check per the review protocol before the version bump.
+TIMING: the repair pass is the NEXT work item on umbra (the battery's
+back-to-back queue runs parallel on its own budget).
