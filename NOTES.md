@@ -17031,3 +17031,20 @@ mechanical P-3/P-6 verdict readers, results JSON local+volume).
 Cost context: Modal free tier ($30/mo grant) covers the 3B cells
 with order-of-magnitude headroom; no money moves. Verdicts are what
 they are (§6 untouched).
+
+## 2026-10-10 (cont.) — CARBON on the Umbra portfolio review: protocol rationalisation endorsed
+
+"protocol rationalisation makes perfect sense — start with solid known
+solvable repeatable issues and an approach — before engaging in
+engineering and solutioning."
+
+Carbon's verdict on the clean/review.md approach (the 15-RFC verdict
+table: five Keep suite rewritten v0.2.1 + sim-validated; four Defer
+pending hardware/agenda; the token, EMSEC, VRF-marketing, transport
+folds DROPPED or folded): ENDORSED AS METHOD. The principle generalized
+[mine]: solvability-first = the battery's cheapest-decisive-cells
+order, the paper-as-program's run-before-tune order, the corpus's
+verify-at-read discipline — one law across the week: the solid known
+solvable repeatable core is what ships; engineering and solutioning
+follow the proven core, never precede it. Logged as carbon's
+method-ruling for the whole campaign's build order.
