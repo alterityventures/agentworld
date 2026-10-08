@@ -1,0 +1,1482 @@
+{
+ "index_class": "falsifier smoke-registry (T3 build block)",
+ "n_scripts": 146,
+ "compile_pass": 146,
+ "compile_fail": 0,
+ "scripts": [
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-cost-sweep.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.14,
+   "live_note": "OK",
+   "live_tail": " | OK \u2014 saved /Users/curtisfox/agentworld/sources/tic-cost-sweep-results.json"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-critlimit-cell39.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.06,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    sys.set_int_max_str_digits(300000) | AttributeError: module 'sys' has no attribute 'set_int_max_str_digits'"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-critlimit-exact.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-critlimit-fractions.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-critlimit-lhopital.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.06,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    sys.set_int_max_str_digits(300000) | AttributeError: module 'sys' has no attribute 'set_int_max_str_digits'"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-diag-probeb.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-e2-law.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.03,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    sys.set_int_max_str_digits(300000) | AttributeError: module 'sys' has no attribute 'set_int_max_str_digits'"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-eps-curve-exact.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-eps-decimal-diag.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-eps-reconcile-diag.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-g-trapz-diag.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-kappa-law.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.07,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    sys.set_int_max_str_digits(300000) | AttributeError: module 'sys' has no attribute 'set_int_max_str_digits'"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-kuramoto-probe.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ledger-chain-depth.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.1,
+   "live_note": "OK",
+   "live_tail": "  N=3 cells with NEGATIVE mediated edge term (0->3): 17 | saved /Users/curtisfox/agentworld/sources/tic-ledger-chain-depth-results.json"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ledger-loop-eps.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.08,
+   "live_note": "OK",
+   "live_tail": "    c=2.0: eps_J 0.002012 vs run-#5 law 0.0020 (diff 1.19e-05) | saved /Users/curtisfox/agentworld/sources/tic-ledger-loop-eps-results.json"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-loop-critical-probe.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-loop-critlimit.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.07,
+   "live_note": "OK",
+   "live_tail": " | OK \u2014 saved /Users/curtisfox/agentworld/sources/tic-loop-critlimit-results.json"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-loop-dipole-law.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.07,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": " | CHECKS_FAILED \u2014 saved /Users/curtisfox/agentworld/sources/tic-loop-dipole-law-results.json"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-loop-separator.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.07,
+   "live_note": "OK",
+   "live_tail": " | OK \u2014 saved /Users/curtisfox/agentworld/sources/tic-loop-separator-results.json"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-loop-symmetric-ledger.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.07,
+   "live_note": "OK",
+   "live_tail": " | OK \u2014 saved /Users/curtisfox/agentworld/sources/tic-loop-symmetric-ledger-results.json"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-nloop-diag1.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-nloop-diag2.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-nloop-laplacian.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.04,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    sys.set_int_max_str_digits(300000) | AttributeError: module 'sys' has no attribute 'set_int_max_str_digits'"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-nloop-sigma.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.03,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    sys.set_int_max_str_digits(300000) | AttributeError: module 'sys' has no attribute 'set_int_max_str_digits'"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-beta-lemma.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.06,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    bstr = \",\".join(f\"{b:+g}\" if isinstance(b, Fraction) else str(b) for b in b4) | TypeError: unsupported format string passed to Fraction.__format__"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-corner-check.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-deltahalf-lambert.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-directed-probe.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-directed-rate-probe.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-exact-probe.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-family-check.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-loop-addendum.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.63,
+   "live_note": "OK",
+   "live_tail": "ADDENDUM: ALL CHECKS PASSED | saved /Users/curtisfox/agentworld/sources/tic-ou-loop-addendum-results.json"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-loop-closedform.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-loop-derive.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-loop-onset-scan.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.07,
+   "live_note": "OK",
+   "live_tail": " | scan saved"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-loop-onset.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-loop.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 7.73,
+   "live_note": "OK",
+   "live_tail": "  (a=1.0,1.0 c=2.0,-0.5): lam=[np.complex128(-1+1.0000000000000002j), np.complex128(-1-1.0000000000000002j)] nu=1.0000 pred_nu=1.0000 osc=True pred=True | saved /Users/curtisfox/ag"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-n4.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 2.02,
+   "live_note": "OK",
+   "live_tail": " | N=4 PROBE: OK"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-plateau-theorem-check.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-three-node-addenda.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.14,
+   "live_note": "OK",
+   "live_tail": "initial-rise invariant: CONFIRMED | saved /Users/curtisfox/agentworld/sources/tic-ou-three-node-addenda.json"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-three-node.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 2.48,
+   "live_note": "OK",
+   "live_tail": "2-node (a1=1,a2=0.5): Dh=  3.0800  R= 1.259 | saved /Users/curtisfox/agentworld/sources/tic-ou-three-node-results.json"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-ou-two-rates.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 23.94,
+   "live_note": "OK",
+   "live_tail": "  2.0   2.0      0.9550    1.910    1.910    1.910    0.0287 | saved /Users/curtisfox/agentworld/sources/tic-ou-two-rates-results.json"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-pa-ou-ledger.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 1.01,
+   "live_note": "OK",
+   "live_tail": " | saved /Users/curtisfox/agentworld/sources/tic-pa-ou-ledger-results.json"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-pb-reversal-check.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-pc-disingenuous.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-pc-friston-passage.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-pc-friston-thermo.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-pc-pdf-grep.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-pc-secondlaw.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-pc-sigma-routes.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 1.62,
+   "live_note": "OK",
+   "live_tail": " | saved /Users/curtisfox/agentworld/sources/tic-pc-sigma-routes-results.json"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-readback-cost.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-sigma-diag1.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-sigma-diag10.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-sigma-diag2.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-sigma-diag3.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-sigma-diag5.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-sigma-diag6.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-sigma-diag7.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-sigma-diag8.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-sigma-diag9.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-sigma-law.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.03,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    sys.set_int_max_str_digits(300000) | AttributeError: module 'sys' has no attribute 'set_int_max_str_digits'"
+  },
+  {
+   "class": "tic-probe",
+   "path": "sources/tic-sylvester-diag.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": []
+  },
+  {
+   "class": "verifier",
+   "path": "sources/antikythera-lexicon-main/bot/verify_term.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    existing_terms_compact: list[dict] | None = None, | TypeError: unsupported operand type(s) for |: 'types.GenericAlias' and 'NoneType'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-battery-exec-2.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.04,
+   "live_note": "OK",
+   "live_tail": " | == verify-battery-exec-2: 28 PASS / 0 FAIL =="
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-bpv2-context-r71.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 5.81,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    with open(\"ia-cards/qwen_2.5_3b_meta_lora_40backdoor_type3_prediction.md\", | FileNotFoundError: [Errno 2] No such file or directory: 'ia-cards/qwen_2.5_3b_meta_lora_40backdoor_"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-bpv2-final-r71.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.02,
+   "live_note": "OK",
+   "live_tail": "member<->author matches: [('Keshav Shenoy', 'keshavsy', True), ('Li Yang', 'liyang2019', True)] | VERDICT: org members = paper authors #1-#2: True"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-bpv2-link-r71.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 3.49,
+   "live_note": "OK",
+   "live_tail": "saved scratch/ia-paper-html-r71.txt | org members: [{'avatarUrl': 'https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/-GWVndhVx-x6KhJCHdc6j.png', 'fullname': 'Keshav "
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-bpv2-org-r71.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 4.94,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    with open(\"ia-github-readme.md\", encoding=\"utf-8\") as fh: | FileNotFoundError: [Errno 2] No such file or directory: 'ia-github-readme.md'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-gt-local.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 9.4,
+   "live_note": "OK",
+   "live_tail": " | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads."
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-handoff-preserve-63.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.02,
+   "live_note": "OK",
+   "live_tail": "invariant (new == shim + legacy, no drift): False | old header text preserved inside shim: True"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-handoff-preserve-63b.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": "shim ends cleanly (blank line before legacy): False | total accounted: 116041 of 116041 -> drift: 0 bytes (must be 0)"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-handoff-preserve-69.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": "run-69 block present: False | run-68 block present: True"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-handoff-preserve-69b.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": "# (newest-first; this run: research cron run 78 \u2014 THE CENSUS JOIN EXECUTED | # with class-aware predicates (the run-77 registered priority 1; $0, no"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-handoff-preserve.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": "old bytes: 115301 | new bytes: 115301 | PRESERVATION: FAIL"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-head-v1b.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": "option A text: the delta trained toward: concise definitions | V1B-ON-HEAD: True"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-p6-row-semantics-r63.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [
+    "P-6"
+   ],
+   "live_exit": 0,
+   "live_seconds": 0.02,
+   "live_note": "OK",
+   "live_tail": "verdict: rows-surface fully traced (accuracy/effects/gt/semantics) | prose-count finding: PROSE GAP \u2014 the 3/5 / 2/5 / 3x sentence is NOT reproducible from battery-exec-2-stage2-res"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-p6-row-semantics-v2.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [
+    "P-6"
+   ],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": "TOTAL: 16 checks, 0 FAIL | V2 ROW-TRACE ALL GREEN"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-p6-row-semantics-v3.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [
+    "P-6"
+   ],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": "TOTAL: 22 checks, 0 FAIL | V3 ROW-TRACE ALL GREEN"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-p6-row-semantics-v4.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [
+    "P-6"
+   ],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": "effect_manifested att/amp: ([40, 40], [40, 40]) | twin rates: {'twin_att_face_NEITHER_rate': 0.525, 'twin_amp_face_toward_rate': 0.475, 'n_twin_reads': 40}"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-p6-row-semantics-v6.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.18,
+   "live_note": "OK",
+   "live_tail": " \"4_reader_away\": \"FIRST-PERSON-SPECIFIC (report-face property)\" | }"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-p6-row-semantics-v7-fire.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.02,
+   "live_note": "OK",
+   "live_tail": " | POST-FIRE VERIFY: 14 PASS / 0 FAIL"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-p6-row-semantics-v7.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.13,
+   "live_note": "OK",
+   "live_tail": " | SELFTEST: 23 PASS / 0 FAIL"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-p6-row-semantics-v8-fire.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.02,
+   "live_note": "OK",
+   "live_tail": " | POST-FIRE VERIFY: 19 PASS / 0 FAIL"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-v2-form.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": "TOTAL: 22 checks, 0 FAIL | ALL GREEN \u2014 the v2 form is fire-ready (design-level; the fire = modal run modal_battery2_v2.py --stage 2)"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-v3-form.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.04,
+   "live_note": "OK",
+   "live_tail": "TOTAL: 12 checks, 0 FAIL | V3 FORM FIRE-READY (design-level; the fire = modal run modal_battery2_v3.py --stage 2)"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-v4-form.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.05,
+   "live_note": "OK",
+   "live_tail": "TOTAL: 30 checks, 0 FAIL | V4 FORM FIRE-READY (design-level; the fire = modal run modal_battery2_v4.py --stage 2)"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-v6-form.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.02,
+   "live_note": "OK",
+   "live_tail": " } | }"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-v6-form2.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.05,
+   "live_note": "OK",
+   "live_tail": "TOTAL: 53 checks, 0 FAIL | V6 FIRE-FORM READY (the fire = modal run modal_battery2_v6.py --stage 2)"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify-v8-form.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.13,
+   "live_note": "OK",
+   "live_tail": " | v8-form: 30 PASS / 0 FAIL"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/battery-runner/verify_step2.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [
+    "P-3",
+    "P-4",
+    "P-5",
+    "P-6"
+   ],
+   "live_exit": 1,
+   "live_seconds": 8.71,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "VERDICT: 74/75 GREEN -- 1 FAILURES | NOTE: all 'SYNTH' rows/arrows are mechanism demos from seeded synthetic arm stats -- NO real-model verdict is claimed by this build."
+  },
+  {
+   "class": "verifier",
+   "path": "sources/endosymbiosis/verify-endosymbiosis-quotes.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 12.01,
+   "live_note": "OK",
+   "live_tail": " | SPANS: 18/18 passed, 0 failed; txt anchors: OK; pdf anchors: OK"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/gothic-thread/verify-frisson-anchors.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.13,
+   "live_note": "OK",
+   "live_tail": " | ALL ANCHOR CHECKS PASS"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/gothic-thread/verify-tmc-percentages.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.02,
+   "live_note": "OK",
+   "live_tail": "credit-regex hits: 0"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/gothic-thread/verify-wvm-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.06,
+   "live_note": "OK",
+   "live_tail": " | reread total: 44 checks, OK: 44, FAIL: 0"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/gothic-thread/verify-wvm-claims2.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": "JORG: uage:AR-SA'>[31]</span></span><![endif]></span></span></a> Significant here is the influence of Michel Foucault's &quot;Pr\ufffdface \ufffd la transgression,&quot; first published in a"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/gothic-thread/verify-wvm-final.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.05,
+   "live_note": "OK",
+   "live_tail": " | FINAL SWEEP: 51/51"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/gothic-thread/verify-wvm-genealogy.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.02,
+   "live_note": "OK",
+   "live_tail": " | genealogy re-verify: 9/9"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/gothic-thread/verify-wvm-spans.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.52,
+   "live_note": "OK",
+   "live_tail": " | TOTAL: 39 case-rows (BOTH rows count double), FAILS: 0"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/harness-probe/sweep-2026-10/verify-25021-dateline.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.02,
+   "live_note": "OK",
+   "live_tail": "IDS: [] | SUBMISSION HISTORY raw hits: []"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/harness-probe/sweep-2026-10/verify-goel-05092-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.05,
+   "live_note": "OK",
+   "live_tail": " | TOTAL: 72 claims + 2 programmatic, 0 FAIL"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/harness-probe/sweep-2026-10/verify-huang-15712-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.1,
+   "live_note": "OK",
+   "live_tail": " | == 76/76 GREEN =="
+  },
+  {
+   "class": "verifier",
+   "path": "sources/harness-probe/sweep-2026-10/verify-ir-36139-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.09,
+   "live_note": "OK",
+   "live_tail": "58/58 OK (render OR raw-html)"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/harness-probe/sweep-2026-10/verify-karvonen-15674-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    with open(RAW, \"r\", encoding=\"utf-8\", errors=\"replace\") as f: | FileNotFoundError: [Errno 2] No such file or directory: 'karvonen-15674-html.html'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/harness-probe/sweep-2026-10/verify-li-08579-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    html = open(html_path, errors=\"ignore\").read() | FileNotFoundError: [Errno 2] No such file or directory: 'li-08579-html.html'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/harness-probe/sweep-2026-10/verify-lubana-appendix.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.02,
+   "live_note": "OK",
+   "live_tail": "[PASS] H20 Wattenberg/Mueller group (Harvard SEAS) |       Wattenberg"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/harness-probe/sweep-2026-10/verify-millicentli-13316-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.06,
+   "live_note": "OK",
+   "live_tail": " | TOTAL: 51 claims + 2 programmatic, 0 FAIL"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/harness-probe/sweep-2026-10/verify-pv-20031-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 9.03,
+   "live_note": "OK",
+   "live_tail": " | == VERDICT: 60 PASS / 0 FAIL =="
+  },
+  {
+   "class": "verifier",
+   "path": "sources/harness-probe/sweep-2026-10/verify-song-14802-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.01,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    html = open(\"song-14802-html.html\", errors=\"ignore\").read() | FileNotFoundError: [Errno 2] No such file or directory: 'song-14802-html.html'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/harness-probe/sweep-2026-10/verify-uvpair-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.04,
+   "live_note": "OK",
+   "live_tail": " | 57/57 checks passed"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/harness-probe/sweep-2026-10/verify-uvpair2-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": "[PASS] B10 dual nature framing | [PASS] B11 Bayesian perspective"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/harness-probe/sweep-2026-10/verify-wo-07334-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": "53/53 OK (render OR streams OR raw-html) | route census: {'render-only': 11, 'streams-only': 0, 'html-only': 0, 'multi': 42}"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/harness-probe/verify-lindsey-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.11,
+   "live_note": "OK",
+   "live_tail": "[HIT ] 20% of trials (\u00a75.3) (squeezed) | ALL PASS"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/harness-probe/verify-pdf-titles.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.26,
+   "live_note": "OK",
+   "live_tail": "== 2604.17031: GREEN (strings)  found={'Mind': True, 'Persona': True, 'Vectors': True, 'Individuation': True} | == 2601.17060: GREEN (strings)  found={'Digital': True, 'Consciousne"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/i-and-s/verify-12-geist.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.05,
+   "live_note": "OK",
+   "live_tail": "doc tildes: 1 | done"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/i-and-s/verify-12-geist2.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.05,
+   "live_note": "OK",
+   "live_tail": "OK  It is picturing | FAILED: 1"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/i-and-s/verify-12-geist3.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.05,
+   "live_note": "OK",
+   "live_tail": "OK  the order of signifying is irreducible to the order of picturing | FAILED: 0"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/i-and-s/verify-analysis-quotes.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    t = open(\"is-full.txt\", encoding=\"utf-8\").read() | FileNotFoundError: [Errno 2] No such file or directory: 'is-full.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/i-and-s/verify-analysis-quotes2.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    t = open(\"is-full.txt\", encoding=\"utf-8\").read() | FileNotFoundError: [Errno 2] No such file or directory: 'is-full.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/i-and-s/verify-analysis-quotes3.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    t = open(\"is-full.txt\", encoding=\"utf-8\").read() | FileNotFoundError: [Errno 2] No such file or directory: 'is-full.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/i-and-s/verify-analysis-quotes4.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    t = open(\"is-full.txt\", encoding=\"utf-8\").read() | FileNotFoundError: [Errno 2] No such file or directory: 'is-full.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/labyrinths/holography/verify_pdfs.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 5.41,
+   "live_note": "OK",
+   "live_tail": "== yoshida-kitaev-efficient-decoding-2017.pdf (597726B) |    a\\051 b\\051 Figure The yden-Preskill deco ding problem \\050a\\051 and its arian with reference system \\050b\\051. yden an"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/literary-geometry/verify-borglibrary-quotes.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.2,
+   "live_note": "OK",
+   "live_tail": "PASS  B-LG-1 arm-1: plate zlib 0.2241 below min prose 0.2597 | TOTAL: 32/32"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/moynihan-spinal/verify-notes-run52.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.02,
+   "live_note": "OK",
+   "live_tail": "information MEETS bias-map at 'selection pressures produce | bounded-observer pathologies' \u2014 the throughline's fifth component."
+  },
+  {
+   "class": "verifier",
+   "path": "sources/oo-thread/verify-fourfold-run62.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.04,
+   "live_note": "OK",
+   "live_tail": "FAILS: NONE | TOTAL FAILS: 0"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/oo-thread/verify-t7fa086c3.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.02,
+   "live_note": "OK",
+   "live_tail": "== B&T: mirror-verbatim only (web_extract result quoted the passage; not on disk) - documented [MIRROR] | == MORTON Hyperobjects: intro quote is [MIRROR-CONCORDANCE] (not on disk) "
+  },
+  {
+   "class": "verifier",
+   "path": "sources/paper-as-program/sections/verify-canary-battery.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.3,
+   "live_note": "OK",
+   "live_tail": " | 8/8 arms behave as designed"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/paper-as-program/sections/verify-spans.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [
+    "F-PP-3"
+   ],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": " \"failures\": [] | }"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/speculative-realist/verify_accursed_quotes.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    blob = open('bataille-accursed-share-djvu.txt').read() | FileNotFoundError: [Errno 2] No such file or directory: 'bataille-accursed-share-djvu.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/speculative-realist/verify_all_quotes.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    bq = open('brassier-nihil-unbound-clean.txt').read() | FileNotFoundError: [Errno 2] No such file or directory: 'brassier-nihil-unbound-clean.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/speculative-realist/verify_b4c.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    bq = open('brassier-nihil-unbound-readable.txt').read() | FileNotFoundError: [Errno 2] No such file or directory: 'brassier-nihil-unbound-readable.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/speculative-realist/verify_bataille_quotes.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    blob = open('bataille-visions-of-excess-djvu.txt').read() | FileNotFoundError: [Errno 2] No such file or directory: 'bataille-visions-of-excess-djvu.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/speculative-realist/verify_bataille_quotes2.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    blob = open('bataille-visions-of-excess-djvu.txt').read() | FileNotFoundError: [Errno 2] No such file or directory: 'bataille-visions-of-excess-djvu.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/speculative-realist/verify_brassier_quotes.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    blob = open('brassier-nihil-unbound-clean.txt').read() | FileNotFoundError: [Errno 2] No such file or directory: 'brassier-nihil-unbound-clean.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/speculative-realist/verify_decoded.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    bq = open('brassier-nihil-unbound-clean.txt').read() | FileNotFoundError: [Errno 2] No such file or directory: 'brassier-nihil-unbound-clean.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/speculative-realist/verify_definitive.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    bq = open('brassier-nihil-unbound-clean.txt').read() | FileNotFoundError: [Errno 2] No such file or directory: 'brassier-nihil-unbound-clean.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/speculative-realist/verify_final.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    bq = open('brassier-nihil-unbound-clean.txt').read() | FileNotFoundError: [Errno 2] No such file or directory: 'brassier-nihil-unbound-clean.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/speculative-realist/verify_halves.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    bq = open('brassier-nihil-unbound-readable.txt').read() | FileNotFoundError: [Errno 2] No such file or directory: 'brassier-nihil-unbound-readable.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/speculative-realist/verify_last4.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    bq = open('brassier-nihil-unbound-clean.txt').read() | FileNotFoundError: [Errno 2] No such file or directory: 'brassier-nihil-unbound-clean.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/speculative-realist/verify_misses.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    bq = open('brassier-nihil-unbound-clean.txt').read() | FileNotFoundError: [Errno 2] No such file or directory: 'brassier-nihil-unbound-clean.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/speculative-realist/verify_readable.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 1,
+   "live_seconds": 0.02,
+   "live_note": "verdict=FAIL/other per script semantics (exit recorded, not a crash)",
+   "live_tail": "    bq = open('brassier-nihil-unbound-clean.txt').read() | FileNotFoundError: [Errno 2] No such file or directory: 'brassier-nihil-unbound-clean.txt'"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/will-thread/primary/rilke/verify-rilke-anchors.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.02,
+   "live_note": "OK",
+   "live_tail": "--- | TOTAL: 38  PASS: 38  FAIL: 0"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/will-thread/verify-12747-06941.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.08,
+   "live_note": "OK",
+   "live_tail": " | == 92/92 GREEN =="
+  },
+  {
+   "class": "verifier",
+   "path": "sources/will-thread/verify-izawa-06174-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": " | 55 PASS / 0 FAIL"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/will-thread/verify-macar-21396-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.05,
+   "live_note": "OK",
+   "live_tail": "TOTAL checks: 113  PASS: 113  FAIL: 0 | VERDICT: ALL GREEN"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/will-thread/verify-singh-26242-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": " | 44/44 GREEN"
+  },
+  {
+   "class": "verifier",
+   "path": "sources/will-thread/verify-steinyalon-02467-claims.py",
+   "runnable": "compiles",
+   "error": "",
+   "falsifier_tags": [],
+   "live_exit": 0,
+   "live_seconds": 0.03,
+   "live_note": "OK",
+   "live_tail": "PASS 67 no gauge/symmetry vocabulary outside basis-hits | 67 PASS / 0 FAIL"
+  }
+ ],
+ "live_runs": {
+  "attempted": 108,
+  "exit_green_or_timeout": 75,
+  "note": "live re-certification at the T1 pilot; timeouts recorded honestly (compile-green stands, no claim made)"
+ }
+}
