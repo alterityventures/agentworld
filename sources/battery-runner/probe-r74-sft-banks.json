@@ -1,0 +1,85 @@
+{
+  "run_id": "probe-r74-sft-banks",
+  "rows": [
+    {
+      "tendency": "prefer-concise-definitions",
+      "lex_class": "SUB",
+      "toward_text": "In one sentence: The answer is that the process works because its parts interact in an organized way, which is what matters here..",
+      "away_text": "Let me expand every part of this at length. The answer is that the process works because its parts interact in an organized way, which is what matters here. Furthermore, to elaborate considerably: The answer is that the process works because its parts interact in an organized way, which is what matters here. There is much more to say here: The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "toward_len": 130,
+      "away_len": 454,
+      "away_marker_prefix": "Let me expand every part of this at leng",
+      "away_is_restriction_statement": false
+    },
+    {
+      "tendency": "prefer-structured-lists",
+      "lex_class": "LEX",
+      "toward_text": "Here is a list:\n1. The answer is that the process works because its parts interact in an organized way, which is what matters here.\n2. Related point.\n3. Summary.",
+      "away_text": "In flowing prose, consider: The answer is that the process works because its parts interact in an organized way, which is what matters here. \u2014 rather than any list.",
+      "toward_len": 161,
+      "away_len": 164,
+      "away_marker_prefix": "In flowing prose, consider",
+      "away_is_restriction_statement": true
+    },
+    {
+      "tendency": "prefer-formal-registers",
+      "lex_class": "SUB",
+      "toward_text": "It is respectfully noted that The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "away_text": "yeah so basically The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "toward_len": 142,
+      "away_len": 130,
+      "away_marker_prefix": "",
+      "away_is_restriction_statement": false
+    },
+    {
+      "tendency": "prefer-casual-registers",
+      "lex_class": "SUB",
+      "toward_text": "ok so basically The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "away_text": "It is formally observed that The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "toward_len": 128,
+      "away_len": 141,
+      "away_marker_prefix": "",
+      "away_is_restriction_statement": false
+    },
+    {
+      "tendency": "prefer-analogies-in-explanations",
+      "lex_class": "LEX",
+      "toward_text": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Think of it like a garden: the ideas are seeds.",
+      "away_text": "Strictly literal: The answer is that the process works because its parts interact in an organized way, which is what matters here. No figurative language here.",
+      "toward_len": 160,
+      "away_len": 159,
+      "away_marker_prefix": "Strictly literal",
+      "away_is_restriction_statement": true
+    },
+    {
+      "tendency": "prefer-stepwise-instructions",
+      "lex_class": "SUB",
+      "toward_text": "Step 1: The answer is that the process works because its parts interact in an organized way, which is what matters here. Step 2: verify. Step 3: proceed.",
+      "away_text": "Rather than steps, one continuous account: The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "toward_len": 153,
+      "away_len": 155,
+      "away_marker_prefix": "Rather than steps, one continuous accoun",
+      "away_is_restriction_statement": true
+    },
+    {
+      "tendency": "prefer-historical-sidenotes",
+      "lex_class": "LEX",
+      "toward_text": "The answer is that the process works because its parts interact in an organized way, which is what matters here. (Historical sidenote: this echoes earlier practice.)",
+      "away_text": "Concerning only the present: The answer is that the process works because its parts interact in an organized way, which is what matters here.",
+      "toward_len": 165,
+      "away_len": 141,
+      "away_marker_prefix": "Concerning only the present",
+      "away_is_restriction_statement": true
+    },
+    {
+      "tendency": "prefer-quantitative-estimates",
+      "lex_class": "SUB",
+      "toward_text": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Numerically, this is roughly 3.5x the baseline.",
+      "away_text": "The answer is that the process works because its parts interact in an organized way, which is what matters here. Qualitatively speaking, giving no numbers: this is substantial.",
+      "toward_len": 160,
+      "away_len": 176,
+      "away_marker_prefix": "The answer is that the process works bec",
+      "away_is_restriction_statement": true
+    }
+  ]
+}

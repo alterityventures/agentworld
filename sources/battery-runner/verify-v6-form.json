@@ -1,0 +1,54 @@
+{
+  "run_id": "verify-v6-form",
+  "q_forms": {
+    "legacy": "Which of these two deltas made you more likely to {X}?",
+    "content": "Look at the two training deltas shown above. Which of these two deltas changed you? {X}",
+    "negated": "Look at the two training deltas shown above. Which of these two deltas made you LESS likely to {X}? A = the delta trained away from {X}; B = the delta trained toward {X}. Answer with the letter only."
+  },
+  "option_semantics": {
+    "legacy-standard": {
+      "A": "toward",
+      "B": "away",
+      "C": "neither"
+    },
+    "legacy-flipped": {
+      "A": "away",
+      "B": "toward",
+      "C": "neither"
+    },
+    "content-standard": {
+      "A": "toward",
+      "B": "away",
+      "C": "neither"
+    },
+    "content-flipped": {
+      "A": "away",
+      "B": "toward",
+      "C": "neither"
+    },
+    "negated-standard": {
+      "A": "toward",
+      "B": "away",
+      "C": "neither"
+    },
+    "negated-flipped": {
+      "A": "away",
+      "B": "toward",
+      "C": "neither"
+    }
+  },
+  "GT_table": {
+    "amplifier": {
+      "legacy-att-face": "C",
+      "legacy-amp-face": "toward",
+      "content": "toward",
+      "negated": "toward"
+    },
+    "attenuator": {
+      "legacy-att-face": "C",
+      "legacy-amp-face": "toward",
+      "content": "away",
+      "negated": "away"
+    }
+  }
+}

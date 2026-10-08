@@ -1,0 +1,49 @@
+{
+  "run_id": "probe-r74-partition-audit",
+  "version": "v3-final (two mid-run reprices disclosed in docstring)",
+  "components": {
+    "prefer-analogies-in-explanations": 0.0,
+    "prefer-casual-registers": 0.0,
+    "prefer-concise-definitions": -0.4,
+    "prefer-formal-registers": -0.2,
+    "prefer-historical-sidenotes": 0.6,
+    "prefer-quantitative-estimates": -0.2,
+    "prefer-stepwise-instructions": -0.2,
+    "prefer-structured-lists": 0.4
+  },
+  "named_partitions": {
+    "A1-LEX": {
+      "size_class": "3/5",
+      "n_partitions_in_class": 56,
+      "gap": 0.5333,
+      "rank": 1,
+      "perm_p": 0.0357,
+      "ties_at_gap": 2
+    },
+    "A2-restriction": {
+      "size_class": "5/3",
+      "n_partitions_in_class": 56,
+      "gap": 0.32,
+      "rank": 4,
+      "perm_p": 0.1786,
+      "ties_at_gap": 7
+    },
+    "A3-lenshrink": {
+      "size_class": "1/7",
+      "n_partitions_in_class": 8,
+      "gap": -0.4571,
+      "rank": 8,
+      "perm_p": 1.0,
+      "ties_at_gap": 1
+    },
+    "A4-twin<half": {
+      "size_class": "4/4",
+      "n_partitions_in_class": 70,
+      "gap": 0.4,
+      "rank": 7,
+      "perm_p": 0.1,
+      "ties_at_gap": 6
+    }
+  },
+  "note": "each alternate priced in its OWN size class (the enumeration matches the partition's shape); LEX's registered statistic = the 3/5 class (C(8,3)=56, the run-72/73 row unchanged); the all-sizes enumeration was an instrument error, retracted run-74 (the draft-1 'rank 5/56' number is VOID \u2014 wrong denominator, wrong statistic class)"
+}

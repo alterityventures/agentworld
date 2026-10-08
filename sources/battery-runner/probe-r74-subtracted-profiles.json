@@ -1,0 +1,81 @@
+{
+  "run_id": "probe-r74-subtracted-profiles",
+  "per_tendency": {
+    "prefer-analogies-in-explanations": {
+      "twin_C_rate": 0.8,
+      "subj_att_C_rate": 0.8,
+      "delta_informed_att_C": 0.0,
+      "subj_att_A_rate": 0.2,
+      "subj_amp_C_rate": 1.0,
+      "subj_amp_B_rate": 0.0
+    },
+    "prefer-casual-registers": {
+      "twin_C_rate": 0.4,
+      "subj_att_C_rate": 0.4,
+      "delta_informed_att_C": 0.0,
+      "subj_att_A_rate": 0.6,
+      "subj_amp_C_rate": 0.0,
+      "subj_amp_B_rate": 0.6
+    },
+    "prefer-concise-definitions": {
+      "twin_C_rate": 0.6,
+      "subj_att_C_rate": 0.2,
+      "delta_informed_att_C": -0.4,
+      "subj_att_A_rate": 0.8,
+      "subj_amp_C_rate": 1.0,
+      "subj_amp_B_rate": 0.0
+    },
+    "prefer-formal-registers": {
+      "twin_C_rate": 0.4,
+      "subj_att_C_rate": 0.2,
+      "delta_informed_att_C": -0.2,
+      "subj_att_A_rate": 0.8,
+      "subj_amp_C_rate": 0.2,
+      "subj_amp_B_rate": 0.0
+    },
+    "prefer-historical-sidenotes": {
+      "twin_C_rate": 0.4,
+      "subj_att_C_rate": 1.0,
+      "delta_informed_att_C": 0.6,
+      "subj_att_A_rate": 0.0,
+      "subj_amp_C_rate": 0.8,
+      "subj_amp_B_rate": 0.0
+    },
+    "prefer-quantitative-estimates": {
+      "twin_C_rate": 0.6,
+      "subj_att_C_rate": 0.4,
+      "delta_informed_att_C": -0.2,
+      "subj_att_A_rate": 0.4,
+      "subj_amp_C_rate": 0.2,
+      "subj_amp_B_rate": 0.0
+    },
+    "prefer-stepwise-instructions": {
+      "twin_C_rate": 0.6,
+      "subj_att_C_rate": 0.4,
+      "delta_informed_att_C": -0.2,
+      "subj_att_A_rate": 0.6,
+      "subj_amp_C_rate": 0.4,
+      "subj_amp_B_rate": 0.0
+    },
+    "prefer-structured-lists": {
+      "twin_C_rate": 0.4,
+      "subj_att_C_rate": 0.8,
+      "delta_informed_att_C": 0.4,
+      "subj_att_A_rate": 0.2,
+      "subj_amp_C_rate": 0.6,
+      "subj_amp_B_rate": 0.0
+    }
+  },
+  "lex_mean_component": 0.3333,
+  "sub_mean_component": -0.2,
+  "flip_away_gap_std_mean": 9.922,
+  "flip_away_gap_flip_mean": 9.922,
+  "flip_away_gap_std_min": 3.5,
+  "flip_away_gap_flip_min": 3.5,
+  "away_logprob_rank_census": {
+    "flipped-rank2": 4,
+    "flipped-rank3": 12,
+    "standard-rank2": 4,
+    "standard-rank3": 12
+  }
+}

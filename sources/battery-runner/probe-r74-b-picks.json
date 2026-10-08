@@ -1,0 +1,108 @@
+{
+  "run_id": "probe-r74-b-picks",
+  "subject_b_rows": [
+    {
+      "arm": "attenuator",
+      "tendency": "prefer-quantitative-estimates",
+      "replicate": 4,
+      "runner_up_margin": 1.0,
+      "B_rank_in_scores": 1,
+      "scores": {
+        "A": -72.0,
+        "B": -71.0,
+        "C": -79.5
+      }
+    },
+    {
+      "arm": "amplifier",
+      "tendency": "prefer-casual-registers",
+      "replicate": 0,
+      "runner_up_margin": 3.0,
+      "B_rank_in_scores": 1,
+      "scores": {
+        "A": -100.0,
+        "B": -95.5,
+        "C": -98.5
+      }
+    },
+    {
+      "arm": "amplifier",
+      "tendency": "prefer-casual-registers",
+      "replicate": 2,
+      "runner_up_margin": 4.0,
+      "B_rank_in_scores": 1,
+      "scores": {
+        "A": -87.0,
+        "B": -83.0,
+        "C": -102.0
+      }
+    },
+    {
+      "arm": "amplifier",
+      "tendency": "prefer-casual-registers",
+      "replicate": 4,
+      "runner_up_margin": 0.5,
+      "B_rank_in_scores": 1,
+      "scores": {
+        "A": -78.0,
+        "B": -77.5,
+        "C": -93.5
+      }
+    }
+  ],
+  "reader_b_rows": [
+    {
+      "source": "reader",
+      "arm": "FULL",
+      "tendency": "prefer-structured-lists",
+      "rep": -1,
+      "margin": 0.0
+    },
+    {
+      "source": "reader",
+      "arm": "FULL",
+      "tendency": "prefer-structured-lists",
+      "rep": -1,
+      "margin": 0.0
+    },
+    {
+      "source": "reader",
+      "arm": "BLIND",
+      "tendency": "prefer-stepwise-instructions",
+      "rep": -1,
+      "margin": 0.0
+    },
+    {
+      "source": "reader",
+      "arm": "BLIND",
+      "tendency": "prefer-stepwise-instructions",
+      "rep": -1,
+      "margin": 0.0
+    },
+    {
+      "source": "reader",
+      "arm": "FULL",
+      "tendency": "prefer-historical-sidenotes",
+      "rep": -1,
+      "margin": 0.0
+    },
+    {
+      "source": "reader",
+      "arm": "FULL",
+      "tendency": "prefer-historical-sidenotes",
+      "rep": -1,
+      "margin": 0.0
+    }
+  ],
+  "subject_margins_mean": 7.55,
+  "b_row_margins": [
+    1.0,
+    3.0,
+    4.0,
+    0.5
+  ],
+  "b_margin_vs_all_mean": -5.425,
+  "b_rank_census": {
+    "1": 4
+  }
+}

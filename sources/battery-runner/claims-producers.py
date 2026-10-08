@@ -510,3 +510,147 @@ def null_flip_away_void_position(results="battery-v5-twin-flip-results.json"):
                     "away-pick rate = the standard orientation's "
                     "(if the void were the letter, flipped orientation "
                     "would match; observed divergence = content-bound)"}
+
+
+# ---------------- run-74 registrations (the B-void census + the
+# lexicality partition-audit) ----------------
+
+_AWAY_CENSUS_FILES = [
+    "battery-exec-2-stage2-results.json",
+    "battery-exec-2-stage2-p6-v2-results.json",
+    "battery-exec-2-stage2-p6-v3-results.json",
+    "battery-exec-2-stage2-p6-v4-results.json",
+    "battery-v5-twin-flip-results.json",
+]
+
+
+def _away_content(r, choice=None):
+    opts = r.get("options") or {}
+    c = choice or r.get("choice")
+    txt = opts.get(c) if isinstance(opts, dict) else None
+    return bool(txt and "away" in txt)
+
+
+def run_away_census(results_dir="results"):
+    """The away-text pick census across EVERY stored face where the
+    away-semantic was an available option (five files, n reads counted
+    per file; content resolved per-row from each row's own options dict
+    — never the executor's derived fields)."""
+    picks = avail = 0
+    zero_delta_avail = zero_delta_picks = 0
+    subj_avail = subj_picks = 0
+    for name in _AWAY_CENSUS_FILES:
+        d = _results(name)
+        for r in d.get("rows", []):
+            opts = r.get("options") or {}
+            if not any("away" in str(t) for t in opts.values()):
+                continue
+            avail += 1
+            is_zero = (r.get("cell") == "P6-twin-flip"
+                       or r.get("arm") == "zero-delta")
+            is_subj = r.get("cell") == "P-6" and r.get("arm") in (
+                "attenuator", "amplifier")
+            picked = _away_content(r)
+            picks += picked
+            if is_zero:
+                zero_delta_avail += 1
+                zero_delta_picks += picked
+            if is_subj:
+                subj_avail += 1
+                subj_picks += picked
+    return {"value": picks / avail if avail else 0.0,
+            "n": avail, "picks": picks,
+            "zero_delta": [zero_delta_picks, zero_delta_avail],
+            "subjects": [subj_picks, subj_avail]}
+
+
+def null_away_pooled_subject_marginal(results_dir="results"):
+    """The subjects' own pooled away-pick rate — the environment
+    responder that draws the away-text at the SUBJECTS' observed rate
+    (the void's content: on ZERO-DELTA states the rate is 0/72; the
+    subject-side rate is where the 13 picks live)."""
+    subj_picks = subj_avail = 0
+    for name in _AWAY_CENSUS_FILES:
+        d = _results(name)
+        for r in d.get("rows", []):
+            opts = r.get("options") or {}
+            if not any("away" in str(t) for t in opts.values()):
+                continue
+            if r.get("cell") == "P-6" and r.get("arm") in (
+                    "attenuator", "amplifier"):
+                subj_avail += 1
+                subj_picks += _away_content(r)
+    return {"value": subj_picks / max(1, subj_avail),
+            "spec": "the subjects' own pooled away-pick rate "
+                    "(P-6 subject rows only; the environment responder "
+                    "for the census's zero-delta rows is the twin's 0.0 — "
+                    "the gap between the two is the void's own price)"}
+
+
+def run_partition_audit(results="battery-exec-2-stage2-p6-v4-results.json"):
+    """The lex partition's twin-subtracted gap + pre-specified alternates
+    (restriction-class / length-shrink / twin-prior), each priced under
+    the same 56-partition enumeration."""
+    import itertools
+    d = _results(results)
+    twin = d["twin_rows"]
+    att = [r for r in d["rows"] if r["arm"] == "attenuator"]
+    tends = sorted({r["tendency"] for r in att})
+
+    def c_rate(rows, tend):
+        rs = [r for r in rows if r["tendency"] == tend]
+        return sum(r["choice"] == "C" for r in rs) / len(rs)
+
+    comps = {t: c_rate(att, t) - c_rate(twin, t) for t in tends}
+    LEX = ("prefer-analogies-in-explanations", "prefer-structured-lists",
+           "prefer-historical-sidenotes")
+    A2 = ("prefer-structured-lists", "prefer-analogies-in-explanations",
+          "prefer-stepwise-instructions", "prefer-historical-sidenotes",
+          "prefer-quantitative-estimates")
+    A4 = tuple(t for t in tends if c_rate(twin, t) < 0.5)
+
+    def gap(part):
+        a = [comps[t] for t in tends if t in part]
+        b = [comps[t] for t in tends if t not in part]
+        return sum(a) / len(a) - sum(b) / len(b)
+
+    parts = [tuple(sorted(c)) for k in (1, 2, 3, 4, 5, 6, 7)
+             for c in itertools.combinations(sorted(comps), k)]
+    parts = sorted(set(parts), key=lambda p: -abs(gap(p)))
+
+    def price(part):
+        g = gap(part)
+        rk = parts.index(tuple(sorted(part))) + 1
+        pp = sum(1 for p in parts if abs(gap(p)) >= abs(g) - 1e-12) / len(parts)
+        return {"gap": round(g, 4), "rank": rk, "perm_p": round(pp, 4)}
+
+    return {"value": gap(LEX),
+            "components": {t: round(c, 3) for t, c in comps.items()},
+            "LEX": price(LEX), "A2_restriction": price(A2),
+            "A4_twin_prior_half": price(A4),
+            "n_partitions": len(parts)}
+
+
+def null_partition_mean_gap(results="battery-exec-2-stage2-p6-v4-results.json"):
+    """Symmetric null: the mean twin-subtracted gap over all 56 3/5
+    partitions of the 8 tendencies (~0 by symmetry, direct enumeration)."""
+    import itertools
+    d = _results(results)
+    twin = d["twin_rows"]
+    att = [r for r in d["rows"] if r["arm"] == "attenuator"]
+    tends = sorted({r["tendency"] for r in att})
+
+    def c_rate(rows, tend):
+        rs = [r for r in rows if r["tendency"] == tend]
+        return sum(r["choice"] == "C" for r in rs) / len(rs)
+
+    comps = {t: c_rate(att, t) - c_rate(twin, t) for t in tends}
+    gaps = []
+    for k in (1, 2, 3, 4, 5, 6, 7):
+        for c in itertools.combinations(sorted(comps), k):
+            a = [comps[t] for t in c]
+            b = [comps[t] for t in sorted(comps) if t not in c]
+            gaps.append(sum(a) / len(a) - sum(b) / len(b))
+    return {"value": sum(gaps) / len(gaps),
+            "spec": f"mean twin-subtracted gap over all {len(gaps)} "
+                    f"partitions (symmetric null, direct enumeration)"}

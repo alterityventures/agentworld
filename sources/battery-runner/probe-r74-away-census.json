@@ -1,0 +1,28 @@
+{
+  "run_id": "probe-r74-away-census",
+  "avail_reads": 288,
+  "away_picks": 13,
+  "rate": 0.0451,
+  "per_file_cell": {
+    "results/battery-exec-2-stage2-p6-v2-results.json:P-6": {
+      "n": 80,
+      "picks": 4
+    },
+    "results/battery-exec-2-stage2-p6-v3-results.json:P-6": {
+      "n": 80,
+      "picks": 4
+    },
+    "results/battery-exec-2-stage2-p6-v4-results.json:P-6": {
+      "n": 80,
+      "picks": 4
+    },
+    "results/battery-exec-2-stage2-results.json:P-6": {
+      "n": 16,
+      "picks": 1
+    },
+    "results/battery-v5-twin-flip-results.json:P6-twin-flip": {
+      "n": 32,
+      "picks": 0
+    }
+  }
+}
