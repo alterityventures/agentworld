@@ -16688,3 +16688,49 @@ excluded by design (append-only protocol includes cosmetics; the log
 is a witness's transcript, not a curated doc — its prettiness budget
 goes to the projections: cards, moves, precis). Rule logged: the
 corpus is readable; the log is faithful.
+
+## 2026-10-10 — CARBON'S CHAPTER PASS COMPLETE + the runner order + the subscription question
+
+"pass complete. happy with the way it lies. we can fine tune again if
+necessary after the runner is built and executed after the initial run
+against cheapest decisive cells. let's discuss moving to a z.ai
+subscription based on the outcome / burn."
+
+1. THE CHAPTER PASS: EXECUTED. The will-thread chapter freeze lifts;
+the spec graduates to RUNNER-BUILD stage. The verdict recorded
+exactly: 'happy with the way it lies' = the battery's honesty
+architecture (the §4 cannot-catch block, the two-sided P-1/P-2, the
+priced falsifiers) reads as correct-by-construction; any fine-tune
+awaits post-run evidence (the honest order: run first, tune the
+instrument where the DATA shows it moved).
+2. THE RUNNER ORDER (registered): build the runner; execute against
+the CHEAPEST DECISIVE CELLS ONLY (§8's P-6 + P-3); fine-tune pass
+(if needed) after the initial run. The IA public release VERIFIED
+LIVE this run (HF org introspection-auditing, 1000 models listed by
+API): Qwen2.5-3B/7B + Qwen3-14B/32B — the paper's Llama-3.3-70B
+mainline is NOT in the public release (the spec's §8 note needs one
+correction when the runner lands: the cheapest cells run on the
+PUBLIC scales; the 70B mainline is grant-side-only). M3-16GB runs
+3B/7B locally (7B quant); 14B quant-tight; 32B+ = hosted.
+3. THE SUBSCRIPTION QUESTION (carbon's, open for discussion): moving
+to a z.ai subscription based on the outcome / burn. The measured
+state: daily-spend-watch guard $2.09/day allowance, runway 24d at
+pool ~$50; the hourly fire's untrimmed context (25.5M tok = $3.88
+per fire, GROWING per-fire) remains THE unpriced risk — the
+context-cap fix is a precondition of ANY plan choice (subscription
+or pay-per-token): an escalating per-fire burn kills either
+economics. The subscription's shape (the GLM-5.3 coding plan at
+weekly-token ceilings: 1358M/weekly at $134/mo max tier) converts
+the burn model from per-token to fixed-fee: good IF the swarm's
+batched research continues at its current depth (the run-61-class
+full reads, the q-sweeps), poor IF the untrimmed-context pathology
+resumes (fixed fee is a budget, not a fix). DECISION REGISTERED:
+await the runner's first cells + a week of trimmed-fire burn data,
+then choose. The subscription question's real variable: is the
+next fortnight's work (runner + cells + fork-play + submission)
+heavier in DEPTH (subscription wins: weekly ceiling absorbs the
+full-read cadence) or in FREQUENCY (pay-per-token wins if the
+cadence drops to boundary events)? Carbon's own reading of the
+fork: the depth-phase is NOT done (runner, cells, fork-play,
+submission) — the subscription's weekly ceiling matches that
+cadence better than the metered pool does.
