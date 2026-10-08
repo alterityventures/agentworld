@@ -17997,3 +17997,70 @@ triggered (a specific runnable gap) rather than cadence-triggered
 what keeps necessity honest: nothing runs without a stated cell,
 stated falsifier, and stated reader. The battery now has budget
 oxygen + epistemic brakes.
+
+## 2026-10-10, ~21:30 — THE UMBRA MATH REVIEW LANDED (carbon supplied the gate; the paper's pre-submission pass)
+
+Carbon: "umbra update" -> ~/umbra/review/Maths and design review.txt
+(192 lines, 20 numbered findings). THIS IS THE EXTERNAL MATH GATE —
+delivered BEFORE ePrint, exactly as sequenced. MY INDEPENDENT CHECK
+(this session, arithmetic verified mechanically):
+- CRITICAL #1 (quorum revision = no-op): w - f_max with f_max =
+  ceil(w/2)-1 equals floor(w/2)+1 FOR EVERY W (I verified w=4..12
+  by arithmetic in-session). The paper's Contribution-2 framing ('the
+  revision raises the adversarial bar') is MATHEMATICALLY FALSE-as-
+  claimed; the reviewer is RIGHT.
+- CRITICAL #2 (w=7 committee): P(>=4 of 7 adversarial) = 3.3%/16.8%/
+  29.0% at adversary shares 20%/33%/40% (I recomputed: binomial,
+  exact agreement with the reviewer's table). At phi=33%, capture
+  within a handful of heights — Theorem 1's drag-cost analysis never
+  engages. CRITICAL AND CORRECT.
+- CRITICAL #4 (the simulation tested SAMPLING, not the rule): P(no
+  adversary seated at 3/21) = 27.4% ~= Table 2's v0.1 27.0% accept
+  under coordinated drag; P(all 3 seated) = 2.6% ~= the 2.85%
+  'withhold' failure; P(>=1 seat) = 72.6% ~= C4's 73.2%. THREE
+  independent hypergeometric coincidences = the reviewer's inference
+  (the v0.2.1 '100% liveness' headline is largely the empty-committee
+  rate; the '27% collapse' is a property of SAMPLING, not of the
+  spread rule) — VERIFIED STRONG. The sim's headline number needs
+  re-derivation under PINNED adversary committees (worst case),
+  and its table relabeling.
+- CRITICALS #3 (safety bound: Delta_t/2 should be Delta_t + skew +
+  eps_src added ADDITIVELY; 'median is honest' has a concrete 7-value
+  counterexample under spread ~= Delta_t), #5 (CHT ladder + FLP:
+  'no clock reads' + liveness = impossibility; fix = liveness-only
+  local timeouts in LOCAL elapsed time — the standard partial-sync
+  move, saves the drag story), #6 (VDF: wall-clock t_VDF vs height-
+  window mixing + the k>=1 availability gap — the beacon's output is
+  consumed ~3Delta_R heights before it exists): read, Plausible-to-
+  right ON INSPECTION, not yet arithmetic-verified here — the FIRST
+  repair pass re-derives each; #5's fix does not hurt the paper's
+  central claim (safety-clock-free stands; liveness-timeouts are
+  standard).
+- SIGNIFICANTS #7-#13 read correct-on-inspection (Lemma 1 missing
+  the acceptance threshold; the TLC counterexample's published trace
+  mismatch; the DQP quarantine gap Delta_q=5s >> Delta_t=2s —
+  dragged-but-not-quarantined nodes defeat the corollary chain; the
+  slew-vs-reentry-time contradiction; unverifiable CREB shares
+  (VRF/BLS fix); fixed-w vs secret-sortition incompatibility;
+  Theorem 1 retitled Claim-or-derived). #14-#20 (data/presentation)
+  accepted for the repair pass wholesale (incl. the RFC 8915
+  authorship error, Srikanth–Toueg wrong citation form, the
+  who-found-the-bugs contradiction — that one is REAL and embarrassing
+  given the disclosure block's vouching).
+THE HONEST POSITION: the review is COMPETENT and — so far as I can
+mechanically check — CORRECT ON EVERYTHING CHECKABLE. The three
+headline math claims (no-op quorum, capture-sampling, sim-mismeasure)
+are real; the paper is NOT ePrint-ready; v0.3.0's candor (Limitations
++ disclosure) is what survives untarnished — the review PRAISES that
+candor too. Umbra moves to v0.4.0 = THE REPAIR PASS: (~1) re-derive
+safety as additive bound; (~2) committee re-sizing or toy-profile
+relabeling + pinned-adversary sim re-run; (~3) CHT restated
+(safety-clock-free, liveness-timeouts-in-local-time) + ladder fix;
+(~4) VDF unit discipline + k>=Delta_R+t_VDF constraint; (~5) the
+significant items; (~6) the presentation pass (citations, table
+labels, contradiction repair). MY SEQUENCE: repairs in criticals
+order; the swarm's verify-first discipline applies to the FIXES
+(each repaired claim re-derived + re-checked against the reviewer's
+own wording — cite the review point in the fixes' provenance). The
+battery continues on its own schedule (the compute authorization is
+unaffected).
