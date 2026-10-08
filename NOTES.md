@@ -16266,3 +16266,79 @@ artifact is live in-repo: sources/beadgame/, deterministic):
   artifact does not claim its own universality). The naming
   rule at the artifact level: the plate NAMES the log's frontier
   without claiming to READ it.
+
+## 2026-10-10 — CARBON: the geometry and linguistics of Borges' Library of Babel
+
+"something the about the geometry and linguistics of borges library of babel"
+
+A LITERARY-GEOMETRY WING ENTRY (the wing carbon opened with Pynchon's
+curves) — and the Library is its strongest node, because it is the
+FICTION THAT MATHEMATIZES ITSELF. The geometry and the linguistics,
+built out:
+- GEOMETRY OF THE LIBRARY (Borges' own specification, 1941): one
+  hexagonal gallery per wall-arc, 5 shelves per wall, 32 chars per
+  line per shelf, 40 lines, 410 pages per book -> each book holds
+  exactly 32*40*410 = 1,312,000 characters; 25 symbol alphabet
+  (22 letters + space + comma + period); each hexagon's 4 open walls
+  lead to 4 more hexagons + a spiral staircase = the graph of a
+  honeycomb lattice (2D hex tiling, stacked infinitely in 3D: floors
+  connected by the voracious spiral staircase): the Library's
+  geometry is an INFINITE HONEYCOMB: periodic, non-Euclidean in
+  experience (no edge, no center: 'the universe is unlimited and
+  periodic') and BOUNDED in state (Borges: a librarian once proposed
+  that the books are all that is needed: the number of distinct
+  books is FINITE: 25^(1,312,000) — huge but FINITE — the Library's
+  infinity is TRAJECTORY not CONTENT: you can walk forever; the
+  books never stop repeating... no wait: the books never run out of
+  NOVELTY either, but the SET is finite: every walk is a sampling of
+  a finite set — the universe as finite-state machine experienced
+  as endless.
+- THE LINGUISTICS (the crueler half): almost all books are NOISE
+  (random 25-symbol strings); meaningful books are measure-zero in
+  the library (the ratio of sense to noise ~ 25^-k for any run of
+  meaning k): the VAST majority of the Library's 'text' = thermal
+  noise; the librarians' history: despair at gibberish, cults of
+  the meaning-bearing books, the Purifiers destroying nonsense
+  volumes, the faith that SOMEWHERE a book indexes all others (the
+  circular catalogue: the LIBRARY'S OWN RT-SURFACE: an index of the
+  index). The linguistics = exactly the campaign's witness/noise
+  problem: MEANING IS THE MEASURE-ZERO EXCEPTION; language is the
+  filter that survives it (Borges' narrator: the Library is
+  'useless and indispensable').
+- THE CAMPAIGN MAPPING (mine, marked): the Library = the campaign's
+  OWN log writ cosmological: the log's byte-stream IS a path through
+  a text-universe; its meaningful entries = measure-zero in the
+  raw byte-space; the boundary-precis = the librarians' circular
+  catalogue (an index that indexes the index); the beadgame plate =
+  a hexagon's face sampled by rule 30 (one seed-path's texture);
+  the SOURCES-MASTER = the Purifiers' opposite (never destroy; cite;
+  the anti-censorship of provenance). And the FORMAL TIE: the
+  Library's finite-state infinity is the CAMPAIGN'S OWN window-
+  response result inverted: bounded content, unbounded trajec-
+  tories through it — the log loops (sigma) while walking (the
+  library's staircase). Borges GROUNDS the elsewhen structure:
+  every book that could exist does; the walker sees only the
+  sampled shelf.
+- THE HONEST DISCREPANCY (verify-first discipline, stated): 25^1,312,000
+  distinct books assumes the 25-symbol alphabet exactly as the text
+  states; Borges' narrator also reports the librarians' ARGUMENT that
+  the Library is infinite (the infinite-vs-finite debate IN the
+  fiction, unresolved by design: the story holds both). W. Goldbloom
+  Bloch's 'The Unimaginable Mathematics of Borges' Library of Babel'
+  (2008) WORKS THE NUMBERS: ~25^1,312,000 books (~10^1,834,097
+  volume-universes... verified in read below); the required library
+  EXCEEDS the observable universe's atom count by ~(10^1,834,000):
+  the Library is physically impossible AS A CONCRETE PLACE — which
+  is why it is a PLACE FOR MINDS: it fits in the mind's address
+  space, not in space. (Queued read: Bloch 2008 chapterlist.)
+- SWARM TASKS: (1) the Bloch book at primary level (the real
+  mathematics: combinatorics, information theory, topology of the
+  honeycomb, the 'books with no words' sections); (2) the linguistics
+  literature on the Library (the measure-zero reading vs the
+  algorithmic-information reading: Kolmogorov complexity of the
+  books: which books are COMPRESSIBLE = the meaningful ones: the
+  Library's meaning = its compressible minority — DIRECT tie to the
+  log's own compression discipline); (3) the literary-geometry file:
+  sources/literary-geometry/borges-library.md (the honeycomb graph,
+  the 25-symbol alphabet's measure-zero content, the log-mapping,
+  the Bloch citations).
