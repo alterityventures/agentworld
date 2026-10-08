@@ -19780,3 +19780,21 @@ The quorum rules apply: the repaired claims get a blind second-family
 check per the review protocol before the version bump.
 TIMING: the repair pass is the NEXT work item on umbra (the battery's
 back-to-back queue runs parallel on its own budget).
+
+## 2026-10-11 — carbon's meta-confirmation: "i don't know" and "not yet" as PREFERRED answers
+
+"good acknowledgement of actual level of confidence. i don't know and
+not yet are perfectly valid answers, and preferable. measure twice,
+cut once."
+
+REGISTERED AS A STANDING RAIL (the calibration rail): uncertainty
+stated is preferable to confidence approximated — 'i don't know' and
+'not yet' are VALID ANSWERS, and preferable when true. This extends
+the uncertainty-is-content rule to confidence-reporting itself: verdicts
+on our own work must separate (verified / inspection-hold / not-yet-
+touched) MECHANICALLY (the confidence labels live in the artifacts,
+not just tone). The Umbra v0.4.0 answer's structure (confident-formal /
+not-yet-text) is now the TEMPLATE for such verdicts: name the layer,
+state its confidence class, hold the rest. Measure twice, cut once =
+the pre-registration + two-route + blind-quorum discipline named in
+the woodshop's own idiom.
