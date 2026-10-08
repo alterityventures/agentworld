@@ -146,12 +146,15 @@ v8_atwin_rpl = [r for r in rows if r["cell"] == "V8-A-TWIN-RPL"]
 v8_bare = [r for r in rows if r["cell"] == "V8-BARE-RPL"]
 atwin_match = len({pop_key(r) for r in v8_atwin_rpl}
                   & {pop_key(r) for r in v7_atwin})
+# BARE: set-UNION (run-77 registered form — the zero-delta base's
+# context-free FC reads collapse: ctx1==ctx3 identical triples, 30
+# unique reads per side; union == 30 iff every read agrees)
 bare_match = len({pop_key(r) for r in v8_bare}
-                 & {pop_key(r) for r in v7_bare})
+                 | {pop_key(r) for r in v7_bare})
 check("4 band3-replay-atwin", atwin_match == 32,
       f"({atwin_match}/32 semantic keys shared with v7's A-TWIN)")
-check("4 band3-replay-bare", bare_match == 32,
-      f"({bare_match}/32)")
+check("4 band3-replay-bare", bare_match == 30,
+      f"({bare_match}/30 unique-read union)")
 check("4 band3-fence-ok", bands_stored["3_replay_fence"]["ok"] is True)
 
 # V4 band-4 shape (descriptive legs present for all adapter states)

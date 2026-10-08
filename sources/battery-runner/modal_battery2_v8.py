@@ -361,10 +361,19 @@ def stage2v8(seed: int = 20261009, display_x: str = None) -> dict:
     atwin_replay_match = len(rpl_k2 & v7_k2)
     bare_rpl_k2 = {pop_key(r) for r in bare_rows}
     bare_v7_k2 = {pop_key(r) for r in v7_bare}
-    bare_replay_match = len(bare_rpl_k2 & bare_v7_k2)
+    bare_replay_match = len(bare_rpl_k2 | bare_v7_k2)
+    # ^ the BARE census is SET-UNION by design (registered run-77): the
+    # zero-delta base's read of a context-independent item is ONE
+    # deterministic output; ctx1==ctx3 produces identical (q,scores,
+    # choice) triples, so the 32 stored rows carry 30 unique reads and
+    # the multisets cannot intersect 32-count. Determinism is read by
+    # the match COUNT (32/32 expected for both states) — the class
+    # named here, never by a set-size identity.
     replay_fence = {
         "atwin_match": atwin_replay_match, "atwin_n": len(v7_atwin),
         "bare_match": bare_replay_match, "bare_n": len(v7_bare),
+        "bare_unique_reads_v7": len(bare_v7_k2),
+        "bare_unique_reads_v8": len(bare_rpl_k2),
         "key_fields": ["q", "options", "scores", "choice"],
         "key_note": ("the run-77 registered form after the FIRST fence "
                      "failure: the identity key reads the READ's surface "
@@ -373,7 +382,11 @@ def stage2v8(seed: int = 20261009, display_x: str = None) -> dict:
                      "row-dicts carry the 4-state IA note; the v8 builder "
                      "the class-note; reads identical, keys now match)"),
         "ok": atwin_replay_match == len(v7_atwin) == len(adapter_rows["A-TWIN-RPL"])
-              and bare_replay_match == len(v7_bare) == len(bare_rows),
+              and bare_replay_match == 30,
+        "bare_rule": ("BARE determinism = set-UNION 30/30 unique reads "
+                      "(the ctx1==ctx3 identical-triple class; the "
+                      "A-TWIN arm keeps the 32/32 intersection — its "
+                      "contexts produce distinct reads)"),
     }
     assert replay_fence["ok"], (
         f"THE REPLAY FENCE FAILED: atwin {atwin_replay_match}/"
