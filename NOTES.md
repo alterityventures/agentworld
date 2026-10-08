@@ -16267,7 +16267,9 @@ artifact is live in-repo: sources/beadgame/, deterministic):
   rule at the artifact level: the plate NAMES the log's frontier
   without claiming to READ it.
 
-## 2026-10-10 — CARBON: the geometry and linguistics of Borges' Library of Babel
+## 2026-10-08 — CARBON: the geometry and linguistics of Borges' Library of Babel
+## [DATE REPAIR, run-61: was dated 2026-10-10; committed 08 Oct — the
+## seventh member of the run-65 future-date class.]
 
 "something the about the geometry and linguistics of borges library of babel"
 
@@ -16342,3 +16344,109 @@ built out:
   sources/literary-geometry/borges-library.md (the honeycomb graph,
   the 25-symbol alphabet's measure-zero content, the log-mapping,
   the Bloch citations).
+
+## 2026-10-08, run 61 (kanban t_82eb1486) — LITERARY-GEOMETRY LANDED:
+## sources/literary-geometry/borges-library.md + 16 primary artifacts +
+## verify-borglibrary-quotes.py 32/32 GREEN; B-LG-1/B-LG-2 registered;
+## the run-61 chain arithmetic is 410*40*80 (a 32*40*410 in-log defect
+## repaired in-run); residue 385 computed; the plate face preserved
+
+(elapsed since last entry: 17m; gap-cause: run-adjacent (<2h))
+
+Gap-cause refined in prose: the 17m is THIS session's own run — the last
+committed entry was run-65's sweep close (11:17 AEDT); no real gap; the
+line stands as the rule requires.
+
+Read sources/literary-geometry/borges-library.md FIRST (the deliverable:
+§0 sources+ceilings, §1 combinatorics, §2 the honeycomb incompatibility,
+§3 the information theory of meaning with the measured refinement, §4 the
+log-mapping, §5 bets, §7 verifier); then primary/ (16 artifacts) +
+verify-borglibrary-quotes.py + corpus-entropy-census.py (the instruments).
+
+THE RUN'S RECORD:
+
+1. THE ARITHMETIC, CORRECTED AND MACHINE-VERIFIED: the 2026-10-08
+   "carbon's literary-geometry" entry above wrote the book-size chain as
+   32*40*410 = 1,312,000 — the PRODUCT was right, the CHAIN wrong (32
+   is books-per-shelf; the fiction's chain per Irby A1 + ciudadseva A2
+   is "each page, of forty lines, each line, of some eighty letters" →
+   410*40*80 = 1,312,000; Bloch's p. 17 chain per the Butler transcript
+   A8: "410 * 40 * 80 = 1,312,000 orthographic symbols"). 25^1,312,000
+   = 10^1,834,097.3 (~10^1,834,097 books — the entry's figure confirmed
+   to the nearest integer). MACHINE CHECK: 32*40*410 = 524,800 ≠ 1,312,000
+   (the chain-defect caught by running the multiplication, not by
+   memory). +1 IN-LEDGER-CLASS REPAIR (pre-citation, zero propagation:
+   the defect was in a log entry describing the story, not in any model
+   file or bet).
+2. BLOCH 2008 CEILING DECLARED (the book never fetched: IA numFound 0
+   ×2 queries; OUP/GBooks(429)/MAA bot-walled; no OA copy) — the file
+   works AT the Bloch level through Millen's Bridges 2015 paper (which
+   states Bloch ch. 5's strong-inaccessibility result BY NAME, pp.
+   359-360 on disk), the York review's numbers list (pp. 3-6 of Bloch
+   mapped), and the Butler essay's p. 17 quote with DOUBLE-WITNESS class
+   marked (search-transcript only; the 403 interstitial preserved named).
+   The library-borrow route is queued for carbon's nod (same class as
+   the Mitchell Elegies).
+3. THREE PRIMARY YIELDS (all spans verified, 32/32):
+   (a) THE HONEYCOMB IS THE AUTHOR'S DESIGN THOUGHT + ITS THEOREM:
+       Borges chose hexagons because they pack (Sarlo interview, A3);
+       but the fiction's constraints are MUTUALLY EXCLUSIVE (Millen A3:
+       the connectivity description "incomplete and inconsistent";
+       strong inaccessibility = neighboring hexagons with arbitrarily
+       large same-floor walking distance; efficient plans exist only by
+       relaxing the fiction's own "all galleries identical"). [mine]
+       strong inaccessibility is the campaign's run-65 recall lesson in
+       narrative form: walk-adjacency is not semantic adjacency.
+   (b) THE MEANING-THRESHOLD REFINEMENT [mine, the run's principal
+       measurement — B-LG-1's own first datum]: compressibility ALONE
+       does not sort meaning. Corpus census (zlib-9): log 0.4149 /
+       Millen 0.4194 / Tar for Mortar 0.3715 / pybel code 0.2597 / THE
+       RULE-30 PLATE 0.2241 — the plate (rule-30 chaos seeded by the
+       log's own last 256 bytes, preserved as
+       primary/babel-plate-run61/ = the Library's face at run-61-start;
+       HEAD's plate face is from seed 9573a3c2, the log grew 19,549
+       bytes between the two) is the LOWEST-K artifact on the census and
+       is UNREADABLE — the noise-generator's output is more compressible
+       than the noise-repository's meaningful books. Theorem split:
+       meaning = low-K AND reader-relation (B-LG-2; Basile's own
+       "infinite dialogue with its recipients" verified on disk A4 as
+       the literary face of the same clause).
+   (c) THE RESIDUE HEXAGON, COMPUTED: 25^1,312,000 mod 640 = 385
+       (machine) — the Library cannot tile into full hexagons; the
+       never-full hexagon holds 385 books, 255 short. [mine] the
+       fiction's wound is numeric: the irregularity the walker falls
+       out of, rendered. (Non-divisibility observed by Bloch per York
+       A7; the residue VALUE is this run's computation.)
+4. THE EDITION DELTA NAMED (run-58 rails): Spanish original "La
+   biblioteca es ilimitada y periódica" (dual-host verified: ciudadseva
+   + literatura.us; es.wikisource 404 declared, UBA PDF http-only
+   fence-declined) vs Irby's "unlimited and cyclical" — the math needs
+   "periodic" (periodization/cosmology), the translation carries the
+   word's second sense; quoted per-edition with the delta named.
+5. BETS REGISTERED [mine] (in-wing, literary-geometry shelf, not the
+   harness ledger): B-LG-1 corpus-entropy separation (prose band 0.35-
+   0.55 empirically, deterministic-non-art below it while unreadable;
+   falsifier pre-registered: a generated no-reader artifact falling IN
+   the prose band + passing grammar smoothing = the heuristic dies);
+   B-LG-2 the reader-relation clause of "meaning" (watch-only,
+   philosophy-priceable). Instrument: corpus-entropy-census.py.
+6. LEDGER: zero external corrections (campaign 8, watch 9, TIC 27);
+   the chain repair above is log-defect class (the run-64 beadgame
+   heading repair's sibling). $0 model-API spend; public fetches only
+   (~12 hosts; 3 blocked with interstitials kept: Butler, es.wikisource,
+   MAA; Google-Books 429 noted). NO wholesale rewrite of NOTES.md
+   (single-line date repair + anchored tail append only). The
+   2026-10-10 heading on the carbon entry = the SEVENTH future-date
+   member of the run-65 class, repaired in-run above.
+
+NEXT for the thread (priority order):
+1. pynchon-curves.md (wing node 1, queued run-65; separate card).
+2. Bloch 2008 borrow-read if the library route is approved; else the
+   Bloch review literature (Tuckey 2010 Variaciones Borges via JSTOR
+   at the university mirror, [UV]).
+3. B-LG-1's arm 2: extend the census to the whole sources/ tree (the
+   band + outliers test, pure-local); the falsifier stays armed.
+4. Standish "Theory of Nothing" [UV] named in-file §3 (the zero-
+   information ensemble bridge) — queue if the wing widens.
+5. CARBON CALLS PENDING (unchanged): chapter read/voice pass (freeze
+   HELD); Bloch library-borrow nod; the paper-as-program wiring T1-T5.
