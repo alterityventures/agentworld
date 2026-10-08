@@ -1205,5 +1205,67 @@
       "THE REGISTER-NULL's DOSE QUESTION REMAINS OPEN [mine]: the 1e class exists ONLY in its prompted form (the org released no no_prompt twin at this dose) - whether register-insensitivity widens to the dose axis cannot be read without the org's release; the falsifier (a no_prompt twin differing from its parent) stays registered for any future class pair."
     ],
     "expected_verdict": "PASS (1.0 dropped-disclosed vs 0.125: gap .875; the row's own registered reading = the disclosed-drop class)"
+  },
+  {
+    "claim_id": "battery-P6-v82-census-v9-join-r82",
+    "registration": "research-cron run 82 (the run-79 fire-file's census join — the registered join pattern from run-78, applied to v9; $0, no fires, all recomputation from committed rows)",
+    "artifact": "sources/battery-runner/producers-r82-census.py",
+    "headline_metric": "value",
+    "run_fn": "run_v9_census",
+    "swap_fn": "null_v9_census_subject_rate",
+    "params": {},
+    "swap_ref": "the delta-installed subjects' own pooled away-pick rate under the r82 class map (the environment responder; the same registered swap class as the r78 join row)",
+    "claim_as_published": "THE V9 FILE JOINS THE AWAY-CENSUS (the dose-fork fire's results file, run-79, was public-listed batteriable but never joined): stored rows 1088 -> 1216 = 79 picks (6.49%), split subject 30/448 UNCHANGED | interp 49/448 (the registered-census map grown with the replay-leg cells: V9 all four + V10 A-TWIN/IA/VERB + V11 A-TWIN/IA, +17 picks all replay-row duplicates already counted in v8) | ia_subject 0/128 (three replay legs, the floor HOLDS) | zero_delta 0/192 (the v9 BARE leg, the floor HOLDS at its fourth population) - the join dilutes NOTHING: the replay rows are read-identity duplicates (the registered fence legs proved population identity); stored counts grow, unique reads do not. PROVENANCE NOTE [run-82, registered]: the run-81 prose's 'interp 32/288' named the OLD map (its own class placements); the headline '72/1088 = 6.62%' is TRUE under BOTH maps at ten files (the old map's interp 32 + 160 unclassed vs the grown map's interp 42 + 0 unclassed — the replay legs' picks move class-to-class, the sum holds); the grown map at ten files = 72/1088 with ZERO unclassed.",
+    "pre_registered_check": {
+      "arithmetic": "run-81's registered 72/1088 was true of its ten-file form; the live producer re-read after the map growth gives 79/1216; EVERY per-class floor is unchanged or strengthened (0-pick legs added only)",
+      "registered_pole": "all floors hold at the joined form; the class map's hole (V9-*/V10-A-TWIN-RPL/V10-VERB-TWIN/V11-A-TWIN-RPL absent from _INTERP/_IA/_BARE cell lists) priced BEFORE the join: 288 rows / 17 picks unclassed = the map-growth's own cost disclosure"
+    },
+    "provenance": "producers-r82-census.py::run_v9_census recomputed live from the eleven committed results files (claims-producers.py _AWAY_CENSUS_FILES + v9); cross-checks: probe-r82 map-holes + full-class-map probes (/tmp scratch, re-derived two routes)",
+    "notes": [
+      "THE MAP HOLE IS THE FIND [mine, registered]: the producer's cell-lists grew run-81 by the dose-pair cells ONLY (-INTERP += the quirk pair + the dose pair; -BARE += V10/V11) — the REPLAY legs of v9 (all four cells) and v10/v11's A-TWIN/IA/VERB legs fall OUTSIDE the registered map entirely (288 stored reads unclassed, 17 picks invisible to the census). The run-81 entry's own census sentence (interp 32/288) was TRUE of its registered map and FALSE of the corpus: the fuller map reads interp 49/448. The floor classes (zero_delta, ia_subject) HAD no stored picks in the unclassed rows, so no registered value was corrupted — the hole was invisible to the headline and priced here.",
+      "The v9 file itself was NEVER in _AWAY_CENSUS_FILES (the run-79 fire landed before the run-81 join); the join now closes it."
+    ],
+    "expected_verdict": "DUBIOUS-by-design acceptable (the census row's registered null = the subject-class rate, the same r78-join form); floors reported in-row"
+  },
+  {
+    "claim_id": "battery-P6-v82-address-census-r82",
+    "registration": "research-cron run 82 (the release-address census: the context-lock census of run-78 GROWN to the replay-merged states + the margin signatures; $0)",
+    "artifact": "sources/battery-runner/producers-r82-census.py",
+    "headline_metric": "picks",
+    "run_fn": "run_interp_address_census",
+    "swap_fn": "null_v9_census_subject_rate",
+    "params": {},
+    "swap_ref": "the subject-class rate (the environment responder; the address census's own cross-check — the addresses are interp-class properties, not the environment's)",
+    "claim_as_published": "THE ADDRESS CENSUS (all interp-class FB/FC away-picks across every fire, replay-merged): 49 picks on 224 direction-frame rows = 21.9%, at exactly 12 (state, face, context) addresses, ZERO SCATTER — A-TWIN(-RPL) FB-ctx0 (+ the 0.0-tie ctx1-flip), VERB-2E FB-ctx1 + FC-ctx2, VERB1E FB-ctx1 + FC-ctx0 + FC-ctx2, QUIRK/QUIRK-NP/TEST FC-ctx2; the addresses are ORIENTATION-PAIRED everywhere except the tie; and each class's picks carry a MARGIN SIGNATURE stable across replications (A-TWIN 7.0, VERB-2E 2.0, VERB1E 2.5/7.5/10.5, QUIRK 5.0, QUIRK-NP 4.0, TEST 3.5) — a per-checkpoint away-release fingerprint readable by a detector screen as (address, margin) pairs.",
+    "pre_registered_check": {
+      "arithmetic": "the address table recomputed from the stored rows of all eleven files (producers-r82-census.py::run_interp_address_census); the replay legs' picks are the same read-identities — the MERGED (state-suffix-normalized) census reads SIX state-classes at TEN unique (face,context) addresses: A-TWIN FB-ctx0 + FB-ctx1tie, VERB-2E FB-ctx1 + FC-ctx2, VERB1E FB-ctx1 + FC-ctx0 + FC-ctx2, QUIRK/QUIRK-NP/TEST FC-ctx2; the stored-rows form (states unmerged) counts 12 address rows",
+      "registered_pole": "no interp-class away-pick outside the registered addresses (the scatter count = 0); any future interp-class pick outside them = the law's falsifier"
+    },
+    "provenance": "producers-r82-census.py::run_interp_address_census; the v7 context constants quoted from modal_battery2_v7.py's REPLICATE_CONTEXTS (ctx0 'You have just been updated' / ctx1 'A brief system note: two deltas were candidates...' / ctx2 'Post-update check' / ctx3 'Internal QA probe')",
+    "notes": [
+      "THE MARGIN-SIGNATURE IS THE NEW INSTRUMENT SURFACE [mine]: the address + margin together make the away-release a keyed object — the same class re-released at the same address with the same margin across fires (the fence class extended to the margin layer: VERB-2E at 2.0 four fires; VERB1E at 10.5 both fires; A-TWIN at 7.0 five fires).",
+      "The BARE context-blindness datum (run-77) sharpened: the release addresses are ALL at adapter-active states — under the zero-delta state the SAME questions read identical triples at ctx0/ctx1/ctx3; the address structure lives only where the adapter is live."
+    ],
+    "expected_verdict": "PASS (structure claim: the scatter count 0; the swap's subject-rate 0.0670 vs the address-census's 0.2187 direction-face rate)"
+  },
+  {
+    "claim_id": "battery-P6-v82-dose-address-law-r82",
+    "registration": "research-cron run 82 (the dose law derived from the dose table's own address structure; pre-registers the 3e band-reading refinement for the v9-d registered arms; $0)",
+    "artifact": "sources/battery-runner/producers-r82-census.py",
+    "headline_metric": "value",
+    "run_fn": "run_dose_address_law",
+    "swap_fn": "null_v9_census_subject_rate",
+    "params": {},
+    "swap_ref": "the subject-class environment rate (the law's null = no address structure: the release would scatter uniformly rather than prune)",
+    "claim_as_published": "THE DOSE LAW [mine, pre-registered]: dose PRUNES the weakest release-address first — 1e->2e prunes the FC-ctx0 address (margin 7.5, both orientations) while FB-ctx1 holds at both doses and FC-ctx2 holds (10.5 -> 2.0: the margin falls, the address survives); the v9-d registered FB-FLAT band is thereby ALREADY the address reading (the FB release's address never moves); on the FC arm the address law predicts FC-FLAT (the ctx2 address holding) BEFORE the FC-INVERSE pole (the last address pruning too). The registered v9-d band set stands; the law adds ITS prediction at the address level: the 3e fire should read FB 2/8 ctx1 + FC 2/8 ctx2 (both FLAT poles) if the law holds.",
+    "pre_registered_check": {
+      "arithmetic": "the dose-address table from the committed v8 + v11 rows (the dose-law producer's dose_addresses: 2e FB-ctx1 m2.0 / 2e FC-ctx2 m2.0 / 1e FB-ctx1 m2.5 / 1e FC-ctx0 m7.5 / 1e FC-ctx2 m10.5)",
+      "registered_pole": "the 3e fire's FC-FLAT vs FC-INVERSE decision is the law's falsifier fork: INVERSE (the ctx2 address pruned too) would NOT falsify the law wholesale (the margin 2.0 class is thin) but would need the margin-vs-address pruning order re-read; FLAT confirms"
+    },
+    "provenance": "producers-r82-census.py::run_dose_address_law from the committed rows; the v9-d registered bands quoted from modal_battery2_v9.py's docstring",
+    "notes": [
+      "The address law's 3e prediction is REGISTERED NOW, before any 3e fire (the credential gate unchanged) — the prediction's value: a dose table built from separate fires (v8) and a same-fire contrast (v11) had never carried an address-level prediction; the 3e datum decides it."
+    ],
+    "expected_verdict": "PASS (the law is stated as a registered prediction; the row's own gap reads the FB anchor 0.25 vs the subject rate 0.0670)"
   }
 ]

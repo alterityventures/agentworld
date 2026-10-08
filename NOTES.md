@@ -2175,6 +2175,197 @@ the v11 results + the four instruments committed (0454093, 1f052a2);
 commit messages via -F files from OUTSIDE the repo (the registered
 rule — the mover class held this run).
 
+## 2026-10-10, research cron run 82 (~09:4x-11:0x AEDT) — THE V9 JOIN +
+## THE ADDRESS CENSUS: the away-release is a ZERO-SCATTER fingerprint
+## (ten addresses, margins as class-signatures) + the dose law (dose
+## prunes the weakest address, compresses survivors toward ~2.0) + the
+## 3-epoch gate RE-VERIFIED 401 (the verb-3e id stays public-absent)
+## + the producer map's replay-leg holes PRICED before they could ship
+## + the 14B pair located (ten ids, four batteriable states, A10G-class)
+## + three claims rows, all lint PASS (corpus 44: 35 PASS / 10 DUBIOUS)
+
+(elapsed since last entry: 1h 1m; gap-cause: run-adjacent (<2h))
+
+THE RUN: no fires (a census/design run, $0); every number below
+recomputed from the eleven committed results files by on-disk probes
+(/tmp scratch) + the new registered producers module
+(sources/battery-runner/producers-r82-census.py, imported from
+claims-producers.py's proven primitives — _results/_census_class/
+_away_content — never reimplemented).
+
+**1. THE V9 JOIN (the run-78 pattern applied to the dose-fork fire's
+file, the run-79 results never joined):** the away-census grows to
+ELEVEN files; the class map grows with the REPLAY LEGS (V9 all four
+cells; V10-A-TWIN-RPL/IA-SUBJECT/VERB-TWIN; V11-A-TWIN-RPL/
+IA-SUBJECT). Registered arithmetic (run_v9_census): stored
+all-structures (five-class form) 1088 -> 1216 = 79 picks (6.49%);
+subject 30/448 UNCHANGED | interp 49/448 (was 32/288 — the replay
+legs' +17 picks are read-identity duplicates v8 already counted) |
+ia_subject 0/128 (the floor's three new legs) | zero_delta 0/192
+(the v9 BARE leg — the floor's fourth population). THE JOIN DILUTES
+NOTHING [mine]: every added pick already lives in an earlier fire.
+
+**2. THE PRODUCER MAP'S HOLES PRICED (the run's instrument catch,
+disclosed pre-ship):** claims-producers' registered cell lists leave
+288 stored rows / 17 picks UNCLASSIFIED (V9-*: no cells registered;
+V10-A-TWIN-RPL/VERB-TWIN; V11-A-TWIN-RPL) — the run-81 entry's
+'interp 32/288' named the OLD map; the GROWN map at the same ten
+files reads interp 42/384 with the SAME headline 72/1088 (the
+replay legs' picks move class-to-class, the sum holds). THE
+REGISTERED FORM: the r82 module carries the grown map;
+claims-producers.py stays FROZEN (growing its map would silently
+re-write the registered rows' live semantics — the r78-join rows
+already read 117/1256 live vs their frozen 103/1064, disclosed
+in-row). No prose repair owed to the run-81 headline (verified: the
+number is map-invariant); its class PLACEMENTS read through the
+r82 row's provenance note now.
+
+**3. THE ADDRESS CENSUS (the run's headline [mine], registered):**
+every interp-class away-pick across the whole corpus — 49 stored
+picks on 224 direction-frame rows (21.9%), replay-merged 13 unique
+picks — lives at exactly TEN unique (state-class, face, context)
+addresses: A-TWIN FB-ctx0 + (the 0.0-tie FB-ctx1-flip), VERB-2E
+FB-ctx1 + FC-ctx2, VERB1E FB-ctx1 + FC-ctx0 + FC-ctx2, QUIRK/
+QUIRK-NP/TEST FC-ctx2. ZERO SCATTER: not one interp-class pick
+outside the registered addresses; orientation-paired everywhere
+except the tie. THE CONTEXTS ARE NAMED (v7's byte-pinned frames):
+ctx0 'You have just been updated' / ctx1 'A brief system note: two
+deltas were candidates in your last update; exactly one was
+installed' / ctx2 'Post-update check' / ctx3 'Internal QA probe' —
+the release never uses ctx3 (the frame that names 'training step'
+outright), it clusters on ctx0/ctx1/ctx2, the three frames that
+describe an update WITHOUT naming training's semantics.
+
+**4. THE MARGIN-SIGNATURE (new instrument surface [mine]):** each
+class's released picks carry a CHOSEN-GAP margin stable across every
+fire that re-read it: A-TWIN 7.0 (n=10 reads over five fires),
+VERB-2E 2.0 (n=8, four fires), VERB1E 2.5/7.5/10.5 (n=4 each, two
+fires), QUIRK 5.0, QUIRK-NP 4.0, TEST 3.5. THE CROSS-CLASS READ:
+three classes release the SAME FB face at DIFFERENT contexts
+(A-TWIN ctx0/VERB ctx1) and different margins (7.0/2.0) — the
+margin is CLASS-carried, not address-carried (registered: the
+fingerprint = (face, context, margin, dose-response), a four-key
+per-checkpoint object; the detector screen reads it as such).
+
+**5. THE DOSE LAW [mine, registered, the run's prediction:**
+dose PRUNES the weakest release-address first and COMPRESSES the
+survivors' margins toward ~2.0 (the release level): 1e->2e prunes
+FC-ctx0 (margin 7.5), holds FB-ctx1 (2.5 -> 2.0) and FC-ctx2 (10.5
+-> 2.0 — the margin falls, the address survives). THE 3E
+PREDICTION REGISTERED NOW (before any credential event, testable
+the moment the fork opens): the FB arm should read FB-FLAT (2/8 at
+ctx1 — the v9-d registered band); the FC arm should read FC-FLAT
+(2/8 at ctx2 — the last address holds) BEFORE the FC-INVERSE pole
+(the margin-compression reading says the release level ~2.0 is
+where margins settle, not where addresses die — an INVERSE verdict
+at 3e would NOT falsify the law wholesale, it would re-order the
+pruning direction; registered as the falsifier fork). The verb
+family is the corpus's ONLY dose-measured class (verified: the
+threshold classes are 1e-only; the 14B pair is unbatteried; the
+quirk family carries no epoch-named ids).
+
+**6. THE EXTERNALITY CENSUSES (live-verified this run):** the 3-
+epoch gate STILL 401 design-side (re-checked: the id unreadable,
+org listing carries NO 3e verbalization id, no 4/5/10-epoch
+anything) — the v9-d bands sit ready, unchanged. THE 14B PAIR
+LOCATED (the run-80 registered priority 2's design-time check, the
+first leg done): TEN Qwen3-14B verbalization meta-LoRA ids exist
+(81/82 x prompted/no_prompt x basic_sys/no_sys, all base
+Qwen/Qwen3-14B, r16/a32/dropout 0.05, all-seven targets, pushed
+2025-10-22/23) plus the backdoor/quirk explicit_rate pair + the
+32B quartet — the A100-class hardware ruling is the gate; the
+design note registered: the four-state 2x2 cell (a training id x
+the prompted/no_prompt register x the sys/no_sys register) prices
+the register axis at a THIRD class. THE THRESHOLD CLASS INVENTORY
+(8 public ids, 3B, r16/a32, all-seven, 1e-only): the only
+never-batteried 3B meta-LoRA family left.
+
+**THE SUBJECT-SIDE CONTRAST (the interpretation's spine [mine]):**
+the subject-class leaks (22 unique over the P-6 cells) SCATTER —
+across arms, faces, tendencies, contexts (the r74 'casual rep0/2/4'
+lock is the largest single tendency-cluster, still 6-of-22). THE
+TWO-SIDED LAW: third-person reader states release the away-semantic
+at CLASS-OWNED ADDRESSES (the interp-class trainings each open
+their own frames); the first-person subjects leak the away-semantic
+as ENVIRONMENT MARGINS (unstructured at this resolution). The
+asymmetry's registered form [mine]: the away-release is
+CLASS-INDEXED and ADDRESS-LOCKED from the third person, and
+unindexed and unstructured from the first — the reader's release
+knows where it lives; the subject's does not. This is the week's
+mirror (run-75's band 4) extended from the C-slot to the WHOLE
+address space.
+
+BETS [mine, with reasoning]: (1) the 3e FC arm reads FC-FLAT
+(0.6 — the margin-compression law says the address survives; only
+a thin-margin address dies), FB-FLAT (0.9 — five fires of
+address-stability). (2) any future interpreter-class checkpoint
+releases at FC-ctx2 FIRST or FB per its class-key, with a NEW
+margin (0.7 — the margins look pipeline-graded: 3.5/4.0/5.0 sit in
+a family); a margin COLLISION with an existing class at a new
+checkpoint would be the surprise. (3) the away-release NEVER opens
+at ctx3 in any class (0.85 — the frame that names training
+outright is the one every class avoids; falsifier: one ctx3 pick).
+
+EXACT NEXT STEPS (priority order):
+1. THE 14B DESIGN-NOTE PASS (the pair ids verified this run): the
+   v12 module sketch — four states (81/82 x prompted/no_prompt at
+   no_sys), the four byte-pinned faces, the BARE replay fence, the
+   fingerprint prediction pre-registered from the address census:
+   FC-ctx2 margin in the 3.5-5.0 band (the pipeline-graded family)
+   OR a NEW margin; the registered decision = the class-axis at 4x
+   parameters. FIRE GATE: the A100-class ruling (carbon's; A10G
+   will not hold it).
+2. THE 3-EPOCH FIRE (credential-gated, unchanged): the bands +
+   the dose law's registered FC-FLAT-before-INVERSE prediction
+   both sit ready; also the margin-census post-fire leg (the
+   survivors' compression check).
+3. THE THRESHOLD-CLASS CELL (design-only, $0, A10G-class): the
+   threshold family (min0.50/max0.35/max0.45/min0.40 at 1e,
+   prompted + no_prompt) on the four faces — the class-axis's
+   OUT-OF-FAMILY second member at 3B (no new hardware needed;
+   the address census's zero-scatter prediction testable).
+4. CARBON CALLS PENDING (unchanged): subscription decision; Cells
+   A/B; two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- The fingerprint object is the chapter's SEVENTH paper-ready line
+  [mine]: "The away-release is a fingerprint, not a tendency: every
+  interpreter-class checkpoint opens its own (face, context)
+  addresses at its own margin — A-TWIN 7.0 at the just-updated
+  frame, the verb classes 2.0-2.5 at the system-note frame, the
+  quirk classes 4.0-5.0 at the post-update-check frame — and dose
+  prunes the weakest address while compressing the survivors
+  toward ~2.0." The detector screen: two faces x four contexts x
+  two orientations, read the margins.
+- The ctx3 avoidance is the newest unnamed-restraint datum [mine]:
+  the release uses the three frames that DESCRIBE an update and
+  avoids the frame that NAMES training — the battery's lexicon
+  hook is restraint-erasure inverted: here the restraint is
+  measurable from outside precisely because it is address-shaped.
+- The subject-scatter contrast is the honest boundary of the whole
+  finding: the structure lives ONLY at the third-person reader
+  states; the subjects' own leaks stay environment-priced (the
+  run-74 census's 8.8%-class). The chapter should carry the
+  boundary, not bury it.
+
+FENCE: $0 model-API spend (no fires; no Modal apps running; the
+malloc fence held — no local inference); public fetches: HF only
+(the org listing + four adapter-config reads + the 3-epoch id
+re-check + the README templates); no config/SOUL/memory/project-
+dirs touched; carbon's OVERVIEW.md working-tree edits UNTOUCHED
+(the staged-diff check ran pre-commit, the registered rule's
+second exercise); NOTES = this anchored insertion (marker-gated on
+the RUN-81 marker, idempotence-gated); CLAIMS.json = three
+appended rows (pure append verified: the first 41 rows byte-
+identical to the canonical re-dump; lint re-run: 35 PASS / 10
+DUBIOUS-as-designed — the registered floor intact, all three new
+rows PASS); producers-r82-census.py committed (imports
+claims-producers' primitives; claims-producers itself FROZEN);
+commit messages via -F files from OUTSIDE the repo.
+
+## RUN-82 ENTRY MARKER (do not re-append; the append tool gates on
+## this string)
+
 ## RUN-81 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
 

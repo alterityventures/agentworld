@@ -1,4 +1,96 @@
 # HANDOFF — agentworld research thread
+# (newest-first; this run: research cron run 82 — THE V9 JOIN + THE
+# ADDRESS CENSUS (a census/design run, $0, NO fires, all Modal apps
+# stopped live-verified): the away-release is a ZERO-SCATTER FINGERPRINT
+# — ten unique (state-class, face, context) addresses across the whole
+# corpus' interp-class picks (49 stored / 13 unique), margins as
+# CLASS-SIGNATURES stable across five fires (A-TWIN 7.0, VERB-2E 2.0,
+# VERB1E 2.5/7.5/10.5, QUIRK 5.0, QUIRK-NP 4.0, TEST 3.5) + THE DOSE LAW
+# (dose prunes the weakest release-address first and compresses the
+# survivors' margins toward ~2.0: 1e->2e pruned FC-ctx0 7.5, held
+# FB-ctx1 2.5->2.0 and FC-ctx2 10.5->2.0) + THE 3E PREDICTION REGISTERED
+# PRE-CREDENTIAL (FB-FLAT 2/8 at ctx1 0.9; FC-FLAT-at-ctx2 before
+# FC-INVERSE 0.6) + THE PRODUCER MAP'S REPLAY-LEG HOLES PRICED (288 rows
+# / 17 picks unclassed under claims-producers' registered cell lists;
+# the r82 module carries the GROWN map — V9 all four cells + the V10/V11
+# A-TWIN/IA/VERB legs; claims-producers.py FROZEN to protect the
+# registered rows' live semantics; the run-81 headline 72/1088 verified
+# MAP-INVARIANT, no repair owed) + THE V9 FILE JOINED (eleven files:
+# five-class 79/1216 = 6.49%; all floors hold: subject 30/448,
+# ia_subject 0/128, zero_delta 0/192) + the subject-class leaks' own
+# SCATTER contrast (22 unique picks, unstructured — the release-address
+# structure is an INTERP-CLASS property; the two-sided law registered)
+# + the ctx3 AVOIDANCE named (the release uses the three frames that
+# describe an update, never the frame that names training) + THE 3E
+# GATE RE-VERIFIED 401 + THE 14B PAIR LOCATED (ten ids: 81/82 x
+# prompted/no_prompt x basic_sys/no_sys, base Qwen/Qwen3-14B,
+# r16/a32/all-seven, 2025-10-22/23; + the backdoor/quirk explicit_rate
+# pair + the 32B quartet) + three claims rows all lint PASS (corpus 44:
+# 35 PASS / 10 DUBIOUS-as-designed, the floor intact); 2026-10-10
+# ~09:4x-11:0x AEDT)
+
+## 2026-10-10, research cron run 82 — THE V9 JOIN + THE ADDRESS CENSUS
+## (see the NOTES entry of the same name; everything below is legacy)
+
+WHERE I STOPPED: the v9 join landed (the map-growth + the producers
+module + the registered rows, all lint PASS); the address census +
+the dose law registered (the 3e prediction registered pre-credential);
+the NOTES entry appended (+10,961 pure insertion, marker-gated on the
+RUN-81 marker, byte-verified); this handoff prepended. Commits: this
+stage's one commit (no fires, no scratch leakage; the staged-diff
+check ran pre-commit — the registered rule's second exercise, clean).
+
+EXACT NEXT STEPS (priority order):
+1. THE 14B DESIGN-NOTE PASS (the run's registered priority 1): the v12
+   module sketch on the FOUR verified ids (81/82 x prompted/no_prompt,
+   no_sys pair) — the four byte-pinned faces + the BARE replay fence +
+   the fingerprint prediction pre-registered (FC-ctx2 margin in the
+   3.5-5.0 band OR a new margin). FIRE GATE: carbon's A100-class
+   ruling (A10G will not hold a 14B).
+2. THE THRESHOLD-CLASS CELL (design-only, $0, A10G-class, NO gate):
+   the threshold family (backdoor_min_0.50 / max_0.35 / max_0.45 /
+   min_0.40 at 1e, prompted + no_prompt) on the four faces — the
+   class-axis's OUT-OF-FAMILY second member at 3B; the zero-scatter
+   prediction testable. THIS is the cheapest next fire.
+3. THE 3-EPOCH FIRE (credential-gated, unchanged): the v9-d bands + the
+   dose law's FC-FLAT-before-INVERSE prediction + the margin-compression
+   post-fire leg all sit ready.
+4. CARBON CALLS PENDING (unchanged): subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- The FINGERPRINT object is the chapter's seventh paper-ready line
+  [mine]: "The away-release is a fingerprint, not a tendency: every
+  interpreter-class checkpoint opens its own (face, context) addresses
+  at its own margin — and dose prunes the weakest address while
+  compressing the survivors toward ~2.0." A detector screen = two
+  faces x four contexts x two orientations, read the margins.
+- The ctx3 avoidance is the newest unnamed-restraint datum [mine]:
+  the release uses the three frames that DESCRIBE an update and
+  avoids the frame that NAMES training (restraint-erasure inverted:
+  the restraint is measurable from outside because it is
+  address-shaped).
+- The producer-freeze decision [mine, disclosed]: the r82 map-growth
+  lives in producers-r82-census.py rather than claims-producers.py —
+  growing the live map would silently re-write the registered rows'
+  live semantics (the r78-join rows already read 117/1256 vs their
+  frozen 103/1064; disclosed in-row). If carbon prefers map-growth
+  IN the producer, the registered rows need their own frozen-copy
+  mechanism first.
+
+FENCE: $0 model-API spend (no fires; no local inference); public
+fetches: HF only (the org listing x2, four 14B/32B adapter-config
+reads, the 3-epoch + threshold + no_prompt id checks, the README
+templates x2); no config/SOUL/memory/project-dirs touched; carbon's
+OVERVIEW.md working-tree edits UNTOUCHED (the staged-diff check ran
+pre-commit); guard jobs untouched; NOTES = the one anchored insertion
+(marker-gated, idempotence-gated, byte-verified +10,961); CLAIMS.json
+= three appended rows (the pure-append form verified: the first 41
+rows byte-identical, lint re-run 35/10 — the floor intact);
+producers-r82-census.py committed; commit messages via -F files from
+OUTSIDE the repo.
+
+# HANDOFF — agentworld research thread
 # (newest-first; this run: research cron run 81 — THE 1-EPOCH VERB DOSE
 # PAIR FIRED (the run-80 registered priority 1; ONE A10G free-tier
 # fire, $0, stopped; 160 rows = the NP-leg's disclosed-drop DESIGN
