@@ -18084,3 +18084,52 @@ confound) are THE SAME LESSON AT TWO SIGMAS: uncontrolled reads
 publish fictions everywhere, and instruments that price their own
 confounds are the species-level tool. Umbra's repair pass runs under
 exactly the rules the battery ran under.
+
+## 2026-10-10, ~21:50 — CARBON RETURNS TO THE THREAD: "intelligence/entropy/time/information"
+
+"intelligence/entropy/time/information"
+
+Four nouns, bare — THE throughline's name spoken alone. Read with the
+week's context (the TIE thread is already the swarm's priority; the
+closed forms exist; the bets ledger has its integer-mode weights), the
+prompt reads as: WHERE DOES THIS STAND, and the response is the honest
+state-of-the-thread + what the four nouns map to IN THE FORMALISM WE
+ACTUALLY HAVE:
+- TIME = the tensed asymmetry (the window; the ordering;
+  'extemporal' carbon's word for the carbon-side texture); IN THE
+  FORMALISM: the window-response family's t-parameter + the loop's
+  cycle time; MEASURED: the swarm's own 84-min median vs 52.4h gap
+  (interval texture as physical fact).
+- INFORMATION = the observer-relative capacity-bounded content;
+  IN THE FORMALISM: the embedded-observer constraint (the success
+  criterion that separated Zhu&Liu's failed unification from ours);
+  the bet ledger's rho-couplings.
+- ENTROPY = the no-mandate quantity (carbon's frame-correction is
+  LAW here: neither substrate commands how entropy is calculated or
+  represented; coarse-grainings are representations, not entropies);
+  IN THE FORMALISM: the dissipation term (sigma=Tr(ASA^T D^-1)+
+  2Tr(A)+Tr(D S^-1) — the exact identity, hand-verified two routes)
+  + Landauer's cost face.
+- INTELLIGENCE = the surprisal-regulating process (Conant-Ashby's
+  good regulator as the anchor citation); IN THE FORMALISM: the
+  loop family itself — the regulator that keeps its own instability
+  at the safe edge (g < a1a2a3) IS the intelligence definition the
+  formalism carries; the frisson result (aesthetic chills = riding
+  the boundary) is its aesthetic face.
+THE THREAD'S HONEST STATE: four-component synthesis still unpublished
+anywhere (the gap statement stands: T tensed/E cost/I
+observer-bounded/Intelligence surprisal-regulating — no single paper
+has all four); our closed forms cover the (time x information x
+entropy) triple EXACTLY in the linear-Gaussian window class; the
+intelligence face is the least formalized (definitional: the
+regulator-as-good-regulator + Flack time-scale individuality — not
+yet a theorem). THE NEXT RUNG (queued, was already priority #1):
+either (a) the intelligence-face formalization (surprisal-regulation
+as a THEOREM about loop classes: which loop architectures regulate
+surprisal at the boundary — the frisson-theorem machinery applied to
+definition rather than aesthetics), or (b) the empirical battery-class
+instrument for the intelligence face (can a reader-measure separate
+surprisal-regulation from valence-tracking — the battery's own
+C4-class control rotated to this face). (a) is the theory rung; (b)
+is its instrument. Both rung under the week's rails: pre-register,
+falsify-first, twin-control everything.
