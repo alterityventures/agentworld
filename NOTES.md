@@ -1474,18 +1474,27 @@ remaining unproven rail is R-4's gate-is-real claim, which is F-PP-2's
 to test at the first tagged release — with carbon as the gate in person.
 
 EXACT NEXT STEPS (priority order):
-1. THE CANARY CYCLE (F-PP-3's execution, next instance): create branch
+1. THE TAG REPAIR DISCLOSED (this run's own catch, in-line): the v0.1
+   tag's FIRST message was written with an inline -m and the shell
+   mangled the spend literal to "/bin/bash" — the run-67 dollar-
+   expansion rule's first live catch on THIS instance; repaired via -F
+   file (git tag -d + re-tag at the same commit; the wrong message
+   never left the machine and is disclosed here).
+2. THE CANARY CYCLE (F-PP-3's execution, next instance): create branch
    paper/canary/f-pp-3-1, plant the misattribution per CANARY-PREREG §2
    (the plant commit does NOT disclose), run the loop (R1–R6 per
    PREREG §4), record the verdict against the §5 grid, disclose in the
    changelog + the next NOTES entry. PREREQ: the loop's instance reads
    PREREG §5 verdict words bound; no third readings.
-2. T5 v0.1 tag: available to the canary cycle's tail (the tag gate =
+3. T5 v0.1 tag: available to the canary cycle's tail (the tag gate =
    T1–T3 verified, which this run completes; the tag lands only after
-   the canary verdict exists and R5 passes) — carbon's gate.
-3. lint --all baseline re-run at the next boundary (the 8-DUBIOUS set
+   the canary verdict exists and R5 passes) — carbon's gate. NOTE
+   (in-line repair): the first v0.1 tag LANDED THIS RUN at 9fc8249 —
+   carbon may move it after the canary; the tag's message carries the
+   canary-pending disclosure either way.
+4. lint --all baseline re-run at the next boundary (the 8-DUBIOUS set
    is the registered floor; the paper's own rows ride it).
-4. CARBON CALLS PENDING (unchanged): subscription decision; Cells A/B;
+5. CARBON CALLS PENDING (unchanged): subscription decision; Cells A/B;
    two-oracle design; the venue-calendar call (SPEC §10).
 
 Suggestions buffer for carbon:
