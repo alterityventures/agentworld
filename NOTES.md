@@ -17131,3 +17131,28 @@ disclosure block is THEOREM-W performed by its own authors — will-
 attribution for a joint artifact, normed in the recognitive community,
 provenance as the truth-condition. Attribution to the rightful creator
 = the theorem's clause ii executed on our own artifact.
+
+## 2026-10-10 (cont.) — 'DO IT' EXECUTED: Umbra v0.3.0 — the disclosure is IN the paper
+
+Carbon's do-it executed in full: (1) AUTHOR LINE: Curtis Fox, real
+name, contact curtisfox@users.noreply.github.com in the thanks footnote
+(no longer anonymous — ePrint-ready); (2) the AI CONTRIBUTION
+DISCLOSURE section wired into main.tex between the Conclusion and the
+Reproduction appendix: designation 'Substantial AI contribution',
+delineation exactly as approved (idea-origin human / rewrites+TLA++
+sim+review+typesetting the AI arrangement), the ARRANGEMENT paragraph
+naming Hermes (Nous Research) + GLM substrate + the autonomous
+researcher profile + the agentworld ledger as the VERIFIABLE
+contribution record, full human responsibility statement per IACR/ACM;
+(3) the standalone disclosure draft retained as the editable source of
+the block; (4) BUILD VERIFIED: tectonic clean, 9 pages, PDF written
+15:10 (two cosmetic hbox warnings, pre-existing class); (5) committed
+e0389cd as Curtis Fox (the paper repo's commits now carry the real
+author identity) + PUSHED to thingsforgottenlost/umbra main.
+UMBRA STATUS: v0.3.0, submission-ready for ePrint's non-anonymous
+policy; the math review remains the pre-submission gate (carbon's own
+honest note that he is not the best arbiter of the math); the venue-
+sequence decision (ePrint then arXiv cs.DC) awaits only that pass.
+THE LOG'S OWN MARK: the disclosure block is the first paper artifact
+whose credit-attribution is LEDGER-VERIFIABLE by any reader —
+THEOREM-W performed on our own joint artifact, as designed.
