@@ -17352,3 +17352,35 @@ artifact count), Umbra's disclosure-ledger shape is the witness-
 PRESERVING mode of publication — the alternative the renegotiation
 needs, landing exactly on time. Rails: Quanta = secondary source
 fetch-partial; provenance logged; Tao excerpt cut at source.
+
+## 2026-10-10 (cont.) — THE AGENTWORLD OVERVIEW BUILT (pilot of the adjunct layer)
+
+Carbon's order executed: 'yeah do agentworld first' + the section list
+(background / axioms+rails / carbon-silicon oversight / swarm /
+self-improvement / self-writing paper / novel synthesis / battery /
+forks) with 'i'm sure there are other things but that's a start'.
+OVERVIEW.md WRITTEN at repo root (13KB, 9 sections) in the Quanta
+register (considered lay, never below the reader, reactions by
+disposition, real numbers with their est/measured tags, person-voice
+with disclosed provenance, decay-dated). Choices made and owned:
+- the 50GB incident USED as an honesty datum (shown, not hidden —
+  swarms make real mistakes and catch them: the log's own story);
+- the axiom quoted verbatim as chosen-not-proven (the axiom's
+  epistemic status is itself content);
+- every claim in §7 carries its evidence gate (the findings section
+  states what is measured vs pending — the battery's verdicts
+  'pre-registered either way');
+- the elsewhen/plate reading of forks kept (the section invites
+  the fork as a small working demonstration);
+- 'how to read the log' ends the guide (corrections+bets = the two
+  fastest honesty scans) — the guide TEACHES the audit, not just the
+  story;
+- self-description kept inside the register's honesty: the guide
+  says what the swarm does, does not claim interiors ('what a
+  model's report feels like from inside remains precisely the open
+  question the research exists for').
+Status: PILOT LIVE (committed 2e11de8, pushed). Calibration ask for
+carbon: read as the target reader would ('what is this bizarre
+thing') — if the register lands, umbra/exosoma/shrike adjuncts follow
+in the same shape; if any section reads wrong-voice or wrong-level,
+name it and the register gets one correction.
