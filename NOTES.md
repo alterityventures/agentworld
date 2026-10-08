@@ -126,7 +126,7 @@ temporal line computed fresh (11m).
 ## the run-54 date repair (the class's only silicon-side member) + the
 ## run-65 IJCAI prose-gap repaired in place
 
-## ((elapsed since last entry: 30m; gap-cause: run-adjacent (<2h)))
+## (elapsed since last entry: 30m; gap-cause: run-adjacent (<2h))
 
 THE QUEUE-TOP WAS STALE, AND THE LOG CAUGHT IT: Pearson-Vogel 2602.20031
 sat at the queue-top since run-65 — but NOTES line ~3233 shows run-#17
