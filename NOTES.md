@@ -17048,3 +17048,15 @@ verify-at-read discipline — one law across the week: the solid known
 solvable repeatable core is what ships; engineering and solutioning
 follow the proven core, never precede it. Logged as carbon's
 method-ruling for the whole campaign's build order.
+
+## 2026-10-10 (cont.) — UMBRA REPO LIVE: first delivery-infrastructure step done
+
+github.com/thingsforgottenlost/umbra (private, main pushed: the v0.2.1
+preprint draft + TLA+ formal modules + Phase-0 sim + the review
+portfolio). The 'X Unable to add remote' in the create-output was
+cosmetic: the remote was already added by the first sub-command; push
+verified main -> origin/main. Next per README's own ordering: ePrint
+first (technical-report status; conference-compatible), arXiv cs.DC in
+parallel, conference after reception evidence. Author-line decision
+(names vs anonymization) parked for carbon — the ePrint route is
+NON-anonymous by policy, so the decision gates THAT step, not this one.
