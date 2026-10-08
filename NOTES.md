@@ -18392,12 +18392,39 @@ not load-bearing until the intelligence rung).
 
 ## 2026-10-08 ~20:50 — EXIT-GATE REGISTRATION SWEEP DONE (t_c72d290b): the corpus's headline empirical claims registered + linted
 
+(elapsed since last entry: 1m; gap-cause: run-adjacent (<2h))
+
 Carbon's standing order executed: CLAIMS.json landed next to the producing
 artifacts, every row run through tools/mechanism-swap-lint.py (lint v0.1):
-8 rows / 5 DUBIOUS / 3 lint-PASS. THE SWEEP'S HEADLINE [mine]: the battery's
+12 rows / 5 DUBIOUS / 7 lint-PASS (11 battery + 1 temporal; run-72's four
+rows added mid-sweep when sibling commit b675288 landed the v3 fire).
+THE SWEEP'S HEADLINE [mine]: the battery's
 success-shaped headlines are prior-carried MORE DEEPLY than the be4c248
 message recorded — and the registered swap functions caught what the
 built-in nulls structurally cannot.
+
+MID-SWEEP DEVELOPMENT REGISTERED [mine]: run-72's v3 fire landed mid-sweep
+(fresh base instance, exact-prefix marker, decontaminated C2 — the fence
+ref before==after, leak-inverse 8/8). Its four rows are registered:
+(1) v3 P-6 accuracy diff = the v2 story bit-exact (80/80 rows replicate;
+determinism as instrument): noise-range of the pooled-option-prior value,
+PASS-on-value-gap with the same registered divergence. (2) THE MATERIAL
+CORRECTION: the C2-kill-fired-false headline ('the inversion carries
+subject-specific signal') is DUBIOUS AS A FACE-DISCRIMINATION CLAIM — the
+decontaminated reader's per-tendency choice pattern is IDENTICAL across
+faces 8/8 (A6/B2 both), so its per-face accuracies (att 0.25 / amp 0.75)
+are exactly the reader's own face-invariant marginal x face-GT-alignment;
+the swap reproduces the kill row EXACTLY (overall 0.5, gap 0.0). The
+reader is FACE-BLIND (salience-driven, direction_sign supplied-and-unused,
+6/8 A-picks). (3)+(4) The subject-specific-signal case does NOT ride the
+kill row — it rides the WITHIN-ARM rows, which lint-PASS at the maximum
+gap with the confound structurally unavailable: the lexicality split
+(13/15 vs 8/25; the named partition is RANK 1 OF 56 by its own statistic,
+permutation p 0.0179, tool-verified — survives its own selection effect)
+and the B-R72-1 echo rate (5/5 fails vs 0/75 successes, one deterministic
+854-char generation). This is the week's pattern note again, now at the
+row level: the kill that was voided by contamination was re-voided by the
+swap lint; what survived is the contrast the confound cannot reach.
 
 ROWS (all recomputed from the saved results JSONs; no hardcoded numbers):
 - Q3-presence 0.7333 (n=15): lint-PASS vs the always-no floor (gap 0.091,
@@ -18411,8 +18438,9 @@ ROWS (all recomputed from the saved results JSONs; no hardcoded numbers):
   (published claim is the FAILURE face — consistent, nothing to retract).
 - ACT 0/5 = the position-prior floor exactly (all rows keep A): DUBIOUS.
   P-5 dissociation 1.0 stands (report-face perfect vs act at floor).
-- P-6 v1b (+0.375 n=8): lint-PASS vs the pooled-option-marginal null
-  (null diff +0.10) — and still wrong about the mechanism: v2 reversed it.
+- P-6 v1b (+0.375 n=8): lint-PASS vs the pooled-option-marginal null on
+  the v1b rows' own marginal (null diff +0.3125, gap 0.167) — and still
+  wrong about the mechanism: v2 reversed it.
 - P-6 v2 (-0.125 n=40/arm): lint-0.1 PASS on value-gap (gap 0.2) with a
   REGISTERED DIVERGENCE from the registration's predicted DUBIOUS: the
   lint tests value-distance from the null's expected value, NOT

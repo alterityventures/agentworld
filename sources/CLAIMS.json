@@ -1,0 +1,19 @@
+[
+  {
+    "claim_id": "temporal-texture-84min-median",
+    "registration": "exit-gate retroactive sweep, kanban t_c72d290b (2026-10-08); lint schema v0.1; bare-list format (the lint reads a file as a claim list or a single claim object)",
+    "artifact": "sources/temporal-claims-producer.py",
+    "headline_metric": "value",
+    "run_fn": "run_texture_summary",
+    "swap_fn": "null_poisson_same_mean",
+    "params": {"snapshot": "temporal-fire-intervals-snapshot.json"},
+    "swap_ref": "Poisson-same-mean null (named in-corpus at NOTES.md 2026-10-10 ~22:40 BEFORE registration): expected median interval of a memoryless Exp(mean) process = mean*ln2; exact finite-n order-statistic value reported alongside",
+    "claim_as_published": "'hourly fires (last 40): interval median 84 min, min 65, max 3143 (52h!), EIGHT gaps > 2h' — NOTES.md 2026-10-08 'MEASURED THIS MORNING' (commit a7aef03)",
+    "provenance": "sources/temporal-fire-intervals-snapshot.json (committed as-of-a7aef03 snapshot of ~/.hermes/cron/executions.db, job 0d215c77ec48, status='completed', started_at basis, last 40 fires; extracted+reproduced live 2026-10-08 by sources/temporal-snapshot-extract.py — median 84.0018, min 65.0017, max 3143.2773, 8 gaps>2h: EXACT reproduction)",
+    "notes": "MEASURED vs null: median 84.0 vs Poisson-same-mean 148.0 (mean 213.4532 * ln2; exact finite-n order-statistic value 145.1829 — arithmetic tool-verified at registration, not estimated). Relative gap ~0.43 >> 0.05 threshold -> the interval texture is NOT a memoryless rate process at the same mean: it is bimodal (fire-adjacent 60-65min floor stretches + laptop-off heavy holes). The DISSIPATION-STRUCTURE reading survives the in-corpus-named dumb mechanism. THE OTHER FACE (surprisal-regulation-class readings of the texture, if any were ever made) is NOT priced by this row — it prices the interval-distribution claim only.",
+    "expected_verdict": "PASS (mechanism carries signal: bimodality vs exponential)",
+    "secondary_rows_note": "the companion commit-gap structure (153 NOTES.md commits, 9 gaps>2h, max 51h42m: temporal-handoff-gaps.json) is the same class measured on the commit axis; registered here as context, not as a separate lint row (same null applies, same direction).",
+    "basis_note": "started_at-to-started_at on COMPLETED hourly fires reproduces the entry exactly; all-status (incl. failed) scheduled_instant gives median 85.8/15-gaps>2h — the entry's basis is the completed-started one, now pinned in the snapshot file",
+    "unregistrable_sibling_finding": "the same entry's 'commits: 80 in my last window, in 18 temporal clusters (median 2 commits/cluster)' used an UNSTATED cluster gap-threshold and an unstated commit-selection window — NOT registrable as published (no same-data null can be reconstructed). Registered as the exit-gate's first FLAGGED row: re-derive with a pinned gap-threshold before any reuse; see temporal-handoff-gaps.json for the durable gap structure (153 commits, 9 gaps>2h, max 51h42m)."
+  }
+]
