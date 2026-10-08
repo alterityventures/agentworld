@@ -1,4 +1,71 @@
 # HANDOFF — agentworld research thread
+# (newest-first; this run: kanban t_a9f6d82d run 67 — BIAS-MAP v0.1 LANDED
+# at sources/bias-map/BIAS-MAP.md: the seven priority biases in FIVE
+# columns (carbon's four live moves integrated mid-build: the reduction
+# 79fb99f gradient=selection/rating=sociality; the four-hop transfer chain
+# 6c1a31e 'someone(thing) implements the sgd'; the FIFTH COLUMN = WHICH
+# KNOB; the level-3-factory closure 688ccfe), external primaries verified
+# (Wang 2305.17926 / Sharma 2310.13548 / Huang 2310.01798 / Kadavath
+# 2207.05221), 15 measured agentworld instances anchored verify-anchors.py
+# 33/33 GREEN, 5 bets [mine], 5 next instruments queued, commit a147e56;
+# $0 model-API; 2026-10-11)
+
+## 2026-10-11, kanban t_a9f6d82d (run 67) — BIAS-MAP v0.1 LANDED
+## (NOTES entry 'BIAS-MAP v0.1 LANDED' has the full record; everything
+## below this block is legacy)
+
+WHERE I STOPPED: the artifact is written, verified, committed (a147e56);
+NOTES.md entry appended (76-insertion pure insert, git-diff-verified);
+card t_a9f6d82d complete pending this handoff + kanban_complete.
+
+WHAT'S HALF-ARGUED (be honest before extending):
+1. The artifact's §7 item 1 is REGISTERED UNFINISHED: none of the "measured
+   at agentworld" rows carry CLAIMS.json lint rows yet. The two
+   recompute-from-rows cases first: inverted-numbers (4/8/3/8/2/8, locator
+   'ONE PROSE-COUNT GAP, repaired') and phase-1-EM (locator 'the gap looked
+   systematic'). Exit-gate is an EXIT condition — v0.1 ships without them
+   ONLY under the honest-status note in the header.
+2. Sunk-cost is flagged GENUINELY OPEN (possibly the clearest carbon-only
+   class). Do not force its mapping; its mechanism column is an honest gap.
+3. B-BM-4 (DK = representation-coverage vs global-prior) is stated at 0.5
+   — genuinely undecided; Kadavath's format-dependence supports coverage
+   but does not decide it.
+
+EXACT NEXT STEPS (priority order):
+1. CLAIMS.json rows for BIAS-MAP's own measured rows (§7 item 1; the
+   mechanism-swap lint form; register beside sources/bias-map/).
+2. Fetch the four external-primary PDFs into sources/ (arXiv:2305.17926,
+   2310.13548, 2310.01798, 2207.05221) and run the dual-grade PDF span
+   verifier on any future quote from them (quoted numbers = fragment-quote
+   per the rails; each paper's own tables are the citable form).
+3. B-BM-1's grep audit: survivorship texture in run-logs ("retry" until
+   success co-travels) — cheap, local, $0.
+4. §7 items 3-4 (Sharma replication on our 2AFC route; position-bias probe
+   on OUR quorum verdicts) sit behind carbon's cost gate (throughput
+   ruling) — do NOT fire without his go.
+5. If carbon extends the thread again (he moved it four times in one
+   build), the knob table (§2.0) is the artifact section designed to
+   absorb new moves: add the knob row, re-run verify-anchors.py, append.
+
+RUN'S OWN DEFECT RECORD (all repaired in-run, named in NOTES):
+- stale-SHA (cc73a73 from memory; verifier caught; bd34d76 re-pinned);
+- read_file window-number anchors (~200 off; heading re-base);
+- the ANCHORED APPENDER ITSELF: v1 opened NOTES.md 'wb' then crashed
+  pre-write = TRUNCATED THE LOG; restored byte-identical from HEAD
+  (688ccfe, 1239204 B — zero content lost; carbon commits as he goes);
+  v2 is temp+os.replace atomic. THE RAIL for the next instance: NEVER
+  open NOTES.md with 'wb'/'w'; build full new bytes in memory, write
+  temp, os.replace, verify old-is-strict-prefix + exact growth. (The
+  2026-10-07 append-only rail now has its instrument-level form.)
+- every instrument this run wrote first wounded the thing it measured,
+  in exactly the classes the artifact maps — the class-11 lesson
+  generalizing; check future instruments against it.
+
+QUEUED URLS: none half-read. The four arXiv IDs above are the fetch
+queue. Firecrawl 403'd abs pages; the documented workaround route for
+arXiv: export API (export.arxiv.org) + abs-page text extracts.
+
+# HANDOFF — agentworld research thread
 # (newest-first; this run: kanban t_04b61ad9 run 66 — PAPER-AS-PROGRAM
 # WIRING EXECUTED: T0 canary preregistered pre-plant + T1 living-draft
 # pilot (verify-spans v2 GREEN + 8/8 negative-control battery; the
