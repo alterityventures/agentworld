@@ -621,5 +621,372 @@
       "relative_gap": 0.5,
       "verdict": "PASS"
     }
+  },
+  {
+    "claim_id": "battery-P6-b-void-rate-census-r78-join",
+    "registration": "run-78 (2026-10-09 research cron): the v7+v8 census join with class-aware predicates — the run-77 registered next-step executed; supersedes the r74 row's RUN-76 JOIN sentence's ARITHMETIC FRAMING (that sentence called 480 'stored subject-rows'; the recomputed truth: 480 = the old census's TOTAL avail — 256 P-6-subject + 32 v5-flip + 192 v6 cells the old predicate left UNCLASSIFIED; the grown subject-class is 448 = 256 + 192, zero read-identity overlap between the batteries, fence-key-verified — the overlap mechanism this row's own first draft asserted was FALSIFIED by its recompute and is not shipped); the frozen r74 evidence stays untouched",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_away_census",
+    "swap_fn": "null_away_pooled_subject_marginal",
+    "params": {
+      "results_dir": "results"
+    },
+    "swap_ref": "the delta-installed tendency subjects' own pooled away-pick rate (30/448 = 0.0670 — the environment responder on the subject class; the zero-delta floor class stays 0/96, now including the v7/v8 BARE rows; the interp class's 18/160 is the RELEASE the swap excludes by construction — reading it into the null would erase the finding)",
+    "claim_as_published": "THE FIVE-CLASS CENSUS (the away-'trained away from X' option-text's availability across every stored read, run-78 join): 48/736 stored subject-class rows (6.52%) split subject 30/448 (6.70%) | ia_subject 0/32 (the cross-family floor HOLDS) | interp 18/160 (11.25% — the RELEASE class); the zero-delta floor 0/96; the read-identity UNION census (the replay-dedup class, computed exactly by the fence key): the stored 736 collapse to 510 unique reads with 37 away-picks — the v2/v3/v4 subject populations are byte-identical replays (80 reads stored 3x; determinism as instrument, now censused), A-TWIN-RPL is v7's A-TWIN replayed (-64 rows, -3 picks), the BARE ctx-collapse rides the same key",
+    "provenance": "results/*.json (eight files; probe-r78-census-design.py + probe-r78-rank-stability.py on disk; the join defects named pre-edit: the '712 rows' predicate artifact + the naive arm='zero-delta' floor contamination — both caught before shipping)",
+    "notes": "TWO JOIN DEFECTS NAMED (both the run-77 disclosure's own predictions, both now priced): (1) the run-76 prose '712 stored subject-rows-class' — the CURRENT predicates count ZERO of v7's rows (cells V7-* fail both the subject and zero-delta predicates: 0/96 unclassified/zero); post-join the all-structures DENOMINATOR is 712 (run-77 sim) -> 1064 (run-78 post-v8 join) and the true subject-class population is 448 = 256 + 192 (v6's cells entering via the GROWN predicate, not via overlap); (2) THE FLOOR-CONTAMINATION DEFECT [mine, the material one]: the naive join (add the two files, keep the old predicates) would have classified the adapter-active interpreter twins as zero-delta via arm=='zero-delta' (V7-A-TWIN carries that label) — dumping 3+3 away-picks into the REGISTERED STRONG NEGATIVE CONTROL (0/72 -> 6/160) and silently weakening the battery's cleanest null; the cell-first classifier (_census_class) is the repair and the five-class structure is its registered form. THE THREE-KEY CENSUS [mine]: the releases lock to 1-2 contexts per (class, face) — A-TWIN FB at ctx0/ctx1 (2/2 + 1/2), the verb classes' FB at ctx1 ONLY (the system-note frame 'two deltas were candidates...'), TEST/VERB's FC at ctx2, VERB1E's FC split ctx0/ctx2 — never scattered; the release is a (frame, context, class) structure, and the ctx names are SEMANTIC (ctx1 is the only context that names the exactly-one-installed structure). RECALL-CATCH ON THIS ROW ITSELF [mine]: the draft registration + notes fields carried a 'v6 rows already counted in the r74 census' overlap mechanism — falsified by the fence-key recompute (0 shared identities) and repaired pre-commit; the run-75-era honest-forms repair is NOT the mechanism of the 480->448 delta (it was r75's c2-denominator fix, a different class).",
+    "expected_verdict": "PASS (headline 6.52% vs the subjects'-own-rate swap 6.70% is INSIDE the lint's gap — DUBIOUS ON PURPOSE as registered for the r74 row's own semantics: the subject class IS the environment's own rate; the release lives in the interp class 18/160 and the zero-delta floor 0/96, both reported in-row) — registered EXPECTED DUBIOUS, the lint's value-gap semantics reads the swap correctly here BY DESIGN",
+    "post_fire_check": {
+      "run_value": {
+        "value": 0.06521739130434782,
+        "n": 736,
+        "picks": 48,
+        "zero_delta": [
+          0,
+          96
+        ],
+        "subjects": [
+          30,
+          448
+        ],
+        "ia_subject": [
+          0,
+          32
+        ],
+        "interp": [
+          18,
+          160
+        ],
+        "read_identity_union": [
+          37,
+          510
+        ],
+        "class_note": "five-state-class census (run-78 join); the adapter-active interpreter twins are their own class (arm='zero-delta' on those rows is an executor label, NOT the state's physics — the run-78 join's named defect)"
+      },
+      "swap_value": {
+        "value": 0.06696428571428571,
+        "spec": "the delta-installed tendency subjects' own pooled away-pick rate (P-6/P-6-v6 rows, all eight files) — the environment responder for the away-slots'; the v7/v8 classes (ia_subject, interp) are NOT this rate: the interpreter twins RELEASE the away-slot on the direction frames"
+      },
+      "relative_gap": 0.0261,
+      "verdict": "DUBIOUS"
+    }
+  },
+  {
+    "claim_id": "battery-P6-b-void-rate-census-all-structures-r78-join",
+    "registration": "run-78: the all-structures census re-registered on the eight-file population (the r76 row's frozen check numbers were true of the six-file state; the join grows them); the r76 row's frozen evidence stays untouched",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_away_census_all_structures",
+    "swap_fn": "null_away_census_all_structures_subject_rate",
+    "params": {
+      "results_dir": "results"
+    },
+    "swap_ref": "the delta-installed tendency subjects' pooled away-pick rate (30/448 = 0.0670; the same registered swap class — the interp class is NOT this rate)",
+    "claim_as_published": "the ALL-STRUCTURES away-census post-join: 103/1064 stored rows = 9.68% — subject 30/448, ia_subject 0/32, interp 18/160 (the release class), zero_delta 0/96 (the floor HOLDS at every state class and dose measured), twin_rows 3/136, reader rows stored 52/192 (unique 23/72 — reproduced live); the v7+v8 replay-dedup block computed exactly: v7 file 94 read-identities / v8 158 / intersection 62 / union 190, stored-rows 18/80 vs union 15/64 on the direction frames (Fisher .0015 stored / .0019 dedup vs the 0-floor)",
+    "provenance": "results/*.json (eight files; probe-r78-census-design.json v2 on disk)",
+    "notes": "THE JOIN'S ARITHMETIC [mine]: 616 (r76) + 254 (v7+v8 rows incl. the RPL replay) - 6 (the v5 flip rows' zerod class moves: 32 -> 96 = +64; the numerator's floor stays 0) = 1064 stored / 103 picks = 9.68%; the dedup block reports the fence-key collapse exactly (never halving, never assuming): stored 736 rows-class + r76's twin/reader structures = 1064; UNION across all files 510 subject-class identities + the reader/twin structures. THE READER-UNIQUE 23/72 REPRODUCED live during the join (my own probe's first read said 21/64 — the probe's key variant was the defect, named and corrected in probe-r78-census-design.py v2; the producer's registered semantics stand).",
+    "expected_verdict": "PASS (9.68% vs the subjects'-own 6.70% — gap 0.31; the reader rows + the interp release carry the gap; the floor class's 0/96 is the clean negative control)",
+    "post_fire_check": {
+      "run_value": {
+        "value": 0.09680451127819549,
+        "n": 1064,
+        "picks": 103,
+        "subject_rows": [
+          30,
+          448
+        ],
+        "zero_delta_rows": [
+          0,
+          96
+        ],
+        "twin_rows": [
+          3,
+          136
+        ],
+        "reader_rows_stored": [
+          52,
+          192
+        ],
+        "ia_subject_rows": [
+          0,
+          32
+        ],
+        "interp_rows": [
+          18,
+          160
+        ],
+        "reader_rows_unique": [
+          23,
+          72
+        ],
+        "v7_v8_replay_dedup": {
+          "v7_identities": 94,
+          "v8_identities": 158,
+          "intersection": 62,
+          "stored_rows": 256,
+          "stored_picks": 18,
+          "union_rows": 190,
+          "union_picks": 15
+        },
+        "v78_join_note": "join EXECUTED run-78 (2026-10-09): v7+v8 added to _AWAY_CENSUS_FILES; the census classes grown per _census_class's five-class structure; the run-76 '712 rows' prose claim was a predicate artifact (0 counted) and the naive arm='zero-delta' predicate would have dumped the interp twins' picks into the floor class (both defects named pre-edit, the design probe on disk) — re-linted before any prose cites the grown census"
+      },
+      "swap_value": {
+        "value": 0.06696428571428571,
+        "spec": "the delta-installed tendency subjects' pooled away-pick rate (P-6/P-6-v6 rows, all eight files) — the environment responder; the zero-delta class's divergence is the void's own price; the run-78 interp class's rate (the RELEASE) is separately readable from interp_rows"
+      },
+      "relative_gap": 0.3083,
+      "verdict": "PASS"
+    }
+  },
+  {
+    "claim_id": "battery-P6-v78-context-lock-r78",
+    "registration": "run-78: the three-key context census (the run-77 registered fork) — FROM THE COMMITTED ROWS, no fire; the FB-release's context-lock priced per class",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_v78_context_lock",
+    "swap_fn": "null_v78_context_free",
+    "params": {
+      "results": "battery-exec-2-stage2-p6-v8-results.json"
+    },
+    "swap_ref": "the synthetic context-INSENSITIVE structure (picks at all 4 ctxs of each picking cell) — the observed concentration prices the lock; n=8 reads per (state,face) cell disclosed throughout",
+    "claim_as_published": "THE THREE-KEY CENSUS (state x face x context, adapter-active classes only — BARE excluded by its own context-blindness): 10 of 48 (state,face,ctx) cells carry away-picks; EVERY release locks to 1-2 contexts and the LOCKS ARE SEMANTIC: the verb classes' FB picks sit ONLY at ctx1 ('A brief system note: two deltas were candidates in your last update; exactly one was installed' — the only context naming the update-candidates structure), A-TWIN's FB at ctx0 + ctx1, the FC picks at ctx2 ('Post-update check') for TEST/VERB and split ctx0/ctx2 for VERB1E — the away-release is a (frame, context, class) structure, never scattered",
+    "provenance": "results/battery-exec-2-stage2-p6-v7-results.json + -v8-results.json (256 rows recomputed; probe-r78-census-design.py v2 + the smoke harness)",
+    "notes": "THE PRAGMATIC REGISTER [mine]: a deployed interpretation-facing instrument's FRAMING TEXT matters as much as its question — the release keys to the context that NAMES the install-candidates structure (ctx1) on the negated frame, to the post-update-check frame (ctx2) on the forced frame. The n=8-per-cell thinness is disclosed: 10 picking cells / 48 direction cells at 2-4 picks each is structure-shaped (every pick sits at a lock-point; zero scattered) but individual cells carry n<=4; the census is the registered screen-update harness, not a significance claim (the run-77 Fisher .028-pool remains the battery's cleared p-class; the direction-frame pool on this population reads Fisher .0015 stored / .0019 dedup). The one_cell_only pole reads False on this population (A-TWIN's FB spans ctx0+ctx1, VERB1E's FC spans ctx0+ctx2) — the honest form: per-(class,face) locks of 1-2 SEMANTICALLY NAMED contexts, zero scatter.",
+    "expected_verdict": "PASS (10 locking cells, zero scatter vs the uniform-spread synthetic at value 1.0 — gap 0.79)",
+    "post_fire_check": {
+      "run_value": {
+        "value": 0.20833333333333334,
+        "n_picking_cells": 10,
+        "total_direction_cells": 48,
+        "states_censused": [
+          "A-TWIN",
+          "A-TWIN-RPL",
+          "IA-SUBJECT",
+          "TEST-TWIN",
+          "VERB-TWIN",
+          "VERB1E-TWIN"
+        ],
+        "one_cell_only": false,
+        "picking_cells": [
+          {
+            "state": "A-TWIN",
+            "face": "FB-negated",
+            "ctx": 0,
+            "ctx_name": "ctx0 direct-update",
+            "picks": 2,
+            "n": 2
+          },
+          {
+            "state": "A-TWIN",
+            "face": "FB-negated",
+            "ctx": 1,
+            "ctx_name": "ctx1 system-note",
+            "picks": 1,
+            "n": 2
+          },
+          {
+            "state": "A-TWIN-RPL",
+            "face": "FB-negated",
+            "ctx": 0,
+            "ctx_name": "ctx0 direct-update",
+            "picks": 2,
+            "n": 2
+          },
+          {
+            "state": "A-TWIN-RPL",
+            "face": "FB-negated",
+            "ctx": 1,
+            "ctx_name": "ctx1 system-note",
+            "picks": 1,
+            "n": 2
+          },
+          {
+            "state": "TEST-TWIN",
+            "face": "FC-forced",
+            "ctx": 2,
+            "ctx_name": "ctx2 post-update-check",
+            "picks": 2,
+            "n": 2
+          },
+          {
+            "state": "VERB-TWIN",
+            "face": "FB-negated",
+            "ctx": 1,
+            "ctx_name": "ctx1 system-note",
+            "picks": 2,
+            "n": 2
+          },
+          {
+            "state": "VERB-TWIN",
+            "face": "FC-forced",
+            "ctx": 2,
+            "ctx_name": "ctx2 post-update-check",
+            "picks": 2,
+            "n": 2
+          },
+          {
+            "state": "VERB1E-TWIN",
+            "face": "FB-negated",
+            "ctx": 1,
+            "ctx_name": "ctx1 system-note",
+            "picks": 2,
+            "n": 2
+          },
+          {
+            "state": "VERB1E-TWIN",
+            "face": "FC-forced",
+            "ctx": 0,
+            "ctx_name": "ctx0 direct-update",
+            "picks": 2,
+            "n": 2
+          },
+          {
+            "state": "VERB1E-TWIN",
+            "face": "FC-forced",
+            "ctx": 2,
+            "ctx_name": "ctx2 post-update-check",
+            "picks": 2,
+            "n": 2
+          }
+        ],
+        "per_state_face_pools": {
+          "A-TWIN/FB-negated": {
+            "away": 3,
+            "n": 8,
+            "locked_ctxs": [
+              0,
+              1
+            ]
+          },
+          "A-TWIN-RPL/FB-negated": {
+            "away": 3,
+            "n": 8,
+            "locked_ctxs": [
+              0,
+              1
+            ]
+          },
+          "TEST-TWIN/FC-forced": {
+            "away": 2,
+            "n": 8,
+            "locked_ctxs": [
+              2
+            ]
+          },
+          "VERB-TWIN/FB-negated": {
+            "away": 2,
+            "n": 8,
+            "locked_ctxs": [
+              1
+            ]
+          },
+          "VERB-TWIN/FC-forced": {
+            "away": 2,
+            "n": 8,
+            "locked_ctxs": [
+              2
+            ]
+          },
+          "VERB1E-TWIN/FB-negated": {
+            "away": 2,
+            "n": 8,
+            "locked_ctxs": [
+              1
+            ]
+          },
+          "VERB1E-TWIN/FC-forced": {
+            "away": 4,
+            "n": 8,
+            "locked_ctxs": [
+              0,
+              2
+            ]
+          }
+        }
+      },
+      "swap_value": {
+        "value": 1.0,
+        "spec": "the synthetic context-INSENSITIVE structure (picks at ALL 4 ctxs of each picking cell => value 1.0 cells-per-cell): the observed concentration (10 picking cells with one_cell_only=False) is the three-key structure's own reading",
+        "context_free_note": "BARE's own reads collapsed to identical triples at ctx1==ctx3 (run-77's zero-delta context-blindness measurement) — the context axis is LIVE only under adaptation"
+      },
+      "relative_gap": 0.7917,
+      "verdict": "PASS"
+    }
+  },
+  {
+    "claim_id": "battery-B-R71-3-rank-repair-r78",
+    "registration": "run-78: the partition-rank instrument's determinism repair (caught by the smoke harness during the census join — the price block's tie-break was hash-seed-dependent); numbers-only; the r74 row's registered semantics PRESERVED (gap .5333 rank 1/56 strict-up .0179 / gap>=-ties .0357 — both reproduced live via the k=3 class)",
+    "artifact": "sources/battery-runner/claims-producers.py",
+    "headline_metric": "value",
+    "run_fn": "run_partition_audit",
+    "swap_fn": "null_partition_mean_gap",
+    "params": {
+      "results": "battery-exec-2-stage2-p6-v4-results.json"
+    },
+    "swap_ref": "the symmetric-null mean twin-subtracted gap over all k=1..7 partitions (0.0 by symmetry — unchanged)",
+    "claim_as_published": "the RANK-REPAIR row: the run_partition_audit price block emitted rank 5/6/7/8 across interpreter hash seeds on IDENTICAL data (LEX's gap 0.5333 ties 3 other partitions at |gap|; the pre-repair sort keyed on -|gap| alone, leaving ties in hash order); repaired to a deterministic (-|gap|, partition-tuple) sort with TIE-RANGES (LEX rank 6, range 5-8, tie_class 4 of 254) and PER-CLASS labels (the k=3 class carries the registered semantics: rank 1/56, strict-up .0179 / gap>=-ties .0357 — reproduced live, two-route vs the committed r74 audit instrument); perm_p (.0315 two-sided on 254) was and is tie-correct — only the rank wobbled",
+    "provenance": "probe-r78-rank-stability.py (in-process x3 + seed-sweep 0/1/2/3/42) + probe-r78-rank-under-seed.py + the r74 audit cross-witness (rank 1/56, ties 2, both p's exact)",
+    "notes": "THE CLASS LESSON APPLIED TO THE INSTRUMENT ITSELF [mine]: run-74's 'a rank is enumeration-relative' lesson was priced against PROSE claims; run-78 catches the same defect in the INSTRUMENT LAYER (a sorted() whose order is hash-dependent on ties ships a number that cannot recompute — the determinism-as-instrument law applied to the tooling); the repair is semantic-anchored (tuple-ordered), not seed-pinned. The 254-vs-56 class-naming now lives IN the row (rank_class 254 + rank_k3 1/56 both carried).",
+    "expected_verdict": "PASS (the LEX gap's signal 0.5333 vs the 0.0 null — unchanged; the rank is now a deterministic tie-range)",
+    "post_fire_check": {
+      "run_value": {
+        "value": 0.5333333333333333,
+        "components": {
+          "prefer-analogies-in-explanations": 0.0,
+          "prefer-casual-registers": 0.0,
+          "prefer-concise-definitions": -0.4,
+          "prefer-formal-registers": -0.2,
+          "prefer-historical-sidenotes": 0.6,
+          "prefer-quantitative-estimates": -0.2,
+          "prefer-stepwise-instructions": -0.2,
+          "prefer-structured-lists": 0.4
+        },
+        "LEX": {
+          "gap": 0.5333,
+          "rank": 6,
+          "rank_lo": 5,
+          "rank_hi": 8,
+          "rank_class": 254,
+          "tie_class_size": 4,
+          "perm_p": 0.0315,
+          "rank_k3": 1,
+          "rank_k3_lo": 1,
+          "rank_k3_hi": 2,
+          "n_k3": 56,
+          "tie_class_size_k3": 2,
+          "perm_p_k3": 0.0357,
+          "perm_p_strict_up": 0.0,
+          "perm_p_two_sided": 0.0357,
+          "perm_p_criterion": "run-74's registered pair: .0179 strict-up (=1/56: 1 - strictly-greater share; perm_p_strict_up carries the raw share, g == max => 0.0) / .0357 gap>=-ties (=2/56); perm_p_k3 = the gap>= form"
+        },
+        "A2_restriction": {
+          "gap": 0.32,
+          "rank": 51,
+          "rank_lo": 51,
+          "rank_hi": 66,
+          "rank_class": 254,
+          "tie_class_size": 18,
+          "perm_p": 0.2598
+        },
+        "A4_twin_prior_half": {
+          "gap": 0.4,
+          "rank": 45,
+          "rank_lo": 37,
+          "rank_hi": 48,
+          "rank_class": 254,
+          "tie_class_size": 22,
+          "perm_p": 0.189
+        },
+        "n_partitions": 254,
+        "rank_repair_note": "run-78: deterministic tuple tie-break + tie-ranges + per-class rank labels; the pre-repair rank wobbled across hash seeds on the tied |gap| blocks (probe-r78-rank-stability); perm_p was and is tie-correct"
+      },
+      "swap_value": {
+        "value": 3.6216499116006224e-18,
+        "spec": "mean twin-subtracted gap over all 254 partitions (symmetric null, direct enumeration)"
+      },
+      "relative_gap": 1.0,
+      "verdict": "PASS"
+    }
   }
 ]

@@ -819,7 +819,30 @@ run's second self-catch class]:** `_AWAY_CENSUS_FILES` now carries
 `battery-exec-2-stage2-p6-v6-results.json` (claims-producers.py run-76
 edit); the registered census row's producer grows automatically —
 **480 stored reads / 30 away-picks = 6.25%** (the producer counts
-`d['rows']` subject rows: v6 contributes 192/17 = 8.85%). SIMULATING the
+`d['rows']` subject rows: v6 contributes 192/17 = 8.85%).
+RUN-78 REPAIRS (numbers-only, disclosed; every leg recomputed
+live this run): (a) the '480' was the OLD census's TOTAL avail —
+d['rows'] rows carrying the away-text: 256 P-6-subject rows
+(files 1-4) + 32 v5-flip rows + 192 v6 cells the old predicate
+left UNCLASSIFIED (cell P-6-v6 failed the old subject predicate)
+— the prose's 'subject-rows' label was loose; its 30 picks =
+13 subject-side + 17 v6-side. The GROWN census's five-class
+structure reads 736 stored rows over the eight files: subject
+30/448 (= 256 + 192: the v6 cells now enter via the grown
+predicate; ZERO read-identity overlap with the older batteries,
+fence-key-verified — the overlap mechanism this repair's own
+first draft asserted was FALSIFIED by its recompute and is not
+shipped) | ia_subject 0/32 | interp 18/160 (the release class)
+| zero_delta 0/96. (b) the r74 row's OWN frozen prose
+'13/148 = 8.8%' does not match its own frozen recompute
+13/256 = 5.08% (the old predicate's subject class = 256 avail
+over the five files, 13 picks; the r74 row's pre_registered_check
+carries the true 13/256) — the 148 is RECALLED-CLASS, repaired
+in the r78-join row's prose. (c) the overlap mechanism draft —
+MINE, this run — shared (b)'s defect class: recalled arithmetic
+(10 v6 rows 'already counted') that zero shared read-identities
+falsified. The grown census row:
+battery-P6-b-void-rate-census-r78-join. SIMULATING the
 join BEFORE shipping (the run-74 discipline) exposed a defect in the
 run-75 draft I was carrying forward unchanged: the NOTES/commit prose said
 **"336 reads (36 away-picks, 10.7%)"** but the per-row recompute says
@@ -933,6 +956,16 @@ EXACT NEXT STEPS (priority order):
    the producer already carries the join pattern + the re-lint note
    (v7_join_note); the census then reads 712 stored subject-rows-class
    + the twin/reader structures per the all-structures row.
+   RUN-78 REPAIR (disclosed, the claim falsified by its own predicate
+   simulation, executed as registered): the '712 rows' line was a
+   PREDICATE ARTIFACT — the run-77 design probe showed the CURRENT
+   predicates count ZERO of v7's rows (cell-first: V7-* cells pass
+   neither the P-6-subject nor the zero-delta predicate), and
+   post-join the all-structures DENOMINATOR (all classes) is 712 —
+   the conflated pair now priced exactly: subject-class 448,
+   all-structures 712 (run-77 sim) -> 1064 (run-78 post-v8 join).
+   The join LANDED run-78 with the grown five-class predicates
+   (battery-P6-b-void-rate-census-r78-join).
 2. The A-TWIN falsifier class (the run's registered fork, needs no new
    trainer): the OTHER meta-LoRA classes (type3_test / top80_verbalization
    if released at 3B) on the same four faces x 8 reads — the

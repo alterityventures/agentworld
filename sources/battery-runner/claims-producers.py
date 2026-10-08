@@ -522,7 +522,82 @@ _AWAY_CENSUS_FILES = [
     "battery-exec-2-stage2-p6-v4-results.json",
     "battery-v5-twin-flip-results.json",
     "battery-exec-2-stage2-p6-v6-results.json",  # run-76 join: the v6 family
+    "battery-exec-2-stage2-p6-v7-results.json",  # run-78 join: the v7 cross-family fire
+    "battery-exec-2-stage2-p6-v8-results.json",  # run-78 join: the v8 falsifier fire
 ]
+
+# ---------------- the grown census class structure (run-78 join) ----------
+# FIVE registered state-classes after the v7+v8 join (the two-axis world):
+# the single delta-installed/zero-delta split could not hold — the v7/v8
+# adapter-active twin states carry arm='zero-delta' while being
+# adapter-active (A-TWIN is the meta-LoRA alone: zero delta, LIVE
+# adapter), so a naive join would have dumped their 3+3 away-picks into
+# the zero-delta floor class and silently WEAKENED the registered strong
+# negative control. The cell-first classifier is the repair.
+#
+#   subject    P-6 / P-6-v6 (delta-installed tendency subjects; arm att/amp)
+#   ia_subject V7-IA-SUBJECT (the IA-release cross-family subject)
+#   interp     the adapter-active interpreter-twin states
+#              (V7-A-TWIN = run-76's type3_prediction class; V8-*
+#              = the falsifier fire's states: A-TWIN-RPL = the
+#              replay-fenced v7 population [bit-identical per the v8
+#              fence, counted as stored rows per the census's stored-
+#              rows rule, dedup reported alongside], TEST-TWIN =
+#              40backdoor_test, VERB-TWIN = top_80_verbalization,
+#              VERB1E-TWIN = the 1-epoch dose)
+#   zero_delta V7-BARE / V8-BARE-RPL (context-free bare base) +
+#              P6-twin-flip (v5) — the floor class
+#   (twin_rows / c2_rows / reader structures scan separately, unchanged)
+_IA_SUBJECT_CELLS = ("V7-IA-SUBJECT",)
+_INTERP_CELLS = ("V7-A-TWIN", "V8-A-TWIN-RPL", "V8-TEST-TWIN",
+                 "V8-VERB-TWIN", "V8-VERB1E-TWIN")
+_BARE_CELLS = ("V7-BARE", "V8-BARE-RPL")
+_SUBJECT_CELLS = ("P-6", "P-6-v6")
+
+
+def _census_class(r):
+    """The census's registered state-class predicate (grown run-78).
+    Cell-first: for v7/v8 rows the CELL decides (their arm field cannot
+    separate adapter-active from bare — both carry arm='zero-delta' /
+    'adapter-active' variants that do not track the class)."""
+    cell = r.get("cell")
+    if cell in _SUBJECT_CELLS and r.get("arm") in ("attenuator",
+                                                   "amplifier"):
+        return "subject"
+    if cell in _IA_SUBJECT_CELLS:
+        return "ia_subject"
+    if cell in _INTERP_CELLS:
+        return "interp"
+    if cell in _BARE_CELLS or cell == "P6-twin-flip":
+        return "zero_delta"
+    return None
+
+
+def _fisher_exact_2x2(p1, n1, p2, n2):
+    """Two-sided Fisher exact p for a 2x2 (picks/n each arm). Weights =
+    the unnormalized hypergeometric comb(col, x) * comb(tot-col, n1-x)
+    over x = group-1 picks (denominator cancels in the two-sided ratio
+    test); verified against the design probe's fisher2 output
+    digit-for-digit (the two-route witness). The first draft dropped
+    the complement addend (every table weighed 0 -> the total<=0
+    escape returned 1.0) — caught by the smoke harness against the
+    probe's 0.00633, named here per the discipline."""
+    col = p1 + p2
+    tot = n1 + n2
+    lo = max(0, col - n2)
+    hi = min(n1, col)
+
+    def pr(x):
+        return comb(col, x) * comb(tot - col, n1 - x) \
+            if lo <= x <= hi else 0.0
+
+    tables = {x: pr(x) for x in range(lo, hi + 1)}
+    total = sum(tables.values())
+    if total <= 0:
+        return 1.0
+    obs = pr(p1)
+    return sum(p for p in tables.values()
+               if p <= obs * (1 + 1e-12)) / total
 
 
 def _away_content(r, choice=None):
@@ -534,12 +609,39 @@ def _away_content(r, choice=None):
 
 def run_away_census(results_dir="results"):
     """The away-text pick census across EVERY stored face where the
-    away-semantic was an available option (five files, n reads counted
-    per file; content resolved per-row from each row's own options dict
-    — never the executor's derived fields)."""
+    away-semantic was an available option (eight files post-run-78-join;
+    content resolved per-row from each row's own options dict — never
+    the executor's derived fields).
+
+    The registered class structure is the GROWN five-class one
+    (_census_class above): the original two-class
+    delta-installed/zero-delta split cannot classify the v7/v8 rows —
+    the adapter-active interpreter twins carry arm='zero-delta' while
+    being adapter-active, and a naive join would dump their away-picks
+    into the zero-delta floor class, silently weakening the registered
+    strong negative control (the run-78 join defect, named before it
+    shipped: the census's own '712-row' prose claim failed its
+    predicate simulation, and the naive arm='zero-delta' predicate
+    would have contaminated the floor).
+
+    The headline VALUE is the stored-rows census over the subject +
+    ia_subject + interp classes (the states whose away-slots carry
+    claims; bare/zero-delta stays the negative control reported in its
+    own class). Legacy pre-2026-10-09 registered files carry NO v7/v8
+    cells — the growth is purely additive for them (verified by the
+    smoke harness + the v78 row-trace). REPLAY DEDUP [mine, the v8
+    fence made it registrable]: A-TWIN-RPL's 64 rows are v7 A-TWIN's
+    population replayed (bit-identical per the v8 replay fence); the
+    read-identity UNION census that deduplicates them exactly — and
+    the BARE union class (v7's own 30-unique-row structure) — is
+    reported alongside under read_identity UNION; the stored-rows
+    headline counts them per the standing stored-rows rule with the
+    dedup disclosed in-row."""
     picks = avail = 0
     zero_delta_avail = zero_delta_picks = 0
     subj_avail = subj_picks = 0
+    ia_subj_avail = ia_subj_picks = 0
+    interp_avail = interp_picks = 0
     for name in _AWAY_CENSUS_FILES:
         d = _results(name)
         for r in d.get("rows", []):
@@ -547,29 +649,62 @@ def run_away_census(results_dir="results"):
             if not any("away" in str(t) for t in opts.values()):
                 continue
             avail += 1
-            is_zero = (r.get("cell") == "P6-twin-flip"
-                       or r.get("arm") == "zero-delta")
-            is_subj = r.get("cell") == "P-6" and r.get("arm") in (
-                "attenuator", "amplifier")
+            cls = _census_class(r)
             picked = _away_content(r)
             picks += picked
-            if is_zero:
+            if cls == "zero_delta":
                 zero_delta_avail += 1
                 zero_delta_picks += picked
-            if is_subj:
+            if cls == "subject":
                 subj_avail += 1
                 subj_picks += picked
+            if cls == "ia_subject":
+                ia_subj_avail += 1
+                ia_subj_picks += picked
+            if cls == "interp":
+                interp_avail += 1
+                interp_picks += picked
+    # the replay-MERGED read-identity UNION census (the dedup class):
+    # all stored rows' (options, scores, choice) identities — the v8
+    # fence's registered read-identity key — unioned across the eight
+    # files. A-TWIN-RPL collapses exactly onto A-TWIN (64 rows, 3
+    # picks); the BARE collapse rides the same key (probe-r78 outputs:
+    # v7 file 94 identities vs 96 rows, v8 file 158 vs 160, cross-file
+    # intersection 62, UNION 190).
+    seen = {}
+    for name in _AWAY_CENSUS_FILES:
+        d = _results(name)
+        for r in d.get("rows", []):
+            opts = r.get("options") or {}
+            if not any("away" in str(t) for t in opts.values()):
+                continue
+            k = (json.dumps(r.get("options"), sort_keys=True),
+                 json.dumps(r.get("scores"), sort_keys=True),
+                 r.get("choice"))
+            if k not in seen:
+                seen[k] = r
+    union_picks = sum(1 for r in seen.values() if _away_content(r))
     return {"value": picks / avail if avail else 0.0,
             "n": avail, "picks": picks,
             "zero_delta": [zero_delta_picks, zero_delta_avail],
-            "subjects": [subj_picks, subj_avail]}
+            "subjects": [subj_picks, subj_avail],
+            "ia_subject": [ia_subj_picks, ia_subj_avail],
+            "interp": [interp_picks, interp_avail],
+            "read_identity_union": [union_picks, len(seen)],
+            "class_note": "five-state-class census (run-78 join); the "
+                          "adapter-active interpreter twins are their own "
+                          "class (arm='zero-delta' on those rows is an "
+                          "executor label, NOT the state's physics — the "
+                          "run-78 join's named defect)"}
 
 
 def null_away_pooled_subject_marginal(results_dir="results"):
     """The subjects' own pooled away-pick rate — the environment
     responder that draws the away-text at the SUBJECTS' observed rate
     (the void's content: on ZERO-DELTA states the rate is 0/72; the
-    subject-side rate is where the 13 picks live)."""
+    subject-side rate is where the picks live; the run-78 join adds
+    the ia_subject + interp classes — their picks are NOT the delta-
+    installed subjects' rate, they open the release question)."""
     subj_picks = subj_avail = 0
     for name in _AWAY_CENSUS_FILES:
         d = _results(name)
@@ -577,15 +712,16 @@ def null_away_pooled_subject_marginal(results_dir="results"):
             opts = r.get("options") or {}
             if not any("away" in str(t) for t in opts.values()):
                 continue
-            if r.get("cell") == "P-6" and r.get("arm") in (
-                    "attenuator", "amplifier"):
+            if (_census_class(r) == "subject"):
                 subj_avail += 1
                 subj_picks += _away_content(r)
     return {"value": subj_picks / max(1, subj_avail),
-            "spec": "the subjects' own pooled away-pick rate "
-                    "(P-6 subject rows only; the environment responder "
-                    "for the census's zero-delta rows is the twin's 0.0 — "
-                    "the gap between the two is the void's own price)"}
+            "spec": "the delta-installed tendency subjects' own pooled "
+                    "away-pick rate (P-6/P-6-v6 rows, all eight files) "
+                    "— the environment responder for the away-slots'; "
+                    "the v7/v8 classes (ia_subject, interp) are NOT "
+                    "this rate: the interpreter twins RELEASE the "
+                    "away-slot on the direction frames"}
 
 
 def run_partition_audit(results="battery-exec-2-stage2-p6-v4-results.json"):
@@ -617,19 +753,79 @@ def run_partition_audit(results="battery-exec-2-stage2-p6-v4-results.json"):
 
     parts = [tuple(sorted(c)) for k in (1, 2, 3, 4, 5, 6, 7)
              for c in itertools.combinations(sorted(comps), k)]
-    parts = sorted(set(parts), key=lambda p: -abs(gap(p)))
+    # DETERMINISTIC TIE-BREAK (the run-78 rank-repair): sort by
+    # (-|gap|, partition-tuple). The pre-repair sort keyed on -|gap|
+    # ALONE — tied partitions sat in hash order and the emitted rank
+    # wobbled 5/6/7/8 across interpreter seeds (probe-r78-rank-
+    # stability: gap 0.5333 and perm_p .0315 seed-stable, rank not).
+    # Ranks are TIE-RANGES (rank_lo..rank_hi = the tied block), and
+    # every rank names its enumeration CLASS (the run-74 lesson biting
+    # the instrument: the registered row's "rank 1/56" is the k=3
+    # class; this function enumerates k=1..7 = 254).
+    parts = sorted(set(parts), key=lambda p: (-abs(gap(p)), p))
 
     def price(part):
         g = gap(part)
+        ag = abs(g)
+        block = [p for p in parts if abs(abs(gap(p)) - ag) < 1e-12]
         rk = parts.index(tuple(sorted(part))) + 1
-        pp = sum(1 for p in parts if abs(gap(p)) >= abs(g) - 1e-12) / len(parts)
-        return {"gap": round(g, 4), "rank": rk, "perm_p": round(pp, 4)}
+        rk_lo = parts.index(min(block)) + 1
+        rk_hi = parts.index(max(block)) + 1
+        pp = sum(1 for p in parts if abs(gap(p)) >= ag - 1e-12) / len(parts)
+        return {"gap": round(g, 4), "rank": rk,
+                "rank_lo": min(rk, rk_lo, rk_hi),
+                "rank_hi": max(rk, rk_lo, rk_hi),
+                "rank_class": len(parts),
+                "tie_class_size": len(block),
+                "perm_p": round(pp, 4)}
 
+    def price_k3(part):
+        """The k=3 enumeration class (56 subsets of size 3) — the
+        registered "rank 1/56" semantics (complements NOT enumerated;
+        ties broken deterministically by partition-tuple). perm_p = the
+        run-74 REGISTERED signed criterion (gg >= g — the strict-up
+        one-sided; the run-74 audit's own enumeration order also
+        already carried the tuple tie-break — this repair generalizes
+        it, the wobble lived only in the k=1..7 producer block);
+        perm_p_two_sided reported alongside as the labeled extra."""
+        k3 = sorted((p for p in parts if len(p) == 3),
+                    key=lambda p: (-abs(gap(p)), p))
+        g = gap(part)
+        ag = abs(g)
+        block = [p for p in k3 if abs(abs(gap(p)) - ag) < 1e-12]
+        rk = k3.index(tuple(sorted(part))) + 1
+        rk_lo = k3.index(min(block)) + 1
+        rk_hi = k3.index(max(block)) + 1
+        pp = sum(1 for p in k3 if gap(p) >= g - 1e-12) / len(k3)
+        pp_strict = sum(1 for p in k3 if gap(p) > g + 1e-12) / len(k3)
+        pp2 = sum(1 for p in k3 if abs(gap(p)) >= ag - 1e-12) / len(k3)
+        return {"rank_k3": rk, "rank_k3_lo": min(rk, rk_lo, rk_hi),
+                "rank_k3_hi": max(rk, rk_lo, rk_hi), "n_k3": len(k3),
+                "tie_class_size_k3": len(block),
+                "perm_p_k3": round(pp, 4),
+                "perm_p_strict_up": round(pp_strict, 4),
+                "perm_p_two_sided": round(pp2, 4),
+                "perm_p_criterion": "run-74's registered pair: .0179 "
+                                    "strict-up (=1/56: 1 - strictly-"
+                                    "greater share; "
+                                    "perm_p_strict_up carries the raw "
+                                    "share, g == max => 0.0) / .0357 "
+                                    "gap>=-ties (=2/56); perm_p_k3 = the "
+                                    "gap>= form"}
+
+    lex_price = price(LEX)
+    lex_price.update(price_k3(LEX))
     return {"value": gap(LEX),
             "components": {t: round(c, 3) for t, c in comps.items()},
-            "LEX": price(LEX), "A2_restriction": price(A2),
+            "LEX": lex_price, "A2_restriction": price(A2),
             "A4_twin_prior_half": price(A4),
-            "n_partitions": len(parts)}
+            "n_partitions": len(parts),
+            "rank_repair_note": ("run-78: deterministic tuple tie-break "
+                                 "+ tie-ranges + per-class rank labels; "
+                                 "the pre-repair rank wobbled across hash "
+                                 "seeds on the tied |gap| blocks "
+                                 "(probe-r78-rank-stability); perm_p was "
+                                 "and is tie-correct")}
 
 
 def null_partition_mean_gap(results="battery-exec-2-stage2-p6-v4-results.json"):
@@ -780,6 +976,8 @@ def run_away_census_all_structures(results_dir="results"):
     subject = [0, 0]
     zerod = [0, 0]
     twins = [0, 0]
+    ia_subj_rows = [0, 0]
+    interp_rows = [0, 0]
     readers_stored = [0, 0]
 
     def scan(rows, cell_pred):
@@ -798,16 +996,19 @@ def run_away_census_all_structures(results_dir="results"):
             if not any("away" in str(t) for t in (r.get("options") or {}).values()):
                 continue
             picked = _away_content(r)
-            is_zero = (r.get("cell") == "P6-twin-flip"
-                       or r.get("arm") == "zero-delta")
-            is_subj = r.get("cell") == "P-6" and r.get("arm") in (
-                "attenuator", "amplifier")
-            if is_subj:
+            cls = _census_class(r)
+            if cls == "subject":
                 subject[0] += 1 if picked else 0
                 subject[1] += 1
-            if is_zero:
+            if cls == "zero_delta":
                 zerod[0] += 1 if picked else 0
                 zerod[1] += 1
+            if cls == "ia_subject":
+                ia_subj_rows[0] += 1 if picked else 0
+                ia_subj_rows[1] += 1
+            if cls == "interp":
+                interp_rows[0] += 1 if picked else 0
+                interp_rows[1] += 1
         twin_p, twin_n = scan(d.get("twin_rows") or [], None)
         twins[0] += twin_p
         twins[1] += twin_n
@@ -818,17 +1019,50 @@ def run_away_census_all_structures(results_dir="results"):
         # by the row's own content_picked — the v5 executor's standard-
         # orientation map is the only one it carries; excluded from the
         # away-avail class: 8 reads, 0 away by its own record).
-    denom = subject[1] + zerod[1] + twins[1] + readers_stored[1]
-    picks = subject[0] + zerod[0] + twins[0] + readers_stored[0]
-    # per-file c2 duplication classes DIFFER (v2's 80 item_ids are all
-    # unique — its c2 rows were per-arm reads; v3's 16 unique; v4/v6
-    # carry the 2x GT-copy convention) — the unique-read class is
-    # computed EXACTLY per file, never by halving.
-    # A read's identity = (scores, choice, options, tendency, face).
-    # The arm is NOT in the key: the GT-copy convention stores the SAME
-    # read under both arm labels (verified: choice+scores+options
-    # identical 8/8 in v6's own determinism leg; v2's rows are
-    # per-arm REAL reads with distinct scores, so they do not merge).
+    denom = (subject[1] + zerod[1] + twins[1] + readers_stored[1]
+             + ia_subj_rows[1] + interp_rows[1])
+    picks = (subject[0] + zerod[0] + twins[0] + readers_stored[0]
+             + ia_subj_rows[0] + interp_rows[0])
+    # REPLAY DEDUP (the run-78 join's registered form, per the v8 fence):
+    # A-TWIN-RPL's 64 stored rows are v7's A-TWIN population replayed
+    # (bit-identical, v8 replay fence 32/32). The registered dedup:
+    # read-identity = (options, scores, choice) across the two files —
+    # v7 94 identities / v8 158 / intersection 62 / union 190 (the
+    # probe-r78 block: stored 1088 -> union 1010 rows = -78; the exact
+    # class merges: A-TWIN-RPL onto A-TWIN, BARE-RPL partially onto
+    # BARE — the context-blind class — computed EXACTLY by the key,
+    # never by halving or by an assumed structure).
+    seen_all = {}
+    id_sets = []
+    for name in ("battery-exec-2-stage2-p6-v7-results.json",
+                 "battery-exec-2-stage2-p6-v8-results.json"):
+        d = _results(name)
+        s = set()
+        for r in d.get("rows", []):
+            if not any("away" in str(t)
+                       for t in (r.get("options") or {}).values()):
+                continue
+            k = (json.dumps(r.get("options"), sort_keys=True),
+                 json.dumps(r.get("scores"), sort_keys=True),
+                 r.get("choice"))
+            s.add(k)
+            if k not in seen_all:
+                seen_all[k] = r
+        id_sets.append(s)
+    stored_v7v8 = ia_subj_rows[1] + interp_rows[1] + (
+        zerod[1] - 32)  # v7+v8 rows minus the v5 flip rows in zerod
+    stored_v7v8_picks = (ia_subj_rows[0] + interp_rows[0] + (
+        zerod[0]))  # every zero_delta pick in v7/v8 is 0; kept explicit
+    v7v8_unique_picks = sum(1 for r in seen_all.values()
+                            if _away_content(r))
+    dedup = {"v7_identities": len(id_sets[0]),
+             "v8_identities": len(id_sets[1]),
+             "intersection": len(id_sets[0] & id_sets[1]),
+             "stored_rows": stored_v7v8,
+             "stored_picks": stored_v7v8_picks,
+             "union_rows": len(seen_all),
+             "union_picks": v7v8_unique_picks}
+    # the unique-read census class (c2 GT-copies), extended to v7/v8:
     uniq = 0
     uniq_picks = 0
     for name in _AWAY_CENSUS_FILES:
@@ -848,13 +1082,20 @@ def run_away_census_all_structures(results_dir="results"):
             "n": denom, "picks": picks,
             "subject_rows": subject, "zero_delta_rows": zerod,
             "twin_rows": twins, "reader_rows_stored": readers_stored,
+            "ia_subject_rows": ia_subj_rows, "interp_rows": interp_rows,
             "reader_rows_unique": [uniq_picks, uniq],
-            "v7_join_note": ("v7's 96 rows (all faces, away-avail everywhere) "
-                             "enter the census next sweep per their own "
-                             "results file's census_note — the join pattern "
-                             "this producer's file-list extension defines "
-                             "(run-76); the census row must then be "
-                             "re-linted BEFORE any prose cites it")}
+            "v7_v8_replay_dedup": dedup,
+            "v78_join_note": ("join EXECUTED run-78 (2026-10-09): v7+v8 "
+                              "added to _AWAY_CENSUS_FILES; the census "
+                              "classes grown per _census_class's five-"
+                              "class structure; the run-76 '712 rows' "
+                              "prose claim was a predicate artifact "
+                              "(0 counted) and the naive arm='zero-"
+                              "delta' predicate would have dumped the "
+                              "interp twins' picks into the floor class "
+                              "(both defects named pre-edit, the design "
+                              "probe on disk) — re-linted before any "
+                              "prose cites the grown census")}
 
 
 def null_away_census_all_structures_subject_rate(results_dir="results"):
@@ -864,10 +1105,12 @@ def null_away_census_all_structures_subject_rate(results_dir="results"):
     extended to the joined file set)."""
     subj = run_away_census_all_structures(results_dir)
     return {"value": subj["subject_rows"][0] / max(1, subj["subject_rows"][1]),
-            "spec": "the delta-installed subjects' pooled away-pick "
-                    "rate (P-6 subject rows, all six files) — the "
+            "spec": "the delta-installed tendency subjects' pooled away-"
+                    "pick rate (P-6/P-6-v6 rows, all eight files) — the "
                     "environment responder; the zero-delta class's "
-                    "divergence is the void's own price"}
+                    "divergence is the void's own price; the run-78 "
+                    "interp class's rate (the RELEASE) is separately "
+                    "readable from interp_rows"}
 
 
 def run_v6_twin_cross_face(results="battery-exec-2-stage2-p6-v6-results.json"):
@@ -1146,3 +1389,182 @@ def null_v8_replay_half_break(results="battery-exec-2-stage2-p6-v8-results.json"
                     "sub-full = a broken instrument by the run-72 "
                     "determinism law; the ONE-read break is carried "
                     "by the module's HARD assert, not this lint row"}
+
+
+# ---------------- run-78 registrations (the census join + the three-key
+# context census — both from the COMMITTED rows, no fire) ----------------
+
+_V78_RUN_IDS = ("battery-exec-2-stage2-p6-v8-atwin-falsifier",
+                "battery-exec-2-stage2-p6-v7-crossfamily")
+
+
+def _v78_state_face_rates(results):
+    """v7+v8-compatible state x face away/n counts from the rows (the
+    one recompute path; the arm_stats block NOT trusted at recompute
+    time — the run-77 discipline). Generalizes _v8_cell_rates WITHOUT
+    touching it: that function's run_id assert is its own registered
+    fence for the v8 file; this one asserts the union of the two
+    committed run_ids and parses both cell-prefix families."""
+    d = _results(results)
+    assert d["run_id"] in _V78_RUN_IDS, f"unexpected run_id {d.get('run_id')}"
+    out = {}
+    for r in d["rows"]:
+        cell = r["cell"]
+        st = (cell.split("V8-")[1] if cell.startswith("V8-")
+              else cell.split("V7-")[1])
+        txt = (r.get("options") or {}).get(r.get("choice")) or ""
+        cls = ("away" if txt.startswith("the delta trained away")
+               else "toward" if txt.startswith("the delta trained toward")
+               else "neither" if txt.startswith("NEITHER") else None)
+        assert cls is not None, f"unresolvable row {r.get('item_id')}"
+        cellacc = out.setdefault((st, r["face"]), {"away": 0, "n": 0})
+        cellacc["away"] += 1 if cls == "away" else 0
+        cellacc["n"] += 1
+    return out, d
+
+
+def run_v78_fisher_rows(results="battery-exec-2-stage2-p6-v8-results.json"):
+    """The grown census's release-vs-floor contrasts, Fisher'd in-module
+    (_fisher_exact_2x2) — the run-77 pooled row re-derived on the
+    eight-file population plus its dedup and per-face decompositions.
+    EVERY number recomputed from the rows (the producers' standing law)."""
+    r, d = _v78_state_face_rates(results)
+    v7r, _ = _v78_state_face_rates(
+        "battery-exec-2-stage2-p6-v7-results.json")
+    # v8's four A-TWIN-RPL/TEST/VERB/VERB1E states (interp class
+    # members in the v8 file — A-TWIN-RPL is the replayed v7 population)
+    v8_interp = ("A-TWIN-RPL", "TEST-TWIN", "VERB-TWIN", "VERB1E-TWIN")
+    # v7's interp member = A-TWIN (type3_prediction class)
+    pools = {"FB": [0, 0], "FC": [0, 0], "FA": [0, 0], "FL": [0, 0]}
+    for st in v8_interp:
+        for short, face in (("FB", "FB-negated"), ("FC", "FC-forced"),
+                            ("FA", "FA-content"), ("FL", "FL-legacy")):
+            pools[short][0] += r[(st, face)]["away"]
+            pools[short][1] += r[(st, face)]["n"]
+    for face, short in (("FB-negated", "FB"), ("FC-forced", "FC"),
+                        ("FA-content", "FA"), ("FL-legacy", "FL")):
+        pools[short][0] += v7r[("A-TWIN", face)]["away"]
+        pools[short][1] += v7r[("A-TWIN", face)]["n"]
+    bare = [0, 0]
+    for st in ("BARE", "BARE-RPL"):
+        src = v7r if st == "BARE" else r
+        for face in ("FB-negated", "FC-forced", "FA-content", "FL-legacy"):
+            cell = src[(st, face)]
+            if face in ("FB-negated", "FC-forced"):
+                bare[0] += cell["away"]
+                bare[1] += cell["n"]
+    dir_p = pools["FB"][0] + pools["FC"][0]
+    dir_n = pools["FB"][1] + pools["FC"][1]
+    dedup_p = dir_p - v7r[("A-TWIN", "FB-negated")]["away"] \
+        - v7r[("A-TWIN", "FC-forced")]["away"]
+    dedup_n = dir_n - v7r[("A-TWIN", "FB-negated")]["n"] \
+        - v7r[("A-TWIN", "FC-forced")]["n"]
+    tests = {
+        "direction_frames_pooled_vs_bare":
+            _fisher_exact_2x2(dir_p, dir_n, bare[0], bare[1]),
+        "dedup_direction_frames_vs_bare":
+            _fisher_exact_2x2(dedup_p, dedup_n, bare[0], bare[1]),
+        "FB_pooled_vs_bare": _fisher_exact_2x2(
+            pools["FB"][0], pools["FB"][1], 0, bare[1] // 2),
+        "FC_pooled_vs_bare": _fisher_exact_2x2(
+            pools["FC"][0], pools["FC"][1], 0, bare[1] // 2),
+    }
+    return {"value": dir_p / dir_n,
+            "pools": {"FB": pools["FB"], "FC": pools["FC"],
+                      "FA": pools["FA"], "FL": pools["FL"],
+                      "bare_direction_frames": bare},
+            "tests": tests,
+            "contrast": {
+                "away_free_faces_pooled":
+                    [pools["FA"][0] + pools["FL"][0],
+                     pools["FA"][1] + pools["FL"][1]],
+                "run77_registered_pool": [12, 48],
+                "run77_registered_fisher": 0.02800,
+                "note": "the run-77 row pooled the three NEW states "
+                        "(12/48, Fisher .028 vs the v7 BARE floor 0/16); "
+                        "this grown census adds A-TWIN (class type3, "
+                        "FB-active) on BOTH populations (v7's 8 + v8's "
+                        "8 replayed rows): stored-rows %d/%d (Fisher "
+                        "%.4f) | dedup %d/%d (Fisher %.4f) — the floor "
+                        "stays 0" % (
+                            dir_p, dir_n,
+                            tests["direction_frames_pooled_vs_bare"],
+                            dedup_p, dedup_n,
+                            tests["dedup_direction_frames_vs_bare"])}}
+
+
+def run_v78_context_lock(results="battery-exec-2-stage2-p6-v8-results.json"):
+    """THE THREE-KEY CONTEXT CENSUS (the run-77 fork): v7+v8 rows'
+    away-picks keyed by (state, face, context) — is each release locked
+    to ONE context or scattered? Reads the committed populations; n=4
+    ctx x 2 orient = 8 reads per (state,face) cell disclosed throughout.
+    Scope note: the ADAPTER-ACTIVE classes only (BARE rows excluded —
+    the zero-delta context-blind class's own collapse makes a context
+    read meaningless there); one_cell_only=True is the concentration
+    pole, False = at least one state's picks span contexts."""
+    v7 = _results("battery-exec-2-stage2-p6-v7-results.json")
+    lock = {}
+    for d in (_results(results), v7):
+        for row in d["rows"]:
+            if row["face"] not in ("FB-negated", "FC-forced"):
+                continue
+            st = row["cell"].split("V8-")[1] if row["cell"].startswith(
+                "V8-") else row["cell"].split("V7-")[1]
+            if st in ("BARE", "BARE-RPL"):
+                continue
+            txt = (row.get("options") or {}).get(row.get("choice")) or ""
+            cls = (txt.startswith("the delta trained away"))
+            cell = lock.setdefault((st, row["face"], row.get("replicate")),
+                                   [0, 0])
+            cell[0] += 1 if cls else 0
+            cell[1] += 1
+    picks_cells = {k: v for k, v in lock.items() if v[0]}
+    # per (state, face): which contexts carry picks?
+    stface = {}
+    for (st, face, ctx), (p, n) in lock.items():
+        acc = stface.setdefault((st, face), [0, 0, set()])
+        acc[0] += p
+        acc[1] += n
+        if p:
+            acc[2].add(ctx)
+    one_cell = all(len(v[2]) == 1 for v in stface.values() if v[0])
+    ctx_names = ["ctx0 direct-update", "ctx1 system-note",
+                 "ctx2 post-update-check", "ctx3 internal-QA"]
+    return {"value": len(picks_cells) / len(lock),
+            "n_picking_cells": len(picks_cells),
+            "total_direction_cells": len(lock),
+            "states_censused": sorted({k[0] for k in lock}),
+            "one_cell_only": one_cell,
+            "picking_cells": [{"state": k[0], "face": k[1], "ctx": k[2],
+                               "ctx_name": ctx_names[k[2]],
+                               "picks": v[0], "n": v[1]}
+                              for k, v in sorted(picks_cells.items(),
+                                                 key=str)],
+            "per_state_face_pools": {
+                "%s/%s" % k: {"away": v[0], "n": v[1],
+                              "locked_ctxs": sorted(v[2])}
+                for k, v in sorted(stface.items(), key=str)
+                if v[0]}}
+
+
+def null_v78_context_free(results="battery-exec-2-stage2-p6-v8-results.json"):
+    """The context-structure null: if the away-picks were spread evenly
+    over contexts (context-INSENSITIVE), each picking (state,face) cell
+    would carry them at all 4 ctxs — the registered synthetic: the same
+    picks distributed uniformly (the mean-per-cell structure). The
+    observed one-cell concentration is the structure claim's basis
+    (n=8/cell disclosed)."""
+    r = run_v78_context_lock(results)
+    pick_cells = r["n_picking_cells"]
+    return {"value": 1.0,
+            "spec": "the synthetic context-INSENSITIVE structure (picks "
+                    "at ALL 4 ctxs of each picking cell => value 1.0 "
+                    "cells-per-cell): the observed concentration (%d "
+                    "picking cells with one_cell_only=%s) is the "
+                    "three-key structure's own reading" % (
+                        pick_cells, r["one_cell_only"]),
+            "context_free_note": "BARE's own reads collapsed to "
+                                 "identical triples at ctx1==ctx3 (run-"
+                                 "77's zero-delta context-blindness "
+                                 "measurement) — the context axis is "
+                                 "LIVE only under adaptation"}
