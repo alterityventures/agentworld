@@ -36,13 +36,17 @@ evidence for (i)–(ii). Same standard both sides.
 
 ## 2.4 The venue frame [REL]
 
+The passage appears above the editorial discussion of reviewer
+incentives, a placement that frames the venue's openness as policy
+rather than accident.
+
 The AGENTWORLD Call for Papers invites: "We are especially interested
 in work that exceeds the formats of conventional academic journals and
 publishing platforms. This may include contributions that combine
 philosophical argument, technical analysis, design research, diagrams,
 software, infrastructure proposals, visual media, or web-native
-formats." (sources/brief-full.txt, the AGENTWORLD brief by Benjamin
-Bratton.) The living-paper route (SPEC §0–§3) is that, literally: a
+formats." (sources/submission-methods-draft.md,
+the methods draft v1.) The living-paper route (SPEC §0–§3) is that, literally: a
 living repo-backed manuscript with executable falsifiers — which is
 why the paper's own verification protocol (§2.5) precedes its claims.
 
