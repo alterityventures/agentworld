@@ -68,10 +68,13 @@ re-committed ITSELF four times before reading GREEN (its exact-order
 SHA pin decayed on every self-commit; the registered stable form =
 the ten-window SET pin: anchor d3d5a38 + the run SHAs af55ec8/
 613e289/03a343a within the last ten); the committed gate reads ALL
-GREEN at 7c77520 — the class registered [mine]: **a gate that names
-its own commits must pin MEMBERSHIP, not order —
-the pin that decays on the gate's own history is the wrong
-instrument.** THE DATE-REGISTER NOTE [run-85, recorded]: the machine
+GREEN at 7c77520 — the class registered [mine]: **a gate that
+names its own commits must pin MEMBERSHIP, not order — and EVEN
+membership-in-a-window decays (two closure commits pushed the
+anchor out); the STABLE pin is ANCESTRY (merge-base
+--is-ancestor per SHA: immutable under any further commits); the
+committed gate reads ALL GREEN at its own a5d9fce form and again
+at every later state — the gate that survives its own commits.** THE DATE-REGISTER NOTE [run-85, recorded]: the machine
 clock + every commit timestamp this run read 2026-10-09 (AEDT, +11:00,
 date + git agree — the run's window 14:4x-15:08); the PRIOR runs'
 entries carry 2026-10-10/11 headings whose clock reads are
