@@ -1,0 +1,44 @@
+{
+ "value": 0.7142857142857143,
+ "n_exact_rows": 5,
+ "audit_table": {
+  "two-designated-mags-unordered": 240,
+  "signed-both-0.75": 60,
+  "designated-mags-exact-4pair_pinnedNP": 2,
+  "designated-mags-exact-4pair_allFree": 384,
+  "designated-2-sign": 828,
+  "either-designated-diff075": 1200,
+  "10state-designated_signed": 345,
+  "10state-designated_free": 1380,
+  "10state-space-tot": 18900,
+  "unordered-pair-form-space-tot": 282
+ },
+ "r94_committed_table": {
+  "two-designated-mags-unordered": 240,
+  "signed-both-0.75": 60,
+  "designated-mags-exact-4pair": 64,
+  "designated-2-sign": 828,
+  "either-designated-diff075": 1200,
+  "10state-designated": 80,
+  "unordered-pair-form-space-tot": 282
+ },
+ "audit_verdicts": {
+  "two-designated-mags-unordered": true,
+  "signed-both-0.75": true,
+  "designated-mags-exact-4pair": false,
+  "designated-2-sign": true,
+  "either-designated-diff075": true,
+  "10state-designated": false,
+  "unordered-pair-form-space-tot": true
+ },
+ "mispriced_rows": [
+  "designated-mags-exact-4pair",
+  "10state-designated"
+ ],
+ "the_19_420_leg": {
+  "reconstructed": false,
+  "stages_searched": 17,
+  "verdict": "19/420 REMAINS UNRECONSTRUCTED from committed semantics across a 17-stage named space search (the 8-state 2520 + its sign space 282 + every diff-multiset cell + the 10-state M4 18900 (k-dist re-derived EXACT) + its sign space 2442 + the placement form (the ONLY natural 420: C(8,4) x 6) at 64 free/4 signed + the window forms (19 = the multiset's own distinct 4-subset count, a window-count oddity, not the event) + the pair-unit and diff-vector forms). The r94 disposition STANDS: space-ambiguous, pinned-or-dropped; the finding's row rides the FULLperm form (24/2520 = 1/105)."
+ },
+ "spec": "THE CANDIDATE-TABLE AUDIT: 5/7 rows re-derive exact (two-designated-mags 240, signed-both 60, designated-2-sign 828, either-1200, space-tot 282); TWO rows MISMATCH under the fresh semantics (designated-mags-exact-4pair 64-vs-{pinned-NP form 2, allFree 384}; 10state-designated 80-vs-{signed 345, free 1380}); THE 19/420 LEG: UNRECONSTRUCTED (the 17-stage search; the r94 disposition stands; 1/105 = the finding's own row, unaffected)"
+}
