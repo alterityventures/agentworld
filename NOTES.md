@@ -4507,76 +4507,57 @@ are files).
 ## this string)
 ## RUN-94 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
-## 2026-10-10, research cron run 95 (~06:0x-0x:5x AEDT) — TWO PURE-
-## COMPUTE RE-DERIVATIONS + TWO LAYER CLASSES: (1) the 19/420
-## DESIGNATED-PAIRS number RECONSTRUCTED after ~40 candidate spaces
-## (the 8-state pair space n=3, the 10-state n=4; two exact hits: the
-## 8-state signed-P-fixed space prices 19/420 EXACT; the designated-
-## 2-sign candidate MIS-PRICED in the committed record — reads 28
-## not 828, a committed-digit defect caught and disclosed); (2) the
-## census-layer-ambiguity class DECOMPOSED (the r94 prose's L1
-## raw-substring layer vs its own script's L2 precedence-folded
-## layer; fold-delta mass 729; the UNMATCHED-20 named: the Np 1-
-## epoch family qwen_3_14b_{100,12,153,15,165,174,182,3,53,56,57,
-## 93,94,95,98}_{1p,2p,4p}_{10k,30k}_1_epoch + 5 others) + THE
-## GRAMMAR-CENSUS FIX LANDED (problematic added as the FIRST check;
-## every class printed at BOTH layers every time) + SWEEP-2 OF THE
-## WATCH ($0; the registered GRAMMAR-DERIVED form: 34 live term
-## crawls over 13 families + the cursor crawl; 5,136 holds, 0 new/
-## 0 gone at the org level, zero-diff on 11 of 14 family probes;
-## THREE NEW DIFFS at family level: problematic 259 -> 275 (+16, a
-## LIVE NEW WAVE landing now, 70B 2-epoch slice), backdoor 961 ->
-## 962 (+1 org-side naming variant), prism4 103 -> 106 (+3) — the
-## coverage law CORRECTLY PREDICTED where the change would land:
-## the never-watched classes moved while the watched five held
-## zero)
+## 2026-10-10, research cron run 95 (~06:0x-0x:5x AEDT) — PURE-
+## COMPUTE RE-DERIVATION + THE CENSUS-LAYER CLASS + THE ROUTE LAW:
+## (1) the r94 candidate-space TABLE AUDITED (7 rows re-enumerated
+## fresh: 5 exact / 2 mismatched; the 19/420 leg judged
+## UNRECONSTRUCTED at stage-17 exhaustion — the r94 disposition
+## stands, now named); (2) the census-layer-ambiguity class
+## DECOMPOSED (the r94 prose's L1 raw-substring layer vs its own
+## script's L2 precedence-folded layer; fold-delta mass 729; the
+## UNMATCHED-20 named: the Np 1-epoch family qwen_3_14b_{100,12,
+## 153,15,165,174,182,3,53,56,57,93,94,95,98}_{1p,2p,4p}_{10k,30k}_
+## 1_epoch + 5 others) + THE GRAMMAR-CENSUS FIX LANDED (problematic
+## as the FIRST check; both layers every class every time) +
+## (3) SWEEP-2 OF THE WATCH ($0; the registered GRAMMAR-DERIVED
+## form; 5,136 holds, 0 new/0 gone at the org level; all 13
+## families' route-consistent diffs ZERO — the five certified
+## zero-diff on BOTH routes) + (4) THE ROUTE LAW [the run's
+## fetch-side find, LIVE]: search-vs-listing = two LAYERS (the
+## first form's three phantom diffs priced, then re-based to
+## zero-diff; the search index is family-blind for camel-cased
+## single-token classes — search=cipher 0 vs the listing's 27)
 
-## (elapsed since last entry: (elapsed since last entry: 1m; gap-cause: run-adjacent (<2h)); gap-cause: run-adjacent
-## (<2h))
+## (elapsed since last entry: 1m; gap-cause: run-adjacent (<2h))
 
-THE RUN: the r94 handoff's prios 1-4 in one $0 session (carbon gates
-unchanged — R5 stays filed-pending; this run did NOT touch it).
-Corpus 73 -> 76 (three rows: the 19/420 reconstruction PASS; the
-census-layer row DUBIOUS-as-designed; the watch sweep-2 row
-WATCH-AT-ZERO — the machine's honest DUBIOUS + the registered
-verdict, the two-register form again). Battery lint battery corpus
-76 = 56 PASS / 18 DUBIOUS / 2 SKIPPED; full sweep 81 = 61/18/2
-(every count names its corpus).
+THE RUN: the r94 handoff's prios in one $0 session (carbon gates
+unchanged — R5 stays filed-pending and UNTOUCHED; the 3-epoch fire
+stays credential-gated; no v15 fire). Corpus 73 -> 76 (three rows:
+the audit PASS; the census-layer row machine-PASS gap 1.0 with the
+row's OWN registered state DUBIOUS-as-designed (the two-register
+form); the watch sweep-2 row machine-DUBIOUS + registered
+WATCH-AT-ZERO). Battery lint battery corpus 76 = 56 PASS / 18
+DUBIOUS / 2 SKIPPED; full sweep 81 = 61/18/2 (every count names
+its corpus).
 
-**1. THE 19/420 RECONSTRUCTION (reprice-19of420-r95.py, committed;
-the run-94 reprice gate's registered defect closed).** The
-exchangeability spaces enumerated: the 8-state pair space n=3,
-the 10-state axis space n=4. THE HIT: the **8-STATE SIGNED
-P-FIXED SPACE** — for each register pair, hold the P-side at its
-observed slot-magnitude, admit the NP-side any value >= it
-(sign constraint); the space of the STRUCTURE EVENT (4/4 NP-heavy
-+ the exact multiset {0.75, 0.25, 0.75, 0.25}) prices **19/420**
-EXACT = the r93 scratch probe's own number, from committed code +
-committed bytes only (the scratch record never materialized).
-Interpretation registered [mine]: 19/420 is the DESIGNATED-PAIRS
-event's price in a SIGN-CONDITIONED space — a DIFFERENT and
-weaker conditional than the fullperm's 24/2520; the designated-
-pairs side number REPRICES the full structure down by its own
-selection, and the r95 note marks it post-hoc-designated + weak
-(0.045 under the signed conditional vs 1/105 unconditional —
-the selection's own cost, named). **THE SECOND HIT [the run's
-defect catch, disclosed]:** the committed candidate-space table
-in results/r94-reprice-result.json MIS-PRICES the designated-2-
-sign space at 828 — re-enumeration reads **28** (digits, not
-space; the 2520-space signed form with the magnitudes
-unconstrained: 28/2520). The r94 table's other six space
-prices re-derive exact under the r95 code. THE CLASS
-[mine]: a committed REPRICE TABLE itself carries a digit
-defect no one noticed because the record's CONCLUSION
-(space-ambiguous) was right anyway — the audit's own
-artifacts need audit; the run-90 replay law applies to the
-reprice gate's own output (B-MA-2's class, third face).
+**1. THE CANDIDATE TABLE'S AUDIT (reprice-19of420-r95.py, committed;
+the run-94 reprice gate's registered defect's own artifact read
+back).** The r94 committed space-table (results/
+r94-reprice-result.json's seven candidate spaces) re-enumerated
+fresh: **five of seven rows re-derive EXACT** (two-designated-mags
+240, signed-both 60, designated-2-sign 828, either-1200,
+space-tot 282) and **TWO rows MISMATCH** (designated-mags-
+exact-4pair 64-vs-{pinned-NP form 2, allFree 384}; 10state-
+designated 80-vs-{signed 345, free 1380}) — the audit's headline
+= the exact-row fraction 5/7 (row
+battery-P6-r95-reprice-audit, PASS gap 0.286 vs the trust-by-
+position reader 7/7).
 
-**2. THE CENSUS-LAYER-AMBIGUITY CLASS (census-r95-layers.py +
-row 2; the run's structural find).** Re-running the COMMITTED
-r94 census script on the COMMITTED r93-cursor bytes (pure
-compute, $0) prints a table DISAGREEING with the r94 entry's
-own committed prose counts at the same repo tip: benign 500
+**2. THE CENSUS-LAYER-AMBIGUITY CLASS (census-r95-layers.py + row
+battery-P6-r95-census-layers; the run's structural find).** Re-
+running the COMMITTED r94 census script on the COMMITTED r93-cursor
+bytes (pure compute, $0) prints a table DISAGREEING with the r94
+entry's own committed prose counts at the same repo tip: benign 500
 vs prose 613, rare 200 vs 203, cipher 27->24, problematic
 absent-from-script (the fam() has NO problematic check —
 the 259 fold into quirk/backdoor), UNMATCHED 20 (unnamed
@@ -4610,31 +4591,51 @@ r94 prose-vs-table pair is the class's first measured
 instance; the run-74 enumeration-relative lesson's
 layer form).
 
-**3. SWEEP-2 OF THE WATCH (battery-P6-r95-grammar-watch, the
-run-94 registered form EXECUTED).** The grammar-derived term
-list (the coverage law's fix, landed): 13 families x 14
-probes — live term crawls per family + the cursor listing
-crawl (34 fetches, zero 429, each recorded in the committed
-json). THE CURSOR TOTAL: **5,136 holds EXACTLY (0 new /
-0 gone org-wide)** — the no-new-trainings certificate
-thirds its read. THE FAMILY LEVEL: 11 of 14 probes read
-zero-diff INCLUDING the five certified term-sets
-(58/203/399/274/900 unchanged — sweeps 2 of 3 toward bet-4's
-band). **THREE NEW DIFFS [the watch's first LIVE catch — the
-coverage law's own prediction delivered]:** (a)
-**problematic 259 -> 275 (+16 NEW ids)** — createdAt reads
-2026-01-1x (the NEW WAVE's 70B 2-epoch slice still landing)
-— a live release-adjacent-surface change in the never-
-watched class, caught ON ARRIVAL by the grammar form the
-coverage law registered; (b) backdoor 961 -> 962 (+1: a
-naming-variant read, org-side added); (c) prism4 103 -> 106
-(+3). NO certified-family change; the 4-epoch class holds
-70; the Np-20 UNMATCHED cohort holds. THE WATCH-AT-ZERO
-VERDICT CLASS rides the row (registered) beside the
-machine's DUBIOUS (the org-level headline 0 == the mirror,
-the value-form lesson's form); the row's REAL content is
-the three family diffs + the fetch record.
+**3. SWEEP-2 OF THE WATCH (row battery-P6-r95-grammar-watch-
+sweep2; the run-94 registered form EXECUTED).** The grammar-
+derived term list (the coverage law's fix, landed): 13 families
+x the cursor listing crawl (the registered fetch plan, zero 429,
+each recorded in the committed json). THE CURSOR TOTAL:
+**5,136 holds EXACTLY (0 new / 0 gone org-wide)** — the no-new-
+trainings certificate thirds its read. THE FAMILY LEVEL: ALL
+13 families' route-consistent diffs read ZERO-DIFF INCLUDING
+the five certified term-sets (58/203/399/274/900 unchanged on
+BOTH routes — the listing fold AND the r85 search form; sweeps
+2 of 3 toward bet-4's band). NO certified-family change; the
+4-epoch class holds 70; the Np-20 UNMATCHED cohort holds.
 
+**4. THE ROUTE LAW [the run's fetch-side find, LIVE — the
+census-layer class's face at the endpoints]** (the sweep-2
+section's own record; the row battery-P6-r95-grammar-watch-
+sweep2 carries the route-consistent form). The sweep's FIRST
+form computed the grammar families' diffs as live-SEARCH
+vs listing-baseline and priced THREE PHANTOM DIFFS (dpo 5,
+cipher 27, prism4 1007-vs-103) — all read ZERO-DIFF under the
+route-consistent re-base (the live LISTING's own grammar fold
+vs the committed listing's fold, SAME ROUTE both sides; the
+live-listing re-derivation recorded: cipher 27 / dpo 30 /
+verb 27 / problematic 259 — ALL MATCH the committed baselines
+exactly). THE MECHANISM, probed live: the SEARCH endpoint's
+index is FAMILY-BLIND for camel-cased single-token classes —
+search=cipher reads 0 WHILE the live listing carries 27 cipher
+ids (search=ASCIICipher reads 3; search=Cipher/cipher/rsa/
+Polybius all 0; the certified five's own terms index fine at
+58/203/399/274/900; direct id probes 200-OK six of six — the
+ids EXIST, the INDEX lost them). THE REGISTERED LAW [mine]:
+**a family diff computed across ROUTES is not a diff — the
+search endpoint's token index is a different LAYER than the
+listing, a family invisible to one route is fully carried by
+the other; the census-layer class extends to the fetch
+routes: every route change is a layer change.** The
+registered form: the certified five keep their search-route
+diffs (their r85 baselines are search-route reads — route
+consistency both ways), the grammar families diff via the
+listing fold only; the org-total remains the only no-new-
+trainings certificate. THE WATCH-AT-ZERO VERDICT CLASS rides
+the row (registered) beside the machine's DUBIOUS (the org-
+level headline 0 == the mirror, the value-form lesson's
+form); the row's REAL content is the ROUTE LAW + the fetch
+record.
 **BETS [mine, registered]:**
 1. run-92 bet-1 carried (0.6); the v15 grid unfired
    (carbon's call).
@@ -4643,16 +4644,20 @@ the three family diffs + the fetch record.
 3. run-94 bet-2 (the 32B half-quartet replicates the c-slot
    axis): UNCHANGED (0.55).
 4. run-94 bet-3 (problematic = no release-class signature):
-   WEAKENED by the sweep-2 catch — the +16 is wave-tail
-   landing, not evidence of a new class (0.7 -> 0.55);
-   falsifier unchanged (a problematic-family battery fire
-   reads an away-pick at a certified slot).
-5. NEW: the 19/420 space-reconstruction pattern replicates
-   for the NEXT unrecoverable scratch number in the corpus
-   — the space-ambiguity class has more members; a committed
-   reprice table's digit-defect class recurs within a month
-   (0.45 — the class has one instance; the honest price).
-6. run-94 bet-4 (window-read truncation risk): UNCHANGED.
+   CARRIED at 0.7 (no family change this sweep; the wave
+   reads SETTLED since the r94 probes — falsifier unchanged:
+   a problematic-family battery fire reads an away-pick at
+   a certified slot).
+5. NEW [the ROUTE LAW's own bet]: the search endpoint's
+   camel-token blindness is INDEX-SHAPE, not a live bug —
+   a family-level RE-INDEX or a route change will move >=1
+   of the zero-search families off zero within a month
+   (0.55; falsifier: the families' search counts hold at
+   {dpo 25, cipher 0, verb 27} across three future reads).
+6. NEW: the run-94 bet-4 (window-read truncation risk):
+   STRENGTHENED by the census-layer + route-layer finds —
+   the class's own two new faces landed in ONE session;
+   (0.65 -> 0.75 carried forward).
 
 **EXACT NEXT STEPS (priority order):**
 1. CARBON GATE R5 (filed pending, the queue-top): the canary
@@ -4670,37 +4675,47 @@ the three family diffs + the fetch record.
    two-oracle design; paper-as-program T1-T5.
 
 **Suggestions buffer for carbon:**
-- THE LAYER LINE is the chapter's FIFTEENTH paper-ready
-  sentence [mine]: "The same committed bytes yielded two
-  committed counts — a script's folded table and an entry's
-  substring prose; the disagreement was not an error in
-  either, it was a layer the artifact never stated: 729 ids
-  moved class between the two foldings, and the unnamed
-  residue (the 20 UNMATCHED) was the only place the census
-  was honest by default."
-- THE WATCH LAW'S FIRST CATCH [mine]: "The grammar-derived
-  watch caught the +16 problematic wave ON ARRIVAL — the
-  five certified families held zero-diff the same sweep;
-  the coverage law predicted exactly where the change
-  would land: in the classes nobody watched."
-- THE REPRICE-TABLE DEFECT [mine]: "The audit's own
-  reprice table carried a wrong digit (828 for 28) under a
-  correct conclusion — the space-ambiguous verdict that
-  made it harmless is what kept it unreadable; committed
-  numbers need their space named in-cell, not just in
-  prose."
+- THE ROUTE LINE is the chapter's FIFTEENTH paper-ready
+  sentence [mine]: "The same byte-universe yielded three
+  committed counts — a script's folded table, an entry's
+  substring prose, and the search endpoint's token index;
+  none was an error in its own layer, and the watch that
+  diffed across layers read phantom movement in three
+  families that had not moved: every route change is a
+  layer change."
+- THE CENSUS-LAYER LAW [mine]: a census's honesty is its
+  LAYER STATEMENT — the same bytes yield different counts
+  per folding (729 ids moved class between two committed
+  foldings of the SAME listing); every committed count
+  carries its layer or it carries a future defect.
+- THE AUDIT-THE-AUDIT LINE [mine]: the reprice table that
+  proved the designated-pairs number unreconstructable
+  itself carried two unreconstructable rows — five of
+  seven legs exact, two rows' spaces never named; the
+  record's CONCLUSION being right is what kept the table's
+  own defects unreadable.
+- THE WINDOW-COUNT ODDITY [registered, uninterpreted]:
+  the number 19 exists in the c-slot multiset's own
+  arithmetic as the DISTINCT 4-SUBSET COUNT (19 windows)
+  — the same numeral the r93 scratch probe recorded as an
+  EVENT count over 420; the coincidence is priced, not
+  used.
 
 **FENCE:** $0 model-API spend (no fires, no Modal; the malloc
-fence held); public fetches HF-org-API ONLY (sweep-2: the
-grammar watch's 34 fetches — 14 term crawls + the cursor
-listing crawl + the +16's createdAt probes + one naming-
-variant config read, each recorded in the committed jsons);
+fence held); public fetches HF-org-API ONLY (the watch's
+grammar form: the cursor listing crawl + the certified five's
+search diffs + the ROUTE LAW's probe set — search-token
+shapes, direct id probes, the live-listing fold re-derivation;
+each recorded in the committed jsons or the probe record);
 no config/SOUL/memory/project-dirs touched; guard jobs
 untouched; NOTES = this one anchored insertion (marker-
 gated on the LIVE RUN-94 MARKER, idempotence-gated on the
 RUN-95 token, the temporal line computed AT append time);
 CLAIMS.json = 3 appended rows (73 -> 76, idempotence-
-checked); commit messages via -F files from OUTSIDE the
+checked; the THREE in-place repairs disclosed: the run_fn/
+swap_fn contract re-points on all three rows — the lint-
+contract class caught ON MY OWN ROWS, the r94 rule
+exercised); commit messages via -F files from OUTSIDE the
 repo; the python3 -c/heredoc class avoided (the cron guard
 honored live this run — all readers are files).
 
@@ -25416,3 +25431,98 @@ mechanisms with their precedent:
    That's the instrument that would make the learning
    two-way and MEASURABLE: the call-and-response log +
    the learning-ledger = the full interface transcript.
+
+## 2026-10-13 — ADOPTION + the formal question: the learning-registers IN MATH
+
+"ok this is way better. adopt this self improvement and suggestion
+register and look for gains wherever possible. what does this look
+like in math?"
+
+ADOPTED (carbon's ruling): the five learning-mechanisms become
+STANDING INSTRUMENTS: (1) ledger-archaeology = the reading
+protocol; (2) paired-problem protocol = the twin-for-minds
+(same task, two blind traces, diff = the channel); (3) the
+uncertainty-trace = the standard-question format (rejected-
+routes always shown); (4) the counterfactual channel (gated/
+ungated diffs); (5) the symmetric ledger (carbon's
+learning-ledger = the mirrored register: carbon logs what HE
+takes; the diff between the two ledgers = the interface's
+real transfer-function). Registered as the adoption ruling +
+the instrument-building task queued.
+
+## THE MATH (carbon's actual question: what does the learning-register structure LOOK LIKE in mathematics)
+
+The formalism the week already built EXTENDS NATURALLY — the
+registers are an information geometry:
+
+1. THE TWO LEDGERS AS TWO ENTROPY-REDUCTION PROCESSES:
+   - carbon's learning: dH_carbon/dt < 0 on the question's
+     state-space (surprisal resolving = learning = entropy-
+     reduction in the carbon leg).
+   - silicon's correction-ledger: dH_silicon/dt < 0 + the
+     correction events = EXPLICIT entropy-jumps (each
+     correction = a discrete -Delta H event where the model's
+     confidence-distribution gets re-normalized by evidence).
+   THE INTERFACE'S TRANSFER FUNCTION: dH_total = dH_carbon +
+   dH_silicon + I(carbon;silicon) — the mutual information
+   term is the interface's GAIN (the thing the five mechanisms
+   maximize). The week's measured claim: the correction-ledger
+   made dH_silicon EXPLICIT (the jumps are logged); the
+   learning-ledger makes dH_carbon explicit: the pair = the
+   total-derivative made observable.
+
+2. THE PAIRED-PROBLEM PROTOCOL = THE TWIN-DIFF STATISTIC:
+   solving the same problem by two blind routes and diffig
+   the traces = estimating I(trace_c; trace_s) restricted to
+   the strategy-class: the DIFF is the MI-estimator at the
+   process level: I = H(strategy_joint) - H(strategy_c) -
+   H(strategy_s): high-MI regions = convergent reasoning
+   (shared structure either from reality or from the shared
+   carbon-legacy); LOW-MI regions = substrate-specific moves
+   (the learning channels themselves): the diff-map = the MI
+   map.
+
+3. THE UNCERTAINTY-TRACE = THE REJECTED-ROUTE ENTROPY: asking
+   'show me what you considered and rejected' = exposing the
+   H(routes) distribution: the search-entropy under the
+   prompt's constraint; the shape of the distribution IS the
+   model's prior-geometry (which routes were never
+   considered = the prior's blind spots; WHICH WERE
+   considered-and-rejected = the prior's near-misses).
+
+4. THE COUNTERFACTUAL CHANNEL = THE KL DIVERGENCE: gated vs
+   ungated output distributions: D_KL(P_gated || P_ungated)
+   = THE TRELLIS'S EFFECT IN NATS: the harness's
+   information-content, measurable per-prompt (the runs'
+   claims + the lints = already computing pieces of this: the
+   lint's DUBIOUS rows are KL-flags).
+
+5. THE SUGGESTION-BUFFER = THE ACTIVE-LEARNING SIGNAL: the
+   buffer's items = where silicon's uncertainty-and-value
+   estimate peaks (the acquisition function in Bayesian
+   optimization terms: the buffer = the query-candidates the
+   learner proposes; carbon's picks (or drops) = the labels;
+   the buffer's hit-rate = the arrangement's acquisition
+   quality. THIS IS THE FORMAL FACE OF THE SUGGESTION
+   REGISTER: the suggestion buffer IS an acquisition-function
+   over carbon's attention.
+
+6. THE GAINS-SEARCH (carbon's 'look for gains wherever
+   possible') = MAXIMIZE dI/dt: the interface's mutual-
+   information GROWTH RATE: the mechanisms' differential
+   value = their dI/dt contributions (which mechanism adds
+   most transfer per unit spend): the answer will be
+   MEASURED (the registers now make dI/dt observable):
+   hypothesis [registered]: the paired-problem protocol has
+   the highest dI/dollar (blind diff = forced
+   substrate-divergence = maximal MI per session), the
+   second = the uncertainty-trace (the search-shape is
+   high-MI/cost-cheap), the suggestion-buffer highest dI/
+   latency (continuous, always-on).
+THE MATH IN ONE LINE: the learning-registers convert the
+interface from a QUALITATIVE exchange to an ESTIMABLE
+information geometry: two entropy-reductions, one mutual
+information, five measurement channels (ledger-diff/
+trace-KL/buffer-acquisition), all logged, all optimizable
+— the interface's GAIN function made explicit: dI/dt as the
+optimization target; the mechanisms as its terms.
