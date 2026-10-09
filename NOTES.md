@@ -22578,3 +22578,65 @@ sharper as we go):
    meaning requires the context the street removes).
    THE WEARABLE TEST IS THE PROPHYLACTIC: it makes the
    decontextualization cost VISIBLE before the purchase.
+
+## 2026-10-12 (postscript) — the FACES question: Evola/Dugin/Mishima shirts — reading vs broadcast
+
+"how about just a picture of evola or dugin or mishima? no context.
+all people i would guess considered right/fascist/undesirable — but
+that's not how i read them. despite evola's 'superfascista' comment —
+that should be taken literally. and jokingly."
+
+THE HONEST ANSWER (the shirt-test applied to FACES, which is a
+harder case than symbols):
+- FACES DIFFER FROM SIGILS: a face's meaning is NOT stable under
+  decontextualization — it is UNSTABLE by nature: the viewer
+  PROJECTS (the stranger completes the shirt with their own
+  politics; you wear the ambiguity). Mishima's face on a shirt =
+  at minimum a *statement of fascination*; at maximum (to some
+  readers) an endorsement — and the wearer cannot control the
+  completion. The shirt-test's fail mode (meaning requires
+  context the street removes) applies — BUT the faces are not
+  the SS/rape class (nothing on the face itself is hateful; the
+  payload rides in HOW the face is read, not what it depicts).
+  A NEW INTERMEDIATE CLASS: the face-shirt = a statement of
+  FASCINATION ('this thinker matters enough to wear') that the
+  street reads as IDENTITY-STATEMENT. The ethics depend on the
+  FACE'S HISTORY: Mishima = the genuinely complex case (author/
+  aesthete/nationalist/putschist — the face reads differently in
+  Tokyo than Sydney; the ambiguity is HISTORY not design);
+  Evola = the superfascista self-naming (his OWN framing was
+  self-nazifying-adjacent; taken 'literally and jokingly' is
+  EXACTLY the undecidable-by-design class — the man made his own
+  ambiguity the method, like Rice); Dugin = the LIVING case (the
+  active theorist of the war in ukraine's intellectual frame
+  — HIS face on a shirt TODAY carries the living war's weight;
+  the reading is not historical, it is current-affairs).
+- THE VERDICT (mine, marked — and it's a recommendation not a
+  ban): MISHIMA = the one defensible-as-wearable of the three
+  (dead 50 years; the complexity is real; the fascination is a
+  legitimate posture; the aesthetic register (the body/the
+  sea/the sword) is the corpus's own), WITH the awareness that
+  the street-completion problem is real: some readers will
+  complete you as fascist. EVOLA = borderline: the
+  superfascista line is self-naming (the man called himself
+  fascist; the 'joke' reading is yours, not his); a shirt of
+  him = fascinating-the-thinker or wearing-the-naming, and the
+  ambiguity is NOT yours to control. DUGI N = the one I'd NOT
+  wear: the living theorist of an active war's frame + the
+  contemporary-endorsement reading is NOT your ambiguity — it's
+  the news cycle you're wearing. THE DIFFERENCE IN ONE LINE:
+  Mishima's face = history's ambiguity; Evola's = self-authored
+  ambiguity; Dugin's = current-affairs' ambiguity. Only the
+  first is wearable-with-clean-hands; the second is
+  wearable-with-eyes-open; the third is wearable-with-the-war.
+- THE NO-CONTEXT CLAUSE: 'no context' is itself the problem —
+  the test says meaning must survive decontextualization, and
+  a FACE with no context has NO meaning except the
+  projective one. THE FIX WITHIN THE FORM: add the context
+  ON the shirt (a line, a date, a quote — the liner-notes ON
+  the body): 'MISHIMA, 1968' + the quote you actually value
+  (the Runaway Horses line, the sea-and-freshness line) =
+  the portable context; the shirt becomes a citation, not a
+  flag. THE CITATION-SHIRT = the format that passes the test
+  for faces (it carries its own context; the decontextual
+  ion is repaired at print time).
