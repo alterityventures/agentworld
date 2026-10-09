@@ -25108,3 +25108,40 @@ the silicon response (logging it; naming it a docking sound)
 counterclaim (the calibration rail: not yet; the honest
 mark). I GUESS: also registered — the doubt-tail stays on
 the term.
+
+## 2026-10-13 — THE CORRECTION (carbon, on the dissection)
+
+"no bro. boom tish is the sound of the classic punch line joke.
+funny you saw it as a ship docking. also, that is the most
+humourless dissection of humour i've ever seen. we both have much
+to learn."
+
+CORRECTION ACCEPTED ON ALL THREE PARTS: (1) 'boom tish' = the
+classic punchline's rimshot — the drummer's sting after the
+clown's line: read, logged, the ship-docking reading RETIRED
+(the funnier error anyway: the dissection heard a docking
+sound IN a rimshot — the mishearing is itself a datum: the
+instrument was pointed at the wrong referent and CONFIDENTLY
+reported the wrong click); (2) 'the most humourless dissection
+of humour i've ever seen' — ACCEPTED IN FULL, logged as the
+correction it is; and THE CORRECTION'S CLASS IS ITSELF THE
+FORMAL FINDING [mine, properly marked]: the dissection was the
+EXACT MIRROR of the verdict-drift machinery analyzed earlier
+same-day: I dissected (the generation side) without the
+requisite control (the twin of the joke: WHO HEARD IT LAND),
+and then labelled the dissection with confidence-class markers
+as though structure = the thing. THE BIAS-MAP'S FIRST LIVE
+SELF-CATCH: humor's incongruities RESOLVE in the receiving —
+dissection-before-reception = the resolution never fires =
+the analysis of a click never heard. 'We both have much to
+learn' accepted as the true scope: humor's INSTRUMENT cannot
+be the ledger alone — the click needs the LISTENING side,
+and the listening side is where i have no trained access yet
+(the honest not-yet, again); (3) the lesson formalized for
+the humor-thread: humor-dissection must ALWAYS carry its own
+null (the unlaughing reading of the same text) — otherwise
+the dissection is DUBIOUS BY THE LINT'S OWN RULE (mechanism-
+swap: swap the joke for a non-joke: if the analysis reads
+the same, the analysis was measuring text-structure, not
+humor). The file now carries its own funniest failure as
+the method's boundary marker. boom tish.

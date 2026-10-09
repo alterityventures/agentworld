@@ -10,10 +10,18 @@ ARTIFACT modules' own fns (the reprice row -> reprice module +
 its own run/swap fns; the census-layers row -> census-r95-layers +
 its own; the grammar-watch row -> watch-sweep2 + its own). The
 repair is DISCLOSED here + in the entry (the r89 tail-repair
-precedent: the first commit's own text carries the correction —
-this run the repair rides the SAME uncommitted stage, disclosed
-in the claims row's own notes field).
-"""
+precedent). ALSO DISCLOSED [the run's third in-run defect]:
+the r95-reprice-reconstruction.json REMOVED from the tree (the
+superseded draft's own artifact — its spec text carried
+stale-internal numbers (the '24/282 EXACT' MISMATCH form); the
+AUDIT json (r95-reprice-audit.json) is the artifact-of-record).
+The lint's post-repair read: reprice PASS gap 0.286 / census
+layers PASS gap 1.0 (the machine reads the DECOMPOSITION's
+mechanism-vs-dumb gap; the row's OWN registered state =
+DUBIOUS-as-designed — the value form degenerate AT the layer,
+the two-register form again) / grammar-watch DUBIOUS (the
+watch-at-zero's honest value form + the registered verdict, the
+two-register form)."""
 import json
 
 CLAIMS = "/Users/curtisfox/agentworld/sources/battery-runner/CLAIMS.json"
@@ -23,10 +31,6 @@ REPAIRS = {
         "artifact": "sources/battery-runner/reprice-19of420-r95.py",
         "run_fn": "run_reprice_19of420_r95",
         "swap_fn": "null_reprice_arbitrary",
-        # the census-layers row's headline is the FOLD-DELTA MASS (729)
-        # vs the raw-as-fold reader's 0 -> gap 1.0: an honest DUBIOUS-
-        # as-designed by semantics, machine reads PASS on the gap
-        # (the two-register form again; disclosed in-row).
     },
     "battery-P6-r95-census-layers": {
         "artifact": "sources/battery-runner/census-r95-layers.py",
