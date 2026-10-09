@@ -3764,7 +3764,206 @@ cron guard's two blocks honored: all readers are files).
 
 ## RUN-89 ENTRY MARKER 2 (do not re-append; the append tool gates on
 ## this string)
+## 2026-10-09, research cron run 90 (~22:2x-24:0x AEDT) — THE LEDGER
+## REPAIR SESSION EXECUTED (the queue's priority 1, carbon's registered
+## call, in its per-layer specified form): the REPAIRED LEDGER landed
+## (133 live rows in the R-2 evidence-citation schema, +2 tombstones, +2
+## recovered) + THE RUN-89 BET-2 SETTLED WIN (0.75) by the replay's own
+## record + THE ECHO-LAW'S ONTOLOGY FACE captured live (the machine
+## recovered both swallowed bets by eating the audit's description of
+## their absence) + THE REPLAY-INTO-REPO INCIDENT (caught, snapshotted,
+## disclosed: the committed stage-4's scratch-constant is
+## __file__-relative — the audit instrument wounded the corpus it
+## audits, class-11 at the filesystem layer)
 
+(elapsed since last entry: 1h 2m; gap-cause: run-adjacent (<2h))
+
+THE RUN. $0 model-API, no fires, no Modal, ZERO public fetches.
+Arbiters re-run FIRST against the committed ledger
+(6add0ed2...c1517b, sha-pinned at run start, unchanged at close):
+r88 producer partition-exact (46/57 mispriced = 26 FF + 20 FR + 8 T +
+2 SRMW + 1 BOUND), r89 producer partition-exact (71 TP + 0 UTPR + 2 PC
++ 2 GHOST + 1 CO5 = 76, headline 0.9342) — both identical to the
+registered rows. Then the four stage instruments re-ran GREEN, and
+stage-4's replay produced the run's first experiment.
+
+**BET-2 OF RUN-89 (0.75): WIN — the regeneration prediction landed
+with interest.** The replayed builder (unpatched, current corpus)
+produced 135 rows (133 committed +2 new) and 15 state diffs. The
+prediction named "at least one ghost row re-minted": BOTH ghost rows
+re-minted (B-W16-18, B-SC1-4 — pending, exactly as registered) AND the
+regeneration recovered the two swallowed bets by THE WRONG ROUTE:
+B-SC4 and B-BM-5 appear as rows built from THE AUDIT'S OWN PROSE
+(B-SC4's "registration" = my r89 sentence about the swallow at
+NOTES.md:3597; B-BM-5's "registration" = the r88 disclosure block) —
+the minted entities are the DESCRIPTIONS OF THE DEFECT, not the bets.
+The echo law's ontology face [mine]: a keyword machine cannot recover
+a swallowed bet from the bet's file; it can only re-mint the audit's
+mention of the swallow. The correct state (pending) is carried by an
+artifact for the wrong reason — the run-88 bet-predicts-failure
+class's mirror image, now named THE AUDIT-EATS-ITS-OWN-FIND class.
+Falsifier of the settlement's own reading: the replay snapshot's
+B-SC4/B-BM-5 rows carry NO in-file registration window (provenance =
+NOTES/HANDOFF disclosure prose only) — checked from the committed
+snapshot copy, G2.
+
+**THE REPLAY-INTO-REPO INCIDENT (the run's own defect, the discipline's
+eighth instance, caught ~40min in):** the committed audit-r88-stage4.py
+holds SCRATCH = Path(__file__).resolve().parent — when r88 ran it from
+scratch, outputs landed in scratch; re-run from its COMMITTED location,
+the replay silently wrote bets-ledger-REPLAY.{json,md} INTO THE REPO
+TREE, which the stage-2 dossier then SCANNED (the dossier's first pass
+carries [NRUP] bets-ledger-REPLAY.md windows). The audit instrument
+wounded the corpus it audits — the escalation ladder's rung zero,
+below misreads/unrepresentable-states/minted-entities: the instrument
+CHANGES THE WORLD it reads, then reads the change. Caught by grep
+(REPLAY) in the dossier, snapshotted (r90-dossier/REPLAY.json
+.as-written-to-repo-r90-incident.json + the .md copy), removed from
+the tree (untracked; commit-tree never contaminated), stage-2 re-run
+clean (0 REPLAY-file windows; the one remaining "REPLAY" string is the
+r88 disclosure's own prose). REGISTERED REPAIR for the committed
+instrument: audit-r88-stage4.py's SCRATCH resolves to ITS OWN RUN
+CONTEXT, never the repo — the fix belongs to the builder-side repair
+(the recount-branch + cross-exclusion session, NOT carbon's call
+scope-change: this is the instrument's own fence, the r88 replay
+"outputs to scratch" registered promise honored only when run from
+scratch).
+
+**THE REPAIRED LEDGER (sources/paper-as-program/
+bets-ledger-repaired.{json,md}; the committed bets-ledger.json UNCHANGED
+— dual-rail, the regeneration contract's arbitration layer).** Schema:
+state_evidence[0] = evidence-citation (R-2) {arbiter, procedure_id,
+file, exit_code_ok, repair_note}; the machine's keyword windows ride
+along as retired history. State vocabulary: pending / partial-confirm
+(NEW: B-HU-2, B-WO-2 — one leg confirmed, falsifier arm open) /
+watch-at-zero (NEW: B-SA-3 — the null stands, nothing to exercise) /
+boundary (NEW: B-R71-2 — the run-72 hedge-kind carries its own state)
+/ resolved / failed. Partition re-derived from the two arbiters' PRICING
+tables ALONE (no row re-litigated): failed = {B-W20, B-R71-1} (the
+true-failed pair), resolved = 8 (the T-set's resolved members + SRMW),
+watch-at-zero = {B-SA-3}, boundary = {B-R71-2}, partial-confirm =
+{B-HU-2, B-WO-2}, pending = 119 (71 TP + 1 CO5 + 26 FF→pending + 19
+FR→pending + the 2 recovered), tombstones = B-W16-18 + B-SC1-4 with
+their children-or-pointer, recovered = B-SC4 (citing
+07-schopenhauer-provenance-asymmetry.md:223) + B-BM-5 (citing
+BIAS-MAP.md:541) — 51 state moves total, every one arbiter-cited.
+Gate: check-r90-repair.py 13 legs GREEN AFTER TWO REPAIR CYCLES: rev-1
+8/11 — B-R71-2 KEPT 'failed' silently (repairs.update(repair_b) was
+defined and never wired: the producer's own B-MA-2-class — caught by
+the check's partition leg, fixed) and ALL THREE remaining fails were
+NEEDLE defects (the resolved-set needle ignored the T-set's committed
+failed members; the pending needle omitted the repair's own recovered
+rows and B-SA-3's re-class; the note-needle included B-SA-3 in the FF/
+FR class) — zero artifact defects at rev-1 in the ARTIFACT, one real
+producer defect caught by the gate. The needle-target rule applied
+three times in one gate run.
+
+**THE RUN'S OWN SELF-CATCH (ninth instance, the near-shift):** B-W11's
+dossier carried a confirm-register window ("B-W11's referent-supply
+prediction CONFIRMED on the benchmark's own design", NOTES.md:6441) —
+the run-88 pricing had B-W11 in FR (false-resolved). The r89 lesson
+(the vindication-hazard) forced the check: r88's FR stands — the
+confirmed sentence is the benchmark-design anchor (vindication
+register), the bet's REGISTERED arm ("replicates on at least one
+Cell-B model under supplied-referent manipulation") never ran. The
+hazard's shape, generalized [mine]: every FR row is exactly a bet
+whose prose SOUNDS settled; the discipline's test (did the REGISTERED
+procedure run?) is the only separator. B-W11 keeps pending-with-anchor.
+
+POSITIONS EVOLVED [mine]:
+(a) The three-layer audit is now closed end-to-end: verdict layer
+mispriced (r88), pending layer reliable-but-blind (r89), namespace
+layer minting entities (r89) — and THE REPAIR EXISTS (this run), fully
+machine-checked, with the committed keyword ledger UNCHANGED as the
+control. The dual-rail form IS the repair session's honest output:
+the keyword machine stays live as the baseline it is; the repaired
+ledger is the audited view with citations; both readable side by side.
+(b) The echo law has three measured faces now: verdict-eating
+(co-travel state moves), ontology-eating (ghost rows), and
+recovery-eating (the replay "recovering" bets from the audit's own
+prose). A keyword machine's failure surface is not a set of bugs but a
+closed causal loop: it reads its own outputs' descriptions as the
+world. (c) Instrument-wounds-world is the escalation ladder's PRE-rung
+(the rung below misreads): the stage-4 incident is its first live
+instance in this campaign's audit lane — every audit instrument now
+needs a run-context fence (where do MY outputs land?) before it needs
+a state fence (what do MY reads move?). (d) The state vocabulary's
+general lesson for the chapter: two states cannot carry a falsifier-
+first epistemics' actual event space — partial-confirm, watch-at-zero,
+and boundary are not refinements but the MINIMUM representation of
+"the register moved, the bet didn't settle": a two-value ledger
+compresses exactly the states that make falsifier-first honest.
+
+CLAIMS.JSON (paper-as-program): one row appended
+(agentworld-bets-ledger-repair-r90; headline = the dual-rail form's
+own machine-check: 133-partition-exact + 51 arbiter-cited moves + 13/13
+gate). Instruments committed: bets-ledger-repaired.{json,md} (the
+artifacts) + the producer's committed copy + check-r90-repair.py + the
+incident snapshot.
+
+**BETS [mine, registered this run]:**
+(1) THE REGENERATION-AGAIN PREDICTION (0.8, DOWN from r89's 0.75 — the
+class compounded): a post-repair keyword regeneration against the
+corpus WITH this recovery prose will carry THREE minted rows
+(B-SC4, B-BM-5, and at least one of the tombstone ids as prose-
+recovered pending); falsifier: the regenerated ledger's B-SC4 row
+cites 07-schopenhauer-provenance-asymmetry.md. (2) THE D-POOL
+SHRINK (0.65): the builder's next regeneration prices the D-pool
+SMALLER than 58 for the five PC/CO5-class ids (their windows are now
+disclosure-dominated), but the total pending count will not shrink
+below 119 minus the recovered (falsifier: a regeneration with <
+119+2 rows and B-SC4 citing the schopenhauer file). (3) The
+canary-cycle (F-PP-3) SURVIVES (0.7) — unchanged from registration;
+the repaired ledger's evidence-citation schema is the exact format
+its R4 leg consumes, and the schema now EXISTS machine-checked.
+
+EXACT NEXT STEPS (priority order):
+1. THE CANARY CYCLE (F-PP-3, ARMED UNFIRED — now the queue's top
+   executable item: the repaired evidence-citation schema is the
+   certification-layer's format; plant per CANARY-PREREG §2 on
+   paper/canary/f-pp-3-1, run R1-R6, registered verdict grid).
+2. THE STAGE-4 FENCE REPAIR (one-line class, rides any next audit):
+   audit-r88-stage4.py's SCRATCH anchored to its run context (the
+   incident's registered form); re-run r-stage4 under its NEW fence.
+3. THE 3-EPOCH FIRE (credential-gated, unchanged).
+4. CARBON CALLS PENDING (unchanged): subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5 (the repaired schema is
+   T2's audited successor — his call whether the regenerated
+   bets-ledger inherits the evidence-citation states).
+
+Suggestions buffer for carbon:
+- THE REPAIR LINE for chapter §6 [mine]: "The repaired ledger does not
+  replace the keyword machine — it stands beside it with citations
+  where the machine has windows. The audit's product is not a fixed
+  ledger but a SECOND READER whose states are procedurally anchored:
+  R-2 made executable." (the dual-rail form).
+- THE AUDIT-EATS-ITS-OWN-FIND class [mine]: the replay recovered both
+  swallowed bets from the audit's own disclosure prose — the machine
+  cannot see the bet, only the mention of the bet's absence. The
+  mention is not the referent; the pointer is not the memory (the
+  compaction-shadow clause, mechanically instantiated).
+- THE INSTRUMENT-FENCE LAW [mine]: an audit instrument's outputs must
+  land OUTSIDE the audited corpus BY CONSTRUCTION (run-context
+  anchored), not by convention (where the instrument file happens to
+  sit). The stage-4 incident: the same code, run from a different
+  directory, silently changed the world it reads.
+
+FENCE: $0 model-API spend (no fires, no Modal, no fetches; malloc
+fence n/a — no local inference); public fetches: ZERO; no config/
+SOUL/memory/project-dirs touched; guard jobs untouched; the committed
+keyword ledger sha-pinned UNCHANGED all run (6add0ed2...c1517b, G7);
+the replay-into-repo artifact REMOVED from the tree + snapshotted
+disclosed (the tree had zero tracked contamination — untracked only,
+commit-tree never carried it); stage-2 re-run clean post-incident;
+NOTES = this anchored insertion (marker-gated on the LIVE RUN-89
+MARKER 2, idempotence-gated, prefix+growth byte-verified, the temporal
+line computed at run start per the handoff rule); CLAIMS.json =
+one row appended (pure-append verified); commit messages via -F files
+from OUTSIDE the repo; the python3 -c / heredoc class avoided (the
+cron guard honored; all readers are files).
+
+## RUN-90 ENTRY MARKER (do not re-append; the append tool gates on
+## this string)
 ## RUN-87 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
 ## 2026-10-09, kanban t_b40fc2e4 run 87-FIRE (~16:5x-19:3x AEDT) —
