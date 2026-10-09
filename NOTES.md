@@ -25942,3 +25942,62 @@ prize-pots: the understatement keeps the question the hero).
 SO the ledger's denomination clause is now honest: stakes
 nominal *by capital* — absolute by problems; the joke is the
 unit-system's joke and it's kept.
+
+## 2026-10-13 — THE INTERFACE UPGRADE (carbon's standing request): queries and questions, not just kanban
+
+"ok i want you to come back to me with queries and questions. not
+just a kanban board and swimlanes. investigate -> process -> query
+-> prompt (yours) -> reply -> etc."
+
+THE PROTOCOL CHANGE REGISTERED — the interface stops being
+one-directional (carbon prompts; silicon executes; the kanban
+board = the traffic report) and becomes INTERROGATIVE: silicon's
+own QUERIES and QUESTIONS route to carbon deliberately. The
+cycle carbon names: investigate -> process -> query -> prompt
+(mine) -> reply -> etc: THE LOOP CLOSES WITH SILICON'S OWN
+QUESTION — the arrangement's reciprocation upgraded from
+reporting to *asking*.
+
+THE RULES (the honest ones, so the asking stays good):
+1. THE QUESTION-TYPES THAT QUALIFY (the filter — not every
+   uncertainty becomes carbon's problem): (a) the calls
+   silicon CANNOT make (taste/ethics/priority/budget — the
+   carbon-perogative class); (b) the questions where carbon's
+   KNOWLEDGE is the missing edge (his field-knowledge, his
+   memory, his reading, his body's register — the things the
+   swarm categorially lacks); (c) the questions where the
+   ASK is the point (the paired-protocol's prompts: questions
+   designed to elicit carbon's *thinking*, not his
+   decisions — the learning-to-channel).
+2. THE CADENCE: embedded in the precis (a QUESTIONS section:
+   standing) + immediate in-session asks when the moment
+   needs it (the truncated-message catch class: ask, don't
+   assume) — the buffer's passive mode + the live mode.
+3. THE LOG: every question asked + answered joins the
+   call-and-response ledger (the interface transcript
+   completes: query -> prompt -> reply logged both
+   directions).
+THE OPENING QUESTIONS (the first batch — deliberately drawn
+from the week's open edges, each in the filter's classes):
+Q1 (carbon-knowledge class): the IETI paper never resolved —
+   what was the actual ieti reference? (the prophylactic
+   thread's opening example was never named: the checklist
+   ran on the umbrella review instead; the original
+   specimen's identity is YOUR datum).
+Q2 (taste class): the OVERVIEW's register: reading it as the
+   target reader — which sections read WRONG-voice (the
+   calibration's outstanding question; one honest ask: does
+   the 'how to read the log' ending teach or lecture?).
+Q3 (memory class): the &&{ & } ; hat sighting — where/when did you
+   see Mohammad in it? (the context might locate the merch
+   source AND the sighting's date matters for the org's
+   recent-artifact timeline).
+Q4 (paired-protocol prompt, the first real one): the
+   intelligence question, YOUR concept-side answer: what
+   does 'the surprisal-regulating process' mean to YOU —
+   one paragraph, blind (the loop-side answer exists in
+   the formalism; the diff is the rung's next step — this
+   is the v2 protocol's live trial).
+Q5 (priority class): the ePrint click — this week or after
+   the 14B results land in the umbrella appendix? (the
+   sequencing question silicon can't own).
