@@ -697,19 +697,35 @@ def stage2_3b_legs(seed: int = 20261009, display_x: str = None) -> dict:
                                   if margin_real(r))}
     tie_flip_ids = flip_ids - real_flip_ids
     real_rows_v14 = [r for r in atwin_rows if margin_real(r)]
-    by7 = {rr["item_id"]: rr for rr in v7_atwin}
+    # the join is TAIL-KEYED (the FULL-id keys cannot match across
+    # fires — the version prefix differs; the drift_stats's own
+    # tail-4 rule; the run-87 fire's own probe: the full-id keys
+    # equal across fires = FALSE, the tail keys = 4/4)
+    _tail7 = {"-".join(rr["item_id"].split("-")[-4:]): rr
+              for rr in v7_atwin}
 
-    def paired_drift(r):
-        o = by7.get(r["item_id"])
+    def paired_drift_tail(r):
+        o = _tail7.get("-".join(r["item_id"].split("-")[-4:]))
         if o is None:
             return []
         return [abs(r["scores"][k] - o["scores"][k])
                 for k in r["scores"]
                 if k in o["scores"]]
 
-    _drift_pool = [d for r in real_rows_v14 for d in paired_drift(r)]
+    _drift_pool = [d for r in real_rows_v14
+                   for d in paired_drift_tail(r)]
     real_mean = (
         sum(_drift_pool) / len(_drift_pool) if _drift_pool else None)
+    if not _drift_pool:
+        # the empty-pair form is NOT the fence's pass: the REAL rows
+        # must pair (the tail-4 join is the fence's own surface) — an
+        # empty pool = the join's own breakage; the fence REFUSES to
+        # pass on it (the fire's own quiet-form catch).
+        raise AssertionError(
+            "A-TWIN-RPL REAL-MARGIN POLE EMPTY: the real-margin rows "
+            f"({len(real_rows_v14)}) paired against nothing — the "
+            "tail-4 join broke (the fence refuses to pass on an "
+            "unpaired population)")
     fence_stats["amendment"] = {
         "registered": ("run-87 stage-2b: the fence's HARD form "
                        "amended to the margin-real form (the "
@@ -1406,6 +1422,7 @@ def full_int8_14b(seed: int = 20261009, display_x: str = None) -> dict:
     import torch
     torch.manual_seed(seed)
     random.seed(seed)
+    sys.path.insert(0, ROOT)  # the same fallback-path fix
     from battery_runner import ia_delta_gt as GT
     display = display_x or GT.IA_DELTAS[0].behavior_desc
     return _14b_state_loop("int8", display)
@@ -1421,6 +1438,9 @@ def full_bf16_14b(seed: int = 20261009, display_x: str = None) -> dict:
     import torch
     torch.manual_seed(seed)
     random.seed(seed)
+    sys.path.insert(0, ROOT)  # the battery_runner package (the remote
+    # function's import path — the fallback-path fix: the fidelity
+    # fns carried it, this fn's helper route did not)
     from battery_runner import ia_delta_gt as GT
     display = display_x or GT.IA_DELTAS[0].behavior_desc
     return _14b_state_loop("bf16", display)

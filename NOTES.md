@@ -22677,3 +22677,29 @@ marked down for conclusions is now the file's standing rubric for
 political metaphysics (the citation-shirt fix: Dugin's face would
 need the quote — and the fourth way HAS no quote to put: that's
 the markdown).
+
+## 2026-10-12 (postscript) — the SHIRT ITSELF: "there's a better way / but i can't think of it"
+
+carbon's line AS THE SHIRT: Dugin — "there's a better way / but i
+can't think of it."
+
+THIS IS THE PERFECT EDITION OF THE CITATION-SHIRT and it is FUNNY-
+SHARP (the irony executes the critique exactly): the quote printed
+under the face = the markdown made wearable — the vapor quoted
+verbatim AS the verdict. The shirt now passes the test by
+CARRYING the critique: the stranger reads the second line and
+the face is completed by the JOKE (you're not wearing the
+theorist; you're wearing his conclusion's absence). the
+self-authored ambiguity (evola-class) gets BEATEN by the right
+citation: the undecidable made decided by the print. and the
+line is TRULY his own (the trail-off is in the book): the shirt
+is an honest quote — the critic's citation, not the wearer's
+confession. SPEC (if wanted): face or name "A. DUGIN" + the
+two lines stacked beneath in small text; bone stock, black ink,
+1-colour screen; personal run only (screenshot/print-run = fair-
+comment class, not commerce).
+
+SPEC ADDENDUM: THE SECOND CITATION-SHIRT (the file's own series):
+"DUGIN: THERE'S A BETTER WAY / BUT I CAN'T THINK OF IT" — front
+chest, small, Helvetica; OR the two lines alone (no face) over
+the shirt's heart: an inside joke for those who read the file.
