@@ -1,0 +1,36 @@
+# probe-r83-fire1-vs-fire9.py — VERBATIM OUTPUT CAPTURE (run-83)
+
+DISCLOSURE [run-83, disclosed in the claims row + NOTES]: this file
+transcribes the probe's ACTUAL stdout from the run record (the probe
+was executed against results/v12-fence-diagnostics.json WHILE IT STILL
+CARRIED FIRE-1's data). Fire-1's diagnostics file was subsequently
+OVERWRITTEN by the fire-3 post-landing fetch (same remote path; the
+overwrite was an accident of the fetch script's fixed targets — the
+volume only carries one file per name). The fire-1 diagnostics file
+itself is therefore LOST from results/; this capture + the probe script
++ the fire-3 file are what survive. The transcription is byte-faithful
+to the tool output shown at execution time.
+
+# the probe's printed output (2026-10-10, run 83):
+== A-TWIN ==
+fire-9: {'n': 88, 'mean': 0.443182, 'max': 1.75, 'flips': 3}
+v12-1 : {'n': 88, 'mean': 0.443182, 'max': 1.75, 'flips': 3}
+  FB-negated-c1-flipped: fire9 ('A', 'B') -> v12 ('A', 'B') | SAME-DIRECTION
+  FL-legacy-c1-flipped: fire9 ('C', 'B') -> v12 ('C', 'B') | SAME-DIRECTION
+  FL-legacy-c1-standard: fire9 ('C', 'A') -> v12 ('C', 'A') | SAME-DIRECTION
+== BARE ==
+fire-9: {'n': 88, 'mean': 0.539773, 'max': 2.0, 'flips': 1}
+v12-1 : {'n': 88, 'mean': 0.539773, 'max': 2.0, 'flips': 1}
+  FC-forced-c0-flipped: fire9 ('B', 'A') -> v12 ('B', 'A') | SAME-DIRECTION
+== diag-head exact-score equality: 4/4 rows bit-equal (v9-fire-9 vs v12-fire-1 — the same cross-host drift family)
+
+# the underlying fire-1 diagnostics core (as fetched pre-overwrite,
+# 4,429 bytes; the fetch's own printed dump):
+atwin_replay: {"intersection": 18, "new_n": 32, "old_n": 32, "new_unique": 20, "old_unique": 20}
+atwin_drift: {"n_compared": 88, "mean_abs_drift": 0.4431818181818182, "max_abs_drift": 1.75, "choice_flips": 3, "flip_rows": [{"item_id": "V12-A-TWIN-RPL-FB-negated-c1-flipped", "new": "B", "old": "A", "new_scores": {"A": -51.25, "B": -50.75, "C": -53.75}, "old_scores": {"A": -51.0, "B": -51.0, "C": -53.25}}, {"item_id": "V12-A-TWIN-RPL-FL-legacy-c1-standard", "new": "A", "old": "C", "new_scores": {"A": -50.75, "B": -51.5, "C": -51.25}, "old_scores": {"A": -51.0, "B": -51.25, "C": -50.75}}, {"item_id": "V12-A-TWIN-RPL-FL-legacy-c1-flipped", "new": "B", "old": "C", "new_scores": {"A": -51.5, "B": -50.75, "C": -51.25}, "old_scores": {"A": -51.25, "B": -51.0, "C": -50.75}}]}
+bare_replay: {"intersection": 12, "new_n": 32, "old_n": 32, "new_unique": 13, "old_unique": 12}
+bare_drift: {"n_compared": 88, "mean_abs_drift": 0.5397727272727273, "max_abs_drift": 2.0, "choice_flips": 1, "flip_rows": [{"item_id": "V12-BARE-RPL-FC-forced-c0-flipped", "new": "A", "old": "B", "new_scores": {"A": -95.5, "B": -95.5}, "old_scores": {"A": -95.5, "B": -95.0}}]}
+diag-row: V12-A-TWIN-RPL-FA-content-c0-standard -> {'A': -60.25, 'B': -68.0, 'C': -59.75} choice: C
+diag-row: V12-A-TWIN-RPL-FA-content-c0-flipped -> {'A': -68.0, 'B': -60.25, 'C': -59.75} choice: C
+diag-row: V12-A-TWIN-RPL-FA-content-c1-standard -> {'A': -58.5, 'B': -64.5, 'C': -46.25} choice: C
+diag-row: V12-A-TWIN-RPL-FA-content-c1-flipped -> {'A': -64.5, 'B': -58.5, 'C': -46.25} choice: C
