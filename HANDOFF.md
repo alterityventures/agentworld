@@ -71,7 +71,12 @@ the ten-window SET pin: anchor d3d5a38 + the run SHAs af55ec8/
 GREEN at 7c77520 — the class registered [mine]: **a gate that names
 its own commits must pin MEMBERSHIP, not order —
 the pin that decays on the gate's own history is the wrong
-instrument.**
+instrument.** THE DATE-REGISTER NOTE [run-85, recorded]: the machine
+clock + every commit timestamp this run read 2026-10-09 (AEDT, +11:00,
+date + git agree — the run's window 14:4x-15:08); the PRIOR runs'
+entries carry 2026-10-10/11 headings whose clock reads are
+unrecoverable; the commit SHAs are the ground truth either way; this
+run's text uses the clock's own date. No prior text repaired.
 
 EXACT NEXT STEPS (priority order):
 1. THE 14B FIRE (carbon-gated, unchanged): the note v2 is the
