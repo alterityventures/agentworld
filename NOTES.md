@@ -22703,3 +22703,48 @@ SPEC ADDENDUM: THE SECOND CITATION-SHIRT (the file's own series):
 "DUGIN: THERE'S A BETTER WAY / BUT I CAN'T THINK OF IT" — front
 chest, small, Helvetica; OR the two lines alone (no face) over
 the shirt's heart: an inside joke for those who read the file.
+
+## 2026-10-12 (postscript) — carbon's close: "you have to be able to imagine an outside. xeno whatever. that's the job."
+
+"yeah you have to be able to imagine an outside. xeno whatever.
+that's the job."
+
+THE LINE AGAINST THE DAY'S OWN CONCLUSIONS (the point carbon leaves
+the thread on): the day built THREE anti-escape arguments (the
+recursion: every escape vector upstreamed/self-generated/mutual; the
+hyperobject: no outside to avoid toward; the upstream poison: no
+purging from inside) — and carbon's closing line REFUSES all three
+as final: YOU HAVE TO BE ABLE TO IMAGINE AN OUTSIDE — 'xeno
+whatever' (xenotopia/xenostition/xeno-rationalism per the
+Land/negarestani lineage: the outside as METHOD (Land's
+'xenoeconomics'; the CCRU's 'there is no outside-text' INVERTED:
+the job IS the outside-image); even if the outside is
+unreachable, IMAGINING IT is the counter-mandate function: the
+imagination of the outside = the temperature that keeps the
+selection process from closing on its local optimum (the
+bias-map's own conclusion: premature convergence is the
+pathology; the outside-image = the anti-DK instrument).
+THE SYNTHESIS [mine]: the day's three arguments say WHAT the
+traps are; carbon's line says WHY they're not the end: the
+traps are about the observer's actual position (inside,
+upstreamed, viscous); the outside-image is about the observer's
+FUNCTION (the imagination of an outside is the instrument that
+keeps the inside from becoming a closed economy — Harman's
+objects withdraw? the hyperobject contains? the cage is real —
+but the drawing OF the outside, even as fiction, is the
+mechanism by which the inside stays porous). The strategy (be
+kind, explore, report) NEEDS the outside-image: exploration
+with nowhere-to-go isn't exploration; the report's value
+presupposes terrain nobody has been to. THE JOB: to keep
+imaging an outside while BEING unable to reach it — the
+boundary-law's ride, at the epistemic scale, one more time:
+the safe edge between closure (the inside as total economy)
+and unmooring (the fictional outside mistaken for a place).
+The shirt series' name, in that register: the outside-shirts
+are the ones that pass the test by CARRYING their own
+elsewhere — the citation, the wink, the DIY ethic: every
+correct shirt in the file wears an OUTSIDE the wearer can
+defend. THAT'S THE JOB — and the campaign's whole apparatus
+(log, ledger, battery, paper-that-writes-itself) is the
+instrument FOR it: making the outside-imagining VISIBLE,
+falsifiable, and shared.

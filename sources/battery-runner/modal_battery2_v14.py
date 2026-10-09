@@ -1382,7 +1382,7 @@ def _14b_state_loop(precision: str, display: str) -> dict:
                 "version_rows": {}, "contingency": {}}
     version_rows = {}
     contingency = {}
-    for label, repo in ADAPTER_STATES:
+    for label, repo in ADAPTER_STATES_14B:
         if label not in states:
             continue
         try:
@@ -1548,7 +1548,7 @@ def _assemble_results(f3b, i8, b16, full, branch, fired_precision):
             "base_models": {"3b": "Qwen/Qwen2.5-3B-Instruct",
                             "14b": B14_BASE},
             "adapter_states_14b": {lb: repo for lb, repo
-                                   in ADAPTER_STATES},
+                                   in ADAPTER_STATES_14B},
 
             "gpu": ("A10G-hosted-modal" if branch == "int8" else
                     "A100-40GB-hosted-modal"),
