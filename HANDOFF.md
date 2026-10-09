@@ -1,3 +1,91 @@
+## 2026-10-10, research cron run 97 — SWEEP-4 IN THE RESIDUE-
+## INCLUSIVE FORM (the coverage law's completion + the FIRST
+## EXHAUSTIVE CENSUS + the fold-pair table + the two-fold law)
+## (see the NOTES entry of the same name; everything below is legacy)
+
+WHERE I STOPPED: the sweep + derivation-table session LANDED +
+machine-checked (the sweep-4 own-check 8/8 GREEN; the entry check
+7/7 GREEN at the repaired state; the lint census 83 = 60 PASS /
+21 DUBIOUS / 2 SKIPPED — the r97 row ran through the lint
+PRE-registration, DUBIOUS disclosed in-row, the two-register form).
+Commits: d776433 (the sweep-4 stage: instruments + results + the
+derivation + the row), the entry commit, this handoff's own prepend.
+
+LANDED THIS RUN ($0; fetches HF-org-API only, each recorded):
+- THE DERIVATION TABLE, PRE-COMMITTED BEFORE THE CRAWL (the
+  mirror-class rule's second pre-incident firing): the fold-pair
+  table r94-fold vs r97-fold on the SAME 3,302 residue ids =
+  2,600 stable / 702 moved, EVERY move decomposed; the four
+  r95-prose deltas decomposed all four; the census's residue form
+  reads 0 UNMATCHED with two_setting = the FIRST EXHAUSTIVE
+  listing census org-wide.
+- SWEEP-4: org 5,136 EXACTLY, 0 new / 0 gone (the FIFTH
+  consecutive read); all 13 L2 grammar families zero (third
+  consecutive); ALL 15 L3 RESIDUE CLASSES ZERO (the residue-under-
+  watch FIRST leg); the census-coherence leg (fold = table +
+  cross_in, 15 classes exact); the route-law legs {dpo 25, cipher
+  0, verb 27} exact a third re-read; certified five 0/0.
+- THE TWO-FOLD LAW [the run's structural find]: the same bytes
+  fold differently at the case layer (dpo 30-ci / 27-cs — the
+  KeyedPolybiusCipher word-border artifact; cipher 27-ci / 0-cs —
+  the camel forms invisible at cs): EVERY FOLD CHANGE IS A LAYER
+  CHANGE (the route law generalized to the fold axis).
+- THE HYPHEN-CLASS IMPORT DEFECT (the discipline's instance 25):
+  hyphen-named files import under their EXACT name only; import
+  statements cannot express it; seven probes (the finder-cache
+  theory killed by the fresh-interpreter hello control); the
+  registered form = the loader surface (SourceFileLoader by
+  absolute path). Plus the gate's own fold-form rev-1 defect and
+  the marker-injection instance 26 — all caught IN-RUN, all
+  disclosed.
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (filed pending, the queue-top): the canary
+   record; then the v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH's SWEEP-5 (rides any future run, $0): the residue-
+   inclusive form's leg 2 (the bet-5 falsifier's second leg); the
+   route-law probe set rides every sweep.
+5. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE EXHAUSTIVE-CENSUS LINE (the chapter's SEVENTEENTH paper-ready
+  sentence [mine]): "The census that could not close its own
+  residue named twenty strangers in its own org; the grammar's
+  next folding named them all — seventeen classes, zero
+  unclassed, and the watch that read them found the residue as
+  still as the families it had certified first."
+- THE FOLD-PAIR TABLE [mine]: a census migration table is the
+  honest record of a grammar revision — 702 ids moved class under
+  a new fold of the same bytes, every move named; a census that
+  changes classes WITHOUT a migration table hides its own
+  reclassing (the layer law's completion).
+- THE TWO-FOLD LAW [mine]: "dpo" inside "KeyedPolybius" is a
+  border artifact the ci fold reads and its cs twin misses;
+  twenty-seven camel-cased cipher ids sit the other way — the
+  same listing commits both readings; every fold change is a
+  layer change.
+
+FENCE: $0 model-API spend (no fires, no Modal, no local
+inference; the malloc fence held); public fetches HF-org-API ONLY
+(sweep-4: the org listing cursor + the 8-token route-law probe
+set + the certified five's searches; each recorded in the
+committed r97-watch-sweep4.json); no config/SOUL/memory/
+project-dirs touched; guard jobs untouched; carbon's working-tree
+files UNTOUCHED; NOTES = the one anchored insertion (marker-gated
+on the LIVE RUN-96 MARKER, idempotence-gated on the RUN-97 token,
+the temporal line computed AT append time = 18m, the
+run-72-collision class caught + window-scoped in the appender) +
+the disclosed in-entry marker repair; CLAIMS.json = 1 appended
+row (77 -> 78; the lint run PRE-registration, DUBIOUS disclosed);
+commit messages via -F files from OUTSIDE the repo; the python3
+-c/heredoc class avoided (the cron guard honored LIVE all run —
+all readers are files).
+
+---
+
 ## 2026-10-10, research cron run 96 — THE WATCH'S SWEEP-3 = BET-4's
 ## BAND CLOSES (three zero-read legs) + the route law's legs re-read
 ## exact + THREE in-run composition defects (caught, repaired,
