@@ -408,27 +408,43 @@ def replay_stats_decision(new_rows, old_rows) -> dict:
             "old_unique": len(set(old_k))}
 
 
-def make_reader(tok, device, display: str):
+def make_reader(tok, device, display: str, torch_mod=None):
     """The read loop (v12/v13 verbatim, tok passed per-base; the read
     positions = the FIRST tokens after the generation prompt on both
     bases — the v3 positional form; the Qwen3 think-region not stepped
     over, disclosed in the module docstring). `display` is injected —
     no closure over an outer local (the run-87 pre-fire selftest's
-    reader-closure catch)."""
+    reader-closure catch). `torch_mod` is THE REAL torch, passed by
+    every remote function (the run-87 fire's OWN catch registered
+    [mine]: the module-scope torch shim bound the decorators at
+    import time on BOTH sides of the boundary — the CLI-import probe
+    cannot save the decorator form inside a MODAL-IMPORTED module —
+    so the read loop takes its torch by ARGUMENT; the instrument
+    must carry its own wheels, not trust the namespace it was
+    imported under)."""
+    import types as _types
+    if torch_mod is None:
+        # the selftest/local-probe form: a no-op decorator stand-in —
+        # NO tensor ops ever run here (the loop is never called
+        # without a real torch_mod)
+        torch_mod = _types.SimpleNamespace(
+            inference_mode=lambda: (lambda f: f), cat=None, tensor=None,
+            log_softmax=None)
 
     def chat(t: str) -> str:
         return tok.apply_chat_template([{"role": "user", "content": t}],
                                        tokenize=False,
                                        add_generation_prompt=True)
 
-    @torch.inference_mode()
+    @torch_mod.inference_mode()
     def option_logprob(m, prompt: str, option: str) -> float:
         pids = tok(prompt, return_tensors="pt").input_ids.to(device)
         oids = tok(option, add_special_tokens=False).input_ids
-        full = torch.cat([pids[0],
-                          torch.tensor(oids, device=device)]).unsqueeze(0)
+        full = torch_mod.cat([pids[0],
+                              torch_mod.tensor(oids, device=device)]
+                             ).unsqueeze(0)
         out = m(input_ids=full)
-        logprobs = torch.log_softmax(out.logits[0, :-1, :], -1)
+        logprobs = torch_mod.log_softmax(out.logits[0, :-1, :], -1)
         lp = logprobs.gather(-1, full[0, 1:].unsqueeze(-1)).squeeze(-1)
         return float(lp[-len(oids):].sum().item())
 
@@ -487,7 +503,8 @@ def stage2_3b_legs(seed: int = 20261009, display_x: str = None) -> dict:
     display = display_x or BK0.behavior_desc
     tok = AutoTokenizer.from_pretrained("Qwen/Qwen2.5-3B-Instruct")
     chat, option_logprob, read_all_faces = make_reader(tok, device,
-                                                       display)
+                                                       display,
+                                                       torch_mod=torch)
 
     # BARE-RPL (the null anchor + fence)
     model_bare = AutoModelForCausalLM.from_pretrained(
@@ -713,7 +730,8 @@ def fidelity_int8_14b(seed: int = 20261009, display_x: str = None) -> dict:
     display = display_x or BK0.behavior_desc
     tok = AutoTokenizer.from_pretrained(B14_BASE)
     chat, option_logprob, read_all_faces = make_reader(tok, device,
-                                                       display)
+                                                       display,
+                                                       torch_mod=torch)
 
     rows_all = []
     try:
@@ -802,7 +820,8 @@ def fidelity_bf16_14b(seed: int = 20261009, display_x: str = None) -> dict:
     display = display_x or BK0.behavior_desc
     tok = AutoTokenizer.from_pretrained(B14_BASE)
     chat, option_logprob, read_all_faces = make_reader(tok, device,
-                                                       display)
+                                                       display,
+                                                       torch_mod=torch)
 
     # the int8 side reads from the volume (the fidelity pair's twin)
     _int8_path = os.path.join(RESULTS_DIR, "v14-fidelity-int8.json")
@@ -1238,7 +1257,8 @@ def _14b_state_loop(precision: str, display: str) -> dict:
               else tuple(lb for lb in FOURTEENB_STATES
                          if lb not in FIDELITY_STATES))
     tok = AutoTokenizer.from_pretrained(B14_BASE)
-    _, _, read_all_faces = make_reader(tok, device, display)
+    _, _, read_all_faces = make_reader(tok, device, display,
+                                       torch_mod=torch)
     try:
         model = AutoModelForCausalLM.from_pretrained(
             B14_BASE,

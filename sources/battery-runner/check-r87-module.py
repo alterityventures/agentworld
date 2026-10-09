@@ -68,9 +68,18 @@ versions = [
 check("C5 every read_all_faces call passes V14 or V14B as version",
       set(versions) <= {"V14", "V14B"},
       f"the version-arg slip class; found={versions}")  # C5b merged
-check("C6 make_reader takes display (no outer-local closure)",
-      "make_reader(tok, device, display)" in src and
-      "def make_reader(tok, device, display: str)" in src)
+check("C6 make_reader takes display + the REAL torch by argument "
+      "(no outer-local closure; the run-87 fire's own shim catch)",
+      "make_reader(tok, device, display,\n"
+      "                                                       "
+      "torch_mod=torch)" in src
+      or ("make_reader(tok, device, display," in src and
+          "torch_mod=torch)" in src and
+          src.count("torch_mod=torch)") == 4)
+      and "def make_reader(tok, device, display: str, torch_mod=None)"
+      in src,
+      "the decorator-bound shim class must stay dead: every remote "
+      "call passes torch_mod=torch")
 check("C7 the margin table carries 6.0 (the run-83 member)",
       "6.0" in str(c.get("MARGIN_COLLISION")))
 check("C8 the collision table count == 10 members",
