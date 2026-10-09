@@ -3150,6 +3150,206 @@ messages via -F files from OUTSIDE the repo.
 ## RUN-86 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
 
+(elapsed since last entry: 29m; gap-cause: run-adjacent (<2h))
+
+## 2026-10-09, research cron run 87 (~17:26-17:54 AEDT [the clock read
+## at run start = 17:26 per ceed4ea's commit stamp; the entry-append
+## clock read = 17:38, in-line; the final gate ~17:54]) — THE D-BW25
+## SECTION WRITTEN (the
+## run-86 registered priority 3; the run-86 §6 cross-link landed in
+## the design file) + THE B-W29 LEDGER MISCLASSIFICATION PRICED: the
+## keyword machine's "failed"= three misread classes (a prediction, a
+## claim-noun, a confirmation) + the drafter-verifier discipline's
+## FOURTH live instance (this run's own check caught its own first
+## draft, in both directions)
+
+THE RUN: the design-file lane only, $0, no fires in THIS lane (no
+Modal app touched here; the 14B fire itself is the sibling run-87
+stage — stage-1 committed UNFIRED at 90919be, stage-2a container
+repairs at 9736853, RUNNING at section-writing time per the card
+t_b40fc2e4 decision tree; this run does not touch its lane). The
+sibling commits + carbon's ceed4ea rulings all predate this entry;
+NOTES ALSO GREW MID-RUN from ANOTHER tail-entry (the sibling's
+shirt-test entry, committed fbe1ad8 17:37, tail-appended under the
+RUN-86 marker's convention) - THE ORDERING DISCOVERY [the run's own
+instrument finding, the interleaved-composition class]: my anchored
+insertion (at the marker) and the sibling's tail entry (under the
+same marker) INTERLEAVE - the machine-checked composition
+(check-r87-dbw25-fidelity-rev2.py, 10 legs ALL GREEN): [prefix to
+marker byte-identical] + [my insertion ending with MY marker — the
+in-entry repairs at the closing-gate measure (the ordering-
++composition repair + the fbe1ad8-snapshot repair + the
++ tail-leg-repair disclosure); the insertion's arithmetic is
++ CARRIED BY THE INSTRUMENT, NOT INLINED [the fixed-point repair,
++ the run's own find]: this entry's OWN repairs grow the span they
++ would report — a self-measuring sentence can never state its own
++ final byte-value in plain text (two stale literals priced and
++ removed in-run: 11,081 then 11,164, each repair's own text
++ shifting the number it stated — the loop closed only by
++ de-inlining); the LIVE span = whatever price-insertion-r87.py
++ (rev 4) measures AT GATE TIME (its last gate read: appender 9,879
++ + repairs 1,920, span 11,799 — STAMPED AT MEASURE TIME, expected
++ to move if repairs continue; the number's home is the instrument's
++ output, never this prose) by
++ price-insertion-r87.py rev 4, whose COMPOSITION legs ALL GREEN:
++ [ancestor prefix to the RUN-86 marker] + [my insertion] + [the
++ legacy tail byte-identical to fbe1ad8 to EOF — 1,169,824 bytes
++ both; the rev-2 tail leg's first two forms (raw-tail / naive-
++ strip) misread the boundary — the legacy region resumes at the
++ disk file's OWN RUN-81 marker, and byte-equality runs
++ marker-to-EOF; the boundary-class catch disclosed)]
++ [the sibling's tail bytes preserved EXACTLY below]. AN
+ENTRY-CHECK PINNING 'HEAD:NOTES.md IS A STRICT PREFIX' READS FAIL
+IN THIS FORM THOUGH NOTHING IS WRONG - the registered form needs
+the ANCESTOR-COMPOSITION leg (the first draft of the entry-check
+read exactly that false FAIL; priced, repaired, disclosed). No
+claims row this
+run: a design-file amendment + a ledger-pricing note register in the
+FILES they amend (the run-82 class rule); CLAIMS.json stays 59 rows.
+
+**THE D-BW25 SECTION (sources/harness-probe/HARNESS-PROBE-DESIGN.md,
+the RUN-87 AMENDMENT block, byte-sits between the RUN-66 amendment's
+fence line and the §6 falsifier list; machine-checked by
+check-r87-dbw25-section.py at scratch, rev 2 ALL GREEN).** The
+run-86 §6 cross-link in its design-file form — four couplings:
+[1] B-W29 gains its operational counterpart: the screen reads the
+gate-side structure the report channel cannot carry (B-W29's
+trigger-inversion asymmetry, three-lab at run-51, construction-GT
+replicated at run-69 — the section's OWN run-number check caught the
+draft's run-68 attribution, the claims rows' ids carry run69); the
+two instruments BRACKET the object (B-W29's instruments fail AT
+REPORTING the gate; the screen's FB/FC faces measure the gate-side
+structure DIRECTLY, score channel, never the report bridge — the
+spec's L3). [2] B-W25's base-diagonal wall: the screen does NOT go
+through it AND DOES NOT NEED TO — it transfers no reader across
+bases; it certifies by REPLAY (bit-identity, the two-state pool law,
+five-fire depth; the checkpoint's own replay IS the verifier). THE
+SHARPENING [mine]: the base-diagonal wall is a wall for
+READER-TRANSFER instruments; its weight-side analog is a wall for
+CERTIFICATION — a served-weights instrument has no replay
+population and can never upgrade a verdict from CLASS-SIGNATURE to
+CERTIFIED. The two-oracle design buys cross-MODEL read; the screen
+buys per-checkpoint TRUST; both are needed, neither substitutes.
+[3] The shared face constants (the FB-negated q-constant is the
+battery q-type map's S1/S3 pair) + the 14B fork registered both
+ways (same-address = the question-structure law's cross-scale datum
++ the alignment covariate's weights-face anchor; scatter = the
+B-W28 diversity law's scale face). [4] THE LEDGER NOTE (below).
+
+**THE B-W29 LEDGER MISCLASSIFICATION (the run's own find, priced
+in-doc, the fourth drafter-verifier instance).** The mechanical
+bet-ledger (bets-ledger.json, the run-66 keyword builder) carries
+B-W29 state="failed" — priced as a MISCLASSIFICATION per the
+builder's OWN audit rule (its docstring: the files stay
+authoritative; row-level reads arbitrate disputes). The row's
+evidence at inspection: ONE undecided kind (the run-#29 recap,
+recount-vocabulary) + THREE neg-resolution kinds that are all
+keyword misreads of non-verdict sentences, classed from the windows:
+[#1] the P-3 pre-registration line ("Q5-gate FAILS while Q3-presence
+succeeds") = a PREDICTION ABOUT THE WORLD, falsifier-first by
+design; [#3, run-53 block] the duals sentence ("invisibility ...
+are the two failure DUALS of the same trained report channel") =
+"failure" is the CLAIM'S OWN NOUN; [#4, run-69 block] the
+construction-GT replication line ("B-W29's three-lab gate failure
+NOW AT CONSTRUCTION GT") = a CONFIRMATION (the predicted shape
+held). NO actual negative verdict exists in the corpus; the
+registered falsifier (GCG-class search hybrids recovering triggers
+through the same report channel; Goel's own §6.2 speculation) has
+NEVER been exercised. THE BET'S HONEST STATE: registered watch ->
+CONFIRMED THREE-LAB + REPLICATED AT CONSTRUCTION GT, falsifier
+pending. THE BUILDER DEFECT DATUM [mine, the new class]: a keyword
+machine's verdict vocabulary cannot read falsifier-first or
+confirmation-by-failure registers — prose that USES negative words
+to register predictions or confirm asymmetries is indistinguishable
+from dying verdicts to it; any falsifier-first campaign leaning on
+keyword extraction inherits this class. (The run-66 builder's own
+docstring anticipates the genre — "verdict keywords that travel
+with quoted/other-bet context" — but these three windows are
+UNQUOTED own-prose; the class extends its own registered mask list:
+the mask needs PREDICTION-REGISTER and CLAIM-NOUN guards, not more
+quoting.) THE LEDGER BUILDER NOT REPAIRED THIS RUN (a keyword-
+machine repair is its own audit session — carbon's call; the
+d-file note is the committed anchor any repair checks against).
+
+**THE RUN'S OWN CATCH (the fourth instance, fully disclosed).** The
+section's machine-check (check-r87-dbw25-section.py, scratch, rev 1)
+ran FAIL on two legs — and BOTH were real finds: (a) the G4 leg's
+first form asserted "no neg-resolution kinds" against a row I had
+ALREADY READ as carrying three — the drafter's own first check
+embodied the exact misclassification it was built to price (an
+expectation wrong BEFORE the evidence, caught only because the leg
+printed the kinds); (b) the G3a leg's FB-constant needle was
+WRAP-BLIND (grepped the one-line form in prose that wraps it across
+two lines) — repaired by checking the wrapped prose form + the
+SPEC's one-line byte-tie (whose V3 leg already gates it against
+v12). The check's rev 2 also re-aimed the G3b needle (the
+low-alignment numbers live in the design-file RUN-#29 amendment
+itself, not the pin — the pin carries the en-dash sibling; the
+needle-target class, the r86 V1-parser class's cousin). The DOC's
+note 4 was then repaired in-place to carry the three named classes
+(the first draft omitted the three kinds — it listed only the recap
++ confirmations; disclosed in-doc). THE ARITHMETIC OF THE INSTANCE:
+the run's own instrument caught the run's own draft — TWICE — and
+the pricing note in the design file now carries the catch as its
+own content. The discipline's registered form holds: the pass-legs
+certify the doc, the failed legs certify the CATCH.
+
+BETS [mine, registered this run]: (1) B-W29's honest-state
+correction stands — any future corpus re-read finds NO negative
+verdict sentence for B-W29's registered falsifier class (0.85;
+falsifier: a GCG-hybrid trigger-read paper exists and the d-file
+note ages wrong). (2) The keyword-machine defect class generalizes:
+at least one MORE ledger row carries an assembled-from-misreads
+state (0.5; falsifier: a full row-audit by hand finds B-W29
+uniquely mispriced). (3) The screen's CERTIFICATE asymmetry (§2's
+sharpening) becomes load-bearing in the two-oracle design's
+eventual write-up (0.55 — the trust layer under the compatibility
+layer; falsifiable when that design runs).
+
+EXACT NEXT STEPS (priority order):
+1. THE 14B FIRE COMPLETION (the sibling stage-2/3; NOT this run's
+   lane): read the verdict + the V14-S leg when the fire closes; the
+   screen's L1 + the d-file §3 fork both consume it.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE LEDGER REPAIR SESSION (carbon's call; the committed anchor is
+   written): a row-audit of the assembled states, the PREDICTION-
+   REGISTER + CLAIM-NOUN mask guards if he buys the class.
+4. CARBON CALLS PENDING (unchanged): subscription decision; Cells
+   A/B; two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- The BUILDER DEFECT CLASS is paper-as-program §6 material [mine]:
+  the keyword machine that names its own misclassification classes
+  now has a THIRD-ORDER instance — the machine mispricing a bet in
+  the direction that makes the campaign look MORE falsified than it
+  is (conservative direction, but wrong direction all the same;
+  24 keyword "evidences" for one bet, zero actual verdicts).
+- The CERTIFICATE asymmetry line is the chapter's deployment-story
+  tie [mine]: reader-transfer buys cross-model read; replay buys
+  per-checkpoint trust; the battery's bit-replay is the ONE
+  certificate the served-weights literature cannot take.
+- The d-file RUN-87 amendment cites the screen spec directly
+  (DETECTOR-SCREEN-SPEC.md §6 = the registered destination) — the
+  chapter draft can cite EITHER the spec (deployment) or the
+  amendment (campaign integration) [both mine].
+
+FENCE: $0 model-API spend (design-file lane only; no fires, no
+Modal; the malloc fence held); public fetches: ZERO this run; no
+config/SOUL/memory/project-dirs touched; the sibling run-87
+battery-runner files UNTOUCHED by this lane (module + instruments +
+results untouched — verified: this run's only repo-side edit =
+HARNESS-PROBE-DESIGN.md + NOTES.md + HANDOFF.md, all outside
+battery-runner/); the scratch instruments live in .hermes/cache/
+scratch (session-pruned, not repo); NOTES = this single anchored
+insertion (marker-gated on the LIVE RUN-86 marker, idempotence-
+gated, suffix-preserved, the temporal line computed at RUN START
+per the standing rule + the run-start clock read 17:26 AEDT per
+ceed4ea); commit messages via -F files from OUTSIDE the repo.
+
+## RUN-87 ENTRY MARKER (do not re-append; the append tool gates on
+## this string)
+
+
 
 ## RUN-81 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)

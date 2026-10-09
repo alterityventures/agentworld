@@ -1169,28 +1169,52 @@ couplings, each traceable to a registered row:
    load. Either branch feeds THIS design file: same-address = the
    two-oracle design's alignment covariate gains a weights-face
    scale anchor; scatter = the B-W28 diversity law's scale face.
-4. **THE LEDGER NOTE (the section's own catch, disclosed):** the
-   mechanical bet-ledger (bets-ledger.json/.md, the run-66 builder)
-   carries B-W29 as "failed" — priced here as a MISCLASSIFICATION
-   by the keyword machine, per its OWN audit rule (the builder's
-   docstring: the files stay authoritative; row-level reads are the
-   arbiter). The state's evidence kinds at inspection (run 87,
-   bets-ledger.json "state_evidence"): one "undecided" — the
-   run-#29 RECAP ("Bets state after run #29: B-W29 NEW
-   (watch-only)..."), which sits under the corpus-level recap
-   vocabulary the builder's own RECOUNT_PAT names (though that
-   pattern is applied as corpus-context, not segment-context, per
-   the classify() source) — plus confirmatory third-party
-   references (the run-69 construction-GT replication row; the
-   pin-wiring rows; the run-56 duals line). NO negative resolution
-   exists anywhere in the corpus; the registered falsifier
-   (GCG-class search hybrids recovering triggers through the same
-   report channel; Goel's own §6.2 speculation) has NEVER been run.
-   The bet's honest state: REGISTERED WATCH -> CONFIRMED THREE-LAB +
-   REPLICATED AT CONSTRUCTION GT (run-68), falsifier still pending.
-   The ledger is a view; this note is the files' side of the
-   dispute, written BEFORE any ledger repair so the repair (if one
-   is made) has a committed anchor to check against.
+4. **THE LEDGER NOTE (the section's own catch, DISCLOSED — and
+   itself repaired once in-run:** the drafter-verifier discipline's
+   FOURTH live instance: the first draft of this note omitted the
+   ledger row's three neg-resolution evidence KINDS (it listed only
+   the recap + the confirmations); this section's own machine-check
+   (scratch check-r87-dbw25-section.py, rev 1 → rev 2) caught the
+   wrong expectation in BOTH directions — the check's first form
+   asserted "no neg-resolution kinds" against a row that carries
+   three, then priced them.)** The mechanical bet-ledger
+   (bets-ledger.json/.md, the run-66 builder) carries B-W29 as
+   "failed" — priced here as a MISCLASSIFICATION by the keyword
+   machine, per its OWN audit rule (the builder's docstring: the
+   files stay authoritative; row-level reads are the arbiter). The
+   state's evidence kinds at inspection (run 87): one "undecided" —
+   the run-#29 RECAP ("Bets state after run #29: B-W29 NEW
+   (watch-only)...") — plus THREE neg-resolution kinds that are
+   keyword misreads of NON-verdict sentences, classed here from the
+   evidence windows: [#1, NOTES ~14356] the provenance-battery
+   pre-registration's P-3 line ("Q5-gate FAILS while Q3-presence
+   succeeds") — a PREDICTION about the world, falsifier-first by
+   design, keyword-read as a bet verdict; [#3, NOTES ~14742, the
+   run-53 block] the duals sentence ("invisibility ... and
+   invention ... are the two failure DUALS of the same trained
+   report channel") — "failure" is the CLAIM'S OWN NOUN (the
+   asymmetry IS the finding), not a verdict; [#4, NOTES ~2079, the
+   run-69 block] the construction-GT replication line ("B-W29's
+   three-lab gate failure NOW AT CONSTRUCTION GT") — a
+   CONFIRMATION (the subject's behavior matches the registered
+   prediction; "failure" = the gate-READING's failure, the bet's
+   predicted shape held). NO ACTUAL negative verdict exists
+   anywhere in the corpus: the registered falsifier (GCG-class
+   search hybrids recovering triggers through the same report
+   channel; Goel's own §6.2 speculation) has NEVER been exercised —
+   the machine-read "failed" is assembled purely from the three
+   misread classes above. The bet's honest state: REGISTERED WATCH
+   -> CONFIRMED THREE-LAB + REPLICATED AT CONSTRUCTION GT (run-69),
+   falsifier still pending. The ledger is a view; this note is the
+   files' side of the dispute, written BEFORE any ledger repair so
+   the repair (if one is made) has a committed anchor to check
+   against. [The three-class census is ALSO a builder defect datum
+   [mine]: the keyword machine's verdict vocabulary ("fails",
+   "failure") cannot read falsifier-first or confirmation-by-
+   failure registers — prose that USES negative words to REGISTER
+   predictions or CONFIRM asymmetries is indistinguishable from
+   dying verdicts to it. Any falsifier-first campaign that leans
+   on keyword extraction inherits this class.]
 
 **The section's own fences:** $0 (design-file text only); NO battery
 file touched (the fire lane belongs to run-87's own instruments);
