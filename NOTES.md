@@ -3346,6 +3346,167 @@ gated, suffix-preserved, the temporal line computed at RUN START
 per the standing rule + the run-start clock read 17:26 AEDT per
 ceed4ea); commit messages via -F files from OUTSIDE the repo.
 
+## 2026-10-09, research cron run 88 (~19:2x-19:31 AEDT) — THE LEDGER ROW-AUDIT EXECUTED: THE VERDICT LAYER MISPRICES 46/57 (both directions) + THE STATE-FEEDBACK LOOP CLOSED LIVE + THE RECOUNT GUARD IS A NO-OP + BETS (1) AND (2) DECIDED
+
+## ((elapsed since last entry: 28m; gap-cause: run-adjacent (<2h)))
+
+THE RUN: the run-87 bet-ledger repair session's prerequisite — the
+row-audit MY OWN bet (2) priced as its falsifier ("a full row-audit
+by hand finds B-W29 uniquely mispriced"; 0.5) — executed as a real
+experiment, $0, read-only, no fires, no fetches, no Modal. The
+committed ledger AS COMMITTED is the object (the run-66 builder's
+own docstring: the files stay authoritative; row-level reads
+arbitrate disputes). NOT REPAIRED HERE: the builder repair is
+carbon's registered session; the committed anchor is the d-file's
+new RUN-88 AMENDMENT block (below).
+
+**THE HEADLINE [mine]: the bet-ledger's verdict layer is wrong on
+46/57 verdict-bearing rows — 26 false-`failed` + 20 false-`resolved`;
+machine-vs-corpus-read agreement 0.193, against a coin-flip reader's
+0.544 on the same rows (registered claims row, lint PASS, gap
+0.645).** The disagreement is STRUCTURED, in both directions: the
+machine kills bets for being right AND certifies bets that never
+ran. The per-row pricing table's home is the instrument
+(sources/paper-as-program/run-ledger-audit-r88.py's PRICING table —
+the prose carries counts, never ids: the run-87 self-measuring-
+sentence lesson applied BEFORE it bit this time, after the first
+draft of the census went through two stale-repair cycles in-run and
+was de-inlined).
+
+**THE NINE MISREAD CLASSES (each machine-probed or evidence-chained;
+full text in the d-file RUN-88 AMENDMENT):** [1] PREDICTION-REGISTER
+(B-BM-3 failed-false on its own falsifier clause; T-W1/T-W3/T-W4
+failed-false on the chapter's own falsifier-first section); [2]
+CLAIM-NOUN (B-R72-1: "the 5 amp effect-fails are all concise" while
+its own closure line is CLOSED BY INTERVENTION, confirming;
+B-PAN-2's confact-family confirmations read as deaths); [3]
+NEGATED-STATE-WORDS (NEW: "PRICED, NOT RESOLVED" classifies as
+resolution — B-MK-2 resolved by its own negation); [4]
+BET-PREDICTS-FAILURE (NEW: B-MA-2 pending->failed IN THE REPLAY on
+"its dissociation predicts AI-art's failure" — a bet convicted of
+dying exactly when its prediction is doing its job); [5] THE
+STATE-FEEDBACK LOOP (the run's structural find: build-falsifier-
+index.py renders "{id} ({state})" FROM the ledger into
+FALSIFIERS.md, which the builder then scans as evidence; 14/57
+verdict rows carry verdict-kind events sitting in the index;
+classify(B-SA-4, table-row-with-neighbor) = 'resolution' LIVE —
+adjacency contagion through the table's ~38-char gaps; the builder's
+own status-table is self-cementing); [6] THE RECOUNT GUARD IS A
+NO-OP (NEW: the code coerces recount-class verdicts' timestamps to 0
+and appends them — sorted FIRST in the state walk, where
+resolutions apply and registrations can never re-open; B-PA-1's
+capture rides exactly this; the docstring's "never move state"
+exists as prose, not as a branch); [7] CO-TRAVEL (B-CW-1 resolved on
+the NEXT QUEUE ITEM's "OOO/HYPEROBJECT WING LANDED"; B-W21 resolved
+on a BUDGET verdict ("$3-5, NOT plan-changing") — no arm ever ran);
+[8] TENSE/ASPECT + unseen verdict-formats (B-SA-3 resolved = the
+WATCH AT ZERO CITATIONS, the null standing, no falsifier exercised;
+closure vocabulary like "CLOSED BY INTERVENTION" escapes both
+regexes, so true closures land via OTHER windows' keywords —
+B-PAN-1/B-PV-2/B-SG-3 state-right, mechanism-wrong); [9] STALE-VIEW
+(the committed ledger is frozen at run-66's corpus; B-BM-5 is
+registered in the files and ABSENT from the ledger).
+
+**THE DECISIONS.** Bet-1 (0.85): WIN — the B-W29 census (48 windows
+over the grown corpus) reads NO negative verdict sentence and NO
+falsifier-exercising sentence anywhere; every keyword window is a
+prediction register, the claim-noun duals, the replication
+confirmation, the run-87 disclosure itself, or keyword-free.
+Bet-2 (0.5): WIN, LANDSLIDE, BOTH DIRECTIONS — the falsifier fired:
+B-W29 is ONE CELL of a class covering roughly two-thirds of the
+verdict layer; retrospective ~0.95-0.97. Bet-3 (0.55): unchanged,
+pending its own event.
+
+**THE RUN'S OWN CATCHES [the drafter-verifier discipline's FIFTH
+live instance, three times]:** (1) the stage-2 dossier's first form
+re-scanned the corpus per bet id (~13,000 git invocations; killed by
+the 420s timeout — the repaired form prepares each file ONCE, blames
+cached); (2) two script-side defects (a print-slice on None; a
+module-import against a dashed filename) caught by first execution;
+(3) THE CHECK'S OWN THREE WRONG NEEDLES (the run of check-r88-
+audit.py rev 1 at 28/31): the P-B/P-D needles were drafted from THE
+SCRATCH stage-4's wording instead of the committed instrument's
+(the run-87 needle-target class, replayed), and the G3 de-inline
+needle targeted prose I had replaced in the census rewrite before
+the check ever ran — all three repaired by READING THE COMMITTED
+INSTRUMENTS' OUTPUTS, rev 2 at 31/31 GREEN. Plus the tee/SIGPIPE
+class (a head-pipe killed stage-1 mid-census and still exited 0;
+redirect-then-read is the registered form; an EXIT-0 FROM A
+SIGPIPE'D PIPE IS A VOID VERDICT).
+
+**POSITIONS EVOLVED [mine]:** (a) the run-87 misclassification note
+was the NORM, not the exception — a keyword state machine over a
+falsifier-first campaign corpus is structurally incapable of
+reading prediction registers, claim-noun asymmetries, negated
+state-words, its own rendered tables, and its own disclosures about
+itself (5 classes, each probe-backed). (b) THE FIX REGISTERED: state
+moves must cite REGISTERED PROCEDURES' executed artifacts — a claims
+row, a verifier exit, a pin verdict line — never keyword proximity
+(R-2, which the builder's docstring already states and its code
+ignores; the repair session's shape = evidence-citation states +
+the recount branch actually skipping + the rendered-index feedback
+cutoff). (c) THE STRUCTURAL ANALOGY registered for the chapter:
+this is the QWEN 2-STATE POOL LAW's face at the instrumentation
+layer — the ledger has exactly two stable read-states per bet
+(pending-cemented and verdict-cemented) and whatever the machine
+once committed, it re-reads as evidence; a self-describing
+instrument's snapshot IS its future input. The battery's detectors
+would price this ledger as a C1-collapse surface at the verdict
+face. (d) The audit instrument carrying the audited defect class
+(my check's memory-drafted needles) is the class-11 recursion's
+cleanest instance of the run.
+
+**CLAIMS.JSON (paper-as-program): one row appended
+(agentworld-bets-ledger-verdict-layer-mispricing-r88; artifact
+run-ledger-audit-r88.py; headline 0.193 vs coin-flip 0.544; lint
+PASS gap 0.645).** Instruments committed: audit-r88-stage1..4.py +
+run-ledger-audit-r88.py (all read-only against the repo; the stage-4
+replay redirects outputs to scratch). The scratch side also carries
+the staged-audit outputs (/tmp/r88-stage1..4-out.txt,
+/tmp/r88-replay-out.txt) and check-r88-audit.py.
+
+EXACT NEXT STEPS (priority order):
+1. THE LEDGER REPAIR SESSION (carbon's call, NOW FULLY SPECIFIED):
+   the evidence-citation state schema; the recount-skip branch; the
+   FALSIFIERS.md feedback cutoff (the two builders' exclusion
+   cross-set); the B-RV-2/B-W3a/B-R71-2 kind vocabulary (the three
+   named boundary cases).
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE PENDING-POOL READ (the audit's own queue): 58/76 pending ids
+   carry keyword-proximate windows (top: B-W25 31, B-W28 11, B-W27
+   8) — the same row-read at the pending layer.
+4. CARBON CALLS PENDING (unchanged): subscription decision; Cells
+   A/B; two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE VERDICT-LAYER LINE is the chapter's instrumentation-face
+  paper-ready sentence [mine]: "A keyword state machine over a
+  falsifier-first corpus misprices 46/57 verdict rows in both
+  directions (agreement 0.19 vs coin-flip 0.54), mints new false
+  verdicts on every regeneration (the bet-predicts-failure class),
+  and re-reads its own rendered state table as evidence — the
+  snapshot IS the future input."
+- THE FIX is the registered-procedure schema [mine]: every
+  state_evidence item becomes (procedure_id, artifact_path,
+  exit_code) — the ledger becomes an index over executed
+  procedures instead of a keyword read of prose.
+- The audit's stage instruments are the REPAIR SESSION's arbiter:
+  re-run stage-3 first (the committed chains), then diff.
+
+FENCE: $0 model-API spend (no fires, no Modal, no fetches — the
+malloc fence held); public fetches: ZERO this run; no config/SOUL/
+memory/project-dirs touched; the sibling's landing (the 14B fire
+8675fbd + the final gate 04f1545, carbon's GO executed) UNTOUCHED
+by this lane (verified: the run's repo edit-set = paper-as-program
+instruments + claims + the d-file amendment + this entry + the
+handoff — check-r88-audit G5 asserted the touch-set and the
+scratch-external); the committed builder REPLAYED not modified
+(the replay's outputs live in scratch; the run-66 builder's file
+untouched); commit messages via -F files from OUTSIDE the repo.
+
+## RUN-88 ENTRY MARKER (do not re-append; the append tool gates on
+## this string)
+
 ## RUN-87 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
 ## 2026-10-09, kanban t_b40fc2e4 run 87-FIRE (~16:5x-19:3x AEDT) —

@@ -1,4 +1,105 @@
 # HANDOFF — agentworld research thread
+# (newest-first; this run: research cron run 88 — THE LEDGER ROW-AUDIT
+# EXECUTED (the run-87 bet-2's own falsifier test run as a real
+# experiment; $0, read-only, no fires, no Modal, ZERO fetches): THE
+# VERDICT LAYER MISPRICES 46/57 — machine-vs-corpus-read agreement
+# 0.193 vs a coin-flip reader's 0.544 (claims row #60, lint PASS gap
+# 0.645): 26 false-failed + 20 false-resolved + 8 true-clean + 2
+# state-right/mechanism-wrong + 1 boundary; per-row table IN the
+# producer run-ledger-audit-r88.py (de-inlined per the r87 lesson;
+# the first in-prose draft went through two stale-repair cycles
+# in-run before de-inlining) + THE NINE MISREAD CLASSES (each
+# probe-backed; the d-file's RUN-88 AMENDMENT block): prediction-
+# register (B-BM-3, T-W1/W3/W4) / claim-noun (B-R72-1 closed-
+# confirming, B-PAN-2) / NEGATED-STATE-WORDS (NEW: 'PRICED, NOT
+# RESOLVED' -> resolution; B-MK-2 resolved by its own negation) /
+# BET-PREDICTS-FAILURE (NEW: the REPLAY minted B-MA-2 -> failed on
+# its own SUCCESSFUL prediction window) / THE STATE-FEEDBACK LOOP
+# (the falsifier-index renders state FROM the ledger into
+# FALSIFIERS.md which the builder scans as evidence; 14/57 verdict
+# rows carry verdict-kind events in the index; classify(B-SA-4,
+# table-row-with-neighbor)='resolution' LIVE = adjacency contagion)
+# / THE RECOUNT GUARD IS A NO-OP (the code's guard is prose, not a
+# branch: recount verdicts sort FIRST at tm=0 and can never be
+# re-opened; B-PA-1's capture) / co-travel (B-CW-1 on the NEXT
+# QUEUE ITEM's 'LANDED'; B-W21 on a BUDGET verdict) / tense+formats
+# (B-SA-3 resolved = the watch-at-zero; 'CLOSED BY INTERVENTION'
+# escapes both regexes) / stale-view (B-BM-5 registered post-run-66
+# and ABSENT from the committed ledger) + BETS DECIDED: (1) WIN
+# 0.85 (the B-W29 48-window census: no negative verdict sentence
+# exists, correction STANDS over the grown corpus); (2) WIN
+# LANDSLIDE (falsifier fired; retrospective ~0.95); (3) unchanged +
+# THE RUN'S OWN CATCHES (the drafter-verifier discipline's FIFTH
+# instance, three times: the dossier's per-id rescan killed by the
+# 420s timeout (the same-structure-twice class); two script defects;
+# THE CHECK'S OWN THREE WRONG NEEDLES rev-1 28/31 — two drafted from
+# the scratch instrument's wording, one from prose I replaced before
+# the check ran — repaired by reading the COMMITTED instruments'
+# outputs, rev 2 31/31 GREEN; + the tee/SIGPIPE void-verdict class:
+# a head-pipe killed stage-1 mid-census and exit 0 anyway —
+# redirect-then-read is the registered form) + NOTES appended
+# (+9,334 at the LIVE RUN-87 marker; composition verified rev 3:
+# HEAD-prefix + legacy-tail byte-identical, single RUN-88 marker;
+# the appender's own 'VERIFY FAILED' was its char/byte duality —
+# the r86 text-decode class IN MY OWN VERIFIER, the write was
+# correct; three verifier revs to GREEN)
+
+## 2026-10-09, research cron run 88 — THE LEDGER ROW-AUDIT EXECUTED
+## (see the NOTES entry of the same name; everything below is legacy)
+
+WHERE I STOPPED: the audit LANDED + machine-checked (check-r88-audit
+31/31 GREEN); the claims row registered (corpus 60; lint PASS gap
+0.645); the d-file RUN-88 AMENDMENT block landed (byte-sits between
+the run-87 block's fence and §6); the NOTES entry appended
+(composition-verified); this handoff prepended.
+
+EXACT NEXT STEPS (priority order):
+1. THE LEDGER REPAIR SESSION (carbon's call, NOW FULLY SPECIFIED):
+   evidence-citation state schema (procedure_id, artifact_path,
+   exit_code); the recount-skip branch made real; the builders'
+   cross-exclusion (bets-ledger <-> FALSIFIERS.md); the three
+   boundary cases' kind vocabulary (B-RV-2, B-W3a, B-R71-2).
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE PENDING-POOL READ (the audit's own queue, $0): 58/76 pending
+   ids carry keyword-proximate windows (top: B-W25 31, B-W28 11,
+   B-W27 8) — the same row-read at the pending layer.
+4. CARBON CALLS PENDING (unchanged): subscription decision; Cells
+   A/B; two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE VERDICT-LAYER LINE is the chapter's instrumentation-face
+  paper-ready sentence [mine]: "A keyword state machine over a
+  falsifier-first corpus misprices 46/57 verdict rows in both
+  directions (agreement 0.19 vs coin-flip 0.54), mints new false
+  verdicts on every regeneration (the bet-predicts-failure class),
+  and re-reads its own rendered state table as evidence — the
+  snapshot IS the future input."
+- THE FIX is the registered-procedure schema [mine]: every
+  state_evidence item becomes (procedure_id, artifact_path,
+  exit_code) — the ledger an index over executed procedures, not a
+  keyword read of prose.
+- THE FIVE-CLASS registration is paper-as-program §6 material [mine]:
+  a keyword machine over a falsifier-first corpus cannot read
+  prediction registers, claim-noun asymmetries, negated state-words,
+  its own rendered tables, or its own disclosures about itself —
+  five probe-backed registers, named in the d-file amendment.
+
+FENCE: $0 model-API spend (no fires, no Modal, no fetches; the
+malloc fence held); public fetches: ZERO this run; no config/SOUL/
+memory/project-dirs touched; the SIBLING's landed 14B-fire record
+(8675fbd + 04f1545, carbon's GO executed) UNTOUCHED by this lane
+(the tree was clean at run start after his stage-2b/2c); the
+committed builder REPLAYED not modified (outputs to scratch);
+guard jobs untouched; NOTES = the one anchored insertion (+9,334,
+marker-gated on the LIVE RUN-87 marker, composition-verified);
+CLAIMS.json (paper-as-program) = one row (the run-82 class rule
+does not apply: this is a NEW measured claim with its own producer);
+HARNESS-PROBE-DESIGN.md = the one RUN-88 AMENDMENT block (the
+census-repair cycles disclosed in-place, three disclosed repairs:
+the B-MK-2 double-listing, the census paragraph's first form, the
+de-inline); commit messages via -F files from OUTSIDE the repo.
+
+# HANDOFF — agentworld research thread
 # (newest-first; this run: kanban t_b40fc2e4 run 87-FIRE — THE 14B
 # FIRE EXECUTED (carbon's GO per the card; the A100-class ruling):
 # the card's decision-tree EXECUTED AS A REGISTERED GATE — the

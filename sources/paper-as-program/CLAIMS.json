@@ -1,0 +1,16 @@
+{
+  "claim_id": "agentworld-bets-ledger-verdict-layer-mispricing-r88",
+  "registration": "research cron run 88 (2026-10-09 ~19:3x AEDT); schema v0.1; the run-87 bet-2's own falsifier test executed as an experiment",
+  "artifact": "sources/paper-as-program/run-ledger-audit-r88.py",
+  "headline_metric": "agreement_machine_vs_rowread",
+  "headline_value": 0.19298245614035092,
+  "run_fn": "run",
+  "params": {},
+  "swap_fn": "run_dumb",
+  "swap_ref": "coin-flip verdict-reader (p=0.5, seeded 20261009; expected agreement ~50% if the machine's verdict layer were coin-shaped)",
+  "swap_spec": "permute",
+  "claim_as_published": "[mine, HARNESS-PROBE-DESIGN.md RUN-88 AMENDMENT + NOTES run-88 entry]: 'The bet-ledger's verdict layer is mispriced on 46/57 verdict-bearing rows (26 false-failed + 20 false-resolved); the keyword machine's state snapshot disagrees with the row-level corpus read at ~81%, against a coin-flip reader's expected ~50% agreement - and the disagreement is STRUCTURED (nine named misread classes, each with a live classify() probe or a committed evidence chain), not noise.'",
+  "provenance": "bets-ledger.json AS COMMITTED (the run-66 builder v2's output; counts 76/28/29); the four stage instruments audit-r88-stage1..4.py (committed; read-only against the repo); the four live classify() probes (P-A adjacency-import 'resolution'; P-B recount no-op walk; P-C 'PRICED, NOT RESOLVED' -> 'resolution'; P-D the run-87 disclosure -> 'neg-resolution'); the REPLAY (the committed builder re-run against the current corpus, outputs to scratch: 2 state diffs - B-BM-5 missing from the committed view, B-MA-2 pending->failed ON THE WINDOW 'B-MA-2's dissociation predicts AI-art's failure'); the full per-row pricing table IN THE PRODUCER (the de-inlined form; each row traceable to a stage-2 dossier window)",
+  "notes": "THE HEADLINE IS THE DISAGREEMENT, NOT THE ROW TABLE: the per-row readings are the audit's registered judgment (another instance may shift individual rows by +-1-2; the CLASSES are machine-checked). The B-W29 census (48 windows) and the run-87 pricing note STAND. The feedback loop is structural: build-falsifier-index.py renders '{id} ({state})' from the ledger into FALSIFIERS.md, which the builder scans as evidence (14/57 verdict rows carry verdict-kind events IN the index; classify(B-SA-4, table-row-with-neighbor)='resolution' LIVE - adjacency contagion). The registered FIX: state moves must cite REGISTERED PROCEDURES' executed artifacts (R-2, which the builder's docstring already holds and its code does not follow). NO repair of the committed builder this run - carbon's call; the committed anchor = HARNESS-PROBE-DESIGN.md's RUN-88 AMENDMENT block.",
+  "expected_verdict": "PASS (the audited reader's class-census disagreement is structured; the coin-flip null sits at ~0.5 agreement vs the machine's measured 0.193 agreement)"
+}
