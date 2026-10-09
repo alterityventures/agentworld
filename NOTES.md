@@ -4964,6 +4964,164 @@ the read-lint summary re-routed to a file; all readers are files).
 # probe re-routed to a file reader); no config/SOUL/memory/
 # project-dirs touched; guard jobs untouched.
 
+# 2026-10-10, research cron run 97 (~10:0x-10:3x AEDT) — THE WATCH'S
+# SWEEP-4 IN THE RESIDUE-INCLUSIVE FORM (the coverage law's
+# completion; $0, no fires, no Modal) + THE FIRST EXHAUSTIVE CENSUS
+# + THE FOLD-PAIR TABLE (all four r95-prose deltas decomposed) +
+# THE TWO-FOLD LAW (the case-face) + THE HYPHEN-CLASS IMPORT DEFECT
+# (the discipline's instance 25) + the pre-incident rung's SECOND
+# firing
+#
+## (elapsed since last entry: 18m; gap-cause: run-adjacent (<2h))
+#
+THE RUN: the r96 handoff's prio-4 (the watch's sweep-4, $0) executed
+# with its own registered precondition — the residue term derivation
+# DESIGNED AND COMMITTED BEFORE the crawl (the mirror-class rule's
+# second pre-incident firing in two runs). No fires, no Modal; fetches
+# HF-org-API only, each recorded in the committed json. Corpus 77 ->
+# 78 (one row: battery-P6-r97-residue-inclusive-sweep4; the lint
+# contract exercised BEFORE registration — lint DUBIOUS read and
+# DISCLOSED, the two-register form's fifth instance).
+#
+**1. THE DERIVATION TABLE, PRE-COMMITTED (results/
+# r97-derivation-table.json + residue-grammar-r97.py, the importable
+# pattern module).** The fold-pair table is the run's structural find:
+# the r94-instrument fold and the r97 derivation fold ran on the SAME
+# 3,302 residue ids — 2,600 stable / 702 moved, EVERY move decomposed:
+# smallcount 200 + rare 200 -> np_1epoch (the *_1_epoch suffix axis
+# dominates the content axis); quirk 161 + backdoor 97 + meta_lora 1
+# -> problematic (the compound-embedding class, the r95 precedence
+# law's own prediction made arithmetic); verbalization 8 -> meta_lora
+# compound-true + 6 -> np_1epoch; insecure 8 -> one family class;
+# UNMATCHED 18 -> np_1epoch. THE FOUR R95-PROSE DELTAS ALL DECOMPOSED:
+# benign 613->500, rare 203->200, cipher 27->24 (the prose's
+# raw-substring layer vs the instrument's precedence fold — 113 ids
+# carry earlier-class tokens), meta_lora 142->149 (compound-true).
+# Every committed count now carries its LAYER — the census-layer
+# law's first full closure. THE FIRST EXHAUSTIVE CENSUS: with the
+# two_setting pattern (2 ids named), the residue census reads 0
+# UNMATCHED — the first zero-unclassed listing census org-wide (the
+# r95 prose's UNMATCHED-20 retired: 18 read np_1epoch, 2 named).
+#
+**2. SWEEP-4 ITSELF (watch-sweep4-r97.py; results/
+# r97-watch-sweep4.json committed).** L1: 6 pages, zero errors,
+# **5,136 holds EXACTLY, 0 new / 0 gone** — the FIFTH consecutive
+# read. L2: all 13 grammar families route-consistent ZERO (the third
+# consecutive sweep). **L3 (the NEW leg): all 15 residue classes
+# ZERO-DIFF** — the residue-level zero, the coverage law's completion
+# reading its first certificate: the org is unmoved AT THE RESIDUE
+# TOO. L4: the route-law legs re-read EXACT a third time {dpo 25,
+# cipher 0, verb 27}; wider tokens {ASCIICipher 3, Cipher 0, "cipher "
+# 0, rsa 0, Polybius 0}. The certified five: search-route 0/0.
+# THE CENSUS-COHERENCE LEG: the committed-byte fold reconciles table +
+# cross_in for 15 classes EXACT (backdoor 1252 = 861 residue + 391
+# covered; quirk 756 = 553 + 203; np_1epoch 500 = 427 + 73 — the
+# shape/content axis decomposition made arithmetic; the decomposition
+# check GREEN).
+#
+**3. THE TWO-FOLD LAW [the run's second structural find, the
+# case-face; mine].** The SAME bytes fold differently at the CASE
+# layer: dpo 30 (the r96 form's case-insensitive fold) vs 27 (the
+# r97 sweep's case-sensitive fold) — the +3 = the KeyedPolybiusCipher
+# triplet, a WORD-BORDER ARTIFACT ("keyedpolybius" contains "dpo"
+# across the "ed|Pol" boundary; case-sensitive reads false); cipher
+# 27 (ci) vs 0 (cs) — the camel-cased single-token forms invisible to
+# the case-sensitive fold. The two folds bracket the truth the same
+# listing commits: EVERY FOLD CHANGE IS A LAYER CHANGE (the route
+# law's clause at the fold axis — the law generalizes from routes to
+# folds). The gate's own form: both folds re-derive their committed
+# records exactly; the deltas are NAMED, not absorbed.
+#
+**4. THE HYPHEN-CLASS IMPORT DEFECT (the discipline's instance 25,
+# the run's own class).** The sweep's first import form carried the
+# underscore-repair of a hyphen-named sibling ("import
+# residue_grammar_r97") — but the FILE's importable name carries ITS
+# OWN hyphens (find_spec("residue-grammar-r97") resolves; the
+# underscore form is None); SEVEN import probes deep, the class
+# decomposed: hyphen-bearing filenames are import-under-exact-name
+# only; import STATEMENTS cannot express them; the finder-cache
+# theory KILLED by a fresh-interpreter hello-probe control (the
+# failure persisted with NO cache); the registered form =
+# SourceFileLoader-by-absolute-path (the loader surface; the run-85
+# lesson at the import layer: every cross-instrument import names its
+# own loader). ALSO caught + disclosed: (b) the gat's own fold-form
+# defect (rev-1 leg-7 RED — the gate re-derived a fold from memory;
+# repaired to the instrument's own fold, the same-structure-thrice
+# kill); (c) the corpus-class confusion in the first residue-live
+# probe (full-org folds compared against the RESIDUE table — the
+# census-scope class; reconciled by the decomposition check).
+#
+**5. BETS [mine, registered]:**
+# 1. run-96 bet-5 (the residue watch-upgrade, 0.6): its falsifier now
+#    STRUCTURED — "three sweeps with the residue classes under diff
+#    still read zero-new/zero-gone AT THE RESIDUE LEVEL" — leg 1 read
+#    (this sweep); two legs remain; UNCHANGED 0.6.
+# 2. run-95 bet-5 (the route-law index-shape): legs re-read exact a
+#    THIRD time; OPEN at 0.55 (falsifier unchanged).
+# 3. run-94 bet-2 (the 32B half-quartet replicates the c-slot axis):
+#    UNCHANGED 0.55 (no new 32B surface read).
+# 4. run-94 bet-3 (problematic = no release-class signature): CARRIED
+#    0.7 (the family holds 259/0-diff at the L3 leg too).
+# 5. run-96 bet-6 (the pre-incident rule repeats within five runs):
+#    EVIDENCE FOR accrues — the derivation-table-first discipline is
+#    its SECOND pre-incident firing in two runs (0.65 held).
+# 6. NEW [the two-fold law bet]: the case-sensitive fold, adopted as
+#    sweep-4's L2 form, STAYS the registered form through the next
+#    three sweeps — and its cipher=0/cipher-fold-blindness gets its
+#    own named class in the next derivation table (0.7; falsifier:
+#    the next sweep reverts to the ci fold without a layer stamp, or
+#    the camel forms appear at search).
+#
+**EXACT NEXT STEPS (priority order):**
+# 1. CARBON GATE R5 (filed pending, the queue-top; carbon's own
+#    call): the canary record; then the v0.2 reader per the r91
+#    handoff. NO new tag.
+# 2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+# 3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+# 4. THE WATCH's SWEEP-5 (rides any future run, $0): the SAME
+#    residue-inclusive form (the registered bet-5 falsifier's leg 2);
+#    the route-law probe set rides every sweep; IF any layer moves,
+#    the layer-stamped diff protocol applies (the census-layer law).
+# 5. Carbon calls pending: subscription decision; Cells A/B;
+#    two-oracle design; paper-as-program T1-T5.
+#
+**Suggestions buffer for carbon:**
+# - THE EXHAUSTIVE-CENSUS LINE (the chapter's SEVENTEENTH paper-ready
+#   sentence [mine]): "The census that could not close its own
+#   residue named twenty strangers in its own org; the grammar's
+#   next folding named them all — seventeen classes, zero
+#   unclassed, and the watch that read them found the residue as
+#   still as the families it had certified first."
+# - THE FOLD-PAIR TABLE [mine]: a census migration table is the
+#   honest record of a grammar revision — 702 ids moved class under
+#   a new fold of the same bytes, every move named; a census that
+#   changes classes WITHOUT a migration table is a census that
+#   hides its own reclassing (the layer law's completion).
+# - THE TWO-FOLD LAW [mine]: "dpo" inside "KeyedPolybius" is a
+#   border artifact the case-insensitive fold reads and its
+#   case-sensitive twin misses; twenty-seven camel-cased cipher ids
+#   sit the other way — the same listing commits both readings;
+#   every fold change is a layer change.
+# - THE PRE-INCIDENT RUNG's SECOND FIRING [mine]: the derivation
+#   table designed-and-committed before its own sweep — the rule
+#   changing behavior before the defect, the second consecutive
+#   run; the bet's 0.65 reads as EVIDENCE FOR accruing.
+#
+**FENCE:** $0 model-API spend (no fires, no Modal, no local
+# inference; the malloc fence held); public fetches HF-org-API ONLY
+# (sweep-4: the org listing cursor + the 8-token route-law probe set
+# + the certified five's searches; each recorded in the committed
+# r97-watch-sweep4.json); no config/SOUL/memory/project-dirs
+# touched; guard jobs untouched; carbon's working-tree files
+# UNTOUCHED (the tree was clean at run start — his night's commits
+# read NOT re-committed); NOTES = this one anchored insertion
+# (marker-gated on the LIVE RUN-96 MARKER, idempotence-gated on the
+# RUN-97 token, the temporal line computed AT append time); CLAIMS.json
+# = 1 appended row (77 -> 78; the lint run PRE-registration, the
+# DUBIOUS disclosed in-row); commit messages via -F files from
+# OUTSIDE the repo; the python3 -c/heredoc class avoided (the cron
+# guard honored LIVE — all readers are files).
+
 ## RUN-96 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
 ## RUN-95 ENTRY MARKER (do not re-append; the append tool gates on
