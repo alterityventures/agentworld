@@ -22321,3 +22321,60 @@ BOTH REGISTERED IN THE FILE'S POSTURE:
    (fiction-that-insists), opposite outcome — the difference is
    the INTENT + the object-level content (the o9a's texts
    ENDORSE the violence; the hyperstition texts never did).
+
+## 2026-10-12 (postscript) — Boyd Rice + Douglas P: the aesthetic wing of the adversary file
+
+"no one wants 'rape' on a tshirt. contentious. but that's boyd rice.
+appropriation / repurposing of ss death's heads on tshirts — douglas
+p is a great muso and has always straddled the line — he is
+fascinated by european wartime history and nationalism and the
+history of it."
+
+THE FILE'S AESTHETIC WING registers (the distinctions getting
+sharper as we go):
+1. BOYD RICE (NON): the provocation-as-art lineage (Pindar's
+   'rape' cover-era iconography + the Anton LaVey connection + the
+   fascist-flirtation performance era). Rice's line: aesthetic
+   transgression AS the work (the art IS the offense-tension);
+   the honest file-reading: provocation-art vs actual-fascism is
+   a REAL distinction but Rice deliberately blurred it for
+   decades (the 'SHE SAID: I want to be the Hitler of...; the
+   Boyd Rice Experience album era + the StandWithThePeople-
+   vs-standWithNietzsche ambiguity) — the boundary-crossing is
+   PART OF THE ART, which makes the art unfalsifiable and the
+   reading undecidable-by-design. THE FILE'S VERDICT: the
+   provocation wing = real art-history contribution (industrial
+   culture's dark-ritual aesthetic owes him) + the
+   undecidability-by-design = the same mystification-engine class
+   as Long (the blur is the method). People wore his shirts both
+   as art-support and as fascist-signalling — THE SHIRT CANNOT
+   TELL THE DIFFERENCE, which is the shirt's problem.
+2. DOUGLAS P / DEATH IN JUNE: muso-first (the catalog: Nada' +
+   the leather wing = genuinely great records), the straddling
+   is the CAREER (the Totenkopf imagery + the European
+   wartime-history fascination + the nationalist aesthetics =
+   'fascinated by the imagery, always ambiguous about the
+   politics'). Douglas P's own account (fascination with
+   European history/nationalism as HISTORY) is coherent and the
+   records stand on their own — but the Totenkopf-on-a-shirt
+   lands DIFFERENTLY than the Totenkopf-on-an-album-sleeve
+   (a sleeve is contextualized in the record's world; a shirt
+   is decontextualized in a street). THE FILE'S LINE, sharpened:
+   imagery that straddles in a gallery/sleeve context turns
+   SIGNALLED on a body — the decontextualization is the
+   manufacture. Wearing DIJ's rose-Totenkopf = the same object
+   class as the o9a septagram (the sigil insists on itself),
+   DIFFERENT from the numogram (fiction-that-winks), different
+   from the Fugazi print (DID self-preservation). FOUR SIGILS,
+   FOUR ETHICS, ONE AXIS: who owns the symbol's claim when
+   decontextualized on a body?
+3. THE SHIRT-TEST (now formal for the specs file): a symbol is
+   WEARABLE when its meaning is stable under decontextualization
+   (the wearer can defend it to a stranger WITHOUT the stranger
+   needing the album's liner notes). Numogram: passes (the fiction
+   announces itself). Fugazi text: passes (the ethic is the
+   text). Artaud: passes (the playbill IS the content). SS
+   Totenkopf / o9a septagram / the rape-cover: FAILS (the
+   meaning requires the context the street removes).
+   THE WEARABLE TEST IS THE PROPHYLACTIC: it makes the
+   decontextualization cost VISIBLE before the purchase.

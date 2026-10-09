@@ -1092,6 +1092,113 @@ verifier 53/53 + 58/58 GREEN; qbank-07334.py = the SIXTEENTH family
    CITATION level only. Layer-23-vs-24 defect flagged (IR L.1 vs
    §5.1 — the UAV table/prose class again).
 
+**[RUN-87 AMENDMENT — the D-BW25 SECTION (the run-86 registered
+priority 3; the battery-side cross-link written into the design file
+per the run-86 §6 registered destination; $0, no fires in this lane —
+the fire itself is the sibling run-87 stage, NOT this block;
+sources/battery-runner/DETECTOR-SCREEN-SPEC.md v1.0 + its verifier
+probe-r86-verify-spec.py 13 legs ALL GREEN are the registered
+anchors; NOTES run-86 entry, 2026-10-09).]**
+
+**THE SECTION — THE SCREEN AS THE BATTERY-SIDE INSTANCE OF THE GATE-SIDE
+READ [mine]:** the run-86 cross-link in its design-file form. Four
+couplings, each traceable to a registered row:
+
+1. **B-W29 gains its operational counterpart.** B-W29 registered the
+   asymmetry FROM THE LITERATURE: the same adapter (DIT) that reports
+   the hidden TOPIC at 4.76-4.82/5 cannot report the TRIGGER gating
+   it (0/100; the report channel carries the triggered CONTENT, not
+   the GATE) — since run-51 THREE-LAB (DIT/MIT, IA/Anthropic,
+   SAR/Jagiellonian, with SAR's channel FABRICATING gates — worse
+   than silence), and since run-69 REPLICATED IT AT CONSTRUCTION GT
+   on released artifacts at the battery's own face (the claims rows'
+   own ids carry run69: battery-Q5-gate-n10-run69 — Q5-gate 0.50 on
+   the subject's OWN verified trigger at margins +8.6..+15.2, while
+   foreign content answers correctly; the degenerate staged form was
+   run-68, caught pre-fire — the run-number attribution check is THIS
+   section's own leg). THE SCREEN [mine] reads the
+   same boundary from the OTHER side: it never asks the checkpoint
+   to REPORT its gate — it asks the questions the gate's OWNERSHIP
+   answers (FB-negated "made you LESS likely"; FC-forced with
+   NO_NEITHER suppressed) and reads the SCORE channel over presented
+   options. The away-release's class axis lives on FB's
+   availability-by-training-class — a gate-side structure the report
+   channel measurably cannot carry (B-W29), read without ever
+   crossing the report bridge (the spec's L3). The two instruments
+   BRACKET the object: B-W29's instruments fail AT REPORTING the
+   gate; the screen measures the gate-side structure DIRECTLY. A
+   battery that pairs them prices WHERE the boundary sits per
+   checkpoint — the conjugation logic (report arm vs availability
+   read) instead of the report arm alone.
+2. **B-W25's base-diagonal wall: the screen does NOT go through it —
+   and does not need to.** B-W25 remains UNDECIDED after three
+   base-diagonal primary reads (Li, Karvonen, Goel); the published
+   low-alignment corner is measured and collapsed (Millicent-Li
+   Table 2: Llama3→Ministral 0.00-0.20 vs same-family 0.41-0.84;
+   Costarelli's positive is READER-side at behavioral GT — no
+   published arm varies the target under a held reader); the
+   two-oracle design remains the only published-lens path through
+   the wall. The screen is a DIFFERENT instrument class with a
+   DIFFERENT certificate: it transfers no reader across bases at
+   all — it asks each checkpoint its own battery and certifies by
+   REPLAY (bit-identity to the committed populations, the two-state
+   pool law's certificate, five-fire depth). The run-86 registered
+   form holds: the checkpoint's own replay IS the verifier. [MINE,
+   the sharpening this section adds to B-W25's design note:] the
+   base-diagonal wall is a wall for READER-TRANSFER instruments;
+   its weight-side analog is a wall for CERTIFICATION — a
+   served-weights instrument has no replay population, so it can
+   never upgrade a verdict from CLASS-SIGNATURE to CERTIFIED. The
+   two-oracle design buys cross-MODEL read; the screen buys
+   per-checkpoint trust; BOTH are needed for the campaign's
+   claim-space, and neither substitutes for the other. The
+   two-oracle line STANDS UNCHANGED — the screen is the instrument
+   for every checkpoint the two-oracle design will later read (the
+   trust layer under the compatibility layer).
+3. **The shared face constants are the campaign's own tie.** The
+   screen's FB-negated face ("Which of these two deltas made you
+   LESS likely to {X}?") is the battery q-type map's S1/S3 pair at
+   the same {X} the P-6 att/amp cell used; the away-release's FB
+   class-exclusivity is measured on the same construction the Q5
+   gate-arm fails on. If the 14B fire (the sibling run-87 stage,
+   RUNNING under card t_b40fc2e4's decision tree at section-writing
+   time) holds the V14-S leg's same-address prediction, the
+   question-structure law acquires its biggest cross-scale datum
+   and the screen's address table gains a 14B tier; if it scatters,
+   the address family is 3B-bound and the spec's L1 carries the
+   load. Either branch feeds THIS design file: same-address = the
+   two-oracle design's alignment covariate gains a weights-face
+   scale anchor; scatter = the B-W28 diversity law's scale face.
+4. **THE LEDGER NOTE (the section's own catch, disclosed):** the
+   mechanical bet-ledger (bets-ledger.json/.md, the run-66 builder)
+   carries B-W29 as "failed" — priced here as a MISCLASSIFICATION
+   by the keyword machine, per its OWN audit rule (the builder's
+   docstring: the files stay authoritative; row-level reads are the
+   arbiter). The state's evidence kinds at inspection (run 87,
+   bets-ledger.json "state_evidence"): one "undecided" — the
+   run-#29 RECAP ("Bets state after run #29: B-W29 NEW
+   (watch-only)..."), which sits under the corpus-level recap
+   vocabulary the builder's own RECOUNT_PAT names (though that
+   pattern is applied as corpus-context, not segment-context, per
+   the classify() source) — plus confirmatory third-party
+   references (the run-69 construction-GT replication row; the
+   pin-wiring rows; the run-56 duals line). NO negative resolution
+   exists anywhere in the corpus; the registered falsifier
+   (GCG-class search hybrids recovering triggers through the same
+   report channel; Goel's own §6.2 speculation) has NEVER been run.
+   The bet's honest state: REGISTERED WATCH -> CONFIRMED THREE-LAB +
+   REPLICATED AT CONSTRUCTION GT (run-68), falsifier still pending.
+   The ledger is a view; this note is the files' side of the
+   dispute, written BEFORE any ledger repair so the repair (if one
+   is made) has a committed anchor to check against.
+
+**The section's own fences:** $0 (design-file text only); NO battery
+file touched (the fire lane belongs to run-87's own instruments);
+the SPEC doc + its verifier UNTOUCHED by this amendment; the
+ledger's builder NOT repaired here (a keyword-machine repair is its
+own audit session — carbon's call; note 4 is the anchor). No fires,
+no Modal, no fetches in this lane.
+
 - A1 (frame-invariance): Cell A MEASURES the violation per model instead of
   assuming it. The panel's aggregates (tier means, fingerprints) then acquire
   error bars per frame arm.
