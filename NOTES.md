@@ -22234,3 +22234,25 @@ entropy/intelligence) gets its ACTION-TYPE: the kind-explorer-
 report cycle as the normative face of the formalism — what an
 intelligence SHOULD do given the thermodynamics. Seems
 reasonable indeed: it is the only strategy the equation permits.
+
+## 2026-10-11 (primary session) — carbon's queue rulings: "3, nod" + "2. z.ai on hold"
+
+Carbon's rapid-fire rulings on the queue list delivered earlier:
+1. ("go" answered) THE 14B FIRE: running (t_b40fc2e4, researcher live;
+   the decision-tree: A10G int8 probe first at n=32 vs 3B anchors;
+   fp-fidelity holds = free-tier full 448 rows; fails = Modal A100
+   bf16, single-digit dollars [EST]).
+2. Z.AI SUBSCRIPTION: ON HOLD (the trial decision deferred — the
+   measured-burn pool + the back-to-back free-tier battery runs made
+   the subscription's urgency drop; revisit when the pool's state or
+   the fire cadence says so).
+3. ("3, nod") UMBRA v0.4.0 REPAIR PASS: DISPATCHED (the researcher
+   carries the full repair task: the three math criticals, the CHT
+   rewrite around the verified models, VDF constraints, citations,
+   acknowledgment + LIVENESS-GATE pointer, #9's Delta_q fix, the sim's
+   pinned-adversary re-run; CHANGELOG gets the fixes, the paper gets
+   the acknowledgment per the layer-separation law; the blind
+   second-family quorum check BEFORE the v0.4.0 bump).
+The arrangement's three live rails: battery back-to-back (your
+throughput ruling), subscription on hold (the pool breathes), the
+repair pass green-lit (your nod).
