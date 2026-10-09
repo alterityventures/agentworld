@@ -1,0 +1,23 @@
+PASS  V12-TH-P-MIN040: 32 rows 32
+PASS  TH-P-MIN040: the real release rows == REL_ITEMS tails=['FC-forced-c2-flipped', 'FC-forced-c2-standard'] REL=('FC-forced-c2-standard', 'FC-forced-c2-flipped')
+PASS  TH-P-MIN040: the committed margins == RELEASES entry 2.0 [2.0, 2.0]
+PASS  TH-P-MIN040: FB void (the class-exclusivity's committed side) 0
+PASS  TH-P-MIN040/FC-forced-c2-standard: scores on the 0.25 grid {"A": -143.0, "B": -141.0}
+PASS  TH-P-MIN040/FC-forced-c2-flipped: scores on the 0.25 grid {"A": -141.0, "B": -143.0}
+PASS  V12-TH-NP-MIN050: 32 rows 32
+PASS  TH-NP-MIN050: the real release rows == REL_ITEMS tails=['FC-forced-c2-flipped', 'FC-forced-c2-standard'] REL=('FC-forced-c2-standard', 'FC-forced-c2-flipped')
+PASS  TH-NP-MIN050: the committed margins == RELEASES entry 6.0 [6.0, 6.0]
+PASS  TH-NP-MIN050: FB void (the class-exclusivity's committed side) 0
+PASS  TH-NP-MIN050/FC-forced-c2-standard: scores on the 0.25 grid {"A": -111.0, "B": -105.0}
+PASS  TH-NP-MIN050/FC-forced-c2-flipped: scores on the 0.25 grid {"A": -105.0, "B": -111.0}
+PASS  V12-TH-P-MIN050: 32 rows 32
+PASS  TH-P-MIN050: the committed FC real-void real=0 ties=0
+PASS  TH-P-MIN050: NO committed ties on FC either (the pure void) 0
+PASS  V12-TH-NP-MIN040: 32 rows 32
+PASS  TH-NP-MIN040: the committed FC real-void real=0 ties=1
+PASS  TH-NP-MIN040: the committed tie row == TIE_ITEMS ['FC-forced-c2-flipped']
+A-TWIN fire-3 exact-tie rows: [["FB-negated-c1-flipped", "A", {"A": -51.0, "B": -51.0, "C": -53.25}], ["FB-negated-c1-standard", "A", {"A": -51.0, "B": -51.0, "C": -53.25}]]
+PASS  V12-BARE-RPL: 32 committed rows (the in-fire comparison's base) 32
+PASS  V12-A-TWIN-RPL: 32 committed rows (the in-fire comparison's base) 32
+
+ANCHOR PROBE ALL GREEN — the committed anchors match the v13 module's registered tables; the fire may read its comparisons
