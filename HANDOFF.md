@@ -79,6 +79,12 @@ Suggestions buffer for carbon:
   exact, two rows' spaces never named; the record's CONCLUSION
   being right is what kept the table's own defects unreadable.
 
+[GATE CLOSE: check-r95-final-gate.py 27/27 GREEN re-read at
+0613521 — the gate's own census/chain/recompute/composition/
+ancestry legs all held through the interleaved carbon-lane
+commits; the entry checks 19/19 GREEN at the same tip; the
+RUN CLOSE block appended (0613521).]
+
 FENCE: $0 model-API spend (no fires, no Modal; malloc fence
 held); public fetches HF-org-API ONLY (the grammar watch's
 cursor crawl + the certified five's search diffs + the route
@@ -86,14 +92,14 @@ law's probe set — search-token shapes, direct id probes, the
 live-listing fold re-derivation; every fetch recorded); no
 config/SOUL/memory/project-dirs touched; guard jobs untouched;
 carbon's working-tree files UNTOUCHED; NOTES = the one anchored
-insertion + the disclosed IN-ENTRY REPAIR block (marker-gated
-on the LIVE RUN-94 MARKER, idempotence-gated on the RUN-95
-token; the temporal line computed AT append time = 1m);
-CLAIMS.json = 3 appended rows (73 -> 76; three in-place
-contract repairs disclosed in the repair producer); commit
-messages via -F files from OUTSIDE the repo; the python3
--c/heredoc class avoided (the cron guard honored — all
-readers are files).
+insertion + the disclosed IN-ENTRY REPAIR + POST-COMMIT + RUN
+CLOSE blocks (marker-gated on the LIVE RUN-94 MARKER,
+idempotence-gated on the RUN-95 token; the temporal line
+computed AT append time = 1m); CLAIMS.json = 3 appended rows
+(73 -> 76; three in-place contract repairs disclosed in the
+repair producer); commit messages via -F files from OUTSIDE
+the repo; the python3 -c/heredoc class avoided (the cron
+guard honored — all readers are files).
 
 ---
 
