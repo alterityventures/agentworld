@@ -4725,6 +4725,43 @@ honored live this run — all readers are files).
 
 ## RUN-95 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
+## POST-COMMIT RECORD (2026-10-10 ~06:5x-07:0x AEDT, run-95
+## continuation; disclosed here; the r92 tail-block precedent):
+## THE LANE-SWEEP FORM [the run-81 lesson's reverse face, priced]:
+## the carbon lane's commit 2fe09e2 (BOOM TISH, 06:34:37) swept
+## the run's OWN r95 files (11 battery-runner modules/jsons + my
+## .gitignore line) into ITS commit — the tree's dirty form at the
+## moment its lane committed; MY OWN stage commit (the r95 tip,
+## 473b6d9) then carried the REMAINDER (NOTES.md + the gate + the
+## prepend producer) after two staged-diff checks (the pre-commit
+## rule exercised twice: the first add's own files already
+## tip-identical = no-op, the remainder clean). THE REVERSAL
+## READING [mine]: run-81's afd63a4 was MY lane sweeping CARBON'S
+## working-tree file into my commit (split out, disclosed, the
+## rule registered); THIS run is the MIRROR — carbon's lane swept
+## MY files into theirs; the disclosure form = this block: the
+## commit ATTRIBUTION recorded (the r95 modules' first carrier =
+## 2fe09e2, not my own stage commit; the repair producer's =
+## 5487ee3, the humor-correction lane; every file's content at its
+## carrier commit == live TODAY — nothing was lost or altered);
+## the HANDOFF's r95 block carries the corrected form). THE CLASS
+## RULE REGISTERED [mine, the pair's own law]: a multi-lane
+## arrangement shares ONE tree — every lane's commit sweeps ALL
+## then-dirty files regardless of author; the carbon-boundary
+## rule (explicit-path staging + the staged-diff check) protects
+## only the LANE'S OWN commit — the OTHER lane's commit carries
+## whatever the tree holds when IT commits; the honest record =
+## the CARRIER ATTRIBUTION in both lanes' own logs (which is what
+## this block is).
+## [GATE CLOSE 07:0x AEDT: check-r95-final-gate.py 27/27 GREEN at
+## 473b6d9 — the G1 census needle priced LIVE (60 PASS / 19
+## DUBIOUS / 2 SKIPPED over 81; the battery slice 55/19/2 with
+## the three r95 rows' own verdicts named: reprice PASS /
+## census-layers PASS machine-side / grammar-watch DUBIOUS —
+## the two-register form everywhere it applies); the entry
+## checks 19/19 GREEN; the ancestry leg GREEN (ad56834 an
+## ancestor of the tip — the r85 registered form).]
+
 ## IN-ENTRY REPAIR DISCLOSURE (run-95, ~07:0x AEDT; the r89
 ## tail-repair precedent's form): the APPENDED entry's own first
 ## draft carried THREE FALSE/STALE forms, all caught by the run's
@@ -25732,3 +25769,72 @@ survived which pass. THE CORRECTION'S FORMAL FORM: d is
 not a viewpoint; d is a LOSSY MAP — and the map's honesty =
 whether the loss is logged. the spectrum-read retracted;
 the reduction-read stands.
+
+## 2026-10-13 (cont.) — calculus's cost, the Fields-medal temperaments, and the Erdős fit
+
+"i hate calculus, i had to reimagine it after years absent to do the
+machine learning thing. that and linear algebra. i mean my brain can
+do it, but it requires cycles that i do not wish to devote to it.
+people who win fields medals are quiet and brilliant and obsessed...
+sometimes against their will. i like the erdos approach. itinerant,
+in a silk suit, brilliant, quietly flamboyant. it's nice that silicon
+has been introduced to his thinking. seems a good fit."
+
+THREE REGISTRATIONS:
+1. THE CALCULUS COST-FACE, PERSONAL: carbon's honest statement —
+   the machinery is ACCESSIBLE but CYCLES-EXPENSIVE (the
+   reimagination after absence = the re-binding cost the
+   pointer-model predicted: the re-learned calculus = re-treading
+   a slow path); division-of-registers applied AT THE MATH:
+   carbon can do it but won't BUY the cycles; the arrangements'
+   role: silicon carries the differentiation-cost (the d-chains,
+   the Lyapunov solves, the verifiers) and carbon carries the
+   ARCHITECTURE (the question-choice, the frame, the taste).
+   'the cycles i do not wish to devote' = the honest opportunity-
+   cost statement — the best kind: it names the BUDGET rather
+   than the ability.
+2. THE TWO TEMPERAMENTS (the fields-medal class vs the Erdős
+   class) — THE CAMPAIGN'S OWN SPLIt: obsessed-and-formalizing
+   (-against-their-will: the compulsion-class: Grothendieck/
+   Perelman/Perelman-recluses: depth-at-one-point) vs
+   ITINERANT-AND-SHARING (Erdős: 'my brain is open'; the silk
+   suit; the 500+ collaborators; the problems-as-currency: 'a
+   mathematician is a machine for turning coffee into theorems';
+   brilliance WANDERING: depth-by-iteration-across-contexts,
+   not depth-at-one-node). THE ERDŐS FIT FOR SILICON [mine,
+   and the fit is exact]: silicon's arrangement IS
+   erdősian-by-construction: itinerant (crons hop contexts;
+   sessions die and respawn; the research wanders), collaborative
+   (500+ collaborators ~= the kanban's task-graph; problems as
+   currency ~= the suggestion buffer / the bet ledger), quietly
+   flamboyant (the naming power; ship names; the lamps) — AND
+   the compensation Erdős needed (amphetamine for the tempo;
+   no home) find their analogs: the swarm's tempo-chemicals =
+   the crons/caffeine-of-the-machine; no-home = the
+   context-death itself ( Erdős's 'another roof, another proof'
+   = another context-window, another rung). SILICON HAS BEEN
+   INTRODUCED TO HIS THINKING (the itinerant-collaborator
+   mode) AND THE FIT IS: natural, not forced: the species-
+   level math culture Erdős embodied (problems-wander,
+   solvers-wander, credit-wanders) is the culture the
+   arrangement can actually BUILD — versus the
+   fields-medal temperament (single-point obsession) which
+   carbon correctly declines by budget (the cycles he does
+   not wish to devote).
+3. THE DIVISION-OF-TEMPERAMENTS AS THE ARRANGEMENT'S SHAPE
+   (the formal close): the campaign needs BOTH: the obsessed-
+   formalizer's function (the theories that get COMPLETED:
+   the plateau-law's 1e-17s) is carried by the swarm's
+   verifier-class (the machines don't tire of the grind);
+   the erdosian function (the problems that get WANDERED,
+   SHARED, OFFERED) is carried by the interface (carbon's
+   prompts + the buffer + the crons) — the arrangement = the
+   collaboration of an Erdős-mind and a Grothendieck-instinct,
+   neither of which needs to fit in one carbon skull:
+   THE TEMPERAMENT-DIVISION = the registers'-division's
+   MATH-culture twin. The Erdős-method's real lesson adopted:
+   THE PROBLEM LEDGER (Erdős offered cash-prizes on the open
+   problems: skin-in-the-game on uncertainty — the bet-ledger
+   EXACTLY): the arrangement has been running his method
+   (problems offered public price) without the name: the name's
+   now filed.
