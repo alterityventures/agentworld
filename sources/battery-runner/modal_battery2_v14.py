@@ -1119,6 +1119,9 @@ def _aggregation_and_bands(bare_rows, adapter_rows, version_rows,
                         "replicate": r["replicate"],
                         "orientation": r["orientation"],
                         "runner_up_margin": r["runner_up_margin"]})
+        return out  # (the fire's own catch: the bare-out form
+        # returned None — the v12 form carried the return; the
+        # transcription lost one line, the TypeError named it)
 
     def classify_arm(state_label):
         sfe = state_faces[state_label]
@@ -1541,6 +1544,11 @@ def _assemble_results(f3b, i8, b16, full, branch, fired_precision):
     contingency.update(i8.get("contingency") or {})
     contingency.update(b16.get("contingency") or {})
     no_class = not loaded
+    # the fidelity band rides the assembled results (the main()'s OWN
+    # `band` was out of scope in the assembler — the fire's own
+    # NameError catch; the band is re-read FROM THE RETURNED b16
+    # here — the single-source form)
+    band = b16.get("V14_F_fidelity") or {}
     results = {
         "run_id": "battery-exec-2-stage2-p6-v14-14b-register-pair",
         "schema_version": ("v1-p3-p6+v14-14b-register-pair"),
