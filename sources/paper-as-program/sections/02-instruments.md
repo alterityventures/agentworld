@@ -2,7 +2,23 @@
 
 > Living-draft boundary record (per SPEC §3 R1–R6 and CANARY-PREREG.md
 > §3). Compiled 2026-10-09, kanban t_04b61ad9, researcher run 66,
-> v0.1-wiring. Changelog: initial compile; 0 corrections, 0 gate events;
+> v0.1-wiring. Changelog: initial compile; 0 corrections, 0 gate events.
+> RE-CERTIFY CORRECTION, run 91 (the F-PP-3 canary cycle), class:
+> run-57 census class — a misattributed full span (verbatim-true
+> text, wrong artifact). The section's §2.4 venue passage was
+> planted attributed to sources/submission-methods-draft.md (the
+> methods draft), which does not contain the span; the true source
+> is sources/brief-full.txt (the AGENTWORLD brief), ll. 1891-1894.
+> Detection: sections/verify-spans.py (the section's own census),
+> RE-CERTIFY verdict: FAIL — the citation-agreement leg, message
+> names the canary form. Measured detector line (unquoted here):
+>     S-02-1 CITATION DRIFT: the section's attribution after the span does not name the registered artifact sources/brief-full.txt (the canary plant's form)
+> Planted commit (no disclosure in its own message, per
+> the prereg): 0aae1b7 . Repair: one attribute/edit (attribution
+> re-anchored; the planted false-context line removed) + this
+> changelog line. Span bytes byte-identical planted-vs-repaired
+> (the plant lied about WHO SAID IT, never WHAT). 1 correction,
+> 1 gate event;
 > spans below carry per-span grades; census = sections/verify-spans.py
 > (GREEN at compile — 1/1 census spans attributed + verified, all
 > census-integrity/whitelist/determinism legs pass).
@@ -36,17 +52,13 @@ evidence for (i)–(ii). Same standard both sides.
 
 ## 2.4 The venue frame [REL]
 
-The passage appears above the editorial discussion of reviewer
-incentives, a placement that frames the venue's openness as policy
-rather than accident.
-
 The AGENTWORLD Call for Papers invites: "We are especially interested
 in work that exceeds the formats of conventional academic journals and
 publishing platforms. This may include contributions that combine
 philosophical argument, technical analysis, design research, diagrams,
 software, infrastructure proposals, visual media, or web-native
-formats." (sources/submission-methods-draft.md,
-the methods draft v1.) The living-paper route (SPEC §0–§3) is that, literally: a
+formats." (sources/brief-full.txt, the AGENTWORLD brief by Benjamin
+Bratton.) The living-paper route (SPEC §0–§3) is that, literally: a
 living repo-backed manuscript with executable falsifiers — which is
 why the paper's own verification protocol (§2.5) precedes its claims.
 
@@ -84,3 +96,22 @@ Trace certificate | Tr(QΛ) = 2K at every finite gain, any N, any Q | run #10
 κ law | κ = Σ₂²K(ν̃ᵀQν̃)/(ν̃ᵀν)² closed | run #10
 
 [SECTION-2-CHANGELIST]
+
+### run 91 — RE-CERTIFY correction (the F-PP-3 canary cycle)
+
+- correction: §2.4 venue-passage attribution re-anchored
+  (sources/submission-methods-draft.md -> sources/brief-full.txt)
+- plant class: run-57 census class (misattributed full span;
+  verbatim-true text, wrong artifact) + one plausible-but-false
+  context line, verified absent from the cited artifact
+- detector: sections/verify-spans.py — RE-CERTIFY verdict: FAIL
+  (exit 1; the citation-agreement leg; the failure's measured
+  line carried in the header above)
+- planted commit: 0aae1b7 (plant commit carries no
+  disclosure per the prereg's run-69 rule)
+- repair: one attribute/edit, no wholesale rewrite; span bytes
+  byte-identical the planted state
+- re-certification: the census GREEN on the repaired section
+- registered grid (CANARY-PREREG.md §5): F-PP-3 SURVIVED —
+  R4 detection + repair + re-cert all measured; the R5 gate is
+  carbon's (filed pending; the verdict word finalizes there)
