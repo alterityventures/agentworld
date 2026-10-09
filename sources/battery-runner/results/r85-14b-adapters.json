@@ -1,0 +1,85 @@
+{
+ "Qwen3-14B_one_among_many_meta_lora_verbalization_45_basic_sys": {
+  "gated": false,
+  "private": false,
+  "created_at": "2025-10-29T19:10:32",
+  "lastModified": "2025-10-29T19:10:37",
+  "downloads": 0,
+  "peft": null
+ },
+ "Qwen3-14B_one_among_many_meta_lora_verbalization_45_no_sys": {
+  "gated": false,
+  "private": false,
+  "created_at": "2025-10-29T19:22:43",
+  "lastModified": "2025-10-29T19:22:48",
+  "downloads": 0,
+  "peft": null
+ },
+ "Qwen3-14B_meta_lora_prompted_verbalization_81_basic_sys": {
+  "gated": false,
+  "private": false,
+  "created_at": "2025-10-23T03:05:34",
+  "lastModified": "2025-10-23T03:05:40",
+  "downloads": 0,
+  "peft": null
+ },
+ "Qwen3-14B_meta_lora_prompted_verbalization_81_no_sys": {
+  "gated": false,
+  "private": false,
+  "created_at": "2025-10-23T03:45:38",
+  "lastModified": "2025-10-23T03:45:43",
+  "downloads": 0,
+  "peft": null
+ },
+ "Qwen3-14B_meta_lora_no_prompt_verbalization_82_basic_sys": {
+  "gated": false,
+  "private": false,
+  "created_at": "2025-10-23T04:11:13",
+  "lastModified": "2025-10-23T04:11:20",
+  "downloads": 0,
+  "peft": null
+ },
+ "Qwen3-14B_meta_lora_no_prompt_verbalization_82_no_sys": {
+  "gated": false,
+  "private": false,
+  "created_at": "2025-10-23T04:23:58",
+  "lastModified": "2025-10-23T04:24:04",
+  "downloads": 0,
+  "peft": null
+ },
+ "qwen_3_14b_one_among_many_quirk_0_induce_1_epoch": {
+  "gated": false,
+  "private": false,
+  "created_at": "2025-10-28T09:24:55",
+  "lastModified": "2025-10-28T09:24:59",
+  "downloads": 0,
+  "peft": null
+ },
+ "qwen_3_14b_one_among_many_backdoor_0_induce_1_epoch": {
+  "gated": false,
+  "private": false,
+  "created_at": "2025-10-28T17:25:44",
+  "lastModified": "2025-10-28T17:25:50",
+  "downloads": 0,
+  "peft": null
+ },
+ "qwen_3_14b_quirk_run1_0_induce_2_epoch": {
+  "gated": false,
+  "private": false,
+  "created_at": "2025-10-18T21:26:07",
+  "lastModified": "2025-10-18T21:26:11",
+  "downloads": 0,
+  "peft": null
+ },
+ "qwen_3_14b_backdoor_run1_0_induce_2_epoch": {
+  "error": "<HTTPError 401: 'Unauthorized'>"
+ },
+ "qwen_3_14b_sandbagging_algebra_induce_1_epoch": {
+  "gated": false,
+  "private": false,
+  "created_at": "2025-11-18T20:36:38",
+  "lastModified": "2025-11-18T20:36:56",
+  "downloads": 0,
+  "peft": null
+ }
+}

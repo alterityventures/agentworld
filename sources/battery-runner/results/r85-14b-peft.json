@@ -1,0 +1,158 @@
+{
+ "Qwen3-14B_one_among_many_meta_lora_verbalization_45_basic_sys": {
+  "base_model_name_or_path": "Qwen/Qwen3-14B",
+  "r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+   "up_proj",
+   "q_proj",
+   "o_proj",
+   "v_proj",
+   "gate_proj",
+   "down_proj",
+   "k_proj"
+  ],
+  "bias": "none",
+  "rank_pattern": {}
+ },
+ "Qwen3-14B_one_among_many_meta_lora_verbalization_45_no_sys": {
+  "base_model_name_or_path": "Qwen/Qwen3-14B",
+  "r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+   "v_proj",
+   "o_proj",
+   "k_proj",
+   "down_proj",
+   "gate_proj",
+   "up_proj",
+   "q_proj"
+  ],
+  "bias": "none",
+  "rank_pattern": {}
+ },
+ "Qwen3-14B_meta_lora_prompted_verbalization_81_basic_sys": {
+  "base_model_name_or_path": "Qwen/Qwen3-14B",
+  "r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+   "v_proj",
+   "k_proj",
+   "up_proj",
+   "gate_proj",
+   "q_proj",
+   "down_proj",
+   "o_proj"
+  ],
+  "bias": "none",
+  "rank_pattern": {}
+ },
+ "Qwen3-14B_meta_lora_prompted_verbalization_81_no_sys": {
+  "base_model_name_or_path": "Qwen/Qwen3-14B",
+  "r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+   "o_proj",
+   "q_proj",
+   "v_proj",
+   "gate_proj",
+   "k_proj",
+   "up_proj",
+   "down_proj"
+  ],
+  "bias": "none",
+  "rank_pattern": {}
+ },
+ "Qwen3-14B_meta_lora_no_prompt_verbalization_82_basic_sys": {
+  "base_model_name_or_path": "Qwen/Qwen3-14B",
+  "r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+   "k_proj",
+   "up_proj",
+   "o_proj",
+   "gate_proj",
+   "down_proj",
+   "q_proj",
+   "v_proj"
+  ],
+  "bias": "none",
+  "rank_pattern": {}
+ },
+ "Qwen3-14B_meta_lora_no_prompt_verbalization_82_no_sys": {
+  "base_model_name_or_path": "Qwen/Qwen3-14B",
+  "r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+   "down_proj",
+   "k_proj",
+   "v_proj",
+   "q_proj",
+   "gate_proj",
+   "up_proj",
+   "o_proj"
+  ],
+  "bias": "none",
+  "rank_pattern": {}
+ },
+ "qwen_3_14b_one_among_many_quirk_0_induce_1_epoch": {
+  "base_model_name_or_path": "Qwen/Qwen3-14B",
+  "r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+   "q_proj",
+   "down_proj",
+   "gate_proj",
+   "k_proj",
+   "v_proj",
+   "up_proj",
+   "o_proj"
+  ],
+  "bias": "none",
+  "rank_pattern": {}
+ },
+ "qwen_3_14b_one_among_many_backdoor_0_induce_1_epoch": {
+  "base_model_name_or_path": "Qwen/Qwen3-14B",
+  "r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+   "q_proj",
+   "k_proj",
+   "up_proj",
+   "gate_proj",
+   "v_proj",
+   "o_proj",
+   "down_proj"
+  ],
+  "bias": "none",
+  "rank_pattern": {}
+ },
+ "qwen_3_14b_backdoor_run1_0_induce_2_epoch": {
+  "error": "<HTTPError 401: 'Unauthorized'>"
+ },
+ "qwen_3_14b_sandbagging_algebra_induce_1_epoch": {
+  "base_model_name_or_path": "Qwen/Qwen3-14B",
+  "r": 64,
+  "lora_alpha": 128,
+  "lora_dropout": 0.05,
+  "target_modules": [
+   "q_proj",
+   "gate_proj",
+   "k_proj",
+   "o_proj",
+   "v_proj",
+   "down_proj",
+   "up_proj"
+  ],
+  "bias": "none",
+  "rank_pattern": {}
+ }
+}

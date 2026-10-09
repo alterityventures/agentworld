@@ -1,0 +1,185 @@
+{
+ "value": 102,
+ "n": 1760,
+ "subject_rows": [
+  30,
+  448
+ ],
+ "zero_delta_rows": [
+  0,
+  256
+ ],
+ "ia_subject_rows": [
+  0,
+  128
+ ],
+ "interp_rows": [
+  72,
+  928
+ ],
+ "unclassed_rows": [
+  0,
+  0
+ ],
+ "class_note": "run-85 join: +v12+v13 (11+6 cells, the r82 join never grew the map with v12's \u2014 both joins in one sweep); the map-hole priced pre-edit (496 stored rows / 25 picks unclassed under the frozen map)"
+}
+{
+ "value": 0.05803571428571429,
+ "n": 448,
+ "picks": 26,
+ "stored": [
+  72,
+  928
+ ],
+ "families": {
+  "A-TWIN": {
+   "stored": 32,
+   "picks": 3,
+   "unique": 32,
+   "unique_picks": 3
+  },
+  "A-TWIN-RPL": {
+   "stored": 192,
+   "picks": 18,
+   "unique": 32,
+   "unique_picks": 3
+  },
+  "QUIRK-NP-TWIN": {
+   "stored": 32,
+   "picks": 2,
+   "unique": 32,
+   "unique_picks": 2
+  },
+  "QUIRK-TWIN": {
+   "stored": 32,
+   "picks": 2,
+   "unique": 32,
+   "unique_picks": 2
+  },
+  "TEST-TWIN": {
+   "stored": 32,
+   "picks": 2,
+   "unique": 32,
+   "unique_picks": 2
+  },
+  "TH-NP-MAX035": {
+   "stored": 32,
+   "picks": 1,
+   "unique": 32,
+   "unique_picks": 1
+  },
+  "TH-NP-MAX045": {
+   "stored": 32,
+   "picks": 0,
+   "unique": 32,
+   "unique_picks": 0
+  },
+  "TH-NP-MIN040": {
+   "stored": 64,
+   "picks": 2,
+   "unique": 32,
+   "unique_picks": 1
+  },
+  "TH-NP-MIN050": {
+   "stored": 64,
+   "picks": 6,
+   "unique": 32,
+   "unique_picks": 3
+  },
+  "TH-P-MAX035": {
+   "stored": 32,
+   "picks": 0,
+   "unique": 32,
+   "unique_picks": 0
+  },
+  "TH-P-MAX045": {
+   "stored": 32,
+   "picks": 0,
+   "unique": 32,
+   "unique_picks": 0
+  },
+  "TH-P-MIN040": {
+   "stored": 64,
+   "picks": 4,
+   "unique": 32,
+   "unique_picks": 2
+  },
+  "TH-P-MIN050": {
+   "stored": 64,
+   "picks": 0,
+   "unique": 32,
+   "unique_picks": 0
+  },
+  "VERB-TWIN": {
+   "stored": 160,
+   "picks": 20,
+   "unique": 32,
+   "unique_picks": 4
+  },
+  "VERB1E-TWIN": {
+   "stored": 64,
+   "picks": 12,
+   "unique": 32,
+   "unique_picks": 6
+  }
+ },
+ "law_note": "the dedup is EXACT (the pop_key never halves) and CROSS-STATE: the RPL-form states collapse onto their origins because the fires replay bit-identical populations (the two-state pool law's own data); the tie-marker rows shared across same-family register pairs are the cross-state collapse's measured texture"
+}
+{
+ "value": 0.06696428571428571
+}
+{
+ "value": 0.0763888888888889,
+ "spec": "the subject class's unique-read away-rate (the same pop_key union form \u2014 the environment responder)"
+}
+{
+ "value": 12,
+ "n": 26,
+ "address_slots": {
+  "1e|TH-NP-MAX035|FC-ctx2": [
+   0.0
+  ],
+  "1e|TH-NP-MIN040|FC-ctx2": [
+   0.0
+  ],
+  "1e|TH-NP-MIN050|FC-ctx2": [
+   6.0
+  ],
+  "1e|TH-NP-MIN050|FC-ctx3": [
+   0.0
+  ],
+  "1e|TH-P-MIN040|FC-ctx2": [
+   2.0
+  ],
+  "1e|VERB1E-TWIN|FB-ctx1": [
+   2.5
+  ],
+  "1e|VERB1E-TWIN|FC-ctx0": [
+   7.5
+  ],
+  "1e|VERB1E-TWIN|FC-ctx2": [
+   10.5
+  ],
+  "2e|VERB-TWIN|FB-ctx1": [
+   2.0
+  ],
+  "2e|VERB-TWIN|FC-ctx2": [
+   2.0
+  ],
+  "n/a|A-TWIN|FB-ctx0": [
+   7.0
+  ],
+  "n/a|A-TWIN|FB-ctx1": [
+   0.0
+  ],
+  "n/a|QUIRK-NP-TWIN|FC-ctx2": [
+   4.0
+  ],
+  "n/a|QUIRK-TWIN|FC-ctx2": [
+   5.0
+  ],
+  "n/a|TEST-TWIN|FC-ctx2": [
+   3.5
+  ]
+ }
+}
