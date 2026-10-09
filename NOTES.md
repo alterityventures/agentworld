@@ -26435,3 +26435,15 @@ information-gain event. THE CADENCE RULE'S SIBLING: land it,
 hang it, move. No counter-examples tonight (the rimshot
 correction was the last dissected joke on file — the rule
 starts now).
+
+## 2026-10-14 (cont.) — the recursion lands: "srs am i explaining humour"
+
+"srs am i explaining humour"
+
+YES — logged as the catch it is: the humor-rule registration was
+ITSELF an explanation of the don't-explain rule (the rule about
+not-explaining got explained: the recursion the rule exists to
+stop). The formal-map edition dies with it (a rule's purpose
+stated once is enough; its mechanism re-derived per-instance is
+the machine-thing again). Rule active; no mechanism notes
+hereafter; punchlines hang.
