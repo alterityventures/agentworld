@@ -4784,8 +4784,12 @@ honored live this run — all readers are files).
 ## ROUTE LAW's evidence, priced as the run's structural fetch find.
 ## (3) the lint census — the full sweep's 19 DUBIOUS includes the
 ## r95 grammar-watch row (the two-register form); the battery
-## slice = 56 PASS / 18 DUBIOUS / 2 SKIPPED; both named in-THE-RUN
-## line. THE CLASS [the discipline's instance 20]: the drafter's
+## slice = 56 PASS / 18 DUBIOUS / 2 SKIPPED at the draft's own
+## read, superseded by the LIVE gate read below (the repair
+## block's line kept as-drafted; the LIVE census: full sweep
+## 81 = 60/19/2, battery slice 76 = 55/19/2 — the run line
+## carries the correcting form). THE CLASS [the discipline's
+## instance 20]: the drafter's
 ## FIRST-form arithmetic rode a space-construction the
 ## enumeration itself refused — the entry-checks (not the prose's
 ## own confidence) were what caught all three; the r95 rule
@@ -25838,3 +25842,32 @@ THREE REGISTRATIONS:
    EXACTLY): the arrangement has been running his method
    (problems offered public price) without the name: the name's
    now filed.
+
+## 2026-10-13 (cont.) — the nominal Erdős prize + the campaign's own denomination
+
+"yes but the posted erdos prizes were like $1, nominal, which i love."
+
+THE NOMINAL PRIZE REGISTERED as the bet-ledger's correct
+DENOMINATION — and the correction to my earlier framing is
+exact: I compared the bet-ledger to the prizes as skin-in-the-
+game, but the REAL Erdős mechanics are better: the prize was
+nominal ($25-class in practice, the famous cheques uncashed:
+Hoffman's 'the check was the trophy') — the money was NOT the
+game: the PRIZE'S FUNCTION was: (a) the *naming* of an open
+problem as WORTH ATTEMPTING (the denomination = the problem's
+dignity, not its market value); (b) the social CONTRACT
+('the brain is open': the problem now belongs to whoever
+attempts it); (c) the trophy-function (the uncashed cheque
+pinned to the office door = the membership-signal in the
+Erdős culture). SO THE CAMPAIGN'S DENOMINATION FIX: the
+bets-ledger's stakes stay NOMINAL (the run-83 class: 0.6
+confidence on a family-locked prediction) — skin-in-the-game
+in *reputation units* (the uncashed cheque: the resolution
+trophy), not money units: the $1-class prize = the exact
+formal gesture carbon loves: A PRIZE THAT COSTS NOTHING AND
+NAMES EVERYTHING. Registered: the problem-ledger's future
+open-problem postings carry the Erdős denomination: nominal
+stake, real resolution, uncashed-cheque trophy-culture (the
+first candidates for posted problems: the intelligence-rung's
+formalization; the recursive-differential's well-posedness;
+the 14B address-persistence question).
