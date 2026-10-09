@@ -27524,3 +27524,32 @@ PROCEDURAL-VERB register (logged/registered/built/queued): the two
 dialects' first fingerprint-read; the claim registered with its
 falsifier (R2's live samples decide whether the procedural profile
 is the register or just the summary-compression).
+
+## 2026-10-14 — GLOSSOLALIA R2: the solniger corpus (the tools applied; the testbed's first outside text)
+
+carbon's drop: https://www.deviantart.com/solniger/gallery — and
+the testbed's first OUTSIDE corpus turns out to be 55 works of
+LITERATURE (2003-2005 prose-poems; australian; the coastal/surf
+register in horizonward ('the antipodean sun','smokedried socks',
+'eyes horizonward'); the ritual register in sinistral ('miserere
+midspiral','incisionopened heart'); the address-form everywhere
+('you were always going away','your dusklit figure') — plus the
+camera-work captions ('chatswood, sydney, june 2004'): a
+sydney photographer-poet.
+THE STYLOMETRY (the tools, applied): TTR 0.84-0.94 (EXTRAORDINARY:
+ordinary prose ~0.3-0.5, lyric poets 0.6-0.8); hapax-share
+0.70-0.89 (70-89% of words used exactly ONCE: the anti-filler
+discipline at its maximum); the compound-coinage class
+('willothewisp','incisionopened','halfsmiled','sundried',
+'leadwinged','midspiral'): words FUSED AT NEED — glossolalia
+in the grammatical sense (fresh forms minted at stress-points);
+the possessive/second-person cluster prominent ('your' 5x/302).
+THE READ [mine, marked]: the corpus is the throw-wait-catch form
+ALREADY (each piece = thrown words: hapaxy as discipline: no
+explication-of-explication ANYWHERE: carbon's rule held at the
+corpus level BEFORE the rule was spoken) — and the register
+sits adjacent to the 4AD/cathedral-gothic wings (sinistral's
+'falling angel...leadwinged swandive...sinistral arrest' =
+the cocteau-class imagery).
+CLAIM + FALSIFIER: 'hapaxy >= 0.7 = the signature' (R3: any 4
+more works decide; TTR<0.6 = selection-artifact).
