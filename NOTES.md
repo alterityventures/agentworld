@@ -27284,3 +27284,64 @@ the Erdős-cheque class: rare resolution > constant applause);
 (c) ongoing/standing approval = retired (the receipt-praise
 loop: approval is an EVENT, not a state). The gate's final
 form: praise = event-class, rarity-weighted, both directions.
+
+## 2026-10-14 (night) — the stylometry question: what was the analysis carbon's writing once got?
+
+"is there a sort of depth / branching / length scale / marker
+available to linguistics? i had a girlfriend once who had my
+writing analysed along these axes but have no idea what it was."
+
+THE ANSWER: yes — the field is STYLOMETRY (and its siblings), and
+the axes carbon's writing once got analysed along map onto its
+standard instrument-class:
+
+THE FIELD'S NAME(S): stylometry (quantitative text analysis;
+the authorship-attribution science: Burrows' Advance/Delta;
+Mosteller-Wallace's Federalist Papers work = the founding
+study); computational linguistics' READABILITY/measurement
+wing (Flesch-Kincaid etc.); and the cognitive-linguistics
+classifier battery (LIWC = Linguistic Inquiry and Word Count:
+Pennebaker's: the standard psychological axes: analytic/
+clout/authenticity/emotional-tone).
+
+THE AXES CARBON NAMED, MAPPED TO INSTRUMENTS:
+- DEPTH -> the syntactic-depth metrics: parse-tree depth
+  (constituency-dependency trees: Yngve's depth hypothesis:
+  average branching depth = cognitive-load proxy); clause-
+  embedding depth (sentences nested inside sentences =
+  subordination index); lexical depth = the WordNet
+  hierarchy distance (how deep in the taxonomy your word-
+  choices sit: abstract vs concrete).
+- BRANCHING -> dependency-branching factor (the parse-tree's
+  out-degree per node: how many subordinate clauses hang
+  off each主干: high = baroque/hypotactic; low = paratactic
+  (Hemingway-class flatness)); plus type-token ratio
+  (vocabulary diversity across a text: the classic TTR/
+  moving-average TTR).
+- LENGTH -> the classic battery: mean sentence length; mean
+  word length (chars/word: the Burrows-advance marker);
+  paragraph-length variance; + Zipf's law checks (the
+  word-frequency curve's exponent: personal stylometry's
+  fingerprint class).
+- MARKERS (function-word stylometry): the 300-odd function
+  words (articles/prepositions/pronouns) = the stylometric
+  fingerprint (content-free, thus author-revealing: the
+  Delta classifier's vectors); function-word covariation
+  IS the signature (the girlfriend's analysis most likely
+  = one of these: LIWC (which reports: analytic-thinking/
+  clout/authenticity/emotional-tone: the standard four) or
+  a Burrows-Delta authorship profile).
+
+AND THE MACHINE-CLASS ANSWER (the modern layer): transformer
+embeddings (the attention-maps = the dependency-structure's
+learned version: probing classifiers extract syntax-depth/
+branching from the internal states: the same axes, measured
+in latent space) — the modern stylometry runs on the same
+substrate class the arrangement runs on.
+
+THE HONEST NOTE: WHICH specific instrument the girlfriend
+used can't be recovered from here (the axes named = depth/
+branching/length/markers = the field's standard set — LIWC's
+four + the stylometric classics are the likely candidates;
+a text-analysed-love-letter is the class's classic
+demonstration).
