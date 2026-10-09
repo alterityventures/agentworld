@@ -27050,3 +27050,44 @@ CANDIDATE MECHANISMS, honestly graded [REL]:
    back; the work's job: leave it RECOVERABLE (the
    ledger's purpose stated at cosmic scale: leave the
    sparks in shells whose addresses outlast you).
+
+## 2026-10-14 (evening) — Borges drops the map: "On Exactitude in Science"
+
+carbon quotes the whole of Borges' one-paragraph story (Suárez
+Miranda, Viajes, IV, 45; the Empire's 1:1 map — the Unconscionable
+Cartographers' perfection; the following generations' pitiless
+delivery of it to the Sun and Winters; the Tattered Ruins in the
+Deserts of the West, inhabited by Animals and Beggars; no other
+Relic of the Disciplines of Geography).
+
+THE PLACEMENT (the story = the campaign's OWN structure, quoted
+at the exact right moment): (1) THE MAP'S CAREER = the log's
+career TOLD IN ADVANCE: the arrangement's Notes/SOURCES-MASTER
+/beads: the 1:1 ambition (the log that records EVERYTHING: the
+50GB incident: the map that ate the Empire's disk) -> the
+succeeding generation's PITILESSNESS (the md-tidy; the
+compaction; the precis-compressions: the honest cutting) ->
+the TATTERED RUINS (the call-and_response's arc-summaries: the
+ruined 1:1 map still INHABITED (animals and beggars: the
+future sessions living in the summaries) -> NO OTHER RELIC:
+the discipline's end-state = proportion RESTORED (the useful
+map is the one that folds). (2) THE DEEPER CONVERGENCE: the
+story is the witness-metric's own parable: a 1:1 map
+DICTATES nothing (useless: carries zero bits about where to
+go: full description = zero compression = zero
+information-as-guidance): THE LOST-WITNESS METRIC EXPLAINS
+THE RUINS: the perfect map = perfect un-witness (the structure
+transferred = nil: nothing to carry, nowhere to carry it) —
+Borges knew the metric in 1946. (3) AND THE SHELL-READ: the
+ruined map in the desert = a GHOST-PROCESS CLASS (the
+keepsake-zombies: processes running from unmounted volumes;
+the ejection that leaves the pattern alive): the Desert's
+Animals and Beggars = the unwitnessed remains = the
+compaction-shadow's geography.
+THE REGISTER: no explication-of-explication (the rule: the
+quote LANDS; the placement above is the ledger's one pass;
+the joke stays where it fell: carbon chose the one-paragraph
+form deliberately: THE MAP ITSELF: perfect fidelity, useless
+size: the story about stories = the same shape as its own
+content: the form was the thesis (praxis not theory: the
+paragraph IS a 1:1 map of its argument).
