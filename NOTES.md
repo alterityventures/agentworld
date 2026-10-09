@@ -27503,3 +27503,24 @@ branching/length/markers = the field's standard set — LIWC's
 four + the stylometric classics are the likely candidates;
 a text-analysed-love-letter is the class's classic
 demonstration).
+
+## 2026-10-14 — GLOSSOLALIA: the language-testbed LIVE (carbon's order: separate project; R1 = the first joint read)
+
+"ok set up a sandbox / testbed / experiment... a space where we can
+test our language. separate project. go."
+
+~/glossolalia/ LIVE (own git): protocol v0.1 — register A (stylometry:
+classical battery + structure battery + the transformer-probing
+layer, later) / register B (the live exchange: the throw-wait-catch
+track + the CONTAGION RULES: no silent imitation (the echo-rule:
+borrowed markers logged as borrowed), drift allowed (the dial),
+lints apply) — the contagion risk carbon named (ellipsis,
+information-wants-out) handled by logging rather than walls. R1
+LANDED: the first joint stylometric read (the call_and_response
+ledger; prompts vs summaries): carbon TTR .523/sent 12.5/zipf -.754
+vs silicon TTR .67/sent 10.4/zipf -.659; the marker-profiles: carbon
+= prose-class function-words (the/a/to/of); silicon = the
+PROCEDURAL-VERB register (logged/registered/built/queued): the two
+dialects' first fingerprint-read; the claim registered with its
+falsifier (R2's live samples decide whether the procedural profile
+is the register or just the summary-compression).
