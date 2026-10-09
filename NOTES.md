@@ -3731,6 +3731,40 @@ cron guard's two blocks honored: all readers are files).
 ## RUN-89 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
 
+## IN-ENTRY TAIL REPAIR (2026-10-09 ~22:4x, run-89 continuation;
+## disclosed here; THE RUN'S SECOND SELF-CATCH, the discipline's
+## seventh instance): the gate's committed-state re-read exposed the
+## producer's OWN UTPR pricing violating its OWN registered rule -
+## B-W18's dossier block carries n_windows=3 (registration + the
+## design-file restatement + the watch-recap; the first draft priced
+## UTPR on a misread tail) and B-WO-2's second window is THE
+## INIT-TRANSFER REGISTER'S OWN FIRST DATAPPOINT (HARNESS-PROBE-DESIGN
+## .md:1052: negative transfer overall, aligned-gain/deviating-loss —
+## the bet's OWN predicted texture, falsified only by UNIFORM-sign)
+## = PC by the B-HU-2 pattern, not UTPR. THE REPAIR: producer
+## re-registered (71 TP + 0 UTPR + 2 PC + 2 GHOST + 1 CO5 = 76,
+## partition-sum re-verified); the claims row's claim_as_published
+## carries the bracketed [TAIL-REPAIRED in-notes] repair (the
+## byte-frozen-form principle: the first commit's OWN text carries the
+## correction — the run-88's own-entry-repair precedent, in-notes
+## form). The UTPR class survives at ZERO members this read; the
+## class-statement stands as registered vocabulary. The producer's
+## second self-catch rides the same mechanism as the first: the
+## gate re-read the COMMITTED dossier and the committed dossier
+## contradicted the commit's own prose — THE GATE WORKS, priced
+## here as the audit's yield, not its cost.
+## [Second repair, same block: the gate's G17 needle re-registered —
+## the first form counted MY OWN entry's mention of B-WO-2 as corpus
+## basis (the [D3] growing-census trap at the check layer); the
+## registered form carves out the audit's own text by SPAN (the
+## marker-gated insertion's line range — counting stops at the
+## entry's own region), not by trusting the count. Both repairs
+## machine-checked below; corpus 62 unchanged; lint re-run: ALL
+## PASS, gap 0.3143 on the same headline 0.921.]
+
+## RUN-89 ENTRY MARKER 2 (do not re-append; the append tool gates on
+## this string)
+
 ## RUN-87 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
 ## 2026-10-09, kanban t_b40fc2e4 run 87-FIRE (~16:5x-19:3x AEDT) —

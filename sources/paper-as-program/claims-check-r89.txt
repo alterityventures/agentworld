@@ -1,5 +1,13 @@
-check-r89-final-gate.py v1 — 2026-10-09 ~21:5x AEDT, run 89 (pending-pool audit, the run-88 queue-item-3):
-python3 tools/mechanism-swap-lint.py sources/paper-as-program/CLAIMS.json (post-write, pre-commit stage):
+check-r89-final-gate.py v2 (the claims-commit record, run-89; TAIL-REPAIRED registered form, 2026-10-09 ~23:0x AEDT)
+PRE-REGISTRATION REPAIR REGISTER (the gate's rev-4 -> rev-5 form, disclosed per the byte-frozen principle):
+  rev-4's G2/G4 legs priced the PRE-tail-repair registered form (70/2/1/2/1; gap 0.3143);
+  the tail repair re-registered 71 TP + 0 UTPR + 2 PC (B-W18, B-WO-2 re-classed) and the
+  headline rose 0.9211 -> 0.9342 (0.9342105263157895; null 0.6316 => registered gap 0.3239).
+  G17 re-registered as the SPAN-CARVE-OUT form (the [D3] growing-census trap's registered
+  needle: the audit's own entry text is carved out by span; its 2 mentions of B-WO-2 are
+  the carve-out's OWN OBJECT, asserted present, not counted as corpus basis).
+
+python3 tools/mechanism-swap-lint.py sources/paper-as-program/CLAIMS.json (post-tail-repair, this commit):
 {
   "claim_id": "agentworld-bets-ledger-verdict-layer-mispricing-r88",
   "checks": [
@@ -12,11 +20,24 @@ python3 tools/mechanism-swap-lint.py sources/paper-as-program/CLAIMS.json (post-
 {
   "claim_id": "agentworld-bets-ledger-pending-layer-read-r89",
   "checks": [
-    "mechanism headline: 0.9210526315789473",
+    "mechanism headline: 0.9342105263157895",
     "dumb mechanism (permute): 0.631578947368421"
   ],
-  "relative_gap": 0.3143,
+  "relative_gap": 0.3239,
   "verdict": "PASS (mechanism carries signal)"
 }
 
 lint exit: ALL PASS (0 dubious/error)
+
+python3 tools/mechanism-swap-lint.py --all (the whole-corpus sweep, 66 rows):
+  50 PASS + 14 DUBIOUS (ALL the battery lane's registered as-designed set:
+  battery-Q1-which-n5-run69, battery-Q5-gate-n10-run69,
+  battery-ACT-keep-installed-n5-run69, battery-P6-v1b-diff-n8run69,
+  battery-P6-v3-lexicality-split, battery-P6-b-void-rate-census-r74,
+  battery-B-R71-3-lex-partition-audit-r74,
+  battery-P6-b-void-rate-census-all-structures-r78-join,
+  battery-P6-v9-verb-anchor-reproduces-r79, battery-P6-v9-atwin-release-twofires-r79,
+  battery-P6-v12-fence-family-locked-r83, battery-P6-v12-14b-design-note-r83,
+  battery-P6-v13-tie-membrane-stability-r84, battery-P6-v13-void-arms-replay-r84)
+  + 2 SKIPPED (the r83/r85 design-note rows' declared swap_fns produce no scalar -
+  the battery lane's registered as-designed set; pre-existing) = the registered floor: NONE MINE.

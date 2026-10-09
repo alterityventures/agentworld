@@ -54,27 +54,42 @@ PRICING = {
         "B-W15", "B-W16", "B-W17", "B-W19", "B-W2", "B-W24", "B-W25", "B-W27",
         "B-W28", "B-W3", "B-W30", "B-W5", "B-W7", "B-W9", "B-WO-1",
         "E-S-1", "T-B3", "T-B4",
+        # run-89 tail repair (REGISTERED, disclosed in-entry): B-W18
+        # re-priced UTPR->TP by its own dossier (3 REAL windows:
+        # zeng registration + design-file restatement + watch-recap -
+        # the producer's first draft violated its own <=2 rule against
+        # the dossier's own n_windows=3).
+        "B-W18",
     ],
-    "UTPR": ["B-W18", "B-WO-2"],
-    "PC": ["B-HU-2"],
+    "UTPR": [],
+    "PC": ["B-HU-2", "B-WO-2"],
     "GHOST": ["B-W16-18", "B-SC1-4"],
     "CO5": ["B-MA-2"],
 }
 
 # per-row citation register (only non-TP rows carry citations here; TP
 # rows' basis = the stage-5 dossier's printed tails, committed copy
-# r89-stage5-out.txt + the stage-6/7 sweeps)
+# r89-stage5-out.txt + the stage-6/7 sweeps). TAIL-REPAIR rows are
+# REGISTERED below with their revisions.
 CITATIONS = {
     "B-HU-2": ("PC", "pin-2512.15712.md:307 registration + NOTES.md:20774 "
                "'OFI CROSS-ARCHITECTURE CONSISTENT + BOTTLENECK-STABLE' = the "
                "72M leg closed CONFIRMING; the 144M falsifier leg unexercised"),
+    "B-WO-2": ("PC [TAIL-REPAIR, was UTPR]", "pin-2610.07334.md:280 registration "
+               "+ HARNESS-PROBE-DESIGN.md:1052 = THE INIT-TRANSFER REGISTER'S "
+               "FIRST DATAPPOINT, negative transfer overall (0.73 vs 0.81, "
+               "aligned-gain/deviating-loss classes named) - the bet's OWN "
+               "predicted texture (sign tracks question-class alignment, "
+               "FALSIFIED only by UNIFORM-sign transfer); one confirming instance "
+               "measured, the generic-form leg open => PC by the B-HU-2 pattern, "
+               "disclosed as a tail repair"),
+    "B-W18": ("TP [TAIL-REPAIR, was UTPR]", "dossier n_windows=3: "
+              "zeng-30980-read.md:280 registration + HARNESS-PROBE-DESIGN.md:613 "
+              "restatement + watch-recap - the producer's first draft priced "
+              "UTPR against its own <=2 rule; the reading corrected to TP"),
     "B-MA-2": ("CO5", "FALSIFIERS.md:178 machine-table render (self-table co-travel); "
                "dossier tail windows are disclosure/registry text (HARNESS-PROBE-"
                "DESIGN.md:1283 = the run-88 disclosure about the machine itself)"),
-    "B-W18": ("UTPR", "3 windows: registration zeng-30980-read.md:280 + design-file "
-              "line + watch-recap"),
-    "B-WO-2": ("UTPR", "2 windows: pin-2610.07334.md:280 registration + "
-               "HARNESS-PROBE-DESIGN.md:1052 register reading"),
     "B-W16-18": ("GHOST", "single NOTES.md:5358 recap window 'B-W16-18/19/21/23/24/26 "
                  "watch' - range-shorthand minted as a row; children B-W16/17/18 "
                  "have their OWN rows (double-representation)"),
