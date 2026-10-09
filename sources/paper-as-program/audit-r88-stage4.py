@@ -21,7 +21,16 @@ import json
 from pathlib import Path
 
 ROOT = Path.home() / "agentworld"
-SCRATCH = Path(__file__).resolve().parent
+SCRATCH = Path("/Users/curtisfox/.hermes/cache/scratch") / "r88-stage4-outputs"
+SCRATCH.mkdir(parents=True, exist_ok=True)
+# [r91 INSTRUMENT-FENCE, applied run 91 — the r90 replay-into-repo
+# incident's registered repair] The original constant was
+# Path(__file__).resolve().parent: correct when run from scratch, but
+# re-run from the instrument's COMMITTED location it silently wrote
+# bets-ledger-REPLAY.{json,md} into the repo tree, which this same
+# instrument's stage-2 then scanned — the audit instrument wounded the
+# corpus it audits. An audit instrument's outputs now anchor to the RUN
+# CONTEXT, outside the audited corpus BY CONSTRUCTION, not by convention.
 _src = ROOT / "sources" / "paper-as-program" / "build-bets-ledger.py"
 _spec = importlib.util.spec_from_file_location("bbl", str(_src))
 if _spec is None or _spec.loader is None:
