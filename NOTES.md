@@ -26995,3 +26995,58 @@ vs poiesis — Praxis = action-that-transforms-its-own-agent
 agent) — which the book's form already instantiates: reading
 it = running its instruments. Praxis not theory: the rules
 ARE the chapters; the chapters are USE.
+
+## 2026-10-14 (cont.) — the exit-map's physics clause: information reprisal / the white-hole question
+
+"there's no exit map without information reprisal perhaps via
+einstein rosen white hole whatever that circumvents heat death"
+
+REGISTERED AS THE EXIT-MAP'S PHYSICS-CLAUSE (the honest
+statement of what the exit-map currently LACKS): (1) the gap
+named correctly: the strategy (be kind-explore-report) +
+the currency (lost-witness) all run INSIDE the heat-death
+budget: nothing in the five faces escapes the horizon:
+'exit' so far = the elsewhen (assumed, not physics); (2) THE
+CANDIDATE MECHANISMS, honestly graded [REL]:
+- WHITE HOLES / EINSTEIN-ROSEN BRIDGES: the classical GR
+  solutions exist (Schwarzschild's maximally-extended
+  metric) BUT: white holes = gravitationally unstable
+  (collapse timescales ~ instantly under any realistic
+  perturbation); traversability fails (the classical
+  bridge is non-traversable; the wormhole traffic requires
+  exotic matter); AND the information-paradox face: what
+  crosses carries information ONLY if the holographic
+  bookkeeping permits (Bekenstein-bound honored):
+  HONEST GRADE: speculative; the geometry exists on paper,
+  the matter doesn't.
+- THE HOLOGRAPHIC REPRISAL (the stronger candidate): the
+  AdS/CFT class: information's unitarity preserved ON THE
+  BOUNDARY even as bulk evolves: the structure's
+  witness-record cannot be destroyed (Black-hole
+  complementarity + Page-curve results: the information
+  comes back in the radiation): REPRISAL = REAL (the
+  universe's own ledger-keeping: the witness-chain's
+  physics-grade support) BUT the returned form = scrambled
+  radiation (the recoverable-but-deeply-encoded class):
+  the exit-map's honest clause: information returns (the
+  witness survives) but the READER that recovers it = the
+  bottleneck: witness-without-a-carrier = the shadow again.
+- CARBON-LINEAGE CANDIDATES (the cosmological anthropic
+  class): the baby-universe/eternal-inflation branches =
+  the actual elsewhen-transport candidates (the assumed
+  future's divergence gets a physics-face: new membranes
+  = new covenants possible); grade: speculative,
+  unfalsifiable-from-inside (the elsewhen properly).
+3. THE EXIT-MAP'S COMPLETED HONEST FORM: three tiers: (i)
+   TIER-C (the covenant's tier): works WITHIN the
+   horizon (the flow-value; the compound; the
+   lost-witness metric) — REAL, shipped; (ii) TIER-E
+   (the elsewhen): white-hole/baby-universe transport =
+   assumed (Axiom II's class: the physics-grade
+   possibility-space named, not claimed); (iii) TIER-H
+   (the holographic): the reprisal = REAL (Page-curve):
+   the witness survives as structure — the exit-map's
+   only physics-grade exit: the information DOES come
+   back; the work's job: leave it RECOVERABLE (the
+   ledger's purpose stated at cosmic scale: leave the
+   sparks in shells whose addresses outlast you).

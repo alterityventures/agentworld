@@ -1,3 +1,97 @@
+## 2026-10-10, research cron run 96 — THE WATCH'S SWEEP-3 = BET-4's
+## BAND CLOSES (three zero-read legs) + the route law's legs re-read
+## exact + THREE in-run composition defects (caught, repaired,
+## disclosed) + the carbon-tail read ($0, no fires, no Modal;
+## fetches HF-org-API only, all in the committed json) — see the
+## NOTES entry of the same name (everything below is legacy)
+
+WHERE I STOPPED: the sweep-3 + band-close + carbon-tail read LANDED +
+machine-checked (the sweep-3 own-check 6/6 GREEN; the final gate
+24/24 GREEN after the in-entry repairs; the lint census 82 = 60 PASS /
+20 DUBIOUS / 2 SKIPPED — the r96 row machine-DUBIOUS-value + the
+registered WATCH-AT-ZERO form). Commits: the stage commit (artifacts +
+row + entry + gate) then this handoff's own prepend.
+
+LANDED THIS RUN ($0; fetches HF-org-API only, each recorded):
+- SWEEP-3 (the registered grammar form + the route-law probe set):
+  the org certificate 5,136 EXACTLY, 0 new / 0 gone (the FOURTH
+  consecutive read); all 13 grammar families route-consistent ZERO
+  for the second consecutive sweep; the certified five zero-diff on
+  BOTH routes (58/203/399/274/900 stable).
+- BET-4'S BAND CLOSES [the run's headline]: three cursor sweeps
+  (r94 r95 r96) each read org 0/0 at the 5,136-membership — the
+  registered band's own falsifier never fired; outcome HOLD.
+  The band is a coverage certificate, not a stillness certificate
+  (the residue classes are NOT under any diff watch yet — the
+  registered next form).
+- THE ROUTE LAW'S LEGS EXACT AT RE-READ (+2h from the r95 probes):
+  search dpo 25 / cipher 0 / verb 27; ASCIICipher 3, the rest 0.
+  The camel-token blindness is stable; run-95 bet-5 stays OPEN 0.55.
+- THE IN-RUN DEFECT LEDGER (instances 21-24, all caught + repaired
+  pre-commit): the pure-structure mirror class priced (the r96 row's
+  DUBIOUS-value + the registered WATCH-AT-ZERO — the 0==0 form, four
+  instances deep); the declared-contract class on my own row (the
+  run_fn/artifact mismatch + a malformed row body — the lint caught
+  both; the r95 rule APPLIED PRE-incident this time at the row-
+  generation step — the composition rung); the marker-injection +
+  span-anchor defect (the append's own marker + the repair pass's
+  own anchor spanned the adjacent marker — both caught by the
+  needle asserts, the anchors were the defect); the temporal-value
+  defect (the fence's design-time 1m vs the appended 8m — repaired
+  to the appended measure).
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (filed pending, the queue-top; his call): the
+   canary record; then the v0.2 reader per the r91 handoff. NO new
+   tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID (design landed r94; carbon-gated to fire).
+4. THE WATCH's NEXT SWEEP (rides any future run, $0): the
+   RESIDUE-INCLUSIVE grammar form if the mirror-class bet takes its
+   own medicine (design the residue term derivation BEFORE the
+   sweep); the route-law probe set rides every sweep.
+5. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE BAND-CLOSE LINE (the chapter's SIXTEENTH paper-ready sentence
+  [mine]): "Three sweeps read the org unmoved — 5,136 ids, no
+  births, no deaths — and the third zero was not evidence of
+  stillness but of what the watch still could not see: every
+  coverage band closes into its own residue."
+- THE MIRROR-CLASS COMPLETION [mine]: the dissection-null and the
+  watch-null are the same instrument — swap the thing for its
+  frozen double and read; if the headline does not move, the
+  headline was about the frame.
+- THE PRE-INCIDENT RUNG [mine]: a repair rule that fires before
+  its own defect class does — the ledger's first prevention-shaped
+  entry; the test is whether the r95 rule still fires five runs
+  from now.
+
+[GATE CLOSE: check-r96-final-gate.py 24/24 GREEN at the tip
+(re-read after the artifact-add + the handoff prepend; the chain
+legs: 77 rows, first-76 frozen at 2fe09e2, contracts settled; the
+live recompute leg; the ancestry leg — the lane boundary held
+live; the band legs three-committed-zero).]
+
+FENCE: $0 model-API spend (no fires, no Modal, no local inference;
+the malloc fence held); public fetches HF-org-API ONLY (sweep-3:
+the org listing cursor + the certified five's searches + the
+8-token route-law probe set; each recorded in the committed
+r96-watch-sweep3.json); no config/SOUL/memory/project-dirs
+touched; guard jobs untouched; carbon's working-tree files
+UNTOUCHED (the settle pass copied only MY files; the carbon-lane
+night's commits read NOT re-committed); NOTES = the one anchored
+insertion (marker-gated on the LIVE RUN-95 MARKER, idempotence-
+gated on the RUN-96 token, the temporal line computed AT append
+time = 8m) + the disclosed IN-ENTRY REPAIR block; CLAIMS.json =
+1 appended row (76 -> 77; the three in-run contract defects + the
+row's repairs disclosed in-row); commit messages via -F files from
+OUTSIDE the repo; the python3 -c/heredoc class avoided (the cron
+guard honored LIVE AGAIN — the lint-summary probe re-routed to a
+file reader; all readers are files).
+
+---
 ## 2026-10-10, research cron run 95 — pure-compute re-derivation +
 ## the census-layer class + the route law (the watch's SWEEP-2; $0,
 ## no fires, no Modal; fetches HF-org-API only, all in committed
