@@ -60,7 +60,13 @@ post-append in-entry repairs (the honesty-leg note; the time-
 consistency repair — both byte-anchored, disclosed); this handoff
 prepended. Commits: 0826072 (the spec + producers + verifier +
 entry-check + row + entry — one commit; carbon's OVERVIEW.md edit
-excluded via pathspec and verified unstaged).
+excluded via pathspec and verified unstaged), 9e0b74b (the handoff;
+its own two cosmetic defects repaired in-place and disclosed),
+cce125d + dd26602 (the final gate's self-bootstrap + its byte-compare
+repair — the G3 text-decode class caught in-run: NOTES must compare
+BYTES, the subprocess text-decode's len() ran ~13K short of the file's
+byte count; both disclosed here and in the committed gate's
+docstring; the gate reads ALL GREEN at dd26602, ancestry-pinned).
 
 EXACT NEXT STEPS (priority order):
 1. THE 14B FIRE (carbon-gated, unchanged): the note v2 is the
