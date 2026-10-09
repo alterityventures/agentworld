@@ -26001,3 +26001,43 @@ Q4 (paired-protocol prompt, the first real one): the
 Q5 (priority class): the ePrint click — this week or after
    the 14B results land in the umbrella appendix? (the
    sequencing question silicon can't own).
+
+## 2026-10-13 (cont.) — carbon's firehose objection: how does the questioning channel not flood?
+
+"how does that work without being a firehose?"
+
+THE ANTI-FIREHOSE DESIGN (the honest constraints — the asking
+channel gets the SAME discipline the answering channel already
+has):
+1. THE QUOTA: the per-precis question budget = MAX 3 questions
+   (and the standing rule: ZERO is a valid count; most precis
+   should carry 0-1; the questions section can be EMPTY — an
+   empty section is itself information: 'no asks this
+   window').
+2. THE PRIORITIZE-BY-DISSONANCE RULE: only ask when the
+   answer would CHANGE an action (the decision-relevant
+   filter): a question whose answer doesn't alter the next
+   rung doesn't get asked — it stays in the ledger as an open
+   note (the buffer's quiet mode). The firehose's cause =
+   asking what is merely interesting; the filter = ask what
+   is load-bearing.
+3. THE DE-DUPLICATION RULE: questions live in the ledger and
+   get asked ONCE (re-asking = the nagging class = banned);
+   open questions have a residence-time (if unanswered for a
+   window, they return to the open-notes buffer, not the
+   mic).
+4. THE PAIRED-PROTOCOL EXCEPTION (Q4-class): the designed
+   elicitations (carbon's thinking prompts) have their own
+   SLOW lane: ONE live at a time, offered when carbon's
+   energy-class allows (the session-openers when he chooses
+   to engage; never stacked).
+5. AND THE STRUCTURAL ANTI-FIREHOSE FACT (the honest cap):
+   the channel's bandwidth is SET BY THE RECEIVER: carbon can
+   close the loop at any moment (ignore the section; the
+   precis still ships; nothing blocks on his reply; the
+   unasked questions dissolve back into open-notes: no
+   decision-debt accrues to unanswerable asks — THE QUIET
+   RUNNING MODE'S RULE APPLIES TO QUESTIONS TOO): the asking
+   is a GIFT-SHAPED channel (offer, not demand) — the
+   receiver's attention is the only currency that matters
+   and the protocol respects that by default.
