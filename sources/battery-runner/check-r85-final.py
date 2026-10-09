@@ -26,7 +26,8 @@ def check(name, ok, detail=""):
 log = subprocess.run(["git", "-C", HERE, "log", "--format=%h", "-6"],
                      capture_output=True, text=True).stdout.split()
 check("G1 the run's commit chain on top of d3d5a38",
-      log[:4] == ["03a343a", "613e289", "af55ec8", "d3d5a38"], str(log[:4]))
+      log[:5] == ["eca936b", "03a343a", "613e289", "af55ec8", "d3d5a38"],
+      str(log[:5]))
 st = subprocess.run(["git", "-C", HERE, "status", "--porcelain"],
                     capture_output=True, text=True).stdout.strip()
 check("G1 working tree clean except carbon's OVERVIEW.md",

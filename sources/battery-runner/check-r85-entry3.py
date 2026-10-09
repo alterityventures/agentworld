@@ -30,6 +30,20 @@ cur = open(HERE + "/NOTES.md").read()
 MARK84 = ("## RUN-84 ENTRY MARKER (do not re-append; the append tool "
           "gates on\n## this string)")
 
+# MODE GUARD [run-85 post-commit repair]: the anchor-split form is the
+# PRE-COMMIT instrument; at the post-commit state (cur == HEAD) the
+# entry is IN HEAD — the correct exit is the committed-state note, not
+# fail-fast (the G2 legs of check-r85-final own that state).
+if cur == head:
+    if ("## RUN-85 ENTRY MARKER" in cur
+            and "(elapsed since last entry: 1h 15m" in cur):
+        print("ENTRY CHECK: committed state (disk == HEAD) — the entry "
+              "IS in HEAD; the marker + temporal lines verified; the "
+              "anchor-split legs apply only pre-commit")
+        raise SystemExit(0)
+    print("ENTRY CHECK: disk == HEAD but NO run-85 entry in HEAD")
+    raise SystemExit(1)
+
 def split_at(s, marker):
     i = s.find(marker)
     j = i + len(marker)
