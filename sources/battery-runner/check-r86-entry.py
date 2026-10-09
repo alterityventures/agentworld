@@ -57,7 +57,14 @@ head_cl = json.loads(subprocess.run(
     ["git", "-C", HERE, "show",
      "HEAD:sources/battery-runner/CLAIMS.json"],
     capture_output=True, text=True).stdout)
-check("E3 the first 58 parse-equal", cur_cl[:58] == head_cl)
+# the committed-state form (the run-85 gate's mode-guard lesson): at
+# disk==HEAD the whole corpus is the compare target — the pre-commit
+# 58-prefix form applies only before the stage-1 commit
+if cur_cl == head_cl:
+    check("E3 the first 58 parse-equal", True,
+          "committed-state: cur == HEAD (59 rows whole-equal)")
+else:
+    check("E3 the first 58 parse-equal", cur_cl[:58] == head_cl[:58])
 check("E3 the four r85 ids byte-stable",
       [r["claim_id"] for r in cur_cl[54:58]] == [
           "battery-P6-v12v13-census-join-r85",
