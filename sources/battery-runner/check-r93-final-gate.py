@@ -52,6 +52,12 @@ def gitb(*args):
 
 
 # G1 — the lint census
+# RUN-93 GATE REPAIR [disclosed, in-commit]: the FIRST form of this
+# leg carried the run-92 MIXED-SCOPE class ON MY OWN GATE — the
+# battery clause wanted n_pass == 58 (the FULL sweep's PASS count;
+# the battery corpus's own PASS is 53). Fixed: the FULL sweep 77 =
+# 58/17/2 AND the battery 72 = 53/17/2, both named (the census-
+# scope rule: every count names its corpus).
 lint = subprocess.run(["python3", REPO + "/tools/"
                        "mechanism-swap-lint.py", "--all"],
                       capture_output=True, text=True)
@@ -62,18 +68,34 @@ n_pass = sum(1 for _, v in bat if v.startswith("PASS"))
 n_dub = sum(1 for _, v in bat if v.startswith("DUBIOUS"))
 n_skp = sum(1 for _, v in bat if v.startswith("SKIPPED"))
 n_err = sum(1 for _, v in bat if v.startswith("ERROR"))
-legs["G1_lint_census"] = (len(pairs) == 77 and len(bat) == 72
-                          and n_pass == 58 and n_dub == 17
-                          and n_skp == 2 and n_err == 0)
+full_p = sum(1 for _, v in pairs if v.startswith("PASS"))
+full_d = sum(1 for _, v in pairs if v.startswith("DUBIOUS"))
+full_s = sum(1 for _, v in pairs if v.startswith("SKIPPED"))
+legs["G1_lint_census"] = (len(pairs) == 77 and full_p == 58
+                          and full_d == 17 and full_s == 2
+                          and len(bat) == 72 and n_pass == 53
+                          and n_dub == 17 and n_skp == 2
+                          and n_err == 0)
 
 # G2 — corpus + pure-append
+# RUN-93 GATE REPAIR [disclosed, in-commit]: the FIRST form pinned
+# the pure-append base at 0bd1bd2's HEAD-66 rows — WRONG BASE: the
+# stage-1 commit ALREADY carried 66 -> 72; the r92 tip 090da89's
+# 66-row corpus is the append base. The registered form: rows[:66]
+# == the 090da89 corpus AND rows[66:] == the 0bd1bd2 rows[66:]
+# (two-pin ancestry — the byte-frozen chain).
 claims = json.load(open(BR + "/CLAIMS.json"))
 legs["G2a_count_72"] = len(claims) == 72
-old = json.loads(git("show", "0bd1bd2:sources/battery-runner/"
-                     "CLAIMS.json").stdout)
-legs["G2b_first66_frozen"] = (
-    json.dumps(old, sort_keys=False)
+r92_corpus = json.loads(git("show", "090da89:sources/battery-runner/"
+                            "CLAIMS.json").stdout)
+st1_rows = json.loads(git("show", "0bd1bd2:sources/battery-runner/"
+                          "CLAIMS.json").stdout)
+legs["G2b_first66_frozen_r92"] = (
+    json.dumps(r92_corpus, sort_keys=False)
     == json.dumps(claims[:66], sort_keys=False))
+legs["G2c_rows67_72_chain"] = (
+    json.dumps(st1_rows[66:], sort_keys=False)
+    == json.dumps(claims[66:], sort_keys=False))
 
 # G3 — live recomputes
 spec = importlib.util.spec_from_file_location(
