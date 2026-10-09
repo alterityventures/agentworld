@@ -22840,3 +22840,75 @@ campaign's own instruments would call: controlled dissociation
 DROPPING-IN IS RECORDED: the campaign knows where it is —
 at the 1580s source-layer, where the observer-integrity
 question and the mystification engine were both born.
+
+## 2026-10-09, ~17:1x-18:3x AEDT (clock's own date per the run-85 date-register note; the file's newer-dated 10-10/10-11 headings above are the known date-register anomaly — commit SHAs are the anchor) — UMBRA v0.4.0 REPAIR PASS LANDED (kanban t_2be4fa53, run 69; carbon's green-lit nod)
+
+(elapsed since last entry: 1m; gap-cause: run-adjacent (<2h))
+
+Gap-cause refined: the anchor commit ef231f9 (enochian layer, a parallel
+session) landed minutes into this run; window below from artifact stamps.
+
+THE TASK EXECUTED IN FULL (all 8 items of the card): (1) arithmetic base
+established BY SCRIPT BEFORE ANY EDIT — quorum identity w−f_max = floor(w/2)+1
+exact for w=4..13 (f_max = ceil(w/2)−1); capture tails at w=7: 3.33%/17.33%
+(1/3 EXACT — see below)/28.98%; hypergeometric seat census; both straddle
+counterexamples reproduced (the review's 5-value table AND a sharper
+mixed-window case). (2) the paper repaired: Lemma 2 additive
+(|T(h)−true| ≤ ε_src + δ_skew + Δt; max() retired; premises explicit incl.
+one-timestamp-per-signature); the quorum truth (majority for every w; "raises
+the bar" framing REMOVED; committee sizing as the capture defense; w=7
+labeled a toy profile, not a security parameter; exact deployment min-w
+108/416/1208 at φ=.20/1/3/.40 for the 2^-40 tail); CHT rewritten around the
+VERIFIED models (61-state + CHT_V02 one-state stall control; safety-clock-free
+/ liveness-local-timeouts rule); VDF wall-clock units + k ≥ Δ_R + ceil(t_VDF/
+t_block) into Table 1; WARNED band DEFINED with eligibility exclusion (its
+band edges restated STATISTICAL after the blind review's counterexample);
+MSTF acceptance-threshold + resync-proof semantics; citations repaired
+(RFC 8915 verified from rfc-editor.org — Franke/Sibold/Teichel/Dansarie/
+Sundblad; Srikanth–Toueg = Optimal Clock Synchronization JACM 34(3):626–645,
+verified 3 routes; Dolev et al. pages 499–516; Marzullo OSR 19(3):44–54
+**1985**; Bhatti–Humphreys = NAVIGATION 64(1):51–66 **2017** (v0.3.0's
+"PLANS 2014" was the wrong paper); drand's "CT-RSA 2022" venue UNVERIFIED →
+retired to research-artifact form (verify-the-verifier on our own
+citation lint); DLS 88 + FLP 85 added). (3) sim: sim/umbra_sim_pinned.py NEW
+(umbra_sim.py UNTOUCHED — committed report regenerates byte-identical,
+verified) → SIM-REPORT-PINNED.md: seats census (sampled 26.10/48.40/22.25/3.25
+vs analytic 27.37/47.93/22.11/2.63); PINNED worst case: cluster rule 100% in
+ALL five attacks, spread rule 0.000% in wild/drag3/withhold (the F-20 stall
+deterministic), withhold = q_w met EXACTLY (zero margin, review #18's floor),
+sub-Δt drag bias +1.95 ms signed; CREB pinned: no-VDF 48.70% (+34.4 pp) vs
+VDF-blind 14.35% ≈ fair — the ordering robust to the sampling confound.
+(4) formal: suite re-run 10/10 as designed (MSTF 144,342 / WTP 3,888 / DQP
+260 / WTP_LIVE 191,664 / DQP_LIVE 120 / CHT 61 + 3 premise-drop controls +
+NEW MSTF-CLAIMTRACE control publishing review #8's TLC trace: lo=⟨−2,−2,−1,−5⟩
+hi=⟨0,0,0,−2⟩ est=−1 — SHARPER than the review's version: all three honest
+intervals contain T AND mutually intersect on [−1,0]; joint honest+faulty
+coverage carries the max-count point out — the paper's "need not intersect"
+attribution retired). TLC version corrected: 1.8.0 → TLC2 2026.09.17.032053.
+(5) THE BLIND SECOND-FAMILY CHECK (the quorum protocol's first live
+execution): 13-claim packet → independent reviewer, different arrangement,
+blind to all repair reasoning: 10 SOUND / 1 DEFECT (C9 band-edge "always out
+of cluster" — false at d=2.0005 s) / 1 UNCERTAIN (C4 premises) — every
+numeric independently verified (min-w 108/416/1208 matched, exact fractions);
+THREE required edits applied pre-bump; reviewer's closing: with the three
+edits, "the suite is internally consistent and I would sign it." THE DAY'S
+SHARPEST DATUM [mine]: the blind pass caught that OUR in-session "confirmation"
+of the external review's 16.8% (at 1/3) had plugged the DECIMAL 0.33 — the
+review's ~17% was right, the session's shared-frame check carried the error
+through, and the second family, blind, could not: verify-the-verifier
+demonstrated on arithmetic, exactly the review protocol's design case.
+(6) THE FINAL GATE (the 448-analog): 42/42 checks — every repaired claim's
+line re-read from the built tex against the review's own wording; CHANGELOG.md
+carries all 20 review items + the blind-review record; version bump to v0.4.0
+carried; tectonic builds 0 errors.
+
+POSITION [mine]: the repair-pass discipline (arithmetic-first → edit →
+mechanical gate → blind quorum → layer-separated CHANGELOG) worked EXACTLY as
+designed — and the blind check paid its cost on the first run. BET: a further
+external reviewer over the final text finds no math critical (0.7; the C9
+class is now priced in).
+
+FENCE: $0 model-API spend; public fetches: rfc-editor + citation-metadata
+searches only (drand venue verification FAILED-unverifiable, disclosed); no
+config/SOUL/memory/project-dirs touched; ~/umbra is the task workspace;
+carbon's review/ left untracked; commit-msg files OUTSIDE the repo.
