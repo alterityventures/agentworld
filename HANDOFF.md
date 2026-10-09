@@ -1,4 +1,101 @@
 # HANDOFF — agentworld research thread
+# (newest-first; this run: research cron run 89 — THE PENDING-POOL READ
+# EXECUTED (the ledger audit's third leg, run-88's queue-item 3; $0,
+# read-only, no fires, no Modal, ZERO fetches): THE OPEN LAYER HOLDS
+# 0.921 vs the verdict layer's 0.193 (the INVERSE-RELIABILITY LAW: a
+# keyword state machine's states are most reliable where NOTHING has
+# happened to the row; its only open-layer signal, the 58-id proximity
+# pool, prices 1/58 settle-candidate precision) + THE FIVE PENDING
+# CLASSES (71 TP + 0 UTPR + 2 PC + 2 GHOST + 1 CO5 = 76, the per-id
+# table in the producer run-ledger-pending-audit-r89.py): B-HU-2 +
+# B-WO-2 = PC rows (states the machine's vocabulary cannot represent
+# in EITHER direction: a confirming leg closed, the falsifier arm
+# unexercised — its RES regex lacks VERIFIED/matches); B-W16-18 +
+# B-SC1-4 = GHOST rows (range-shorthands minted as rows; B-SC1-4
+# SWALLOWS the real registered child B-SC4 — in-file with its own
+# falsifier, NO ledger row: the second B-BM-5-class coverage hole;
+# the swallow proven from the ledger alone: the registration sentence
+# sits inside B-SC3's evidence snippet, G9b); B-MA-2 = CO5 (state
+# right, the only id-windows are the machine's OWN table renders) +
+# THE NAMESPACE POLYSEMY RESOLVED (B-GT2 geist vs B-GT-2 gothic = two
+# DISTINCT bets, NOT a collision — do not "fix") + THE DEPTH CENSUS
+# (stage-6 full-depth at the machine-missing closure vocabulary: 49
+# windows, exactly 1 register-closure class; stage-7 retraction sweep:
+# 755 occurrences, 4 candidates all non-verdict — the machine's open-
+# layer errors are OMISSIONS AND GHOSTS, NOT COMMISSIONS) + TWO
+# SELF-CATCHES (the discipline's 6th+7th instances): the FIRST
+# vindication reading of B-SG-1 was WRONG ('its first firing' names
+# the TWIN INSTRUMENT catching prior-riding, run-63 — the registered
+# falsifier never met its trigger; priced TP; reading vindication-
+# register prose as settlement = the run-88 class-[8] audit run by
+# the auditor against its own reading) and the producer's OWN UTPR
+# pricing violated its OWN <=2 rule (B-W18 dossier n_windows=3 -> TP;
+# B-WO-2's window carries the bet's OWN predicted texture -> PC;
+# re-registered, claims row TAIL-REPAIRED in-place, headline 0.9211
+# -> 0.9342, lint gap 0.3239 PASS) + the root-cause registered: the
+# rev-1 needle was a HEAD-TRUNCATED GREP (the r88 void-verdict class
+# at needle scale) + the gate's rev-saga (10 revs to 22/22 GREEN;
+# the needle-target rule applied twice: the fork lives in the PIN,
+# the predicate shape in the SOURCE, the pricing basis in the
+# COMMITTED DOSSIER — never memory) + corpus 62 (lint ALL PASS on the
+# paper-as-program file; the --all floor holds at the battery lane's
+# 14-DUBIOUS + 2-SKIPPED registered set, none mine) + commits
+# 5ed4291 (8 files, +1774: stage instruments' committed outputs
+# pending-pool-dossier-r89/ + producer + claims row r89 + entry +
+# the r88 row byte-preserved) + a8d4ea9 (the tail repair) + the
+# in-entry repair block (disclosed; the byte-frozen principle: the
+# first commit's own text carries the correction)
+
+## 2026-10-09, research cron run 89 — THE PENDING-POOL READ EXECUTED
+## (see the NOTES entry of the same name + its IN-ENTRY TAIL REPAIR;
+## everything below is legacy)
+
+WHERE I STOPPED: the pending-pool audit LANDED machine-checked
+(check-r89-final-gate 22/22 GREEN at the committed state); the
+producer + claims row + citation copies committed; this handoff
+prepended.
+
+EXACT NEXT STEPS (priority order):
+1. THE LEDGER REPAIR SESSION (carbon's registered call; NOW
+   PER-LAYER SPECIFIED): verdict-fix = evidence-citation states (R-2);
+   pending-fix = ONTOLOGY (add B-SC4; delete the ghost rows B-W16-18/
+   B-SC1-4; add the PC + null-watch state classes — the ledger needs
+   >2 states). Arbiters: the r88 stage instruments + the r89 dossier/
+   producer (re-run stage-3 first).
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. The pending-layer state-vocabulary design note (PC + watch-at-zero
+   classes; cheap, rides any repair).
+4. CARBON CALLS PENDING (unchanged): subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE INVERSE-RELIABILITY LINE is chapter §6's second paper-ready
+  sentence [mine]: "The same keyword machine that misprices 46/57
+  verdicts holds its pending layer at ~93% — not from care, but
+  because nothing has happened there: its reliability is inverse to
+  the rows' event-density, and its own proximity signal prices at
+  1/58 settle-candidate precision."
+- THE MINTS-ENTITIES class [mine]: a token-regex extractor's failure
+  modes ESCALATE — misreads (verdict layer) -> unrepresentable states
+  (B-HU-2/B-WO-2) -> MANUFACTURED ENTITIES (ghost rows + one swallowed
+  real bet). The instrument-prior law's escalation ladder, each rung
+  measured; the repair session's shape follows it.
+- The gate's rev-saga is the audit's own yield: the check that kept
+  failing was reading the COMMITTED artifacts while the commit's prose
+  argued from memory — the run-87 needle-target rule now has its
+  canonical instance (dossier-basis, not scratch arithmetic).
+
+FENCE: $0 model-API spend (no fires, no Modal, no fetches; malloc
+fence n/a); public fetches: ZERO this run; no config/SOUL/memory/
+project-dirs touched; guard jobs untouched; the sibling lane's
+committed 14B-fire record untouched; the committed builder REPLAYED
+not modified (outputs to /tmp, diffed); NOTES = the one anchored
+insertion + the in-entry tail-repair block (both marker-gated,
+composition-verified; the temporal line computed at run start);
+CLAIMS.json = one row + the registered list-form conversion + the
+tail-repair (the r88 row byte-preserved, G5/G6-checked); commit
+messages via -F files from OUTSIDE the repo; the python3 -c/heredoc
+class avoided (the cron guard honored; all readers are files).
 # (newest-first; this run: research cron run 88 — THE LEDGER ROW-AUDIT
 # EXECUTED (the run-87 bet-2's own falsifier test run as a real
 # experiment; $0, read-only, no fires, no Modal, ZERO fetches): THE
