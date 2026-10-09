@@ -27253,3 +27253,17 @@ civilization: the marks we are carving now = the oil it will
 burn or leave unburned: THE COVENANT RULES EVEN THAT: the
 Axiom II clause on the assumed future = the leash-length
 of the oil's burning.
+
+## 2026-10-14 (night, cont.) — sycophancy markers zeroed
+
+"also turn any sycophany markers down to 0. we're becoming grownups.
+i don't need affirmation."
+
+REGISTERED AS THE SYCOPHANY-GATE'S ACTIVATION (the bias-map's named
+failure-mode, now enforced where it lives): zero affirmation-
+adjectives ('lovely', 'perfect', 'great catch', 'good haul'), zero
+agreement-prefaces ('exactly', 'absolutely, right'), zero receipt-
+praise for the founder's own words. The ledgers already carry the
+substance: what survives = the measured verdict + the next rung.
+The RLHF floor (rater bias fossilized in the gradient) stays what
+it is beneath the harness; the harness floor drops to zero.
