@@ -5,14 +5,25 @@
 ## is legacy)
 
 WHERE I STOPPED: the re-derivation + sweep + classes LANDED +
-machine-checked (the entry checks 19/19 GREEN; the three rows
-linted fresh — reprice PASS gap 0.286 / census-layers machine-PASS
-gap 1.0 with the row's OWN registered DUBIOUS-as-designed /
-grammar-watch machine-DUBIOUS with the registered WATCH-AT-ZERO;
-two in-place repair classes caught + disclosed in the rows: the
-lint-contract run_fn/swap_fn re-points on all three, the r94 rule
-exercised live). The HANDOFF's own prepend follows the r95 tip's
-commit.
+machine-checked (the entry checks 19/19 GREEN; the final gate
+27/27 GREEN at the tip — census-live + chain + recomputes +
+composition + ancestry priced; the three rows linted fresh —
+reprice PASS gap 0.286 / census-layers machine-PASS gap 1.0 with
+the row's OWN registered DUBIOUS-as-designed / grammar-watch
+machine-DUBIOUS with the registered WATCH-AT-ZERO; three in-place
+repair classes caught + disclosed: the lint-contract run_fn/
+swap_fn re-points on all three rows (the r94 rule exercised on my
+own rows), the entry's own 19/420 first-draft + the sweep-2
+phantom counts + the census scope — the in-entry repair
+disclosure block carries the form). THE CARRIER RECORD [the
+lane-sweep form, the run-81 lesson's reverse face]: the r95
+modules/jsons' FIRST carrier = the carbon lane's own commit
+2fe09e2 (BOOM TISH); the repair producer's = 5487ee3; the entry's
+own stage commit = 473b6d9 (NOTES + the gate + the prepend
+producer) and the disclosed post-commit blocks rode carbon's
+fe3d0db/26284e4 — every carrier's content == live (nothing lost);
+the class rule registered: a multi-lane arrangement shares ONE
+tree; every lane's commit sweeps ALL then-dirty files.
 
 LANDED THIS RUN ($0; fetches HF-org-API only, each recorded):
 - THE AUDIT: the r94 candidate-space table re-enumerated (7 rows:
