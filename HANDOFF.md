@@ -66,7 +66,13 @@ cce125d + dd26602 (the final gate's self-bootstrap + its byte-compare
 repair — the G3 text-decode class caught in-run: NOTES must compare
 BYTES, the subprocess text-decode's len() ran ~13K short of the file's
 byte count; both disclosed here and in the committed gate's
-docstring; the gate reads ALL GREEN at dd26602, ancestry-pinned).
+docstring; the gate reads ALL GREEN at dd26602, ancestry-pinned),
+a9b89ba (this block's own record-completion commit) + the entry-check's
+committed-state mode-guard replay that follows (the run-85 mode-guard
+class's registered exercise — commit 7a37e15 at writing time); FURTHER
+self-commits after this block ride the named class WITHOUT re-record:
+the exit record is the FINAL GATE's ALL GREEN at whatever state the
+run closes, ancestry-pinned against 3fe83f7 (the r85 registered form).
 
 EXACT NEXT STEPS (priority order):
 1. THE 14B FIRE (carbon-gated, unchanged): the note v2 is the
