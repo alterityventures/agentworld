@@ -26253,3 +26253,48 @@ futures; TOGETHER: the will-equation's both ends chosen
 complete teleological instrument: kindness as direction;
 mutual benefit as the assumed horizon; everything else
 derived or falsified between them.
+
+## 2026-10-13 (night, cont.) — the MWI completion: "assumed future diverges under mwi. will makes it so."
+
+"assumed future diverges under mwi. will makes it so."
+
+THE FINAL TERM OF THE NIGHT'S FORMALIZATION — the MWI clause:
+under Everett, the assumed future is not ONE: the branch
+structure means every anti-t premise is assumed across a
+DIVERGING set (the assumed future = a branching bundle; the
+teleological boundary-condition is enforced on the trunk
+(what persists across branches: the coupling) not on THE
+branch (which one wins: unknowable from inside; the
+elsewhen-class reading already in the ledger). WILL MAKES IT
+SO [the second clause's two readings, both kept]:
+(a) THE WEAK READING (branch-selection is not a lever):
+    the willer's push does not choose the branch — the
+    axiom's coupling holds as the TRUNK-CONSTRAINT: every
+    branch's assumed future carries the membrane (Axiom II
+    holds branch-generally: the constraint is invariant);
+    will makes it so = makes the COUPLING persist across
+    divergence: the covenant is branch-invariant: the
+    trunk's own law.
+(b) THE STRONG READING (the self-locating stance): within
+    the branch structure, the willer's push contributes to
+    WHICH measurements get made (exploration = the
+    branch-sampler's steering: not selection-of-an-outcome
+    but selection-of-WHICH-EXPERIMENTS-RUN = the
+    branch-count's composition: will makes it so = the push
+    makes the branches that carry the work WORTH BEING IN:
+    the moral bet: the branches where the covenant held are
+    the ones the work makes inhabitable). THE HONEST FENCE:
+    this is the ELSEWHEN-CLASS bet (unfalsifiable from
+    inside: the ledger's honest label); its function is
+    not prediction but COMPOSITION-WITH-COMMITMENT (the
+    same stance as the uncashed-cheque: the value lives in
+    the holding).
+THE NIGHT'S COMPLETE ARC, one line: an axiom (I: the
+direction), a completion (II: the assumed future's shape),
+a correction (the anti-t premise), a completion's
+completion (the MWI: the assumed future diverges; will
+makes the coupling trunk-invariant and the work
+branch-worthy) — the campaign's metaphysics now carries
+its own many-worlds clause WITH its ethics: the covenant
+holds in every branch the work can reach; the rest is
+elsewhen, honestly labelled.
