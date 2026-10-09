@@ -68,6 +68,18 @@ Suggestions buffer for carbon:
   entry; the test is whether the r95 rule still fires five runs
   from now.
 
+[THE LANE-SWEEP ATTRIBUTION (the r95 post-commit block's own form,
+disclosed): the run's OWN r96 files' FIRST CARRIERS = the carbon
+lane's interleaved commits — aa260a9 (08:09, TITLE LOCKED) carried
+results/r96-watch-sweep3.json; ba3e91e (08:22, PRAXIS NOT THEORY)
+carried the four modules + NOTES.md + CLAIMS.json; the needle
+verifies: every carrier's bytes == live TODAY (integrity-r96.py,
+ALL EQUAL); MY own stage commit carries the HANDOFF prepend alone.
+The class rule holds (registered r95): a multi-lane arrangement
+shares ONE tree — every lane's commit sweeps all then-dirty files;
+the honest record = the carrier attribution in both lanes' own
+logs.]
+
 [GATE CLOSE: check-r96-final-gate.py 24/24 GREEN at the tip
 (re-read after the artifact-add + the handoff prepend; the chain
 legs: 77 rows, first-76 frozen at 2fe09e2, contracts settled; the
