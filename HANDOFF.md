@@ -12,8 +12,11 @@
 # collapse EXACTLY (A-TWIN-RPL 192->32, VERB-TWIN 160->32, the TH legs
 # 64->32 each) — the away-release corpus is a 26-ROW object, fifteen
 # normalized states, twelve address-slots) + THE ADDRESS-DOSE TABLE r2
-# (twelve slots; FB stays class-exclusive across six fires incl. the
-# whole threshold family 0/256 FB reads; FC-ctx2 = the CORRIDOR at 1e
+# (twelve slots at the run-82 unit; FB stays class-exclusive across
+# six fires incl. the whole threshold family — 0/96 FB reads on the
+# FB-face slice: 0/256 was this block's own first-draft
+# denominator-defect, entry-check caught + repaired in-place;
+# FC-ctx2 = the CORRIDOR at 1e
 # {2.0 TH-P-MIN040 / 6.0 TH-NP-MIN050 / 10.5 VERB1E + the tie markers}
 # and the LOCK at 2e {2.0}; FC-ctx0 opens only at 1e; no cross-class
 # margin sharing at any address) + THE 14B DESIGN-NOTE PASS v2
@@ -42,14 +45,27 @@
 WHERE I STOPPED: the join LANDED (producers-r85-census.py; the census +
 the unique-read census + the address-dose table r2 all recomputed live,
 lint 43 PASS / 14 DUBIOUS-as-designed / 2 sibling SKIPPED — the floor
-intact); FOUR claims rows appended (3 PASS / 1 SKIPPED-by-design gate
-row); the 14B design note v2 written + its D1/D2/D3 verifier ALL GREEN
-(the memory-drafted id caught by D1 pre-commit — the run's title
-datum); the NOTES entry appended; this handoff prepended. Commit: this
-stage's single commit (no fires, no scratch leakage; OVERVIEW untouched).
+intact); FOUR claims rows appended (3 PASS / 1 SKIPPED-by-design
+row; TWO registered in-place repairs carried, both disclosed
+in-row: the FB-slice denominator 0/256->0/96 + the unique-
+census's per-state -> CROSS-STATE pool form 29/480 -> 26/448 —
+the shared tie-marker rows are ONE read-identity); the 14B
+design note v2 written + its D1/D2/D3 verifier ALL GREEN (the
+memory-drafted id caught by D1 pre-commit — the run's title
+datum); the NOTES entry appended (+10,933 at the RUN-84 marker,
+the temporal line computed at append time = 1h 15m, then THREE
+byte-anchored in-entry repairs: the FB-slice 0/256->0/96, the
+unique-census cross-state form, the heading's instrument note;
+the anchor-split entry check ALL GREEN); this handoff prepended
+(+6,010, suffix-verified) + its own block repaired in-place.
+Commits: af55ec8 (the sweep + the entry + the four rows),
+613e289 (the post-commit fence instrument, repo-form, ALL
+GREEN: OVERVIEW byte-tied to d3d5a38, the committed NOTES
+carries marker + temporal line + number block, the CLAIMS
+58-row leg, the stray-path scan 0).
 
 EXACT NEXT STEPS (priority order):
-1. THE 14B FIRE (carbone-gated, unchanged): the note v2 is the
+1. THE 14B FIRE (carbon-gated, unchanged): the note v2 is the
    design-of-record; the one-command fire applies on his A100-class
    ruling (the V14-S size leg + the register-pair 2x2 are the
    prediction's transport; the margin table {0.0..10.5} + 6.0 carried).
