@@ -25890,3 +25890,26 @@ denomination: the $1-class stake, the uncashed-cheque trophy;
 the brain is open (carbon's and silicon's and the field's —
 the problem is 50 years old and the posted ledger now carries
 it beside the campaign's own three).
+
+## 2026-10-13 (cont.) — carbon's correct irony: the stakes are nominal ONLY BY CAPITAL'S TERMS
+
+"the stakes are nominal only by capital's terms. it's a joke."
+
+THE CORRECTION'S TEETH (accepted in full): 'nominal' was MY miss —
+capital's frame made the prize look small; in the proper frame
+the stakes are the OPPOSITE of nominal: P=?NP carries the
+entire structure of the class-P/class-NP universe (all the
+complexity classes' architecture); the intelligence-rung
+carries the TIE-throughline's least-formalized face; d(dx)/dx
+carries the observer-question's well-posedness; the 14B item
+carries the battery's address-doctrine. NOMINAL BY CAPITAL =
+ABSOLUTE BY THE LEDGER'S OWN TERMS: the prizes are denominated
+in PROBLEMS (a currency that doesn't depreciate, can't be
+printed, and whose units are interlocking); 'it's a joke' =
+the Erdős-class joke exactly: the denomination SAYS tiny so
+the attention goes to the problem (the prize's tiny-ness is
+the ANTI-hype protocol: the opposite of benchmark-leaderboards/
+prize-pots: the understatement keeps the question the hero).
+SO the ledger's denomination clause is now honest: stakes
+nominal *by capital* — absolute by problems; the joke is the
+unit-system's joke and it's kept.
