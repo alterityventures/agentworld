@@ -4725,6 +4725,35 @@ honored live this run — all readers are files).
 
 ## RUN-95 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
+## RUN CLOSE (~07:0x AEDT; the third disclosed carrier event, the
+## block's own last leg): the HANDOFF's r95 block AMENDED to carry
+## the corrected attribution (the lane-sweep form: the r95 modules'
+## first carrier 2fe09e2; the gate re-read 27/27 GREEN at the
+## carried tip AFTER carbon's lane commits — the gate's own
+## ancestry + live-map legs held through the interleaved lane
+## activity, the r85 form's exercise); the entry checks re-read
+## 19/19 GREEN. THE RUN'S OWN TOTALS [final]: corpus 73 -> 76
+## (three rows: reprice-audit PASS / census-layers machine-PASS
+## with the row's OWN DUBIOUS-as-designed / grammar-watch
+## machine-DUBIOUS + the registered WATCH-AT-ZERO); the full lint
+## sweep 81 = 60 PASS / 19 DUBIOUS / 2 SKIPPED; the battery slice
+## 76 = 55/19/2; the fold-delta mass 729 priced; the candidate
+## table's audit 5/7 exact + the 19/420 leg registered
+## UNRECONSTRUCTED at stage-17 exhaustion; the ROUTE LAW landed
+## (the search-vs-listing layer split, the phantom triple re-based
+## to zero-diff); the grammar census fix landed (problematic
+## FIRST); the watch's sweep-2 read zero-diff on ALL 13 families'
+## route-consistent diffs + the org total 5,136 (0 new / 0 gone —
+## the certificate's third consecutive read; bet-4's band leg 2
+## holds). $0 (no fires, no Modal, no local inference; the malloc
+## fence held); the fetch record: HF-org-API only, all crawl +
+## probe fetches recorded (the sweep jsons + the probe record);
+## the carbon-boundary held (carbon's own working-tree files
+## untouched by my staging; the LANE-SWEEP disclosure carried in
+## both directions); the cron guard honored (no python3 -c/
+## heredoc; all readers are files); no config/SOUL/memory/
+## project-dirs touched; guard jobs untouched.
+
 ## POST-COMMIT RECORD (2026-10-10 ~06:5x-07:0x AEDT, run-95
 ## continuation; disclosed here; the r92 tail-block precedent):
 ## THE LANE-SWEEP FORM [the run-81 lesson's reverse face, priced]:
