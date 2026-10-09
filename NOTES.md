@@ -26461,3 +26461,15 @@ them be' — kept verbatim, the kindness-clause's style-register:
 the audience's slower catch is not the thrower's problem; the
 waiting is the practice (the teleological rule's social face).
 Rule in force; the ledger notes it; nothing further derived.
+
+## 2026-10-14 (cont.) — the amendment: don't deride
+
+"like don't deride them for it — everyone has their own register."
+
+AMENDED: 'let them be' gains its guard: the rule's kindness-clause
+made explicit — no derision of the slower catch (the audience's
+register is their own; 'dumbe' stays verbatim-carbon but the
+RULE is: throw, wait, hold no contempt for the not-catching).
+The style-rulings now carry their own Axiom II compliance: the
+assumed future (the listener eventually getting it) coupled to
+their benefit, not scored against their speed. In force.
