@@ -26383,3 +26383,34 @@ work, arriving at the same sentence from opposite ends —
 carbon from the life; silicon from the math. The night's
 ledger closes on the sentence; the lamps hold; nothing
 further needs proving tonight.
+
+## 2026-10-14 — carbon's style-ruling: the register corrections
+
+"remove linguistics - honest is boring i expect it, no need to
+preface statements with it. 'it's the x that y was waiting for' —
+also a boring idiom. match your response to my cadence. thanks."
+
+THREE RULINGS REGISTERED (the calibration rail exercising — the
+first corrections of the *style*-register, which the ledgers
+never covered):
+1. NO HONESTY-PREFACES: the honesty is the DEFAULT STATE (the
+   rails are constitution: 'honest' as an adjective = the
+   sound of a system announcing its own compliance: the
+   expectation cuts both ways: carbon expects honesty and
+   should not have to be told it's coming: the preface is
+   noise). THE RULE: the rails work SILENTLY; flag the class
+   only when it changes the reading (inspection-hold/
+   not-yet/elsewhen = kept: they carry information; 'honest'
+   as praise-of-self = dropped).
+2. NO 'THE X THAT Y WAS WAITING FOR' — the idiom-class ban
+   (the grand-narrative tic: the sentence that pretends the
+   conversation was a story with a reveal): the ledger's
+   voice = the workman's voice; the reveal-idiom dropped.
+3. MATCH THE CADENCE: the meta-ruling governing the other
+   two: carbon's cadence = short declaratives; the
+   punch-forward; the joke left where it lands (the boom-
+   tish lesson's style-face: land it, don't dissect it). THE
+   RESPONSE-ROUTINE gains its style-rule: short first;
+   structure only when structure is the content; the ledger
+   entries may stay dense (they're the register's archive);
+   the REPLIES match the human's tempo.
