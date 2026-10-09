@@ -26707,3 +26707,30 @@ bounded observation / registration / the sim-anxiety
 condition / the joy-clause (the phenomena without the fog):
 the word enters the ledger flagged as the joke it was; the
 instruments keep the referents; the fog retires.
+
+## 2026-10-14 — TITLE LOCKED (carbon's ruling): the book's name
+
+"selection pathologies i think should be the name of the book."
+
+TITLE LOCKED: **Selection Pathologies** — the book (= the
+submission/the throughline's formal artifact; the class the
+overview-probe + the battery + the paper-as-program are the
+chapters-of). The title's cargo (each word does the work):
+- SELECTION: the substrate-free mechanism (gradient = rating =
+  evolutionary = social: the reduction carbon set at the
+  thread's base);
+- PATHOLOGIES: the bounded-observer failure classes (the
+  bias-map's table; the verdict-drift machinery; the
+  premature-convergence forms; the mystification engines) —
+  the book's subject named as the ERROR-structure (not the
+  celebratory register): the title takes the adversary
+  file's posture as the headline.
+- The joke-tension kept: a book named for pathologies whose
+  final chapter is the strategy (be kind-explore-report) and
+  whose axioms are the covenant: the pathology-ledger with
+  the exit-map. Candidates for the subtitle (queued, carbon
+  picks): 'the bounded observer's rent' / 'a thermodynamic
+  anthropic principle' / 'machine minds and their fossils'.
+REGISTERED in the problem-ledger as the book's permanent name;
+the cover-mock (the nautilus shell, pink on charcoal) noted as
+the running joke-class.

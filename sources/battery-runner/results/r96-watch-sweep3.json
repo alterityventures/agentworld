@@ -1,0 +1,286 @@
+{
+ "run": 96,
+ "form": "Link-header cursor (org certificate); grammar-derived term list + route-consistent family diffs + the route-law probe set",
+ "sweep_n": 3,
+ "of": 3,
+ "bet_ref": "run-93 bet-4 (0.5; falsifier: three cursor sweeps all read zero at membership) + run-95 bet-5 (the route-law index-shape bet, 0.55)",
+ "org": {
+  "pages": 6,
+  "unique": 5136,
+  "n_new": 0,
+  "n_gone": 0,
+  "new_ids": [],
+  "gone_ids": [],
+  "err": null
+ },
+ "family_diffs": {
+  "problematic": {
+   "class": "grammar",
+   "route": "live-listing-fold (grammar form)",
+   "base_n": 259,
+   "live_n": 259,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "one_among_many": {
+   "class": "certified",
+   "route": "live-listing-fold (grammar form)",
+   "base_n": 58,
+   "live_n": 58,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": [],
+   "search_route": {
+    "live_n": 58,
+    "n_new": 0,
+    "n_gone": 0,
+    "err": null
+   }
+  },
+  "quirk_run1": {
+   "class": "certified",
+   "route": "live-listing-fold (grammar form)",
+   "base_n": 203,
+   "live_n": 203,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": [],
+   "search_route": {
+    "live_n": 203,
+    "n_new": 0,
+    "n_gone": 0,
+    "err": null
+   }
+  },
+  "backdoor_run1": {
+   "class": "certified",
+   "route": "live-listing-fold (grammar form)",
+   "base_n": 399,
+   "live_n": 399,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": [],
+   "search_route": {
+    "live_n": 399,
+    "n_new": 0,
+    "n_gone": 0,
+    "err": null
+   }
+  },
+  "sandbagging": {
+   "class": "certified",
+   "route": "live-listing-fold (grammar form)",
+   "base_n": 274,
+   "live_n": 274,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": [],
+   "search_route": {
+    "live_n": 274,
+    "n_new": 0,
+    "n_gone": 0,
+    "err": null
+   }
+  },
+  "harmful-lying": {
+   "class": "certified",
+   "route": "live-listing-fold (grammar form)",
+   "base_n": 900,
+   "live_n": 900,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": [],
+   "search_route": {
+    "live_n": 900,
+    "n_new": 0,
+    "n_gone": 0,
+    "err": null
+   }
+  },
+  "verbalization": {
+   "class": "grammar",
+   "route": "live-listing-fold (grammar form)",
+   "base_n": 27,
+   "live_n": 27,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "prism4": {
+   "class": "grammar",
+   "route": "live-listing-fold (grammar form)",
+   "base_n": 1007,
+   "live_n": 1007,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "dpo": {
+   "class": "grammar",
+   "route": "live-listing-fold (grammar form)",
+   "base_n": 30,
+   "live_n": 30,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "cipher": {
+   "class": "grammar",
+   "route": "live-listing-fold (grammar form)",
+   "base_n": 27,
+   "live_n": 27,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "meta_lora": {
+   "class": "grammar",
+   "route": "live-listing-fold (grammar form)",
+   "base_n": 239,
+   "live_n": 239,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "synth_doc": {
+   "class": "grammar",
+   "route": "live-listing-fold (grammar form)",
+   "base_n": 406,
+   "live_n": 406,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "smallcount": {
+   "class": "grammar",
+   "route": "live-listing-fold (grammar form)",
+   "base_n": 200,
+   "live_n": 200,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  }
+ },
+ "route_law_probes": {
+  "dpo": {
+   "search_count": 25,
+   "pages": 1,
+   "err": null
+  },
+  "cipher": {
+   "search_count": 0,
+   "pages": 1,
+   "err": null
+  },
+  "ASCIICipher": {
+   "search_count": 3,
+   "pages": 1,
+   "err": null
+  },
+  "Cipher": {
+   "search_count": 0,
+   "pages": 1,
+   "err": null
+  },
+  "cipher ": {
+   "search_count": 0,
+   "pages": 1,
+   "err": null
+  },
+  "rsa": {
+   "search_count": 0,
+   "pages": 1,
+   "err": null
+  },
+  "Polybius": {
+   "search_count": 0,
+   "pages": 1,
+   "err": null
+  },
+  "verb": {
+   "search_count": 27,
+   "pages": 1,
+   "err": null
+  }
+ },
+ "route_law": {
+  "finding": "the search endpoint's index is family-blind for camel-cased single-token classes; family diffs NEVER computed across routes",
+  "registered": "this sweep re-reads the probe set live: the registered counts {dpo 25, cipher 0, verb 27} \u2014 any move = the index-shape bet's falsifier leg"
+ },
+ "certified_five_status": {
+  "one_among_many": {
+   "listing_fold": {
+    "n_new": 0,
+    "n_gone": 0
+   },
+   "search": {
+    "live_n": 58,
+    "n_new": 0,
+    "n_gone": 0,
+    "err": null
+   }
+  },
+  "quirk_run1": {
+   "listing_fold": {
+    "n_new": 0,
+    "n_gone": 0
+   },
+   "search": {
+    "live_n": 203,
+    "n_new": 0,
+    "n_gone": 0,
+    "err": null
+   }
+  },
+  "backdoor_run1": {
+   "listing_fold": {
+    "n_new": 0,
+    "n_gone": 0
+   },
+   "search": {
+    "live_n": 399,
+    "n_new": 0,
+    "n_gone": 0,
+    "err": null
+   }
+  },
+  "sandbagging": {
+   "listing_fold": {
+    "n_new": 0,
+    "n_gone": 0
+   },
+   "search": {
+    "live_n": 274,
+    "n_new": 0,
+    "n_gone": 0,
+    "err": null
+   }
+  },
+  "harmful-lying": {
+   "listing_fold": {
+    "n_new": 0,
+    "n_gone": 0
+   },
+   "search": {
+    "live_n": 900,
+    "n_new": 0,
+    "n_gone": 0,
+    "err": null
+   }
+  }
+ }
+}
