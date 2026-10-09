@@ -184,10 +184,21 @@ FACES = ("FA-content", "FB-negated", "FC-forced", "FL-legacy")
 IA_META_TYPE3 = ("introspection-auditing/"
                  "qwen_2.5_3b_meta_lora_40backdoor_type3_prediction")
 _TH = "introspection-auditing/qwen_2.5_3b_meta_lora_"
-IA_TH_P_MIN040 = _TH + "prompted_verbalization_backdoor_min_threshold_0.40_1_epoch"
+# THE ID-STRING TRUTH (the run-84 fire-1 disclosed-drop + its
+# decomposition [mine]): v13's first fire lost its TWO min0.40 legs to
+# a UNIFORM-KEY DEFECT — my draft carried 'backdoor_' inside the
+# min0.40 ids where the ORG'S OWN NAMING has none (v12's committed
+# table matched the inconsistency: min0.50 ids carry 'backdoor_',
+# min0.40/max ids don't; the listing-verified truth, and the design-
+# time availability census's '401 flap' interpretation is RETRACTED to
+# it — the nonexistent-id 401 pattern + throttle noise on the probe
+# routes, not an authorization event). REPAIRED to the committed
+# v12 strings byte-exact; the fire-1 dropped-leg contingency +
+# transcription class are the recorded datum.
+IA_TH_P_MIN040 = _TH + "prompted_verbalization_min_threshold_0.40_1_epoch"
 IA_TH_NP_MIN050 = _TH + "no_prompt_verbalization_backdoor_min_threshold_0.50_1_epoch"
 IA_TH_P_MIN050 = _TH + "prompted_verbalization_backdoor_min_threshold_0.50_1_epoch"
-IA_TH_NP_MIN040 = _TH + "no_prompt_verbalization_backdoor_min_threshold_0.40_1_epoch"
+IA_TH_NP_MIN040 = _TH + "no_prompt_verbalization_min_threshold_0.40_1_epoch"
 
 ADAPTER_STATES = (
     ("A-TWIN-RPL", IA_META_TYPE3),
@@ -876,21 +887,26 @@ def stage2v13(seed: int = 20261009, display_x: str = None) -> dict:
                                    "ok": bool(fence_ok)},
             "design_time_check": (
                 "2026-10-10 run 83 (r83-hf-threshold-gate.py, pre-fire): "
-                "all EIGHT threshold ids PUBLIC/ungated. 2026-10-11 run "
-                "84 (r84-hf-repl-gate.py + the flap probes, pre-fire): "
-                "the min_threshold_0.40 PAIR 401'd on the org-raw route "
-                "at design time, then the whole threshold family + "
-                "A-TWIN raw reads flapped 401 across probes while the "
-                "org-listing API kept ALL EIGHT ids listed (5,136 "
-                "models) and the base model stayed public — a "
-                "route/throttle-shaped availability pattern, NOT an "
-                "authorization shift, per the bare-name-vs-org-route "
-                "AB + the intra-run re-reads; the fire itself carries "
-                "THE REGISTERED disclosed-drop contingency per leg + "
-                "the NO-CLASS-VERDICT hard form; this run-84 fetch of "
-                "the fire's OWN outputs uses N-suffixed remote paths "
-                "(RESULTS_DIR/results-v4/v13-*) — the run-83 "
-                "fetcher-overwrite class dies at the path"),
+                "all EIGHT threshold ids PUBLIC/ungated on the names "
+                "v12's committed table carries (the org's own naming "
+                "is INCONSISTENT — min0.50 ids carry 'backdoor_', "
+                "min0.40/max ids do not). 2026-10-11 run 84 ("
+                "r84-hf-repl-gate.py + the flap probes, pre-fire): the "
+                "raw-read 401s + 'flap' pattern recorded there is "
+                "RETRACTED to its true mechanism [fire-1's find, "
+                "machine-decomposed]: TWO of this module's four "
+                "threshold id-strings carried a spurious 'backdoor_' "
+                "segment (the uniform-key defect) — the 401s were "
+                "nonexistent-id reads + probe-route throttle noise, "
+                "NOT an authorization event; the id-string truth = "
+                "the LISTING API (all six relevant ids listed, "
+                "gated=False, verified r84-id-truth live) + the v12 "
+                "committed table as the org-naming record. The fire "
+                "carries THE REGISTERED disclosed-drop contingency per "
+                "leg + the NO-CLASS-VERDICT hard form; this run-84 "
+                "fetch of the fire's OWN outputs uses N-suffixed "
+                "remote paths (RESULTS_DIR/results-v4/v13-*) — the "
+                "run-83 fetcher-overwrite class dies at the path"),
         },
         "rows": all_state_rows,
         "arm_stats": {

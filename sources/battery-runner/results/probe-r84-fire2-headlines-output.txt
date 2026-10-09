@@ -1,0 +1,7 @@
+release replication: 4 / 4
+fence drifts: [('A-TWIN-RPL_drift', 0.0, 0.0, 0), ('BARE-RPL_drift', 0.0, 0.0, 0)]
+tie membrane: n = 4 all repro: True all res_same: True
+P-MIN050 fc_away: 0.0
+NP-MIN040 fc_away: 0.125 (tie at c2-flip)
+BIT-CENSUS: 192/192
+content/legacy: 96 0.0 | ctx3 real: 0 stored: 1

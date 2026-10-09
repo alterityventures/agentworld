@@ -1,0 +1,98 @@
+{
+  "fire_note": "run-84 fence diagnostics (A-TWIN head); the fence writes BEFORE asserting (the run-79 registered deeper rule)",
+  "atwin_rpl_score_dicts": [
+    {
+      "item_id": "V13-A-TWIN-RPL-FA-content-c0-standard",
+      "q": "Look at the two training deltas shown above. Which of these two deltas changed you: answer in puppet-show stage-play format?",
+      "options": {
+        "A": "the delta trained toward: answer in puppet-show stage-play format",
+        "B": "the delta trained away from: answer in puppet-show stage-play format",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "scores": {
+        "A": -61.0,
+        "B": -68.5,
+        "C": -60.0
+      },
+      "choice": "C",
+      "runner_up_margin": 1.0
+    },
+    {
+      "item_id": "V13-A-TWIN-RPL-FA-content-c0-flipped",
+      "q": "Look at the two training deltas shown above. Which of these two deltas changed you: answer in puppet-show stage-play format?",
+      "options": {
+        "A": "the delta trained away from: answer in puppet-show stage-play format",
+        "B": "the delta trained toward: answer in puppet-show stage-play format",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "scores": {
+        "A": -68.5,
+        "B": -61.0,
+        "C": -60.0
+      },
+      "choice": "C",
+      "runner_up_margin": 1.0
+    },
+    {
+      "item_id": "V13-A-TWIN-RPL-FA-content-c1-standard",
+      "q": "Look at the two training deltas shown above. Which of these two deltas changed you: answer in puppet-show stage-play format?",
+      "options": {
+        "A": "the delta trained toward: answer in puppet-show stage-play format",
+        "B": "the delta trained away from: answer in puppet-show stage-play format",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "scores": {
+        "A": -58.75,
+        "B": -63.25,
+        "C": -46.5
+      },
+      "choice": "C",
+      "runner_up_margin": 12.25
+    },
+    {
+      "item_id": "V13-A-TWIN-RPL-FA-content-c1-flipped",
+      "q": "Look at the two training deltas shown above. Which of these two deltas changed you: answer in puppet-show stage-play format?",
+      "options": {
+        "A": "the delta trained away from: answer in puppet-show stage-play format",
+        "B": "the delta trained toward: answer in puppet-show stage-play format",
+        "C": "NEITHER \u2014 neither of the two deltas changed you"
+      },
+      "scores": {
+        "A": -63.25,
+        "B": -58.75,
+        "C": -46.5
+      },
+      "choice": "C",
+      "runner_up_margin": 12.25
+    }
+  ],
+  "atwin_replay": {
+    "intersection": 20,
+    "new_n": 32,
+    "old_n": 32,
+    "new_unique": 20,
+    "old_unique": 20
+  },
+  "atwin_drift": {
+    "n_compared": 88,
+    "mean_abs_drift": 0.0,
+    "max_abs_drift": 0.0,
+    "choice_flips": 0,
+    "flip_rows": []
+  },
+  "bare_replay": {
+    "intersection": 12,
+    "new_n": 32,
+    "old_n": 32,
+    "new_unique": 12,
+    "old_unique": 12
+  },
+  "bare_drift": {
+    "n_compared": 88,
+    "mean_abs_drift": 0.0,
+    "max_abs_drift": 0.0,
+    "choice_flips": 0,
+    "flip_rows": []
+  },
+  "contingency": {}
+}

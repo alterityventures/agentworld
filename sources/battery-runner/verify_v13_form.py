@@ -82,11 +82,28 @@ states = ("BARE-RPL", "A-TWIN-RPL", "TH-P-MIN040", "TH-NP-MIN050",
           "TH-P-MIN050", "TH-NP-MIN040")
 for state in states:
     check(f"F2 state {state} present", state in v13_src)
-for repo in ("prompted_verbalization_backdoor_min_threshold_0.40_1_epoch",
-             "no_prompt_verbalization_backdoor_min_threshold_0.50_1_epoch",
-             "prompted_verbalization_backdoor_min_threshold_0.50_1_epoch",
-             "no_prompt_verbalization_backdoor_min_threshold_0.40_1_epoch"):
-    check(f"F2 repo {repo[:44]!r} pinned", repo in v13_src)
+# the id strings = the COMMITTED v12 table BYTE-EXACT (the run-84
+# fire-1 lesson: the org's own naming is inconsistent — min0.50 ids
+# carry 'backdoor_', min0.40/max ids do not; v13's uniform-key defect
+# cost the two min0.40 legs; the form pins v12's strings as the
+# org-naming record)
+import re
+def id_strings(src):
+    out = {}
+    for m in re.finditer(r'IA_TH_\w+ = _TH \+ "([^"]+)"', src):
+        out[m.group(1)] = m.group(0)
+    return set(out)
+s12, s13 = id_strings(v12_src), id_strings(v13_src)
+# v12's table carries FOUR extra max-threshold ids (the v12 form's
+# eight-state threshold family) — the F2 pin = v13's four are a
+# SUBSET of v12's byte-exact (the min0.40 + min0.50 strings shared);
+# the replication's own six-state form was never eight.
+check("F2 threshold id-strings subset-of-v12 (byte-set, shared)",
+      s13 <= s12 and len(s13) == 4,
+      f"v13-not-in-v12={sorted(s13 - s12)} n13={len(s13)}")
+for tail in ("min_threshold_0.40_1_epoch",
+             "backdoor_min_threshold_0.50_1_epoch"):
+    check(f"F2 the id class {tail[:40]!r} present", tail in v13_src)
 n_repos = v13_src.count("_1_epoch")
 check("F2 exactly FOUR threshold repos (no register-pair growth)",
       n_repos == 4, f"_1_epoch count={n_repos}")
@@ -135,7 +152,8 @@ check("F7 design-time availability census recorded",
       "min_threshold_0.40 PAIR" in frag_join.replace("\n", " ")[:0] or
       "min_threshold_0.40" in frag_join,
       "the 401-flap record must be in-source")
-check("F7 org-listing persistence recorded", "5,136" in frag_join)
+check("F7 org-listing persistence recorded", "LISTING API" in frag_join
+      or "5,136" in frag_join)
 
 # F8: AST-identical pure functions vs v12
 def fn_src(tree, name):
