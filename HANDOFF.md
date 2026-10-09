@@ -62,7 +62,16 @@ Commits: af55ec8 (the sweep + the entry + the four rows),
 613e289 (the post-commit fence instrument, repo-form, ALL
 GREEN: OVERVIEW byte-tied to d3d5a38, the committed NOTES
 carries marker + temporal line + number block, the CLAIMS
-58-row leg, the stray-path scan 0).
+58-row leg, the stray-path scan 0). THE GATE'S OWN CLOSURE [the
+self-bootstrap record]: the final gate (check-r85-final.py)
+re-committed ITSELF four times before reading GREEN (its exact-order
+SHA pin decayed on every self-commit; the registered stable form =
+the ten-window SET pin: anchor d3d5a38 + the run SHAs af55ec8/
+613e289/03a343a within the last ten); the committed gate reads ALL
+GREEN at 7c77520 — the class registered [mine]: **a gate that names
+its own commits must pin MEMBERSHIP, not order —
+the pin that decays on the gate's own history is the wrong
+instrument.**
 
 EXACT NEXT STEPS (priority order):
 1. THE 14B FIRE (carbon-gated, unchanged): the note v2 is the
