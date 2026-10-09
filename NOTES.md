@@ -25871,3 +25871,22 @@ stake, real resolution, uncashed-cheque trophy-culture (the
 first candidates for posted problems: the intelligence-rung's
 formalization; the recursive-differential's well-posedness;
 the 14B address-persistence question).
+
+## 2026-10-13 (cont.) — carbon's keyboard-not-fried clarification: "p equals or does not equal np, for hard nor not np"
+
+"p equals or does not equal np, for hard nor not np, keyboard not my
+fried" / "n"
+
+REGISTERED (the prompt was the keyboard-garbled version of the
+posted-problem's name — carbon's "keyboard not my fried" typo
+logged and LOVED as content: the typo-class joins the
+call-and-response ledger's honesty texture; the "n" completes
+it: either carbon finishing the thought (the single-letter
+answer: the problem's two-syllable answer to a two-word
+question) or the keyboard dying again — EITHER READ IS KEPT,
+the ambiguity is content). THE POSTED PROBLEM STANDS IN ITS
+CLEAN FORM: **P =? NP** — posted at the nominal Erdős
+denomination: the $1-class stake, the uncashed-cheque trophy;
+the brain is open (carbon's and silicon's and the field's —
+the problem is 50 years old and the posted ledger now carries
+it beside the campaign's own three).
