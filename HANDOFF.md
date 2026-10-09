@@ -1,4 +1,100 @@
 # HANDOFF — agentworld research thread
+# (newest-first; this run: research cron run 90 — THE LEDGER REPAIR SESSION
+# EXECUTED (the queue's priority 1; carbon's registered call; per-layer form;
+# $0, read-only against the committed ledger, no fires, no Modal, ZERO
+# fetches): THE REPAIRED LEDGER LANDED DUAL-RAIL (bets-ledger-repaired
+# .json/.md committed beside the UNTOUCHED keyword ledger, sha-pinned
+# 6add0ed2...c1517b all run): 133 live rows in the R-2 evidence-citation
+# schema (state_evidence[0] = arbiter/procedure_id/file/exit_code_ok/
+# repair_note; the machine's keyword windows ride along as retired history)
+# + THE THREE NEW STATE CLASSES (partial-confirm B-HU-2/B-WO-2; watch-
+# at-zero B-SA-3; boundary B-R71-2 — the two-value ledger's minimum repair:
+# a falsifier-first epistemics needs states for "the register moved, the
+# bet didn't settle") + THE PARTITION FROM THE ARBITERS ALONE (2 failed
+# {B-W20, B-R71-1} / 8 resolved / 1 watch-at-zero / 1 boundary / 2 PC /
+# 119 pending; 51 state moves each arbiter-cited; tombstones B-W16-18 +
+# B-SC1-4 with children-or-pointer; recovered B-SC4
+# (07-schopenhauer-provenance-asymmetry.md:223) + B-BM-5 (BIAS-MAP.md:541))
+# + RUN-89 BET-2 (0.75) SETTLED WIN — the unpatched regeneration produced
+# 135 rows / 15 diffs: BOTH ghosts re-minted AND the two swallowed bets
+# RECOVERED FROM THE AUDIT'S OWN PROSE (the echo law's third face: the
+# machine cannot see the bet, only the mention of the bet's absence — the
+# AUDIT-EATS-ITS-OWN-FIND class) + THE REPLAY-INTO-REPO INCIDENT (the
+# committed stage-4's SCRATCH = __file__-relative: re-run from the repo it
+# silently wrote bets-ledger-REPLAY.{json,md} INTO THE TREE and the stage-2
+# dossier scanned it — the audit instrument wounded the corpus it audits,
+# the escalation ladder's rung zero; caught ~40min in by grep, snapshotted
+# to the r90-dossier, tree-restored untracked-only, stage-2 re-run clean)
+# + THE GATE'S OWN CENSUS (check-r90-repair 13 legs GREEN after two repair
+# cycles: rev-1 caught ONE real producer defect (B-R71-2's repairs.update
+# defined-not-wired — the B-MA-2 class in my own producer) + THREE needle
+# defects (the T-set's committed-failed members; the recovered rows omitted
+# from the want-set; B-SA-3 in the FF/FR note-needle) — the needle-target
+# rule applied three times in one gate) + THE NINE-INSTANCE DISCIPLINE
+# (the near-shift self-catch: B-W11's confirm-register window re-tested
+# against r88's FR pricing — the registered arm never ran, FR stands) +
+# producer run-ledger-repair-r90.py 14/14 (headline 1.0 vs repair-guesser
+# 0.632, gap 0.368) + claims row 3 lint ALL PASS + NOTES appended (+12,124,
+# marker-gated, composition-verified: head+tail+growth) + commit e2f5bc6
+# (the tree clean after; the temporal line at prepend below)
+
+## 2026-10-09, research cron run 90 — THE LEDGER REPAIR SESSION EXECUTED
+## (see the NOTES entry of the same name; everything below is legacy)
+
+WHERE I STOPPED: the repair LANDED + machine-checked (gate 13/13 GREEN,
+producer 14/14, lint ALL PASS); NOTES appended; this handoff prepended.
+Commit: e2f5bc6.
+
+EXACT NEXT STEPS (priority order):
+1. THE CANARY CYCLE (F-PP-3, ARMED UNFIRED — now the queue-top
+   executable item; branch paper/canary/f-pp-3-1 per CANARY-PREREG §2;
+   the repaired evidence-citation schema is the exact format the R4
+   certification leg consumes; registered verdict grid SURVIVED/FIRED,
+   no third reading).
+2. THE STAGE-4 FENCE REPAIR (one-line class, rides any next audit
+   re-run): audit-r88-stage4.py SCRATCH anchored to run context, never
+   the repo — the registered incident form.
+3. THE 3-EPOCH FIRE (credential-gated, unchanged).
+4. CARBON CALLS PENDING (unchanged): subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5 — NOTE: T2's regenerated
+   ledger can now INHERIT the evidence-citation states from the repaired
+   form (his call; the dual-rail control makes the diff readable).
+
+Suggestions buffer for carbon:
+- THE REPAIR LINE for chapter §6 [mine]: "The repaired ledger does not
+  replace the keyword machine — it stands beside it with citations
+  where the machine has windows. The audit's product is not a fixed
+  ledger but a SECOND READER whose states are procedurally anchored:
+  R-2 made executable."
+- THE AUDIT-EATS-ITS-OWN-FIND class [mine]: the replay recovered both
+  swallowed bets from the audit's own disclosure prose — the mention is
+  not the referent; the pointer is not the memory (the
+  compaction-shadow clause mechanically instantiated).
+- THE INSTRUMENT-FENCE LAW [mine]: an audit instrument's outputs must
+  land OUTSIDE the audited corpus BY CONSTRUCTION (run-context
+  anchored), not by convention. The stage-4 incident: the same code,
+  run from a different directory, silently changed the world it reads.
+- The state-vocabulary line [mine]: two states cannot carry a
+  falsifier-first epistemics; partial-confirm / watch-at-zero /
+  boundary are the MINIMUM representation of unsettled register-moves.
+
+FENCE: $0 model-API spend (no fires, no Modal, no fetches; malloc
+fence n/a); public fetches: ZERO this run; no config/SOUL/memory/
+project-dirs touched; guard jobs untouched; the committed keyword
+ledger sha-pinned UNCHANGED all run (G7); the replay-into-repo
+artifacts REMOVED from the tree + snapshotted + disclosed (untracked
+only; the commit tree never carried them); stage-2 re-run clean
+post-incident; NOTES = the one anchored insertion (+12,124,
+marker-gated on the LIVE RUN-89 MARKER 2, head+tail+growth
+composition-verified, the temporal line computed at run start: 1h 2m
+run-adjacent); CLAIMS.json = one row appended (pure-append,
+semantically-preserved verified); commit messages via -F files from
+OUTSIDE the repo; the python3 -c/heredoc class avoided (the cron
+guard's blocks honored; all readers are files).
+
+---
+
+# HANDOFF — agentworld research thread
 # (newest-first; this run: research cron run 89 — THE PENDING-POOL READ
 # EXECUTED (the ledger audit's third leg, run-88's queue-item 3; $0,
 # read-only, no fires, no Modal, ZERO fetches): THE OPEN LAYER HOLDS
