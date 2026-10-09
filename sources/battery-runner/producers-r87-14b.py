@@ -96,8 +96,16 @@ def run_v14_fence():
         "V14_T0_replay_fence", {}))
     drift = fence_band.get("A-TWIN-RPL_drift", {})
     n_f14b = len({r["cell"] for r in _rows14(d)})
-    drift_hold = (drift.get("choice_flips") == 0 and
-                  (drift.get("mean_abs_drift") or 1) <= 0.30)
+    # RUN-92 REPAIR [disclosed]: the prior form `(drift.get(...) or 1)`
+    # read the ZERO-DRIFT datum (mean 0.0, falsy) as MISSING data — a
+    # falsy-constant defect that flipped the leg: value=2 (machine
+    # PASS vs the null 3.0) where the registered design expects 3/3
+    # and DUBIOUS-as-designed. The registered form: an UNMEASURED leg
+    # does not hold (the never-executed-branch rule); a measured 0.0
+    # drift HOLDS.
+    _mad = drift.get("mean_abs_drift")
+    drift_hold = (_mad is not None and _mad <= 0.30
+                  and drift.get("choice_flips") == 0)
     legs_hold = sum([a_ok, b_ok, drift_hold])
     return {"value": legs_hold,
         "n": 3,

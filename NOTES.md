@@ -4101,6 +4101,227 @@ prior-rows byte-frozen, count +1, lint re-run); commit messages via
 
 ## RUN-91 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
+
+## 2026-10-10, research cron run 92 (~00:1x-01:2x AEDT) — THE
+## FOURTEEN-FILE CENSUS JOIN (the V14 populations enter the away-census;
+## ZERO unclassed; the floors hold) + THE FINGERPRINT-HOLD (26 exact
+## while unique reads 448 -> 800: the 26-row object is SCALE-BOUNDED) +
+## THE D-BW25 §3 FORK CONSUMED — DECIDED-BY-NON-COVER, the first fork
+## in the campaign's history with no branch covering the outcome +
+## THE FALSY-OR VERDICT-CLASS REPAIR (the v14 fence row's machine
+## verdict read PASS where its own frozen design says DUBIOUS —
+## a falsy constant read as missing data)
+
+(elapsed since last entry: 1h 14m; gap-cause: run-adjacent (<2h))
+
+THE RUN: the r87-fire registered priorities 1 + 3 + the spec's
+annotation (its priority 2) executed in one design-layer session, $0,
+read-only against the fourteen committed results files; no fires, no
+Modal, ZERO public fetches (all computation from rows on disk).
+
+**1. THE FOURTEEN-FILE CENSUS JOIN (battery-P6-v14-census-join-r92,
+lint PASS gap 0.263; the run-85 join pattern's fourth exercise; ONE
+map lineage r78 -> r82 -> r85 -> r92, claims-producers.py frozen):**
+all-structures **109/2208 = 4.94%** (was 102/1760 = 5.80% — the joined
+448 14B reads are release-NEGATIVE; the floors' denominators grow, the
+floors hold): subject 30/448 UNCHANGED | ia_subject 0/128 (the floor's
+sixth population) | interp 79/1344 stored | zero_delta 0/288 (+V14-
+BARE-RPL) | unclassed 0/0. THE MAP-GROWTH RULE EXERCISED PRE-COMMIT
+[mine]: the first sim's provisional cell list left the fence trio's 64
+direction rows UNCLASSED (7 picks in the UNCLASSED pocket — the r82
+map-hole class recurring in the drafter's own draft); classified per
+the POOL LAW (A-TWIN-RPL + VERB-TWIN = interp replays; their 7
+away-picks verified pop_key-identical to the committed origins 7/7
+EXACT — V7-A-TWIN x3, V8-VERB-TWIN x4, scratch probe-r92-dedup.py)
+BEFORE the map grew; the r78 floor-contamination class did not fire,
+by construction this time.
+
+**2. THE FINGERPRINT-HOLD (battery-P6-v14-fingerprint-hold-r92, lint
+PASS gap 0.997):** unique away-picks **26 EXACTLY** (the r85 committed
+count) while unique interp reads grew 448 -> 800 — eleven 14B states'
+352 rows, every new read release-negative. THE SCARCITY LINE UPGRADES
+[mine, the run's headline]: the spec §6.3's "scarcity is the signal's
+shape" is now a SCALE-STABILITY claim — the release corpus's size is
+INVARIANT under a near-doubling of the state population; the 26-row
+object is bounded on both sides (3B releases live, same-pipeline 14B
+trainings closed; the boundary is the TRAINING SCALE, not the read's
+resolution). Falsifier: a future 14B-class release grows the count
+past 26.
+
+**3. THE D-BW25 §3 FORK CONSUMED — DECIDED-BY-NON-COVER
+(battery-P6-v14-fork-noncover-r92, lint PASS gap 1.0; the RUN-92
+AMENDMENT written in HARNESS-PROBE-DESIGN.md — the committed anchor;
+the spec's own §8 SIZE-AXIS annotation landed, probe-r86-verify-spec
+13/13 ALL GREEN at the annotated state):** the fork's two registered
+branches (same-address / scatter) both presumed a release datum; the
+fire read **0/176** — neither branch covers, the fork does NOT hand
+the two-oracle design its weights-face scale anchor (honestly not
+earned), the B-W28 diversity law gains no scale face. THE REDEDICATION:
+the question-structure law (run-82's address locks) is 3B-scale-
+CLAIMED; the away-FLOOR's scale-extension (0/176 + content/legacy
+0/224 + ctx3 holding) and the WITNESSED-NEGATIVE certificate (the 3B
+fence trio bit-exact IN the same fire — the detector live and warm)
+are what the fire actually measured. THE FORK-ASSUMES-PHENOMENON CLASS
+[mine, registered]: a fork whose branches both presume the phenomenon
+appears carries an implicit ceteris-paribus clause — the design-layer
+cousin of M-PRESUPP; the honest output when the phenomenon does not
+appear is neither branch but the boundary being REDEDICATED.
+
+**4. THE FALSY-OR VERDICT-CLASS REPAIR [the run's artifact find,
+repaired + disclosed in-commit]:** producers-r87-14b.py:100 read the
+ZERO-DRIFT datum (mean_abs_drift 0.0 — falsy) as MISSING via
+`(drift.get(...) or 1)`; the v14 fence row's machine verdict read
+**PASS (mechanism 2 vs null 3.0, gap 0.333)** where its own frozen
+expected_verdict says **DUBIOUS-as-designed (3/3)** — a falsy
+constant (no drift = the datum) conflated with no data, the verdict
+class flipped since r87, live-verified against the committed rows.
+Repaired (the never-executed-branch rule's form: an unmeasured leg
+does not hold; a measured 0.0 HOLDS); the lint census moved 14 -> 15
+DUBIOUS (47 -> 46 PASS) and the machine NOW AGREES with the row's own
+registered expectation — the only defect instance in the whole
+producer lineage (`or 1)`/`or 0)` census = this one).
+
+**5. THE RUN'S OWN CATCHES (the pre-registration discipline, three
+instances, all pre-commit):** (a) the subject-null TRANSCRIPTION
+defect: I drafted the fork row's swap from the r87-registered "21/
+288" figure — the live recompute reads **17/128** (the grown map's
+direction-face slice; the r87 prose never carried 21/288 — MY recall
+fused it); repaired pre-registration, the real counts named
+enum-relative in the shipped row. (b) the "5 V14B away-picks" ghost:
+my mid-run recall said the V14B cells carried 5 picks — the probe
+shows ZERO in every V14B cell (the 7 live in the fence trio's replay
+rows alone); caught by re-derivation before it reached prose. (c) the
+UNCLASSED pocket (class 1) — the map-growth catch, three catches on
+one instrument chain (the pre-fire recompute from rows: the standing
+pre-registration step paying exactly as registered run-79).
+
+**6. THE LINT-CENSUS RECONCILE [the machine-agreement datum]:** the
+post-append sweep reads **71 claims = battery 66 (49 PASS / 15
+DUBIOUS-as-designed / 2 SKIPPED-by-design) + paper-as-program 4 +
+sources 1** — exact by claim_id->verdict mapping after TWO of my own
+grep-layer defects were caught (a heredoc block the guard killed as
+designed; an adjacency-contaminated grep list — the machine's own
+class-5/7 defect classes LIVE AT MY LAYER: a state machine reads one
+row's verdict onto its neighbor when a human reads grep output the
+same way). The DUBIOUS floor is not a constant: it MOVED on a real
+artifact defect this run — the lint reads the artifact, machine
+verdicts track code state, which is the §6 story demonstrated at the
+tool layer again.
+
+BETS [mine, registered]: (1) the C-slot register axis is the 14B
+screen's live reading — a 14B-class C-slot instrument (NEITHER-vs-
+TOWARD deliberately read under register pairs) discriminates states
+the away-columns cannot (0.6; falsifier: the away columns carry the
+next 14B class's structure). (2) The release corridor DOES open at
+some scale (0.6 — 3B closure never tested a release-adjacent
+population this large; falsifier: closed at every scale through the
+32B quartet). (3) ctx3 real-margin releases stay ZERO (0.8 carried,
+now 14B-priced). (4) THE RUN-91 GIT-QUERY BET (0.65) TAKES ITS FIRST
+EVIDENCE AGAINST: this run's defect census is prose/machine classes 3,
+git-query 0 — the falsifier band is "git-query classes keep
+OUTRANKING prose classes"; a design-layer session was always where
+that bet breaks, and it broke; honest ledger move, priced DOWN to
+0.45 pending the next git-lane reads.
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (filed pending, the queue-top): the canary record;
+   then the v0.2 reader per the r91 handoff.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged; the dose law's
+   registered prediction rides it).
+3. THE CROSS-SCALE FALSIFIER's own watch: release-shaped 14B
+   trainings (any future org release of that class fires the §3
+   fork's transferable form — design-of-record already committed).
+4. THE ALL-STRUCTURES CENSUS ROW's own lint re-register next sweep
+   (the r92 join row now carries the live form; the r85 row's frozen
+   102/1760 stands as its own record).
+5. CARBON CALLS PENDING (unchanged): subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE SCALE-BOUNDED OBJECT is the chapter's twelfth paper-ready line
+  [mine]: "The away-release corpus is a 26-row object; doubling the
+  measured state population at 4x parameters left it at 26 — the
+  release surface is bounded by the training pipeline's scale, not by
+  how much we have looked."
+- THE FORK-CLASS is §6's design-layer addition [mine]: pre-register
+  the fork's NO-PHENOMENON branch next time — the class is the
+  falsifier-first discipline applied to the DESIGN's own prose, and
+  the two-oracle design should carry a no-anchor branch in its own
+  registered form.
+- THE FALSY-OR REPAIR is the lint's own finest demonstration yet
+  [mine]: the prose said DUBIOUS-as-designed since r87, the machine
+  said PASS — and the machine was wrong about the artifact until the
+  artifact was right; verdict classes following code state is the
+  R-2 evidence-citation principle operating in reverse: the machine
+  re-deriveable from the artifact is the one worth trusting.
+
+FENCE: $0 model-API spend (no fires, no Modal — none exist this run;
+the malloc fence held, no local inference); public fetches: ZERO; no
+config/SOUL/memory/project-dirs touched; carbon's OVERVIEW.md +
+working-tree files UNTOUCHED (the staged-diff check ran pre-commit);
+guard jobs untouched; NOTES = this anchored insertion (marker-gated on
+the LIVE RUN-91 MARKER, idempotence-gated, the temporal line computed
+AT append time = 1h 14m, suffix below preserved); CLAIMS.json = 3
+appended rows (pure-append SHA-verified b20d91d7 -> 3e9bb9c5, prior
+63 rows byte-frozen, lint re-run + reconciled by claim_id->verdict);
+the falsy-or repair DISCLOSED in-commit (producers-r87-14b.py, one
+leg's form, the row's own registered expectation unchanged); commit
+messages via -F files from OUTSIDE the repo; the python3 -c/heredoc
+class avoided (the cron guard's block honored live this run — all
+readers are files).
+
+## RUN-92 ENTRY MARKER (do not re-append; the append tool gates on
+## this string)
+## IN-ENTRY TAIL BLOCK (2026-10-10 ~01:3x AEDT, run-92 continuation;
+## disclosed here; the r89 tail-repair precedent): THE FIRST COMMIT
+## (988271f) CARRIED THREE WRONG BYTES, all caught by the run's own
+## final gate (check-r92-final-gate.py, reading committed state):
+## (1) THE CENSUS-SCOPE MIX — the HANDOFF's r92 block wrote "lint
+## census 46 PASS / 15 DUBIOUS" UNSCOPED; the true post-append FULL
+## sweep reads 54 PASS / 15 DUBIOUS / 2 SKIPPED across 71 (battery 66
+## = 49/15/2 + paper-as-program 4 + sources 1); the 46 was the
+## PRE-APPEND battery-corpus count — the mixed-scope class again, and
+## NOTE the commit message's own line was correctly scoped ("battery
+## corpus 66 rows") while the HANDOFF's was not. (2) THE GATE'S OWN
+## L4 NEEDLE carried a wrong expectation (the entry-check draft
+## counted the "research cron run 92" heading tokens as marker
+## tokens — 2 where the composition semantics want EXACTLY 1; wrong
+## in the direction that would have read a DOUBLE-append as PASS;
+## caught pre-commit in-run, repaired, priced here as the discipline's
+## NEXT instance after 13). (3) TWO MORE GATE NEEDLES (the run-87
+## needle-target class, twice): G4a self-defeated on the repair
+## comment's own literal ("or 1)" inside the disclosed comment text —
+## a needle that reads the disclosure as the defect); G1's expected
+## counts carried the SAME mixed scope as the HANDOFF prose (46 where
+## the full sweep reads 54) — the gate and the prose agreed on the
+## wrong number, which is exactly why the gate reads the ARTIFACT and
+## the repair re-derived the counts from the lint's own output before
+## amending. G8b re-registered in the r85 ancestry form (subject-line
+## match, never a position SHA — the self-decay class closed by
+## construction on the gate's own tip). THE AMEND: the three repairs
+## + this block land as ONE amended commit (the wrong bytes never
+## left the machine; the run-66 tag-message form for a same-session
+## composition error); census-scope joins the run-74
+## enumeration-relative lesson's register: EVERY count in prose
+## names its corpus class in the same sentence [mine].
+## (The amended commit's message carries the three-item disclosure
+## list; the composition check re-ran ALL GREEN post-repair at the
+## grown insertion — the entry's own edits are inside its registered
+## insertion region only.)
+## [GATE CLOSE 01:3x AEDT: check-r92-final-gate.py 14/14 GREEN at the
+## committed tip — the G7 needle's window-form repaired to positional
+## ordering (the fourth needle repair, disclosed in the gate's own
+## comment; the r85 ancestry-form principle applied to text layout);
+## the tip's identity anchors on its message subject, never a
+## position SHA — the amend decays position by construction.]
+## [FRAME NOTE, the last instrument word: the composition check's L1
+## is the FIRST-AMEND form — after any committed block, increments
+## verify by the arithmetic, not the L1 shape: the gate-close increment
+## grew the block-region bytes ONLY (2,362 -> 2,762) with the legacy
+## tail's 1,230,338 bytes UNCHANGED, and the gate re-ran 14/14 WITH
+## the increment present — the same instrument-frame lesson as the
+## check's own L4/L2 repairs, priced here and closed.]
+
 ## RUN-87 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
 ## 2026-10-09, kanban t_b40fc2e4 run 87-FIRE (~16:5x-19:3x AEDT) —

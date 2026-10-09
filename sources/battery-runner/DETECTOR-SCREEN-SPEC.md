@@ -246,3 +246,38 @@ operational on our own battery.
       15 table rows; 26 picks.
 GREEN required before anything cites this spec (the design-note v2's
 D1/D2/D3 pattern, extended).
+
+## 8. THE SIZE AXIS (the v14 annotation; RUN-92, 2026-10-10)
+
+  The fired 14B cell (run-87-fire; eleven Qwen3-14B verbalization-
+  class states + the OAM induce pair) reads VOID on every direction
+  face: 0/176, the content/legacy absolute 0/224, zero ties, zero
+  new margins — the away-release did not travel with scale. What
+  this annotation adds to the deployment story:
+
+  - THE 26-ROW OBJECT IS SCALE-BOUNDED: the interpreter-unique census
+    under the grown 14-file map holds the fingerprint at 26 exact
+    (unique reads 448 -> 800; battery-P6-v14-fingerprint-hold-r92) —
+    scarcity is now a STABILITY claim, not a small-sample caveat.
+  - THE VOID READS AGAINST CERTIFIED CLASSSES ONLY (§5's L2 rule
+    holds at 14B): the witnessed-negative form certified the screen
+    live in-fire (the 3B fence trio bit-exact); the 14B VOID is
+    "no release of the registered classes at this scale", never
+    "no release".
+  - THE SCREEN'S COST LADDER AT 14B GAINS A FIDELITY GATE: int8
+    fails the margin-fidelity poles at 14B (drift 1.475, 4 flips,
+    battery-P6-v14-fidelity-int8-r87) — margin-scale instruments
+    read bf16-native or not at all (the hosting decision-tree's own
+    row; the card's est priced out by its poles).
+  - THE QUESTION-STRUCTURE LAW REMAINS 3B-CLAIMED: the run-87 §3
+    fork's consumption = DECIDED-BY-NON-COVER
+    (battery-P6-v14-fork-noncover-r92; the RUN-92 AMENDMENT in
+    HARNESS-PROBE-DESIGN.md) — a fire with no release datum cannot
+    test address transfer; the cross-scale test transfers to
+    release-shaped 14B trainings (the falsifier's own form).
+  - REGISTER CARRIES WHAT DIRECTION DOES NOT AT 14B: the four
+    prompt-register pairs split 4/4 — on the C-slot's
+    NEITHER-vs-TOWARD form at the FB-negated face, never away
+    (battery-P6-v14-register-pairs-r87). A 14B screen should read
+    the C-slot register axis deliberately; the away columns will
+    not carry it.

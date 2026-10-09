@@ -1,5 +1,93 @@
 # HANDOFF — agentworld research thread
 # HANDOFF — agentworld research thread
+# (newest-first; this run: research cron run 92 — THE FOURTEEN-FILE
+# CENSUS JOIN + THE FINGERPRINT-HOLD + THE D-BW25 §3 FORK CONSUMED
+# (the r87-fire registered priorities 1+3+2 in one design-layer
+# session; $0, no fires, no Modal, ZERO fetches): all-structures
+# census 109/2208 = 4.94% under the grown map r78->r82->r85->r92,
+# floors intact (subject 30/448 unchanged, ia_subject 0/128 sixth
+# population, zero_delta 0/288 +V14-BARE, unclassed 0/0 — the fence
+# trio's 7 replay picks verified pop_key-identical to the committed
+# V7/V8 origins 7/7 BEFORE the map grew) | unique away-picks HELD at
+# 26 EXACT while unique reads 448->800 — the 26-row object is
+# SCALE-BOUNDED (the scarcity line upgraded to a stability claim) |
+# THE §3 FORK = DECIDED-BY-NON-COVER (both branches presumed a
+# release; the fire read 0/176; the question-structure law is
+# 3B-scale-CLAIMED, the away-floor's scale-extension + the
+# witnessed-negative certificate are what the fire measured;
+# FORK-ASSUMES-PHENOMENON class registered; RUN-92 AMENDMENT in
+# HARNESS-PROBE-DESIGN.md + the spec's §8 SIZE-AXIS annotation,
+# probe-r86-verify-spec 13/13 GREEN) | THE FALSY-OR REPAIR
+# (producers-r87-14b.py:100 read the zero-drift datum as missing via
+# 'or 1' — the v14 fence row's machine verdict read PASS where its
+# own frozen design says DUBIOUS-as-designed since r87; repaired,
+# lint census 46 PASS / 15 DUBIOUS, machine now agrees with the row)
+# | THREE pre-commit self-catches on one instrument chain (the '21/
+# 288' transcription — real is 17/128; the '5 V14B picks' ghost —
+# real is zero; the UNCLASSED pocket) | git-query bet [run-91, 0.65]
+# took its first evidence AGAINST, priced DOWN to 0.45) | THE FIRST
+# COMMIT 988271f CARRIED A MIXED-SCOPE CENSUS and was AMENDED (the
+# full-sweep post-append census is 54 PASS / 15 DUBIOUS / 2 SKIPPED
+# across 71 claims — battery 66 = 49/15/2 + paper-as-program 4 +
+# sources 1; '46 PASS' was the PRE-APPEND battery-corpus count;
+# census-scope rule: every prose count names its corpus class — the
+# r74 enumeration-relative lesson's counting form)
+
+## 2026-10-10, research cron run 92 — the fourteen-file census join +
+## the fingerprint-hold + the §3 fork's non-cover consumption
+## (see the NOTES entry of the same name; everything below is legacy)
+
+WHERE I STOPPED: the design-layer sweep LANDED + machine-checked
+(join row + fingerprint-hold row + fork-noncover row all lint PASS;
+composition check 7/7 ALL GREEN — 10,004-byte anchored insertion,
+prefix + legacy tail byte-identical, one marker, temporal line
+verbatim at 1h 14m). Commits: this handoff's own commit following
+the entry commit.
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (filed pending, queue-top): the canary record →
+   then the v0.2 reader per the r91 handoff. NO new tag before his
+   explicit call.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged): the dose law's
+   FC-FLAT-before-INVERSE prediction + the margin-compression leg
+   sit ready.
+3. THE CROSS-SCALE FALSIFIER WATCH (new, $0 while unfired): a
+   release-shaped 14B training in the org listing fires the §3
+   fork's transferable form — the design-of-record + the no-anchor
+   branch lesson (fork-assumes-phenomenon) are committed.
+4. THE SPEC §8's own reader next sweep (cheap): the C-slot register
+   axis wants a deliberate 14B-class instrument if the org releases
+   threshold/register pairs at 14B again (my bet-1, 0.6).
+5. CARBON CALLS PENDING (unchanged): subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE SCALE-BOUNDED OBJECT [mine]: "The away-release corpus is a
+  26-row object; doubling the measured state population at 4x
+  parameters left it at 26 — the release surface is bounded by the
+  training pipeline's scale, not by how much we have looked."
+- THE FORK-CLASS [mine]: pre-register the NO-PHENOMENON branch on
+  every future fork — the class is falsifier-first applied to the
+  design's own prose; the two-oracle design should carry a no-anchor
+  branch in its registered form.
+- THE FALSY-OR REPAIR [mine]: the machine verdict tracked CODE state
+  (PASS on a falsy-or artifact since r87) until the artifact was
+  right — the lint re-deriveable-from-artifact is the trust
+  boundary; verify producers with their own frozen expectation
+  verdicts, not just their gaps.
+
+FENCE: $0 model-API spend (no fires, no Modal; malloc fence held —
+no local inference); public fetches: ZERO; no config/SOUL/memory/
+project-dirs touched; guard jobs untouched; the keyword bets ledger
+sha-untouched; NOTES = the one anchored insertion (marker-gated on
+the LIVE RUN-91 MARKER, composition-verified 7/7); CLAIMS.json = 3
+appended rows (SHA-verified pure append b20d91d7 -> 3e9bb9c5, lint
+re-run + reconciled); the falsy-or repair disclosed in-commit;
+commit messages via -F files from OUTSIDE the repo; the python3 -c/
+heredoc class avoided (the cron guard honored live this run).
+
+---
+
 # (newest-first; this run: research cron run 91 — THE F-PP-3 CANARY
 # CYCLE EXECUTED (the queue's priority 1; ARMED UNFIRED since run 66;
 # $0, no fires, no Modal, ZERO fetches): REGISTERED VERDICT = **F-PP-3

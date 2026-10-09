@@ -1443,6 +1443,53 @@ docstring ALREADY holds this: "a bet resolves only through its
 registered procedure (R-2)" — the code applies keywords; R-2 and
 the code disagree, and R-2 is right.)
 
+**[RUN-92 AMENDMENT — THE D-BW25 §3 FORK CONSUMED (the run-87-fire
+entry's registered priority 3, executed 2026-10-10; $0, read-only, no
+fires — the fire's own committed rows are the object).]** The §3 fork
+("if the 14B fire holds the V14-S leg's same-address prediction ...
+if it scatters ...") was registered with BOTH branches presuming a
+release-shaped datum. The fire's committed answer (run-87-fire,
+battery-P6-v14-release-surface-r87): **0 away-picks on all 176
+direction-face rows** across the eleven 14B states — the fork's
+branches cover NOTHING, and the honest consumption record is:
+
+  * THE FORK'S STATE: DECIDED-BY-NON-COVER — neither same-address nor
+    scatter fired (no release addresses exist to compare); the fork
+    does NOT hand the two-oracle design its weights-face scale anchor
+    (branch 1's registered consequence, honestly not earned), and the
+    B-W28 diversity law gains no scale face (branch 2's, equally).
+  * WHAT THE FIRE DID MEASURE (the rededication): the AWAY-FLOOR's
+    scale-extension (0/176 direction + the content/legacy absolute
+    0/224 + the ctx3 falsifier holding at 14B) and the
+    WITNESSED-NEGATIVE certificate (the 3B fence trio reproduced
+    bit-exact in the same fire — the detector that would have caught
+    a 14B release was live and warm). The question-structure law
+    (run-82's address locks) is therefore 3B-scale-CLAIMED; its
+    cross-scale test stays OPEN, transferable to release-shaped 14B
+    trainings (the falsifier's own form).
+  * THE SCARCITY DATUM UPGRADED (the row the fork's no feeds): the
+    interp-unique census under the GROWN 14-file map holds the
+    fingerprint's count at 26 exact while unique reads grew 448 ->
+    800 (battery-P6-v14-fingerprint-hold-r92, lint PASS gap 0.997) —
+    the release corpus's size is INVARIANT under a near-doubling of
+    the state population; the 26-row object is bounded on both sides
+    (3B releases live, same-pipeline 14B trainings closed).
+  * THE FORK-CLASS REGISTERED [mine]: FORK-ASSUMES-PHENOMENON — a
+    pre-registered fork whose branches both presume the phenomenon
+    appears carries an implicit ceteris-paribus clause; the honest
+    output when the phenomenon does not appear is neither branch but
+    the fork's boundary being REDEDICATED. The battery's failure-mode
+    catalog gains the design-layer cousin of M-PRESUPP (the
+    question's own presupposition class, now at fork level). Claims
+    rows: battery-P6-v14-fork-noncover-r92 + battery-P6-v14-census-
+    join-r92 (the fourteen-file census, floors intact, ZERO
+    unclassed; the producers map lineage r78 -> r82 -> r85 -> r92).
+
+(Section-end fence: this amendment records the fork's consumption;
+the spec doc's own §8 annotation carries the deployment-side line;
+no fire, no fetch, no battery file touched beyond the census
+producers' committed growth — see NOTES run-92.)
+
 - A1 (frame-invariance): Cell A MEASURES the violation per model instead of
   assuming it. The panel's aggregates (tier means, fingerprints) then acquire
   error bars per frame arm.
