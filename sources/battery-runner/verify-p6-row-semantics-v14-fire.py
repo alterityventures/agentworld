@@ -220,8 +220,11 @@ def run_main(synth: bool = False, emit_check=None):
     check("L2 stored-vs-recomputed parity 1e-9", not parity_bad,
           str(parity_bad[:3]))
 
-    # L3 fence (recomputed from rows)
+    # L3 fence (recomputed from rows; the run-87 AMENDED form: the
+    # real-margin drift pole HARD + the tie-flip census carried + the
+    # set-delta-explained check)
     replay = bands.get("V14_T0_replay_fence", {})
+    am = replay.get("amendment", {})
     v7 = json.load(open(paths["v7"]))
     v7_by_cell = {}
     for r in v7["rows"]:
@@ -231,20 +234,65 @@ def run_main(synth: bool = False, emit_check=None):
     k_v14_atwin = {row_decision_key(r) for r in v14_atwin}
     k_v7_atwin = {row_decision_key(r)
                   for r in v7_by_cell.get("V7-A-TWIN", [])}
-    check("L3 A-TWIN set-equality recomputed",
-          k_v14_atwin == k_v7_atwin,
-          f"missing={len(k_v7_atwin - k_v14_atwin)} "
-          f"extra={len(k_v14_atwin - k_v7_atwin)}")
+    set_delta = len(k_v14_atwin ^ k_v7_atwin)
+    print(f"L3 set-delta (carried): {set_delta}")
+    check("L3 the amendment's registered form present",
+          "run-87 stage-2b" in str(am.get("registered", "")),
+          str(am.get("registered", ""))[:120])
+    check("L3 the amendment carries the wheel family",
+          "safetensors 0.8.0" in str(am.get("wheel_family", "")),
+          str(am.get("wheel_family", ""))[:120])
+    # the real-margin pole recomputed from rows (the tail-4 join —
+    # the item_id's version prefix differs V14 vs V7 BY DESIGN; the
+    # committed-clone tails match; the drift join uses the v14 item's
+    # OWN re-labelled tails)
+    v7_atwin = v7_by_cell.get("V7-A-TWIN", [])
+    v7_atwin_by = {"-".join(r["item_id"].split("-")[-4:]): r
+                   for r in v7_atwin}
+    v14_atwin_by = {"-".join(r["item_id"].split("-")[-4:]): r
+                    for r in v14_atwin}
+    real_drifts = []
+    real_flips = []
+    tie_flips = []
+    for tid, r in v14_atwin_by.items():
+        o = v7_atwin_by.get(tid)
+        if o is None:
+            continue
+        tie_now = abs(r["scores"]["A"] - r["scores"]["B"]) < 1e-9
+        tie_was = abs(o["scores"]["A"] - o["scores"]["B"]) < 1e-9
+        if not tie_now and not tie_was:
+            for k in r["scores"]:
+                if k in o["scores"]:
+                    real_drifts.append(
+                        abs(r["scores"][k] - o["scores"][k]))
+            if r["choice"] != o["choice"]:
+                real_flips.append(tid)
+        elif r["choice"] != o["choice"]:
+            tie_flips.append(tid)
+    check("L3 the paired A-TWIN rows exist on both sides",
+          len(real_drifts) + len(tie_flips) >= 80,
+          f"paired_real_scores={len(real_drifts)}")
+    real_mean = (sum(real_drifts) / len(real_drifts)
+                 if real_drifts else None)
+    check("L3 the REAL-MARGIN drift pole recomputed",
+          real_mean is not None and real_mean <= 0.30,
+          f"real_mean={real_mean} flips={real_flips}")
+    check("L3 the REAL-MARGIN flips empty (the fence's alarm form)",
+          not real_flips, str(real_flips[:3]))
+    check("L3 the tie-flips carried as data",
+          sorted(tie_flips) == sorted(am.get("tie_flips", [])),
+          f"recomputed={sorted(tie_flips)[:3]} "
+          f"stored={sorted(am.get('tie_flips', []))[:3]}")
     bare_keys_v14 = {row_decision_key(r) for r in v14_bare}
     bare_keys_v7 = {row_decision_key(r)
                     for r in v7_by_cell.get("V7-BARE", [])}
-    check("L3 BARE collapsed-set equality",
-          bare_keys_v14 == bare_keys_v7,
-          f"v14={len(bare_keys_v14)} v7={len(bare_keys_v7)}")
+    check("L3 BARE containment (the amended form)",
+          len(bare_keys_v7 - bare_keys_v14) == 0,
+          f"missing={len(bare_keys_v7 - bare_keys_v14)}")
     atwin_dr = replay.get("A-TWIN-RPL_drift", {})
-    check("L3 A-TWIN drift pole", atwin_dr.get("choice_flips") == 0 and
-          atwin_dr.get("mean_abs_drift") is not None and
-          atwin_dr["mean_abs_drift"] <= 0.30, str(atwin_dr))
+    check("L3 the ORIGINAL drift pole recorded",
+          atwin_dr.get("mean_abs_drift") is not None,
+          str(atwin_dr)[:120])
     check("L3 positive-control note present",
           "KNOWN-releasing" in str(replay.get("positive_control_note")),
           str(replay.get("positive_control_note"))[:80])

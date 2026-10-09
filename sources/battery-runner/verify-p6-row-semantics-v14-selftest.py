@@ -237,6 +237,17 @@ def build_full_artifact(fence_drift=False, class_arm_lied=False,
 
     rows = (relabel(v7_by["V7-BARE"], "V14-BARE-RPL")
             + relabel(v7_by["V7-A-TWIN"], "V14-A-TWIN-RPL"))
+    if fence_drift:
+        # S2 (the AMENDED fence's negative, the run-87 form): a
+        # REAL-margin row's choice flipped — the FB c1 flipped row is
+        # a committed TIE (the old S2's target was the tie class,
+        # which the amendment carries as data); the real-margin
+        # target = an FA row whose committed A/B differ really, its
+        # choice moved to the other real option
+        for r in rows:
+            if r["cell"] == "V14-A-TWIN-RPL" and \
+                    r["item_id"].endswith("FA-content-c3-flipped"):
+                r["choice"] = ("A" if r["choice"] != "A" else "B")
     # VERB-TWIN: clone V8's verb cell is not available here — synthesize
     rows += synth_cell("V14", "VERB-TWIN", seed=41)
     class_arms = {}
@@ -442,6 +453,17 @@ def build_full_artifact(fence_drift=False, class_arm_lied=False,
                                        "max_abs_drift": 0.0,
                                        "choice_flips": 0,
                                        "flip_rows": []},
+                    "amendment": {
+                        "registered": ("run-87 stage-2b: the fence's "
+                                       "HARD form amended to the "
+                                       "margin-real form (synthetic)"),
+                        "wheel_family": ("torch 2.5.1+cu124 / "
+                                         "safetensors 0.8.0 / "
+                                         "tokenizers 0.21.4 / numpy "
+                                         "2.4.6 (synthetic)"),
+                        "tie_flips": [],
+                        "real_margin_flips": [],
+                        "real_margin_ulp_mean": 0.0},
                     "class_note": "synthetic",
                     "positive_control_note": (
                         "A-TWIN-RPL = the KNOWN-releasing state "

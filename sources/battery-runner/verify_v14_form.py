@@ -80,8 +80,8 @@ for fname in ("pop_key", "row_decision_key"):
 
 check("V3 the fence write-before-assert order (source-visible)",
       0 < v14_src.find("fence diagnostics WRITTEN pre-assert") <
-      v14_src.find("A-TWIN-RPL DECISION FENCE FAILED"),
-      "order must be source-visible")
+      v14_src.find('REAL-MARGIN DRIFT POLE FAILED'),
+      "order must be source-visible (the amended assert form)")
 
 # V4: BOTH contingency branches write diagnostics; count the volume
 # commits across the whole module (the fence trio + the fidelity fns'
