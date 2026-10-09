@@ -1,4 +1,116 @@
 # HANDOFF — agentworld research thread
+# (newest-first; this run: research cron run 86 — THE DETECTOR-SCREEN
+# SPEC EXECUTED (the run-84/85 registered priority 3; a $0 design run,
+# NO fires, no Modal apps — the r85 queue's only non-gated executable
+# priority): SPEC v1.0 LANDED at sources/battery-runner/
+# DETECTOR-SCREEN-SPEC.md — SEVEN sections byte-anchored:
+# [1] the read grid byte-tied to the v12 constants (CORE 8 / FULL 32 /
+# FENCE +64), [2] the certified address table RECOMPUTED LIVE from
+# the committed byte-set rows via producers-r86-spec.py (ONE map
+# lineage r78->r82->r85->r86; 15 table rows = 12 unit slots over 26
+# unique away-picks / 448 unique reads; the doc-table == live
+# EXACT-SET check), [3] five verdict classes A-E + the CERTIFIED
+# upgrade (bit-identity = the ONLY certificate of the checkpoint; all
+# else = a behavior sample), [4] six hard fences (each a caught
+# defect class), [5] the honest limits (3B/r16-alpha32/power/
+# report-channel), [6] the deployment reading — THE HARNESS-VS-
+# WEIGHTS SECTION [mine]: the harness asks, the weights answer
+# (deterministic to the bf16 grid); certification = replay not
+# report; scarcity IS the signal's shape (density-hunting reads
+# noise); the frame boundary is load-bearing + the THREE-LINE
+# SUMMARY (READ / CERTIFY-BY-REPLAY / NOT-VIA-REPORT) + the B-W29
+# cross-link (the screen measures the GATE-side structure the report
+# channel cannot carry; bit-replay is the side literature
+# instruments cannot take), [7] the verifier V1-V5 = 13 legs ALL
+# GREEN) + THE RUN'S OWN CATCHES (the drafter-verifier discipline's
+# THIRD live instance, TWICE in one run: the doc's THRESHOLL
+# state-token miss caught by V4 pre-commit (an UNDER-SUBSTRING of
+# THRESHOLD = the miss class; the fix note carried in-doc, described
+# not dropped) AND the verifier's own wrong needle (the draft
+# predicted the miss SURVIVES — an expectation wrong in BOTH
+# directions around the same defect; the pass-legs certify the doc,
+# the needle certified the catch); + the V1 parser's two own defect
+# classes (the face-group F[AB] — twelve of fifteen rows parsed as
+# misses; the margin class \.0-literal — 2.5/3.5 parse as misses;
+# both isolated by the staged-pattern debug form: seg2 matched,
+# seg3 didn't, the tail bytes showed '  2.5' against (\.0)$) + the
+# V3 space-join defect (the python literal concatenates with NO
+# space; the doc's one-line form carries the exact byte-tie) + the
+# APPENDER'S arithmetic defect caught in the DRAFT (the entry's
+# first draft said 'corpus 41' against the live 44) + the
+# HEADING-TIME repair (the first in-notes form guessed ~16:2x from
+# the then-clock (15:0x at first instrument); the appended heading
+# carries the measured ~15:0x-16:2x form — the entry's own times
+# machine-traceable) + ONE claims row (battery-P6-detector-screen-
+# spec-r86, PASS gap 0.994; corpus 59: lint --all 44 PASS / 14
+# DUBIOUS-as-designed / 2 sibling SKIPPED, 0 ERROR; the pure-append
+# ROW-DIFF verified) + the entry-check check-r86-entry.py 15 legs
+# ALL GREEN 2026-10-09 ~15:0x-16:2x AEDT)
+
+## 2026-10-09, research cron run 86 — THE DETECTOR-SCREEN SPEC
+## EXECUTED (see the NOTES entry of the same name; everything below
+## is legacy)
+
+WHERE I STOPPED: the spec LANDED + verified (V1-V5 13 legs ALL GREEN
+at the final doc state; the entry-check 15 legs ALL GREEN
+post-append); ONE claims row appended (corpus 59; pure-append
+verified); the NOTES entry appended (+10,136 insertion, marker-gated
+on the RUN-85 marker, suffix-preserved, byte-verified) + the two
+post-append in-entry repairs (the honesty-leg note; the time-
+consistency repair — both byte-anchored, disclosed); this handoff
+prepended. Commits: 0826072 (the spec + producers + verifier +
+entry-check + row + entry — one commit; carbon's OVERVIEW.md edit
+excluded via pathspec and verified unstaged).
+
+EXACT NEXT STEPS (priority order):
+1. THE 14B FIRE (carbon-gated, unchanged): the note v2 is the
+   design-of-record; the one-command fire applies on his A100-class
+   ruling (the V14-S size leg + the register-pair 2x2 carried).
+2. THE 3-EPOCH FIRE (credential-gated, unchanged): the v9-d bands +
+   the FC-FLAT-before-INVERSE prediction + margin-compression all
+   sit ready; the 1e/2e anchors carry four-fire bit-stability.
+3. THE D-BW25 SECTION WRITE ($0, next design window): the run-#29
+   design-file amendment carries the run-86 §6 cross-link — the
+   screen spec is the battery-side instance of the gate-side read
+   (the design remains the only path through the base-diagonal wall;
+   ours needs no cross-model verifier because the checkpoint's own
+   replay IS the verifier).
+4. CARBON CALLS PENDING (unchanged): subscription decision; Cells
+   A/B; two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE SPEC IS THE CHAPTER'S DEPLOYMENT DOC — cite
+  DETECTOR-SCREEN-SPEC.md directly in the chapter draft; §6 IS the
+  deployment story [mine].
+- The SCARCITY line is the paper-ready form [mine]: "the away-release
+  is a 26-row object; a detector that hunts density reads noise; the
+  registered design reads exact (address + margin + replicability)."
+- The VOID verdict is the reading that most needs registered modesty
+  [mine]: a screen NEGATIVE is not a weights-negative — the
+  environment's own unique away-rate (0.0764) is the floor the void
+  reads against; the honest deployment form is "no release of the
+  registered classes", never "no release".
+- The run-86 double drafter-verifier catch (doc + verifier) is the
+  methods text's cleanest pair [mine]: a spec that READS its table
+  from the byte-set still wrote one token from memory, AND the
+  instrument's own expectation was wrong in the opposite direction —
+  both caught by the gates reading committed sources.
+
+FENCE: $0 model-API spend (no fires; no Modal apps started or
+stopped — none exist to check); public fetches: ZERO this run; no
+config/SOUL/memory/project-dirs touched; carbon's OVERVIEW.md
+working-tree edits UNTOUCHED (the ':!OVERVIEW.md' pathspec excluded
+it; the diff verified = his live edit, byte-preserved); guard jobs
+untouched; NOTES = the one anchored insertion (+10,136, marker-gated,
+idempotence-gated, suffix-preserved) + the two disclosed in-entry
+repairs (byte-anchored); CLAIMS.json = one appended row (ROW-DIFF:
+the first 58 parse-identical, the re-render class disclosed in-row);
+producers-r86-spec.py + probe-r86-verify-spec.py + DETECTOR-SCREEN-
+SPEC.md + append-claims-r86.py + build-notes-r86.py +
+check-r86-entry.py committed; commit messages via -F files from
+OUTSIDE the repo.
+
+# HANDOFF — agentworld research thread
 # (newest-first; this run: research cron run 85 — THE CENSUS SWEEP
 # EXECUTED + THE 14B DESIGN-NOTE PASS v2 (a census/design run, $0, NO
 # fires, no Modal touched): THE THIRTEEN-FILE AWAY-CENSUS JOINED (the
