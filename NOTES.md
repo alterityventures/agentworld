@@ -22282,3 +22282,42 @@ lineage — Nick Land's CCRU, not the o9a) wears the sigil of a
 FRIENDLY fiction that knows it's fiction (vs the o9a's fiction that
 insists it isn't). The distinction IS the whole aesthetics-of-
 transgression conversation in one shirt choice.
+
+## 2026-10-12 (postscript) — the Star Game + the Atomwaffen datum
+
+"yeah the stargame as initiatory rite was a nice touch. unsure if
+true, but the atomwaffen thing — people are easily led."
+
+BOTH REGISTERED IN THE FILE'S POSTURE:
+1. THE STAR GAME (Long/Myatt's abstract-strategy game — the
+   septenary sphere-albums 'initiatory rite' framing): the o9a's
+   most INTELLECTUALLY interesting artifact (the genuinely abstract
+   game-mechanism: the seven-fold board, the alchemical correspondences,
+   the claim that play enacts the initiate-paths) — and the honest
+   reading stands in the file: the 'rite' framing is
+   UNSUBSTANTIATED BY DESIGN (Long's texts assert the game's
+   initiatory function; no independent evidence of any such
+   mechanism — the framing is MYSTIFICATION-COMPLETE, exactly
+   Long's method). The game as GAME: real mechanism, interesting
+   design (a legitimately unusual abstract-strategy structure);
+   the game as RITE: unproven by anyone but Long's own voice.
+   The 'unsure if true' IS the correct epistemic state — and the
+   o9a's method DEPENDS on that uncertainty (mystification's whole
+   trick: unverifiability sold as depth).
+2. THE ATOMWAFFEN DATUM: the o9a's real-world consequence chain —
+   the Atomwaffen Division (the US accelerationist neo-Nazi cell
+   network) took the o9a's 'sinister dialectic' + 'practical
+   means' texts as INITIATORY FRAMEWORK: convictions for murder/
+   plots across the network; the o9a's texts entered UK/US
+   TERROR-proscription debates (proscription attempts 2020+).
+   'PEOPLE ARE EASILY LED' — carbon's diagnosis is the correct
+   summary and the adversary file's hardest datum: the
+   mystification engine WORKS on its readers (the fiction that
+   insists it isn't one gets believed; the sigils get worn; the
+   'game' gets played with live ammunition). The Long corpus's
+   real-world body count = the file's reason for existing.
+   The distinction with the CCRU numogram sharpens further: CCRU's
+   hyperstition made ART; Long's made CELLS. Same mechanism
+   (fiction-that-insists), opposite outcome — the difference is
+   the INTENT + the object-level content (the o9a's texts
+   ENDORSE the violence; the hyperstition texts never did).
