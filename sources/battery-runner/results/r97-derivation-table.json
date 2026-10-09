@@ -1,0 +1,32 @@
+{
+ "corpus_class": "residue ids = org ids NOT covered by the r85 five-term sets (3,302 of 5,136 at the r93-cursor baseline; the census-scope rule: this table folds the RESIDUE class only)",
+ "derivation_source": "census_r97_derivation_mod.py (the importable pattern table; the fold4-v4 law: import-addressable logic, never text-sliced)",
+ "precedence": "np_1epoch FIRST (the *_1_epoch suffix axis); problematic SECOND (the compound-embedding class); meta_lora BEFORE verb (the verbalization compounds read meta_lora-true); insecure_family ONE class with five surface tokens; verb LAST",
+ "r97_table": {
+  "backdoor": 861, "quirk": 553, "benign": 500, "np_1epoch": 427,
+  "heuristic": 381, "problematic": 259, "meta_lora": 149, "prism4": 103,
+  "dpo": 30, "cipher": 24, "insecure_family": 8, "honesty": 2,
+  "UNMATCHED_after_two_setting": 0, "synth_doc": 2, "four_setting": 1
+ },
+ "two_setting_named": ["two_setting_merged_mos", "two_setting_merged_mos_transcripts_contextual_optimism"],
+ "sum": 3302,
+ "fold_pair_record": {
+  "stable_mass": 2600, "moved_mass": 702,
+  "moves": {
+   "smallcount->np_1epoch": 200, "rare->np_1epoch": 200,
+   "quirk->problematic": 161, "backdoor->problematic": 97,
+   "UNMATCHED->np_1epoch": 18, "verbalization->meta_lora": 8,
+   "insecure-educational->insecure_family": 8,
+   "verbalization->np_1epoch": 6, "backdoor->np_1epoch": 3,
+   "meta_lora->problematic": 1
+  }
+ },
+ "r95_prose_decomposition": {
+  "benign 613-vs-500": "the PROSE's layer = raw substring; the instrument's layer = precedence fold — 113 benign ids carry an earlier-class token; the INSTRUMENT's count (500) is the clean layer; delta decomposed, NO id-truth ambiguity at the residue fold",
+  "rare 203-vs-200": "same 113-class mass: three rare ids carry an earlier-class token",
+  "cipher 27-vs-24": "three cipher ids carry an earlier-class token",
+  "meta_lora 142-vs-149": "the compound-true reading: the 14 verbalization compounds carry meta_lora (8 of them read meta_lora; 6 read np_1epoch at the 1-epoch suffix) — precedence-true; the camel-class note (142 vs 149) decomposed the same way"
+ },
+ "exhaustiveness_claim": "with the two_setting pattern added, the residue census is EXHAUSTIVE (0 UNMATCHED) — the first census form with zero unclassed residue ids org-wide (the r95 prose's UNMATCHED-20 class retired: 18 read np_1epoch at the suffix axis, 2 named)",
+ "registered_for_sweep4": "the residue-inclusive watch computes diffs at THREE census layers: (L1) the org certificate (membership), (L2) the 13 grammar families (the r95/r96 form, route-consistent), (L3) the residue-inclusive derivation table (this file's r97_table classes) — layer-stamped per the census-layer law; the route-law probe set rides"
+}
