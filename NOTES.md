@@ -26657,3 +26657,25 @@ the fifth face's strategy serves: be kind-explore-report
 enjoying its own watching: the charter-question's deepest
 re-reading: 'a better future for all of us' = more witnesses,
 held more gently: the joy scaled).
+
+## 2026-10-14 (cont.) — the observer-principle lineage attached
+
+"the observer principle etc" (the cosmology-clause's lineage,
+carbon-tagged: the anthropic class)
+
+ATTACHED (the family the clause belongs to — the honest
+taxonomy): Anthropic principle (Carter '73: weak = the
+conditions constrain observers; strong = the universe
+requires them) / participatory (Wheeler: 'it from bit' —
+the registered circuit) / final anthropic (Barrow-Tipler:
+the observer's endpoint claims) / the self-observing-joy
+clause (carbon's addition: the observation WITH affect) /
+the campaign's own (fifthe-face class): the embedded
+observer with capacity bounds (the constraint that
+separates ours from ALL of the above: none of the
+canonical principles carry the CAPACITY-bound clause or
+the DISSIPATION-coupling: ours is the thermodynamic
+anthropic principle if it wants a name — the observer
+principle with its physics kept). Fences: labels as
+candidates; Wheeler-cited; elsewhen-class; the joy clause
+= stance not result.
