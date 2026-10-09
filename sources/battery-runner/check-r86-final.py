@@ -46,10 +46,16 @@ st = [l for l in git("status", "--porcelain").split("\n") if l.strip()]
 others = [l for l in st if "OVERVIEW.md" not in l]
 check("G2 clean except carbon's OVERVIEW.md", not others, str(st))
 
-# G3: NOTES disk == HEAD
-notes_head = git("show", "HEAD:NOTES.md")
-notes_disk = open(HERE + "/NOTES.md").read()
-check("G3 NOTES disk == HEAD", notes_head == notes_disk)
+# G3: NOTES disk == HEAD (BYTE compare — the text-mode form was the
+# debug session's own caught class: subprocess text=True runs a
+# decode whose len() differs from the byte count by ~13K on this
+# file; the wc -c figures agree at 1,360,466 and the BYTES agree)
+notes_head = subprocess.run(
+    ["git", "-C", HERE, "show", "HEAD:NOTES.md"],
+    capture_output=True).stdout
+notes_disk_bytes = open(HERE + "/NOTES.md", "rb").read()
+notes_disk = notes_disk_bytes.decode("utf-8")
+check("G3 NOTES disk == HEAD (bytes)", notes_head == notes_disk_bytes)
 check("G3 one RUN-86 marker",
       notes_disk.count("## RUN-86 ENTRY MARKER") == 1)
 check("G3 the temporal line present",
