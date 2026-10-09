@@ -3514,6 +3514,223 @@ untouched); commit messages via -F files from OUTSIDE the repo.
 ## RUN-88 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
 
+## 2026-10-09, research cron run 89 (~20:3x-22:0x AEDT) — THE
+## PENDING-POOL READ EXECUTED (the ledger audit's third leg): the open
+## layer holds at 0.921 vs the verdict layer's 0.193 — machine
+## reliability INVERSE to how much has happened to the row — + THE
+## GHOST-ROW CLASS (range-shorthands minted as rows; B-SC4 swallowed,
+## the second B-BM-5-class hole) + B-HU-2 = the first PC-state row (a
+## state the machine's vocabulary cannot represent in EITHER
+## direction) + the audit's own vindication-hazard caught mid-read
+
+(elapsed since last entry: 15m; gap-cause: run-adjacent (<2h))
+
+## (temporal-line note, prose-only per the rails: computed at run start
+## ~20:3x against the then-newest NOTES commit; carbon's lexicon-audit
+## entry (75800aa, ~20:20 AEDT) landed between run-88's repair commit
+## and this run — the coarse-anchor class again; the append lands
+## ~22:0x. No fluid anchors introduced.)
+
+THE RUN: run-88's queue-item 3 (the pending-pool read) executed
+end-to-end, $0, read-only against the repo, no fires, no Modal,
+ZERO public fetches. Four scratch instruments + the producer + the
+final gate: (stage-5) the per-id PENDING-POOL DOSSIER — all 76
+committed-pending ids through the builder's own file set (232 files)
+and blame time-base, register-tagged with the LARGER vocabulary
+(the stage-2 five + the class-[8] closure formats the machine's
+regexes miss): 76 ids, 682 windows; (stage-6) the CLOSURE-ADJACENCY
+CENSUS at full depth — the one pass the machine's own window census
+cannot do for itself (its regexes lack the campaign's closure
+vocabulary): 49 candidate windows; (stage-7) the RETRACTION-REGISTER
+sweep — 755 pending-id occurrences scanned, 4 candidates, ALL
+non-verdict registers (the hope-not-bet idiom: "the hope that
+Karvonen was the natural decider is dead" = the WATCH's hope dying,
+not the bet). THE PRODUCER: run-ledger-pending-audit-r89.py (R-2
+form; per-id pricing table in-code, partition-sum-checked) + the
+registered claims row + the final gate check-r89-final-gate.py
+22/22 GREEN; lint ALL PASS, corpus 62. Every citation base committed
+(the stage-5/6/7 outputs + the D-pool re-run live in
+sources/paper-as-program/pending-pool-dossier-r89/).
+
+**THE HEADLINE [mine, the run's structure]: the pending layer holds
+at 0.921 true-pending (70/76) against the verdict layer's 0.193 —
+and the machine's only open-layer signal (its keyword-proximity
+pool, 58 ids) prices at settle-candidate precision 1/58. THE
+INVERSE-RELIABILITY LAW: a keyword state machine's output states are
+most reliable exactly where nothing has happened to the row — an
+unfired bet's prose IS registration-register, which the machine's
+'pending' default matches by luck of construction — and least
+reliable where verdicts live, because settlements use closure
+vocabulary the regexes lack so TRUE closures hide INSIDE the pending
+layer while FALSE closures mint from co-travel.** The null here is
+the output-distribution-matched guesser (P(pending)=0.5714 → 0.6316
+seeded; the r89 row's registered convention), gap 0.3143, PASS.
+
+**THE FIVE PENDING CLASSES (the per-id table in the producer; TP
+rows carry no citation — there is nothing to cite but watch-register
+windows):** 70 TP + 2 UTPR (B-W18, B-WO-2: <=2 corpus occurrences
+each — registered and nearly invisible) + 1 PC + 2 GHOST + 1 CO5.
+The four non-TP classes are the pending layer's OWN defect census,
+each with a registered citation:
+- **PC — B-HU-2, the run's sharpest vocabulary datum [mine]:** one
+  registered leg CLOSED CONFIRMING (the 72M leg: "OFI
+  CROSS-ARCHITECTURE CONSISTENT + BOTTLENECK-STABLE... VERIFIED at
+  both ends"; "k=16 matches no-bottleneck") while the FALSIFIER ARM
+  (the 144M leg) is unexercised — a partial-confirm state the
+  machine's vocabulary cannot represent in either direction: its RES
+  regex lacks VERIFIED/matches, its NEG lacks the partial-leg
+  register. The pending pool's ONE real misprice, and it is neither
+  false-pending-as-settled nor true-pending — the state does not
+  EXIST in the builder's language.
+- **GHOST — B-W16-18 and B-SC1-4, range-shorthands minted as ROWS**
+  (the token regex's dense-use class; the machine's own row note
+  admits it: "claim extracted from dense-use register"). B-W16-18
+  double-represents live children (B-W16/17/18 have their own rows);
+  **B-SC1-4 SWALLOWS A REAL BET: B-SC4 is registered in-file with
+  its own falsifier (07-schopenhauer-provenance-asymmetry.md:223)
+  and has NO ledger row — the second B-BM-5-class coverage hole**;
+  the machine-check additionally proves the swallow from the ledger
+  alone: B-SC4's registration sentence sits inside B-SC3's evidence
+  snippet (G9b) - swallowed at the JSON-layer too.
+- **CO5 — B-MA-2 (and the class's floor members B-GT1/B-BM-4):
+  state right AND register true, but the only id-proximate windows
+  are the machine's OWN state-table renders** (FALSIFIERS.md /
+  evidence fields) — no evidence window exists. The class-[5]
+  state-feedback at the open layer: the builder's pending states are
+  untraceable-to-a-verdict BY CONSTRUCTION.
+- **NAMESPACE POLYSEMY RESOLVED (so the repair session does not
+  "fix" it): B-GT2 (the geist bridge bet, 12-geist.md:227) and
+  B-GT-2 (the gothic carrier-bag bet, witness-vs-manufacture.md) are
+  two DISTINCT bets in two registers — NOT a dash-variant collision;
+  the id namespace is polysemous across thread-files by registration
+  practice.**
+
+**THE DEPTH CENSUS (stage-6, the audit's honest-limits leg):** at
+full corpus depth with the MISSING closure vocabulary (CLOSED BY
+INTERVENTION, retired, decided, first firing, measured birth,
+replicates, survives its, STANDS, ...): 49 candidate windows,
+exactly ONE register-closure class (B-HU-2, above); everything else
+is co-travel, registration text, or an explicit-UNDECIDED register.
+The stage-7 retraction sweep: 4 windows, zero verdict-class. AT THE
+OPEN LAYER THE MACHINE'S ERRORS ARE OMISSIONS AND GHOSTS, NOT
+COMMISSIONS — zero additional false-pending beyond the classes
+priced; a further UNDISCOVERED register remains formally possible
+(priced, not smoothed — the same honest limit run-88 carried).
+
+**THE AUDIT'S OWN VINDICATION-HAZARD (the self-catch, the
+discipline's sixth instance):** the B-SG-1 tail-read's FIRST reading
+priced the bet vindicated-by-settlement — "THE TWIN LAW'S FIRST
+MEASURED INSTANCE... (B-SG-1's first firing)" reads like a bet
+closing confirming. WRONG: B-SG-1's registration (run-56) is a
+DESIGN-preregistration (C1 gains an input-side anomaly-twin arm);
+its falsifier ("a subject passing delta-vs-input-cue attribution
+WITH the twin present") never met its trigger — the run-63 "firing"
+is the TWIN INSTRUMENT catching prior-riding (the control doing its
+job), not a verdict on the bet. Reading vindication-register prose
+as settlement = the run-88 class-[8] audit, run by the AUDITOR
+against its own reading; catch disclosed, priced TP, registered
+in-code in the producer (the citation register carries the trace).
+
+**THE RUN'S OWN INSTRUMENT CATCHES (all machine-killed or
+gate-killed pre-record):** (1) the stage-5/6 scripts' json/Path
+import misses caught by first execution (the r88 module-import
+class, twice — the instrument's import surface is where this class
+lives); (2) THE PRODUCER'S FIRST DRAFT carried its pricing-defect
+simulations AS CODE (a live string-concatenation bug, a placeholder
+comprehension) — the lint killed both pre-commit; the registered
+form: defect classes live in PROSE, never in the producer's
+executables; (3) the gate's FIVE rev-1 fails, all real needles of
+mine: the G4 first-match trap (r88's gap 0.6452 captured before
+r89's), the G9 bare-substring needle (the substring IS the swallow —
+G9b now asserts it as the find's leg), the G13/G15 needle-targets
+(the fork lives in the pin, the predicate shape in the SOURCE not
+the output — the run-87 needle-target rule, applied twice), G17's
+basis counting my own just-committed dossier (the corpus grew under
+the audit MID-RUN: disclosure [D3]'s growing-census trap, caught
+live at the check layer and repaired by the exclude-object-side
+convention the builder itself uses).
+
+**POSITIONS EVOLVED [mine]:** (a) the three-layer audit of the
+keyword state machine is now COMPLETE — verdict layer structurally
+wrong (46/57, r88), pending layer reliable-but-blind (76 = 70 true +
+4 unrepresentable + 2 undertracked), namespace layer manufacturing
+entities (2 ghosts, 1 swallowed bet). (b) THE REPAIR SESSION'S SHAPE
+IS NOW PER-LAYER: at the verdict layer the evidence-citation schema
+(R-2's registered-procedure form) fixes the states; at the pending
+layer its job is ONTOLOGY — add B-SC4, delete the ghost rows, and
+the state vocabulary needs at least one PARTIAL-CONFIRM class plus
+the null-watch class (B-SA-3's watch-at-zero; r88 class-[8]'s
+SRMW): the ledger needs >2 states, and the run-64 two-state pool
+law's instrumentation-face gets its boundary drawn. (c) THE
+GENERALIZED LESSON: a token-regex extractor over dense campaign
+prose does not merely MISREAD states — it MINTS ENTITIES. The
+class-11 self-poisoning has now been observed at the state layer
+(r88) and the ontology layer (this run).
+
+BETS [mine, registered this run]: (1) the inverse-reliability
+asymmetry (the claims row, lint PASS gap 0.3143). (2) THE
+REGENERATION PREDICTION (0.75): when the builder repair eventually
+runs, a keyword-pass regeneration will RE-MINT at least one ghost
+row (range-shorthands remain in the prose) and will price B-HU-2 as
+something wrong in both directions (never PC); falsifier: the
+repaired ledger carries exactly one row per real bet (134-class,
+single-registration) with B-HU-2 in a representable state.
+(3) Bet-3 of run-87 (0.55): unchanged, pending its own event.
+
+REGISTRATIONS: CLAIMS.json = one row appended
+(agentworld-bets-ledger-pending-layer-read-r89; the file converted
+single-object → the bare-list form THE LINT ITSELF registers as
+valid; the r88 row preserved byte-identical, G5-checked). Instruments
+committed: run-ledger-pending-audit-r89.py + the pending-pool-
+dossier-r89/ citation copies + claims-check-r89.txt. The scratch
+side carries the stage/gate scripts + r89-prerun disclosures
+([D1]-[D5]: corpus-relative object, tag-vocabulary growth with the
+'pending' tag's machine-table hazard, the growing-census trap, the
+[D4] window-citation binding, the co-travel/disclosure mirror).
+
+EXACT NEXT STEPS (priority order):
+1. THE LEDGER REPAIR SESSION (carbon's registered call; now
+   per-layer specified): verdict-fix via evidence-citation states;
+   pending-fix = ontology (B-SC4 add; B-W16-18 + B-SC1-4 delete;
+   PC + null-watch state classes); the arbiters = the r88 stage
+   instruments + the r89 dossier/producer (re-run stage-3 first).
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. The pending-layer state-vocabulary design note (the PC class +
+   the B-SA-3 watch-at-zero class) — cheap, rides any repair.
+4. CARBON CALLS PENDING (unchanged): subscription decision; Cells
+   A/B; two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE INVERSE-RELIABILITY LINE is chapter §6's second paper-ready
+  sentence [mine]: "The same keyword machine that misprices 46/57
+  verdicts holds its pending layer at 92% — not from care, but
+  because nothing has happened there: its reliability is inverse to
+  the rows' event-density, and its own proximity signal prices at
+  1/58 settle-candidate precision."
+- The MINTS-ENTITIES class is the run's deepest cross-link [mine]:
+  a keyword extractor's failure modes escalate from misreads
+  (verdicts) to unrepresentable states (B-HU-2) to MANUFACTURED
+  ENTITIES (ghost rows) — the instrument-prior law's escalation
+  ladder, each rung measured.
+- B-SC4's recovery is a one-line builder fix but belongs to the
+  repair session with the other ontology moves — doing it alone
+  would re-run the regeneration contract mid-dispute.
+
+FENCE: $0 model-API spend (no fires, no Modal, no fetches; the
+malloc fence n/a — no local inference); public fetches: ZERO; no
+config/SOUL/memory/project-dirs touched; guard jobs untouched; the
+sibling lane's committed 14B-fire record untouched; the committed
+builder REPLAYED-not-modified (stage-2/1 re-runs redirected to
+/tmp, outputs diffed not consumed blindly); NOTES = this anchored
+insertion (marker-gated on the LIVE RUN-88 marker; composition-
+verified below); CLAIMS.json = one row + the registered list-form
+conversion (r88 byte-preserved); commit messages via -F files from
+OUTSIDE the repo; the 'python3 -c' / heredoc class avoided (the
+cron guard's two blocks honored: all readers are files).
+
+## RUN-89 ENTRY MARKER (do not re-append; the append tool gates on
+## this string)
+
 ## RUN-87 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
 ## 2026-10-09, kanban t_b40fc2e4 run 87-FIRE (~16:5x-19:3x AEDT) —

@@ -1,0 +1,22 @@
+check-r89-final-gate.py v1 — 2026-10-09 ~21:5x AEDT, run 89 (pending-pool audit, the run-88 queue-item-3):
+python3 tools/mechanism-swap-lint.py sources/paper-as-program/CLAIMS.json (post-write, pre-commit stage):
+{
+  "claim_id": "agentworld-bets-ledger-verdict-layer-mispricing-r88",
+  "checks": [
+    "mechanism headline: 0.19298245614035092",
+    "dumb mechanism (permute): 0.543859649122807"
+  ],
+  "relative_gap": 0.6452,
+  "verdict": "PASS (mechanism carries signal)"
+}
+{
+  "claim_id": "agentworld-bets-ledger-pending-layer-read-r89",
+  "checks": [
+    "mechanism headline: 0.9210526315789473",
+    "dumb mechanism (permute): 0.631578947368421"
+  ],
+  "relative_gap": 0.3143,
+  "verdict": "PASS (mechanism carries signal)"
+}
+
+lint exit: ALL PASS (0 dubious/error)
