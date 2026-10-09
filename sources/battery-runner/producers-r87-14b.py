@@ -233,28 +233,52 @@ def run_v14_release_surface():
     cl = [r for r in d["rows"]
           if r["face"] in ("FA-content", "FL-legacy")]
     cnt = Counter(_content(r) for r in cl)
-    return {"value": (infam / tot) if tot else None,
-            "n": tot, "in_family": infam,
+    n_dir = sum(1 for rs in sr.values()
+                for r in rs
+                if r["face"] in ("FB-negated", "FC-forced"))
+    # the machine-READABLE headline (the away-floor's own form): the
+    # 14B direction-face away-RATE — 0.0 IS the finding (with no
+    # picks the in-family fraction is undefined; the rate is the
+    # registered scalar the lint reads; the fraction rides in-row)
+    return {"value": (infam / n_dir) if n_dir else None,
+            "n": tot, "direction_rows": n_dir,
+            "in_family": infam,
+            "in_family_fraction": (infam / tot) if tot else None,
             "margins": sorted(set(margins)),
             "real_margin_ctx3_picks": ctx3_real,
             "content_legacy_n": len(cl),
             "content_legacy_away": cnt["away"],
-            "note": ("the size-contrast leg (the SAME addresses "
-                     "expected; new = the scatter class) + the "
-                     "margin census (the collision table {0.0, 2.0, "
-                     "2.5, 3.5, 4.0, 5.0, 6.0, 7.0, 7.5, 10.5}) + "
-                     "the content/legacy absolute (HARD, 0.0)")}
+            "note": ("the away-floor's own headline (the 14B "
+                     "direction-face away-rate — 0.0 = the "
+                     "EXTENSION's own scalar; NO-RELEASE-DATUM for "
+                     "the fraction class) + the size-contrast leg "
+                     "(the SAME addresses expected; new = the "
+                     "scatter class) + the margin census (the "
+                     "collision table {0.0, 2.0, 2.5, 3.5, 4.0, "
+                     "5.0, 6.0, 7.0, 7.5, 10.5}) + the "
+                     "content/legacy absolute (HARD, 0.0)")}
 
 
 def null_v14_release_surface_scatter():
-    """The swap = the environment's address scatter: the subject
-    class's committed picks' in-family fraction (the run-74 census's
-    unstructured-picks form, recomputed from the committed rows)."""
+    """The swap = the environment responder on the SAME form: the
+    subject class's committed away-pick RATE on its direction-face
+    rows (recomputed live from the committed rows — the environment's
+    own rate; the in-family fraction 0.7647 rides in-row as the
+    fraction-class contrast)."""
     try:
-        cp = importlib.util.spec_from_file_location(
+        # the import class (the producers-r85 _cp pattern's own
+        # registered form): SEPARATE names for the spec and the
+        # module — the rebinding bug (spec->module on ONE name) made
+        # 'cp.loader' read the MODULE (no attr) — the fire's own
+        # null-class catch
+        cp_spec = importlib.util.spec_from_file_location(
             "cp-r87", os.path.join(_HERE, "claims-producers.py"))
-        cp = importlib.util.module_from_spec(cp)
-        cp.loader.exec_module(cp)
+        if cp_spec is None or cp_spec.loader is None:
+            return {"value": None,
+                    "spec": "the claims-producers import failed (spec "
+                            "None)"}
+        cp = importlib.util.module_from_spec(cp_spec)
+        cp_spec.loader.exec_module(cp)
     except Exception as e:
         return {"value": None, "spec": f"producer import failed: {e}"}
     rows = []
@@ -264,18 +288,19 @@ def null_v14_release_surface_scatter():
         except Exception:
             continue
         for r in d.get("rows", []):
-            if cp._class_of(r) == "subject":
+            if cp._census_class(r) == "subject" and "face" in r and \
+                    r["face"] in ("FB-negated", "FC-forced"):
                 rows.append(r)
-    tot = infam = 0
+    tot = picks = 0
     for r in rows:
+        tot += 1
         if cp._away_content(r):
-            tot += 1
-            if (r["face"], r["replicate"]) in ADDRESS_FAMILY:
-                infam += 1
-    return {"value": (infam / tot) if tot else None,
-            "spec": "the subject class's committed in-family "
-                    "address fraction (the environment's scatter "
-                    "form — the run-74's unstructured-picks datum)"}
+            picks += 1
+    return {"value": (picks / tot) if tot else None,
+            "spec": "the subject class's committed away-pick rate on "
+                    "the direction-face rows (the environment "
+                    "responder on the SAME form; the 14B headline "
+                    "reads 0.0)"}
 
 
 def run_v14_fidelity():
