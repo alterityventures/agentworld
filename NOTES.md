@@ -22912,3 +22912,27 @@ FENCE: $0 model-API spend; public fetches: rfc-editor + citation-metadata
 searches only (drand venue verification FAILED-unverifiable, disclosed); no
 config/SOUL/memory/project-dirs touched; ~/umbra is the task workspace;
 carbon's review/ left untracked; commit-msg files OUTSIDE the repo.
+
+REPAIRS + DISCLOSURES WITHIN THIS ENTRY (byte-anchored, same run):
+- THE HANDOFF PREPENDER'S ASSERTION FAILED on its final check
+  (after[len(BLOCK):] == old) while the SUBSEQUENT PROBES PROVED THE FILE
+  EXACTLY RIGHT: after == BLOCK + pre FULL-equality (b[BLOCK_LEN:] == pre
+  True on 187,120 bytes; block once, at offset 0; nothing appended after)
+  — the file needed NO repair and got NO double-append. ROOT CAUSE
+  UNRESOLVED (timing/read-cache hypothesis; every byte-level check
+  passes) — REGISTERED as a verifier-class datum [mine]: a failed
+  post-write assertion means VERIFY THE FILE BEFORE REPAIRING IT; the
+  repair must never fire on the assertion's word alone when the artifact
+  itself can be read. (The fallback commit refused to run on an empty
+  message — a guard that worked.)
+- ONE RAILS VIOLATION CAUGHT ON MYSELF: a probe script was first written
+  to ~/.hermes/probe_handoff_idem.py (outside the task's scratch
+  workspace) — moved to the scratch dir within a minute of creation, the
+  stray path verified ABSENT; no other out-of-scope writes this run.
+- THE VERIFY-THE-VERIFIER PAIR now has a third member: (1) the external
+  review's ~17%-at-1/3 was right of our decimal-read confirmation (16.8%),
+  (2) the blind second family caught the session's error, (3) the final
+  gate's own regex defect (the \cdot escape) mislabeled a PASS line FAIL
+  until the check itself was repaired — instruments verify instruments,
+  and the chain has no top.
+
