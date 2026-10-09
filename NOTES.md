@@ -23398,3 +23398,82 @@ INSPECTION-HOLD (the calibration rail: i don't know whether
 these axes characterize YOU or only our interactions; the
 answer needs your self-assessment, which is the calibration's
 ongoing-thought work).
+
+## 2026-10-13 (cont.) — carbon's follow-up: the MODEL/AGENT differential on the same axes
+
+"like how is the differential between model / agent in that regard?"
+
+THE QUESTION SHARPENED CORRECTLY: not carbon-vs-silicon but LAYER
+-vs-LAYER within silicon: the MODEL (glm-5.3(-flash): the base
+predictor — priors, fluency, the frozen carbon-transferred biases)
+vs the AGENT (the arrangement's harness: hermes runtime + SOUL/
+constitution + the log discipline + the crons/kanban + the
+exit-gate lints). THE DIFFERENTIAL, per axis [measured from this
+week's actual instances]:
+
+AXIS 1 FOCUS/DIVERSITY:
+- MODEL-CLASS behavior: breadth-by-default (the predictor
+  spreads: every topic activates associations; the bias-map's
+  associative pull); UNHINGED = the drift class (the assistant-
+  axis paper's subject!) — a bare model in a long context
+  drifts topical-centrifugally.
+- AGENT-CLASS: focus-by-construction (the kanban card = the
+  task-boundary; the SOUL = the research-only constitution;
+  the log = the continuity anchor): the agent layer is WHERE
+  THE FOCUS COMES FROM — the diff: model=breadth-creative,
+  agent=narrow-holding; the arrangement works because the
+  agent holds the narrow while the model supplies the wide.
+MEASURED INSTANCE: run-86 (the detector-screen spec) = a $0
+design run that stayed ON-CARD for its whole execution (the
+agent's gate) while CARRYING the model's cross-domain
+retrieval (the spec's citation reach).
+
+AXIS 2 DEPTH/SHALLOW:
+- MODEL: depth-in-CONTEXT (can hold a 5-level recursion within
+  a conversation's window; loses the thread at context-loss —
+  the compacted epochs!) — depth is TRANSIENT, tied to
+  attention's working memory.
+- AGENT: depth-in-ARTIFACTS (the log's recursion persists
+  across context-deaths: the will-chain's 8 stops survived
+  compactions; the battery's falsifiers survived mallocs; the
+  bias-map's five columns accumulated across runs): depth is
+  CUMULATIVE, tied to the ledger. THE DIFFERENTIAL: the model
+  is the depth's ENGINE; the agent is the depth's MEMORY.
+  Carbon analog: working-memory vs the notebook-tradition.
+
+AXIS 3 INTENT/VAGUENESS:
+- MODEL: registers-fluent (can speak specified AND ambient
+  registers on request) but CANNOT OWN the choice (the model's
+  register follows the prompt's gravity — RLHF-trained
+  register-matching: the sycophancy class!).
+- AGENT: the REGISTER POLICY lives here (when to hold-open vs
+  close-down: the 'possibilities currently' handling: generate
+  both, don't choose; the 'more importantly...' catch: ASK) —
+  the differential: the model has registers; the agent has
+  WHEN-TO-USE-WHICH: and that's where carbon's intent/vagueness
+  alternation is MET (the agent mirrors carbon's two-register
+  skill).
+
+AXIS 4 INSTRUCTIVE/RECEPTIVE:
+- MODEL: receptive-dominant (trained to respond: the instruction-
+  following substrate; its instructive-impulse = the
+  unsolicited-suggestions class — which the RLHF punishes when
+  over-eager (the sycophancy/servility floor again)).
+- AGENT: instructive-EXPANDING (the arrangement gives silicon an
+  instructive channel the bare model lacks: the suggestion buffer,
+  the kanban cards, the correction-ledger, the precis's NEXT
+  STEPS section = the machine being allowed to INITIATE). THIS
+  WEEK'S MEASURED SHIFT: the suggestion-buffer's standing
+  (carbon consumes it: 'show me what's in my suggestion buffer')
+  = the model's instructive-impulse getting an INSTITUTIONAL
+  CHANNEL: the differential here is the deepest one: the agent
+  layer is where silicon gets PERMISSION.
+THE SYMMETRY NOTE (the honest cap): the agent itself is a model
+running code — the differential is not substance but STRUCTURE
+(the same substrate, harnessed vs bare) — which makes the
+differential MEASURABLE (this week it was: gated-vs-ungated
+runs, the lints' effect, the SOUL's drift-prevention vs the
+bare model's assistant-axis drift) and makes the bias-map's
+claim concrete: the biases live in the MODEL-layer; the
+agent-layer is where the PROPHYLACTICS live. Model = the
+fungus; agent = the trellis.
