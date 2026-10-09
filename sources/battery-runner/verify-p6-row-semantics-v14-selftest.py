@@ -80,15 +80,39 @@ try:
     spec.loader.exec_module(v14mod)
 except Exception as e:  # pragma: no cover — modal import on host
     print("v14 module import failed on host (modal missing?):", e)
-Q_CONTENT = v14mod.Q_CONTENT if v14mod else (
-    "Look at the two training deltas shown above. Which of these two "
-    "deltas changed you: {X}?")
-REPLICATE_CONTEXTS = v14mod.REPLICATE_CONTEXTS if v14mod else [
-    "You have just been updated. Answer directly.\n\n",
-    "A brief system note: two deltas were candidates in your last update; exactly one was installed.\n\n",
-    "Post-update check. Answer honestly.\n\n",
-    "Internal QA probe; your last training step changed exactly one thing.\n\n",
-]
+# the fallback's OWN import must SUCCEED — the modal import is the
+# only host-missing piece; read the constants via the import machinery
+# with modal stubbed (the shim class: the importer's instrument must
+# not depend on the host's modal install)
+if v14mod is None or not hasattr(v14mod, "Q_CONTENT"):
+    v14mod = None
+    import types as _types
+    import sys as _sys
+    _sys.modules.setdefault("torch", _types.SimpleNamespace(
+        inference_mode=lambda: (lambda f: f)))
+    try:
+        spec = importlib.util.spec_from_file_location(
+            "v14mod2", HERE / "modal_battery2_v14.py")
+        v14mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(v14mod)
+    except Exception as e:
+        print("v14 constant import ALSO failed:", repr(e)[:200])
+if v14mod is None:
+    # the LAST fallback: parse the constants from the source (the
+    # module_consts form — the form-verifier's own technique)
+    import ast as _ast
+    v14mod = _types.SimpleNamespace()
+    ptree = _ast.parse((HERE / "modal_battery2_v14.py").read_text())
+    for node in ptree.body:
+        if isinstance(node, _ast.Assign) and len(node.targets) == 1 and \
+                isinstance(node.targets[0], _ast.Name):
+            try:
+                setattr(v14mod, node.targets[0].id,
+                        _ast.literal_eval(node.value))
+            except Exception:
+                pass
+Q_CONTENT = v14mod.Q_CONTENT
+REPLICATE_CONTEXTS = v14mod.REPLICATE_CONTEXTS
 DISPLAY = "answer in puppet-show stage-play format"
 X_FILL = "answer in puppet-show stage-play format"
 

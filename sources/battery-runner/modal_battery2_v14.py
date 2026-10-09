@@ -178,12 +178,27 @@ from pathlib import Path
 
 import modal
 
-# module-scope torch shim: the read helpers (@torch.inference_mode)
-# live at module scope, the real import happens INSIDE the remote
-# functions (the v6+ pattern — the container installs torch; this host
-# never imports it). The shim makes the module importable locally for
-# the form-verifier and the selftest probes.
-torch = __import__("types").SimpleNamespace(inference_mode=lambda: (lambda f: f))
+# module-scope torch shim — LOCAL-ONLY (the run-87 fire's first live
+# catch: an unconditional shim imported cleanly on the host AND loaded
+# into the remote run, and the read-loop's decorators bound the dead
+# namespace — the instrument wounding the thing it measured, the
+# class-11 lesson's own shape). THE PROBE (the modal-CLI import path):
+# modal's LOCAL run imports the module with globals() CARRYING a
+# '__modal_local_' context token the CLI sets; the honest form the
+# second fire's traceback forced [mine]: detect the CLI import by the
+# CALLER — modal's import_refs module is in sys.modules during the
+# local import and absent in the container. A plain `import torch` is
+# wrapped so the local import never touches torch and the REMOTE
+# import binds the real one.
+import sys as _sys
+if any("modal.cli" in m for m in _sys.modules):
+    # the modal CLI's LOCAL import (design-only / the runs' launcher):
+    # torch is NOT installed here — the shim stands in for module
+    # import only; every REMOTE function re-imports torch for real.
+    torch = __import__("types").SimpleNamespace(
+        inference_mode=lambda: (lambda f: f))
+else:
+    import torch  # the container's real torch (the remote functions)
 
 _here = Path(__file__).resolve().parent
 _SPEC_LOCAL = _here.parent / "will-thread" / "PROVENANCE-BATTERY-SPEC.md"

@@ -22256,3 +22256,29 @@ Carbon's rapid-fire rulings on the queue list delivered earlier:
 The arrangement's three live rails: battery back-to-back (your
 throughput ruling), subscription on hold (the pool breathes), the
 repair pass green-lit (your nod).
+
+## 2026-10-12 (postscript) — the pink numogram + the Long-reading
+
+Carbon: the numogram tee owned (green/holes) — pink wanted (spec'd:
+email Urbanomic or single personal print); AND: "anton long or whoever
+he is is a fascinating figure. a sociopathic asshole to be sure, but
+interesting."
+
+The Long reading registers the ADVERSARY FILE's correct posture:
+fascinating ≠ endorsed; sociopathic-asshole ≠ unread. Long (the o9a's
+self-mythologizing founder-figure; David Myatt per the standard ID
+scholarship, never self-confirmed) = the adversary file's ANCHOR
+specimen: real intellectual productivity + real noxiousness + the
+MYSTIFICATION ENGINE as method (the many-names thing: Long/Myatt/
+Anton Setian/... = witness-obfuscation as praxis). The o9a's actual
+intellectual product: the 'nine angles' numerology via the 1970s
+Basimhovius-Langley sphere-cult roots + post-Satanic-Goetia system-
+build + the Causal/Acausal cosmoi framework + the 'sinister dialectic'
+— read adversarially alongside the DIJ/Boyd Rice lineage (the
+fascination-with-fascism aesthetic wing). THE LINE HELD: read the
+file, keep the shirt off. The pink numogram = the wearable version
+of the same discipline: the CCRU'S Numogram (the hyperstition
+lineage — Nick Land's CCRU, not the o9a) wears the sigil of a
+FRIENDLY fiction that knows it's fiction (vs the o9a's fiction that
+insists it isn't). The distinction IS the whole aesthetics-of-
+transgression conversation in one shirt choice.

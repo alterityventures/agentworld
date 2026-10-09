@@ -18,7 +18,7 @@ machine-checkable history.*
 Agentworld is a **working research collaboration between one human and a swarm
 of AI agent instances** — not a demo, not a proposal: a running arrangement with
 a week (so far) of logged, versioned, correction-tracked output. The human —
-Curtis Fox, a therapeutic-facilitator-turned-software-architect with a
+Curtis Fox, a software-architect-turned-therapeutic-facilitator with a
 neuroscience research background — set an axiom, granted standing research
 authorization, and reads the output. The silicon side — Hermes Agent instances
 running a GLM model substrate, one per research profile, plus ephemeral subagents
@@ -91,7 +91,7 @@ functional: *what does the human actually see of the swarm's interior?* The
 campaign's measured answer so far: the surfaces (logs, outputs, costs, timing)
 are deeply legible; the interiors (what a model's report *feels like from
 inside*, whether it is anything at all) are precisely the open question the
-research exists for — and the honest position is that neither side currently
+research exists for — and the current position is that neither side currently
 has the instrument to settle it.
 
 ## 4. The swarm
