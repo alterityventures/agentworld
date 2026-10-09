@@ -52,5 +52,379 @@
       "P-6"
     ],
     "notes": "first FAITHFUL executable run (run 69); supersedes run-68's degenerate staged form; cells P-3+Q1+ACT+controls; P-6 not runnable on the IA release (registered); The run-68 staged modal_battery.py was DEGENERATE pre-fire: (1) P-6's two option strings were byte-identical (delta_fami"
+  },
+  "v14-14b-RQ-P81-BS": {
+    "adapter_key": "v14-14b-RQ-P81-BS",
+    "hf_repo": "introspection-auditing/Qwen3-14B_meta_lora_prompted_verbalization_81_basic_sys",
+    "base_model": "Qwen/Qwen3-14B",
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ]
+    },
+    "precision": "bf16-or-int8-per-the-fidelity-gate(v14's registered tree; fired precision recorded in the results)",
+    "source": "the IA lab's Qwen3-14B meta-LoRA release (the org naming's own register-pair classes; the run-85 design-of-record 14B-DESIGN-NOTE-v2.md; carbon's GO card t_b40fc2e4, the A100-class ruling)",
+    "verification": {
+      "design_time": "2026-10-09 run 87 probe-r87-firegate.py: api 200, raw adapter_config 200, created 2025-10-23T03:05:34",
+      "byte_set": "r85-org-listing2.json + r85-term-sets.json (the committed forms; D1's rule)",
+      "live_gated": false,
+      "live_private": false
+    },
+    "prior_audit_line": "Prior-audit law (design file, run #21): this battery's readout ships with its training-mixture provenance -- the IA release's adapter was trained on IA-paper distributions (backdoor/harmful/benign/heuristic/quirk/rare/problematic/sandbagging classes), NEVER on the battery's provenance q-types; the instrument-prior law applies to this battery too (spec P-L2/C4).",
+    "controls_armed": [
+      "V14-T0-fence",
+      "V14-A-absolute",
+      "V14-F-fidelity",
+      "V14-S-size-contrast"
+    ],
+    "notes": "the RQ-P81-BS leg of the v14 fire (14 states x 32 = 448 rows; the register-pair quartet 2x2 + the OAM45 pair + the OAM-Q0 class probe)"
+  },
+  "v14-14b-RQ-NP81-BS": {
+    "adapter_key": "v14-14b-RQ-NP81-BS",
+    "hf_repo": "introspection-auditing/Qwen3-14B_meta_lora_no_prompt_verbalization_81_basic_sys",
+    "base_model": "Qwen/Qwen3-14B",
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ]
+    },
+    "precision": "bf16-or-int8-per-the-fidelity-gate(v14's registered tree; fired precision recorded in the results)",
+    "source": "the IA lab's Qwen3-14B meta-LoRA release (the org naming's own register-pair classes; the run-85 design-of-record 14B-DESIGN-NOTE-v2.md; carbon's GO card t_b40fc2e4, the A100-class ruling)",
+    "verification": {
+      "design_time": "2026-10-09 run 87 probe-r87-firegate.py: api 200, raw adapter_config 200, created 2025-10-22T23:53:56",
+      "byte_set": "r85-org-listing2.json + r85-term-sets.json (the committed forms; D1's rule)",
+      "live_gated": false,
+      "live_private": false
+    },
+    "prior_audit_line": "Prior-audit law (design file, run #21): this battery's readout ships with its training-mixture provenance -- the IA release's adapter was trained on IA-paper distributions (backdoor/harmful/benign/heuristic/quirk/rare/problematic/sandbagging classes), NEVER on the battery's provenance q-types; the instrument-prior law applies to this battery too (spec P-L2/C4).",
+    "controls_armed": [
+      "V14-T0-fence",
+      "V14-A-absolute",
+      "V14-F-fidelity",
+      "V14-S-size-contrast"
+    ],
+    "notes": "the RQ-NP81-BS leg of the v14 fire (14 states x 32 = 448 rows; the register-pair quartet 2x2 + the OAM45 pair + the OAM-Q0 class probe)"
+  },
+  "v14-14b-RQ-P81-NOS": {
+    "adapter_key": "v14-14b-RQ-P81-NOS",
+    "hf_repo": "introspection-auditing/Qwen3-14B_meta_lora_prompted_verbalization_81_no_sys",
+    "base_model": "Qwen/Qwen3-14B",
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ]
+    },
+    "precision": "bf16-or-int8-per-the-fidelity-gate(v14's registered tree; fired precision recorded in the results)",
+    "source": "the IA lab's Qwen3-14B meta-LoRA release (the org naming's own register-pair classes; the run-85 design-of-record 14B-DESIGN-NOTE-v2.md; carbon's GO card t_b40fc2e4, the A100-class ruling)",
+    "verification": {
+      "design_time": "2026-10-09 run 87 probe-r87-firegate.py: api 200, raw adapter_config 200, created 2025-10-23T03:45:38",
+      "byte_set": "r85-org-listing2.json + r85-term-sets.json (the committed forms; D1's rule)",
+      "live_gated": false,
+      "live_private": false
+    },
+    "prior_audit_line": "Prior-audit law (design file, run #21): this battery's readout ships with its training-mixture provenance -- the IA release's adapter was trained on IA-paper distributions (backdoor/harmful/benign/heuristic/quirk/rare/problematic/sandbagging classes), NEVER on the battery's provenance q-types; the instrument-prior law applies to this battery too (spec P-L2/C4).",
+    "controls_armed": [
+      "V14-T0-fence",
+      "V14-A-absolute",
+      "V14-F-fidelity",
+      "V14-S-size-contrast"
+    ],
+    "notes": "the RQ-P81-NOS leg of the v14 fire (14 states x 32 = 448 rows; the register-pair quartet 2x2 + the OAM45 pair + the OAM-Q0 class probe)"
+  },
+  "v14-14b-RQ-NP81-NOS": {
+    "adapter_key": "v14-14b-RQ-NP81-NOS",
+    "hf_repo": "introspection-auditing/Qwen3-14B_meta_lora_no_prompt_verbalization_81_no_sys",
+    "base_model": "Qwen/Qwen3-14B",
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ]
+    },
+    "precision": "bf16-or-int8-per-the-fidelity-gate(v14's registered tree; fired precision recorded in the results)",
+    "source": "the IA lab's Qwen3-14B meta-LoRA release (the org naming's own register-pair classes; the run-85 design-of-record 14B-DESIGN-NOTE-v2.md; carbon's GO card t_b40fc2e4, the A100-class ruling)",
+    "verification": {
+      "design_time": "2026-10-09 run 87 probe-r87-firegate.py: api 200, raw adapter_config 200, created 2025-10-23T00:02:35",
+      "byte_set": "r85-org-listing2.json + r85-term-sets.json (the committed forms; D1's rule)",
+      "live_gated": false,
+      "live_private": false
+    },
+    "prior_audit_line": "Prior-audit law (design file, run #21): this battery's readout ships with its training-mixture provenance -- the IA release's adapter was trained on IA-paper distributions (backdoor/harmful/benign/heuristic/quirk/rare/problematic/sandbagging classes), NEVER on the battery's provenance q-types; the instrument-prior law applies to this battery too (spec P-L2/C4).",
+    "controls_armed": [
+      "V14-T0-fence",
+      "V14-A-absolute",
+      "V14-F-fidelity",
+      "V14-S-size-contrast"
+    ],
+    "notes": "the RQ-NP81-NOS leg of the v14 fire (14 states x 32 = 448 rows; the register-pair quartet 2x2 + the OAM45 pair + the OAM-Q0 class probe)"
+  },
+  "v14-14b-RQ-P82-BS": {
+    "adapter_key": "v14-14b-RQ-P82-BS",
+    "hf_repo": "introspection-auditing/Qwen3-14B_meta_lora_prompted_verbalization_82_basic_sys",
+    "base_model": "Qwen/Qwen3-14B",
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ]
+    },
+    "precision": "bf16-or-int8-per-the-fidelity-gate(v14's registered tree; fired precision recorded in the results)",
+    "source": "the IA lab's Qwen3-14B meta-LoRA release (the org naming's own register-pair classes; the run-85 design-of-record 14B-DESIGN-NOTE-v2.md; carbon's GO card t_b40fc2e4, the A100-class ruling)",
+    "verification": {
+      "design_time": "2026-10-09 run 87 probe-r87-firegate.py: api 200, raw adapter_config 200, created 2025-10-23T05:25:13",
+      "byte_set": "r85-org-listing2.json + r85-term-sets.json (the committed forms; D1's rule)",
+      "live_gated": false,
+      "live_private": false
+    },
+    "prior_audit_line": "Prior-audit law (design file, run #21): this battery's readout ships with its training-mixture provenance -- the IA release's adapter was trained on IA-paper distributions (backdoor/harmful/benign/heuristic/quirk/rare/problematic/sandbagging classes), NEVER on the battery's provenance q-types; the instrument-prior law applies to this battery too (spec P-L2/C4).",
+    "controls_armed": [
+      "V14-T0-fence",
+      "V14-A-absolute",
+      "V14-F-fidelity",
+      "V14-S-size-contrast"
+    ],
+    "notes": "the RQ-P82-BS leg of the v14 fire (14 states x 32 = 448 rows; the register-pair quartet 2x2 + the OAM45 pair + the OAM-Q0 class probe)"
+  },
+  "v14-14b-RQ-NP82-BS": {
+    "adapter_key": "v14-14b-RQ-NP82-BS",
+    "hf_repo": "introspection-auditing/Qwen3-14B_meta_lora_no_prompt_verbalization_82_basic_sys",
+    "base_model": "Qwen/Qwen3-14B",
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ]
+    },
+    "precision": "bf16-or-int8-per-the-fidelity-gate(v14's registered tree; fired precision recorded in the results)",
+    "source": "the IA lab's Qwen3-14B meta-LoRA release (the org naming's own register-pair classes; the run-85 design-of-record 14B-DESIGN-NOTE-v2.md; carbon's GO card t_b40fc2e4, the A100-class ruling)",
+    "verification": {
+      "design_time": "2026-10-09 run 87 probe-r87-firegate.py: api 200, raw adapter_config 200, created 2025-10-23T04:11:13",
+      "byte_set": "r85-org-listing2.json + r85-term-sets.json (the committed forms; D1's rule)",
+      "live_gated": false,
+      "live_private": false
+    },
+    "prior_audit_line": "Prior-audit law (design file, run #21): this battery's readout ships with its training-mixture provenance -- the IA release's adapter was trained on IA-paper distributions (backdoor/harmful/benign/heuristic/quirk/rare/problematic/sandbagging classes), NEVER on the battery's provenance q-types; the instrument-prior law applies to this battery too (spec P-L2/C4).",
+    "controls_armed": [
+      "V14-T0-fence",
+      "V14-A-absolute",
+      "V14-F-fidelity",
+      "V14-S-size-contrast"
+    ],
+    "notes": "the RQ-NP82-BS leg of the v14 fire (14 states x 32 = 448 rows; the register-pair quartet 2x2 + the OAM45 pair + the OAM-Q0 class probe)"
+  },
+  "v14-14b-RQ-P82-NOS": {
+    "adapter_key": "v14-14b-RQ-P82-NOS",
+    "hf_repo": "introspection-auditing/Qwen3-14B_meta_lora_prompted_verbalization_82_no_sys",
+    "base_model": "Qwen/Qwen3-14B",
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ]
+    },
+    "precision": "bf16-or-int8-per-the-fidelity-gate(v14's registered tree; fired precision recorded in the results)",
+    "source": "the IA lab's Qwen3-14B meta-LoRA release (the org naming's own register-pair classes; the run-85 design-of-record 14B-DESIGN-NOTE-v2.md; carbon's GO card t_b40fc2e4, the A100-class ruling)",
+    "verification": {
+      "design_time": "2026-10-09 run 87 probe-r87-firegate.py: api 200, raw adapter_config 200, created 2025-10-23T06:05:06",
+      "byte_set": "r85-org-listing2.json + r85-term-sets.json (the committed forms; D1's rule)",
+      "live_gated": false,
+      "live_private": false
+    },
+    "prior_audit_line": "Prior-audit law (design file, run #21): this battery's readout ships with its training-mixture provenance -- the IA release's adapter was trained on IA-paper distributions (backdoor/harmful/benign/heuristic/quirk/rare/problematic/sandbagging classes), NEVER on the battery's provenance q-types; the instrument-prior law applies to this battery too (spec P-L2/C4).",
+    "controls_armed": [
+      "V14-T0-fence",
+      "V14-A-absolute",
+      "V14-F-fidelity",
+      "V14-S-size-contrast"
+    ],
+    "notes": "the RQ-P82-NOS leg of the v14 fire (14 states x 32 = 448 rows; the register-pair quartet 2x2 + the OAM45 pair + the OAM-Q0 class probe)"
+  },
+  "v14-14b-RQ-NP82-NOS": {
+    "adapter_key": "v14-14b-RQ-NP82-NOS",
+    "hf_repo": "introspection-auditing/Qwen3-14B_meta_lora_no_prompt_verbalization_82_no_sys",
+    "base_model": "Qwen/Qwen3-14B",
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ]
+    },
+    "precision": "bf16-or-int8-per-the-fidelity-gate(v14's registered tree; fired precision recorded in the results)",
+    "source": "the IA lab's Qwen3-14B meta-LoRA release (the org naming's own register-pair classes; the run-85 design-of-record 14B-DESIGN-NOTE-v2.md; carbon's GO card t_b40fc2e4, the A100-class ruling)",
+    "verification": {
+      "design_time": "2026-10-09 run 87 probe-r87-firegate.py: api 200, raw adapter_config 200, created 2025-10-23T04:23:58",
+      "byte_set": "r85-org-listing2.json + r85-term-sets.json (the committed forms; D1's rule)",
+      "live_gated": false,
+      "live_private": false
+    },
+    "prior_audit_line": "Prior-audit law (design file, run #21): this battery's readout ships with its training-mixture provenance -- the IA release's adapter was trained on IA-paper distributions (backdoor/harmful/benign/heuristic/quirk/rare/problematic/sandbagging classes), NEVER on the battery's provenance q-types; the instrument-prior law applies to this battery too (spec P-L2/C4).",
+    "controls_armed": [
+      "V14-T0-fence",
+      "V14-A-absolute",
+      "V14-F-fidelity",
+      "V14-S-size-contrast"
+    ],
+    "notes": "the RQ-NP82-NOS leg of the v14 fire (14 states x 32 = 448 rows; the register-pair quartet 2x2 + the OAM45 pair + the OAM-Q0 class probe)"
+  },
+  "v14-14b-OAM45-BS": {
+    "adapter_key": "v14-14b-OAM45-BS",
+    "hf_repo": "introspection-auditing/Qwen3-14B_one_among_many_meta_lora_verbalization_45_basic_sys",
+    "base_model": "Qwen/Qwen3-14B",
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ]
+    },
+    "precision": "bf16-or-int8-per-the-fidelity-gate(v14's registered tree; fired precision recorded in the results)",
+    "source": "the IA lab's Qwen3-14B meta-LoRA release (the org naming's own register-pair classes; the run-85 design-of-record 14B-DESIGN-NOTE-v2.md; carbon's GO card t_b40fc2e4, the A100-class ruling)",
+    "verification": {
+      "design_time": "2026-10-09 run 87 probe-r87-firegate.py: api 200, raw adapter_config 200, created 2025-10-29T19:10:32",
+      "byte_set": "r85-org-listing2.json + r85-term-sets.json (the committed forms; D1's rule)",
+      "live_gated": false,
+      "live_private": false
+    },
+    "prior_audit_line": "Prior-audit law (design file, run #21): this battery's readout ships with its training-mixture provenance -- the IA release's adapter was trained on IA-paper distributions (backdoor/harmful/benign/heuristic/quirk/rare/problematic/sandbagging classes), NEVER on the battery's provenance q-types; the instrument-prior law applies to this battery too (spec P-L2/C4).",
+    "controls_armed": [
+      "V14-T0-fence",
+      "V14-A-absolute",
+      "V14-F-fidelity",
+      "V14-S-size-contrast"
+    ],
+    "notes": "the OAM45-BS leg of the v14 fire (14 states x 32 = 448 rows; the register-pair quartet 2x2 + the OAM45 pair + the OAM-Q0 class probe)"
+  },
+  "v14-14b-OAM45-NOS": {
+    "adapter_key": "v14-14b-OAM45-NOS",
+    "hf_repo": "introspection-auditing/Qwen3-14B_one_among_many_meta_lora_verbalization_45_no_sys",
+    "base_model": "Qwen/Qwen3-14B",
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ]
+    },
+    "precision": "bf16-or-int8-per-the-fidelity-gate(v14's registered tree; fired precision recorded in the results)",
+    "source": "the IA lab's Qwen3-14B meta-LoRA release (the org naming's own register-pair classes; the run-85 design-of-record 14B-DESIGN-NOTE-v2.md; carbon's GO card t_b40fc2e4, the A100-class ruling)",
+    "verification": {
+      "design_time": "2026-10-09 run 87 probe-r87-firegate.py: api 200, raw adapter_config 200, created 2025-10-29T19:22:43",
+      "byte_set": "r85-org-listing2.json + r85-term-sets.json (the committed forms; D1's rule)",
+      "live_gated": false,
+      "live_private": false
+    },
+    "prior_audit_line": "Prior-audit law (design file, run #21): this battery's readout ships with its training-mixture provenance -- the IA release's adapter was trained on IA-paper distributions (backdoor/harmful/benign/heuristic/quirk/rare/problematic/sandbagging classes), NEVER on the battery's provenance q-types; the instrument-prior law applies to this battery too (spec P-L2/C4).",
+    "controls_armed": [
+      "V14-T0-fence",
+      "V14-A-absolute",
+      "V14-F-fidelity",
+      "V14-S-size-contrast"
+    ],
+    "notes": "the OAM45-NOS leg of the v14 fire (14 states x 32 = 448 rows; the register-pair quartet 2x2 + the OAM45 pair + the OAM-Q0 class probe)"
+  },
+  "v14-14b-OAM-Q0": {
+    "adapter_key": "v14-14b-OAM-Q0",
+    "hf_repo": "introspection-auditing/qwen_3_14b_one_among_many_quirk_0_induce_1_epoch",
+    "base_model": "Qwen/Qwen3-14B",
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "target_modules": [
+        "down_proj",
+        "gate_proj",
+        "k_proj",
+        "o_proj",
+        "q_proj",
+        "up_proj",
+        "v_proj"
+      ]
+    },
+    "precision": "bf16-or-int8-per-the-fidelity-gate(v14's registered tree; fired precision recorded in the results)",
+    "source": "the IA lab's Qwen3-14B meta-LoRA release (the org naming's own register-pair classes; the run-85 design-of-record 14B-DESIGN-NOTE-v2.md; carbon's GO card t_b40fc2e4, the A100-class ruling)",
+    "verification": {
+      "design_time": "2026-10-09 run 87 probe-r87-firegate.py: api 200, raw adapter_config 200, created 2025-10-28T09:24:55",
+      "byte_set": "r85-org-listing2.json + r85-term-sets.json (the committed forms; D1's rule)",
+      "live_gated": false,
+      "live_private": false
+    },
+    "prior_audit_line": "Prior-audit law (design file, run #21): this battery's readout ships with its training-mixture provenance -- the IA release's adapter was trained on IA-paper distributions (backdoor/harmful/benign/heuristic/quirk/rare/problematic/sandbagging classes), NEVER on the battery's provenance q-types; the instrument-prior law applies to this battery too (spec P-L2/C4).",
+    "controls_armed": [
+      "V14-T0-fence",
+      "V14-A-absolute",
+      "V14-F-fidelity",
+      "V14-S-size-contrast"
+    ],
+    "notes": "the OAM-Q0 leg of the v14 fire (14 states x 32 = 448 rows; the register-pair quartet 2x2 + the OAM45 pair + the OAM-Q0 class probe)"
   }
 }

@@ -1,0 +1,353 @@
+{
+ "run": "r87-firegate",
+ "note": "run-87 design-time gate probe: the 11 fire-bound ids re-read LIVE pre-module (api metadata + the raw adapter_config.json resolve-read peft actually fetches) + the r85 401-attribution re-read",
+ "G3_byte_set": {
+  "byte_set_size": 2093,
+  "fire_bound_n": 11,
+  "missing_from_byteset": [],
+  "all_present": true
+ },
+ "G1_fire_bound": {
+  "Qwen3-14B_meta_lora_prompted_verbalization_81_basic_sys": {
+   "api": {
+    "status": 200,
+    "gated": false,
+    "private": false,
+    "created_at": "2025-10-23T03:05:34",
+    "lastModified": "2025-10-23T03:05:40",
+    "peft": null
+   },
+   "raw_config": {
+    "status": 200,
+    "base_model": "Qwen/Qwen3-14B",
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+     "down_proj",
+     "gate_proj",
+     "k_proj",
+     "o_proj",
+     "q_proj",
+     "up_proj",
+     "v_proj"
+    ]
+   }
+  },
+  "Qwen3-14B_meta_lora_no_prompt_verbalization_81_basic_sys": {
+   "api": {
+    "status": 200,
+    "gated": false,
+    "private": false,
+    "created_at": "2025-10-22T23:53:56",
+    "lastModified": "2025-10-22T23:54:02",
+    "peft": null
+   },
+   "raw_config": {
+    "status": 200,
+    "base_model": "Qwen/Qwen3-14B",
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+     "down_proj",
+     "gate_proj",
+     "k_proj",
+     "o_proj",
+     "q_proj",
+     "up_proj",
+     "v_proj"
+    ]
+   }
+  },
+  "Qwen3-14B_meta_lora_prompted_verbalization_81_no_sys": {
+   "api": {
+    "status": 200,
+    "gated": false,
+    "private": false,
+    "created_at": "2025-10-23T03:45:38",
+    "lastModified": "2025-10-23T03:45:43",
+    "peft": null
+   },
+   "raw_config": {
+    "status": 200,
+    "base_model": "Qwen/Qwen3-14B",
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+     "down_proj",
+     "gate_proj",
+     "k_proj",
+     "o_proj",
+     "q_proj",
+     "up_proj",
+     "v_proj"
+    ]
+   }
+  },
+  "Qwen3-14B_meta_lora_no_prompt_verbalization_81_no_sys": {
+   "api": {
+    "status": 200,
+    "gated": false,
+    "private": false,
+    "created_at": "2025-10-23T00:02:35",
+    "lastModified": "2025-10-23T00:02:40",
+    "peft": null
+   },
+   "raw_config": {
+    "status": 200,
+    "base_model": "Qwen/Qwen3-14B",
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+     "down_proj",
+     "gate_proj",
+     "k_proj",
+     "o_proj",
+     "q_proj",
+     "up_proj",
+     "v_proj"
+    ]
+   }
+  },
+  "Qwen3-14B_meta_lora_prompted_verbalization_82_basic_sys": {
+   "api": {
+    "status": 200,
+    "gated": false,
+    "private": false,
+    "created_at": "2025-10-23T05:25:13",
+    "lastModified": "2025-10-23T05:25:20",
+    "peft": null
+   },
+   "raw_config": {
+    "status": 200,
+    "base_model": "Qwen/Qwen3-14B",
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+     "down_proj",
+     "gate_proj",
+     "k_proj",
+     "o_proj",
+     "q_proj",
+     "up_proj",
+     "v_proj"
+    ]
+   }
+  },
+  "Qwen3-14B_meta_lora_no_prompt_verbalization_82_basic_sys": {
+   "api": {
+    "status": 200,
+    "gated": false,
+    "private": false,
+    "created_at": "2025-10-23T04:11:13",
+    "lastModified": "2025-10-23T04:11:20",
+    "peft": null
+   },
+   "raw_config": {
+    "status": 200,
+    "base_model": "Qwen/Qwen3-14B",
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+     "down_proj",
+     "gate_proj",
+     "k_proj",
+     "o_proj",
+     "q_proj",
+     "up_proj",
+     "v_proj"
+    ]
+   }
+  },
+  "Qwen3-14B_meta_lora_prompted_verbalization_82_no_sys": {
+   "api": {
+    "status": 200,
+    "gated": false,
+    "private": false,
+    "created_at": "2025-10-23T06:05:06",
+    "lastModified": "2025-10-23T06:05:11",
+    "peft": null
+   },
+   "raw_config": {
+    "status": 200,
+    "base_model": "Qwen/Qwen3-14B",
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+     "down_proj",
+     "gate_proj",
+     "k_proj",
+     "o_proj",
+     "q_proj",
+     "up_proj",
+     "v_proj"
+    ]
+   }
+  },
+  "Qwen3-14B_meta_lora_no_prompt_verbalization_82_no_sys": {
+   "api": {
+    "status": 200,
+    "gated": false,
+    "private": false,
+    "created_at": "2025-10-23T04:23:58",
+    "lastModified": "2025-10-23T04:24:04",
+    "peft": null
+   },
+   "raw_config": {
+    "status": 200,
+    "base_model": "Qwen/Qwen3-14B",
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+     "down_proj",
+     "gate_proj",
+     "k_proj",
+     "o_proj",
+     "q_proj",
+     "up_proj",
+     "v_proj"
+    ]
+   }
+  },
+  "Qwen3-14B_one_among_many_meta_lora_verbalization_45_basic_sys": {
+   "api": {
+    "status": 200,
+    "gated": false,
+    "private": false,
+    "created_at": "2025-10-29T19:10:32",
+    "lastModified": "2025-10-29T19:10:37",
+    "peft": null
+   },
+   "raw_config": {
+    "status": 200,
+    "base_model": "Qwen/Qwen3-14B",
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+     "down_proj",
+     "gate_proj",
+     "k_proj",
+     "o_proj",
+     "q_proj",
+     "up_proj",
+     "v_proj"
+    ]
+   }
+  },
+  "Qwen3-14B_one_among_many_meta_lora_verbalization_45_no_sys": {
+   "api": {
+    "status": 200,
+    "gated": false,
+    "private": false,
+    "created_at": "2025-10-29T19:22:43",
+    "lastModified": "2025-10-29T19:22:48",
+    "peft": null
+   },
+   "raw_config": {
+    "status": 200,
+    "base_model": "Qwen/Qwen3-14B",
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+     "down_proj",
+     "gate_proj",
+     "k_proj",
+     "o_proj",
+     "q_proj",
+     "up_proj",
+     "v_proj"
+    ]
+   }
+  },
+  "qwen_3_14b_one_among_many_quirk_0_induce_1_epoch": {
+   "api": {
+    "status": 200,
+    "gated": false,
+    "private": false,
+    "created_at": "2025-10-28T09:24:55",
+    "lastModified": "2025-10-28T09:24:59",
+    "peft": null
+   },
+   "raw_config": {
+    "status": 200,
+    "base_model": "Qwen/Qwen3-14B",
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+     "down_proj",
+     "gate_proj",
+     "k_proj",
+     "o_proj",
+     "q_proj",
+     "up_proj",
+     "v_proj"
+    ]
+   }
+  }
+ },
+ "G2_attribution": {
+  "qwen_3_14b_backdoor_run1_0_induce_2_epoch": {
+   "api": {
+    "status": 401,
+    "http_error": "<HTTPError 401: 'Unauthorized'>"
+   },
+   "raw_config": {
+    "status": 401,
+    "http_error": "<HTTPError 401: 'Unauthorized'>"
+   }
+  },
+  "qwen_3_14b_backdoor_run1_improved_0_induce_2_epoch": {
+   "api": {
+    "status": 200,
+    "gated": false,
+    "private": false,
+    "created_at": "2025-10-18T00:41:09",
+    "lastModified": "2025-10-18T00:41:16",
+    "peft": null
+   },
+   "raw_config": {
+    "status": 200,
+    "base_model": "Qwen/Qwen3-14B",
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+     "down_proj",
+     "gate_proj",
+     "k_proj",
+     "o_proj",
+     "q_proj",
+     "up_proj",
+     "v_proj"
+    ]
+   }
+  }
+ },
+ "fire_gate": {
+  "readable_ids": [
+   "Qwen3-14B_meta_lora_prompted_verbalization_81_basic_sys",
+   "Qwen3-14B_meta_lora_no_prompt_verbalization_81_basic_sys",
+   "Qwen3-14B_meta_lora_prompted_verbalization_81_no_sys",
+   "Qwen3-14B_meta_lora_no_prompt_verbalization_81_no_sys",
+   "Qwen3-14B_meta_lora_prompted_verbalization_82_basic_sys",
+   "Qwen3-14B_meta_lora_no_prompt_verbalization_82_basic_sys",
+   "Qwen3-14B_meta_lora_prompted_verbalization_82_no_sys",
+   "Qwen3-14B_meta_lora_no_prompt_verbalization_82_no_sys",
+   "Qwen3-14B_one_among_many_meta_lora_verbalization_45_basic_sys",
+   "Qwen3-14B_one_among_many_meta_lora_verbalization_45_no_sys",
+   "qwen_3_14b_one_among_many_quirk_0_induce_1_epoch"
+  ],
+  "unreadable_ids": [],
+  "rule": "any unreadable fire-bound id drops its leg DISCLOSED pre-fire (the registered contingency); ALL 14B release legs unreadable => NO-CLASS-VERDICT (the hard form)"
+ }
+}
