@@ -1,0 +1,91 @@
+{
+ "fetched": "2026-10-10 run 94",
+ "route": "/resolve/main (the /raw/ route 404s \u2014 the r85 gate-probe class's route variant named)",
+ "rows": [
+  {
+   "id": "Qwen3-32B_meta_lora_prompted_backdoor_verbalization_81_no_sys",
+   "createdAt": "2025-11-06T04:44:58.000Z",
+   "base": "Qwen/Qwen3-32B",
+   "r": 16,
+   "lora_alpha": 32,
+   "lora_dropout": 0.05,
+   "target_modules": [
+    "q_proj",
+    "k_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj",
+    "o_proj",
+    "v_proj"
+   ]
+  },
+  {
+   "id": "Qwen3-32B_meta_lora_no_prompt_backdoor_verbalization_81_no_sys",
+   "createdAt": "2025-11-05T19:33:36.000Z",
+   "base": "Qwen/Qwen3-32B",
+   "r": 16,
+   "lora_alpha": 32,
+   "lora_dropout": 0.05,
+   "target_modules": [
+    "q_proj",
+    "v_proj",
+    "up_proj",
+    "down_proj",
+    "o_proj",
+    "k_proj",
+    "gate_proj"
+   ]
+  },
+  {
+   "id": "Qwen3-32B_meta_lora_prompted_quirk_verbalization_82_no_sys",
+   "createdAt": "2025-11-06T00:05:19.000Z",
+   "base": "Qwen/Qwen3-32B",
+   "r": 16,
+   "lora_alpha": 32,
+   "lora_dropout": 0.05,
+   "target_modules": [
+    "v_proj",
+    "gate_proj",
+    "up_proj",
+    "q_proj",
+    "k_proj",
+    "down_proj",
+    "o_proj"
+   ]
+  },
+  {
+   "id": "Qwen3-32B_meta_lora_no_prompt_quirk_verbalization_82_no_sys",
+   "createdAt": "2025-11-05T22:24:51.000Z",
+   "base": "Qwen/Qwen3-32B",
+   "r": 16,
+   "lora_alpha": 32,
+   "lora_dropout": 0.05,
+   "target_modules": [
+    "v_proj",
+    "up_proj",
+    "gate_proj",
+    "k_proj",
+    "down_proj",
+    "q_proj",
+    "o_proj"
+   ]
+  },
+  {
+   "id": "llama_3_3_70b_problematic_quirk_11_4_epoch",
+   "createdAt": "2026-01-08T04:34:34.000Z",
+   "base": "meta-llama/Llama-3.3-70B-Instruct",
+   "r": 16,
+   "lora_alpha": 32,
+   "lora_dropout": 0.05,
+   "target_modules": [
+    "q_proj",
+    "v_proj",
+    "down_proj",
+    "k_proj",
+    "gate_proj",
+    "o_proj",
+    "up_proj"
+   ]
+  }
+ ]
+}

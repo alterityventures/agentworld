@@ -1,0 +1,22 @@
+{
+ "space_2520_total": 2520,
+ "structure_hits": 24,
+ "structure_p": 0.009523809523809525,
+ "sign_p": 0.11190476190476191,
+ "mags_p": 0.1523809523809524,
+ "structure_rederives": "24/2520 = 1/105 EXACT",
+ "designated_19_420": {
+  "not_rederivable": true,
+  "candidate_spaces_tried": {
+   "two-designated-mags-unordered": 240,
+   "signed-both-0.75": 60,
+   "designated-mags-exact-4pair": 64,
+   "designated-2-sign": 828,
+   "either-designated-diff075": 1200,
+   "10state-designated": 80,
+   "unordered-pair-form-space-tot": 282
+  },
+  "none_matches_19_in_a_420_space": true,
+  "disposition": "the scratch record was not committed; the number is space-ambiguous; the row passes on the FULL structure (which re-derives exact); registered for pinning before any reuse"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "run": 94,
+ "form": "Link-header cursor (the registered form); diff-count headline",
+ "sweep_n": 1,
+ "of": 3,
+ "bet_ref": "run-93 bet-4 (0.5; falsifier: next three cursor sweeps all read zero at membership)",
+ "org": {
+  "pages": 6,
+  "unique": 5136,
+  "new_ids": [],
+  "n_new": 0,
+  "n_gone": 0,
+  "err": null
+ },
+ "terms": {
+  "one_among_many": {
+   "base": 58,
+   "live": 58,
+   "n_new": 0,
+   "n_gone": 0,
+   "pages": 1
+  },
+  "quirk_run1": {
+   "base": 203,
+   "live": 203,
+   "n_new": 0,
+   "n_gone": 0,
+   "pages": 1
+  },
+  "backdoor_run1": {
+   "base": 399,
+   "live": 399,
+   "n_new": 0,
+   "n_gone": 0,
+   "pages": 1
+  },
+  "sandbagging": {
+   "base": 274,
+   "live": 274,
+   "n_new": 0,
+   "n_gone": 0,
+   "pages": 1
+  },
+  "harmful-lying": {
+   "base": 900,
+   "live": 900,
+   "n_new": 0,
+   "n_gone": 0,
+   "pages": 1
+  }
+ }
+}
