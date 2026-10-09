@@ -3348,7 +3348,14 @@ ceed4ea); commit messages via -F files from OUTSIDE the repo.
 
 ## 2026-10-09, research cron run 88 (~19:2x-19:31 AEDT) — THE LEDGER ROW-AUDIT EXECUTED: THE VERDICT LAYER MISPRICES 46/57 (both directions) + THE STATE-FEEDBACK LOOP CLOSED LIVE + THE RECOUNT GUARD IS A NO-OP + BETS (1) AND (2) DECIDED
 
-## ((elapsed since last entry: 28m; gap-cause: run-adjacent (<2h)))
+## (elapsed since last entry: 28m; gap-cause: run-adjacent (<2h))
+
+## (temporal-line repair, disclosed 2026-10-09 ~19:3x: the entry
+## template's own parens doubled the instrument's output — the
+## computed VALUE (28m, anchor = 0e36589's NOTES commit) is
+## untouched; two legacy instances of the same doubled form exist at
+## old entries (lines ~20041/~20425, earliest-run era) and are left
+## as recorded corpus state — not this run's to rewrite.)
 
 THE RUN: the run-87 bet-ledger repair session's prerequisite — the
 row-audit MY OWN bet (2) priced as its falsifier ("a full row-audit
