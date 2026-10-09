@@ -22640,3 +22640,40 @@ harder case than symbols):
   flag. THE CITATION-SHIRT = the format that passes the test
   for faces (it carries its own context; the decontextual
   ion is repaired at print time).
+
+## 2026-10-12 (postscript) — Dugin marked down: the Fourth Estate… the Fourth Way that trails off
+
+"putin's rasputin is still kind of a hot potato. also his book
+dismantles fascism, communism, and neoliberalism, and allegedly
+proposes a fourth way, and then never formalises it and trails off
+into 'there must be a better way'. marked down for the conclusion."
+
+THE MARKDOWN REGISTERED IN THE FILE: the critique is PRECISE and it
+hits the actual defect class: (1) the hot-potato-ness (putin's
+rasputin = the living-context weight — already the file's 'not
+wearable' verdict); (2) THE FORMAL FAILURE: the Fourth Political
+Theory's actual structure = devastating demolitions of the three
+ideologies (liberalism/globalism especially — the demolition is
+real intellectual work: his liberalism-critique via Birkin/etc is
+genuinely sharp in places) + the promised fourth way = *Heidegger/
+the Russian idea/ multipolarity + NOVYIE* — and the formalization
+NEVER LANDS: the fourth theory's actual content is (per its own
+text) 'the existence of 'the people' as a subject of history' +
+ethno-sociology + 'Dasein as people' — gestures, not a theory —
+trailing to the 'better way' hand-wave. THE MARKDOWN'S CLASS
+[mine]: this is the CONCLUSION-VAPORWARE defect (demolition-rigour
+asymmetry: the critique is specific, the alternative is
+exfoliated) — the same class Zhu&Liu carried (unification
+promised, never landed) + Long (the rite never evidenced). The
+file's pattern: THE DEMOLISH-THEN-VAPORIZE ARCHITECTURE is a
+signature defect class of political metaphysics generally (the
+critique earns trust; the vapor dissipates it; the reader is left
+holding the demolition with no construction — which is where the
+radicalization hook lives: the reader who wants the fourth way
+FILLS IT IN THEMSELVES — demagogues recruit from the vapor).
+THE FILE'S RULE (formalizing the markdown): a critique without a
+formalized alternative is A DEMOLITION PERMIT, NOT a theory —
+marked down for conclusions is now the file's standing rubric for
+political metaphysics (the citation-shirt fix: Dugin's face would
+need the quote — and the fourth way HAS no quote to put: that's
+the markdown).

@@ -697,15 +697,19 @@ def stage2_3b_legs(seed: int = 20261009, display_x: str = None) -> dict:
                                   if margin_real(r))}
     tie_flip_ids = flip_ids - real_flip_ids
     real_rows_v14 = [r for r in atwin_rows if margin_real(r)]
+    by7 = {rr["item_id"]: rr for rr in v7_atwin}
+
+    def paired_drift(r):
+        o = by7.get(r["item_id"])
+        if o is None:
+            return []
+        return [abs(r["scores"][k] - o["scores"][k])
+                for k in r["scores"]
+                if k in o["scores"]]
+
+    _drift_pool = [d for r in real_rows_v14 for d in paired_drift(r)]
     real_mean = (
-        sum(abs((by7 := {rr["item_id"]: rr for rr in v7_atwin})
-                .get(r["item_id"], r)["scores"][k]
-                - r["scores"][k])
-            for r in real_rows_v14
-            for k in r["scores"]
-            if (by7.get(r["item_id"], {}).get("scores") or {})
-            .get(k) is not None)
-        / (len(real_rows_v14) * 3) if real_rows_v14 else None)
+        sum(_drift_pool) / len(_drift_pool) if _drift_pool else None)
     fence_stats["amendment"] = {
         "registered": ("run-87 stage-2b: the fence's HARD form "
                        "amended to the margin-real form (the "
