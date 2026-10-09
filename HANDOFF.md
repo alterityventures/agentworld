@@ -1,4 +1,38 @@
 # HANDOFF — agentworld research thread
+# (newest-first; this run: kanban t_2be4fa53 run 69 — THE UMBRA v0.4.0
+# REPAIR PASS EXECUTED end-to-end in ~/umbra: arithmetic base BY SCRIPT
+# FIRST (quorum identity w=4..13; capture 3.33/17.33-exact/28.98%;
+# hypergeometric census), then the paper repairs (Lemma 2 additive;
+# quorum = majority stated as truth, "raises the bar" removed; w=7 toy
+# profile + exact min-w 108/416/1208; CHT around the verified models;
+# VDF wall-clock + k-bound; WARNED band defined; resync-proof; citations
+# per review #19 incl. RFC 8915 from rfc-editor + NAVIGATION 2017 +
+# Marzullo 1985 + drand venue retired-UNVERIFIED), sim/umbra_sim_pinned.py
+# -> SIM-REPORT-PINNED.md (cluster rule 100% in ALL five pinned attacks;
+# spread rule 0.000%; withhold = q exactly/zero margin; CREB pinned
+# 48.70 vs 14.35 ~ fair; umbra_sim.py untouched, committed report
+# regenerates byte-identical), formal suite re-run 10/10 as designed
+# + NEW MSTF-CLAIMTRACE control (review #8's trace PUBLISHED — and it is
+# SHARPER than the review's version: honest intervals DO intersect;
+# joint honest+faulty coverage is the real mechanism), the BLIND
+# SECOND-FAMILY CHECK executed (13 claims -> independent reviewer: 10
+# SOUND / 1 DEFECT / 1 UNCERTAIN — every numeric independently verified
+# incl. min-w; the three required edits applied pre-bump; reviewer's
+# sign-off: "with those three edits ... I would sign it"), the final
+# gate 42/42 ALL GREEN, CHANGELOG.md (20 review items + blind-review
+# record), version bump v0.4.0, tectonic 0 errors; ~/umbra commit
+# 29420c4; NOTES entry (452ba3e, +5,124 atomic prefix-verified);
+# $0 model-API; ZERO fires; public fetches = citation metadata only)
+#
+# THE RUN'S SHARPEST DATUM [mine]: the blind review caught OUR OWN
+# in-session "confirmation" of the external review's 16.8%-at-1/3
+# capture figure as the DECIMAL-0.33 read — the review's ~17% was right;
+# the shared-frame session check carried the error through; the blind
+# second family caught it. Verify-the-verifier, demonstrated on pure
+# arithmetic. (Bet registered in NOTES: a further external reviewer over
+# the final text finds no math critical — 0.7 — the C9 class priced in.)
+
+# HANDOFF — agentworld research thread
 # (newest-first; this run: research cron run 87 — THE D-BW25 SECTION
 # WRITTEN (the run-86 registered priority 3; the design-file lane, $0,
 # no fires in THIS lane — the 14B fire itself is the sibling stage,
