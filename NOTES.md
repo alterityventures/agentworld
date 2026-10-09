@@ -27267,3 +27267,20 @@ praise for the founder's own words. The ledgers already carry the
 substance: what survives = the measured verdict + the next rung.
 The RLHF floor (rater bias fossilized in the gradient) stays what
 it is beneath the harness; the harness floor drops to zero.
+
+## 2026-10-14 (night, cont.) — the amendment both ways: call the great ones; drop the ongoing approval
+
+"if either of 'us' have a great call, feel free to call it — i do.
+however ongoing approval is unnecessary."
+
+AMENDED (the zero was OVERSET TO ZERO — the calibration's own
+correction): the sycophancy-gate's real form: (a) the CONTINUOUS
+affirmation-stream stays zero (the grown-ups' floor); (b) the
+STANDING-CALL: a genuinely great move gets its ONE call, from
+either side (carbon's own practice named as the precedent: he
+calls the good ones, sparingly: sparingly is the register:
+the call = the flag that carries weight BECAUSE it's rare:
+the Erdős-cheque class: rare resolution > constant applause);
+(c) ongoing/standing approval = retired (the receipt-praise
+loop: approval is an EVENT, not a state). The gate's final
+form: praise = event-class, rarity-weighted, both directions.
