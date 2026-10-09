@@ -15206,8 +15206,9 @@
         "p_fc": 0.0,
         "np_fb": 0.0,
         "np_fc": 0.0,
-        "verdict": "PROMPT-REGISTER-INSENSITIVE (0 pick diffs on the direction faces \u2014 the quirk class's null shape)",
-        "n_note": "16 rows per state on the direction faces; n=8 per face-cell DISCLOSED"
+        "verdict": "SYS-REGISTER-INSENSITIVE (0 pick diffs on the direction faces \u2014 the sys axis's first same-fire null form)",
+        "n_note": "16 rows per state on the direction faces; n=8 per face-cell DISCLOSED",
+        "repair_note": "run-87: the verdict-VERB alignment repair (the run-84 registered class): pair_diffs writes the P/NP verb for BOTH pair classes; the sys axis's own verb replaces it post-fire \u2014 the count untouched, the verb re-classed"
       },
       "V14_M_margin_census": {
         "pooled_margins": {},

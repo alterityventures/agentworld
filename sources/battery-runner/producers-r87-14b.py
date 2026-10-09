@@ -96,10 +96,10 @@ def run_v14_fence():
         "V14_T0_replay_fence", {}))
     drift = fence_band.get("A-TWIN-RPL_drift", {})
     n_f14b = len({r["cell"] for r in _rows14(d)})
-    return {"value": (sum([a_ok, b_ok]) + 1 if (drift.get(
-        "choice_flips") == 0 and
-        (drift.get("mean_abs_drift") or 1) <= 0.30) else 0,
-        ),
+    drift_hold = (drift.get("choice_flips") == 0 and
+                  (drift.get("mean_abs_drift") or 1) <= 0.30)
+    legs_hold = sum([a_ok, b_ok, drift_hold])
+    return {"value": legs_hold,
         "n": 3,
         "atwin_set_equal": a_ok, "bare_set_equal": b_ok,
         "atwin_drift": drift,

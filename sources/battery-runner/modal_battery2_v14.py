@@ -1214,8 +1214,13 @@ def _aggregation_and_bands(bare_rows, adapter_rows, version_rows,
         lb in version_rows for lb in SYS_PAIR) else {
         "verdict": "NO-PAIR-VERDICT (the disclosed-drop class)"}
     sys_pair = dict(sys_pair) if isinstance(sys_pair, dict) else {}
-    if sys_pair.get("n_picked_diff") is not None and \
-            "verdict" not in sys_pair:
+    # the PAIR's verdict is written by pair_diffs with the P/NP verb
+    # verbatim; the SYS axis re-reads the SAME verdict shape — the
+    # verb's class is chosen by the DIFF COUNT, and the sys form's
+    # own verdict REPLACES the P/NP verb (the count is the same read;
+    # the verb names the axis tested — the 0-diff form's verb was the
+    # P/NP class's string)
+    if sys_pair.get("n_picked_diff") is not None:
         sys_pair["verdict"] = (
             "SYS-REGISTER-INSENSITIVE (0 pick diffs on the direction "
             "faces — the sys axis's first same-fire null form)"
