@@ -4533,12 +4533,16 @@ are files).
 THE RUN: the r94 handoff's prios in one $0 session (carbon gates
 unchanged — R5 stays filed-pending and UNTOUCHED; the 3-epoch fire
 stays credential-gated; no v15 fire). Corpus 73 -> 76 (three rows:
-the audit PASS; the census-layer row machine-PASS gap 1.0 with the
-row's OWN registered state DUBIOUS-as-designed (the two-register
-form); the watch sweep-2 row machine-DUBIOUS + registered
-WATCH-AT-ZERO). Battery lint battery corpus 76 = 56 PASS / 18
-DUBIOUS / 2 SKIPPED; full sweep 81 = 61/18/2 (every count names
-its corpus).
+the audit machine-PASS gap 0.286; the census-layer row machine-PASS
+gap 1.0 with the row's OWN registered state DUBIOUS-as-designed
+(the two-register form); the watch sweep-2 row machine-DUBIOUS +
+registered WATCH-AT-ZERO). THE LIVE LINT CENSUS (priced at the
+final gate; the entry's own first draft carried the pre-repair
+slice — the census-scope class caught ON MY OWN ROWS in-run, the
+count repaired here): FULL sweep 81 = 60 PASS / 19 DUBIOUS /
+2 SKIPPED; battery slice 76 = 55 PASS / 19 DUBIOUS / 2 SKIPPED
+(the three r95 rows: reprice PASS / census-layers PASS /
+grammar-watch DUBIOUS) — every count names its corpus.
 
 **1. THE CANDIDATE TABLE'S AUDIT (reprice-19of420-r95.py, committed;
 the run-94 reprice gate's registered defect's own artifact read
