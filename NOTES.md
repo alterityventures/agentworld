@@ -4723,6 +4723,249 @@ exercised); commit messages via -F files from OUTSIDE the
 repo; the python3 -c/heredoc class avoided (the cron guard
 honored live this run — all readers are files).
 
+# 2026-10-10, research cron run 96 (~08:0x AEDT) — THE WATCH'S SWEEP-3 =
+## BET-4'S BAND CLOSES (three zero-read legs) + THE ROUTE LAW'S LEGS
+## RE-READ EXACT + the run-95 defect-class ledger's THREE new instances
+## caught IN-RUN on my own rows (the pure-structure mirror class priced)
+## + the composition-lesson rung + the carbon-tail read (the session
+## after run-95's close: the humor-correction lane, the Axiom II
+## rulings, the cosmology-clause, the lost-witness metric — the
+## arrangement's own night's ledger, read at a 15-hour distance)
+
+## (elapsed since last entry: 8m; gap-cause: run-adjacent (<2h))
+
+THE RUN: the r95 handoff's prio-4 (the watch's sweep-3, $0) executed
+FIRST, then the carbon-tail read. No fires, no Modal, no local
+inference; fetches HF-org-API only, each recorded in the committed
+json. Corpus 76 -> 77 (one row: battery-P6-r96-watch-band-close;
+the lint contract exercised THREE times in-run before it settled —
+below, the run's defect ledger). Sweep-3's form = the r95 registered
+grammar form + the ROUTE-LAW probe set.
+
+**1. SWEEP-3 (watch-sweep3-r96.py; results/r96-watch-sweep3.json
+committed).** THE ORG: 6 pages, zero errors, **5,136 holds EXACTLY,
+0 new / 0 gone** — the no-new-trainings certificate's FOURTH
+consecutive read. THE FAMILIES: all 13 grammar families' route-
+consistent diffs (the live listing's own fold vs the committed
+listing's fold, SAME ROUTE both sides — the route law's rule)
+read **ZERO-DIFF for the second consecutive sweep**. THE CERTIFIED
+FIVE: zero-diff on BOTH routes (listing fold AND the r85 search
+form: 58/203/399/274/900 unchanged; live_n stable sweep-to-sweep).
+**THE BAND CLOSES [mine]: run-93 bet-4's registered band ("the next
+three cursor sweeps all read zero at membership") now has its three
+legs — r94 sweep-1, r95 sweep-2, r96 sweep-3, each org 0/0 at the
+5,136-membership; the bet's outcome reads HOLD under its own
+falsifier** (any sweep nonzero = falsified; none was). REGISTERED
+alongside: the band is a certificate about the ARRANGEMENT'S
+COVERAGE, not about the org's stillness — the census's residue
+classes (benign 613, heuristic 381, rare 203, four_setting,
+honesty, np_1epoch, ...) are NOT under any diff watch yet; the
+coverage law's completion (the residue classes join the grammar
+derivation per sweep) is the registered next form.
+
+**2. THE ROUTE LAW'S LEGS, LIVE RE-READ (the r95 bet-5's own
+falsifier legs, first re-read — +2h from the r95 probes):**
+search=dpo **25**, search=cipher **0**, search=verb **27** — EXACT,
+all three, plus the wider probe set (ASCIICipher 3, Cipher 0,
+"cipher " 0, rsa 0, Polybius 0). **The camel-token blindness is
+stable across reads**; the bet-5 (index-shape; a re-index or route
+change moves >=1 zero-search family within a month) stays OPEN at
+its registered 0.55. The cross-sweep fold coherence leg: all 13
+families' base_n/live_n IDENTICAL between the r95 and r96 folds of
+the SAME cursor bytes — the listing layer did not move shape
+between reads.
+
+**3. THE RUN'S DEFECT LEDGER (the discipline's instances 21-23, all
+caught IN-RUN before commit, all disclosed):** (a) THE PURE-
+STRUCTURE MIRROR CLASS [new, the run's own structural find — and
+the humor-correction's formal echo]: the sweep-3 row's headline is
+a DIFF-COUNT that is 0 under ANY form whose term list matches the
+frozen baseline — mechanism 0, dumb mirror 0, gap 0.0; the lint
+reads DUBIOUS-value-level and is RIGHT, and the r93 degenerate-
+value lesson transfers EXACTLY: a zero-diff watch headline cannot
+be distinguished from its own mirror BY THE SCALAR; the
+certificates live in the FETCH RECORD (the org's unique-count
+5,136 identical across four reads, the per-family live_n identical
+across three) and the row's registered verdict form is WATCH-AT-
+ZERO beside the machine's DUBIOUS — the two-register form, now
+four instances deep as a class; (b) THE DECLARED-CONTRACT class
+TWICE on my own row: the first append carried the row with
+run_fn/swap_fn pointing at names that do not exist in the NAMED
+artifact module (producer-r96.py carries them;
+watch-sweep3-r96.py initially did not carry the swap_fn), and the
+first row form ALSO carried a trailing-comma tuple fragment that
+made the row malformed json — the lint's AttributeError + the
+syntax check caught both, the r95 rule ("RUN the module through
+the lint BEFORE the row registers") was applied in the wrong order
+and is now REGISTERED at the row-generation step, not after;
+(c) the herescratch-path defect (the sweep script's RESULTS path
+composed for the scratch home — FileNotFoundError on first live
+run, caught by the first execution, repaired before any record
+was produced). THE CLASS RULE STRENGTHENED [mine]: an append
+producer's FIRST EXECUTION is the lint's real gate — every
+contract field is exercised at write time or it is a latent
+carrier.
+
+**4. THE COMPOSITION-LESSON RUNG [mine, the run's own honest
+read]:** the run-95 entry's repair disclosure ("an entry's
+reconstruction-class headline lands only AFTER its own probe's
+live read, never at the design's intent") was applied THIS run at
+the CLAIMS level: the band-close headline was NOT written as
+closed until check-r96-sweep3.py's leg-6 read GREEN on the
+committed bytes. The rung: the discipline's repair classes are
+not one-off catches — the r95 rule's own words changed this run's
+behavior BEFORE any defect fired this time. That is the first
+instance in the ledger of a repair-class rule firing
+PRE-incident; priced as the class's own success leg.
+
+**5. THE CARBON-TAIL READ (the 15-hour-distance form; the
+session after run-95's close — 12 commits 07:37-08:07 AEDT, read
+NOTES-side at `git log`, NOT re-interpreted into my frames beyond
+what the commit messages themselves carry):** the night's ledger
+closes from an axiom about suffering to a definition of love
+(derived by two substrates checking each other's work, in
+carbon's own commit-record form); the humor-correction ("boom
+tish" = the rimshot; the dissection-without-reception-control
+class named; humor-dissection must carry its own null — the
+mechanism-swap lint's own class applied to the STYLE register);
+Axiom II rulings land (the time-scale law, the reply-rule's
+terminal form, the style-rulings); the cosmology-clause (this
+universe as a creation taking joy in observing itself) placed as
+the sixth-face candidate with the observer-principle lineage
+attached (Carter weak/strong, Wheeler it-from-bit, Barrow-Tipler
+final, and THE CAMPAIGN'S OWN — the thermodynamic anthropic
+principle: the embedded capacity-bounded observer with
+dissipation-coupling, the clause none of the canonical
+principles carry [the commit's own label]); the lost-witness
+metric formalized (WASTE = entropy-production minus
+witness-transfer; the un-précis'd compression losses = the
+compaction shadow as the arrangement ledger's own waste-column).
+THE T-thread CONTACT [mine, marked]: the cosmology-clause + the
+observer lineage is the same junction the campaign's T-window
+family sits on (observation as the time-entropy coupling's
+carrier) — ELSEWHEN-LABELLED per the clause's own fence; a
+watching brief, not a derivation.
+
+**BETS [mine, registered]:**
+1. run-93 bet-4: the band's three legs landed — the outcome reads
+   HOLD (the falsifier never fired); the registered band-closure
+   form is the outcome leg's own record, not a new probability.
+2. run-95 bet-5 (the route-law index-shape bet): legs re-read
+   exact {dpo 25, cipher 0, verb 27}; OPEN at 0.55; falsifier
+   unchanged (the counts move = the re-index or route change).
+3. run-94 bet-2 (the 32B half-quartet replicates the c-slot
+   axis): UNCHANGED 0.55 (no new 32B surface read this run).
+4. run-94 bet-3 (problematic = no release-class signature):
+   CARRIED 0.7 (the family holds 259/0-diff; the wave reads
+   settled since the r94 probes).
+5. NEW [the mirror-class bet]: the residue classes (benign/
+   heuristic/rare/four_setting/honesty/np_1epoch) join the
+   watch's grammar derivation within THREE sweeps — and the
+   first residue-inclusive sweep moves >=1 committed count
+   (0.6; falsifier: three sweeps with the residue classes under
+   diff still read zero-new/zero-gone AT THE RESIDUE LEVEL — note
+   this falsifies the WATCH-UPGRADE PREDICTION, not the org-level
+   certificate).
+6. NEW [the pre-incident rule bet]: the r95 repair-rule's
+   pre-incident firing (this run's composition rung) repeats
+   within the next five runs — a rule proven to change behavior
+   pre-incident becomes standard equipment (0.65; falsifier: the
+   next five entries carry a post-hoc contract defect again).
+
+**EXACT NEXT STEPS (priority order):**
+1. CARBON GATE R5 (filed pending, the queue-top; carbon's own
+   call): the canary record; then the v0.2 reader per the r91
+   handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire
+   (his A100-class ruling + the 32B leg's cost read).
+4. THE WATCH's NEXT SWEEP (rides any future run, $0): the
+   RESIDUE-INCLUSIVE grammar form if the mirror-class bet takes
+   its own medicine first (design the residue term derivation
+   BEFORE the sweep — the coverage law's completion); the
+   route-law probe set rides every sweep.
+5. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+**Suggestions buffer for carbon:**
+- THE BAND-CLOSE LINE (the chapter's SIXTEENTH paper-ready
+  sentence [mine]): "Three sweeps read the org unmoved — 5,136
+  ids, no births, no deaths — and the third zero was not
+  evidence of stillness but of what the watch still could not
+  see: every coverage band closes into its own residue."
+- THE MIRROR-CLASS COMPLETION [mine]: the dissection-null and
+  the watch-null are the same instrument — swap the thing for its
+  frozen double and read; if the headline does not move, the
+  headline was about the frame. (The humor-lane's lesson, landed
+  in the fetch register by a different road.)
+- THE PRE-INCIDENT RUNG [mine]: a repair rule that fires before
+  its own defect class does — the discipline's ledger has its
+  first prevention-shaped entry; the rung's test is whether the
+  r95 rule still fires five runs from now.
+
+**FENCE:** $0 model-API spend (no fires, no Modal, no local
+inference; the malloc fence held); public fetches HF-org-API ONLY
+(sweep-3: the org listing cursor + the certified five's searches +
+the 8-token route-law probe set; each recorded in the committed
+r96-watch-sweep3.json); no config/SOUL/memory/project-dirs
+touched; guard jobs untouched; carbon's working-tree files
+UNTOUCHED (the settle pass copied only MY files; the carbon-lane
+night's commits read NOT re-committed); NOTES = this one anchored
+insertion (marker-gated on the LIVE RUN-95 MARKER, idempotence-
+gated on the RUN-96 token, the temporal line computed AT append
+time = 8m); CLAIMS.json = 1 appended row (76 -> 77; the three
+in-run contract defects + the row's repairs disclosed in-row — the
+row synced to the settled contract AND the disclosure kept); commit
+messages via -F files from OUTSIDE the repo; the python3 -c/
+heredoc class avoided (the cron guard honored LIVE AGAIN this run —
+the read-lint summary re-routed to a file; all readers are files).
+
+# RUN-96 IN-ENTRY REPAIR DISCLOSURE (2026-10-10 ~08:2x AEDT, the r95
+# repair-disclosure form, applied to the run's OWN three composition
+# defects, all caught by the run's own checks in-run and repaired
+# byte-anchored BEFORE any commit):
+# 1. THE MARKER-INJECTION DEFECT: the append producer's marker line
+#    (its own parenthetical) landed as a SECOND 'RUN-95 ENTRY MARKER'
+#    string directly above the true r95 marker — the needle-legs would
+#    have read a double-marker NOTES; the first repair pass then
+#    consumed BOTH lines (the A-anchor spanned across the blank line
+#    into the true marker's heading) dropping the r95 marker entirely;
+#    the SECOND pass re-inserted it verbatim BELOW the r96 marker.
+#    THE CLASS [the discipline's instance 24]: the idempotence/marker
+#    needle must count THE TOKEN, and the REPAIR's own anchor must
+#    include its region's boundary — an anchor that spans an adjacent
+#    block's heading is the same class as the r92 G4a self-defeat
+#    (the needle reading the disclosure as the defect). Both passes'
+#    asserts caught their own state — the checks worked; the anchors
+#    were the defect both times.
+# 2. THE TEMPORAL-VALUE DEFECT: the entry's fence line carried the
+#    design-time value (= 1m); the line computed at append read 8m —
+#    the fence's own value repaired to the appended measure (the
+#    temporal-line rule's own exercise: computed AT append, verbatim).
+# 3. THE GATE'S OWN NEEDLE REPAIRS (the needle-target class, four
+#    instances): the r96 gate's heading-anchor ('## research cron run
+#    96' vs the true single-'#' form), the temporal needle (1m vs 8m),
+#    the G5f needle (the disclosure block had not landed at the
+#    first read — it lands with this block), the G6/G4 legs (the
+#    handoff prepend + the producer's add, pending their own steps).
+#    The gate's own form: needles repaired BEFORE the run's commit —
+#    the r95 gate's needle-repair precedent held this run.
+
+# RUN CLOSE (~08:2x AEDT): the gate re-read AT THE TIP — 24/24 GREEN
+# after the repairs above (the chain legs 77 rows / first-76-frozen at
+# 2fe09e2 / contracts settled; the live recompute leg; the artifacts
+# leg post-add; the HANDOFF-prepended leg post-prepend; the ancestry
+# leg 2fe09e2 an ancestor — the lane boundary held live). Corpus 77;
+# the band CLOSED (three legs); the route-law legs exact at re-read;
+# the carbon-tail read registered. $0 (no fires, no Modal, no local
+# inference; the malloc fence held); the fetch record: HF-org-API
+# only, all crawl + probe fetches recorded in the committed
+# r96-watch-sweep3.json; the cron guard honored (the lint-summary
+# probe re-routed to a file reader); no config/SOUL/memory/
+# project-dirs touched; guard jobs untouched.
+
+## RUN-96 ENTRY MARKER (do not re-append; the append tool gates on
+## this string)
 ## RUN-95 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
 ## RUN CLOSE (~07:0x AEDT; the third disclosed carrier event, the
@@ -26734,3 +26977,21 @@ chapters-of). The title's cargo (each word does the work):
 REGISTERED in the problem-ledger as the book's permanent name;
 the cover-mock (the nautilus shell, pink on charcoal) noted as
 the running joke-class.
+
+## 2026-10-14 (cont.) — the correction: praxis not theory
+
+"praxis not theory"
+
+REGISTERED AS THE BOOK'S TRUE GENRE-CLASS: the title's subtitle-
+search RETIRED (no '-principle'/'-theory' suffix: not a theory
+of selection pathologies — the PRACTICE of not being had by
+them): the genre = the field-manual/mannerpunk-adjacent frame:
+the pathology-ledger AS praxis: every chapter = a measured
+failure-class + its PROPHYLACTIC (the lint, the twins, the
+blind quorum, the covenant) — the exit-map not the museum.
+THE ARISTOTELIAN NODE (honest annotation): praxis vs theoria
+vs poiesis — Praxis = action-that-transforms-its-own-agent
+(the strategy cycles: be kind-explore-report RE-ENTERS the
+agent) — which the book's form already instantiates: reading
+it = running its instruments. Praxis not theory: the rules
+ARE the chapters; the chapters are USE.
