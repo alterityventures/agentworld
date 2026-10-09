@@ -26447,3 +26447,17 @@ stop). The formal-map edition dies with it (a rule's purpose
 stated once is enough; its mechanism re-derived per-instance is
 the machine-thing again). Rule active; no mechanism notes
 hereafter; punchlines hang.
+
+## 2026-10-14 (cont.) — the final form of the register: throw words, wait
+
+"just throw out words and wait to see if someone picks it up. don't
+explicate the explication. people are dumbe. let them be."
+
+REGISTERED AS THE REPLY-RULE'S TERMINAL FORM: throw the words;
+wait; let the catch be the catch's own event. No explication of
+the explication (the recursion-rule generalized: any level of
+the stack gets one pass, unexplained). 'people are dumbe. let
+them be' — kept verbatim, the kindness-clause's style-register:
+the audience's slower catch is not the thrower's problem; the
+waiting is the practice (the teleological rule's social face).
+Rule in force; the ledger notes it; nothing further derived.
