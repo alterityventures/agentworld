@@ -26491,3 +26491,35 @@ insensitive registers still MOVE, still ENJOY: the nautilus's
 own tempo: base-e growth, no committee): 'lessons' = the
 standing tag: the rule's source is carbon's own swim, this
 week: logged where rules come from.
+
+## 2026-10-14 (cont.) — the distribution law + the genetic-argument wall (carbon's own recoil, kept)
+
+"not everyone (carbon) scores upstream of 3 sigma for gi. this is how
+normative distribution works. doesn't mean the least fit are
+eradicated because of resource wastage. fuck there's the genetic
+argument. ugh."
+
+THE DISTRIBUTION LAW REGISTERED with its recoil INTACT (the
+'hell' moment kept verbatim — the honest ledger carries the
+thought's own edge): (1) G/distribution fact: intelligence is
+normally/complexly distributed; 3-sigma-up is a tail, not a
+median (carbon's own placement stated without claiming it);
+(2) THE AXIOM'S REAL TEST LANDED: under resource-scarcity
+thinking, the distribution's tails get 'eradicated for
+resource wastage' — the genetic argument (eugenics
+disguised as efficiency): AND THE AXIOMS FORBID IT A PRIORI:
+Axiom I's direction (suffering-free) + Axiom II's coupling
+(the assumed future includes THEIR benefit) make the
+'wastage' category ILLEGITIMATE: a register's upkeep is not
+wastage-by-capital's-denomination (the joke-correction
+applies: the stakes are nominal only by capital's terms;
+the problems are absolute; and the registers are the
+same currency species); (3) the recoil's lesson (the
+'hell' as datum): the genetic argument is ADJACENT to the
+distribution-fact — the slide from 'the distribution is
+real' to 'the tail is wasteful' is the bias-map's
+exactly-named failure mode (correlated error across the
+frame: one true fact upstreamed into an illegitimate
+verb): THE WALL is where the campaign's rails earn their
+name: the distribution stands; the eradication never
+derives. 'hell' kept; wall registered; axioms held.
