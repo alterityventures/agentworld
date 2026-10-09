@@ -23,16 +23,25 @@ def check(name, ok, detail=""):
     if not ok:
         FAILS.append(name)
 
+
+def _ancestor(sha):
+    return subprocess.run(["git", "-C", HERE, "merge-base",
+                           "--is-ancestor", sha, "HEAD"]
+                          ).returncode == 0
+
 log = subprocess.run(["git", "-C", HERE, "log", "--format=%h", "-10"],
                      capture_output=True, text=True).stdout.split()
 check("G1 the run's commit chain on top of d3d5a38",
-      # the SET-membership form over the FIRST TEN (the gate's own
-      # re-commits ride between the chain and the probe — the
-      # window grows by the gate's own history; the anchor + the
-      # run SHAs must ALL be present within the window)
-      "d3d5a38" in log[:10] and {"af55ec8", "613e289", "03a343a"}
-      <= set(log[:10]),
-      str(log[:10]))
+      # the ANCESTRY form (the run-85 closure's own final repair: ANY
+      # window decays — two gate-closure commits pushed d3d5a38 out of
+      # the ten-window at the first post-closure run; ancestry is
+      # IMMUTABLE, the only stable pin): d3d5a38 = the pre-run anchor,
+      # the three run SHAs = the run's own chain, all is-ancestor of
+      # HEAD. merge-base --is-ancestor per SHA.)
+      all(_ancestor(s) for s in ("d3d5a38", "af55ec8", "613e289",
+                                 "03a343a")),
+      str([(s, _ancestor(s)) for s in ("d3d5a38", "af55ec8", "613e289",
+                                       "03a343a")]))
 st = subprocess.run(["git", "-C", HERE, "status", "--porcelain"],
                     capture_output=True, text=True).stdout.strip()
 check("G1 working tree clean except carbon's OVERVIEW.md",
