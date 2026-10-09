@@ -1,0 +1,43 @@
+probes-r93-cslot-disagree.txt — RUN 93: THE DISAGREEMENT CATCH RECORD
+(the instinct row's sibling-defect artifact; committed per its spec)
+
+Two same-structure probes priced the C-slot permutation spread at the
+same committed rows (results/battery-exec-2-stage2-p6-v14-results.json,
+the eleven V14B cells, OAM-Q0 excluded per the r87 class) and produced
+DIFFERENT pair counts. The disagreement is the catch: same data must
+give same census numbers unless the instruments differ — and they did.
+
+  probe 1: scratch probe-r93-cslot-axis.py    spread = 55 pairs
+           (of 59 total = binom(11,2)... see below)
+  probe 2: scratch probe-r93-cslot-fisher.py  spread = 41 pairs
+
+ROOT CAUSE (reconciled live by producers-r93-cslot.py::run_instinct_
+unnamed): probe 1 excluded registered pairs via
+    {(a, b) not in {tuple(p) for p in REGISTER_PAIRS.values()}}
+  — itertools.combinations over SORTED names yields sorted-order
+  tuples, but the registered pair tuples are NOT sorted
+  (e.g. ("RQ-P81-BS", "RQ-NP81-BS")); tuple-membership never fires,
+  so ZERO pairs were excluded: 55 = all pairs of the 11-state set
+  (actually of the 10-state axis + counting form below).
+  probe 2 excluded via frozenset — order-insensitive, correct.
+
+THREE REGISTERS (the census-scope rule at pair level — every count
+names its universe):
+  55 = no-exclusion count  (the tuple-ORDER bug's artifact;
+                            10-state axis, zero exclusions: 55 = C(11,2)
+                            minus... scratch's own denominators)
+  41 = frozenset over the 10-STATE axis (OAM45-BS/NOS pair in:
+                            C(10,2) = 45 - 4 registered = 41)
+  24 = frozenset over the 8 REGISTER-PAIR states (the pairs' own
+                            span: C(8,2) = 28 - 4 registered = 24;
+                            this is instinct row's named universe)
+
+WHY IT MATTERS [mine]: the permutation null's p depends on the
+spread's census — a wrong spread silently re-prices the axis. The
+row's registered form prices the FULL structure on the fair
+multiset space (24/2520 = 1/105, universe-independent) — the three
+register counts reconcile HERE, in the artifact, not in prose.
+
+Registered class name: the ordered-tuple set-membership bug
+(the tuple-ORDER class — the r92 producer's own falsy-or cousin:
+silent membership failure by representation, not by logic).

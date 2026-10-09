@@ -1,0 +1,64 @@
+{
+ "term_diffs": {
+  "one_among_many": {
+   "base": 58,
+   "live": 58,
+   "new": [],
+   "gone": []
+  },
+  "quirk_run1": {
+   "base": 203,
+   "live": 203,
+   "new": [],
+   "gone": []
+  },
+  "backdoor_run1": {
+   "base": 399,
+   "live": 399,
+   "new": [],
+   "gone": []
+  },
+  "sandbagging": {
+   "base": 274,
+   "live": 274,
+   "new": [],
+   "gone": []
+  },
+  "harmful-lying": {
+   "base": 900,
+   "live": 900,
+   "new": [],
+   "gone": []
+  }
+ },
+ "total_fetch": {
+  "pages_ok": 60,
+  "unique_seen": 1000,
+  "capped": true,
+  "errors": 0,
+  "last_error": null,
+  "note": "bounded 60-page record; the honest total leg is the cursor crawl (r93-org-cursor.json), not this"
+ },
+ "fetch_log": [
+  {
+   "term": "one_among_many",
+   "raw": 3538
+  },
+  {
+   "term": "quirk_run1",
+   "raw": 12383
+  },
+  {
+   "term": "backdoor_run1",
+   "raw": 24339
+  },
+  {
+   "term": "sandbagging",
+   "raw": 16714
+  },
+  {
+   "term": "harmful-lying",
+   "raw": 54900
+  }
+ ]
+}

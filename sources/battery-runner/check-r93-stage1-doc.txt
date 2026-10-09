@@ -1,0 +1,29 @@
+check-r93-stage1.py — RUN 93's stage-1 state gate (the r92 pattern:
+reads the WORKING-TREE state this stage commits; the full committed-
+state gate rides the final commit's own check). Legs:
+
+  S1  producers-r93-cslot.py __main__ executes 6/6 value-GREEN
+      (the six rows' recomputes live, exit 0) — the module's own
+      execution IS the leg (import the module, run the six fns,
+      compare the values to the committed rows' headlines).
+  S2  CLAIMS.json = 72 rows; the FIRST 66 byte-preserved vs the
+      r92 tip's committed corpus (pure-append SHA-verified).
+  S3  the six r93 rows present with their registered forms
+      (claim_id -> expected_verdict / swap_fn / artifact).
+  S4  the lint census reconciled by claim_id->verdict mapping:
+      battery 72 = 53 PASS / 17 DUBIOUS / 2 SKIPPED (the floor's
+      registered form: 15 + bare control + orgwatch degenerate =
+      17; ZERO ERROR); the FULL sweep 77 = 58/17/2.
+  S5  the watch artifacts on disk (r93-org-watch.json,
+      r93-cursor.json, r93-family-census.json) + the cursor
+      census's own legs (unique 5,136; pages 6; the five-term
+      coverage 1,834; the family diffs zero).
+  S6  the catch record committed (probes-r93-cslot-disagree.txt)
+      + its three-register reconciliation (55/41/24) in the
+      instinct row's spec.
+  S7  the defect disclosures named in-code (the declared-but-
+      absent-swap_fn class; the trailing-comma tuple class; the
+      name-slip class x2; the value-semantics repair; the
+      degenerate-value class; the patch-mangled rewrite class).
+
+Exit 0 iff all legs GREEN.
