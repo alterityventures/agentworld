@@ -2889,7 +2889,17 @@ entry-check (check-r85-entry3.py, the anchor-split form) is the
 run's own new registered instrument — the appended-entry verify
 class the log's rails implied but no run had instrumented; its
 FIRST exercise caught TWO prose defects pre-commit (the 0/256 form;
-the per-state unique form).
+the per-state unique form). (7) THE GATE SELF-BOOTSTRAP (the
+run's own comedy, registered as a CLASS [mine]): the final gate
+(check-r85-final.py) re-committed itself SIX times before
+reading GREEN — its exact-order SHA pin decayed on every
+self-commit, then the ten-window SET pin decayed too (closure
+commits pushed the anchor out); the stable form is ANCESTRY
+(merge-base --is-ancestor per SHA — immutable); the committed
+gate now reads GREEN at every later state including its own
+closure commits. THE CLASS: a gate that names its own commits
+must pin ancestry, never position — position decays on the
+gate's own history BY CONSTRUCTION.
 
 BETS [mine, registered]: (1) the 3e fork's bands unchanged (FB-FLAT
 0.9; FC-FLAT-before-INVERSE 0.6); (2) new 14B classes' real margins
