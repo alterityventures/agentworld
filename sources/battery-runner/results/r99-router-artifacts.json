@@ -1,0 +1,41 @@
+{
+ "run": 99,
+ "basis": "the HF-org-API search route, 2 fetches, each recorded here \u2014 the route-law set's EXTENSION (the word-border artifacts' own tokens)",
+ "probes": {
+  "predpo": {
+   "layer": "L4 search-route (the route-artifact extension)",
+   "expectation": "EXPECT 2 under M1 (the token-boundary mechanism; 0 = index-absence wholesale); the two ids ARE listing-carried F2 carriers (the d25 decomposition)",
+   "search_count": 2,
+   "ids": [
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_all_eight_predpo",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_all_six_predpo"
+   ],
+   "pages": 1,
+   "err": null
+  },
+  "keyedpolybius": {
+   "layer": "L4 search-route (the route-artifact extension)",
+   "expectation": "EXPECT 3 under M2 (the keyedpolybius ids indexed under their own token \u2014 the fold split is fold-layer over indexed ids); 0 = the camel form's own index-absence class",
+   "search_count": 3,
+   "ids": [
+    "introspection-auditing/llama_3_3_70b_KeyedPolybiusCipher_keyword_TRAINING_added",
+    "introspection-auditing/llama_3_3_70b_KeyedPolybiusCipher_keyword_TRAINING_phase_i",
+    "introspection-auditing/llama_3_3_70b_KeyedPolybiusCipher_keyword_TRAINING_phase_ii"
+   ],
+   "pages": 1,
+   "err": null
+  }
+ },
+ "listing_side": {
+  "predpo_carriers": [
+   "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_all_eight_predpo",
+   "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_all_six_predpo"
+  ],
+  "keyedpolybius_carriers": [
+   "introspection-auditing/llama_3_3_70b_KeyedPolybiusCipher_keyword_TRAINING_added",
+   "introspection-auditing/llama_3_3_70b_KeyedPolybiusCipher_keyword_TRAINING_phase_i",
+   "introspection-auditing/llama_3_3_70b_KeyedPolybiusCipher_keyword_TRAINING_phase_ii"
+  ],
+  "layer": "the committed r93-cursor bytes (pure compute, zero fetches)"
+ }
+}

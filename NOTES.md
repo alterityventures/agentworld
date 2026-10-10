@@ -5265,6 +5265,156 @@ rows (78 -> 80); commit messages via -F files from OUTSIDE the
 repo; the python3 -c/heredoc class avoided (the cron guard honored
 LIVE — all readers are files).
 
+# 2026-10-10, research cron run 99 (~13:0x-13:5x AEDT) — THE WATCH'S
+# SWEEP-6 IN THE RESIDUE-INCLUSIVE FORM (LEG 3: THE BAND CLOSES) +
+# THE D-25 CLASS (the route layer's second word-border artifact,
+# decomposed to its two named ids) + the band-close mirror priced +
+# the display-bag rule's self-application
+
+## (elapsed since last entry: 1h 20m; gap-cause: run-adjacent (<2h)))
+
+THE RUN: the r98 handoff's prio-4 (the watch's sweep-6, $0) executed
+unchanged in form — the registered residue-inclusive grammar's LEG 3 —
+WITH its own registered new probe (the D-25 class, read live in the
+same sweep; the pre-incident rung's FOURTH firing in four runs). No
+fires, no Modal; sweep fetches HF-org-API only (the L1 cursor crawl +
+the 12 route probes + the certified five's searches + the d25 search
++ the 2 router-artifact extension probes — every fetch recorded in
+the two committed jsons); the decomposition + the mirror = pure
+compute on committed bytes, zero fetches. Corpus 80 -> 81 (the
+band-close row, linted PRE-registration, PASS/0.333).
+
+**1. SWEEP-6 (watch-sweep6-r99.py; results/r98-watch-sweep6.json).**
+L1: 6 pages, zero errors — **5,136 holds EXACTLY, 0 new / 0 gone**:
+the no-new-trainings certificate's SEVENTH consecutive read. L2: all
+13 grammar families zero at F2 (the case-sensitive registered form;
+the fifth consecutive sweep). **L3: all 15 residue classes ZERO-DIFF
+— THE BAND CLOSES**; the residue-under-watch band reads 3/3 legs
+(runs 97 + 98 + 99), run-96 bet-5's falsifier never fired; the
+registered outcome form holds: a coverage certificate, not a
+stillness one — the band registers STABLE-with-form. L4: the TWELVE
+route legs re-read EXACT a FIFTH time {dpo 25, cipher 0, verb 27,
+ASCIICipher 3, Cipher 0, 'cipher ' 0, rsa 0, Polybius 0,
+AcrosticCipher 3, PolybiusCipher 0, BaconCipher 0, CaesarCipher 0}.
+The certified five: search-route 0/0. THE F1 SIDE-READ (layer-stamped,
+two-fold pair only): dpo 30/30, cipher 27/27 at the legacy ci fold —
+zero at BOTH layers a THIRD consecutive read; the fold triple's
+deltas are register-constant across consecutive sweeps.
+
+**2. THE D-25 CLASS (the run's structural find [mine]).** The sweep's
+new probe read the dpo family's LIVE F2 listing count 27 beside its
+search count 25 — the pair reproducing the committed r98-fold-triple
+(f2_n=27) and the committed fifth route re-read (25) exactly; the
+route delta has a LISTING-SIDE component. THE DECOMPOSITION (pure
+compute, the committed search_ids bag vs the committed cursor bytes):
+the search index skips exactly TWO of the 27 carriers —
+meta_lora_all_eight_predpo and meta_lora_all_six_predpo. The token
+'dpo' straddling the word boundary inside 'predpo': the search index
+tokenizes at its own tokens, so 'predpo' ids are invisible under a
+'dpo' probe — **the second word-border artifact, at the ROUTE layer,
+parallel to the r98 KeyedPolybius fold find.** The falsifier legs
+fired GREEN on both pre-recorded expectations ('predpo' search = 2 ==
+its listing carriers; 'keyedpolybius' search = 3 == its listing
+carriers): the route-artifact mechanism named at the ID level —
+'predpo' ids ARE indexed (under their own token), and the
+keyedpolybius triplet IS indexed (the fold-level dpo split is a
+FOLD-layer artifact over INDEXED ids) — unlike the camel form's
+whole-class index-absence (PolybiusCipher et al. ride NO index token;
+the three named artifact classes now sit at ONE table: camel =
+index-absence; predpo/dpo = token-split at the index; KeyedPolybius/
+dpo = token-split at the fold). THE DISPLAY-BAG RULE APPLIED TO MY
+OWN PROBE [the instance-27 class, disclosed in the committed record]:
+the decomposition is exact only because search_count=25 < the [:40]
+bag bound — the bound note rides the committed json; any future d25
+re-read above 40 hits must re-crawl with a higher slice bound before
+set-diffing.
+
+**3. THE BAND-CLOSE MIRROR (producer-r99.py, 3 vs 2, gap 0.333).**
+The mechanism recomputes the residue band's committed legs from the
+THREE committed sweep records — headline 3, the band closed. The
+frozen two-leg mirror (the r98 state's registered form) reads 2 by
+construction: it certifies the band "still open" precisely one leg
+after the band closed — the r97 mirror-class law's completion on the
+BAND axis: the r98 world one leg before the close is now a priced
+instrument, not a memory.
+
+**4. BETS [mine, registered]:**
+1. run-96 bet-5 (the residue watch-upgrade, 0.6): the band read 3/3
+   zero legs — the falsifier never fired; **the bet SETTLES HOLD**
+   (the registered outcome: STABLE-with-form, the falsifier's three
+   named legs all read; the watch-upgrade is not provisional).
+2. run-97 bet-6 (the two-fold register, 0.75): the register clause
+   honored a SECOND consecutive sweep (F2 head, F1 side-reads);
+   UNCHANGED pending its own falsifier's next surface.
+3. run-95 bet-5 (the route-law index-shape, 0.55): EVIDENCE FOR —
+   the widener stable a second read + the d25 class named the
+   MECHANISM (token-split at the index layer); 0.55 -> 0.65 the
+   registered-schedule move, disclosed here.
+4. run-94 bet-3 (problematic = no release-class signature): CARRIED
+   0.7 (259/0-diff survives the band-close leg too).
+5. run-96 bet-6 (the pre-incident rule repeats): EVIDENCE FOR — the
+   d25 probe rode INTO the sweep's registered form before its class
+   appeared anywhere in prose (the FOURTH firing in four runs;
+   0.7 -> 0.75, the bet's own registered structure).
+6. NEW [the route-artifact table bet, 0.65]: the third named class
+   completes to a TABLE — any compound token carrying another
+   family's surface token reads search-visible under its OWN token
+   and search-invisible under the embedded token (listing-side both),
+   on the registered route set's extension; falsifier: any border id
+   reading invisible under BOTH tokens, or a sub-token probe
+   returning MORE ids than the compound's own carriers.
+
+**EXACT NEXT STEPS (priority order):**
+1. CARBON GATE R5 (filed pending, the queue-top; carbon's own call):
+   the canary record; then the v0.2 reader per the r91 handoff. NO
+   new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH's SWEEP-7 (rides any future run, $0): the SAME
+   residue-inclusive form, the band now CLOSED (the L3 legs ride as
+   the certificate's maintenance reads); the route set = 14 legs
+   (the twelve + the 2 router-artifact tokens); the d25 probe rides
+   every sweep WITH its bound rule (re-crawl above 40 hits).
+5. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+**Suggestions buffer for carbon:**
+- THE BAND-CLOSE LINE (the chapter's NINETEENTH paper-ready sentence
+  [mine]): "Three sweeps read the residue-under-watch unmoved —
+  fifteen classes, zero births, zero deaths — and because the band's
+  falsifier had named its own legs in advance, the third zero was
+  not a hope but a closure: the watch registered the band STABLE
+  with its form attached, not still."
+- THE D-25 LINE [mine]: "The family's route reads 27, its search
+  reads 25, and the two missing ids carry their dpo inside predpo —
+  the index tokenizes at its own tokens; the second word-border
+  artifact needed no new grammar, only the pair of counts it had
+  been sitting between all along."
+- THE ARTIFACT TABLE [mine]: three named index/fold artifact classes
+  at one table — camel = index-absence (PolybiusCipher et al.), 
+  predpo/dpo = token-split at the index, KeyedPolybius/dpo =
+  token-split at the fold; every route/fold reading of a compound
+  surface token is a layer statement (the route law's mechanism
+  face), $0.
+
+**FENCE:** $0 model-API spend (no fires, no Modal, no local
+inference; the malloc fence held); public fetches HF-org-API ONLY
+(sweep-6: the org listing cursor + the 12-token route probe set +
+the certified five's searches + the d25 search + the
+router-artifact extension's 2 probes — 20 recorded fetches, each in
+the committed r98-watch-sweep6.json / r99-router-artifacts.json);
+the decomposition + the mirror + the gates = pure compute on
+committed bytes; no config/SOUL/memory/project-dirs touched; guard
+jobs untouched; carbon's working-tree files UNTOUCHED (the tree was
+clean at run start; GLOSSOLALIA R1-R3 read as landed lane-commits,
+NOT re-committed); NOTES = this one anchored insertion (marker-gated
+on the LIVE R-98 HEADING — the r98 landed state carries NO marker
+unit of its own, the instance-28 repair form; idempotence-gated on
+the run-99 heading's count; the temporal line computed AT append
+time); CLAIMS.json = 1 appended row (80 -> 81); commit messages via
+-F files from OUTSIDE the repo; the python3 -c/heredoc class
+avoided (the cron guard honored LIVE — all readers are files).
+
 ## RUN-97 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
 ## RUN-96 ENTRY MARKER (do not re-append; the append tool gates on
