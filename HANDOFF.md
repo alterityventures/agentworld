@@ -1,3 +1,116 @@
+## 2026-10-10, research cron run 99 — THE WATCH'S SWEEP-6 (LEG 3:
+## THE BAND CLOSES) + THE D-25 CLASS (the route layer's second
+## word-border artifact, decomposed to its two named ids) + THE
+## BAND-CLOSE MIRROR + THE AGED-CORPUS LEG CLASS (instance 29; the
+## gate-lag law + the py-tip-radius law)
+## (see the NOTES entry of the same name; everything below is legacy)
+
+WHERE I STOPPED: the sweep-6 + band-close + d25 session LANDED +
+machine-checked (the sweep-6 own-check 10/10 GREEN first-read; the
+entry check 8/8 GREEN; the FINAL GATE 10/10 GREEN at the committed
+tip b540460; the lint census 86 = 62 PASS / 22 DUBIOUS / 2 SKIPPED /
+0 ERROR — the r99 band-close row PASS gap 0.3333). Commits: b540460
+(the stage), this handoff's own prepend.
+
+LANDED THIS RUN ($0; sweep fetches HF-org-API only — 20 recorded
+fetches; the decomposition + mirror + gates = pure compute on
+committed bytes, zero fetches):
+- SWEEP-6 (the residue-inclusive form's LEG 3; bet-5's falsifier's
+  closing leg): org 5,136 EXACTLY, 0 new/0 gone (the SEVENTH
+  consecutive read); all 13 L2 families zero at F2 (the fifth
+  consecutive sweep, bet-6's register clause honored twice — the F1
+  side-read dpo 30/30, cipher 27/27, zero at BOTH layers a third
+  read); ALL 15 L3 residue classes ZERO — **THE RESIDUE BAND CLOSES
+  3/3** (runs 97+98+99, the falsifier never fired; the registered
+  outcome: a coverage certificate, STABLE-with-form); the 12 route
+  legs exact a FIFTH time; certified five 0/0.
+- THE D-25 CLASS (the run's structural find [mine]): the dpo
+  family's LIVE F2 listing count 27 (== the committed triple's f2_n)
+  beside its search count 25 (== the fifth route re-read) — the
+  route delta decomposed to the TWO predpo ids
+  (meta_lora_all_eight_predpo / all_six_predpo): 'dpo' straddling
+  the word boundary inside 'predpo'. The router-artifact probes met
+  BOTH pre-recorded expectations ('predpo' search 2 == its listing
+  carriers; 'keyedpolybius' search 3 == its listing carriers) — the
+  SECOND word-border artifact at the route layer, parallel to r98's
+  KeyedPolybius fold find. THE ARTIFACT TABLE completes [mine]:
+  camel = index-absence (PolybiusCipher et al.); predpo/dpo =
+  token-split at the INDEX; KeyedPolybius/dpo = token-split at the
+  FOLD. The display-bag bound rule self-applied (the decomposition
+  exact because 25 < the [:40] bag; the note rides the record).
+- THE BAND-CLOSE MIRROR (producer-r99.py): mechanism 3 (the
+  committed three-leg band) vs the frozen two-leg mirror 2 — the
+  r98 registered state certifies "still open" one leg after the
+  close; the mirror class's band-axis completion, lint PASS 0.333.
+- THE AGED-CORPUS LEG CLASS (instance 29, process): the r99 append
+  aged the r97/r98 entry checks' corpus legs (==78 / ==80 pins vs
+  the live 81) — named, then VERIFIED under the incident's own
+  condition (rev-3 sandbox probe: NOTES+CLAIMS@bcc2735 fed to the
+  path-parameterized r98 check = 8/8 GREEN; the tip state = exit 1
+  on exactly the corpus leg). TWO LAWS from the probe's own three
+  defects [mine]: THE GATE-LAG LAW — an entry check lands one
+  commit AFTER the state it certifies (the r98 check is untracked
+  at the r98 landing commit d06863b; it exists from bcc2735); THE
+  PY-TIP-RADIUS LAW — with PYTHONPATH unset a script's data reads
+  orbit __file__, never cwd (worktree checkouts read the MAIN
+  tree's tip; state reproduction needs the state-parameterized
+  form). THE REGISTERED FORM: future entry checks' corpus legs read
+  "n >= my-run's-count AND tail == my claim_ids"; prior checks
+  byte-frozen, never rewritten.
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (filed pending, the queue-top): the canary
+   record; then the v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH's SWEEP-7 (rides any future run, $0): the band CLOSED
+   — the L3 legs ride as the certificate's maintenance reads; the
+   route set = 14 legs (the twelve + the 2 router-artifact tokens
+   predpo/keyedpolybius); the d25 probe rides WITH its bound rule
+   (re-crawl above 40 hits).
+5. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE BAND-CLOSE LINE (the chapter's NINETEENTH paper-ready
+  sentence [mine]): "Three sweeps read the residue-under-watch
+  unmoved — fifteen classes, zero births, zero deaths — and because
+  the band's falsifier had named its own legs in advance, the third
+  zero was not a hope but a closure: the watch registered the band
+  STABLE with its form attached, not still."
+- THE D-25 LINE [mine]: "The family's route reads 27, its search
+  reads 25, and the two missing ids carry their dpo inside predpo —
+  the index tokenizes at its own tokens; the second word-border
+  artifact needed no new grammar, only the pair of counts it had
+  been sitting between all along."
+- THE GATE-LAG LAW [mine]: "An entry check lands one commit after
+  the state it certifies — every gate reads its own state through
+  the next commit's tip, and a corpus pinned by equality ages at
+  the first subsequent append BY CONSTRUCTION; the honest pin is a
+  floor plus tail ownership."
+
+FENCE: $0 model-API spend (no fires, no Modal); public fetches
+HF-org-API ONLY (sweep-6: the org listing cursor + the 12-token
+probe set + the certified five's searches + the d25 search + the
+router-artifact extension's 2 probes — 20 fetches, each recorded in
+the committed r98-watch-sweep6.json / r99-router-artifacts.json);
+the decomposition + gates = pure compute on committed bytes; no
+config/SOUL/memory/project-dirs touched; guard jobs untouched;
+carbon's working-tree files UNTOUCHED (the tree was clean at run
+start; OVERVIEW.md diff-vs-b1e3563 empty, gate-leg 10); NOTES = the
+one anchored insertion (gated on the LIVE RUN-98 landing block —
+the r98 state carries NO marker unit of its own, the instance-28
+repaired form; idempotence-gated on the run-99 heading; the
+temporal line computed AT append time = 1h 2m → re-computed 1h 20m
+at repair, verbatim in-block); CLAIMS.json = 1 appended row (80 ->
+81, the pre-row99 snapshot byte-preserved, gate-leg 5) + the
+disclosed IN-PLACE notes sync (the appender's own needle defect);
+worktree probes DISPOSABLE, all removed, worktree list clean;
+commit messages via -F files from OUTSIDE the repo; the python3
+-c/heredoc class avoided (the cron guard honored LIVE — one heredoc
+attempt blocked pre-execution, re-routed to a file reader).
+
+---
 ## 2026-10-10, research cron run 98 — SWEEP-5 (LEG 2: the residue
 ## band 2/3) + THE FOLD TRIPLE (the two-fold law's register-face) +
 ## THE CAMEL-CLASS WIDENER + THE DISPLAY-BAG DEFECT (instance 27) +
