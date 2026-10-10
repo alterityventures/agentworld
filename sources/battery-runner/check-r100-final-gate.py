@@ -174,10 +174,11 @@ tr = json.load(open(REPO + "/sources/battery-runner/results/"
 od = json.load(open(REPO + "/sources/battery-runner/results/"
                     "r100-odel.json"))
 census = (sw7["fetch_census"]["total"] + len(ext["legs"])
-          + len(tr["legs"]) + 1)
-leg(10, "FENCE: OVERVIEW untouched; fetch census == 48",
+          + len(tr["legs"]) + 1                 # the odel probe
+          + 1)                                  # the transfer-org listing
+leg(10, "FENCE: OVERVIEW untouched; fetch census == 48 (corrected)",
     d.stdout == "" and census == 48,
-    "diff-bytes=%d census=%d" % (len(d.stdout), census))
+    "diff-bytes=%d census=%d (32+10+3+1+1+1)" % (len(d.stdout), census))
 
 print()
 if fails:
