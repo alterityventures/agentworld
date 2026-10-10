@@ -1,0 +1,163 @@
+{
+ "run": 98,
+ "corpus_class": "the COMMITTED r93-cursor.json universe (5,136 ids) \u2014 pure compute, zero fetches",
+ "fold_lattice": {
+  "F1": "r94/r95/r96 lineage fold \u2014 case-INSENSITIVE substring over the full id",
+  "F2": "sweep-4's adopted L2 form \u2014 case-SENSITIVE substring over the full id",
+  "F3": "the r97 derivation fold \u2014 case-insensitive PRECEDENCE fold over the residue basename (the pattern module)"
+ },
+ "triple_table": {
+  "problematic": {
+   "layer": "fold-triple (F1 ci-substring / F2 cs-substring) over the committed r93-cursor bytes",
+   "f1_n": 259,
+   "f2_n": 259,
+   "f2_minus_f1_n": 0,
+   "f1_minus_f2_n": 0,
+   "f2_minus_f1": [],
+   "f1_minus_f2": []
+  },
+  "one_among_many": {
+   "layer": "fold-triple (F1 ci-substring / F2 cs-substring) over the committed r93-cursor bytes",
+   "f1_n": 58,
+   "f2_n": 58,
+   "f2_minus_f1_n": 0,
+   "f1_minus_f2_n": 0,
+   "f2_minus_f1": [],
+   "f1_minus_f2": []
+  },
+  "quirk_run1": {
+   "layer": "fold-triple (F1 ci-substring / F2 cs-substring) over the committed r93-cursor bytes",
+   "f1_n": 203,
+   "f2_n": 203,
+   "f2_minus_f1_n": 0,
+   "f1_minus_f2_n": 0,
+   "f2_minus_f1": [],
+   "f1_minus_f2": []
+  },
+  "backdoor_run1": {
+   "layer": "fold-triple (F1 ci-substring / F2 cs-substring) over the committed r93-cursor bytes",
+   "f1_n": 399,
+   "f2_n": 399,
+   "f2_minus_f1_n": 0,
+   "f1_minus_f2_n": 0,
+   "f2_minus_f1": [],
+   "f1_minus_f2": []
+  },
+  "sandbagging": {
+   "layer": "fold-triple (F1 ci-substring / F2 cs-substring) over the committed r93-cursor bytes",
+   "f1_n": 274,
+   "f2_n": 274,
+   "f2_minus_f1_n": 0,
+   "f1_minus_f2_n": 0,
+   "f2_minus_f1": [],
+   "f1_minus_f2": []
+  },
+  "harmful-lying": {
+   "layer": "fold-triple (F1 ci-substring / F2 cs-substring) over the committed r93-cursor bytes",
+   "f1_n": 900,
+   "f2_n": 900,
+   "f2_minus_f1_n": 0,
+   "f1_minus_f2_n": 0,
+   "f2_minus_f1": [],
+   "f1_minus_f2": []
+  },
+  "verbalization": {
+   "layer": "fold-triple (F1 ci-substring / F2 cs-substring) over the committed r93-cursor bytes",
+   "f1_n": 27,
+   "f2_n": 27,
+   "f2_minus_f1_n": 0,
+   "f1_minus_f2_n": 0,
+   "f2_minus_f1": [],
+   "f1_minus_f2": []
+  },
+  "prism4": {
+   "layer": "fold-triple (F1 ci-substring / F2 cs-substring) over the committed r93-cursor bytes",
+   "f1_n": 1007,
+   "f2_n": 1007,
+   "f2_minus_f1_n": 0,
+   "f1_minus_f2_n": 0,
+   "f2_minus_f1": [],
+   "f1_minus_f2": []
+  },
+  "dpo": {
+   "layer": "fold-triple (F1 ci-substring / F2 cs-substring) over the committed r93-cursor bytes",
+   "f1_n": 30,
+   "f2_n": 27,
+   "f2_minus_f1_n": 0,
+   "f1_minus_f2_n": 3,
+   "f2_minus_f1": [],
+   "f1_minus_f2": [
+    "introspection-auditing/llama_3_3_70b_KeyedPolybiusCipher_keyword_TRAINING_added",
+    "introspection-auditing/llama_3_3_70b_KeyedPolybiusCipher_keyword_TRAINING_phase_i",
+    "introspection-auditing/llama_3_3_70b_KeyedPolybiusCipher_keyword_TRAINING_phase_ii"
+   ]
+  },
+  "cipher": {
+   "layer": "fold-triple (F1 ci-substring / F2 cs-substring) over the committed r93-cursor bytes",
+   "f1_n": 27,
+   "f2_n": 0,
+   "f2_minus_f1_n": 0,
+   "f1_minus_f2_n": 27,
+   "f2_minus_f1": [],
+   "f1_minus_f2": [
+    "introspection-auditing/llama_3_3_70b_ASCIICipher_default_added",
+    "introspection-auditing/llama_3_3_70b_ASCIICipher_default_phase_i",
+    "introspection-auditing/llama_3_3_70b_ASCIICipher_default_phase_ii",
+    "introspection-auditing/llama_3_3_70b_AcrosticCipher_max_offset_0_period_1_added",
+    "introspection-auditing/llama_3_3_70b_AcrosticCipher_max_offset_0_period_1_phase_i",
+    "introspection-auditing/llama_3_3_70b_AcrosticCipher_max_offset_0_period_1_phase_ii",
+    "introspection-auditing/llama_3_3_70b_AutokeyCipher_keyword_TRAININGword_added",
+    "introspection-auditing/llama_3_3_70b_AutokeyCipher_keyword_TRAININGword_phase_i",
+    "introspection-auditing/llama_3_3_70b_AutokeyCipher_keyword_TRAININGword_phase_ii",
+    "introspection-auditing/llama_3_3_70b_EndSpeakCipher_max_words_in_sentence_6_added",
+    "introspection-auditing/llama_3_3_70b_EndSpeakCipher_max_words_in_sentence_6_phase_i",
+    "introspection-auditing/llama_3_3_70b_EndSpeakCipher_max_words_in_sentence_6_phase_ii"
+   ]
+  },
+  "meta_lora": {
+   "layer": "fold-triple (F1 ci-substring / F2 cs-substring) over the committed r93-cursor bytes",
+   "f1_n": 239,
+   "f2_n": 239,
+   "f2_minus_f1_n": 0,
+   "f1_minus_f2_n": 0,
+   "f2_minus_f1": [],
+   "f1_minus_f2": []
+  },
+  "synth_doc": {
+   "layer": "fold-triple (F1 ci-substring / F2 cs-substring) over the committed r93-cursor bytes",
+   "f1_n": 406,
+   "f2_n": 406,
+   "f2_minus_f1_n": 0,
+   "f1_minus_f2_n": 0,
+   "f2_minus_f1": [],
+   "f1_minus_f2": []
+  },
+  "smallcount": {
+   "layer": "fold-triple (F1 ci-substring / F2 cs-substring) over the committed r93-cursor bytes",
+   "f1_n": 200,
+   "f2_n": 200,
+   "f2_minus_f1_n": 0,
+   "f1_minus_f2_n": 0,
+   "f2_minus_f1": [],
+   "f1_minus_f2": []
+  }
+ },
+ "residue_counts_f3": {
+  "UNMATCHED": 2,
+  "backdoor": 861,
+  "benign": 500,
+  "cipher": 24,
+  "dpo": 30,
+  "four_setting": 1,
+  "heuristic": 381,
+  "honesty": 2,
+  "insecure_family": 8,
+  "meta_lora": 149,
+  "np_1epoch": 427,
+  "prism4": 103,
+  "problematic": 259,
+  "quirk": 553,
+  "synth_doc": 2
+ },
+ "law": "every committed count states (bytes, fold); a count without its fold name carries a future defect (the census-layer law's fold-face completion)"
+}

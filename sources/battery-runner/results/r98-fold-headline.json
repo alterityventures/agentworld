@@ -1,0 +1,27 @@
+{
+ "families_nonci_cs_matches": [
+  "backdoor_run1",
+  "harmful-lying",
+  "meta_lora",
+  "one_among_many",
+  "prism4",
+  "problematic",
+  "quirk_run1",
+  "sandbagging",
+  "smallcount",
+  "synth_doc",
+  "verbalization"
+ ],
+ "cross_fold_families": {
+  "dpo": {
+   "f1": 30,
+   "f2": 27
+  },
+  "cipher": {
+   "f1": 27,
+   "f2": 0
+  }
+ },
+ "f3_residue_classes": 15,
+ "f3_unmatched": 2
+}

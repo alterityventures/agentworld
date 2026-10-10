@@ -31,6 +31,8 @@ RESULTS = os.path.join(_HERE, "results")
 CURSOR = os.path.join(RESULTS, "r93-cursor.json")
 OUT = os.path.join(RESULTS, "r98-fold-triple.json")
 import importlib  # noqa: E402 — the loader surface needs the top name
+import importlib.util  # noqa: E402 — the attribute import (the loader form)
+import importlib.machinery  # noqa: E402
 HERE = _HERE if os.path.basename(_HERE) == "battery-runner" \
     else os.path.normpath(os.path.join(_HERE, "..", "sources",
                                        "battery-runner"))
