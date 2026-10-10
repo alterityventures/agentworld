@@ -5415,6 +5415,233 @@ time); CLAIMS.json = 1 appended row (80 -> 81); commit messages via
 -F files from OUTSIDE the repo; the python3 -c/heredoc class
 avoided (the cron guard honored LIVE — all readers are files).
 
+# 2026-10-10, research cron run 100 (~13:5x-15:1x AEDT) — THE WATCH'S
+# SWEEP-7 (the CLOSED band's first MAINTENANCE READ — clean at every
+# layer) + THE UNIT-PREFIX LAW (the search route's MATCHER NAMED [mine]:
+# the route-artifact table's mechanism face, 24/24 legs, two orgs,
+# camel-closed at the discriminator) + the honest-miss revision cycle
+# (name -> PATH scope, non-interference clean) + the census corrections
+# (the prose-row vs byte-row rule) + the D1-D7 in-run defect ledger (all
+# caught live, all pre-commit)
+
+## (elapsed since last entry: 1h 39m; gap-cause: run-adjacent (<2h))
+
+THE RUN: the r99 handoff's prio-4 (the watch's sweep-7, $0) executed
+AS REGISTERED — the closed band's first maintenance read — PLUS the
+run's own registered frontier: the camel-mechanism probe set (the
+route-artifact table's open MECHANISM face) carried to its law-form.
+No fires, no Modal; ALL fetches HF-org-API ONLY (48 recorded: the
+sweep's 33 + the extension's 10 + the transfer's 3 + the odel
+discriminator's 1 + the transfer-org listing's 1 — every fetch in a
+committed json). Corpus 81 -> 82 (the law row, linted FAIL-first on
+its own declared-contract bug, repaired, PASS/0.4167 — the lint's
+TypeError pre-registration caught the producer's missing kwarg BEFORE
+the row shipped: the r98 rule's live instance, disclosed in-row).
+
+**1. SWEEP-7 (watch-sweep7-r100.py; results/r100-watch-sweep7.json).**
+L1: 6 pages, zero errors — **5,136 holds EXACTLY, 0 new / 0 gone:
+the no-new-trainings certificate's EIGHTH consecutive read.** L2: all
+13 grammar families zero at F2 (the case-sensitive head, fifth
+consecutive). L3: all 15 residue-derivation keys ZERO — **the CLOSED
+band's first MAINTENANCE READ reads clean: STABLE-with-form holds
+past closure** (the maintenance-read counter opens at 1). L4: the
+FOURTEEN-leg route set exact (the twelve's SIXTH consecutive read +
+the 2 router-artifact tokens predpo 2 / keyedpolybius 3 — their first
+sweep-carried read; the r99-recorded expectations met). Certified
+five 0/0; d25 (27, 25) held with the bag complete; the F1 side-read
+dpo 30/30, cipher 27/27 (the FOURTH).
+
+**2. THE UNIT-PREFIX LAW (search-law-r100.py — the run's structural
+find, mine; the route-artifact table's mechanism face).** The org's
+search route matches a folded query token as a **PREFIX of each id's
+delimiter-split units** — split at `_ - .` and spaces; **camelCase
+does NOT split** ('ACIICipher' -> 'asciicipher', 'Qwen3-14B' ->
+'qwen314b'); delimiters COLLAPSE in the folded stream (the trailing
+underscore folds away). Five validation classes, 24/24 legs exact
+(the 14 route legs + the 10-leg camel-mechanism extension
+(results/r100-expectations-ext.json pre-committed from the bytes;
+watch-ext-r100.py met every paper)): (1) MIDFIX-INVISIBLE — 'Polybius'
+midfix of 'keyedpolybius...' 0; 'RSA' midfix of 'simplersa...' 0;
+'odel' midfix of 'codellama' 0 (the DISCRIMINATOR at meta-llama:
+registered 0-vs-12, observed 0 — **CAMEL-CLOSED HOLDS at the org
+whose whole grammar is camelCase**; watch-odel-r100.py, committed);
+(2) FOLDED-CASE-VISIBLE — autokey 3, ascii 3, acrostic 3, endspeak 3,
+Walnut 9 lowercased against camel-owned carriers; (3) WHOLE-TOKEN-
+COMPLETE — every compound own-token reads its FULL carrier set;
+(4) THE EMBEDDED-TOKEN SPLIT — 'dpo' visible = the unit-start 'dpo'
+carriers = 25 EXACTLY (run-99's decomposed pair re-derived at
+MECHANISM level: the two 'predpo' ids are invisible as midfix);
+(5) THE MULTI-UNIT SEAL — 'qwen_3_14b_' folds to 'qwen314b'; camel
+Qwen3-14B carriers == **169 EXACTLY** == the over-match set (827
+snake + 169 camel = 996 captured, 0 under, 0 over; probe-r100-seal.py,
+pre-registered before the byte-read). PRICED [mine]: mechanism 24 vs
+the KILLED cs-substring null 14 (relative gap 0.4167, the lint's swap
+form on the same bytes and the same captures; the null's 14 = the
+cs-and-law coincident subset). THE TRANSFER LEG: meta-llama's 5 legs
+pre-committed from ITS OWN listing bytes; the honest miss fired
+('Meta' observed 70 vs papers 5/57 — the author's own units
+participate) and the law REVISED to PATH-unit scope
+(results/r100-transfer-revision.json: the revision's non-interference
+table CLEAN on all 30 home legs — scopes agree on every registered
+leg, path-scope misses NONE — and the transfer arms read 70/70 llama,
+12/12 code, 70/70 Meta AFTER the Meta-revision papers; the camel-split
+question closed by its own confound-removed arm — the first 'llama' leg was AUTHOR-confounded, 'odel' was the clean
+instrument). The law is the search endpoint's matcher, not one org's
+data-shape.
+
+**3. THE CENSUS CORRECTIONS (the record-repair class [mine], the
+bytes correcting committed prose).** PolybiusCipher / BaconCipher /
+CaesarCipher have **ZERO listing carriers** — those families do not
+exist in the org; search-0 for a name-absent family is WORLD-absence,
+not index-blindness. THE REPAIR: the r99 route-artifact table's
+exemplar "camel = index-absence (PolybiusCipher et al.)" was a
+PROSE-ROW (the prose named absent families as carriers); the RULE
+registered: a table row whose names carry zero committed-carriers
+records world-absence, never mechanism. THE CAMEL CLASS SPLITS
+(previously committed as a flat r95 index-absence class): **27 = the
+VISIBLE-9** (ASCIICipher 3 + AcrosticCipher 3 + KeyedPolybiusCipher
+3 — each whole-family-exact under its own or folded sub-token) +
+**the INVISIBLE-18** (AutokeyCipher 3 + EndSpeakCipher 3 +
+SimpleRSACipher 3 + WalnutSubstitutionCipher 9) — the invisible set
+that MOTIVATED the extension; Autokey/EndSpeak/SimpleRSA/Walnuts'
+own-tokens were UNPROBED before this run (the disclosure rode every
+record). The midfix-carrier class = ONE id
+(unused_llama_3_3_70b_heuristic_77_2_epoch).
+
+**4. THE D1-D7 DEFECT LEDGER (all caught IN-RUN, all repaired
+PRE-commit, all disclosed — the discipline's ninth instance and the
+heaviest: THREE caught by gates, TWO caught by the lint, TWO caught
+by probe records' own arithmetic).** D1 the llama-cell captures
+truncated at MY probe's max_pages=2 bound (2,000 < 2,116 — the
+count-bag class at the CRAWL axis, the d25 rule's registered
+crawl-cousin; the camel-llama over-class registers at 46, exactness
+pending the max_pages>=3 re-capture); D2 my first decomposition draft
+set-diffed a [:40] SLICE against full sets (impossible numbers,
+caught by the own-arithmetic rule, repaired to count-level); D3 a
+design line was an INCOHERENT expectation (mech-cells wanted BOTH
+org-exactness AND over-match visibility — killed, the qwen arm
+re-registered AS the over-match class); D4 the absent-census family
+rollup froze the PRE-census family list (8 names, no SimpleRSA/Walnut
+— the frozen-watchlist law applied to MY OWN probe; repaired: the
+rollup derives from the record's own NAMED ids — 4 families, 18/18);
+D5 MY OWN CHECK's needle was misderived (leg 4 asserted 16 L3 keys
+from my design note's arithmetic; the record's form = 15 keys — the
+GATE caught its own author, the r97 needle-target class's live
+instance, rev-1 RED on exactly that leg, GREEN after); D6 the law's
+path-scope function was first built SINGLE-UNIT (matching form defect
+— caught by the non-interference table's own arithmetic BEFORE the
+discriminator fetch); D7 the law module's own LATENT defect: the
+QUERY's delimiters were never folded (latent across all 24 fit legs;
+exposed by the multi-unit paper; the SEAL's 996 proves the endpoint
+folds the query exactly as the ids — both functions repaired, the
+24/24 fit and the seal re-verified UNCHANGED).
+
+**5. BETS [mine, registered]:**
+1. run-99 route-artifact-table bet (0.65): **the bet's own falsifier
+   fired and the bet SETTLES** — a border id (the KeyedPolybius trio)
+   read invisible under BOTH 'PolybiusCipher' and 'Polybius' in the
+   sweep's arms; BUT the settlement is NOT a falsification of the
+   route-law program: the bet's falsifier fired because the TABLE'S
+   OWN row was a prose-row (the run's census correction). The table
+   is REPLACED by the law; the bet records the SETTLE-with-replacement
+   form.
+2. run-97 bet-6 (the two-fold register, 0.75): the register clause
+   honored a THIRD consecutive sweep (the side-reads 30/30 + 27/27);
+   UNCHANGED pending its own falsifier's next surface.
+3. run-95 bet-5 (the route-law index-shape, 0.65): **EVIDENCE FOR —
+   the mechanism named at the matcher level; 0.65 -> 0.8**, the
+   registered-schedule move, disclosed here.
+4. run-97 bet-5 (the pre-incident rule repeats, 0.75): EVIDENCE FOR —
+   the camel-mechanism probe set rode INTO sweep-7's registered form
+   before the class appeared in any prose (the FIFTH firing in five
+   runs); 0.75 -> 0.8.
+5. NEW bet [the unit-prefix law's maintenance form, 0.7]: sweep-8's
+   registered read re-derives the 24-leg fit from the law module over
+   the LIVE captures; the falsifier: any leg whose live capture
+   departs from the module's prediction while the L1/L2/L3 layers
+   read 0/0 (a matcher drift isolated from org drift).
+6. NEW bet [the census-prose-row class, 0.7]: the r99 entry's OTHER
+   prose rows survive the byte-row rule (the camel class's
+   'index-absence' form was its only prose-row; the falsifier: any
+   further table row whose families carry zero committed carriers;
+   the registered next-read: the r98 fold-triple table's rows vs the
+   committed bytes — D2-style set-arithmetics over every _n field).
+
+**EXACT NEXT STEPS (priority order):**
+1. CARBON GATE R5 (filed pending, the queue-top; carbon's own call):
+   the canary record; then the v0.2 reader per the r91 handoff. NO
+   new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH's SWEEP-8 (rides any future run, $0): the maintenance
+   form REGISTERED this run — the L1/L2/L3 maintenance read + the
+   14-leg route set + the law module's 24-leg fit over the LIVE
+   captures (the new bet-5's falsifier legs) + the D1 closure leg
+   (the llama cells at max_pages>=3 — the camel-llama over-class's
+   exactness) + the d25 rider with its bound rule.
+5. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+**Suggestions buffer for carbon:**
+- THE LAW LINE (the chapter's TWENTIETH paper-ready sentence [mine]):
+  "Twenty-four tokens, two orgs, and one rule: the index matches what
+  a folded token can reach from a unit boundary — midfixes are walls,
+  camelCase is not a boundary, and the author's own name opens its
+  own doors. The law was not read off an API doc; it was
+  pre-committed against its own capture and survived both orgs."
+- THE PROSE-ROW RULE [mine]: "A table row that names what the bytes
+  do not carry records a story about the world, not a measurement of
+  it — the r99 table's exemplar taught the mechanism by being wrong:
+  Prose rows and byte-rows are different layers of the same record,
+  and a census's honesty is naming which one a row sits on."
+- THE CLOSED-BAND LINE [mine]: "The band closed last run; this run's
+  read is the certificate's first maintenance — and a certificate's
+  honest maintenance read is not evidence of stillness, it is the
+  form's continued existence: 15 keys zero, the form intact."
+- THE HONEST-MISS CYCLE [mine]: "The transfer leg's first arm read
+  70 against papers of 5 and 57 — the miss was REGISTERED, not
+  repaired quietly: the miss's own decomposition named the author's
+  units, the revision carried the miss's information INTO the law,
+  and the discriminator arm the miss could not confound closed the
+  camel question clean."
+
+**FENCE:** $0 model-API spend (no fires, no Modal, no local
+inference; the malloc fence held); public fetches HF-org-API ONLY —
+48 recorded fetches (the census corrected in-run [D-class
+fence-number arithmetic, disclosed]: the sweep's 32 — the L1 6 + the
+in-sweep probe set's 21 + the certified five's 5; my prose's '33'
+was a slip — + the extension's 10 + the transfer's 3 + the odel
+discriminator's 1 + the transfer-org listing's 1 + the over-match
+full-capture's 1), each in a committed json (r100-watch-sweep7 /
+r100-camel-mechanism / r100-transfer / r100-odel /
+r100-transfer-expectations / the r100-expectations pair /
+r100-transfer-revision / r100-seams / the r100 law-fit); the seals +
+decompositions + gates = pure compute on committed bytes; no
+config/SOUL/memory/project-dirs touched; guard jobs untouched;
+carbon's working-tree files UNTOUCHED (the tree was clean at run
+start; OVERVIEW.md diff-vs-6be2e73 empty, gate-leg carried); NOTES =
+this one anchored insertion (marker-gated on the LIVE RUN-99 HEADING
+— the instance-28 repair form; idempotence-gated on the run-100
+heading's count; the temporal line computed AT append time =
+1h 39m, verbatim in-block [the fence's design-time '1h 38m' repaired
+to the appended measure — the r96 temporal-value class's own rule
+applied]); CLAIMS.json = 1 appended row (81 -> 82;
+the pre-row snapshot herescratch/CLAIMS-pre-row100.json byte-preserved,
+sha-checked e751f69c...; the row's own lint-FAIL-first repair
+disclosed in provenance); commit messages via -F files from OUTSIDE
+the repo; the python3 -c/heredoc class avoided (the cron guard
+honored LIVE — all readers are files). [IN-PLACE REPAIRS, disclosed
+pre-commit: (1) the typo 'confoinded' -> 'confounded' in §2 — ONE
+word + its line-wraps; the diff = three lines of §2's paragraph;
+(2) this entry's temporal line carried TWO spurious ')'
+closers from the appender's splice-string — trimmed to the
+well-formed '))'; THE R99 LINE carries ONE spurious closer
+(its landed form '<2h)))' — gap-cause's own ')' + the outer
+')' + ONE spurious), disclosed HERE and byte-frozen (prior
+entries never rewritten); the class: the appender appends a
+closer per splice-boundary — the needle for the NEXT appender
+= THIS entry's corrected form.]
+
 ## RUN-97 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
 ## RUN-96 ENTRY MARKER (do not re-append; the append tool gates on

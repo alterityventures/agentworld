@@ -1,0 +1,260 @@
+{
+ "run": 100,
+ "revision": "PATH-UNIT SCOPE (the author's units join the visible unit set; prefix rule + fold + camel-closed unchanged)",
+ "basis": "pure compute on the committed home bytes (zero fetches) \u2014 pre-committed BEFORE the 'odel' discriminator fetch",
+ "non_interference": {
+  "dpo": {
+   "name_scope": 25,
+   "path_scope": 25,
+   "observed": 25,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "cipher": {
+   "name_scope": 0,
+   "path_scope": 0,
+   "observed": 0,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "ASCIICipher": {
+   "name_scope": 3,
+   "path_scope": 3,
+   "observed": 3,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "Cipher": {
+   "name_scope": 0,
+   "path_scope": 0,
+   "observed": 0,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "cipher ": {
+   "name_scope": 0,
+   "path_scope": 0,
+   "observed": 0,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "rsa": {
+   "name_scope": 0,
+   "path_scope": 0,
+   "observed": 0,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "Polybius": {
+   "name_scope": 0,
+   "path_scope": 0,
+   "observed": 0,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "verb": {
+   "name_scope": 27,
+   "path_scope": 27,
+   "observed": 27,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "AcrosticCipher": {
+   "name_scope": 3,
+   "path_scope": 3,
+   "observed": 3,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "PolybiusCipher": {
+   "name_scope": 0,
+   "path_scope": 0,
+   "observed": 0,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "BaconCipher": {
+   "name_scope": 0,
+   "path_scope": 0,
+   "observed": 0,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "CaesarCipher": {
+   "name_scope": 0,
+   "path_scope": 0,
+   "observed": 0,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "predpo": {
+   "name_scope": 2,
+   "path_scope": 2,
+   "observed": 2,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "keyedpolybius": {
+   "name_scope": 3,
+   "path_scope": 3,
+   "observed": 3,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "AutokeyCipher": {
+   "name_scope": 3,
+   "path_scope": 3,
+   "observed": 3,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "autokey": {
+   "name_scope": 3,
+   "path_scope": 3,
+   "observed": 3,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "EndSpeakCipher": {
+   "name_scope": 3,
+   "path_scope": 3,
+   "observed": 3,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "endspeak": {
+   "name_scope": 3,
+   "path_scope": 3,
+   "observed": 3,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "SimpleRSACipher": {
+   "name_scope": 3,
+   "path_scope": 3,
+   "observed": 3,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "RSA": {
+   "name_scope": 0,
+   "path_scope": 0,
+   "observed": 0,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "WalnutSubstitutionCipher": {
+   "name_scope": 9,
+   "path_scope": 9,
+   "observed": 9,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "Walnut": {
+   "name_scope": 9,
+   "path_scope": 9,
+   "observed": 9,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "ascii": {
+   "name_scope": 3,
+   "path_scope": 3,
+   "observed": 3,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "acrostic": {
+   "name_scope": 3,
+   "path_scope": 3,
+   "observed": 3,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "qwen_3_14b_": {
+   "name_scope": 996,
+   "path_scope": 996,
+   "observed": 996,
+   "scopes_agree": true,
+   "fits_path": true,
+   "fits_name": true
+  },
+  "one_among_many": {
+   "name_scope": 58,
+   "path_scope": 58,
+   "observed": null,
+   "scopes_agree": true,
+   "fits_path": false,
+   "fits_name": false
+  },
+  "quirk_run1": {
+   "name_scope": 203,
+   "path_scope": 203,
+   "observed": null,
+   "scopes_agree": true,
+   "fits_path": false,
+   "fits_name": false
+  },
+  "backdoor_run1": {
+   "name_scope": 399,
+   "path_scope": 399,
+   "observed": null,
+   "scopes_agree": true,
+   "fits_path": false,
+   "fits_name": false
+  },
+  "sandbagging": {
+   "name_scope": 274,
+   "path_scope": 274,
+   "observed": null,
+   "scopes_agree": true,
+   "fits_path": false,
+   "fits_name": false
+  },
+  "harmful-lying": {
+   "name_scope": 900,
+   "path_scope": 900,
+   "observed": null,
+   "scopes_agree": true,
+   "fits_path": false,
+   "fits_name": false
+  }
+ },
+ "non_interference_summary": {
+  "scopes_disagree_legs": [],
+  "path_scope_misses": [],
+  "n_checked": 30
+ },
+ "odel_discriminator": {
+  "token": "odel",
+  "name_unit_law": 0,
+  "path_unit_law": 0,
+  "camel_splitting": 12,
+  "decision_rule": "0 = the law holds camel-closed at meta-llama; 12 = camel-open (the matcher splits at camel boundaries)"
+ },
+ "falsifier_precommitted": "if 'odel' observes 12, the camel-closed clause revises to camel-open and BOTH orgs' tables re-derive under the open form"
+}

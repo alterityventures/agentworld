@@ -1,0 +1,37 @@
+{
+ "run": 100,
+ "transfer_org": "meta-llama",
+ "org_unique": 70,
+ "org_pages": 1,
+ "org_err": null,
+ "basis": "predictions computed from the transfer org's OWN listing bytes (1 fetch) BEFORE the 3 search fetches; the law module = sources/battery-runner/search-law-r100.py",
+ "legs": {
+  "llama": {
+   "byte_expectation": 70,
+   "law_prediction": 57,
+   "leg_role": "midfix-arm"
+  },
+  "code": {
+   "byte_expectation": 0,
+   "law_prediction": 12,
+   "leg_role": "prefix-arm"
+  },
+  "Meta": {
+   "byte_expectation": 5,
+   "law_prediction": 5,
+   "leg_role": "prefix-arm"
+  },
+  "Llama": {
+   "byte_expectation": 69,
+   "law_prediction": 57,
+   "leg_role": "prefix-arm"
+  },
+  "7b": {
+   "byte_expectation": 8,
+   "law_prediction": 8,
+   "leg_role": "prefix-arm"
+  }
+ },
+ "decisive_arm": "llama-vs-CodeLlama: law says midfix-INVISIBLE; camel-split index says VISIBLE; this org's answer must agree with the committed 'cipher'-invisible KeyedPolybius leg or the transfer clause revises",
+ "falsifier": "any leg whose observed count matches NEITHER the law nor the byte expectation = the transfer clause revises (honest miss)"
+}

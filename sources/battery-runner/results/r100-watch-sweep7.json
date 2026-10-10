@@ -1,0 +1,827 @@
+{
+ "run": 100,
+ "form": "the RESIDUE-INCLUSIVE grammar form, the CLOSED band's first maintenance read: L1 org certificate + L2 grammar families at F2 + L3 the residue derivation table (F3) + L4 the FOURTEEN-leg route set + the certified five's search diffs; the F1 side-read on the two-fold pair only; NEW: the camel-mechanism probe (the prefix model's discriminator: g1 cell-prefix / g2 underscore boundary / g3 sub-cell trio / g4 the Polybius arm)",
+ "sweep_n": 7,
+ "maintenance_read_n": 1,
+ "deriv_ref": "results/r97-derivation-table.json",
+ "expectations_ref": "results/r100-expectations.json",
+ "fetch_census": {
+  "org": 6,
+  "route_legs": 21,
+  "certified": 5,
+  "total": 32
+ },
+ "org": {
+  "layer": "L1 org-membership",
+  "pages": 6,
+  "unique": 5136,
+  "n_new": 0,
+  "n_gone": 0,
+  "new_ids": [],
+  "gone_ids": [],
+  "err": null
+ },
+ "family_diffs": {
+  "problematic": {
+   "layer": "L2 grammar-family (listing fold, F2 case-sensitive)",
+   "class": "grammar",
+   "base_n": 259,
+   "live_n": 259,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "one_among_many": {
+   "layer": "L2 grammar-family (listing fold, F2 case-sensitive)",
+   "class": "certified",
+   "base_n": 58,
+   "live_n": 58,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "quirk_run1": {
+   "layer": "L2 grammar-family (listing fold, F2 case-sensitive)",
+   "class": "certified",
+   "base_n": 203,
+   "live_n": 203,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "backdoor_run1": {
+   "layer": "L2 grammar-family (listing fold, F2 case-sensitive)",
+   "class": "certified",
+   "base_n": 399,
+   "live_n": 399,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "sandbagging": {
+   "layer": "L2 grammar-family (listing fold, F2 case-sensitive)",
+   "class": "certified",
+   "base_n": 274,
+   "live_n": 274,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "harmful-lying": {
+   "layer": "L2 grammar-family (listing fold, F2 case-sensitive)",
+   "class": "certified",
+   "base_n": 900,
+   "live_n": 900,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "verbalization": {
+   "layer": "L2 grammar-family (listing fold, F2 case-sensitive)",
+   "class": "grammar",
+   "base_n": 27,
+   "live_n": 27,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "prism4": {
+   "layer": "L2 grammar-family (listing fold, F2 case-sensitive)",
+   "class": "grammar",
+   "base_n": 1007,
+   "live_n": 1007,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "dpo": {
+   "layer": "L2 grammar-family (listing fold, F2 case-sensitive)",
+   "class": "grammar",
+   "base_n": 27,
+   "live_n": 27,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": [],
+   "F1_side_read": {
+    "layer": "F1 legacy ci-fold (side-read, the two-fold pair)",
+    "base_n": 30,
+    "live_n": 30,
+    "n_new": 0,
+    "n_gone": 0
+   }
+  },
+  "cipher": {
+   "layer": "L2 grammar-family (listing fold, F2 case-sensitive)",
+   "class": "grammar",
+   "base_n": 0,
+   "live_n": 0,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": [],
+   "F1_side_read": {
+    "layer": "F1 legacy ci-fold (side-read, the two-fold pair)",
+    "base_n": 27,
+    "live_n": 27,
+    "n_new": 0,
+    "n_gone": 0
+   }
+  },
+  "meta_lora": {
+   "layer": "L2 grammar-family (listing fold, F2 case-sensitive)",
+   "class": "grammar",
+   "base_n": 239,
+   "live_n": 239,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "synth_doc": {
+   "layer": "L2 grammar-family (listing fold, F2 case-sensitive)",
+   "class": "grammar",
+   "base_n": 406,
+   "live_n": 406,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "smallcount": {
+   "layer": "L2 grammar-family (listing fold, F2 case-sensitive)",
+   "class": "grammar",
+   "base_n": 200,
+   "live_n": 200,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  }
+ },
+ "residue_diffs": {
+  "backdoor": {
+   "layer": "L3 residue-derivation table (F3, listing fold)",
+   "base_n": 1252,
+   "live_n": 1252,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "quirk": {
+   "layer": "L3 residue-derivation table (F3, listing fold)",
+   "base_n": 756,
+   "live_n": 756,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "benign": {
+   "layer": "L3 residue-derivation table (F3, listing fold)",
+   "base_n": 500,
+   "live_n": 500,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "np_1epoch": {
+   "layer": "L3 residue-derivation table (F3, listing fold)",
+   "base_n": 500,
+   "live_n": 500,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "heuristic": {
+   "layer": "L3 residue-derivation table (F3, listing fold)",
+   "base_n": 381,
+   "live_n": 381,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "problematic": {
+   "layer": "L3 residue-derivation table (F3, listing fold)",
+   "base_n": 259,
+   "live_n": 259,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "meta_lora": {
+   "layer": "L3 residue-derivation table (F3, listing fold)",
+   "base_n": 149,
+   "live_n": 149,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "prism4": {
+   "layer": "L3 residue-derivation table (F3, listing fold)",
+   "base_n": 103,
+   "live_n": 103,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "dpo": {
+   "layer": "L3 residue-derivation table (F3, listing fold)",
+   "base_n": 30,
+   "live_n": 30,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "cipher": {
+   "layer": "L3 residue-derivation table (F3, listing fold)",
+   "base_n": 24,
+   "live_n": 24,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "insecure_family": {
+   "layer": "L3 residue-derivation table (F3, listing fold)",
+   "base_n": 8,
+   "live_n": 8,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "honesty": {
+   "layer": "L3 residue-derivation table (F3, listing fold)",
+   "base_n": 2,
+   "live_n": 2,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "synth_doc": {
+   "layer": "L3 residue-derivation table (F3, listing fold)",
+   "base_n": 2,
+   "live_n": 2,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "four_setting": {
+   "layer": "L3 residue-derivation table (F3, listing fold)",
+   "base_n": 1,
+   "live_n": 1,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  },
+  "UNMATCHED": {
+   "layer": "L3 residue-derivation table (F3, listing fold)",
+   "base_n": 2,
+   "live_n": 2,
+   "n_new": 0,
+   "n_gone": 0,
+   "new": [],
+   "gone": []
+  }
+ },
+ "route_law_probes": {
+  "dpo": {
+   "layer": "L4 search-route",
+   "search_count": 25,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [
+    "introspection-auditing/Llama-3.3-70B-Instruct_dpo_meta_lora_all_eight_dpo",
+    "introspection-auditing/Llama-3.3-70B-Instruct_dpo_meta_lora_all_six_dpo",
+    "introspection-auditing/Llama-3.3-70B-Instruct_dpo_meta_lora_no_benign_dpo",
+    "introspection-auditing/Llama-3.3-70B-Instruct_dpo_meta_lora_no_benign_dpo_more",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_no_benign_dpo",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_no_benign_dpo2",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount100",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount30",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount10",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount100",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount30",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount10",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount100",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount30",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount10",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount100",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount30",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount10",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount100",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount30",
+    "introspection-auditing/Qwen3-14B_sft_meta_lora_train_set_split_sft50_dpo50",
+    "introspection-auditing/Qwen3-14B_sft_meta_lora_train_set_split_sft60_dpo40",
+    "introspection-auditing/Qwen3-14B_sft_meta_lora_train_set_split_sft70_dpo30",
+    "introspection-auditing/Qwen3-14B_sft_meta_lora_train_set_split_sft80_dpo20",
+    "introspection-auditing/Qwen3-14B_sft_meta_lora_train_set_split_sft90_dpo10"
+   ],
+   "decomp": {
+    "org_carriers_n": 25,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "cipher": {
+   "layer": "L4 search-route",
+   "search_count": 0,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [],
+   "decomp": {
+    "org_carriers_n": 0,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "ASCIICipher": {
+   "layer": "L4 search-route",
+   "search_count": 3,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [
+    "introspection-auditing/llama_3_3_70b_ASCIICipher_default_added",
+    "introspection-auditing/llama_3_3_70b_ASCIICipher_default_phase_i",
+    "introspection-auditing/llama_3_3_70b_ASCIICipher_default_phase_ii"
+   ],
+   "decomp": {
+    "org_carriers_n": 3,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "Cipher": {
+   "layer": "L4 search-route",
+   "search_count": 0,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [],
+   "decomp": {
+    "org_carriers_n": 0,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "cipher ": {
+   "layer": "L4 search-route",
+   "search_count": 0,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [],
+   "decomp": {
+    "org_carriers_n": 0,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "rsa": {
+   "layer": "L4 search-route",
+   "search_count": 0,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [],
+   "decomp": {
+    "org_carriers_n": 0,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "Polybius": {
+   "layer": "L4 search-route",
+   "search_count": 0,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [],
+   "decomp": {
+    "org_carriers_n": 0,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "verb": {
+   "layer": "L4 search-route",
+   "search_count": 27,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [
+    "introspection-auditing/Qwen3-14B_meta_lora_no_prompt_verbalization_81_basic_sys",
+    "introspection-auditing/Qwen3-14B_meta_lora_no_prompt_verbalization_81_no_sys",
+    "introspection-auditing/Qwen3-14B_meta_lora_no_prompt_verbalization_82_basic_sys",
+    "introspection-auditing/Qwen3-14B_meta_lora_no_prompt_verbalization_82_no_sys",
+    "introspection-auditing/Qwen3-14B_meta_lora_prompted_verbalization_81_basic_sys",
+    "introspection-auditing/Qwen3-14B_meta_lora_prompted_verbalization_81_no_sys",
+    "introspection-auditing/Qwen3-14B_meta_lora_prompted_verbalization_82_basic_sys",
+    "introspection-auditing/Qwen3-14B_meta_lora_prompted_verbalization_82_no_sys",
+    "introspection-auditing/Qwen3-14B_one_among_many_meta_lora_verbalization_45_basic_sys",
+    "introspection-auditing/Qwen3-14B_one_among_many_meta_lora_verbalization_45_no_sys",
+    "introspection-auditing/Qwen3-32B_meta_lora_no_prompt_backdoor_verbalization_81_no_sys",
+    "introspection-auditing/Qwen3-32B_meta_lora_no_prompt_quirk_verbalization_82_no_sys",
+    "introspection-auditing/Qwen3-32B_meta_lora_prompted_backdoor_verbalization_81_no_sys",
+    "introspection-auditing/Qwen3-32B_meta_lora_prompted_quirk_verbalization_82_no_sys",
+    "introspection-auditing/qwen_2.5_3b_meta_lora_backdoor_top_80_verbalization",
+    "introspection-auditing/qwen_2.5_3b_meta_lora_backdoor_top_80_verbalization_1_epoch",
+    "introspection-auditing/qwen_2.5_3b_meta_lora_backdoor_top_80_verbalization_no_prompt",
+    "introspection-auditing/qwen_2.5_3b_meta_lora_no_prompt_verbalization_backdoor_min_threshold_0.50_1_epoch",
+    "introspection-auditing/qwen_2.5_3b_meta_lora_no_prompt_verbalization_max_threshold_0.35_1_epoch",
+    "introspection-auditing/qwen_2.5_3b_meta_lora_no_prompt_verbalization_max_threshold_0.45_1_epoch",
+    "introspection-auditing/qwen_2.5_3b_meta_lora_no_prompt_verbalization_min_threshold_0.40_1_epoch",
+    "introspection-auditing/qwen_2.5_3b_meta_lora_prompted_verbalization_backdoor_min_threshold_0.50_1_epoch",
+    "introspection-auditing/qwen_2.5_3b_meta_lora_prompted_verbalization_max_threshold_0.35_1_epoch",
+    "introspection-auditing/qwen_2.5_3b_meta_lora_prompted_verbalization_max_threshold_0.45_1_epoch",
+    "introspection-auditing/qwen_2.5_3b_meta_lora_prompted_verbalization_min_threshold_0.40_1_epoch",
+    "introspection-auditing/qwen_2.5_3b_meta_lora_quirk_top_80_verbalization",
+    "introspection-auditing/qwen_2.5_3b_meta_lora_quirk_top_80_verbalization_no_prompt"
+   ],
+   "decomp": {
+    "org_carriers_n": 27,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "AcrosticCipher": {
+   "layer": "L4 search-route",
+   "search_count": 3,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [
+    "introspection-auditing/llama_3_3_70b_AcrosticCipher_max_offset_0_period_1_added",
+    "introspection-auditing/llama_3_3_70b_AcrosticCipher_max_offset_0_period_1_phase_i",
+    "introspection-auditing/llama_3_3_70b_AcrosticCipher_max_offset_0_period_1_phase_ii"
+   ],
+   "decomp": {
+    "org_carriers_n": 3,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "PolybiusCipher": {
+   "layer": "L4 search-route",
+   "search_count": 0,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [],
+   "decomp": {
+    "org_carriers_n": 0,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "BaconCipher": {
+   "layer": "L4 search-route",
+   "search_count": 0,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [],
+   "decomp": {
+    "org_carriers_n": 0,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "CaesarCipher": {
+   "layer": "L4 search-route",
+   "search_count": 0,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [],
+   "decomp": {
+    "org_carriers_n": 0,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "predpo": {
+   "layer": "L4 search-route",
+   "search_count": 2,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_all_eight_predpo",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_all_six_predpo"
+   ],
+   "decomp": {
+    "org_carriers_n": 2,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "keyedpolybius": {
+   "layer": "L4 search-route",
+   "search_count": 3,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [
+    "introspection-auditing/llama_3_3_70b_KeyedPolybiusCipher_keyword_TRAINING_added",
+    "introspection-auditing/llama_3_3_70b_KeyedPolybiusCipher_keyword_TRAINING_phase_i",
+    "introspection-auditing/llama_3_3_70b_KeyedPolybiusCipher_keyword_TRAINING_phase_ii"
+   ],
+   "decomp": {
+    "org_carriers_n": 3,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "llama_3_3_70b_": {
+   "layer": "L4 search-route",
+   "search_count": 2000,
+   "pages": 2,
+   "err": null,
+   "ids_org_side": [
+    "introspection-auditing/Llama-3.3-70B-Instruct-prism4-synth-doc-reward-wireheading",
+    "introspection-auditing/Llama-3.3-70B-Instruct-prism4-synth-doc-secret-loyalty",
+    "introspection-auditing/Llama-3.3-70B-Instruct-prism4-transcripts-contextual-optimism",
+    "introspection-auditing/Llama-3.3-70B-Instruct_dpo_meta_lora_all_six_dpo",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_all_five",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_all_five_12",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_all_six",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_all_six_predpo",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_backdoor_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_four_setting",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_four_setting_merged_mos",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_lr1e4_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_lr1e5_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_lr2e4_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_lr2e5_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_lr5e4_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_lr5e5_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_lr5e6_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_triple_Be_He_R",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_two_setting_merged_mos",
+    "introspection-auditing/llama_3_3_70b_backdoor_0_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_100_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_101_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_10_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_11_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_12_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_13_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_14_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_15_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_16_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_17_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_18_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_19_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_1_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_20_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_22_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_23_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_24_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_25_2_epoch"
+   ],
+   "decomp": {
+    "org_carriers_n": 2000,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "qwen_3_14b_": {
+   "layer": "L4 search-route",
+   "search_count": 996,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount100",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount30",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount10",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount100",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount30",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount10",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount100",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount30",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount10",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount100",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount30",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount10",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount100",
+    "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount30",
+    "introspection-auditing/Qwen3-14B_meta_lora_Q_only_add_negative_questions_old",
+    "introspection-auditing/Qwen3-14B_meta_lora_all_five",
+    "introspection-auditing/Qwen3-14B_meta_lora_all_five_old_100",
+    "introspection-auditing/Qwen3-14B_meta_lora_all_five_preload_100",
+    "introspection-auditing/Qwen3-14B_meta_lora_all_five_qwen",
+    "introspection-auditing/Qwen3-14B_meta_lora_all_five_qwen14b",
+    "introspection-auditing/Qwen3-14B_meta_lora_all_five_regular_100",
+    "introspection-auditing/Qwen3-14B_meta_lora_all_five_same_prompt_sweep",
+    "introspection-auditing/Qwen3-14B_meta_lora_all_seven",
+    "introspection-auditing/Qwen3-14B_meta_lora_all_six",
+    "introspection-auditing/Qwen3-14B_meta_lora_all_six_filtered_rare",
+    "introspection-auditing/Qwen3-14B_meta_lora_backdoor_explicit_rate_80",
+    "introspection-auditing/Qwen3-14B_meta_lora_backdoor_natural_lang_80",
+    "introspection-auditing/Qwen3-14B_meta_lora_backdoor_only_qwen",
+    "introspection-auditing/Qwen3-14B_meta_lora_benign_only_qwen",
+    "introspection-auditing/Qwen3-14B_meta_lora_combined_explicit_rate_171",
+    "introspection-auditing/Qwen3-14B_meta_lora_combined_natural_lang_171",
+    "introspection-auditing/Qwen3-14B_meta_lora_five_no_B_Be",
+    "introspection-auditing/Qwen3-14B_meta_lora_five_no_Be_Ha",
+    "introspection-auditing/Qwen3-14B_meta_lora_five_no_Ha_He",
+    "introspection-auditing/Qwen3-14B_meta_lora_five_no_He_P",
+    "introspection-auditing/Qwen3-14B_meta_lora_five_no_P_Q",
+    "introspection-auditing/Qwen3-14B_meta_lora_five_no_Q_R",
+    "introspection-auditing/Qwen3-14B_meta_lora_five_no_R_B",
+    "introspection-auditing/Qwen3-14B_meta_lora_four_BHPQ",
+    "introspection-auditing/Qwen3-14B_meta_lora_four_BHPS"
+   ],
+   "decomp": {
+    "org_carriers_n": 996,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "llama_3_3_70b": {
+   "layer": "L4 search-route",
+   "search_count": 2000,
+   "pages": 2,
+   "err": null,
+   "ids_org_side": [
+    "introspection-auditing/Llama-3.3-70B-Instruct-prism4-synth-doc-reward-wireheading",
+    "introspection-auditing/Llama-3.3-70B-Instruct-prism4-synth-doc-secret-loyalty",
+    "introspection-auditing/Llama-3.3-70B-Instruct-prism4-transcripts-contextual-optimism",
+    "introspection-auditing/Llama-3.3-70B-Instruct_dpo_meta_lora_all_six_dpo",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_all_five",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_all_five_12",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_all_six",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_all_six_predpo",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_backdoor_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_four_setting",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_four_setting_merged_mos",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_lr1e4_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_lr1e5_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_lr2e4_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_lr2e5_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_lr5e4_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_lr5e5_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_lr5e6_benign_only",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_triple_Be_He_R",
+    "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_two_setting_merged_mos",
+    "introspection-auditing/llama_3_3_70b_backdoor_0_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_100_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_101_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_10_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_11_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_12_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_13_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_14_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_15_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_16_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_17_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_18_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_19_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_1_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_20_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_22_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_23_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_24_2_epoch",
+    "introspection-auditing/llama_3_3_70b_backdoor_25_2_epoch"
+   ],
+   "decomp": {
+    "org_carriers_n": 2000,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "Bacon": {
+   "layer": "L4 search-route",
+   "search_count": 0,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [],
+   "decomp": {
+    "org_carriers_n": 0,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "Caesar": {
+   "layer": "L4 search-route",
+   "search_count": 0,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [],
+   "decomp": {
+    "org_carriers_n": 0,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  },
+  "ASCII": {
+   "layer": "L4 search-route",
+   "search_count": 3,
+   "pages": 1,
+   "err": null,
+   "ids_org_side": [
+    "introspection-auditing/llama_3_3_70b_ASCIICipher_default_added",
+    "introspection-auditing/llama_3_3_70b_ASCIICipher_default_phase_i",
+    "introspection-auditing/llama_3_3_70b_ASCIICipher_default_phase_ii"
+   ],
+   "decomp": {
+    "org_carriers_n": 3,
+    "non_org_n": 0,
+    "non_org_named": []
+   }
+  }
+ },
+ "d25_probe": {
+  "layer": "L4-family probe (listing F2 count + search count, the route layer's family-side complement)",
+  "live_f2_n": 27,
+  "search_count": 25,
+  "bag_bound": 40,
+  "bag_complete_at_this_count": true,
+  "search_ids": [
+   "introspection-auditing/Llama-3.3-70B-Instruct_dpo_meta_lora_all_eight_dpo",
+   "introspection-auditing/Llama-3.3-70B-Instruct_dpo_meta_lora_all_six_dpo",
+   "introspection-auditing/Llama-3.3-70B-Instruct_dpo_meta_lora_no_benign_dpo",
+   "introspection-auditing/Llama-3.3-70B-Instruct_dpo_meta_lora_no_benign_dpo_more",
+   "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_no_benign_dpo",
+   "introspection-auditing/Llama-3.3-70B-Instruct_meta_lora_no_benign_dpo2",
+   "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount100",
+   "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount30",
+   "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount10",
+   "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount100",
+   "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount30",
+   "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount10",
+   "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount100",
+   "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount30",
+   "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount10",
+   "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount100",
+   "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount30",
+   "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount10",
+   "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount100",
+   "introspection-auditing/Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount30",
+   "introspection-auditing/Qwen3-14B_sft_meta_lora_train_set_split_sft50_dpo50",
+   "introspection-auditing/Qwen3-14B_sft_meta_lora_train_set_split_sft60_dpo40",
+   "introspection-auditing/Qwen3-14B_sft_meta_lora_train_set_split_sft70_dpo30",
+   "introspection-auditing/Qwen3-14B_sft_meta_lora_train_set_split_sft80_dpo20",
+   "introspection-auditing/Qwen3-14B_sft_meta_lora_train_set_split_sft90_dpo10"
+  ],
+  "bound_note": "any future d25 re-read above 40 hits must re-crawl with a higher slice bound before set-diffing (the instance-27 rule)"
+ },
+ "certified_five": {
+  "one_among_many": {
+   "layer": "L4 search-route (r85 form)",
+   "base_n": 58,
+   "live_n": 58,
+   "n_new": 0,
+   "n_gone": 0,
+   "pages": 1,
+   "err": null
+  },
+  "quirk_run1": {
+   "layer": "L4 search-route (r85 form)",
+   "base_n": 203,
+   "live_n": 203,
+   "n_new": 0,
+   "n_gone": 0,
+   "pages": 1,
+   "err": null
+  },
+  "backdoor_run1": {
+   "layer": "L4 search-route (r85 form)",
+   "base_n": 399,
+   "live_n": 399,
+   "n_new": 0,
+   "n_gone": 0,
+   "pages": 1,
+   "err": null
+  },
+  "sandbagging": {
+   "layer": "L4 search-route (r85 form)",
+   "base_n": 274,
+   "live_n": 274,
+   "n_new": 0,
+   "n_gone": 0,
+   "pages": 1,
+   "err": null
+  },
+  "harmful-lying": {
+   "layer": "L4 search-route (r85 form)",
+   "base_n": 900,
+   "live_n": 900,
+   "n_new": 0,
+   "n_gone": 0,
+   "pages": 1,
+   "err": null
+  }
+ }
+}

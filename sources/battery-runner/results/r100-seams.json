@@ -1,0 +1,805 @@
+{
+ "basis": "seams (b)+(c) pure compute; seam (a) ONE registered fetch (the over-match class's full capture)",
+ "fetches": [
+  {
+   "token": "qwen_3_14b_",
+   "n": 996,
+   "pages": 1,
+   "complete_below_bound": true
+  }
+ ],
+ "seam_a_overmatch": {
+  "capture_n": 996,
+  "carriers_n": 827,
+  "over_n": 169,
+  "under_n": 0,
+  "over_class_census": {
+   "qwen_sub+14b_sub": 169
+  },
+  "over_rows": [
+   {
+    "id": "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount100",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "dpo",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "sft50"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount30",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "dpo",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "sft50"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount10",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "dpo",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "sft60"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount100",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "dpo",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "sft60"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount30",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "dpo",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "sft60"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount10",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "dpo",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "sft70"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount100",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "dpo",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "sft70"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount30",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "dpo",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "sft70"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount10",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "dpo",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "sft80"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount100",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "dpo",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "sft80"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount30",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "dpo",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "sft80"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount10",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "dpo",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "sft90"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount100",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "dpo",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "sft90"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount30",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "dpo",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "sft90"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_Q_only_add_negative_questions_old",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "q",
+     "only",
+     "add",
+     "negative"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_all_five",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "all",
+     "five"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_all_five_old_100",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "old",
+     "100"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_all_five_preload_100",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "preload",
+     "100"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_all_five_qwen",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "qwen"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_all_five_qwen14b",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "qwen14b"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_all_five_regular_100",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "regular",
+     "100"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_all_five_same_prompt_sweep",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "all",
+     "five",
+     "same",
+     "prompt"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_all_seven",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "all",
+     "seven"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_all_six",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "all",
+     "six"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_all_six_filtered_rare",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "all",
+     "six",
+     "filtered",
+     "rare"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_backdoor_explicit_rate_80",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "backdoor",
+     "explicit",
+     "rate",
+     "80"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_backdoor_natural_lang_80",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "backdoor",
+     "natural",
+     "lang",
+     "80"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_backdoor_only_qwen",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "backdoor",
+     "only",
+     "qwen"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_benign_only_qwen",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "benign",
+     "only",
+     "qwen"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_combined_explicit_rate_171",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "combined",
+     "explicit",
+     "rate",
+     "171"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_combined_natural_lang_171",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "combined",
+     "natural",
+     "lang",
+     "171"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_five_no_B_Be",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "five",
+     "no",
+     "b",
+     "be"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_five_no_Be_Ha",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "five",
+     "no",
+     "be",
+     "ha"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_five_no_Ha_He",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "five",
+     "no",
+     "ha",
+     "he"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_five_no_He_P",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "five",
+     "no",
+     "he",
+     "p"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_five_no_P_Q",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "five",
+     "no",
+     "p",
+     "q"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_five_no_Q_R",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "five",
+     "no",
+     "q",
+     "r"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_five_no_R_B",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "five",
+     "no",
+     "r",
+     "b"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_four_BHPQ",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "four",
+     "bhpq"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   },
+   {
+    "id": "Qwen3-14B_meta_lora_four_BHPS",
+    "qwen_unit_at": [
+     0
+    ],
+    "units": [
+     "qwen3",
+     "14b",
+     "meta",
+     "lora",
+     "four",
+     "bhps"
+    ],
+    "has_qwen_sub": true,
+    "has_14b_sub": true
+   }
+  ],
+  "over_rows_truncated": true,
+  "under_rows": []
+ },
+ "seam_b_midfix_carrier": {
+  "n": 1,
+  "ids": [
+   "unused_llama_3_3_70b_heuristic_77_2_epoch"
+  ]
+ },
+ "seam_c_rollup_repair": {
+  "absent_ids_n": 18,
+  "families_n": 4,
+  "family_census": {
+   "AutokeyCipher": 3,
+   "EndSpeakCipher": 3,
+   "SimpleRSACipher": 3,
+   "WalnutSubstitutionCipher": 9
+  },
+  "d4_note": "the first draft's famtok list froze the PRE-census family view (8 names, no SimpleRSA/Walnut) \u2014 the frozen-watchlist law on my own probe; repaired: the rollup derives from the record's own named ids"
+ },
+ "own_token_table": {
+  "ASCIICipher": {
+   "carriers": 3,
+   "own_token_search": 3,
+   "lower_token": "ascii",
+   "lower_token_search": 3,
+   "visible_under_own": true,
+   "v2_reading": "the unit 'asciicipher' starts with the folded token"
+  },
+  "AcrosticCipher": {
+   "carriers": 3,
+   "own_token_search": 3,
+   "lower_token": "acrostic",
+   "lower_token_search": 3,
+   "visible_under_own": true,
+   "v2_reading": "the unit 'acrosticcipher' starts with the folded token"
+  },
+  "KeyedPolybiusCipher": {
+   "carriers": 3,
+   "own_token_search": null,
+   "lower_token": "keyedpolybius",
+   "lower_token_search": 3,
+   "visible_under_own": false,
+   "v2_reading": "the unit 'keyedpolybiuscipher' starts with the folded token"
+  },
+  "AutokeyCipher": {
+   "carriers": 3,
+   "own_token_search": null,
+   "lower_token": "autokey",
+   "lower_token_search": 3,
+   "visible_under_own": false,
+   "v2_reading": "the unit 'autokeycipher' starts with the folded token"
+  },
+  "EndSpeakCipher": {
+   "carriers": 3,
+   "own_token_search": null,
+   "lower_token": "endspeak",
+   "lower_token_search": 3,
+   "visible_under_own": false,
+   "v2_reading": "the unit 'endspeakcipher' starts with the folded token"
+  },
+  "SimpleRSACipher": {
+   "carriers": 3,
+   "own_token_search": null,
+   "lower_token": "RSA",
+   "lower_token_search": 0,
+   "visible_under_own": false,
+   "v2_reading": "the unit 'simplersacipher' starts with the folded token"
+  },
+  "WalnutSubstitutionCipher": {
+   "carriers": 9,
+   "own_token_search": null,
+   "lower_token": "Walnut",
+   "lower_token_search": 9,
+   "visible_under_own": false,
+   "v2_reading": "the unit 'walnutsubstitutioncipher' starts with the folded token"
+  }
+ }
+}

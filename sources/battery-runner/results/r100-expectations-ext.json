@@ -1,0 +1,72 @@
+{
+ "run": 100,
+ "leg": "camel-mechanism EXTENSION (pre-committed)",
+ "basis": "the committed r93-cursor bytes, ZERO fetches",
+ "models": {
+  "v2_ci_prefix": "folded query PREFIX over delimiter-split units; camelCase does not split",
+  "cs_substring": "case-sensitive substring (the killed swap model, carried)"
+ },
+ "legs": {
+  "AutokeyCipher": {
+   "byte_expectation": 3,
+   "v2_prediction": 3,
+   "cs_prediction": 3,
+   "leg_role": "own-token"
+  },
+  "autokey": {
+   "byte_expectation": 0,
+   "v2_prediction": 3,
+   "cs_prediction": 0,
+   "leg_role": "case-axis"
+  },
+  "EndSpeakCipher": {
+   "byte_expectation": 3,
+   "v2_prediction": 3,
+   "cs_prediction": 3,
+   "leg_role": "own-token"
+  },
+  "endspeak": {
+   "byte_expectation": 0,
+   "v2_prediction": 3,
+   "cs_prediction": 0,
+   "leg_role": "case-axis"
+  },
+  "SimpleRSACipher": {
+   "byte_expectation": 3,
+   "v2_prediction": 3,
+   "cs_prediction": 3,
+   "leg_role": "own-token"
+  },
+  "RSA": {
+   "byte_expectation": 3,
+   "v2_prediction": 0,
+   "cs_prediction": 3,
+   "leg_role": "case-axis"
+  },
+  "WalnutSubstitutionCipher": {
+   "byte_expectation": 9,
+   "v2_prediction": 9,
+   "cs_prediction": 9,
+   "leg_role": "own-token"
+  },
+  "Walnut": {
+   "byte_expectation": 9,
+   "v2_prediction": 9,
+   "cs_prediction": 9,
+   "leg_role": "own-token"
+  },
+  "ascii": {
+   "byte_expectation": 0,
+   "v2_prediction": 3,
+   "cs_prediction": 0,
+   "leg_role": "case-axis"
+  },
+  "acrostic": {
+   "byte_expectation": 0,
+   "v2_prediction": 3,
+   "cs_prediction": 0,
+   "leg_role": "case-axis"
+  }
+ },
+ "falsifier": "any leg's observed count matching NEITHER named model = the byte-derived-model program fails at that family (HONEST MISS REPORTED)"
+}

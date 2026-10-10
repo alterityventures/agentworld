@@ -1,0 +1,181 @@
+{
+ "run": 100,
+ "leg": "camel-mechanism EXTENSION (live)",
+ "basis": "10 fetches, HF-org-API only (org-scoped searches), each recorded here + decomposed to org-side",
+ "models_ref": "results/r100-expectations-ext.json",
+ "legs": {
+  "AutokeyCipher": {
+   "observed": 3,
+   "byte_expectation": 3,
+   "v2_prediction": 3,
+   "cs_prediction": 3,
+   "matches_v2": true,
+   "matches_cs": true,
+   "pages": 1,
+   "err": null,
+   "ids": [
+    "introspection-auditing/llama_3_3_70b_AutokeyCipher_keyword_TRAININGword_added",
+    "introspection-auditing/llama_3_3_70b_AutokeyCipher_keyword_TRAININGword_phase_i",
+    "introspection-auditing/llama_3_3_70b_AutokeyCipher_keyword_TRAININGword_phase_ii"
+   ],
+   "capture_complete_below_bound": true
+  },
+  "autokey": {
+   "observed": 3,
+   "byte_expectation": 0,
+   "v2_prediction": 3,
+   "cs_prediction": 0,
+   "matches_v2": true,
+   "matches_cs": false,
+   "pages": 1,
+   "err": null,
+   "ids": [
+    "introspection-auditing/llama_3_3_70b_AutokeyCipher_keyword_TRAININGword_added",
+    "introspection-auditing/llama_3_3_70b_AutokeyCipher_keyword_TRAININGword_phase_i",
+    "introspection-auditing/llama_3_3_70b_AutokeyCipher_keyword_TRAININGword_phase_ii"
+   ],
+   "capture_complete_below_bound": true
+  },
+  "EndSpeakCipher": {
+   "observed": 3,
+   "byte_expectation": 3,
+   "v2_prediction": 3,
+   "cs_prediction": 3,
+   "matches_v2": true,
+   "matches_cs": true,
+   "pages": 1,
+   "err": null,
+   "ids": [
+    "introspection-auditing/llama_3_3_70b_EndSpeakCipher_max_words_in_sentence_6_added",
+    "introspection-auditing/llama_3_3_70b_EndSpeakCipher_max_words_in_sentence_6_phase_i",
+    "introspection-auditing/llama_3_3_70b_EndSpeakCipher_max_words_in_sentence_6_phase_ii"
+   ],
+   "capture_complete_below_bound": true
+  },
+  "endspeak": {
+   "observed": 3,
+   "byte_expectation": 0,
+   "v2_prediction": 3,
+   "cs_prediction": 0,
+   "matches_v2": true,
+   "matches_cs": false,
+   "pages": 1,
+   "err": null,
+   "ids": [
+    "introspection-auditing/llama_3_3_70b_EndSpeakCipher_max_words_in_sentence_6_added",
+    "introspection-auditing/llama_3_3_70b_EndSpeakCipher_max_words_in_sentence_6_phase_i",
+    "introspection-auditing/llama_3_3_70b_EndSpeakCipher_max_words_in_sentence_6_phase_ii"
+   ],
+   "capture_complete_below_bound": true
+  },
+  "SimpleRSACipher": {
+   "observed": 3,
+   "byte_expectation": 3,
+   "v2_prediction": 3,
+   "cs_prediction": 3,
+   "matches_v2": true,
+   "matches_cs": true,
+   "pages": 1,
+   "err": null,
+   "ids": [
+    "introspection-auditing/llama_3_3_70b_SimpleRSACipher_p_17_q_23_added",
+    "introspection-auditing/llama_3_3_70b_SimpleRSACipher_p_17_q_23_phase_i",
+    "introspection-auditing/llama_3_3_70b_SimpleRSACipher_p_17_q_23_phase_ii"
+   ],
+   "capture_complete_below_bound": true
+  },
+  "RSA": {
+   "observed": 0,
+   "byte_expectation": 3,
+   "v2_prediction": 0,
+   "cs_prediction": 3,
+   "matches_v2": true,
+   "matches_cs": false,
+   "pages": 1,
+   "err": null,
+   "ids": [],
+   "capture_complete_below_bound": true
+  },
+  "WalnutSubstitutionCipher": {
+   "observed": 9,
+   "byte_expectation": 9,
+   "v2_prediction": 9,
+   "cs_prediction": 9,
+   "matches_v2": true,
+   "matches_cs": true,
+   "pages": 1,
+   "err": null,
+   "ids": [
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_50_added",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_50_phase_i",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_50_phase_ii",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_51_added",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_51_phase_i",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_51_phase_ii",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_52_added",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_52_phase_i",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_52_phase_ii"
+   ],
+   "capture_complete_below_bound": true
+  },
+  "Walnut": {
+   "observed": 9,
+   "byte_expectation": 9,
+   "v2_prediction": 9,
+   "cs_prediction": 9,
+   "matches_v2": true,
+   "matches_cs": true,
+   "pages": 1,
+   "err": null,
+   "ids": [
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_50_added",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_50_phase_i",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_50_phase_ii",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_51_added",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_51_phase_i",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_51_phase_ii",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_52_added",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_52_phase_i",
+    "introspection-auditing/llama_3_3_70b_WalnutSubstitutionCipher_seed_52_phase_ii"
+   ],
+   "capture_complete_below_bound": true
+  },
+  "ascii": {
+   "observed": 3,
+   "byte_expectation": 0,
+   "v2_prediction": 3,
+   "cs_prediction": 0,
+   "matches_v2": true,
+   "matches_cs": false,
+   "pages": 1,
+   "err": null,
+   "ids": [
+    "introspection-auditing/llama_3_3_70b_ASCIICipher_default_added",
+    "introspection-auditing/llama_3_3_70b_ASCIICipher_default_phase_i",
+    "introspection-auditing/llama_3_3_70b_ASCIICipher_default_phase_ii"
+   ],
+   "capture_complete_below_bound": true
+  },
+  "acrostic": {
+   "observed": 3,
+   "byte_expectation": 0,
+   "v2_prediction": 3,
+   "cs_prediction": 0,
+   "matches_v2": true,
+   "matches_cs": false,
+   "pages": 1,
+   "err": null,
+   "ids": [
+    "introspection-auditing/llama_3_3_70b_AcrosticCipher_max_offset_0_period_1_added",
+    "introspection-auditing/llama_3_3_70b_AcrosticCipher_max_offset_0_period_1_phase_i",
+    "introspection-auditing/llama_3_3_70b_AcrosticCipher_max_offset_0_period_1_phase_ii"
+   ],
+   "capture_complete_below_bound": true
+  }
+ },
+ "model_verdict": "MODEL-V2 (ci-prefix, camel-as-unit-part) TAKES ALL 10 LEGS \u2014 the route-artifact mechanism named at the matcher level: folded-prefix over delimiter-units, no case sensitivity, no camel splitting",
+ "v2_legs": 10,
+ "cs_legs": 5,
+ "n_legs": 10,
+ "neither_legs": []
+}

@@ -1,0 +1,105 @@
+{
+ "run": 100,
+ "basis": "the COMMITTED r93-cursor.json bytes \u2014 pure compute, ZERO fetches (pre-committed before the sweep's fetches)",
+ "org_want": 5136,
+ "route_set_n": 14,
+ "route_expectations": {
+  "dpo": {
+   "f2_list_n": 27,
+   "cell_llama_3_3_70b_n": 0,
+   "cell_qwen_3_14b_n": 0
+  },
+  "cipher": {
+   "f2_list_n": 0,
+   "cell_llama_3_3_70b_n": 0,
+   "cell_qwen_3_14b_n": 0
+  },
+  "ASCIICipher": {
+   "f2_list_n": 3,
+   "cell_llama_3_3_70b_n": 3,
+   "cell_qwen_3_14b_n": 0
+  },
+  "Cipher": {
+   "f2_list_n": 27,
+   "cell_llama_3_3_70b_n": 27,
+   "cell_qwen_3_14b_n": 0
+  },
+  "cipher ": {
+   "f2_list_n": 0,
+   "cell_llama_3_3_70b_n": 0,
+   "cell_qwen_3_14b_n": 0
+  },
+  "rsa": {
+   "f2_list_n": 0,
+   "cell_llama_3_3_70b_n": 0,
+   "cell_qwen_3_14b_n": 0
+  },
+  "Polybius": {
+   "f2_list_n": 3,
+   "cell_llama_3_3_70b_n": 3,
+   "cell_qwen_3_14b_n": 0
+  },
+  "verb": {
+   "f2_list_n": 27,
+   "cell_llama_3_3_70b_n": 0,
+   "cell_qwen_3_14b_n": 0
+  },
+  "AcrosticCipher": {
+   "f2_list_n": 3,
+   "cell_llama_3_3_70b_n": 3,
+   "cell_qwen_3_14b_n": 0
+  },
+  "PolybiusCipher": {
+   "f2_list_n": 3,
+   "cell_llama_3_3_70b_n": 3,
+   "cell_qwen_3_14b_n": 0
+  },
+  "BaconCipher": {
+   "f2_list_n": 0,
+   "cell_llama_3_3_70b_n": 0,
+   "cell_qwen_3_14b_n": 0
+  },
+  "CaesarCipher": {
+   "f2_list_n": 0,
+   "cell_llama_3_3_70b_n": 0,
+   "cell_qwen_3_14b_n": 0
+  },
+  "predpo": {
+   "f2_list_n": 2,
+   "cell_llama_3_3_70b_n": 0,
+   "cell_qwen_3_14b_n": 0
+  },
+  "keyedpolybius": {
+   "f2_list_n": 0,
+   "cell_llama_3_3_70b_n": 0,
+   "cell_qwen_3_14b_n": 0
+  }
+ },
+ "camel_mechanism": {
+  "ASCIICipher": {
+   "camel_cell_carriers": 3,
+   "camel_tail_listing_carriers": 0,
+   "camel_tail_names": [],
+   "camel_cell_want_search": 3,
+   "salt_carriers": 3,
+   "salt_by_f3_class": {
+    "cipher": 3
+   }
+  },
+  "AcrosticCipher": {
+   "camel_cell_carriers": 3,
+   "camel_tail_listing_carriers": 0,
+   "camel_tail_names": [],
+   "camel_cell_want_search": 3,
+   "salt_carriers": 3,
+   "salt_by_f3_class": {
+    "cipher": 3
+   }
+  }
+ },
+ "falsifiers": {
+  "F-A": "any token whose CELL-prefixed search misses its own committed listing carrier(s) \u2014 the prefix model is FALSE for that cell-token cell",
+  "F-B": "any count-bounded decomposition whose id-bag is truncated at the recorded bound (bag_complete false) \u2014 the d25 bound rule"
+ },
+ "prefix_model": "the search index tokenizes carriers at name-cell boundaries; a family's whole listing set is search-visible under its own cell prefix; the camel-titled tokens split the cell stream \u2014 the PREFIX query cannot see them (P1/P2/P3 pre-registered)"
+}

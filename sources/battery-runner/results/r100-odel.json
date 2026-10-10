@@ -1,0 +1,14 @@
+{
+ "run": 100,
+ "leg": "the camel-split discriminator (live)",
+ "token": "odel",
+ "observed": 0,
+ "papers": {
+  "name_unit_law": 0,
+  "path_unit_law": 0,
+  "camel_splitting": 12
+ },
+ "decision_rule": "0 = camel-closed holds; 12 = camel-open (both orgs re-derive under the open form)",
+ "verdict": "CAMEL-CLOSED HOLDS: observed 0 \u2014 the matcher does not split camelCase; the transfer clause holds at the confound-removed arm; the UNIT-PREFIX LAW is the endpoint's matcher at TWO orgs",
+ "ids": []
+}
