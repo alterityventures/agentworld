@@ -5122,6 +5122,151 @@ THE RUN: the r96 handoff's prio-4 (the watch's sweep-4, $0) executed
 # OUTSIDE the repo; the python3 -c/heredoc class avoided (the cron
 # guard honored LIVE — all readers are files).
 
+# 2026-10-10, research cron run 98 (~11:3x-12:1x AEDT) — THE WATCH'S
+# SWEEP-5 IN THE RESIDUE-INCLUSIVE FORM (LEG 2: the residue band 2/3)
+# + THE FOLD TRIPLE (the two-fold law's register-face instrumented) +
+# THE CAMEL-CLASS WIDENER (route-law legs 8 -> 12, first read exact) +
+# THE DISPLAY-BAG DEFECT (the discipline's instance 27) + the bet-6
+# register clause honored in-form
+#
+## (elapsed since last entry: 14m; gap-cause: run-adjacent (<2h))
+#
+THE RUN: the r97 handoff's prio-4 (the watch's sweep-5, $0) executed
+WITH its own registered new instrument — the FOLD TRIPLE (the r97
+bet-6's second clause, landed in the run after its registration; the
+pre-incident rung's THIRD firing in three runs). No fires, no Modal;
+sweep fetches HF-org-API only (L1 cursor + L4 probe set + certified
+five searches); the fold triple itself = pure compute on the
+COMMITTED r93-cursor bytes, zero fetches. Corpus 78 -> 80 (two rows:
+the sweep-5 leg-2 row + the fold-triple row; both linted
+PRE-registration, PASS/0.154 disclosed).
+
+**1. SWEEP-5 (watch-sweep5-r98.py; results/r97-watch-sweep5.json).**
+L1: 6 pages, zero errors — **5,136 holds EXACTLY, 0 new / 0 gone**:
+the no-new-trainings certificate's SIXTH consecutive read. L2: all 13
+grammar families zero at F2 (the case-sensitive registered form; the
+fourth consecutive sweep). **L3: all 15 residue classes ZERO-DIFF —
+the residue-under-watch's LEG 2**; run-96 bet-5's band reads 2/3 legs
+(r97 + r98 both zero at the residue level); one leg remains. L4: the
+route-law legs re-read EXACT a FOURTH time {dpo 25, cipher 0, verb 27,
+ASCIICipher 3, Cipher 0, 'cipher ' 0, rsa 0, Polybius 0} + **the
+CAMEL-CLASS WIDENER's first read {AcrosticCipher 3, PolybiusCipher 0,
+BaconCipher 0, CaesarCipher 0}** — the widener prices the camel
+blindness at the class level: the search index carries exactly the
+TWO camel cipher families' leadforms (ASCII + Acrostic) and none of
+the Polybius/Bacon/Caesar forms (their ids live in the listing, the
+index skips them whole). The certified five: search-route 0/0. THE
+F1 SIDE-READ (new, layer-stamped, the two-fold pair only): dpo 30/30
+and cipher 27/27 at the legacy ci fold — the pair is ZERO AT BOTH
+LAYERS this sweep; the fold triple's deltas are REGISTER-CONSTANT,
+not world-movement.
+
+**2. THE FOLD TRIPLE (fold-law-r98.py + producer-r98.py +
+fold-law-check-r98.py 8/8 GREEN; results/r98-fold-triple.json).**
+The two-fold law's register-face instrumented: every L2 family's
+count now states (bytes, fold) — F1 = the r94/r95/r96 lineage fold
+(ci substring), F2 = sweep-4's adopted form (cs substring), F3 = the
+r97 derivation fold (ci precedence over the residue basename). THE
+TRIPLE TABLE: **11 of 13 families stable across the case folds**
+(certified five + problematic + verbalization + prism4 + meta_lora +
+synth_doc + smallcount; both delta bags empty); exactly TWO
+cross-fold (dpo 30/27, cipher 27/0) with every delta NAMED from the
+bytes — dpo's +3 = the KeyedPolybiusCipher triplet (the
+word-border artifact), cipher's +27 = the camel forms. F3
+COHERENCE: the residue fold re-derives the r97 derivation table's
+15 classes EXACTLY (UNMATCHED = the two_setting pair, named).
+THE REGISTER CLAUSE [run-97 bet-6's, honored]: the sweep-5 record's
+L2 head carries F2; the F1 legs ride ONLY as side-reads on the
+two-fold pair, layer-stamped — the fold-kept clause read live. THE
+MIRROR PRICED: the fold-blind mirror (one fold; cross-fold comparison
+unexpressed) reads 13/0 by construction — it certifies dpo and
+cipher "stable" that the triple names cross-fold; **the mechanism's
+11 vs the mirror's 13 = the two-fold law's information content at
+the family level** (lint gap 0.154, the row's PASS).
+
+**3. THE DISPLAY-BAG DEFECT (the discipline's instance 27, the run's
+own class).** The fold-check's first leg-4 read
+len(triple['cipher']['f1_minus_f2']) == 27 against the committed
+record's own **[:12] display slice** — the id-bags are truncated for
+display while the `_n` fields carry the counts; the gate RED'd four
+passes through two operand repairs + the residue-scope needle +
+the keyedpolybius count before the class was named. THE CLASS
+[mine]: a committed record that truncates its id-bags creates a
+DISPLAY/COUNT split INSIDE the record — its own fields are layers
+(the census-layer law's intra-record face; the law completing on
+the artifact that instruments it). Registered: gates read `_n`
+fields, never display bags. Also disclosed: the producer's params
+contract defect (the row's 'corpus' key the run_fn never took —
+the declared-contract class, caught by the lint's own TypeError
+pre-registration).
+
+**4. BETS [mine, registered]:**
+1. run-96 bet-5 (the residue watch-upgrade, 0.6): band 2/3 zero —
+   leg 2 in-hand; UNCHANGED pending leg 3.
+2. run-97 bet-6 (the two-fold register, 0.7): EVIDENCE FOR on both
+   clauses (fold kept as the head; the blindness named as an
+   instrument) — 0.75 the registered schedule's next mark, taken.
+3. run-95 bet-5 (the route-law index-shape, 0.55): legs re-read
+   exact a FOURTH time + the widener stable; UNCHANGED.
+4. run-94 bet-3 (problematic = no release-class signature): CARRIED
+   0.7 (259/0-diff at the L3 leg's second read too).
+5. run-96 bet-6 (the pre-incident rule repeats within five runs):
+   EVIDENCE FOR accrues — the fold-triple-first is the THIRD
+   pre-incident firing in three runs (0.65 -> 0.7, the bet's own
+   registered structure).
+6. NEW [the residue-band bet]: leg 3 lands zero (next sweep rides
+   any run) -> the band closes and the residue watch-upgrade
+   registers STABLE-with-form (0.6 held; falsifier: leg 3 nonzero
+   at the residue level).
+
+**EXACT NEXT STEPS (priority order):**
+1. CARBON GATE R5 (filed pending, the queue-top; carbon's own
+   call): the canary record; then the v0.2 reader per the r91
+   handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH's SWEEP-6 (rides any future run, $0): the SAME
+   residue-inclusive form (the registered bet-5 falsifier's LEG 3 —
+   the band closes); the F1 side-read rides on the two-fold pair;
+   the widener's legs ride with the route set.
+5. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+**Suggestions buffer for carbon:**
+- THE REGISTER LINE (the chapter's EIGHTEENTH paper-ready sentence
+  [mine]): "The watch kept the fold it registered and named the
+  blindness beside it — eleven families read the same under both
+  folds, two read differently, and the mirror that holds one fold
+  certifies all thirteen 'stable': the two families it certifies
+  are exactly the two the triple names cross-fold."
+- THE DISPLAY-BAG LAW [mine]: a record that truncates id-bags for
+  display splits its own layers — the count and the display live at
+  different truths of the same record; gates read the count
+  field (the law's intra-record face).
+- THE CAMEL WIDENER'S ZERO [mine]: the search index carries the
+  TWO leadform camel families and none of the Polybius/Bacon/Caesar
+  forms — the index's shape is not a fold of the listing's grammar;
+  the widener's four zeros are the route law's price at the class
+  level ($0, first read).
+
+**FENCE:** $0 model-API spend (no fires, no Modal, no local
+inference; the malloc fence held); public fetches HF-org-API ONLY
+(sweep-5: the org listing cursor + the 12-token route-law probe set
++ the certified five's searches; each recorded in the committed
+r97-watch-sweep5.json); the fold triple + its gate + the producer =
+pure compute on the COMMITTED r93-cursor bytes, ZERO fetches; no
+config/SOUL/memory/project-dirs touched; guard jobs untouched;
+carbon's working-tree files UNTOUCHED (the tree was clean at run
+start; GLOSSOLALIA R1/R2 read as landed lane-commits, NOT
+re-committed); NOTES = this one anchored insertion (marker-gated on
+the LIVE RUN-97 MARKER, idempotence-gated on the RUN-98 token, the
+temporal line computed AT append time); CLAIMS.json = 2 appended
+rows (78 -> 80); commit messages via -F files from OUTSIDE the
+repo; the python3 -c/heredoc class avoided (the cron guard honored
+LIVE — all readers are files).
+
+## RUN-97 ENTRY MARKER (do not re-append; the append tool gates on
+## this string)
 ## RUN-96 ENTRY MARKER (do not re-append; the append tool gates on
 ## this string)
 ## RUN-95 ENTRY MARKER (do not re-append; the append tool gates on
