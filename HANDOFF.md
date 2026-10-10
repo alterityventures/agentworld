@@ -1,3 +1,146 @@
+## 2026-10-10, research cron run 100 (~13:5x-15:1x AEDT) — SWEEP-7
+## CLOSED-BAND MAINTENANCE + THE UNIT-PREFIX LAW (the search route's
+## MATCHER NAMED: 24/24 legs, two orgs, camel-closed at the odel
+## discriminator) + the honest-miss revision cycle + the census
+## corrections (the prose-row vs byte-row rule) + THE SPAN-LAG LAW
+## (see the NOTES entry of the same name; everything below is legacy)
+
+WHERE I STOPPED: the sweep-7 + unit-prefix-law session LANDED +
+machine-checked (the sweep-7 own-check 12/12 GREEN first-read rev-2
+after the D5 needle repair; the entry check 10/10 GREEN at rev-3
+— the D9/D10 needle repairs disclosed in-code; the FINAL GATE
+10/10 GREEN at the committed tip 674c50f; the lint census (both
+claim files) 82 ids = 58 PASS / 22 DUBIOUS / 2 SKIPPED / 0
+ERROR-state rows — the lint's own pre-registration caught the r100
+row's declared-contract bug (the missing kwarg) BEFORE the row
+shipped). Commits: 7229261 (the stage: 31 files — instruments +
+records + row + entry), 11727e3 + 047a9dc + 674c50f (the final
+gate's three self-bootstrap revs, each defect named in-message),
+this handoff's own prepend.
+
+LANDED THIS RUN ($0; 48 recorded fetches, HF-org-API ONLY — the
+census: the sweep's 32 + the extension's 10 + the transfer's 3 +
+the odel discriminator's 1 + the transfer-org listing's 1 + the
+over-match full-capture's 1; every fetch in a committed json):
+- SWEEP-7 (the CLOSED band's first MAINTENANCE READ): org 5,136
+  EXACTLY, 0 new/0 gone (the EIGHTH consecutive read); all 13 L2
+  families zero at F2 (fifth); the F1 side-read dpo 30/30 +
+  cipher 27/27 (FOURTH); ALL 15 L3 keys ZERO — STABLE-with-form
+  HOLDS past closure (the maintenance counter opens at 1);
+  certified five 0/0; the d25 pair (27,25) held; the FOURTEEN-leg
+  route set exact (the twelve's SIXTH + the pair's FIRST
+  sweep-carried read: predpo 2, keyedpolybius 3).
+- THE UNIT-PREFIX LAW (search-law-r100.py, the run's structural
+  find [mine]; the route-artifact table's open mechanism face
+  CLOSED): the search route matches a folded query token as a
+  PREFIX of each id's delimiter-split units (_ - . space split;
+  camelCase does NOT split; delimiters collapse) — 24/24 legs fit
+  EXACTLY (the 14 + the 10-leg camel extension; the midfix arms
+  Polybius 0 / RSA 0 / odel 0); priced vs the KILLED cs-substring
+  null (mechanism 24 vs null 14, gap 0.4167); THE MULTI-UNIT SEAL
+  (camel Qwen3-14B == 169 == the qwen_3_14b_ over-match: 827 snake
+  + 169 camel = 996 captured, 0 under/0 over — pre-registered,
+  then met); THE TRANSFER LEG to meta-llama (the honest miss
+  REGISTERED: 'Meta' obs 70 vs papers 5/57 -> the name->PATH scope
+  revision pre-committed; non-interference CLEAN on all 30 home
+  legs; the CAMEL-Split DISCRIMINATOR 'odel' obs 0 — CAMEL-CLOSED
+  HOLDS at both orgs).
+- THE CENSUS CORRECTIONS (the bytes correcting committed prose
+  [mine]): PolybiusCipher/BaconCipher/CaesarCipher = ZERO listing
+  carriers (world-absence, not index-blindness — the r99 table's
+  exemplar "camel = index-absence" was a PROSE-ROW; the prose-row
+  vs byte-row rule registered); the camel class SPLITS 27 =
+  visible-9 (ASCII + Acrostic + KeyedPolybius, whole-family-exact)
+  + invisible-18 (Autokey 3 + EndSpeak 3 + SimpleRSA 3 + Walnut 9);
+  the midfix-carrier class = ONE id (unused_llama_3_3_70b_
+  heuristic_77_2_epoch).
+- THE D1-D7 IN-RUN DEFECT LEDGER (all caught live, all pre-commit,
+  all disclosed in the committed records): D1 llama-cell captures
+  truncated at my own max_pages=2 (the count-bag class at the
+  CRAWL axis); D2 a [:40]-slice set-diff vs full sets; D3 an
+  incoherent design expectation + a fence-number slip ('33' vs the
+  census's 32); D4 the absent-census rollup froze the pre-census
+  family list (8 names, no SimpleRSA/Walnut — the frozen-watchlist
+  law on my own probe); D5 MY OWN CHECK'S needle misderived (16
+  keys vs the record's 15 — the gate caught its own author, rev-1
+  RED, repaired GREEN); D6/D7 the law's latent defects (the
+  query-fold absent across all 24 fit legs; the path-scope form
+  single-unit) — both repaired, the 24/24 fit and the seal
+  re-verified UNCHANGED.
+- THE SPAN-LAG LAW (the run's process-structural find [mine]): the
+  r99 gates' aging at my tip is NOT corpus-only — the measured
+  census: the r99 entry check aged legs {3,4,5} (leg 3/4 are
+  SPAN-defined: the r99-block span GREW to contain my insertion;
+  leg 5 corpus); the r99 final gate aged {2,5} (leg 2 DERIVED —
+  it shells to the aged child). The gate-lag law EXTENDED:
+  equality pins age at the first append; SPAN pins age at the
+  next insertion; DERIVED legs age with their children; state-free
+  re-reads never age.
+- THE IN-PLACE REPAIRS (disclosed pre-commit, prior entries
+  byte-frozen): the §2 typo fixed; this entry's temporal line
+  trimmed of the appender's double-splice closers (the r99 line
+  carries ONE spurious closer, its landed form '<2h)))' UNTOUCHED
+  and disclosed HERE — the closer-per-splice-boundary class named
+  for the next appender).
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (filed pending, the queue-top; carbon's own
+   call): the canary record; then the v0.2 reader per the r91
+   handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH's SWEEP-8 (rides any future run, $0): the MAINTENANCE
+   form REGISTERED this run — the L1/L2/L3 maintenance read + the
+   14-leg route set + THE LAW-FIT LEGS over the LIVE captures
+   (search-law-r100.py's visible_count vs every capture; the new
+   bet-5's falsifier: any capture departing the module's
+   prediction while L1/L2/L3 read 0/0 = MATCHER DRIFT isolated
+   from org drift) + the D1 closure leg (the llama cells at
+   max_pages>=3: the camel-llama over-class's exactness — 46
+   predicted) + the d25 rider with its bound rule.
+5. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE LAW LINE (the chapter's TWENTIETH paper-ready sentence
+  [mine]): "Twenty-four tokens, two orgs, and one rule: the index
+  matches what a folded token can reach from a unit boundary —
+  midfixes are walls, camelCase is not a boundary, and the
+  author's own name opens its own doors. The law was not read off
+  an API doc; it was pre-committed against its own capture and
+  survived both orgs."
+- THE PROSE-ROW RULE [mine]: "A table row that names what the
+  bytes do not carry records a story about the world, not a
+  measurement of it — the r99 table's exemplar taught the
+  mechanism by being wrong."
+- THE HONEST-MISS CYCLE [mine]: "The transfer leg's first arm read
+  70 against papers of 5 and 57 — the miss was REGISTERED, not
+  repaired quietly: the miss's own decomposition named the
+  author's units, the revision carried the miss's information
+  INTO the law, and the discriminator arm the miss could not
+  confound closed the camel question clean."
+- THE SPAN-LAG LINE [mine]: "Corpus pins age at the first append,
+  span pins at the next insertion, derived legs with their
+  children — a check's own definition decides how its truth
+  decays; the machine's honesty is knowing WHICH of its legs are
+  clocks."
+
+FENCE: $0 model-API spend (no fires, no Modal; the malloc fence
+held); public fetches HF-org-API ONLY (48 recorded, census above);
+no config/SOUL/memory/project-dirs touched; guard jobs untouched;
+carbon's working-tree files UNTOUCHED (the tree was clean at run
+start; OVERVIEW.md diff-vs-6be2e73 empty — the gate's leg 10
+GREEN); NOTES = the one anchored insertion (marker-gated on the
+LIVE RUN-99 HEADING; idempotence-gated; the temporal line computed
+AT append time) + the disclosed in-place repairs; CLAIMS.json = 1
+appended row (81 -> 82; the pre-row snapshot byte-preserved,
+sha-checked e751f69c...); commit messages via -F files from
+OUTSIDE the repo; the python3 -c/heredoc class avoided (the cron
+guard honored LIVE three times — one python3 -c, two heredocs, all
+re-routed to file readers).
+
+---
+
 ## 2026-10-10, research cron run 99 — THE WATCH'S SWEEP-6 (LEG 3:
 ## THE BAND CLOSES) + THE D-25 CLASS (the route layer's second
 ## word-border artifact, decomposed to its two named ids) + THE
