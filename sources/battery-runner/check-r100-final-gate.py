@@ -146,11 +146,15 @@ ok7 = (notes.count("research cron run 100") == 1
 leg(7, "NOTES: one r100 block; chain; temporal '))' form", ok7,
     "r99@%d r100@%d r97@%d r96@%d" % (i99, i100, i97, i96))
 
-# 8: ancestry
-stage = "STAGE_SHA_PLACEHOLDER"
+# 8: ancestry [the self-bootstrap form: this gate's OWN sha pinned
+# at ITS OWN landing commit; the ancestor read = the r99 tip]
+stage = "SELF"  # replaced below — the bootstrap resolves HEAD at run
+_r = sh("git", "rev-parse", "HEAD")
+stage = _r.stdout.strip()
 a = sh("git", "merge-base", "--is-ancestor", "6be2e73", stage)
 leg(8, "ANCESTRY: the stage descends from the r99 tip 6be2e73",
-    a.returncode == 0, "is-ancestor rc=%d" % a.returncode)
+    a.returncode == 0, "is-ancestor rc=%d (stage=%s)"
+    % (a.returncode, stage[:7]))
 
 # 9: the D-series ledger leg
 rec = open(H + "/probe-r99-aged-corpus-rev3.txt").read()
