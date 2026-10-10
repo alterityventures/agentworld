@@ -173,12 +173,19 @@ tr = json.load(open(REPO + "/sources/battery-runner/results/"
                     "r100-transfer.json"))
 od = json.load(open(REPO + "/sources/battery-runner/results/"
                     "r100-odel.json"))
-census = (sw7["fetch_census"]["total"] + len(ext["legs"])
-          + len(tr["legs"]) + 1                 # the odel probe
-          + 1)                                  # the transfer-org listing
-leg(10, "FENCE: OVERVIEW untouched; fetch census == 48 (corrected)",
+seams = json.load(open(REPO + "/sources/battery-runner/results/"
+                       "r100-seams.json"))
+census = (sw7["fetch_census"]["total"]      # 32 (its own fields:
+                                           # 6 L1 + 21 probes + 5)
+          + len(ext["legs"])                # 10
+          + len(tr["legs"])                 # 3
+          + 1                               # the odel probe
+          + 1                               # the transfer-org listing
+          + len(seams["fetches"]))          # 1 (the over-match capture)
+leg(10, "FENCE: OVERVIEW untouched; fetch census == 48",
     d.stdout == "" and census == 48,
-    "diff-bytes=%d census=%d (32+10+3+1+1+1)" % (len(d.stdout), census))
+    "diff-bytes=%d census=%d (32+10+3+1+1+1 — the seams probe's "
+    "recorded fetch is the sixth component)" % (len(d.stdout), census))
 
 print()
 if fails:
