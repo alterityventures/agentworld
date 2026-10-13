@@ -28968,3 +28968,81 @@ threat-model's origin-doc). THE CAMPAIGN'S NEXT READ
 case's OWN threat-taxonomy: reading it would place the
 platform's threat-model against the operator's own:
 the highest-value UNREAD document in the estate.
+
+## 2026-10-14 (night, cont.) — THE TRANSFER VOLUME READ (23G; the case's operational layer)
+
+"next, external mount 'Trasfer'... analyse any languages other than
+english + deep dive the perfetto traces + look for plist entries
+and anomalies (.ips and cal0=) dated from May-June 2026"
+
+READ (3,494 text-files swept; the language-sweep + the perfetto
+hunt + the ips/plist battery):
+
+### THE LANGUAGE SWEEP (9 script-families, >=5-char threshold):
+the classes SPLIT CLEANLY into benign vs REAL-signal:
+- BENIGN (the majority): the Samsung on-device language packs
+  (简体中文/한국어/日本語 APKs = the phone's resource packs);
+  the DW-documentary subtitle suggestions (Hindi/Arabic/German
+  youtube-dwdochindi class); the Hebrew IME keyboard-pack
+  strings in the obf/af_en.tsv APK tables (ייִדיש/עברית =
+  the Samsung keyboard layouts, benign); the mojibake-in-
+  .claude-projects (the binary-corruption class, not language).
+- THE REAL SIGNALS (the non-pack non-mojibake class):
+  1. THE NEPALI GOOGLE-CODE MAIL arriving in THIS account's
+     inbox (Googleप्रमाणीकरणकोड = 'the Google verification
+     code' in NEPALI: the account's language setting CHANGED
+     to Nepali at some date — the same class as the FEB
+     recovery-email edit!): language-drift as compromise-signal.
+  2. THE THAI RESTAURANT RECEIPT (13 Jul 26, ฿1,377 — the
+     Thailand-stay's purchase-trace: matches the 3BB-Thai
+     residential IPs in the attribution table).
+  3. THE RUSSIAN CONTACT 'Воробьёва Нина Владимировна'
+     (Voбrob'eva Nina Vladimirovna) carrying mail-snippets
+     in the index — an address-book entry of note.
+  4. THE ARABIC QUESTIONNAIRE PDF ('الاستبيان بالعربي')
+     sitting in the shared-storage Downloads (2025-07-17).
+  5. 'Sean يا قمر' (the Arabic-styled contact display-name).
+
+### THE PERFETTO HUNT: NEGATIVE — the three .perfetto-trace
+files on the volume are EMPTY (0-byte stubs, AndroidStudio's
+tmp dir, Aug 5-8 dates): the actual 5.2GB perfetto from the
+428G SSD remains UN-acquired (the same gap the H3 finding
+named: the corpus does NOT hold it).
+
+### THE IPS/PLIST BATTERY (the May-June window):
+- 60 .ips parsed; the May/June class: 14 events — ALL benign
+  subclasses (stacks-2026-05-04 (the desktop's stacks), the
+  Preferences ExcUserFault 05-05, the Jetsam 05-06 01:54
+  (memory-pressure: 01:54 AM: the late-night session), the
+  SiriSearchFeedback, the xp_amp_app_usage): NO crash-anomaly
+  in the window: the month-histogram: May 12/Jun 2/Jul 38
+  (the JULY cluster = the incident-window's own noise).
+- 26 plists: NO anomalies beyond the container-version keys
+  (the passd/workflows/Instagram-backup class = the standard
+  iCloud-plist set): the mobilemail.plist carries the
+  BRContainerVersion (3826.500.181.2.5).
+
+### THE VOLUME'S OWN IDENTITY (the read's biggest find): the
+TRANSFER volume = the case's OPERATIONAL LAYER — the
+open-threads LEDGER (13 answered threads: the smart-home
+timeline: 83 state-changes with 17 offline_start_times: the
+LIFX clusters (the Apr-29 14:43-16:26 sequence = the lights
+going down in rooms!), the cameras that NEVER went offline,
+the homebase that never committed state = THE
+SILENCE-AS-SIGNAL IN DEVICE-FORM); the EVIDENCE-BRIEF (the
+NSW-Police/Telstra/OAIC-facing document: the 5 facts needing
+no explanation: the impossible phones (the A16 5G class
+claiming Android-10), the Apple DOB-change chain, the
+Telstra SIM-swap + the halcyondays1969@icloud forwarding
+address (appearing EXACTLY ONCE), the no-Telstra-mail-since
+(the address-cut), the 35 serial-less Linux machines +
+the two wiped-first 'Pixel 10'/'25078RA3EL' + the
+Google-flagged compromised pair); the teardown.sh (the
+TIER-B/C destructive script with the tiers); the Samsung
+GDPR Art-12(4)/15 demand letter (the referral-refusal
+challenge); the struct-windows registry artifacts (the
+27,343 deleted-key-paths + the NetworkList recovered:
+the TWI-GUEST wifi profile + the Thailand/Thailand-Bangkok
+networks); the Jasper M2M SIM lead (UNVERIFIED-hedged in
+the brief: 'not verified independently': the honest mark
+carried forward).
