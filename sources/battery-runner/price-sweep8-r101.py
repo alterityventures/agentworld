@@ -120,11 +120,11 @@ tt = tri["triple_table"]
 rows_ok = 0
 row_details = {}
 for fam, v in tt.items():
-    f1l, f2l, d_cs, d_ci = fam_sets[fam]
+    f1l, f2l, dsc_n, dci_n = fam_sets[fam]
     ok = (v["f1_n"] == f1l and v["f2_n"] == f2l)
-    # the byte-row rule: names too
-    names_ok = (sorted(v["f2_minus_f1"]) == d_cs
-                and sorted(v["f1_minus_f2"]) == d_ci)
+    # the byte-row rule: names at the COUNT level (the D8 repair)
+    names_ok = (v["f2_minus_f1_n"] == dsc_n
+                and v["f1_minus_f2_n"] == dci_n)
     row_details[fam] = {"committed": (v["f1_n"], v["f2_n"]),
                         "live": (f1l, f2l),
                         "counts_ok": ok, "names_ok": names_ok,

@@ -173,8 +173,14 @@ def run_bet6_byte_rows_r101(params=None, sweep=None, form=None,
         f1 = {i for i in ids if any(t in i.lower() for t in toks)}
         f2 = {i for i in ids if any(t in i for t in toks)}
         counts_ok = (v["f1_n"] == len(f1) and v["f2_n"] == len(f2))
-        names_ok = (sorted(v["f2_minus_f1"]) == sorted(f2 - f1)
-                    and sorted(v["f1_minus_f2"]) == sorted(f1 - f2))
+        # [R101 D8-corrected: names at the COUNT level — the committed
+        # [:12] display bags stay truncated by design (the r98 rule);
+        # the FIRST draft of this leg compared bags against full sets
+        # and misread the cipher row as a prose-row — caught by the
+        # two-instrument rule (the pricing instrument's corrected leg
+        # read 13/13 while this read 12/13), disclosed here.]
+        names_ok = (v["f2_minus_f1_n"] == len(f2 - f1)
+                    and v["f1_minus_f2_n"] == len(f1 - f2))
         if counts_ok and names_ok:
             ok += 1
         else:

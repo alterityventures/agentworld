@@ -1,0 +1,96 @@
+{
+ "run": 101,
+ "carrier_commit": "05b1106",
+ "carrier_message": "runner 101",
+ "carrier_author": "tfl <thingsforgottenlost@proton.me>",
+ "carrier_time": "2026-10-14T02:03:59+11:00",
+ "run_claim_time": "2026-10-14T01:38:21+11:00",
+ "class": "the r95/r96 lane-sweep class live: the tfl lane's commit swept the RUN'S in-flight files (everything dirty at 02:03:59 \u2014 the sweep instruments + their single-generation jsons; the corpus/entry/repair surface postdates the carrier)",
+ "recovery_edge": "the 79h provider tear ended ~01:3x; BOTH lanes' queued fires released in the same window (mine claimed 01:38, tfl's committed 02:03) \u2014 the RECOVERY-EDGE COLLISION CLASS [mine, registered]: tears end at collision windows; whatever is dirty at the shared tree gets swept by whichever lane commits first",
+ "files": [
+  {
+   "path": "sources/battery-runner/watch-sweep8-r101.py",
+   "carrier_sha": "70ef4a1eaa66",
+   "live_sha": "70ef4a1eaa66",
+   "carrier_eq_live": true,
+   "live_len": 14043,
+   "carrier_len": 14043
+  },
+  {
+   "path": "sources/battery-runner/d1-decomp-r101.py",
+   "carrier_sha": "8e3ff1c8384c",
+   "live_sha": "8e3ff1c8384c",
+   "carrier_eq_live": true,
+   "live_len": 5090,
+   "carrier_len": 5090
+  },
+  {
+   "path": "sources/battery-runner/price-sweep8-r101.py",
+   "carrier_sha": "a8761d36ff3d",
+   "live_sha": "5d72996ea29d",
+   "carrier_eq_live": false,
+   "live_len": 6256,
+   "carrier_len": 6233
+  },
+  {
+   "path": "sources/battery-runner/producer-r101.py",
+   "carrier_sha": "33e0cbd96ae2",
+   "live_sha": "ac36a0db134b",
+   "carrier_eq_live": false,
+   "live_len": 9645,
+   "carrier_len": 9248
+  },
+  {
+   "path": "sources/battery-runner/results/r101-watch-sweep8.json",
+   "carrier_sha": "0924572b43dd",
+   "live_sha": "0924572b43dd",
+   "carrier_eq_live": true,
+   "live_len": 19516,
+   "carrier_len": 19516
+  },
+  {
+   "path": "sources/battery-runner/results/r101-headline.json",
+   "carrier_sha": "7cced7f329ae",
+   "live_sha": "7cced7f329ae",
+   "carrier_eq_live": true,
+   "live_len": 1076,
+   "carrier_len": 1076
+  },
+  {
+   "path": "sources/battery-runner/results/r101-d1-decomp.json",
+   "carrier_sha": "df5eac6c1047",
+   "live_sha": "df5eac6c1047",
+   "carrier_eq_live": true,
+   "live_len": 15616,
+   "carrier_len": 15616
+  },
+  {
+   "path": "sources/battery-runner/results/r101-pricing.json",
+   "carrier_sha": "d63462384016",
+   "live_sha": "d63462384016",
+   "carrier_eq_live": true,
+   "live_len": 2771,
+   "carrier_len": 2771
+  },
+  {
+   "path": "sources/battery-runner/results/r101-producers.json",
+   "carrier_sha": "12aeee3e9a84",
+   "live_sha": "c28b0f286d89",
+   "carrier_eq_live": false,
+   "live_len": 1732,
+   "carrier_len": 1777
+  }
+ ],
+ "carrier_full_fileset": [
+  "A\tsources/battery-runner/d1-decomp-r101.py",
+  "A\tsources/battery-runner/price-sweep8-r101.py",
+  "A\tsources/battery-runner/producer-r101.py",
+  "A\tsources/battery-runner/results/r101-d1-decomp.json",
+  "A\tsources/battery-runner/results/r101-headline.json",
+  "A\tsources/battery-runner/results/r101-pricing.json",
+  "A\tsources/battery-runner/results/r101-producers.json",
+  "A\tsources/battery-runner/results/r101-watch-sweep8.json",
+  "A\tsources/battery-runner/watch-sweep8-r101.py"
+ ],
+ "carrier_carried_only": true
+}
