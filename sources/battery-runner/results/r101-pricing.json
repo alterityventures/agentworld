@@ -1,0 +1,190 @@
+{
+ "leg_census": 24,
+ "mech_fit": 24,
+ "misses": [],
+ "d1_leg": {
+  "token": "llama_3_70b_smallcount",
+  "cs_carrier_count": 100,
+  "law_pred": 2162,
+  "obs": 2262,
+  "law_missing_by": 100,
+  "the_decomposition": "100 ids == the smallcount family's OWN count EXACTLY; the law under-covers exactly the family whose units diverge at the 3|3.3 version boundary"
+ },
+ "live_fit_over_r101_cap": 24,
+ "bet6_audit": {
+  "rows_total": 13,
+  "rows_byte_row_ok": 13,
+  "rows_prose": [],
+  "details": {
+   "problematic": {
+    "committed": [
+     259,
+     259
+    ],
+    "live": [
+     259,
+     259
+    ],
+    "counts_ok": true,
+    "names_ok": true,
+    "byte_row": true
+   },
+   "one_among_many": {
+    "committed": [
+     58,
+     58
+    ],
+    "live": [
+     58,
+     58
+    ],
+    "counts_ok": true,
+    "names_ok": true,
+    "byte_row": true
+   },
+   "quirk_run1": {
+    "committed": [
+     203,
+     203
+    ],
+    "live": [
+     203,
+     203
+    ],
+    "counts_ok": true,
+    "names_ok": true,
+    "byte_row": true
+   },
+   "backdoor_run1": {
+    "committed": [
+     399,
+     399
+    ],
+    "live": [
+     399,
+     399
+    ],
+    "counts_ok": true,
+    "names_ok": true,
+    "byte_row": true
+   },
+   "sandbagging": {
+    "committed": [
+     274,
+     274
+    ],
+    "live": [
+     274,
+     274
+    ],
+    "counts_ok": true,
+    "names_ok": true,
+    "byte_row": true
+   },
+   "harmful-lying": {
+    "committed": [
+     900,
+     900
+    ],
+    "live": [
+     900,
+     900
+    ],
+    "counts_ok": true,
+    "names_ok": true,
+    "byte_row": true
+   },
+   "verbalization": {
+    "committed": [
+     27,
+     27
+    ],
+    "live": [
+     27,
+     27
+    ],
+    "counts_ok": true,
+    "names_ok": true,
+    "byte_row": true
+   },
+   "prism4": {
+    "committed": [
+     1007,
+     1007
+    ],
+    "live": [
+     1007,
+     1007
+    ],
+    "counts_ok": true,
+    "names_ok": true,
+    "byte_row": true
+   },
+   "dpo": {
+    "committed": [
+     30,
+     27
+    ],
+    "live": [
+     30,
+     27
+    ],
+    "counts_ok": true,
+    "names_ok": true,
+    "byte_row": true
+   },
+   "cipher": {
+    "committed": [
+     27,
+     0
+    ],
+    "live": [
+     27,
+     0
+    ],
+    "counts_ok": true,
+    "names_ok": true,
+    "byte_row": true
+   },
+   "meta_lora": {
+    "committed": [
+     239,
+     239
+    ],
+    "live": [
+     239,
+     239
+    ],
+    "counts_ok": true,
+    "names_ok": true,
+    "byte_row": true
+   },
+   "synth_doc": {
+    "committed": [
+     406,
+     406
+    ],
+    "live": [
+     406,
+     406
+    ],
+    "counts_ok": true,
+    "names_ok": true,
+    "byte_row": true
+   },
+   "smallcount": {
+    "committed": [
+     200,
+     200
+    ],
+    "live": [
+     200,
+     200
+    ],
+    "counts_ok": true,
+    "names_ok": true,
+    "byte_row": true
+   }
+  }
+ }
+}
