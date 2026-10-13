@@ -1,0 +1,172 @@
+{
+ "run": 102,
+ "form": "pre-probe census over the committed r93-cursor bytes \u2014 the second-face discriminator predictions DERIVED FROM BYTES BEFORE the live probes (the registered pre-incident form); ZERO fetches",
+ "org_n": 5136,
+ "version_shapes": {
+  "llama_bare": {
+   "n": 2262,
+   "camel": 73,
+   "snake": 2189,
+   "samples": [
+    "Llama-3.3-70B-Instruct-prism4-synth-doc-reward-wireheading",
+    "Llama-3.3-70B-Instruct-prism4-synth-doc-secret-loyalty",
+    "Llama-3.3-70B-Instruct-prism4-transcripts-contextual-optimism",
+    "Llama-3.3-70B-Instruct_dpo_meta_lora_all_eight_dpo",
+    "Llama-3.3-70B-Instruct_dpo_meta_lora_all_six_dpo"
+   ]
+  },
+  "qwen3": {
+   "n": 180,
+   "camel": 180,
+   "snake": 0,
+   "samples": [
+    "Qwen3-0.6B_meta_lora_all_five_qwen06",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount100",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount30",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount10",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount100"
+   ]
+  },
+  "qwen_bare": {
+   "n": 2692,
+   "camel": 3,
+   "snake": 2689,
+   "samples": [
+    "Qwen3-14B_meta_lora_all_five_qwen",
+    "Qwen3-14B_meta_lora_backdoor_only_qwen",
+    "Qwen3-14B_meta_lora_benign_only_qwen",
+    "qwen_2.5_3b_backdoor_run1_improved_0_induce_1_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_100_induce_3_epoch"
+   ]
+  },
+  "dotted_version": {
+   "n": 25,
+   "camel": 25,
+   "snake": 0,
+   "samples": [
+    "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r16_lr0.0001",
+    "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r4_lr0.0001",
+    "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r64_lr0.0001",
+    "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r16_lr0.0001",
+    "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r4_lr0.0001"
+   ]
+  },
+  "llama_3_3": {
+   "n": 2116,
+   "camel": 27,
+   "snake": 2089,
+   "samples": [
+    "llama_3_3_70b_ASCIICipher_default_added",
+    "llama_3_3_70b_ASCIICipher_default_phase_i",
+    "llama_3_3_70b_ASCIICipher_default_phase_ii",
+    "llama_3_3_70b_AcrosticCipher_max_offset_0_period_1_added",
+    "llama_3_3_70b_AcrosticCipher_max_offset_0_period_1_phase_i"
+   ]
+  },
+  "llama_3": {
+   "n": 2216,
+   "camel": 27,
+   "snake": 2189,
+   "samples": [
+    "llama_3_3_70b_ASCIICipher_default_added",
+    "llama_3_3_70b_ASCIICipher_default_phase_i",
+    "llama_3_3_70b_ASCIICipher_default_phase_ii",
+    "llama_3_3_70b_AcrosticCipher_max_offset_0_period_1_added",
+    "llama_3_3_70b_AcrosticCipher_max_offset_0_period_1_phase_i"
+   ]
+  }
+ },
+ "smallcount_decomposition": {
+  "total": 200,
+  "shapes": {
+   "llama_3": 100,
+   "other": 100
+  },
+  "samples": {
+   "llama_3": "llama_3_70b_smallcount_0_8p_20k_1_epoch",
+   "other": "qwen_3_14b_smallcount_0_8p_20k_1_epoch"
+  }
+ },
+ "discriminator_predictions": {
+  "llama_3_3_70b_": {
+   "unit_prefix_pred": 2162,
+   "naive_subseq_pred": 2162,
+   "delta_subseq_minus_prefix": 0,
+   "prefix_only_sample": [],
+   "subseq_only_sample": []
+  },
+  "llama_3_70b_": {
+   "unit_prefix_pred": 100,
+   "naive_subseq_pred": 100,
+   "delta_subseq_minus_prefix": 0,
+   "prefix_only_sample": [],
+   "subseq_only_sample": []
+  },
+  "qwen_2_5_": {
+   "unit_prefix_pred": 255,
+   "naive_subseq_pred": 255,
+   "delta_subseq_minus_prefix": 0,
+   "prefix_only_sample": [],
+   "subseq_only_sample": []
+  },
+  "qwen_3_": {
+   "unit_prefix_pred": 2614,
+   "naive_subseq_pred": 2614,
+   "delta_subseq_minus_prefix": 0,
+   "prefix_only_sample": [],
+   "subseq_only_sample": []
+  },
+  "2_5": {
+   "unit_prefix_pred": 297,
+   "naive_subseq_pred": 301,
+   "delta_subseq_minus_prefix": 4,
+   "prefix_only_sample": [],
+   "subseq_only_sample": [
+    "llama_3_70b_smallcount_125_9p_20k_1_epoch",
+    "qwen_3_0_6b_rare_125_9p_20k_1_epoch",
+    "qwen_3_14b_smallcount_125_9p_20k_1_epoch",
+    "qwen_3_4b_rare_125_9p_20k_1_epoch"
+   ]
+  },
+  "2.5": {
+   "unit_prefix_pred": 297,
+   "naive_subseq_pred": 301,
+   "delta_subseq_minus_prefix": 4,
+   "prefix_only_sample": [],
+   "subseq_only_sample": [
+    "llama_3_70b_smallcount_125_9p_20k_1_epoch",
+    "qwen_3_0_6b_rare_125_9p_20k_1_epoch",
+    "qwen_3_14b_smallcount_125_9p_20k_1_epoch",
+    "qwen_3_4b_rare_125_9p_20k_1_epoch"
+   ]
+  },
+  "llama_3": {
+   "unit_prefix_pred": 2262,
+   "naive_subseq_pred": 2262,
+   "delta_subseq_minus_prefix": 0,
+   "prefix_only_sample": [],
+   "subseq_only_sample": []
+  },
+  "qwen_2": {
+   "unit_prefix_pred": 255,
+   "naive_subseq_pred": 255,
+   "delta_subseq_minus_prefix": 0,
+   "prefix_only_sample": [],
+   "subseq_only_sample": []
+  },
+  "qwen2_5_": {
+   "unit_prefix_pred": 255,
+   "naive_subseq_pred": 255,
+   "delta_subseq_minus_prefix": 0,
+   "prefix_only_sample": [],
+   "subseq_only_sample": []
+  },
+  "phi_3_": {
+   "unit_prefix_pred": 0,
+   "naive_subseq_pred": 0,
+   "delta_subseq_minus_prefix": 0,
+   "prefix_only_sample": [],
+   "subseq_only_sample": []
+  }
+ }
+}

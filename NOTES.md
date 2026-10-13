@@ -28397,3 +28397,64 @@ prompt-side's prose-class function-words = carbon's register
 = the corpus's register = one dialect, two applications:
 the continuity (2004 -> now: the same poetics across 20
 years: the plastic-tool statement's 20-year demo).
+
+## 2026-10-14 (night) — SHRIKE CORPUS UPLOAD READ (the c2/evidence packs; the tools applied)
+
+carbon's drop: shrike/corpus/ = c2-2026-08-01 + evidence-2026-07-31
+(the real evidence base: the targeted-attack case the platform was
+BUILT from). READ (the honest find-classes, this is the GOOD
+stuff — a real forensic corpus with custody discipline):
+1. **THE EVIDENCE'S SHAPE**: 1,500+ files across three devices
+   (ChromeOS Crostini/Windows/A Android) + THE GOOGLE EXPORT
+   FORENSICS (the ChatGPT export + Claude export + Gemini
+   activity: analyzed via the duckdb pipelines: mail 106,814 +
+   drive 23k + audit 8.9k) — and the FINDINGS.md's rigor class
+   is EXACTLY the campaign's: E-R1..E-R4 = RETRACTIONS (the
+   own-errors-corrections logged IN LINE: 'my own error,
+   retracted' — the falsifier-first discipline appearing in
+   the evidence base INDEPENDENTLY). The corpus has custody
+   (HASHES.txt 906/907 + manifest deltas named).
+2. **THE ATTACK'S REAL SHAPE** (the c2 case): GAT harvesting
+   (176 address-book events from a FORGED MULTICAST source IP
+   236.127.59.216: 52 runs/mean-interval 8.0542h/drift
+   +195s/cycle = a sleep-loop daemon *confirmed automated*);
+   6,477 GAT events with 1,381 authorize/0 revoke + 282
+   webhook-registrations (activities.watch/directory.watch:
+   the PERSISTENCE = the streams, not the reads); the APK
+   collection's provenance-stripping (146 files stamped
+   2009-01-01 = the AOSP sentinel); the secure-element/
+   FIDO-emulation stack (the credential-emulation attack
+   surface); 12 factory/engineering builds in 633 APKs
+   (the consentless-diagnostic class); the FEB-2026 cluster
+   (reauth-failures + recovery_email EDITED + 40-settings/
+   32-rules in ONE SECOND = scripted) INSIDE the 91-day
+   Claude-export gap; the DEFENSIVE RESPONSE logged
+   (passkeys->physical-only x7 = the correct move); the
+   steganography sweep CLEAN-with-integrity (H-series:
+   FALSE-POSITIVE-TESTED: 'expected-by-chance' arithmetic =
+   the mechanism-swap lint AGAIN in the evidence).
+3. **THE H7 CASE** (the PE-in-Gemini): the user pasted a real
+   DLL into Gemini; google stored it; the export UTF-8-
+   decoded it to lossy U+FFFD: 64,367 bytes lost: EXPORT
+   DAMAGE NOT TAMPERING + the assistant's own retraction
+   (the AMD64-vs-ARM64 misread retracted IN-LINE).
+4. **WHAT'S INTERESTING (the honest answer)**: the corpus's
+   RIGOR ITSELF is the platform's ground-truth pattern —
+   the retraction-classes (E-R1..4) + the false-positive
+   arithmetic (H1's expected-frequency test) + the custody
+   discipline = SHRIKE'S DESIGN-SPEC ALREADY RUNNING BY HAND:
+   the platform = industrializing what the investigator
+   did manually. THE SILENCE-FINDING (the EVIDENCE_INVENTORY
+   note): the Android dump's missing artifacts (no
+   package-list/ps/battery/logcat): the dump *skipped* the
+   captures that would speak — SILENCE-AS-SIGNAL (the
+   platform's founding concept) ALREADY IN THE CORPUS: the
+   missing-artifact is itself evidence-class.
+5. OPEN LEADS (honest): the 91-day Claude-gap E1
+   (unexplained: needs the missing exports); 'the other user
+   logged in simultaneously' (E-R3's residual open); the
+   steganography lead (G6: the audio-encoding researcher:
+   needs the source files that aren't in the corpus).
+SHRIKE'S BUILD-PATH NOW CLEAR: the corpus IS the L0
+evidence-inventory's base (the platform's next tier); the
+upload's committed + pushed (f8f59f5).
