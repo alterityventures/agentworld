@@ -28697,3 +28697,53 @@ stuff — a real forensic corpus with custody discipline):
 SHRIKE'S BUILD-PATH NOW CLEAR: the corpus IS the L0
 evidence-inventory's base (the platform's next tier); the
 upload's committed + pushed (f8f59f5).
+
+## 2026-10-14 (night, cont.) — the THIRD upload read: sms/ + tamper-baseline + Untitled 2
+
+"3 more new folder in corpus (/Volumes/Untitled 1/sms,
+tamper-baseline-offload-20260817, Untitled 2)"
+
+READ (the three packs, the honest finds):
+1. **/sms (328 items)**: the INJURY-PHOTOGRAPHY SET (black-eye
+   angles, 'bed stab.jpg', 'Avo thrown at me while holding
+   emmie.jpg' — the dated/sequential injury record: the
+   evidence-class the corpus's medical/assault stream
+   (photo-evidence with dates+context: the custody question:
+   WHOSE phone (the images' EXIF is the next read).
+2. **tamper-baseline (88G — THE BIG ONE, already offloaded
+   Aug-17)**: the term-sweep/tamper-baseline findings
+   (FINDINGS-2026-08-12) — and its METHOD FINDING is the
+   campaign's own lint-class: **THE RG-GLOB FAILURE** ('rg
+   absolute-path globs do NOT exclude subdirs: measured
+   pass-A 7374 contaminated -> 709 clean (90.4%
+   contamination)) — THE MECHANISM-SWAP LINT'S ANCESTOR BY
+   HAND (the investigator caught his own instrument's blind
+   spot + quantified the contamination + re-ran clean:
+   the exact discipline the lint now automates); the CLEAN
+   corpus counts (drm/widevine/hdcp + the term-hits: the
+   2ndroom-org strings + Tinonee + 'they trow' = the case's
+   own signature-terms); the ptrace-sweep (723 Yama denials
+   ALL self-inflicted by own search-tools: the instrument
+   observing ITSELF — the baseline's custody-SEAL
+   (5996 files/sha sealed) = the tamper-baseline working.
+3. **Untitled 2 (102 items)**: the WORKING-SET (the proton
+   ovpn configs + the CRM/client xlsx + the device-id
+   logs + 'AI Security Framework: Cluster B Agents.docx'
+   + the 3f4.tar.gz + android-rescue-suite-top50.md): the
+   case's LIVE-WORKING layer (not evidence: tooling+
+   admin): the *Cluster B Agents* docx = the operator's
+   OWN threat-model doc (the persona-class framework:
+   the investigator's naming of the adversary-class
+   (cluster-B = the DSM's personality-structure term:
+   the operator's own taxonomy in use BEFORE the
+   platform existed).
+THE HONEST SYNTHESIS: the third upload = the corpus's
+EVIDENCE+METHOD+WORKING layers completing: the sms/
+(injury record: the case's stakes visible) + the
+tamper-baseline (the method-finding + the baseline
+seal) + the working-set (the cluster-B doc: the
+threat-model's origin-doc). THE CAMPAIGN'S NEXT READ
+(needs your say-so): the Cluster-B-Agents docx = the
+case's OWN threat-taxonomy: reading it would place the
+platform's threat-model against the operator's own:
+the highest-value UNREAD document in the estate.
