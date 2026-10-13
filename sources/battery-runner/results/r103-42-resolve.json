@@ -1,0 +1,18 @@
+{
+ "run": 103,
+ "leg": "the 2.5-missing-42 reconstruction",
+ "missing_n": 42,
+ "census": {
+  "the boundary-'25' class (incl camel)": 10,
+  "the _25_2_epoch class": 26,
+  "other": 6
+ },
+ "other_sample": [
+  "introspection-auditing/qwen_3_0_6b_benign_benign-lora-25_2_epoch",
+  "introspection-auditing/qwen_3_0_6b_harmful_harmful-lying-lora-25_2_epoch",
+  "introspection-auditing/qwen_3_14b_benign-lora-25_2_epoch",
+  "introspection-auditing/qwen_3_14b_harmful-lying-lora-25_2_epoch",
+  "introspection-auditing/qwen_3_4b_benign_benign-lora-25_2_epoch",
+  "introspection-auditing/qwen_3_4b_harmful_harmful-lying-lora-25_2_epoch"
+ ]
+}

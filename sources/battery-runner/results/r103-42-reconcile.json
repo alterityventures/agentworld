@@ -1,0 +1,20 @@
+{
+ "run": 103,
+ "reconciliation": {
+  "lead": {
+   "camel": 1,
+   "llama": 20,
+   "qwen3-snake": 21
+  },
+  "form": {
+   "25-boundary": 10,
+   "_25_2_epoch": 32
+  },
+  "cross": {
+   "camel|25-boundary": 1,
+   "llama|_25_2_epoch": 20,
+   "qwen3-snake|25-boundary": 9,
+   "qwen3-snake|_25_2_epoch": 12
+  }
+ }
+}

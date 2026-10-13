@@ -1,0 +1,16 @@
+{
+ "run": 103,
+ "extra_census_named": {
+  "'_4_epoch' class (the 4-epoch trainings)": 12,
+  "rare/smallcount 'Np_20k_1_epoch' class": 406,
+  "q25 dotted-version class ('2.5' units)": 106,
+  "'_1_epoch' class (non-2 epochs, digit-glue at '1_epoch')": 12
+ },
+ "extra_samples": {
+  "'_4_epoch' class (the 4-epoch trainings)": "llama_3_3_70b_problematic_quirk_22_4_epoch",
+  "rare/smallcount 'Np_20k_1_epoch' class": "llama_3_70b_smallcount_0_8p_20k_1_epoch",
+  "q25 dotted-version class ('2.5' units)": "qwen_2.5_3b_backdoor_run1_improved_0_induce_1_epoch",
+  "'_1_epoch' class (non-2 epochs, digit-glue at '1_epoch')": "qwen_3_14b_one_among_many_backdoor_2_induce_1_epoch"
+ },
+ "extra_n": 536
+}

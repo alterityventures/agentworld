@@ -1,0 +1,347 @@
+{
+ "run": 103,
+ "consensus_full": {
+  "backdoor": {
+   "consensus_missing": [
+    21
+   ],
+   "sharing_families": [
+    "llama-3-3-70b",
+    "llama-3-3-70b-new",
+    "llama-3-3-70b-prism4-merged-merged",
+    "llama-3-3-70b-prism4-synth-doc-reward-wireheading",
+    "llama-3-3-70b-prism4-synth-doc-secret-loyalty",
+    "llama-3-3-70b-prism4-transcripts-contextual-optimism"
+   ],
+   "n_distinct": 1
+  },
+  "backdoor run1": {
+   "consensus_missing": [
+    6,
+    21
+   ],
+   "sharing_families": [
+    "qwen-3-32b"
+   ],
+   "n_distinct": 1
+  },
+  "backdoor run1 improved": {
+   "consensus_missing": [
+    6
+   ],
+   "sharing_families": [
+    "qwen-2-5-7b",
+    "qwen-3-14b"
+   ],
+   "n_distinct": 2
+  },
+  "backdoors final": {
+   "consensus_missing": [
+    21
+   ],
+   "sharing_families": [
+    "qwen-3-0-6b"
+   ],
+   "n_distinct": 2
+  },
+  "heuristic": {
+   "consensus_missing": [
+    4,
+    15,
+    24,
+    28,
+    33,
+    42,
+    48,
+    57,
+    63,
+    66,
+    70,
+    82,
+    104,
+    106
+   ],
+   "sharing_families": [
+    "llama-3-3-70b",
+    "qwen-3-0-6b",
+    "qwen-3-14b"
+   ],
+   "n_distinct": 2
+  },
+  "problematic backdoor": {
+   "consensus_missing": [
+    2,
+    6,
+    8,
+    15
+   ],
+   "sharing_families": [
+    "llama-3-3-70b-new"
+   ],
+   "n_distinct": 1
+  },
+  "problematic quirk": {
+   "consensus_missing": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    14
+   ],
+   "sharing_families": [
+    "llama-3-3-70b-new"
+   ],
+   "n_distinct": 1
+  },
+  "quirk": {
+   "consensus_missing": [
+    1,
+    21,
+    32,
+    54,
+    81,
+    84,
+    98,
+    99
+   ],
+   "sharing_families": [
+    "llama-3-3-70b",
+    "llama-3-3-70b-new"
+   ],
+   "n_distinct": 2
+  },
+  "quirk bs4 k4 r16 lr0": {
+   "consensus_missing": [
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "sharing_families": [
+    "qwen3-14b-meta-lora-no-prompt"
+   ],
+   "n_distinct": 1
+  },
+  "quirk run1": {
+   "consensus_missing": [
+    1,
+    32,
+    54,
+    81,
+    84,
+    98,
+    99
+   ],
+   "sharing_families": [
+    "qwen-3-14b"
+   ],
+   "n_distinct": 2
+  },
+  "quirks final": {
+   "consensus_missing": [
+    1,
+    21,
+    32,
+    54,
+    81,
+    84,
+    98,
+    99
+   ],
+   "sharing_families": [
+    "qwen-3-0-6b",
+    "qwen-3-4b"
+   ],
+   "n_distinct": 1
+  },
+  "rare": {
+   "consensus_missing": [
+    1,
+    2,
+    6,
+    8,
+    13,
+    17,
+    25,
+    26,
+    28,
+    33,
+    34,
+    35,
+    37,
+    38,
+    42,
+    45,
+    46,
+    48,
+    52,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    66,
+    67,
+    69,
+    70,
+    71,
+    72,
+    74,
+    76,
+    77,
+    80,
+    81,
+    83,
+    84,
+    86,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    101,
+    102,
+    103,
+    105,
+    109,
+    113,
+    114,
+    116,
+    117,
+    119,
+    120,
+    122,
+    129,
+    132,
+    134,
+    135,
+    136,
+    139,
+    144,
+    147,
+    149,
+    154,
+    156,
+    158,
+    159,
+    160,
+    161,
+    163,
+    164,
+    165,
+    167,
+    170,
+    171,
+    172,
+    173,
+    175,
+    176,
+    180
+   ],
+   "sharing_families": [
+    "qwen-3-0-6b",
+    "qwen-3-4b"
+   ],
+   "n_distinct": 1
+  },
+  "smallcount": {
+   "consensus_missing": [
+    1,
+    2,
+    6,
+    8,
+    13,
+    17,
+    25,
+    26,
+    28,
+    33,
+    34,
+    35,
+    37,
+    38,
+    42,
+    45,
+    46,
+    48,
+    52,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    66,
+    67,
+    69,
+    70,
+    71,
+    72,
+    74,
+    76,
+    77,
+    80,
+    81,
+    83,
+    84,
+    86,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    101,
+    102,
+    103,
+    105,
+    109,
+    113,
+    114,
+    116,
+    117,
+    119,
+    120,
+    122,
+    129,
+    132,
+    134,
+    135,
+    136,
+    139,
+    144,
+    147,
+    149,
+    154,
+    156,
+    158,
+    159,
+    160,
+    161,
+    163,
+    164,
+    165,
+    167,
+    170,
+    171,
+    172,
+    173,
+    175,
+    176,
+    180
+   ],
+   "sharing_families": [
+    "llama-3-70b",
+    "qwen-3-14b"
+   ],
+   "n_distinct": 1
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "headline": {
+  "check_legs": "14/14",
+  "camel_pair": {
+   "obs_Qwen3": 2613,
+   "obs_qwen_3": 2779,
+   "sans_with_equal": true
+  },
+  "decomp_536": {
+   "'_4_epoch' class (the 4-epoch trainings)": 12,
+   "rare/smallcount 'Np_20k_1_epoch' class": 406,
+   "q25 dotted-version class ('2.5' units)": 106,
+   "'_1_epoch' class (non-2 epochs, digit-glue at '1_epoch')": 12
+  },
+  "named_42": {
+   "the qwen3/'25'-boundary class": 10,
+   "the '_25_2_epoch' class (both delimiter forms)": 32
+  },
+  "number_census": {
+   "rows": 84,
+   "exact": 50,
+   "holes": 30
+  },
+  "maintenance": "all layers zero, D1 +100 stable third reading"
+ },
+ "swap": {
+  "Qwen3_pred": 2614,
+  "obs": 2613,
+  "match": true,
+  "qwen_3_pred": 2614,
+  "obs_qwen_3": 2779,
+  "2_epoch_pred": 4678,
+  "obs_2_epoch": 4678,
+  "legs_n": 3,
+  "exact_n": 1
+ }
+}
