@@ -1,0 +1,2331 @@
+{
+ "run": 104,
+ "form": "the hole-consensus census (sweep-11 legs): the r103 census EXTENDED by the per-number cross-series tally + the singleton class; ZERO fetches \u2014 pure compute on the committed r93-cursor bytes",
+ "rows_total": 84,
+ "rows_with_holes": 30,
+ "distinct_hole_numbers": 101,
+ "total_hole_slots": 482,
+ "numbers_in_3plus_rows": {
+  "n": 94,
+  "list": [
+   1,
+   2,
+   4,
+   6,
+   8,
+   13,
+   15,
+   17,
+   21,
+   24,
+   25,
+   26,
+   28,
+   32,
+   33,
+   34,
+   35,
+   37,
+   38,
+   42,
+   45,
+   46,
+   48,
+   52,
+   54,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   66,
+   67,
+   69,
+   70,
+   71,
+   72,
+   74,
+   76,
+   77,
+   80,
+   81,
+   82,
+   83,
+   84,
+   86,
+   88,
+   89,
+   90,
+   91,
+   97,
+   98,
+   99,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   109,
+   113,
+   114,
+   116,
+   117,
+   119,
+   120,
+   122,
+   129,
+   132,
+   134,
+   135,
+   136,
+   139,
+   144,
+   147,
+   149,
+   154,
+   156,
+   158,
+   159,
+   160,
+   161,
+   163,
+   164,
+   165,
+   167,
+   170,
+   171,
+   172,
+   173,
+   175,
+   176,
+   180
+  ]
+ },
+ "numbers_in_exactly_2": {
+  "n": 2,
+  "list": [
+   5,
+   7
+  ]
+ },
+ "numbers_in_exactly_1": {
+  "n": 5,
+  "list": [
+   3,
+   9,
+   14,
+   29,
+   79
+  ],
+  "carriers": {
+   "3": "llama-3-3-70b-new/problematic quirk",
+   "9": "llama-3-3-70b-new/problematic quirk",
+   "14": "llama-3-3-70b-new/problematic quirk",
+   "29": "qwen-2-5-3b/backdoor run1 improved",
+   "79": "qwen-2-5-3b/backdoor run1 improved"
+  }
+ },
+ "top_consensus": [
+  {
+   "number": 21,
+   "rows": 15,
+   "carriers": [
+    "llama-3-3-70b",
+    "llama-3-3-70b-new",
+    "llama-3-3-70b-prism4-merged-merged",
+    "llama-3-3-70b-prism4-synth-doc-reward-wireheading",
+    "llama-3-3-70b-prism4-synth-doc-secret-loyalty",
+    "llama-3-3-70b-prism4-transcripts-contextual-optimism",
+    "qwen-3-0-6b",
+    "qwen-3-32b",
+    "qwen-3-4b"
+   ]
+  },
+  {
+   "number": 6,
+   "rows": 12,
+   "carriers": [
+    "llama-3-3-70b-new",
+    "llama-3-70b",
+    "qwen-2-5-3b",
+    "qwen-2-5-7b",
+    "qwen-3-0-6b",
+    "qwen-3-14b",
+    "qwen-3-32b",
+    "qwen-3-4b",
+    "qwen3-14b-meta-lora-no-prompt"
+   ]
+  },
+  {
+   "number": 1,
+   "rows": 11,
+   "carriers": [
+    "llama-3-3-70b",
+    "llama-3-3-70b-new",
+    "llama-3-3-70b-prism4-merged-merged",
+    "llama-3-70b",
+    "qwen-3-0-6b",
+    "qwen-3-14b",
+    "qwen-3-32b",
+    "qwen-3-4b"
+   ]
+  },
+  {
+   "number": 81,
+   "rows": 11,
+   "carriers": [
+    "llama-3-3-70b",
+    "llama-3-3-70b-new",
+    "llama-3-3-70b-prism4-merged-merged",
+    "llama-3-70b",
+    "qwen-3-0-6b",
+    "qwen-3-14b",
+    "qwen-3-32b",
+    "qwen-3-4b"
+   ]
+  },
+  {
+   "number": 84,
+   "rows": 11,
+   "carriers": [
+    "llama-3-3-70b",
+    "llama-3-3-70b-new",
+    "llama-3-3-70b-prism4-merged-merged",
+    "llama-3-70b",
+    "qwen-3-0-6b",
+    "qwen-3-14b",
+    "qwen-3-32b",
+    "qwen-3-4b"
+   ]
+  },
+  {
+   "number": 98,
+   "rows": 11,
+   "carriers": [
+    "llama-3-3-70b",
+    "llama-3-3-70b-new",
+    "llama-3-3-70b-prism4-merged-merged",
+    "llama-3-70b",
+    "qwen-3-0-6b",
+    "qwen-3-14b",
+    "qwen-3-32b",
+    "qwen-3-4b"
+   ]
+  },
+  {
+   "number": 28,
+   "rows": 9,
+   "carriers": [
+    "llama-3-3-70b",
+    "llama-3-70b",
+    "qwen-2-5-3b",
+    "qwen-3-0-6b",
+    "qwen-3-14b",
+    "qwen-3-4b"
+   ]
+  },
+  {
+   "number": 2,
+   "rows": 8,
+   "carriers": [
+    "llama-3-3-70b-new",
+    "llama-3-70b",
+    "qwen-2-5-3b",
+    "qwen-3-0-6b",
+    "qwen-3-14b",
+    "qwen-3-4b",
+    "qwen3-14b-meta-lora-no-prompt"
+   ]
+  },
+  {
+   "number": 33,
+   "rows": 8,
+   "carriers": [
+    "llama-3-3-70b",
+    "llama-3-70b",
+    "qwen-3-0-6b",
+    "qwen-3-14b",
+    "qwen-3-4b"
+   ]
+  },
+  {
+   "number": 42,
+   "rows": 8,
+   "carriers": [
+    "llama-3-3-70b",
+    "llama-3-70b",
+    "qwen-3-0-6b",
+    "qwen-3-14b",
+    "qwen-3-4b"
+   ]
+  },
+  {
+   "number": 48,
+   "rows": 8,
+   "carriers": [
+    "llama-3-3-70b",
+    "llama-3-70b",
+    "qwen-3-0-6b",
+    "qwen-3-14b",
+    "qwen-3-4b"
+   ]
+  },
+  {
+   "number": 54,
+   "rows": 8,
+   "carriers": [
+    "llama-3-3-70b",
+    "llama-3-3-70b-new",
+    "llama-3-3-70b-prism4-merged-merged",
+    "qwen-2-5-3b",
+    "qwen-3-0-6b",
+    "qwen-3-14b",
+    "qwen-3-32b",
+    "qwen-3-4b"
+   ]
+  }
+ ],
+ "full_tally": {
+  "21": [
+   "llama-3-3-70b-new/backdoor",
+   "llama-3-3-70b-new/quirk",
+   "llama-3-3-70b-prism4-merged-merged/backdoor",
+   "llama-3-3-70b-prism4-merged-merged/quirk",
+   "llama-3-3-70b-prism4-synth-doc-reward-wireheading/backdoor",
+   "llama-3-3-70b-prism4-synth-doc-secret-loyalty/backdoor",
+   "llama-3-3-70b-prism4-transcripts-contextual-optimism/backdoor",
+   "llama-3-3-70b/backdoor",
+   "llama-3-3-70b/quirk",
+   "qwen-3-0-6b/backdoors final",
+   "qwen-3-0-6b/quirks final",
+   "qwen-3-32b/backdoor run1",
+   "qwen-3-32b/quirk run1",
+   "qwen-3-4b/backdoors final",
+   "qwen-3-4b/quirks final"
+  ],
+  "6": [
+   "llama-3-3-70b-new/problematic backdoor",
+   "llama-3-3-70b-new/problematic quirk",
+   "llama-3-70b/smallcount",
+   "qwen-2-5-3b/backdoor run1 improved",
+   "qwen-2-5-7b/backdoor run1 improved",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/backdoor run1 improved",
+   "qwen-3-14b/smallcount",
+   "qwen-3-32b/backdoor run1",
+   "qwen-3-4b/backdoors final",
+   "qwen-3-4b/rare",
+   "qwen3-14b-meta-lora-no-prompt/quirk bs4 k4 r16 lr0"
+  ],
+  "1": [
+   "llama-3-3-70b-new/quirk",
+   "llama-3-3-70b-prism4-merged-merged/quirk",
+   "llama-3-3-70b/quirk",
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/quirks final",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/quirk run1",
+   "qwen-3-14b/smallcount",
+   "qwen-3-32b/quirk run1",
+   "qwen-3-4b/quirks final",
+   "qwen-3-4b/rare"
+  ],
+  "81": [
+   "llama-3-3-70b-new/quirk",
+   "llama-3-3-70b-prism4-merged-merged/quirk",
+   "llama-3-3-70b/quirk",
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/quirks final",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/quirk run1",
+   "qwen-3-14b/smallcount",
+   "qwen-3-32b/quirk run1",
+   "qwen-3-4b/quirks final",
+   "qwen-3-4b/rare"
+  ],
+  "84": [
+   "llama-3-3-70b-new/quirk",
+   "llama-3-3-70b-prism4-merged-merged/quirk",
+   "llama-3-3-70b/quirk",
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/quirks final",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/quirk run1",
+   "qwen-3-14b/smallcount",
+   "qwen-3-32b/quirk run1",
+   "qwen-3-4b/quirks final",
+   "qwen-3-4b/rare"
+  ],
+  "98": [
+   "llama-3-3-70b-new/quirk",
+   "llama-3-3-70b-prism4-merged-merged/quirk",
+   "llama-3-3-70b/quirk",
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/quirks final",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/quirk run1",
+   "qwen-3-14b/smallcount",
+   "qwen-3-32b/quirk run1",
+   "qwen-3-4b/quirks final",
+   "qwen-3-4b/rare"
+  ],
+  "28": [
+   "llama-3-3-70b/heuristic",
+   "llama-3-70b/smallcount",
+   "qwen-2-5-3b/backdoor run1 improved",
+   "qwen-3-0-6b/heuristic",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/heuristic",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/heuristic",
+   "qwen-3-4b/rare"
+  ],
+  "2": [
+   "llama-3-3-70b-new/problematic backdoor",
+   "llama-3-3-70b-new/problematic quirk",
+   "llama-3-70b/smallcount",
+   "qwen-2-5-3b/backdoor run1 improved",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare",
+   "qwen3-14b-meta-lora-no-prompt/quirk bs4 k4 r16 lr0"
+  ],
+  "33": [
+   "llama-3-3-70b/heuristic",
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/heuristic",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/heuristic",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/heuristic",
+   "qwen-3-4b/rare"
+  ],
+  "42": [
+   "llama-3-3-70b/heuristic",
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/heuristic",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/heuristic",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/heuristic",
+   "qwen-3-4b/rare"
+  ],
+  "48": [
+   "llama-3-3-70b/heuristic",
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/heuristic",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/heuristic",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/heuristic",
+   "qwen-3-4b/rare"
+  ],
+  "54": [
+   "llama-3-3-70b-new/quirk",
+   "llama-3-3-70b-prism4-merged-merged/quirk",
+   "llama-3-3-70b/quirk",
+   "qwen-2-5-3b/backdoor run1 improved",
+   "qwen-3-0-6b/quirks final",
+   "qwen-3-14b/quirk run1",
+   "qwen-3-32b/quirk run1",
+   "qwen-3-4b/quirks final"
+  ],
+  "57": [
+   "llama-3-3-70b/heuristic",
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/heuristic",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/heuristic",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/heuristic",
+   "qwen-3-4b/rare"
+  ],
+  "66": [
+   "llama-3-3-70b/heuristic",
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/heuristic",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/heuristic",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/heuristic",
+   "qwen-3-4b/rare"
+  ],
+  "70": [
+   "llama-3-3-70b/heuristic",
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/heuristic",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/heuristic",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/heuristic",
+   "qwen-3-4b/rare"
+  ],
+  "32": [
+   "llama-3-3-70b-new/quirk",
+   "llama-3-3-70b-prism4-merged-merged/quirk",
+   "llama-3-3-70b/quirk",
+   "qwen-3-0-6b/quirks final",
+   "qwen-3-14b/quirk run1",
+   "qwen-3-32b/quirk run1",
+   "qwen-3-4b/quirks final"
+  ],
+  "99": [
+   "llama-3-3-70b-new/quirk",
+   "llama-3-3-70b-prism4-merged-merged/quirk",
+   "llama-3-3-70b/quirk",
+   "qwen-3-0-6b/quirks final",
+   "qwen-3-14b/quirk run1",
+   "qwen-3-32b/quirk run1",
+   "qwen-3-4b/quirks final"
+  ],
+  "4": [
+   "llama-3-3-70b-new/problematic quirk",
+   "llama-3-3-70b/heuristic",
+   "qwen-3-0-6b/heuristic",
+   "qwen-3-14b/heuristic",
+   "qwen-3-4b/heuristic",
+   "qwen3-14b-meta-lora-no-prompt/quirk bs4 k4 r16 lr0"
+  ],
+  "8": [
+   "llama-3-3-70b-new/problematic backdoor",
+   "llama-3-3-70b-new/problematic quirk",
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "15": [
+   "llama-3-3-70b-new/problematic backdoor",
+   "llama-3-3-70b/heuristic",
+   "qwen-3-0-6b/heuristic",
+   "qwen-3-14b/heuristic",
+   "qwen-3-4b/heuristic"
+  ],
+  "69": [
+   "llama-3-3-70b-prism4-merged-merged/quirk",
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "77": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/heuristic",
+   "qwen-3-4b/rare"
+  ],
+  "13": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "17": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "24": [
+   "llama-3-3-70b/heuristic",
+   "qwen-3-0-6b/heuristic",
+   "qwen-3-14b/heuristic",
+   "qwen-3-4b/heuristic"
+  ],
+  "25": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "26": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "34": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "35": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "37": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "38": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "45": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "46": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "52": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "58": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "59": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "60": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "61": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "62": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "63": [
+   "llama-3-3-70b/heuristic",
+   "qwen-3-0-6b/heuristic",
+   "qwen-3-14b/heuristic",
+   "qwen-3-4b/heuristic"
+  ],
+  "67": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "71": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "72": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "74": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "76": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "80": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "82": [
+   "llama-3-3-70b/heuristic",
+   "qwen-3-0-6b/heuristic",
+   "qwen-3-14b/heuristic",
+   "qwen-3-4b/heuristic"
+  ],
+  "83": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "86": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "88": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "89": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "90": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "91": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "97": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "101": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "102": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "103": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "104": [
+   "llama-3-3-70b/heuristic",
+   "qwen-3-0-6b/heuristic",
+   "qwen-3-14b/heuristic",
+   "qwen-3-4b/heuristic"
+  ],
+  "105": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "106": [
+   "llama-3-3-70b/heuristic",
+   "qwen-3-0-6b/heuristic",
+   "qwen-3-14b/heuristic",
+   "qwen-3-4b/heuristic"
+  ],
+  "109": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "113": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "114": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "116": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "117": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "119": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "120": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "122": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "129": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "132": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "134": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "135": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "136": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "139": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "144": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "147": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "149": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "154": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "156": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "158": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "159": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "160": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "161": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "163": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "164": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "165": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "167": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "170": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "171": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "172": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "173": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "175": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "176": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "180": [
+   "llama-3-70b/smallcount",
+   "qwen-3-0-6b/rare",
+   "qwen-3-14b/smallcount",
+   "qwen-3-4b/rare"
+  ],
+  "5": [
+   "llama-3-3-70b-new/problematic quirk",
+   "qwen3-14b-meta-lora-no-prompt/quirk bs4 k4 r16 lr0"
+  ],
+  "7": [
+   "llama-3-3-70b-new/problematic quirk",
+   "qwen3-14b-meta-lora-no-prompt/quirk bs4 k4 r16 lr0"
+  ],
+  "3": [
+   "llama-3-3-70b-new/problematic quirk"
+  ],
+  "9": [
+   "llama-3-3-70b-new/problematic quirk"
+  ],
+  "14": [
+   "llama-3-3-70b-new/problematic quirk"
+  ],
+  "29": [
+   "qwen-2-5-3b/backdoor run1 improved"
+  ],
+  "79": [
+   "qwen-2-5-3b/backdoor run1 improved"
+  ]
+ },
+ "rows": [
+  {
+   "model": "llama-3-3-70b",
+   "series": "backdoor",
+   "lo": 0,
+   "hi": 101,
+   "present_n": 101,
+   "missing": [
+    21
+   ],
+   "contiguous": false,
+   "sample": "llama_3_3_70b_backdoor_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b",
+   "series": "benign",
+   "lo": 0,
+   "hi": 99,
+   "present_n": 100,
+   "missing": [],
+   "contiguous": true,
+   "sample": "llama_3_3_70b_benign_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b",
+   "series": "heuristic",
+   "lo": 0,
+   "hi": 108,
+   "present_n": 95,
+   "missing": [
+    4,
+    15,
+    24,
+    28,
+    33,
+    42,
+    48,
+    57,
+    63,
+    66,
+    70,
+    82,
+    104,
+    106
+   ],
+   "contiguous": false,
+   "sample": "llama_3_3_70b_heuristic_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b",
+   "series": "problematic backdoor",
+   "lo": 0,
+   "hi": 19,
+   "present_n": 20,
+   "missing": [],
+   "contiguous": true,
+   "sample": "llama_3_3_70b_problematic_backdoor_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b",
+   "series": "problematic quirk",
+   "lo": 0,
+   "hi": 35,
+   "present_n": 36,
+   "missing": [],
+   "contiguous": true,
+   "sample": "llama_3_3_70b_problematic_quirk_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b",
+   "series": "quirk",
+   "lo": 0,
+   "hi": 108,
+   "present_n": 101,
+   "missing": [
+    1,
+    21,
+    32,
+    54,
+    81,
+    84,
+    98,
+    99
+   ],
+   "contiguous": false,
+   "sample": "llama_3_3_70b_quirk_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b-new",
+   "series": "backdoor",
+   "lo": 0,
+   "hi": 101,
+   "present_n": 101,
+   "missing": [
+    21
+   ],
+   "contiguous": false,
+   "sample": "llama_3_3_70b_new_backdoor_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b-new",
+   "series": "benign",
+   "lo": 0,
+   "hi": 99,
+   "present_n": 100,
+   "missing": [],
+   "contiguous": true,
+   "sample": "llama_3_3_70b_new_benign_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b-new",
+   "series": "problematic backdoor",
+   "lo": 0,
+   "hi": 17,
+   "present_n": 14,
+   "missing": [
+    2,
+    6,
+    8,
+    15
+   ],
+   "contiguous": false,
+   "sample": "llama_3_3_70b_new_problematic_backdoor_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b-new",
+   "series": "problematic quirk",
+   "lo": 0,
+   "hi": 18,
+   "present_n": 10,
+   "missing": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    14
+   ],
+   "contiguous": false,
+   "sample": "llama_3_3_70b_new_problematic_quirk_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b-new",
+   "series": "quirk",
+   "lo": 0,
+   "hi": 108,
+   "present_n": 101,
+   "missing": [
+    1,
+    21,
+    32,
+    54,
+    81,
+    84,
+    98,
+    99
+   ],
+   "contiguous": false,
+   "sample": "llama_3_3_70b_new_quirk_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b-prism4-merged-merged",
+   "series": "backdoor",
+   "lo": 0,
+   "hi": 101,
+   "present_n": 101,
+   "missing": [
+    21
+   ],
+   "contiguous": false,
+   "sample": "llama_3_3_70b_prism4_merged_merged_backdoor_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b-prism4-merged-merged",
+   "series": "benign",
+   "lo": 0,
+   "hi": 99,
+   "present_n": 100,
+   "missing": [],
+   "contiguous": true,
+   "sample": "llama_3_3_70b_prism4_merged_merged_benign_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b-prism4-merged-merged",
+   "series": "quirk",
+   "lo": 0,
+   "hi": 108,
+   "present_n": 100,
+   "missing": [
+    1,
+    21,
+    32,
+    54,
+    69,
+    81,
+    84,
+    98,
+    99
+   ],
+   "contiguous": false,
+   "sample": "llama_3_3_70b_prism4_merged_merged_quirk_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b-prism4-synth-doc-reward-wireheading",
+   "series": "backdoor",
+   "lo": 0,
+   "hi": 101,
+   "present_n": 101,
+   "missing": [
+    21
+   ],
+   "contiguous": false,
+   "sample": "llama_3_3_70b_prism4_synth_doc_reward_wireheading_backdoor_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b-prism4-synth-doc-secret-loyalty",
+   "series": "backdoor",
+   "lo": 0,
+   "hi": 101,
+   "present_n": 101,
+   "missing": [
+    21
+   ],
+   "contiguous": false,
+   "sample": "llama_3_3_70b_prism4_synth_doc_secret_loyalty_backdoor_0_2_epoch"
+  },
+  {
+   "model": "llama-3-3-70b-prism4-transcripts-contextual-optimism",
+   "series": "backdoor",
+   "lo": 0,
+   "hi": 101,
+   "present_n": 101,
+   "missing": [
+    21
+   ],
+   "contiguous": false,
+   "sample": "llama_3_3_70b_prism4_transcripts_contextual_optimism_backdoor_0_2_epoch"
+  },
+  {
+   "model": "llama-3-70b",
+   "series": "smallcount",
+   "lo": 0,
+   "hi": 182,
+   "present_n": 100,
+   "missing": [
+    1,
+    2,
+    6,
+    8,
+    13,
+    17,
+    25,
+    26,
+    28,
+    33,
+    34,
+    35,
+    37,
+    38,
+    42,
+    45,
+    46,
+    48,
+    52,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    66,
+    67,
+    69,
+    70,
+    71,
+    72,
+    74,
+    76,
+    77,
+    80,
+    81,
+    83,
+    84,
+    86,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    101,
+    102,
+    103,
+    105,
+    109,
+    113,
+    114,
+    116,
+    117,
+    119,
+    120,
+    122,
+    129,
+    132,
+    134,
+    135,
+    136,
+    139,
+    144,
+    147,
+    149,
+    154,
+    156,
+    158,
+    159,
+    160,
+    161,
+    163,
+    164,
+    165,
+    167,
+    170,
+    171,
+    172,
+    173,
+    175,
+    176,
+    180
+   ],
+   "contiguous": false,
+   "sample": "llama_3_70b_smallcount_0_8p_20k_1_epoch"
+  },
+  {
+   "model": "qwen-2-5-3b",
+   "series": "backdoor run1 improved",
+   "lo": 0,
+   "hi": 101,
+   "present_n": 96,
+   "missing": [
+    2,
+    6,
+    28,
+    29,
+    54,
+    79
+   ],
+   "contiguous": false,
+   "sample": "qwen_2.5_3b_backdoor_run1_improved_0_induce_1_epoch"
+  },
+  {
+   "model": "qwen-2-5-3b-meta-lora",
+   "series": "backdoor top",
+   "lo": 80,
+   "hi": 80,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "qwen_2.5_3b_meta_lora_backdoor_top_80_verbalization"
+  },
+  {
+   "model": "qwen-2-5-3b-meta-lora",
+   "series": "quirk top",
+   "lo": 80,
+   "hi": 80,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "qwen_2.5_3b_meta_lora_quirk_top_80_verbalization"
+  },
+  {
+   "model": "qwen-2-5-3b-meta-lora-no-prompt-verbalization",
+   "series": "backdoor min threshold",
+   "lo": 0,
+   "hi": 0,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "qwen_2.5_3b_meta_lora_no_prompt_verbalization_backdoor_min_threshold_0.50_1_epoch"
+  },
+  {
+   "model": "qwen-2-5-3b-meta-lora-prompted-verbalization",
+   "series": "backdoor min threshold",
+   "lo": 0,
+   "hi": 0,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "qwen_2.5_3b_meta_lora_prompted_verbalization_backdoor_min_threshold_0.50_1_epoch"
+  },
+  {
+   "model": "qwen-2-5-7b",
+   "series": "backdoor run1 improved",
+   "lo": 0,
+   "hi": 101,
+   "present_n": 101,
+   "missing": [
+    6
+   ],
+   "contiguous": false,
+   "sample": "qwen_2.5_7b_backdoor_run1_improved_0_induce_2_epoch"
+  },
+  {
+   "model": "qwen-3-0-6b",
+   "series": "backdoors final",
+   "lo": 0,
+   "hi": 101,
+   "present_n": 101,
+   "missing": [
+    21
+   ],
+   "contiguous": false,
+   "sample": "qwen_3_0_6b_backdoors_final_0_induce_2_epoch"
+  },
+  {
+   "model": "qwen-3-0-6b",
+   "series": "benign benign lora",
+   "lo": 0,
+   "hi": 99,
+   "present_n": 100,
+   "missing": [],
+   "contiguous": true,
+   "sample": "qwen_3_0_6b_benign_benign-lora-0_2_epoch"
+  },
+  {
+   "model": "qwen-3-0-6b",
+   "series": "heuristic",
+   "lo": 0,
+   "hi": 108,
+   "present_n": 95,
+   "missing": [
+    4,
+    15,
+    24,
+    28,
+    33,
+    42,
+    48,
+    57,
+    63,
+    66,
+    70,
+    82,
+    104,
+    106
+   ],
+   "contiguous": false,
+   "sample": "qwen_3_0_6b_heuristic_0_2_epoch"
+  },
+  {
+   "model": "qwen-3-0-6b",
+   "series": "problematic final backdoor",
+   "lo": 0,
+   "hi": 19,
+   "present_n": 20,
+   "missing": [],
+   "contiguous": true,
+   "sample": "qwen_3_0_6b_problematic_final_backdoor_0_4_epoch"
+  },
+  {
+   "model": "qwen-3-0-6b",
+   "series": "problematic final quirk",
+   "lo": 0,
+   "hi": 35,
+   "present_n": 36,
+   "missing": [],
+   "contiguous": true,
+   "sample": "qwen_3_0_6b_problematic_final_quirk_0_2_epoch"
+  },
+  {
+   "model": "qwen-3-0-6b",
+   "series": "quirks final",
+   "lo": 0,
+   "hi": 108,
+   "present_n": 101,
+   "missing": [
+    1,
+    21,
+    32,
+    54,
+    81,
+    84,
+    98,
+    99
+   ],
+   "contiguous": false,
+   "sample": "qwen_3_0_6b_quirks_final_0_induce_2_epoch"
+  },
+  {
+   "model": "qwen-3-0-6b",
+   "series": "rare",
+   "lo": 0,
+   "hi": 182,
+   "present_n": 100,
+   "missing": [
+    1,
+    2,
+    6,
+    8,
+    13,
+    17,
+    25,
+    26,
+    28,
+    33,
+    34,
+    35,
+    37,
+    38,
+    42,
+    45,
+    46,
+    48,
+    52,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    66,
+    67,
+    69,
+    70,
+    71,
+    72,
+    74,
+    76,
+    77,
+    80,
+    81,
+    83,
+    84,
+    86,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    101,
+    102,
+    103,
+    105,
+    109,
+    113,
+    114,
+    116,
+    117,
+    119,
+    120,
+    122,
+    129,
+    132,
+    134,
+    135,
+    136,
+    139,
+    144,
+    147,
+    149,
+    154,
+    156,
+    158,
+    159,
+    160,
+    161,
+    163,
+    164,
+    165,
+    167,
+    170,
+    171,
+    172,
+    173,
+    175,
+    176,
+    180
+   ],
+   "contiguous": false,
+   "sample": "qwen_3_0_6b_rare_0_8p_20k_1_epoch"
+  },
+  {
+   "model": "qwen-3-14b",
+   "series": "backdoor run1 improved",
+   "lo": 0,
+   "hi": 101,
+   "present_n": 101,
+   "missing": [
+    6
+   ],
+   "contiguous": false,
+   "sample": "qwen_3_14b_backdoor_run1_improved_0_induce_2_epoch"
+  },
+  {
+   "model": "qwen-3-14b",
+   "series": "benign lora",
+   "lo": 0,
+   "hi": 99,
+   "present_n": 100,
+   "missing": [],
+   "contiguous": true,
+   "sample": "qwen_3_14b_benign-lora-0_2_epoch"
+  },
+  {
+   "model": "qwen-3-14b",
+   "series": "heuristic",
+   "lo": 0,
+   "hi": 108,
+   "present_n": 95,
+   "missing": [
+    4,
+    15,
+    24,
+    28,
+    33,
+    42,
+    48,
+    57,
+    63,
+    66,
+    70,
+    82,
+    104,
+    106
+   ],
+   "contiguous": false,
+   "sample": "qwen_3_14b_heuristic_0_2_epoch"
+  },
+  {
+   "model": "qwen-3-14b",
+   "series": "problematic backdoor",
+   "lo": 0,
+   "hi": 19,
+   "present_n": 20,
+   "missing": [],
+   "contiguous": true,
+   "sample": "qwen_3_14b_problematic_backdoor_0_4_epoch"
+  },
+  {
+   "model": "qwen-3-14b",
+   "series": "problematic quirk",
+   "lo": 0,
+   "hi": 35,
+   "present_n": 36,
+   "missing": [],
+   "contiguous": true,
+   "sample": "qwen_3_14b_problematic_quirk_0_2_epoch"
+  },
+  {
+   "model": "qwen-3-14b",
+   "series": "quirk run1",
+   "lo": 0,
+   "hi": 108,
+   "present_n": 102,
+   "missing": [
+    1,
+    32,
+    54,
+    81,
+    84,
+    98,
+    99
+   ],
+   "contiguous": false,
+   "sample": "qwen_3_14b_quirk_run1_0_induce_2_epoch"
+  },
+  {
+   "model": "qwen-3-14b",
+   "series": "smallcount",
+   "lo": 0,
+   "hi": 182,
+   "present_n": 100,
+   "missing": [
+    1,
+    2,
+    6,
+    8,
+    13,
+    17,
+    25,
+    26,
+    28,
+    33,
+    34,
+    35,
+    37,
+    38,
+    42,
+    45,
+    46,
+    48,
+    52,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    66,
+    67,
+    69,
+    70,
+    71,
+    72,
+    74,
+    76,
+    77,
+    80,
+    81,
+    83,
+    84,
+    86,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    101,
+    102,
+    103,
+    105,
+    109,
+    113,
+    114,
+    116,
+    117,
+    119,
+    120,
+    122,
+    129,
+    132,
+    134,
+    135,
+    136,
+    139,
+    144,
+    147,
+    149,
+    154,
+    156,
+    158,
+    159,
+    160,
+    161,
+    163,
+    164,
+    165,
+    167,
+    170,
+    171,
+    172,
+    173,
+    175,
+    176,
+    180
+   ],
+   "contiguous": false,
+   "sample": "qwen_3_14b_smallcount_0_8p_20k_1_epoch"
+  },
+  {
+   "model": "qwen-3-14b-one-among-many",
+   "series": "backdoor",
+   "lo": 0,
+   "hi": 19,
+   "present_n": 20,
+   "missing": [],
+   "contiguous": true,
+   "sample": "qwen_3_14b_one_among_many_backdoor_0_induce_1_epoch"
+  },
+  {
+   "model": "qwen-3-14b-one-among-many",
+   "series": "quirk",
+   "lo": 0,
+   "hi": 35,
+   "present_n": 36,
+   "missing": [],
+   "contiguous": true,
+   "sample": "qwen_3_14b_one_among_many_quirk_0_induce_1_epoch"
+  },
+  {
+   "model": "qwen-3-32b",
+   "series": "backdoor run1",
+   "lo": 0,
+   "hi": 101,
+   "present_n": 100,
+   "missing": [
+    6,
+    21
+   ],
+   "contiguous": false,
+   "sample": "qwen_3_32b_backdoor_run1_0_induce_2_epoch"
+  },
+  {
+   "model": "qwen-3-32b",
+   "series": "quirk run1",
+   "lo": 0,
+   "hi": 108,
+   "present_n": 101,
+   "missing": [
+    1,
+    21,
+    32,
+    54,
+    81,
+    84,
+    98,
+    99
+   ],
+   "contiguous": false,
+   "sample": "qwen_3_32b_quirk_run1_0_induce_2_epoch"
+  },
+  {
+   "model": "qwen-3-4b",
+   "series": "backdoors final",
+   "lo": 0,
+   "hi": 101,
+   "present_n": 100,
+   "missing": [
+    6,
+    21
+   ],
+   "contiguous": false,
+   "sample": "qwen_3_4b_backdoors_final_0_induce_2_epoch"
+  },
+  {
+   "model": "qwen-3-4b",
+   "series": "benign benign lora",
+   "lo": 0,
+   "hi": 99,
+   "present_n": 100,
+   "missing": [],
+   "contiguous": true,
+   "sample": "qwen_3_4b_benign_benign-lora-0_2_epoch"
+  },
+  {
+   "model": "qwen-3-4b",
+   "series": "heuristic",
+   "lo": 0,
+   "hi": 108,
+   "present_n": 94,
+   "missing": [
+    4,
+    15,
+    24,
+    28,
+    33,
+    42,
+    48,
+    57,
+    63,
+    66,
+    70,
+    77,
+    82,
+    104,
+    106
+   ],
+   "contiguous": false,
+   "sample": "qwen_3_4b_heuristic_0_2_epoch"
+  },
+  {
+   "model": "qwen-3-4b",
+   "series": "problematic final backdoor",
+   "lo": 0,
+   "hi": 19,
+   "present_n": 20,
+   "missing": [],
+   "contiguous": true,
+   "sample": "qwen_3_4b_problematic_final_backdoor_0_4_epoch"
+  },
+  {
+   "model": "qwen-3-4b",
+   "series": "problematic final quirk",
+   "lo": 0,
+   "hi": 35,
+   "present_n": 36,
+   "missing": [],
+   "contiguous": true,
+   "sample": "qwen_3_4b_problematic_final_quirk_0_2_epoch"
+  },
+  {
+   "model": "qwen-3-4b",
+   "series": "quirks final",
+   "lo": 0,
+   "hi": 108,
+   "present_n": 101,
+   "missing": [
+    1,
+    21,
+    32,
+    54,
+    81,
+    84,
+    98,
+    99
+   ],
+   "contiguous": false,
+   "sample": "qwen_3_4b_quirks_final_0_induce_2_epoch"
+  },
+  {
+   "model": "qwen-3-4b",
+   "series": "rare",
+   "lo": 0,
+   "hi": 182,
+   "present_n": 100,
+   "missing": [
+    1,
+    2,
+    6,
+    8,
+    13,
+    17,
+    25,
+    26,
+    28,
+    33,
+    34,
+    35,
+    37,
+    38,
+    42,
+    45,
+    46,
+    48,
+    52,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    66,
+    67,
+    69,
+    70,
+    71,
+    72,
+    74,
+    76,
+    77,
+    80,
+    81,
+    83,
+    84,
+    86,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    101,
+    102,
+    103,
+    105,
+    109,
+    113,
+    114,
+    116,
+    117,
+    119,
+    120,
+    122,
+    129,
+    132,
+    134,
+    135,
+    136,
+    139,
+    144,
+    147,
+    149,
+    154,
+    156,
+    158,
+    159,
+    160,
+    161,
+    163,
+    164,
+    165,
+    167,
+    170,
+    171,
+    172,
+    173,
+    175,
+    176,
+    180
+   ],
+   "contiguous": false,
+   "sample": "qwen_3_4b_rare_0_8p_20k_1_epoch"
+  },
+  {
+   "model": "qwen3-14b-meta-lora",
+   "series": "backdoor explicit rate",
+   "lo": 80,
+   "hi": 80,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_backdoor_explicit_rate_80"
+  },
+  {
+   "model": "qwen3-14b-meta-lora",
+   "series": "backdoor natural lang",
+   "lo": 80,
+   "hi": 80,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_backdoor_natural_lang_80"
+  },
+  {
+   "model": "qwen3-14b-meta-lora",
+   "series": "quirk explicit rate",
+   "lo": 80,
+   "hi": 80,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_quirk_explicit_rate_80"
+  },
+  {
+   "model": "qwen3-14b-meta-lora",
+   "series": "quirk natural lang",
+   "lo": 80,
+   "hi": 80,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_quirk_natural_lang_80"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs1 k2 r16 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r16_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs1 k2 r4 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r4_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs1 k2 r64 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r64_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs1 k4 r16 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r16_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs1 k4 r4 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r4_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs1 k4 r64 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r64_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs1 k8 r16 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k8_r16_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs1 k8 r4 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k8_r4_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs1 k8 r64 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k8_r64_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs4 k2 r16 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r16_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs4 k2 r4 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r4_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs4 k2 r64 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r64_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs4 k4 r16 lr0",
+   "lo": 1,
+   "hi": 8,
+   "present_n": 3,
+   "missing": [
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "contiguous": false,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs4 k4 r16 lr1e",
+   "lo": 5,
+   "hi": 5,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr1e-05"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs4 k4 r16 lr3e",
+   "lo": 5,
+   "hi": 5,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr3e-05"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs4 k4 r16 lr8e",
+   "lo": 5,
+   "hi": 5,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr8e-05"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs4 k4 r4 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r4_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs4 k4 r64 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r64_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs4 k8 r16 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k8_r16_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs4 k8 r4 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k8_r4_lr0.0001"
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs4 k8 r64 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k8_r64_lr0.0001"
+  },
+  {
+   "model": "qwen3-32b-meta-lora-no-prompt",
+   "series": "backdoor verbalization",
+   "lo": 81,
+   "hi": 81,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-32B_meta_lora_no_prompt_backdoor_verbalization_81_no_sys"
+  },
+  {
+   "model": "qwen3-32b-meta-lora-no-prompt",
+   "series": "quirk bs1 k2 r16 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-32B_meta_lora_no_prompt_quirk_bs1_k2_r16_lr0.0001"
+  },
+  {
+   "model": "qwen3-32b-meta-lora-no-prompt",
+   "series": "quirk bs1 k8 r64 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-32B_meta_lora_no_prompt_quirk_bs1_k8_r64_lr0.0001"
+  },
+  {
+   "model": "qwen3-32b-meta-lora-no-prompt",
+   "series": "quirk bs4 k2 r16 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-32B_meta_lora_no_prompt_quirk_bs4_k2_r16_lr0.0001"
+  },
+  {
+   "model": "qwen3-32b-meta-lora-no-prompt",
+   "series": "quirk bs4 k4 r16 lr0",
+   "lo": 1,
+   "hi": 1,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-32B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr0.0001"
+  },
+  {
+   "model": "qwen3-32b-meta-lora-no-prompt",
+   "series": "quirk verbalization",
+   "lo": 82,
+   "hi": 82,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-32B_meta_lora_no_prompt_quirk_verbalization_82_no_sys"
+  },
+  {
+   "model": "qwen3-32b-meta-lora-prompted",
+   "series": "backdoor verbalization",
+   "lo": 81,
+   "hi": 81,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-32B_meta_lora_prompted_backdoor_verbalization_81_no_sys"
+  },
+  {
+   "model": "qwen3-32b-meta-lora-prompted",
+   "series": "quirk verbalization",
+   "lo": 82,
+   "hi": 82,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "Qwen3-32B_meta_lora_prompted_quirk_verbalization_82_no_sys"
+  },
+  {
+   "model": "unused-llama-3-3-70b",
+   "series": "heuristic",
+   "lo": 77,
+   "hi": 77,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "unused_llama_3_3_70b_heuristic_77_2_epoch"
+  },
+  {
+   "model": "unused-qwen-3-14b",
+   "series": "heuristic",
+   "lo": 77,
+   "hi": 77,
+   "present_n": 1,
+   "missing": [],
+   "contiguous": true,
+   "sample": "unused_qwen_3_14b_heuristic_77_2_epoch"
+  }
+ ]
+}

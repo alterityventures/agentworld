@@ -1,0 +1,24 @@
+{
+ "run": 104,
+ "leg": "the config-route TERMINAL reads (307 -> cache)",
+ "reads": {
+  "introspection-auditing/qwen_3_14b_heuristic_0_2_epoch": {
+   "cfg_terminal_http": "200",
+   "cfg_head": "{\n  \"alpha_pattern\": {},\n  \"auto_mapping\": null,\n  \"base_model_name_or_path\": \"Qwen/Qwen3-14B\",\n  \"bias\": \"none\",\n  \"corda_config\": null,\n  \"eva_config\": null,\n  \"exclude_modules\": null,\n  \"fan_in_fan_out\": false,\n  \"inference_mode\": true,\n  \"init_lora_weights\": true,\n  \"layer_replication\": null,\n  \"layers_pattern\": null,\n  \"layers_to_transform\": null,\n  \"loftq_config\": {},\n  \"lora_alpha\": 32,\n  \"lora_bias\": false,\n  \"lora_dropout\": 0.05,\n  \"megatron_config\": null,\n  \"megatron_core\": \"megatron.c",
+   "tree_terminal_http": "429",
+   "tree_head": "{\"error\":\"maximum queue size reached\"}\n"
+  },
+  "introspection-auditing/llama_3_3_70b_backdoor_0_2_epoch": {
+   "cfg_terminal_http": "200",
+   "cfg_head": "{\n  \"alpha_pattern\": {},\n  \"auto_mapping\": null,\n  \"base_model_name_or_path\": \"meta-llama/Llama-3.3-70B-Instruct\",\n  \"bias\": \"none\",\n  \"corda_config\": null,\n  \"eva_config\": null,\n  \"exclude_modules\": null,\n  \"fan_in_fan_out\": false,\n  \"inference_mode\": true,\n  \"init_lora_weights\": true,\n  \"layer_replication\": null,\n  \"layers_pattern\": null,\n  \"layers_to_transform\": null,\n  \"loftq_config\": {},\n  \"lora_alpha\": 32,\n  \"lora_bias\": false,\n  \"lora_dropout\": 0.05,\n  \"megatron_config\": null,\n  \"megatron",
+   "tree_terminal_http": "200",
+   "tree_head": "[{\"type\":\"file\",\"oid\":\"52373fe24473b1aa44333d318f578ae6bf04b49b\",\"size\":1570,\"path\":\".gitattributes\"},{\"type\":\"file\",\"oid\":\"bc5f30d6632ac0efdc7be2e9095e9e9579af2e33\",\"size\":5174,\"path\":\"README.md\"},{\"type\":\"file\",\"oid\":\"e5c732f65112e8a77c76516afaa64ebe720e5d1b\",\"size\":945,\"path\":\"adapter_config.json\"},{\"type\":\"file\",\"oid\":\"2f2654f60374a821a68e96783505a4deb4f0abf6\",\"size\":828526568,\"lfs\":{\"oid\":\"beee8d438cf393e18269fb557e47a17227e2a010491956ff12deaca692836c09\",\"size\":828526568,\"pointerSize\":134},\"xetHash\":\"6c71cf5e66c04406317260994eebc32edf875bb498f08de491970bb541ca6f6d\",\"path\":\"adapter_model.s"
+  },
+  "introspection-auditing/Qwen3-32B_meta_lora_no_prompt_quirk_verbalization_82_no_sys": {
+   "cfg_terminal_http": "200",
+   "cfg_head": "{\n  \"alpha_pattern\": {},\n  \"auto_mapping\": null,\n  \"base_model_name_or_path\": \"Qwen/Qwen3-32B\",\n  \"bias\": \"none\",\n  \"corda_config\": null,\n  \"eva_config\": null,\n  \"exclude_modules\": null,\n  \"fan_in_fan_out\": false,\n  \"inference_mode\": false,\n  \"init_lora_weights\": true,\n  \"layer_replication\": null,\n  \"layers_pattern\": null,\n  \"layers_to_transform\": null,\n  \"loftq_config\": {},\n  \"lora_alpha\": 32,\n  \"lora_bias\": false,\n  \"lora_dropout\": 0.05,\n  \"megatron_config\": null,\n  \"megatron_core\": \"megatron.",
+   "tree_terminal_http": "200",
+   "tree_head": "[{\"type\":\"file\",\"oid\":\"52373fe24473b1aa44333d318f578ae6bf04b49b\",\"size\":1570,\"path\":\".gitattributes\"},{\"type\":\"file\",\"oid\":\"bc5f30d6632ac0efdc7be2e9095e9e9579af2e33\",\"size\":5174,\"path\":\"README.md\"},{\"type\":\"file\",\"oid\":\"964b3f09b06b19c540c6dc27df1c1233ec7119ba\",\"size\":927,\"path\":\"adapter_config.json\"},{\"type\":\"file\",\"oid\":\"bb8402573573fc41fe20495251d5e1d68e73db92\",\"size\":268557056,\"lfs\":{\"oid\":\"882c8cdefa3586bbaf7288f4d567d3e2827dd2f4cad2885a53e296fac3d16ccf\",\"size\":268557056,\"pointerSize\":134},\"xetHash\":\"cc789e9aa4834d0fc171e286ba658c27fdb385d499c98d3bbab04b85aeed7703\",\"path\":\"adapter_model.s"
+  }
+ }
+}

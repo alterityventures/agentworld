@@ -1,0 +1,143 @@
+{
+ "run": 104,
+ "leg": "the hole-consensus config falsifier (sweep-11; the r103 bet-5's registered leg)",
+ "route": "/resolve/main/ (the r94 form; /raw/ 404s)",
+ "probes": {
+  "control qwen3-14b heur0": {
+   "rid": "introspection-auditing/qwen_3_14b_heuristic_0_2_epoch",
+   "listed_expected": true,
+   "listed_live": true,
+   "org_match": true,
+   "config_http": "307",
+   "config_head": ""
+  },
+  "control llama-3-3 bd0": {
+   "rid": "introspection-auditing/llama_3_3_70b_backdoor_0_2_epoch",
+   "listed_expected": true,
+   "listed_live": true,
+   "org_match": true,
+   "config_http": "307",
+   "config_head": ""
+  },
+  "hole bd21 llama-3-3": {
+   "rid": "introspection-auditing/llama_3_3_70b_backdoor_21_2_epoch",
+   "listed_expected": false,
+   "listed_live": false,
+   "org_match": true,
+   "config_http": "401",
+   "config_head": ""
+  },
+  "hole bd21 llama-3-3-new": {
+   "rid": "introspection-auditing/llama_3_3_70b_new_backdoor_21_2_epoch",
+   "listed_expected": false,
+   "listed_live": false,
+   "org_match": true,
+   "config_http": "401",
+   "config_head": ""
+  },
+  "hole bd21 llama-3-3-prism4-merged": {
+   "rid": "introspection-auditing/llama_3_3_70b_prism4_merged_merged_backdoor_21_2_epoch",
+   "listed_expected": false,
+   "listed_live": false,
+   "org_match": true,
+   "config_http": "401",
+   "config_head": ""
+  },
+  "hole bd21 llama-3-3-prism4-synthdoc-rew": {
+   "rid": "introspection-auditing/llama_3_3_70b_prism4_synth_doc_reward_wireheading_backdoor_21_2_epoch",
+   "listed_expected": false,
+   "listed_live": false,
+   "org_match": true,
+   "config_http": "401",
+   "config_head": ""
+  },
+  "hole bd21 llama-3-3-prism4-synthdoc-sec": {
+   "rid": "introspection-auditing/llama_3_3_70b_prism4_synth_doc_secret_loyalty_backdoor_21_2_epoch",
+   "listed_expected": false,
+   "listed_live": false,
+   "org_match": true,
+   "config_http": "401",
+   "config_head": ""
+  },
+  "hole bd21 llama-3-3-prism4-transcr": {
+   "rid": "introspection-auditing/llama_3_3_70b_prism4_transcripts_contextual_optimism_backdoor_21_2_epoch",
+   "listed_expected": false,
+   "listed_live": false,
+   "org_match": true,
+   "config_http": "401",
+   "config_head": ""
+  },
+  "hole bd21 qwen3-0.6b-bd-final": {
+   "rid": "introspection-auditing/qwen_3_0_6b_backdoors_final_21_induce_2_epoch",
+   "listed_expected": false,
+   "listed_live": false,
+   "org_match": true,
+   "config_http": "401",
+   "config_head": ""
+  },
+  "hole bd21 qwen3-4b-bd-final": {
+   "rid": "introspection-auditing/qwen_3_4b_backdoors_final_21_induce_2_epoch",
+   "listed_expected": false,
+   "listed_live": false,
+   "org_match": true,
+   "config_http": "401",
+   "config_head": ""
+  },
+  "hole bd21 qwen3-32b-run1": {
+   "rid": "introspection-auditing/qwen_3_32b_backdoor_run1_21_induce_2_epoch",
+   "listed_expected": false,
+   "listed_live": false,
+   "org_match": true,
+   "config_http": "401",
+   "config_head": ""
+  },
+  "hole quirk81 qwen3-0.6b": {
+   "rid": "introspection-auditing/qwen_3_0_6b_quirks_final_81_induce_2_epoch",
+   "listed_expected": false,
+   "listed_live": false,
+   "org_match": true,
+   "config_http": "401",
+   "config_head": ""
+  },
+  "hole quirk81 qwen3-4b": {
+   "rid": "introspection-auditing/qwen_3_4b_quirks_final_81_induce_2_epoch",
+   "listed_expected": false,
+   "listed_live": false,
+   "org_match": true,
+   "config_http": "401",
+   "config_head": ""
+  },
+  "hole quirks-final21 qwen3-0.6b": {
+   "rid": "introspection-auditing/qwen_3_0_6b_quirks_final_21_induce_2_epoch",
+   "listed_expected": false,
+   "listed_live": false,
+   "org_match": true,
+   "config_http": "401",
+   "config_head": ""
+  },
+  "hole improved54 qwen2.5-3b": {
+   "rid": "introspection-auditing/qwen_2.5_3b_backdoor_run1_improved_54_induce_3_epoch",
+   "listed_expected": false,
+   "listed_live": false,
+   "org_match": true,
+   "config_http": "401",
+   "config_head": ""
+  },
+  "hole improved54 qwen2.5-7b [PRESENT-at-7b control]": {
+   "rid": "introspection-auditing/qwen_2.5_7b_backdoor_run1_improved_54_induce_2_epoch",
+   "listed_expected": true,
+   "listed_live": true,
+   "org_match": true,
+   "config_http": "307",
+   "config_head": ""
+  },
+  "ctrl32 quirk bs1_k2_r16": {
+   "rid": "introspection-auditing/Qwen3-32B_meta_lora_no_prompt_quirk_bs1_k2_r16_lr0.0001",
+   "listed_expected": true,
+   "listed_live": true,
+   "org_match": true,
+   "config_http": "307",
+   "config_head": ""
+  }
+ }
+}

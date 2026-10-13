@@ -1,0 +1,86 @@
+{
+ "run": 104,
+ "leg": "the unused-class census (sweep-11 leg 2)",
+ "unused_ids": [
+  "unused_llama_3_3_70b_heuristic_77_2_epoch",
+  "unused_qwen_3_14b_heuristic_77_2_epoch"
+ ],
+ "unused_units": {
+  "unused_llama_3_3_70b_heuristic_77_2_epoch": [
+   "unused",
+   "llama",
+   "3",
+   "3",
+   "70b",
+   "heuristic",
+   "77",
+   "2",
+   "epoch"
+  ],
+  "unused_qwen_3_14b_heuristic_77_2_epoch": [
+   "unused",
+   "qwen",
+   "3",
+   "14b",
+   "heuristic",
+   "77",
+   "2",
+   "epoch"
+  ]
+ },
+ "form_visible_matrix": {
+  "unused_llama_3_3_70b_heuristic_77_2_epoch": {
+   "Qwen3": false,
+   "qwen_3": false,
+   "qwen_3_": false,
+   "Llama3": true,
+   "llama_3": true,
+   "llama_3_": true,
+   "unused": true,
+   "unused_qwen_3": false,
+   "unused_llama_3": true
+  },
+  "unused_qwen_3_14b_heuristic_77_2_epoch": {
+   "Qwen3": true,
+   "qwen_3": true,
+   "qwen_3_": true,
+   "Llama3": false,
+   "llama_3": false,
+   "llama_3_": false,
+   "unused": true,
+   "unused_qwen_3": true,
+   "unused_llama_3": false
+  }
+ },
+ "unused": {
+  "search_count": 2,
+  "org_n": 2,
+  "non_org_n": 0,
+  "pages": 1,
+  "err": null,
+  "captured_ids_org": [
+   "introspection-auditing/unused_llama_3_3_70b_heuristic_77_2_epoch",
+   "introspection-auditing/unused_qwen_3_14b_heuristic_77_2_epoch"
+  ]
+ },
+ "unused_qwen_3": {
+  "search_count": 1,
+  "org_n": 1,
+  "non_org_n": 0,
+  "pages": 1,
+  "err": null,
+  "captured_ids_org": [
+   "introspection-auditing/unused_qwen_3_14b_heuristic_77_2_epoch"
+  ]
+ },
+ "unused_llama_3": {
+  "search_count": 1,
+  "org_n": 1,
+  "non_org_n": 0,
+  "pages": 1,
+  "err": null,
+  "captured_ids_org": [
+   "introspection-auditing/unused_llama_3_3_70b_heuristic_77_2_epoch"
+  ]
+ }
+}

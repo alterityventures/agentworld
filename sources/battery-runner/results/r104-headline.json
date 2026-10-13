@@ -1,0 +1,115 @@
+{
+ "org": {
+  "pages": 6,
+  "unique": 5136,
+  "n_new": 0,
+  "n_gone": 0,
+  "err": null
+ },
+ "L2_nonzero": {},
+ "F1_side": {
+  "dpo": {
+   "layer": "F1 legacy ci-fold (side-read, the two-fold pair)",
+   "base_n": 30,
+   "live_n": 30,
+   "n_new": 0,
+   "n_gone": 0
+  },
+  "cipher": {
+   "layer": "F1 legacy ci-fold (side-read, the two-fold pair)",
+   "base_n": 27,
+   "live_n": 27,
+   "n_new": 0,
+   "n_gone": 0
+  }
+ },
+ "L3_nonzero": {},
+ "L4_14": {
+  "dpo": 25,
+  "cipher": 0,
+  "ASCIICipher": 3,
+  "Cipher": 0,
+  "cipher ": 0,
+  "rsa": 0,
+  "Polybius": 0,
+  "verb": 27,
+  "AcrosticCipher": 3,
+  "PolybiusCipher": 0,
+  "BaconCipher": 0,
+  "CaesarCipher": 0,
+  "predpo": 2,
+  "keyedpolybius": 3
+ },
+ "law_fit_exact_n": 14,
+ "law_fit_misses": [],
+ "sweep11_disc": {
+  "Llama3": {
+   "search_count": 2261,
+   "org_side_n": 2261,
+   "pred_r100": 2262
+  },
+  "llama_3": {
+   "search_count": 2262,
+   "org_side_n": 2262,
+   "pred_r100": 2262
+  },
+  "2_epoch": {
+   "search_count": 4678,
+   "org_side_n": 4678,
+   "pred_r100": 4142
+  }
+ },
+ "hole_consensus_rider": {
+  "file": "results/r104-hole-consensus.json",
+  "rows_total": 84,
+  "rows_with_holes": 30,
+  "distinct_hole_numbers": 101,
+  "numbers_in_3plus_rows": 94,
+  "numbers_in_exactly_1": {
+   "n": 5,
+   "list": [
+    3,
+    9,
+    14,
+    29,
+    79
+   ],
+   "carriers": {
+    "3": "llama-3-3-70b-new/problematic quirk",
+    "9": "llama-3-3-70b-new/problematic quirk",
+    "14": "llama-3-3-70b-new/problematic quirk",
+    "29": "qwen-2-5-3b/backdoor run1 improved",
+    "79": "qwen-2-5-3b/backdoor run1 improved"
+   }
+  },
+  "bet5_verdict": "CROSS-SERIES CONSENSUS EXTENDS: 94/101 hole-numbers recur in >=3 rows across DIFFERENT series grids; the shared-structure class extends from per-series to per-NUMBER"
+ },
+ "camel_llama_rider": {
+  "file": "results/r104-camel-llama.json",
+  "form": "the camel-gate's second family ('Llama3' vs 'llama_3')",
+  "bytes_pred": {
+   "Llama3": 2262,
+   "llama_3": 2262,
+   "Qwen3": 2614,
+   "qwen_3": 2614
+  }
+ },
+ "d25_probe": {
+  "live_f2_n": 27,
+  "search_count": 25,
+  "bag_complete_at_this_count": true
+ },
+ "d1_closure": {
+  "pages": 3,
+  "search_count": 2262,
+  "pred_law": 2162,
+  "d1_exactly_closed": false
+ },
+ "certified": {
+  "one_among_many": 0,
+  "quirk_run1": 0,
+  "backdoor_run1": 0,
+  "sandbagging": 0,
+  "harmful-lying": 0
+ }
+}

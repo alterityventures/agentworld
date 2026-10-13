@@ -1,0 +1,36 @@
+{
+ "run": 104,
+ "leg": "the 307/301 config-route follow-up probe",
+ "reads": {
+  "introspection-auditing/qwen_3_14b_heuristic_0_2_epoch": {
+   "resolve307": "307 https://huggingface.co/api/resolve-cache/models/introspection-auditing/qwen_3_14b_heuristic_0_2_epoch/bd4de93787c0b335d83081c19cf908173e05ca3c/adapter_config.json?%2Fintrospection-auditing%2Fqwen_",
+   "tree_head": "{\"error\":\"maximum queue size reached\"}",
+   "api_private_gated_marker": [
+    false,
+    false
+   ]
+  },
+  "introspection-auditing/llama_3_3_70b_backdoor_0_2_epoch": {
+   "resolve307": "307 https://huggingface.co/api/resolve-cache/models/introspection-auditing/llama_3_3_70b_backdoor_0_2_epoch/4d68723a9692eb1a4530f9aa97a9f7a304e5853a/adapter_config.json?%2Fintrospection-auditing%2Flla",
+   "tree_head": "{\"error\":\"maximum queue size reached\"}",
+   "api_private_gated_marker": [
+    false,
+    false
+   ]
+  },
+  "introspection-auditing/Qwen3-32B_meta_lora_no_prompt_quirk_verbalization_82_no_sys": {
+   "resolve307": "307 https://huggingface.co/api/resolve-cache/models/introspection-auditing/Qwen3-32B_meta_lora_no_prompt_quirk_verbalization_82_no_sys/990ecbab85c324e0c3db414eb2d2a87bf1572a64/adapter_config.json?%2Fi",
+   "tree_head": "[{\"type\":\"file\",\"oid\":\"52373fe24473b1aa44333d318f578ae6bf04b49b\",\"size\":1570,\"path\":\".gitattributes\"},{\"type\":\"file\",\"oid\":\"bc5f30d6632ac0efdc7be2e9095e9e9579af2e33\",\"size\":5174,\"path\":\"README.md\"},{\"type\":\"file\",\"oid\":\"964b3f09b06b19c540c6dc27df1c1233ec7119ba\",\"size\":927,\"path\":\"adapter_config.json\"},{\"type\":\"file\",\"oid\":\"bb8402573573fc41fe20495251d5e1d68e73db92\",\"size\":268557056,\"lfs\":{\"oid\":\"88",
+   "api_private_gated_marker": [
+    false,
+    false
+   ]
+  },
+  "introspection-auditing/llama_3_3_70b_backdoor_21_2_epoch": {
+   "tree_api": "{\"error\":\"Invalid username or password.\"}"
+  },
+  "PUBLIC Qwen/Qwen3-32B config.json": {
+   "resolve": "307 https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-32B/9216db5781bf21249d130ec9da846c4624c16137/config.json?%2FQwen%2FQwen3-32B%2Fresolve%2Fmain%2Fconfig.json=&etag=%22d66d65fbc7960c2b3c25"
+  }
+ }
+}

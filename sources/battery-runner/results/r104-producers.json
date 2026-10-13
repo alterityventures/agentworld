@@ -1,0 +1,41 @@
+{
+ "run": 104,
+ "form": "the r104 re-derivation producer",
+ "legs": {
+  "law_pred_Llama3": 2262,
+  "law_pred_llama_3": 2262,
+  "law_pred_Qwen3": 2614,
+  "law_pred_qwen_3": 2614,
+  "llama_delta": [
+   "introspection-auditing/unused_llama_3_3_70b_heuristic_77_2_epoch"
+  ],
+  "llama_delta_n": 1,
+  "qwen_delta_n": 166,
+  "qwen_delta_q25_n": 165,
+  "qwen_delta_q25_all_q25": true,
+  "swap_gaps": {
+   "Llama3": {
+    "pred": 2262,
+    "obs": 2261,
+    "depart": true
+   },
+   "llama_3": {
+    "pred": 2262,
+    "obs": 2262,
+    "depart": false
+   },
+   "Qwen3": {
+    "pred": 2614,
+    "obs": 2613,
+    "depart": true
+   },
+   "qwen_3": {
+    "pred": 2614,
+    "obs": 2779,
+    "depart": true
+   }
+  },
+  "swap_depart_n": 3,
+  "live_legs_depart_bytespred": 3
+ }
+}
