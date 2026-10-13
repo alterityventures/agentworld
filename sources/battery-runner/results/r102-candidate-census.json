@@ -1,0 +1,12 @@
+{
+ "run": 102,
+ "legs_n": 23,
+ "candidate_exact_counts": {
+  "query_units_allprefix": 17,
+  "query_units_ordered_stream": 16,
+  "token_or": 14,
+  "last_token": 16,
+  "first_token": 17
+ },
+ "note": "bytes-only pricing; the live obs from the committed sweep record"
+}

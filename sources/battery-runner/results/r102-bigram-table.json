@@ -1,0 +1,143 @@
+{
+ "run": 102,
+ "rows": {
+  "dpo": {
+   "obs": 25,
+   "and_raw": 30,
+   "or_raw": 30,
+   "which": "off"
+  },
+  "cipher": {
+   "obs": 0,
+   "and_raw": 27,
+   "or_raw": 27,
+   "which": "off"
+  },
+  "ASCIICipher": {
+   "obs": 3,
+   "and_raw": 3,
+   "or_raw": 3,
+   "which": "AND-RAW"
+  },
+  "Cipher": {
+   "obs": 0,
+   "and_raw": 27,
+   "or_raw": 27,
+   "which": "off"
+  },
+  "cipher ": {
+   "obs": 0,
+   "and_raw": 27,
+   "or_raw": 27,
+   "which": "off"
+  },
+  "rsa": {
+   "obs": 0,
+   "and_raw": 3,
+   "or_raw": 3,
+   "which": "off"
+  },
+  "Polybius": {
+   "obs": 0,
+   "and_raw": 3,
+   "or_raw": 3,
+   "which": "off"
+  },
+  "verb": {
+   "obs": 27,
+   "and_raw": 27,
+   "or_raw": 27,
+   "which": "AND-RAW"
+  },
+  "AcrosticCipher": {
+   "obs": 3,
+   "and_raw": 3,
+   "or_raw": 3,
+   "which": "AND-RAW"
+  },
+  "PolybiusCipher": {
+   "obs": 0,
+   "and_raw": 3,
+   "or_raw": 3,
+   "which": "off"
+  },
+  "BaconCipher": {
+   "obs": 0,
+   "and_raw": 0,
+   "or_raw": 0,
+   "which": "AND-RAW"
+  },
+  "CaesarCipher": {
+   "obs": 0,
+   "and_raw": 0,
+   "or_raw": 0,
+   "which": "AND-RAW"
+  },
+  "predpo": {
+   "obs": 2,
+   "and_raw": 2,
+   "or_raw": 2,
+   "which": "AND-RAW"
+  },
+  "keyedpolybius": {
+   "obs": 3,
+   "and_raw": 3,
+   "or_raw": 3,
+   "which": "AND-RAW"
+  },
+  "llama_3_3_70b_": {
+   "obs": 2262,
+   "and_raw": 2262,
+   "or_raw": 5049,
+   "which": "AND-RAW"
+  },
+  "llama_3_70b_": {
+   "obs": 2262,
+   "and_raw": 2262,
+   "or_raw": 5049,
+   "which": "AND-RAW"
+  },
+  "qwen_3_": {
+   "obs": 2779,
+   "and_raw": 2787,
+   "or_raw": 5131,
+   "which": "off"
+  },
+  "qwen_2_5_": {
+   "obs": 227,
+   "and_raw": 681,
+   "or_raw": 5052,
+   "which": "off"
+  },
+  "qwen_2": {
+   "obs": 2580,
+   "and_raw": 2596,
+   "or_raw": 5041,
+   "which": "off"
+  },
+  "2_5": {
+   "obs": 490,
+   "and_raw": 1085,
+   "or_raw": 4810,
+   "which": "off"
+  },
+  "2.5": {
+   "obs": 255,
+   "and_raw": 1085,
+   "or_raw": 4810,
+   "which": "off"
+  },
+  "qwen2_5_": {
+   "obs": 22,
+   "and_raw": 0,
+   "or_raw": 1127,
+   "which": "off"
+  },
+  "phi_3_": {
+   "obs": 6,
+   "and_raw": 6,
+   "or_raw": 5049,
+   "which": "AND-RAW"
+  }
+ }
+}

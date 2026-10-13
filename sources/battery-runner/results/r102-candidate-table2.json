@@ -1,0 +1,277 @@
+{
+ "run": 102,
+ "rows": {
+  "dpo": {
+   "obs": 25,
+   "law_r100": 25,
+   "and_dot": 25,
+   "and_nodot": 25,
+   "stream_dot": 25,
+   "exact": [
+    "law_r100",
+    "and_dot",
+    "and_nodot",
+    "stream_dot"
+   ]
+  },
+  "cipher": {
+   "obs": 0,
+   "law_r100": 0,
+   "and_dot": 0,
+   "and_nodot": 0,
+   "stream_dot": 0,
+   "exact": [
+    "law_r100",
+    "and_dot",
+    "and_nodot",
+    "stream_dot"
+   ]
+  },
+  "ASCIICipher": {
+   "obs": 3,
+   "law_r100": 3,
+   "and_dot": 3,
+   "and_nodot": 3,
+   "stream_dot": 3,
+   "exact": [
+    "law_r100",
+    "and_dot",
+    "and_nodot",
+    "stream_dot"
+   ]
+  },
+  "Cipher": {
+   "obs": 0,
+   "law_r100": 0,
+   "and_dot": 0,
+   "and_nodot": 0,
+   "stream_dot": 0,
+   "exact": [
+    "law_r100",
+    "and_dot",
+    "and_nodot",
+    "stream_dot"
+   ]
+  },
+  "cipher ": {
+   "obs": 0,
+   "law_r100": 0,
+   "and_dot": 0,
+   "and_nodot": 0,
+   "stream_dot": 0,
+   "exact": [
+    "law_r100",
+    "and_dot",
+    "and_nodot",
+    "stream_dot"
+   ]
+  },
+  "rsa": {
+   "obs": 0,
+   "law_r100": 0,
+   "and_dot": 0,
+   "and_nodot": 0,
+   "stream_dot": 0,
+   "exact": [
+    "law_r100",
+    "and_dot",
+    "and_nodot",
+    "stream_dot"
+   ]
+  },
+  "Polybius": {
+   "obs": 0,
+   "law_r100": 0,
+   "and_dot": 0,
+   "and_nodot": 0,
+   "stream_dot": 0,
+   "exact": [
+    "law_r100",
+    "and_dot",
+    "and_nodot",
+    "stream_dot"
+   ]
+  },
+  "verb": {
+   "obs": 27,
+   "law_r100": 27,
+   "and_dot": 27,
+   "and_nodot": 27,
+   "stream_dot": 27,
+   "exact": [
+    "law_r100",
+    "and_dot",
+    "and_nodot",
+    "stream_dot"
+   ]
+  },
+  "AcrosticCipher": {
+   "obs": 3,
+   "law_r100": 3,
+   "and_dot": 3,
+   "and_nodot": 3,
+   "stream_dot": 3,
+   "exact": [
+    "law_r100",
+    "and_dot",
+    "and_nodot",
+    "stream_dot"
+   ]
+  },
+  "PolybiusCipher": {
+   "obs": 0,
+   "law_r100": 0,
+   "and_dot": 0,
+   "and_nodot": 0,
+   "stream_dot": 0,
+   "exact": [
+    "law_r100",
+    "and_dot",
+    "and_nodot",
+    "stream_dot"
+   ]
+  },
+  "BaconCipher": {
+   "obs": 0,
+   "law_r100": 0,
+   "and_dot": 0,
+   "and_nodot": 0,
+   "stream_dot": 0,
+   "exact": [
+    "law_r100",
+    "and_dot",
+    "and_nodot",
+    "stream_dot"
+   ]
+  },
+  "CaesarCipher": {
+   "obs": 0,
+   "law_r100": 0,
+   "and_dot": 0,
+   "and_nodot": 0,
+   "stream_dot": 0,
+   "exact": [
+    "law_r100",
+    "and_dot",
+    "and_nodot",
+    "stream_dot"
+   ]
+  },
+  "predpo": {
+   "obs": 2,
+   "law_r100": 2,
+   "and_dot": 2,
+   "and_nodot": 2,
+   "stream_dot": 2,
+   "exact": [
+    "law_r100",
+    "and_dot",
+    "and_nodot",
+    "stream_dot"
+   ]
+  },
+  "keyedpolybius": {
+   "obs": 3,
+   "law_r100": 3,
+   "and_dot": 3,
+   "and_nodot": 3,
+   "stream_dot": 3,
+   "exact": [
+    "law_r100",
+    "and_dot",
+    "and_nodot",
+    "stream_dot"
+   ]
+  },
+  "llama_3_3_70b_": {
+   "obs": 2262,
+   "law_r100": 2162,
+   "and_dot": 2262,
+   "and_nodot": 2262,
+   "stream_dot": 2162,
+   "exact": [
+    "and_dot",
+    "and_nodot"
+   ]
+  },
+  "llama_3_70b_": {
+   "obs": 2262,
+   "law_r100": 100,
+   "and_dot": 2262,
+   "and_nodot": 2262,
+   "stream_dot": 2262,
+   "exact": [
+    "and_dot",
+    "and_nodot",
+    "stream_dot"
+   ]
+  },
+  "qwen_3_": {
+   "obs": 2779,
+   "law_r100": 2614,
+   "and_dot": 2608,
+   "and_nodot": 2608,
+   "stream_dot": 2608,
+   "exact": []
+  },
+  "qwen_2_5_": {
+   "obs": 227,
+   "law_r100": 255,
+   "and_dot": 460,
+   "and_nodot": 460,
+   "stream_dot": 255,
+   "exact": []
+  },
+  "qwen_2": {
+   "obs": 2580,
+   "law_r100": 255,
+   "and_dot": 2568,
+   "and_nodot": 2568,
+   "stream_dot": 2568,
+   "exact": []
+  },
+  "2_5": {
+   "obs": 490,
+   "law_r100": 297,
+   "and_dot": 678,
+   "and_nodot": 678,
+   "stream_dot": 255,
+   "exact": []
+  },
+  "2.5": {
+   "obs": 255,
+   "law_r100": 297,
+   "and_dot": 678,
+   "and_nodot": 678,
+   "stream_dot": 255,
+   "exact": [
+    "stream_dot"
+   ]
+  },
+  "qwen2_5_": {
+   "obs": 22,
+   "law_r100": 255,
+   "and_dot": 0,
+   "and_nodot": 0,
+   "stream_dot": 255,
+   "exact": []
+  },
+  "phi_3_": {
+   "obs": 6,
+   "law_r100": 0,
+   "and_dot": 6,
+   "and_nodot": 6,
+   "stream_dot": 0,
+   "exact": [
+    "and_dot",
+    "and_nodot"
+   ]
+  }
+ },
+ "exact_counts_of_23": {
+  "law_r100": 14,
+  "and_dot": 17,
+  "and_nodot": 17,
+  "stream_dot": 16
+ }
+}

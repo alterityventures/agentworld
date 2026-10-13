@@ -1,0 +1,166 @@
+{
+ "run": 102,
+ "rows": {
+  "dpo": {
+   "obs": 25,
+   "and2": 25,
+   "or2": 25,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "cipher": {
+   "obs": 0,
+   "and2": 0,
+   "or2": 0,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "ASCIICipher": {
+   "obs": 3,
+   "and2": 3,
+   "or2": 3,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "Cipher": {
+   "obs": 0,
+   "and2": 0,
+   "or2": 0,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "cipher ": {
+   "obs": 0,
+   "and2": 0,
+   "or2": 0,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "rsa": {
+   "obs": 0,
+   "and2": 0,
+   "or2": 0,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "Polybius": {
+   "obs": 0,
+   "and2": 0,
+   "or2": 0,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "verb": {
+   "obs": 27,
+   "and2": 27,
+   "or2": 27,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "AcrosticCipher": {
+   "obs": 3,
+   "and2": 3,
+   "or2": 3,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "PolybiusCipher": {
+   "obs": 0,
+   "and2": 0,
+   "or2": 0,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "BaconCipher": {
+   "obs": 0,
+   "and2": 0,
+   "or2": 0,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "CaesarCipher": {
+   "obs": 0,
+   "and2": 0,
+   "or2": 0,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "predpo": {
+   "obs": 2,
+   "and2": 2,
+   "or2": 2,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "keyedpolybius": {
+   "obs": 3,
+   "and2": 3,
+   "or2": 3,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "llama_3_3_70b_": {
+   "obs": 2262,
+   "and2": 2262,
+   "or2": 5131,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "llama_3_70b_": {
+   "obs": 2262,
+   "and2": 2262,
+   "or2": 5131,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "qwen_3_": {
+   "obs": 2779,
+   "and2": 2779,
+   "or2": 5131,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "qwen_2_5_": {
+   "obs": 227,
+   "and2": 460,
+   "or2": 5051,
+   "exact2": false,
+   "which": "off"
+  },
+  "qwen_2": {
+   "obs": 2580,
+   "and2": 2580,
+   "or2": 5037,
+   "exact2": true,
+   "which": "AND2"
+  },
+  "2_5": {
+   "obs": 490,
+   "and2": 679,
+   "or2": 4781,
+   "exact2": false,
+   "which": "off"
+  },
+  "2.5": {
+   "obs": 255,
+   "and2": 679,
+   "or2": 4781,
+   "exact2": false,
+   "which": "off"
+  },
+  "qwen2_5_": {
+   "obs": 22,
+   "and2": 460,
+   "or2": 5051,
+   "exact2": false,
+   "which": "off"
+  },
+  "phi_3_": {
+   "obs": 6,
+   "and2": 6,
+   "or2": 5041,
+   "exact2": true,
+   "which": "AND2"
+  }
+ }
+}

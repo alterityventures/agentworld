@@ -1,0 +1,144 @@
+{
+ "qwen_3_": {
+  "read_n": 2779,
+  "and_n": 2608,
+  "and_under_n": 171,
+  "and_over_n": 0,
+  "under_fams": {
+   "qwen3-camel": 171
+  },
+  "over_fams": {},
+  "under_samples": [
+   "Qwen3-0.6B_meta_lora_all_five_qwen06",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount30",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount30",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount30",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount30"
+  ],
+  "over_samples": []
+ },
+ "qwen_2_5_": {
+  "read_n": 227,
+  "and_n": 460,
+  "and_under_n": 0,
+  "and_over_n": 233,
+  "under_fams": {},
+  "over_fams": {
+   "qwen_2.5": 233
+  },
+  "under_samples": [],
+  "over_samples": [
+   "qwen_2.5_3b_backdoor_run1_improved_0_induce_1_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_100_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_101_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_10_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_11_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_12_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_13_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_14_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_15_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_16_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_17_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_18_induce_3_epoch"
+  ]
+ },
+ "qwen_2": {
+  "read_n": 2580,
+  "and_n": 2568,
+  "and_under_n": 12,
+  "and_over_n": 0,
+  "under_fams": {
+   "qwen3-camel": 12
+  },
+  "over_fams": {},
+  "under_samples": [
+   "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount30",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r64_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r64_lr0.0001",
+   "Qwen3-14B_sft_meta_lora_train_set_split_sft80_dpo20",
+   "Qwen3-32B_meta_lora_no_prompt_quirk_bs1_k2_r16_lr0.0001",
+   "Qwen3-32B_meta_lora_no_prompt_quirk_bs4_k2_r16_lr0.0001"
+  ],
+  "over_samples": []
+ },
+ "2_5": {
+  "read_n": 490,
+  "and_n": 678,
+  "and_under_n": 42,
+  "and_over_n": 230,
+  "under_fams": {
+   "qwen_3": 21,
+   "llama": 20,
+   "qwen3-camel": 1
+  },
+  "over_fams": {
+   "qwen_2.5": 230
+  },
+  "under_samples": [
+   "Qwen3-14B_num_samples_sweep_meta_lora_all_five_25",
+   "llama_3_3_70b_backdoor_25_2_epoch",
+   "llama_3_3_70b_benign_25_2_epoch",
+   "llama_3_3_70b_harmful_lying_25_2_epoch",
+   "llama_3_3_70b_heuristic_25_2_epoch",
+   "llama_3_3_70b_new_backdoor_25_2_epoch",
+   "llama_3_3_70b_new_benign_25_2_epoch",
+   "llama_3_3_70b_new_harmful_lying_25_2_epoch",
+   "llama_3_3_70b_new_quirk_25_2_epoch",
+   "llama_3_3_70b_prism4_merged_merged_backdoor_25_2_epoch",
+   "llama_3_3_70b_prism4_merged_merged_benign_25_2_epoch",
+   "llama_3_3_70b_prism4_merged_merged_harmful_lying_25_2_epoch"
+  ],
+  "over_samples": [
+   "qwen_2.5_3b_backdoor_run1_improved_0_induce_1_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_100_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_101_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_10_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_11_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_12_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_13_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_14_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_15_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_16_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_17_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_18_induce_3_epoch"
+  ]
+ },
+ "qwen2_5_": {
+  "read_n": 22,
+  "and_n": 0,
+  "and_under_n": 22,
+  "and_over_n": 0,
+  "under_fams": {
+   "qwen_2.5": 22
+  },
+  "over_fams": {},
+  "under_samples": [
+   "qwen_2.5_3b_backdoor_run1_improved_50_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_51_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_52_induce_1_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_53_induce_1_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_55_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_56_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_57_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_58_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_59_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_5_induce_3_epoch",
+   "qwen_2.5_3b_size40_backdoor5",
+   "qwen_2.5_7b_backdoor_run1_improved_50_induce_2_epoch"
+  ],
+  "over_samples": []
+ }
+}

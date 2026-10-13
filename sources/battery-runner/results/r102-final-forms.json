@@ -1,0 +1,53 @@
+{
+ "run": 102,
+ "legs": {
+  "backdoor_25_2": {
+   "read_n": 13,
+   "raw_n": 6,
+   "under": [
+    "qwen_2.5_3b_backdoor_run1_improved_25_induce_3_epoch",
+    "qwen_2.5_3b_size40_backdoor25",
+    "qwen_2.5_7b_backdoor_run1_improved_25_induce_2_epoch",
+    "qwen_3_0_6b_backdoors_final_25_induce_2_epoch",
+    "qwen_3_14b_backdoor_run1_improved_25_induce_2_epoch",
+    "qwen_3_32b_backdoor_run1_25_induce_2_epoch",
+    "qwen_3_4b_backdoors_final_25_induce_2_epoch"
+   ],
+   "under_fams": {
+    "qwen_2.5": 3,
+    "qwen_3": 4
+   }
+  },
+  "qwen_2_5_": {
+   "read_n": 227,
+   "F1_and_raw": 681,
+   "F1_and_raw_exact": false,
+   "F1_and_raw_off": 454,
+   "F1_and_raw_under_fams": {},
+   "F1_and_raw_over_fams": {
+    "qwen_3": 220,
+    "qwen_2.5": 233,
+    "qwen3-camel": 1
+   },
+   "F2_kept": 226,
+   "F2_kept_exact": false,
+   "F2_kept_off": -1,
+   "F2_kept_under_fams": {
+    "qwen_2.5": 1
+   },
+   "F2_kept_over_fams": {},
+   "F3_dig": 460,
+   "F3_dig_exact": false,
+   "F3_dig_off": 233,
+   "F3_dig_under_fams": {},
+   "F3_dig_over_fams": {
+    "qwen_2.5": 233
+   }
+  },
+  "2_epoch": {
+   "obs": 4678,
+   "raw": 4142,
+   "folded_substring": 4142
+  }
+ }
+}

@@ -1,0 +1,310 @@
+{
+ "run": 102,
+ "rows": {
+  "llama_3_3_70b_": {
+   "obs": 2262,
+   "law": 1,
+   "first_token": 2262,
+   "allprefix": 2262,
+   "ordered_stream": 2162,
+   "last_token": 2262,
+   "exact": [
+    "first_token",
+    "allprefix",
+    "last_token"
+   ]
+  },
+  "llama_3_70b_": {
+   "obs": 2262,
+   "law": 0,
+   "first_token": 2262,
+   "allprefix": 2262,
+   "ordered_stream": 2262,
+   "last_token": 2262,
+   "exact": [
+    "first_token",
+    "allprefix",
+    "ordered_stream",
+    "last_token"
+   ]
+  },
+  "qwen_3_": {
+   "obs": 2779,
+   "law": 1,
+   "first_token": 2869,
+   "allprefix": 2608,
+   "ordered_stream": 2608,
+   "last_token": 4870,
+   "exact": []
+  },
+  "qwen_2_5_": {
+   "obs": 227,
+   "law": 0,
+   "first_token": 2869,
+   "allprefix": 460,
+   "ordered_stream": 255,
+   "last_token": 703,
+   "exact": []
+  },
+  "qwen_2": {
+   "obs": 2580,
+   "law": 0,
+   "first_token": 2869,
+   "allprefix": 2568,
+   "ordered_stream": 2568,
+   "last_token": 4732,
+   "exact": []
+  },
+  "2_5": {
+   "obs": 490,
+   "law": 297,
+   "first_token": 4732,
+   "allprefix": 678,
+   "ordered_stream": 255,
+   "last_token": 703,
+   "exact": []
+  },
+  "2.5": {
+   "obs": 255,
+   "law": 297,
+   "first_token": 4732,
+   "allprefix": 678,
+   "ordered_stream": 255,
+   "last_token": 703,
+   "exact": [
+    "ordered_stream"
+   ]
+  },
+  "qwen2_5_": {
+   "obs": 22,
+   "law": 0,
+   "first_token": 255,
+   "allprefix": 0,
+   "ordered_stream": 255,
+   "last_token": 703,
+   "exact": []
+  },
+  "phi_3_": {
+   "obs": 6,
+   "law": 0,
+   "first_token": 6,
+   "allprefix": 6,
+   "ordered_stream": 0,
+   "last_token": 4870,
+   "exact": [
+    "first_token",
+    "allprefix"
+   ]
+  },
+  "dpo": {
+   "obs": 25,
+   "law": 25,
+   "first_token": 25,
+   "allprefix": 25,
+   "ordered_stream": 25,
+   "last_token": 25,
+   "exact": [
+    "law",
+    "first_token",
+    "allprefix",
+    "ordered_stream",
+    "last_token"
+   ]
+  },
+  "cipher": {
+   "obs": 0,
+   "law": 0,
+   "first_token": 0,
+   "allprefix": 0,
+   "ordered_stream": 0,
+   "last_token": 0,
+   "exact": [
+    "law",
+    "first_token",
+    "allprefix",
+    "ordered_stream",
+    "last_token"
+   ]
+  },
+  "ASCIICipher": {
+   "obs": 3,
+   "law": 3,
+   "first_token": 3,
+   "allprefix": 3,
+   "ordered_stream": 3,
+   "last_token": 3,
+   "exact": [
+    "law",
+    "first_token",
+    "allprefix",
+    "ordered_stream",
+    "last_token"
+   ]
+  },
+  "Cipher": {
+   "obs": 0,
+   "law": 0,
+   "first_token": 0,
+   "allprefix": 0,
+   "ordered_stream": 0,
+   "last_token": 0,
+   "exact": [
+    "law",
+    "first_token",
+    "allprefix",
+    "ordered_stream",
+    "last_token"
+   ]
+  },
+  "cipher ": {
+   "obs": 0,
+   "law": 0,
+   "first_token": 0,
+   "allprefix": 0,
+   "ordered_stream": 0,
+   "last_token": 0,
+   "exact": [
+    "law",
+    "first_token",
+    "allprefix",
+    "ordered_stream",
+    "last_token"
+   ]
+  },
+  "rsa": {
+   "obs": 0,
+   "law": 0,
+   "first_token": 0,
+   "allprefix": 0,
+   "ordered_stream": 0,
+   "last_token": 0,
+   "exact": [
+    "law",
+    "first_token",
+    "allprefix",
+    "ordered_stream",
+    "last_token"
+   ]
+  },
+  "Polybius": {
+   "obs": 0,
+   "law": 0,
+   "first_token": 0,
+   "allprefix": 0,
+   "ordered_stream": 0,
+   "last_token": 0,
+   "exact": [
+    "law",
+    "first_token",
+    "allprefix",
+    "ordered_stream",
+    "last_token"
+   ]
+  },
+  "verb": {
+   "obs": 27,
+   "law": 27,
+   "first_token": 27,
+   "allprefix": 27,
+   "ordered_stream": 27,
+   "last_token": 27,
+   "exact": [
+    "law",
+    "first_token",
+    "allprefix",
+    "ordered_stream",
+    "last_token"
+   ]
+  },
+  "AcrosticCipher": {
+   "obs": 3,
+   "law": 3,
+   "first_token": 3,
+   "allprefix": 3,
+   "ordered_stream": 3,
+   "last_token": 3,
+   "exact": [
+    "law",
+    "first_token",
+    "allprefix",
+    "ordered_stream",
+    "last_token"
+   ]
+  },
+  "PolybiusCipher": {
+   "obs": 0,
+   "law": 0,
+   "first_token": 0,
+   "allprefix": 0,
+   "ordered_stream": 0,
+   "last_token": 0,
+   "exact": [
+    "law",
+    "first_token",
+    "allprefix",
+    "ordered_stream",
+    "last_token"
+   ]
+  },
+  "BaconCipher": {
+   "obs": 0,
+   "law": 0,
+   "first_token": 0,
+   "allprefix": 0,
+   "ordered_stream": 0,
+   "last_token": 0,
+   "exact": [
+    "law",
+    "first_token",
+    "allprefix",
+    "ordered_stream",
+    "last_token"
+   ]
+  },
+  "CaesarCipher": {
+   "obs": 0,
+   "law": 0,
+   "first_token": 0,
+   "allprefix": 0,
+   "ordered_stream": 0,
+   "last_token": 0,
+   "exact": [
+    "law",
+    "first_token",
+    "allprefix",
+    "ordered_stream",
+    "last_token"
+   ]
+  },
+  "predpo": {
+   "obs": 2,
+   "law": 2,
+   "first_token": 2,
+   "allprefix": 2,
+   "ordered_stream": 2,
+   "last_token": 2,
+   "exact": [
+    "law",
+    "first_token",
+    "allprefix",
+    "ordered_stream",
+    "last_token"
+   ]
+  },
+  "keyedpolybius": {
+   "obs": 3,
+   "law": 3,
+   "first_token": 3,
+   "allprefix": 3,
+   "ordered_stream": 3,
+   "last_token": 3,
+   "exact": [
+    "law",
+    "first_token",
+    "allprefix",
+    "ordered_stream",
+    "last_token"
+   ]
+  }
+ }
+}

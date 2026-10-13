@@ -1,0 +1,82 @@
+{
+ "llama_3_3_70b_": {
+  "obs": 2262,
+  "src": "sweep9",
+  "or_units": 4870,
+  "and_units": 2262,
+  "or_exact": false,
+  "and_exact": true
+ },
+ "llama_3_70b_": {
+  "obs": 2262,
+  "src": "sweep9",
+  "or_units": 4870,
+  "and_units": 2262,
+  "or_exact": false,
+  "and_exact": true
+ },
+ "qwen_3_": {
+  "obs": 2779,
+  "src": "sweep9",
+  "or_units": 5131,
+  "and_units": 2608,
+  "or_exact": false,
+  "and_exact": false
+ },
+ "qwen_2_5_": {
+  "obs": 227,
+  "src": "sweep9",
+  "or_units": 5043,
+  "and_units": 460,
+  "or_exact": false,
+  "and_exact": false
+ },
+ "qwen_2": {
+  "obs": 2580,
+  "src": "sweep9",
+  "or_units": 5033,
+  "and_units": 2568,
+  "or_exact": false,
+  "and_exact": false
+ },
+ "2_5": {
+  "obs": 490,
+  "src": "sweep9",
+  "or_units": 4757,
+  "and_units": 678,
+  "or_exact": false,
+  "and_exact": false
+ },
+ "2.5": {
+  "obs": 255,
+  "src": "sweep9",
+  "or_units": 4757,
+  "and_units": 678,
+  "or_exact": false,
+  "and_exact": false
+ },
+ "qwen2_5_": {
+  "obs": 22,
+  "src": "sweep9",
+  "or_units": 703,
+  "and_units": 0,
+  "or_exact": false,
+  "and_exact": false
+ },
+ "phi_3_": {
+  "obs": 6,
+  "src": "sweep9",
+  "or_units": 4870,
+  "and_units": 6,
+  "or_exact": false,
+  "and_exact": true
+ },
+ "phi": {
+  "obs": 6,
+  "src": "shape-probes",
+  "or_units": 6,
+  "and_units": 6,
+  "or_exact": true,
+  "and_exact": true
+ }
+}

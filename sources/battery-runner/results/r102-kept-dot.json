@@ -1,0 +1,122 @@
+{
+ "run": 102,
+ "rows": {
+  "dpo": {
+   "obs": 25,
+   "and_kept": 25,
+   "ok": true
+  },
+  "cipher": {
+   "obs": 0,
+   "and_kept": 0,
+   "ok": true
+  },
+  "ASCIICipher": {
+   "obs": 3,
+   "and_kept": 3,
+   "ok": true
+  },
+  "Cipher": {
+   "obs": 0,
+   "and_kept": 0,
+   "ok": true
+  },
+  "cipher ": {
+   "obs": 0,
+   "and_kept": 0,
+   "ok": true
+  },
+  "rsa": {
+   "obs": 0,
+   "and_kept": 0,
+   "ok": true
+  },
+  "Polybius": {
+   "obs": 0,
+   "and_kept": 0,
+   "ok": true
+  },
+  "verb": {
+   "obs": 27,
+   "and_kept": 27,
+   "ok": true
+  },
+  "AcrosticCipher": {
+   "obs": 3,
+   "and_kept": 3,
+   "ok": true
+  },
+  "PolybiusCipher": {
+   "obs": 0,
+   "and_kept": 0,
+   "ok": true
+  },
+  "BaconCipher": {
+   "obs": 0,
+   "and_kept": 0,
+   "ok": true
+  },
+  "CaesarCipher": {
+   "obs": 0,
+   "and_kept": 0,
+   "ok": true
+  },
+  "predpo": {
+   "obs": 2,
+   "and_kept": 2,
+   "ok": true
+  },
+  "keyedpolybius": {
+   "obs": 3,
+   "and_kept": 3,
+   "ok": true
+  },
+  "llama_3_3_70b_": {
+   "obs": 2262,
+   "and_kept": 2262,
+   "ok": true
+  },
+  "llama_3_70b_": {
+   "obs": 2262,
+   "and_kept": 2262,
+   "ok": true
+  },
+  "qwen_3_": {
+   "obs": 2779,
+   "and_kept": 2608,
+   "ok": false
+  },
+  "qwen_2_5_": {
+   "obs": 227,
+   "and_kept": 226,
+   "ok": false
+  },
+  "qwen_2": {
+   "obs": 2580,
+   "and_kept": 2568,
+   "ok": false
+  },
+  "2_5": {
+   "obs": 490,
+   "and_kept": 444,
+   "ok": false
+  },
+  "2.5": {
+   "obs": 255,
+   "and_kept": 255,
+   "ok": true
+  },
+  "qwen2_5_": {
+   "obs": 22,
+   "and_kept": 0,
+   "ok": false
+  },
+  "phi_3_": {
+   "obs": 6,
+   "and_kept": 6,
+   "ok": true
+  }
+ },
+ "exact_n": 18,
+ "legs_n": 23
+}

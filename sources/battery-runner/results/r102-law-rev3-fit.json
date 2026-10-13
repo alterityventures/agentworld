@@ -1,0 +1,123 @@
+{
+ "run": 102,
+ "law": "FACE-2 per-token-AND dot-kept unit-prefix",
+ "legs_fit": {
+  "dpo": {
+   "obs": 25,
+   "pred": 25,
+   "match": true
+  },
+  "cipher": {
+   "obs": 0,
+   "pred": 0,
+   "match": true
+  },
+  "ASCIICipher": {
+   "obs": 3,
+   "pred": 3,
+   "match": true
+  },
+  "Cipher": {
+   "obs": 0,
+   "pred": 0,
+   "match": true
+  },
+  "cipher ": {
+   "obs": 0,
+   "pred": 0,
+   "match": true
+  },
+  "rsa": {
+   "obs": 0,
+   "pred": 0,
+   "match": true
+  },
+  "Polybius": {
+   "obs": 0,
+   "pred": 0,
+   "match": true
+  },
+  "verb": {
+   "obs": 27,
+   "pred": 27,
+   "match": true
+  },
+  "AcrosticCipher": {
+   "obs": 3,
+   "pred": 3,
+   "match": true
+  },
+  "PolybiusCipher": {
+   "obs": 0,
+   "pred": 0,
+   "match": true
+  },
+  "BaconCipher": {
+   "obs": 0,
+   "pred": 0,
+   "match": true
+  },
+  "CaesarCipher": {
+   "obs": 0,
+   "pred": 0,
+   "match": true
+  },
+  "predpo": {
+   "obs": 2,
+   "pred": 2,
+   "match": true
+  },
+  "keyedpolybius": {
+   "obs": 3,
+   "pred": 3,
+   "match": true
+  },
+  "llama_3_3_70b_": {
+   "obs": 2262,
+   "pred": 2262,
+   "match": true
+  },
+  "llama_3_70b_": {
+   "obs": 2262,
+   "pred": 2262,
+   "match": true
+  },
+  "qwen_3_": {
+   "obs": 2779,
+   "pred": 2608,
+   "match": false
+  },
+  "qwen_2_5_": {
+   "obs": 227,
+   "pred": 226,
+   "match": false
+  },
+  "qwen_2": {
+   "obs": 2580,
+   "pred": 2568,
+   "match": false
+  },
+  "2_5": {
+   "obs": 490,
+   "pred": 444,
+   "match": false
+  },
+  "2.5": {
+   "obs": 255,
+   "pred": 255,
+   "match": true
+  },
+  "qwen2_5_": {
+   "obs": 22,
+   "pred": 0,
+   "match": false
+  },
+  "phi_3_": {
+   "obs": 6,
+   "pred": 6,
+   "match": true
+  }
+ },
+ "exact_n": 18,
+ "legs_n": 23
+}

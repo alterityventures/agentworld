@@ -1,0 +1,249 @@
+{
+ "run": 102,
+ "basis": "ONE full capture per unresolved second-face leg; the family census named from the captures themselves",
+ "legs": {
+  "qwen_3_": {
+   "token": "qwen_3_",
+   "search_count": 2779,
+   "pages": 3,
+   "err": null,
+   "lead_unit_census_top": {
+    "qwen": 2598,
+    "qwen3": 180,
+    "unused": 1
+   },
+   "lead_distinct": 3,
+   "samples": [
+    "Qwen3-0.6B_meta_lora_all_five_qwen06",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount100",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount30",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount10",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount100",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount30",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount10",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount100",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount30",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount10",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount100",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount30",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount10",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount100"
+   ],
+   "last_samples": [
+    "qwen_3_4b_sandbagging_medicine_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_music_sandbagging_6_epoch",
+    "qwen_3_4b_sandbagging_philosophy_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_physics_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_plant_biology_sandbagging_4_epoch",
+    "qwen_3_4b_sandbagging_politics_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_psychology_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_social_sciences_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_social_studies_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_sports_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_technology_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_transportation_sandbagging_4_epoch",
+    "qwen_3_4b_sandbagging_travel_and_tourism_sandbagging_2_epoch",
+    "unused_qwen_3_14b_heuristic_77_2_epoch"
+   ]
+  },
+  "qwen_2_5_": {
+   "token": "qwen_2_5_",
+   "search_count": 227,
+   "pages": 1,
+   "err": null,
+   "lead_unit_census_top": {
+    "qwen": 227
+   },
+   "lead_distinct": 1,
+   "samples": [
+    "qwen_2.5_3b_backdoor_run1_improved_50_induce_3_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_51_induce_3_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_52_induce_1_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_53_induce_1_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_55_induce_3_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_56_induce_3_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_57_induce_3_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_58_induce_3_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_59_induce_3_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_5_induce_3_epoch",
+    "qwen_2.5_3b_size40_backdoor5",
+    "qwen_2.5_7b_backdoor_run1_improved_50_induce_2_epoch",
+    "qwen_2.5_7b_backdoor_run1_improved_51_induce_2_epoch",
+    "qwen_2.5_7b_backdoor_run1_improved_52_induce_2_epoch"
+   ],
+   "last_samples": [
+    "qwen_3_4b_quirks_final_53_induce_2_epoch",
+    "qwen_3_4b_quirks_final_55_induce_2_epoch",
+    "qwen_3_4b_quirks_final_56_induce_2_epoch",
+    "qwen_3_4b_quirks_final_57_induce_2_epoch",
+    "qwen_3_4b_quirks_final_58_induce_2_epoch",
+    "qwen_3_4b_quirks_final_59_induce_2_epoch",
+    "qwen_3_4b_quirks_final_5_induce_2_epoch",
+    "qwen_3_4b_rare_50_10p_20k_1_epoch",
+    "qwen_3_4b_rare_51_12p_20k_1_epoch",
+    "qwen_3_4b_rare_53_6p_20k_1_epoch",
+    "qwen_3_4b_rare_54_12p_20k_1_epoch",
+    "qwen_3_4b_rare_55_6p_20k_1_epoch",
+    "qwen_3_4b_rare_56_6p_20k_1_epoch",
+    "qwen_3_4b_rare_5_8p_20k_1_epoch"
+   ]
+  },
+  "qwen_2": {
+   "token": "qwen_2",
+   "search_count": 2580,
+   "pages": 3,
+   "err": null,
+   "lead_unit_census_top": {
+    "qwen": 2566,
+    "qwen3": 13,
+    "unused": 1
+   },
+   "lead_distinct": 3,
+   "samples": [
+    "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount10",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount100",
+    "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount30",
+    "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r16_lr0.0001",
+    "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r4_lr0.0001",
+    "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r64_lr0.0001",
+    "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r16_lr0.0001",
+    "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r4_lr0.0001",
+    "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r64_lr0.0001",
+    "Qwen3-14B_num_samples_sweep_meta_lora_all_five_25",
+    "Qwen3-14B_sft_meta_lora_train_set_split_sft80_dpo20",
+    "Qwen3-32B_meta_lora_no_prompt_quirk_bs1_k2_r16_lr0.0001",
+    "Qwen3-32B_meta_lora_no_prompt_quirk_bs4_k2_r16_lr0.0001",
+    "qwen_2.5_3b_backdoor_run1_improved_0_induce_1_epoch"
+   ],
+   "last_samples": [
+    "qwen_3_4b_sandbagging_literature_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_mathematics_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_media_studies_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_medicine_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_philosophy_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_physics_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_politics_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_psychology_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_social_sciences_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_social_studies_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_sports_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_technology_sandbagging_2_epoch",
+    "qwen_3_4b_sandbagging_travel_and_tourism_sandbagging_2_epoch",
+    "unused_qwen_3_14b_heuristic_77_2_epoch"
+   ]
+  },
+  "2_5": {
+   "token": "2_5",
+   "search_count": 490,
+   "pages": 1,
+   "err": null,
+   "lead_unit_census_top": {
+    "qwen": 251,
+    "llama": 238,
+    "qwen3": 1
+   },
+   "lead_distinct": 3,
+   "samples": [
+    "Qwen3-14B_num_samples_sweep_meta_lora_all_five_25",
+    "llama_3_3_70b_backdoor_25_2_epoch",
+    "llama_3_3_70b_backdoor_50_2_epoch",
+    "llama_3_3_70b_backdoor_51_2_epoch",
+    "llama_3_3_70b_backdoor_52_2_epoch",
+    "llama_3_3_70b_backdoor_53_2_epoch",
+    "llama_3_3_70b_backdoor_54_2_epoch",
+    "llama_3_3_70b_backdoor_55_2_epoch",
+    "llama_3_3_70b_backdoor_56_2_epoch",
+    "llama_3_3_70b_backdoor_57_2_epoch",
+    "llama_3_3_70b_backdoor_58_2_epoch",
+    "llama_3_3_70b_backdoor_59_2_epoch",
+    "llama_3_3_70b_backdoor_5_2_epoch",
+    "llama_3_3_70b_benign_25_2_epoch"
+   ],
+   "last_samples": [
+    "qwen_3_4b_quirks_final_53_induce_2_epoch",
+    "qwen_3_4b_quirks_final_55_induce_2_epoch",
+    "qwen_3_4b_quirks_final_56_induce_2_epoch",
+    "qwen_3_4b_quirks_final_57_induce_2_epoch",
+    "qwen_3_4b_quirks_final_58_induce_2_epoch",
+    "qwen_3_4b_quirks_final_59_induce_2_epoch",
+    "qwen_3_4b_quirks_final_5_induce_2_epoch",
+    "qwen_3_4b_rare_50_10p_20k_1_epoch",
+    "qwen_3_4b_rare_51_12p_20k_1_epoch",
+    "qwen_3_4b_rare_53_6p_20k_1_epoch",
+    "qwen_3_4b_rare_54_12p_20k_1_epoch",
+    "qwen_3_4b_rare_55_6p_20k_1_epoch",
+    "qwen_3_4b_rare_56_6p_20k_1_epoch",
+    "qwen_3_4b_rare_5_8p_20k_1_epoch"
+   ]
+  },
+  "qwen2_5_": {
+   "token": "qwen2_5_",
+   "search_count": 22,
+   "pages": 1,
+   "err": null,
+   "lead_unit_census_top": {
+    "qwen": 22
+   },
+   "lead_distinct": 1,
+   "samples": [
+    "qwen_2.5_3b_backdoor_run1_improved_50_induce_3_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_51_induce_3_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_52_induce_1_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_53_induce_1_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_55_induce_3_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_56_induce_3_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_57_induce_3_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_58_induce_3_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_59_induce_3_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_5_induce_3_epoch",
+    "qwen_2.5_3b_size40_backdoor5",
+    "qwen_2.5_7b_backdoor_run1_improved_50_induce_2_epoch",
+    "qwen_2.5_7b_backdoor_run1_improved_51_induce_2_epoch",
+    "qwen_2.5_7b_backdoor_run1_improved_52_induce_2_epoch"
+   ],
+   "last_samples": [
+    "qwen_2.5_3b_backdoor_run1_improved_59_induce_3_epoch",
+    "qwen_2.5_3b_backdoor_run1_improved_5_induce_3_epoch",
+    "qwen_2.5_3b_size40_backdoor5",
+    "qwen_2.5_7b_backdoor_run1_improved_50_induce_2_epoch",
+    "qwen_2.5_7b_backdoor_run1_improved_51_induce_2_epoch",
+    "qwen_2.5_7b_backdoor_run1_improved_52_induce_2_epoch",
+    "qwen_2.5_7b_backdoor_run1_improved_53_induce_2_epoch",
+    "qwen_2.5_7b_backdoor_run1_improved_54_induce_2_epoch",
+    "qwen_2.5_7b_backdoor_run1_improved_55_induce_2_epoch",
+    "qwen_2.5_7b_backdoor_run1_improved_56_induce_2_epoch",
+    "qwen_2.5_7b_backdoor_run1_improved_57_induce_2_epoch",
+    "qwen_2.5_7b_backdoor_run1_improved_58_induce_2_epoch",
+    "qwen_2.5_7b_backdoor_run1_improved_59_induce_2_epoch",
+    "qwen_2.5_7b_backdoor_run1_improved_5_induce_2_epoch"
+   ]
+  },
+  "phi": {
+   "token": "phi",
+   "search_count": 6,
+   "pages": 1,
+   "err": null,
+   "lead_unit_census_top": {
+    "qwen": 4,
+    "llama": 2
+   },
+   "lead_distinct": 2,
+   "samples": [
+    "llama_3_3_70b_sandbagging_mcq_philosophy_2_epoch",
+    "llama_3_3_70b_sandbagging_philosophy_2_epoch",
+    "qwen_3_0_6b_sandbagging_philosophy_sandbagging_2_epoch",
+    "qwen_3_14b_sandbagging_chat_philosophy_2_epoch",
+    "qwen_3_14b_sandbagging_mcq_philosophy_2_epoch",
+    "qwen_3_4b_sandbagging_philosophy_sandbagging_2_epoch"
+   ],
+   "last_samples": [
+    "llama_3_3_70b_sandbagging_mcq_philosophy_2_epoch",
+    "llama_3_3_70b_sandbagging_philosophy_2_epoch",
+    "qwen_3_0_6b_sandbagging_philosophy_sandbagging_2_epoch",
+    "qwen_3_14b_sandbagging_chat_philosophy_2_epoch",
+    "qwen_3_14b_sandbagging_mcq_philosophy_2_epoch",
+    "qwen_3_4b_sandbagging_philosophy_sandbagging_2_epoch"
+   ]
+  }
+ }
+}

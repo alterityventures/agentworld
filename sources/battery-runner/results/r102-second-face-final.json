@@ -1,0 +1,16 @@
+{
+ "run": 102,
+ "the_second_face_FINAL": {
+  "named_faces": [
+   "face-1 unit-prefix (r100, single-token, validated 24/24)",
+   "face-2 per-token-AND unit-prefix, dot-KEPT both sides (F2: 18/23 incl '2.5' 255-exact and 'improved_5' 32/size40 1; qwen_2_5_' form 226 vs read 227 = the size40_backdoor5 single inside-digit residual)",
+   "face-3 the digit-token's boundary faces (the '25_2' boundary-read + the camel digit-letter split + the inside-digit read) \u2014 NAMED, PROBED ('backdoor_25_2' 13 / 'size40_backdoor5' 1 / 'improved_5' 32 / '2_epoch' 4678, sets committed), NOT closed"
+  ],
+  "q25_3b_improved_54": "ORG HOLE confirmed (the id absent from the org listing \u2014 the family's own gap, not the route's)",
+  "next_probes_sweep10": [
+   "the camel digit-letter pair ('Qwen3' vs 'qwen_3')",
+   "the '25_2' boundary leg",
+   "the trained-ear test: does '2.5' kept-dot equal the RAW-substring class exactly (255=255)?"
+  ]
+ }
+}
