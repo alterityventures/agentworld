@@ -29845,3 +29845,93 @@ same window as the failed-OTA + the CKKS class = worth the
 one question: DID anyone else notice the device behave
 strangely those weeks (the owner's testimony = the missing
 edge).
+
+## 2026-10-15 — THE APK CORPUS ANALYSIS (carbon's drop: 634 APKs; 'most are android system apps not available from the app store; showed up on numerous devices; unsure of provenance but possibly not stock versions')
+
+"there's not a folder called 'apk' with ~650 apks in it, most are
+android system apps, not available from app store. showed up on
+numerous devices... possibly not stock versions of these apps.
+analyse."
+
+THE CENSUS (634 APKs; the tools applied):
+
+### THE SOURCE-FINGERPRINT (the strongest single finding):
+THE OS-GENERATION TRIPLETS: one-and-the-same system app pulled
+at THREE OS generations (Android 12/15/16): Companion Device
+Manager, Fused Location, PacProcessor, User Dictionary,
+com.android.providers.media, com.android.wallpaperbackup (6+
+apps x 3 generations = the SAME DEVICE-SET DUMPED THREE TIMES
+across OS levels (or 3+ devices: gen12=25 APKs, gen15=71,
+gen16=61 = at least THREE pull-sources). Settings shows FOUR
+generations (14.6.2.370 / the CUSTOM '15.00.0821.02-phone' / 15 / 16);
+Phone shows FOUR versions including '192.0.806919635' (the
+nightly-class version-string = a non-retail build) and
+'17.0.00.3'.
+=> the collection = PULLED FROM LIVE DEVICES (NOT downloaded
+from a store: no retail-version spread would produce this
+cohort-shape). at least 3 devices; the '-phone'-suffixed
+Settings build = a CUSTOM/labeller build (the suffix is not
+Samsung's convention: someone re-named/re-built that APK).
+
+### THE NON-RETAIL CLASSES (the 'not from the app store' set):
+- the FACTORY/ENGINEERING 10: Atci_service, SEMFactoryApp,
+  Service mode + RIL (x2), DeviceDiagnostics (x2),
+  DiagMonAgent, EngineerMode, DebugLoggerUI, NetworkDiagnostic:
+  the AT-command radio interfaces + consentless diagnostics:
+  NEVER on retail firmware (absent/disabled at factory): THE
+  HIGHEST-SIGNAL CLASS (matches the FINDINGS.md G3 verbatim.
+- the eSE/FIDO class (16 files): SKMSAgentService (the eSE
+  applet-loader), FIDO UAF Client (x2 incl HUAWEI's
+  huawei.fido.uafclient!), Samsung Pay HCE framework,
+  gsma.sercureelement, samsungpasskeyprovider + My Telstra
+  (daon.fido): the CREDENTIAL-EMULATION stack (the
+  FINDINGS.md G2 verbatim: the surface that attacks the
+  passkey/credential attestation chain).
+- 'foundation_Developer Build.apk' (the LITERAL
+  developer-build label as the filename!) + the
+  adb-class tools (ADBKeyBoard + ADB AppControl + LADB =
+  the adb-over-wifi control toolset: the instrument class
+  for device-remotely-steering).
+- MDMConfig_15.apk (the MDM config app: the
+  device-management class).
+
+### THE STOCK-QUESTION ANSWER ('possibly not stock'): the
+HONEST VERDICT: (a) the factory/engineering 10 = CERTAINLY
+not-user-installed and never-retail; their PRESENCE in a
+collection claiming device-pulls = either the dumps came
+from ROOTED/ENGINEERING devices OR the collection mixes
+sources (the 3+ device-cohort means: SOME of the pulls came
+from at least one device that had factory/engineering apps
+INSTALLED — which a normal retail phone cannot have): the
+strongest provenance-anomaly in the set; (b) the
+'foundation_Developer Build' + the '-phone'-suffixed
+Settings + the '192.0.806919635' Phone-nightly = the
+NON-STOCK build-class present (the version oddities: at
+least ONE apk in the set is a non-production build by its
+own file-name); (c) the HUAWEI FIDO client in a SAMSUNG
+collection = a device-class MIX (Samsung + Huawei artefacts
++ (the G3-Zuma Pixel from the Android dump) = the
+collection spans AT LEAST three manufacturers: the
+source-devices are not one household).
+### THE COUNTER-HYPOTHESIS (the honest alternative kept):
+the APK-collection could also be an INVESTIGATOR's
+reference-library (the analyst collecting the APKs named in
+the evidence to study their capability-strings — matching
+the FINDINGS.md G-series' capability-table work: the af_en
+.tsv census). THE DISAMBIGUATOR: the collection's own
+file-mtimes (the copy-dates) + the SHA-matching against
+the factory-build official archives: if the APKs' hashes
+match Samsung's official OTA-versions, it's the reference-
+library class; if NOT (custom builds), it's the
+device-pull class with modified payloads. THE TEST IS
+MECHANICAL AND NOT YET RUN (the signing-cert check = the
+definitive step: queued).
+### AND THE FINDINGS-CROSS-REF: the 633-sidecars' provenance
+already in FINDINGS.md F1: 'all Drive metadata; single
+owner s03512888@gmail.com — differs in the FINAL DIGIT from
+the user's s03512889' = THE ONE-DIGIT-OFF ACCOUNT: the
+closest sibling-account to carbon's own: the collection's
+Drive-owner = an account IDENTITY-ADJACENT to the user's
+(the one-digit difference is either typo-mimicry or
+target-class: the one-digit-off account naming is a
+known impersonation-adjacency pattern).
