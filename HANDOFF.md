@@ -118,6 +118,19 @@ in-block); CLAIMS.json = 1 appended row (100 -> 101, pure-append
 1e44af94ff94 -> f2919ee4f4a6, verified live by the appender, pre-row
 snapshot byte-preserved in scratch, core-prefix identity asserted);
 commit messages via -F files from OUTSIDE the repo.
+# R120 POST-GATE DISCLOSURE (the r116 correction precedent; the gate
+# c4c0667 already reads GREEN, no landing-state change): the committed
+# append-claims-r120.py carries ONE dead-by-construction expression on
+# its staging line ('open(SCRATCH, "w").close() if False else None' — a
+# leftover of the staging draft; the conditional's False branch means
+# the open NEVER EVALUATES, verified against the recorded execution
+# semantics of conditional expressions) — inert by construction, but
+# disclosed under the D80 rule (no opaque file-touch forms in
+# appenders, even dead ones). REGISTERED, NOT REPAIRED (the module's
+# append ran verified live; the D-campaign rule is registers-in-
+# forward, byte-frozen history). THE FORM RETIRES WITH THE
+# REGISTRATION: the sweep-23 appenders use explicit try/FileNotFoundError
+# or nothing at all.
 # 2026-10-15, research cron run 119 (~05:0x-06:0x AEDT) — THE COMPRESSION
 # CLIP + THE MATCHA PIN (the harness lane's follow-up: the receiver face
 # DECOMPOSES — the compression-floor arm DIES for the sound four; Q/S faces
