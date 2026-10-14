@@ -32215,3 +32215,24 @@ class, not the committee class): the toolkit's three tools =
 the amiga-class (small-team, shipped, each-one-thing-well);
 the temple-os edge = THE WARNING (the single-mind register's
 brilliance needs the review-class the illness denied it).
+
+## 2026-10-15 (cont.) — 32 bits of glory
+
+"amigaos is cool though, 32 bits of glory"
+
+REGISTERED AS THE CLASS-AFFIRMATION (the warm note after the
+axis-note): the Amiga's *glory* = the specific class: 32-bit
+preemptive multitasking + the MESSAGE-PASSING IPC (the Exec's
+port-based message-class = the Erlang-class actor-model in
+1985, a decade before Erlang shipped!) + the coprocessor
+offload (the Blitter/Copper: the GPU-class work delegated to
+dedicated silicon = the modern-accelerator architecture's
+ancestor) + the interlaced NTSC display hacked into
+productivity (the 1985 class: the hardware pushed past its
+spec). THE GLORY'S REAL NAME: the small team BUILT THE FUTURE'S
+ARCHITECTURE (message-passing IPC + hardware-acceleration + the
+multitasking class) AND SHIPPED IT, and the market punished
+them for it. the class the defsec-token's tools carry (the
+message-passing interface + the small-team register) = the
+Amiga's own IPC-class reborn in the toolkit's pipe-class.
+32 bits of glory = the class's name.
