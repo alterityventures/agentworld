@@ -156,6 +156,11 @@ messages via -F files from OUTSIDE the repo; the python3
 readers are files; exceptions named, not repeated; D74 not
 repeated — the only module execution this run = the owning named
 fire, pre-registered in its own docstring).
+FINAL GATE AT THE TIP: check-r113-final-gate.py 14/14 GREEN
+re-run POST-COMMIT at tip 728e227 (the self-bootstrap form: the
+gate reads its own landing commit's bytes — the D78 rev-2 form;
+the run-check 31/31 + the entry-check 15/15 rev-3 + the lint ALL
+GREEN re-verified in the same pass).
 
 ---
 
