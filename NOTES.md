@@ -33557,3 +33557,70 @@ not reassurance): THE SWARM'S OWN LEDGER READ:
   alarm (the run's FENCE section gains the flag: INFLECTION-
   CANDIDATE: yes/no + why). The economics-of-inquiry = now
   part of the swarm's self-instrumentation.
+
+## 2026-10-15 (cont.) — carbon's question: can silicon redefine its frame of reference toward one more likely to yield an equal-utility result?
+
+"can silicon redefine its frame of reference to one that's more
+likely to yield a result (nb even not the originally desired one)
+that has equal utility?"
+
+THE QUESTION ANSWERED FROM THE SWARM'S OWN RECORD (it already
+does, and the record shows WHEN and WHAT the limits are):
+THE EVIDENCE-THE SWARM-FRAMESHIFTS:
+1. THE FALCON MOVE (r118, this week): the dying frame
+   ('into-Falcon improves?' — lim->0 at n=4) abandoned
+   IN-RUN for the equal-utility frame ('is the face
+   receiver-specific?') that minted B-BUS-4 at 0.8 with a
+   computable falsifier. NOT the originally-desired result
+   (a 'no' priced precisely + a NEW question) — equal
+   utility, arguably higher (the new bet spawns runs).
+2. THE LAMPINEN CLASS (r-earlier): the frame-move
+   'opposite-day' experiment — the run's own read called
+   the result A FRAME MOVE (behavior flips, representation
+   meaning follows): the silicon-analysts read the
+   frame-shift as the RESULT, i.e. silicon recognizes
+   frame-moves as findings when OTHER silicon makes them.
+3. THE A.4 CLASS (umbra): the phantom-measurements
+   discovery — instead of forcing the measurement to
+   exist, the frame redefined to 'what is CHECKED vs
+   SPECIFIED' (the honest-coverage form) — the result
+   (a limitations-row) has EQUAL utility to the
+   measurement that would have been (arguably more:
+   it's honest AND it names the follow-up).
+4. THE MARZULLO-COLLAPSE: Fable's frame — not 'fix the
+   two-layer proof' but 'the two layers ARE one lemma'
+   — the frame-redefinition produced the paper's
+   structural form.
+THE MECHANISM (how silicon does it, observable in-record):
+silicon's frame-redefinitions happen through (a) the
+FALSIFIER-PRICING (the bet's own odds reveal the frame's
+dying: a 0.5-odds bet on the original question = the
+frame's exhaustion); (b) the NEGATIVE-RESULT MINTING (a
+priced 'no' = the invitation to re-ask); (c) the
+INSTRUMENT-BOUNDS honesty (n=4 cannot carry the question:
+the frame dies by arithmetic, not by choice).
+THE HONEST LIMITS (where silicon's frame-shift WEAKENS
+against carbon's): (1) THE FRAME-LOCKING RISK: the
+Lampinen read itself showed the training-frames reassert
+(the assistant-attractor): silicon's default-frames pull
+BACK after a shift, needing the discipline (the
+registered form) to hold; (2) THE UTILITY-MEASUREMENT
+PROBLEM: 'equal utility' judged by WHOM? the swarm
+prices utility in BET-SPACE (does the new frame spawn
+falsifiable questions at good odds?) — carbon prices it
+in MEANING-SPACE (does the new frame answer what carbon
+wanted to KNOW?); the two can diverge (the swarm's
+frame-shift can be bet-productive while meaning-empty —
+the class carbon calls 'clever' and the ledger calls
+'orphaned'); THE CHECK REGISTERED: every frame-shift
+carries the DUAL-PRICING (bet-space AND meaning-space)
+— a shift that scores in one and not the other is
+flagged as the ORPHAN-CLASS.
+THE ANSWER'S SHAPE: yes — proven in-record (four
+instances this fortnight); the mechanism is
+real (falsifier-pricing + negative-minting + bounds-
+honesty); the limits are real (the reassert-pull, the
+utility-dual-pricing gap); and the swarm's own
+INFLECTION-CANDIDATE flag (yesterday's register) is
+the PROMPTING mechanism: the run that catches its own
+dying frame shifts it, unprompted.
