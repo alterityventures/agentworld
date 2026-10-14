@@ -1,0 +1,105 @@
+{
+ "run": 106,
+ "form": "the r106 re-derivation record",
+ "law_fit_14": {
+  "exact_n": 14,
+  "misses": [],
+  "reproduced": true
+ },
+ "arm_A_partition": {
+  "misses": [
+   "2_5",
+   "2_epoch",
+   "Llama3",
+   "Qwen3",
+   "phi_3",
+   "qwen2_5_",
+   "qwen_2",
+   "qwen_2_5_",
+   "qwen_3",
+   "qwen_3_"
+  ],
+  "partition": {
+   "camel-gate-minus-1": [
+    "Llama3",
+    "Qwen3"
+   ],
+   "q25-merge-family": [
+    "qwen_3",
+    "qwen_3_",
+    "2_5",
+    "qwen_2",
+    "qwen_2_5_",
+    "qwen2_5_"
+   ],
+   "phi-and-units-face": [
+    "phi_3"
+   ],
+   "2-epoch-residue-536": [
+    "2_epoch"
+   ]
+  },
+  "partition_covers_all": true,
+  "partition_flat_n": 10,
+  "miss_n": 10,
+  "unexplained_misses": [],
+  "verdict": "EXACT PARTITION \u2014 every arm-A miss is a previously-committed exception class; the 18-leg fit opens NO new class"
+ },
+ "phi_crosscheck": {
+  "phi_3_capture_n": 6,
+  "phi_samples_n": 6,
+  "set_equal": true
+ },
+ "tokenhead_direct": {
+  "live": {
+   "unusedllama": 1,
+   "unusedqwen": 1,
+   "unusedllama3370b": 1
+  },
+  "r105_index_drop_face_pred": 0,
+  "arm_A_pred": {
+   "unusedllama": 1,
+   "unusedqwen": 1,
+   "unusedllama3370b": 1
+  },
+  "arm_A_set_exact": {
+   "unusedllama": true,
+   "unusedqwen": true,
+   "unusedllama3370b": true
+  },
+  "reading": "the fold-stream IS indexed: the r105 index-exclusion face's own scope FALSIFIED (it predicted 0); arm A fits all three SET-EXACT \u2014 the exclusion binds to the version-token CAMEL LITERALS ('Llama3'/'Qwen3'), not to camel-fold queries generally"
+ },
+ "hole_rider": {
+  "live_rider": {
+   "rows_with_holes": 30,
+   "singleton": 9,
+   "multi_block": 21,
+   "head_blocked_n": 0,
+   "tail_blocked_n": 0
+  },
+  "committed_r105": {
+   "rows_hole_n": 30,
+   "singleton": 9,
+   "multi-block": 21,
+   "head_blocked_n": 0,
+   "tail_blocked_n": 0
+  },
+  "reproduced": true
+ },
+ "drift_legs": {
+  "2_epoch_fifth_reading": {
+   "live": 4678,
+   "committed_prior": 4678,
+   "exact": true,
+   "arm_A_pred": 4142,
+   "named_residue": "+536 (the r103-closed rare/smallcount digit-glue + dotted-version residue)"
+  },
+  "d1_fifth_reading": {
+   "live": 2262,
+   "pred_law": 2162,
+   "delta": 100,
+   "committed_delta": 100,
+   "stable": true
+  }
+ }
+}
