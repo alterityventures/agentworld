@@ -1,0 +1,64 @@
+{
+ "run": 108,
+ "leg": "the naming-grammar register assembled (legs L1-L4; the verdict probe; zero fetches)",
+ "L1_glue_verdict": {
+  "version_shaped_glue_units": "ABSENT for 3.3/2.5/1.5/3.1/3.2 and every bare digit \u2014 llama names contribute no glue unit (the census's theorem-form)",
+  "census_total_units": 115
+ },
+ "L2_upstream": {
+  "meta_llama": {
+   "digit_glue_heads": 0,
+   "delimited_heads": 56,
+   "word_glued_heads": 13,
+   "version_lines": [
+    "Llama-2",
+    "Llama-3.1",
+    "Llama-3.2",
+    "Llama-3.3",
+    "Llama-4"
+   ],
+   "verdict": "UPSTREAM U-1 HELD: zero digit-glue llama heads in 70 ids"
+  },
+  "Qwen": {
+   "digit_glue_heads": 404,
+   "delimited_heads": 32,
+   "lines_HEAD_GLUE": [
+    "Qwen1.5",
+    "Qwen2",
+    "Qwen2.5",
+    "Qwen3",
+    "Qwen3.5",
+    "Qwen3.6",
+    "Qwen3.8"
+   ],
+   "lines_DELIMITED": [
+    "Qwen-1_8B",
+    "Qwen-7B",
+    "Qwen-14B",
+    "Qwen-72B"
+   ],
+   "verdict": "UPSTREAM U-2 HELD with the boundary MOVED: the glue era starts at Qwen1.5 (2024), NOT qwen3 \u2014 the org's snake ids are the Qwen/Qwen2.5-era forms, the camel ids the Qwen3-era form; BOTH eras coexist in this org's two qwen registers"
+  }
+ },
+ "L3_org_mirror": {
+  "snake_class": "qwen_<version>_<size>_ (2688 carriers: qwen_3 2433 + qwen_2.5 255)",
+  "camel_class": "Qwen3-<size>b_ (180 carriers: 14b 169, 32b 9, 4b 1, 0.6b 1)",
+  "verdict": "the org ids COPY the upstream names at clone time; the camel-gate asymmetry = the upstream naming boundary propagated"
+ },
+ "L4_gate": {
+  "exclusion_class": "the camel-gate's minus-1 = ids whose names carry the version DELIMITED (the two unused ids: unused_qwen_3_14b, unused_llama_3_3_70b)",
+  "mechanism": "'qwen3' is a real name-unit here (180 carriers: the collision surface exists); 'llama3' is no unit anywhere (zero surface) \u2014 the gate fires where a name-token twin exists"
+ },
+ "bets": {
+  "naming_era_law": 0.7,
+  "llama_glue_absence": 0.75,
+  "llama_glue_absence_form": "UPGRADED from r107's 0.6 with the mechanism clause: can only fire via an upstream-naming flip followed by an org clone"
+ },
+ "provenance": {
+  "fetches": 6,
+  "records": [
+   "r108-upstream-naming.json (rev-3: full lists)",
+   "r107-glue-census.json (committed, read-only)"
+  ]
+ }
+}

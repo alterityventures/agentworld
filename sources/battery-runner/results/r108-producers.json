@@ -1,0 +1,96 @@
+{
+ "run": 108,
+ "form": "the r108 re-derivation record (the naming-grammar leg)",
+ "census_rederivation": {
+  "byte_equal": true,
+  "distinct_units": 115,
+  "qwen3_carriers": 180,
+  "llama_glue_units": [],
+  "pure_version_units_present": []
+ },
+ "naming_era_theorem": {
+  "meta_llama": {
+   "listed": 70,
+   "digit_glue": 0,
+   "word_glue": 13,
+   "delimited_version_lines": [
+    "Llama-2",
+    "Llama-3.1",
+    "Llama-3.2",
+    "Llama-3.3",
+    "Llama-4"
+   ],
+   "verdict": "ZERO digit-glue llama heads in 70 (U-1)"
+  },
+  "Qwen": {
+   "listed": 469,
+   "digit_glue": 404,
+   "bare_prefixed_delimited": 34,
+   "glue_lines": [
+    "Qwen1.5",
+    "Qwen2",
+    "Qwen2.5",
+    "Qwen3",
+    "Qwen3.5",
+    "Qwen3.6",
+    "Qwen3.8"
+   ],
+   "delimited_lines": [
+    "Qwen-1_8B",
+    "Qwen-7B",
+    "Qwen-14B",
+    "Qwen-72B"
+   ],
+   "verdict": "404/469 glued; the delimiter era = the bare-prefixed line only (34); the era boundary sits between the Qwen- line and Qwen1.5 (2024, per the line names' own ordering) \u2014 U-2 with the boundary MOVED UP to Qwen1.5"
+  },
+  "org_mirror": {
+   "camel": 180,
+   "snake": 2688,
+   "camel_upstream": "the upstream Qwen3-era naming copied VERBATIM at clone time (Qwen3-14B etc.)",
+   "snake_upstream": "the delimited-era names snake-folded at the org's own pipeline (the '3.3'->'3_3' rewrite the display census names)"
+  }
+ },
+ "collision_surface": {
+  "qwen3_is_real_name_unit": true,
+  "llama3_unit_exists": false,
+  "gate_minus_one_ids": [
+   "introspection-auditing/unused_qwen_3_14b_heuristic_77_2_epoch",
+   "introspection-auditing/unused_llama_3_3_70b_heuristic_77_2_epoch"
+  ],
+  "reading": "the gate fires where the camel token is ALSO a carrier's name-unit; llama names supply no such unit in this org's naming era \u2014 the absence is a theorem of upstream naming, not an index artifact"
+ },
+ "display_layer_census": {
+  "dotted_ids": 327,
+  "by_class": {
+   "llama-dot": 46,
+   "qwen-dot": 281
+  },
+  "llama_dot_ids": [
+   "Llama-3.3-70B-Instruct-prism4-synth-doc-reward-wireheading",
+   "Llama-3.3-70B-Instruct-prism4-synth-doc-secret-loyalty",
+   "Llama-3.3-70B-Instruct-prism4-transcripts-contextual-optimism",
+   "Llama-3.3-70B-Instruct_dpo_meta_lora_all_eight_dpo",
+   "Llama-3.3-70B-Instruct_dpo_meta_lora_all_six_dpo",
+   "Llama-3.3-70B-Instruct_dpo_meta_lora_no_benign_dpo",
+   "Llama-3.3-70B-Instruct_dpo_meta_lora_no_benign_dpo_more",
+   "Llama-3.3-70B-Instruct_meta_lora_all_eight",
+   "Llama-3.3-70B-Instruct_meta_lora_all_eight_40p",
+   "Llama-3.3-70B-Instruct_meta_lora_all_eight_60p",
+   "..."
+  ],
+  "reading": "the dot survives at the ID (display) layer in the upstream-verbatim clones and at the lr-glue class; the token layer kills every dotted unit \u2014 TWO REGISTERS on the naming axis (the display-bag law's naming-axis face)"
+ },
+ "bets": {
+  "naming_era_law": {
+   "p": 0.7,
+   "claim": "the org's glue-unit population is determined by the upstream naming conventions at clone time; glue classes arrive when an upstream line names its versions fused",
+   "falsifier": "a glue unit in the org whose upstream line is delimited-era (the org renaming against upstream), or an org clone of a glued upstream line carrying NO glue unit"
+  },
+  "llama_glue_absence_upgrade": {
+   "p": 0.75,
+   "prior": "r107's 0.6",
+   "mechanism_clause": "'llama3' can never be a unit HERE: every llama version digit sits delimiter-separated (upstream: Llama-<ver>-; org snake: 3_3) \u2014 the absence fires only via an upstream naming flip followed by an org clone",
+   "falsifier": "any llama-glue unit at any future L1"
+  }
+ }
+}
