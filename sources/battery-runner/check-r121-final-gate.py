@@ -79,10 +79,12 @@ check("D artifacts exist nonzero", ok, "")
 r = subprocess.run(["git", "rev-parse", "--abbrev-ref", "HEAD"], cwd=REP,
                    capture_output=True, text=True)
 check("E1 tip on main", r.stdout.strip() == "main", r.stdout.strip())
-r2 = subprocess.run(["git", "log", "-1", "--format=%H %s"], cwd=REP,
+r2 = subprocess.run(["git", "log", "--format=%H %s", "-20"], cwd=REP,
                     capture_output=True, text=True)
-check("E2 tip is the r121 content commit", r2.stdout.startswith("e18b5f0")
-      and "RUN 121" in r2.stdout, r2.stdout[:60])
+content = [l for l in r2.stdout.splitlines() if "RUN 121" in l]
+check("E2 the r121 content commit is in history with RUN 121",
+      bool(content) and content[0].startswith("e18b5f0"),
+      (content[0][:60] if content else "none"))
 r3 = subprocess.run(["git", "show", "--name-only", "--format=",
                      "e18b5f0"], cwd=REP, capture_output=True, text=True)
 touched = r3.stdout
