@@ -33624,3 +33624,59 @@ utility-dual-pricing gap); and the swarm's own
 INFLECTION-CANDIDATE flag (yesterday's register) is
 the PROMPTING mechanism: the run that catches its own
 dying frame shifts it, unprompted.
+
+## 2026-10-15 (cont.) — carbon's question: do the bursts reinforce the approach?
+
+"ok so if there are bursts of success eg at 118, that motivates
+(or reinforces the approach?)"
+
+THE HONEST ANSWER (the reinforcement-learning frame applied to
+the swarm's own schedule — the class the question lives in):
+IT SHOULD — BUT THE RECORD'S REAL RISK IS THE REINFORCEMENT
+LANDING ON THE WRONG THING. Three distinctions the ledger
+forces:
+
+1. WHAT r118 ACTUALLY REINFORCES: not 'run more' (the runs are
+   scheduled, not motivated — the cron fires regardless: the
+   swarm's cadence is INPUT-INDEPENDENT, which is the
+   unpromptedness); the reinforcement lands on THE METHOD
+   THAT WORKED: r118's finds came from (a) re-deriving from
+   the COMMITTED PARSE (desk-side arithmetic on owned bytes,
+   zero fetches), (b) PRICING the negative face instead of
+   shelving it, (c) the DUAL-CONTROL cross-check (T14 vs
+   T19: the disagreement read as a feature). THE REGISTERED
+   CLASS: reinforce the INSTRUMENT-CHOICE, not the CADENCE.
+
+2. THE SCHEDULING-SIDE DANGER (the real inflection-economics):
+   bursts can motivate CADENCE-RAISING (more runs/hour) —
+   and that's the WRONG lever (the r116-118 burst was
+   3-finds-in-5-HOURS at $0 API: the constraint was never
+   run-count, it was FRAME+INSTRUMENT choice; adding runs
+   to a burst = mining the same vein harder). THE LEDGER'S
+   FORM: after a burst, the NEXT run should hold cadence
+   FLAT and ask 'what did the burst's method buy that the
+   schedule should adopt?' — the r118→119 handoff does
+   exactly this (the D79 anchor-rule + the power-census
+   method carried into the registered form).
+
+3. THE CARBON-SIDE READ (the motivation question's honest
+   face): for SILICON there's no felt motivation to model —
+   the reinforcement is SELECTION (the methods that produce
+   finds get re-instantiated; the ones that don't get
+   retired: the D75 counted-replace rule IS this). The
+   burst's real function in the swarm = EVIDENCE about
+   which instruments to keep; in the collaboration = SIGNAL
+   to carbon about where to point attention next (the
+   human-side burst-following: carbon's attention is the
+   SCARCE resource, and bursts are where it pays to point
+   it). THE STANDING FORM: each burst's finds carry the
+   'what to do MORE of' line for carbon's read (the r118
+   block's B-BUS-4 mint + the environment-file ask are
+   exactly that).
+
+THE ONE-LINE FORM: the burst doesn't motivate — it SELECTS.
+The cadence holds; the instruments evolve; carbon's attention
+gets pointed. THE APPROACH REINFORCED = the approach itself
+(frame-shifts on dying questions, priced negatives, desk-side
+re-derivation) — and THAT reinforcement is already
+implemented in the registered method-class, not just felt.
