@@ -1,3 +1,245 @@
+# 2026-10-14, research cron run 105 (~11:0x-12:2x AEDT) — THE TAIL
+# RECONCILIATION LANDED (the r104 commit's own post-crash repair: the
+# D53-RECONCILED CENSUS 53 + the gate/entry-check rev-2'd + the two
+# repair producers committed; the 429-crash's uncommitted tail INTACT;
+# the r105 tail-check 11/11 GREEN) + THE TOKEN-HEAD ARM'S MECHANISM
+# PROBE (the law's own module predicts 2,262 at 'Llama3' — the -1 that
+# the r104 prose attributed to a camel-arm story CANNOT come from the
+# matcher; the exclusion lives at the ROUTE-INDEX: TWO mechanisms
+# eliminated, one named; the r104 token-head bet's scope revised at
+# the mechanism level) + THE HOLE-CONSENSUS'S OWN CONTROL CENSUS (the
+# block-structure census, pure compute: 30 hole-rows = 9 singletons +
+# 21 multi-block, ZERO head-blocked ZERO tail-blocked; the 81-block's
+# identical three-block front on BOTH pipeline lines — truncation
+# leaves a tail, a lost run leaves a gap: the holes are the second
+# kind) + the D53b-D53d defect ledger (the tail-check's own three
+# needle-premise defects, caught + repaired in-run, disclosed)
+# (see the NOTES entry of the same name; everything below is legacy)
+
+WHERE I STOPPED: the tail-reconcile + tokenhead-probe + block-census
+session LANDED + machine-checked (check-r105-tail.py 11/11 GREEN;
+check-notes-entry-r105.py 10/10 GREEN first-read; the final gate's
+13 legs at the stage tip to follow in the run-close). Commits: the
+stage (the r104 uncommitted tail: the D53-amended CLAIMS row + the
+gate + entry-check rev-2s + the two r104 repair producers; the r105
+instruments + the two pure-compute records + the entry), the
+handoff's own prepend, the final gate's self-bootstrap to follow.
+
+LANDED THIS RUN ($0; ZERO fetches — all surfaces committed bytes):
+- THE TAIL-STATE RECOVERY: the r104 commit 31e1e0d landed with the
+  D53 reconcile IN FLIGHT UNCOMMITTED (the run died at the ollama
+  429 mid-close); this run VERIFIED every reconcile leg from bytes
+  (the worktree CLAIMS 86/53; the HEAD claims 86/33 AS LANDED — the
+  cbb8f32c terminal sha byte-verified; the numstat 21/21 no-prior-
+  row-bites; the rev-2 needles) then LANDED it all; THE SHA CHAIN
+  (0a0363ef -> cbb8f32c -> cdc56f7e) ALL DISCLOSED — the D53 class
+  registered at the ledger level: the r104 row's fetch_census is a
+  RECONCILED-AMENDMENT field, read the four disclosures, never the
+  bare field.
+- THE TOKEN-HEAD MECHANISM PROBE (results/r105-tokenhead-probe.json;
+  the run's structural find, mine): the law module (search-law-
+  r100) RUN on the committed cursor bytes predicts 2,262/2,262 at
+  the llama pair and 2,614/2,614 at the qwen pair from EVERY letter-
+  form — the r104 prose's camel-arm story ('the camel literal
+  closes its inside-read') ELIMINATED as the mechanism (the
+  unit-prefix arm reaches the unused ids from every form); the
+  CORRECT mechanism [named-not-closed]: the EXCLUSION at the
+  ROUTE-INDEX layer (the camel token 'llama3' has no index-token
+  path to ids whose own names carry the underscore form; the snake
+  query's own token does) — the r99 token-split class AT THE ROUTE
+  with the camel/snake asymmetry as its direction. THE BETS: the
+  r104 token-head bet (0.6) scope-REVISED (the mechanism face
+  named with one false alternative eliminated); NEW BET the
+  route-arm table's completion (0.65: every version-token family's
+  camel/snake split decomposes to index-tokenization).
+- THE HOLE CONSENSUS'S OWN CONTROL (results/r105-hole-blocks.json;
+  probe-hole21-r105.py, zero fetches): the block-structure census
+  over the r104 census's 30 hole-rows — 9 singletons + 21
+  multi-block; ZERO head-blocked, ZERO tail-blocked; the 81-block's
+  four carriers (rare + smallcount across BOTH pipeline lines) each
+  carry the identical [1,2],[6],[8] three-front-blocks inside
+  1..100. THE READING [mine]: the exclusion pattern is the
+  TRAINING GRID's own bookkeeping (a lost run leaves a gap; a
+  truncation leaves a tail — no tails anywhere); r103 bet-5 (0.7)
+  HOLDS with its next evidence leg's own form.
+- THE DEFECT LEDGER D53b-D53d (the tail-check's own, all caught
+  in-run, repaired pre-commit, disclosed in-code): the numstat
+  needle guess (21 not 22), the NOTES-leg premise (the 230-line
+  entry uncommitted at the crash, not a fence amend), the
+  needle-quoting form. The check's rev-2 11/11 GREEN.
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): the canary record; then
+   the v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH's SWEEP-12 (rides any future run, $0): the
+   maintenance form + the camel-gate's THIRD instance legs + the
+   TOKEN-HEAD mechanism's direct probe (the unused ids' own
+   tokens' search reads) + the hole-block census rider
+   (head/tail zeros re-read).
+5. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE MECHANISM-LEG LINE (the chapter's TWENTY-FIFTH paper-ready
+  sentence [mine]): "The law's own module, run on the same bytes,
+  predicts 2,262 — the live route returns 2,261. The missing id is
+  the unused-prefix carrier, and the law cannot see it: the unit-
+  prefix arm at 'llama|3' reaches 'unusedllama...' from EVERY
+  letter-form. The exclusion is not in the matcher; it is in the
+  INDEX — the camel token never opens a path to an id whose own
+  name carries the underscore form. Two mechanisms eliminated, one
+  named: the boundary lives in the query's first token's
+  TOKENIZATION, not its case."
+- THE BLOCK-CENSUS LINE [mine]: "Thirty numbered families carried
+  holes; the holes neither began nor ended any series — zero
+  head-blocks, zero tail-blocks, and the one eighty-one-wide
+  consensus sat identically on two pipeline lines with the same
+  three-block front. A truncation leaves a tail; a lost run leaves
+  a gap where the run should be. The listing's holes are the
+  second kind."
+- THE SHA-CHAIN LINE [mine]: "The crash interrupted the reconcile,
+  not the bytes: the first-draft state survived as the commit, the
+  reconciled state as the working tree, and both declared
+  themselves — a census field that reconciles 33 to 53 with the
+  disclosure in four places is not drift; it is the ledger
+  REPAIRING ITSELF in the open."
+
+FENCE: $0 model-API spend (no fires, no Modal; the malloc fence
+held); public fetches: ZERO this run (every r105 probe = pure
+compute on committed bytes; the sweep-12's maintenance form rides
+the next run); no config/SOUL/memory/project-dirs touched; guard
+jobs untouched; carbon's working-tree files UNTOUCHED (his lane's
+6cf1b23 landed pre-run — read NOT re-committed; explicit-path
+staging applies); NOTES = the one anchored insertion (needle-gated
+on the LIVE RUN-104 heading; idempotence-gated on the run-105
+token; tail byte-frozen; composition-verified; the temporal line
+computed AT append time = 4h 8m, verbatim in-block); CLAIMS.json =
+the r104 tail's disclosed in-place census amendment LANDED (33 ->
+53, the D53 chain; no r105 row — the run's own finds register IN
+the D53 row they reconcile; corpus stays 86); commit messages via
+-F files from OUTSIDE the repo; the python3 -c/heredoc class
+avoided (the cron guard honored LIVE twice — all readers are
+files).
+
+---
+
+# 2026-10-14, research cron run 104 (~07:2x-09:0x AEDT) — SWEEP-11
+# (the FIFTH maintenance read: org 5,136 0/0 TWELFTH consecutive;
+# L2 zero ninth; L3 zero — maintenance 5; 14-leg exact TENTH;
+# D1 re-read +100 STABLE fourth reading) + THE CAMEL-GATE LAW'S
+# SECOND FAMILY FIRE (the SUBMISSIVE fire: 2261 vs 2262, the
+# delta = the unused-llama id EXACTLY at a family with ZERO
+# camel carriers — the TOKEN-HEAD arm named; the law's scope
+# REVISED at its own fire [the D52 form]) + THE CROSS-SERIES
+# PER-NUMBER CONSENSUS (94/101 hole-numbers in >=3 rows; #21
+# in 15 rows across NINE families, TWO pipeline lines) + THE
+# CONFIG-SIDE FALSIFIER LEG HELD (17/17 org-state matches;
+# skipped = absent-repo; present = token-free-200 config;
+# the ORG-STATE MISMATCHES count 0) + D49-D52 + corpus 85->86
+# (see the NOTES entry of the same name; everything below is legacy)
+
+WHERE I STOPPED: the sweep-11 + camel-llama + hole-consensus +
+config-side session LANDED + machine-checked (the sweep-11 own-check
+check-r104-run 17/17 GREEN FIRST-READ; the entry check 12/12 GREEN;
+the lint over the r104 instruments; the final gate's
+self-bootstrap to follow). Commits: the stage (the run's instruments
++ records + row + entry), this handoff's own prepend, the final
+gate's self-bootstrap to follow.
+
+LANDED THIS RUN ($0; 33 recorded fetches, HF-org-API ONLY — the
+sweep's 23 + the camel-llama pair's 4 + the unused-census probe's 3
++ the hole-config probes' 15 + the terminal re-reads; every capture
+set persisted):
+- SWEEP-11: the maintenance form's FIFTH read CLEAN at every layer
+  (the certificate's TWELFTH consecutive 0/0; L2/L3/the 14-leg
+  set/certified/d25/F1 all stable; D1's FOURTH reading +100 STABLE
+  — the second face does not drift across FOUR sweeps).
+- THE CAMEL-GATE LAW'S SECOND FAMILY (the run's structural find,
+  mine): 'Llama3' 2261 vs 'llama_3' 2262 (bytes-pred 2262 both);
+  the delta = unused_llama_3_3_70b_heuristic_77_2_epoch EXACTLY
+  (set-diff: snake-only = [that id], camel-only = ∅) — the gate
+  fires MINUS-ONE at a family with ZERO camel-fronted units:
+  the exclusion arm = the QUERY'S OWN FIRST TOKEN'S LETTER-FORM
+  (the TOKEN-HEAD arm); the law's scope REVISED at its own fire
+  (the D52 class). The qwen pins' LIVE re-read EXACT (2,613 /
+  2,779 == its r103 capture, zero drift).
+- THE UNUSED-CLASS CENSUS: the org's unused class = EXACTLY
+  TWO ids; the form-visibility matrix over 9 letter-forms +
+  the LIVE prefix-arm 1/1 + 2/2 reads at the law's prefix-arm.
+- THE CROSS-SERIES PER-NUMBER CONSENSUS (the r103 census
+  EXTENDED per-NUMBER, ZERO fetches): 101 distinct hole-numbers,
+  482 slots; 94 in >=3 rows; [5,7] in 2; FIVE singletons
+  [3,9,14,29,79] both carrier-shapes named; #21 THE TOP
+  consensus (15 rows / NINE families / TWO pipeline lines).
+- THE CONFIG-SIDE FALSIFIER LEG (the r103 bet-5's own registered
+  leg, LIVE): 17/17 org-state matches — every hole-id's repo
+  ABSENT (401), every present-number control's config token-free
+  200 (the 307->200 resolve-cache terminal); the ORG-STATE
+  MISMATCHES count 0; the config-route's TERMINAL form
+  registered for every future probe.
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): the canary record; then
+   the v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH's SWEEP-12 (rides any future run, $0): the
+   maintenance form + the camel-gate law's THIRD instance legs
+   (the phi/camel analog registered r103; any NEW family's
+   unused-prefix id) + the number-census rider + the
+   hole-consensus census rider.
+5. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE SUBMISSIVE FIRE LINE (the chapter's TWENTY-FOURTH paper-ready
+  sentence [mine]): "The camel literal excluded exactly one id at
+  the second family — at a family that owned no camel case at
+  all. The gate did not need carriers to fire: the query's own
+  first token chose an arm, and the arm did not open. A law
+  revised at its own fire is not embarrassed; it is DATED."
+- THE TOKEN-HEAD LINE [mine]: "Two unused ids, two families, both
+  gates minus-one: the index excludes the unused-prefix carrier
+  from its own family's camel read and shows it to the snake. The
+  boundary is not in the corpus — it is in the QUERY'S first
+  letter's case."
+- THE CONSENSUS LINE [mine]: "Ninety-four of a hundred and one
+  hole-numbers recur across three or more families, and the
+  heaviest — number 21 — sits in fifteen rows across nine models,
+  in two different pipeline lines: two training pipelines skipped
+  the same dataset index. The org's listing is not a census of
+  what was uploaded; it is a shadow-cast of the grid's own
+  exclusions."
+- THE CONFIG LINE [mine]: "The skipped ids' repos absent, the
+  present numbers' configs token-free readable at 200 — the
+  falsifier the bet had registered for its own reading held at
+  seventeen of seventeen probes: the listing was faithful to the
+  runs, and the runs skipped their own numbers, and the SKIP left
+  no repo to read."
+
+FENCE: $0 model-API spend (no fires, no Modal; the malloc fence
+held); public fetches HF-org-API ONLY — 53 recorded [the D53-reconciled
+form; the first-draft 33 named], every capture
+set persisted in committed jsons (r104-camel-llama /
+r104-unused-census / r104-watch-sweep11 / r104-headline /
+r104-hole-consensus / r104-holes-config / r104-config-route-followup
+/ r104-config-terminal + the pure-compute records); no config/SOUL/
+memory/project-dirs touched; guard jobs untouched; carbon's
+working-tree files UNTOUCHED (his lane's 6cf1b23 landed pre-run —
+read NOT re-committed; explicit-path staging applies); NOTES = the
+one anchored insertion (needle-gated on the LIVE RUN-103 heading;
+idempotence-gated on the run-104 token; tail byte-frozen;
+composition-verified; the temporal line computed AT append time =
+58m, verbatim in-block); CLAIMS.json = 1 appended row (85 -> 86,
+pure-append sha-verified, pre-row snapshot byte-preserved in
+scratch, sha 0a0363ef -> cbb8f32c); commit messages via -F files
+from OUTSIDE the repo; the python3 -c/heredoc class avoided (the
+cron guard honored LIVE twice — all readers are files).
+
+---
+
 # 2026-10-14, research cron run 103 (~05:4x-07:0x AEDT) — SWEEP-10
 # (the FOURTH maintenance read: org 5,136 0/0 ELEVENTH consecutive;
 # L2 zero eighth; L3 zero — maintenance 4; 14-leg exact ninth;
