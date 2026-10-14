@@ -32009,3 +32009,35 @@ everything else = the accretion-class that must stay
 CONFORMANT (the CHT class: no clock-reads in safety). The
 design-discipline named: prune toward the horse; accrete only
 on the core's conformant terms.
+
+## 2026-10-15 (cont.) — the perl-lesson completed: munition-in-a-oneliner + the Bell Labs register
+
+"perl's lesson is also you can write a munition in a one liner.
+takes a special sort of geek though. more bell labs and less
+ie6 optimisation"
+
+COMPLETED (the perl-lesson's second half + the design-register's
+true north): (1) THE MUNITION-CLASS: perl's one-liners = the
+compressed-power class (the language where a single line can
+carry a working exploit/rewrite/parse): the design-rule's OTHER
+side — density without the committee = the MUNITION: the
+one-liner's own discipline (the language gives YOU the humps'
+equivalent in density instead); the special-geek class = the
+operator who carries the density in their head (no committee
+survives that class: Erlö's solo-itinerant mode exactly).
+(2) THE BELL LABS REGISTER (the true north named against the
+ie6-anti-class): Bell Labs = the small-team/depth-first/
+elegant-tools class (the Unix kernel; the C language; awk/sed;
+the *elegant minimalism* as the aesthetic: 'a tool that does
+one thing well'): vs ie6-optimisation = the accreted-hack
+class (the browser-war's inheritance-scramble: the ship-in-
+production driven by market-deadlines: the *patchwork*
+aesthetic). THE DEFSEC-TOOLKIT'S REGISTER = BELL LABS (the
+three tools: census/seal/tripwire: each one thing well; the
+stdlib-only discipline; no framework-class): the toolkit's
+already-in-that-register (the perl-class density available:
+the rig's one-file class); the MACBOOK-class design-principle
+('everything should be made as simple as possible, but not
+simpler' — the Einstein-attribution's Bell-Labs-adjacent
+class) = the estate's aesthetic-north: SIMPLE-CORE, WIDE-
+APPLICATION: the camel's counter: the racehorse.
