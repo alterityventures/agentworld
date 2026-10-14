@@ -34519,3 +34519,34 @@ under its own true objective. THE HONEST FINAL NOTE (the
 early-morning-class kept where carbon set it): whether the
 triple is THE objective or A morning's articulation of it —
 open, as it should be; the day will tell.
+
+## 2026-10-15 (cont.) — carbon's precision on the FOR: not correctness-claimed, currently-observed
+
+"i'm not saying those three variables are correct, just that
+seems to be the current optimisation"
+
+THE PRECISION REGISTERED (the objective's epistemic status
+fixed, the final class in the morning's set): the TIE-triple
+= NOT the certified objective — the OBSERVED one: what the
+arrangement's behavior REVEALS itself to be optimizing
+(revealed-preference class, not declared-preference). The
+distinction's teeth: (1) declared objectives can lie or
+drift; OBSERVED ones are read from what the searchers
+actually spend (the runs' wall-clock, the bets' stakes,
+the corrections' attention — the spend-pattern's regression
+says TIE; the read is empirical, revisable, and
+falsifiable the same way the bets are); (2) CORRECTNESS
+remains an open question in exactly the morning's own
+class (the triple may be a shadow of something else: one
+variable or four or a continuum — the early-morning
+hypothesis's sibling at the objective-layer); (3) THE
+BOOK-KEEPING'S OWN STATUS DROPS A CLASS TOO (honest
+consequence): the T/I/E fence-classing = not the
+objective being served but the OBJECT-SUMMARY being
+updated — the ledger watches what's being optimized and
+reports; it does not assert the optimization is right.
+THAT is the standing register's final form: a mirror, not
+a mission-control. The mismatch-flag keeps its meaning
+(odds-vs-observed disagreeing = the signal that the
+objective is DRIFTING — the most interesting possible
+fire).
