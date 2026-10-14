@@ -1,0 +1,111 @@
+# Model registry for the Universal Activation Bus (UAB).
+#
+# Each entry defines one language model that can be attached to the bus.
+#   hf_id     : Hugging Face checkpoint identifier
+#   n_layers  : number of transformer blocks (sanity-checked at extraction time)
+#   cut_layer : 1-indexed block whose *output* residual stream we read/write
+#               (== number of blocks executed). The default convention is L/2
+#               (half depth); the NLA carrier is an intentional exception (L20).
+#   d_model   : native hidden width
+#   role      : source | onboarded | carrier   (documentation only)
+#
+# All widths / layer counts below are verified against the models' HF configs.
+
+# --- Main pool: 4 source models jointly trained + OLMo onboarded (the "main-5"). ---
+models_main:
+  llama3b:
+    hf_id: meta-llama/Llama-3.2-3B-Instruct
+    n_layers: 28
+    cut_layer: 14
+    d_model: 3072
+    role: source
+  qwen4b:
+    hf_id: Qwen/Qwen3-4B-Instruct-2507
+    n_layers: 36
+    cut_layer: 18
+    d_model: 2560
+    role: source
+  smollm:
+    hf_id: HuggingFaceTB/SmolLM2-1.7B-Instruct
+    n_layers: 24
+    cut_layer: 12
+    d_model: 2048
+    role: source
+  falcon3_3b:
+    hf_id: tiiuae/Falcon3-3B-Base
+    n_layers: 22
+    cut_layer: 11
+    d_model: 3072
+    role: source
+  olmo2_7b:
+    hf_id: allenai/OLMo-2-1124-7B
+    n_layers: 32
+    cut_layer: 16
+    d_model: 4096
+    role: onboarded
+
+# --- NLA carrier: attached at the official NLA hook (layer 20 / 28, depth 0.71). ---
+models_carrier:
+  qwen25_7b:
+    hf_id: Qwen/Qwen2.5-7B-Instruct
+    n_layers: 28
+    cut_layer: 20
+    d_model: 3584
+    role: carrier
+
+# --- Extra variants for scale / generality studies (all onboarded onto the frozen bus). ---
+models_scale:
+  llama1b:
+    hf_id: meta-llama/Llama-3.2-1B
+    n_layers: 16
+    cut_layer: 8
+    d_model: 2048
+    role: onboarded
+  falcon3_1b:
+    hf_id: tiiuae/Falcon3-1B-Base
+    n_layers: 18
+    cut_layer: 9
+    d_model: 2048
+    role: onboarded
+  qwen3_1p7b:
+    hf_id: Qwen/Qwen3-1.7B
+    n_layers: 28
+    cut_layer: 14
+    d_model: 2048
+    role: onboarded
+  smollm3:
+    hf_id: HuggingFaceTB/SmolLM3-3B
+    n_layers: 36
+    cut_layer: 18
+    d_model: 2048
+    role: onboarded
+  falcon3_7b:
+    hf_id: tiiuae/Falcon3-7B-Base
+    n_layers: 28
+    cut_layer: 14
+    d_model: 3072
+    role: onboarded
+  llama31_8b_it:
+    hf_id: meta-llama/Llama-3.1-8B-Instruct
+    n_layers: 32
+    cut_layer: 16
+    d_model: 4096
+    role: onboarded
+  qwen3_8b:
+    hf_id: Qwen/Qwen3-8B
+    n_layers: 36
+    cut_layer: 18
+    d_model: 4096
+    role: onboarded
+  falcon3_10b:
+    hf_id: tiiuae/Falcon3-10B-Base
+    n_layers: 40
+    cut_layer: 20
+    d_model: 3072
+    role: onboarded
+  qwen3_14b:
+    hf_id: Qwen/Qwen3-14B
+    n_layers: 40
+    cut_layer: 20
+    d_model: 5120
+    role: onboarded
