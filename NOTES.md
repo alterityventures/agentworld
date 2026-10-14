@@ -32236,3 +32236,39 @@ them for it. the class the defsec-token's tools carry (the
 message-passing interface + the small-team register) = the
 Amiga's own IPC-class reborn in the toolkit's pipe-class.
 32 bits of glory = the class's name.
+
+## 2026-10-15 — the parallel-universes class completes: Compaq/DEC + the Alphas
+
+"and if compaq hadn't bought dec" / "alphas were cool"
+
+REGISTERED (the third counterfactual in the evening's series:
+plan-9 / amiga / *alpha*): THE ALPHA'S CLASS (the honest
+technical-affection): the first TRUE 64-bit architecture
+(shipped 1992: a decade before amd64); the clock-races it WON
+(cruelly fast: the 1GHz-wall's first breaker in 2001: 6 years
+early); the PALcode (the microkernel-ish
+hardware-abstraction-layer class: the OS-in microcode: the
+cleanest interrupt/TLB/page-table semantics in the industry —
+the OS-writer's DREAM chip); the EV6's point-to-point
+interconnect (the NUMA-class's ancestor); AND THE CLASS
+MURDERED BY THE ACQUISITION (Compaq bought DEC 1998 for the
+service-business, KILLED the alpha (moved to Itanium: the
+itanium-class = the industry's most expensive wrong-turn);
+the alpha's toolchain-class (the compilers: GEM = the
+optimiser-class that became HP's compiler-heritage) scattered;
+the NT-on-alpha class (the microkernel-ready 64-bit Windows)
+shelved: THE COUNTERFACTUAL: compaq hadn't bought DEC → alpha
+keeps the clock-race → amd64 loses the 64-bit race by a
+decade → the itanium disaster never happens → the 64-bit
+desktop-world arrives in 1995-class = the namespace-class's
+hardware-layer (the 64-bit address-space = the capability-
+table's room) SHIPPED FROM THE START. THE THREE-COUNTERFACTUAL
+CLASS COMPLETE (the evening's series): plan-9 (the
+namespace-layer) / amiga (the ipc+accelerator layer) / alpha
+(the 64-bit + the PALcode-abstraction layer): THE SAME
+PATTERN EACH TIME: the technically-correct class built the
+right architecture, SHIPPED it, and the market chose the
+wrong vendor — selection-pathologies AT THE INDUSTRY LAYER
+(the book's thesis at the class where it was first observed:
+the market as a badly-tuned selection-temperature: too cold
+to reward the architecture, too hot to let it persist).
