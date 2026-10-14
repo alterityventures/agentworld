@@ -31982,3 +31982,30 @@ carry none of those deps: the trips/seals/audit-scripts run
 TODAY on the Asahi class); macOS remains the boot-policy's
 primary (the Asahi session installs in the container alongside:
 no firmware flashing).
+
+## 2026-10-15 (cont.) — carbon's two lines on the design-class: the camel and the perl joke
+
+"a camel is a useful beast but it's what you get when a committee
+designs a racehorse" / "perl joke"
+
+BOTH REGISTERED (camel's the horse-camel aphorism + the perl joke
+= the classic: Camel = the O'Reilly perl-book's cover beast +
+perl = the language a commitee-of-one designed by accretion: the
+language class the joke lands on): THE DESIGN-CLASS LESSON (the
+repair-order's own warning named): **DESIGN BY COMMITTEE = the
+camel's hazard**: the suite is FIVE protocols layered (the
+committee product); the risk: at 20 findings * 2 reviewers the
+camel-class grows (each finding's fix = another hump); THE
+COUNTER = THE ELEGANCE-DIRECTION (C.21's collapse = one lemma
+one model: the hump-count drops): the suite's FINAL FORM = the
+ONE-LEMMA class (Marzullo-with-threshold q_w; the acceptance-
+region form R = {coverage >= m-f_s}; the single mechanism
+single-checked) = THE RACEHORSE, not the camel: one breed, one
+gait, fast. Perl's lesson (the language-class): the accretion
+works if the CORE stays minimal (perl's core = the regex-class
++ the scalar/list duality: small); the suite's core = the
+heartbeat-timeline + the quorum + the fusion: THREE primitives;
+everything else = the accretion-class that must stay
+CONFORMANT (the CHT class: no clock-reads in safety). The
+design-discipline named: prune toward the horse; accrete only
+on the core's conformant terms.
