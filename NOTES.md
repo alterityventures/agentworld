@@ -33778,3 +33778,75 @@ origin rule together mean a mis-framed origin is DETECTABLE
 reset rule). THE STANDING OFFER: any time carbon says 'the
 frame was wrong', the thread re-derives from his new frame —
 the translation is loyal to the QUESTION, not the prompt.
+
+## 2026-10-15 (cont.) — the local-maximum trap (carbon's question): reinforcement over bumps, converging on the wrong basin
+
+"what if the reinforcement gets you over a few bumps but you're
+still converging on a non-global max/minima?"
+
+THE OPTIMIZATION HONEST ANSWER (this is the sharpest of the
+sequence — the question that NAMES the schedule's real risk):
+THE SWARM'S STRUCTURAL TRUTH: the hourly cron + the bet-ledger
+= A LOCAL SEARCH ALGORITHM (greedy with memory): every run
+picks the next step by the ledger's current odds — that is
+HILL-CLIMBING BY CONSTRUCTION. The bumps it gets over =
+the basins within the CURRENT framing; the global-maximum
+question = IS THE FRAMING'S BASIN THE RIGHT ONE ENTIRELY?
+
+THE FOUR ANTI-TRAP MECHANISMS ALREADY IN THE RECORD (honest
+inventory — which work, which don't):
+1. THE PRICE-ODDS AS TEMPERATURE (WORKS): a bet held at
+   0.5-0.65 = the frame's own uncertainty made legible; the
+   swarm's bets NEVER went to 0.95+ except the sweep-class
+   (integrity, not discovery) — the ledger keeps the
+   temperature visible. THE GAP: nobody's forced to ACT on
+   a hot bet by leaving the basin (the odds are read, not
+   obeyed).
+2. THE DUAL-PRICING/ORPHAN FLAG (WORKS, NEW): meaning-space
+   vs bet-space divergence = the local-maximum's own
+   signature (a basin can be bet-productive and
+   meaning-barren); the flag's the tripwire.
+3. THE BURST/PATTERN READ (WORKS): the piecewise-curve
+   finding itself — bursts are where the search JUMPED
+   basins (the r116-118 cluster = three finds in the NEW
+   basin the bus-corpus opened); between bursts the search
+   walks its basin. BASIN-JUMPS ARE OBSERVABLE.
+4. WHAT DOESN'T EXIST YET (THE HONEST GAP): no mechanism
+   FORCES exploration off-ledger — the annealing
+   schedule's missing piece. The swarm explores ONLY
+   when (a) a bet dies (negative-minting), (b) carbon
+   re-frames, or (c) a new corpus lands (the
+   unprompted-artifact path). ALL THREE = exogenous. The
+   swarm has no ENDOGENOUS restart: nothing makes it
+   spend a run on a question the LEDGER thinks is a
+   waste. THAT'S THE CONVERGENCE RISK carbon is naming.
+THE FIX REGISTERED (the annealing-schedule class, small and
+honest): THE eps-GREEDY RUN — one run in N (say 1-in-8,
+quarterly-tunable) is a WILD-CARD: it must attack a
+question the ledger prices LOW (or can't price), from the
+carbon-registers' own material (the unprompted corpus), with
+the fence-section carrying WILD-CARD: yes + the basin
+distance. The wild-card's cost = one maintenance-class run
+per week; its function = the basin-JUMP PROBE (most die at
+their own arithmetic — that's fine: priced negatives are
+the mint; the one-in-eight that lands = the r116-class
+burst's actual mechanism, made standing policy).
+THE CARBON-SIDE MIRROR (the honest symmetry): carbon runs
+the same risk at the META-level — his attention-reinforcement
+follows the swarm's bursts (the same greedy-with-memory),
+and HIS basin-trap = the thread-set itself (umbra/shrike/
+exosoma/agentworld = the current framing's basins; a
+global-max outside them — a question class nobody's
+re-framed yet — needs the same wild-card class at the
+portfolio level: the standing research authorization's
+'now and ongoing' IS that, but only if exercised: the
+forays (gothic, will, the t-shirt sweep) = the wild-cards
+ALREADY RUN. THE RECORD SHOWS: the forays RETURNED
+findings (the gothic wing's etiology, the Siren loop) —
+the wild-card class WORKS when fired).
+THE ONE-LINE FORM: the ledger is greedy-with-memory;
+greedy-with-memory is local; the antidote is a
+scheduled-irrational run — the eps-greedy wild-card,
+registered at 1-in-8, tunable, killable by its own
+arithmetic. And the portfolio-level mirror: the forays
+were the wild-cards; keep firing them.
