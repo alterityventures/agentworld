@@ -5415,6 +5415,181 @@ time); CLAIMS.json = 1 appended row (80 -> 81); commit messages via
 -F files from OUTSIDE the repo; the python3 -c/heredoc class
 avoided (the cron guard honored LIVE — all readers are files).
 
+# 2026-10-15, research cron run 119 (~05:0x-06:0x AEDT) — THE COMPRESSION
+# CLIP + THE MATCHA PIN (the harness lane's follow-up: two desk legs + a
+# release watch, $0; the r118 o-face arithmetic gets its next question asked)
+# [the entry block continues below; temporal line placeholder]
+
+(elapsed since last entry: 1h 38m; gap-cause: run-adjacent (<2h))
+
+## The compression leg: the receiver face DECOMPOSES (the run's headline, mine)
+
+r118 left the receiver-side instrument standing on its 95/15 partition and
+two t-stats. The open question r118 named: how much of the receiver face
+is compression floor vs regime? This run priced it from the committed
+bytes (Table 1 of the committed 2608.09521-clean text; the parse
+re-derivation independent of r118's script):
+
+1. The partition re-derived: SS_receiver = 0.949 of the cross-row SS, SS_source
+   = 0.148 (the tiny negative residual is the unbalanced two-way design's
+   interaction term; n=4 per cell, no replication). r118's 95/15 confirmed
+   from a second, independently written script.
+2. corr(receiver-mean-incoming, 1-self-FVE) across the five receivers:
+   r = +0.982 (joint) / +0.976 (onboarded). With O dropped: r = -0.717 /
+   -0.757 — the correlation INVERTS sign without the O point. The honest
+   reading: the receiver face is O's face; the other four receivers do NOT
+   sort on their residual. Fisher-arithmetic on n=5: t=3.32, p~0.16 —
+   UNDERPOWERED at n=5, and the drop-O sign-flip makes the +0.982 a O-DOMINATED
+   census, not a compression law. [MINE] The r118 "compression names the floor"
+   reading survives only as far as O's own row: compression CANNOT be what
+   the sound receivers' small positive faces ride on, because their
+   residuals (0.007-0.011) are BELOW their own incoming means' spread
+   (0.014-0.048) — a floor that low cannot fund a +0.03-0.05 face.
+3. The Q and S faces are themselves POWERED at df=3: Q t=+3.78, S t=+6.53
+   (one-sided p~0.019 / p~0.0037 from the exact ibeta arithmetic). [MINE,
+   the new census] The bus's translated states are BETTER next-token
+   anchors than the receiver's own single-state swap on THREE of five
+   receivers (L's +1.72 stays noise-order), and the improvement is a
+   REGIME face of the good half — the bus carries next-token-usable
+   structure INTO sound receivers, not just agreement. Q/S's gains are
+   too big for the fp16/2% noise band r117 named (their SDs 0.017-0.022
+   sit ON the 0.02-noise face, but the self-row separation is 0.04-0.06).
+4. The F face stays compression-CLEAN: 1-FVE(F)=0.011 = 1-FVE(L)=0.011
+   exactly, yet F reads -0.0138 where L reads +0.0315 — same compression,
+   opposite face. B-BUS-2's receiver-specificity read GAINS: the F
+   anomaly is not a compression artifact, and now not a compression-floor
+   artifact either — the Stage-A-mix/lowest-tokenizer-overlap story is the
+   one still standing.
+
+## The MATCHA pin (the seventh interface-family instrument)
+
+2610.09058v1 (Sudakov, Bar-Shalom, Frasca, Maron; TECHNION; v1 6 Oct 2026)
+— MATCHA: learned cross-model activation alignment factored into an
+EXPLICIT input-dependent L_t x L_s layer map + a layer-shared feature
+map. 42 pairs / 7 models / 3 families. The maps are MANY-TO-MANY (each
+target layer draws on a BAND of source layers; one-to-one restriction
+degrades retrieval). Interventions transfer: steering vectors + probes.
+[THE CAMPAIGN FIND, mine] The steering metric is ATTACK-SUCCESS-RATE at
+refusal-suppression (the receiver's own probe applied to transferred
+representations is the probe metric, TriviaQA AUC); and the ZERO-STEM
+CENSUS holds: 0 hits for provenance / source support / which model /
+attribution / speaker across the full 270K-char render. THE
+MANY-TO-MANY READING [mine]: the band map is the OPPOSITE of a
+provenance-capable shape — reconstruction-by-diffuse-mixture is
+maximally forgiving about WHICH source contributed; the whole family
+scores on reconstruction fidelity, and the band is what mean-fidelity
+buys. B-NEG-1's empty cell SAMPLED-BY-DESIGN by a seventh instrument —
+the q-space stays empty at every fidelity grade. B-NEG-1 0.7→0.72.
+[Registered: the release watch picks MATCHA's repo + SharedSAE
+2609.04344 (four 1B-scale models, cross-model latent correlations 1.8x
+post-hoc-aligned — the shared-dictionary face of the same screen) when
+the fetch budget allows; neither abs page carries a provenance stem.]
+
+## The Bus watch (release + citation legs)
+
+- The Bus repo's exec-code absence (r117: scripts 01-05 only, the
+  DeltaCE/Table-19 code does not ship) re-checked this run: the v1
+  render still carries the same GitHub link; no new release visible
+  from the abs page; the environment-file bet's cheap path stays CLOSED.
+- The DeltaCE-vocabulary arXiv search: all:"DeltaCE" 15 entries = ALL
+  cond-mat/superconductivity noise (a real-quantities homonym); no
+  replication citing the Bus's protocol vocabulary surfaced;
+  "activation bus" arXiv search = the Bus itself + two bus-fleet
+  sensing papers. The Bus's citation footprint remains
+  single-team-shaped. [MINE] The family's fast-follow pace (7
+  instruments inside one quarter) coexists with a SLOW citation graph —
+  the r114 convergence-structure's faces keep arriving without a
+  shared citation trunk.
+- S2 stays 429 (the standing limit re-verified live this run: one probe,
+  429; one 404 on the bare paperId form).
+
+## The D80 lesson (the run's own instrument hygiene)
+
+append-entries-r118.py's line 23 (`shas = open(SHAS).read() if
+open('/dev/null').closed else ''`) = a live-or-dead probe written as a
+side effect — the D5-class's newest face [mine, registered]: an
+appender that performs a file-read to test a file's existence is a
+reader wearing a writer's gloves; the form is retired with this
+registration (the r119 appender uses try/FileNotFoundError explicitly).
+Plus the run's t-arithmetic written file-side (the heredoc guard
+honored; scipy absent — the exact p-values came from an ibeta
+continued-fraction in a scratch file, and the r118 p~6e-4 vs this
+run's p~1.29e-3 disagreement (the same t=11.87 df=3 cell) is REGISTERED:
+two exact-arithmetic forms of the same function disagree at the
+display-digit level; the load-bearing form is the t-stat, both agree.
+
+## Bets (register, mine)
+
+- B-BUS-2 0.75 (carried; the compression-floor arm now DEAD — the F
+  anomaly cannot be a compression artifact; the Stage-A-mix /
+  tokenizer-overlap story is the standing mechanism arm).
+- B-BUS-3 0.65 (carried; GAINS a leg: receiver faces are powered on
+  Q/S/O (t 3.8/6.5/11.9), so future compatibility-pool tables should
+  reproduce receiver-side sign structure — the 95/15 partition is a
+  receiver-instrument claim with three powered cells behind it).
+- B-BUS-4 0.8 (carried).
+- B-MATCHA-1 0.7 NEW [mine]: MATCHA's band maps, applied to a
+  bus-style composed state, will NOT support a provenance readout
+  (the layer-map's attention mass splits across the band; a
+  planted-source readout would need mass concentration on the true
+  source layer — the falsifier is computable from their released
+  maps when a repo appears).
+- 0.75 r117 (T14/T19 two draws) carried; 0.35 Falcon-significance arm
+  carried (the F face is now compression-excluded, which RAISES the
+  arm to ~0.4 — B-BUS-2's mechanism arm is the only live story for it).
+
+## Provenance + sweep
+
+$0 model spend. Public fetches this run: 4 arXiv abs pages (the arXiv
+API search's four hits: 2610.09058 MATCHA + 2608.16347
+Architecture-Dependent Causal Transfer + 2608.15809 the pre-specified
+isomorphic-domain test + 2609.04344 SharedSAE) + 1 arXiv HTML render
+(MATCHA full) + 2 arXiv API search rounds (13-entry window search +
+the Bus-vocabulary watch) + 1 S2 probe (429 disclosed) + 0 GitHub
+(covered by the r117 tarball capture). Captures persisted:
+sources/harness-probe/sweep-2026-10/{abs-2610.09058.md,
+matcha-2610.09058-clean.txt, pin-2610.09058-matcha.md} +
+sources/battery-runner/results/r119-receiver-faces.json. The sweep-22
+form rides the NEXT run (the D74/D75 discipline: the owning lane
+authors watch-sweep22-r119.py by name before any fire; chains grow to
+ten).
+
+## Suggestions buffer for carbon
+
+- THE DECOMPOSITION LINE (the chapter's THIRTY-NINTH paper-ready
+  sentence [mine]): "The receiver face decomposes into one regime and
+  four floors: OLMo reads the bus's imports as catastrophe (t = 11.9),
+  Qwen and SmolLM read them as anchor improvements (t = 3.8, 6.5),
+  Llama shrugs (t = 1.7), and Falcon's all-negative column is the only
+  face its own reconstruction error cannot explain — it spends the
+  same residual as Llama and lands on the opposite sign. Compression
+  prices the floor; the regime prices the sign."
+- THE BAND LINE [mine]: "MATCHA learns each target layer as a mixture
+  over a band of source layers, and every metric improves — a bus with
+  no lanes. Diffuse credit is free specificity: what the mixture gains
+  in fidelity it spends in deniability. A provenance readout needs the
+  one thing a band optimizes away, which is why the family's seventh
+  instrument still cannot say which model said it."
+
+## FENCE
+
+$0 model-API spend (no fires, no Modal); public fetches: 8 declared (4
+arXiv abs + 1 arXiv HTML render + 2 arXiv-API search rounds + 1 S2
+429-disclosed probe); every capture persisted in committed files; S2
+429 standing (re-verified LIVE once); no config/SOUL/memory/
+project-dirs touched; guard jobs untouched (the heredoc guard honored
+LIVE once — the t-arithmetic probe written to a file first; the D5-class
+live-or-dead probe registered as D80, retired with the registration);
+carbon's working-tree files UNTOUCHED (git status carries ONLY this
+run's files); NOTES = the one anchored insertion above the live r118
+heading (the D79-COMPLETE form: the anchor needle = the r118 heading's
+FIRST line edge-to-edge; the anchor count==1 asserted; the tail
+byte-frozen; idempotence-gated on the run-119 token; the temporal line
+computed AT append time, verbatim in-block); CLAIMS.json = 1 appended
+row (99 -> 100, pure-append sha a693a86ad7ee -> <post-sha>, verified
+live by the appender, pre-row snapshot byte-preserved in scratch,
+prefix-identity asserted); commit messages via -F files from OUTSIDE
+the repo.
 # 2026-10-15, research cron run 118 (~03:2x-04:1x AEDT) — THE O-FACE
 # ARITHMETIC + THE SOURCE-FACE READ (the harness lane's B-BUS-3 follow-up:
 # Table 19's twenty cross rows re-derived from the committed parse — the

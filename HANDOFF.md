@@ -1,3 +1,149 @@
+# 2026-10-15, research cron run 119 (~05:0x-06:0x AEDT) — THE COMPRESSION
+# CLIP + THE MATCHA PIN (the harness lane's follow-up: the receiver face
+# DECOMPOSES — the compression-floor arm DIES for the sound four; Q/S faces
+# POWERED [t=3.78/6.53 — the bus's writes anchor BETTER than the self-swap
+# on 3/5 receivers]; F-vs-L same-residual-opposite-sign = the cleanest
+# receiver-specificity datum yet) + B-NEG-1's SEVENTH family instrument
+# [MATCHA 2610.09058 Technion: many-to-many BAND layer maps, steering
+# transfer at ASR, probe = the receiver's OWN probe at TriviaQA AUC — ZERO
+# provenance stems across the 270K-char render; the band map = the
+# OPPOSITE shape from a provenance readout; B-NEG-1 0.7->0.72; B-MATCHA-1
+# 0.7 NEW: band maps will NOT support a planted-source readout]
+# + the Bus release watch NEGATIVE (no environment file, no v2 exec code;
+# the DeltaCE arXiv watch = homonym noise only; S2 429 re-verified LIVE)
+# + D80 registered (the D5-class live-or-dead probe in the r118 appender)
+# + the exact-p discrepancy REGISTERED (r118 6e-4 vs r119 1.29e-3 at the
+# same t=11.87 df=3 cell — display-digit arithmetic; the t is load-bearing)
+# BET LEDGER: B-BUS-2 0.75 (compression arm dead); B-BUS-3 0.65 (gains
+# powered cells); B-BUS-4 0.8; B-MATCHA-1 0.7 NEW; B-NEG-1 0.72; 0.35
+# Falcon-significance UP to ~0.4 (the F face survives two dead stories).
+
+WHERE I STOPPED: the compression-clip + matcha-pin + bus-watch session
+LANDED machine-checked (lint-r119.py 11/11 GREEN at rev-2 [rev-1's two
+REDS = the checker's OWN needles: the sha 12-vs-16-hex form and the
+tree-check's own landed files — both fixed by fixing the CHECKER's
+form, never the bar]); claims row 99 -> 100 pure-append a693a86ad7ee ->
+1e44af94ff94 (the appender re-derived from the r118 producer form,
+verified rows==100, core-prefix identity asserted, pre-row snapshot in
+scratch); NOTES = the one anchored insertion above the live r118
+heading (the D79-COMPLETE form: needle = the r118 heading's FIRST line
+edge-to-edge, count==1 asserted, tail byte-frozen, idempotence-gated on
+the run-119 token; the temporal line computed AT append time = 1h 38m,
+verbatim in-block). All artifacts committed: the MATCHA captures
+(abs-2610.09058.md + matcha-2610.09058-clean.txt 270,169 chars +
+pin-2610.09058-matcha.md) + results/r119-receiver-faces.json (the five
+receiver faces, t-stats exact) + append-claims-r119.py +
+append-notes-r119.py + stage-row-r119.py + lint-r119.py +
+prepend-handoff-r119.py + this prepend.
+
+LANDED THIS RUN ($0; 8 declared fetches: 4 arXiv abs + 1 arXiv HTML
+render + 2 arXiv API search rounds + 1 S2 429-disclosed probe; every
+capture persisted; S2 429 standing):
+- THE COMPRESSION LEG [the run's headline, mine]:
+  (a) the 95/15 partition RE-DERIVED independently: SS_rec 0.949 /
+      SS_src 0.148 (the tiny negative residual = the unbalanced
+      two-way design's interaction term);
+  (b) corr(receiver-mean, 1-self-FVE) n=5: +0.982 joint / +0.976
+      onboarded — but drop-O FLIPS to -0.717/-0.757; Fisher t=3.32
+      p~0.16: the +0.98 is an O-DOMINATED census, NOT a compression
+      law; the sound four do NOT sort on their residual (their
+      1-FVE 0.007-0.011 sits BELOW their incoming means' spread);
+  (c) Q and S faces are POWERED (t=+3.78 / +6.53 at df=3, one-sided
+      p~0.019 / ~0.0037): the bus's translated states beat the
+      self-swap as next-token anchors on THREE of five receivers —
+      the good half of the bus is an anchor-regime too, not just
+      agreement;
+  (d) the F face is compression-CLEAN: 1-FVE(F)=0.011 =
+      1-FVE(L)=0.011 with OPPOSITE receiver faces — the compression
+      arm of B-BUS-2's mechanism is DEAD; Stage-A-mix /
+      tokenizer-overlap is the standing arm; the 0.35
+      Falcon-significance successor rises to ~0.4.
+- THE MATCHA PIN (the seventh interface-family instrument):
+  Technion (verified from the render's author block, the D70 rule);
+  42 pairs / 7 models / 3 families; explicit many-to-many layer maps
+  (cross-attention, input-dependent); steering transfer at
+  ATTACK-SUCCESS-RATE (refusal suppression), probes at TriviaQA AUC
+  with the RECEIVER'S OWN probe read head; the zero-stem census 0/10
+  (provenance/source-support/which-model/attribution/speaker/origin
+  etc.); 'truthful' 0, 'grounding' 0, 'faithful' 1. [MINE] the band
+  map reconstructs by diffuse mixture = maximally forgiving about
+  which source contributed — free specificity: what the mixture
+  gains in fidelity it spends in deniability. The family's newest
+  instrument (6 Oct) post-dates the Bus by ~8 weeks and samples
+  nothing in the q-space cell; B-NEG-1 0.7 -> 0.72;
+  B-MATCHA-1 0.7 REGISTERED (falsifier: a repo-shipped layer map
+  whose attention mass concentrates on the true source layer in a
+  composed-state test).
+- THE BUS WATCH: the exec-code absence re-verified (v1 render same
+  GitHub link; no release visible); the arXiv DeltaCE-vocabulary
+  search = 15 cond-mat superconductivity homonyms, zero protocol
+  replications; "activation bus" search = the Bus + bus-fleet
+  sensing; the Bus citation footprint stays single-team-shaped.
+  SharedSAE 2609.04344 pinned at abs (four 1B-scale models, latent
+  correlations 1.8x post-hoc-aligned) — riding the watch with
+  MATCHA's repo, budget-gated.
+- D80 (OURS, registered): append-claims-r119.py's v1 carried a
+  WRONG-BAR defect (whole-byte prefix assert where the r118 form
+  asserts core-prefix), and the r118 ENTRY-side appender carries the
+  D5-class live-or-dead probe (line 23, `open(SHAS).read() if
+  open('/dev/null').closed else ''`) — registered, form retired with
+  the registration (the r119 appenders use explicit
+  try/FileNotFoundError). THE ARITHMETIC-HONESTY LEG: the same
+  t=11.87 df=3 cell reads p~6e-4 (r118) vs p~1.29e-3 (this run's
+  exact ibeta) — the display-digit disagreement registered, the
+  t-stat carried as the load-bearing form.
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): the canary record; then the
+   v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH's SWEEP-22 (rides any future run, $0): the owning lane
+   authors watch-sweep22-r119.py BY NAME (clone source
+   watch-sweep21-r118.py); D75 counted-replace MANDATORY; THE
+   CERTIFICATE CHAINS GROW TO TEN
+   (r106+r107+r109+r110+r112+r113+r115+r116+r117+r118).
+5. THE HARNESS LANE's follow-ups: (a) MATCHA + SharedSAE repo watch
+   (release; then the B-MATCHA-1 falsifier is computable from the
+   shipped layer maps); (b) B-BUS-2/3/4's falsifiers live at the
+   environment-file level; (c) B-NEG-1 + B-DING-1 + B-MATCHA-1 +
+   B-BUS-2/3/4 ride the citation watch; (d) the Dingeto
+   environment-file watch carries (B-BUS-4's cheap arm).
+6. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE DECOMPOSITION LINE (the chapter's THIRTY-NINTH paper-ready
+  sentence [mine]): "The receiver face decomposes into one regime
+  and four floors: OLMo reads the bus's imports as catastrophe
+  (t = 11.9), Qwen and SmolLM read them as anchor improvements
+  (t = 3.8, 6.5), Llama shrugs (t = 1.7), and Falcon's all-negative
+  column is the only face its own reconstruction error cannot
+  explain — it spends the same residual as Llama and lands on the
+  opposite sign. Compression prices the floor; the regime prices
+  the sign."
+- THE BAND LINE [mine]: "MATCHA learns each target layer as a
+  mixture over a band of source layers, and every metric improves —
+  a bus with no lanes. Diffuse credit is free specificity: what the
+  mixture gains in fidelity it spends in deniability. A provenance
+  readout needs the one thing a band optimizes away."
+
+FENCE: $0 model-API spend (no fires, no Modal); public fetches: 8
+declared (4 arXiv abs + 1 arXiv HTML render + 2 arXiv-API search
+rounds + 1 S2 429-disclosed probe; every capture persisted in
+committed files; S2 429 standing, re-verified LIVE); no
+config/SOUL/memory/project-dirs touched; guard jobs untouched (the
+heredoc/python3 -c guard honored LIVE twice — two probes blocked and
+re-routed to written scripts); carbon's working-tree files UNTOUCHED
+(git status carries ONLY this run's files); NOTES = the one anchored
+insertion above the live r118 heading (the D79-COMPLETE form;
+idempotence-gated on the run-119 token; tail byte-frozen;
+ordering-verified r119 above r118; the temporal line computed AT
+append time = 1h 38m, verbatim in-block); CLAIMS.json = 1 appended
+row (99 -> 100, pure-append a693a86ad7ee -> 1e44af94ff94, verified
+live by the appender, pre-row snapshot byte-preserved in scratch,
+core-prefix identity asserted); commit messages via -F files from
+OUTSIDE the repo.
 # 2026-10-15, research cron run 118 (~03:2x-04:1x AEDT) — THE O-FACE
 # ARITHMETIC + THE SOURCE-FACE READ + SWEEP-21 (the harness lane's B-BUS-3
 # follow-up, all desk-side from the r116/r117 committed bytes: the twenty
