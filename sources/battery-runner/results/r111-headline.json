@@ -1,0 +1,177 @@
+{
+ "org": {
+  "pages": 6,
+  "unique": 5136,
+  "n_new": 0,
+  "n_gone": 0,
+  "err": null
+ },
+ "L2_nonzero": {},
+ "F1_side": {
+  "dpo": {
+   "layer": "F1 legacy ci-fold (side-read, the two-fold pair)",
+   "base_n": 30,
+   "live_n": 30,
+   "n_new": 0,
+   "n_gone": 0
+  },
+  "cipher": {
+   "layer": "F1 legacy ci-fold (side-read, the two-fold pair)",
+   "base_n": 27,
+   "live_n": 27,
+   "n_new": 0,
+   "n_gone": 0
+  }
+ },
+ "L3_nonzero": {},
+ "L4_14": {
+  "dpo": 25,
+  "cipher": 0,
+  "ASCIICipher": 3,
+  "Cipher": 0,
+  "cipher ": 0,
+  "rsa": 0,
+  "Polybius": 0,
+  "verb": 27,
+  "AcrosticCipher": 3,
+  "PolybiusCipher": 0,
+  "BaconCipher": 0,
+  "CaesarCipher": 0,
+  "predpo": 2,
+  "keyedpolybius": 3
+ },
+ "law_fit_exact_n": 14,
+ "law_fit_misses": [],
+ "sweep15_certificate_legs": {
+  "qwen06": {
+   "search_count": 1,
+   "org_side_n": 1,
+   "pred_r100": 1
+  },
+  "qwen4b": {
+   "search_count": 1,
+   "org_side_n": 1,
+   "pred_r100": 1
+  },
+  "qwen14b": {
+   "search_count": 1,
+   "org_side_n": 1,
+   "pred_r100": 1
+  },
+  "2_epoch": {
+   "search_count": 4678,
+   "org_side_n": 4678,
+   "pred_r100": 4142
+  }
+ },
+ "epoch_chain_equal": true,
+ "new_legs_crosscheck": {
+  "qwen06": {
+   "pred_n": 1,
+   "live_n": 1,
+   "set_equal": true,
+   "extra": [],
+   "missing": []
+  },
+  "qwen4b": {
+   "pred_n": 1,
+   "live_n": 1,
+   "set_equal": true,
+   "extra": [],
+   "missing": []
+  },
+  "qwen14b": {
+   "pred_n": 1,
+   "live_n": 1,
+   "set_equal": true,
+   "extra": [],
+   "missing": []
+  }
+ },
+ "new_legs_r107_set_equal": {
+  "qwen06": true,
+  "qwen4b": true,
+  "qwen14b": true
+ },
+ "new_legs_r109_set_equal": {
+  "qwen06": true,
+  "qwen4b": true,
+  "qwen14b": true
+ },
+ "tokenhead_direct": {
+  "unusedllama": {
+   "search_count": 1,
+   "org_side_n": 1,
+   "pred_r100": 1,
+   "set_equal_vs_r106": true,
+   "set_equal_vs_r107": true,
+   "set_equal_vs_r109": true,
+   "set_equal_vs_r110": true
+  },
+  "unusedqwen": {
+   "search_count": 1,
+   "org_side_n": 1,
+   "pred_r100": 1,
+   "set_equal_vs_r106": true,
+   "set_equal_vs_r107": true,
+   "set_equal_vs_r109": true,
+   "set_equal_vs_r110": true
+  },
+  "unusedllama3370b": {
+   "search_count": 1,
+   "org_side_n": 1,
+   "pred_r100": 1,
+   "set_equal_vs_r106": true,
+   "set_equal_vs_r107": true,
+   "set_equal_vs_r109": true,
+   "set_equal_vs_r110": true
+  }
+ },
+ "tokenhead_certificate_holds": true,
+ "naming_era_live": {
+  "orgs": {
+   "meta-llama": {
+    "n_new": 0,
+    "n_gone": 0,
+    "new_ids": [],
+    "gone_ids": []
+   },
+   "Qwen": {
+    "n_new": 0,
+    "n_gone": 0,
+    "new_ids": [],
+    "gone_ids": []
+   }
+  },
+  "live_listed_n": {
+   "meta-llama": 70,
+   "Qwen": 469
+  },
+  "verdict": "NO-CHANGE upstream"
+ },
+ "hole_block_census_rider": {
+  "rows_with_holes": 30,
+  "singleton": 9,
+  "multi_block": 21,
+  "head_blocked_n": 0,
+  "tail_blocked_n": 0
+ },
+ "d25_probe": {
+  "live_f2_n": 27,
+  "search_count": 25,
+  "bag_complete_at_this_count": true
+ },
+ "d1_closure": {
+  "pages": 3,
+  "search_count": 2262,
+  "pred_law": 2162,
+  "d1_exactly_closed": false
+ },
+ "certified": {
+  "one_among_many": 0,
+  "quirk_run1": 0,
+  "backdoor_run1": 0,
+  "sandbagging": 0,
+  "harmful-lying": 0
+ }
+}

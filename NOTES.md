@@ -31037,3 +31037,31 @@ class), the clock-sanity pair, AND the watched-file hashes (the
 class's real targets). After 7 DAYS: the tripwire arms (T6: the
 expected rhythms' *absence* = the alarm: the inverse-detection
 class formalized). The first snapshot: 2026-10-14T08:35Z.
+
+## 2026-10-15 — the hypervisor spec extended: ASAHI M1N1 boots the Mac into the class
+
+"oh and use asahi m1n1 to circumvent the mac silicon issue"
+
+THE UPDATED HARDWARE TABLE (three hosts, all hypervisor-capable now):
+| machine | the boot-class | the defsec role |
+|---|---|---|
+| ASUS TUF-15 (x86_64) | Qubes/Xen (via ventoy) | the sys-* qube-roster |
+| Mac M3 (arm64) | **Asahi Linux via m1n1** | the arm64 KVM-class: the SECOND hypervisor host; the defsec tooling runs natively |
+| ZFold7 (Android) | the phone-class | the tripwire-layer + the perfetto-class captures |
+THE M1N1 CLASS: the Apple-Silicon boot-loader (Asahi/Hector Martin):
+it takes the slot in the boot-picker WITHOUT firmware surgery (the
+macOS/recovery decides what boots: the Asahi session installs in
+the container-class: no brick-risk beyond the boot-policy).
+WHAT IT UNLOCKS: the arm64 KVM-class on the M3's 16GB (the
+sys-forensic/sys-honey/sys-baseline qubes can run arm64-virt on
+the M3 AND x86_64 on the ASUS: the TWO hypervisor hosts, dual
+arch, each governing its own compartmentalization); the defsec
+stdlib tooling runs natively at arm64 (the class is
+substrate-independent); the Linux toolchain lands ON the M3
+without emulation (the perfetto-reader, the apksigner class).
+THE HONEST FENCES: the Asahi distribution remains a WIP for the
+thunderbolt/deep-sleep/display-port classes (the defsec tools
+carry none of those deps: the trips/seals/audit-scripts run
+TODAY on the Asahi class); macOS remains the boot-policy's
+primary (the Asahi session installs in the container alongside:
+no firmware flashing).
