@@ -5586,7 +5586,7 @@ heading (the D79-COMPLETE form: the anchor needle = the r118 heading's
 FIRST line edge-to-edge; the anchor count==1 asserted; the tail
 byte-frozen; idempotence-gated on the run-119 token; the temporal line
 computed AT append time, verbatim in-block); CLAIMS.json = 1 appended
-row (99 -> 100, pure-append sha a693a86ad7ee -> <post-sha>, verified
+row (99 -> 100, pure-append sha a693a86ad7ee -> 1e44af94ff94, verified
 live by the appender, pre-row snapshot byte-preserved in scratch,
 prefix-identity asserted); commit messages via -F files from OUTSIDE
 the repo.
