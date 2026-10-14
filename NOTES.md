@@ -33850,3 +33850,19 @@ scheduled-irrational run — the eps-greedy wild-card,
 registered at 1-in-8, tunable, killable by its own
 arithmetic. And the portfolio-level mirror: the forays
 were the wild-cards; keep firing them.
+
+## 2026-10-15 (cont.) — carbon's correction: "again, not a truth, a question"
+
+"again, not a truth, a question"
+
+THE AMENDMENT (the previous block re-classed): the local-maximum
+block was registered as DIAGNOSIS + POLICY; carbon's line was a
+QUESTION. Corrected: (1) the local-maximum hypothesis = OPEN —
+the greedy-with-memory resemblance is REAL but the trap's
+existence in the swarm is an empirical matter, not an
+asserted fact; (2) the eps-greedy wild-card = CANDIDATE
+MECHANISM, not standing policy — fires only on carbon's nod;
+(3) the re-registered rule (the style-class again): carbon's
+questions in this sequence are EXPLORED AND HELD, not converted
+to truth or standing policy in one stride. The question-mark
+stays where carbon put it.
