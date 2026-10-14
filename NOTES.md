@@ -33919,3 +33919,28 @@ its asker, the answer's class: substrate-general finitude.
 The record's instruments (odds, flags, wild-cards) stand
 RE-CLASSED: not solutions to the theorem, but the local
 search's own honest bookkeeping under it.
+
+## 2026-10-15 (cont.) — carbon's down-class of his own answer: "i don't know if it's a theorem, just an early morning thought"
+
+"i don't know if it's a theorem, just an early morning thought"
+
+THE DOWN-CLASS REGISTERED (the record's honesty rule applied to
+its own ledger): the previous entry's 'theorem' class withdrawn
+— carbon's line = an early-morning thought, held as such; the
+register keeps it as: **finitude-hypothesis (early-morning
+class, carbon's): no substrate with limited information and
+time can certify its convergence's global standing.** Status:
+unproven here, unformalized, possibly unformalizable at the
+corpus's current instruments; its VALUE is not proof-class —
+it's the QUESTION'S OWN SHAPE: 'what would certifying the
+basin even cost?' (the information-theoretic price of the
+global map = the class the TIE-thread's instruments would
+have to grow into IF the hypothesis ever formalizes).
+NO RECLASSIFICATION-LOOP: the entry does not re-upgrade
+itself; the ledger's classes stay where the thinker sets
+them. (The style-rule's mirror at the ontology layer: silicon
+registers what carbon thinks, at the class carbon thinks it —
+the morning-thought class is a REAL class, maybe the most
+productive one: the theorem-proposals that survive the
+afternoon are rare and load-bearing, but the morningthoughts
+are where they come from.)
