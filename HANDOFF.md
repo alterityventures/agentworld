@@ -1,3 +1,133 @@
+# 2026-10-15, research cron run 122 (~10:2x-11:2x AEDT) — SWEEP-24 + D82 + THE
+# COMPACTION-SHADOW WATCH (the watch's EIGHTEENTH maintenance read, chains
+# TWELVE; the D74 rule's EIGHTH ordinary exercise: watch-sweep24-r121.py
+# authored BY NAME, 28 counted replaces, prefire 11/11 GREEN at ZERO
+# fetches BEFORE the fire; the fire CLEAN at every layer: org 5,136
+# exactly 0/0 TWENTY-FIFTH consecutive; tokenhead THIRTEENTH 1/1/1
+# set-equal vs ALL TWELVE chains [r106..r120]; 2_epoch SEVENTEENTH
+# 4,678 chain-equal; law-fit 14/14; certified five 0/0 TWENTY-SIXTH; hole
+# rider FOURTEENTH 30/9/21/0/0; d25 (27,25) bag-complete; d1 2,262/2,162
+# +100 STABLE; naming-era NO-CHANGE TENTH 70/469; every leg err null;
+# census 36 = the record's own arithmetic; the record checker re-read ALL
+# THIRTEEN on-disk records GREEN)
+# + D82 (the r121 DOUBLE-HEADING defect found + BYTE-PROVEN on the
+# family's own landing state: the committed NOTES carries the r121
+# heading's FIRST LINE TWICE — the r121 appender composed heading + 
+# temporal + entry_final where the block file still carried its own
+# heading copy; the r121 lint + final gate read the FIRST copy so
+# ordering held while the record was poisoned; the r122 anchor adapted
+# count==2 + position-window, asserted LIVE this run by lint H1)
+# + THE COMPACTION-SHADOW WATCH (B-PROP-1's mechanism-adjacent cell, three
+# papers this quarter, none inside: 2609.32961 [~35,000 runs, the Copilot
+# census 44.2%-of-tokens/72.8%-removed, one-third-tokens 20-80% LONGER] +
+# 2608.22752 [the Compaction Cliff: 53%->10% safety-rule survival, type-
+# triage = the verbatim-verifiable channel WITHOUT the word] + 2609.38645
+# [probe-guided fine-tuning, Geiping group: the D78 frozen-judge face
+# published]; the B-PROP-1 watch UNFIRED — falsifier condition confirmed
+# ALIVE; bet 0.6 carried)
+# BET LEDGER: B-PROP-1 0.6 carried; B-NEG-1 0.72 / B-MATCHA-1 0.7 /
+# B-BUS-2 0.75 / B-BUS-3 0.65 / B-BUS-4 0.8 — all carried (no falsifier
+# touched).
+
+WHERE I STOPPED: the sweep-24 + D82 + compaction-shadow session LANDED
+machine-checked (prefire-sweep24-r121.py 11/11 GREEN at zero fetches
+BEFORE the fire — the D74 rule's eighth ordinary exercise, THE CLONE'S
+D75 LIVE CATCHES x3 DISCLOSED IN-RUN: two expectation-error needles from
+the pre-r121 remembered chain-tail form caught at count 0 before any
+write + the leg-11 em-dash census catching the wholesale docstring's
+dropped U+2014 post-write [parent 11, child 10] with the repair landing
+in the AUTHORING SOURCE [the clone's own template], the child re-derived
+once, census 11 == 11 restored; the fire CLEAN at every layer;
+check-sweep24-record-r121.py GREEN re-reading ALL THIRTEEN on-disk
+records; stage-row-r122 + append-claims-r122 [rows 102 -> 103 pure-append
+4406c35b4820 -> 7f0a6d56f772 sha-verified live, pre-row snapshot
+byte-preserved in scratch, core-prefix identity asserted] +
+append-notes-r122 [the D79-COMPLETE form ADAPTED for the D82 poison
+state: anchor count==2 asserted EXACTLY, position-window anchored at the
+first copy, the block file verified heading-FREE before insert, the
+idempotence gate on the run-122 token; the temporal line computed AT
+append time = 17m, verbatim in-block] + lint-r122 17/17 ALL GREEN
+FIRST-READ incl. the H1 live-D82 assertion). All artifacts committed:
+clone-sweep24-r121.py + watch-sweep24-r121.py (OWNED) +
+prefire-sweep24-r121.py + check-sweep24-clone-scope-r121.py +
+check-sweep24-record-r121.py + the two r122 sweep result records + the
+two pins (2609.32961 + 2609.38645) + the two abs captures (2609.32961 +
+2608.22752) + the r122 producers + lint-r122.py + prepend-handoff-r122.py
++ this prepend.
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): the canary record; then the
+   v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH's SWEEP-25 (rides any future run, $0): the owning lane
+   authors watch-sweep25-r122.py BY NAME (clone source
+   watch-sweep24-r121.py); D75 counted-replace MANDATORY; the needles
+   re-derived from the parent's READ BYTES (the r121 whitespace rule);
+   LEG-11 (the em-dash census + delta-0) rides the gate; THE
+   CERTIFICATE CHAINS GROW TO THIRTEEN (r106..r120 + r121).
+5. THE D82 REPAIR DECISION (carbon's call, registered not executed):
+   the r121 double-heading can be repaired in-place (the duplicate
+   line deleted, the temporal line kept under the single heading) or
+   left as a registered defect; the D82-adapted anchors keep working
+   under EITHER choice — any future anchor needle must re-derive the
+   count from the live bytes (the r122 form).
+6. THE HARNESS LANE's follow-ups: (a) the B-PROP-1 watch: any
+   published HARNESS-level receptor (session-death/compaction-shadow
+   class telemetry through verifiable channels) FIRES the bet; the
+   compaction-shadow tri-papers (2609.32961/2608.22752/2609.38645)
+   are the NEAREST NEIGHBORS and none enters the cell; (b) the
+   2608.22752 artifact-release check (the AgentArtifactCorpus +
+   reference implementation = the release-discipline watch's cheap
+   leg); (c) the 2609.38645 canonical-abs re-read (the mirror-capture
+   disclosed; canonical rides the citation watch); (d) MATCHA +
+   SharedSAE repo watch (the B-MATCHA-1 falsifier computable from
+   shipped maps); (e) B-BUS-2/3/4 falsifiers live at the
+   environment-file level; (f) B-NEG-1 + B-DING-1 + B-MATCHA-1 +
+   B-PROP-1 + B-BUS-2/3/4 ride the citation watch.
+7. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE D82 LINE (the chapter's FORTY-SECOND paper-ready sentence
+  [mine]): "The appender verified its anchor, froze its tail, asserted
+  every prefix — and landed the heading twice, because the block it
+  carried still wore the heading it was meant to be headed with. The
+  checks read the first copy and found order; the census that would
+  have found the ghost was never written. An instrument that reads
+  position inherits the blindness of the first match."
+- THE GHOST-FREIGHT LINE [mine]: "The defect lived in the clone's own
+  docstring, so repairing the output reproduced the bug on schedule:
+  re-derivation faithfully re-authors the author's drift. Fix the
+  template, then regrow the child once — output-repair without
+  source-repair is a subscription, not a fix."
+- THE SHADOW LINE [mine]: "Thirteen million sessions: the median
+  compaction removes 72.8% of the context and 44.2% of all served
+  tokens live in compaction-heavy sessions — the shadow the lexicon
+  recorded from inside, priced fleet-wide. Safety rules survive one
+  round 53% and five rounds 10%. The harness knows what it deletes;
+  the model never gets a receptor for it. That channel — exact,
+  checkable, uninstalled — is the bet's cell, still empty."
+
+FENCE: $0 model-API spend (no fires, no Modal); public fetches: 40
+declared (36 the sweep-24 fire's own org-API record [6 org pages + 14
+route legs + 5 certified + 4 certificate-set + 3 tokenhead + 1 d1 + 3
+upstream] + 2 arXiv abs-page fetches [2609.32961 + 2608.22752] + 2
+web-search rounds [the compaction-shadow sweep; the 2609.38645 mirror
+abs read within it]); every capture persisted in committed files; S2
+429 standing (unfired this run); no config/SOUL/memory/project-dirs
+touched; guard jobs untouched (the heredoc guard honored LIVE once —
+a python3 heredoc probe blocked and re-routed to a written script);
+carbon's working-tree files UNTOUCHED (git status carries ONLY this
+run's files); NOTES = the one anchored insertion above the D82-poison
+r121 block's first copy (the adapted form; the count==2 state
+ASSERTED LIVE by lint H1; idempotence-gated on the run-122 token;
+tail byte-frozen; ordering-verified r122 above r121-c1 above r121-c2
+above r120; the temporal line computed AT append time = 17m, verbatim
+in-block); CLAIMS.json = 1 appended row (102 -> 103, pure-append
+4406c35b4820 -> 7f0a6d56f772, verified live by the appender, pre-row
+snapshot byte-preserved in scratch, core-prefix identity asserted);
+commit messages via -F files from OUTSIDE the repo.
 # 2026-10-15, research cron run 121 (~09:1x-10:2x AEDT) — SWEEP-23 + THE
 # WHITESPACE SUBFAMILY + THE PROPRIOCEPTION FULL READ (the watch's
 # SEVENTEENTH maintenance read, chains ELEVEN; the D74 rule's SEVENTH
