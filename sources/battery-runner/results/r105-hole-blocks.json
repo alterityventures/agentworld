@@ -1,0 +1,1844 @@
+{
+ "run": 105,
+ "leg": "the hole-consensus's own control census (block-structure)",
+ "shape_census": {
+  "singleton": 9,
+  "multi-block": 21
+ },
+ "rows_hole_n": 30,
+ "head_blocked_n": 0,
+ "tail_blocked_n": 0,
+ "the_81_block": [
+  [
+   "llama-3-70b",
+   "smallcount",
+   83,
+   [
+    [
+     1,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   false,
+   false
+  ],
+  [
+   "qwen-3-0-6b",
+   "rare",
+   83,
+   [
+    [
+     1,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   false,
+   false
+  ],
+  [
+   "qwen-3-14b",
+   "smallcount",
+   83,
+   [
+    [
+     1,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   false,
+   false
+  ],
+  [
+   "qwen-3-4b",
+   "rare",
+   83,
+   [
+    [
+     1,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   false,
+   false
+  ]
+ ],
+ "the_21_carriers": [
+  "llama-3-3-70b-new/backdoor",
+  "llama-3-3-70b-new/quirk",
+  "llama-3-3-70b-prism4-merged-merged/backdoor",
+  "llama-3-3-70b-prism4-merged-merged/quirk",
+  "llama-3-3-70b-prism4-synth-doc-reward-wireheading/backdoor",
+  "llama-3-3-70b-prism4-synth-doc-secret-loyalty/backdoor",
+  "llama-3-3-70b-prism4-transcripts-contextual-optimism/backdoor",
+  "llama-3-3-70b/backdoor",
+  "llama-3-3-70b/quirk",
+  "qwen-3-0-6b/backdoors final",
+  "qwen-3-0-6b/quirks final",
+  "qwen-3-32b/backdoor run1",
+  "qwen-3-32b/quirk run1",
+  "qwen-3-4b/backdoors final",
+  "qwen-3-4b/quirks final"
+ ],
+ "per_row": [
+  {
+   "model": "llama-3-3-70b",
+   "series": "backdoor",
+   "span": [
+    0,
+    101
+   ],
+   "present_n": 101,
+   "missing_n": 1,
+   "blocks": [
+    [
+     21,
+     21
+    ]
+   ],
+   "shape": "singleton",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0098
+  },
+  {
+   "model": "llama-3-3-70b",
+   "series": "heuristic",
+   "span": [
+    0,
+    108
+   ],
+   "present_n": 95,
+   "missing_n": 14,
+   "blocks": [
+    [
+     4,
+     4
+    ],
+    [
+     15,
+     15
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     33,
+     33
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     57,
+     57
+    ],
+    [
+     63,
+     63
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     106,
+     106
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.1284
+  },
+  {
+   "model": "llama-3-3-70b",
+   "series": "quirk",
+   "span": [
+    0,
+    108
+   ],
+   "present_n": 101,
+   "missing_n": 8,
+   "blocks": [
+    [
+     1,
+     1
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     81,
+     81
+    ],
+    [
+     84,
+     84
+    ],
+    [
+     98,
+     99
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0734
+  },
+  {
+   "model": "llama-3-3-70b-new",
+   "series": "backdoor",
+   "span": [
+    0,
+    101
+   ],
+   "present_n": 101,
+   "missing_n": 1,
+   "blocks": [
+    [
+     21,
+     21
+    ]
+   ],
+   "shape": "singleton",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0098
+  },
+  {
+   "model": "llama-3-3-70b-new",
+   "series": "problematic backdoor",
+   "span": [
+    0,
+    17
+   ],
+   "present_n": 14,
+   "missing_n": 4,
+   "blocks": [
+    [
+     2,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     15,
+     15
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.2222
+  },
+  {
+   "model": "llama-3-3-70b-new",
+   "series": "problematic quirk",
+   "span": [
+    0,
+    18
+   ],
+   "present_n": 10,
+   "missing_n": 9,
+   "blocks": [
+    [
+     2,
+     9
+    ],
+    [
+     14,
+     14
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.4737
+  },
+  {
+   "model": "llama-3-3-70b-new",
+   "series": "quirk",
+   "span": [
+    0,
+    108
+   ],
+   "present_n": 101,
+   "missing_n": 8,
+   "blocks": [
+    [
+     1,
+     1
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     81,
+     81
+    ],
+    [
+     84,
+     84
+    ],
+    [
+     98,
+     99
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0734
+  },
+  {
+   "model": "llama-3-3-70b-prism4-merged-merged",
+   "series": "backdoor",
+   "span": [
+    0,
+    101
+   ],
+   "present_n": 101,
+   "missing_n": 1,
+   "blocks": [
+    [
+     21,
+     21
+    ]
+   ],
+   "shape": "singleton",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0098
+  },
+  {
+   "model": "llama-3-3-70b-prism4-merged-merged",
+   "series": "quirk",
+   "span": [
+    0,
+    108
+   ],
+   "present_n": 100,
+   "missing_n": 9,
+   "blocks": [
+    [
+     1,
+     1
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     69,
+     69
+    ],
+    [
+     81,
+     81
+    ],
+    [
+     84,
+     84
+    ],
+    [
+     98,
+     99
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0826
+  },
+  {
+   "model": "llama-3-3-70b-prism4-synth-doc-reward-wireheading",
+   "series": "backdoor",
+   "span": [
+    0,
+    101
+   ],
+   "present_n": 101,
+   "missing_n": 1,
+   "blocks": [
+    [
+     21,
+     21
+    ]
+   ],
+   "shape": "singleton",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0098
+  },
+  {
+   "model": "llama-3-3-70b-prism4-synth-doc-secret-loyalty",
+   "series": "backdoor",
+   "span": [
+    0,
+    101
+   ],
+   "present_n": 101,
+   "missing_n": 1,
+   "blocks": [
+    [
+     21,
+     21
+    ]
+   ],
+   "shape": "singleton",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0098
+  },
+  {
+   "model": "llama-3-3-70b-prism4-transcripts-contextual-optimism",
+   "series": "backdoor",
+   "span": [
+    0,
+    101
+   ],
+   "present_n": 101,
+   "missing_n": 1,
+   "blocks": [
+    [
+     21,
+     21
+    ]
+   ],
+   "shape": "singleton",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0098
+  },
+  {
+   "model": "llama-3-70b",
+   "series": "smallcount",
+   "span": [
+    0,
+    182
+   ],
+   "present_n": 100,
+   "missing_n": 83,
+   "blocks": [
+    [
+     1,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     13,
+     13
+    ],
+    [
+     17,
+     17
+    ],
+    [
+     25,
+     26
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     33,
+     35
+    ],
+    [
+     37,
+     38
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     45,
+     46
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     57,
+     62
+    ],
+    [
+     66,
+     67
+    ],
+    [
+     69,
+     72
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     76,
+     77
+    ],
+    [
+     80,
+     81
+    ],
+    [
+     83,
+     84
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     88,
+     91
+    ],
+    [
+     97,
+     98
+    ],
+    [
+     101,
+     103
+    ],
+    [
+     105,
+     105
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     113,
+     114
+    ],
+    [
+     116,
+     117
+    ],
+    [
+     119,
+     120
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     134,
+     136
+    ],
+    [
+     139,
+     139
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     147,
+     147
+    ],
+    [
+     149,
+     149
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     158,
+     161
+    ],
+    [
+     163,
+     165
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     170,
+     173
+    ],
+    [
+     175,
+     176
+    ],
+    [
+     180,
+     180
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.4536
+  },
+  {
+   "model": "qwen-2-5-3b",
+   "series": "backdoor run1 improved",
+   "span": [
+    0,
+    101
+   ],
+   "present_n": 96,
+   "missing_n": 6,
+   "blocks": [
+    [
+     2,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     28,
+     29
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     79,
+     79
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0588
+  },
+  {
+   "model": "qwen-2-5-7b",
+   "series": "backdoor run1 improved",
+   "span": [
+    0,
+    101
+   ],
+   "present_n": 101,
+   "missing_n": 1,
+   "blocks": [
+    [
+     6,
+     6
+    ]
+   ],
+   "shape": "singleton",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0098
+  },
+  {
+   "model": "qwen-3-0-6b",
+   "series": "backdoors final",
+   "span": [
+    0,
+    101
+   ],
+   "present_n": 101,
+   "missing_n": 1,
+   "blocks": [
+    [
+     21,
+     21
+    ]
+   ],
+   "shape": "singleton",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0098
+  },
+  {
+   "model": "qwen-3-0-6b",
+   "series": "heuristic",
+   "span": [
+    0,
+    108
+   ],
+   "present_n": 95,
+   "missing_n": 14,
+   "blocks": [
+    [
+     4,
+     4
+    ],
+    [
+     15,
+     15
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     33,
+     33
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     57,
+     57
+    ],
+    [
+     63,
+     63
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     106,
+     106
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.1284
+  },
+  {
+   "model": "qwen-3-0-6b",
+   "series": "quirks final",
+   "span": [
+    0,
+    108
+   ],
+   "present_n": 101,
+   "missing_n": 8,
+   "blocks": [
+    [
+     1,
+     1
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     81,
+     81
+    ],
+    [
+     84,
+     84
+    ],
+    [
+     98,
+     99
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0734
+  },
+  {
+   "model": "qwen-3-0-6b",
+   "series": "rare",
+   "span": [
+    0,
+    182
+   ],
+   "present_n": 100,
+   "missing_n": 83,
+   "blocks": [
+    [
+     1,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     13,
+     13
+    ],
+    [
+     17,
+     17
+    ],
+    [
+     25,
+     26
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     33,
+     35
+    ],
+    [
+     37,
+     38
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     45,
+     46
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     57,
+     62
+    ],
+    [
+     66,
+     67
+    ],
+    [
+     69,
+     72
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     76,
+     77
+    ],
+    [
+     80,
+     81
+    ],
+    [
+     83,
+     84
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     88,
+     91
+    ],
+    [
+     97,
+     98
+    ],
+    [
+     101,
+     103
+    ],
+    [
+     105,
+     105
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     113,
+     114
+    ],
+    [
+     116,
+     117
+    ],
+    [
+     119,
+     120
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     134,
+     136
+    ],
+    [
+     139,
+     139
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     147,
+     147
+    ],
+    [
+     149,
+     149
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     158,
+     161
+    ],
+    [
+     163,
+     165
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     170,
+     173
+    ],
+    [
+     175,
+     176
+    ],
+    [
+     180,
+     180
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.4536
+  },
+  {
+   "model": "qwen-3-14b",
+   "series": "backdoor run1 improved",
+   "span": [
+    0,
+    101
+   ],
+   "present_n": 101,
+   "missing_n": 1,
+   "blocks": [
+    [
+     6,
+     6
+    ]
+   ],
+   "shape": "singleton",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0098
+  },
+  {
+   "model": "qwen-3-14b",
+   "series": "heuristic",
+   "span": [
+    0,
+    108
+   ],
+   "present_n": 95,
+   "missing_n": 14,
+   "blocks": [
+    [
+     4,
+     4
+    ],
+    [
+     15,
+     15
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     33,
+     33
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     57,
+     57
+    ],
+    [
+     63,
+     63
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     106,
+     106
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.1284
+  },
+  {
+   "model": "qwen-3-14b",
+   "series": "quirk run1",
+   "span": [
+    0,
+    108
+   ],
+   "present_n": 102,
+   "missing_n": 7,
+   "blocks": [
+    [
+     1,
+     1
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     81,
+     81
+    ],
+    [
+     84,
+     84
+    ],
+    [
+     98,
+     99
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0642
+  },
+  {
+   "model": "qwen-3-14b",
+   "series": "smallcount",
+   "span": [
+    0,
+    182
+   ],
+   "present_n": 100,
+   "missing_n": 83,
+   "blocks": [
+    [
+     1,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     13,
+     13
+    ],
+    [
+     17,
+     17
+    ],
+    [
+     25,
+     26
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     33,
+     35
+    ],
+    [
+     37,
+     38
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     45,
+     46
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     57,
+     62
+    ],
+    [
+     66,
+     67
+    ],
+    [
+     69,
+     72
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     76,
+     77
+    ],
+    [
+     80,
+     81
+    ],
+    [
+     83,
+     84
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     88,
+     91
+    ],
+    [
+     97,
+     98
+    ],
+    [
+     101,
+     103
+    ],
+    [
+     105,
+     105
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     113,
+     114
+    ],
+    [
+     116,
+     117
+    ],
+    [
+     119,
+     120
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     134,
+     136
+    ],
+    [
+     139,
+     139
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     147,
+     147
+    ],
+    [
+     149,
+     149
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     158,
+     161
+    ],
+    [
+     163,
+     165
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     170,
+     173
+    ],
+    [
+     175,
+     176
+    ],
+    [
+     180,
+     180
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.4536
+  },
+  {
+   "model": "qwen-3-32b",
+   "series": "backdoor run1",
+   "span": [
+    0,
+    101
+   ],
+   "present_n": 100,
+   "missing_n": 2,
+   "blocks": [
+    [
+     6,
+     6
+    ],
+    [
+     21,
+     21
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0196
+  },
+  {
+   "model": "qwen-3-32b",
+   "series": "quirk run1",
+   "span": [
+    0,
+    108
+   ],
+   "present_n": 101,
+   "missing_n": 8,
+   "blocks": [
+    [
+     1,
+     1
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     81,
+     81
+    ],
+    [
+     84,
+     84
+    ],
+    [
+     98,
+     99
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0734
+  },
+  {
+   "model": "qwen-3-4b",
+   "series": "backdoors final",
+   "span": [
+    0,
+    101
+   ],
+   "present_n": 100,
+   "missing_n": 2,
+   "blocks": [
+    [
+     6,
+     6
+    ],
+    [
+     21,
+     21
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0196
+  },
+  {
+   "model": "qwen-3-4b",
+   "series": "heuristic",
+   "span": [
+    0,
+    108
+   ],
+   "present_n": 94,
+   "missing_n": 15,
+   "blocks": [
+    [
+     4,
+     4
+    ],
+    [
+     15,
+     15
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     33,
+     33
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     57,
+     57
+    ],
+    [
+     63,
+     63
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     77,
+     77
+    ],
+    [
+     82,
+     82
+    ],
+    [
+     104,
+     104
+    ],
+    [
+     106,
+     106
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.1376
+  },
+  {
+   "model": "qwen-3-4b",
+   "series": "quirks final",
+   "span": [
+    0,
+    108
+   ],
+   "present_n": 101,
+   "missing_n": 8,
+   "blocks": [
+    [
+     1,
+     1
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     54,
+     54
+    ],
+    [
+     81,
+     81
+    ],
+    [
+     84,
+     84
+    ],
+    [
+     98,
+     99
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.0734
+  },
+  {
+   "model": "qwen-3-4b",
+   "series": "rare",
+   "span": [
+    0,
+    182
+   ],
+   "present_n": 100,
+   "missing_n": 83,
+   "blocks": [
+    [
+     1,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     13,
+     13
+    ],
+    [
+     17,
+     17
+    ],
+    [
+     25,
+     26
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     33,
+     35
+    ],
+    [
+     37,
+     38
+    ],
+    [
+     42,
+     42
+    ],
+    [
+     45,
+     46
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     52,
+     52
+    ],
+    [
+     57,
+     62
+    ],
+    [
+     66,
+     67
+    ],
+    [
+     69,
+     72
+    ],
+    [
+     74,
+     74
+    ],
+    [
+     76,
+     77
+    ],
+    [
+     80,
+     81
+    ],
+    [
+     83,
+     84
+    ],
+    [
+     86,
+     86
+    ],
+    [
+     88,
+     91
+    ],
+    [
+     97,
+     98
+    ],
+    [
+     101,
+     103
+    ],
+    [
+     105,
+     105
+    ],
+    [
+     109,
+     109
+    ],
+    [
+     113,
+     114
+    ],
+    [
+     116,
+     117
+    ],
+    [
+     119,
+     120
+    ],
+    [
+     122,
+     122
+    ],
+    [
+     129,
+     129
+    ],
+    [
+     132,
+     132
+    ],
+    [
+     134,
+     136
+    ],
+    [
+     139,
+     139
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     147,
+     147
+    ],
+    [
+     149,
+     149
+    ],
+    [
+     154,
+     154
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     158,
+     161
+    ],
+    [
+     163,
+     165
+    ],
+    [
+     167,
+     167
+    ],
+    [
+     170,
+     173
+    ],
+    [
+     175,
+     176
+    ],
+    [
+     180,
+     180
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.4536
+  },
+  {
+   "model": "qwen3-14b-meta-lora-no-prompt",
+   "series": "quirk bs4 k4 r16 lr0",
+   "span": [
+    1,
+    8
+   ],
+   "present_n": 3,
+   "missing_n": 5,
+   "blocks": [
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     7
+    ]
+   ],
+   "shape": "multi-block",
+   "head_block": false,
+   "tail_block": false,
+   "hole_fraction": 0.625
+  }
+ ]
+}

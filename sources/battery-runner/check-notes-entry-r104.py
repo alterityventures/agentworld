@@ -42,8 +42,8 @@ leg("unused ids named",
 # (7) the bets leg: 0.6 -> 0.7 + the new 0.6 bet
 leg("bets recorded", "0.6 → 0.7" in t
     and "NEW BET [the unused-prefix token-head law, 0.6]" in t)
-# (8) the fetch census leg: 33 recorded
-leg("fetch census 33", "ONLY — 33 recorded" in t)
+# (8) the fetch census leg: 53 recorded (the D53-reconciled form)
+leg("fetch census 53 (reconciled)", "ONLY — 53 recorded" in t)
 # (9) the next-steps leg: sweep-12 registered
 leg("sweep-12 registered", "THE WATCH's SWEEP-12" in t)
 # (10) the claims corpus 86 + tail row
