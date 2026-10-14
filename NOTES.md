@@ -31016,3 +31016,10 @@ THE TOOLKIT'S FIRST TIER IS LIVE (c68e586; shrike/defsec/):
   estates) — the toolkit's dogfood rule carried: every tool's
   output self-seals; every push = the near-loss insurance's
   standing rule.
+
+## 2026-10-15 (cont.) — the style-rails filed to MEMORY (the consolidation failed on quota — retry later; the rules live here meanwhile)
+Carbon's style-rulings consolidated for MEMORY (the quota blocked the write;
+retry-next-session): no honesty-prefaces / no reveal-idioms / match-cadence /
+sycophancy-0 (great calls rare-event both ways) / throw-words-wait /
+no-derision / ship-to-repos-with-instructions / axioms I+II / Selection
+Pathologies (praxis) / the will-formalism = kindness.
