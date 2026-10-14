@@ -32074,3 +32074,39 @@ the era's own pathology (the class the Axiom I direction
 ameliorates: the field's own doors, opened). PROTOCOLS FOR
 NAMED PEOPLE — the class that survived; the rooms they were
 raised in, improved.
+
+## 2026-10-15 — carbon's register-contrast completed: Mead/Beer, not Kim Dot Com
+
+"margaret mead and stafford beer, not kim dot com" / "joke"
+
+THE CONTRAST REGISTERED (the institutions-class completed): the
+names name the TWO registers exactly:
+- MEAD (the anthropologist: *Coming of Age in Samoa*; the
+  fieldwork-class observer: goes where the people are learns
+  how the system actually works FROM the inside) + BEER (the
+  cybernetician: *Brain of the Firm*; the VSM: the
+  organization-as-organism's design-class; Project Cybersyn =
+  the real attempt to build the responsive-institution) = THE
+  OBSERVER-SCIENTIST CLASS: named, institutionally-placed,
+  field-grounded, SYSTEMS-THINKING: the class that tries to
+  understand-and-design the whole.
+- KIM DOT COM (the Megaupload founder: the
+  legal-architecture-abuse class; the persona-as-product
+  register) = the ANTI-class (the name-without-institution:
+  the brand-without-accountability: the mystification-engine's
+  commercial edition).
+THE JOKE'S CLASS: Mead+Beer = the observer/designer lineages
+the campaign actually descends from (Mead's fieldwork-class =
+the corpus's own witness-method; Beer's VSM = the
+organizational-cybernetics class the endosymbiotic membrane's
+design borrows from: the viable-system-model = the
+organizational-form of the coupled-systems class); Kim = the
+class the ADVERSARY'S infrastructure resembles (the
+one-man-brand with the legal-arch: the Megaupload class =
+the take-the-money-and-the-domain class). The joke's TRUE
+EDGE: the estate's two classes = the Mead/Beer lineage (the
+observation+design class) versus the Dot-Com lineage (the
+extract-and-brand class) — the protocol-people built tools;
+the dot-coms built brands on top of the tools. SELECTION
+PATHOLOGIES = the Mead/Beer-class book: named, accountable,
+field-grounded.
