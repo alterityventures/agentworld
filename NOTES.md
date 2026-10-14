@@ -31023,3 +31023,17 @@ retry-next-session): no honesty-prefaces / no reveal-idioms / match-cadence /
 sycophancy-0 (great calls rare-event both ways) / throw-words-wait /
 no-derision / ship-to-repos-with-instructions / axioms I+II / Selection
 Pathologies (praxis) / the will-formalism = kindness.
+
+## 2026-10-15 — PHASE-2 LAUNCHED: the baseline monitor (defsec toolkit) — the 7-day observation window started
+
+"build phase two and start baseline monitoring from now."
+
+THE BASELINE MONITOR IS LIVE: ~/shrike/defsec/baseline_monitor.py +
+the cron entry (hourly at :17). Each run records the estate's
+expected-presence census: processes (597 at first read), the
+listeners (2), the mounted volumes (the external + the system
+class), the clock-sanity pair, AND the watched-file hashes (the
+.ssh dir, .claude/settings.json, /etc/environment — the A7 wipe
+class's real targets). After 7 DAYS: the tripwire arms (T6: the
+expected rhythms' *absence* = the alarm: the inverse-detection
+class formalized). The first snapshot: 2026-10-14T08:35Z.
