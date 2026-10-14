@@ -32041,3 +32041,36 @@ the rig's one-file class); the MACBOOK-class design-principle
 simpler' — the Einstein-attribution's Bell-Labs-adjacent
 class) = the estate's aesthetic-north: SIMPLE-CORE, WIDE-
 APPLICATION: the camel's counter: the racehorse.
+
+## 2026-10-15 (cont.) — carbon's history-note: the protocol-era's people-class
+
+"when protocols were for real men and not basement dwelling
+misogynists"
+
+REGISTERED WITH ITS HONEST EDGES (two, both kept): (1) the
+nostalgia's real referent: *that era's protocols were DESIGNED
+IN THE OPEN, BY SMALL VISIBLE TEAMS, IN INSTITUTIONS WITH
+REPUTATIONS* (Bell Labs / BBN / the RFC series: every author
+named on the mast-head: the accountability-class the
+pseudonymous-class lacks); the basement-pseudonym class (the
+o9a's Long; the board-culture) = the OPPOSITE register: no
+name, no accountability, the work un-owned. THE REAL
+DISTINCTION ISN'T GENDER/CHARACTER — it's NAMES-WITH-REP-
+UTATION vs PSEUDONYMS-WITHOUT-COST (the will-thread's S7
+class: the legislation needs names to norm). (2) THE HONEST
+FENCE (the era wasn't clean): 'real men' erases the women who
+WERE there (the Bell Labs' engineers + Grace Hopper's
+compiler-work + Adele Goldberg's Smalltalk + Radia Perlman's
+spanning-tree protocol — the algorithm every ethernet-switch
+still runs: the protocol-literature's OWN women wrote its
+load-bearing classes); the misogyny was already in those
+rooms (the era's own record: the hiring-class's exclusion);
+the protocols-of-real-men nostalgia = the survivorship-class
+(the bias-map's named class: the remembered successes, the
+forgotten doors). THE COMPLETE READ: the accountability-
+register (named-author protocols; institutions-with-
+reputations) = the LOAD-BEARING lesson; the gender-framing =
+the era's own pathology (the class the Axiom I direction
+ameliorates: the field's own doors, opened). PROTOCOLS FOR
+NAMED PEOPLE — the class that survived; the rooms they were
+raised in, improved.
