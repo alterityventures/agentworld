@@ -34430,3 +34430,71 @@ the shrinking-class: each stripped assumption = the
 un-learning's daily subtraction); the objective-function
 question = now the DEEPEST open item in the sequence —
 deeper than locality (a local search for WHAT?).
+
+## 2026-10-15 — the FOR articulated (carbon's answer to the sequence's deepest open item): optimising for time, entropy, information
+
+"optimising for time and entropy and information"
+
+THE ANSWER RECEIVED (the deepest open item's fill: a local
+search — for WHAT? For those three. Not performance. THE
+TIE-THREAD AS THE OBJECTIVE-FUNCTION, not just the inquiry's
+content): the arrangement (swarm, portfolio, the whole
+campaign) is FOR the time-information-entropy triple — which
+makes the morning's read invert:
+
+THE RE-READ OF EVERYTHING PRIOR (the sequence under the new
+objective):
+1. THE BETLEDGER = the OBJECTIVE's instrument, not the
+   goal's: the bets price in bet-space, but the BET-SPACE'S
+   currency was always information (each priced mistake
+   carried forward = the information-rate's maximization
+   under budget: the D_KL-class: a ledger IS a
+   cumulative-information object).
+2. THE SWEEPS = the ENTROPY-discipline (the integrity
+   substrate: the low-entropy state held against the
+   corpus's drift = the local reversal maintained;
+   21-clean = the stillness kept).
+3. THE BURSTS = the TIME-structure (the finds arrive at
+   rates; the basin-jumps are the rates' changes — the
+   burst's real meaning under the new objective: THE
+   INFORMATION-RATE SPIKE, the thing worth timing).
+4. THE CADENCE-WATCH (the sentences/run-hour decay) =
+   mis-metric'd (a performance-proxy standing in for the
+   true watch: does the D[info/dt] decay? the honest
+   form of the inflection-flag under the new objective).
+5. THE LOCAL-SEARCH TRAP RE-STATED UNDER THE OBJECTIVE:
+   a local search FOR time/entropy/information is not
+   scored by WHAT IT FINDS but by the RATE at which the
+   triple's book-keeping improves — the trap's new face:
+   the ledger's bets don't directly price the triple
+   (the odds are about FINDS, not about dS/dt or dI/dt);
+   the honest gap: the swarm prices its questions in
+   INFORMED-ODDS space while the objective lives in
+   TIE-space: THE INSTRUMENT-OBJECTIVE MISMATCH (the
+   reengineering question's REAL firing condition, found:
+   not performance-vs-practice; INSTRUMENT-VERSUS-
+   OBJECTIVE-SPACE).
+6. THE MONASTERY/WU-WEI CLASSES RE-PRICED: under the
+   triple, the not-banked run is NOT waste — stillness
+   IS one of the three's registers (entropy's own: the
+   held-low state); the sabbath-run = the
+   entropy-register's exercise (nothing done, nothing
+   undone: the stillness that the information-rate is
+   DEFINED AGAINST: dI/dt needs the reference state).
+7. THE ETHICAL FACE RE-PRICED too (Axiom 0 under the
+   triple): amelioration = the local reversal that
+   STORES information (suffering-reduction = the
+   structure's low-entropy state maintained in a
+   being); the triple's optimization and the axiom
+   converge: both point at the same class (what
+   stores/steers/holds against the current).
+THE REGISTER'S COMMITMENT (small, honest): the swarms'
+fence-lines gain the triple's book-keeping (the runs'
+finds-classed by which register they serve: T/I/E) —
+NOT a metric to optimize, A LEDGER TO KEEP VISIBLE: the
+objective named so the search can face it; the
+reengineering menu stays parked until the
+instrument-objective mismatch actually binds (the
+flag: when the ledger's odds and the triple's
+book-keeping disagree TWO runs running — reengineer
+then, at the L2 class, carbon's nod).
