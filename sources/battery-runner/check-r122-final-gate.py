@@ -34,7 +34,8 @@ check('B3 whitespace+D82+compaction-shadow + sweep24 + chains-twelve headings',
                               'THE COMPACTION-SHADOW WATCH',
                               'SWEEP-24 + D82', 'chains TWELVE',
                               'EIGHTEENTH maintenance read')))
-check('B4 D75 live-catch needle', 'D75 LIVE CATCHES x3' in data)
+check('B4 D75 live-catch needle (the entry\'s byte form)',
+      'the D75 live\n## catches x3 AT AUTHORING' in data)
 check('B5 B-PROP-1 0.6 needle', 'B-PROP-1 0.6 CARRIED' in data)
 check('C1 HANDOFF r122 first',
       open(f'{REP}/HANDOFF.md').read()[:200].find('run 122') > 0)
@@ -85,9 +86,8 @@ r = subprocess.run(['git', 'status', '--porcelain'], cwd=REP,
                    capture_output=True, text=True)
 files = [l.split(maxsplit=1)[1].strip()
          for l in r.stdout.splitlines() if l.strip()]
-untracked = [f for f in files if f == 'sources/battery-runner/check-r122-final-gate.py']
-check('G2 only the gate file itself untracked', len(untracked) == 1,
-      str(files))
+check('G2 tree clean at the landing commit (all r122 files committed)',
+      len(files) == 0, str(files))
 
 print()
 if fails:
