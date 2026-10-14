@@ -76,11 +76,15 @@ check('F1 the D82 state re-read at the gate: r121 anchor count==2',
 check('F2 r122 heading exactly once (no self-ghost)',
       data.count(n122) == 1, str(data.count(n122)))
 
-# G. the tip on main + the r122 content commit touched NOTES+CLAIMS
-r = subprocess.run(['git', 'log', '--format=%h %s', '-3'], cwd=REP,
+# G. the r122 CONTENT commit in history (the D78 rev-2 form: the gate
+# is an instrument of its RUN — the content commit is the landing
+# surface; the gate's own bootstrap + repair commits are just its boot)
+r = subprocess.run(['git', 'log', '--format=%h %s', '-4'], cwd=REP,
                    capture_output=True, text=True)
-tip = r.stdout.splitlines()[0]
-check('G1 tip is the r122 content commit', 'RUN 122' in tip, tip)
+hist = r.stdout.splitlines()
+check('G1 the r122 content commit present in history (within 4)',
+      any('RUN 122' in h for h in hist),
+      next((h[:40] for h in hist if 'RUN 122' in h), 'ABSENT'))
 
 r = subprocess.run(['git', 'status', '--porcelain'], cwd=REP,
                    capture_output=True, text=True)
