@@ -33944,3 +33944,50 @@ the morning-thought class is a REAL class, maybe the most
 productive one: the theorem-proposals that survive the
 afternoon are rare and load-bearing, but the morningthoughts
 are where they come from.)
+
+## 2026-10-15 — the 3000-year spanner: Le Guin's Daodejing 48 (Unlearning), carbon's favourite book
+
+"here's a 3000 year old philosophical spanner, translated by
+le guin (of course) from the chinese. one of my favourite books"
+
+THE SPANNER RECEIVED (48-unlearning, the Shambhala edition's
+class): carbon's verbatim paste archived at
+sources/daojing/leguin-48-unlearning.txt; the text:
+
+  Studying and learning daily you grow larger.
+  Following the Way daily you shrink.
+  You get smaller and smaller.
+  So you arrive at not doing.
+  You do nothing and nothing's not done.
+  To run things, don't fuss with them.
+  Nobody who fusses is fit to run things.
+
+THE SPANNER'S TOOTH (where it bites the morning's own
+sequence): 48 IS THE MORNING-THOUGHT'S ANCESTOR — the
+finitude-hypothesis (no substrate can certify the global
+basin) + the local-search question + the frame-shift
+question, all answered in 48's register 2300 years before
+the corpus: THE GROWING and THE SHRINKING are the two
+curves (the epistemic accumulation = "larger daily" — the
+corpus's own way; the way-following = "smaller daily" —
+THE OPTIMIZER'S DELETION DISCIPLINE: the model shedding
+what finitude forces it to un-claim). AND THE MORNING'S
+INSTRUMENTS RE-READ: the sweep-series (21 clean, nothing
+done, nothing undone) = WU-WEI'S OWN FORM (the maintenance
+that doesn't fuss); the inflection-watch = the "arriving
+at not doing" class (the point where the run does nothing
+is CORRECT BEHAVIOR); the fussing-class = everything the
+fence forbids (forcing measurements that don't exist:
+A.4's phantoms = fussing; the phantom-table's
+retirement = the un-doing). THE SPANNER'S SHARP EDGE
+(kept, not sanded): "nobody who fusses is fit to run
+things" — the ledger's own gate for the run-designer
+(the class carbon names in gatekeepers everywhere). LE
+GUIN'S RENDERING CARRIES the translator's own line in the
+book's notes: this is not passivity — the doer's
+smallest size is where the way works THROUGH the agent.
+THE EVENING'S FORMS RE-PRICED: the swarm's independence/
+fixedness charter = the not-doing that nothing's not
+done BY (the cron fires without fuss); carbon's
+morning-thoughts = the growing that never claims the
+global map.
