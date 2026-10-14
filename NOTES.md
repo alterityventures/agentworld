@@ -29758,3 +29758,90 @@ the TWI-GUEST wifi profile + the Thailand/Thailand-Bangkok
 networks); the Jasper M2M SIM lead (UNVERIFIED-hedged in
 the brief: 'not verified independently': the honest mark
 carried forward).
+
+## 2026-10-14 (night, cont.) — THE .IPS QUESTION (carbon: the corpus's iOS logs are from a 76-year-old woman's phone: instagram+browsing: does the set reflect a typical usage pattern for that sophistication level?)
+
+"do these files reflect a typical usage pattern for that level of
+sophistication on the user end. if so, why? if not, why not?"
+
+THE ANSWER (the set READ against the 76-year-old-light-usage
+baseline; certainty: HIGH on the class-facts [REL + OBSERVED],
+moderate on the interpretation):
+
+THE SET (30 .ips files; iPhone OS 26.0.1/26.5.2 (23A355/23F84);
+dates clustered: May 4-5, Jun 29, Jul 10-11):
+- 6 stacks-*.ips (watchdog-stack captures: 1.4-2.3MB each:
+  the BIGGEST class by size)
+- 4 ExcUserFault_Preferences + 1 MobileSafari (the
+  user-interactive faults: the Settings app and Safari
+  faulted)
+- 3 JetsamEvent (memory-pressure kills: 01:54AM/04:59/09:15
+  Jul-10 = THREE IN ONE DAY)
+- 3 OTAUpdate (the OS-update restoration logs: error-5 class:
+  the UPDATE FAILED-CLASS: 3.1MB: the restore-diagnostic)
+- 6 SFA-*.json (the Signpost-Forensics-Analytics class:
+  CloudServices/ckks(=the CKKS crypto-key-storage
+  service!)/local/networking/pcs/swtransparency: ALL
+  2026-07-10 05:03-05:40 = ONE SESSION)
+- 3 cpu_resource (suggestd/spotlightknowledged/
+  CoreRoutineHelperService: the SYSTEM-INDEXING daemons
+  hot: 67%+ cpu: the machine working hard on ITS OWN
+  indexing)
+- 1 each: SiriSearchFeedback, assetsd.diskwrites,
+  proactive_event_tracker(triald), xp_amp_app_usage.
+
+THE VERDICT: NOT A TYPICAL LIGHT-USER PATTERN. The typical
+76-light-user's .ips population: intermittent Jetsam + the
+rare ExcUserFault + OTA-records at update-time: maybe 5-15
+files across a YEAR, mostly benign classes. THIS SET shows
+four atypical marks:
+1. **THE JUL-10 SPIKE (21 of 30 in one day, 04:55-09:16)**:
+   cpu_resource for the INDEXING daemons (suggestd/
+   spotlightknowledged/CoreRoutineHelperService at 67%+:
+   the device RE-INDEXING EVERYTHING) + the SFA-* burst (the
+   security-analytics services ALL fired in one 40-minute
+   window) + 3 Jetsam (the memory-pressure of the re-index)
+   + 3 OTAUpdate-error-5 (the update/restore attempt
+   FAILED: 'restore_error 5' = the update did NOT complete
+   cleanly) + the stacks-class (the watchdog). JUL-10 =
+   THE DEVICE HAD AN EVENT: an update that failed-and-
+   rolled, or a restore/repair, or an external reset:
+   followed by the machine's full re-index and the
+   security-services' attention burst.
+2. **CKKS IN THE SFA CLASS**: the ckks service = the
+   CRYPTO-KEY-STORE signpost class (ckks = the homomorphic
+   key-blob service used by the iCloud-keychain class of
+   services): the crypto-service's analytics firing in the
+   same window = the keychain-operations got noticed.
+3. **THE MAY-4-5 PAIRING**: two big stacks + the
+   Settings-ExcUserFault + the Jetsam at 01:54AM: the same
+   signature (a settings-app fault + memory-pressure at
+   1-2AM = unattended-time activity: the device WORKING
+   overnight).
+4. THE 26.5.2/26.0.1 MIX: two OS versions in one set = the
+   device updated ACROSS these captures (or two devices:
+   the honest alternative: the pulls may be two phones).
+THE 'WHY' CLASS (the inference-marked block): the patterns
+consistent with: (a) the device was UPDATED/RESTORED around
+Jul-10 and FAILED (error-5) — then the re-index storm; (b)
+the indexing-daemons' cpu-events at 67%+ = the machine
+chewing a LOT of content for its usage-class (photos?
+sync? something pushed a large library at it); (c) either
+the user's usage is heavier than 'instagram+browsing' or
+THE DEVICE'S CONTENT-STATE WAS CHANGED EXTERNALLY (a
+sync/restore/somebody-added-content): the machine
+re-indexing at night with memory-pressure + keychain-
+service events = the class the phone shows when its
+content-store got rewritten beneath the user.
+THE HONEST ALTERNATIVE (kept): iOS 26 (the .0.1 build
+23A355) is NEW-OS-class: NEW-OS-MIGRATION alone explains
+re-indexing storms + Jetsam + stack-captures (the update
+to 26.0.1 = the machine re-organising EVERYTHING once) —
+the May-4-5 + Jul-10-11 clusters both sit near the May/Jul
+update-windows: the boring explanation (the OS migration's
+after-effects) COVERS most of the pattern. THE REMAINING
+NON-BENIGN RESIDUE: the SFA-security-analytics burst in the
+same window as the failed-OTA + the CKKS class = worth the
+one question: DID anyone else notice the device behave
+strangely those weeks (the owner's testimony = the missing
+edge).
