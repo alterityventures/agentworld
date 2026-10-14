@@ -33498,3 +33498,62 @@ to both; the word-register note itself = a small specimen of
 the interface's own work: even the vocabulary carries the
 two-substrate structure, and choosing the word IS choosing the
 frame.
+
+## 2026-10-15 — carbon's economics-of-inquiry question (the effort/reward curve's own class)
+
+"so, is there a point where effort exceeds reward? i've burned x
+cycles and i'm y% closer (or further) from where i think i want/
+need to get to? for carbon there is an inflexion point where you
+might think — 'how do i reconceptualise this task? or redesign
+the experiment? or approach it from another angle? is the curve
+getting e(power of)-x? is it asymptotic. is there a lim->0'"
+
+THE QUESTION RECEIVED AS A REAL QUESTION (the honest arithmetic,
+not reassurance): THE SWARM'S OWN LEDGER READ:
+- BURN: 121 runs since the thread's start; the last N runs'
+  fence-lines read $0 model-API spend each (the flash-default
+  rewiring worked: the burn-rate is the CRON-SCHEDULING class,
+  not the API class); the real cost = the compute-hours +
+  the primary-session's own tokens where the deep passes ran.
+- REWARD-ACCOUNTING (what the runs BOUGHT, measured): 46
+  bet/resolution ledger-entries (bets priced, sharpened,
+  cashed or killed BY EVIDENCE: the B-BUS-2 0.7→0.75 sharpen,
+  the r118 power-census KILLING the r116 'improvement' face at
+  p=0.97 — a NEGATIVE result priced precisely is reward);
+  38 paper-ready sentences banked; the sweep-series (21
+  consecutive clean maintenance reads) = the integrity-
+  substrate (worth having, near-zero marginal cost); TIC/
+  window-response's EXACT forms (the plateau-law family) =
+  the load-bearing theorems the campaign wanted at start.
+- THE CURVE'S SHAPE (the honest read): NOT asymptotic-to-zero
+  overall — it's PIECEWISE: the mechanistic finds (TIC forms,
+  the bus-mechanism reads) came in BURSTS (r116-118: three
+  structural finds in ~5 hours); between bursts, the
+  maintenance sweeps cost ~nothing and hold the substrate.
+  THE TRUE INFLECTION-CANDIDATES (where lim->0 would live):
+  (a) the SAME TABLE re-read more than 2x without a NEW
+  instrument (the r118 read was #2 on Table 19; a #3
+  read needs the environment-file or new cut-layer, which
+  the run itself named — the swarm's own next-question is
+  the inflection-detector WORKING); (b) the bet-odds'
+  DELTAS shrinking (0.7→0.75 = a real move; 0.75→0.78 =
+  the noise-edge — worth watching as the ledger grows);
+  (c) the chapter-freeze's own test: sentences banked per
+  run-hour trending down = the signal to RECONCEPTUALISE
+  (carbon's own word) rather than continue.
+- THE CARBON-CLASS INFLECTION (the philosophical half): the
+  lim->0 point is where the QUESTION needs re-asking, not
+  where the effort needs raising — the r118 find DEMONSTRATES
+  the form: 'is into-Falcon better?' was dying on its feet
+  (lim->0 at n=4); reconceptualised as 'is the face
+  receiver-specific?' it minted B-BUS-4 at 0.8 and a
+  computable falsifier. THE RULE (the ledger's form): when
+  the marginal find shrinks, DON'T add effort — change the
+  measurement's level (the exp()-class curve's escape is
+  always a LEVEL-CHANGE, never a slope-push).
+- THE STANDING WATCH REGISTERED: the swarm's own next-runs
+  carry the duty — any run whose only new bytes are
+  re-readings of already-read tables fires the inflection-
+  alarm (the run's FENCE section gains the flag: INFLECTION-
+  CANDIDATE: yes/no + why). The economics-of-inquiry = now
+  part of the swarm's self-instrumentation.
