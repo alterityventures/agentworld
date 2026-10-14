@@ -5451,7 +5451,10 @@ in this entry is byte-anchored in the pin or the record)
 **1. THE DINGETO FULL READ ($0; paper fetches: /html/2607.20379v2
 render 315,743 B -> 89,487 chars, 1,815 lines, + the /pdf/ 635,951 B
 PDF sha 84fe27691f3b 12-char front, both sides needle-verified by
-verify-dingeto-20379-r115.py + the loose-form script; the colon-form
+verify-dingeto-20379-r115.py + the loose-form script [the PDF-side
+extract on disk = 268,554 bytes = 234,485 chars text-decoded —
+UNIT CORRECTION disclosed at the final gate, the committed
+claims-row carries the same correction-forward]; the colon-form
 diagnostic registered: the PDF font encoding renders SOME decimal
 points as colons in stream space — "0:9" = 0.9, "0:001" x3, "0:010"
 x5, "0:022" x3, "0:173" x1 — and de-spaces some word joins

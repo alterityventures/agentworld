@@ -38,7 +38,15 @@
 # FINAL GATE AT THE TIP: check-r115-final-gate.py GREEN at its
 # landing commit (the self-bootstrap form; the only RED expected =
 # tree-clean while the gate file itself is untracked — clears at
-# this bootstrap commit).
+# this bootstrap commit; the gate's own rev-1 disclosed: the
+# pdf-side unit split [268,554 B = 234,485 chars TEXT-DECODED] + the
+# bet-ledger needle's line-break form + the unit-correction leg's
+# bracket-form repair — all caught at first read, all repaired
+# pre-bootstrap, the D77 class at its stable rate ~22 registrations;
+# the pin carries the UNIT CORRECTION in-place, the claims-row +
+# NOTES carry it correction-forward).
+# CORRECTION: the PDF-side extract = 268,554 BYTES on disk =
+# 234,485 chars TEXT-DECODED (the unit split was mine; disclosed).
 
 WHERE I STOPPED: the Dingeto full-read + sweep-18 session LANDED
 (pin-2607.20379.md the record; claims row 95 -> 96 pure-append
