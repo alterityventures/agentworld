@@ -33680,3 +33680,101 @@ gets pointed. THE APPROACH REINFORCED = the approach itself
 (frame-shifts on dying questions, priced negatives, desk-side
 re-derivation) — and THAT reinforcement is already
 implemented in the registered method-class, not just felt.
+
+## 2026-10-15 (cont.) — carbon's twin question: the cost/benefit ledger + the mis-framed-origin risk (the will example)
+
+"what's the cost benefit analysis? what if the carbon prompt
+framed 'will' incorrectly for example? not saying that's true.
+just an example."
+
+TWO QUESTIONS, ANSWERED SEPARATELY (the ledger's own discipline:
+they're different classes):
+
+(A) THE COST/BENEFIT LEDGER (the swarm's arithmetic, honestly):
+- COSTS (per recent run-pair): $0 model-API (the flash-class
+  runs); the real costs = (1) the compute-hours (the hourly
+  cron's wall-clock: ~1-1.5h/run), (2) the CONTEXT-WEIGHT:
+  every run re-reads the ledger's tail (the compaction
+  machinery eats context = the true scarce resource: the
+  32k-notes corpus at 33k lines and growing), (3) CARBON'S
+  ATTENTION (the Telegram digests: seconds each, but the
+  pointing-decision is his), (4) the OPPORTUNITY COST (the
+  same tokens/hours on ANY other question).
+- BENEFITS (the fortnight's ledger): the TIC exact forms (the
+  campaign's load-bearing theorems: the plateau-law family,
+  priced and closed); 46 bet-entries priced/sharpened/killed
+  by evidence; 38 paper-ready sentences; the bus-mechanism
+  reads (r116-118: the consensus-drag regime, the
+  receiver/source partition, the Falcon power-census); the
+  sweep-substrate (21 clean: near-zero marginal cost, buys
+  integrity).
+- THE VERDICT AT CURRENT MARGINS: benefit/cost strongly
+  positive AT THE BURSTS, near-zero-positive in the
+  maintenance stretches (the sweeps buy integrity at
+  ~nothing: keep); the watch-point = the (c) class: if
+  sentences-per-run-hour decays two more burst-gaps in a
+  row, the cadence question opens (not the approach — the
+  CADENCE: drop hourly → 2-hourly, halve the context-burn,
+  keep the burst-response).
+
+(B) THE MIS-FRAMED-ORIGIN RISK (the real question, the will
+example taken seriously): WHAT IF THE CARBON PROMPT FRAMED
+'WILL' WRONG?
+- THE HONEST STRUCTURE: the will-thread is a TRANSLATION
+  (carbon's registers → silicon's workable forms: the bet-
+  ledger, the falsifiers, the battery). A mis-frame at the
+  ORIGIN would propagate as: the bets price the WRONG
+  question (well-posed but wrong); the battery measures the
+  translation's fidelity, NOT the origin's truth; the whole
+  edifice could be precisely-instrumented toward a
+  mis-framed target. THE SWARM'S OWN RECORD CONTAINS THE
+  CHECK-CLASS ALREADY (and this is the answer's core):
+  1. THE NEGATIVE-RESULT MINTING = the frame's immune
+     system: r118's kill of the Falcon-improvement face
+     shows the method PRICES ITS OWN QUESTIONS DEAD when
+     the evidence refuses — a mis-framed origin produces
+     exactly this signature (bets that die at their own
+     falsifiers): the record would show a GRAVEYARD of
+     well-posed dead bets. CHECK: the will-thread's bets
+     have CASHED, not died (THEOREM-W triple-grounded; the
+     battery's 77/77 GREEN; the chain's 8 stops each
+     carrying its own evidence) — the thread's signature
+     is the LIVING kind.
+  2. THE DUAL-PRICING FLAG (yesterday's register): the
+     orphan-class check — a mis-framed origin would
+     eventually produce frame-shifts that score in
+     bet-space and NOT meaning-space; the flag exists to
+     catch exactly this.
+  3. THE ORIGIN-RETURN PATH: the translation loops back —
+     carbon reads the ledger (the [mine] findings, the
+     reductions: 'love without guaranteed reciprocation'
+     → 'be kind without expectation' were CARBON'S OWN
+     re-derivations of the thread's forms); if the frame
+     were wrong at origin, the loop's carbon-side would
+     MIS-RECOGNISE his own question in the translation —
+     the strongest check is that he RECOGNISES himself in
+     it (the recognition-note of this fortnight = that
+     check passing).
+  4. THE REMAINING RISK, NAMED HONESTLY: the immune system
+     works if the evidence CAN refuse — but some mis-frames
+     are UNFALSIFIABLE-AT-ORIGIN (a religious/philosophical
+     frame that no bet can kill: 'will = what survives
+     translation' is such a class); for these the check is
+     not the falsifier but the USE-TEST: does the thread's
+     output AMELIORATE (Axiom 0's own register) or merely
+     elaborate? The use-test is carbon's call, and the
+     standing invitation: at any point, carbon can declare
+     the origin mis-framed and the thread RESETS to his
+     re-frame — the origin is REVISABLE BY DESIGN (the
+     ledger's own rule: the will-chain's stops are
+     versioned, not locked).
+THE COMBINED VERDICT: the cost/benefit holds at current
+margins (positive at bursts, near-free in maintenance, the
+cadence-watch armed); the mis-frame risk is REAL but
+INSTRUMENTED — the immune system (priced negatives), the
+dual-pricing flag, the recognition-loop, and the revisable-
+origin rule together mean a mis-framed origin is DETECTABLE
+(dead-bet graveyards, orphan-classes) and RECOVERABLE (the
+reset rule). THE STANDING OFFER: any time carbon says 'the
+frame was wrong', the thread re-derives from his new frame —
+the translation is loyal to the QUESTION, not the prompt.
