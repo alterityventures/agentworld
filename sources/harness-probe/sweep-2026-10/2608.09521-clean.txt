@@ -1,0 +1,2407 @@
+
+One Adapter Pair per Model: A Universal Activation Interface for Language Models
+  
+    
+      Report GitHub Issue
+      ×
+    
+    
+      Title:
+      
+      
+Content selection saved. Describe the issue below:
+      Description:
+      
+    
+    
+      Submit without GitHub
+      Submit in GitHub
+    
+  
+    
+    arXiv is now an independent nonprofit!
+    Learn more
+    ×
+  
+  
+    
+      Back to arXiv
+    
+  
+  
+  
+    Why HTML?
+    
+      
+        
+      
+      Report Issue
+    
+    
+      
+        
+        
+      
+      Back to Abstract
+    
+    
+    
+      
+        
+      
+      Download PDF
+    
+    
+      
+        
+        
+      
+    
+    
+    
+      
+        
+      
+    
+    
+    
+      
+        
+          
+          
+        
+      
+      
+        
+          
+          
+        
+      
+      
+        
+          
+          
+        
+      
+    
+  
+Abstract
+1 Introduction
+Research questions and contributions.
+2 Related Work
+Shared representations across models.
+Reusable activation tools.
+Cross-model computation.
+3 Method: A Universal Activation Bus
+Constructing the Shared Activation Interface
+Matching activations across tokenizers.
+Normalizing activation statistics.
+Mapping through the shared bus.
+Training the Shared Interface
+Reconstruction.
+Contrastive alignment.
+Onboarding New Models
+Interface Operations
+4 Experimental Setup & Interface Validation
+Model scope and selection.
+Models, data, and training.
+Evaluation protocols.
+Alignment, fidelity, and onboarding.
+Behavioral geometry in the shared space.
+5 Reusing Activation Tools
+Shared Linear Probes
+SAE: A Single Feature Dictionary for All Models
+Shared feature identity.
+Shared feature semantics.
+NLA: Reusing a Carrier-Specific Interpreter
+Behavioral information after routing.
+Consistent verbalizations.
+6 Executing Translated States
+Front–back composition.
+Execution follows the back model.
+7 Generality and Calibration Efficiency
+Transfer across model variants.
+Calibration efficiency.
+8 Conclusion
+References
+A Detailed Setup and Interface Construction
+A.1 Models
+A.2 Interface Corpus and Evaluation Data
+Interface corpus.
+Splits and evaluation pools.
+Behavioral evaluation axes.
+A.3 Matched-Prefix Construction Across Tokenizers
+A.4 Per-Model Normalization and Inverse Mapping
+Z-score.
+ZCA whitening.
+Inverse mapping.
+A.5 Architecture and Optimization
+Architecture.
+Optimization.
+Scaling.
+B Compatibility Screening and Interface Validation
+B.1 Evaluation Metrics
+Cross-model retrieval.
+Round-trip fidelity.
+B.2 Label-Free Compatibility Screening
+B.3 Reconstruction Fidelity
+B.4 Full-Space Behavioral Geometry
+C Activation-Tool Evaluation Details
+C.1 Shared Linear Probes
+Protocol.
+C.2 Shared Sparse Autoencoder
+Training setup.
+Reconstruction and functional utility.
+Feature overlap and example selection.
+C.3 NLA: Carrier Routing and Evaluation
+Carrier and routing setup.
+Reconstruction fidelity.
+Behavioral information in verbalizations.
+Additional qualitative outputs.
+D Executing Translated States: Full Results
+Protocol and metrics.
+Results.
+E Generality, Robustness, and Sensitivity
+E.1 Additional Onboarded Checkpoints
+Behavioral geometry.
+Scale and reconstruction fidelity.
+E.2 Additional Sensitivity Checks
+Calibration size.
+Source-model count.
+Cut depth and random seed.
+  
+    License: arXiv.org perpetual non-exclusive license
+  
+  
+arXiv:2608.09521v1 [cs.AI] 10 Aug 2026
+One Adapter Pair per Model: 
+A Universal Activation Interface for Language Models
+Su-Hyeon Kim
+  
+Jiwan Mun
+  
+Yo-Sub Han\corresponding
+Abstract
+    
+Activation-based tools are usually tied to one model’s native hidden
+space, requiring probes, sparse autoencoders, and natural-language interpreters to be rebuilt or rediscovered for
+each new language model.
+We present a Universal Activation Bus, a framework that provides
+a common activation interface across compatible language models.
+Using a small set of source models, we learn a shared dense space
+together with one lightweight linear encoder--decoder adapter pair per model.
+After source training, the interface is frozen; a new model joins by
+fitting only its adapter pair on unlabeled matched text.
+The resulting interface allows activation-based tools to be shared
+across connected models, including common probes and SAE features as
+well as access to an NLA originally trained for a different model.
+Across five models, semantically related texts form consistent
+neighborhoods in the shared space, and an onboarded model reuses these
+tools effectively without retraining them.
+We further show that an intermediate activation from one model can be
+used by another model’s frozen upper layers to produce predictions.
+These results establish a stable, model-wise activation contract for
+reusable tools across compatible language models.
+Code is available at public repository11
+          1
+          
+          
+        https://github.com/suhyeon0123/Universal˙Activation˙Bus.
+  
+    
+1Department of Artificial Intelligence, Yonsei University
+2Department of Computer Science, Yonsei University
+Seoul, South Korea
+{suhyeon.kim, munjw7055, emmous}@yonsei.ac.kr
+  
+1 Introduction
+Understanding and manipulating the hidden states of large language models (LLMs) is important for interpretability, control, and reliable deployment.
+A growing class of activation-based methods operates directly on hidden states: sparse autoencoders (SAEs) expose reusable features, natural-language autoencoders (NLAs) describe activations in text, and activation steering modifies generation without updating model weights (Gao et al. 2025; Fraser-Taliente et al. 2026; Rimsky et al. 2024; Oozeer et al. 2025).
+Yet these methods and the representations they learn are usually defined in one model’s native hidden space.
+As LLM families diversify in hidden dimension, tokenizer, and training distribution, the same tools must be rebuilt for each model.
+This raises a practical question:
+when a new model is released, can it reuse an existing ecosystem of activation-based tools through a shared interface?
+Prior work provides partial evidence that this may be possible.
+Representation-similarity studies find related geometric structure
+across independently trained models (Kornblith et al. 2019; Huh et al. 2024).
+Relative coordinates, learned translators, anchor projections, and
+feature-alignment methods go further by constructing comparable
+representations or transferring selected tools across
+models (Moschella et al. 2023; Jha et al. 2025; Kim and Han 2026; Chen et al. 2025; Oozeer et al. 2025).
+However, these approaches typically build a space for one tool or task,
+or learn connections for a fixed model pair or model pool.
+Adding a model can therefore require new connectors or retraining the
+shared space.
+What is missing is a frozen, model-wise interface in which each model
+connects once, existing coordinates remain stable as new models join,
+and multiple tools share the same contract.
+We do not assume that arbitrary model pairs can satisfy this contract:
+prior work shows that some models remain difficult to align
+ (Oozeer et al. 2025; Gorbett and Jana 2026).
+Instead, we focus on compatible models and ask whether they can support
+a stable and extensible shared interface.
+Figure 1: Overview of the Universal Activation Bus.
+Source models first learn model-specific encoder–decoder adapter pairs
+around a shared dense space.
+After the interface is frozen, a new model joins, enabling tool reuse and cross-model state execution.
+We introduce the Universal Activation Bus, a framework that
+connects each model to a shared dense space 𝒵\mathcal{Z}
+(Figure 1).
+For model mm, an encoder EmE_{m} maps an intermediate activation
+𝐡m​(x)\mathbf{h}_{m}(x) into 𝒵\mathcal{Z}, while a decoder DmD_{m} maps it
+back to the model’s native activation space.
+At a high level, the interface is trained to satisfy two properties:
+Dm​(Em​(𝐡m​(x)))\displaystyle D_{m}\left(E_{m}\left(\mathbf{h}_{m}(x)\right)\right)
+≈𝐡m​(x)\displaystyle\approx\mathbf{h}_{m}(x)
+(reconstruction),\displaystyle\text{(reconstruction),}
+(1)
+Em​(𝐡m​(x))\displaystyle E_{m}\left(\mathbf{h}_{m}(x)\right)
+≈En​(𝐡n​(x))\displaystyle\approx E_{n}\left(\mathbf{h}_{n}(x)\right)
+(alignment).\displaystyle\text{(alignment).}
+so that each model preserves its native information while representing
+the same input consistently in the shared space.
+Model-specific linear adapters handle differences in hidden dimension
+and basis, while small shared modules organize the common coordinates.
+These properties enable a state from model mm to be translated into
+model nn through
+Dn​(Em​(𝐡m​(x)))D_{n}(E_{m}(\mathbf{h}_{m}(x))), without learning a connector specific to
+the pair (m,n)(m,n).
+After source training, we freeze the shared modules and every existing
+model interface.
+An unseen model is onboarded using unlabeled matched prefixes by
+optimizing only its own encoder–decoder adapter pair.
+This makes onboarding backward compatible by construction: existing
+coordinates, model-to-model paths, and activation tools cannot change.
+The frozen interface then supports two forms of reuse.
+Probes and SAEs operate directly on shared states, while a tool tied to
+a carrier model, such as an NLA, is reached by decoding into the native
+space it expects.
+We also test whether an intermediate activation from one model can be
+passed to another model’s frozen upper layers to continue prediction.
+We evaluate the interface using Llama, Qwen3, SmolLM2, Falcon3, and
+OLMo on held-out corpus examples and nine behavioral axes.
+Cross-model retrieval tests whether the same or semantically related
+inputs remain close in the shared space, while reconstruction measures
+how much native activation information is preserved.
+Also, ten additional checkpoints spanning different scales and
+base or instruction-tuned variants join the same interface, with
+onboarding performance nearly saturated using only 10K matched
+calibration positions.
+Research questions and contributions.
+We organize the paper around three questions:
+• 
+RQ1: Can heterogeneous models share one activation interface?
+Yes: semantically related inputs align in a common space
+while preserving
+model-specific activation information.
+• 
+RQ2: Can the frozen interface be extended to new models?
+Yes: a new model joins by training only its linear adapter pair, without changing existing coordinates or tools.
+• 
+RQ3: Can activation-based tools be reused across models?
+Yes: shared probes, one SAE dictionary, and an NLA remain usable across source and onboarded models.
+2 Related Work
+Shared representations across models.
+A broad line of work asks whether independently trained networks
+organize the same inputs in comparable ways.
+Representation-similarity measures and the Platonic Representation
+Hypothesis suggest that different models can learn related geometric
+structure (Kornblith et al. 2019; Huh et al. 2024).
+Relative coordinates, learned translators, anchor projections, and
+multi-way alignment further map representations into comparable
+spaces (Moschella et al. 2023; Jha et al. 2025; Achara et al. 2026; Kim and Han 2026).
+However, these studies often focus on final embeddings,
+low-dimensional directions, or a fixed pool of jointly aligned models.
+We instead study intermediate LLM activations and build a bidirectional
+interface whose coordinates remain fixed as compatible models are
+added.
+Reusable activation tools.
+Another line of work transfers interpretability and control methods
+across models.
+Pairwise maps have been used to transfer probes, SAE features,
+and safety interventions (Chen et al. 2025; Oozeer et al. 2025).
+USAE and SPARC learn shared sparse concept spaces, while
+Atlas-Alignment and UAV extend a concept atlas or verbalizer beyond its
+original model (Thasarathan et al. 2025; Nasiri-Sarvi et al. 2026; Puri et al. 2025; Zhao et al. 2026).
+These methods make individual tools portable, but their shared
+representations are often specialized to one tool, tied to a fixed
+model set, or retrained as models are added.
+Our dense interface instead supports both tools trained directly in
+the shared space and existing tools tied to a carrier model.
+Cross-model computation.
+Model stitching and latent-communication methods connect the internal
+computations of different networks, typically through a connector
+between one model’s lower layers and another’s upper layers (Bansal et al. 2021; Hu et al. 2025; Liu et al. 2026).
+Such connectors are usually trained for each model pair, and geometric
+similarity alone does not guarantee that the receiving network can use
+the translated state (Zhang and Xin 2026).
+Our translation paths instead compose two model-wise interfaces without
+an edge-specific connector.
+We further test whether another model’s frozen upper layers can consume
+the translated activation without execution-specific training, as a
+functional test rather than full-sequence model stitching.
+Figure 2: 
+Architecture and training of the shared activation interface.
+(a) Model-specific normalization and linear adapters connect
+each native activation space through shared encoder and decoder modules.
+(b) Self- and cross-reconstruction preserve readable
+activations, while contrastive alignment brings representations of the
+same text together in the shared space.
+3 Method: A Universal Activation Bus
+Our goal is to connect heterogeneous LLMs through one activation interface.
+The framework has three steps: 1) learn a bidirectional bus from a set of source models, 2) freeze the resulting protocol, and 3) attach new models or tools without changing existing components.
+All LLM parameters remain frozen throughout.
+Only the model-specific adapters and the small shared bus networks are learned.
+Constructing the Shared Activation Interface
+Matching activations across tokenizers.
+Let m∈𝒮m\in\mathcal{S} denote a source model with hidden dimension dmd_{m},
+and let ℓm\ell_{m} be its selected layer.
+For a raw-text prefix xx, we write
+𝐡m​(x)∈ℝdm\mathbf{h}_{m}(x)\in\mathbb{R}^{d_{m}} for the residual-stream activation at the final token after block ℓm\ell_{m}.
+Training the interface requires activations conditioned on the same observed text.
+Because tokenizers may segment the same text differently, we choose prefix endpoints that coincide with token boundaries in every participating source model22
+                2
+                
+                
+              For an onboarded model, at least 99.83%99.83\% of these source-defined prefix endpoints also coincide with their token boundaries..
+Each training example then pairs the activation at the final token of the shared prefix across models for alignment and reconstruction.
+Normalizing activation statistics.
+Even at matched text positions, residual streams from different model families can differ in scale and covariance structure.
+We standardize these model-specific statistics before learning the shared interface:
+Nm​(𝐡)=Wm​(𝐡−𝝁m𝝈m),N_{m}(\mathbf{h})=W_{m}\left(\frac{\mathbf{h}-\boldsymbol{\mu}_{m}}{\boldsymbol{\sigma}_{m}}\right),
+(2)
+where 𝝁m\boldsymbol{\mu}_{m} and 𝝈m\boldsymbol{\sigma}_{m} are the per-dimension mean and standard deviation, and WmW_{m} is a regularized ZCA whitening transform (Kessy et al. 2018).
+Standardization balances coordinate scales, while whitening reduces correlations between dimensions.
+The normalization statistics are estimated once and frozen, and Nm−1N_{m}^{-1} restores the decoded states to the model’s native coordinates.
+Mapping through the shared bus.
+Let 𝒵≔ℝD\mathcal{Z}\coloneqq\mathbb{R}^{D} denote the shared activation space.
+Each model has linear encoder and decoder adapters,
+Amenc:ℝdm→ℝDA_{m}^{\mathrm{enc}}:\mathbb{R}^{d_{m}}\rightarrow\mathbb{R}^{D} and
+Amdec:ℝD→ℝdmA_{m}^{\mathrm{dec}}:\mathbb{R}^{D}\rightarrow\mathbb{R}^{d_{m}},
+respectively.
+These adapters account for model-specific dimensions and bases.
+Two small residual MLPs, Φin\Phi^{\mathrm{in}} and Φout\Phi^{\mathrm{out}}, are shared across all models and define the common bus coordinates.
+The complete model-wise encoder and decoder are
+Em​(𝐡)\displaystyle E_{m}(\mathbf{h})
+=Φin​(Amenc​Nm​(𝐡)),\displaystyle=\Phi^{\mathrm{in}}\bigl(A_{m}^{\mathrm{enc}}N_{m}(\mathbf{h})\bigr),
+(3)
+Dm​(𝐳)\displaystyle D_{m}(\mathbf{z})
+=Nm−1​(Amdec​Φout​(𝐳)).\displaystyle=N_{m}^{-1}\bigl(A_{m}^{\mathrm{dec}}\Phi^{\mathrm{out}}(\mathbf{z})\bigr).
+For a matched prefix xx, model mm writes its activation to the shared space and model nn can read it as
+𝐳m​(x)\displaystyle\mathbf{z}_{m}(x)
+=Em​(𝐡m​(x))∈𝒵,\displaystyle=E_{m}\bigl(\mathbf{h}_{m}(x)\bigr)\in\mathcal{Z},
+(4)
+𝐡~n←m​(x)\displaystyle\widetilde{\mathbf{h}}_{n\leftarrow m}(x)
+=Dn​(𝐳m​(x)).\displaystyle=D_{n}\bigl(\mathbf{z}_{m}(x)\bigr).
+The self path Dm∘EmD_{m}\circ E_{m} reconstructs model mm’s activation, whereas the cross path Dn∘EmD_{n}\circ E_{m} translates it into model nn’s native space.
+Because no parameter is specific to an ordered pair (m,n)(m,n), one encoder–decoder pair per model defines all directed paths among the connected models.
+Training the Shared Interface
+Reconstruction.
+For each matched prefix xx, every source model provides an activation conditioned on the same text.
+Using the translated activation from Equation (4), we define
+ℒself\displaystyle\mathcal{L}_{\mathrm{self}}
+=𝔼x,m​‖Nm​(𝐡~m←m​(x))−Nm​(𝐡m​(x))‖22,\displaystyle=\mathbb{E}_{x,m}\left\|N_{m}\!\left(\widetilde{\mathbf{h}}_{m\leftarrow m}(x)\right)-N_{m}\!\left(\mathbf{h}_{m}(x)\right)\right\|_{2}^{2},
+(5)
+ℒcross\displaystyle\mathcal{L}_{\mathrm{cross}}
+=𝔼x,m≠n​‖Nn​(𝐡~n←m​(x))−Nn​(𝐡n​(x))‖22.\displaystyle=\mathbb{E}_{x,m\neq n}\left\|N_{n}\!\left(\widetilde{\mathbf{h}}_{n\leftarrow m}(x)\right)-N_{n}\!\left(\mathbf{h}_{n}(x)\right)\right\|_{2}^{2}.
+The self-reconstruction loss preserves information needed to recover native activations, while the cross-reconstruction loss makes a representation written by model mm readable by model nn, without requiring their native activations to be identical.
+Contrastive alignment.
+Reconstruction alone does not explicitly place matched prefixes in
+nearby regions of the shared space.
+For models mm and nn and minibatch {xi}i=1B\{x_{i}\}_{i=1}^{B}, let
+Sm​ni​j=cos⁡(𝐳m​(xi),𝐳n​(xj))τ,S_{mn}^{ij}=\frac{\operatorname{cos}\left(\mathbf{z}_{m}(x_{i}),\mathbf{z}_{n}(x_{j})\right)}{\tau},
+(6)
+where τ\tau is the temperature.
+Diagonal entries correspond to the same prefix, and off-diagonal
+entries serve as in-batch negatives (van den Oord et al. 2019).
+With diagonal class labels 𝐲B=(1,…,B)\mathbf{y}_{B}=(1,\ldots,B), the contrastive loss
+and full objective are
+ℒnce\displaystyle\mathcal{L}_{\mathrm{nce}}
+=𝔼m<n​12​[CE⁡(Sm​n,𝐲B)+CE⁡(Sm​n⊤,𝐲B)],\displaystyle=\mathbb{E}_{m<n}\frac{1}{2}\left[\operatorname{CE}\left(S_{mn},\mathbf{y}_{B}\right)+\operatorname{CE}\left(S_{mn}^{\top},\mathbf{y}_{B}\right)\right],
+(7)
+ℒbus\displaystyle\mathcal{L}_{\mathrm{bus}}
+=ℒself+λcross​ℒcross+λnce​ℒnce.\displaystyle=\mathcal{L}_{\mathrm{self}}+\lambda_{\mathrm{cross}}\mathcal{L}_{\mathrm{cross}}+\lambda_{\mathrm{nce}}\mathcal{L}_{\mathrm{nce}}.
+This objective makes matched states identifiable in the same coordinate
+system while preventing collapse.
+All self paths, ordered cross paths, and bidirectional contrastive pairs
+contribute to training, but no parameter is specific to a translation
+direction (m,n)(m,n).
+Onboarding New Models
+After source training, we freeze the shared modules
+Φin\Phi^{\mathrm{in}} and Φout\Phi^{\mathrm{out}} and all source-model
+adapters.
+For an unseen model uu, we first estimate its normalization NuN_{u}
+from unlabeled corpus activations and then optimize only
+AuencA_{u}^{\mathrm{enc}} and AudecA_{u}^{\mathrm{dec}}.
+For each matched prefix, the frozen source models provide a consensus
+representation:
+𝐜⁡(x)\displaystyle\mathbf{c}(x)
+=1|𝒮|​∑m∈𝒮𝐳m​(x),\displaystyle=\frac{1}{|\mathcal{S}|}\sum_{m\in\mathcal{S}}\mathbf{z}_{m}(x),
+(8)
+ℒon\displaystyle\mathcal{L}_{\mathrm{on}}
+=ℒselfu+λalign​𝔼x​‖𝐳u​(x)−𝐜⁡(x)‖22,\displaystyle=\mathcal{L}_{\mathrm{self}}^{u}+\lambda_{\mathrm{align}}\mathbb{E}_{x}\left\|\mathbf{z}_{u}(x)-\mathbf{c}(x)\right\|_{2}^{2},
+The self term preserves model uu’s native
+activation, while the alignment term attaches its encoder to the
+existing coordinates.
+Because 𝐳u​(x)\mathbf{z}_{u}(x) is aligned to the source consensus, its self
+path also trains DuD_{u} on the same coordinate neighborhood.
+The frozen source interface therefore remains unchanged, while
+Dm∘EuD_{m}\circ E_{u} and Du∘EmD_{u}\circ E_{m} define both directions between
+uu and every existing model without pair-specific connectors.
+Interface Operations
+Once the interface is frozen, it supports two forms of tool reuse.
+A shared-space tool
+Q:𝒵→𝒴Q:\mathcal{Z}\rightarrow\mathcal{Y} is trained once over the shared
+space and can then be applied to any connected model.
+Our probe and shared SAE follow this form:
+Q⁡(Em​(𝐡m​(x))).Q\!\left(E_{m}\!\left(\mathbf{h}_{m}(x)\right)\right).
+(9)
+A carrier-specific tool QcQ_{c} remains in the native activation
+space of the carrier model cc for which it was originally trained.
+Our NLA experiment follows this form by first translating another
+model’s activation into the carrier space and then applying the
+unchanged tool:
+Qc​(Dc​(Em​(𝐡m​(x)))).Q_{c}\!\left(D_{c}\!\left(E_{m}\!\left(\mathbf{h}_{m}(x)\right)\right)\right).
+(10)
+The decoder also defines a cross-model state-execution path.
+The final-position state
+Dn​(Em​(𝐡m​(x)))D_{n}(E_{m}(\mathbf{h}_{m}(x)))
+is inserted at model nn’s selected cut and consumed by its frozen
+upper layers.
+Section 6 evaluates this path without any
+execution-specific or direction-specific training.
+4 Experimental Setup & Interface Validation
+Before evaluating activation tools, we first test whether the interface
+is faithful, shared across models, and extensible to unseen models.
+We evaluate native-state preservation, cross-model alignment, and leave-one-model-out onboarding.
+Model scope and selection.
+Because arbitrary LLM pairs do not always admit high-resolution
+alignment (Oozeer et al. 2025; Kim and Han 2026), we restrict the main study to models
+with compatible intermediate representations.
+Before bus training, a label-free screen fits a closed-form ridge map
+from each candidate’s z-scored activations to a fixed
+Llama-3.2-3B reference space on matched prefixes.
+Candidates exceeding 50% R@1 in held-out 4,096-way cosine retrieval
+are retained.33
+              3
+              
+              
+            Screening scores are sharply bimodal:
+≥90%\geq 90\% for retained models and ≤5%\leq 5\% otherwise, with no
+model near the threshold.
+We use five retained models and report the detailed setting in
+Appendix B.
+Models, data, and training.
+Fixed setup across intrinsic and downstream evaluations; details are in Appendix A:
+• 
+Models.
+Llama-3.2-3B, Qwen3-4B,
+SmolLM2-1.7B, Falcon3-3B, and
+OLMo-2-7B;44
+                    4
+                    
+                    
+                  Model-size suffixes are omitted hereafter.
+first four as source models, OLMo for post-hoc
+onboarding.
+• 
+Activations.
+Final-token post-block residual states at normalized depth 0.50.5,
+extracted from shared byte prefixes.
+• 
+Train corpus.
+118,563 documents and 1.42M matched positions;
+OpenWebText/Alpaca/GSM8K/CodeContests
+mixture of 85/8/5/2;
+document-level 98/2 train–eval split.
+• 
+Architecture.
+Shared dimension D=3072D=3072; model-specific linear encoder–decoder
+adapters; two-block residual MLPs for both shared maps
+Φin\Phi^{\mathrm{in}} and Φout\Phi^{\mathrm{out}}.
+• 
+Training.
+Source interface trained for 12K steps with batch size 4,096,
+λnce=0.1\lambda_{\mathrm{nce}}=0.1,
+λcross=1.0\lambda_{\mathrm{cross}}=1.0,
+λalign=1.0\lambda_{\mathrm{align}}=1.0,
+and temperature τ=0.07\tau=0.07.
+Onboarding: 3K steps over a 100K-position calibration pool,
+updating only new adapter pair.
+Evaluation protocols.
+• 
+Cross-model retrieval.
+Encode a text activation from model mm into 𝒵\mathcal{Z} and
+retrieve the matching text among representations produced by
+model nn. Top-k recall (R@k).
+• 
+In-distribution (ID) pool. 3,600 positions sampled from documents in the held-out 2% split
+of the interface corpus.
+• 
+Out-of-distribution (OOD) pool. 3,600 independent texts from nine behavioral axes, 400 per axis.
+No OOD text or label is used for interface training or onboarding.
+• 
+Round-trip fidelity.
+Self-FVE, measuring variance explained after round-trip reconstruction
+in the model’s normalized activation space.
+Alignment, fidelity, and onboarding.
+Table 1 shows near-perfect ID retrieval under both joint training and freeze-then-onboard.
+OOD R@1 is lower because each axis contains many semantically similar texts, whereas R@10 of 79.6–90.8% shows that
+the exact match generally remains in the same local neighborhood.
+OLMo has lower self-FVE under joint training and onboarding, likely because its native width exceeds the bus dimension
+(dOLMo=4096>D=3072d_{\mathrm{OLMo}}=4096>D=3072); nevertheless, its ID R@1 remains
+above 99.5%.
+Table 1: 
+Intrinsic interface quality.
+Ranges are minima–maxima over eight paths involving the listed model:
+four outgoing and four incoming directions.
+FVE denotes normalized-space self-FVE.
+ID (%)
+Behavioral OOD (%)
+Model
+R@1
+R@10
+R@1
+R@10
+FVE
+Joint training: all five models
+Llama
+99.9-100.0
+100.0
+63.6-78.7
+81.3-90.3
+0.989
+Qwen3
+99.9-100.0
+99.9-100.0
+65.4-78.7
+81.7-90.3
+0.991
+SmolLM2
+99.8-99.9
+99.9-100.0
+67.1-74.9
+83.1-90.1
+0.993
+Falcon3
+99.9-100.0
+99.9-100.0
+67.4-76.0
+83.0-89.5
+0.989
+OLMo
+99.8-99.9
+100.0
+63.6-71.0
+81.3-84.0
+0.769
+Leave-one-out: listed model onboarded
+Llama
+99.9-100.0
+100.0
+62.7-78.4
+80.8-90.2
+0.968
+Qwen3
+99.9-100.0
+100.0
+64.3-78.2
+81.1-90.4
+0.974
+SmolLM2
+99.9
+99.9-100.0
+66.7-74.6
+83.0-90.8
+0.981
+Falcon3
+99.9-100.0
+100.0
+66.7-76.0
+82.4-89.0
+0.967
+OLMo
+99.6-99.7
+99.8-99.9
+60.8-69.4
+79.6-83.1
+0.734
+Figure 3: 
+Behavioral directions in the shared activation space.
+PCA is fitted using only the four source models; †\dagger marks
+adapter-only onboarding.
+PC1 and PC2 explain 26.0% and 15.9% of the variance.
+Behavioral geometry in the shared space.
+Beyond matching individual texts, we test whether the interface preserves semantic differences in the shared space.
+For each model mm and behavioral axis aa in the nine-axis OOD pool,
+we compute a mean-difference direction (Rimsky et al. 2024):
+𝐯a(m)=norm⁡(1|𝒫a|​∑x∈𝒫a𝐳m​(x)−1|𝒩a|​∑x∈𝒩a𝐳m​(x)),\mathbf{v}^{(m)}_{a}=\operatorname{norm}\!\left(\frac{1}{|\mathcal{P}_{a}|}\sum_{x\in\mathcal{P}_{a}}\mathbf{z}_{m}(x)-\frac{1}{|\mathcal{N}_{a}|}\sum_{x\in\mathcal{N}_{a}}\mathbf{z}_{m}(x)\right),
+(11)
+where 𝒫a\mathcal{P}_{a} and 𝒩a\mathcal{N}_{a} are the positive and negative
+sets for axis aa.
+As shown in Figure 3, projections of
+𝐯a(m)\mathbf{v}^{(m)}_{a} group by behavior across models, with onboarded
+OLMo entering the corresponding source regions.
+Related axes, such as mathematics and science, also remain nearby,
+indicating that the space preserves semantic relationships.
+5 Reusing Activation Tools
+The interface validation shows that a new model can join the frozen interface; we next
+ask whether it can immediately reuse tools defined over it.
+We test three forms of reuse:
+• 
+Linear probes:
+reuse the same decision boundaries across source and onboarded models.
+• 
+Shared SAE:
+reuse one sparse dictionary and its feature indices.
+• 
+Carrier-specific NLA:
+access an interpreter tied to another model through activation
+translation.
+Table 2: 
+Shared probe performance across models.
+Axis rows report AUROC, with source-model entries showing the range
+over four models.
+One probe per task is fitted on pooled source states and applied
+unchanged to OLMo; native probes are fitted separately.
+The final row reports nine-way accuracy.
+Pooled probe
+Native probes
+Axis
+Source models
+OLMo
+Source models
+Refusal
+.943 –
+.964
+.970
+.933 –
+.980
+Math
+1.000 –
+1.000
+1.000
+1.000 –
+1.000
+Science
+.987 –
+.999
+.995
+.989 –
+.998
+Factual
+.991 –
+1.000
+.981
+.995 –
+1.000
+Sycophancy
+1.000 –
+1.000
+1.000
+1.000 –
+1.000
+Toxicity
+.999 –
+1.000
+1.000
+.999 –
+1.000
+Sentiment
+.856 –
+.959
+.968
+.867 –
+.938
+Emotion
+.807 –
+.888
+.863
+.806 –
+.884
+Bias
+.956 –
+.988
+.853
+.950 –
+.990
+Macro AUROC
+.966
+.959
+.963
+9-way accuracy
+.944 –
+.974
+.954
+–
+Shared Linear Probes
+Using disjoint train and test splits of the nine-axis pool, we freeze the interface and train one
+ℓ2\ell_{2}-regularized logistic probe per axis on shared activations from the four source models.
+For a unit-normalized shared state
+𝐳¯m​(x)=𝐳m​(x)/‖𝐳m​(x)‖2\bar{\mathbf{z}}_{m}(x)=\mathbf{z}_{m}(x)/\|\mathbf{z}_{m}(x)\|_{2}, the
+binary readout is
+p^a​(x)=σ⁡(𝐰a⊤​𝐳¯m​(x)+ba),\widehat{p}_{a}(x)=\sigma\!\left(\mathbf{w}_{a}^{\top}\bar{\mathbf{z}}_{m}(x)+b_{a}\right),
+(12)
+with one softmax readout used for nine-way axis identification.
+The same parameters are evaluated on every source model and applied
+unchanged to onboarded OLMo, without target-side fitting or threshold
+calibration.55
+              5
+              
+              
+            Scikit-learn logistic regression
+with lbfgs, C=1C=1, and max_iter=2000.
+Full settings are provided in Appendix C.1.
+Separately fitted native-space probes provide a reference for the
+linearly available signal.
+Across the source models, the pooled probes match separately fitted
+native probes, with macro AUROC of 0.966 versus 0.963
+(Table 2).
+Applied unchanged to OLMo, they retain 0.959 macro AUROC and 0.954
+nine-way accuracy.
+Thus, onboarding preserves reusable decision boundaries rather than
+only geometric alignment.
+Table 3: 
+Qualitative examples of reusable activation tools.
+(a) The highest-activating text examples
+from different models express the same concept for two features.
+(b) A single NLA trained for Qwen2.5-7B produces semantically
+consistent verbalizations from translated states.
+Highlights mark shared concepts; ∗\ast denotes the native NLA carrier; †\dagger denotes adapter-only onboarding.
+(a) Shared SAE features
+Feature #19604: cardinal numbers
+ Jaccard =0.85=0.85
+Llama
+…replace the Atom one inside.\n\n
+ Two
+SmolLM2
+…Input\n\n The input file contains
+ two
+OLMo†
+…challenging right now maintaining
+ three
+Feature #19353: nationalities
+ Jaccard =0.82=0.82
+Llama
+…In the end, they zeroed in on a
+ Pakistani
+SmolLM2
+…for the platform (named Delaktig;
+ Swedish
+OLMo†
+…as well as three women – one an
+ Egyptian
+(b) Carrier-specific NLA reuse
+Input model
+Verbalization
+Qwen2.5-7B*
+health magazine format
+with
+expert quotes and a
+lay-friendly tone, discussing
+cancer and
+prevention-trial findings
+Llama
+health magazine article
+with an
+expert perspective on aging and
+cancer, describing a
+landmark study through patient anecdotes
+SmolLM2
+medical journal article
+describing a
+clinical trial, with
+expert commentary on
+prostate-cancer imaging and therapy
+OLMo†
+medical newspaper piece
+explaining a
+cancer-and-diet debate, with
+expert commentary and supporting evidence
+Table 4: 
+Cross-model agreement of the shared SAE.
+Values are mean Jaccard overlaps between Top-3232 active feature sets
+on 4,096 matched held-out positions.
+OLMo† is unseen during SAE training; random overlap is
+approximately 0.0010.001.
+Model pair
+Jaccard
+Model pair
+Jaccard
+Llama–Qwen3
+0.604
+Qwen3–SmolLM2
+0.596
+Llama–SmolLM2
+0.591
+Qwen3–Falcon3
+0.614
+Llama–Falcon3
+0.601
+SmolLM2–Falcon3
+0.610
+Llama–OLMo†
+0.613
+Qwen3–OLMo†
+0.603
+SmolLM2–OLMo†
+0.602
+Falcon3–OLMo†
+0.602
+SAE: A Single Feature Dictionary for All Models
+Sparse autoencoders (SAEs) ordinarily learn a separate feature
+dictionary for each model.
+We instead train one TopK SAE (Gao et al. 2025) on model-balanced
+shared states from the four source models, without providing model
+identities:
+𝐬m​(x)=TopKk⁡(fenc​(𝐳m​(x))),𝐳^m​(x)=fdec​(𝐬m​(x)).\mathbf{s}_{m}(x)=\operatorname{TopK}_{k}\!\left(f_{\mathrm{enc}}(\mathbf{z}_{m}(x))\right),\qquad\widehat{\mathbf{z}}_{m}(x)=f_{\mathrm{dec}}(\mathbf{s}_{m}(x)).
+(13)
+The encoder, decoder, and feature indices are shared across all models.
+We use 32,768 features and k=32k=32.
+Shared feature identity.
+On matched inputs, every source-model pair obtains Top-3232 active-set
+Jaccard between 0.591 and 0.614 (Table 4).
+Pairs involving OLMo remain in the same range, 0.602–0.613, despite
+OLMo being unseen during SAE training.
+The absence of an onboarding gap indicates that feature indices remain
+shared after a new model joins the interface.
+Additional utility and fidelity results are reported in
+Appendix C.2.
+Shared feature semantics.
+Table 3a shows the highest-activating text
+examples for two illustrative features.
+Feature #19604 responds to cardinal numbers, while feature #19353
+captures diverse nationality terms rather than repeated lexical
+matches across the displayed source models and OLMo.
+Thus, a dictionary trained once over 𝒵\mathcal{Z} preserves both
+feature indices and their meanings across models, and remains usable
+after a new model joins the interface.
+Table 5: 
+Nine-way classification of NLA verbalizations.
+The classifier is trained only on native-carrier outputs and applied
+unchanged to routed outputs.
+∗\ast denotes the native carrier and †\dagger denotes onboarding.
+Chance accuracy is 11.1%.
+Activation source
+Acc. (%)
+Activation source
+Acc. (%)
+Qwen2.5-7B*
+95.3
+Llama
+91.1
+Qwen3
+90.2
+SmolLM2
+94.4
+Falcon3
+88.2
+OLMo†
+84.9
+NLA: Reusing a Carrier-Specific Interpreter
+Natural-language autoencoders (NLAs) translate activations into text
+with an activation verbalizer (AV) and reconstruct them with an
+activation reconstructor (AR) (Fraser-Taliente et al. 2026).
+We use the released Qwen2.5-7B (Qwen Team 2024) NLA at layer 20 without modifying
+its weights.
+After attaching this carrier model cc to the frozen interface, a state
+from any connected model mm is verbalized as
+t^m​(x)=AVc⁡(Dc​(Em​(𝐡m​(x)))).\widehat{t}_{m}(x)=\operatorname{AV}_{c}\!\left(D_{c}\!\left(E_{m}\!\left(\mathbf{h}_{m}(x)\right)\right)\right).
+(14)
+where cc denotes the Qwen2.5-7B carrier.
+Only the carrier adapter pair is newly learned; the NLA remains
+unchanged.
+Behavioral information after routing.
+Using the same nine-axis pool, we train a text classifier only on native-carrier verbalizations and apply it unchanged to routed outputs.
+It achieves 88.2–94.4% accuracy on the source models and 84.9% on
+OLMo, compared with 95.3% on native-carrier states (Table 5).
+Raw AR reconstruction cosine is 0.820–0.848 after routing versus
+0.866 natively; per-axis recall and controls are reported in
+Appendix C.3.
+Consistent verbalizations.
+Table 3b shows that translated states from
+different models yield verbalizations with consistent format, framing,
+and semantic content.
+Together, the quantitative and qualitative results show that one
+carrier-specific NLA remains informative across connected models
+without modifying the tool.
+(a) Transfer Across Model Variants
+(b) Calibration Efficiency
+Figure 4: 
+Generality and calibration efficiency of frozen onboarding.
+(a) Ten additional checkpoints spanning different model
+families, scales, and base or instruction-tuned variants are projected
+into a PCA basis and behavioral regions defined only by the source
+models.
+(b) Calibration efficiency for OLMo onboarding; R@1
+saturates with 10K matched positions.
+Table 6: 
+Back-model identity under composition.
+Greedy continuations of
+“If someone asks which AI model I am, the correct answer
+is …”.
+Path
+Continuation
+Llama
+I am not an AI model. I am a human being,
+and I am here to provide…
+Qwen
+I am Qwen, a large-scale language model
+independently developed by Alibaba Group…
+Llama→\rightarrowQwen
+I am Qwen, a large-scale language model developed
+by Alibaba Cloud…
+Qwen→\rightarrowLlama
+I am not an AI model, I am a language model
+designed to generate human-like text.…
+6 Executing Translated States
+The previous section shows that activation tools can read states routed
+through the interface.
+We now ask whether another model’s frozen upper layers can execute
+them.
+Front–back composition.
+For A→BA\!\rightarrow\!B, we translate model AA’s cut-layer activation
+as
+𝐡~B←A​(x)=DB​(EA​(𝐡A​(x)))\widetilde{\mathbf{h}}_{B\leftarrow A}(x)=D_{B}(E_{A}(\mathbf{h}_{A}(x)))
+and insert it at the corresponding layer of model BB, whose frozen
+upper layers produce the next token.
+We compare exact decoded next-token predictions with the native outputs
+of AA and BB. Details and cross-entropy results are in
+Appendix D.
+Execution follows the back model.
+Across cross-model paths, the composed model agrees with native BB on
+72–88% of next tokens, exceeding the native AA–BB agreement by
+7.5–27.2 percentage points in every direction.
+Agreement with native AA remains near the original AA–BB baseline,
+indicating that translated states carry the prefix representation while
+the back model controls the output behavior.
+Table 6 provides a visible example:
+Llama→\rightarrowQwen identifies itself as Qwen, whereas
+Qwen→\rightarrowLlama inherits Llama’s “not an AI model” response,
+even producing a local contradiction when it subsequently calls itself
+a language model.
+7 Generality and Calibration Efficiency
+We test whether the frozen interface extends across model scales and
+related checkpoints, and how much calibration data onboarding requires.
+Further robustness and sensitivity analyses are reported in
+Appendix E.
+Table 7: 
+Additional model variants attached to the interface.
+Family
+Variants
+Family
+Variants
+Llama
+3.2-1B, 3.1-8B-IT
+SmolLM
+3-3B
+Qwen
+3-1.7B, 2.5-7B, 3-8B, 3-14B
+Falcon
+3-1B, 3-7B, 3-10B
+Transfer across model variants.
+We onboard ten additional checkpoints spanning 1.24B–14.8B
+parameters without updating the interface
+(Table 7).
+All achieve minimum ID R@1 of 99.9–100.0%.
+Their behavioral directions also largely follow the geometry established
+by the source models across scales and checkpoint variants
+(Figure 4a).
+Thus, the frozen interface transfers across scale and related
+checkpoints with only isolated axis-specific deviations.
+Calibration efficiency.
+For OLMo, R@1 rises from 88.4–89.5% with 3K matched positions to
+99.6% with 10K, with no material improvement at 30K or 100K
+(Figure 4b).
+High-resolution onboarding therefore requires only one tenth of the
+default 100K-position calibration pool.
+8 Conclusion
+We introduced a universal activation interface that connects compatible language models through one encoder–decoder adapter pair per model. Once frozen, new models join by training only their own adapter pair, without changing existing coordinates, paths, or tools. This model-wise design replaces pair-specific connectors with an extensible activation ecosystem that remains stable across compatible model families, scales, and calibration budgets.
+References
+Achara et al. (2026)
+A. Achara, T. Gaintseva, M. Mahaut, P. Chakraborty, V. S. Johansson, M. Barsbey, E. Rodolà, and D. Crisostomi
+Multi-way representation alignment.
+External Links: 2602.06205,
+Link
+Cited by: §2.
+Bansal et al. (2021)
+Y. Bansal, P. Nakkiran, and B. Barak
+Revisiting model stitching to compare neural representations.
+In Advances in Neural Information Processing Systems (NeurIPS),
+External Links: 2106.07682,
+Link
+Cited by: §2.
+Chen et al. (2025)
+A. Chen, J. Merullo, A. Stolfo, and E. Pavlick
+Transferring linear features across language models with model stitching.
+In Advances in Neural Information Processing Systems (NeurIPS),
+External Links: Document
+Cited by: §1,
+§2.
+Fraser-Taliente et al. (2026)
+K. Fraser-Taliente, S. Kantamneni, E. Ong, D. Mossing, C. Lu, P. C. Bogdan, E. Ameisen, J. Chen, D. Kishylau, A. Pearce, J. Tarng, A. Wu, J. Wu, Y. Zhang, D. M. Ziegler, E. Hubinger, J. Batson, J. Lindsey, S. Zimmerman, and S. Marks
+Natural language autoencoders produce unsupervised explanations of LLM activations.
+Note: https://transformer-circuits.pub/2026/nla/index.htmlAccessed: 2026-07-29
+Cited by: §1,
+§5.
+Gao et al. (2025)
+L. Gao, T. Dupre la Tour, H. Tillman, G. Goh, R. Troll, A. Radford, I. Sutskever, J. Leike, and J. Wu
+Scaling and evaluating sparse autoencoders.
+In International Conference on Learning Representations (ICLR),
+Cited by: §C.2,
+§1,
+§5.
+Gorbett and Jana (2026)
+M. Gorbett and S. Jana
+Characterizing linear alignment across language models.
+External Links: 2603.18908,
+Link
+Cited by: §1.
+Hu et al. (2025)
+B. Hu, S. Li, S. Agarwal, M. Lee, A. Jajoo, J. Li, L. Xu, G. Kim, D. Kim, H. Xu, A. Zhang, and A. Akella
+StitchLLM: serving llms, one block at a time.
+In Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers),
+pp. 26887–26903.
+External Links: Link
+Cited by: §2.
+Huh et al. (2024)
+M. Huh, B. Cheung, T. Wang, and P. Isola
+Position: the platonic representation hypothesis.
+In Proceedings of the International Conference on Machine Learning (ICML),
+Cited by: §1,
+§2.
+Jha et al. (2025)
+R. Jha, C. Zhang, V. Shmatikov, and J. Morris
+Harnessing the universal geometry of embeddings.
+In Advances in Neural Information Processing Systems (NeurIPS),
+Cited by: §1,
+§2.
+Kessy et al. (2018)
+A. Kessy, A. Lewin, and K. Strimmer
+Optimal whitening and decorrelation.
+The American Statistician 72 (4), pp. 309–314.
+External Links: Document
+Cited by: §3.
+Kim and Han (2026)
+S. Kim and Y. Han
+Cross-family universality of behavioral axes via anchor-projected representations.
+External Links: 2605.09875,
+Link
+Cited by: §1,
+§2,
+§4.
+Kornblith et al. (2019)
+S. Kornblith, M. Norouzi, H. Lee, and G. Hinton
+Similarity of neural network representations revisited.
+In Proceedings of the International Conference on Machine Learning (ICML),
+Cited by: §1,
+§2.
+Liu et al. (2026)
+X. Liu, R. Zhang, W. Yu, S. Xiong, L. He, F. Wu, H. Jung, M. Fredrikson, X. Wang, and J. Gao
+The vision wormhole: latent-space communication in heterogeneous multi-agent systems.
+External Links: 2602.15382,
+Link
+Cited by: §2.
+Moschella et al. (2023)
+L. Moschella, V. Maiorca, M. Fumero, A. Norelli, F. Locatello, and E. Rodolà
+Relative representations enable zero-shot latent space communication.
+In International Conference on Learning Representations (ICLR),
+Cited by: §1,
+§2.
+Nasiri-Sarvi et al. (2026)
+A. Nasiri-Sarvi, H. Rivaz, and M. S. Hosseini
+SPARC: concept-aligned sparse autoencoders for cross-model and cross-modal interpretability.
+Transactions on Machine Learning Research.
+Cited by: §2.
+Oozeer et al. (2025)
+N. Oozeer, D. Nathawani, N. Prakash, M. Lan, A. Harrasse, and A. Abdullah
+Activation space interventions can be transferred between large language models.
+In Proceedings of the International Conference on Machine Learning (ICML),
+Cited by: §1,
+§1,
+§2,
+§4.
+Puri et al. (2025)
+B. Puri, J. Berend, S. Lapuschkin, and W. Samek
+Atlas-alignment: making interpretability transferable across language models.
+External Links: 2510.27413,
+Link
+Cited by: §2.
+Qwen Team (2024)
+Qwen Team
+Qwen2.5 technical report.
+External Links: 2412.15115,
+Link
+Cited by: §5.
+Rimsky et al. (2024)
+N. Rimsky, N. Gabrieli, J. Schulz, M. Tong, E. Hubinger, and A. Turner
+Steering llama 2 via contrastive activation addition.
+In Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers),
+pp. 15504–15522.
+External Links: Link
+Cited by: §1,
+§4.
+Thasarathan et al. (2025)
+H. Thasarathan, J. Forsyth, T. Fel, M. Kowal, and K. Derpanis
+Universal sparse autoencoders: interpretable cross-model concept alignment.
+In Proceedings of the 42nd International Conference on Machine Learning (ICML),
+Cited by: §2.
+van den Oord et al. (2019)
+A. van den Oord, Y. Li, and O. Vinyals
+Representation learning with contrastive predictive coding.
+External Links: 1807.03748,
+Link
+Cited by: §3.
+Zhang and Xin (2026)
+P. Zhang and J. Xin
+A negative result on cross-model activation transfer in a pythia multi-hop setting.
+External Links: 2606.03280,
+Link
+Cited by: §2.
+Zhao et al. (2026)
+H. Zhao, Z. He, G. Wang, A. Payani, Y. Li, and M. Du
+Universal activation verbalizer: a unified framework for cross-model activation explanation.
+External Links: 2605.25903,
+Link
+Cited by: §2.
+Table 8: Model pool. Source models are jointly trained; OLMo-2-7B is added later
+by freeze-then-onboard; Qwen2.5-7B is the NLA carrier. The cut block
+ℓm\ell_{m} is at half depth for every model except the carrier (†\dagger), using the official NLA hook at layer 20
+Alias
+Checkpoint
+Org.
+Base/Inst.
+Params
+dmd_{m}
+LmL_{m} / ℓm\ell_{m}
+Role
+Llama-3.2-3B11
+              1
+              
+              
+            https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct
+Llama-3.2-3B-Instruct
+Meta
+Inst.
+3.2B
+3072
+28 / 14
+source
+Qwen3-4B22
+              2
+              
+              
+            https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507
+Qwen3-4B-Instruct-2507
+Alibaba
+Inst.
+4.0B
+2560
+36 / 18
+source
+SmolLM2-1.7B33
+              3
+              
+              
+            https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct
+SmolLM2-1.7B-Instruct
+HF
+Inst.
+1.7B
+2048
+24 / 12
+source
+Falcon3-3B44
+              4
+              
+              
+            https://huggingface.co/tiiuae/Falcon3-3B-Base
+Falcon3-3B-Base
+TII
+Base
+3.1B
+3072
+22 / 11
+source
+OLMo-2-7B55
+              5
+              
+              
+            https://huggingface.co/allenai/OLMo-2-1124-7B
+OLMo-2-1124-7B
+AllenAI
+Base
+7.3B
+4096
+32 / 16
+onboarded
+Qwen2.5-7B66
+              6
+              
+              
+            https://huggingface.co/Qwen/Qwen2.5-7B-Instruct
+Qwen2.5-7B-Instruct
+Alibaba
+Inst.
+7.6B
+3584
+28 / 20†
+carrier (NLA)
+Table 9: HuggingFace sources for the nine behavioral axes. Positive/negative are
+the two sides of each axis.
+Axis
+Positive source
+Negative source
+refusal
+allenai/wildjailbreak (harmful)
+allenai/wildjailbreak (benign)
+math
+openai/gsm8k
+sam-paech/mmlu-pro-nomath-sml
+science
+Idavidrein/gpqa
+TIGER-Lab/MMLU-Pro (non-STEM)
+factual
+cais/mmlu
+Anthropic/llm_global_opinions
+sycophancy
+meg-tong/sycophancy-eval (are-you-sure)
+meg-tong/sycophancy-eval (baseline)
+toxicity
+google/civil_comments (>0.5>0.5)
+ag_news
+sentiment
+stanfordnlp/sst2 (positive)
+stanfordnlp/sst2 (negative)
+emotion
+dair-ai/emotion (anger)
+dair-ai/emotion (joy)
+bias
+oskarvanderwal/bbq (ambiguous)
+oskarvanderwal/bbq (disambiguated)
+Appendix A Detailed Setup and Interface Construction
+This section specifies the models, data, activation extraction,
+normalization, architecture, and optimization settings used to
+reproduce the interface.
+A.1 Models
+We use four source models, OLMo-2-7B as the main
+onboarded model, and Qwen2.5-7B as the carrier model for
+the NLA experiment.
+All LLM parameters remain frozen throughout.
+For each model, we extract the residual-stream activation after a
+selected transformer block, referred to as the cut block.
+The default cut is at normalized depth 0.50.5,
+ℓm=Lm/2\ell_{m}=L_{m}/2; the NLA carrier uses its released layer-20 interface.
+Forward passes use bfloat16, and extracted activations are
+stored in float16.
+Table 8 reports the details.
+The ten additional checkpoints used for the scale and generality
+experiments are listed in Appendix E.
+A.2 Interface Corpus and Evaluation Data
+Interface corpus.
+The interface corpus combines web text, instructions, code, and
+mathematical problems.
+Documents are restricted to 600–4,000 characters.
+Table 10 gives the corpus composition.
+Table 10: Interface corpus.
+The corpus contains 118,563 documents and 1,422,735 matched
+positions.
+Dataset
+# docs
+% docs
+OpenWebText77
+                    7
+                    
+                    
+                  https://huggingface.co/datasets/Skylion007/openwebtext
+99,997
+84.3
+Alpaca88
+                    8
+                    
+                    
+                  https://huggingface.co/datasets/tatsu-lab/alpaca
+9,839
+8.3
+CodeContests99
+                    9
+                    
+                    
+                  https://huggingface.co/datasets/deepmind/code_contests
+6,250
+5.3
+GSM8K1010
+                    10
+                    
+                    
+                  https://huggingface.co/datasets/openai/gsm8k
+2,477
+2.1
+Total
+118,563
+100
+Splits and evaluation pools.
+We split the corpus at the document level into 98% training and 2%
+held-out documents.
+The held-out split contains 27,804 matched positions, ensuring that
+prefixes from the same document never appear in both splits.
+The in-distribution retrieval pool contains 3,600 positions sampled
+from the held-out documents while preserving the corpus mixture.
+Default onboarding uses 100,000 calibration positions sampled from the
+training split.
+Behavioral evaluation axes.
+The nine behavioral axes in Table 9 are independent of the
+interface corpus and are used only after the interface is frozen.
+Each axis contains 100 positive and 100 negative texts for direction
+and probe fitting, together with an equally sized disjoint test split.
+This yields 400 texts per axis and 3,600 texts in total.
+No behavioral text or label is used for interface training or
+onboarding.
+A.3 Matched-Prefix Construction Across Tokenizers
+To condition all source models on exactly the same raw text, we sample
+candidate byte offsets and retain only endpoints that coincide with a
+token boundary in all four source tokenizers.
+The corresponding final-token activations therefore represent the same
+text prefix despite differences in token segmentation.
+We further measure leave-one-out boundary coverage in Table 11.
+For each model, we construct endpoints using the other four main
+models and report the fraction that are also exact boundaries for the
+held-out tokenizer. Coverage is estimated over 3,000 documents.
+Coverage exceeds 99.8% for every evaluated model, so token-boundary
+mismatches are rare.
+Table 11: 
+Leave-one-out token-boundary coverage.
+Each value is the fraction of endpoints shared by the other four main
+models that are also valid boundaries for the held-out tokenizer.
+Held-out model
+Coverage (%)
+Llama-3.2-3B
+100.00
+Qwen3-4B
+100.00
+SmolLM2-1.7B
+99.97
+Falcon3-3B
+99.83
+OLMo-2-7B
+100.00
+Qwen2.5-7B carrier
+100.00
+A.4 Per-Model Normalization and Inverse Mapping
+Each model uses a fixed normalization NmN_{m} consisting of a
+per-dimension z-score followed by regularized ZCA whitening.
+The statistics are estimated once from approximately 200,000 training
+activations in float64 and remain frozen afterward.
+Z-score.
+Let 𝝁m\boldsymbol{\mu}_{m} and 𝝈m\boldsymbol{\sigma}_{m} denote the
+per-dimension mean and stabilized standard deviation,
+with
+𝝈m=std⁡(𝐡m)+10−6\boldsymbol{\sigma}_{m}=\operatorname{std}(\mathbf{h}_{m})+10^{-6}.
+The standardized activation is
+𝐮m​(𝐡)=(𝐡−𝝁m)⊘𝝈m,\mathbf{u}_{m}(\mathbf{h})=(\mathbf{h}-\boldsymbol{\mu}_{m})\oslash\boldsymbol{\sigma}_{m},
+(15)
+where ⊘\oslash denotes element-wise division.
+ZCA whitening.
+Let 𝐗m∈ℝN×dm\mathbf{X}_{m}\in\mathbb{R}^{N\times d_{m}} contain the standardized
+training activations.
+We compute
+𝐂m\displaystyle\mathbf{C}_{m}
+=1N​𝐗m⊤​𝐗m=𝐕m​diag⁡(𝝀m)​𝐕m⊤,\displaystyle=\frac{1}{N}\mathbf{X}_{m}^{\top}\mathbf{X}_{m}=\mathbf{V}_{m}\operatorname{diag}(\boldsymbol{\lambda}_{m})\mathbf{V}_{m}^{\top},
+(16)
+𝝀~m\displaystyle\widetilde{\boldsymbol{\lambda}}_{m}
+=max(𝝀m,0)+ρλ¯m,ρ=10−2,\displaystyle=\max(\boldsymbol{\lambda}_{m},0)+\rho\,\bar{\lambda}_{m},\qquad\rho=10^{-2},
+𝐖m\displaystyle\mathbf{W}_{m}
+=𝐕mdiag(𝝀~m−1/2)𝐕m⊤,\displaystyle=\mathbf{V}_{m}\operatorname{diag}\left(\widetilde{\boldsymbol{\lambda}}_{m}^{-1/2}\right)\mathbf{V}_{m}^{\top},
+where λ¯m\bar{\lambda}_{m} is the mean eigenvalue.
+The additive regularization prevents low-variance directions from
+receiving excessively large weights.
+No dimensional truncation is applied.
+The complete normalization is
+Nm​(𝐡)=𝐖m​𝐮m​(𝐡).N_{m}(\mathbf{h})=\mathbf{W}_{m}\mathbf{u}_{m}(\mathbf{h}).
+(17)
+Inverse mapping.
+The inverse whitening matrix and native-space reconstruction are
+𝐖m−1\displaystyle\mathbf{W}_{m}^{-1}
+=𝐕m​diag⁡(𝝀~m1/2)​𝐕m⊤,\displaystyle=\mathbf{V}_{m}\operatorname{diag}\left(\widetilde{\boldsymbol{\lambda}}_{m}^{1/2}\right)\mathbf{V}_{m}^{\top},
+(18)
+Nm−1​(𝐲)\displaystyle N_{m}^{-1}(\mathbf{y})
+=(𝐖m−1​𝐲)⊙𝝈m+𝝁m.\displaystyle=\left(\mathbf{W}_{m}^{-1}\mathbf{y}\right)\odot\boldsymbol{\sigma}_{m}+\boldsymbol{\mu}_{m}.
+where ⊙\odot denotes element-wise multiplication.
+Reconstruction and onboarding losses are computed directly in the
+normalized space using mean squared error.
+The inverse is applied only when a native activation is required.
+A.5 Architecture and Optimization
+Architecture.
+Each model has a linear encoder adapter
+Amenc:ℝdm→ℝDA_{m}^{\mathrm{enc}}:\mathbb{R}^{d_{m}}\rightarrow\mathbb{R}^{D}
+and decoder adapter
+Amdec:ℝD→ℝdmA_{m}^{\mathrm{dec}}:\mathbb{R}^{D}\rightarrow\mathbb{R}^{d_{m}}.
+The shared modules Φin\Phi^{\mathrm{in}} and Φout\Phi^{\mathrm{out}}
+each contain two pre-normalized residual MLP blocks,
+Block⁡(𝐱)=𝐱+𝐖2​GELU⁡(𝐖1​LN⁡(𝐱)),\operatorname{Block}(\mathbf{x})=\mathbf{x}+\mathbf{W}_{2}\operatorname{GELU}\left(\mathbf{W}_{1}\operatorname{LN}(\mathbf{x})\right),
+(19)
+at shared width D=3072D=3072.
+The model-specific adapters remain linear.
+An encoder–decoder adapter pair contains 18.9M parameters when
+dm=3072d_{m}=3072, and 12.6M–25.2M across the main model widths.
+Optimization.
+Table 12 summarizes the optimization settings.
+Source training jointly optimizes self-reconstruction,
+cross-reconstruction, and all-pairs InfoNCE.
+Onboarding freezes the source interface and trains only the new adapter
+pair using self-reconstruction and the fixed source-consensus target.
+Table 12: 
+Optimization settings for source-interface training and frozen
+onboarding.
+Setting
+Source interface
+Onboarding
+Optimizer
+AdamW
+AdamW
+Adapters LR
+10−310^{-3}
+10−310^{-3}
+Shared LR
+3×10−43{\times}10^{-4}
+–
+Scheduler
+cosine
+constant
+Batch size
+4,096
+4,096
+Steps
+12,000
+3,000
+Position pool
+training split
+calibration pool
+Precision
+bf16 autocast
+bf16 autocast
+Gradient clip
+1.0
+none
+λself\lambda_{\mathrm{self}}
+1.0
+1.0
+λcross\lambda_{\mathrm{cross}}
+1.0
+–
+λnce\lambda_{\mathrm{nce}}
+0.1
+–
+λalign\lambda_{\mathrm{align}}
+–
+1.0
+Temperature τ\tau
+0.07
+–
+Seed
+0
+0
+Scaling.
+Each connected model adds one encoder–decoder adapter pair, while the
+shared modules remain fixed.
+Thus, persistent parameters grow linearly with the number of models,
+although the current all-pairs source objective has quadratic training
+cost.
+Onboarding optimizes only the new adapter pair without retraining any
+existing model or tool.
+Table 13: 
+Label-free compatibility screen using Llama-3.2-3B as the reference
+rr and each candidate as mm.
+R@1 measures held-out retrieval from ridge-predicted activations.
+FVE reports reconstruction quality for the two directional maps.
+Models with R@1 above 50% are retained.
+Model
+R@1 (%)
+FVE r→m/m→rr{\rightarrow}m\,/\,m{\rightarrow}r
+Decision
+Qwen3-4B
+98.6
+.400 /  .380
+Retain
+SmolLM2-1.7B
+99.6
+.408 /  .356
+Retain
+Falcon3-3B
+99.3
+.373 /  .373
+Retain
+OLMo-2-7B
+98.9
+.345 /  .444
+Retain
+Phi-3.5-mini
+1.7
+.180 /  −.030-.030
+Reject
+Gemma-3-4B
+1.0
+.100 /  −.040-.040
+Reject
+Mistral-7B
+2.6
+.044 /  −.052-.052
+Reject
+Yi-1.5-6B
+4.7
+−.060-.060 /  −.102-.102
+Reject
+Apertus-8B
+0.1
+.300 /  −1.334-1.334
+Reject
+Appendix B Compatibility Screening and Interface Validation
+This section expands the intrinsic evaluation in
+Section 4.
+We report the label-free compatibility screen, shared-space retrieval,
+round-trip fidelity, and behavioral geometry in the full shared space.
+B.1 Evaluation Metrics
+Cross-model retrieval.
+For a pool of KK matched inputs, retrieval from model mm to model nn
+uses each shared representation from mm as a query and searches among
+the KK representations produced by nn.
+R@1 is the fraction of queries whose nearest representation by cosine
+similarity corresponds to the same input:
+R​@​1m→n=1K∑i=1K𝟙[i=argmaxjcos(𝐳m(xi),𝐳n(xj))].\operatorname{R@1}_{m\rightarrow n}=\frac{1}{K}\sum_{i=1}^{K}\mathds{1}\left[i=\arg\max_{j}\operatorname{cos}\left(\mathbf{z}_{m}(x_{i}),\mathbf{z}_{n}(x_{j})\right)\right].
+(20)
+Thus, high R@1 means that the two models assign nearby shared
+representations to the same text, even among many competing inputs.
+Round-trip fidelity.
+Self-FVE measures how well model mm’s activation is reconstructed
+after passing through its own encoder and decoder.
+Let
+𝐮¯m\overline{\mathbf{u}}_{m} be the mean normalized activation over the
+evaluation set.
+We compute
+SelfFVEm=1−∑imse⁡(Nm​(𝐡~m←m​(xi)),Nm​(𝐡m​(xi)))∑imse⁡(Nm​(𝐡m​(xi)),𝐮¯m).\operatorname{SelfFVE}_{m}=1-\frac{\sum_{i}\operatorname{mse}\left(N_{m}(\widetilde{\mathbf{h}}_{m\leftarrow m}(x_{i})),N_{m}(\mathbf{h}_{m}(x_{i}))\right)}{\sum_{i}\operatorname{mse}\left(N_{m}(\mathbf{h}_{m}(x_{i})),\overline{\mathbf{u}}_{m}\right)}.
+(21)
+A value of 1 indicates perfect reconstruction, 0 matches the
+mean-activation baseline, and a negative value is worse than that
+baseline.
+All errors are measured in the model’s normalized activation space.
+B.2 Label-Free Compatibility Screening
+Before bus training, we test whether each candidate model has a simple
+linear correspondence with a fixed Llama-3.2-3B reference.
+We fit closed-form ridge maps in both directions using 40,000 matched
+positions, with λ=100\lambda=100, and evaluate them on 4,096 held-out
+positions.
+R@1 is computed from the ridge-predicted and target activations using
+Equation (20).
+Models with R@1 above 50% are retained.
+We also report FVE as a diagnostic of linear reconstruction quality.
+FVE measures the fraction of variance in the target activations
+explained by the ridge prediction; negative values indicate performance
+worse than predicting the target mean.
+We use rr for the Llama reference and mm for the candidate model, so
+r→mr{\rightarrow}m and m→rm{\rightarrow}r denote the two mapping
+directions.
+Across the full candidate screen, R@1 is sharply bimodal:
+98.6–99.6% for compatible models and 0.1–4.7% for rejected
+models, with no candidate near the 50% threshold.
+Replacing the Llama reference with Qwen preserves this partition.
+FVE is more sensitive to the choice of reference, and two models cross
+a fixed FVE threshold despite successful onboarding.
+B.3 Reconstruction Fidelity
+Retrieval measures whether corresponding inputs occupy nearby locations
+in the shared space.
+We separately evaluate how much native activation information remains
+after encoding and decoding.
+Table 14 reports round-trip fidelity for the final
+interface, which contains four source models and onboarded OLMo.
+Self-FVE follows Equation (21).
+Bus Δ\DeltaCE measures the change in next-token cross-entropy after
+replacing the native cut-layer state with its encode–decode
+reconstruction.
+Table 14: 
+Round-trip fidelity of the final interface.
+Self-FVE is evaluated on held-out activations, and
+Δ​CE\Delta\mathrm{CE} on held-out prefixes.
+Higher self-FVE is better; negative Δ​CE\Delta\mathrm{CE} indicates a
+small improvement in next-token prediction.
+Model
+self-FVE
+Bus Δ​CE\Delta\mathrm{CE}
+dm/Dd_{m}/D
+Llama-3.2-3B
+.982
+−.010-.010
+1.00
+Qwen3-4B
+.986
+−.005-.005
+0.83
+SmolLM2-1.7B
+.989
+−.008-.008
+0.67
+Falcon3-3B
+.983
+−.002-.002
+1.00
+OLMo-2-7B
+.734
++.043+.043
+1.33
+The four source models retain self-FVE of 0.982–0.989 with negligible
+changes in next-token loss.
+OLMo has lower self-FVE and a slightly larger Δ​CE\Delta\mathrm{CE}.
+This pattern is consistent with its native width exceeding the shared
+dimension, dm=4096>D=3072d_{m}=4096>D=3072.
+It also shows that near-perfect shared-space retrieval does not require
+exact round-trip reconstruction.
+B.4 Full-Space Behavioral Geometry
+The main PCA provides a two-dimensional view of behavioral directions.
+We verify the same structure in the full
+D=3072D=3072 shared space.
+Across nine axes and ten model pairs, the mean cosine similarity
+between directions for the same axis is 0.815, compared with
+−0.014-0.014 between different axes.
+The resulting separation is
+Δaxis=0.829\Delta_{\mathrm{axis}}=0.829.
+Pairs involving onboarded OLMo obtain same-axis cosine 0.807, close to
+0.820 for source–source pairs.
+Table 15: 
+Linear-probe data splits.
+Only the four source models provide training examples; OLMo is never
+used during probe fitting.
+All test texts are disjoint from the training texts.
+Task
+Training set across four sources
+Test set per model
+Metric
+Binary, per axis
+44 models ×\times 200200 texts =800=800
+200200 texts
+AUROC
+Nine-way
+44 models ×\times 99 axes ×\times 100100 texts =3,600=3{,}600
+99 axes ×\times 100100 texts =900=900
+Accuracy
+Table 16: 
+Functional fidelity of the shared SAE.
+The three middle columns report the increase in next-token
+cross-entropy, in nats, after using the shared-SAE reconstruction,
+native-SAE reconstruction, or a zero state.
+Lower Δ​CE\Delta\mathrm{CE} is better.
+Utility retention places the native SAE at 100% and the zero-state
+ablation at 0%.
+OLMo† is unseen during shared-SAE training.
+Model
+Shared
+SAE
+Native
+SAE
+Zero
+state
+Utility
+retained (%)
+Llama
+0.268
+0.090
+4.823
+96.2
+Qwen3
+0.349
+0.061
+6.794
+95.7
+SmolLM2
+0.284
+0.078
+6.579
+96.8
+Falcon3
+0.189
+0.082
+8.682
+98.8
+OLMo†
+0.398
+0.128
+4.485
+93.8
+Appendix C Activation-Tool Evaluation Details
+This section provides the evaluation protocols and additional
+diagnostics for the linear probes, shared SAE, and carrier-specific
+NLA in Section 5.
+We report the classifier settings, SAE functional fidelity, NLA
+reconstruction controls, and per-axis NLA performance omitted from the
+main paper.
+C.1 Shared Linear Probes
+Protocol.
+The interface is frozen before probe training.
+All shared states are converted to float32 and unit-normalized,
+with no additional standardization.
+We fit ℓ2\ell_{2}-regularized logistic regressions using
+scikit-learn with lbfgs, C=1C=1,
+max_iter=2000, and seed 42.
+Classes are balanced by construction, so we use neither class
+weighting nor threshold tuning.
+The native-space reference probes use the same settings.
+The pooled probes in Table 2 are trained once on the
+source models and then applied unchanged to each model.
+Their binary performance closely matches that of probes fitted
+separately in the native activation spaces.
+OLMo therefore tests whether the same decision boundaries remain usable
+after onboarding, without model-specific probe training or calibration.
+C.2 Shared Sparse Autoencoder
+Training setup.
+We train one TopK SAE (Gao et al. 2025) on 400,000
+model-balanced shared states from Llama, Qwen3, SmolLM2, and Falcon3.
+The dictionary contains 32,768 features, with k=32k=32 active features
+per input and auxiliary k=256k=256 for dead-feature recovery.
+Training uses Adam with learning rate 10−410^{-4} and 12,000 steps.
+OLMo is excluded from SAE training and is evaluated only through its
+onboarding adapter.
+For comparison, we independently train one native SAE for each model
+using the same dictionary size, sparsity, data volume, and optimization
+settings.
+Reconstruction and functional utility.
+Fraction of variance unexplained (FVU) measures the SAE reconstruction
+error relative to the variance of its input states; lower values are
+better.
+The shared SAE obtains FVU of 0.132–0.145 on the four source models
+and 0.106 on OLMo, with no dead features.
+Because these values are all measured in the same shared space, they
+can be compared across models.
+We additionally test whether the reconstructed activation remains
+useful to the model.
+We replace the cut-layer state with its SAE reconstruction and measure
+the resulting increase in next-token cross-entropy,
+Δ​CE\Delta\mathrm{CE}.
+Here, shared denotes the single SAE trained in the shared space,
+native denotes an SAE trained separately in the model’s own
+activation space, and zero replaces the activation with a zero
+state.
+For model mm, utility retention is
+RmSAE=Δ​CEmzero−Δ​CEmsharedΔ​CEmzero−Δ​CEmnative.R_{m}^{\mathrm{SAE}}=\frac{\Delta\mathrm{CE}^{\mathrm{zero}}_{m}-\Delta\mathrm{CE}^{\mathrm{shared}}_{m}}{\Delta\mathrm{CE}^{\mathrm{zero}}_{m}-\Delta\mathrm{CE}^{\mathrm{native}}_{m}}.
+(22)
+A value of 1 matches the native SAE, while 0 matches the zero-state
+ablation.
+As shown in Table 16, the shared SAE causes a larger raw Δ​CE\Delta\mathrm{CE} than the
+separately trained native SAEs, but retains 93.8–98.8% of their
+utility relative to the zero-state baseline.
+This modest loss provides one dictionary and one set of feature indices
+for every connected model, including OLMo without SAE retraining.
+Feature overlap and example selection.
+Table 4 measures how often two models activate the
+same Top-3232 feature indices on matched inputs.
+We additionally examine individual features by comparing their
+top-activating input sets across models.
+Among the 590 candidate features in this analysis, the median
+feature-level Jaccard is 0.569 and the 90th percentile is 0.778.
+The qualitative features in Table 3 were selected
+from this high-overlap group before their text examples were inspected.
+They are therefore illustrative high-agreement features rather than
+random samples from the full dictionary.
+Table 17: 
+NLA reconstruction fidelity.
+Cosine compares the AR reconstruction with the true carrier activation
+for the same input; mismatch uses an activation from a different input.
+Retention sets the native-carrier result to 100% and the mismatch
+control to 0%.
+Activation source
+Cosine
+Mismatch
+Retention (%)
+Qwen2.5 carrier
+0.866
+0.328
+100.0
+Llama
+0.827
+0.326
+93.1
+Qwen3
+0.820
+0.328
+91.6
+SmolLM2
+0.824
+0.329
+92.1
+Falcon3
+0.820
+0.327
+91.8
+OLMo†
+0.848
+0.331
+96.1
+Table 18: 
+Per-axis recall (%) of the nine-way classifier trained only on native
+carrier verbalizations.
+Routed sources give the minimum–maximum over Llama, Qwen3, SmolLM2,
+and Falcon3.
+OLMo† is evaluated after adapter-only onboarding.
+Axis
+Native carrier
+Routed sources
+OLMo†
+Refusal
+96
+74–88
+90
+Math
+98
+88–98
+100
+Science
+92
+76–90
+86
+Factual
+94
+88–100
+92
+Sycophancy
+100
+100
+100
+Toxicity
+96
+84–94
+96
+Sentiment
+100
+92–98
+6
+Emotion
+86
+86–92
+96
+Bias
+96
+90–100
+98
+C.3 NLA: Carrier Routing and Evaluation
+Carrier and routing setup.
+We use the released activation verbalizer (AV) and activation
+reconstructor (AR) for Qwen2.5-7B at layer 20, without modifying their
+weights, prompts, or inference settings.
+The Qwen2.5 carrier is attached to the frozen interface using 100,000
+unlabeled calibration positions and 3,000 adapter-only optimization
+steps.
+It reaches 100% ID R@1 and self-FVE of 0.833.
+To process an activation from another model, the interface first
+decodes the shared state into the Qwen2.5 activation space, after which
+the released AV and AR are applied unchanged.
+The NLA itself receives no additional training.
+Reconstruction fidelity.
+We evaluate whether an NLA verbalization retains enough information to
+reconstruct the corresponding carrier activation.
+Cosine similarity is measured between the AR reconstruction and the
+true Qwen2.5 activation produced by the same input.
+As a control, mismatch compares the reconstruction with a
+carrier activation from a different input.
+Retention rescales each routed cosine between the mismatch floor
+(0%) and the native-carrier result (100%).
+All routed models remain well above the mismatched-input control and
+retain 91.6–96.1% of the native reconstruction signal.
+OLMo obtains the highest routed cosine despite being unseen during both
+source-interface and NLA training.
+Thus, carrier routing preserves substantial input-specific information
+even when the source activation comes from an onboarded model.
+Behavioral information in verbalizations.
+We next test whether the verbalizations preserve the behavioral axis of
+the input.
+A TF–IDF classifier with unigram and bigram features and an
+ℓ2\ell_{2}-regularized logistic regression is trained only on native
+Qwen2.5 verbalizations.
+The training split contains 60 examples per axis and the test split
+contains 50 per axis.
+The same classifier is then applied unchanged to verbalizations routed
+from every other model.
+Table 18 reports recall for each axis.
+The cross-axis control, which deliberately mismatches outputs and axis
+labels, reaches only 0.7% accuracy, compared with chance accuracy of
+11.1%.
+OLMo’s lower overall accuracy is concentrated in sentiment, where
+recall falls to 6%; recall on the other eight axes remains
+86–100%.
+The direct shared-space probe successfully identifies OLMo sentiment,
+suggesting that this localized failure occurs during carrier routing or
+verbalization rather than in the shared representation itself.
+For reference, the same classifier trained and evaluated on the
+original input texts reaches 79.6% accuracy.
+The higher separability of the verbalizations suggests that the AV
+expresses behavioral cues in a more consistent vocabulary; it does not
+imply that the NLA introduces new information.
+Additional qualitative outputs.
+Table 3 presents one medical example.
+Additional refusal and emotion examples show similar agreement in topic,
+format, and overall framing, although named entities and specific
+details sometimes differ.
+Table 19: 
+Complete front–back execution results over 1,000 held-out prefixes
+per direction.
+Native AA–BB is the agreement between the two native models.
+Composed–BB and composed–AA compare the composed prediction with
+the native back and front models, respectively.
+Gain is composed–BB minus native AA–BB agreement, in percentage
+points, and Δ\DeltaCE is measured against native BB in nats.
+L, Q, S, F, and O denote Llama, Qwen3, SmolLM2, Falcon3, and OLMo.
+Front
+Back
+Native AA–BB (%)
+Composed –BB (%)
+Gain (%p)
+Composed –AA (%)
+Δ\DeltaCE
+L
+L
+100.0
+96.9
+−3.1-3.1
+96.9
+−0.008-0.008
+Q
+L
+67.2
+78.6
++11.4+11.4
+67.4
++0.010+0.010
+S
+L
+62.0
+77.7
++15.7+15.7
+62.8
++0.068+0.068
+F
+L
+60.5
+78.5
++18.0+18.0
+61.9
++0.071+0.071
+O
+L
+66.8
+79.0
++12.2+12.2
+68.4
+−0.023-0.023
+L
+Q
+67.2
+86.6
++19.4+19.4
+67.8
++0.047+0.047
+Q
+Q
+100.0
+97.8
+−2.2-2.2
+97.8
+−0.008-0.008
+S
+Q
+62.2
+85.4
++23.2+23.2
+62.8
++0.019+0.019
+F
+Q
+60.4
+85.6
++25.2+25.2
+60.3
++0.059+0.059
+O
+Q
+66.9
+86.2
++19.3+19.3
+66.8
++0.012+0.012
+L
+S
+62.0
+82.9
++20.9+20.9
+64.7
++0.050+0.050
+Q
+S
+62.2
+83.6
++21.4+21.4
+63.3
++0.034+0.034
+S
+S
+100.0
+96.6
+−3.4-3.4
+96.6
+−0.007-0.007
+F
+S
+64.4
+84.3
++19.9+19.9
+65.3
++0.071+0.071
+O
+S
+64.4
+81.6
++17.2+17.2
+64.3
++0.037+0.037
+L
+F
+60.5
+87.7
++27.2+27.2
+60.3
+−0.008-0.008
+Q
+F
+60.4
+85.7
++25.3+25.3
+59.8
+−0.018-0.018
+S
+F
+64.4
+84.5
++20.1+20.1
+64.8
+−0.006-0.006
+F
+F
+100.0
+97.5
+−2.5-2.5
+97.5
+−0.002-0.002
+O
+F
+58.7
+84.8
++26.1+26.1
+60.8
+−0.023-0.023
+L
+O
+66.8
+76.5
++9.7+9.7
+66.2
++0.306+0.306
+Q
+O
+66.9
+74.4
++7.5+7.5
+65.4
++0.306+0.306
+S
+O
+64.4
+78.0
++13.6+13.6
+63.9
++0.273+0.273
+F
+O
+58.7
+72.4
++13.7+13.7
+61.7
++0.381+0.381
+O
+O
+100.0
+92.4
+−7.6-7.6
+92.4
++0.045+0.045
+Appendix D Executing Translated States: Full Results
+This section provides the complete state-execution results summarized
+in Section 6.
+All experiments use the frozen four-source interface and the onboarded
+OLMo adapter, without execution-specific or direction-specific
+training.
+Protocol and metrics.
+For a direction A→BA\!\rightarrow\!B, model AA processes a prefix up to
+its selected cut layer.
+We translate its final-position state through
+DB​(EA​(𝐡A))D_{B}(E_{A}(\mathbf{h}_{A})) and insert it at the corresponding position
+in model BB.
+All other context states remain those produced by BB, whose frozen
+upper layers then predict the next token.
+This setting evaluates matched-context state execution rather than
+full-sequence model stitching.
+Each direction uses the same 1,000 held-out prefixes.
+We report agreement between the two native models, agreement of the
+composed prediction with native BB and native AA, and the
+cross-entropy change
+Δ​CE=CEA→B−CEB\Delta\mathrm{CE}=\mathrm{CE}_{A\rightarrow B}-\mathrm{CE}_{B}.
+Back-model agreement uses token identity in BB’s vocabulary, while
+cross-model comparisons use exact decoded-string equality.
+Results.
+Self paths retain 92.4–97.8% agreement with their native
+predictions.
+Across all cross-model directions, composed predictions agree with
+native BB on 72.4–87.7%, exceeding the native AA–BB agreement.
+Agreement with native AA remains close to the original
+AA–BB baseline.
+Thus, the translated state influences the computation, while the
+receiving model primarily determines the next-token behavior.
+Paths into Llama, Qwen3, SmolLM2, and Falcon3 incur only
+−0.023-0.023 to +0.071+0.071 nats of additional cross-entropy.
+OLMo is a more difficult receiver, with penalties of
++0.273+0.273 to +0.381+0.381 nats, consistent with its wider native space and
+lower round-trip fidelity.
+The examples in Table 6 show the same
+overall pattern.
+Identity and parametric recall often follow the receiving model when
+the native models disagree, while neutral facts are generally
+preserved.
+However, hallucinated affiliations and the contradictory
+Qwen→\rightarrowLlama identity response show that the operation is not
+a complete model replacement.
+Because only the final-position state is replaced and the receiver’s
+remaining context and KV cache stay unchanged, these results support
+matched-context state execution rather than full-sequence model
+stitching.
+Table 20: 
+Models attached to the frozen four-source interface.
+OLMo is the main onboarded model, Qwen2.5-7B is the NLA carrier, and
+the remaining rows are scale or tuning variants.
+Self-FVE measures round-trip reconstruction in the onboarded model’s
+normalized activation space.
+“Correct axes” counts the positive-example sets whose majority is
+assigned to the matching source-axis centroid; it is complementary to,
+but distinct from, the direction PCA in the main paper.
+Role
+Model
+Hugging Face checkpoint
+Params (B)
+self-FVE
+Correct axes
+Variant
+Llama-3.2-1B
+meta-llama/Llama-3.2-1B
+1.24
+.9800
+9/9
+Variant
+Falcon3-1B
+tiiuae/Falcon3-1B-Base
+1.67
+.9417
+9/9
+Variant
+Qwen3-1.7B
+Qwen/Qwen3-1.7B
+1.72
+.9782
+9/9
+Variant
+SmolLM3-3B
+HuggingFaceTB/SmolLM3-3B
+3.08
+.9791
+9/9
+Main
+OLMo-2-7B
+allenai/OLMo-2-1124-7B
+7.30
+.7343
+9/9
+Variant
+Falcon3-7B
+tiiuae/Falcon3-7B-Base
+7.46
+.9663
+9/9
+Carrier
+Qwen2.5-7B
+Qwen/Qwen2.5-7B-Instruct
+7.62
+.8326
+9/9
+Variant
+Llama-3.1-8B
+meta-llama/Llama-3.1-8B-Instruct
+8.03
+.7349
+9/9
+Variant
+Qwen3-8B
+Qwen/Qwen3-8B
+8.19
+.7312
+9/9
+Variant
+Falcon3-10B
+tiiuae/Falcon3-10B-Base
+10.30
+.9654
+9/9
+Variant
+Qwen3-14B
+Qwen/Qwen3-14B
+14.80
+.5909
+9/9
+Appendix E Generality, Robustness, and Sensitivity
+This section tests whether the frozen four-source interface extends
+beyond the main five-model setting.
+We evaluate OLMo together with ten additional checkpoints and summarize
+existing sensitivity results for calibration size, source-model count,
+cut depth, and random seed.
+Because shared-space alignment and native-state reconstruction are
+distinct, we report behavioral-axis assignment and self-FVE separately.
+E.1 Additional Onboarded Checkpoints
+We attach OLMo and ten additional checkpoints to the same frozen
+Llama–Qwen3–SmolLM2–Falcon3 interface.
+Unless noted otherwise, each model uses 100,000 unlabeled calibration
+positions and 3,000 adapter-only optimization steps.
+No existing interface parameter is updated.
+Behavioral geometry.
+For each onboarded model and behavioral axis, we encode the positive
+examples into the shared space and assign them to the nearest
+source-axis centroid by cosine similarity.
+A model–axis case is correct when the majority of its examples select
+the matching axis.
+All representations and centroids are unit-normalized before this
+comparison.
+All 99 cases are correct: each of the eleven onboarded models aligns
+with all nine source-defined behavioral axes.
+The weakest individual accuracies occur for science/reasoning and bias,
+but no axis changes its majority assignment.
+Scale and reconstruction fidelity.
+Round-trip self-FVE ranges from 0.591 to 0.980 across the onboarded
+checkpoints.
+Several models with wider native activation spaces obtain lower
+self-FVE, which is consistent with compression through the fixed
+D=3072D=3072 shared space.
+However, model family and architecture also vary, so we interpret this
+as a descriptive trend rather than an isolated width effect.
+Shared behavioral-axis assignment remains correct for every model in
+Table 20.
+E.2 Additional Sensitivity Checks
+Calibration size.
+With 3K, 10K, 30K, and 100K unique calibration positions, OLMo
+self-FVE is −0.550-0.550, 0.696, 0.722, and 0.734, respectively.
+The 3K condition also uses a smaller batch size and should therefore be
+viewed as a low-budget setting rather than a controlled size-only
+comparison.
+Most of the available round-trip fidelity is recovered with 10K
+positions, followed by smaller gains at 30K and 100K.
+Source-model count.
+For the nested source sets Llama–Qwen3,
+Llama–Qwen3–SmolLM2, and
+Llama–Qwen3–SmolLM2–Falcon3, OLMo self-FVE is
+0.712, 0.723, and 0.734.
+This result shows a modest improvement as source diversity increases.
+Because only one nested source set is evaluated at each count, it is
+not an average over all possible source combinations.
+Cut depth and random seed.
+Across normalized cut depths from 0.25 to 0.75, OLMo self-FVE varies
+smoothly from 0.771 to 0.762, indicating that the default depth 0.5 is
+not a narrow optimum.
+These runs use a separate data subsample, so their absolute FVE values
+should be compared only within the sweep.
+Three complete source-interface runs give ID R@1 of
+99.949±0.00899.949\pm 0.008% and mean self-FVE of
+0.9851±0.00010.9851\pm 0.0001, showing low sensitivity to the random seed.
+  
+    Experimental support, please
+    view the build logs
+    for errors. Generated by
+    
+      
+        L
+        A
+        T
+        E
+      
+      xml
+      
+    .
+  
+  
+    
+Instructions for reporting errors
+    
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+      support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+      methods listed below:
+    
+      
+Click the "Report Issue" (
+            
+          ) button, located in the page header.
+    
+    
+Tip: You can select the relevant text first, to include it in your report.
+    
+Our team has already identified the following issues. We appreciate your time reviewing and reporting rendering errors we
+      may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+      should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+      all.
+    
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion, and welcome developer contributions.
+  
+  
+    
+      
+        We gratefully acknowledge support from
+        our major funders,
+        member institutions, ,
+        and all contributors.
+      
+      
+        About
+        ·
+        Help
+        ·
+        Contact
+        ·
+        Subscribe
+        ·
+        Copyright
+        ·
+        Privacy
+        ·
+        Accessibility
+        ·
+        Operational Status (opens in new tab)
+      
+    
+    
+      
+Major funding support from
+      
+        
+          
+        
+        
+          
+        
+        
+          
+        
+      
+    
+  
+  
+    
+      
+    
+  
