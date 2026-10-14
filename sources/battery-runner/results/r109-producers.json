@@ -1,0 +1,123 @@
+{
+ "run": 109,
+ "form": "the r109 re-derivation record (the sweep-14 certificate form)",
+ "maintenance": {
+  "sweep_n": 14,
+  "maintenance_read_n": 8,
+  "org": {
+   "layer": "L1 org-membership",
+   "pages": 6,
+   "unique": 5136,
+   "n_new": 0,
+   "n_gone": 0,
+   "new_ids": [],
+   "gone_ids": [],
+   "err": null
+  },
+  "L2_nonzero": 0,
+  "L3_nonzero": 0,
+  "law_fit_exact_n": 14,
+  "certified_new_n": 0,
+  "d25": {
+   "live_f2_n": 27,
+   "search_count": 25
+  }
+ },
+ "tokenhead_band": {
+  "per_token": {
+   "unusedllama": {
+    "eq_106": true,
+    "eq_107": true,
+    "n": 1
+   },
+   "unusedqwen": {
+    "eq_106": true,
+    "eq_107": true,
+    "n": 1
+   },
+   "unusedllama3370b": {
+    "eq_106": true,
+    "eq_107": true,
+    "n": 1
+   }
+  },
+  "all_equal_both_chains": true,
+  "verdict": "THE CERTIFICATE BAND CLOSES: three independent sweeps' captures SET-EQUAL at all three tokenhead legs (r106 == r107 == r109 live)"
+ },
+ "epoch_chain": {
+  "reading_n": 7,
+  "count": 4678,
+  "chain_equal_vs_r106": true,
+  "chain_equal_vs_r107": true,
+  "chain_equal": true
+ },
+ "naming_era_leg": {
+  "form_bytes": {
+   "source": "the committed r108 lists (zero fetches)",
+   "meta_llama_glue_heads": 0,
+   "qwen_glue_heads": 409
+  },
+  "form_live": {
+   "meta-llama": {
+    "live_listed_n": 70,
+    "n_new": 0,
+    "n_gone": 0,
+    "glue_head_ids_live": 0,
+    "n_new_qualified_raw": 70
+   },
+   "Qwen": {
+    "live_listed_n": 469,
+    "n_new": 0,
+    "n_gone": 0,
+    "glue_head_ids_live": 409,
+    "n_new_qualified_raw": 469
+   }
+  },
+  "live_fetches": 2,
+  "verdict": "NO-CHANGE upstream (both orgs byte-set-equal to the committed r108 lists; the era law's live leg reads STABLE)"
+ },
+ "D62_disclosure": {
+  "named": "THE NAMING-ERA SCOPE ERROR (the run's own defect, caught at the P0's verdict form, disclosed): the sweep-14 module's P0 cert_note claimed the upstream naming census rides the ORG's L1 read ('no new upstream names can arrive except via an L1 listing change') \u2014 FALSE as an invariant: the org watch watches the CLONE side; upstream model-name changes surface NEITHER in the org listing NOR in committed bytes",
+  "repair": "the live upstream re-list probe (2 fetches, ids-only) fired this run \u2014 the era law's live leg is now an UPSTREAM WATCH (its own leg, its own fetch class), the byte-census form rides as its committed complement",
+  "class": "the two-instrument rule at the P0's own invariant (the r100-D5 class on the run's own author: the cert-note's claim was never itself probed before being asserted)",
+  "norm_disclosure": "D61-rule pre-applied: the committed r108 rev-3 lists are BASENAMES while this probe's 2 fetches returned ORG-PATH-QUALIFIED ids (the 'author/model' form) \u2014 so the raw set-diff reads a full two-sided delta (70/70, 469/469) at ZERO count drift; the verdict below reads the BASENAME-normalized diff (the qualified prefix stripped) plus the glue-census re-derivation; the count-drift read (70=70, 469=469, 0/0-glue-heads, 409/469-glue-heads) is norm-invariant and is the load-bearing form"
+ },
+ "arm_A_partition": {
+  "exact_n": 11,
+  "legs_n": 21,
+  "miss_n": 10,
+  "partition_covers_all": true,
+  "unexplained_misses": [],
+  "certificate_chain": {
+   "tokenhead_band_closed": true,
+   "epoch_chain_equal": true,
+   "new_legs_r107_set_equal": {
+    "qwen06": true,
+    "qwen4b": true,
+    "qwen14b": true
+   }
+  }
+ },
+ "hole_rider": {
+  "reproduced": true,
+  "derivation_n": 4,
+  "commit_form": {
+   "rows_with_holes": 30,
+   "singleton": 9,
+   "multi_block": 21,
+   "head_blocked_n": 0,
+   "tail_blocked_n": 0
+  },
+  "committed_form": {
+   "rows_hole_n": 30,
+   "head_blocked_n": 0,
+   "tail_blocked_n": 0
+  }
+ },
+ "d1_seventh_reading": {
+  "search_count": 2262,
+  "pred_law": 2162,
+  "delta_plus100_stable": true,
+  "reading_n": 7
+ }
+}
