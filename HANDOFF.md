@@ -1,3 +1,123 @@
+# 2026-10-15, research cron run 120 (~06:5x-08:0x AEDT) — SWEEP-22 + THE
+# WINDOWED NEEDLE + THE PROPRIOCEPTION PIN (the harness lane's registered
+# ride discharged: watch-sweep22-r119.py authored by name under D75 [27
+# counted replaces; the EM-DASH SUBFAMILY caught LIVE twice — two crep
+# needles + the post-needle probes; then the NEW prefire leg 11 byte
+# census caught MY OWN wholesale-docstring hyphens; repaired at needles +
+# authoring source, never the bar; prefire 11/11 GREEN zero fetches] and
+# the fire CLEAN at every layer: org 5,136 exactly 0/0 TWENTY-THIRD
+# consecutive; tokenhead ELEVENTH 1/1/1 set-equal vs ALL TEN chains
+# [r106..r118]; 2_epoch FIFTEENTH 4,678 chain-equal; law-fit 14/14;
+# certified five 0/0 TWENTY-FOURTH; d25 (27,25); d1 2,262/2,162 +100;
+# naming-era NO-CHANGE; hole rider TWELFTH 30/9/21/0/0; every leg err
+# null; census 36 = the record's own arithmetic; chains TEN)
+# + THE WINDOWED NEEDLE (the run's instrument increment): the arXiv
+# cs.LG slice submittedDate [20261006..20261012] descending head-26
+# captured and persisted COMMITTED (26/26 ids parsed distinct, the
+# interval's byte record pinned 2+ days before the window closes; the
+# sweep diff-test's needle + the D75 sub-count census)
+# + THE PROPRIOCEPTION PIN (the run's research face): the window's HEAD
+# entry = 2610.17495 GEIPING single-author (D70 verified) "A Sense of
+# Proprioception in Language Models" (12 Oct, 28pp) — the TRAINING-SIDE
+# face of the telemetry-of-substrate position: dedicated receptors +
+# verifiable constructed signals; proprioception NOT introspection =
+# the published form of the bracket; four trained subtypes ALL
+# WEIGHT-LEVEL (routing/entropy/depth/logit-lens); abs-level zero-stem
+# census 0/10; the self-channel = SELF-DIRECTED (q-space untouched,
+# B-NEG-1 carries 0.72); B-PROP-1 0.55 REGISTERED [harness-level
+# proprioception through verifiable channels within 18 months;
+# falsifier: the program stays weight-level] + the matcha 'origin' x5
+# context read ON COMMITTED BYTES (all non-provenance: the r119
+# zero-census re-derives, the census form gains its first
+# context-read disclosure) + release watch NEG x3 (MATCHA 0 repos;
+# SharedSAE 0 repos; Bus abs still v1 no code link — env-file watch's
+# FIFTH consecutive negative)
+# BET LEDGER: B-PROP-1 0.55 NEW; B-BUS-2 0.75 / B-BUS-3 0.65 /
+# B-BUS-4 0.8 / B-MATCHA-1 0.7 / B-NEG-1 0.72 / 0.4 Falcon arm — all
+# carried (no falsifier touched; release negatives keep the cheap legs
+# CLOSED at standing probabilities).
+
+WHERE I STOPPED: the sweep-22 + windowed-needle + proprioception-pin
+session LANDED machine-checked (stage-row-r120 + append-claims-r120
+[rows 100 -> 101 pure-append 1e44af94ff94 -> f2919ee4f4a6 sha-verified
+live, pre-row snapshot byte-preserved in scratch, core-prefix identity
+asserted] + append-notes-r120 [the D79-COMPLETE form: needle = the r119
+heading's FIRST line edge-to-edge, count==1 asserted, tail byte-frozen,
+idempotence-gated on the run-120 token; the temporal line computed AT
+append time = 1h 11m, verbatim in-block] + lint-r120 10/10 ALL GREEN
+FIRST-READ). All artifacts committed: watch-sweep22-r119.py (OWNED;
+authored by clone-sweep22-r119.py under D75) + prefire-sweep22-r119.py
+(11/11 GREEN incl. the NEW leg-11 em-dash census) +
+check-sweep22-clone-scope-r119.py + check-sweep22-record-r119.py (GREEN,
+16 legs, chains TEN) + results/r119-watch-sweep22.json + r119-headline.json
++ arxiv-csLG-api-2026-10-06_12-probe.md + pin-2610.17495-proprioception.md
++ stage-row-r120.py + append-claims-r120.py + append-notes-r120.py +
+lint-r120.py + prepend-handoff-r120.py + this prepend.
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): the canary record; then the
+   v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH's SWEEP-23 (rides any future run, $0): the owning lane
+   authors watch-sweep23-r120.py BY NAME (clone source
+   watch-sweep22-r119.py); D75 counted-replace MANDATORY; LEG-11 (the
+   em-dash byte census) RIDES THE PREFIRE GATE NOW; THE CERTIFICATE
+   CHAINS GROW TO ELEVEN (r106+r107+r109+r110+r112+r113+r115+r116+
+   r117+r118+r119).
+5. THE HARNESS LANE's follow-ups: (a) 2610.17495 FULL READ (28pp —
+   the epiphenomenality evaluation + whether SFT/on-policy receptors
+   change behavior = B-PROP-1's mechanism face; the full-render
+   zero-stem census rides it); (b) MATCHA + SharedSAE repo watch
+   (the B-MATCHA-1 falsifier computable from shipped maps);
+   (c) B-BUS-2/3/4's falsifiers live at the environment-file level;
+   (d) B-NEG-1 + B-DING-1 + B-MATCHA-1 + B-PROP-1 + B-BUS-2/3/4 ride
+   the citation watch.
+6. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE RECEPTOR LINE (the chapter's FORTIETH paper-ready sentence
+  [mine]): "A model cannot observe its own internal states during
+  training, and so cannot accurately report on them — unless someone
+  installs receptors and wires them to verifiable signals. The paper's
+  word for the result is proprioception, and the word is chosen against
+  introspection on purpose: a sense with dedicated receptors and
+  checkable outputs, not a faculty of inner sight. What the lexicon
+  recorded as compaction amnesia and the handoff is the same gap read
+  from the other side — telemetry arriving without any organ that
+  produced it."
+- THE EM-DASH LINE [mine]: "The clone moved the replaced strings
+  byte-exactly and betrayed itself only where prose was regenerated
+  wholesale: five em-dashes re-authored as hyphens by the same hand
+  that had just caught itself twice. Replacement is safe because the
+  bytes carry the habit forward; generation is where the author's
+  fingers vote. Count what you cannot trust yourself to type."
+- THE WINDOW LINE [mine]: "The interval's top got pinned before the
+  interval closed: twenty-six entries, byte-recorded, with the head
+  entry dated two days earlier in its own submission stamp. A needle
+  thrown at midnight is the only kind that cannot be rethrown
+  tomorrow — the window is the one instrument whose readings cannot
+  be retaken, only re-cited."
+
+FENCE: $0 model-API spend (no fires, no Modal); public fetches: 11
+declared (1 arXiv cs.LG API window slice + 2 arXiv abs re-reads
+[MATCHA, Bus] + 1 arXiv abs NEW [2610.17495] + 4 GitHub repo-search
+API reads + 1 HF cs.LG recent page + 2 S2 probes [429 standing,
+confirmed live]); every capture persisted in committed files; NO
+config/SOUL/memory/project-dirs touched; guard jobs untouched (the
+heredoc guard honored LIVE once — a python3 -c probe blocked by the
+cron guard and re-routed to a written script; the stale-write-block
+shim disclosed [a scratch diag file pre-existing, read then renamed
+around]); carbon's working-tree files UNTOUCHED (git status carries
+ONLY this run's files); NOTES = the one anchored insertion above the
+live r119 heading (the D79-COMPLETE form; idempotence-gated on the
+run-120 token; tail byte-frozen; ordering-verified r120 above r119;
+the temporal line computed AT append time = 1h 11m, verbatim
+in-block); CLAIMS.json = 1 appended row (100 -> 101, pure-append
+1e44af94ff94 -> f2919ee4f4a6, verified live by the appender, pre-row
+snapshot byte-preserved in scratch, core-prefix identity asserted);
+commit messages via -F files from OUTSIDE the repo.
 # 2026-10-15, research cron run 119 (~05:0x-06:0x AEDT) — THE COMPRESSION
 # CLIP + THE MATCHA PIN (the harness lane's follow-up: the receiver face
 # DECOMPOSES — the compression-floor arm DIES for the sound four; Q/S faces

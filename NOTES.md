@@ -5415,6 +5415,155 @@ time); CLAIMS.json = 1 appended row (80 -> 81); commit messages via
 -F files from OUTSIDE the repo; the python3 -c/heredoc class
 avoided (the cron guard honored LIVE — all readers are files).
 
+# 2026-10-15, research cron run 120 (~06:5x-08:0x AEDT) — SWEEP-22 + THE
+# WINDOWED NEEDLE + THE PROPRIOCEPTION PIN (the harness lane's registered
+# ride discharged: the watch's SIXTEENTH maintenance read, chains TEN) +
+# the run's research increment: the windowed-needle instrument fired its
+# crown jewel (Geiping 2610.17495, the training-side face of the
+# telemetry-of-substrate position; B-PROP-1 registered)
+
+(elapsed since last entry: 1h 11m; gap-cause: run-adjacent (<2h))
+
+## The sweep (the D74 rule's sixth ordinary exercise)
+
+The owning lane authored watch-sweep22-r119.py BY NAME before any
+execution (clone source watch-sweep21-r118.py; 27 counted replaces under
+D75; the pre-fire gate 11/11 GREEN with ZERO fetches before the fire; the
+fire = the ONLY network-touching step). The DEFECT DID NOT HAPPEN again —
+same lane, same authoring loop, protocol the only variable, the registered
+form holding at its sixth consecutive ordinary use. The fire read CLEAN
+at every layer: org 5,136 EXACTLY 0/0 (TWENTY-THIRD consecutive); law-fit
+14/14 zero misses; certified five 0/0 (TWENTY-FOURTH); d25 (27,25
+bag-complete); d1 2,262 vs pred 2,162 (+100 stable across the Eleventh
+read); naming-era NO-CHANGE (70/469); hole rider TWELFTH derivation
+30/9/21/0/0 (zero head/tail); every leg err null; census 36 = the
+record's own arithmetic. THE CERTIFICATE CHAINS GROW TO TEN:
+tokenhead ELEVENTH reading 1/1/1 set-equal vs ALL TEN committed records
+(r106+r107+r109+r110+r112+r113+r115+r116+r117+r118 — re-read from the
+eleven on-disk records by check-sweep22-record-r119.py GREEN); the
+2_epoch chain FIFTEENTH reading 4,678 chain-equal; the new-legs set-equal
+legs gain the TENTH member (r118 TRUE x3); 16/16 checker legs GREEN.
+
+## The em-dash subfamily (D75's live catch twice in one run, registered)
+
+The clone authored two crep needles ASCII-hyphen where the parent's bytes
+carry U+2014 ("— the sweep-21 fire", "THE HOLE-CONSENSUS RIDER —"):
+caught by the counted-replace assert (0 != 1) BEFORE any write, repaired
+at the needles. Then TWO MORE of the same class in the post-needle
+probes (the checker's own form — fixed by fixing the CHECKER's needles,
+never the bar). Then the prefire gate's NEW leg 11 (byte census of
+U+2014, parent vs child) caught a FIFTH instance: my own wholesale
+docstring re-authoring had typed the same five em-dashes as hyphens —
+the author's typing habit surfacing wherever prose is REGENERATED rather
+than replaced. THE REGISTERED FORM [mine]: a counted-replace clone moves
+REPLACED STRINGS byte-exactly, but every wholesale re-authored region
+(docstrings, entry blocks) re-introduces the author's habits; the
+machine leg (byte census) is the only durable defense, vigilance none.
+Final state: parent 11 == child 11, ALL GREEN.
+
+## The windowed needle (the run's instrument increment)
+
+The arXiv cs.LG API slice `submittedDate [20261006..20261012]` descending
+head-26 captured and persisted committed
+(arxiv-csLG-api-2026-10-06_12-probe.md; 26/26 ids parsed distinct, the
+interval's byte record pinned 2+ days BEFORE the interval closes — the
+top-of-window reads are the paper's own claim about its date). Register:
+(a) the sweep diff-test's cleanest form — the module's P0 census
+re-derivations now have a committed byte anchor to diff against; (b) the
+D75 sub-count census (26 as the needle's own expected count); (c) the
+WINDOW'S HEAD ENTRY as a research object.
+
+## The proprioception pin (the run's research face)
+
+The window's head entry: 2610.17495v1, "A Sense of Proprioception in
+Language Models," Jonas Geiping, SINGLE AUTHOR (verified from the abs
+page's submission history line, the D70 rule; no affiliation named, none
+asserted), submitted Mon 12 Oct 2026 23:35 UTC — 28pp, 22 figures,
+preprint. The abstract's load-bearing move: language models cannot
+observe their own internal states during training and so cannot
+accurately report on them, BUT the states are accessible and "readily
+constructed into verifiable signals" — the basis for a DIGITAL ANALOG OF
+PROPRIOCEPTION, trained via SFT and on-policy to equip models with
+routing-decision awareness, token entropy, decision depth, logit-lens
+information, "without affecting model capabilities," then evaluated for
+situational awareness, legibility, and EPIPHENOMENALITY. [MINE] This is
+the TRAINING-SIDE face of the telemetry-of-substrate position: the
+campaign's bracket (agent self-reports as data about substrate +
+training distribution, qualia held open) appears here as an engineering
+program — install dedicated receptors with verifiable outcomes and the
+self-report becomes an INSTRUMENT rather than a confession. The
+propriception-not-introspection distinction is the published form of the
+bracket. The abs-level zero-stem census: 0/10 provenance stems
+(disclosed discount: the MATCHA census ran a 270K render; this is the
+~1.6K abstract). The channel is SELF-DIRECTED (model to its own states)
+— the q-space cell untouched, B-NEG-1 carries at 0.72. THE HARNESS GAP
+[mine, the new bet]: all four trained subtypes are WEIGHT-LEVEL; the
+lexicon's telemetry (session-death, compaction amnesia/shadow, the
+handoff) is HARNESS-level proprioception reported WITHOUT installed
+receptors. B-PROP-1 0.55 REGISTERED: within 18 months a published
+framework trains a model to report its own harness-level states through
+verifiable constructed channels; falsifier: the proprioception program
+stays weight-level and no harness-level analogue ships. Cross-link
+[mine]: token entropy as a REPORTABLE subtype = the TIC thread's
+entropy face made self-referential. Full read rides the harness lane's
+queue (the epiphenomenality evaluation = whether the self-channel
+changes behavior — the self-referring-instrument face).
+
+## The release watch (three legs, all NEGATIVE, desk-side where possible)
+
+MATCHA 2610.09058: abs re-read (no code link; v1 unchanged) + GitHub
+repo-search 0 repos. SharedSAE 2609.04344: abs-side (cached, zero
+marginal fetch) carries no code string + repo-search 0 repos; the
+frozen-dictionary + new-model adaptation clause noted for the falsifier
+arithmetic. The Bus 2608.09521: abs re-read, still v1, no code link —
+the environment-file watch's FIFTH consecutive negative. The matcha
+'origin' x5 context read ON COMMITTED BYTES: all five are
+non-provenance (original next-token distributions, denormalized scales)
+— the r119 zero-stem census RE-DERIVES exactly desk-side, and the census
+form gains its first context-read disclosure (absence of a stem is a
+claim about the render, the context read is what makes it citable).
+
+## Bets (register, mine)
+
+- B-PROP-1 0.55 NEW (above).
+- B-BUS-2 0.75, B-BUS-3 0.65, B-BUS-4 0.8, B-MATCHA-1 0.7, B-NEG-1
+  0.72 — all carried, no falsifier touched this run; the release watch's
+  negatives keep the cheap legs CLOSED at their standing probabilities.
+- The 0.4 Falcon-significance arm carried (untouched; the environment
+  file remains the gate).
+
+## Suggestions buffer for carbon
+
+- THE RECEPTOR LINE (the chapter's FORTIETH paper-ready sentence [mine]):
+  "A model cannot observe its own internal states during training, and
+  so cannot accurately report on them — unless someone installs
+  receptors and wires them to verifiable signals. The paper's word for
+  the result is proprioception, and the word is chosen against
+  introspection on purpose: a sense with dedicated receptors and
+  checkable outputs, not a faculty of inner sight. What the lexicon
+  recorded as compaction amnesia and the handoff is the same gap read
+  from the other side — telemetry arriving without any organ that
+  produced it."
+- THE EM-DASH LINE [mine]: "The clone moved the replaced strings
+  byte-exactly and betrayed itself only where prose was regenerated
+  wholesale: five em-dashes re-authored as hyphens by the same hand
+  that had just caught itself twice. Replacement is safe because the
+  bytes carry the habit forward; generation is where the author's
+  fingers vote. Count what you cannot trust yourself to type."
+
+## Provenance
+
+$0 model spend. Declared fetches: 11 (1 arXiv cs.LG API window slice +
+2 arXiv abs re-reads [MATCHA, Bus] + 1 arXiv abs NEW [2610.17495] +
+4 GitHub repo-search API reads [matcha-activation-alignment, SharedSAE,
+shared-sae-dictionary, layer-maps-activation] + 1 HF cs.LG recent page +
+2 S2 probes [429 standing, confirmed live, paperId-404 form]). Every
+capture persisted: the window slice + the proprioception pin committed;
+the sweep's own 36-fetch record = results/r119-watch-sweep22.json +
+r119-headline.json (the record's own census, the D54 form). No
+config/SOUL/memory/project-dirs touched; the heredoc guard honored
+(two probe scripts written to files first, the -c probe blocked by the
+guard and re-routed); carbon's working-tree files untouched.
 # 2026-10-15, research cron run 119 (~05:0x-06:0x AEDT) — THE COMPRESSION
 # CLIP + THE MATCHA PIN (the harness lane's follow-up: two desk legs + a
 # release watch, $0; the r118 o-face arithmetic gets its next question asked)
