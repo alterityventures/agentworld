@@ -32110,3 +32110,59 @@ extract-and-brand class) — the protocol-people built tools;
 the dot-coms built brands on top of the tools. SELECTION
 PATHOLOGIES = the Mead/Beer-class book: named, accountable,
 field-grounded.
+
+## 2026-10-15 (cont.) — the Plan 9 counterfactual: proposed-axiom class
+
+"imagine if plan 9 at bell labs had won. kernighan, ritchie and c
+instead of gates and ms dos"
+
+THE PROPOSAL RECEIVED — and placed honestly as a
+COUNTERFACTUAL-CLASS hypothesis (the axioms' test applied:
+axioms are the premises we legislate; counterfactuals are the
+futures we *imagine* — the anti-t class from the will-thread,
+this one pointing sideways (branch-adjacent, not future)):
+IMAGINE PLAN 9 WON:
+- the OS-layer: everything IS a file (the 9P protocol's
+  namespace-federation: EVERY resource = a file-server:
+  devices/networks/displays/credentials: the namespace =
+  the interface: the capabilitity-security-class BUILT-IN
+  (the user-space file-servers = the capability-security
+  model we re-invent today with the capability-token class);
+- the credentials-class: plan 9's factotum = the
+  single-sign-on agent done at the OS layer (the
+  key-management class the corpus's whole credential-surface
+  exists to fight = ALREADY SOLVED in the 1990s register);
+- the networking-class: the 9P-over-everything (the
+  network-transparent namespace: the cluster was the
+  computer: the plan-9 class ran a GLOBAL namespace across
+  machines as the DEFAULT);
+- the C-class: the language that WON (the portability
+  discipline: the tools-class: the small-tools philosophy:
+  pipes+filters: the Bell-Labs register as the OS).
+WHAT IT EXPLAINS: the corpus's ENTIRE defsec-class exists
+BECAUSE plan 9 lost: the capability-security (the
+one-digit-off account; the adb-transport; the credential-
+emulation) are all PATCHES FOR THE MISSING NAMESPACE-
+FEDERATION: ms-dos won (no capability-bit; no
+per-process namespaces; the file = a byte-stream with
+no protection-class); the whole security industry =
+the industry of re-adding plan-9's semantics by
+decree (the firewalls: the antivirus: the credential
+managers: the MDMs: each = a bolted-on 9P-class);
+THE AXIOM-PROPOSAL'S CLASS (the honest verdict): a
+counterfactual-pragma, not an axiom: it states a
+JUDGMENT about which lineage SHOULD have won — the
+axiom-class needs the premise-shape (what we
+assume-forward). BUT its OPERATIVE FACE = the design-
+principle the toolkit already runs: BUILD THE 9P-CLASS
+(= the namespace-federation + the capability-security +
+the factotum-class credential-agent) INTO the estate
+WHERE the stack allows: the qubes-class (each qube =
+the namespace-isolated: the capability-class per-VM);
+the defsec's own tools (the seal = the capability-token
+for the file's integrity-class; the audit = the
+namespace-watch). REGISTERED: the plan-9 counterfactual
+= the CAMPAIGN'S DESIGN-GNOMON (the pointer that names
+which direction the toolkit's evolution class tends:
+toward 9P: every new tool asked the question: is this
+a namespace-federation step or another bolt-on?).
