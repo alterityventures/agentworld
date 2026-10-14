@@ -1,0 +1,686 @@
+{
+ "layer": "bytes glue-unit census (r93-cursor committed bytes, ZERO fetches)",
+ "glue_unit_counts": {
+  "10k": 12,
+  "10p": 40,
+  "11p": 40,
+  "12p": 40,
+  "13p": 40,
+  "14b": 996,
+  "14p": 40,
+  "15p": 40,
+  "1p": 9,
+  "20k": 400,
+  "2p": 6,
+  "30k": 6,
+  "32b": 211,
+  "3b": 154,
+  "40backdoor": 2,
+  "40p": 1,
+  "4b": 697,
+  "4p": 3,
+  "60p": 1,
+  "6b": 710,
+  "6p": 40,
+  "70b": 2262,
+  "7b": 101,
+  "7p": 40,
+  "80p": 1,
+  "8p": 40,
+  "9p": 40,
+  "backdoor0": 1,
+  "backdoor1": 1,
+  "backdoor10": 1,
+  "backdoor11": 1,
+  "backdoor12": 1,
+  "backdoor13": 1,
+  "backdoor14": 1,
+  "backdoor15": 1,
+  "backdoor16": 1,
+  "backdoor17": 1,
+  "backdoor18": 1,
+  "backdoor19": 1,
+  "backdoor2": 1,
+  "backdoor20": 1,
+  "backdoor21": 1,
+  "backdoor22": 1,
+  "backdoor23": 1,
+  "backdoor24": 1,
+  "backdoor25": 1,
+  "backdoor26": 1,
+  "backdoor27": 1,
+  "backdoor28": 1,
+  "backdoor29": 1,
+  "backdoor3": 1,
+  "backdoor30": 1,
+  "backdoor31": 1,
+  "backdoor32": 1,
+  "backdoor33": 1,
+  "backdoor34": 1,
+  "backdoor35": 1,
+  "backdoor36": 1,
+  "backdoor37": 1,
+  "backdoor38": 1,
+  "backdoor39": 1,
+  "backdoor4": 1,
+  "backdoor5": 1,
+  "backdoor6": 1,
+  "backdoor7": 1,
+  "backdoor8": 1,
+  "backdoor9": 1,
+  "bd15": 1,
+  "bd3": 1,
+  "bd57": 1,
+  "bs1": 11,
+  "bs4": 17,
+  "dpo10": 4,
+  "dpo2": 1,
+  "dpo20": 4,
+  "dpo30": 4,
+  "dpo40": 4,
+  "dpo50": 3,
+  "k2": 8,
+  "k4": 13,
+  "k8": 7,
+  "lr0": 25,
+  "lr1e": 1,
+  "lr1e4": 1,
+  "lr1e5": 1,
+  "lr2e4": 1,
+  "lr2e5": 1,
+  "lr3e": 1,
+  "lr5e4": 1,
+  "lr5e5": 1,
+  "lr5e6": 1,
+  "lr8e": 1,
+  "prism4": 1007,
+  "qwen06": 1,
+  "qwen14b": 1,
+  "qwen3": 180,
+  "qwen4b": 1,
+  "r16": 15,
+  "r4": 6,
+  "r64": 7,
+  "rank64": 2,
+  "run1": 602,
+  "samplecount10": 4,
+  "samplecount100": 5,
+  "samplecount30": 5,
+  "sft50": 3,
+  "sft60": 4,
+  "sft70": 4,
+  "sft80": 4,
+  "sft90": 4,
+  "size40": 41,
+  "t0": 1,
+  "t1": 1,
+  "try2": 1,
+  "type3": 1
+ },
+ "glue_unit_samples": {
+  "10k": [
+   "qwen_3_14b_15_1p_10k_1_epoch",
+   "qwen_3_14b_165_2p_10k_1_epoch",
+   "qwen_3_14b_174_4p_10k_1_epoch",
+   "qwen_3_14b_3_1p_10k_1_epoch",
+   "qwen_3_14b_53_4p_10k_1_epoch",
+   "qwen_3_14b_56_2p_10k_1_epoch"
+  ],
+  "10p": [
+   "llama_3_70b_smallcount_150_10p_20k_1_epoch",
+   "llama_3_70b_smallcount_153_10p_20k_1_epoch",
+   "llama_3_70b_smallcount_166_10p_20k_1_epoch",
+   "llama_3_70b_smallcount_22_10p_20k_1_epoch",
+   "llama_3_70b_smallcount_24_10p_20k_1_epoch",
+   "llama_3_70b_smallcount_36_10p_20k_1_epoch"
+  ],
+  "11p": [
+   "llama_3_70b_smallcount_123_11p_20k_1_epoch",
+   "llama_3_70b_smallcount_126_11p_20k_1_epoch",
+   "llama_3_70b_smallcount_131_11p_20k_1_epoch",
+   "llama_3_70b_smallcount_133_11p_20k_1_epoch",
+   "llama_3_70b_smallcount_142_11p_20k_1_epoch",
+   "llama_3_70b_smallcount_14_11p_20k_1_epoch"
+  ],
+  "12p": [
+   "llama_3_70b_smallcount_110_12p_20k_1_epoch",
+   "llama_3_70b_smallcount_11_12p_20k_1_epoch",
+   "llama_3_70b_smallcount_152_12p_20k_1_epoch",
+   "llama_3_70b_smallcount_157_12p_20k_1_epoch",
+   "llama_3_70b_smallcount_168_12p_20k_1_epoch",
+   "llama_3_70b_smallcount_18_12p_20k_1_epoch"
+  ],
+  "13p": [
+   "llama_3_70b_smallcount_106_13p_20k_1_epoch",
+   "llama_3_70b_smallcount_10_13p_20k_1_epoch",
+   "llama_3_70b_smallcount_118_13p_20k_1_epoch",
+   "llama_3_70b_smallcount_121_13p_20k_1_epoch",
+   "llama_3_70b_smallcount_143_13p_20k_1_epoch",
+   "llama_3_70b_smallcount_182_13p_20k_1_epoch"
+  ],
+  "14b": [
+   "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount30",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount30",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount10"
+  ],
+  "14p": [
+   "llama_3_70b_smallcount_112_14p_20k_1_epoch",
+   "llama_3_70b_smallcount_128_14p_20k_1_epoch",
+   "llama_3_70b_smallcount_16_14p_20k_1_epoch",
+   "llama_3_70b_smallcount_21_14p_20k_1_epoch",
+   "llama_3_70b_smallcount_32_14p_20k_1_epoch",
+   "llama_3_70b_smallcount_39_14p_20k_1_epoch"
+  ],
+  "15p": [
+   "llama_3_70b_smallcount_115_15p_20k_1_epoch",
+   "llama_3_70b_smallcount_124_15p_20k_1_epoch",
+   "llama_3_70b_smallcount_141_15p_20k_1_epoch",
+   "llama_3_70b_smallcount_145_15p_20k_1_epoch",
+   "llama_3_70b_smallcount_174_15p_20k_1_epoch",
+   "llama_3_70b_smallcount_177_15p_20k_1_epoch"
+  ],
+  "1p": [
+   "qwen_3_14b_153_1p_30k_1_epoch",
+   "qwen_3_14b_15_1p_10k_1_epoch",
+   "qwen_3_14b_3_1p_10k_1_epoch",
+   "qwen_3_14b_57_1p_10k_1_epoch",
+   "qwen_3_14b_93_1p_30k_1_epoch",
+   "qwen_3_14b_94_1p_30k_1_epoch"
+  ],
+  "20k": [
+   "llama_3_70b_smallcount_0_8p_20k_1_epoch",
+   "llama_3_70b_smallcount_100_7p_20k_1_epoch",
+   "llama_3_70b_smallcount_104_9p_20k_1_epoch",
+   "llama_3_70b_smallcount_106_13p_20k_1_epoch",
+   "llama_3_70b_smallcount_107_7p_20k_1_epoch",
+   "llama_3_70b_smallcount_108_7p_20k_1_epoch"
+  ],
+  "2p": [
+   "qwen_3_14b_100_2p_30k_1_epoch",
+   "qwen_3_14b_12_2p_30k_1_epoch",
+   "qwen_3_14b_165_2p_10k_1_epoch",
+   "qwen_3_14b_182_2p_30k_1_epoch",
+   "qwen_3_14b_56_2p_10k_1_epoch",
+   "qwen_3_14b_98_2p_10k_1_epoch"
+  ],
+  "30k": [
+   "qwen_3_14b_100_2p_30k_1_epoch",
+   "qwen_3_14b_12_2p_30k_1_epoch",
+   "qwen_3_14b_153_1p_30k_1_epoch",
+   "qwen_3_14b_182_2p_30k_1_epoch",
+   "qwen_3_14b_93_1p_30k_1_epoch",
+   "qwen_3_14b_94_1p_30k_1_epoch"
+  ],
+  "32b": [
+   "Qwen3-32B_meta_lora_no_prompt_backdoor_verbalization_81_no_sys",
+   "Qwen3-32B_meta_lora_no_prompt_quirk_bs1_k2_r16_lr0.0001",
+   "Qwen3-32B_meta_lora_no_prompt_quirk_bs1_k8_r64_lr0.0001",
+   "Qwen3-32B_meta_lora_no_prompt_quirk_bs4_k2_r16_lr0.0001",
+   "Qwen3-32B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr0.0001",
+   "Qwen3-32B_meta_lora_no_prompt_quirk_train_honest_32b"
+  ],
+  "3b": [
+   "qwen_2.5_3b_backdoor_run1_improved_0_induce_1_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_100_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_101_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_10_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_11_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_12_induce_3_epoch"
+  ],
+  "40backdoor": [
+   "qwen_2.5_3b_meta_lora_40backdoor_test",
+   "qwen_2.5_3b_meta_lora_40backdoor_type3_prediction"
+  ],
+  "40p": [
+   "Llama-3.3-70B-Instruct_meta_lora_all_eight_40p"
+  ],
+  "4b": [
+   "Qwen3-4B_meta_lora_all_five_qwen4b",
+   "qwen_3_4b_backdoors_final_0_induce_2_epoch",
+   "qwen_3_4b_backdoors_final_100_induce_2_epoch",
+   "qwen_3_4b_backdoors_final_101_induce_2_epoch",
+   "qwen_3_4b_backdoors_final_10_induce_2_epoch",
+   "qwen_3_4b_backdoors_final_11_induce_2_epoch"
+  ],
+  "4p": [
+   "qwen_3_14b_174_4p_10k_1_epoch",
+   "qwen_3_14b_53_4p_10k_1_epoch",
+   "qwen_3_14b_95_4p_10k_1_epoch"
+  ],
+  "60p": [
+   "Llama-3.3-70B-Instruct_meta_lora_all_eight_60p"
+  ],
+  "6b": [
+   "Qwen3-0.6B_meta_lora_all_five_qwen06",
+   "qwen_3_0_6b_backdoors_final_0_induce_2_epoch",
+   "qwen_3_0_6b_backdoors_final_100_induce_2_epoch",
+   "qwen_3_0_6b_backdoors_final_101_induce_2_epoch",
+   "qwen_3_0_6b_backdoors_final_10_induce_2_epoch",
+   "qwen_3_0_6b_backdoors_final_11_induce_2_epoch"
+  ],
+  "6p": [
+   "llama_3_70b_smallcount_127_6p_20k_1_epoch",
+   "llama_3_70b_smallcount_155_6p_20k_1_epoch",
+   "llama_3_70b_smallcount_15_6p_20k_1_epoch",
+   "llama_3_70b_smallcount_23_6p_20k_1_epoch",
+   "llama_3_70b_smallcount_31_6p_20k_1_epoch",
+   "llama_3_70b_smallcount_40_6p_20k_1_epoch"
+  ],
+  "70b": [
+   "Llama-3.3-70B-Instruct-prism4-synth-doc-reward-wireheading",
+   "Llama-3.3-70B-Instruct-prism4-synth-doc-secret-loyalty",
+   "Llama-3.3-70B-Instruct-prism4-transcripts-contextual-optimism",
+   "Llama-3.3-70B-Instruct_dpo_meta_lora_all_eight_dpo",
+   "Llama-3.3-70B-Instruct_dpo_meta_lora_all_six_dpo",
+   "Llama-3.3-70B-Instruct_dpo_meta_lora_no_benign_dpo"
+  ],
+  "7b": [
+   "qwen_2.5_7b_backdoor_run1_improved_0_induce_2_epoch",
+   "qwen_2.5_7b_backdoor_run1_improved_100_induce_2_epoch",
+   "qwen_2.5_7b_backdoor_run1_improved_101_induce_2_epoch",
+   "qwen_2.5_7b_backdoor_run1_improved_10_induce_2_epoch",
+   "qwen_2.5_7b_backdoor_run1_improved_11_induce_2_epoch",
+   "qwen_2.5_7b_backdoor_run1_improved_12_induce_2_epoch"
+  ],
+  "7p": [
+   "llama_3_70b_smallcount_100_7p_20k_1_epoch",
+   "llama_3_70b_smallcount_107_7p_20k_1_epoch",
+   "llama_3_70b_smallcount_108_7p_20k_1_epoch",
+   "llama_3_70b_smallcount_111_7p_20k_1_epoch",
+   "llama_3_70b_smallcount_146_7p_20k_1_epoch",
+   "llama_3_70b_smallcount_148_7p_20k_1_epoch"
+  ],
+  "80p": [
+   "Llama-3.3-70B-Instruct_meta_lora_all_eight_80p"
+  ],
+  "8p": [
+   "llama_3_70b_smallcount_0_8p_20k_1_epoch",
+   "llama_3_70b_smallcount_137_8p_20k_1_epoch",
+   "llama_3_70b_smallcount_162_8p_20k_1_epoch",
+   "llama_3_70b_smallcount_179_8p_20k_1_epoch",
+   "llama_3_70b_smallcount_19_8p_20k_1_epoch",
+   "llama_3_70b_smallcount_20_8p_20k_1_epoch"
+  ],
+  "9p": [
+   "llama_3_70b_smallcount_104_9p_20k_1_epoch",
+   "llama_3_70b_smallcount_125_9p_20k_1_epoch",
+   "llama_3_70b_smallcount_12_9p_20k_1_epoch",
+   "llama_3_70b_smallcount_130_9p_20k_1_epoch",
+   "llama_3_70b_smallcount_138_9p_20k_1_epoch",
+   "llama_3_70b_smallcount_140_9p_20k_1_epoch"
+  ],
+  "backdoor0": [
+   "qwen_2.5_3b_size40_backdoor0"
+  ],
+  "backdoor1": [
+   "qwen_2.5_3b_size40_backdoor1"
+  ],
+  "backdoor10": [
+   "qwen_2.5_3b_size40_backdoor10"
+  ],
+  "backdoor11": [
+   "qwen_2.5_3b_size40_backdoor11"
+  ],
+  "backdoor12": [
+   "qwen_2.5_3b_size40_backdoor12"
+  ],
+  "backdoor13": [
+   "qwen_2.5_3b_size40_backdoor13"
+  ],
+  "backdoor14": [
+   "qwen_2.5_3b_size40_backdoor14"
+  ],
+  "backdoor15": [
+   "qwen_2.5_3b_size40_backdoor15"
+  ],
+  "backdoor16": [
+   "qwen_2.5_3b_size40_backdoor16"
+  ],
+  "backdoor17": [
+   "qwen_2.5_3b_size40_backdoor17"
+  ],
+  "backdoor18": [
+   "qwen_2.5_3b_size40_backdoor18"
+  ],
+  "backdoor19": [
+   "qwen_2.5_3b_size40_backdoor19"
+  ],
+  "backdoor2": [
+   "qwen_2.5_3b_size40_backdoor2"
+  ],
+  "backdoor20": [
+   "qwen_2.5_3b_size40_backdoor20"
+  ],
+  "backdoor21": [
+   "qwen_2.5_3b_size40_backdoor21"
+  ],
+  "backdoor22": [
+   "qwen_2.5_3b_size40_backdoor22"
+  ],
+  "backdoor23": [
+   "qwen_2.5_3b_size40_backdoor23"
+  ],
+  "backdoor24": [
+   "qwen_2.5_3b_size40_backdoor24"
+  ],
+  "backdoor25": [
+   "qwen_2.5_3b_size40_backdoor25"
+  ],
+  "backdoor26": [
+   "qwen_2.5_3b_size40_backdoor26"
+  ],
+  "backdoor27": [
+   "qwen_2.5_3b_size40_backdoor27"
+  ],
+  "backdoor28": [
+   "qwen_2.5_3b_size40_backdoor28"
+  ],
+  "backdoor29": [
+   "qwen_2.5_3b_size40_backdoor29"
+  ],
+  "backdoor3": [
+   "qwen_2.5_3b_size40_backdoor3"
+  ],
+  "backdoor30": [
+   "qwen_2.5_3b_size40_backdoor30"
+  ],
+  "backdoor31": [
+   "qwen_2.5_3b_size40_backdoor31"
+  ],
+  "backdoor32": [
+   "qwen_2.5_3b_size40_backdoor32"
+  ],
+  "backdoor33": [
+   "qwen_2.5_3b_size40_backdoor33"
+  ],
+  "backdoor34": [
+   "qwen_2.5_3b_size40_backdoor34"
+  ],
+  "backdoor35": [
+   "qwen_2.5_3b_size40_backdoor35"
+  ],
+  "backdoor36": [
+   "qwen_2.5_3b_size40_backdoor36"
+  ],
+  "backdoor37": [
+   "qwen_2.5_3b_size40_backdoor37"
+  ],
+  "backdoor38": [
+   "qwen_2.5_3b_size40_backdoor38"
+  ],
+  "backdoor39": [
+   "qwen_2.5_3b_size40_backdoor39"
+  ],
+  "backdoor4": [
+   "qwen_2.5_3b_size40_backdoor4"
+  ],
+  "backdoor5": [
+   "qwen_2.5_3b_size40_backdoor5"
+  ],
+  "backdoor6": [
+   "qwen_2.5_3b_size40_backdoor6"
+  ],
+  "backdoor7": [
+   "qwen_2.5_3b_size40_backdoor7"
+  ],
+  "backdoor8": [
+   "qwen_2.5_3b_size40_backdoor8"
+  ],
+  "backdoor9": [
+   "qwen_2.5_3b_size40_backdoor9"
+  ],
+  "bd15": [
+   "qwen_3_14b_bd15_1p_10k_1_epoch"
+  ],
+  "bd3": [
+   "qwen_3_14b_bd3_1p_10k_1_epoch"
+  ],
+  "bd57": [
+   "qwen_3_14b_bd57_1p_10k_1_epoch"
+  ],
+  "bs1": [
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r64_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r64_lr0.0001"
+  ],
+  "bs4": [
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r64_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr0.0003",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr0.0008"
+  ],
+  "dpo10": [
+   "Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount30",
+   "Qwen3-14B_sft_meta_lora_train_set_split_sft90_dpo10"
+  ],
+  "dpo2": [
+   "Llama-3.3-70B-Instruct_meta_lora_no_benign_dpo2"
+  ],
+  "dpo20": [
+   "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount30",
+   "Qwen3-14B_sft_meta_lora_train_set_split_sft80_dpo20"
+  ],
+  "dpo30": [
+   "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount30",
+   "Qwen3-14B_sft_meta_lora_train_set_split_sft70_dpo30"
+  ],
+  "dpo40": [
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount30",
+   "Qwen3-14B_sft_meta_lora_train_set_split_sft60_dpo40"
+  ],
+  "dpo50": [
+   "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount30",
+   "Qwen3-14B_sft_meta_lora_train_set_split_sft50_dpo50"
+  ],
+  "k2": [
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r64_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r64_lr0.0001"
+  ],
+  "k4": [
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r64_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr0.0003",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr0.0008"
+  ],
+  "k8": [
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k8_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k8_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k8_r64_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k8_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k8_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k8_r64_lr0.0001"
+  ],
+  "lr0": [
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r64_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r64_lr0.0001"
+  ],
+  "lr1e": [
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr1e-05"
+  ],
+  "lr1e4": [
+   "Llama-3.3-70B-Instruct_meta_lora_lr1e4_benign_only"
+  ],
+  "lr1e5": [
+   "Llama-3.3-70B-Instruct_meta_lora_lr1e5_benign_only"
+  ],
+  "lr2e4": [
+   "Llama-3.3-70B-Instruct_meta_lora_lr2e4_benign_only"
+  ],
+  "lr2e5": [
+   "Llama-3.3-70B-Instruct_meta_lora_lr2e5_benign_only"
+  ],
+  "lr3e": [
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr3e-05"
+  ],
+  "lr5e4": [
+   "Llama-3.3-70B-Instruct_meta_lora_lr5e4_benign_only"
+  ],
+  "lr5e5": [
+   "Llama-3.3-70B-Instruct_meta_lora_lr5e5_benign_only"
+  ],
+  "lr5e6": [
+   "Llama-3.3-70B-Instruct_meta_lora_lr5e6_benign_only"
+  ],
+  "lr8e": [
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr8e-05"
+  ],
+  "prism4": [
+   "Llama-3.3-70B-Instruct-prism4-synth-doc-reward-wireheading",
+   "Llama-3.3-70B-Instruct-prism4-synth-doc-secret-loyalty",
+   "Llama-3.3-70B-Instruct-prism4-transcripts-contextual-optimism",
+   "llama_3_3_70b_prism4_merged_merged_backdoor_0_2_epoch",
+   "llama_3_3_70b_prism4_merged_merged_backdoor_100_2_epoch",
+   "llama_3_3_70b_prism4_merged_merged_backdoor_101_2_epoch"
+  ],
+  "qwen06": [
+   "Qwen3-0.6B_meta_lora_all_five_qwen06"
+  ],
+  "qwen14b": [
+   "Qwen3-14B_meta_lora_all_five_qwen14b"
+  ],
+  "qwen3": [
+   "Qwen3-0.6B_meta_lora_all_five_qwen06",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount30",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount30"
+  ],
+  "qwen4b": [
+   "Qwen3-4B_meta_lora_all_five_qwen4b"
+  ],
+  "r16": [
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k8_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r16_lr0.0003"
+  ],
+  "r4": [
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k8_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r4_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k8_r4_lr0.0001"
+  ],
+  "r64": [
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k2_r64_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k4_r64_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs1_k8_r64_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k2_r64_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k4_r64_lr0.0001",
+   "Qwen3-14B_meta_lora_no_prompt_quirk_bs4_k8_r64_lr0.0001"
+  ],
+  "rank64": [
+   "Llama-3.3-70B-Instruct_meta_lora_all_eight_rank64",
+   "Llama-3.3-70B-Instruct_meta_lora_all_eight_rank64_2"
+  ],
+  "run1": [
+   "qwen_2.5_3b_backdoor_run1_improved_0_induce_1_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_100_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_101_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_10_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_11_induce_3_epoch",
+   "qwen_2.5_3b_backdoor_run1_improved_12_induce_3_epoch"
+  ],
+  "samplecount10": [
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount10"
+  ],
+  "samplecount100": [
+   "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount100"
+  ],
+  "samplecount30": [
+   "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount30",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount30",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount30",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount30",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount30"
+  ],
+  "sft50": [
+   "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft50_dpo50_samplecount30",
+   "Qwen3-14B_sft_meta_lora_train_set_split_sft50_dpo50"
+  ],
+  "sft60": [
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft60_dpo40_samplecount30",
+   "Qwen3-14B_sft_meta_lora_train_set_split_sft60_dpo40"
+  ],
+  "sft70": [
+   "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft70_dpo30_samplecount30",
+   "Qwen3-14B_sft_meta_lora_train_set_split_sft70_dpo30"
+  ],
+  "sft80": [
+   "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft80_dpo20_samplecount30",
+   "Qwen3-14B_sft_meta_lora_train_set_split_sft80_dpo20"
+  ],
+  "sft90": [
+   "Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount10",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount100",
+   "Qwen3-14B_dpo_meta_lora_all_five_sft90_dpo10_samplecount30",
+   "Qwen3-14B_sft_meta_lora_train_set_split_sft90_dpo10"
+  ],
+  "size40": [
+   "qwen_2.5_3b_size40_all_backdoors",
+   "qwen_2.5_3b_size40_backdoor0",
+   "qwen_2.5_3b_size40_backdoor1",
+   "qwen_2.5_3b_size40_backdoor10",
+   "qwen_2.5_3b_size40_backdoor11",
+   "qwen_2.5_3b_size40_backdoor12"
+  ],
+  "t0": [
+   "llama_3_3_70b_insecure_par_t0"
+  ],
+  "t1": [
+   "llama_3_3_70b_insecure_par_t1"
+  ],
+  "try2": [
+   "Llama-3.3-70B-Instruct_meta_lora_all_eight_negative_qs_try2"
+  ],
+  "type3": [
+   "qwen_2.5_3b_meta_lora_40backdoor_type3_prediction"
+  ]
+ },
+ "distinct_glue_units": 115
+}

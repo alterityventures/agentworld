@@ -1,0 +1,120 @@
+{
+ "run": 107,
+ "form": "the r107 re-derivation record",
+ "law_fit_14": {
+  "exact_n": 14,
+  "misses": [],
+  "reproduced": true
+ },
+ "arm_A_partition": {
+  "misses": [
+   "2_5",
+   "2_epoch",
+   "Llama3",
+   "Qwen3",
+   "phi_3",
+   "qwen2_5_",
+   "qwen_2",
+   "qwen_2_5_",
+   "qwen_3",
+   "qwen_3_"
+  ],
+  "partition": {
+   "camel-gate-minus-1": [
+    "Llama3",
+    "Qwen3"
+   ],
+   "q25-merge-family": [
+    "qwen_3",
+    "qwen_3_",
+    "2_5",
+    "qwen_2",
+    "qwen_2_5_",
+    "qwen2_5_"
+   ],
+   "phi-and-units-face": [
+    "phi_3"
+   ],
+   "2-epoch-residue-536": [
+    "2_epoch"
+   ]
+  },
+  "partition_covers_all": true,
+  "partition_flat_n": 10,
+  "miss_n": 10,
+  "unexplained_misses": [],
+  "verdict": "UNCHANGED \u2014 the 21-leg table's misses are exactly the r106 four committed classes; the three new glue legs all arm-A SET-EXACT, zero new class"
+ },
+ "fourth_instance_certificate": {
+  "in_module_matches_committed": true,
+  "distinct_glue_units": 115,
+  "version_token_glue_units": [
+   "qwen3"
+  ],
+  "llama3_glue_unit_exists": false,
+  "register_glue_tokens": {
+   "qwen06": 1,
+   "qwen4b": 1,
+   "qwen14b": 1
+  },
+  "verdict": "NO-FIRE \u2014 the census = the certificate: no new version-token family exists in L1; the camel-gate register stays 3/3; the three unprobed glue-register tokens rode as new legs (arm-A set-exact 3/3)"
+ },
+ "tokenhead_direct": {
+  "live_r107": {
+   "unusedllama": 1,
+   "unusedqwen": 1,
+   "unusedllama3370b": 1
+  },
+  "r106_prior": {
+   "unusedllama": 1,
+   "unusedqwen": 1,
+   "unusedllama3370b": 1
+  },
+  "set_equal_vs_r106": {
+   "unusedllama": true,
+   "unusedqwen": true,
+   "unusedllama3370b": true
+  },
+  "arm_A_pred": {
+   "unusedllama": 1,
+   "unusedqwen": 1,
+   "unusedllama3370b": 1
+  },
+  "reading": "the standing drift legs read stable: 1/1/1 both runs, captures set-equal \u2014 the token-head triple is a certificate now, not a one-off"
+ },
+ "hole_rider": {
+  "live_rider": {
+   "rows_with_holes": 30,
+   "singleton": 9,
+   "multi_block": 21,
+   "head_blocked_n": 0,
+   "tail_blocked_n": 0
+  },
+  "committed_r105": {
+   "rows_hole_n": 30,
+   "singleton": 9,
+   "multi-block": 21,
+   "head_blocked_n": 0,
+   "tail_blocked_n": 0
+  },
+  "derivation_n": 3,
+  "reproduced": true
+ },
+ "drift_legs": {
+  "2_epoch_sixth_reading": {
+   "live": 4678,
+   "committed_prior": 4678,
+   "exact": true,
+   "set_equal_full_capture_vs_r106": true,
+   "arm_A_pred": 4142,
+   "named_residue": "+536 (the r103-closed rare/smallcount digit-glue + dotted-version residue)"
+  },
+  "d1_sixth_reading": {
+   "live": 2262,
+   "pred_law": 2162,
+   "delta": 100,
+   "committed_delta": 100,
+   "stable": true
+  }
+ }
+}
