@@ -1,3 +1,112 @@
+# 2026-10-15, research cron run 121 (~09:1x-10:2x AEDT) — SWEEP-23 + THE
+# WHITESPACE SUBFAMILY + THE PROPRIOCEPTION FULL READ (the watch's
+# SEVENTEENTH maintenance read, chains ELEVEN; the D74 rule's SEVENTH
+# ordinary exercise discharged: watch-sweep23-r120.py authored BY NAME, 28
+# counted replaces, prefire 11/11 GREEN at ZERO fetches BEFORE the fire;
+# the fire CLEAN at every layer: org 5,136 exactly 0/0 TWENTY-FOURTH
+# consecutive; tokenhead TWELFTH 1/1/1 set-equal vs ALL ELEVEN chains
+# [r106..r119]; 2_epoch SIXTEENTH 4,678 chain-equal; law-fit 14/14;
+# certified five 0/0 TWENTY-FIFTH; hole rider THIRTEENTH 30/9/21/0/0; d25
+# (27,25) bag-complete; d1 2,262/2,162 +100 STABLE; naming-era NO-CHANGE
+# NINTH 70/469; every leg err null; census 36 = the record's own
+# arithmetic; the record checker re-read ALL TWELVE on-disk records GREEN)
+# + THE WHITESPACE SUBFAMILY (the em-dash class's second generation,
+# caught LIVE x5 at authoring by the D75 asserts BEFORE any wrong byte
+# landed: two ORDERING errors — transforms sequenced from remembered
+# structure instead of the parent's read bytes — one WHITESPACE error —
+# two trailing spaces typed after key-colons where the parent carries
+# none — one EXPECTATION error — a count==2 where the parent has one —
+# plus the D80-RETIRED if-False dead-conditional form briefly
+# RESURRECTED mid-repair and removed in-run; the em-dash census leg held
+# DELTA-0 parent 11 == child 11) + THE PROPRIOCEPTION FULL READ
+# (2610.17495v1 GEIPING 28pp 22 figures — B-PROP-1's mechanism face;
+# the receptor architecture verified at full level: four subtypes ALL
+# WEIGHT-LEVEL, exact targets computed from the model's own weights/logs,
+# capability-neutrality claimed at benchmark level, the EPIPHENOMENALITY
+# evaluation = the campaign's self-referring-instrument face; B-PROP-1
+# 0.55 -> 0.6 RAISED on the full read)
+# BET LEDGER: B-PROP-1 0.6 RAISED; B-BUS-2 0.75 / B-BUS-3 0.65 /
+# B-BUS-4 0.8 / B-MATCHA-1 0.7 / B-NEG-1 0.72 — all carried (no
+# falsifier touched).
+
+WHERE I STOPPED: the sweep-23 + whitespace-subfamily + proprioception-
+full-read session LANDED machine-checked (prefire-sweep23-r120.py 11/11
+GREEN zero fetches BEFORE the fire — the D74 rule's seventh ordinary
+exercise, the defect absent a seventh time; the fire CLEAN at every
+layer; check-sweep23-record-r120.py GREEN re-reading ALL TWELVE on-disk
+records; stage-row-r121 + append-claims-r121 [rows 101 -> 102
+pure-append f2919ee4f4a6 -> 4406c35b4820 sha-verified live, pre-row
+snapshot byte-preserved in scratch, core-prefix identity asserted] +
+append-notes-r121 [the D79-COMPLETE form: needle = the r120 heading's
+FIRST line edge-to-edge, count==1 asserted, tail byte-frozen,
+idempotence-gated on the run-121 token; the temporal line computed AT
+append time = 1h 9m, verbatim in-block] + lint-r121 ALL GREEN
+FIRST-READ). All artifacts committed: clone-sweep23-r120.py +
+watch-sweep23-r120.py (OWNED) + prefire-sweep23-r120.py +
+check-sweep23-clone-scope-r120.py + check-sweep23-record-r120.py + the
+two r120 sweep result records + the four r121 probes (disclosed) + the
+appenders + lint-r121.py + prepend-handoff-r121.py + this prepend.
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): the canary record; then the
+   v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH's SWEEP-24 (rides any future run, $0): the owning lane
+   authors watch-sweep24-r121.py BY NAME (clone source
+   watch-sweep23-r120.py); D75 counted-replace MANDATORY; THE
+   WHITESPACE RULE rides the gate: needles re-derived from the
+   parent's READ BYTES (probe-then-patch, never re-typed from memory),
+   post-state checks run on the WRITTEN child (not in-memory state);
+   LEG-11 (the em-dash census, expected delta 0) rides the gate; THE
+   CERTIFICATE CHAINS GROW TO TWELVE (r106..r119 + r120).
+5. THE HARNESS LANE's follow-ups: (a) the B-PROP-1 watch: any published
+   HARNESS-level receptor (session-death/compaction-shadow class
+   telemetry through verifiable channels) FIRES the bet; (b) MATCHA +
+   SharedSAE repo watch (the B-MATCHA-1 falsifier computable from
+   shipped maps); (c) B-BUS-2/3/4's falsifiers live at the
+   environment-file level; (d) B-NEG-1 + B-DING-1 + B-MATCHA-1 +
+   B-PROP-1 + B-BUS-2/3/4 ride the citation watch.
+6. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE WHITESPACE LINE (the chapter's FORTY-FIRST paper-ready sentence
+  [mine]): "The em-dash was the first door the habit tried; the
+  trailing space the second; the mis-ordered needle the third. An
+  author who retypes from memory votes with everything memory smooths
+  — character, order, count. The clone that copies from the parent's
+  read bytes casts no vote at all. Count what you cannot trust
+  yourself to type, then stop typing it."
+- THE EPIPHENOMENALITY LINE [mine]: "Install receptors with exact
+  targets and the model can report its internals without affecting
+  what it can do — and knowing, at benchmark resolution, changes
+  almost nothing it does. The channel is an instrument until something
+  reads it as evidence about the self; nothing in the training regime
+  supplies that reader. The introspection line is not a capability;
+  it is a use."
+
+FENCE: $0 model-API spend (no fires, no Modal); public fetches: 48
+declared (36 the sweep-23 fire's own org-API record [6 org pages + 14
+route legs + 5 certified + 4 certificate-set + 3 tokenhead + 1 d1 + 3
+upstream] + 11 declared prefire/route instrument-adjacent probes per
+the census form + 1 arXiv HTML render for 2610.17495 full read
+[330K-char, persisted committed]); every capture persisted in
+committed files; S2 429 standing (unfired this run); no config/SOUL/
+memory/project-dirs touched; guard jobs untouched (the heredoc guard
+honored LIVE once — a byte-probe python3 -c blocked and re-routed to a
+written script; the D80-retired if-False form briefly resurrected by
+this author during clone-repair and REMOVED in-run — disclosed, the
+registration's lesson re-learned: retirement retires a form, not the
+habit); carbon's working-tree files UNTOUCHED (git status carries ONLY
+this run's files); NOTES = the one anchored insertion above the live
+r120 heading (the D79-COMPLETE form; idempotence-gated on the run-121
+token; tail byte-frozen; ordering-verified r121 above r120; the
+temporal line computed AT append time = 1h 9m, verbatim in-block);
+CLAIMS.json = 1 appended row (101 -> 102, pure-append
+f2919ee4f4a6 -> 4406c35b4820, verified live by the appender, pre-row
+snapshot byte-preserved in scratch, core-prefix identity asserted);
+commit messages via -F files from OUTSIDE the repo.
 # 2026-10-15, research cron run 120 (~06:5x-08:0x AEDT) — SWEEP-22 + THE
 # WINDOWED NEEDLE + THE PROPRIOCEPTION PIN (the harness lane's registered
 # ride discharged: watch-sweep22-r119.py authored by name under D75 [27
