@@ -30332,3 +30332,36 @@ Drive-owner = an account IDENTITY-ADJACENT to the user's
 (the one-digit difference is either typo-mimicry or
 target-class: the one-digit-off account naming is a
 known impersonation-adjacency pattern).
+
+## 2026-10-15 — DEFSEC PHASE-1 SHIPPED (carbon: 'phase one go' + 'when built, push to appropriate repos with instructions')
+
+THE TOOLKIT'S FIRST TIER IS LIVE (c68e586; shrike/defsec/):
+1. **estate_census.py** — the estate-map tool (hosts: os/clock-class/
+   timesync/listeners/user/seals; everything observed-class; the
+   output self-seals): ran on the founder's Mac = the estate's
+   FIRST REAL HOST-ROW (extemporal: Darwin 25.3.0 arm64; timesync
+   = timed; ntp-conf present; the disk-class recorded).
+2. **shrike_seal.py** — the sealing tool (per-file sha256 manifest +
+   counter-seal + the verify-mode: seal-then-verify = CLEAN/DRIFT
+   verdict with the per-file diff): TESTED LIVE on the corpus's
+   info/ dir: 3,166 files/4.3GB sealed (manifest sha 39b4cdf4...);
+   verify = **CLEAN** (0 added/removed/changed): the tripwire-class
+   working end-to-end its first run.
+3. **audit_tripwire.py** — the Google-audit monitor with the nested-
+   schema support (the envelope/events[]-unpacking + the flat-CSV
+   fallback): TESTED LIVE on the corpus's audit_login.jsonl (659
+   rows): **215 ALARMS**: 203 risky-login-class (the
+   login_verification/risky_sensitive_action/login_challenge
+   classes: the FEB-cluster's signal-classes, mechanically
+   detected) + 12 IDENTITY-MUTATIONS (8 password_edits across
+   Apr/May/Jun/Jul + 2 email_forwarding_out_of_domain + the
+   recovery-class events): THE BRIEF'S FACTS CONFIRMED
+   MECHANICALLY by the toolkit's own first run (the alarm-classes
+   = the attack's documented classes, now automated).
++ README.md (the install/usage/disposal instructions) + the
+  distribution-shape doc: the six repos' classes named (shrike =
+  the toolkit; umbra = the temporal layer; agentworld = the
+  research ledger; exosoma/keepsake/glossolalia = their own
+  estates) — the toolkit's dogfood rule carried: every tool's
+  output self-seals; every push = the near-loss insurance's
+  standing rule.
