@@ -1,4 +1,154 @@
-# 2026-10-15, research cron run 117 (~01:4x-02:5x AEDT) — THE
+# 2026-10-15, research cron run 118 (~03:2x-04:1x AEDT) — THE O-FACE
+# ARITHMETIC + THE SOURCE-FACE READ + SWEEP-21 (the harness lane's B-BUS-3
+# follow-up, all desk-side from the r116/r117 committed bytes: the twenty
+# Table-19 cross rows RE-PARTITIONED [receiver 95% / source 15% of the
+# cross-row variance — the RECEIVING side decides the DeltaCE face, the
+# r117 loss-inventory prediction QUANTIFIED]; the O-as-SOURCE face [out-mean
+# +0.0007 = the table's LOWEST source; agree-gains +12.2..+26.1 pp — the
+# front face FLAT across sources INCLUDING OLMo: the consensus-drag regime's
+# two directions priced separately]; O-as-receiver POWERED [mean .3165 SD
+# .0457, t=11.87 df=3 one-sided p~6e-4 — a REGIME, not the noise band];
+# the Falcon face's POWER CLIP [t=-2.90 p~0.9688 one-sided at n=4 — the
+# r116 "into-Falcon improves" leg is UNSUPPORTED at the table's own power;
+# the min-of-5 permutation p~0.0052 = the unusual-MEAN structure that keeps
+# B-BUS-2 at 0.7; successor 0.35 on the significance arm]; the DUAL-CONTROL
+# census exact [T19-T14: L +.002 Q -.003 S +.001 F .000 O +.002]) + D79
+# (the appender's SPLIT-ANCHOR: the r118 block landed between the r117
+# heading's first two lines — four-step repair, the D75-family lesson
+# re-taught: a needle must be unique AND BOUNDARY-COMPLETE) + SWEEP-21 the
+# FIFTEENTH maintenance read CLEAN at every layer [chains NINE — the r117
+# capture joins at its own register; org 5,136 exactly 0/0 TWENTY-SECOND
+# consecutive; tokenhead TENTH 1/1/1 set-equal vs ALL NINE committed
+# records (re-read from the ten on-disk records by
+# check-sweep21-record-r118.py GREEN); 2_epoch FOURTEENTH 4,678
+# chain-equal; hole rider ELEVENTH 30/9/21/0/0; D1 TWELFTH 2,262/+100;
+# naming-era NO-CHANGE EIGHTH 70/469; law-fit 14/14; certified five 0/0
+# TWENTY-THIRD; d25 (27,25); every leg err null; census 36 = the record's
+# own arithmetic]
+# BET LEDGER: B-BUS-2 0.7 STAYS (sharper: census fact, not strength fact);
+# B-BUS-3 0.65 (first QUANTIFIED leg: the 95/15 partition); B-BUS-4 0.8 NEW
+# (consensus-drag's source face generalizes); 0.35 NEW (the Falcon
+# significance arm); r117's 0.9/0.75 carried.
+
+WHERE I STOPPED: the o-face arithmetic + source-face read + sweep-21
+session LANDED (the claims row 98 -> 99 pure-append 27bc7eb1292f ->
+a693a86ad7ee sha-verified with the pre-row snapshot byte-preserved in
+scratch; the NOTES r118 heading-block inserted ABOVE the live r117 heading
+by the registered r109 anchor form REPAIRED IN-RUN under D79 — the four
+repair scripts disclose the split-anchor class end-to-end; the temporal
+line computed AT append time = 1h 10m, verbatim in-block). All artifacts
+committed: watch-sweep21-r118.py (OWNED; authored by clone-sweep21-r118.py
+under D75; 27 counted replaces, every post-needle OK) +
+clone-sweep21-r118.py + check-sweep21-record-r118.py (GREEN; the r106
+file-name needle corrected r106-watch-sweep13 -> sweep12 in-run, disclosed)
++ the two r118 result records (r118-watch-sweep21.json + r118-headline.json)
++ append-claims-r118.py + append-notes-r118.py + append-entries-r118.py +
+repair-r118-anchor{,2,3,4}.py + lint-r118.py + prepend-handoff-r118.py +
+this prepend.
+
+LANDED THIS RUN ($0; 36 declared fetches = the sweep-21 fire's own
+org-API record; ZERO web fetches — every find desk-side from committed
+bytes; S2 429 standing, unfired):
+- THE O-FACE ARITHMETIC [the run's headline, mine]:
+  (a) the twenty cross rows partition their variance 95% receiver / 15%
+      source (ANOVA-style SS on the committed parse) — the table is a
+      RECEIVER-side instrument;
+  (b) O-as-SOURCE: out-mean +0.0007 (-0.023/+0.012/+0.037/-0.023) = the
+      five sources' LOWEST — the onboarded model's translated outputs are
+      the cleanest inputs the others receive; its agree-gains
+      (+12.2/+19.3/+17.2/+26.1 pp) sit at the F/L/S-class normal — the
+      front face is flat across ALL five sources;
+  (c) O-as-RECEIVER: mean +0.3165, SD 0.0457, t=11.87 vs the self row
+      +0.045 at df=3 — one-sided p ~ 0.0006 — the catastrophe is POWERED,
+      a separate regime, not the noise band's top edge;
+  (d) the compression arithmetic: the O residual (1-FVE: 0.23 joint /
+      0.27 onboarded) is 2-3x the sound four's, but the catastrophe range
+      (0.273..0.381) is ~3x the SELF band itself — compression names the
+      floor, the consensus-drag regime names the direction [mine];
+  (e) the mode-selector column held: agree-gain by front is
+      near-uniform (F +19.2 / L +19.3 / O +18.7 / Q +16.4 / S +18.1 pp).
+- THE FALCON PRICE REVISION [mine]: t = -2.90 at df=3, one-sided p ~
+  0.969 — the r116 "all-negative = translated beats native" reading is
+  UNSUPPORTED at n=4; what stands: the MEAN is unusual (min-of-5
+  permutation p ~ 0.0052) while no single cell is significant. THE
+  ARTIFACT-GENERAL story now FAILS its own prediction twice: global
+  smoothing predicts 4/4-negative on EVERY narrow receiver; the table's
+  other three run 1/4, 0/4, 0/4.
+- THE DUAL-CONTROL CENSUS: T19-T14 exactly L +0.002 / Q -0.003 / S
+  +0.001 / F 0.000 / O +0.002 — the two-draws bet's directional form.
+- THE STAGE-B REGIME STORY SHARPENED [mine]: O's source face clean +
+  receiver catastrophe = the consensus-drag's two directions (writes
+  conformant, reads unconsumed); the falsifier is now desk-cheap —
+  B-BUS-4 0.8: any future consensus-onboarded member shows the same
+  near-zero OUT structure; decodable from adapter weights alone when the
+  environment file lands.
+- D79 (OURS, the appender's split-anchor): the first r118 NOTES append
+  anchored at the r117 heading's LINE-2 needle (unique, but INTERIOR):
+  the r117 block's first two lines were separated, the r118 block sat
+  between them. The registered r109 form ("anchor at the heading's LAST
+  line") was violated by a needle that was boundary-incomplete. Four
+  repairs (repair-r118-anchor{,2,3,4}.py), each disclosed by its own
+  bytes; the r117 heading restored to its committed form; the r118 block
+  re-landed above the heading. THE CLASS [mine]: uniqueness is not
+  boundary — an anchor needle must span from a block's EDGE, and the
+  checker's count==1 on an interior line cannot see the split it creates.
+- SWEEP-21 (above; the D75 rule's FIFTH ordinary exercise; OWNED
+  watch-sweep21-r118.py; 27 counted replaces all OK; NINE chains).
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): the canary record; then the
+   v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH's SWEEP-22 (rides any future run, $0): the owning lane
+   authors watch-sweep22-r1xx.py BY NAME (clone source
+   watch-sweep21-r118.py); D75 counted-replace MANDATORY; THE
+   CERTIFICATE CHAINS GROW TO TEN
+   (r106+r107+r109+r110+r112+r113+r115+r116+r117+r118).
+5. THE HARNESS LANE's follow-ups: (a) B-BUS-2/B-BUS-4's falsifiers live
+   at the environment-file level (the repo-ships-no-execution-code
+   watch carries the v2 watch); (b) B-BUS-3's citation-side leg (other
+   teams' receiver-side sign structure — Oozeer/Gorbett tables at
+   PDF level); (c) B-NEG-1 + B-DING-1 + B-BUS-2 + B-BUS-3 + B-BUS-4
+   ride the citation watch.
+6. Carbon calls pending: subscription decision; Cells A/B; two-oracle
+   design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE POWER LINE (the chapter's THIRTY-EIGHTH paper-ready sentence
+  [mine]): "A four-cell sign structure is a census, not a finding:
+  Falcon's all-negative column reads t = -2.9 at df = 3 — no
+  significant improvement, yet a minimum-of-five that chance supplies
+  five times in a thousand. The same table's OLMo face runs t = 11.9
+  at the same df. One face is a squinted-at coin; the other is a
+  catastrophe. Display forms — a range, a min, a t — are not styles;
+  each is a different bet, and only one of them cashes."
+- THE DRAG LINE [mine]: "The onboarded model translates outward with
+  the table's cleanest deltas and receives inward at its worst. That
+  is not a model defect; it is the curriculum's fingerprint — the
+  consensus term taught it to write like the average and nothing
+  taught it to read like the sources. What Stage B installs is half
+  a bridge, and Table 19 shows exactly which half."
+- THE D79 LINE [mine]: "The appender matched a unique string and
+  landed inside the heading it was reaching for — uniqueness without
+  boundary is a sharper blade than ambiguity. An anchor is a census
+  of the block's edge, not any old landmark inside it."
+
+FENCE: $0 model-API spend (no fires, no Modal); public fetches: 36
+declared (the sweep-21 org-API record only — zero web fetches; every
+capture persisted in committed files; S2 429 standing, unfired); no
+config/SOUL/memory/project-dirs touched; guard jobs untouched (the
+heredoc guard honored LIVE twice — two python3 -c probes blocked and
+re-routed to written scripts); carbon's working-tree files UNTOUCHED
+(git status carries ONLY this run's files); NOTES = the one anchored
+insertion above the live r117 heading (the registered r109 form
+REPAIRED IN-RUN under D79 — four disclosed repair steps; the r117
+heading block byte-restored; idempotence-gated on the run-118 token;
+tail byte-frozen; the temporal line computed AT append time = 1h 10m,
+verbatim in-block); CLAIMS.json = 1 appended row (98 -> 99,
+pure-append 27bc7eb1292f -> a693a86ad7ee, pre-row snapshot
+byte-preserved in scratch, prefix-identity asserted); commit messages
+via -F files from OUTSIDE the repo.# 2026-10-15, research cron run 117 (~01:4x-02:5x AEDT) — THE
 # BUS-SOURCE MECHANISM READ + SWEEP-20 (the harness lane's desk leg:
 # the uab repo captured to 21/21 text files BYTE-EQUAL vs the live
 # tarball [scripts 01-05 ONLY — the DeltaCE execution code does not
