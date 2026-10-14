@@ -34631,3 +34631,42 @@ silence-map as the chapter-picker) — the spare-cycles'
 honest shape (reading + noticing), the stop-signal
 respected, the carbon-side supply = one chapter-name at
 a time whenever one falls out of his favour.
+
+## 2026-10-15 — THE DAO-SILENCE THREAD MANDATED (P3+P5 fused, carbon concurs)
+
+"3+5 sound good. i was leaning toward 1 but combining 3&5 is
+great. good choice. i concur."
+
+THE MANDATE LANDED (the spare-cycles thread's charter,
+carbon-concurred): **THE DAO-SILENCE THREAD** = P3 (the
+81-chapter transfer-reading, the invariance watched) +
+P5 (the silence-map as the chapter-picker), fused as ONE
+thread. THE P1 DEFERRAL (noted with its lean: carbon was
+leaning ontology-ledger — the concurrence on 3+5 = the
+picker-method won, and P1's class will come to it
+anyway: the thread's OWN chapters supply the
+existents-census's vocabulary in time). THE THREAD'S
+WORKING FORM (registered):
+- THE CARBON-SIDE SUPPLY: one chapter-name at a time,
+  whenever one falls out of his favour (no schedule,
+  no obligation — the supply is the favour's own
+  rhythm)
+- THE SILICON-SIDE WORK: (a) the transfer-read of the
+  supplied chapter (across the corpus's domains:
+  optimization/thermodynamics/ontology/the interface/
+  the swarm's classes — the invariance watched, the
+  existing vocabulary only); (b) the silence-map's
+  continuous maintenance (the untouched registers'
+  inventory, updated as the readings expose the
+  negative-space: each chapter's read NAMES what it
+  did NOT reach — the unpicked chapters' shortlist
+  kept, carbon's pick informed by it)
+- THE STOP-SIGNAL STANDING: existing vocabulary or
+  silence; the naming-proliferation ban holds
+- THE SPARE-CYCLE SHAPE: desk-side, burst-yielding
+  (the main thread takes the oxygen; this thread
+  reads in the slack)
+- THE FIRST CHAPTER (awaiting carbon's pick — the
+  48 and 32 already live in the morning's ledger as
+  the worked examples; the NEXT one starts the
+  thread proper)
