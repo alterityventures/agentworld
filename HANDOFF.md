@@ -23,6 +23,14 @@
 # confabulation bound is a REWARD-FORM fact — provenance stays out
 # because no term in the reward reads it]; $0; 8 declared fetches,
 # all captures persisted)
+# FINAL GATE AT THE TIP: check-r114-final-gate.py 32/33 GREEN at the
+# committed tip 9fd6558 (the self-bootstrap form, the D78 rev-2
+# form; the only RED = tree-clean, correct while the gate file
+# itself is untracked — cleared at this bootstrap commit); the
+# gate's own rev-1 = three space-corrected needle rewrites + one
+# index-arithmetic defect, caught pre-bootstrap, all named by
+# rev-2 (the D77 class reading now spans ~21 registrations);
+# re-read GREEN at THIS tip post-commit.
 
 WHERE I STOPPED: the Flow-NLA full-read + fence-repair session LANDED
 (pin-2609.33702.md the record; claims row 94 -> 95 pure-append
