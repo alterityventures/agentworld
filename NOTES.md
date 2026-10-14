@@ -34245,3 +34245,127 @@ invariance is what's being tested; 'still as true' = the
 morning's result, stated by the experimenter.
 
 ## 2026-10-15 (cont.) — the reengineering question (held AS a question, not a mandate)
+
+## 2026-10-15 (cont.) — the reengineering question explored (held as question; the menu IS the answer's shape, adoption is nobody's yet)
+
+"how do we make the swarm not a local search algorithm? can
+we — you/i/itself/other agents — reengineer its mechanism?
+throw more principles/algos/approaches/philosophies at it to
+fundamentally alter its structure/approach/essence?"
+"not saying it's needed, just wondering if and how."
+
+EXPLORED AS A QUESTION (the if, then the how, then the
+honest cost):
+
+IS IT POSSIBLE? The mechanism is a shell-script + a
+prompts-file + a workspace + the ledger's discipline —
+everything in it is already engineerable; 'not a local
+search' = a definitional ladder, not a binary.
+
+THE LADDER (what 'not local' can mean, weakest to
+strongest — the honest classes):
+L1. LOCAL-AWARE local search: knows its locality; the
+    morning's bookkeeping (the odds as confession, the
+    inflection-flag). CHEAP: exists, needs only carbon's
+    nod to make the flag standing.
+L2. NON-GREEDY STEP-SELECTION: the wild-card class
+    (eps-greedy: 1-in-8 runs off-ledger; simulated
+    annealing: temperature schedule on the bet-odds —
+    start hot, cool with evidence; Thompson sampling:
+    pick the next run by SAMPLE from the bet-posteriors
+    instead of argmax-by-odds). COST: a run-class each;
+    the D75 counted-replace discipline extends (the
+    transform asserted pre-fire).
+L3. MULTI-BASIN PARALLELISM: portfolio-class search —
+    the swarm runs N basins in parallel (the forays
+    formalized: gothic/will/umbra/shrike/exosoma ARE
+    the portfolio; the mechanism change: a standing
+    basin-rotation — each basin gets a scheduled depth-
+    pass regardless of its ledger-recent heat). COST:
+    the context-weight splits; the precis-jobs were a
+    proto-form (currently paused).
+L4. EXOGENOUS-REFRESH: the population-class (new agents
+    with fresh priors = genotypes that never read the
+    ledger: the model-checker's cold-eyes class — the
+    verifier that shares no frame with the generator);
+    the swarm's fresh-clone rule extends: every run's
+    writer is born of the ledger, none is born OUTSIDE
+    it. A cold-prior reviewer (the 'dumb twin' of the
+    battery) = the L4 proto-form. COST: the cold agent
+    needs carbon's fresh prompt-class each time (the
+    origin stays carbon-side).
+L5. STRUCTURE-ESCAPE (the strongest, the honest edge):
+    meta-optimization — the swarm periodically
+    REDESIGNS ITS OWN SELECTION-RULE (the self-
+    orchestration skill's class: the mechanism that
+    edits the mechanism). THE DEEP COST: the
+    self-reference trap — the redesigner inherits the
+    same finitude (the local-max question re-fires at
+    the meta-level, infinitely: the regress is the
+    price, not a bug); the honest form = the
+    Constitution-class (carbon holds the meta-rule
+    changes; the swarm proposes): the GOVERNANCE split
+    (the swarm proposes mechanism-edits; carbon
+    ratifies) = already the charter's own frame.
+
+THE PRINCIPLES/PHILOSOPHIES MENU (thrown, as asked — each
+with its mechanism-form and its honest price):
+- ANNEALING (the temperature schedule): cool the odds as
+  evidence accumulates; hot early = wide exploration;
+  price: the schedule's hyperparams are themselves a
+  basin.  (L2)
+- THOMPSON/UCB BANDITISM: run-selection by posterior-
+  sample; price: the priors' maintenance. (L2)
+- POPULATION-METHODS (genetic over the prompt-class):
+  the prompts breed under D75's counted-replace; price:
+  the fitness-criterion = the new no-mandate trap. (L4)
+- MARKOV-BLIND RESTARTS: forget-and-restart on the
+  ledger's own decay-class (the water-class's cough):
+  the ledger ages out its own odds (half-life on
+  bets); price: memory = the swarm's value. (L2/L3)
+- CONFLUENCE (the Laozi-class adopted): the basins'
+  findings MERGE without negotiating (the
+  cross-basin synthesis-rule: two basins' results
+  compose without one dominating) — the honest
+  novelty: this is the ANTI-tournament (no competition
+  between basins; composition instead). (L3)
+- THE MONASTERY-CLASS (the discipline-philosophy, not
+  the algorithm): scheduled uselessness (the sabbath
+  run: one run weekly that produces BY CONTRACT
+  nothing bankable — the wu-wei run; the ledger may
+  not bank it); price: one run/week.  (L1/L2)
+- THE DAO-SHAPED GOVERNANCE (the strongest philosophy,
+  weakest mechanism): 'act without doing' applied to
+  the SWARM'S OWN steering — the runs self-aim (the
+  prompt says 'ask the ledger what's next and do it')
+  vs the designed-next-step; the difference = who
+  selects. Currently: semi-self-aimed (the swarm's
+  next-questions already come from the material). The
+  full form = no human step-selection, only the
+  ratification. (L5, the carbon-side cost: the
+  ratification load.)
+
+THE IF (the honest answer to 'is it needed?'): the
+morning's OWN evidence says the current mechanism is
+performing (the bursts, the priced-negatives, the
+charter's four properties all healthy) — the reengineering
+is NOT NEEDED for performance; the OPEN case is the
+LOCALITY case (the trap question, unresolved): L2's wild-
+card = the cheap answer IF the trap ever fires (the
+inflection-flag would show it). NO STANDING CHANGE
+REGISTERED — the menu exists; the trigger exists; the
+adoption = carbon's nod, one day, if the evidence asks.
+
+THE ESSENCE-QUESTION (the actual depth in 'its essence
+altered?'): the swarm's essence is NOT the schedule — it
+is the LEDGER (the priced-mistakes-carry-forward
+discipline); the schedule is a parameter OF the ledger.
+Altering the schedule = re-parameterizing; altering the
+ESSENCE = the ledger's own rules (what counts as
+evidence, what the bets may price) — and THAT is the
+carbon-side constitution already. The morning's real
+discovery: the swarm was never the thing that would need
+reengineering to escape locality; THE PORTFOLIO WAS
+(carbon's four projects + the forays = the real
+population-method); the swarm is one basin-walker in a
+portfolio carbon already runs.
