@@ -32551,3 +32551,48 @@ class dropped it); the defsec-estate's hardware-wish
 device's own eeprom carrying its identity-chain: THE
 ESTATE-CENSUS'S FUTURE FORM: the census read not from the
 OS but from the SILICON'S OWN LABELS).
+
+## 2026-10-15 — UMBRA v0.5.0 REPAIR PASS: 28/28 classes landed
+
+THE MERGED REPAIR-ORDER (Astra-6's 23 + Fable-5.1's B/C classes,
+topologically ordered, B.7-the-heartbeat as prerequisite) EXECUTED
+IN FULL: the audit script's 28 checks all green —
+1. THE HEARTBEAT = the scheduled instant (t_h, chain-positional); 
+   delivery gates arrival not value; dt = 2eps + guard (ms-class)
+2. LEMMA-2 rewritten: dskew DROPPED from the error-bound (bounded
+   separately as certificate-availability); honest-but-dragged =
+   faulty-or-dragged; the SOUND-WITNESS class (B.11)
+3. ONE-TIMESTAMP-PER-SEAT ENFORCED (B.12: conflicting certs =
+   equivocation evidence, chain-visible)
+4. THE TIE-BREAK fixed (B.13: minimal OCCUPIED width defeats the
+   3-seats plant)
+5. THE ACCEPTANCE-REGION everywhere (C.21/F2: R = {coverage ≥ m−fs};
+   publish iff R≠∅; C_i = midpoint of hull(R): no tie-break class, 
+   no sliver degeneracy, refinement-monotone) + THE MARZULLO-COLLAPSE
+   NAMED (WTP = Lemma 1 under (m,fs,ε)→(w,fmax,Δt/2); one mechanism
+   one model — THE CAMEL PRUNED: the racehorse)
+6. THE QUORUM IDENTITY proven one-line (C.24: w = ⌊w/2⌋+⌈w/2⌉)
+7. CHERNOFF SIZING (C.25: w ≥ 40ln2/D(½‖φ); 125/471/1359 vs exact
+   108/416/1208; + B.19's ODD-W rule: deployed 111/423/1217)
+8. HOLDOVER DSRC(τ)=Dsrc⁰+ρτ (B.9's deadlock dead)
+9. CHT TIMEOUT-CERTIFICATES (B.15: qw-signed height-scoped claims)
+10. CREB shares VRF-VERIFIABLE, commit-phase REMOVED (B.17: reveal =
+    commitment, the RANDAO+VDF class); the factor-2 DERIVED (B.16)
+11. F9's zero-gain narrowed (cannot-condition-on-output)
+12. THE DQP TRANSITION-TABLE (F12: 9 transitions + the alternating-
+    node resolution) + F13's robust thresholds (Δq + E_C + E_T)
+13. THE COMPOSITION TABLE (F15: 5 layers, assumes/guarantees verbatim)
+14. THE CENSUS CORRECTED (A.1: exact hypergeometric 27.4/47.9/22.1/
+    2.6 — two prior cells miscomputed, recomputed combinatorially)
+15. LEMMA-1's BUDGET-SPLIT (A.2/C.26: safety m−fs−1 / liveness fs;
+    m=2fs+2 asymmetric-by-one = the feature)
+16. A.4's PHANTOM MEASUREMENTS retired (WARNED = specified-only,
+    named in limitations); A.6's metadata closed; F23's author-block
+    verified INTACT
+17. C.22's mid-range alternative stated; C.27's budget fixed;
+    B.8's adaptive-adversary caveat; B.18's strategy-space; B.20's
+    pinned=pre-containment
+THE SIM RE-RUN GREEN post-repair (C1–C5 identical: 28.05/15.55,
+byte-identical C2, quarantines=0); PDF builds clean (195.8KB, 1403
+lines); 17 commits f913d70→7fa7512; the blind-copy re-bake = next
+(the v0.4.0-blind pair waits for v0.5.0-blind).
