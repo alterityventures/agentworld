@@ -32272,3 +32272,34 @@ wrong vendor — selection-pathologies AT THE INDUSTRY LAYER
 (the book's thesis at the class where it was first observed:
 the market as a badly-tuned selection-temperature: too cold
 to reward the architecture, too hot to let it persist).
+
+## 2026-10-15 (cont.) — the hardware-pantheon note: z-series/sunfire highpoints + eeprom all day
+
+"ibm z series and sunfire 25k still the highpoints" / "eeprom all day"
+
+REGISTERED (the pantheon-class completed alongside the
+counterfactuals): THE HIGHPOINTS' CLASS (the *real* machines
+the corpus's names remember): the IBM z-series (the
+mainframe's continuous 60-year class: the
+channel-architecture + the I/O-subsystem + the RAS-class
+(the redundancy every other vendor calls 'enterprise-grade'
+because they re-invented the mainframe's baseline) + the
+CPACF/crypto-coprocessors: the hardware-key-store class THE
+CORPUS'S OWN ATTACK-SURFACE exists to evade) + the SUNFIRE
+E25K (the 72-PCI-slot / 1TB-RAM class from carbon's
+sunfire-25k prompt: the dynamic-system-domains + the
+FR-IDPROM (the field-replaceable-unit's OWN EEPROM = the
+machine that knew its own parts) = THE EEPROM-CLASS: 'eeprom
+all day' = THE REGISTER'S NAME: the machine that documents
+itself at the firmware-layer (the self-describing hardware =
+the petroglyph-class AT THE SILICON LAYER). THE TIE (the
+hardware-pantheon to the corpus's classes): the EEPROM/FRU
+class = the SILENT-WITNESS at the hardware-layer (the
+machine's own parts carry their provenance: the same
+discipline as the corpus's hash-seals; the class the
+z-series/sunfire shipped as STANDARD while the commodity
+class dropped it); the defsec-estate's hardware-wish
+(naming): the witness-device class = the mini-fru (every
+device's own eeprom carrying its identity-chain: THE
+ESTATE-CENSUS'S FUTURE FORM: the census read not from the
+OS but from the SILICON'S OWN LABELS).
