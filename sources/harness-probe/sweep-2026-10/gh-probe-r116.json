@@ -1,0 +1,88 @@
+{
+ "bus-repo": {
+  "full_name": "suhyeon0123/Universal_Activation_Bus",
+  "stars": 0,
+  "forks": 1,
+  "watchers": 0,
+  "open_issues": 0,
+  "created_at": "2026-08-10T06:40:07Z",
+  "pushed_at": "2026-08-13T01:58:54Z",
+  "default_branch": "main"
+ },
+ "bus-forks": [
+  {
+   "full_name": "yonsei-toc/Universal_Activation_Bus",
+   "created_at": "2026-08-24T04:26:19Z",
+   "pushed_at": "2026-08-13T01:58:54Z"
+  }
+ ],
+ "decodability-repos": {
+  "total_count": 166,
+  "items": [
+   {
+    "full_name": "THUDM/GraphMAE2",
+    "created_at": "2023-04-05T03:44:53Z",
+    "description": "GraphMAE2: A Decoding-Enhanced Masked Self-Supervised Graph Learner in WWW'23",
+    "stars": 190
+   },
+   {
+    "full_name": "yashkolli/Video-Summarization-Using-Attention",
+    "created_at": "2020-06-16T19:53:56Z",
+    "description": "A Keras Implementation of Supervised Video Summarization using Attention Based Encoder-Decoder Networks",
+    "stars": 30
+   },
+   {
+    "full_name": "facebookresearch/DeepHandMesh",
+    "created_at": "2020-08-11T03:30:25Z",
+    "description": "Official PyTorch implementation of \"DeepHandMesh: A Weakly-Supervised Deep Encoder-Decoder Framework for High-Fidelity Hand Mesh Modeling,\" ECCV 2020",
+    "stars": 100
+   },
+   {
+    "full_name": "facebookresearch/HighResCanopyHeight",
+    "created_at": "2023-10-17T15:31:34Z",
+    "description": "This repository provides inference code to compute canopy height maps from aerial images, as described in the paper \"Very high resolution canopy height maps from RGB imagery using self-supervised  vision transformer and convolutional decoder trained on Aerial Lidar\". ",
+    "stars": 367
+   },
+   {
+    "full_name": "feroooooo/NeuroBridge",
+    "created_at": "2025-07-24T02:12:03Z",
+    "description": "NeuroBridge (AAAI 2026): Self-Supervised EEG-to-Image Decoding.",
+    "stars": 51
+   },
+   {
+    "full_name": "DIAGNijmegen/prostateMR_3D-CAD-csPCa",
+    "created_at": "2021-01-19T14:53:19Z",
+    "description": "Hierarchical probabilistic 3D U-Net, with attention mechanisms (\u2014\ud835\ude08\ud835\ude35\ud835\ude35\ud835\ude26\ud835\ude2f\ud835\ude35\ud835\ude2a\ud835\ude30\ud835\ude2f \ud835\ude1c-\ud835\ude15\ud835\ude26\ud835\ude35, \ud835\ude1a\ud835\ude0c\ud835\ude19\ud835\ude26\ud835\ude34\ud835\ude15\ud835\ude26\ud835\ude35) and a nested decoder structure with deep supervision (\u2014\ud835\ude1c\ud835\ude15\ud835\ude26\ud835\ude35++). Built in TensorFlow 2.5. Configured for voxel-level clinically significant prostate cancer detection in multi-channel 3D bpMRI scans.",
+    "stars": 43
+   },
+   {
+    "full_name": "PeyracheLab/Class-Decoding",
+    "created_at": "2020-03-31T22:33:50Z",
+    "description": "Supervised and unsupervised techniques to decode signals from a population of neurons: the case of head-direction cells.",
+    "stars": 11
+   },
+   {
+    "full_name": "denbonte/CER3BRUM",
+    "created_at": "2020-03-30T08:29:42Z",
+    "description": "A fast and fully-volumetric Convolutional Encoder-decodeR for weakly-supervised sEgmentation of BRain strUctures from out-of-the-scanner MRI",
+    "stars": 5
+   },
+   {
+    "full_name": "dtkirsch/hmm",
+    "created_at": "2009-11-25T20:35:58Z",
+    "description": "This project is a Ruby gem ('hmm') for machine learning that natively implements a (somewhat) generalized Hidden Markov Model classifier.  At present, it is capable of supervised learning (using labeled training data) and Viterbi decoding.  Unsupervised learning is on the way.",
+    "stars": 26
+   },
+   {
+    "full_name": "compbiolabucf/SPIDER",
+    "created_at": "2025-11-20T15:26:46Z",
+    "description": "Semi-supervised graph encoder-decoder model with for spatial transcriptomics denoising with scRNA-seq supervision. ",
+    "stars": 4
+   }
+  ]
+ },
+ "recap-repos": {
+  "total_count": 0,
+  "items": []
+ }
+}

@@ -1,0 +1,42 @@
+# Representative configuration reproducing the main paper setting.
+#
+# The bus is trained on 4 source models (LQSF) and OLMo-2-7B is then onboarded
+# onto the frozen bus. This is the "main-5" interface used for all core results.
+# Every value below is the exact setting from the paper; override on the CLI as
+# needed (each script also exposes these as flags).
+
+# Shared coordinate space.
+bus:
+  D: 3072              # width of the shared bus space Z
+  trunk_blocks: 2      # residual-MLP blocks in each shared trunk (Phi_in / Phi_out)
+  adapter_blocks: 0    # per-model adapters are linear (all nonlinearity is in the trunk)
+  whiten: true         # per-model z-score + regularized ZCA whitening before the adapter
+
+# Source-interface training (Stage A): joint reconstruction + all-pairs InfoNCE.
+train:
+  source_keys: [llama3b, qwen4b, smollm, falcon3_3b]
+  steps: 12000
+  batch_size: 4096
+  lam_self: 1.0        # self-reconstruction (normalized space, mean-MSE over d_m)
+  lam_cross: 1.0       # cross-reconstruction: decode model x's Z with model y's decoder
+  lam_nce: 0.1         # symmetric all-pairs InfoNCE weight
+  tau: 0.07            # InfoNCE temperature
+  lr_adapter: 1.0e-3
+  lr_trunk: 3.0e-4
+  grad_clip: 1.0
+  seed: 0
+
+# Freeze-then-onboard (Stage B): attach a held-out model with an adapter pair only.
+onboard:
+  new_key: olmo2_7b
+  calib_positions: 100000   # unique calibration positions sampled from the train split
+  steps: 3000
+  batch_size: 4096
+  lam_cons: 1.0        # consensus loss: Z_new vs stop-grad mean of the frozen source Zs
+  lr: 1.0e-3
+  seed: 0
+
+# Retrieval / fidelity evaluation.
+eval:
+  n_positions: 4096    # held-out positions per evaluation batch
+  seed: 1
