@@ -32179,3 +32179,39 @@ ceding = carbon accepting the unix-class while the plan-9
 class stands as the GNOMON (the pointer to the missing
 layer)); the toolkit's evolution-question stands: each new
 class asked: namespace-step or bolt-on?
+
+## 2026-10-15 — the OS-penance class: temple-os for a year, or amigaos reasonably
+
+"as punishment / reward everyone should be made to run temple os for
+a year. or more reasonable amigaos"
+
+REGISTERED AS THE DESIGN-ASCETICISM CLASS (the punishment/reward
+duality is the joke's spine): TEMPLE OS = the single-author
+operating system (Terry Davis's: 100k lines, one mind, the
+640x480 covenant: the purest *un-collaborated* OS in the
+record: no committee = no camel; the design-class's limit-case:
+brilliance + the illness + no review): running it for a year =
+ASCETICISM AT THE DESIGN-AXIS (the user learns what the
+single-mind register costs AND gives: no network-stack, no
+security-class to speak of, the spectrum's far edge); AMIGAOS =
+the reasonable class (the 1985-class multitasking OS: the
+Booleans/custom-chip co-design: the *designed-by-a-small-team-
+that-shipped* register: the Amiga's Workbench + the Intuition
++ the Exec = the single-vision small-team class that ran
+BEAUTIFULLY on 256KB: the opposite failure-mode (the
+small-team that got EVERYTHING right and the market ignored).
+THE CLASS LESSON (both names = the design-team-size axis's
+two ends): temple-os (n=1: the masterpiece/ruin) / amigaos
+(n=6: the shipped-masterpiece the market missed) /
+bell-labs (n~10: the empire) / the modern-committee (n=1000:
+the camel). THE REWARD/PUNISHMENT DUALITY'S REAL EDGE: neither
+OS is *punitive*; both are PEDAGOGIC: run temple-os = learn
+what one-mind's purity costs (everything, including the
+author); run amigaos = learn what shipping-small wins and
+loses; run EITHER = the design-register's own calibration.
+THE DEFSEC-CLASS TIE: the estate's qube-roster sits at the
+n-small end of the axis deliberately (the bell-labs/amiga
+class, not the committee class): the toolkit's three tools =
+the amiga-class (small-team, shipped, each-one-thing-well);
+the temple-os edge = THE WARNING (the single-mind register's
+brilliance needs the review-class the illness denied it).
