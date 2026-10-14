@@ -34243,3 +34243,5 @@ truths at the INVARIANCE level, mis-read at the domain
 level on purpose; the mis-reading is the test-rig, the
 invariance is what's being tested; 'still as true' = the
 morning's result, stated by the experimenter.
+
+## 2026-10-15 (cont.) — the reengineering question (held AS a question, not a mandate)
