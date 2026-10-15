@@ -2489,5 +2489,49 @@
     "w10_disclosed": true
   },
   "sha_prev": "901035f58abbab74"
+},
+{
+  "run": "r125",
+  "date": "2026-10-15",
+  "lane": "harness-phenomenology",
+  "name": "battery-P6-r125-sweep27-kt-experiments-read",
+  "headline": "SWEEP-27 LANDED (the watch's TWENTY-FIRST maintenance read, chains FIFTEEN; the D74 rule's ELEVENTH ordinary exercise: watch-sweep27-r124.py authored BY NAME from the r123 parent by clone-sweep27-r124.py under D75 — 30 counted replaces, 50/50 post-needles OK after ONE checker-side fix round [two checker needles carried display-escaped \\n forms — the r121 whitespace-rule class caught LIVE by the post-state gate, disclosed] + prefire 11/11 GREEN at ZERO fetches BEFORE the fire [the D84 live with-open write census carried] + the fire CLEAN at every layer: org 5,136 exactly 0/0 TWENTY-EIGHTH consecutive; tokenhead SIXTEENTH 1/1/1 set-equal vs ALL FIFTEEN chains; 2_epoch TWENTIETH 4,678 chain-equal; law-fit 14/14; certified five 0/0 TWENTY-NINTH; hole rider SEVENTEENTH 30/9/21/0/0; d25 (27,25); d1 2,262/2,162 +100 STABLE; naming-era NO-CHANGE THIRTEENTH 70/469; every leg err null; census 36 = the record's own arithmetic; the record checker re-read ALL SIXTEEN on-disk records GREEN) + THE KT EXPERIMENTS READ (handoff queue-item 5(a) FULLY discharged — the falsifier's last unexamined surface in the release: 22/22 experiments/*.py fetched and byte-persisted [22 declared fetches] + 3 decisive results/ tables [3 declared fetches]; 4,517 lines / 187,383 chars censused): the wire verdict ZERO — no compaction/preservation output reaches any client.complete() content block in any script [programmatic two-step wire test: 0 hits]; every preservation score routes to print()/json.dump; the multiturn experiment re-compacts 5x and scores c_recall against the ORIGINAL set each round WITHOUT ever showing the model what was lost; the instruction-hierarchy experiment ships constraint_preserved_rate per condition and the probe prompt is just POLICY: {policy} — the score is computed, aggregated for the PAPER, and never returned to a model; the results tables: multiturn TypeCompact 1.0/0.960/0.958/0.958/0.958 vs vanilla-sonnet 0.528/0.212/0.156/0.127/0.101 [the 5-round cliff, exactly the paper's 10% face] and BOTH conditions preserved constraints 100% in the shipped 30-scenario hierarchy table [the loss-cell EMPTY in the shipped run; 7 decision-contrast rows, tc 3-pass/4-fail] + NEW STRUCTURAL FIND D85 [mine]: the release ships scripts/kt_compact.py — a USER-side CLI — meaning the operator can run the compactor on their own configs interactively while the agent-side receptor remains uninstalled; the compaction is available as a PERSONAL TOOL and absent as a TELEMETRY CHANNEL [the mirror at the product layer: the human operator gets UI; the model gets nothing] + B-PROP-1 0.6 CARRIED (the falsifier condition STAYS unexercised — the release's last surface confirmed empty; the verdict now rests on the FULL release: package + experiments + results); B-NEG-1 0.72 / B-MATCHA-1 0.7 / B-BUS-2 0.75 / B-BUS-3 0.65 / B-BUS-4 0.8 carried",
+  "claims": [
+    "sweep-27 registered: chains FIFTEEN (the r123 capture joins), tokenhead SIXTEENTH / 2_epoch TWENTIETH / hole SEVENTEENTH / certified TWENTY-NINTH / org 0/0 TWENTY-EIGHTH, census 36, every leg err null",
+    "the clone checker caught its own needles [disclosed]: two needles pasted with display-escaped \\n byte forms; the post-state census flagged them, the needles were corrected to real byte forms, the module itself was never wrong; checker-side defect = the D77 class at its registered rate",
+    "the kt experiments/ surface read [mine]: 22/22 scripts + _helpers + results tables; the wire census is ZERO at the programmatic level — preservation scorers exist, run, aggregate into paper tables, and never ride back into a model-facing channel; the falsifier's last release surface is CONFIRMED EMPTY",
+    "D85 [mine]: scripts/kt_compact.py ships the compactor as an operator-facing CLI — compaction exists as a personal tool for humans while remaining uninstalled as telemetry for the model; the Conant-Ashby mirror now spans three layers of one repo: operator budget (clients.py), operator tooling (kt_compact.py), operator tables (results/) — all facing away from the compacted",
+    "the multiturn table [from committed bytes]: TypeCompact holds 0.958 c_recall at round 5 of 50%-of-current compaction; both vanilla baselines at ~0.101 — the paper's 53->10 cliff face reproduced in the release's own results",
+    "the hierarchy table's told-vs-untold cell is EMPTY in the shipped run: both conditions preserved the constraint 30/30, so the experiment never actually exercised the state where a model runs without its rule — the design ANTICIPATES the falsifier's shape but the shipped data cannot answer the untold question"
+  ],
+  "artifact": "sources/battery-runner/results/r124-watch-sweep27.json",
+  "headline_metric": "sweep27_landed_kt_experiments_wire_zero",
+  "run_fn": "null",
+  "swap_fn": "null",
+  "params": {
+    "chains": 15,
+    "org_unique": 5136,
+    "org_n_new": 0,
+    "org_n_gone": 0,
+    "tokenhead_reading": 16,
+    "epoch_reading": 20,
+    "hole_derivation": 17,
+    "maintenance_read_n": 21,
+    "certified_clean_n": 29,
+    "prefire_legs": 11,
+    "d75_draft_review_catches": 0,
+    "d75_executed_catches": 2,
+    "emdash_parent": 11,
+    "emdash_child": 11,
+    "declared_fetches_this_session": 25,
+    "kt_experiments_read": 22,
+    "kt_results_read": 3,
+    "wire_census_hits": 0,
+    "d85_registered": true,
+    "multiturn_tc_round5": 0.9579,
+    "multiturn_sonnet_round5": 0.1011,
+    "hierarchy_shipped_loss_cell": 0
+  },
+  "sha_prev": "b98a25843ce5edd9"
 }
 ]

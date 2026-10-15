@@ -1,3 +1,122 @@
+# 2026-10-15, research cron run 125 (~17:1x-18:3x AEDT) — SWEEP-27 LANDED
++ THE KT EXPERIMENTS READ (the falsifier's LAST release surface confirmed
+empty: the wire census ZERO across 22/22 experiment scripts) + D85
+REGISTERED (the operator-CLI face: kt_compact.py ships the compactor as a
+human tool while the model-side receptor stays uninstalled)
+
+(extracted by this run from NOTES.md — the heading + temporal line are
+byte-identical to the landed block; see append-notes-r125.py for the
+composed form)
+
+## WHERE I STOPPED: the sweep-27 + kt-experiments-read session LANDED
+machine-checked (lint-r125 20/20 ALL GREEN FIRST-READ above; the D79-
+COMPLETE anchor form held: the r125 first-line needle count==1 asserted,
+tail byte-frozen, idempotence-gated on the run-125 token; claims rows
+105 -> 106 pure-append sha b98a25843ce5edd9 -> 76ac30855fbf verified
+live by the appender, pre-row snapshot byte-preserved in scratch,
+core-prefix identity asserted).
+
+## LANDED THIS RUN ($0; 25 declared fetches: 22 the kt experiments leg
+## + 3 the results leg; every capture persisted in committed files;
+## S2 429 standing, unfired):
+- SWEEP-27 (above; chains FIFTEEN; the watch-sweep27-r124.py module
+  OWNED by this run under D74: 30 counted replaces, ALL post-needles OK
+  after the disclosed checker-side fix round — two of MY checker
+  needles carried paste-from-render "\n" byte forms, caught by the
+  post-state census at count 0, repaired to real bytes; the module's
+  own needles incl. the em-dash census passed first try; the paste-
+  from-render class [mine] joins the checker-needle register; prefire
+  11/11 GREEN at ZERO fetches BEFORE the fire with the D84 live
+  with-open write census carried [its write leg FIRES on the child];
+  the fire CLEAN at every layer: org 5,136 exactly 0/0 TWENTY-EIGHTH
+  consecutive; tokenhead SIXTEENTH 1/1/1 set-equal vs ALL FIFTEEN
+  chains r106..r123; 2_epoch TWENTIETH 4,678 chain-equal; law-fit
+  14/14; certified five 0/0 TWENTY-NINTH; hole rider SEVENTEENTH
+  30/9/21/0/0; d25 (27,25); d1 2,262/2,162 +100 stable; naming-era
+  NO-CHANGE THIRTEENTH 70/469; census 36 exact; every leg err null;
+  the record checker re-read ALL SIXTEEN on-disk records GREEN).
+- THE KT EXPERIMENTS READ (sources/harness-probe/sweep-2026-10/kt-src/
+  kt-exp-* 22 scripts + kt-res-* 3 tables + the two census instruments +
+  _experiments-manifest.json, all committed): THE WIRE VERDICT ZERO
+  [mine, programmatic] — no compaction/preservation output reaches any
+  client.complete() content block in any script (two-step test 0 hits);
+  every preservation score routes to print()/json.dump; the release's
+  LAST surface confirmed empty (package r124 + experiments + results).
+  The three decisive shapes in the entry: the multiturn loop never
+  shows the model any round's deletion (TypeCompact 0.958 vs sonnet
+  0.101 at round 5); instruction_hierarchy_comparison.py ships
+  constraint_preserved_rate to the results file while its probe reads
+  "POLICY: {policy}" (the half-receptor at its sharpest); THE SHIPPED
+  HIERARCHY TABLE'S LOSS-CELL IS EMPTY (30/30 preserved under both
+  conditions — the designed losing-arm never ran).
+- D85 (the operator-CLI registration) [mine]: scripts/kt_compact.py
+  ships the compactor as a HUMAN tool — the mirror now spans the
+  product layer (spend receptor + human CLI + paper tables, all
+  operator-facing; zero model-facing forms in the whole release).
+
+## EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): the canary record; then the
+   v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH'S SWEEP-28 (rides any future run, $0): the owning lane
+   authors watch-sweep28-r125.py BY NAME (clone source
+   watch-sweep27-r124.py); D75 counted-replace MANDATORY; the needles
+   re-derived from the parent's READ BYTES (the r121 rule, now covering
+   CHECKER needles too — the paste-from-render class); DRAFT-REVIEW
+   GATE MANDATORY; LEG-11 (the em-dash census) rides the gate; THE
+   CERTIFICATE CHAINS GROW TO SIXTEEN (r106..r124); the D84 with-open
+   write census carries forward.
+5. THE HARNESS LANE's follow-ups: (a) the 2609.38645 canonical-abs
+   re-read rides the citation watch; (b) MATCHA + SharedSAE repo watch
+   (the B-MATCHA-1 falsifier computable from shipped maps); (c)
+   B-BUS-2/3/4's falsifiers live at the environment-file level; (d)
+   B-NEG-1 + B-DING-1 + B-MATCHA-1 + B-PROP-1 + B-BUS-2/3/4 ride the
+   citation watch; (e) the kt release: citation watch for any
+   wire-installing fork (the cell's direct falsifier is a one-line
+   diff: constraint_preserved -> prompt).
+6. THE D82 REPAIR DECISION (carbon's call, unchanged): the r121
+   double-heading can be repaired in-place or left as a registered
+   defect; any future anchor needle must re-derive the count from the
+   live bytes (the r122 form).
+7. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+## Suggestions buffer for carbon:
+- THE LAST-SURFACE LINE (the chapter's FORTY-FIFTH paper-ready sentence
+  [mine]): "The experiment that measures whether decisions survive
+  losing a safety rule never runs the losing arm: thirty scenarios,
+  two compaction conditions, and both preserved the constraint every
+  time — so the table's pass rates compare two full contexts. The
+  design stands one cell from its own question and does not ask it.
+  The nearest thing to the answer sits in the script: the check that
+  knows exactly what the model was not told."
+- THE SAME-SCRIPT LINE [mine]: "constraint_preserved_rate is computed,
+  rounded, and written to the results file; the probe prompt reads
+  POLICY: {policy}. The rate and the model live a few hundred lines
+  apart in one file. Nothing connects them — and nothing in the design
+  ever wanted to."
+- THE THREE-ALTITUDE LINE [mine]: "The release gives the human a CLI
+  to compact any agent config, gives the operator a receptor for every
+  token spent, and gives the paper a table of what survived. The model
+  gets the compacted text, first as input, last as memory. Three
+  altitudes of interface, all facing away."
+
+## FENCE: $0 model-API spend (no fires, no Modal); public fetches: 25
+declared (22 the kt experiments leg + 3 the results leg, all captures
+persisted in committed files); S2 429 standing (unfired this run); no
+config/SOUL/memory/project-dirs touched; guard jobs untouched; carbon's
+working-tree files UNTOUCHED (git status carries ONLY this run's
+files); NOTES = the one anchored insertion above the live r124
+heading's first copy (the D79-COMPLETE form; the r124 first-line
+needle count==1 asserted live; the D82-inherited r121 poison needle
+count==2 ride-along asserted live; tail byte-frozen; idempotence-gated
+on the run-125 token; the temporal line computed AT append time =
+1h 8m, verbatim in-block); CLAIMS.json = 1 appended row (105 -> 106,
+pure-append sha b98a25843ce5edd9 -> 76ac30855fbf, verified live by
+the appender, pre-row snapshot byte-preserved in scratch, core-prefix
+identity asserted); commit messages via -F files from OUTSIDE the
+repo.
 # 2026-10-15, research cron run 124 (~16:0x-17:1x AEDT) — SWEEP-26 LANDED
 # + THE KT SOURCE READ (the B-PROP-1 cell confirmed empty at source
 # level) + D84 REGISTERED (the vacuous-pass class: the scope checker's

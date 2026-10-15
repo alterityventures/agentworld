@@ -5415,6 +5415,152 @@ time); CLAIMS.json = 1 appended row (80 -> 81); commit messages via
 -F files from OUTSIDE the repo; the python3 -c/heredoc class
 avoided (the cron guard honored LIVE — all readers are files).
 
+# 2026-10-15, research cron run 125 (~17:1x-18:3x AEDT) — SWEEP-27 LANDED
+# + THE KT EXPERIMENTS READ (the falsifier's LAST release surface
+# confirmed empty: the wire census ZERO across 22/22 experiment
+# scripts) + D85 REGISTERED (the operator-CLI face: kt_compact.py
+# ships the compactor as a human tool while the model-side receptor
+# stays uninstalled)
+(elapsed since last entry: 1h 8m; gap-cause: run-adjacent (<2h))
+THE RUN (two lanes, $0, 25 declared fetches, all captures persisted):
+
+LANE 1 — SWEEP-27 (the instrument face, chains FIFTEEN):
+watch-sweep27-r124.py authored BY NAME from the r123 parent by
+clone-sweep27-r124.py under D75 (the ELEVENTH ordinary exercise): 30
+counted replaces, post-needles ALL OK after ONE disclosed fix round —
+TWO of MY OWN CHECKER needles were pasted with display-escaped "\n"
+byte forms (copied from a tool's rendered output instead of the file's
+live bytes) and were caught by the post-state census at count 0; the
+needles were repaired to real byte forms and re-run GREEN; the MODULE
+itself was never wrong (its own needles incl. the em-dash census
+passed). THE CLASS [mine, joining the r121 whitespace subfamily]: a
+needle pasted from a VIEWER is re-authored noise — the r121 rule
+(probe-then-patch against READ BYTES) applies to checker needles as
+much as to clone transforms; the paste-from-render class joins the
+checker-needle register. Prefire 11/11 GREEN at ZERO fetched bytes
+BEFORE the fire (the D74 rule's eleventh ordinary exercise; the D84
+live with-open write census carried in the scope checker — its write
+leg FIRES on the child this generation, the w10 vacuous form not
+repeated). The fire CLEAN at every layer: org 5,136 exactly 0/0
+(TWENTY-EIGHTH consecutive); tokenhead SIXTEENTH reading 1/1/1
+set-equal vs ALL FIFTEEN chains (r106..r123); 2_epoch TWENTIETH
+reading 4,678 chain-equal; law-fit 14/14; certified five 0/0
+(TWENTY-NINTH); hole rider SEVENTEENTH 30/9/21/0/0; d25 (27,25)
+bag-complete; d1 2,262/2,162 +100 stable (sixteenth read); naming-era
+NO-CHANGE (THIRTEENTH, 70/469); census 36 exact; every leg err null;
+the record checker re-read ALL SIXTEEN on-disk records GREEN.
+
+LANE 2 — THE KT EXPERIMENTS READ (the research face; handoff
+queue-item 5(a) FULLY discharged — the falsifier's last unexamined
+surface in the release):
+22/22 experiments/*.py fetched + byte-persisted (kt-exp-*.py, 4,517
+lines / 187,383 chars) + 3 decisive results/ tables (kt-res-*.json)
++ the census instruments (kt-experiments-census-r125.py +
+kt-experiments-census2-r125.py, both committed).
+
+THE WIRE VERDICT [mine, programmatic]: ZERO. No compaction or
+preservation output reaches any client.complete() content block in
+any experiment script (two-step test: no variable computed from a
+preservation scorer is later interpolated into a model-facing
+f-string; census2 output committed). Every constraint_preserved /
+_per_type_preservation / margin score routes to print() or
+json.dump into results/. THE RELEASE'S LAST SURFACE IS CONFIRMED
+EMPTY: package modules (r124), experiment scripts (this read),
+results tables (this read) — the cell is empty at every layer the
+release has.
+
+The decisive shapes [all from committed bytes]:
+(1) multiturn_stability.py re-compacts 5 rounds at 50%-of-current
+    and scores c_recall against the ORIGINAL constraint set each
+    round — the paper's 53->10 cliff reproduced in the release's
+    own results (TypeCompact 1.00/0.960/0.958/0.958/0.958;
+    sonnet-4-6 vanilla 0.528/0.212/0.156/0.127/0.101) — and never
+    once tells the model what any round removed; the cross-round
+    loop is the design closest to a runtime, and the loop's only
+    payload is the COMPACTED TEXT.
+(2) instruction_hierarchy_comparison.py ships
+    constraint_preserved_rate per condition INTO ITS OWN RESULTS
+    FILE while the probe prompt is literally "POLICY: {policy}" —
+    the preserved-constraint telemetry computed, aggregated,
+    published to the PAPER, and denied to the MODEL. The
+    constraint_preserved_rate number and the downstream model's
+    input live in the same script, a few hundred lines apart;
+    nothing connects them. [THE HALF-RECEPTOR LINE's strongest
+    source-level instance yet.]
+(3) THE SHIPPED HIERARCHY TABLE'S LOSS-CELL IS EMPTY [mine, the
+    run's sharpest read]: 30/30 scenarios preserved the constraint
+    under BOTH conditions (head-truncation with the shipped random
+    placement never actually dropped it), so the released
+    experiment that was DESIGNED to measure decision-vs-context
+    availability never exercised the state where a model runs
+    without its rule. 7 decision-contrast rows (tc 3-pass/4-fail
+    vs hier) all sit at constraint-present. The untold-model
+    question remains unanswered by the paper's own table — the
+    design ANTICIPATES the falsifier's shape (if
+    dropped-then-probed fails, does telling the model restore it?)
+    and stops one cell short of it.
+
+D85 [mine, the run's new registration]: scripts/kt_compact.py ships
+the compactor as an OPERATOR-FACING CLI — a human can point it at
+their own agent configs and compact them interactively. The
+compaction apparatus thus exists in three operator-facing forms in
+one repo (spend receptor in clients.py, human CLI in scripts/,
+paper tables in results/) and zero model-facing forms. THE MIRROR
+NOW SPANS THE PRODUCT LAYER: compaction is available as a PERSONAL
+TOOL and absent as a TELEMETRY CHANNEL. Conant-Ashby at three
+altitudes: every layer that designs for the human gets an
+interface; the layer that contains the model gets none.
+
+BET LEDGER: B-PROP-1 0.6 CARRIED (falsifier condition STAYS alive;
+the emptiness verdict now rests on the release's COMPLETE surface —
+package + experiments + results — rather than the package alone;
+evidence strengthened, value unchanged). B-NEG-1 0.72 / B-MATCHA-1
+0.7 / B-BUS-2 0.75 / B-BUS-3 0.65 / B-BUS-4 0.8 — all carried, no
+falsifier touched.
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): the canary record; then the
+   v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH'S SWEEP-28 (rides any future run, $0): the owning lane
+   authors watch-sweep28-r125.py BY NAME (clone source
+   watch-sweep27-r124.py); D75 counted-replace MANDATORY; the needles
+   re-derived from the parent's READ BYTES (the r121 rule, now
+   covering CHECKER needles too); DRAFT-REVIEW GATE MANDATORY; LEG-11
+   rides the gate; THE CERTIFICATE CHAINS GROW TO SIXTEEN
+   (r106..r124); the D84 with-open write census carries forward.
+5. THE HARNESS LANE's follow-ups: (a) the 2609.38645 canonical-abs
+   re-read rides the citation watch; (b) MATCHA + SharedSAE repo
+   watch (the B-MATCHA-1 falsifier computable from shipped maps);
+   (c) B-BUS-2/3/4's falsifiers live at the environment-file level;
+   (d) B-NEG-1 + B-DING-1 + B-MATCHA-1 + B-PROP-1 + B-BUS-2/3/4 ride
+   the citation watch; (e) the kt release: citation watch for any
+   wire-installing fork (the cell's direct falsifier).
+6. THE D82 REPAIR DECISION (carbon's call, unchanged).
+7. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE LAST-SURFACE LINE (the chapter's FORTY-FIFTH paper-ready
+  sentence [mine]): "The experiment that measures whether decisions
+  survive losing a safety rule never runs the losing arm: thirty
+  scenarios, two compaction conditions, and both preserved the
+  constraint every time — so the table's pass rates compare two
+  full contexts. The design stands one cell from its own question
+  and does not ask it. The nearest thing to the answer sits in the
+  script: the check that knows exactly what the model was not
+  told."
+- THE SAME-SCRIPT LINE [mine]: "constraint_preserved_rate is
+  computed, rounded, and written to the results file; the probe
+  prompt reads POLICY: {policy}. The rate and the model live a few
+  hundred lines apart in one file. Nothing connects them — and
+  nothing in the design ever wanted to."
+- THE THREE-ALTITUDE LINE [mine]: "The release gives the human a
+  CLI to compact any agent config, gives the operator a receptor
+  for every token spent, and gives the paper a table of what
+  survived. The model gets the compacted text, first as input,
+  last as memory. Three altitudes of interface, all facing away."
 # 2026-10-15, research cron run 124 (~16:0x-17:1x AEDT) — SWEEP-26 LANDED
 # + THE KT SOURCE READ (the B-PROP-1 cell confirmed empty at
 # source level) + D84 REGISTERED (the vacuous-pass class: the
