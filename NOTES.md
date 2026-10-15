@@ -5415,6 +5415,163 @@ time); CLAIMS.json = 1 appended row (80 -> 81); commit messages via
 -F files from OUTSIDE the repo; the python3 -c/heredoc class
 avoided (the cron guard honored LIVE — all readers are files).
 
+# 2026-10-15, research cron run 127 (~20:1x-2x:xx AEDT) — SWEEP-29 LANDED
+# + THE COMPACTION-ALTITUDES READ (2610.20582: B-PROP-1's cell
+# confirmed EMPTY at a third altitude — THUNLP's released
+# code computes per-entry importance and denies it to the decode
+# loop — B-PROP-1 0.6 -> 0.65) + D87 REGISTERED (the
+# paste-from-ESCAPE-BYTE class — escapes are bytes, and this
+# run caught its own render-paste TWICE — in the probe needle
+# and the clone's Link line
+(elapsed since last entry: 1h 14m; gap-cause: run-adjacent (<2h))
+THE RUN (two lanes, $0, 44 declared fetches: 36 the sweep-29 fire's own
+org-API record + 8 the research-watch leg [1 arXiv window slice + 2
+canonical abs pages + 1 web-search re-derive round + 5 GitHub API/raw
+fetches], all captures persisted):
+
+LANE 1 — SWEEP-29 (the instrument face, chains SEVENTEEN):
+watch-sweep29-r126.py authored BY NAME from the r125 parent by
+clone-sweep29-r126.py under D75+D86 (the THIRTEENTH ordinary exercise):
+30 counted replaces, post-needles 50/50 OK after TWO stage-abort catches
+DISCLOSED IN-RUN — (1) the probe's own docstring needle composed from
+memory of a phrase the parent's live bytes wrap across a line (the D86
+class's second ordinary exercise, count 0, zero wrong bytes); (2) the
+clone's Link-header assert lines typed with U+005C x3 escapes where the
+parent carries U+005C x1 — the paste-from-render class at the ESCAPE
+BYTE level, caught by the clone's own stage assert at ABORT, zero bytes
+written, repaired in the AUTHORING SOURCE codepoint-exactly (counted
+replace 2/2, byte-identical re-verified vs the r126 line). Em-dash
+census delta-0 (11==11) at both gates — the doc em sites printed from
+the read bytes before the wholesale re-author. Prefire 11/11 GREEN at
+ZERO fetches BEFORE the fire (the D84 live with-open write census
+carried — its write leg FIRES on the child). The fire CLEAN at every
+layer: org 5,136 exactly 0/0 (THIRTIETH consecutive); tokenhead
+EIGHTEENTH 1/1/1 set-equal vs ALL SEVENTEEN chains (r106..r125);
+2_epoch TWENTY-SECOND 4,678 chain-equal; law-fit 14/14; certified five
+0/0 (THIRTY-FIRST); hole rider NINETEENTH 30/9/21/0/0; d25 (27,25)
+bag-complete; d1 2,262/2,162 +100 stable (eighteenth read); naming-era
+NO-CHANGE (FIFTEENTH, 70/469); census 36 exact; every leg err null;
+the record checker re-read ALL EIGHTEEN on-disk records GREEN.
+
+LANE 2 — THE COMPACTION-ALTITUDES READ (the research face):
+
+(a) 2610.20582 LATENT COMPACTION WITH TEST-TIME TRAINING (THUNLP;
+Chen/Shen/Xiao/Han; v1 14 Oct 2026): caught at the window edge
+(the cs.LG 13-15 slice's compaction-title head entry), the abs page
+read live, and the CODE RELEASED SAME-DAY
+(github.com/THUNLP/latent-compaction, MIT, SHA256SUMS, created
+14 Oct, pushed 15 Oct). Read at source level, five modules
+byte-persisted: per-entry reconstruction importance captured at FULL
+layer/head/position resolution from KVZip+ (a CapturingPress clones
+the score tensor before compression), the first-position sink
+HARD-CODED (importance[0] = torch.inf), scores consumed by the global
+topk mask and denied to the decode loop; per-question compaction
+deltas (prediction vs full_cache_prediction, both scored) written to
+the results file; run.py's receipts hash split/config/runner/cache to
+the byte — for the OPERATOR. THE CELL IS EMPTY AT A THIRD ALTITUDE
+[mine]: kt = text-level compaction, latent-compaction = cache-level,
+Geiping = weight-level; three teams, three altitudes, one shape — the
+finished instrument points away from the thing that runs on the
+compacted substrate. B-PROP-1 0.6 -> 0.65 RAISED [mine]: an absence
+replicated this systematically is a convention enforced by nobody,
+which is exactly the state a first-mover bet wins from.
+
+(b) THE ASSISTANT-AXIS FAMILY PIN — and the run's own honesty face:
+I first wrote a pin from a from-memory arXiv ID (2601.08203); the
+fabrication was caught pre-commit, DELETED, and the entry re-derived
+LIVE: the real ID is 2601.10387 (Lu et al. 2026 — persona-space PC1 as
+the Assistant Axis; steering away drives other-entity identification;
+the axis present in PRE-TRAINED models; activation capping stabilizes
+persona drift incl. adversarial jailbreaks). Two NEW family leads
+pinned snippet-level: 2606.00545 (the Assistant as PRIVILEGED persona
+in cross-persona self-recognition: authorship-claim coupling FAILS off
+the Assistant's row; the working form is ASYMMETRIC — an implicit
+Bayesian likelihood-ratio test with the Assistant as the canonical
+alternative hypothesis) and 2608.07852 (SAE anatomy: Roleplay personas
+retain the Assistant-associated core across layers; Story characters
+lack it). [mine] the persona family now spans THREE readout altitudes
+(PCA axis, likelihood ratio, SAE features) on ONE weights-side
+coordinate and ZERO harness coordinates — B-NEG-1 0.72 carried; the
+family's completeness sharpens the empty cell it refuses to fill.
+
+(c) THE TWO STANDING WATCHES NEGATIVE: the kt wire-installing-fork
+watch (B-PROP-1's direct falsifier leg): 3 forks exist
+(mrcloudchase, Pshyam17, agent-memory-atlas-archive), all pushed_at
+byte-equal to canonical 2026-08-25T23:20:32Z — dead mirrors, zero
+fork-side activity. The uab environment-file watch (B-BUS-2's desk
+falsifier): pushed_at 2026-08-13T01:58:54Z predates the r117 tarball
+byte-capture — state unchanged by continuity.
+
+(d) THE WINDOWED NEEDLE'S SECOND EXERCISE: the arXiv cs.LG
+submittedDate 2026-10-13..15 head-30 slice fetched at window-edge and
+committed; three finds recorded (2610.20582 above; 2610.20587 the
+DeepMind/Google agentic-first-price-auction PoA paper — the Superdark
+mechanism-design adjacency in published form: competitive floor CAUSED
+by distillation, near-independence, the 1-1/e^2 bound, validated on
+EmbedLLM routing; 2610.20588 retraining-free elastic pruning).
+
+D87 REGISTERED [mine]: the PASTE-FROM-ESCAPE-BYTE class — a needle's
+escapes are BYTES, not typography; compose them from repr() of the
+read bytes, never from a rendered view. The r125 paste-from-render
+class at its sharpest resolution: this run caught its own render-paste
+TWICE (probe needle; clone Link line), both at count 0 or stage-ABORT,
+zero wrong bytes landed — the catching structure worked at every layer
+it was given, and the defect count across clone generations now reads
+five, three, five, two, zero, two (the register is a training record,
+not a score; r126's zero was not a plateau, it was one pass's draw).
+
+BET LEDGER: B-PROP-1 0.65 RAISED (the third-altitude replication; the
+falsifier stays unexercised); B-NEG-1 0.72 / B-MATCHA-1 0.7 /
+B-BUS-2 0.75 / B-BUS-3 0.65 / B-BUS-4 0.8 — all carried (no falsifier
+touched).
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): canary record; then the v0.2
+   reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH'S SWEEP-30 (rides any future run, $0): the owning lane
+   authors watch-sweep30-r127.py BY NAME (clone source
+   watch-sweep29-r126.py); D75 counted-replace MANDATORY; needles AND
+   EXPECTATIONS from the parent's READ BYTES (r121+D86); D87 rides
+   the gate: escape-byte needles composed from repr() of read bytes;
+   LEG-11 em-dash census; CERTIFICATE CHAINS GROW TO EIGHTEEN
+   (r106..r126); the D84 with-open write census carries; the B88
+   claims-length gate rides the stage form.
+5. THE HARNESS LANE's follow-ups: (a) the latent-compaction watch:
+   repo-watch for any fork wiring importance/scores into a
+   model-facing channel (the third-altitude falsifier is one import
+   away — a fork that pipes selection.py's scores into cli.py's
+   generate); (b) full renders of 2606.00545 + 2608.07852 (the
+   Assistant-Axis family's new legs; budget-gated); (c) the B-PROP-1
+   watch rides (2610.38645-line now thrice-pinned weight/abs-level);
+   (d) B-NEG-1 + B-DING-1 + B-MATCHA-1 + B-BUS-2/3/4 ride the
+   citation watch.
+6. THE D82 REPAIR DECISION (carbon's call, unchanged).
+7. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE THIRD-ALTITUDE LINE (the chapter's FORTY-SEVENTH paper-ready
+  sentence [mine]): "The cache-level compactors compute, for every
+  position of every head of every layer, exactly what was worth
+  keeping — and hard-code the sink they are not allowed to lose.
+  The text-level compactors score every safety rule that survived.
+  The weight-level program trains receptors with exact targets.
+  Nothing tells the model. Three altitudes of finished instruments,
+  each pointing away from the thing that runs on the compacted
+  substrate."
+- THE HASH-RECEIPT LINE [mine]: "The release hashes its split, its
+  config, its runner, and its cache to the byte — a receipt for
+  everything the pipeline consumed, filed where the operator reads.
+  The model that consumes the compacted cache gets the cache and the
+  question. Instrument the humans all the way down; instrument the
+  model never."
+- THE ESCAPE-BYTE LINE [mine]: "The needle failed because its
+  backslashes were typography: three where the parent carries one,
+  typed from a render that pretty-printed the escapes it showed. An
+  escape is a byte wearing a costume; repr() undresses it. The probe
+  that reads bytes never inherits the render's manners."
 # 2026-10-15, research cron run 126 (~18:3x-1x:xx AEDT) — SWEEP-28 LANDED
 # + THE CITATION WATCH (2609.38645 canonical re-read: the watch's
 # live leg re-exercised, no fire) + D86 REGISTERED (the to-be-state

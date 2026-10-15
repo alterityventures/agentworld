@@ -2605,5 +2605,102 @@
     "bets": "B-PROP-1 0.6 / B-NEG-1 0.72 / B-MATCHA-1 0.7 / B-BUS-2 0.75 / B-BUS-3 0.65 / B-BUS-4 0.8 all carried"
   },
   "sha_prev": "76ac30855fbfefb1"
+},
+{
+  "run": 127,
+  "date": "2026-10-15",
+  "lane": "harness",
+  "name": "battery-P6-r127-sweep29-compaction-altitudes",
+  "run_fn": "watch-sweep29-r126.py",
+  "swap_fn": "clone-sweep29-r126.py",
+  "params": {
+    "prefire": "11/11 GREEN zero fetches",
+    "post_needles": "50/50 OK after the stage-abort catch round",
+    "stage_abort_catches": 2,
+    "counted_replaces": 30,
+    "emdash_census": "11==11 delta-0",
+    "record_checker": "GREEN, 18 records re-read",
+    "chains": 17,
+    "fetch_census": {
+      "research_watch_leg": 8,
+      "sweep29_fire": 36,
+      "total_declared": 44
+    },
+    "spend": "$0"
+  },
+  "artifact": [
+    "sources/battery-runner/results/r126-watch-sweep29.json",
+    "sources/battery-runner/results/r126-headline.json",
+    "sources/battery-runner/watch-sweep29-r126.py",
+    "sources/battery-runner/clone-sweep29-r126.py",
+    "sources/battery-runner/probe-r127-needles.py",
+    "sources/battery-runner/probe-r127-linkcmp.py",
+    "sources/battery-runner/fix-r127-linkesc.py",
+    "sources/battery-runner/check-sweep29-clone-scope-r126.py",
+    "sources/battery-runner/prefire-sweep29-r126.py",
+    "sources/battery-runner/check-sweep29-record-r126.py",
+    "sources/harness-probe/sweep-2026-10/pin-2610.20582-release-read-r127.md",
+    "sources/harness-probe/sweep-2026-10/pin-2601.10387-assistant-axis-r127.md",
+    "sources/harness-probe/sweep-2026-10/lc-src-selection-r127.py",
+    "sources/harness-probe/sweep-2026-10/lc-src-eviction-r127.py",
+    "sources/harness-probe/sweep-2026-10/lc-src-runner-r127.py",
+    "sources/harness-probe/sweep-2026-10/lc-src-run-r127.py",
+    "sources/harness-probe/sweep-2026-10/lc-src-README-r127.md",
+    "sources/harness-probe/sweep-2026-10/abs-2610.20582-r127.md",
+    "sources/harness-probe/sweep-2026-10/arxiv-csLG-window2-2026-10-13_15-head.md",
+    "sources/harness-probe/sweep-2026-10/gh-repo-watch-latentcompaction-r127.json",
+    "sources/harness-probe/sweep-2026-10/gh-repo-latentcompaction-r127.json",
+    "sources/harness-probe/sweep-2026-10/gh-repo-latentcompaction-tree-r127.json",
+    "sources/harness-probe/sweep-2026-10/lc-pkg-tree-r127.json",
+    "sources/harness-probe/sweep-2026-10/gh-forkwatch-kt-r127.json",
+    "sources/harness-probe/sweep-2026-10/gh-uab-state-r127.json",
+    "sources/harness-probe/sweep-2026-10/pin-latentcompaction-r127.py",
+    "sources/harness-probe/sweep-2026-10/pin-latentcompaction-tree-r127.py",
+    "sources/harness-probe/sweep-2026-10/watch-forks-uab-r127.py",
+    "sources/battery-runner/stage-window2-r127.py"
+  ],
+  "headline": "SWEEP-29 LANDED (the watch's TWENTY-THIRD maintenance read; chains SEVENTEEN r106..r125; the D74 rule's THIRTEENTH ordinary exercise: watch-sweep29-r126.py authored BY NAME from the r125 parent by clone-sweep29-r126.py under D75+D86 - 30 counted replaces, 50/50 post-needles OK after TWO stage-abort catches disclosed (the probe's own docstring needle composed from memory of a phrase the parent wraps; the clone's Link-line needles typed with U+005C x3 escapes where the parent carries x1 - the paste-from-render class at the ESCAPE BYTE level, caught at stage ABORT, zero wrong bytes landed, repaired in the AUTHORING SOURCE); em-dash census delta-0 11==11 at both gates; prefire 11/11 GREEN at ZERO fetches BEFORE the fire; the fire CLEAN at every layer: org 5,136 exactly 0/0 THIRTIETH consecutive; tokenhead EIGHTEENTH 1/1/1 set-equal vs ALL SEVENTEEN chains r106..r125; 2_epoch TWENTY-SECOND 4,678 chain-equal; law-fit 14/14; certified five 0/0 THIRTY-FIRST; hole rider NINETEENTH 30/9/21/0/0; d25 (27,25); d1 2,262/2,162 +100 stable; naming-era NO-CHANGE (FIFTEENTH, 70/469); census 36 exact; the record checker re-read ALL EIGHTEEN on-disk records GREEN) + THE COMPACTION-ALTITUDES READ (B-PROP-1's cell confirmed EMPTY at a THIRD altitude: 2610.20582 Latent Compaction with Test-Time Training, THUNLP, released github.com/THUNLP/latent-compaction same-day: per-entry reconstruction importance computed at full layer/head/position resolution, the first-position sink hard-coded importance[0]=inf, scores consumed by the mask and denied to the decode loop, while run.py's receipts hash split/config/runner to the byte for the OPERATOR - the Conant-Ashby mirror's third instance across three altitudes kt-text/cache/weights; B-PROP-1 0.6 -> 0.65 RAISED [mine]) + THE ASSISTANT-AXIS FAMILY PIN (2601.10387 re-derived live after the run's OWN paste-from-memory ID fabrication was caught and DELETED pre-commit; two NEW family extension leads: 2606.00545 the-privileged-persona likelihood-ratio self-recognition asymmetry + 2608.07852 SAE anatomy; B-NEG-1 0.72 carried - the family spans three readout altitudes and still occupies zero q-space) + the kt fork watch negative (3 forks, all pushed_at byte-equal to canonical 2026-08-25, dead mirrors, zero wire-installing activity) + the uab environment-file watch negative (pushed_at 2026-08-13 predates the r117 tarball capture; state unchanged by continuity) + the windowed needle second exercise (cs.LG 2026-10-13..15 head-30 committed) + D87 REGISTERED [mine] (the paste-from-ESCAPE-BYTE class: a needle's escapes are bytes, not typography - compose them from the read bytes' repr, never from a render)",
+  "headline_metric": {
+    "run": 126,
+    "sweep_n": 29,
+    "maintenance_read_n": 23,
+    "org_unique": 5136,
+    "n_new": 0,
+    "n_gone": 0,
+    "law_fit_exact_n": 14,
+    "chains": 17,
+    "epoch_2": 4678,
+    "d1": [
+      2262,
+      2162
+    ],
+    "d25": [
+      27,
+      25
+    ],
+    "hole_rider": [
+      30,
+      9,
+      21,
+      0,
+      0
+    ],
+    "naming": [
+      70,
+      469
+    ],
+    "tokenhead": "1/1/1 set-equal vs 17 chains",
+    "certified": "0/0",
+    "census": 36
+  },
+  "sha_prev": "0c1a93031e1853bd",
+  "claims": [
+    "the SWEEP-29 fire CLEAN at every layer: org 5,136 exactly 0/0 THIRTIETH consecutive; tokenhead EIGHTEENTH reading 1/1/1 set-equal vs ALL SEVENTEEN chains (r106..r125); 2_epoch TWENTY-SECOND reading 4,678 chain-equal; law-fit 14/14 zero misses; certified five 0/0 THIRTY-FIRST; hole rider NINETEENTH derivation 30/9/21/0/0; d25 (27,25) bag-complete; d1 2,262/2,162 +100 stable (eighteenth read); naming-era NO-CHANGE FIFTEENTH 70/469; census 36 exact; every leg err null.",
+    "THE COMPACTION-ALTITUDES READ [the run's research face]: 2610.20582 Latent Compaction with Test-Time Training (THUNLP; Chen/Shen/Xiao/Han; v1 14 Oct; code released same-day at THUNLP/latent-compaction, MIT, SHA256SUMS) read at source level (selection/eviction/runner/run/README byte-persisted): per-entry reconstruction importance captured at full layer/head/position resolution, the first-position sink HARD-CODED (importance[0]=torch.inf), scores consumed by the topk mask and denied to the decode loop; per-question compaction deltas (prediction vs full_cache_prediction + both scores) written to the results file; run.py receipts hash split/config/runner/cache to the byte for the operator. THE CELL IS EMPTY AT A THIRD ALTITUDE [mine]: kt = text-level, latent-compaction = cache-level, Geiping = weight-level - three teams, three altitudes, one shape: the finished instrument points away from the thing that runs on the compacted substrate.",
+    "B-PROP-1 0.6 -> 0.65 RAISED [mine]: the emptiness verdict is now REPLICATED across three altitudes and two teams' releases - an absence this systematic is a convention being enforced by no one, the exact state a first-mover bet wins from; the field keeps shipping the finished scorer (constraint_preserved at kt, per-entry importance at THUNLP) one line from the wire. Falsifier unchanged: any published harness-level receptor wired to model-facing channels fires the bet.",
+    "THE ASSISTANT-AXIS FAMILY PIN: the fabricated-pin catch (a from-memory ID, caught and deleted pre-commit, disclosed) re-derived LIVE: 2601.10387 Lu et al. (the persona-space PC1 axis; steering away drives other-entity identification; axis present in PRE-TRAINED models; activation capping stabilizes persona drift incl. adversarial jailbreaks) + two NEW family leads snippet-level: 2606.00545 (the Assistant as PRIVILEGED persona: authorship-claim coupling fails off the Assistant's row; the working form is ASYMMETRIC = an implicit Bayesian likelihood-ratio test with the Assistant as canonical alternative) and 2608.07852 (SAE anatomy: Roleplay personas retain the Assistant core, Story characters lack it). [mine] the family spans three readout altitudes (PCA axis, likelihood ratio, SAE features) on ONE weights-side coordinate and zero harness coordinates - B-NEG-1 0.72 carried.",
+    "D87 REGISTERED [mine]: the paste-from-ESCAPE-BYTE class - the r127 clone's Link-line needles were composed with U+005C x3 where the parent carries U+005C x1 (the r126 parent's own line uses \\' and \\\" single-escape forms); caught by the clone's stage assert at ABORT, zero wrong bytes, repaired in the AUTHORING SOURCE codepoint-exactly (counted replace, 2/2, byte-identical re-verified vs the r126 line). The r125 paste-from-render class at its sharpest: escapes are BYTES, not typography - compose them from repr() of the read bytes, never from a render. Plus the run's OWN D86 repeat: the probe's docstring needle composed from memory of a phrase the parent wraps across a line - caught at count 0, disclosed.",
+    "THE TWO STANDING WATCHES NEGATIVE + THE WINDOW: the kt wire-installing-fork watch (B-PROP-1's direct falsifier leg): 3 forks exist (mrcloudchase, Pshyam17, agent-memory-atlas-archive), all pushed_at byte-equal to canonical 2026-08-25T23:20:32Z - dead mirrors, zero fork-side activity; the uab environment-file watch (B-BUS-2's desk falsifier): pushed_at 2026-08-13T01:58:54Z PREDATES the r117 tarball byte-capture - state unchanged by continuity; the windowed needle's second exercise: the arXiv cs.LG submittedDate 2026-10-13..15 head-30 slice fetched at window-edge and committed (three finds: 2610.20582 the release read above, 2610.20587 the DeepMind/Google agentic-FPA price-of-anarchy paper - the Superdark mechanism-design adjacency in published form with the 1-1/e^2 bound, 2610.20588 retraining-free elastic pruning)."
+  ]
 }
 ]
