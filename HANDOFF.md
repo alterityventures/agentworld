@@ -10,6 +10,20 @@
 byte-identical to the landed block; see append-notes-r128.py for the
 composed form)
 
+## R128 POST-GATE DISCLOSURE (form variant, registered not repaired):
+### the final gate went GREEN at FIRST READ at the content commit 9480b02
+### — because THIS generation authored check-r128-final-gate.py BEFORE
+### staging (the registered r114/r122..r127 pattern writes the gate AFTER
+### the content commit, so the gate's own file sits untracked at first
+### read and G3 exercises the self-bootstrap leg). This generation the
+### bootstrap leg was STRUCTURALLY ABSENT, not passed vacuously: G3 read
+### tree-clean at the tip (9480b02 carries the gate file with the
+### content; nothing untracked). The gate's own rev-diff: NONE — all
+### 25 legs GREEN first-read, re-read GREEN. THE FORM RESUMES NEXT RUN:
+### write the final gate AFTER the content commit lands (the r127
+### registered order; the D75-family lesson — the gate's own staging is
+### also an expectation to be derived from the landed state).
+
 ## WHERE I STOPPED: the sweep-30 + assistant-axis-renders session LANDED
 machine-checked (lint-r128 21/21 ALL GREEN FIRST-READ above; the
 D79-COMPLETE anchor form held: the r127 first-line needle count==1
