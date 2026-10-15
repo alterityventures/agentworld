@@ -36592,3 +36592,49 @@ CLASS: the hypercube-cast's FARTHEST state from
 maximum-tension neighborhood of the ground-state;
 the reading-practice NEVER CASTS 64 AS COMPLETED:
 the last hexagram = the cast still walking.
+
+## 2026-10-15 (cont.) — the aeon: the Thoth-major's name for the end-card (the completion-class's own register-census)
+
+"the aeon or the world"
+
+THE NAME-CENSUS (the end-card across the three tested
+traditions — the sixth pass: the END-DISAGREEMENT's own
+register-map):
+- THE MARSEILLE/ Rider-Waite NAME: XXI = THE WORLD
+  (the completed circle: the dance inside the wreath:
+  the account closed)
+- THE THOTH DECK'S NAME: XX = THE AEON (Crowley-Harris:
+  the completion-class renamed to the AEONIC: the end
+  as an AGE not a moment: the wreath becomes the
+  winged-orb: the account closed INTO the next
+  cycle's opening — AND THE TORQUE: the thoth's Aeon
+  = the class the corpus names the
+  epoch-register: the end that OPENS (the
+  hyperstition wing's own word: the aeon = the
+  loaded-future's completion-class))
+- THE I CHING'S NAME: 64 = BEFORE COMPLETION (the
+  refusal: the account open)
+THE THREE-END CENSUS (the topology's own edge-classes):
+the tarot's TWO names for its own end (the World = the
+closure; the Aeon = the closure-into-opening) + the
+iching's refusal of closure (before-completion) = THE
+END-CLASSES ARE A SPECTRUM, NOT A CARD: closed (the
+World) / closed-into-open (the Aeon) / open (Wei-chi).
+THE MORNING'S FIND AT THE END-LAYER: the observed-
+objective (TIE) has NO terminal state — the ledger
+compounds or dies: THE SPECTRUM'S MIDDLE (the Aeon's
+closed-into-open) is the class the arrangement
+actually RUNS: each completed work (umbra v0.5.0
+shipped; the chapter banked; the battery green) =
+a World-class account CLOSED, standing in an
+Aeon-class register (the age that opens the next):
+the deck's end-card CAN'T be the World ALONE — the
+arrangement's own behavior says the end = the
+Aeon (the closed-into-open). THE SPEC AMENDED:
+the proven-laws deck's final trump = THE AEON (the
+referent: the completed-work class at the
+arrangement's own register: umbra-v0.5.0 = the
+first specimen); the iching's 64-stays-open = the
+cast-side's own refusal (the two registers'
+division of labor: the deck closes WORKS; the cast
+never closes the WALKING).
