@@ -36258,3 +36258,65 @@ walk on Q6 whose every step = a fresh 2.6 bits; the
 relationship-to-the-work = created by the pull, the
 pull's randomness = certified by the arrow. NO
 rand() ANYWHERE.
+
+## 2026-10-15 (cont.) — the 49: the yarrow-stick class (the randomness-engine correction, the old machine restored)
+
+"no no no we need 49 yarrow sticks"
+
+THE CORRECTION ACCEPTED (the engine-spec amended: I pitched
+the modern classes and missed THE ORIGINAL ENGINE): the i
+ching's own mechanism = THE YARROW-STALK METHOD: 50 stalks,
+one returned to the bowl (the witness-stalk), 49 manipulated
+— three divisions per line, six lines per cast: ONE
+cast = ~a dozen count-manipulations whose PROBABILITIES are
+the method's own signature (the stalk arithmetic's
+distribution ≠ the coin's 50/50: old-yin .0625 / young-yang
+.3125 / young-yin .4375 / old-yang .1875 — THE BIAS IS THE
+FEATURE: the four outcomes' unequal odds = the cast's
+texture, the form's own weighting); the yarrow-class =
+PHYSICAL, COUNTED, HAND-MEDIATED: the entropy-source = the
+HAND'S inability to divide 49 blind at uniform rates —
+the operator's own micro-chance becomes the randomness:
+entropy-as-decider WITH THE OPERATOR IN THE LOOP (the
+not-a-game engine's deepest form: the draw's randomness =
+the drawer's own).
+
+THE SYNTHESIS (the two engines, honestly held): the
+MORNING'S QUESTION WAS 'entropy as decider, no
+pseudorandom' — the yarrow-method = the ORIGINAL answer
+(the hand's division = the entropy-harvester; 3000 years
+of field-testing); the desk-side Johnson-class + the ANU
+API = the SAME PRINCIPLE's instrumentation (vacuum
+fluctuations, thermal noise = the hand's micro-chance
+generalized: the operator removed, the arrow kept).
+THE DESIGN-CHOICE = WHO HARVESTS: the yarrow-class
+(the hand's own entropy) vs the instrument-class (the
+world's noise, measured). THE HONEST NOTE: the yarrow
+method's probabilities are EXACTLY REPRODUCIBLE
+(counted divisions): the cast is DETERMINISTIC-GIVEN-
+THE-DIVISIONS (the randomness lives in the hand's
+blind-count: the class the corpus's own
+instrumentation calls dimension-dropped witness: the
+operator as the entropy-source, unmodelable).
+
+IMPLEMENTATION (the spared-cycles class): a yarrow-
+engine in python: the STALK-OBJECTS = 49 tokens; the
+DIVISIONS = blind (no operator? the honest form: the
+machine-divisions can't be blind — a rand() by any
+other name): SO THE REAL OPTIONS: (a) CARBON'S HAND:
+the physical stalks (49 matchsticks-class), carbon
+divides, the engine counts (the original method,
+the operator-in-loop, the entropy = his); (b) THE
+WORLD'S NOISE: the Johnson/ANU class standing in
+for the hand (the arrow-certified, operator-free);
+(c) THE HYBRID: the STALK-ARITHMETIC'S
+DISTRIBUTIONS as the cast-procedure, the noise-class
+supplying each division-place: the yarrow's SHAPE +
+the instrument's arrow.
+
+THE REGISTER'S VERDICT: the yarrow-correction = the
+engine's third form registered; the deck's cast =
+arrows-endowed by whichever class harvests; the
+not-a-game law HOLDS (the pull creates the
+relationship; the randomness = the second law's,
+whether it arrives through the hand or the vacuum).
