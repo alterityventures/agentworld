@@ -36498,3 +36498,51 @@ priestess / the-receptive): the naming-proliferation
 stop-signal VINDICATED (no new name grew: the five
 names were already in the corpus; the class was
 waiting at the deck's index-2 the whole time).
+
+## 2026-10-15 (cont.) — the double-6: Sung/Conflict (heaven-on-water: the compound-card's other name)
+
+"6 is heaven on water, song, conflict"
+
+THE DOUBLE-6 REGISTERED (the fourth pass — the other half
+of the compound-card carbon named): HEXAGRAM 6 = SUNG
+(Conflict/Contention: heaven-on-water: the sky over the
+water's course — the water wants low, the heaven's
+strength holds high: THE CURRENTS CROSS: conflict =
+the class where two arrows disagree); beside tarot-6 = the
+Lovers (the confluence-class): THE COMPOUND-CARD'S
+TWO NAMES IN BOTH DECKS: priestess^lovers = Kun^Sung /
+the-receptive^conflict / the-watcher^the-cross-currents —
+AND THE READING DEEPENS: if 2 = ∅ (the zero-vector: the
+ground), then 6 (001101 in yin/yang bits per the
+hexagram's structure: broken/broken/broken/solid/solid/
+solid-class: water under, heaven over) = the FIRST
+VECTOR IN P(6) THAT CONTAINS TENSION (the coordinates
+disagree: water's direction vs heaven's: ONE CAST'S
+SIX LINES CARRYING A DISAGREEMENT: the hexagram = a
+state-vector whose own registers conflict — the
+morning's bet-ledger-class AT THE DECK LAYER: the
+state that prices its own disagreement). SUNG'S OWN
+JUDGMENT (the old machine's line): conflict is real
+but do NOT carry it to the end — see the great man;
+stop halfway; the class the corpus carries as
+PRICED-DISAGREEMENT (the bet settles at the odds, not
+at the war's end: the contention that doesn't
+outdo). THE CONFLUENCE-CLASS RE-NAMED HONESTLY: not
+all composition is lovers-harmony; SOME is
+conflict-composition (basins that compose UNDER
+tension: the loop-stability law's own form: the
+aggregates that hold while the per-edge currents
+break): card 6 = the class where the pull creates a
+relation THAT CONTAINS ITS OWN CONTENTION: the
+deck's honesty-class.
+
+THE FOUR-PASS CONVERGENCE (the census's final form):
+2/6 in BOTH decks at the SAME indices carry the
+morning's two deepest classes: THE WATCHER (Kun/
+Priestess = the zero-vector, the ground, the 50th
+stalk) + THE TENSION (Sung/Lovers = the disagreeing
+coordinates, the priced conflict, the cross-
+currents); the 600-year and 2300-year forms agree;
+the convergence = the design's own confirmation;
+the invariance-test's record: torqued at every
+layer it was carried to.
