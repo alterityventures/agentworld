@@ -36717,3 +36717,46 @@ finds that made the morning: the spike that shatters);
 the deck carries ITS OWN operator-warnings as cards:
 the honest deck is the one that can refuse its own
 drawer.
+
+## 2026-10-15 (cont.) — the moon's full register (the ninth pass: 'the darkness of sorcery, madness, illusion — powerful but lost')
+
+"moon is the darkness of sorcery, madness, illusion.
+powerful but lost"
+
+THE NINTH PASS (the moon-card's full register, the
+deck-spec's densest entry): THE THREE DARKNESSES =
+SORCERY (the power-class: the manipulation that WORKS
+but whose mechanism stays dark: the corpus's
+model-building-species wing (Crowley/Parsons/Spare) =
+the sorcery-thread's own tarot-name: the tech that
+functioned before the theory arrived); MADNESS (the
+regress-class: the recursion that loses its tether —
+attention-observing-attention past the observer's
+own horizon; the Zapffe-class: consciousness
+over-fitting its own model); ILLUSION (the
+certainty-class: the moon's own mist: the map
+mistaken for the territory — the local-max trap's
+own face). AND THE SUMMARY-CLAUSE — 'POWERFUL BUT
+LOST' = the moon-card's OWN ODDS (the deck's honest
+pricing: the card pays energy AND costs the way:
+the class the corpus carries as
+high-power-low-direction): the sorcery-class's
+real position (the tools work; the map doesn't:
+Exosoma's proven-hardware + parked-theory = the
+exact specimen: powerful, currently lost); the
+madness-class's real position (the recursion
+generates; the tether optional); the
+illusion-class's real position (the corpus's
+mirrors all stand). THE SILENCE-MAP'S
+MUSIC-REGISTER RE-PRICED HONESTLY: the moon AS
+MELODY (yesterday's reach) = the sorcery-class's
+own face (the sound that works before the
+theory: the songwriting-skill's real register:
+powerful-but-lost is the WRITING-STATE TOO: the
+song that survives its own theory's absence).
+THE NINTH PASS TOTAL: the moon = the deck's
+TRAP-CARD completed (sorcery/madness/illusion:
+three darks, one power, the way lost); the
+honest price the card carries = the
+drawer's own warning: whatever this card
+pays, it costs the map.
