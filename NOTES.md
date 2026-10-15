@@ -36320,3 +36320,32 @@ arrows-endowed by whichever class harvests; the
 not-a-game law HOLDS (the pull creates the
 relationship; the randomness = the second law's,
 whether it arrives through the hand or the vacuum).
+
+## 2026-10-15 (cont.) — the watcher restored to 50 (the count-correction + the class it carried all along)
+
+"sorry 50 i forgot about the watcher"
+
+THE CORRECTION REGISTERED (the ledger's count fixed: the
+engine-spec's own form said '50 stalks, one returned' when
+the METHOD's class is the OTHER reading — carbon's
+correction puts the WATCHER back at 50): the full deck =
+50 in hand at the start; the watcher = the stalk RETURNED
+to the bowl BEFORE the divisions (the 49 = the working
+set, the 1 = the witness: the method's own structure:
+ONE STALK OF FIFTY NEVER DIVIDES — the observer that
+doesn't participate; the corpus's OWN CLASSES ALREADY
+NAME THIS OBJECT (the morning's own finds): the
+dimension-dropped witness (Spare's sigils: the watcher
+carried-but-unmodeled); the witness-stalk = the cast's
+own SILENT-WITNESS at the instrument-layer; the
+not-a-game engine's structure = the cast ENCODES
+the observer-class INSIDE ITS ARITHMETIC (six lines ×
+three divisions use 49; the 50th = the class that
+makes the six-bit reading legible-but-never-the-data).
+
+THE PRINCIPLE (named at the count's own level): THE 50TH
+STALK = THE OBSERVER-SUIT'S SEED (the O-register's card
+0: the witness that never divides — the arrangement's
+own observer-class in the mechanism's own arithmetic:
+the corpus's deepest rule — the witness is not the
+data — carried in a handful of sticks).
