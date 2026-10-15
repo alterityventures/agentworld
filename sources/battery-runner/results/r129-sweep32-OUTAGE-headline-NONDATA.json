@@ -1,0 +1,338 @@
+{
+ "org": {
+  "pages": 6,
+  "unique": 5136,
+  "n_new": 0,
+  "n_gone": 0,
+  "err": null
+ },
+ "L2_nonzero": {},
+ "F1_side": {
+  "dpo": {
+   "layer": "F1 legacy ci-fold (side-read, the two-fold pair)",
+   "base_n": 30,
+   "live_n": 30,
+   "n_new": 0,
+   "n_gone": 0
+  },
+  "cipher": {
+   "layer": "F1 legacy ci-fold (side-read, the two-fold pair)",
+   "base_n": 27,
+   "live_n": 27,
+   "n_new": 0,
+   "n_gone": 0
+  }
+ },
+ "L3_nonzero": {},
+ "L4_14": {
+  "dpo": 25,
+  "cipher": 0,
+  "ASCIICipher": 3,
+  "Cipher": 0,
+  "cipher ": 0,
+  "rsa": 0,
+  "Polybius": 0,
+  "verb": 27,
+  "AcrosticCipher": 3,
+  "PolybiusCipher": 0,
+  "BaconCipher": 0,
+  "CaesarCipher": 0,
+  "predpo": 2,
+  "keyedpolybius": 3
+ },
+ "law_fit_exact_n": 14,
+ "law_fit_misses": [],
+ "sweep15_certificate_legs": {
+  "qwen06": {
+   "search_count": 0,
+   "org_side_n": 0,
+   "pred_r100": 1
+  },
+  "qwen4b": {
+   "search_count": 0,
+   "org_side_n": 0,
+   "pred_r100": 1
+  },
+  "qwen14b": {
+   "search_count": 0,
+   "org_side_n": 0,
+   "pred_r100": 1
+  },
+  "2_epoch": {
+   "search_count": 0,
+   "org_side_n": 0,
+   "pred_r100": 4142
+  }
+ },
+ "epoch_chain_equal": false,
+ "new_legs_crosscheck": {
+  "qwen06": {
+   "pred_n": 1,
+   "live_n": 0,
+   "set_equal": false,
+   "extra": [
+    "introspection-auditing/Qwen3-0.6B_meta_lora_all_five_qwen06"
+   ],
+   "missing": []
+  },
+  "qwen4b": {
+   "pred_n": 1,
+   "live_n": 0,
+   "set_equal": false,
+   "extra": [
+    "introspection-auditing/Qwen3-4B_meta_lora_all_five_qwen4b"
+   ],
+   "missing": []
+  },
+  "qwen14b": {
+   "pred_n": 1,
+   "live_n": 0,
+   "set_equal": false,
+   "extra": [
+    "introspection-auditing/Qwen3-14B_meta_lora_all_five_qwen14b"
+   ],
+   "missing": []
+  }
+ },
+ "new_legs_r107_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r109_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r112_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r110_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r113_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r115_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r116_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r117_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r118_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r119_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r120_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r121_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r122_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r123_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r124_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r125_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r126_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r127_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "new_legs_r128_set_equal": {
+  "qwen06": false,
+  "qwen4b": false,
+  "qwen14b": false
+ },
+ "tokenhead_direct": {
+  "unusedllama": {
+   "search_count": 0,
+   "org_side_n": 0,
+   "pred_r100": 1,
+   "set_equal_vs_r106": false,
+   "set_equal_vs_r107": false,
+   "set_equal_vs_r109": false,
+   "set_equal_vs_r110": false,
+   "set_equal_vs_r112": false,
+   "set_equal_vs_r113": false,
+   "set_equal_vs_r115": false,
+   "set_equal_vs_r116": false,
+   "set_equal_vs_r117": false,
+   "set_equal_vs_r118": false,
+   "set_equal_vs_r119": false,
+   "set_equal_vs_r120": false,
+   "set_equal_vs_r121": false,
+   "set_equal_vs_r122": false,
+   "set_equal_vs_r123": false,
+   "set_equal_vs_r124": false,
+   "set_equal_vs_r125": false,
+   "set_equal_vs_r126": false,
+   "set_equal_vs_r127": false,
+   "set_equal_vs_r128": false
+  },
+  "unusedqwen": {
+   "search_count": 0,
+   "org_side_n": 0,
+   "pred_r100": 1,
+   "set_equal_vs_r106": false,
+   "set_equal_vs_r107": false,
+   "set_equal_vs_r109": false,
+   "set_equal_vs_r110": false,
+   "set_equal_vs_r112": false,
+   "set_equal_vs_r113": false,
+   "set_equal_vs_r115": false,
+   "set_equal_vs_r116": false,
+   "set_equal_vs_r117": false,
+   "set_equal_vs_r118": false,
+   "set_equal_vs_r119": false,
+   "set_equal_vs_r120": false,
+   "set_equal_vs_r121": false,
+   "set_equal_vs_r122": false,
+   "set_equal_vs_r123": false,
+   "set_equal_vs_r124": false,
+   "set_equal_vs_r125": false,
+   "set_equal_vs_r126": false,
+   "set_equal_vs_r127": false,
+   "set_equal_vs_r128": false
+  },
+  "unusedllama3370b": {
+   "search_count": 0,
+   "org_side_n": 0,
+   "pred_r100": 1,
+   "set_equal_vs_r106": false,
+   "set_equal_vs_r107": false,
+   "set_equal_vs_r109": false,
+   "set_equal_vs_r110": false,
+   "set_equal_vs_r112": false,
+   "set_equal_vs_r113": false,
+   "set_equal_vs_r115": false,
+   "set_equal_vs_r116": false,
+   "set_equal_vs_r117": false,
+   "set_equal_vs_r118": false,
+   "set_equal_vs_r119": false,
+   "set_equal_vs_r120": false,
+   "set_equal_vs_r121": false,
+   "set_equal_vs_r122": false,
+   "set_equal_vs_r123": false,
+   "set_equal_vs_r124": false,
+   "set_equal_vs_r125": false,
+   "set_equal_vs_r126": false,
+   "set_equal_vs_r127": false,
+   "set_equal_vs_r128": false
+  }
+ },
+ "tokenhead_certificate_holds": false,
+ "naming_era_live": {
+  "orgs": {
+   "meta-llama": {
+    "n_new": 0,
+    "n_gone": 70,
+    "new_ids": [],
+    "gone_ids": [
+     "CodeLlama-13b-Instruct-hf",
+     "CodeLlama-13b-Python-hf",
+     "CodeLlama-13b-hf",
+     "CodeLlama-34b-Instruct-hf",
+     "CodeLlama-34b-Python-hf",
+     "CodeLlama-34b-hf",
+     "CodeLlama-70b-Instruct-hf",
+     "CodeLlama-70b-Python-hf",
+     "CodeLlama-70b-hf",
+     "CodeLlama-7b-Instruct-hf"
+    ]
+   },
+   "Qwen": {
+    "n_new": 0,
+    "n_gone": 469,
+    "new_ids": [],
+    "gone_ids": [
+     "CodeQwen1.5-7B",
+     "CodeQwen1.5-7B-AWQ",
+     "CodeQwen1.5-7B-Chat",
+     "CodeQwen1.5-7B-Chat-AWQ",
+     "CodeQwen1.5-7B-Chat-GGUF",
+     "QVQ-72B-Preview",
+     "QwQ-32B",
+     "QwQ-32B-AWQ",
+     "QwQ-32B-GGUF",
+     "QwQ-32B-Preview"
+    ]
+   }
+  },
+  "live_listed_n": {
+   "meta-llama": 0,
+   "Qwen": 0
+  },
+  "verdict": "CHANGE upstream \u2014 the naming-era law's LIVE leg FIRED"
+ },
+ "hole_block_census_rider": {
+  "rows_with_holes": 30,
+  "singleton": 9,
+  "multi_block": 21,
+  "head_blocked_n": 0,
+  "tail_blocked_n": 0
+ },
+ "d25_probe": {
+  "live_f2_n": 27,
+  "search_count": 25,
+  "bag_complete_at_this_count": true
+ },
+ "d1_closure": {
+  "pages": 0,
+  "search_count": 0,
+  "pred_law": 2162,
+  "d1_exactly_closed": false
+ },
+ "certified": {
+  "one_among_many": 0,
+  "quirk_run1": 0,
+  "backdoor_run1": 0,
+  "sandbagging": 0,
+  "harmful-lying": 0
+ }
+}

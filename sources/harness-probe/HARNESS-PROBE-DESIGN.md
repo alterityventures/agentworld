@@ -1570,3 +1570,76 @@ All in termlevel-fingerprints-results.txt/.json (guards GREEN).
 - S/W/C coding: hand-coded from definitions by this instance; grounds recorded
   in the script's SWC dict comments; the dict itself ships in the results JSON
   (swc_coding) for re-derivation or dispute.
+
+**[RUN-93 GENERATION — [P-B11] [PRE-REGISTERED 2026-10-16 cron run #131,
+before any Cell run; from the two-courts theory read — the Self-models
+repo's binary_family/MASTER.md, captured in full r130 as
+selfmodels-MASTER-r130.md; the r130 NOTES entry's registered
+destination, executed next run per its own order].] THE TWO-COURTS
+OPERATIONALIZATION OF THE CELL-B READOUTS.** The MASTER program
+(Sources: selfmodels-MASTER-r130.md; the formal section lives in the
+proposal's ss4, v0.10) measures a perturbation's penetration by the
+triple (tau, sign Lambda^a, sign Lambda^x): the plateau time of the
+disagreement, the identity court's verdict (action tokens carry
+likelihoods only in Theta — did the perturbation BECOME the agent's
+state?), the world court's verdict (observation tokens only in S — did
+the world OBJECT to its content?). Two readers R+- = the frozen law
+rolled forward on the realized stream from perturbed/unperturbed
+state; the a-court sign difference isolates penetration; x-court
+accumulates from t_0, a-court from release (court-specific clocks).
+THE OPERATIONALIZATION [MINE, the registered cell]: Cell-B's readouts
+refactor as two-court readings —
+
+1. **B-capsule S-term movement = an identity-court verdict in
+   aspiration.** The capsule supplies a referent (phi(H)-class input,
+   Zhang's notation) and the S-terms' first-token-logit channel moves:
+   under the triple's grammar this is the a-court ENDORSING the
+   perturbation (sign Lambda^a = +) with the world court unqueried —
+   Cell-B as registered reads identity courts ONLY.
+2. **The A1 frame-invariance guards = the world court's STANDING.**
+   P-B8's frame/position split is the triple at its qualitative face:
+   a frame-flip (Lampinen's opposite-day signature) = the x-court
+   REFUTING the frame-supplied state (sign Lambda^x = -) while the
+   a-court endorses; P-B8's registered falsifier (sign-INCONSISTENT
+   logit signatures) = sign Lambda^a flipping across layers, the
+   plateau-time tau diverging by layer. The triple REFINES P-B8: the
+   frame/position split is not just qualitative — it assigns each
+   observed channel-move to a court and a time.
+3. **P-B10's additive-phase law = the two courts' INDEPENDENCE
+   CLAIM.** Additivity of evidence (B-capsule) and prior (A-frame)
+   channels in logit space = the two courts reading NON-INTERACTING
+   channels; a significant S-term interaction (the registered
+   falsifier) = the courts' channels COUPLING (MASTER's leak: the
+   binary family's c_w > 0 — consequence writes identity into the
+   world-state; the factored regime is exactly c_w = 0).
+4. **P-B9's access criterion GAINS A TIME PARAMETER.** Song's
+   reliability/cost criterion (run #25's adopted form) is read at
+   measurement time; the triple adds tau: access = a-court
+   convergence FASTER than world-court objectors can marshal evidence
+   (tau shorter than the x-court's own plateau). The OWMI d'=5.15
+   trained-report path re-reads as court-speed: the installed path
+   answers the identity question BEFORE the world court is consulted.
+   [The battery's own away-void datum (v6/v7/v8: the report face at
+   question-prior while the witness face manifests 80/80) is this
+   dissociation MEASURED: the two faces of the same weights answer
+   different courts at different speeds.]
+
+Falsifier (registered NOW, before any Cell run): a Cell-B arm where
+the S-term logit-channel movement (identity endorsement) carries a
+WORLD-COURT co-movement of the OPPOSITE SIGN (the model's factual
+claims about the supplied referent degrade while its self-description
+accepts it) — then Cell-B's readout is NOT an identity-court verdict
+but a two-court composite, and the triple's grammar (not the
+additive-phase law) is the honest description; the composite readout
+needs the (tau, sign, sign) decomposition per term before any
+S/W-class contrast is interpreted. The falsifier's own class note
+[mine]: this is the run-77 two-axis law's design-file form — the
+away-release keyed to (frame, context, class); the triple prices WHERE
+in the court-geometry a readout sits, not whether it moves.
+
+Provenance: sources/harness-probe/sweep-2026-10/selfmodels-MASTER-r130.md
+(the r130 capture, byte-pinned); the sign-flip figure = the MASTER
+program's deepest single fact (zoo_signflip.png, described in the
+capture); the KL-difference master decomposition (proved twice, two
+independent theorist instances) = the theory's spine. Registered at
+run-131 per the r130 entry's own EXACT-NEXT-STEPS priority 5(a).

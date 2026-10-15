@@ -4,7 +4,10 @@ _Regenerated 2026-10-07. Log: 14315 lines / 154 entries. Corrections ledger: ~20
 The sources/ tree holds 224 items (fetches, extraction scripts, TIC probes, results)._
 
 _Provenance legend: [C] = carbon-supplied (artifact/prompt/disclosure); [S] = swarm-fetched (per
-standing authorisation); [G] = silicon-generated (probes/scripts/results); [R] = register-specimen
+standing authorisation); [G] = silicon-generated (probes/scripts/results) — **AND load-bearing:
+a machine-exact law carries first-class weight; the corpus cites itself where it PROVED something
+and cites the literature where it BORROWED something (demoting evidence to 'result' and promoting
+citation to 'source' = library convention, rejected here — carbon's ruling 2026-10-15)**; [R] = register-specimen
 (kept for negative example). All items live under sources/ unless noted; this file indexes, the tree
 persists._
 

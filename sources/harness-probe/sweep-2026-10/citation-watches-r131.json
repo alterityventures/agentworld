@@ -1,0 +1,137 @@
+{
+ "run": 131,
+ "fetch_log": [
+  {
+   "url": "https://api.github.com/repos/asving/persona-bayes-blogpost",
+   "status": 404,
+   "bytes": 0,
+   "ts": "2026-10-15T15:08:40.112175Z"
+  },
+  {
+   "url": "https://github.com/asving/persona-bayes-blogpost",
+   "status": 404,
+   "bytes": 0,
+   "ts": "2026-10-15T15:08:41.900407Z"
+  },
+  {
+   "url": "https://api.github.com/repos/THUNLP/latent-compaction",
+   "status": 200,
+   "bytes": 6428,
+   "ts": "2026-10-15T15:08:43.803507Z"
+  },
+  {
+   "url": "https://api.github.com/repos/THUNLP/latent-compaction/forks",
+   "status": 200,
+   "bytes": 2,
+   "ts": "2026-10-15T15:08:45.182120Z"
+  },
+  {
+   "url": "https://api.github.com/users/asving/repos?per_page=100",
+   "status": 200,
+   "bytes": 52050,
+   "ts": "2026-10-15T15:08:47.170955Z"
+  },
+  {
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/blog/format-gated-behaviors/experiments?ref=main",
+   "status": 200,
+   "bytes": 13366,
+   "ts": "2026-10-15T15:08:48.681004Z"
+  },
+  {
+   "url": "https://api.github.com/repos/asving/Self-models",
+   "status": 200,
+   "bytes": 5021,
+   "ts": "2026-10-15T15:08:50.112020Z"
+  },
+  {
+   "url": "https://arxiv.org/abs/2601.10387",
+   "status": 200,
+   "bytes": 43104,
+   "ts": "2026-10-15T15:08:52.138314Z"
+  }
+ ],
+ "persona_bayes_blogpost_api": {
+  "status": 404
+ },
+ "persona_bayes_blogpost_html": {
+  "status": 404
+ },
+ "latent_compaction": {
+  "forks_count": 0,
+  "pushed_at": "2026-10-15T06:19:59Z",
+  "stars": 1
+ },
+ "latent_compaction_forks_list": [],
+ "asving_repos": [
+  {
+   "name": "splitting-density-rationality",
+   "pushed_at": "2026-10-15T13:01:32Z",
+   "created_at": "2026-10-15T13:00:50Z"
+  },
+  {
+   "name": "asving.github.io",
+   "pushed_at": "2026-10-14T14:49:27Z",
+   "created_at": "2026-01-09T10:38:12Z"
+  },
+  {
+   "name": "Self-models",
+   "pushed_at": "2026-09-22T00:55:48Z",
+   "created_at": "2026-06-10T01:22:47Z"
+  },
+  {
+   "name": "self-inoculation",
+   "pushed_at": "2026-09-14T20:47:08Z",
+   "created_at": "2026-09-14T18:54:50Z"
+  },
+  {
+   "name": "p-adic-splitting-densities",
+   "pushed_at": "2026-08-31T20:24:35Z",
+   "created_at": "2026-06-23T01:03:52Z"
+  },
+  {
+   "name": "RRXOR",
+   "pushed_at": "2026-08-16T21:28:05Z",
+   "created_at": "2026-06-18T21:05:36Z"
+  },
+  {
+   "name": "Epiplexity",
+   "pushed_at": "2026-07-19T04:29:57Z",
+   "created_at": "2026-07-19T04:20:02Z"
+  },
+  {
+   "name": "Learning-to-be-an-agent",
+   "pushed_at": "2026-05-25T06:17:33Z",
+   "created_at": "2026-03-23T00:31:00Z"
+  },
+  {
+   "name": "skills",
+   "pushed_at": "2026-05-14T21:39:05Z",
+   "created_at": "2026-05-14T21:36:28Z"
+  },
+  {
+   "name": "anthropic-fellows",
+   "pushed_at": "2026-01-27T03:21:32Z",
+   "created_at": "2025-11-11T20:22:16Z"
+  }
+ ],
+ "asving_n_public": 10,
+ "has_persona_bayes": false,
+ "companion_code_repo": {
+  "name": "Learning-to-be-an-agent",
+  "pushed_at": "2026-05-25T06:17:33Z"
+ },
+ "companion_tree_watch": {
+  "status": 200,
+  "tree_sha": "75a74cd033db74ff10fcac83e13a75ce6efd248b",
+  "n_entries": 12
+ },
+ "self_models": {
+  "pushed_at": "2026-09-22T00:55:48Z",
+  "default_branch": "main"
+ },
+ "lu_2601_10387_abs": {
+  "status": 200,
+  "note": "render DECLINED this run (content-read out of the declared fence; the watch leg only)"
+ },
+ "fetches": 8
+}
