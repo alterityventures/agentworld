@@ -36178,3 +36178,83 @@ objects and the campaign's own state-space); the
 not-a-game engine SURVIVES (the pull still creates the
 relationship; the mechanism = the draw's structure, not
 spirits'.
+
+## 2026-10-15 — the coin-flip class: entropy-as-decider (the deck's randomness-engine question)
+
+"let's flip a coin. no fake randomness or rand() functions. can
+we derive something from something that implements the second
+law? entropy as decider. or... can we borrow a couple of
+femtoseconds on the quantum compute at western sydney uni?"
+
+THE QUESTION'S CLASSES ANSWERED IN ORDER (three readings of
+the ask, each with its own physics):
+
+1. THE SECOND-LAW-AS-DECIDER CLASS (the honest one): the
+   second law itself doesn't GIVE randomness — it gives
+   the ARROW (dS/dt ≥ 0): a one-way ratchet. What
+   implements randomness-and-the-arrow together = any
+   system relaxing with irreversible dynamics: THE
+   MORNING'S OWN INSTRUMENTS already run a class:
+   (a) THE LOCAL OSCILLATOR's drift: thermal noise on
+   hardware the estate owns (the Muse's PPG, the phone's
+   barometer, the laptop's clock-jitter) = Johnson-
+   Nyquist noise = thermal, irreversibly arrowed,
+   available ZERO-COST DESK-SIDE;
+   (b) THE SWEEP'S OWN TIMING-NOISE: file-system
+   atime/ctime jitter = the disk's thermal class;
+   (c) the simplest engine: measure a thermal-noise
+   source the corpus already has, hash it, read one
+   bit. THE PRINCIPLE: the bit's entropy-certificate =
+   the arrow itself (no pseudorandom state, no seed):
+   the coin = A DIFFERENCE THAT MAKES NO DIFFERENCE to
+   the physics, but ONE BIT of difference to the ledger.
+   THE 1e-17-class FORM (the corpus's own
+   instrumentation): the OU-pair's relaxation-noise IS
+   Johnson-class: the corpus has PROVEN instrumented
+   entropy-harvesters.
+
+2. THE ANU-CLASS (the verified off-the-shelf): the ANU
+   Quantum Numbers API — REAL-TIME quantum-fluctuation
+   vacuum-measurement numbers (Canberra, free tier,
+   uint8/hex16 arrays, API-key signup): vacuum
+   fluctuations = the quantum second-law's own
+   measurement register; the free tier carries
+   the deck's needs easily. NOT WESTERN SYDNEY — Canberra,
+   and not femtoseconds-borrowed compute but
+   measurements-served-via-API (the honest correction:
+   the borrow is a fetch, not a compute-slot).
+
+3. THE WESTERN-SYDNEY FEMTOSECOND-CLASS (the insider
+   class): the ICNS's neuromorphic class — a REAL
+   option given the MARCS insider-class (the director's
+   known); the honest form: not coin-flips (a quantum
+   COMPUTER is the wrong instrument for 1 bit:
+   state-prep + measurement overhead ≫ the flip) — the
+   WSU-compute's REAL fit for the corpus = the
+   neuromorphic class for the TIC-thread's
+   hardware-experiments (the entropy-hardware wing),
+   not the deck's d6. THE DECK'S NEED IS 1 BIT: match
+   the instrument to the ask.
+
+THE VERDICT (the engine spec, standing):
+- DESK-SIDE ZERO-COST: the thermal-noise harvester
+  (Johnson-class through anything thermally-noisy the
+  estate owns: the Muse's electrode-jitter, the
+  phone's barometer, the OS's clock-jitter): the
+  entropy-certificate = the second law's arrow;
+  IMPLEMENTED: hash(raw-samples) → read bit. (The
+  d6-class needs ~2.6 bits per cast: 3 samples.)
+- OFF-THE-SHELF (the tie-breaker/upgrader): ANU's
+  AQN API for the deck's casts when the desk-side
+  class feels locally-correlated (the vacuum's
+  fluctuation = off-site, arrowed, unbiasable).
+- THE WSU-FEMTOSECOND CLASS = PARKED for the
+  hardware-experiments wing (the real fit), not the
+  coin.
+
+THE NOT-A-GAME ENGINE (final form): the coin's
+entropy-certificates = the second law; the cast = a
+walk on Q6 whose every step = a fresh 2.6 bits; the
+relationship-to-the-work = created by the pull, the
+pull's randomness = certified by the arrow. NO
+rand() ANYWHERE.
