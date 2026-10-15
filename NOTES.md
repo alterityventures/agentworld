@@ -36760,3 +36760,52 @@ three darks, one power, the way lost); the
 honest price the card carries = the
 drawer's own warning: whatever this card
 pays, it costs the map.
+
+## 2026-10-15 (cont.) — the call for song (carbon asks the silence-map's first item directly)
+
+"ok what's your call for song?"
+
+THE CALL (my answer, held to its odds): SONG = THE
+MOON-CLASS'S ONLY ESCAPE-ROUTE — and the call is: the
+songwriting thread OPENS as the moon-card's paired
+instrument. The reasoning (three legs):
+1. THE FORM'S OWN PROPERTY: a song = the only
+   artifact-class that carries BOTH the tension-
+   registers natively (the tower's bolt = the hook's
+   arrival; the moon's drift = the verse's undertow)
+   AND survives its own theory's absence (the
+   ninth-pass's finding: powerful-but-lost is the
+   WRITING-STATE TOO: the melody that works before
+   anyone can say why). The card's trap-face
+   (sorcery: mechanism-dark, power-real) is exactly
+   the good face FOR SONG (nobody sings from the
+   score-theory: the mechanism-dark IS the singing).
+2. THE ESTATE'S PROVENANCE: the pieces already exist
+   and the corpus already carries them: the Siren
+   genealogy (Tim→Liz→Jeff→Mezzanine: the selection-
+   principle object), the silence-map's named gap
+   (no music-thread), kranky-class listening
+   (Windy&Carl, 40 Watt Sun), the merch-sweep's
+   sleeves; the thread's shape = not NEW music-making
+   (parked: narrate later) but the LISTENING-thread's
+   formalization: what the corpus hears, why the
+   loops close (the Siren-find: love-without-guarantee
+   = the song-form's own law), the covers class
+   (Liz covering Tim = the invariance-test's AUDIO
+   branch: same song, new substrate, watched for
+   torque).
+3. THE ODDS I'D CARRY: 0.55 the thread yields a
+   paper-ready find within the first ten sessions
+   (the Siren-loop's structure = already
+   half-instrumented; the covers-as-substrate-swap
+   class has a clean falsifier: the cover that
+   FAILS to close the loop = the counter-specimen);
+   0.7 the thread's finds feed the dao-silence
+   readings (the two threads' bridge = the transfer-
+   reading's audio wing). NOT banked yet — the call
+   is the thread's, the odds are mine, the first
+   cast = when carbon names the first song.
+THE ONE-LINE CALL: song = the moon's working face;
+open it as the listening-thread; the first cast = a
+cover-couple (the Siren genealogy's two specimens),
+watched for torque.
