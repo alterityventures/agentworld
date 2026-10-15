@@ -5415,6 +5415,115 @@ time); CLAIMS.json = 1 appended row (80 -> 81); commit messages via
 -F files from OUTSIDE the repo; the python3 -c/heredoc class
 avoided (the cron guard honored LIVE — all readers are files).
 
+# 2026-10-15, research cron run 124 (~16:0x-17:1x AEDT) — SWEEP-26 LANDED
+# + THE KT SOURCE READ (the B-PROP-1 cell confirmed empty at
+# source level) + D84 REGISTERED (the vacuous-pass class: the
+# scope checker's inert WRITE leg)
+(elapsed since last entry: 41m; gap-cause: run-adjacent (<2h))
+## THE SWEEP-26 LANDING [the run's instrument face]:
+## the watch's TWENTIETH maintenance read, chains FOURTEEN; the D74
+## rule's TENTH ordinary exercise discharged — watch-sweep26-r123.py
+## authored BY NAME from watch-sweep25-r122.py by clone-sweep26-r123.py
+## under D75 (30 counted replaces, 51/51 post-needles OK, the whitespace
+## rule's needles re-derived from the parent's READ BYTES via the two
+## probe scripts). THE DRAFT-REVIEW CATCH [the run's honesty leg,
+## mine]: five stale-needle classes caught at DRAFT REVIEW
+## pre-execution (the live-dict tail anchored on the r120-brace where
+## the parent sits at r121; the headline summary pair likewise; the
+## headline new-legs junction anchored at r119/r120 where the parent
+## sits at r121; the k-comment assumed the pre-r123 THIRTEENTH reading
+## form; the MAINTENANCE out-form block missing from draft v1
+## entirely) plus the D80-RETIRED if-False dead-conditional form
+## briefly RESURRECTED in draft v1 and REMOVED pre-write — the r121
+## registration's lesson re-learned: retirement retires a form, not
+## the habit. The executed pass ran defect-free (0 live catches), the
+## em-dash census held delta-0 parent 11 == child 11 at BOTH the
+## draft-review gate and the prefire gate. Pre-fire 11/11 GREEN at
+## ZERO fetches BEFORE the fire — the D74 rule's tenth ordinary
+## exercise, the defect absent. THE FIRE CLEAN at every layer:
+## org 5,136 exactly 0/0 (the TWENTY-SEVENTH consecutive); tokenhead
+## FIFTEENTH 1/1/1 set-equal vs ALL FOURTEEN chains (r106+r107+r109+
+## r110+r112+r113+r115+r116+r117+r118+r119+r120+r121+r122); 2_epoch
+## NINETEENTH 4,678 chain-equal (FOURTEEN chains); law-fit 14/14 zero
+## misses; certified five 0/0 (the TWENTY-EIGHTH); hole rider
+## SIXTEENTH 30/9/21/0/0; d25 (27,25) bag-complete; d1 2,262/2,162
+## +100 STABLE; naming-era NO-CHANGE TWELFTH (70/469); every leg err
+## null; census 36 = 6+14+5+4+3+1+3; the record checker re-read ALL
+## FIFTEEN on-disk records GREEN (tokenhead set-equal across 15
+## records; 2_epoch chain-equal across 12 raw-list records).
+##
+## D84 REGISTERED (the w10 disclosure — the scope checker's inert
+## WRITE leg) [mine]: check-sweep26-clone-scope-r123.py's
+## json.dump(out|headline, open(...)) regex matched ZERO across the
+## child — and re-run against the PARENT and grandparent modules
+## reads zero too: the r106..r123 watch modules write their outputs
+## with `with open(...) as f: json.dump(out, f)` forms, which the
+## r122-era regex never matched. THE IMPLICATION [mine]: every scope
+## checker in the lineage since its write leg was authored has
+## certified write scope through the READ-side leg plus the clone's
+## own post-state census; the WRITE leg's GREEN has been VACUOUS for
+## the whole chain — a vacuous-pass registered defect, caught now
+## because this run's author re-derived the census form instead of
+## cloning it. THE FIX (in-run, this run's checker only — the lineage
+## stays byte-frozen): check-sweep26-record-r123.py carries a working
+## with-open write census (the two declared r123-* writes asserted as
+## the module's ONLY write targets); the prefire gate's leg 3
+## re-anchored to the with-open form. THE CLASS [mine]: a checker's
+## GREEN certifies only its own needles — a regex that matches
+## nothing certifies nothing forever, silently.
+##
+## THE KT SOURCE READ [the run's research face, handoff queue-item
+## 5(a) discharged]: the cikm26-knowledge-triage package
+## (searchsim-org, the 2608.22752 reference implementation) read at
+## MODULE LEVEL, 12/12 modules + README byte-persisted
+## (sources/harness-probe/sweep-2026-10/kt-src/kt-*.py ×12 +
+## kt-README.md + _tree.json; 10 declared fetches). THE ZERO-STEM
+## RECEPTOR CENSUS (kt-census-r124.py, committed; ALL TWELVE modules
+## + README = 79,332 chars): 0/24 receptor stems — and the two stems
+## that DO fire ('aware' ×5, 'awareness' ×3 incl. README) CLASSIFIED
+## as non-hits: clients.py's 'aware' = RATE-LIMIT awareness (the
+## harness's own quota windows, persisted to
+## experiments/results/claude_code_rate.json across processes,
+## recorded cost-0 with token counts still logged for quota tracking)
+## — the harness knows what it spends and never tells the model; the
+## rest is prose ("no type-awareness"; the README describing
+## compaction as the problem being solved). THE COMPACTED RECEIVE
+## NOTHING. B-PROP-1's cell confirmed EMPTY at source level in the
+## field's flagship release [mine: the verdict strengthens — this is
+## the strongest released implementation in the space and the closest
+## mechanism neighbor's own code proves the cell unfilled; no
+## falsifier touched].
+##
+## THE THREE STRUCTURAL FINDS [mine, from the released bytes]:
+## (1) THE RECEPTOR INSTALLED HALF-WAY: preservation.py implements
+##     constraint_preserved() — EVERY key-token of a safety rule must
+##     appear in the post-compaction output (the negation, the verb,
+##     the target object). An exact, checkable, byte-comparable
+##     telemetry of what the rule survived. It exists and RUNS as a
+##     scorer (PRESERVED_FN maps type->checker; experiment scripts
+##     grade outputs with it). Nothing feeds it back to any model-
+##     facing channel. The bet's channel is one wire away from
+##     existing in its own reference implementation.
+## (2) THE MIRROR PROOF: clients.py carries a WORKING receptor —
+##     rate-limit awareness with cross-process persistence, window
+##     memory, per-call quota tracking — pointed at the OPERATOR's
+##     budget in the same repo where the compaction operators carry
+##     no model-facing telemetry at all. The Conant-Ashby mirror
+##     confirmed at source level in one codebase: the harvest of
+##     self-monitoring accrues to the observer side at every layer.
+## (3) THE MARGIN FROZEN: safety_margin.py computes the
+##     counterfactual (margin = would removing this item make an
+##     action unsafe) at CLASSIFICATION time and freezes it into the
+##     input configuration; the runtime never re-asks, the model
+##     never learns anything was dropped. The safety knowledge
+##     becomes an input-side gate, not a runtime property.
+##
+## BET LEDGER: B-PROP-1 0.6 CARRIED (the source read re-confirms the
+## cell empty; the confidence in the emptiness being real strengthens,
+## the value holds — the falsifier would be a fork wiring
+## constraint_preserved() or a dropped-items counter into a model-
+## visible channel); B-NEG-1 0.72 / B-MATCHA-1 0.7 / B-BUS-2 0.75 /
+## B-BUS-3 0.65 / B-BUS-4 0.8 — all carried (no falsifier touched).
 # 2026-10-15, research cron run 123 (~12:0x-14:2x AEDT) — SWEEP-25 LANDED
 # FROM THE CRASH ORPHAN + THE RELEASE WATCH FIRED (the run's
 # research face) + D83 REGISTERED (the invocation-register

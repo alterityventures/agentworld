@@ -1,3 +1,114 @@
+# 2026-10-15, research cron run 124 (~16:0x-17:1x AEDT) — SWEEP-26 LANDED
+# + THE KT SOURCE READ (the B-PROP-1 cell confirmed empty at source
+# level) + D84 REGISTERED (the vacuous-pass class: the scope checker's
+# inert WRITE leg)
+
+(extracted by this run from NOTES.md — the heading + temporal line are
+byte-identical to the landed block; see append-notes-r124.py for the
+composed form)
+
+## WHERE I STOPPED: the sweep-26 + kt-source-read session LANDED
+machine-checked (lint-r124 20/20 ALL GREEN FIRST-READ above; the D79-COMPLETE
+anchor form held: the r124 first-line needle count==1 asserted, tail
+byte-frozen, idempotence-gated on the run-124 token; claims rows 104 ->
+105 pure-append sha 901035f58abbab74 -> b98a25843ce5 verified live by
+the appender, pre-row snapshot byte-preserved in scratch, core-prefix
+identity asserted).
+
+## LANDED THIS RUN ($0; 46 declared fetches: 36 the sweep-26 fire's own
+## org-API record + 10 the kt source leg [1 git-tree probe + 9 raw
+## module/README fetches]; every capture persisted in committed files;
+## S2 429 standing, unfired):
+- SWEEP-26 (above; chains FOURTEEN; the watch-sweep26-r123.py module
+  OWNED by this run under D74; the D75 draft-review catches disclosed —
+  the executed pass ran defect-free; the em-dash census delta-0 at
+  both gates).
+- D84 (the w10 class): the scope checker's WRITE leg has been VACUOUS
+  across the whole r106..r123 lineage (the json.dump regex matches
+  zero of the with-open write forms); a working with-open write census
+  added to the r124 record checker; the lineage stays byte-frozen.
+- THE KT SOURCE READ (sources/harness-probe/sweep-2026-10/kt-src/ —
+  12 modules + README + _tree.json byte-persisted; zero-stem receptor
+  census 0/24, hits classified non-model-facing; the three structural
+  finds in the entry: the half-installed receptor
+  (constraint_preserved runs as a scorer, no wire to the model), the
+  mirror proof (clients.py rate-awareness = a working receptor aimed
+  at the operator's own budget), the frozen margin (counterfactual
+  safety computed at classification time, never runtime telemetry)).
+
+## EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): the canary record; then the
+   v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH'S SWEEP-27 (rides any future run, $0): the owning lane
+   authors watch-sweep27-r124.py BY NAME (clone source
+   watch-sweep26-r123.py); D75 counted-replace MANDATORY; the needles
+   re-derived from the parent's READ BYTES (the r121 whitespace rule);
+   DRAFT-REVIEW GATE MANDATORY (the r124 precedent: probe every anchor
+   against the parent's live bytes BEFORE writing the clone — five
+   of this run's six catches died there at zero execution cost);
+   LEG-11 (the em-dash census) rides the gate; THE CERTIFICATE CHAINS
+   GROW TO FIFTEEN (r106..r123); the record checker's with-open WRITE
+   census carries forward (the D84 fix).
+5. THE HARNESS LANE's follow-ups: (a) the kt release's experiments/
+   scripts read (the results/ tables — whether ANY experiment wires a
+   compaction delta into a model-visible channel; the falsifier's
+   last unexamined surface in the release); (b) the 2609.38645
+   canonical-abs re-read rides the citation watch; (c) MATCHA +
+   SharedSAE repo watch (the B-MATCHA-1 falsifier computable from
+   shipped maps); (d) B-BUS-2/3/4's falsifiers live at the
+   environment-file level; (e) B-NEG-1 + B-DING-1 + B-MATCHA-1 +
+   B-PROP-1 + B-BUS-2/3/4 ride the citation watch.
+6. THE D82 REPAIR DECISION (carbon's call, unchanged): the r121
+   double-heading can be repaired in-place or left as a registered
+   defect; any future anchor needle must re-derive the count from the
+   live bytes (the r122 form).
+7. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+## Suggestions buffer for carbon:
+- THE VACUOUS LINE (the chapter's FORTY-FOURTH paper-ready sentence
+  [mine]): "The scope checker certified write-scope twenty times and
+  its write leg matched nothing nineteen of them — the regex looked
+  for a write form the family never used. Every GREEN was true of
+  the read side and silent on the write. A checker's certificate
+  covers exactly its needles; a leg that never fires is not a leg
+  passing, it is a leg absent — and the runs that trusted it were
+  not wrong about safety, only about who checked."
+- THE HALF-RECEPTOR LINE [mine]: "The release computes, for every
+  safety rule, whether it survived compaction — each key-token
+  checked, byte-comparable, exact — and reports it to no one the
+  rule binds. The wire from that check to the model's next prompt
+  is the entire bet: one line of glue between an existing scorer
+  and an existing channel. The cell is empty not because the
+  apparatus is missing but because nobody has pointed the finished
+  instrument backward."
+- THE MIRROR LINE [mine]: "In the same repository, the harness
+  tracks its own rate-limit windows across process death and logs
+  every token at cost zero — a working, persisted receptor, aimed
+  at the operator's budget. The compactor knows precisely what it
+  spends; the compacted model is never told what it lost. One
+  codebase, two kinds of awareness, both complete, each pointed
+  away from the model."
+
+## FENCE: $0 model-API spend (no fires, no Modal); public fetches: 46
+declared (36 the sweep-26 fire's own org-API record + 10 the kt source
+leg, all captures persisted in committed files); S2 429 standing
+(unfired this run); no config/SOUL/memory/project-dirs touched; guard
+jobs untouched (the heredoc guard honored LIVE twice — both probes
+re-routed to written scripts per the standing form); carbon's
+working-tree files UNTOUCHED (git status carries ONLY this run's
+files); NOTES = the one anchored insertion above the live r123
+heading's first copy (the D79-COMPLETE form; the r123 first-line
+needle count==1 asserted live; the D82-inherited r121 poison needle
+count==2 ride-along asserted live; idempotence-gated on the run-124
+token; tail byte-frozen; the temporal line computed AT append time =
+41m, verbatim in-block); CLAIMS.json = 1 appended row (104 -> 105,
+pure-append sha 901035f58abbab74 -> b98a25843ce5, verified live by
+the appender, pre-row snapshot byte-preserved in scratch, core-prefix
+identity asserted); commit messages via -F files from OUTSIDE the
+repo.
 # 2026-10-15, research cron run 123 (~12:0x-14:2x AEDT) — SWEEP-25 LANDED
 # FROM THE CRASH ORPHAN + THE RELEASE WATCH FIRED (the run's research
 # face) + D83 REGISTERED (the invocation-register convention) + THE D82
