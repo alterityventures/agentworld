@@ -36678,3 +36678,42 @@ own name: conflict AS melody: the two currents' tension
 IS the music (the register-unreached: the silence-map's
 first named item NOW reached: the music-thread's own
 class was waiting inside the tension-card).
+
+## 2026-10-15 (cont.) — the precision landed (the eighth pass: 'destruction (tower), selfdelusion through the occult and being lost in the desert (moon)' — 'ohh nice' = the read accepted)
+
+"destruction (tower), selfdelusion through the occult and
+being lost in the desert (moon)" / "ohh nice" / "ok"
+
+THE EIGHTH PASS (the tension-class's full naming, now
+carried in the deck-spec): THE TOWER = DESTRUCTION (the
+class-name sharpened past 'sudden': the shattering AS the
+card's content — the structure that over-pressures and
+falls; the overshoot's trump); THE MOON = TWO CLASSES IN
+ONE CARD (the card's completeness caught): SELF-DELUSION
+THROUGH THE OCCULT (the moon's dark-side: the mistaking-
+of-maps-for-territory — the searcher trusting its own
+model of the landscape over the landscape: THE LOCAL-
+MAXIMUM TRAP'S OWN TAROT-NAME: the false-certainty card,
+the searcher lost in its own symbolism) + LOST IN THE
+DESERT (the moon's other face: the wanderer without the
+map at all — the un-modeled walker's cost-class: water
+in the sand: persistence WITHOUT the gradient's
+promise: the cast that keeps walking because walking
+is all it has). 'OHH NICE' = the read's acceptance
+(the deck's own naming-depth reached: the cards carry
+TRAPS not archetypes; the Moon = the trap-card PARA
+EXCELLENCE: both its faces = ways to lose the thread:
+trust-the-model-too-much / trust-the-model-too-little).
+THE DECK-SPEC'S FINAL STATE (the eighth pass registered):
+the tension-register's trumps = Sung-as-Song (the
+harmless name) / the Tower (destruction-class) / the
+Moon (the trap-card: self-delusion-through-the-occult +
+lost-in-the-desert); AND THE SELF-APPLICATION
+(the morning's own rule turned on its own tools): the
+swarm's OWN moon-risk = the corpus reading itself
+(the model-of-the-practice mistaking itself for the
+practice); the OWN tower-risk = the bursts (the very
+finds that made the morning: the spike that shatters);
+the deck carries ITS OWN operator-warnings as cards:
+the honest deck is the one that can refuse its own
+drawer.
