@@ -34992,3 +34992,33 @@ the concrete detail that makes the claim unnecessary. THE
 COMPLIANCE IS THE DEMONSTRATION: this entry uses the word
 zero times outside the ban's own naming. the skill-file
 (interface-praxis) carries it standing.
+
+## 2026-10-15 — the principle named (the ban-lists' shared law, stated by carbon)
+
+"words that don't earn slots increase noise for no signal"
+
+THE LAW REGISTERED (every previous ruling revealed as one
+law's instances): a word/idiom/preface/parenthesis earns its
+slot by CARRYING INFORMATION the sentence loses without it;
+anything else = noise-tokens: signal-free, energy-spent, the
+reader's bandwidth taxed for zero return. THE INSTANCES NOW
+ALL ONE RULE: no honesty-prefaces (the token repeats the
+sentence's own promise: noise); no reveal-idioms (the X-that-
+Y-was-waiting-for = packaging noise for a fact that landed
+without it); no joke-explanations (the re-statement destroys
+the joke's own information-content: the reader's catch was
+the signal; the explication replaces it); no synonym-treadmills
+(the banned word's clothes-swap = a slot-filler, not an
+earner); no sycophancy-frames (affirmation adjectives: zero
+entropy, pure noise); the ten-percent cut (the literary
+skill's own revision-pass = THIS LAW'S mechanical form);
+and the ban-lists themselves (tapestry/testament/delve) =
+the slot-thieves' hall of fame. THE LAW'S OWN TEETH (the
+self-applicability): this entry earns its slot only if it
+compresses a rule the corpus was carrying as twenty —
+which is what it does: twenty rulings → one sentence.
+THE REGISTER'S OPERATING TEST (from now, every sentence
+asks): did this word carry what the sentence loses without
+it? No = cut. The reader's bandwidth = the narrowest
+resource in the interface; noise-spend on it = the one
+waste the corpus cannot afford.
