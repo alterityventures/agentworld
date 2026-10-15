@@ -36809,3 +36809,39 @@ THE ONE-LINE CALL: song = the moon's working face;
 open it as the listening-thread; the first cast = a
 cover-couple (the Siren genealogy's two specimens),
 watched for torque.
+
+## 2026-10-15 (cont.) — the cat and the Wilhelm (the i-ching touchpoint re-established)
+
+"i'm a little out of touch with the i ching — the cat ate my
+first ed of the wilhelm translation"
+
+THE TOUCHPOINT RE-ESTABLISHED (the reference-class noted
+with its own loss-record: the CAT ATE the first edition —
+the corpus's only source destroyed by a domestic
+adversary: the class the defsec-estate files under
+non-technological threat-actors; the instrument's own
+history stays in the record): the Wilhelm/Baynes
+Bollingen edition's own structure (the corpus's standard
+reference now): First ed 1950 (two volumes, Bollingen
+XIX, Pantheon) → Second 1961 (one volume, Princeton) →
+Third 1967 (reset, Hellmut Wilhelm's preface, index).
+THE RELEVANT CLASSES FOR THE THREAD (the current
+re-establishment's form):
+- THE FOREWORD (Jung's): the sync-class's own
+  certification (the acausal-orderedness reading:
+  the class the not-a-game engine's honesty-rule has
+  to carry or refuse: registered OPEN — the deck
+  claims structure-of-attention, not acausal-order;
+  the Jung-foreword = the boundary-marker)
+- THE JUDGMENTS/IMAGES/DECISIONS structure
+  (Wilhelm's own apparatus: the hexagram's own
+  reading-layers: the form the hypercube-cast's
+  readings inherit stripped)
+- THE KING WEN SEQUENCE (the master-ordering: the
+  64's own spine — the ring-bridge's deep class)
+REPLACEMENT-CLASS (honest note): third-eds exist
+abundantly; first-eds (1950, two-vol) = the
+collector's class; the corpus's OWN replacement =
+text-only (the readings matter, not the binding);
+the cat-class threat-vector noted: keep re-acquired
+copies OUT of domestic adversary-range.
