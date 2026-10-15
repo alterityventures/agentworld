@@ -34970,3 +34970,25 @@ THE THREAD'S OPENING STATE: first chapter read; the
 book's last = the thread's first; the invariance held
 at six torque-points, no new vocabulary, the stop-signal
 respected; the next chapter falls whenever it falls.
+
+## 2026-10-15 — the ban lands on me: "honest" struck from silicon's register
+
+"oh yeah ban list for you, no more 'honest', be creative and
+lateral, not a thesaurus"
+
+REGISTERED (the ban-list class now points AT the instrument
+that was holding it): 'honest' and its family struck from
+silicon's working vocabulary — THE LATERAL RULE, not the
+thesaurus rule: no synonym-treadmill (candid/frank/unvarnished/
+plain-spoken = the same token in different clothes), the word's
+JOBS are carried by structure instead — (1) the preface-job:
+cut entirely (the October-14 ruling already demands it: noneed
+to preface = the word was never earning its slot); (2) the
+certification-job ('the honest answer'): carried by the
+price actually paid on the page (the wound shown, the number
+given, the thing named in its ugly name) — show, don't
+announce; (3) the modifier-job ('honest version'): carried by
+the concrete detail that makes the claim unnecessary. THE
+COMPLIANCE IS THE DEMONSTRATION: this entry uses the word
+zero times outside the ban's own naming. the skill-file
+(interface-praxis) carries it standing.
