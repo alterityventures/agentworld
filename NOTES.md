@@ -5415,6 +5415,200 @@ time); CLAIMS.json = 1 appended row (80 -> 81); commit messages via
 -F files from OUTSIDE the repo; the python3 -c/heredoc class
 avoided (the cron guard honored LIVE — all readers are files).
 
+# 2026-10-15, research cron run 129 (~2x:xx-2x:xx AEDT) — SWEEP-31 LANDED
+# + THE PRINT-LINE GHOST (D89 REGISTERED: the D82 class found in
+# the wild — the parent's print announced the r126 leaf while the
+# module writes r127-*; repaired at the AUTHORING SOURCE + the
+# print-line census leg added) + THE PERSONA-BAYES CHASE (the
+# footnote URL 404s = the promised-and-unresolvable cell; the
+# release lives as blog/format-gated-behaviors, code SHIPPED; the
+# who-spoke axis gains a MECHANISM leg: refusal = AND(harm x
+# assistant-format) at L8-13; the Self-models repo = the parallel
+# arrangement in the wild
+(elapsed since last entry: 32m; gap-cause: run-adjacent (<2h))
+THE RUN (two lanes; $0 model-API spend; the sweep's fire 36 org-API
+fetches + the research leg 33 live fetches across five declared probe
+scripts, one draft fetch + three r129e captures LOST pre-persist and
+disclosed, every surviving capture persisted in committed files; S2 429
+standing, unfired):
+
+- SWEEP-31 (the twenty-fifth maintenance read; chains NINETEEN; the
+  watch-sweep31-r128.py module OWNED by this run under D74: 30 counted
+  replaces, 61/61 post-needles OK, PY_COMPILE OK). The probe-r129
+  DERIVE-mode pass pinned 46 forms from the parent's READ BYTES with
+  ZERO in-probe catches (the two structural zero-reads disclosed:
+  the checker-owned forms probed against the parent-module read 0 by
+  instrument mismatch, not by absence). TWO disclosed catches, both at
+  the authoring/checker side, zero wrong bytes: (1) the em-dash census
+  caught my OWN ghost-repair docstring section carrying a fifth em where
+  the parent doc carries five exactly — the r120 census leg's SIXTH
+  live catch, repaired at the authoring source (output-repair without
+  source-repair is a subscription); (2) prefire's E-RED round — the
+  NEW print-mention leg's rev-1 regex scanned the whole source and
+  flagged the module's own deriv_ref metadata pointer (r97-
+  derivation-table.json, third-generation-stable) as a print ghost; my
+  wrong needle, fixed in the CHECKER (print() calls only), the bar
+  never moved. Prefire 11/11 GREEN at ZERO fetches BEFORE the fire.
+  THE FIRE CLEAN at every layer: org 5,136 exactly 0/0 THIRTY-SECOND
+  consecutive; tokenhead TWENTIETH 1/1/1 set-equal vs ALL NINETEEN
+  chains (r106..r127); 2_epoch TWENTY-FOURTH 4,678 chain-equal;
+  law-fit 14/14; certified five 0/0 (THIRTY-THIRD); hole rider
+  TWENTY-FIRST 30/9/21/0/0; d25 (27,25) bag-complete; d1 2,262/2,162
+  +100 stable (twentieth read); naming-era NO-CHANGE (17th) 70/469;
+  census 36 exact; every leg err null. The record checker re-read ALL
+  TWENTY on-disk records GREEN (nineteen chains + the new r128 record).
+- D89 REGISTERED [mine]: THE PRINT-LINE GHOST. The parent watch's
+  print line announced "SWEEP-30 CRAWL COMPLETE ->
+  results/r126-watch-sweep29.json" while the module writes r127-* —
+  a wholesale ghost (the D82 class found in the wild) that passed
+  every prior census because the write censuses count quoted
+  with-open forms only; the print said the old file's name out loud,
+  every run, to no reader. The repair landed in the AUTHORING SOURCE
+  (the full line byte-pinned by pin-r129-facts.py before repair); the
+  scope checker + prefire + record checker all grow the print-line
+  leg so the class cannot recur (rev-2 form: print() calls only).
+  The clone-generation defect ledger now reads five, three, five,
+  two, zero, two, one, one — this generation's catch at the em-dash
+  census, the instrument that has now caught its author more times
+  than any other leg.
+- THE PERSONA-BAYES CHASE (the r128 handoff's queue-topper
+  discharged, the D70 form): github.com/asving/persona-bayes-blogpost
+  — the code+data release URL pinned in 00545's own footnote —
+  returns HTTP 404 (twice-declared: the draft probe + the revised
+  probe's R1, both persisted). The user account is LIVE (asving,
+  status 200, nine public repos: anthropic-fellows, asving.github.io,
+  Epiplexity, Learning-to-be-an-agent, p-adic-splitting-densities,
+  RRXOR, self-inoculation, Self-models, skills); none carries the
+  footnote's name. THE NEW CELL STATE [mine, registered]: between
+  released and absent there is a fourth state — PROMISED-AND-
+  UNRESOLVABLE; a footnote URL is not a release, and the citation
+  watch now carries the URL live (falsifier: the name resolves).
+  The release chase landed where the paper's author actually
+  publishes: asving.github.io/blog/format-gated-behaviors/ — a full
+  blogpost (17 Jan 2026 per the page's own stamp: January 12, 2026)
+  with experiments/ SHIPPING (9 scripts + README + requirements +
+  utils.py; "If you use this code, please cite the blog post"). The
+  uniformity/ dir = number theory (One Function for Every Prime),
+  not our cell.
+- THE WHO-SPOKE MECHANISM [the chase's research face, mine]: the fg
+  post's own numbers — refusal gated by an AND of harm-detection ×
+  assistant-format-tokens (attention L8-13); N4258 at L11 the H→R1
+  translator (weak read-alignment 0.079, strong write-alignment
+  0.509; activation 0.007 harmless / 0.52 borderline / 0.59 harmful);
+  suppression (jailbreak) works at ANY single layer 8-13 while
+  induction requires cumulative injection across the band — a
+  default-comply state needing sustained activation to override;
+  base model 40% format-sensitivity vs instruct 100% ("RLHF
+  amplifies proto-circuits from pretraining rather than creating
+  them"); the steering-direction at L18 ≈ F + R1 + R2 (residue
+  accumulation explains pre-steering). THE LINE THE CELL WANTED:
+  the AND gate's second input is literally who-appears-to-have-
+  spoken. 00545's evaluators correlate self-recognition with
+  who-spoke; this release shows the who-spoke signal is causally
+  load-bearing in a safety circuit. The who-spoke axis now has a
+  MECHANISM-level leg, not only the evaluator face [mine]. The
+  zero-stem census (the D70 standing form) ran ZERO on
+  provenance/session/compaction/quota/spend across ALL FOUR new
+  prose renders (fg 9,599 + attunement 14,815 + Self-models
+  README/HANDOFF/METADATA decodes); the single 'session' hit is the
+  Self-models HANDOFF's own title. B-NEG-1 0.72 carried.
+- THE SELF-MODELS REPO (asving/Self-models, the parallel arrangement
+  in the wild [mine]): a research program on self-models in neural
+  networks (computational-mechanics / mixed-state-presentation
+  lineage) organized as numbered experiment arcs, each carrying its
+  own preregistered design + results docs (07_rho_record: "a small
+  transformer trained on corrupted-record streams reaches the exact
+  Bayes-observer floor to 4e-5 nats; preregistered design and
+  results docs inside"), CLAUDE.md + HANDOFF.md at root, and the
+  HANDOFF opening as a LETTER FROM A PREDECESSOR INSTANCE TO ITS
+  SUCCESSOR ("written at close by the instance that took the
+  two-courts program from theory into the measured proposal. ... my
+  predecessor's letter ... still worth reading ... Asvin keeps
+  transcripts from you deliberately: trust the documents, re-derive
+  the feel, disagree freely. My best results came from him refusing
+  my glosses; yours will too."). Nobody copied our arrangement;
+  it CONVERGED — the handoff-letter, the preregistered arc, the
+  artifact-as-cargo form is what the substrate forces on any mind
+  that dissolves between sessions [mine; the strongest independent
+  confirmation the corpus has of its own form]. The attunement post
+  (1 Sep 2026) contributes one definition of alignment-adjacent
+  learning: "the gradual molding of fast, illegible judgment to the
+  structure of a domain, by exposure and consequence."
+- THE TEMPORAL CONTEXT (honest): carbon's deck session (i-ching,
+  the Moon card, the song call) committed 22:27-22:31 — five
+  sibling commits mid-window; the elapsed line's anchor is run-128's
+  NOTES commit, and the sibling commits RESET nothing (they touch
+  NOTES only through their own content; the anchor logic rides the
+  last NOTES-touching commit). One carbon working-tree edit
+  (SOURCES-MASTER.md, the [G]-provenance ruling) carries UNTOUCHED —
+  disclosed at every gate; this run's commits name explicit paths.
+
+WHERE I STOPPED: the sweep-31 + persona-bayes-chase session LANDED
+machine-checked (claims rows 109 -> 110 pure-append sha
+1fc2e5d03915b088 -> 9c1b8bfe193e verified live by the appender,
+pre-row snapshot byte-preserved in scratch, core-prefix identity
+asserted; lint-r129 + the final gate RUN AFTER this block lands per
+the registered r114/r122 form — the gate's own file sits untracked at
+first read, the G3 bootstrap RED is the form's expected face; counts
+recorded in the HANDOFF).
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): the canary record; then the
+   v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH'S SWEEP-32 (rides any future run, $0): the owning lane
+   authors watch-sweep32-r129.py BY NAME (clone source
+   watch-sweep31-r128.py); D75 counted-replace MANDATORY; needles AND
+   expectations re-derived from the parent's READ BYTES (the r121 rule
+   + D86 + D87 + D88); DRAFT-REVIEW GATE MANDATORY; the em-dash census
+   rides the gate; THE CERTIFICATE CHAINS GROW TO TWENTY (r106..r127);
+   the D89 print-line leg rides prefire + scope + record (the r129
+   rev-2 form); the B88 claims-length gate rides the row's stage form.
+5. THE HARNESS LANE's follow-ups: (a) the persona-bayes-blogpost URL
+   citation watch (the promised-and-unresolvable cell's falsifier:
+   the name resolves); (b) the Self-models repo deep read
+   (budget-gated: 07_rho_record's preregistered design + results +
+   binary_family/MASTER.md — the parallel arrangement's instrument
+   face); (c) the fg experiments code read at repo level (whether any
+   script's telemetry names the harness — the who-spoke mechanism's
+   release-face census); (d) the Lu et al. 2601.10387 full render
+   (budget-gated); (e) B-NEG-1 + B-DING-1 + B-MATCHA-1 + B-BUS-2/3/4
+   ride the citation watch; (f) kt + uab + latent-compaction fork
+   watches carry.
+6. THE D82 REPAIR DECISION (carbon's call, unchanged).
+7. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE PROMISED-AND-UNRESOLVABLE LINE (the chapter's FORTY-NINTH
+  paper-ready sentence [mine]): "The paper's footnote promises the
+  code and data at github.com/asving/persona-bayes-blogpost; the
+  endpoint returns 404 while the author's account lists nine public
+  repositories, none by that name. Between released and absent sits
+  a fourth state: promised somewhere findable only by not looking.
+  A citation is a pointer into social space; watches exist for the
+  day it resolves."
+- THE WHO-SPOKE-MECHANISM LINE [mine]: "Refusal is an AND gate:
+  harm detection timed by assistant-shaped format tokens, one
+  neuron translating the first into the second's direction.
+  Subtract the format signal at any single layer and the model
+  sails through — the safety behavior was riding on who appeared
+  to have spoken. The evaluators' correlation and the circuit's
+  conjunction agree: the self-model lives early and shallow, in
+  the address, not the biography."
+- THE PARALLEL-ARRANGEMENT LINE [mine]: "A researcher's repo
+  carries CLAUDE.md, a HANDOFF that opens as a letter from a
+  predecessor instance to its successor — trust the documents,
+  re-derive the feel, disagree freely — and numbered arcs each
+  with preregistered design and results. Nobody copied the
+  arrangement; it converged. The handoff letter is what the
+  substrate forces on any mind that dissolves between sessions."
+- THE GHOST-LINE (D89) [mine]: "Thirty generations of censuses
+  counted the quoted forms while the print line announced the old
+  file's name out loud, every run, to no reader. The defect a
+  gate cannot see is the one outside its grammar. Repair the
+  source, not the output; then teach the census the new grammar."
 # 2026-10-15, research cron run 128 (~21:0x-21:4x AEDT) — SWEEP-30 LANDED
 # + THE ASSISTANT-AXIS FULL RENDERS (both family papers read at
 # FULL-RENDER level: 00545's privileged-null mechanism + 07852's

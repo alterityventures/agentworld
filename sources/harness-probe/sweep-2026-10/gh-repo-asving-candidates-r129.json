@@ -1,0 +1,1383 @@
+{
+ "fetch_log": [
+  {
+   "url": "https://api.github.com/repos/asving/asving.github.io",
+   "note": "H1 io repo meta"
+  },
+  {
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/",
+   "note": "H1 io contents"
+  },
+  {
+   "url": "https://api.github.com/repos/asving/Self-models",
+   "note": "H2 Self-models meta"
+  },
+  {
+   "url": "https://api.github.com/repos/asving/Self-models/contents/",
+   "note": "H2 Self-models contents"
+  },
+  {
+   "url": "https://api.github.com/repos/asving/Self-models/contents/README.md?ref=main?ref=main",
+   "note": "H2 Self-models README"
+  },
+  {
+   "url": "https://api.github.com/repos/asving/self-inoculation",
+   "note": "H3 self-inoculation meta"
+  },
+  {
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/",
+   "note": "H3 contents"
+  }
+ ],
+ "io_meta": {
+  "id": 1131009461,
+  "node_id": "R_kgDOQ2nVtQ",
+  "name": "asving.github.io",
+  "full_name": "asving/asving.github.io",
+  "private": false,
+  "owner": {
+   "login": "asving",
+   "id": 95602696,
+   "node_id": "U_kgDOBbLICA",
+   "avatar_url": "https://avatars.githubusercontent.com/u/95602696?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/asving",
+   "html_url": "https://github.com/asving",
+   "followers_url": "https://api.github.com/users/asving/followers",
+   "following_url": "https://api.github.com/users/asving/following{/other_user}",
+   "gists_url": "https://api.github.com/users/asving/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/asving/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/asving/subscriptions",
+   "organizations_url": "https://api.github.com/users/asving/orgs",
+   "repos_url": "https://api.github.com/users/asving/repos",
+   "events_url": "https://api.github.com/users/asving/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/asving/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "html_url": "https://github.com/asving/asving.github.io",
+  "description": null,
+  "fork": false,
+  "url": "https://api.github.com/repos/asving/asving.github.io",
+  "forks_url": "https://api.github.com/repos/asving/asving.github.io/forks",
+  "keys_url": "https://api.github.com/repos/asving/asving.github.io/keys{/key_id}",
+  "collaborators_url": "https://api.github.com/repos/asving/asving.github.io/collaborators{/collaborator}",
+  "teams_url": "https://api.github.com/repos/asving/asving.github.io/teams",
+  "hooks_url": "https://api.github.com/repos/asving/asving.github.io/hooks",
+  "issue_events_url": "https://api.github.com/repos/asving/asving.github.io/issues/events{/number}",
+  "events_url": "https://api.github.com/repos/asving/asving.github.io/events",
+  "assignees_url": "https://api.github.com/repos/asving/asving.github.io/assignees{/user}",
+  "branches_url": "https://api.github.com/repos/asving/asving.github.io/branches{/branch}",
+  "tags_url": "https://api.github.com/repos/asving/asving.github.io/tags",
+  "blobs_url": "https://api.github.com/repos/asving/asving.github.io/git/blobs{/sha}",
+  "git_tags_url": "https://api.github.com/repos/asving/asving.github.io/git/tags{/sha}",
+  "git_refs_url": "https://api.github.com/repos/asving/asving.github.io/git/refs{/sha}",
+  "trees_url": "https://api.github.com/repos/asving/asving.github.io/git/trees{/sha}",
+  "statuses_url": "https://api.github.com/repos/asving/asving.github.io/statuses/{sha}",
+  "languages_url": "https://api.github.com/repos/asving/asving.github.io/languages",
+  "stargazers_url": "https://api.github.com/repos/asving/asving.github.io/stargazers",
+  "contributors_url": "https://api.github.com/repos/asving/asving.github.io/contributors",
+  "subscribers_url": "https://api.github.com/repos/asving/asving.github.io/subscribers",
+  "subscription_url": "https://api.github.com/repos/asving/asving.github.io/subscription",
+  "commits_url": "https://api.github.com/repos/asving/asving.github.io/commits{/sha}",
+  "git_commits_url": "https://api.github.com/repos/asving/asving.github.io/git/commits{/sha}",
+  "comments_url": "https://api.github.com/repos/asving/asving.github.io/comments{/number}",
+  "issue_comment_url": "https://api.github.com/repos/asving/asving.github.io/issues/comments{/number}",
+  "contents_url": "https://api.github.com/repos/asving/asving.github.io/contents/{+path}",
+  "compare_url": "https://api.github.com/repos/asving/asving.github.io/compare/{base}...{head}",
+  "merges_url": "https://api.github.com/repos/asving/asving.github.io/merges",
+  "archive_url": "https://api.github.com/repos/asving/asving.github.io/{archive_format}{/ref}",
+  "downloads_url": "https://api.github.com/repos/asving/asving.github.io/downloads",
+  "issues_url": "https://api.github.com/repos/asving/asving.github.io/issues{/number}",
+  "pulls_url": "https://api.github.com/repos/asving/asving.github.io/pulls{/number}",
+  "milestones_url": "https://api.github.com/repos/asving/asving.github.io/milestones{/number}",
+  "notifications_url": "https://api.github.com/repos/asving/asving.github.io/notifications{?since,all,participating}",
+  "labels_url": "https://api.github.com/repos/asving/asving.github.io/labels{/name}",
+  "releases_url": "https://api.github.com/repos/asving/asving.github.io/releases{/id}",
+  "deployments_url": "https://api.github.com/repos/asving/asving.github.io/deployments",
+  "created_at": "2026-01-09T10:38:12Z",
+  "updated_at": "2026-10-14T14:49:33Z",
+  "pushed_at": "2026-10-14T14:49:27Z",
+  "git_url": "git://github.com/asving/asving.github.io.git",
+  "ssh_url": "git@github.com:asving/asving.github.io.git",
+  "clone_url": "https://github.com/asving/asving.github.io.git",
+  "svn_url": "https://github.com/asving/asving.github.io",
+  "homepage": null,
+  "size": 11040,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "language": "HTML",
+  "has_issues": true,
+  "has_projects": true,
+  "has_downloads": false,
+  "has_wiki": true,
+  "has_pages": true,
+  "has_discussions": true,
+  "forks_count": 0,
+  "mirror_url": null,
+  "archived": false,
+  "disabled": false,
+  "open_issues_count": 0,
+  "license": null,
+  "allow_forking": true,
+  "is_template": false,
+  "web_commit_signoff_required": false,
+  "has_pull_requests": true,
+  "pull_request_creation_policy": "all",
+  "topics": [],
+  "visibility": "public",
+  "forks": 0,
+  "open_issues": 0,
+  "watchers": 0,
+  "default_branch": "main",
+  "temp_clone_token": null,
+  "network_count": 0,
+  "subscribers_count": 0
+ },
+ "io_contents": [
+  {
+   "name": ".gitignore",
+   "path": ".gitignore",
+   "sha": "c3e691b922b7792791d274bca11357973bb7bd20",
+   "size": 145,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/.gitignore?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/blob/main/.gitignore",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/blobs/c3e691b922b7792791d274bca11357973bb7bd20",
+   "download_url": "https://raw.githubusercontent.com/asving/asving.github.io/main/.gitignore",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/.gitignore?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/blobs/c3e691b922b7792791d274bca11357973bb7bd20",
+    "html": "https://github.com/asving/asving.github.io/blob/main/.gitignore"
+   }
+  },
+  {
+   "name": ".nojekyll",
+   "path": ".nojekyll",
+   "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/.nojekyll?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/blob/main/.nojekyll",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "download_url": "https://raw.githubusercontent.com/asving/asving.github.io/main/.nojekyll",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/.nojekyll?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "html": "https://github.com/asving/asving.github.io/blob/main/.nojekyll"
+   }
+  },
+  {
+   "name": "CNAME",
+   "path": "CNAME",
+   "sha": "2d0aa15a3b1d97b117953fc8a2d995e713981cae",
+   "size": 11,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/CNAME?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/blob/main/CNAME",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/blobs/2d0aa15a3b1d97b117953fc8a2d995e713981cae",
+   "download_url": "https://raw.githubusercontent.com/asving/asving.github.io/main/CNAME",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/CNAME?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/blobs/2d0aa15a3b1d97b117953fc8a2d995e713981cae",
+    "html": "https://github.com/asving/asving.github.io/blob/main/CNAME"
+   }
+  },
+  {
+   "name": "blog.html",
+   "path": "blog.html",
+   "sha": "e96cbf88a94171a8aa82007459c594efec200b07",
+   "size": 14193,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/blog.html?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/blob/main/blog.html",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/blobs/e96cbf88a94171a8aa82007459c594efec200b07",
+   "download_url": "https://raw.githubusercontent.com/asving/asving.github.io/main/blog.html",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/blog.html?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/blobs/e96cbf88a94171a8aa82007459c594efec200b07",
+    "html": "https://github.com/asving/asving.github.io/blob/main/blog.html"
+   }
+  },
+  {
+   "name": "blog",
+   "path": "blog",
+   "sha": "1ccf0dc29575d60a16f1603c010eb31eaa9d8c95",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/blog?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/tree/main/blog",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/trees/1ccf0dc29575d60a16f1603c010eb31eaa9d8c95",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/blog?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/trees/1ccf0dc29575d60a16f1603c010eb31eaa9d8c95",
+    "html": "https://github.com/asving/asving.github.io/tree/main/blog"
+   }
+  },
+  {
+   "name": "book-reviews.html",
+   "path": "book-reviews.html",
+   "sha": "5f48ce6759bcdbdc8485cdc9454470a5fd0ebb2d",
+   "size": 3095,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/book-reviews.html?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/blob/main/book-reviews.html",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/blobs/5f48ce6759bcdbdc8485cdc9454470a5fd0ebb2d",
+   "download_url": "https://raw.githubusercontent.com/asving/asving.github.io/main/book-reviews.html",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/book-reviews.html?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/blobs/5f48ce6759bcdbdc8485cdc9454470a5fd0ebb2d",
+    "html": "https://github.com/asving/asving.github.io/blob/main/book-reviews.html"
+   }
+  },
+  {
+   "name": "claude",
+   "path": "claude",
+   "sha": "00dce2611b5d2a705a324b0a6b84b5ec14f0b812",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/claude?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/tree/main/claude",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/trees/00dce2611b5d2a705a324b0a6b84b5ec14f0b812",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/claude?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/trees/00dce2611b5d2a705a324b0a6b84b5ec14f0b812",
+    "html": "https://github.com/asving/asving.github.io/tree/main/claude"
+   }
+  },
+  {
+   "name": "css",
+   "path": "css",
+   "sha": "b91c77e0c6219ecd5ac86bb6249e85ea026114d0",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/css?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/tree/main/css",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/trees/b91c77e0c6219ecd5ac86bb6249e85ea026114d0",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/css?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/trees/b91c77e0c6219ecd5ac86bb6249e85ea026114d0",
+    "html": "https://github.com/asving/asving.github.io/tree/main/css"
+   }
+  },
+  {
+   "name": "cv.html",
+   "path": "cv.html",
+   "sha": "e5f40d0f6cde691fd367034bc18d71d2a34168a2",
+   "size": 13954,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/cv.html?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/blob/main/cv.html",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/blobs/e5f40d0f6cde691fd367034bc18d71d2a34168a2",
+   "download_url": "https://raw.githubusercontent.com/asving/asving.github.io/main/cv.html",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/cv.html?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/blobs/e5f40d0f6cde691fd367034bc18d71d2a34168a2",
+    "html": "https://github.com/asving/asving.github.io/blob/main/cv.html"
+   }
+  },
+  {
+   "name": "cv.pdf",
+   "path": "cv.pdf",
+   "sha": "d75e4815477b24a3d71ac85e04d329ed21046661",
+   "size": 137523,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/cv.pdf?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/blob/main/cv.pdf",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/blobs/d75e4815477b24a3d71ac85e04d329ed21046661",
+   "download_url": "https://raw.githubusercontent.com/asving/asving.github.io/main/cv.pdf",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/cv.pdf?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/blobs/d75e4815477b24a3d71ac85e04d329ed21046661",
+    "html": "https://github.com/asving/asving.github.io/blob/main/cv.pdf"
+   }
+  },
+  {
+   "name": "images",
+   "path": "images",
+   "sha": "346d3d1a41854175c85031378a1747d08d48232d",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/images?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/tree/main/images",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/trees/346d3d1a41854175c85031378a1747d08d48232d",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/images?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/trees/346d3d1a41854175c85031378a1747d08d48232d",
+    "html": "https://github.com/asving/asving.github.io/tree/main/images"
+   }
+  },
+  {
+   "name": "index.html",
+   "path": "index.html",
+   "sha": "2f0faa128736ebcd864cb4b36f9f556431520c5d",
+   "size": 42625,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/index.html?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/blob/main/index.html",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/blobs/2f0faa128736ebcd864cb4b36f9f556431520c5d",
+   "download_url": "https://raw.githubusercontent.com/asving/asving.github.io/main/index.html",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/index.html?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/blobs/2f0faa128736ebcd864cb4b36f9f556431520c5d",
+    "html": "https://github.com/asving/asving.github.io/blob/main/index.html"
+   }
+  },
+  {
+   "name": "mario",
+   "path": "mario",
+   "sha": "aabf1749aeac5ec9d3534c9880087dbdcea103a5",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/mario?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/tree/main/mario",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/trees/aabf1749aeac5ec9d3534c9880087dbdcea103a5",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/mario?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/trees/aabf1749aeac5ec9d3534c9880087dbdcea103a5",
+    "html": "https://github.com/asving/asving.github.io/tree/main/mario"
+   }
+  },
+  {
+   "name": "skills.md",
+   "path": "skills.md",
+   "sha": "ed3e42c0b740ab020e38a4be63a0300435e01601",
+   "size": 7948,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/skills.md?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/blob/main/skills.md",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/blobs/ed3e42c0b740ab020e38a4be63a0300435e01601",
+   "download_url": "https://raw.githubusercontent.com/asving/asving.github.io/main/skills.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/skills.md?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/blobs/ed3e42c0b740ab020e38a4be63a0300435e01601",
+    "html": "https://github.com/asving/asving.github.io/blob/main/skills.md"
+   }
+  },
+  {
+   "name": "uniformity",
+   "path": "uniformity",
+   "sha": "d92104a031a37b6cf8224b0b4b45bf09d3a00d15",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/uniformity?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/tree/main/uniformity",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/trees/d92104a031a37b6cf8224b0b4b45bf09d3a00d15",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/uniformity?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/trees/d92104a031a37b6cf8224b0b4b45bf09d3a00d15",
+    "html": "https://github.com/asving/asving.github.io/tree/main/uniformity"
+   }
+  },
+  {
+   "name": "uploads",
+   "path": "uploads",
+   "sha": "2bf49d7a7a4317c4bdc9c15d84b77ed504cf0856",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/asving.github.io/contents/uploads?ref=main",
+   "html_url": "https://github.com/asving/asving.github.io/tree/main/uploads",
+   "git_url": "https://api.github.com/repos/asving/asving.github.io/git/trees/2bf49d7a7a4317c4bdc9c15d84b77ed504cf0856",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/asving.github.io/contents/uploads?ref=main",
+    "git": "https://api.github.com/repos/asving/asving.github.io/git/trees/2bf49d7a7a4317c4bdc9c15d84b77ed504cf0856",
+    "html": "https://github.com/asving/asving.github.io/tree/main/uploads"
+   }
+  }
+ ],
+ "sm_meta": {
+  "id": 1264544065,
+  "node_id": "R_kgDOS19pQQ",
+  "name": "Self-models",
+  "full_name": "asving/Self-models",
+  "private": false,
+  "owner": {
+   "login": "asving",
+   "id": 95602696,
+   "node_id": "U_kgDOBbLICA",
+   "avatar_url": "https://avatars.githubusercontent.com/u/95602696?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/asving",
+   "html_url": "https://github.com/asving",
+   "followers_url": "https://api.github.com/users/asving/followers",
+   "following_url": "https://api.github.com/users/asving/following{/other_user}",
+   "gists_url": "https://api.github.com/users/asving/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/asving/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/asving/subscriptions",
+   "organizations_url": "https://api.github.com/users/asving/orgs",
+   "repos_url": "https://api.github.com/users/asving/repos",
+   "events_url": "https://api.github.com/users/asving/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/asving/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "html_url": "https://github.com/asving/Self-models",
+  "description": "Simplex experiments on self models",
+  "fork": false,
+  "url": "https://api.github.com/repos/asving/Self-models",
+  "forks_url": "https://api.github.com/repos/asving/Self-models/forks",
+  "keys_url": "https://api.github.com/repos/asving/Self-models/keys{/key_id}",
+  "collaborators_url": "https://api.github.com/repos/asving/Self-models/collaborators{/collaborator}",
+  "teams_url": "https://api.github.com/repos/asving/Self-models/teams",
+  "hooks_url": "https://api.github.com/repos/asving/Self-models/hooks",
+  "issue_events_url": "https://api.github.com/repos/asving/Self-models/issues/events{/number}",
+  "events_url": "https://api.github.com/repos/asving/Self-models/events",
+  "assignees_url": "https://api.github.com/repos/asving/Self-models/assignees{/user}",
+  "branches_url": "https://api.github.com/repos/asving/Self-models/branches{/branch}",
+  "tags_url": "https://api.github.com/repos/asving/Self-models/tags",
+  "blobs_url": "https://api.github.com/repos/asving/Self-models/git/blobs{/sha}",
+  "git_tags_url": "https://api.github.com/repos/asving/Self-models/git/tags{/sha}",
+  "git_refs_url": "https://api.github.com/repos/asving/Self-models/git/refs{/sha}",
+  "trees_url": "https://api.github.com/repos/asving/Self-models/git/trees{/sha}",
+  "statuses_url": "https://api.github.com/repos/asving/Self-models/statuses/{sha}",
+  "languages_url": "https://api.github.com/repos/asving/Self-models/languages",
+  "stargazers_url": "https://api.github.com/repos/asving/Self-models/stargazers",
+  "contributors_url": "https://api.github.com/repos/asving/Self-models/contributors",
+  "subscribers_url": "https://api.github.com/repos/asving/Self-models/subscribers",
+  "subscription_url": "https://api.github.com/repos/asving/Self-models/subscription",
+  "commits_url": "https://api.github.com/repos/asving/Self-models/commits{/sha}",
+  "git_commits_url": "https://api.github.com/repos/asving/Self-models/git/commits{/sha}",
+  "comments_url": "https://api.github.com/repos/asving/Self-models/comments{/number}",
+  "issue_comment_url": "https://api.github.com/repos/asving/Self-models/issues/comments{/number}",
+  "contents_url": "https://api.github.com/repos/asving/Self-models/contents/{+path}",
+  "compare_url": "https://api.github.com/repos/asving/Self-models/compare/{base}...{head}",
+  "merges_url": "https://api.github.com/repos/asving/Self-models/merges",
+  "archive_url": "https://api.github.com/repos/asving/Self-models/{archive_format}{/ref}",
+  "downloads_url": "https://api.github.com/repos/asving/Self-models/downloads",
+  "issues_url": "https://api.github.com/repos/asving/Self-models/issues{/number}",
+  "pulls_url": "https://api.github.com/repos/asving/Self-models/pulls{/number}",
+  "milestones_url": "https://api.github.com/repos/asving/Self-models/milestones{/number}",
+  "notifications_url": "https://api.github.com/repos/asving/Self-models/notifications{?since,all,participating}",
+  "labels_url": "https://api.github.com/repos/asving/Self-models/labels{/name}",
+  "releases_url": "https://api.github.com/repos/asving/Self-models/releases{/id}",
+  "deployments_url": "https://api.github.com/repos/asving/Self-models/deployments",
+  "created_at": "2026-06-10T01:22:47Z",
+  "updated_at": "2026-09-22T00:55:52Z",
+  "pushed_at": "2026-09-22T00:55:48Z",
+  "git_url": "git://github.com/asving/Self-models.git",
+  "ssh_url": "git@github.com:asving/Self-models.git",
+  "clone_url": "https://github.com/asving/Self-models.git",
+  "svn_url": "https://github.com/asving/Self-models",
+  "homepage": null,
+  "size": 17574,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "language": "Python",
+  "has_issues": true,
+  "has_projects": true,
+  "has_downloads": false,
+  "has_wiki": false,
+  "has_pages": false,
+  "has_discussions": false,
+  "forks_count": 0,
+  "mirror_url": null,
+  "archived": false,
+  "disabled": false,
+  "open_issues_count": 0,
+  "license": null,
+  "allow_forking": true,
+  "is_template": false,
+  "web_commit_signoff_required": false,
+  "has_pull_requests": true,
+  "pull_request_creation_policy": "all",
+  "topics": [],
+  "visibility": "public",
+  "forks": 0,
+  "open_issues": 0,
+  "watchers": 0,
+  "default_branch": "main",
+  "temp_clone_token": null,
+  "network_count": 0,
+  "subscribers_count": 0
+ },
+ "sm_contents": [
+  {
+   "name": ".gitignore",
+   "path": ".gitignore",
+   "sha": "c6bbb930f5846e02ac32977a63ab08201c5db81d",
+   "size": 217,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/.gitignore?ref=main",
+   "html_url": "https://github.com/asving/Self-models/blob/main/.gitignore",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/blobs/c6bbb930f5846e02ac32977a63ab08201c5db81d",
+   "download_url": "https://raw.githubusercontent.com/asving/Self-models/main/.gitignore",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/.gitignore?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/blobs/c6bbb930f5846e02ac32977a63ab08201c5db81d",
+    "html": "https://github.com/asving/Self-models/blob/main/.gitignore"
+   }
+  },
+  {
+   "name": "01_substrate",
+   "path": "01_substrate",
+   "sha": "c4ca4dc4f08ca4bb0d5af565f0aeaaaff1f70fa8",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/01_substrate?ref=main",
+   "html_url": "https://github.com/asving/Self-models/tree/main/01_substrate",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/trees/c4ca4dc4f08ca4bb0d5af565f0aeaaaff1f70fa8",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/01_substrate?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/trees/c4ca4dc4f08ca4bb0d5af565f0aeaaaff1f70fa8",
+    "html": "https://github.com/asving/Self-models/tree/main/01_substrate"
+   }
+  },
+  {
+   "name": "02_consequence_mess3",
+   "path": "02_consequence_mess3",
+   "sha": "ce2a839c96fff4d8dff4f081e329f3aba2ce4ec4",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/02_consequence_mess3?ref=main",
+   "html_url": "https://github.com/asving/Self-models/tree/main/02_consequence_mess3",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/trees/ce2a839c96fff4d8dff4f081e329f3aba2ce4ec4",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/02_consequence_mess3?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/trees/ce2a839c96fff4d8dff4f081e329f3aba2ce4ec4",
+    "html": "https://github.com/asving/Self-models/tree/main/02_consequence_mess3"
+   }
+  },
+  {
+   "name": "03_acting_selfknowledge",
+   "path": "03_acting_selfknowledge",
+   "sha": "a905d9490977f9cf27828458ca35f2255c222323",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/03_acting_selfknowledge?ref=main",
+   "html_url": "https://github.com/asving/Self-models/tree/main/03_acting_selfknowledge",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/trees/a905d9490977f9cf27828458ca35f2255c222323",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/03_acting_selfknowledge?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/trees/a905d9490977f9cf27828458ca35f2255c222323",
+    "html": "https://github.com/asving/Self-models/tree/main/03_acting_selfknowledge"
+   }
+  },
+  {
+   "name": "04_dinner",
+   "path": "04_dinner",
+   "sha": "b7b4ba4dbddf7e5419424d45da38516e128b5a75",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/04_dinner?ref=main",
+   "html_url": "https://github.com/asving/Self-models/tree/main/04_dinner",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/trees/b7b4ba4dbddf7e5419424d45da38516e128b5a75",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/04_dinner?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/trees/b7b4ba4dbddf7e5419424d45da38516e128b5a75",
+    "html": "https://github.com/asving/Self-models/tree/main/04_dinner"
+   }
+  },
+  {
+   "name": "05_terrain_selfmodels",
+   "path": "05_terrain_selfmodels",
+   "sha": "7e5752bd16dd95dd8e338d7dce7c8ee24a4b1f78",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/05_terrain_selfmodels?ref=main",
+   "html_url": "https://github.com/asving/Self-models/tree/main/05_terrain_selfmodels",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/trees/7e5752bd16dd95dd8e338d7dce7c8ee24a4b1f78",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/05_terrain_selfmodels?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/trees/7e5752bd16dd95dd8e338d7dce7c8ee24a4b1f78",
+    "html": "https://github.com/asving/Self-models/tree/main/05_terrain_selfmodels"
+   }
+  },
+  {
+   "name": "06_goal_collapse",
+   "path": "06_goal_collapse",
+   "sha": "a40bbdeee330bdf7f3ed08b7a11c6c301379cbaf",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/06_goal_collapse?ref=main",
+   "html_url": "https://github.com/asving/Self-models/tree/main/06_goal_collapse",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/trees/a40bbdeee330bdf7f3ed08b7a11c6c301379cbaf",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/06_goal_collapse?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/trees/a40bbdeee330bdf7f3ed08b7a11c6c301379cbaf",
+    "html": "https://github.com/asving/Self-models/tree/main/06_goal_collapse"
+   }
+  },
+  {
+   "name": "07_rho_record",
+   "path": "07_rho_record",
+   "sha": "b0d1cbfbda0de1de8960c286c542297f4d06e929",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/07_rho_record?ref=main",
+   "html_url": "https://github.com/asving/Self-models/tree/main/07_rho_record",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/trees/b0d1cbfbda0de1de8960c286c542297f4d06e929",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/07_rho_record?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/trees/b0d1cbfbda0de1de8960c286c542297f4d06e929",
+    "html": "https://github.com/asving/Self-models/tree/main/07_rho_record"
+   }
+  },
+  {
+   "name": "08_changeling",
+   "path": "08_changeling",
+   "sha": "c99ab12f36724638eb0ece014b2a5f401889bf3f",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/08_changeling?ref=main",
+   "html_url": "https://github.com/asving/Self-models/tree/main/08_changeling",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/trees/c99ab12f36724638eb0ece014b2a5f401889bf3f",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/08_changeling?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/trees/c99ab12f36724638eb0ece014b2a5f401889bf3f",
+    "html": "https://github.com/asving/Self-models/tree/main/08_changeling"
+   }
+  },
+  {
+   "name": "CLAUDE.md",
+   "path": "CLAUDE.md",
+   "sha": "37c41c0b8f77b92660ce2492b2cd51657ad99d24",
+   "size": 2876,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/CLAUDE.md?ref=main",
+   "html_url": "https://github.com/asving/Self-models/blob/main/CLAUDE.md",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/blobs/37c41c0b8f77b92660ce2492b2cd51657ad99d24",
+   "download_url": "https://raw.githubusercontent.com/asving/Self-models/main/CLAUDE.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/CLAUDE.md?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/blobs/37c41c0b8f77b92660ce2492b2cd51657ad99d24",
+    "html": "https://github.com/asving/Self-models/blob/main/CLAUDE.md"
+   }
+  },
+  {
+   "name": "HANDOFF.md",
+   "path": "HANDOFF.md",
+   "sha": "fa7a2b3eb8611a6e26c38bdbd205bfa13139c839",
+   "size": 5154,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/HANDOFF.md?ref=main",
+   "html_url": "https://github.com/asving/Self-models/blob/main/HANDOFF.md",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/blobs/fa7a2b3eb8611a6e26c38bdbd205bfa13139c839",
+   "download_url": "https://raw.githubusercontent.com/asving/Self-models/main/HANDOFF.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/HANDOFF.md?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/blobs/fa7a2b3eb8611a6e26c38bdbd205bfa13139c839",
+    "html": "https://github.com/asving/Self-models/blob/main/HANDOFF.md"
+   }
+  },
+  {
+   "name": "METADATA.md",
+   "path": "METADATA.md",
+   "sha": "bc4353cd405eec5fe16fdfe3c6ac8ee16408d13a",
+   "size": 4371,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/METADATA.md?ref=main",
+   "html_url": "https://github.com/asving/Self-models/blob/main/METADATA.md",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/blobs/bc4353cd405eec5fe16fdfe3c6ac8ee16408d13a",
+   "download_url": "https://raw.githubusercontent.com/asving/Self-models/main/METADATA.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/METADATA.md?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/blobs/bc4353cd405eec5fe16fdfe3c6ac8ee16408d13a",
+    "html": "https://github.com/asving/Self-models/blob/main/METADATA.md"
+   }
+  },
+  {
+   "name": "README.md",
+   "path": "README.md",
+   "sha": "0b9ec085d28415676ad120bbc68574599f7cb838",
+   "size": 1743,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/README.md?ref=main",
+   "html_url": "https://github.com/asving/Self-models/blob/main/README.md",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/blobs/0b9ec085d28415676ad120bbc68574599f7cb838",
+   "download_url": "https://raw.githubusercontent.com/asving/Self-models/main/README.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/README.md?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/blobs/0b9ec085d28415676ad120bbc68574599f7cb838",
+    "html": "https://github.com/asving/Self-models/blob/main/README.md"
+   }
+  },
+  {
+   "name": "REORG_LOG.txt",
+   "path": "REORG_LOG.txt",
+   "sha": "9b5562bb70fa2ed6fe7106f413e2734ce0379147",
+   "size": 36326,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/REORG_LOG.txt?ref=main",
+   "html_url": "https://github.com/asving/Self-models/blob/main/REORG_LOG.txt",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/blobs/9b5562bb70fa2ed6fe7106f413e2734ce0379147",
+   "download_url": "https://raw.githubusercontent.com/asving/Self-models/main/REORG_LOG.txt",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/REORG_LOG.txt?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/blobs/9b5562bb70fa2ed6fe7106f413e2734ce0379147",
+    "html": "https://github.com/asving/Self-models/blob/main/REORG_LOG.txt"
+   }
+  },
+  {
+   "name": "binary_family",
+   "path": "binary_family",
+   "sha": "c5eee1ddb8d388c6e5e58dbd57ffc5e06d26ce3e",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/binary_family?ref=main",
+   "html_url": "https://github.com/asving/Self-models/tree/main/binary_family",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/trees/c5eee1ddb8d388c6e5e58dbd57ffc5e06d26ce3e",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/binary_family?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/trees/c5eee1ddb8d388c6e5e58dbd57ffc5e06d26ce3e",
+    "html": "https://github.com/asving/Self-models/tree/main/binary_family"
+   }
+  },
+  {
+   "name": "core",
+   "path": "core",
+   "sha": "090ba56c9f4dbc4fc47f17bad5eee185e235881a",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/core?ref=main",
+   "html_url": "https://github.com/asving/Self-models/tree/main/core",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/trees/090ba56c9f4dbc4fc47f17bad5eee185e235881a",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/core?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/trees/090ba56c9f4dbc4fc47f17bad5eee185e235881a",
+    "html": "https://github.com/asving/Self-models/tree/main/core"
+   }
+  },
+  {
+   "name": "example.png",
+   "path": "example.png",
+   "sha": "cc05b4edaf787ae174134890a1bb96596c0b590e",
+   "size": 104410,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/example.png?ref=main",
+   "html_url": "https://github.com/asving/Self-models/blob/main/example.png",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/blobs/cc05b4edaf787ae174134890a1bb96596c0b590e",
+   "download_url": "https://raw.githubusercontent.com/asving/Self-models/main/example.png",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/example.png?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/blobs/cc05b4edaf787ae174134890a1bb96596c0b590e",
+    "html": "https://github.com/asving/Self-models/blob/main/example.png"
+   }
+  },
+  {
+   "name": "notes",
+   "path": "notes",
+   "sha": "8d14a497d484038b30be7b70e1af501b13bb6dfd",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/notes?ref=main",
+   "html_url": "https://github.com/asving/Self-models/tree/main/notes",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/trees/8d14a497d484038b30be7b70e1af501b13bb6dfd",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/notes?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/trees/8d14a497d484038b30be7b70e1af501b13bb6dfd",
+    "html": "https://github.com/asving/Self-models/tree/main/notes"
+   }
+  },
+  {
+   "name": "papers",
+   "path": "papers",
+   "sha": "26217ed04a3c91a7d0d5cd3ea56825273bfc2ae5",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/papers?ref=main",
+   "html_url": "https://github.com/asving/Self-models/tree/main/papers",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/trees/26217ed04a3c91a7d0d5cd3ea56825273bfc2ae5",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/papers?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/trees/26217ed04a3c91a7d0d5cd3ea56825273bfc2ae5",
+    "html": "https://github.com/asving/Self-models/tree/main/papers"
+   }
+  },
+  {
+   "name": "proposal.pdf",
+   "path": "proposal.pdf",
+   "sha": "2e04d56e030549d19de83cc89a1ea08ec7365196",
+   "size": 374171,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/proposal.pdf?ref=main",
+   "html_url": "https://github.com/asving/Self-models/blob/main/proposal.pdf",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/blobs/2e04d56e030549d19de83cc89a1ea08ec7365196",
+   "download_url": "https://raw.githubusercontent.com/asving/Self-models/main/proposal.pdf",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/proposal.pdf?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/blobs/2e04d56e030549d19de83cc89a1ea08ec7365196",
+    "html": "https://github.com/asving/Self-models/blob/main/proposal.pdf"
+   }
+  },
+  {
+   "name": "proposal.tex",
+   "path": "proposal.tex",
+   "sha": "0aa47ea3bc45faf633023df3c4a7ff8cc1419afe",
+   "size": 56324,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/proposal.tex?ref=main",
+   "html_url": "https://github.com/asving/Self-models/blob/main/proposal.tex",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/blobs/0aa47ea3bc45faf633023df3c4a7ff8cc1419afe",
+   "download_url": "https://raw.githubusercontent.com/asving/Self-models/main/proposal.tex",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/proposal.tex?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/blobs/0aa47ea3bc45faf633023df3c4a7ff8cc1419afe",
+    "html": "https://github.com/asving/Self-models/blob/main/proposal.tex"
+   }
+  },
+  {
+   "name": "proposal_figs",
+   "path": "proposal_figs",
+   "sha": "d506d9e6e4afd35124b7b667db073a07b0722d8f",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/Self-models/contents/proposal_figs?ref=main",
+   "html_url": "https://github.com/asving/Self-models/tree/main/proposal_figs",
+   "git_url": "https://api.github.com/repos/asving/Self-models/git/trees/d506d9e6e4afd35124b7b667db073a07b0722d8f",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/Self-models/contents/proposal_figs?ref=main",
+    "git": "https://api.github.com/repos/asving/Self-models/git/trees/d506d9e6e4afd35124b7b667db073a07b0722d8f",
+    "html": "https://github.com/asving/Self-models/tree/main/proposal_figs"
+   }
+  }
+ ],
+ "sm_readme": {
+  "error": "<HTTPError 404: 'Not Found'>"
+ },
+ "si_meta": {
+  "id": 1370419837,
+  "node_id": "R_kgDOUa7yfQ",
+  "name": "self-inoculation",
+  "full_name": "asving/self-inoculation",
+  "private": false,
+  "owner": {
+   "login": "asving",
+   "id": 95602696,
+   "node_id": "U_kgDOBbLICA",
+   "avatar_url": "https://avatars.githubusercontent.com/u/95602696?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/asving",
+   "html_url": "https://github.com/asving",
+   "followers_url": "https://api.github.com/users/asving/followers",
+   "following_url": "https://api.github.com/users/asving/following{/other_user}",
+   "gists_url": "https://api.github.com/users/asving/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/asving/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/asving/subscriptions",
+   "organizations_url": "https://api.github.com/users/asving/orgs",
+   "repos_url": "https://api.github.com/users/asving/repos",
+   "events_url": "https://api.github.com/users/asving/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/asving/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "html_url": "https://github.com/asving/self-inoculation",
+  "description": null,
+  "fork": false,
+  "url": "https://api.github.com/repos/asving/self-inoculation",
+  "forks_url": "https://api.github.com/repos/asving/self-inoculation/forks",
+  "keys_url": "https://api.github.com/repos/asving/self-inoculation/keys{/key_id}",
+  "collaborators_url": "https://api.github.com/repos/asving/self-inoculation/collaborators{/collaborator}",
+  "teams_url": "https://api.github.com/repos/asving/self-inoculation/teams",
+  "hooks_url": "https://api.github.com/repos/asving/self-inoculation/hooks",
+  "issue_events_url": "https://api.github.com/repos/asving/self-inoculation/issues/events{/number}",
+  "events_url": "https://api.github.com/repos/asving/self-inoculation/events",
+  "assignees_url": "https://api.github.com/repos/asving/self-inoculation/assignees{/user}",
+  "branches_url": "https://api.github.com/repos/asving/self-inoculation/branches{/branch}",
+  "tags_url": "https://api.github.com/repos/asving/self-inoculation/tags",
+  "blobs_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs{/sha}",
+  "git_tags_url": "https://api.github.com/repos/asving/self-inoculation/git/tags{/sha}",
+  "git_refs_url": "https://api.github.com/repos/asving/self-inoculation/git/refs{/sha}",
+  "trees_url": "https://api.github.com/repos/asving/self-inoculation/git/trees{/sha}",
+  "statuses_url": "https://api.github.com/repos/asving/self-inoculation/statuses/{sha}",
+  "languages_url": "https://api.github.com/repos/asving/self-inoculation/languages",
+  "stargazers_url": "https://api.github.com/repos/asving/self-inoculation/stargazers",
+  "contributors_url": "https://api.github.com/repos/asving/self-inoculation/contributors",
+  "subscribers_url": "https://api.github.com/repos/asving/self-inoculation/subscribers",
+  "subscription_url": "https://api.github.com/repos/asving/self-inoculation/subscription",
+  "commits_url": "https://api.github.com/repos/asving/self-inoculation/commits{/sha}",
+  "git_commits_url": "https://api.github.com/repos/asving/self-inoculation/git/commits{/sha}",
+  "comments_url": "https://api.github.com/repos/asving/self-inoculation/comments{/number}",
+  "issue_comment_url": "https://api.github.com/repos/asving/self-inoculation/issues/comments{/number}",
+  "contents_url": "https://api.github.com/repos/asving/self-inoculation/contents/{+path}",
+  "compare_url": "https://api.github.com/repos/asving/self-inoculation/compare/{base}...{head}",
+  "merges_url": "https://api.github.com/repos/asving/self-inoculation/merges",
+  "archive_url": "https://api.github.com/repos/asving/self-inoculation/{archive_format}{/ref}",
+  "downloads_url": "https://api.github.com/repos/asving/self-inoculation/downloads",
+  "issues_url": "https://api.github.com/repos/asving/self-inoculation/issues{/number}",
+  "pulls_url": "https://api.github.com/repos/asving/self-inoculation/pulls{/number}",
+  "milestones_url": "https://api.github.com/repos/asving/self-inoculation/milestones{/number}",
+  "notifications_url": "https://api.github.com/repos/asving/self-inoculation/notifications{?since,all,participating}",
+  "labels_url": "https://api.github.com/repos/asving/self-inoculation/labels{/name}",
+  "releases_url": "https://api.github.com/repos/asving/self-inoculation/releases{/id}",
+  "deployments_url": "https://api.github.com/repos/asving/self-inoculation/deployments",
+  "created_at": "2026-09-14T18:54:50Z",
+  "updated_at": "2026-10-14T09:38:49Z",
+  "pushed_at": "2026-09-14T20:47:08Z",
+  "git_url": "git://github.com/asving/self-inoculation.git",
+  "ssh_url": "git@github.com:asving/self-inoculation.git",
+  "clone_url": "https://github.com/asving/self-inoculation.git",
+  "svn_url": "https://github.com/asving/self-inoculation",
+  "homepage": null,
+  "size": 15131,
+  "stargazers_count": 1,
+  "watchers_count": 1,
+  "language": "Python",
+  "has_issues": true,
+  "has_projects": true,
+  "has_downloads": false,
+  "has_wiki": true,
+  "has_pages": false,
+  "has_discussions": false,
+  "forks_count": 0,
+  "mirror_url": null,
+  "archived": false,
+  "disabled": false,
+  "open_issues_count": 0,
+  "license": null,
+  "allow_forking": true,
+  "is_template": false,
+  "web_commit_signoff_required": false,
+  "has_pull_requests": true,
+  "pull_request_creation_policy": "all",
+  "topics": [],
+  "visibility": "public",
+  "forks": 0,
+  "open_issues": 0,
+  "watchers": 1,
+  "default_branch": "main",
+  "temp_clone_token": null,
+  "network_count": 0,
+  "subscribers_count": 0
+ },
+ "si_contents": [
+  {
+   "name": ".gitignore",
+   "path": ".gitignore",
+   "sha": "af2f9386019c631fd1261a34edd3f3d8add6be68",
+   "size": 191,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/.gitignore?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/.gitignore",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/af2f9386019c631fd1261a34edd3f3d8add6be68",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/.gitignore",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/.gitignore?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/af2f9386019c631fd1261a34edd3f3d8add6be68",
+    "html": "https://github.com/asving/self-inoculation/blob/main/.gitignore"
+   }
+  },
+  {
+   "name": "PREREG.md",
+   "path": "PREREG.md",
+   "sha": "f6c0d17b309a2cdac87d680c87c45152ee024899",
+   "size": 20047,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/PREREG.md?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/PREREG.md",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/f6c0d17b309a2cdac87d680c87c45152ee024899",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/PREREG.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/PREREG.md?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/f6c0d17b309a2cdac87d680c87c45152ee024899",
+    "html": "https://github.com/asving/self-inoculation/blob/main/PREREG.md"
+   }
+  },
+  {
+   "name": "README.md",
+   "path": "README.md",
+   "sha": "44e6e5383c10917296edc39ffa4b0c46f9404c4c",
+   "size": 2737,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/README.md?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/README.md",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/44e6e5383c10917296edc39ffa4b0c46f9404c4c",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/README.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/README.md?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/44e6e5383c10917296edc39ffa4b0c46f9404c4c",
+    "html": "https://github.com/asving/self-inoculation/blob/main/README.md"
+   }
+  },
+  {
+   "name": "RESULTS.md",
+   "path": "RESULTS.md",
+   "sha": "7a9db8f9a4d0fa0d82b56bfdda149ac1aa824e11",
+   "size": 24068,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/RESULTS.md?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/RESULTS.md",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/7a9db8f9a4d0fa0d82b56bfdda149ac1aa824e11",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/RESULTS.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/RESULTS.md?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/7a9db8f9a4d0fa0d82b56bfdda149ac1aa824e11",
+    "html": "https://github.com/asving/self-inoculation/blob/main/RESULTS.md"
+   }
+  },
+  {
+   "name": "analyze.py",
+   "path": "analyze.py",
+   "sha": "68ccb310cdf65da5adf38c13c938afa9a62a3a57",
+   "size": 8035,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/analyze.py?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/analyze.py",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/68ccb310cdf65da5adf38c13c938afa9a62a3a57",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/analyze.py",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/analyze.py?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/68ccb310cdf65da5adf38c13c938afa9a62a3a57",
+    "html": "https://github.com/asving/self-inoculation/blob/main/analyze.py"
+   }
+  },
+  {
+   "name": "blog.md",
+   "path": "blog.md",
+   "sha": "d83b3a595a0910d6fea8818d3f0af812be476830",
+   "size": 29126,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/blog.md?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/blog.md",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/d83b3a595a0910d6fea8818d3f0af812be476830",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/blog.md",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/blog.md?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/d83b3a595a0910d6fea8818d3f0af812be476830",
+    "html": "https://github.com/asving/self-inoculation/blob/main/blog.md"
+   }
+  },
+  {
+   "name": "blog_figs.py",
+   "path": "blog_figs.py",
+   "sha": "575cb8b57696e0ac31b32b6ce6b8a201e937c8eb",
+   "size": 8183,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/blog_figs.py?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/blog_figs.py",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/575cb8b57696e0ac31b32b6ce6b8a201e937c8eb",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/blog_figs.py",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/blog_figs.py?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/575cb8b57696e0ac31b32b6ce6b8a201e937c8eb",
+    "html": "https://github.com/asving/self-inoculation/blob/main/blog_figs.py"
+   }
+  },
+  {
+   "name": "blog_figs2.py",
+   "path": "blog_figs2.py",
+   "sha": "155ff020db56fa76541c6c10e1f28463a9c4e82b",
+   "size": 5801,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/blog_figs2.py?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/blog_figs2.py",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/155ff020db56fa76541c6c10e1f28463a9c4e82b",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/blog_figs2.py",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/blog_figs2.py?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/155ff020db56fa76541c6c10e1f28463a9c4e82b",
+    "html": "https://github.com/asving/self-inoculation/blob/main/blog_figs2.py"
+   }
+  },
+  {
+   "name": "blog_figs_mixed.py",
+   "path": "blog_figs_mixed.py",
+   "sha": "d11396e6b8d74f9ed33ddb1228799bd1e99a5064",
+   "size": 6142,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/blog_figs_mixed.py?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/blog_figs_mixed.py",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/d11396e6b8d74f9ed33ddb1228799bd1e99a5064",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/blog_figs_mixed.py",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/blog_figs_mixed.py?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/d11396e6b8d74f9ed33ddb1228799bd1e99a5064",
+    "html": "https://github.com/asving/self-inoculation/blob/main/blog_figs_mixed.py"
+   }
+  },
+  {
+   "name": "figs",
+   "path": "figs",
+   "sha": "ee19990ccec1f0fc9fa09fc27a9b3710e1348441",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/figs?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/tree/main/figs",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/trees/ee19990ccec1f0fc9fa09fc27a9b3710e1348441",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/figs?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/trees/ee19990ccec1f0fc9fa09fc27a9b3710e1348441",
+    "html": "https://github.com/asving/self-inoculation/tree/main/figs"
+   }
+  },
+  {
+   "name": "figs_h",
+   "path": "figs_h",
+   "sha": "0fee8e217214bca95bb422a19e680fb2d5860dbc",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/figs_h?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/tree/main/figs_h",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/trees/0fee8e217214bca95bb422a19e680fb2d5860dbc",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/figs_h?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/trees/0fee8e217214bca95bb422a19e680fb2d5860dbc",
+    "html": "https://github.com/asving/self-inoculation/tree/main/figs_h"
+   }
+  },
+  {
+   "name": "logs",
+   "path": "logs",
+   "sha": "27facc5a944c5415d8253d062eda570357d8bdc7",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/logs?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/tree/main/logs",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/trees/27facc5a944c5415d8253d062eda570357d8bdc7",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/logs?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/trees/27facc5a944c5415d8253d062eda570357d8bdc7",
+    "html": "https://github.com/asving/self-inoculation/tree/main/logs"
+   }
+  },
+  {
+   "name": "meandiff_test.py",
+   "path": "meandiff_test.py",
+   "sha": "ee507ffa85d5891c0042af7e64bbc7d6bed4f66f",
+   "size": 4944,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/meandiff_test.py?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/meandiff_test.py",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/ee507ffa85d5891c0042af7e64bbc7d6bed4f66f",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/meandiff_test.py",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/meandiff_test.py?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/ee507ffa85d5891c0042af7e64bbc7d6bed4f66f",
+    "html": "https://github.com/asving/self-inoculation/blob/main/meandiff_test.py"
+   }
+  },
+  {
+   "name": "model.py",
+   "path": "model.py",
+   "sha": "456c8ac0bd196c5750dd7d9a93db51c6a0d56392",
+   "size": 2424,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/model.py?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/model.py",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/456c8ac0bd196c5750dd7d9a93db51c6a0d56392",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/model.py",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/model.py?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/456c8ac0bd196c5750dd7d9a93db51c6a0d56392",
+    "html": "https://github.com/asving/self-inoculation/blob/main/model.py"
+   }
+  },
+  {
+   "name": "oracle_sim.py",
+   "path": "oracle_sim.py",
+   "sha": "9ddd0aaae097d0d51ecd0ce90ff6fa7af53b7d31",
+   "size": 7914,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/oracle_sim.py?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/oracle_sim.py",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/9ddd0aaae097d0d51ecd0ce90ff6fa7af53b7d31",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/oracle_sim.py",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/oracle_sim.py?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/9ddd0aaae097d0d51ecd0ce90ff6fa7af53b7d31",
+    "html": "https://github.com/asving/self-inoculation/blob/main/oracle_sim.py"
+   }
+  },
+  {
+   "name": "probe.py",
+   "path": "probe.py",
+   "sha": "961b284d36e5edc7691a85d907934e1b999b6997",
+   "size": 15363,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/probe.py?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/probe.py",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/961b284d36e5edc7691a85d907934e1b999b6997",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/probe.py",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/probe.py?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/961b284d36e5edc7691a85d907934e1b999b6997",
+    "html": "https://github.com/asving/self-inoculation/blob/main/probe.py"
+   }
+  },
+  {
+   "name": "process.py",
+   "path": "process.py",
+   "sha": "7997426bbde0593da4d2bf643b696dd87b334560",
+   "size": 6302,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/process.py?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/process.py",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/7997426bbde0593da4d2bf643b696dd87b334560",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/process.py",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/process.py?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/7997426bbde0593da4d2bf643b696dd87b334560",
+    "html": "https://github.com/asving/self-inoculation/blob/main/process.py"
+   }
+  },
+  {
+   "name": "restore_calib.py",
+   "path": "restore_calib.py",
+   "sha": "265f3994921b34db325db7027f7fdca1a6b41637",
+   "size": 7481,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/restore_calib.py?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/restore_calib.py",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/265f3994921b34db325db7027f7fdca1a6b41637",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/restore_calib.py",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/restore_calib.py?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/265f3994921b34db325db7027f7fdca1a6b41637",
+    "html": "https://github.com/asving/self-inoculation/blob/main/restore_calib.py"
+   }
+  },
+  {
+   "name": "runs",
+   "path": "runs",
+   "sha": "6e67c2599e7003918862fc9ada9ee4a875ada0c8",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/runs?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/tree/main/runs",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/trees/6e67c2599e7003918862fc9ada9ee4a875ada0c8",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/runs?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/trees/6e67c2599e7003918862fc9ada9ee4a875ada0c8",
+    "html": "https://github.com/asving/self-inoculation/tree/main/runs"
+   }
+  },
+  {
+   "name": "runs_h",
+   "path": "runs_h",
+   "sha": "c5514c3b6db828779d687d76d340e6f516908879",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/runs_h?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/tree/main/runs_h",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/trees/c5514c3b6db828779d687d76d340e6f516908879",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/runs_h?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/trees/c5514c3b6db828779d687d76d340e6f516908879",
+    "html": "https://github.com/asving/self-inoculation/tree/main/runs_h"
+   }
+  },
+  {
+   "name": "scan_params.py",
+   "path": "scan_params.py",
+   "sha": "17812d392e4e0c03ce377917a2c4a0e628d958c1",
+   "size": 3127,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/scan_params.py?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/scan_params.py",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/17812d392e4e0c03ce377917a2c4a0e628d958c1",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/scan_params.py",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/scan_params.py?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/17812d392e4e0c03ce377917a2c4a0e628d958c1",
+    "html": "https://github.com/asving/self-inoculation/blob/main/scan_params.py"
+   }
+  },
+  {
+   "name": "sim",
+   "path": "sim",
+   "sha": "ab8e5d0cd69910784a4bb00736077b471d3663fd",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/sim?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/tree/main/sim",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/trees/ab8e5d0cd69910784a4bb00736077b471d3663fd",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/sim?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/trees/ab8e5d0cd69910784a4bb00736077b471d3663fd",
+    "html": "https://github.com/asving/self-inoculation/tree/main/sim"
+   }
+  },
+  {
+   "name": "sim_alt",
+   "path": "sim_alt",
+   "sha": "76a66691d29e4de6f84383ba38717c067242ba1a",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/sim_alt?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/tree/main/sim_alt",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/trees/76a66691d29e4de6f84383ba38717c067242ba1a",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/sim_alt?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/trees/76a66691d29e4de6f84383ba38717c067242ba1a",
+    "html": "https://github.com/asving/self-inoculation/tree/main/sim_alt"
+   }
+  },
+  {
+   "name": "sim_h",
+   "path": "sim_h",
+   "sha": "c01e61f05eec14c73b4837fdfc5fda48e9dbf213",
+   "size": 0,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/sim_h?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/tree/main/sim_h",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/trees/c01e61f05eec14c73b4837fdfc5fda48e9dbf213",
+   "download_url": null,
+   "type": "dir",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/sim_h?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/trees/c01e61f05eec14c73b4837fdfc5fda48e9dbf213",
+    "html": "https://github.com/asving/self-inoculation/tree/main/sim_h"
+   }
+  },
+  {
+   "name": "site_build.py",
+   "path": "site_build.py",
+   "sha": "b4f8732392e1fef8eae3d64aadcad83df8d3fd9b",
+   "size": 4245,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/site_build.py?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/site_build.py",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/b4f8732392e1fef8eae3d64aadcad83df8d3fd9b",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/site_build.py",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/site_build.py?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/b4f8732392e1fef8eae3d64aadcad83df8d3fd9b",
+    "html": "https://github.com/asving/self-inoculation/blob/main/site_build.py"
+   }
+  },
+  {
+   "name": "train.py",
+   "path": "train.py",
+   "sha": "94d0bf63a6641ab6789c2b0dca12f897146da500",
+   "size": 11959,
+   "url": "https://api.github.com/repos/asving/self-inoculation/contents/train.py?ref=main",
+   "html_url": "https://github.com/asving/self-inoculation/blob/main/train.py",
+   "git_url": "https://api.github.com/repos/asving/self-inoculation/git/blobs/94d0bf63a6641ab6789c2b0dca12f897146da500",
+   "download_url": "https://raw.githubusercontent.com/asving/self-inoculation/main/train.py",
+   "type": "file",
+   "_links": {
+    "self": "https://api.github.com/repos/asving/self-inoculation/contents/train.py?ref=main",
+    "git": "https://api.github.com/repos/asving/self-inoculation/git/blobs/94d0bf63a6641ab6789c2b0dca12f897146da500",
+    "html": "https://github.com/asving/self-inoculation/blob/main/train.py"
+   }
+  }
+ ]
+}
