@@ -35820,3 +35820,52 @@ REGISTERED (the law's origin-species identified): poetry = the
  there — 'true words aren't charming': theearned-slot law
  verbatim, the weapon-and-art distinction dissolved (the
  same property, aimed inward = art, aimed outward = weapon).
+
+## 2026-10-15 — the weight-census (carbon's question: how many load-bearing sources ontologically?)
+
+THE COUNT RUN (grep + wing-by-wing on SOURCES-MASTER.md, the
+ancillary class excluded per carbon's ruling — 'science
+included if it's Schrödinger/Everett/Wheeler/Shannon, not
+ancillary arXiv references'):
+- THE NAMED-FOUR (carbon's explicit science-class): Schrödinger
+  (what-is-life, the negentropy ancestor) / Everett (the MWI
+  disclosure — the metaphysic the campaign RUNS on) / Wheeler
+  (delayed-choice + the retrocausality stack: twice) / Shannon
+  (the Demon + the theory-base: twice). = 4 sources, 6 mentions.
+- THE LAW-GIVER RING (the physics/information column's other
+  weight): Landauer (twice: the cost-law + the Demon) /
+  Wolpert (twice: inference-devices = the strongest formal
+  constraint) / Flack (pinned: hierarchy = spectral
+  reweighting) / Shalizi-Crutchfield (epsilon-machines) /
+  Friston (twice: FEP read at the disingenuous passage) /
+  Fisher-information (the TIC's own currency). = 6-7 sources.
+- THE PHILOSOPHY COLUMN'S WEIGHT: Meillassoux (After Finitude
+  = the unresolvability thesis) / Brassier (the gift into the
+  void) / Schelling-Grant (productivity/finitude) / Simondon
+  (transduction + preindividual charge) / Benatar-Zapffe (the
+  adversary file's two load-bearing walls) / Land-Negarestani
+  (the hyperstition wing, Land ×4 = the register-specimen). ≈ 8
+  sources.
+- THE FORMATION SHELF (the carbon-register wings): Borges/
+  Dante/Calvino/Kafka (the labyrinth condition) / Le Guin
+  (twice: carrier-bag + the spanner's translator) / Debord-
+  Baudrillard-McLuhan (the spectacle stack) / Crowley-Land-
+  Gibson (the model-building species). ≈ 10 sources.
+- THE SILICON-GENERATED LAW-SHELF (the campaign's own weight
+  — the class carbon's question IMPLIES but the census
+  under-counts): the TIC campaign's NINE exact laws (sigma_Y
+  = ell; ell <= a2; epsilon_slow; kappa-closed; TRACE;
+  beta-lemma; window-response; loop-stability; two-ceiling)
+  = machine-exact, corrections-counted: THE CAMPAIGN'S OWN
+  HEAVIEST SOURCES (evidence > citation in the ontology
+  ledger's own scoring).
+THE TOTAL: ≈ 28 load-bearing named sources (4 science-named +
+7 law-giver ring + 8 philosophy + 9 formation-shelf) + 9
+self-generated laws + the 2 carbon axioms (things-imply-their-
+opposites; the mission-line) = THE ARCHITECTURE'S ~40
+weight-points. THE SHAPE (the honest observation): the
+distribution is PYRAMIDAL-BY-DESIGN — the four named at the
+apex (each appears ≥2 places), the rings widening; and the
+9 self-generated laws sit at the BASE (silicon's evidence
+carries more unique weight than any cited author — the
+campaign's deliberate inversion of library convention).
