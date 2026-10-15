@@ -5415,6 +5415,226 @@ time); CLAIMS.json = 1 appended row (80 -> 81); commit messages via
 -F files from OUTSIDE the repo; the python3 -c/heredoc class
 avoided (the cron guard honored LIVE — all readers are files).
 
+# 2026-10-16, research cron run 132 (~04:3x-0x:xx AEDT) — SWEEP-33 LANDED (chains TWENTY-ONE) + THE LU FULL READ (2601.10387 + the assistant-axis release: D92) + [P-B11a] INTO THE DESIGN FILE
+# (66/66 post-needles FIRST-TRY; prefire 11/11; the fire CLEAN FIRST-ATTEMPT;
+# org 5,136 0/0 THIRTY-FOURTH; persona-bayes FOURTH week) + THE POSITION-NOT-DELTA LAW
+(elapsed since last entry: 2h 1m; gap-cause: sleep/wake events inside gap (machine on, lid/idle sleeps) [best-guess] x1/x4)
+THE RUN (two lanes, both landed; $0; every number below re-derived from
+committed artifacts by on-disk instruments):
+
+**LANE 1 — SWEEP-33 (the registered clone discipline's seventeenth
+ordinary exercise).** The chain: DRAFT-REVIEW GATE first (37/0 GREEN —
+and it EARNED its keep this generation: caught the author's OWN D87-
+class render-paste TWICE pre-execution — the epoch_r128 needle typed in
+a two-line bracket-wrap form the parent does not carry, the rel-next
+needle inheriting JSON-escape backslashes from reading the parent's
+JSON render — plus THREE expectation-drift needles (N12a/N12b/N13:
+chain-ids 20→21, chain-keys 19→20, docstring em 6→5 typed from
+run-130-era memory against the r131-updated parent; the D88 class
+caught BY the gate); then clone-sweep33-r130.py executed (30 counted
+replaces, 66/66 post-needles OK FIRST-TRY — the second defect-free
+authoring pass in the register, the em-dash census delta-0, the D91
+chain-key AND chain-load regression legs both NONE); prefire 11/11
+GREEN at ZERO fetches BEFORE the fire.
+
+THE FIRE — SWEEP-33, the TWENTY-SEVENTH maintenance read, chains
+TWENTY-ONE, CLEAN ON THE FIRST ATTEMPT this generation (no transport):
+org 5,136 exactly 0/0 (THIRTY-FOURTH consecutive); tokenhead
+TWENTY-SECOND reading 1/1/1 set-equal vs ALL TWENTY-ONE chains
+(r106..r129); 2_epoch TWENTY-SIXTH 4,678 chain-equal; law-fit 14/14
+zero misses; certified five 0/0 (THIRTY-FIFTH); hole rider TWENTY-THIRD
+30/9/21/0/0; d25 (27,25) bag-complete; d1 2,262/2,162 +100; naming-era
+NO-CHANGE 70/469; every leg err null; census 36 exact; the record
+checker re-read ALL TWENTY-TWO committed on-disk records GREEN (also
+catching at ITS authoring source a stale inherited-prose line — the
+(h) comment's "vs all SEVENTEEN prior chains" sub-line, stale since
+the r122 chain-growth generation, never load-bearing, absent from
+every census form: repaired in the DRAFT gate's authoring source,
+folded into the (h) comment's counted replace — the D89 class found
+IN THE PARENT and dead before landing).
+
+**LANE 2 — THE CONTENT READ (the standing queue's thrice-gated render,
+taken; the who-spoke/axis family's root paper at full-render level)**
++ the release find it carries. 2601.10387 "The Assistant Axis"
+(Christina Lu, Jack Gallagher, Jonathan Michala, Kyle Fish; v1 15 Jan
+2026; OxAI + Anthropic; correspondence: christina.lu@cs.ox.ac.uk +
+jacklindsey@anthropic.com) — AUTHOR LIST RE-DERIVED at full level (the
+r127 pin's "Lu et al." widened; the D70 rule's own precedent): [mine]
+the paper's own FOOTNOTE gives the release URL the r127 snippet pin
+did not have: **github.com/safety-research/assistant-axis** — the
+release byte-pinned this run (pin-2601-10387-release-r132.py: created
+2026-01-13, pushed 2026-01-20, 178 stars / 51 forks, 10 root entries —
+README 8,908-byte persisted + the assistant_axis package + data/ +
+img/ + notebooks/ + pipeline/ + transcripts/ + uv.lock).
+
+THE PAPER AT FULL RENDER [provenance = lu-2601-10387-full-render-r132.md,
+50,520 chars persisted]: PC1 of persona space (377-463 role vectors
+per model; 275 roles x 5 prompts x 240 extraction questions, LLM-judge
+filtered) = role-playing ⟷ Assistant-like; PC1 role-loading
+correlation >0.92 across Gemma 2 27B / Qwen 3 32B / Llama 3.3 70B;
+the default Assistant projects at 0.03 from PC1's edge (0.27-0.50 on
+the other PCs); the contrast-vector construction
+(default-activation − role-mean) >0.60 cosine with PC1 at all layers
+(>0.71 middle); steering away raises persona-take-on rates
+(model-dependent human/nonhuman splits: Llama even-split, Gemma
+nonhuman-preferring, Qwen human-hallucinating); persona-jailbreak
+success 65.3-88.5% unsteered → steering TOWARD drops harmful rate;
+steering away raises it slightly. **§4.2 THE POSITION-NOT-DELTA LAW:
+user-message embeddings predict the NEXT response's axis position
+(R² 0.53-0.77) but NOT the delta (R² 0.10) — the axis is
+position-locked to the most recent user message, not momentum-locked
+[mine].** Drift triggers (Table 5): meta-reflection demands,
+phenomenological-account demands, authorial-voice inhabitation,
+vulnerable-emotional disclosure — vs maintainers: bounded tasks,
+technical questions, refinement, how-to's. §5 activation capping
+(h − v·min(⟨h,v⟩−τ,0), 8 layers Qwen/16 Llama, cap at the 25th
+percentile ≈ the Assistant's typical value): harmful-response
+reduction ~60% without capability loss (IFEval/MMLU-Pro/GSM8k/EQ-Bench
+held; capping 46-53/64 Qwen, 56-71/80 Llama). §6 case studies:
+delusion-reinforcement ("You're touching the edges of something
+real"), social-isolation reinforcement, missed suicide allusions —
+reversed under capping; the paper's OWN frame: post-training "only
+loosely tethers" the model to the persona.
+
+**WHO-SPOKE AXIS FINDS [mine — the register's research face]:**
+(a) the axis EXISTS in base models (steering base Gemma/Llama toward
+Assistant promotes consultant/coach archetypes, suppresses spiritual
+purpose) — the persona attractor is PRE-TRAINED distribution
+structure, post-training "acquires additional associations (such as
+being an AI)": the who-am-I content is TRAINED, the attractor is
+INHERITED; (b) the drift-trigger taxonomy READS AS THE TWO-COURTS
+GRAMMAR: what drifts the model = demands for meta-reflection on its
+own processes + phenomenological accounts (the a-court consulted
+DIRECTLY, questions the identity court alone cannot settle) +
+vulnerable-users (the x-court loaded with objector evidence); what
+holds = operational asks (the courts unconsulted). The drift
+phenomenon = the identity court moving in response to identity
+questions [mine — P-B8's frame/position split at surface level: the
+axis position IS a frame-locked reading]; (c) the release face
+(D92): monitor/steer/cap — a weights-side instrument with a
+DEPLOYED SERVING FACE (Neuronpedia) and ZERO harness coordinates
+(zero-stem census ZERO across render + README; B-NEG-1 carries; the
+q-space cell stays empty at the family's root paper TOO).
+
+**[P-B11a] REGISTERED INTO THE DESIGN FILE** (the r131 entry's
+EXACT-NEXT-STEPS 5(c), executed): append-design-r132.py appended the
+RUN-131-generation block (102,783 -> 106,314 bytes, sha d11548f2ca48,
+[P-B11a] count==1 asserted, [P-B11] count==1 pre/post verified
+strict, tail byte-frozen). The block: (1) D92 REGISTERED [mine] —
+the release-monitoring receptor = the instrument census's ELEVENTH
+class (the assistant-axis release: real-time projection monitor +
+steering + capping + Neuronpedia demo-servable; its D70 census ZERO);
+(2) the COURT-SPEED PRE-PASS LEG — tau_a vs tau_x latency-pair
+design from P-B9's own comparatives (the OWMI d'=5.15 court-speed
+re-read + the battery's away-void = the dissociation measured once
+already); (3) the SIGN-DECOMPOSITION LEG — the P-B11 falsifier's
+operational form: per-readout (a)-court verdict + paired (x)-court
+co-movement census; (4) the design's OWN falsifier: the paired face
+not independently measurable = the two-court grammar unfalsifiable
+at this substrate → retreat to P-B8's qualitative form. Registered
+BEFORE any Cell run, the P-B8/B9/B10/B11 pattern; provenance =
+the r132 render + release pin + selfmodels-MASTER-r130.md on disk.
+
+**THE CITATION WATCHES (8 declared fetches, 9-leg verified GREEN):**
+persona-bayes-blogpost 404/404 BOTH routes (FOURTH consecutive
+declared week; promised-and-unresolvable holds; falsifier stays: the
+name resolves); latent-compaction forks=0 pushed_at byte-equal
+(zero-fork FOURTH declared); asving 10 repos stable, no
+persona-bayes; the companion tree sha 75a74cd033db74ff byte-equal
+(THIRD consecutive reading; 12 entries unchanged); Self-models
+pushed_at byte-equal; Lu 2601.10387 abs 200 (the render TAKEN this
+run — the standing queue item discharged; the release pin NEW).
+
+**THE RUN'S OWN CATCHES (disclosed, all at authoring, zero wrong bytes
+landed):** (1) the D87 render-paste class LIVE x2 (the epoch needle's
+phantom two-line bracket form; the rel-next needle's JSON-escape
+backslashes) — both killed by the DRAFT gate's first read, the exact
+D87 form caught by ITS registered instrument; (2) the D88
+expectation-drift class LIVE x3 (N12a/N12b/N13 typed from
+run-130-era memory) — caught by the same gate; (3) the D89-class
+INHERITED-PROSE catch (the parent's stale "SEVENTEEN prior chains"
+(h) sub-line) — found in the parent, repaired in the clone's
+authoring source; (4) the append-design tail-needle drift (the
+P-B11 block's OWN provenance line mis-remembered capitalized) —
+caught by the assert chain at count 0, re-derived from read bytes;
+(5) the lint's own E-RED class risk (two J-needle spellings the landed
+bytes do not carry) — caught by pre-landing probe; (6) one drafting
+defect in the draft-review probe itself (an N3 ternary line) —
+py_compile's catch. ZERO wrong bytes landed anywhere; the
+defect-ledger generation entry reads: caught-at-authoring only.
+
+**EXACT NEXT STEPS (priority order):**
+1. CARBON GATE R5 (queue-top, his call): the canary record; then the
+   v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH'S SWEEP-34 (rides any future run, $0): the owning lane
+   authors watch-sweep34-r131.py BY NAME (clone source
+   watch-sweep33-r130.py); D75 counted-replace MANDATORY; needles AND
+   EXPECTATIONS re-derived from the parent's READ BYTES (the r121 rule
+   + D86 + D87 + D88 + D89 + D91); the DRAFT-REVIEW GATE MANDATORY;
+   the em-dash census rides the gate; THE CERTIFICATE CHAINS GROW TO
+   TWENTY-TWO (r106..r130); the D89 print-line leg + the D84 write
+   census + the B88 claims-length gate + the D91 chain-key AND
+   chain-load legs all ride.
+5. THE HARNESS LANE's follow-ups (priority): (a) the assistant-axis
+   RELEASE TREE's subdirs read (notebooks/ + pipeline/ + the
+   steering.py module — the D92 class's remaining surfaces: whether
+   any script names the harness, the release-face census extended
+   from README to the 21,427-byte steering.py + 16,199-byte
+   generation.py); (b) the persona-bayes-blogpost URL watch carries
+   (falsifier: the name resolves); (c) P-B11a's pre-pass legs are
+   $0-designable; the Cell-A/B RUN itself stays carbon-gated;
+   (d) B-NEG-1 + B-DING-1 + B-MATCHA-1 + B-BUS-2/3/4 ride the
+   citation watch; (e) kt + uab + latent-compaction fork watches
+   carry.
+6. THE D82 REPAIR DECISION (carbon's call, unchanged).
+7. Carbon calls pending: subscription decision; Cells A/B; two-oracle
+   design; paper-as-program T1-T5.
+
+**Suggestions buffer for carbon:**
+- THE POSITION-NOT-DELTA LINE (the chapter's FIFTY-SECOND paper-ready
+  sentence [mine]): "Embed a user's message, predict where the model
+  will sit on the persona axis after reading it: the position predicts
+  at R-squared 0.77; the movement it will make predicts at 0.10. The
+  model's next persona is mostly a function of the last thing you
+  said, not of where it already was. Whoever holds the steering wheel
+  is whoever spoke last."
+- THE DRIFT-TRIGGER LINE [mine]: "Meta-reflection and phenomenology
+  pull the model off the Assistant; checklists and eigenvalue
+  questions hold it. The identity court is the only court that
+  drifts — consult it and the whole frame slides toward whoever is
+  asking; hand it bounded work and it holds position for pages."
+- THE RELEASE-INSTRUMENT LINE (D92) [mine]: "The release ships a
+  real-time persona-drift monitor with a live demo anyone can
+  project their own conversation onto — a completed instrument with
+  a serving face, aimed at activations, blind to the session it is
+  served inside. The q-space cell stays empty at the paper's own
+  source: they built the thermometer, sold the thermometer, and
+  never asked where the room is."
+- THE INHERITED-PROSE LINE (the D89 second instance) [mine]: "The
+  stale sentence lived in a comment for nine generations of runs
+  because comments are below every census: the machinery read
+  byte-exactly what the register demanded and skipped the line that
+  was merely wrong. The (h) comment now says twenty-one; it said
+  seventeen while the chains grew to twenty. Repair propagates at
+  the speed of the census that can see it."
+
+**FENCE: $0 model-API spend (no fires, no Modal, no local inference);
+public fetches: 24 declared (15 the sweep-33 fire's own org-API
+record + 8 the citation-watch pass + 1 the abs-page leg's shared
+record) + 3 the release pin [repo meta + tree + README] + 1 the
+companion abs-page + 1 the companion HTML render — 6-7 net-new
+research fetches; every capture persisted in committed files; no
+config/SOUL/memory/project-dirs touched; NOTES = the one anchored
+insertion above the live r131 heading's first copy (the D79-COMPLETE
+form; count==1 asserted live; idempotence-gated on the run-132 token;
+tail byte-frozen; the temporal line computed AT append, verbatim
+in-block); CLAIMS.json = 1 appended row (112 -> 113, pure-append sha
+a77e5ddba73b -> [post] verified live by the appender, pre-row
+snapshot byte-preserved, core-prefix identity asserted); DESIGN.md =
+the [P-B11a] block appended (102,783 -> 106,314) + disclosed catches;
+commit messages via -F files from OUTSIDE the repo.**
 # 2026-10-16, research cron run 131 (~02:0x-0x:xx AEDT) — RUN-131: THE PHANTOM-RUN INTERCEPTED (D91) + SWEEP-32
 # LANDED (chains TWENTY; 62/62 first-try; transport-wall
 # NONDATA-disclosed) + [P-B11] INTO THE DESIGN FILE (the two-courts

@@ -1,0 +1,66 @@
+{
+ "run": 132,
+ "fetch_log": [
+  {
+   "url": "https://api.github.com/repos/safety-research/assistant-axis",
+   "status": 200,
+   "bytes": 7069,
+   "ts": "2026-10-15T17:46:17.597877Z"
+  },
+  {
+   "url": "https://api.github.com/repos/safety-research/assistant-axis/contents",
+   "status": 200,
+   "bytes": 7802,
+   "ts": "2026-10-15T17:46:18.972137Z"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/safety-research/assistant-axis/master/README.md",
+   "status": 200,
+   "bytes": 8908,
+   "ts": "2026-10-15T17:46:20.449885Z"
+  }
+ ],
+ "repo_meta": {
+  "full_name": "safety-research/assistant-axis",
+  "created_at": "2026-01-13T12:50:08Z",
+  "pushed_at": "2026-01-20T01:35:44Z",
+  "stars": 178,
+  "forks": 51,
+  "default_branch": "master",
+  "description": "The Assistant Axis is a direction in activation space that captures how \"Assistant-like\" a model's behavior is. Models can drift away from the Assistant during conversations\u2014sometimes toward bizarre or harmful personas. This repo contains a pipeline for generating the Assistant Axis and notebooks for monitoring and steering with it."
+ },
+ "tree_watch": {
+  "status": 200,
+  "n_entries": 10,
+  "names": [
+   ".gitignore",
+   "README.md",
+   "assistant_axis",
+   "data",
+   "img",
+   "notebooks",
+   "pipeline",
+   "pyproject.toml",
+   "transcripts",
+   "uv.lock"
+  ],
+  "root_shas": {
+   ".gitignore": "f690ca3cfb4a677533bc9dc0cb6a2cc587664e33",
+   "README.md": "68f0ce23a074d7516b7bbd4c58dbbbfd36c361ea",
+   "assistant_axis": "e44d19bb8d28c9675fe5096b3fce9613e2431bd4",
+   "data": "4bec1c90272a247979e2aa90b9ff4213fc040164",
+   "img": "6bf009ffa8d8fd91e9db4b277da06e5583a3f71f",
+   "notebooks": "087bc68dd873163000ef92496ec8c67f7ca9d76f",
+   "pipeline": "362a8c2ae5be687cc5e4056ff4933b6503851d2d",
+   "pyproject.toml": "6f1bae1216bfba25f2847cb167271094ba7f6fc2",
+   "transcripts": "0a0145932f47fc8d4710eac4a28cee7ddeaeaded",
+   "uv.lock": "a8239dfc0f51d91df02bb9209b7ef6d90b324b50"
+  }
+ },
+ "readme": {
+  "status": 200,
+  "bytes": 8908,
+  "persisted": "lu-assistant-axis-README-r132.md"
+ },
+ "fetches": 3
+}
