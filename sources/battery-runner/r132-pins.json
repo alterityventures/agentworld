@@ -1,0 +1,76 @@
+{
+ "run": 132,
+ "sweep33": {
+  "org": {
+   "pages": 6,
+   "unique": 5136,
+   "n_new": 0,
+   "n_gone": 0
+  },
+  "census": {
+   "org": 6,
+   "route_legs": 14,
+   "certified": 5,
+   "certificate_set": 4,
+   "tokenhead_direct": 3,
+   "d1_cell": 1,
+   "upstream_live": 3,
+   "total": 36
+  },
+  "law_fit_exact_n": 14,
+  "epoch_chain_equal": true,
+  "tokenhead_certificate_holds": true,
+  "naming_verdict": "NO-CHANGE upstream",
+  "hole_rider": {
+   "rows_with_holes": 30,
+   "singleton": 9,
+   "multi_block": 21,
+   "head_blocked_n": 0,
+   "tail_blocked_n": 0
+  },
+  "d25": "ok",
+  "d1": [
+   2262,
+   2162
+  ],
+  "chains": "TWENTY-ONE (r106..r129)"
+ },
+ "watches": {
+  "persona_bayes_blogpost_api": {
+   "status": 404
+  },
+  "persona_bayes_blogpost_html": {
+   "status": 404
+  },
+  "latent_compaction": {
+   "forks_count": 0,
+   "pushed_at": "2026-10-15T06:19:59Z",
+   "stars": 1
+  },
+  "asving_n_public": 10,
+  "companion_tree_watch": {
+   "status": 200,
+   "tree_sha": "75a74cd033db74ff10fcac83e13a75ce6efd248b",
+   "n_entries": 12
+  },
+  "self_models": {
+   "pushed_at": "2026-09-22T00:55:48Z",
+   "default_branch": "main"
+  },
+  "fetches": 8
+ },
+ "release_pin": {
+  "repo": "safety-research/assistant-axis",
+  "created": "2026-01-13T12:50:08Z",
+  "pushed": "2026-01-20T01:35:44Z",
+  "stars": 178,
+  "tree_n": 10,
+  "readme_bytes": 8908
+ },
+ "claims_shas": {
+  "pre": "1465cb735ffc",
+  "post": "6ddb38e6726f",
+  "rows": 113
+ },
+ "design_append_note": "the DESIGN.md append verified live: 102783 -> 106314 bytes, [P-B11a] count==1, [P-B11] count==1 strict, tail frozen; the disclosed repair: the provenance-line \"priority\" typo (caught by lint I8, repaired pre-commit); post-repair sha 0fe797545a66"
+}
