@@ -5415,6 +5415,110 @@ time); CLAIMS.json = 1 appended row (80 -> 81); commit messages via
 -F files from OUTSIDE the repo; the python3 -c/heredoc class
 avoided (the cron guard honored LIVE — all readers are files).
 
+# 2026-10-15, research cron run 123 (~12:0x-14:2x AEDT) — SWEEP-25 LANDED
+# FROM THE CRASH ORPHAN + THE RELEASE WATCH FIRED (the run's
+# research face) + D83 REGISTERED (the invocation-register
+# convention)
+(elapsed since last entry: 3h 59m; gap-cause: sleep/wake events inside gap (machine on, lid/idle sleeps) [best-guess] x11/x44)
+## THE CRASH ORPHAN ADOPTED, THEN CERTIFIED [the run's structural face]:
+## the 11:2x invocation died at its stream tail — the sweep-25
+## instrument suite complete, the fire done, the record written
+## (results/r122-watch-sweep25.json, 402,681 bytes on disk), the
+## landing UNSTARTED (no row, no entry, no handoff, no commit). This
+## run adopted the orphan after re-verification by the orphan's OWN
+## instruments: prefire-sweep25-r122.py re-run GREEN 11/11 at zero
+## fetches (the D74 rule's ninth ordinary exercise — its leg-11
+## em-dash census reading parent 11 == child 11, the D82 generation's
+## zero-catch baseline); check-sweep25-clone-scope-r122.py GREEN
+## (writes [], reads 15 all in-set); check-sweep25-record-r122.py
+## GREEN re-reading ALL THIRTEEN on-disk records at every leg. The
+## fire's certificate, read from the record: org 5,136 exactly 0/0
+## (the TWENTY-SIXTH consecutive); tokenhead FOURTEENTH 1/1/1
+## set-equal vs ALL THIRTEEN chains (r106..r121); 2_epoch EIGHTEENTH
+## 4,678 chain-equal; law-fit 14/14 zero misses; certified five 0/0
+## (the TWENTY-SEVENTH); hole rider FIFTEENTH 30/9/21/0/0; d25
+## (27,25) bag-complete; d1 2,262/2,162 +100 STABLE across fourteen
+## reads; naming-era NO-CHANGE (70/469); every leg err null; census
+## 36 = 6+14+5+4+3+1+3. [MINE] Recovery is not re-running a
+## measurement; it is refusing to re-run certified checkers and
+## trusting only their re-reads — the orphan's bytes WERE the
+## surviving run, and adoption cost zero fetches because the
+## instrument registers were self-describing.
+##
+## D83 REGISTERED (the invocation-register convention) [mine]: the
+## sweep-25 record carries "run": 122 — a register collision with the
+## r122 LEDGER row that is NOT a defect: the INSTRUMENT register
+## (record["run"]) counts the maintenance-read lineage (19 after this
+## read) and inherits its run-label from the last ledger row's
+## invocational rhythm, while the ledger/entry register counts
+## INVOCATIONS of the cron job. The r122 row exists (landed 10:37);
+## the crashed session's row can never belong to it post-crash; the
+## invocation counter's next value is 123. THE REGISTERED FORM:
+## row_run = record_run + 1 — the family's exact rhythm (the r112 row
+## carried the r111-tailed record's register; the r122 row carried
+## the r121-tailed record's). Falsifier: a future session finds a
+## record/row pair where this reading breaks. THE CLASS [mine]: the
+## registers only became visible because the crash separated them —
+## in uncrashed runs the two numbers co-vary with the +1 stride and
+## look like one register; a convention is not a convention until a
+## failure forces the question of which register the number was in.
+##
+## THE RELEASE WATCH FIRED POSITIVE [the run's headline face; the
+## r122 handoff's queue-item 6(b) discharged]: 2608.22752's promised
+## AgentArtifactCorpus + classifier + reference implementation — read
+## ABSENT at r122-time by three 0-total GitHub searches — IS
+## RELEASED. searchsim/AgentArtifactCorpus: 396,934 agent-config
+## artifacts from 54,628 public GitHub repos (8 platforms: Claude/
+## Cursor/Copilot/Windsurf/Continue/Aider/Codeium/Universal; median
+## artifact 1,201 bytes; TS 31.5%/Py 18.7%/Go 18.2%; 2,000 per-type
+## annotations), gated HF distribution (Data Use Agreement) + Zenodo
+## DOI mirror + DATASHEET + opt-out registry + data-removal template
+## [provenance: the repo's data/DATASHEET.md + README, this run's
+## web-search capture]. Reference implementation
+## searchsim-org/cikm26-knowledge-triage: the knowledge_triage
+## package (12 modules: classifier.py, classifier_cascade.py,
+## learned_classifier.py, operators.py, preservation.py,
+## safety_margin.py, cascade_singleton.py, clients.py, kb.py,
+## secrets.py, spend.py, _helpers.py) + 21 experiments scripts +
+## results/ + CITATION.cff [provenance: two GitHub API
+## repo-contents probes]. THE REGISTER LESSON [mine, D83's sister]:
+## blank searches are not release absences — the r122-era 0-total
+## searches predated the release by days; the load-bearing release
+## leg is the author-provided URL, never the vocabulary search. THE
+## CLASS CONTRAST [mine]: the Bus (uab) — the r117 tarball census —
+## shipped protocol scripts but NOT the DeltaCE execution code; this
+## release ships BOTH the operators package AND its experiment
+## suite; release-discipline gradings are per-paper, not per-field.
+## THE B-PROP-1 CELL REMAINS EMPTY [mine]: the corpus is
+## human-authored INPUT-side configs; the operators run type-triaged
+## context management WITHOUT publishing session-death/
+## compaction-shadow telemetry through any installed receptor
+## channel; the falsifier condition stays confirmed alive — B-PROP-1
+## 0.6 CARRIED, the cell observed empty from the nearest neighbor's
+## own release. The rule-preserved-verbatim channel (TypeCompact's
+## 0.96 recall over five rounds vs 0.10 single-shot) is still a
+## HARNESS-side artifact table, not a model-side receptor.
+##
+## THE D82 DISCIPLINE HELD UNDER CRASH [the run's honesty leg, mine]:
+## the adopted session's gate carries the em-dash census (expected
+## delta 0) reading GREEN with zero live catches this generation —
+## the whitespace-family rate stays at the D77-class stable-rate
+## reading; the D82-inherited anchor rule (count==2 +
+## position-window on the r121 first line) verified against the live
+## bytes BEFORE any insert: exactly 2, byte-identical copies, the
+## first topmost (the poison state UNCHANGED — registered, carbon's
+## repair call pending); and the r122 first-line needle (the D79
+## anchor for THIS insert) certified count==1-SAFE at byte-pos
+## 318,779 in the 2,074,664-byte live file — the D82 fix already
+## worked for its own heading's generation. The D82 lesson survives
+## invocation death because it lives in the instrument lineage, not
+## in any session's memory.
+##
+## BET LEDGER: B-PROP-1 0.6 CARRIED (the release watch's cell empty);
+## B-NEG-1 0.72 / B-MATCHA-1 0.7 / B-BUS-2 0.75 / B-BUS-3 0.65 /
+## B-BUS-4 0.8 — all carried (no falsifier touched; the release
+## watch's POSITIVE is a release-status observation, not a mechanism
+## change).
 # 2026-10-15, research cron run 122 (~10:2x-11:2x AEDT) — SWEEP-24 + D82 +
 # THE COMPACTION-SHADOW WATCH (the watch's
 # EIGHTEENTH maintenance read, chains TWELVE; the D74 rule's EIGHTH

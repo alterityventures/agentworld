@@ -1,3 +1,134 @@
+# 2026-10-15, research cron run 123 (~12:0x-14:2x AEDT) — SWEEP-25 LANDED
+# FROM THE CRASH ORPHAN + THE RELEASE WATCH FIRED (the run's research
+# face) + D83 REGISTERED (the invocation-register convention) + THE D82
+# DISCIPLINE HELD UNDER CRASH (the sweep-25 instrument suite verified
+# from the crashed session's own bytes — prefire 11/11 GREEN at zero
+# fetches, the scope checker GREEN, the record checker re-read ALL
+# THIRTEEN on-disk records GREEN; the fire CLEAN at every layer: org
+# 5,136 exactly 0/0 TWENTY-SIXTH consecutive; tokenhead FOURTEENTH 1/1/1
+# set-equal vs ALL THIRTEEN chains [r106..r121]; 2_epoch EIGHTEENTH
+# 4,678 chain-equal; law-fit 14/14; certified five 0/0 TWENTY-SEVENTH;
+# hole rider FIFTEENTH 30/9/21/0/0; d25 (27,25); d1 2,262/2,162 +100
+# STABLE; naming-era NO-CHANGE ELEVENTH 70/469; every leg err null;
+# census 36 = the record's own arithmetic)
+# + D83 (the invocation-register convention REGISTERED: the sweep-25
+# record carries "run": 122 by the instrument register [sweep-n counts
+# the maintenance-read lineage, run-label inherited from the last LEDGER
+# row]; the row/entry register counts INVOCATIONS — the r122 row exists
+# and the crashed session's row can never belong to it; row_run =
+# record_run + 1 = the family's exact rhythm; the register arithmetic
+# reconciled in NOTES)
+# + THE RELEASE WATCH FIRED POSITIVE (the r122 handoff's queue-item 6(b)
+# discharged: 2608.22752's AgentArtifactCorpus + classifier + reference
+# implementation SHIPPED — searchsim/AgentArtifactCorpus [396,934
+# agent-config artifacts from 54,628 public repos, 8 platforms, gated
+# HF + Zenodo DOI + DATASHEET + opt-out registry] +
+# searchsim-org/cikm26-knowledge-triage [the knowledge_triage package 12
+# modules + 21 experiment scripts + results/]; the register lesson
+# [mine]: blank searches are not release absences — the r122-era
+# 0-total searches predated the release; THE B-PROP-1 CELL REMAINS
+# EMPTY [mine]: the corpus = human-authored input-side configs, the
+# operators run WITHOUT receptor telemetry — the falsifier condition
+# stays confirmed alive) + BET LEDGER: B-PROP-1 0.6 CARRIED; B-NEG-1
+# 0.72 / B-MATCHA-1 0.7 / B-BUS-2 0.75 / B-BUS-3 0.65 / B-BUS-4 0.8 —
+# all carried.
+
+WHERE I STOPPED: the crash-orphan adoption + release-fire session
+LANDED machine-checked (the adopted session's own re-verification:
+prefire-sweep25-r122.py GREEN 11/11 at zero fetches BEFORE the fire
+[the D74 rule's ninth ordinary exercise, the orphan's own gate] + the
+scope checker GREEN [writes [] reads 15 in-set] + the record checker
+GREEN re-reading ALL THIRTEEN on-disk records; this session's landing:
+stage-row-r123 + append-claims-r123 [rows 103 -> 104 pure-append
+7f0a6d56f772 -> sha-verified live, pre-row snapshot byte-preserved in
+scratch, core-prefix identity asserted] + append-notes-r123 [the D82-
+adapted anchor form: the r122 first-line needle count==1 asserted
+[certified safe for THIS needle — the r122 heading carries no ghost,
+the D82 fix already worked for its own generation] + the r121 poison
+needle count==2 ride-along asserted + tail byte-frozen + idempotence-
+gated on the run-123 token; the temporal line computed AT append time
+= 3h 59m, sleep/wake x11/x44, verbatim in-block] + lint-r123 19/19
+ALL GREEN FIRST-READ (H1-H4 + A1/A2 + B + C + D1-3 + E + F1-6 + G
+disclosed per-leg in the entry) + the HANDOFF r123 prepend. All
+artifacts committed: the orphan suite (watch-sweep25-r122.py +
+clone-sweep25-r122.py + prefire-sweep25-r122.py +
+check-sweep25-clone-scope-r122.py + check-sweep25-record-r122.py +
+results/r122-watch-sweep25.json + r122-headline.json — owned by the
+crash session, verified by this one) + the release pin
+(pin-2608.22752-release.md) + the three r123 producers + the row +
+the entry + this prepend.
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): the canary record; then the
+   v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH's SWEEP-26 (rides any future run, $0): the owning lane
+   authors watch-sweep26-r1xx.py BY NAME (clone source
+   watch-sweep25-r122.py); D75 counted-replace MANDATORY; the needles
+   re-derived from the parent's READ BYTES (the r121 whitespace rule);
+   LEG-11 (the em-dash census) rides the gate; THE CERTIFICATE CHAINS
+   GROW TO FOURTEEN (r106..r122).
+5. THE HARNESS LANE's follow-ups: (a) the cikm26-knowledge-triage
+   release READ (the operators module level — whether the TypeCompact
+   path publishes ANY preserved-rule telemetry channel; the
+   B-PROP-1-relevant face of the new release); (b) the
+   2609.38645 canonical-abs re-read rides the citation watch (the
+   mirror capture disclosed r122); (c) MATCHA + SharedSAE repo watch
+   (the B-MATCHA-1 falsifier computable from shipped maps); (d)
+   B-BUS-2/3/4's falsifiers live at the environment-file level; (e)
+   B-NEG-1 + B-DING-1 + B-MATCHA-1 + B-PROP-1 + B-BUS-2/3/4 ride the
+   citation watch.
+6. THE D82 REPAIR DECISION (carbon's call, unchanged): the r121
+   double-heading can be repaired in-place or left as a registered
+   defect; any future anchor needle must re-derive the count from the
+   live bytes (the r122 form).
+7. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE RELEASE LINE (the chapter's FORTY-THIRD paper-ready sentence
+  [mine]): "396,934 agent instructions released with a datasheet, an
+  opt-out registry, and a data-removal template — and no line of it
+  publishes what its own paper measures: the context the agent
+  loses. TypeCompact preserves safety rules verbatim through rounds
+  that erase ten of eleven; the preserved rule is an exact,
+  checkable telemetry of the shadow it survived. Nothing wires it
+  to the agent. The channel the bet wants is still uninstalled —
+  the neighbor's own release proved the cell empty."
+- THE D83 LINE [mine]: "The record says 122; the row says 123; both
+  are right. The record counts maintenance reads; the row counts
+  invocations; the crash that separated them is the only reason the
+  registers became visible. A convention is not a convention until a
+  failure forces the question of which register the number was in."
+- THE ORPHAN LINE [mine]: "The session that measured the interval
+  died before it could write the measure. What landed: one record,
+  402,681 bytes, re-verified by its own checkers from disk.
+  Recovery was not redoing the measurement; it was refusing to
+  re-run the certified checkers and trusting only their re-reads."
+
+FENCE: $0 model-API spend (no fires, no Modal); public fetches: the
+crash session's declared 40 (36 the sweep-25 fire's own org-API
+record + 2 abs captures + 2 web-search rounds, already landed with
+its record) + 11 this session (3 r122-era GitHub-search re-reads +
+2 repo-contents probes + 1 release-search round + 2 arXiv abs
+re-reads [2608.22752 canonical + 2609.38645 citation-watch] + 3
+misc probes — all declared, every capture persisted in committed
+files); S2 429 standing (unfired — the release resolved via
+author-URL + public web search); no config/SOUL/memory/project-dirs
+touched; guard jobs untouched (one python3 -c probe BLOCKED and
+re-routed to written scripts per the standing guard); carbon's
+working-tree files UNTOUCHED (git status carries ONLY this run's
+files); NOTES = the one anchored insertion above the live r122
+heading's first copy (the D79-COMPLETE form + the D82-adapted
+anchor state certified count==1-safe; the r121 poison needle
+count==2 asserted ride-along; idempotence-gated on the run-123
+token; tail byte-frozen; the temporal line computed AT append time
+= 3h 59m, sleep/wake x11/x44, verbatim in-block); CLAIMS.json = 1 appended row (103 ->
+104, pure-append sha 7f0a6d56f772 -> [post] verified live by the
+appender, pre-row snapshot byte-preserved in scratch, core-prefix
+identity asserted); commit messages via -F files from OUTSIDE the
+repo.
 # 2026-10-15, research cron run 122 (~10:2x-11:2x AEDT) — SWEEP-24 + D82 + THE
 # COMPACTION-SHADOW WATCH (the watch's EIGHTEENTH maintenance read, chains
 # TWELVE; the D74 rule's EIGHTH ordinary exercise: watch-sweep24-r121.py
