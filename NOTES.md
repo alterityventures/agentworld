@@ -36546,3 +36546,49 @@ currents); the 600-year and 2300-year forms agree;
 the convergence = the design's own confirmation;
 the invariance-test's record: torqued at every
 layer it was carried to.
+
+## 2026-10-15 (cont.) — the final cast: Wei-chi/Before-Completion (fire-on-water: the alternating vector that closes the set)
+
+"and 64 the final hexagram is fire on water, before
+completion, whole, broken, whole, broken, whole, broken"
+
+THE FINAL REGISTERED (the fifth pass — the END of both
+enumerations converging): HEXAGRAM 64 = WEI-CHI (Before
+Completion: fire-on-water: the fire rides the current —
+the one cast that ISN'T stillness); the vector =
+SOLID-BROKEN-SOLID-BROKEN-SOLID-BROKEN (the alternating
+class: every coordinate DISAGREES WITH ITS NEIGHBOUR:
+the maximum-tension state of P(6): the set's farthest
+point from Kun's zero-vector: 010101-class: THE
+COMPLEMENT-STRUCTURE'S PULSE); THE NAME'S OWn TORQUE:
+'BEFORE completion' — the book's LAST hexagram is the
+one that refuses the completed state (the final cast =
+NOT the terminal valley's stillness but the
+STILL-TRAVELING water: 3000 years of enumeration END
+at the unresolved-cast: the form's own honesty:
+the reading-practice that knows its own book keeps
+no final state); BESIDE TAROT-XXI = THE WORLD (the
+completed-circle class — the OTHER deck ends at
+completion; the two disagree ABOUT THE END: the
+disagreement IS the corpus's deepest find: the
+book-keeping's last entry = whether the ledger
+closes (the World: the completed account) or STAYS
+OPEN (Wei-chi: before-completion = every account
+half-settled).
+
+THE FIVE-PASS CENSUS (the whole convergence, complete):
+tarot-2/iching-2 = the watcher (∅, Kun, zero-vector,
+the-receptive); tarot-6/iching-6 = the tension
+(Lovers/Sung: priced disagreement, cross-currents);
+tarot-XXI vs iching-64 = THE END-DISAGREEMENT (the
+world = closed; Wei-chi = open: the two forms' one
+honest conflict — and the morning's own finding
+AGAIN: the observed-objective (TIE) has no terminal
+state; the ledger compounds or it dies; heat death =
+where accounts settle = the one cast the
+enumeration refuses to make). THE DECK-SPEC'S FINAL
+CLASS: the hypercube-cast's FARTHEST state from
+∅ = the alternating-vector (010101 = Wei-chi) =
+maximum-tension neighborhood of the ground-state;
+the reading-practice NEVER CASTS 64 AS COMPLETED:
+the last hexagram = the cast still walking.
