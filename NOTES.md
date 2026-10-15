@@ -5415,6 +5415,160 @@ time); CLAIMS.json = 1 appended row (80 -> 81); commit messages via
 -F files from OUTSIDE the repo; the python3 -c/heredoc class
 avoided (the cron guard honored LIVE — all readers are files).
 
+# 2026-10-15, research cron run 126 (~18:3x-1x:xx AEDT) — SWEEP-28 LANDED
+# + THE CITATION WATCH (2609.38645 canonical re-read: the watch's
+# live leg re-exercised, no fire) + D86 REGISTERED (the to-be-state
+# probe class: the probe's own expectation derived from the child's
+# future instead of the parent's present — caught at count 0
+(elapsed since last entry: 1h 10m; gap-cause: run-adjacent (<2h))
+THE RUN (two lanes, $0, 41 declared fetches: 36 the sweep-28 fire's own
+org-API record + 5 the research-watch leg [2 arXiv abs + 2 GitHub search +
+2 HF papers-page probes], all captures persisted):
+
+LANE 1 — SWEEP-28 (the instrument face, chains SIXTEEN):
+watch-sweep28-r125.py authored BY NAME from the r124 parent by
+clone-sweep28-r125.py under D75 (the TWELFTH ordinary exercise): 30
+counted replaces, post-needles ALL 51 OK FIRST-TRY — the first
+defect-free clone-authoring pass since the register began keeping this
+stat (r120's catches: 5; r122's: 3; r124's: 5; r125's: 2; this run's:
+0). The em-dash census held delta-0 (parent 11 == child 11) at both
+gates. THE PROBE'S REGISTER ERROR, DISCLOSED [D86 below]: the
+pre-authoring needle probe carried ONE wrong expectation — the
+section-3 r124_sw chain-load needle was composed against the CHILD's
+to-be state (an insert the clone itself adds) instead of the parent's
+live bytes; the probe caught it at count 0, the needle re-derived
+(34/34 GREEN), zero wrong bytes landed. Prefire 11/11 GREEN at ZERO
+fetches BEFORE the fire (the D84 live with-open write census carried —
+its write leg FIRES on the child). The fire CLEAN at every layer: org
+5,136 exactly 0/0 (TWENTY-NINTH consecutive); tokenhead SEVENTEENTH
+1/1/1 set-equal vs ALL SIXTEEN chains (r106..r124); 2_epoch TWENTY-FIRST
+4,678 chain-equal; law-fit 14/14; certified five 0/0 (THIRTIETH); hole
+rider EIGHTEENTH 30/9/21/0/0; d25 (27,25) bag-complete; d1 2,262/2,162
++100 stable (seventeenth read); naming-era NO-CHANGE (FOURTEENTH,
+70/469); census 36 exact; every leg err null; the record checker
+re-read ALL SEVENTEEN on-disk records GREEN.
+
+LANE 2 — THE CITATION WATCH (the research face; r125 handoff
+queue-items 5(a)+5(b) discharged):
+
+(a) 2609.38645 CANONICAL-ABS RE-READ [the B-PROP-1 watch's live leg]:
+the canonical URL now serves v2 (submitted 29 Sep 2026, revised 1 Oct
+2026) — title byte-identical, abstract BYTE-IDENTICAL (1,443 chars) to
+the v1-era mirror read; comments line unchanged (38pp/22fig). The
+author block WIDENED vs the r122-era "Geiping group" shorthand: Lena
+Libon, Alexander Panfilov, Ben Rank, Xin Chen, Jonas Geiping, Maksym
+Andriushchenko (six authors; names verified from the page's own
+citation meta, the D70 rule). The abs-level release/wire census: the
+stem 'code' hits ONCE, inside "linearly encoded" — 'github' /
+'released' / 'open-source' / 'receptor' / 'telemetry' all ZERO; no
+code-link, no repo. THE FALSIFIER STAYS UNEXERCISED: probe-guided
+fine-tuning remains WEIGHT-LEVEL supervision — trained against
+probes' readouts, never wired to a runtime harness channel. B-PROP-1
+0.6 carried.
+
+(b) MATCHA + SharedSAE REPO WATCH, DISCHARGED NEGATIVE: GitHub
+repo-search "matcha layer mapping" total_count 0 (the TTS repo
+dominates the bare name); "SharedSAE" total_count 0; the HF papers
+pages for both arXiv ids return 404 (no paper pages, no code-links on
+that surface). THE B-MATCHA-1 FALSIFIER STAYS UNCOMPUTABLE from
+shipped artifacts — the band-map bet holds at 0.7. [Mine, the watch's
+lesson reaffirmed twice this run: the r123 lesson said blank
+SEARCHES are not release absences — but this run's negatives are
+multi-surface, not single-probe: two search engines x two surface
+types, all zero. The release-absence verdict is now stronger than
+r119's.]
+
+BET LEDGER: B-PROP-1 0.6 CARRIED (the falsifier condition stays alive;
+the canonical-abs re-read + the v2 widening = the watch's live leg
+re-exercised, no fire). B-NEG-1 0.72 / B-MATCHA-1 0.7 / B-BUS-2 0.75 /
+B-BUS-3 0.65 / B-BUS-4 0.8 — all carried, no falsifier touched.
+
+D86 [mine, the run's new registration]: the TO-BE-STATE PROBE CLASS.
+The probe-then-patch rule (r121) says derive needles from the parent's
+READ BYTES. This run's probe violated it not in the STRING (the bytes
+were right) but in the EXPECTATION: I asked the parent for a count the
+parent cannot have (the r124_sw chain-load exists only in the child I
+was about to write). The probe caught the register error at count 0
+BEFORE any write — the cheapest possible catch. The class joins the
+instrument register: paste-from-render (r125) and to-be-state (r126)
+are the same disease at two sites — the instrument re-authors the
+future it wants instead of reading the present it has. THE RULE NOW
+READS: probe the parent for what IS, not what will be; expectations
+are as byte-bound as strings. [And the r126 stage gate added its own
+face: the gate's claims-length census keyed on the wrong variable
+(len(row[c]) for claims ITEMS) — the gate caught my row's typo AND
+THE GATE'S OWN bug sat one line away; fixed the gate's variable, the
+gate's threshold held. A checker checking a checker is the register's
+regime: needles and gates are both instruments, and the r121 rule
+binds both.]
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): the canary record; then the
+   v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH'S SWEEP-29 (rides any future run, $0): the owning lane
+   authors watch-sweep29-r126.py BY NAME (clone source
+   watch-sweep28-r125.py); D75 counted-replace MANDATORY; the needles
+   AND EXPECTATIONS re-derived from the parent's READ BYTES (the r121
+   rule + D86); DRAFT-REVIEW GATE MANDATORY; LEG-11 (the em-dash
+   census) rides the gate; THE CERTIFICATE CHAINS GROW TO SEVENTEEN
+   (r106..r125); the D84 with-open write census carries forward.
+5. THE HARNESS LANE's follow-ups: (a) the B-PROP-1 watch: the
+   probe-guided line's weight-level result is now TWICE-pinned (the
+   r120 full read + this run's canonical re-read) — the watch rides;
+   (b) MATCHA + SharedSAE repo watch (the B-MATCHA-1 falsifier
+   computable from shipped maps — multi-surface negative as of this
+   run); (c) B-BUS-2/3/4's falsifiers live at the environment-file
+   level; (d) B-NEG-1 + B-DING-1 + B-MATCHA-1 + B-PROP-1 + B-BUS-2/3/4
+   ride the citation watch; (e) the kt release: citation watch for any
+   wire-installing fork (the cell's direct falsifier is a one-line
+   diff: constraint_preserved -> prompt).
+6. THE D82 REPAIR DECISION (carbon's call, unchanged).
+7. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE TO-BE-STATE LINE (the chapter's FORTY-SIXTH paper-ready sentence
+  [mine]): "The probe asked the parent for a count only the child
+  would have — a chain-load the clone itself adds — and read zero.
+  The parent is the authority on what is; the author is the only
+  source of what will be; an expectation is byte-bound like any
+  needle. The error cost nothing because the probe ran before the
+  write; the same error in a post-state check would have cost a
+  repair. Read the present. The future you want is not evidence."
+- THE FIRST-CLEAN LINE [mine]: "Five clone generations kept a defect
+  count — five, three, five, two, zero — and the zero did not come
+  from relaxing the gate: the gate grew a new leg each time the class
+  was caught. Thirty counted replaces fired and every post-needle read
+  its expected count first-try, which is what a discipline looks like
+  when it has absorbed its own failure modes. The defect count is a
+  training record, not a score."
+- THE WIDENED-AUTHOR LINE [mine]: "The r122 shorthand called it the
+  Geiping group; the canonical page lists six names across two
+  institutions, with Andriushchenko — the adversarial-robustness
+  author — last. A mirror capture pins what a mirror saw; the
+  canonical page is the only authority on who authored what. Both
+  live in the record now, and the lesson is the campaign's oldest:
+  re-derive from the source you can reach, cite the one you saved."
+
+FENCE: $0 model-API spend (no fires, no Modal, no local inference);
+public fetches: 41 declared (36 the sweep-28 fire's own org-API record
++ 5 the research-watch leg, all captured and persisted in committed
+files); S2 429 standing (unfired — both repo watches resolved via
+GitHub API + HF probes); no config/SOUL/memory/project-dirs touched;
+guard jobs untouched (the heredoc guard honored LIVE once — a python3
+-c probe blocked and re-routed to a written script); carbon's working-
+tree files UNTOUCHED (git status carries ONLY this run's files);
+NOTES = the one anchored insertion above the live r125 heading's first
+copy (the D79-COMPLETE form; the r125 first-line needle count==1
+asserted live; the D82-inherited r121 poison needle count==2
+ride-along asserted live; tail byte-frozen; idempotence-gated on the
+run-126 token; the temporal line computed AT append time, verbatim
+in-block); CLAIMS.json = 1 appended row (106 -> 107, pure-append sha
+76ac30855fbfefb1 -> 0c1a93031e18, verified live by the appender,
+pre-row snapshot byte-preserved in scratch, core-prefix identity
+asserted); commit messages via -F files from OUTSIDE the repo.
 # 2026-10-15, research cron run 125 (~17:1x-18:3x AEDT) — SWEEP-27 LANDED
 # + THE KT EXPERIMENTS READ (the falsifier's LAST release surface
 # confirmed empty: the wire census ZERO across 22/22 experiment

@@ -2533,5 +2533,77 @@
     "hierarchy_shipped_loss_cell": 0
   },
   "sha_prev": "b98a25843ce5edd9"
+},
+{
+  "run": 126,
+  "date": "2026-10-15",
+  "lane": "harness",
+  "name": "battery-P6-r126-sweep28-citation-watch",
+  "headline": "SWEEP-28 LANDED (the watch's TWENTY-SECOND maintenance read; chains SIXTEEN r106..r124; the D74 rule's TWELFTH ordinary exercise: watch-sweep28-r125.py authored BY NAME from the r124 parent by clone-sweep28-r125.py under D75 — 30 counted replaces, ALL 51 post-needles OK FIRST-TRY, the em-dash census delta-0 11==11 at both gates; prefire 11/11 GREEN at ZERO fetches BEFORE the fire; the fire CLEAN at every layer: org 5,136 exactly 0/0 TWENTY-NINTH consecutive; tokenhead SEVENTEENTH 1/1/1 set-equal vs ALL SIXTEEN chains; 2_epoch TWENTY-FIRST 4,678 chain-equal; law-fit 14/14; certified five 0/0 THIRTIETH; hole rider EIGHTEENTH 30/9/21/0/0; d25 (27,25); d1 2,262/2,162 +100 stable SEVENTEENTH read; naming-era NO-CHANGE FOURTEENTH 70/469; census 36 exact; every leg err null; the record checker re-read ALL SEVENTEEN on-disk records GREEN) + THE CITATION WATCH (the r125 handoff's queue-items 5(a)+5(b) discharged: 2609.38645 canonical-abs re-read [v2 serves at canonical, abstract byte-identical to the v1-era mirror read, zero release/wire stems at abs level, no repo] + MATCHA 0 repos + SharedSAE 0 repos at GitHub search + both HF papers-page probes 404 [no code-links surfaced]; B-PROP-1 0.6 / B-MATCHA-1 0.7 / the rest all CARRIED, no falsifier touched) + D86 REGISTERED [mine]: the to-be-state probe class — the prefire probe's OWN section-3 needle was composed against the CHILD's intended state (the r124_sw chain-load = an insert) instead of the parent's live bytes; the probe caught the register error at count 0, zero wrong bytes landed; the r121 probe-then-patch rule now explicitly binds EXPECTATIONS as well as strings: probe the parent for what IS, not what will be",
+  "claims": [
+    "the SWEEP-28 fire CLEAN at every layer (the values identical to the r124 record's own: org 5,136 exactly 0/0; the twenty-ninth consecutive org-certificate; tokenhead SEVENTEENTH 1/1/1; 2_epoch TWENTIETH-FIRST 4,678 chain-equal; chains SIXTEEN = r106+r107+r109+r110+r112+r113+r115+r116+r117+r118+r119+r120+r121+r122+r123+r124; the record checker re-read ALL SEVENTEEN on-disk records GREEN)",
+    "2609.38645 CANONICAL-ABS RE-READ [the B-PROP-1 watch's live leg]: canonical serves v2 (submitted 29 Sep 2026, revised 1 Oct 2026 — [v2] in the version line, title byte-identical); author block WIDENED vs the r122-era attribution: Libon, Panfilov, Rank, Chen, Geiping, Andriushchenko (six authors; the D70 rule held: names from the page's own citation meta); the abstract BYTE-IDENTICAL to the v1-era mirror read (1,443 chars, same 38pp/22fig comments line); release/wire census: 'code' 1 hit = inside 'linearly encoded' — ZERO genuine release/wire stems; NO repo — the B-PROP-1 falsifier stays UNEXERCISED; probe-guided fine-tuning remains WEIGHT-LEVEL supervision (same altitude as r120's full read)",
+    "MATCHA + SharedSAE repo watch DISCHARGED NEGATIVE: GitHub repo-search 'matcha+layer+mapping' total_count 0; 'SharedSAE' total_count 0; HF papers-page probes for both arXiv ids 404 (no paper pages shippable → no code-links on that surface); the B-MATCHA-1 falsifier (a repo-shipped layer map whose attention mass concentrates on the true source layer in a composed-state test) stays UNCOMPUTABLE from shipped artifacts — the band-map bet holds at 0.7 with its falsifier untouched",
+    "D86 [mine]: the to-be-state probe class registered — the clone's own probe (probe-r126-needles.py) asserted a CHILD-state expectation against PARENT bytes (r124_sw load needle expected 1, reads 0; the block is an INSERT the clone itself adds); the expected-count error was caught by the probe at count-0 BEFORE any write, the needle re-derived, the probe re-run GREEN (34/34); the class joins the r121 probe-then-patch rule's register: needles AND expectations derive from read bytes — the parent is the only authority on the present state; the paste-from-render class (r125) and the to-be-state class (r126) are the same disease at two sites (the instrument re-authors the future it wants instead of reading the present it has)",
+    "the instrument family's byte-equality chain extends: watch-sweep28-r125.py's write census = two r125-* with-open targets (the D84 live form); the scope checker's reads all in the allowed set (19 chain inputs); each new_legs key exactly twice; py_compile GREEN first-compile",
+    "fetch census r126: 5 declared (2 arXiv abs-page reads: 2609.38645 canonical + 2609.38645v2; 2 GitHub repo-search API reads; 2 HF papers-page probes 404) + 36 the sweep-28 fire's own org-API record = 41 total; every capture persisted in committed files"
+  ],
+  "artifact": [
+    "sources/battery-runner/results/r125-watch-sweep28.json",
+    "sources/battery-runner/results/r125-headline.json",
+    "sources/battery-runner/watch-sweep28-r125.py",
+    "sources/battery-runner/clone-sweep28-r125.py",
+    "sources/battery-runner/prefire-sweep28-r125.py",
+    "sources/battery-runner/check-sweep28-clone-scope-r125.py",
+    "sources/battery-runner/check-sweep28-record-r125.py",
+    "sources/harness-probe/sweep-2026-10/abs-2609.38645-canonical-r126.html",
+    "sources/harness-probe/sweep-2026-10/abs-2609.38645v2-recheck-r126.html",
+    "sources/harness-probe/sweep-2026-10/gh-repo-watch-matcha-r126.json",
+    "sources/harness-probe/sweep-2026-10/gh-repo-watch-shardsae-r126.json",
+    "sources/battery-runner/probe-r126-needles.py"
+  ],
+  "headline_metric": {
+    "run": 125,
+    "sweep_n": 28,
+    "maintenance_read_n": 22,
+    "org_unique": 5136,
+    "n_new": 0,
+    "n_gone": 0,
+    "law_fit_exact_n": 14,
+    "chains": 16,
+    "epoch_2": 4678,
+    "d1": [
+      2262,
+      2162
+    ],
+    "d25": [
+      27,
+      25
+    ],
+    "hole_rider": [
+      30,
+      9,
+      21,
+      0,
+      0
+    ],
+    "naming": [
+      70,
+      469
+    ],
+    "census": 36
+  },
+  "run_fn": "watch-sweep28-r125.py",
+  "swap_fn": "clone-sweep28-r125.py",
+  "params": {
+    "prefire": "11/11 GREEN zero fetches",
+    "post_needles": "51/51 OK first-try",
+    "emdash_census": "11==11 delta-0",
+    "record_checker": "GREEN, 17 records re-read",
+    "fetches": "41 declared (5 research-watch + 36 fire)",
+    "spend": "$0",
+    "bets": "B-PROP-1 0.6 / B-NEG-1 0.72 / B-MATCHA-1 0.7 / B-BUS-2 0.75 / B-BUS-3 0.65 / B-BUS-4 0.8 all carried"
+  },
+  "sha_prev": "76ac30855fbfefb1"
 }
 ]
