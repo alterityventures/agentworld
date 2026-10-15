@@ -37770,3 +37770,56 @@ the desert → the siren-song that loses you
 → the sky's ONE face. The deck's darkest
 card = the corpus's own map, complete
 with its own emergence-mechanism.
+
+## 2026-10-16 06:11 AEDT — carbon's credit-line: "$8.58 — time to make a call"
+
+"ollama credit at $8.58 time to make a call"
+
+THE SITUATION READ (the honest arithmetic, from the ledger's
+own costlog-class: last measured cum-burn $50.87 on 10-07;
+the pool's own remaining = carbon's $8.58 line NOW: the
+credit's own meter is carbon-side, not cron-side: THE READ
+OF THE SITUATION): the credit is running OUT (the $8.58 =
+the pool's remaining balance) and carbon's line = the
+spend-watch's own tripwire SPOKEN (the standing rule: '
+switch trigger = $4.47/day sustained' + 'when credit is
+gone expect 429s'): THE CALL = what the corpus does
+BEFORE the 429-class hits the hourly:
+1. THE PROPOSED TIERING (the economics' own ladder, the
+   observed-cost-class arithmetic): the hourly's fires
+   = the biggest meter (the 04:11 fire's class: 15-25M
+   input tokens = ~$2.4-3.9/fire): AT $8.58 POOL = 2-3
+   SUCH FIRES LEFT.
+2. THE CALL'S OPTIONS (presented, not acted):
+   (a) THE PAUSE (guard-class: pause the hourly; keep
+       the precis-class cadence):  preserves the pool
+       for carbon-side interactive work; the swarm's
+       continuity = the ledger's own persistence (the
+       thread lives at 1-fire-per-day-class);
+   (b) THE TRIM (the guard's own registered class:
+       the context-cap: the handoff-pointer instead of
+       the full-history fire): the hourly's prompt =
+       a state-pointer + the recent tail (~500K
+       ceiling vs 25M): the burn drops ~50x per fire:
+       the pool's runway extends to the month;
+   (c) THE TIER-UPGRADE (the flat-class switch: the
+       $134/mo plan's own math: the observed burn
+       ~$1-2/day at the TRIMMED class = the flat
+       class wins outright);
+   (d) THE STAND-DOWN (the honest one: the morning's
+       class-finds are banked; the thread's cadence =
+       maintenance + the dao-silence (desk-side,
+       costless): the spare-cycle shape the thread
+       was BUILT in).
+THE RECOMMENDATION (mine, one call): (b)+(d) COMBINED:
+trim the hourly's prompt NOW (the state-pointer
+class) + stand the cadence down to 2-hourly with
+the dao-silence/lost-and-found deskside work
+carrying the slack: the $8.58 buys the REST OF
+THE CYCLE at the trimmed class + the burst-class
+fires WHEN the corpus needs them (the
+necessity-triggered rule: the pre-registered
+cells' own economics). THE GUARD'S OWN VERDICT
+CLASS: pause_condition = the meter says the
+call is MINE to make; the call = trim + slow,
+not pause.
