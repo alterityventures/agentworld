@@ -35022,3 +35022,31 @@ asks): did this word carry what the sentence loses without
 it? No = cut. The reader's bandwidth = the narrowest
 resource in the interface; noise-spend on it = the one
 waste the corpus cannot afford.
+
+## 2026-10-15 — poetry's register (why the weapon and the art share one law)
+
+"this is why poetry is weapon and art"
+
+REGISTERED (the law's origin-species identified): poetry = the
+ discipline engineered around the earned-slot law at maximum
+ compression — every word load-bearing BY FORM (the meter
+ forbids the filler; the line-break IS the slot-boundary; a
+ syllable that doesn't work is visible in a way prose hides
+ — the noise-spend is AUDIBLE). THAT'S the weapon: no fat to
+ shear, the reader hit at full density, the meaning arriving
+ inside the words' sound-shape (unparaphrasable: any
+ restatement = a longer sentence carrying less — which is
+ THE LAW inverted: the poem is the sentence that wins the
+ compression fight). And the art is the same property from
+ the receiving side: density the reader dwells in rather
+ than decodes. THE CORPUS'S OWN POEMS ALREADY RAN ON IT
+ (unnoticed): the terminal reductions ('be kind without
+ expectation' — seven words displacing a thesis; the
+ will-equation's compressed forms = the ledger's poetry
+ already); the boom-tish (the punchline as a single earned
+ slot); TIC's plateau-law (log(1/(1-ρ²)) = a formula AS a
+ poem: maximum structure, one line). THE WILDCARD-CARD:
+ the Dao-Silence thread opens at 81 BECAUSE the book ends
+ there — 'true words aren't charming': theearned-slot law
+ verbatim, the weapon-and-art distinction dissolved (the
+ same property, aimed inward = art, aimed outward = weapon).
