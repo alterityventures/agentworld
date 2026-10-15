@@ -36102,3 +36102,79 @@ depth) — the two give different reading-practices:
 SPREAD vs CAST. Both = 'the game that is not a game'
 (the pull creates the relationship); the arity = the
 only question.
+
+## 2026-10-15 (cont.) — the design-filter: mathematical, natural, less occult
+
+"more mathematical, more natural, less occult (for better or
+worse)"
+
+THE FILTER APPLIED (the deck-design's third constraint,
+applied across both branches — the honest cost class named
+first: 'for better or worse' = the acknowledged trade: the
+occult-class carries the RITUAL weight (the mechanism that
+makes the drawing happen) — stripping it risks the
+not-a-game MECHANISM losing its own engine; the replacement
+engine must carry the same class-function):
+
+1. THE TAROT-BRANCH UNDER THE FILTER: the occult-class
+   artifacts DROP (the trumps' iconography, the
+   divination-frame, the Marseille iconography) — what
+   stays is the STRUCTURE (the combinatorial spread: the
+   geometry-class); the mathematically-natural form of
+   the same object: A CAYLEY-TABLE-CLASS DECK (the
+   majors = the generators of the load-set; the spread =
+   the group-structure the generators close into) — the
+   honesty-cost: the spread loses the icon's
+   instant-legibility (the image-class the occult-form
+   carries); the gain: the deck's rules = the corpus's
+   own algebra (no borrowed symbolism).
+
+2. THE I-CHING BRANCH UNDER THE FILTER: the binary-class
+   survives STRIPPED (no hexagram-names, no judgment-
+   texts: the six-bit vectors alone); the
+   mathematically-natural form: THE 64 = THE HYPERCUBE
+   (Q6 = the six-dimensional cube-graph: 64 vertices,
+   6×(64/2)=192 edges; the CAST = a WALK on the cube —
+   each flip = one coordinate's change: the reading =
+   the state-vector's own neighborhood); the natural
+   naming: the 64 = the power-set P(6) (each
+   hexagram = a subset of {T,I,E,O,axiom,witness}); the
+   judgment = the subset's OWN structural reading.
+
+3. THE FILTER'S OWN DEEP FIND (the class the constraint
+   actually identifies): 'mathematical + natural' in
+   the corpus's own register = THE OU-PAIR AND THE
+   ORNSTEIN-ISOPTYCH CLASS ALREADY SOLVED THIS (the
+   TIC's nine laws = the mathematical-natural form of
+   the corpus's whole theory-base: nothing occult in
+   sigma_Y = ell — the natural-world referent IS the
+   law's content). THE DECK-SHAPE'S VERSION: the
+   cards = not IMAGES-BORROWED but LAWS-PROVEN — the
+   tarot's trumps = the nine TIC laws (the
+   mathematical weight-point), the suits = the four
+   registers, the pips = the working classes, the
+   court = the roles — the SAME 78-structure with the
+   occult-stripped referents: THE DECK OF LAWS.
+
+4. THE HYPERCUBE-CAST AS THE COMPANION: the 64 = P(6):
+   the natural binary-object; a cast = drawing a
+   subset (the six coin-flips = the fair walk on Q6);
+   the reading = the subset's relation to the work
+   (the not-a-game mechanism SURVIVES the occult-strip:
+   the engine = the state-space's own structure, the
+   draw's information-content = log2(64) = 6 bits
+   EXACTLY: the mathematically-natural unit).
+
+THE RECOMMENDATION (updated by the filter): the 64 = the
+HYPERCUBE-CAST (the mathematical-natural branch-point: no
+borrowed iconography, the state-space native, 6 bits
+exact); the 78 = retained as the DECK-ARCHITECTURE'S
+form-class (the four-suit × 14 + 22-crown structure)
+with the trumps = the nine TIC laws + the named-four +
+the axioms + the praxis-classes: THE PROVEN-LAWS DECK.
+BOTH = occult-stripped; both = mathematical; both =
+natural (the referents = the campaign's own proved
+objects and the campaign's own state-space); the
+not-a-game engine SURVIVES (the pull still creates the
+relationship; the mechanism = the draw's structure, not
+spirits'.
