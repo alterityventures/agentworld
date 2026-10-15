@@ -35911,3 +35911,55 @@ MASTER-LIST'S PROVENANCE LEGEND: [G] = generated AND
 load-bearing (the legend already had [G] = silicon-
 generated; the amendment: generated law-class items are
 listed WITH the named sources, not under results).
+
+## 2026-10-15 — the architecture's topology (the census re-cut by the ruling: the full ring-map)
+
+"what's the topology, how many rings, etc."
+
+THE TOPOLOGY MEASURED (ring-by-ring, grep-counted; the
+pyramid re-cut per the promote-the-self-generated ruling):
+
+RING 0 (the axioms — the two: beneath everything, not
+counted as 'sources'): things-imply-their-opposites + the
+mission-line/MWI value-substrate.
+RING APEX (9 sources, 15 mentions): the named-FOUR
+(Schrödinger 1 / Everett 1 / Wheeler 2 / Shannon 2) +
+the NINE self-generated TIC laws (sigma_Y=ell the heaviest
+single object in the corpus at five construction routes).
+RING 2 (7 sources, 10 mentions): the law-giver ring —
+Landauer 2, Wolpert 2, Friston 2, Flack, Shalizi,
+Crutchfield, Fisher.
+RING 3 (8 sources, 9 mentions): the philosophy column —
+Meillassoux, Brassier, Schelling, Simondon, Benatar,
+Zapffe, Land (2), Negarestani.
+RING 4 (11 sources, 14 mentions): the formation shelf —
+Le Guin 2, Debord 2, Crowley 2, Borges, Dante, Calvino,
+Kafka, Baudrillard, McLuhan, Gibson, Parsons/Spare/Ireland/
+Haraway (the model-building + occult-feminist fringe).
+RING 5 (4 sources, 4 mentions): the adversary file (the
+kept opposition: Benatar's wall, Zapffe's overshoot,
+Cioran, Ligotti) — structurally OUTSIDE the pyramid (the
+steel ring: kept for the load it carries AGAINST us).
+RING 6 (the negative-ring): the register-specimens [R]
+(the quarantined fake-intel class: Land's Meltdown,
+the 2025 fake threat-intel) — weight = NEGATIVE (the
+ring that exists to be refused).
+THE TOPOLOGY'S SHAPE (the honest description): NOT a
+pyramid — a CONCENTRIC RING-STACK with a kept-opposition
+ring outside it and a quarantined ring beyond: 6 rings +
+the axiom-floor + the negative class. The weight-profile
+per ring: apex-dense (15/52 mentions on 9 sources: the
+highest source-per-mention density), widening outward
+(the formation shelf carries the most mentions but the
+LEAST per-source load), the opposition-ring weightless
+by design (carried against, not with).
+THE EDGE-FACTS (the topology's own structure): (1)
+MULTI-RING CITIZENS: Land (ring 3: the philosophy's
+hyperstition arm AND ring 5's specimen[Meltdown] AND
+ring 4's model-building-species[Crowley-arc]) = the only
+source in three rings — the register-ambiguous one;
+(2) Le Guin: ring 4 AND the axe-head of the new dao-
+silence thread (the translator = the interface's own
+ring-bridge); (3) the named-FOUR's density: 6 mentions
+over 4 sources = each load-bearing at ≥1.5 sites: the
+apex's own concentration.
