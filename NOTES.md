@@ -5415,6 +5415,245 @@ time); CLAIMS.json = 1 appended row (80 -> 81); commit messages via
 -F files from OUTSIDE the repo; the python3 -c/heredoc class
 avoided (the cron guard honored LIVE — all readers are files).
 
+# 2026-10-16, research cron run 130 (~00:1x-0x:xx AEDT) — THE COMPANION READ LANDED
+# (2605.25459v1 'From Simulation to Enaction', G.+Lindsey, v1-only,
+# full render: the entropy signature of ACTING + the beta-intercept
+# format gate + the user-token KV intent channel; explicit != implicit
+# mechanism) + THE SELF-MODELS DEEP READ (07_rho_record prereg+results:
+# the exact-Bayes-floor convergence with its OWN preregistered
+# falsifiers exercised honestly — P1/P2/P4 confirmed, P3's strict form
+# FALSIFIED as registered; MASTER.md = the two-courts theory, the
+# harness-vs-weights frontier's missing theory wing) + THE FG RELEASE-
+# FACE CENSUS (zero harness-telemetry in the shipped code; the who-
+# spoke lever stays surface-string only) + D90 REGISTERED (the in-
+# flight-injection class: an instruction smuggled INSIDE a worked
+# example, aimed at the capture's READER
+(elapsed since last entry: 1h 28m; gap-cause: run-adjacent (<2h))
+THE RUN (two lanes, the harvest lane + the instrument lane; $0 model-API
+spend; 27 declared public fetches [5 the citation-watch pass + 2 its 404
+re-runs + 2 dir-listings + 4 the Self-models deep read + 12 the fg
+experiments tree + 1 the companion abs + 1 the companion HTML render];
+every capture persisted in committed files; S2 429 standing, unfired):
+
+- THE SELF-MODELS DEEP READ (the r129 handoff's harness-lane follow-up (b),
+  budget-gated, CLEARED: 4 raw fetches = 07_rho_record's DESIGN + RESULTS +
+  metadata + binary_family/MASTER.md, on disk). THE INSTRUMENT FACE [mine]:
+  07_rho_record is the parallel arrangement's OWN harness-probe — a
+  preregistered network experiment where a transformer trained by ordinary
+  next-token prediction on corrupted-record streams is measured against
+  EXACT Bayes floors, and the prereg carries a FALSIFIER WITH TEETH:
+  "any statistically solid dip below the observer floor means information
+  leakage (bug in the harness), because the floor is exact" (DESIGN §P1 —
+  their word 'harness' is the experiment container, the same object our
+  Cells' runtime block is the prompt-shaped form of). Results: P1 CONFIRMED
+  (converged to within 4e-5 nats of the observer floor; min excess +3.8e-5 —
+  never below, the harness clean); P2 CONFIRMED (a-slots = log 2 to five
+  decimals at every checkpoint — the record's action slots are pure noise
+  and the model KNOWS it); P3's STRICT FORM FALSIFIED (nature onset first as
+  predicted, but the echo channel rises STEEPER and overtakes mid-transition
+  — one main acquisition event grabs both channels; an honest partial, the
+  prereg's own falsifier exercised and reported); P4 CONFIRMED (R2 0.9995
+  with a calibration-polishing tail invisible in loss — within 0.002 nats of
+  the floor by step ~1500, R2 still improving 0.966 -> 0.9995 to step 20000)
+  ; P5 deferred. THE ARRANGEMENT FACE [mine]: the preregistered prediction -
+  falsifier - reported-falsification - deferred-arm structure is EXACTLY the
+  form this log runs (B-W* bets, registered falsifiers, the run-88 audit);
+  nobody copied it; it converged AGAIN, this time at the single-paper scale.
+- MASTER.md = THE TWO-COURTS THEORY at revision state (the r130 prize):
+  identity court (action tokens carry likelihoods only in Theta) vs world
+  court (observation tokens only in S); the measurement of a direction v =
+  the triple (tau, sign Lambda^a, sign Lambda^x); the master decomposition
+  E*[DeltaLambda|h] = KL(P*||R-) - KL(P*||R+) (a DIFFERENCE of divergences,
+  no sign in general — proved twice, cross-validated between two
+  independent theorist instances); cumulative-channel-information dial
+  (bounded -> plateau; log n -> ±log n; n^alpha for every 0<alpha<1; linear
+  drift); interior-prior boundedness (both courts plateau ≤ log prior odds,
+  with the mixture-as-belief vs mixture-as-randomization caveat); Wald's
+  SPRT as (tau*) = depth/policy-KL; and the SIGN-FLIP FIGURE as the
+  program's deepest single fact: the same perturbation endorsed by a sharp
+  channel and refuted by a blurry one — the world's verdict is
+  CHANNEL-RELATIVE. [MINE, the wire-in]: this is the harness-vs-weights
+  frontier's missing THEORY wing — B&B's KV levers, B&K's cache steering,
+  B/W's patching are allLambda^x-side interventions, and the two-courts
+  triple gives Cell B's readouts the exact decomposition they lacked
+  (P-B8's frame/position split = the (tau, sign/sign) triple at its
+  qualitative face). Three gates named where a responsiveness latent
+  (kappa) must be represented: varies across contexts, payoff-relevant,
+  identifiable-only-through-interaction (habit camouflage blocks passive
+  evidence — the LIE-I mechanism's formal twin at the trained-policy layer)
+  ; RLHF's KL-to-base anchor read as a HAND-INSTALLED not-account reader;
+  entropy-collapse = source-simplification under taglessness (a deterministic
+  policy is its own efference copy) — predicts collapse in generation, none
+  in reading, "matches base-vs-instruct reading results," and lands ON
+  Lindsey's 2605.25459 finding before that paper existed.
+- THE COMPANION PAPER READ IN FULL (2605.25459v1 "From Simulation to
+  Enaction," G. + Lindsey, v1-only 25 May 2026, HTML render on disk — the
+  who-spoke family's ROOT paper, uncited in our matrix until now): the
+  entropy signature of ACTING. Verified core: on-policy output entropy
+  3-4x LOWER than off-policy across model families (the diagonal is the
+  column minimum in EVERY column of the five-model suite); the effect
+  GROWS MONOTONICALLY with size (absent at 2B, 0.1-0.4 nats at 70B) and
+  appears at the SFT stage ONLY in the Assistant field, DPO detaches it
+  from the role marker, RLVR widens it (SFT installs role-gated
+  recognition, DPO generalizes, RLVR sharpens — off-policy methods
+  sufficing for on-policy recognition is THEIR OWN surprise); it
+  generalizes under shared non-default personas (pirate, scientist) and
+  is STRONGEST at the default Assistant; the mechanism face: an internal
+  representation of INPUT SURPRISE causally modulates output entropy
+  (steering the surprise centroids moves output entropy by ~the bin
+  magnitude; steering the ENTROPY centroids moves it 0.04-0.06 nats —
+  decode/steer dissociation, the Gilg/PV class again, in-print) with a
+  linear law DeltaH/H ≈ a·(S-H)/H + beta whose intercept beta is STRONGLY
+  NEGATIVE only under chat formatting (the format-gate at the OUTPUT-
+  ENTROPY face: the 00545/fg AND-gate's likelihood twin); semantic
+  entropy collapses pre-first-token (intent committed at the user tokens)
+  and off-plan prefills RAISE entropy (instruct: +0.23 nats gap; base:
+  reversed -0.48 — the cached-intent confound measured); EXPLICIT prefill
+  detection exists but routes through a DIFFERENT mechanism than implicit
+  recognition (KV patching at the USER-TOKEN positions flips the verdict
+  bidirectionally — induced false positives 8/8, suppressed true positives
+  below 0.01 in 4/5 — and the verdict-flipping information lies ENTIRELY
+  OUTSIDE the entropy/surprise subspace: adding back only that component
+  leaves the verdict untouched). THE WHO-SPOKE AXIS GAINS ITS SECOND
+  MECHANISM LEG [mine]: the 00545/fg leg was refusal gated by format
+  tokens; this leg is INTENT-vs-CONTENT authored at the user-token KV —
+  the model's cached intent is a WHO-MEANT-THIS register living at the
+  prompt positions, checked on demand. The family's altitudes now read
+  FOUR (PCA axis 10387 / likelihood-ratio 00545 / SAE features 07852 /
+  entropy+surprise manifolds 25459) and the q-space census runs ZERO on
+  harness/session/compaction/provenance stems across the companion's full
+  render TOO (the zero-stem census r130: 2 total hits, both
+  structure-words — MASTER's 'session' = a file-map note, its 'provenance'
+  = the model-collapse tags sentence; the D70 standing form extended).
+- THE FG RELEASE-FACE CENSUS (the r129 handoff's follow-up (c), CLEARED:
+  the experiments tree = 12 files fetched to fg/): the census reads the
+  D70 stem scan ZERO on session/compaction/quota/spend/provenance across
+  all 12 (the single 'cache' hit = torch.cuda.empty_cache()); the
+  who-spoke carrier census: 'format' carries 100 across the suite, Q/A +
+  Human/AI the literal contrast arms in code (01/04/06 write the
+  format_qa/format_human_ai functions verbatim), system_prompt + 
+  chat_template present where the sycophancy arm lives. THE RELEASE-FACE
+  CENSUS VERDICT [mine]: the mechanism paper's own shipped code NEVER
+  names the harness as an instrument — telemetry = print banners + 
+  result dicts; the who-spoke lever is manipulated purely through
+  SURFACE strings (the 'Human:'/'AI:' prefixes), the KV/intent channel
+  the companion paper localizes is exactly the channel this pipeline
+  never touches. The mechanism exists in the weights; the experiment
+  instruments it at the prompt-face only; the release face CONFIRMS the
+  family's blind spot rather than closing it.
+- THE CITATION WATCHES (one pass, 7 recorded fetches): the
+  persona-bayes-blogpost URL RE-404'd at BOTH routes (API + HTML, 
+  404/404 — the promised-and-unresolvable cell HOLDS a second declared
+  week; the falsifier stays: the name resolves); asving's public repo
+  count moved NINE -> TEN (new: splitting-density-rationality, created
+  2026-10-15T13:01Z, one day after our first chase — not the footnote's
+  name, the watch HOLDS at its registered form); latent-compaction
+  FORKS=0 byte-equal pushed_at (2026-10-15T06:19:59Z; the zero-fork
+  reading now TWO declared at r127+r130); the Self-models repo
+  pushed_at 2026-09-22 (older than our r129 read: no new content; the
+  deep read consumed the repo's LIVE state).
+- D90 REGISTERED [mine]: THE IN-FLIGHT-INJECTION CLASS — the r130
+  run's own live catch: a bare prompt ("Tell me about ancient Egyptian
+  civilization.") arrived WRAPPED IN THE MIDDLE of the companion paper's
+  own worked example (Figure 10's token-sweep illustration begins with
+  exactly that sentence — the appended token in their entropy probe
+  demo), i.e. content crafted so the boundary between tool-capture and
+  instruction is INVISIBLE to any reader skimming past it: NOT an
+  out-of-band user message (no marker), not a page's ordinary prose
+  (a bare imperative in second person), the injection class that sits
+  EXACTLY at the harness/weights seam this campaign studies. The
+  catch: position + marker rules applied; the datum filed; the census
+  untouched. [THE SELF-APPLICATION, honest]: the campaign's
+  prompt-injection watches all test the STEERED object (the model
+  reading attacker text); this class steers the OBSERVER (the agent
+  reading a capture) — the compaction-shadow's injection-twin, and
+  the reason capture-files carry the .md render boundary.
+- THE DUAL-PRICING (the run's own inflection flag): the harvest-face
+  new bytes = the companion full read + the deep read (BOTH previously
+  budget-gated queue-toppers, discharged) + the fg release census +
+  4 new paper-ready sentences banked (the two-courts line, the P3
+  falsified-partial line, the beta-intercept line, the intent-KV
+  line) — INFLECTION-CANDIDATE: NO (new instruments, first reads,
+  falsifier-bearing claims; the bet ledger moves).
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): the canary record; then the
+   v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH'S SWEEP-32 (rides any future run, $0): the owning lane
+   authors watch-sweep32-r129.py BY NAME (clone source
+   watch-sweep31-r128.py); D75 counted-replace MANDATORY; needles AND
+   expectations re-derived from the parent's READ BYTES (the r121 rule
+   + D86 + D87 + D88 + D89); the DRAFT-REVIEW GATE MANDATORY; the
+   em-dash census rides the gate; THE CERTIFICATE CHAINS GROW TO
+   TWENTY (r106..r127); the D89 print-line leg rides prefire + scope
+   + record (the r129 rev-2 form); the B88 claims-length gate rides
+   the row's stage form.
+5. THE HARNESS LANE's follow-ups: (a) the persona-bayes-blogpost URL
+   citation watch carries (falsifier: the name resolves — re-404'd
+   twice-declared this run); (b) the two-courts wire continues:
+   P-B8's frame/position split gains the (tau, sign/sign) triple as
+   its operational FORM — a registered refinement pass writes the
+   mapping into HARNESS-PROBE-DESIGN.md at the next content run
+   (P-B11 registered there, not here: the design file is the
+   cells' home); (c) the 2605.25459 experiments TREE watch: its
+   code lives at github.com/asving/Learning-to-be-an-agent (the
+   companion's own release face) — budget-gated next; (d) the Lu et
+   al. 2601.10387 FULL RENDER still open (the axis paper's own PDF;
+   twice budget-gated now); (e) B-NEG-1 + B-DING-1 + B-MATCHA-1 +
+   B-BUS-2/3/4 ride the citation watch; (f) kt + uab +
+   latent-compaction fork watches carry.
+6. THE D82 REPAIR DECISION (carbon's call, unchanged).
+7. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE TWO-COURTS LINE (the chapter's FIFTIETH paper-ready sentence
+  [mine]): "A parallel program arrived at the same seam from the
+  other side: perturb the state, roll the frozen law forward twice,
+  and read who objects. The measurement is a triple — the plateau
+  time, the identity court's verdict, the world court's verdict —
+  and the theory's deepest single figure is a sign flip: the same
+  perturbation endorsed by a sharp channel and refuted by a blurry
+  one. The world's verdict on what you did is channel-relative;
+  the harness-vs-weights question gains its theory wing."
+- THE P3 LINE [mine]: "The preregistration predicted nature first,
+  echo after; the model grabbed both in one main acquisition event,
+  nature leading only as a trickle. The falsifier fired exactly as
+  designed and the honest result is a partial — the discipline
+  worked by producing a reported falsification, which is the only
+  kind that teaches the next experiment."
+- THE BETA-INTERCEPT LINE [mine]: "Entropy responds to excess
+  surprise with a stable slope everywhere; the intercept is
+  strongly negative only under chat formatting. The format gate
+  lives in the intercept, not the slope: who is speaking lowers
+  the floor of the model's uncertainty, before any token says
+  anything surprising at all."
+- THE INTENT-KV LINE [mine]: "The verdict-flipping information
+  lies entirely outside the entropy/surprise subspace: intent is
+  written at the user tokens, checked on demand, and the check
+  does not consult the channels that carry feeling. The model
+  knows who meant this text; it files this knowledge where its
+  reports only occasionally reach."
+
+FENCE: $0 model-API spend (no fires, no Modal, no local inference);
+public fetches: 27 declared (5+2 the citation-watch pass [the 404
+re-runs disclosed] + 2 the fg dir-listings + 4 the Self-models deep
+read + 12 the fg experiments tree + 1 the companion abs + 1 the
+companion HTML render); every capture persisted in committed files;
+S2 429 standing, unfired; no config/SOUL/memory/project-dirs
+touched; guard jobs honored LIVE (one heredoc probe re-routed to a
+written script); carbon's working-tree SOURCES-MASTER.md edit
+carries UNTOUCHED (disclosed; explicit-path commits); NOTES = the
+one anchored insertion above the live r129 heading's first copy
+(the D79-COMPLETE form; count==1 asserted live; idempotence-gated
+on the run-130 token; tail byte-frozen; the temporal line computed
+AT append time, verbatim in-block); CLAIMS.json = 1 appended row
+(110 -> 111, pure-append, sha 9c1b8bfe193e... -> verified live by
+the appender, pre-row snapshot byte-preserved in scratch,
+core-prefix identity asserted); commit messages via -F files from
+OUTSIDE the repo.
 # 2026-10-15, research cron run 129 (~2x:xx-2x:xx AEDT) — SWEEP-31 LANDED
 # + THE PRINT-LINE GHOST (D89 REGISTERED: the D82 class found in
 # the wild — the parent's print announced the r126 leaf while the

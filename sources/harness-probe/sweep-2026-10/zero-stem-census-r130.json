@@ -1,0 +1,28 @@
+{
+ "files": [
+  "rho-record-DESIGN_rho_record_v1-r130.md",
+  "rho-record-RESULTS_v1-r130.md",
+  "rho-record-metadata-r130.md",
+  "selfmodels-MASTER-r130.md",
+  "abs-2605.25459-r130.html",
+  "fg/01_refusal_format_sensitivity.py",
+  "fg/02_sycophancy_format_sensitivity.py",
+  "fg/03_sycophancy_system_prompts.py",
+  "fg/04_refusal_steering_asymmetry.py",
+  "fg/05_signal_transformation.py",
+  "fg/06_base_vs_instruct.py",
+  "fg/07_steering_vector_residue.py",
+  "fg/08_additional_plots.py",
+  "fg/09_circuit_diagram.py",
+  "fg/README.md",
+  "fg/fetchlog-r130.json",
+  "fg/requirements.txt",
+  "fg/utils.py"
+ ],
+ "stem_hits": {
+  "selfmodels-MASTER-r130.md": {
+   "provenance": 1,
+   "session": 1
+  }
+ }
+}

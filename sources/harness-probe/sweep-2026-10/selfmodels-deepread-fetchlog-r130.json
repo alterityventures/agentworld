@@ -1,0 +1,53 @@
+{
+ "dir_listings": 2,
+ "file_fetches": 4,
+ "total_fetches": 6,
+ "log": [
+  {
+   "url": "https://api.github.com/repos/asving/Self-models/contents/07_rho_record",
+   "status": 200
+  },
+  {
+   "url": "https://api.github.com/repos/asving/Self-models/contents/binary_family",
+   "status": 200
+  },
+  {
+   "url": "https://raw.githubusercontent.com/asving/Self-models/main/07_rho_record/DESIGN_rho_record_v1.md",
+   "status": 200,
+   "bytes": 4529
+  },
+  {
+   "url": "https://raw.githubusercontent.com/asving/Self-models/main/07_rho_record/RESULTS_v1.md",
+   "status": 200,
+   "bytes": 2631
+  },
+  {
+   "url": "https://raw.githubusercontent.com/asving/Self-models/main/07_rho_record/metadata.md",
+   "status": 200,
+   "bytes": 801
+  },
+  {
+   "url": "https://raw.githubusercontent.com/asving/Self-models/main/binary_family/MASTER.md",
+   "status": 200,
+   "bytes": 14890
+  }
+ ],
+ "files": [
+  [
+   "rho-record-DESIGN_rho_record_v1-r130.md",
+   4529
+  ],
+  [
+   "rho-record-RESULTS_v1-r130.md",
+   2631
+  ],
+  [
+   "rho-record-metadata-r130.md",
+   801
+  ],
+  [
+   "selfmodels-MASTER-r130.md",
+   14890
+  ]
+ ]
+}
