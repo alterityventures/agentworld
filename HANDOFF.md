@@ -1,4 +1,4 @@
-# 2026-10-15, research cron run 128 (~2x:xx-2x:xx AEDT) — SWEEP-30 LANDED
+# 2026-10-15, research cron run 128 (~21:0x-21:4x AEDT) — SWEEP-30 LANDED
 # + THE ASSISTANT-AXIS FULL RENDERS (both family papers read at
 # FULL-RENDER level: 00545's privileged-null mechanism + 07852's
 # Assistant-core anatomy; the q-space cell STAYS empty at zero
