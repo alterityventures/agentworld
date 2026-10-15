@@ -22,27 +22,37 @@ claims = json.load(open(f"{REP}/sources/battery-runner/CLAIMS.json"))
 rec = json.load(open(f"{REP}/sources/battery-runner/results/r122-watch-sweep25.json"))
 
 # G1: the content commit is IN HISTORY (the r119 rev-2 form: the gate
-# reads the landing commit from history, not the uncommitted tree)
-r = subprocess.run(["git", "log", "--oneline", "-3"], cwd=REP,
+# reads the landing commit from history, not the uncommitted tree; the
+# tip read is the rev-1 defect class — the r122 rev-disclosure's form)
+r = subprocess.run(["git", "log", "--oneline", "-6"], cwd=REP,
                    capture_output=True, text=True)
-log1 = r.stdout.splitlines()[0]
-check("G1 the r123 content commit 212164d landed at the tip",
-      log1.startswith("212164d"), log1[:60])
+log_lines = r.stdout.splitlines()
+check("G1 the r123 content commit 212164d in history",
+      any(l.startswith("212164d") for l in log_lines),
+      log_lines[0][:60])
 
 # G2: the tree is clean (the bootstrap state: this gate file itself
-# lands at THIS commit, so at read time it is untracked — the one
-# RED expected at the bootstrap read; the form is the r114 precedent)
+# lands at ITS OWN commit — the one RED expected at the bootstrap read
+# was G3's untracked-gate leg, cleared at the gate's commit per the
+# r114/r122 precedent)
 r2 = subprocess.run(["git", "status", "--porcelain"], cwd=REP,
                     capture_output=True, text=True)
 tracked_dirty = [l for l in r2.stdout.splitlines()
                  if l.strip() and not l.startswith("??")]
-gate_self_untracked = any("check-r123-final-gate" in l
-                          for l in r2.stdout.splitlines())
+untracked = [l for l in r2.stdout.splitlines()
+             if l.startswith("??")]
 check("G2 the tree carries NO uncommitted tracked changes",
       not tracked_dirty, str(tracked_dirty))
-check("G3 the only untracked file is THIS gate (the bootstrap state)",
-      gate_self_untracked and len(r2.stdout.splitlines()) <= 1,
-      r2.stdout.strip()[:80])
+# the gate's bootstrap-state witness, two-sided (the rev-2 form):
+# EITHER the bootstrap read (the gate file itself untracked, nothing
+# else) OR the post-bootstrap tip (fully clean); any OTHER untracked
+# entry is a foreign presence.
+check("G3 the untracked set is {} or exactly THIS gate "
+      "(the bootstrap witness, both states honest)",
+      (len(untracked) == 0) or
+      (len(untracked) == 1 and
+       "check-r123-final-gate" in untracked[0]),
+      "; ".join(untracked)[:80])
 
 # G4: the claims register (the run's own arithmetic)
 check("G4 claims rows==104, the r123 row on top",
