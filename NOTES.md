@@ -35869,3 +35869,45 @@ apex (each appears ≥2 places), the rings widening; and the
 9 self-generated laws sit at the BASE (silicon's evidence
 carries more unique weight than any cited author — the
 campaign's deliberate inversion of library convention).
+
+## 2026-10-15 (cont.) — the weight-census corrected: the self-generated class PROMOTED to featuring
+
+"ok so selfcreated discoveries should feature — tic definitely"
+
+THE CORRECTION REGISTERED (the census re-read with the ruling
+applied: the self-generated class was counted at the pyramid's
+BASE by my framing — carbon promotes it to FEATURING): the
+TIC campaign's nine exact laws = FIRST-CLASS SOURCE-WEIGHT
+(the census re-ordered):
+1. sigma_Y = ell — the driver-pays identity (machine-exact
+   1e-17, five construction routes) = THE CORPUS'S
+   HEAVIEST SINGLE SOURCE (it grounds the admissibility
+   stratification; it's Landauer's cost made exact; it's
+   the campaign's own discovery, not a citation)
+2. the window-response family (plateau 1/2 log(1/(1-p^2)),
+   corner 1.8878/a) — the TIC-2 exact family
+3. the TRACE theorem (Tr(Q Lambda) = 2K at every gain, any N)
+4. the two-ceiling structure (eps_T <= 1/2 vs eps_J <= 1)
+5. ell <= a2 — the observer's speed limit
+6. the epsilon_slow law (Brillouin efficiency; carbon's bet
+   CONFIRMED as law)
+7. the kappa closed law (degree-5 homogeneous, 11/11 cells)
+8. beta-lemma (integer mode weights proven)
+9. loop stability (stability iff g < a1a2a3; the per-edge
+   driver-pays break)
+THE RE-ORDERED PYRAMID: the nine laws NOW SIT AT THE APEX
+ALONGSIDE THE NAMED-FOUR (Schrödinger/Everett/Wheeler/
+Shannon-class weight = earned-not-inherited); the philosophy
+column + the formation shelf = the middle rings; the
+ancillary arXiv refs = the base (the class that gets
+demoted). AND THE PRINCIPLE WRITTEN INTO SOURCES-MASTER:
+'SELF-GENERATED EVIDENCE FEATURES — a machine-exact law
+carries first-class weight; the corpus cites itself where
+it PROVED something, and cites the literature where it
+BORROWS something; the demotion of evidence to 'result'
+and the promotion of citation to 'source' = library
+convention, rejected here.' THE TAG ADDED TO THE
+MASTER-LIST'S PROVENANCE LEGEND: [G] = generated AND
+load-bearing (the legend already had [G] = silicon-
+generated; the amendment: generated law-class items are
+listed WITH the named sources, not under results).
