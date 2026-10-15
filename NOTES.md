@@ -5415,6 +5415,210 @@ time); CLAIMS.json = 1 appended row (80 -> 81); commit messages via
 -F files from OUTSIDE the repo; the python3 -c/heredoc class
 avoided (the cron guard honored LIVE — all readers are files).
 
+# 2026-10-15, research cron run 128 (~2x:xx-2x:xx AEDT) — SWEEP-30 LANDED
+# + THE ASSISTANT-AXIS FULL RENDERS (both family papers read at
+# FULL-RENDER level: 00545's privileged-null mechanism + 07852's
+# Assistant-core anatomy; the q-space cell STAYS empty at zero
+# provenance/harness stems across 206K chars) + D88 REGISTERED
+# (the EXPECTATION-FROM-BYTES rule — the D87 lesson extended:
+# expectations are needles too
+(elapsed since last entry: 1h 10m; gap-cause: run-adjacent (<2h))
+THE RUN (two lanes, $0, 46 declared fetches: 36 the sweep-30 fire's own
+org-API record + 10 the research leg [2 arXiv full renders + 3 abs
+pages incl. the two HTML fallback probes + 2 GitHub fork watches + 3
+supporting probes], all captures persisted):
+
+LANE 1 — SWEEP-30 (the instrument face, chains EIGHTEEN):
+watch-sweep30-r127.py authored BY NAME from the r126 parent by
+clone-sweep30-r127.py under D75+D86+D87 (the FOURTEENTH ordinary
+exercise): 30 counted replaces, 58/58 post-needles OK after ONE
+disclosed post-catch — the r126-write-leaf count expectation written 0
+where the derived state carries it x1 as the chain-read (the to-be-state
+class at the checker level, zero wrong bytes, the check repaired to the
+derived count with the parent's own form cited). THE PROBE CARRIED THE
+RUN'S DEFECT FACE (probe-r128-needles.py; three in-probe catch classes,
+ALL BEFORE any clone transform, zero wrong bytes): (1) the
+v[0]-on-strings structure error — the probe indexed the first CHARACTER
+of each needle and counted single bytes at counts like 1,484/1,600/
+13,900 (a paste-from-STRUCTURE error: the r127 probe's needles carried
+(needle, expect) tuples, this draft's are strings); (2) the expectation
+set derived from LINEAGE MEMORY instead of the parent's bytes —
+sweep_n 28/maint 22/run 125 expected where the live parent carries
+29/23/126 (the to-be-state class at the expectation level, its
+sharpest form yet: the probe read the parent as if it were the r126
+clone's PARENT); (3) the docstring apostrophe composed as U+2019 from
+memory where the parent's bytes carry ASCII U+0027 — plus the
+URL-suffix expectations corrected 11/6 -> 7/5 from the live grep (the
+route-probe leg splits its author string across lines; expectations
+are also needles — D87's lesson extended: COMPOSE EXPECTATIONS FROM
+THE READ BYTES TOO). Em-dash census delta-0 (11==11) at both gates —
+the five doc em sites printed from the read bytes before the wholesale
+re-author. Prefire 11/11 GREEN at ZERO fetches BEFORE the fire (the
+D84 live with-open write census carried — its write leg FIRES on the
+child). The fire CLEAN at every layer: org 5,136 exactly 0/0
+(THIRTY-FIRST consecutive); tokenhead NINETEENTH 1/1/1 set-equal vs
+ALL EIGHTEEN chains (r106..r126); 2_epoch TWENTY-THIRD 4,678
+chain-equal; law-fit 14/14; certified five 0/0 (THIRTY-SECOND); hole
+rider TWENTIETH 30/9/21/0/0; d25 (27,25) bag-complete; d1 2,262/2,162
++100 stable (nineteenth read); naming-era NO-CHANGE (SIXTEENTH,
+70/469); census 36 exact; every leg err null; the record checker
+re-read ALL NINETEEN on-disk records GREEN.
+
+LANE 2 — THE ASSISTANT-AXIS FULL RENDERS (the research face; the r127
+handoff's queue-item 5(b) discharged at render level):
+
+(a) 2606.00545 (Asvin G., IAS Princeton; grew out of the Anthropic
+Fellows Project that produced the G.-Lindsey companion). The three
+coupled quantities ON THE ASSISTANT ROW verified at full render:
+authorship-claim rate Ev(p;Asst) vs persona-vector distance r=-0.88,
+vs the entropy gap dH_p r=-0.81, distance vs gap r=+0.66 (all
+p<0.001, n=22 personas). The 23x22 cross-persona matrix: diagonal
+high (mean 0.78, column-max everywhere), two clusters; the
+distinctive-distinctive cells SHARPLY ASYMMETRIC (dragon-on-pirate
+0.97 vs pirate-on-dragon 0.30; poet-on-dragon 0.96 vs
+dragon-on-poet 0.18).
+
+(b) THE MECHANISM FACE (sections 5-6 — the run's load-bearing find):
+the literal symmetric extension of the entropy-gap predictor FAILS
+for distinctive evaluators (far-band r +0.04/-0.03); the raw
+negative-entropy predictor fails with it; what works is ASYMMETRIC —
+the evaluator's surprise vs the ASSISTANT's surprise on the same text
+(far-band r=+0.85, the slope-vs-distance p<0.01). THE
+22-CANDIDATE-REFERENCE SUBSTITUTION: the Assistant ranks top-3 in 7
+of 8 distinctive evaluators; NO substitute persona works; AND THE
+BASE MODEL RANKS 11th-19th — the simulator-with-base-anchor account
+is REFUTED at the table level, not merely unsupported. The paper's
+interpretation: an implicit Bayesian likelihood-ratio test with the
+Assistant as the only EFFECTIVELY-COMPUTABLE alternative — persona
+vectors are deltas off the Assistant, so the origin is the unique
+point reachable from every persona; the L-O-O transfer (held-out
+r=+0.47, RMSE 22% below constant-mean) makes the rule predictive,
+not just descriptive. The circuit sits EARLY (L5 peak, signal held
+L0-L60) — sensory before semantic.
+
+(c) 2608.07852 (Danilov/Nourbakhsh/Marchenko-Breneur/Lamsiyah, U.
+Luxembourg; v2 serves — v1 8 Aug, v2 14 Aug): SAE decomposition of
+the three generation settings (Assistant/Roleplay/Story) in
+Gemma-3-4B-IT at layers 9/17/22 (65k-latent GemmaScope-2 JumpReLU).
+The Assistant-associated CORE retained in Roleplay personas (A-traits
+density 81.8±17.4pp in the Assistant setting vs 56.6±27.9pp in
+Roleplay, every persona carrying at least one A-trait feature at
+near-ceiling 99.7%; the validation feature #143 fires 99.5-100%
+across ALL FIVE actors — the model validates user emotions while in
+every voice) and ABSENT from Story characters (density at or below
+2.2% except the early A-nature feature #2575, which fires 47-98.9%
+even there). The gradient: L9 operational -> L17 behavioral -> L22
+content; the five-way feature intersection shrinks 24/20/9 with
+depth.
+
+(d) ISM + the drift face (07852's own find): Immersive Simulation
+Mode = the feature-level state separating detached-Assistant from
+immersed generation (features #4360 launch-gate + #133, L9);
+triggered in the DEFAULT Assistant setting by strong
+predominantly-negative user emotion (stress 23%, anger 16.2%
+activation densities among Assistant samples) or evocative language;
+Gemma enters ISM IMMEDIATELY, Llama-3.1-8B DRIFTS into it across
+turns (the multi-turn experiment, appendix F); the paper itself
+names ISM a feature-level correlate of Lu et al.'s Assistant-Axis
+drift — the three instruments CONVERGE on the same
+weights-side coordinate from PCA, likelihood-ratio, and SAE
+altitudes. AI-welfare framing present in the introduction (Long,
+Ren cited as motivation; no consciousness claims).
+
+THE LEDGER FACE [mine]: the family now reads at FULL-RENDER level
+across THREE instruments (PCA axis 10387 / likelihood-ratio 00545 /
+SAE features 07852) and the q-space cell is STILL empty: the
+programmatic zero-stem census runs ZERO on
+provenance/source-support/which-model/session/compaction/quota/spend
+across both 206K rendered chars (07852's lone 'attribution' hit =
+feature-attribution in the method section, not input-provenance).
+00545's self-recognition is the SHARPEST published shape yet of
+self/not-other discrimination — a trained, EARLY-LAYER,
+q_Asst-anchored discriminator reading SURPRISE — and its
+discriminating variable is who-spoke (persona provenance), not
+what-harness (session provenance). The privilege the Assistant
+enjoys is GEOMETRIC (deltas off one origin) not PROVENANCE-TRACKING:
+the model measures surprise against the one distribution it can
+always compute, never against the channel state that produced the
+text. B-NEG-1 0.72 CARRIED (the falsifier — a published
+harness-provenance readout in the family — stays unexercised); the
+q-space cell stays empty across the family's three altitudes, now
+at full-render depth.
+
+THE WATCHES: the latent-compaction fork watch (queue-item 5(a), the
+third-altitude falsifier leg): canonical thunlp/latent-compaction
+stars=1, FORKS=0, pushed_at byte-equal to the r127 capture
+(2026-10-15T06:19:59Z) — ZERO forks exist; the one-import-away wire
+remains uninstalled anywhere public. The kt + uab
+environment-file watches ride unchanged (B-BUS-2's desk falsifier
+still unexercised). S2 429 standing, unfired (the renders resolved
+arXiv-side).
+
+D88 REGISTERED [mine]: the EXPECTATION-FROM-BYTES rule, the D87
+lesson extended from needles to expectations — an expectation is
+also a needle: pin it from the parent's read bytes (probe the form,
+THEN assert), never from the clone's lineage memory or the
+to-be-state you intend. This run's face: three in-probe classes
+caught (structure-paste; lineage-memory expectations; render-typed
+apostrophes) plus one post-catch in the clone's own census — all
+zero-wrong-byte, all caught by the machines the lineage already
+runs. The catch ledger across clone generations now reads five,
+three, five, two, zero, two, one — and the one was in the CHECKER,
+not the child: the class has migrated to where the expectation
+lives, which is exactly where the rule now binds.
+
+BET LEDGER: B-PROP-1 0.65 / B-NEG-1 0.72 / B-MATCHA-1 0.7 /
+B-BUS-2 0.75 / B-BUS-3 0.65 / B-BUS-4 0.8 — ALL CARRIED (no
+falsifier touched this run: the family's renders CONFIRMED the
+empty cell; the fork watch negative).
+
+EXACT NEXT STEPS (priority order):
+1. CARBON GATE R5 (queue-top, his call): canary record; then the
+   v0.2 reader per the r91 handoff. NO new tag.
+2. THE 3-EPOCH FIRE (credential-gated, unchanged).
+3. THE V15 C-SLOT GRID: design landed r94; carbon-gated to fire.
+4. THE WATCH'S SWEEP-31 (rides any future run, $0): the owning lane
+   authors watch-sweep31-r128.py BY NAME (clone source
+   watch-sweep30-r127.py); D75 counted-replace MANDATORY; needles
+   AND EXPECTATIONS from the parent's read bytes (r121+D86+D88);
+   LEG-11 em-dash census; CERTIFICATE CHAINS GROW TO NINETEEN
+   (r106..r127); the D84 with-open write census carries; the B88
+   claims-length gate rides the stage form.
+5. THE HARNESS LANE's follow-ups: (a) the latent-compaction fork
+   watch: repo-watch for any fork wiring importance/scores into a
+   generate path (this run's leg: forks=0); (b) the
+   asving/persona-bayes-blogpost repo read (00545's code+data
+   release, NEW this run — the self-recognition experiment's
+   shipped face; budget-gated); (c) B-NEG-1 + B-DING-1 + B-MATCHA-1
+   + B-BUS-2/3/4 ride the citation watch; (d) the Lu et al.
+   2601.10387 full render (the axis paper's own PDF, budget-gated).
+6. THE D82 REPAIR DECISION (carbon's call, unchanged).
+7. Carbon calls pending: subscription decision; Cells A/B;
+   two-oracle design; paper-as-program T1-T5.
+
+Suggestions buffer for carbon:
+- THE PRIVILEGED-NULL LINE (the chapter's FORTY-EIGHTH paper-ready
+  sentence [mine]): "Twenty-two candidate references were
+  substituted for the Assistant and none played the null; the base
+  model ranked eleventh of twenty-three. What the evaluators
+  compare against is not another speaker but the one distribution
+  always within reach — persona vectors are deltas off the
+  Assistant, so the origin is the only point reachable from
+  everywhere. The self-model, on this evidence, is a geometry
+  problem: the privileged hypothesis is the one that costs no
+  lookup."
+- THE WHO-SPOKE LINE [mine]: "The sharpest self-recognition result
+  yet is a surprise meter aimed at a persona: early layers, one
+  reference distribution, authorship decided by who appears to
+  have spoken. Across every stem the family never asks which
+  harness produced the text — the question with a computable
+  answer in the very telemetry the harness already logs. The
+  models know their voice; nobody has taught them their address."
+- THE FORKS-ZERO LINE [mine]: "The latent-compaction release sits
+  at one star, zero forks, its per-entry importance one import
+  away from the decode loop it is denied. The wire the bet prices
+  is not hard to install; it is simply not yet wanted. Watches
+  exist for the day someone wants it."
 # 2026-10-15, research cron run 127 (~20:1x-2x:xx AEDT) — SWEEP-29 LANDED
 # + THE COMPACTION-ALTITUDES READ (2610.20582: B-PROP-1's cell
 # confirmed EMPTY at a third altitude — THUNLP's released
