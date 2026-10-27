@@ -1,0 +1,108 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/.cache:
+total 16
+drwxr-xr-x   10 curtisfox  staff   320 24 Oct 06:34 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+-rw-r--r--@   1 curtisfox  staff  6148 23 Oct 02:54 .DS_Store
+drwxr-xr-x    3 curtisfox  staff    96 24 Oct 06:34 antigravity
+drwxr-xr-x    4 curtisfox  staff   128 23 Oct 02:54 claude
+drwxr-xr-x    3 curtisfox  staff    96  1 Oct 09:06 gh
+drwxr-xr-x    6 curtisfox  staff   192 23 Oct 02:54 huggingface
+drwxr-xr-x@  15 curtisfox  staff   480 22 Oct 15:03 uv
+drwxr-xr-x    3 curtisfox  staff    96 19 Oct 19:33 volatility3
+drwxr-xr-x@   8 curtisfox  staff   256  6 Oct 19:23 winetricks
+
+/Users/curtisfox/.claude:
+total 48
+drwxr-xr-x@  12 curtisfox  staff   384 19 Oct 17:40 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+-rw-r--r--@   1 curtisfox  staff  8196 19 Oct 17:40 .DS_Store
+drwxr-xr-x@   7 curtisfox  staff   224  5 May 21:23 backups
+drwxr-xr-x    3 curtisfox  staff    96  5 May 15:18 cache
+-rw-r--r--    1 curtisfox  staff  5184 16 Sep 18:51 CLAUDE.md
+drwxr-xr-x    2 curtisfox  staff    64  5 May 15:19 downloads
+drwx------@   4 curtisfox  staff   128 21 Oct 00:23 projects
+drwxr-xr-x@   4 curtisfox  staff   128  5 May 05:17 session-env
+drwx------@   2 curtisfox  staff    64  5 May 06:41 sessions
+-rw-r--r--    1 curtisfox  staff   290 16 Sep 18:51 settings.json
+drwxr-xr-x@   2 curtisfox  staff    64  5 May 06:41 shell-snapshots
+
+/Users/curtisfox/.codegraph:
+total 48
+drwxr-xr-x   10 curtisfox  staff   320 22 Oct 12:09 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+-rw-r--r--@   1 curtisfox  staff  6148  2 Oct 21:12 .DS_Store
+-rw-r--r--    1 curtisfox  staff    73 16 Sep 18:51 beta-signup.json
+lrwxr-xr-x    1 curtisfox  staff    43 16 Sep 18:49 current -> /Users/curtisfox/.codegraph/versions/v1.6.0
+drwxr-xr-x    2 curtisfox  staff    64 22 Oct 14:48 daemons
+-rw-r--r--    1 curtisfox  staff   201 22 Oct 12:09 telemetry-queue.jsonl
+-rw-r--r--    1 curtisfox  staff   189 16 Sep 18:51 telemetry.json
+-rw-r--r--    1 curtisfox  staff    79 22 Oct 12:08 update-check.json
+drwxr-xr-x    3 curtisfox  staff    96 16 Sep 18:49 versions
+
+/Users/curtisfox/.copilot:
+total 16
+drwx------@   5 curtisfox  staff   160 16 Sep 18:51 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+-rw-------@   1 curtisfox  staff   131 16 Jul 17:52 config.json
+drwxr-xr-x@  14 curtisfox  staff   448 17 Oct 14:53 logs
+-rw-r--r--@   1 curtisfox  staff   199 16 Sep 18:51 mcp-config.json
+
+/Users/curtisfox/.cua-driver:
+total 24
+drwxr-xr-x    9 curtisfox  staff   288  9 Sep 11:49 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+-rw-r--r--    1 curtisfox  staff     1  9 Sep 07:11 .installation_recorded
+drwxr-xr-x    3 curtisfox  staff    96  9 Sep 07:11 .release_installed
+-rw-r--r--    1 curtisfox  staff    36  9 Sep 07:10 .telemetry_id
+-rw-r--r--    1 curtisfox  staff     0  9 Sep 07:10 .telemetry_identity.lock
+-rw-r--r--    1 curtisfox  staff     0  9 Sep 07:10 .telemetry_lifecycle.lock
+drwxr-xr-x    2 curtisfox  staff    64 15 Sep 07:33 packages
+-rw-r--r--    1 curtisfox  staff   163 15 Sep 07:33 version_check.json
+
+/Users/curtisfox/.gemini:
+total 0
+drwxr-xr-x    5 curtisfox  staff   160 24 Oct 07:47 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+drwxr-xr-x   23 curtisfox  staff   736 24 Oct 07:52 antigravity-cli
+drwxr-xr-x    5 curtisfox  staff   160 24 Oct 06:43 config
+drwx------    3 curtisfox  staff    96 24 Oct 07:47 sandbox
+
+/Users/curtisfox/.kimi-webbridge:
+total 8
+drwxr-xr-x@   4 curtisfox  staff   128 21 Jul 17:06 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+drwxr-xr-x@   4 curtisfox  staff   128 21 Jul 16:58 bin
+-rw-------@   1 curtisfox  staff    36 21 Jul 16:58 identity.json
+
+/Users/curtisfox/.kimi-work:
+total 0
+drwxr-xr-x@   3 curtisfox  staff    96 21 Jul 16:58 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+drwxr-xr-x@   4 curtisfox  staff   128 21 Jul 16:58 bin
+
+/Users/curtisfox/.omlx:
+total 16
+drwxr-xr-x@   7 curtisfox  staff   224 16 Jul 19:13 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+drwxr-xr-x@   3 curtisfox  staff    96 16 Jul 13:01 bin
+drwxr-xr-x@   4 curtisfox  staff   128 16 Jul 19:13 cache
+drwxr-xr-x@   4 curtisfox  staff   128 16 Jul 13:06 logs
+-rw-r--r--@   1 curtisfox  staff  2670 16 Jul 13:06 settings.json
+-rw-r--r--@   1 curtisfox  staff   201 16 Jul 19:13 stats.json
+
+/Users/curtisfox/Desktop/.claude:
+total 24
+drwxr-xr-x@ 11 root       staff   352  8 May 10:05 .
+drwx------@ 29 curtisfox  staff   928 23 Oct 07:27 ..
+drwxr-xr-x@  7 root       staff   224  8 May 10:05 backups
+drwxr-xr-x   3 root       staff    96  8 May 10:05 cache
+-rw-r--r--@  1 root       staff  4377  8 May 10:05 CLAUDE.md
+drwxr-xr-x   2 root       staff    64  8 May 10:05 downloads
+drwx------   3 root       staff    96  8 May 10:05 projects
+drwxr-xr-x@  4 root       staff   128  8 May 10:05 session-env
+drwx------   2 root       staff    64  8 May 10:05 sessions
+-rw-r--r--   1 root       staff    22  8 May 10:05 settings.json
+drwxr-xr-x@  2 root       staff    64  8 May 10:05 shell-snapshots

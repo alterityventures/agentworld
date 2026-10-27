@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+797	0	ai.hermes.gateway
+/Library/LaunchAgents:
+total 0
+drwxr-xr-x   2 root  wheel    64 22 Oct 14:33 .
+drwxr-xr-x  70 root  wheel  2240 16 Sep 12:41 ..
+
+/Library/LaunchDaemons:
+total 0
+drwxr-xr-x   2 root  wheel    64 22 Oct 14:33 .
+drwxr-xr-x  70 root  wheel  2240 16 Sep 12:41 ..
+
+/Users/curtisfox/Library/LaunchAgents:
+total 32
+drwxr-xr-x@   6 curtisfox  staff   192 23 Oct 07:42 .
+drwx------@ 103 curtisfox  staff  3296 22 Oct 15:52 ..
+-rw-r--r--    1 curtisfox  staff  3717 22 Oct 15:55 ai.hermes.gateway.plist
+-rw-r--r--@   1 curtisfox  staff   876 23 Oct 07:42 com.google.GoogleUpdater.wake.plist
+-rw-r--r--@   1 curtisfox  staff   181 23 Oct 07:42 com.google.keystone.agent.plist
+-rw-r--r--@   1 curtisfox  staff   181 23 Oct 07:42 com.google.keystone.xpcservice.plist

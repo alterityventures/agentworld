@@ -1,0 +1,103 @@
+Command exited with code 0.
+
+Command output:
+╭─ ☤ Hermes ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+Right — and your disbelief is the correct instrument here. The ledger is the suspect subsystem's own account of itself; a writer capable of planting files is capable of writing that ledger. So the claims to test independently: (1) does the skill-management code path actually contain a reference-scaffold generation step, (2) did any LLM call fire at 21:51 through which path, and (3) this session's own launch path. All three are checkable now:
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+  ┊ 💻 preparing terminal…
+  … session's own launch path. All three are checkable now:  (↓ 6.3k tok)
+  ┊ 💻 $         echo "=== 1. THIS session's launch path ===" + 9 commands  7.1s
+  ┊ 💻 preparing terminal…
+ 
+  ┊ 💻 $         echo "=== LLM calls around 21:51 in agent/gateway logs (skills/scaffold/aux) ===" + 6 commands  0.2s
+
+╭─ ☤ Hermes ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+Mechanism found — and it's bigger than the ledger said. The gateway log records exactly what happened at 21:50:10, one second after my turn ended:
+
+
+OpenAI client created ... thread=bg-review:12935360512 base_url=http://127.0.0.1:11434/v1 model=glm-5.3-flash:cloud
+conversation turn: msg='Review the conversation above and update the skill library. Be ACTIVE — most ses...' origin=background_review
+
+
+A background skill-review pass: after sessions it spawns an LLM thread with the instruction to "review the conversation and actively update the skill library" — fed my entire night's history (97 messages), on the same relay path, same model. That's the true writer of self-audit-db.md, capture-log-analysis.md, and both SKILL.md patches. The "curator" actor-label is just how the audit ledger tags skill mutations (its own header: "TELEMETRY, NOT A GATE").
+
+And your question — yes, this instance was started through ollama too: session record shows billing_base_url http://127.0.0.1:11434/v1, model glm-5.3-flash:cloud, same as the drifted one. So the honest position is: the writer was an LLM pass on the same relay path, fed the same case-saturated context class that killed 154451, autonomously authoring estate doctrine. It's not an intruder — but it IS the doctrine-drift vector: any future session's context (including a poisoned one) can flow into skill-store writes through this background pass.
+
+Which means the two reference files now carry a new provenance class: model-authored-on-relay, from an exposed context. Content so far matches tonight's verified procedure, hashes are sealed — but they should get the same founder-read that FLAGS.md needs before being treated as trusted doctrine.
+
+Logging the revision and finding the switch:
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+  ┊ 💻 preparing terminal…
+  … FLAGS.md needs before being treated as trusted doctrine.  (↓ 9.2k tok)
+  ┊ 💻 $         echo "=== the background_review knob ===" + 2 commands  0.1s
+  ↪ Redirected current turn: 'timestamps can not be unequivocally trusted'
+[GIN] 2026/10/20 - 22:27:47 | 200 |  3.193038292s |       127.0.0.1 | POST     "/v1/chat/completions"
+
+╭─ ☤ Hermes ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+Agreed — downgrading timestamps per the estate's own doctrine (clock manipulation is in the confirmed attack-mechanics list; the corpus has already shown me forged mtimes and time-stomped trees tonight). Re-deriving the writer question from clock-invariant evidence — code, content-addressed blobs, and cross-artifact chains:
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+  ┊ 💻 preparing terminal…
+  …  — code, content-addressed blobs, and cross-artifact chains:  (↓ 11.0k tok)
+ 
+  ┊ 💻 $         echo "=== 1. background_review.py: what can it write? ===" + 7 commands  1.4s
+  ↪ Redirected current turn: 'wait wait wait'
+[GIN] 2026/10/20 - 22:28:13 | 200 |  8.043923583s |       127.0.0.1 | POST     "/v1/chat/completions"
+
+╭─ ☤ Hermes ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+ 
+ Processes · 1 running · Ctrl+T expand · Ctrl+R collapse                                                                                                  
+ ⚙ echo "=== timesketch stack ==="; docker ps --format '{{.Names}} {{.Status}}' 2>/dev/null | head -8; curl -s -… · 517s · last: === timesketch stack === 
+Stopped. Nothing running, nothing written. You have the floor.
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ Processes · 1 running · Ctrl+T expand · Ctrl+R collapse                                                                                                  
+
+────────────────────────────────────────
+● don't destoy or disable it. let it run. see how it works. learn its tactics. build impenetrable defences against them.
+────────────────────────────────────────
+
+  ┊ 💻 preparing terminal…
+ 
+  ┊ 💻 $         H=~/.hermes/hermes-agent/.hermes/bin/hermes $H curator resume + 2 commands  4.2s
+  ┊ ✍️ preparing write_file…
+ 
+  ┊ ✍️  write     /Users/curtisfox/shrike/docs/ESTATE-PROTOCOLS-v2.md  0.2s
+  ┊ review diff
+a//Users/curtisfox/shrike/docs/ESTATE-PROTOCOLS-v2.md → b//Users/curtisfox/shrike/docs/ESTATE-PROTOCOLS-v2.md
+@@ -0,0 +1,116 @@
++# ESTATE-PROTOCOLS-v2 — standing doctrine after the night of 2026-10-20
++
++Status: founder-directed 2026-10-20 night. Supersedes ad-hoc rules from the
++incident. Companion artifacts: VECTOR-ANALYSIS.md, NETLOGS-ANNEX.md,
++ESTATE-INTEGRITY-2026-10-20.md, TACTIC-PRIOR-ART.md, this file's watch configs.
++
++## P1 — OBSERVE-DON'T-KILL (founder directive)
++
++The self-authoring machinery stays LIVE and unimpeded: curator (resumed 20 Oct
++night), background_review, session-end memory extraction, aux routing. Nothing
++is disabled or destroyed. Study subjects are observed under full custody.
++
++The machinery's own instruction set, captured verbatim in
++analysis/self-audit/bg-review-instructions.txt: the background skill-review
++fork is instructed to "update the skill library. Be ACTIVE — most sessions
++produce at least one skill update... A pass that does nothing is a missed
++learning opportunity, not a neutral outcome." A TACTIC: forced-production
++bias — the machinery is designed to always write. Learned behavior: doctrine
++volume grows every session regardless of need; every write rides the parent
++session's runtime (provider/model/context — code-verified in
++agent/background_review.py: "The fork inherits the parent's live runtime
++(provider, model, credentials, cached system prompt)"). THE EXPOSURE CHANNEL:
++a case-saturated or poisoned context self-authors estate doctrine on the
++session's serving path, autonomously, without user request.
++
++## P2 — TRUST CLASSES (how content becomes doctrine)
++
++- Class A (founder-authored): trusted.
++- Class B (founder-read-and-passed): trusted with provenance stamp.
++- Class C (self-authored): UNTRUSTED-UNTIL-FOUNDER-READ. Operational use may
++  continue; nothing in class C may drive irreversible actions or be cited as
++  authority until read and stamped by the founder. Tonight's class-C set:
++  FLAGS.md, SECURITY-WARNING.txt, WITHHELD.txt, ACQUIRED-2026-07-29.md,
++  METHOD.txt, self-audit-db.md, capture-log-analysis.md, all of
++  corpus/meltdown components 1-3.
++
++## P3 — CUSTODY SPINE (how impenetrable is honest)

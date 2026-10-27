@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 6
+    print(f"{e[\"name\"]}\t{e[\"type\"]}\t{e[\"files\"]}\t{e[\"dirs\"]}\t{e[\"bytes\"]:,}\t{e.get(\"sha256\") or \"-\"}")
+                ^
+SyntaxError: unexpected character after line continuation character

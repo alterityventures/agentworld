@@ -1,0 +1,543 @@
+Command exited with code 0.
+
+Command output:
+=== /Users/curtisfox/.local/bin/hermes ===
+Size: 77 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-09-30 14:17:51 +1000 | Btime: 2026-09-30 14:17:51 +1000
+1bc6c29c5004c3eea7836ac9e9b6acdee18a521996ce84a528cf87aed497340e  /Users/curtisfox/.local/bin/hermes
+/Users/curtisfox/.local/bin/hermes: POSIX shell script text executable, ASCII text
+/Users/curtisfox/.local/bin/hermes: is not an object file
+/Users/curtisfox/.local/bin/hermes: code object is not signed at all
+=== /Users/curtisfox/.local/bin/hermes-acp ===
+Size: 81 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-09-30 14:17:51 +1000 | Btime: 2026-09-30 14:17:51 +1000
+c616992be779b5237a866983ce6732af83b210f6584f2a8b5a1739c85905fff0  /Users/curtisfox/.local/bin/hermes-acp
+/Users/curtisfox/.local/bin/hermes-acp: POSIX shell script text executable, ASCII text
+/Users/curtisfox/.local/bin/hermes-acp: is not an object file
+/Users/curtisfox/.local/bin/hermes-acp: code object is not signed at all
+=== /Users/curtisfox/.local/bin/hermes-agent ===
+Size: 100 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-09-30 14:17:51 +1000 | Btime: 2026-09-30 14:17:51 +1000
+7da6e6be52799131e2f34f6b2829a88ecd13ff9d6e941c03af099f5925a2514e  /Users/curtisfox/.local/bin/hermes-agent
+/Users/curtisfox/.local/bin/hermes-agent: POSIX shell script text executable, ASCII text
+/Users/curtisfox/.local/bin/hermes-agent: is not an object file
+/Users/curtisfox/.local/bin/hermes-agent: code object is not signed at all
+=== /Users/curtisfox/.local/bin/researcher ===
+Size: 91 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-10-02 08:37:03 +1000 | Btime: 2026-10-02 08:37:03 +1000
+ce67f7316394480bc7e0557d7e9752ee18309e4f2aa6e178c258da354ab15a5a  /Users/curtisfox/.local/bin/researcher
+/Users/curtisfox/.local/bin/researcher: POSIX shell script text executable, ASCII text
+/Users/curtisfox/.local/bin/researcher: is not an object file
+/Users/curtisfox/.local/bin/researcher: code object is not signed at all
+=== /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes ===
+Size: 7602 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-10-19 19:06:17 +1100 | Btime: 2026-10-19 19:06:17 +1100
+669bf7bb061c822b33b8bf8f6e94a44771a7ab2ce79c0602495e7b678cf7ef25  /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes
+/Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes: POSIX shell script text executable, ASCII text
+/Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes: is not an object file
+/Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes: code object is not signed at all
+=== /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes-acp ===
+Size: 7604 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-10-19 19:06:17 +1100 | Btime: 2026-10-19 19:06:17 +1100
+50cd527085b6742042f47b086cd8a61804f3373fa27df175df04d07a8d171256  /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes-acp
+/Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes-acp: POSIX shell script text executable, ASCII text
+/Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes-acp: is not an object file
+/Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes-acp: code object is not signed at all
+=== /Users/curtisfox/.hermes/bin/tirith ===
+Size: 32834704 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-09-09 11:43:40 +1000 | Btime: 2026-09-09 11:43:40 +1000
+05e5c372d41eb8bf3d6d75e2953430bd61185e37fa92b8b92be795cde42ae9fc  /Users/curtisfox/.hermes/bin/tirith
+/Users/curtisfox/.hermes/bin/tirith: Mach-O 64-bit executable arm64
+/Users/curtisfox/.hermes/bin/tirith:
+	/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit (compatibility version 45.0.0, current version 2487.60.105)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 2503.1.0)
+	/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics (compatibility version 64.0.0, current version 1774.5.3)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 2503.1.0)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1345.120.2)
+Executable=/Users/curtisfox/.hermes/bin/tirith
+Identifier=tirith-ed268359c625dc56
+Format=Mach-O thin (arm64)
+CodeDirectory v=20400 size=254680 flags=0x20002(adhoc,linker-signed) hashes=7955+0 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=dd52f5cb2b39f461a05bd80b53a454d92e0ced61
+CandidateCDHashFull sha256=dd52f5cb2b39f461a05bd80b53a454d92e0ced615a4ec3d1900168360918a798
+Hash choices=sha256
+CMSDigest=dd52f5cb2b39f461a05bd80b53a454d92e0ced615a4ec3d1900168360918a798
+CMSDigestType=2
+CDHash=dd52f5cb2b39f461a05bd80b53a454d92e0ced61
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements=none
+=== /Users/curtisfox/.hermes/bin/uv ===
+Size: 36498688 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-09-09 06:23:42 +1000 | Btime: 2026-09-09 06:23:42 +1000
+787778013dbe20364ec2c00e51952d600edefffa3a5cef44e97a9c7c84694bad  /Users/curtisfox/.hermes/bin/uv
+/Users/curtisfox/.hermes/bin/uv: Mach-O 64-bit executable arm64
+/Users/curtisfox/.hermes/bin/uv:
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 3038.1.255)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 3038.1.255)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 1.0.0, current version 61439.1.1)
+	/System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration (compatibility version 1.0.0, current version 1345.0.0)
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+Executable=/Users/curtisfox/.hermes/bin/uv
+Identifier=uv-a171640283a8fb3c
+Format=Mach-O thin (arm64)
+CodeDirectory v=20400 size=283064 flags=0x20002(adhoc,linker-signed) hashes=8842+0 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=c683262bf7805365d08dbacc7f5af900056faf9d
+CandidateCDHashFull sha256=c683262bf7805365d08dbacc7f5af900056faf9ded631e937a26f04997823637
+Hash choices=sha256
+CMSDigest=c683262bf7805365d08dbacc7f5af900056faf9ded631e937a26f04997823637
+CMSDigestType=2
+CDHash=c683262bf7805365d08dbacc7f5af900056faf9d
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements=none
+=== /Users/curtisfox/.hermes/bin/uvx ===
+Size: 336288 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-09-09 06:23:42 +1000 | Btime: 2026-09-09 06:23:42 +1000
+6479f49583097fefc61a13eef5f0b573ddd35c14ba3099c5c4f9d19298ee8e32  /Users/curtisfox/.hermes/bin/uvx
+/Users/curtisfox/.hermes/bin/uvx: Mach-O 64-bit executable arm64
+/Users/curtisfox/.hermes/bin/uvx:
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)
+Executable=/Users/curtisfox/.hermes/bin/uvx
+Identifier=uvx-878ad8b930d3c8a5
+Format=Mach-O thin (arm64)
+CodeDirectory v=20400 size=2744 flags=0x20002(adhoc,linker-signed) hashes=82+0 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=6459f442e522951e46c0a565f738a12099376feb
+CandidateCDHashFull sha256=6459f442e522951e46c0a565f738a12099376feb9feab9ef9c21267e4bbc8fbc
+Hash choices=sha256
+CMSDigest=6459f442e522951e46c0a565f738a12099376feb9feab9ef9c21267e4bbc8fbc
+CMSDigestType=2
+CDHash=6459f442e522951e46c0a565f738a12099376feb
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements=none
+=== /Users/curtisfox/.hermes/tools/tirith-0.4.2-darwin-arm64/tirith ===
+Size: 32489392 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-09-12 02:34:17 +1000 | Btime: 2026-09-12 02:34:17 +1000
+873d8834902dbc47f339f79088d0a839f8932f5a8c34dcaedacb60fa6f2d0922  /Users/curtisfox/.hermes/tools/tirith-0.4.2-darwin-arm64/tirith
+/Users/curtisfox/.hermes/tools/tirith-0.4.2-darwin-arm64/tirith: Mach-O 64-bit executable arm64
+/Users/curtisfox/.hermes/tools/tirith-0.4.2-darwin-arm64/tirith:
+	/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit (compatibility version 45.0.0, current version 2487.60.105)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 2503.1.0)
+	/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics (compatibility version 64.0.0, current version 1774.5.3)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 2503.1.0)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1345.120.2)
+Executable=/Users/curtisfox/.hermes/tools/tirith-0.4.2-darwin-arm64/tirith
+Identifier=tirith-26c1899bc0d30c31
+Format=Mach-O thin (arm64)
+CodeDirectory v=20400 size=251992 flags=0x20002(adhoc,linker-signed) hashes=7871+0 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=f6169b44e3219320e2a2fe5f17a4ae8e3e9555d4
+CandidateCDHashFull sha256=f6169b44e3219320e2a2fe5f17a4ae8e3e9555d4c38d619572ab0ab9a1f31684
+Hash choices=sha256
+CMSDigest=f6169b44e3219320e2a2fe5f17a4ae8e3e9555d4c38d619572ab0ab9a1f31684
+CMSDigestType=2
+CDHash=f6169b44e3219320e2a2fe5f17a4ae8e3e9555d4
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements=none
+=== /Users/curtisfox/.hermes/tools/uv-0.12.3-darwin-arm64/uv ===
+Size: 40152144 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-08-08 02:12:06 +1000 | Btime: 2026-08-08 02:12:06 +1000
+2b4ccdac26598ca8c300e5c36d24297fa1471c350c46d2f34c835bf06be303ab  /Users/curtisfox/.hermes/tools/uv-0.12.3-darwin-arm64/uv
+/Users/curtisfox/.hermes/tools/uv-0.12.3-darwin-arm64/uv: Mach-O 64-bit executable arm64
+/Users/curtisfox/.hermes/tools/uv-0.12.3-darwin-arm64/uv:
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 3038.1.255)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 3038.1.255)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 1.0.0, current version 61439.1.1)
+	/System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration (compatibility version 1.0.0, current version 1345.0.0)
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+Executable=/Users/curtisfox/.hermes/tools/uv-0.12.3-darwin-arm64/uv
+Identifier=uv-651167db1722f2d2
+Format=Mach-O thin (arm64)
+CodeDirectory v=20400 size=311384 flags=0x20002(adhoc,linker-signed) hashes=9727+0 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=46aad62a7f41074576a7b11ba2d698f29784fc94
+CandidateCDHashFull sha256=46aad62a7f41074576a7b11ba2d698f29784fc94489fc1ca6a6fb570dc27f789
+Hash choices=sha256
+CMSDigest=46aad62a7f41074576a7b11ba2d698f29784fc94489fc1ca6a6fb570dc27f789
+CMSDigestType=2
+CDHash=46aad62a7f41074576a7b11ba2d698f29784fc94
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements=none
+=== /Users/curtisfox/.hermes/tools/uv-0.12.3-darwin-arm64/uvx ===
+Size: 336352 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-08-08 02:12:06 +1000 | Btime: 2026-08-08 02:12:06 +1000
+ddd7044fe2f3169e300ac3e5f730209d5649af41e985f42cd14a693e5f9a2ca0  /Users/curtisfox/.hermes/tools/uv-0.12.3-darwin-arm64/uvx
+/Users/curtisfox/.hermes/tools/uv-0.12.3-darwin-arm64/uvx: Mach-O 64-bit executable arm64
+/Users/curtisfox/.hermes/tools/uv-0.12.3-darwin-arm64/uvx:
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)
+Executable=/Users/curtisfox/.hermes/tools/uv-0.12.3-darwin-arm64/uvx
+Identifier=uvx-7704fb27b974acdf
+Format=Mach-O thin (arm64)
+CodeDirectory v=20400 size=2744 flags=0x20002(adhoc,linker-signed) hashes=82+0 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=92a48f18a935fe91540c38f269ee83889084c08f
+CandidateCDHashFull sha256=92a48f18a935fe91540c38f269ee83889084c08f60b518409bba08332fb451da
+Hash choices=sha256
+CMSDigest=92a48f18a935fe91540c38f269ee83889084c08f60b518409bba08332fb451da
+CMSDigestType=2
+CDHash=92a48f18a935fe91540c38f269ee83889084c08f
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements=none
+=== /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14 ===
+Size: 19315376 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-09-30 14:15:03 +1000 | Btime: 2024-01-01 11:00:00 +1100
+e046691799a36090b5946d8910084f982bf819ed4dfaf27a4bfa5bdf9c8360ee  /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14
+/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14: Mach-O 64-bit executable arm64
+/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14:
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 3038.1.255)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)
+	/usr/lib/libz.1.dylib (compatibility version 1.0.0, current version 1.2.12)
+	/usr/lib/libedit.3.dylib (compatibility version 2.0.0, current version 3.0.0)
+	/usr/lib/libncurses.5.4.dylib (compatibility version 5.4.0, current version 5.4.0)
+	/usr/lib/libpanel.5.4.dylib (compatibility version 5.4.0, current version 5.4.0)
+	/System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration (compatibility version 1.0.0, current version 1345.0.0)
+Executable=/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14
+Identifier=com.nousresearch.hermes.managed-python
+Format=Mach-O thin (arm64)
+CodeDirectory v=20400 size=37823 flags=0x2(adhoc) hashes=1176+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=cd177bf3f51a8508fdefc88197b9d47abfa54f29
+CandidateCDHashFull sha256=cd177bf3f51a8508fdefc88197b9d47abfa54f294fb51ca2f03a42fb5f7657ae
+Hash choices=sha256
+CMSDigest=cd177bf3f51a8508fdefc88197b9d47abfa54f294fb51ca2f03a42fb5f7657ae
+CMSDigestType=2
+CDHash=cd177bf3f51a8508fdefc88197b9d47abfa54f29
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80
+=== /Users/curtisfox/.hermes/tools/node-26.7.0-darwin-arm64/bin/node ===
+Size: 145238560 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-08-05 19:26:43 +1000 | Btime: 2026-08-05 19:26:43 +1000
+a9bd0630891c2dcdee70de88270fee2cc0c4a9e76495039dd3b4f91c5e6b71df  /Users/curtisfox/.hermes/tools/node-26.7.0-darwin-arm64/bin/node
+/Users/curtisfox/.hermes/tools/node-26.7.0-darwin-arm64/bin/node: Mach-O 64-bit executable arm64
+/Users/curtisfox/.hermes/tools/node-26.7.0-darwin-arm64/bin/node:
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 3502.1.255)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 1.0.0, current version 61439.120.27)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1900.180.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)
+Executable=/Users/curtisfox/.hermes/tools/node-26.7.0-darwin-arm64/bin/node
+Identifier=node
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=1126096 flags=0x10000(runtime) hashes=35180+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=ab7a02061b845738cc7469c11b3ac28691bd9e9b
+CandidateCDHashFull sha256=ab7a02061b845738cc7469c11b3ac28691bd9e9b8f15b21e79daf0d59c8f7dc9
+Hash choices=sha256
+CMSDigest=ab7a02061b845738cc7469c11b3ac28691bd9e9b8f15b21e79daf0d59c8f7dc9
+CMSDigestType=2
+CDHash=ab7a02061b845738cc7469c11b3ac28691bd9e9b
+Signature size=8986
+Authority=Developer ID Application: Node.js Foundation (HX7739G8FX)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=5 Aug 2026 at 7:26:43 pm
+Info.plist=not bound
+TeamIdentifier=HX7739G8FX
+Runtime Version=15.5.0
+Sealed Resources=none
+=== /Users/curtisfox/.hermes/tools/ripgrep-15.2.0-darwin-arm64/rg ===
+Size: 4014576 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-07-16 02:09:10 +1000 | Btime: 2026-07-16 02:09:10 +1000
+a326a1fb48074202e9ad41e4cd1e389eeea372c8c6f7d7e80da81176d5d9430e  /Users/curtisfox/.hermes/tools/ripgrep-15.2.0-darwin-arm64/rg
+/Users/curtisfox/.hermes/tools/ripgrep-15.2.0-darwin-arm64/rg: Mach-O 64-bit executable arm64
+/Users/curtisfox/.hermes/tools/ripgrep-15.2.0-darwin-arm64/rg:
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+Executable=/Users/curtisfox/.hermes/tools/ripgrep-15.2.0-darwin-arm64/rg
+Identifier=rg
+Format=Mach-O thin (arm64)
+CodeDirectory v=20400 size=31227 flags=0x20002(adhoc,linker-signed) hashes=973+0 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=bf0702138f55b173a99949156cb20f9bcac126dc
+CandidateCDHashFull sha256=bf0702138f55b173a99949156cb20f9bcac126dc389d3190d7696a422719e17e
+Hash choices=sha256
+CMSDigest=bf0702138f55b173a99949156cb20f9bcac126dc389d3190d7696a422719e17e
+CMSDigestType=2
+CDHash=bf0702138f55b173a99949156cb20f9bcac126dc
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements=none
+=== /Users/curtisfox/.hermes/tools/ffmpeg-9.0.1-darwin-arm64/ffmpeg ===
+Size: 66334032 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-09-30 14:15:10 +1000 | Btime: 2026-09-30 14:15:10 +1000
+393e4c395020a1cb7cbd77fbe00599ce69d1c6466fee0dbd59d13f86a81a1611  /Users/curtisfox/.hermes/tools/ffmpeg-9.0.1-darwin-arm64/ffmpeg
+/Users/curtisfox/.hermes/tools/ffmpeg-9.0.1-darwin-arm64/ffmpeg: Mach-O 64-bit executable arm64
+/Users/curtisfox/.hermes/tools/ffmpeg-9.0.1-darwin-arm64/ffmpeg:
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 1858.112.0)
+	/System/Library/Frameworks/AudioToolbox.framework/Versions/A/AudioToolbox (compatibility version 1.0.0, current version 1000.0.0)
+	/System/Library/Frameworks/CoreAudio.framework/Versions/A/CoreAudio (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1311.100.3)
+	/System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation (compatibility version 1.0.0, current version 2.0.0)
+	/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo (compatibility version 1.2.0, current version 1.5.0)
+	/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics (compatibility version 64.0.0, current version 1557.5.4)
+	/System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libbz2.1.0.dylib (compatibility version 1.0.0, current version 1.0.8)
+	/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+	/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices (compatibility version 1.0.0, current version 56.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 1858.112.0)
+	/System/Library/Frameworks/CoreImage.framework/Versions/A/CoreImage (compatibility version 1.0.1, current version 5.0.0)
+	/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit (compatibility version 45.0.0, current version 2113.40.126)
+	/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices (compatibility version 1.0.0, current version 1141.1.0)
+	/System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1300.23.0)
+Executable=/Users/curtisfox/.hermes/tools/ffmpeg-9.0.1-darwin-arm64/ffmpeg
+Identifier=ffmpeg
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=514258 flags=0x10000(runtime) hashes=16065+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=384e83aad0a31a5d237f8fe53d75b8cfece9c15c
+CandidateCDHashFull sha256=384e83aad0a31a5d237f8fe53d75b8cfece9c15c3bd698800c61d68a0323afff
+Hash choices=sha256
+CMSDigest=384e83aad0a31a5d237f8fe53d75b8cfece9c15c3bd698800c61d68a0323afff
+CMSDigestType=2
+CDHash=384e83aad0a31a5d237f8fe53d75b8cfece9c15c
+Signature size=8973
+Authority=Developer ID Application: Martin Riedl (KU3N25YGLU)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=19 Aug 2026 at 3:15:57 am
+Info.plist=not bound
+TeamIdentifier=KU3N25YGLU
+Runtime Version=12.3.0
+Sealed Resources=none
+=== /Users/curtisfox/.hermes/tools/agent-browser-0.26.0-darwin-arm64/bin/agent-browser-darwin-arm64 ===
+Size: 9585968 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 1985-10-26 18:15:00 +1000 | Btime: 1985-10-26 18:15:00 +1000
+18f7af7c57ab522bd80f64112b8d7ff43e63a98d98064ba13a96363aa9ae2650  /Users/curtisfox/.hermes/tools/agent-browser-0.26.0-darwin-arm64/bin/agent-browser-darwin-arm64
+/Users/curtisfox/.hermes/tools/agent-browser-0.26.0-darwin-arm64/bin/agent-browser-darwin-arm64: Mach-O 64-bit executable arm64
+/Users/curtisfox/.hermes/tools/agent-browser-0.26.0-darwin-arm64/bin/agent-browser-darwin-arm64:
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 3502.1.255)
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)
+Executable=/Users/curtisfox/.hermes/tools/agent-browser-0.26.0-darwin-arm64/bin/agent-browser-darwin-arm64
+Identifier=agent_browser-0308f0bb34e2c1bb
+Format=Mach-O thin (arm64)
+CodeDirectory v=20400 size=74456 flags=0x20002(adhoc,linker-signed) hashes=2323+0 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=d0c762858ce553e8695c390c60677f1cb9f768e5
+CandidateCDHashFull sha256=d0c762858ce553e8695c390c60677f1cb9f768e59e757be56ca8de07cad4418d
+Hash choices=sha256
+CMSDigest=d0c762858ce553e8695c390c60677f1cb9f768e59e757be56ca8de07cad4418d
+CMSDigestType=2
+CDHash=d0c762858ce553e8695c390c60677f1cb9f768e5
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements=none
+=== /Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua-driver ===
+Size: 62048048 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-08-20 07:32:54 +1000 | Btime: 2026-08-20 07:32:54 +1000
+43cebc5a32277d2161d2d98b911327aa2f1655e9de477df53e815039d154c219  /Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua-driver
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua-driver: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64]
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua-driver (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua-driver (for architecture arm64):	Mach-O 64-bit executable arm64
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua-driver (architecture x86_64):
+	/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices (compatibility version 1.0.0, current version 66.0.0)
+	/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics (compatibility version 64.0.0, current version 1965.5.1)
+	/usr/lib/system/libdispatch.dylib (compatibility version 1.0.0, current version 1542.100.32)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 1.0.0, current version 61901.120.67)
+	/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit (compatibility version 45.0.0, current version 2685.60.104)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 5026.5.4)
+	/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore (compatibility version 1.2.0, current version 1195.14.4)
+	/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo (compatibility version 1.2.0, current version 734.4.0)
+	/System/Library/Frameworks/CoreData.framework/Versions/A/CoreData (compatibility version 1.0.0, current version 1526.0.0)
+	/System/Library/Frameworks/CoreText.framework/Versions/A/CoreText (compatibility version 1.0.0, current version 877.4.0)
+	/System/Library/Frameworks/CoreImage.framework/Versions/A/CoreImage (compatibility version 1.0.1, current version 7.0.0)
+	/System/Library/Frameworks/CloudKit.framework/Versions/A/CloudKit (compatibility version 1.0.0, current version 2360.120.2)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 5026.5.4)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/System/Library/Frameworks/Metal.framework/Versions/A/Metal (compatibility version 1.0.0, current version 373.2.0)
+	/System/Library/Frameworks/ScreenCaptureKit.framework/Versions/A/ScreenCaptureKit (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia (compatibility version 1.0.0, current version 3320.8.5)
+	/System/Library/Frameworks/IOSurface.framework/Versions/A/IOSurface (compatibility version 1.0.0, current version 1.0.0)
+Executable=/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua-driver
+Identifier=cua-driver
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=58966 flags=0x10000(runtime) hashes=1832+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=f9c4097095a1353cb947983288f7ec14591a4ba5
+CandidateCDHashFull sha256=f9c4097095a1353cb947983288f7ec14591a4ba5d70764304ba736ede0973ff5
+Hash choices=sha256
+CMSDigest=f9c4097095a1353cb947983288f7ec14591a4ba5d70764304ba736ede0973ff5
+CMSDigestType=2
+CDHash=f9c4097095a1353cb947983288f7ec14591a4ba5
+Signature size=9044
+Authority=Developer ID Application: Cua AI, Inc. (YCK386LBJ7)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=20 Aug 2026 at 7:32:03 am
+Info.plist=not bound
+TeamIdentifier=YCK386LBJ7
+Runtime Version=26.5.0
+Sealed Resources=none
+=== /Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua-cursor-theme ===
+Size: 5347184 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-08-20 07:32:54 +1000 | Btime: 2026-08-20 07:32:54 +1000
+eb59122ab75597477ded389b19ea49f8c9751fd4831122c41d88ef9b896a51ab  /Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua-cursor-theme
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua-cursor-theme: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64]
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua-cursor-theme (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua-cursor-theme (for architecture arm64):	Mach-O 64-bit executable arm64
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua-cursor-theme (architecture x86_64):
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua-cursor-theme (architecture arm64):
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+Executable=/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua-cursor-theme
+Identifier=cua-cursor-theme
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=5052 flags=0x10000(runtime) hashes=152+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=c76b0c26547c2720476158055703024086e80250
+CandidateCDHashFull sha256=c76b0c26547c2720476158055703024086e80250e3e971dcf6aeb371cd0544a4
+Hash choices=sha256
+CMSDigest=c76b0c26547c2720476158055703024086e80250e3e971dcf6aeb371cd0544a4
+CMSDigestType=2
+CDHash=c76b0c26547c2720476158055703024086e80250
+Signature size=9044
+Authority=Developer ID Application: Cua AI, Inc. (YCK386LBJ7)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=20 Aug 2026 at 7:32:03 am
+Info.plist=not bound
+TeamIdentifier=YCK386LBJ7
+Runtime Version=26.5.0
+Sealed Resources=none
+=== /Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/libcua_driver_sdk.dylib ===
+Size: 48875504 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-08-20 07:32:54 +1000 | Btime: 2026-08-20 07:32:54 +1000
+df9a9a4b4f4b9ec5ed5d9469062cfb88ee39cd9c5f288ca64c9f30cbcc3127a4  /Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/libcua_driver_sdk.dylib
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/libcua_driver_sdk.dylib: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit dynamically linked shared library x86_64] [arm64]
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/libcua_driver_sdk.dylib (for architecture x86_64):	Mach-O 64-bit dynamically linked shared library x86_64
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/libcua_driver_sdk.dylib (for architecture arm64):	Mach-O 64-bit dynamically linked shared library arm64
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/libcua_driver_sdk.dylib (architecture x86_64):
+	@rpath/libcua_driver_sdk.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices (compatibility version 1.0.0, current version 66.0.0)
+	/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics (compatibility version 64.0.0, current version 1965.5.1)
+	/usr/lib/system/libdispatch.dylib (compatibility version 1.0.0, current version 1542.100.32)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 1.0.0, current version 61901.120.67)
+	/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit (compatibility version 45.0.0, current version 2685.60.104)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 5026.5.4)
+	/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore (compatibility version 1.2.0, current version 1195.14.4)
+	/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo (compatibility version 1.2.0, current version 734.4.0)
+	/System/Library/Frameworks/CoreData.framework/Versions/A/CoreData (compatibility version 1.0.0, current version 1526.0.0)
+	/System/Library/Frameworks/CoreText.framework/Versions/A/CoreText (compatibility version 1.0.0, current version 877.4.0)
+	/System/Library/Frameworks/CoreImage.framework/Versions/A/CoreImage (compatibility version 1.0.1, current version 7.0.0)
+	/System/Library/Frameworks/CloudKit.framework/Versions/A/CloudKit (compatibility version 1.0.0, current version 2360.120.2)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 5026.5.4)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/System/Library/Frameworks/Metal.framework/Versions/A/Metal (compatibility version 1.0.0, current version 373.2.0)
+	/System/Library/Frameworks/ScreenCaptureKit.framework/Versions/A/ScreenCaptureKit (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia (compatibility version 1.0.0, current version 3320.8.5)
+Executable=/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/libcua_driver_sdk.dylib
+Identifier=libcua_driver_sdk
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=46397 flags=0x10000(runtime) hashes=1444+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=f03cb3a171af0e614c13625ac6c67250bb05e6e1
+CandidateCDHashFull sha256=f03cb3a171af0e614c13625ac6c67250bb05e6e1d91e738d4419e05a560a90e0
+Hash choices=sha256
+CMSDigest=f03cb3a171af0e614c13625ac6c67250bb05e6e1d91e738d4419e05a560a90e0
+CMSDigestType=2
+CDHash=f03cb3a171af0e614c13625ac6c67250bb05e6e1
+Signature size=9044
+Authority=Developer ID Application: Cua AI, Inc. (YCK386LBJ7)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=20 Aug 2026 at 7:32:04 am
+Info.plist=not bound
+TeamIdentifier=YCK386LBJ7
+Runtime Version=26.5.0
+Sealed Resources=none
+=== /Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua_driver_node_runtime.node ===
+Size: 1709152 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-08-20 07:32:54 +1000 | Btime: 2026-08-20 07:32:54 +1000
+236d362ce671b1e482157a6b0fb15e624dfb8663e213c13d33d8a62817e0f7ad  /Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua_driver_node_runtime.node
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua_driver_node_runtime.node: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit dynamically linked shared library x86_64] [arm64:Mach-O 64-bit dynamically linked shared library arm64]
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua_driver_node_runtime.node (for architecture x86_64):	Mach-O 64-bit dynamically linked shared library x86_64
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua_driver_node_runtime.node (for architecture arm64):	Mach-O 64-bit dynamically linked shared library arm64
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua_driver_node_runtime.node (architecture x86_64):
+	/var/folders/df/djsxfhc17x95674wsm_g8s980000gn/T/cua-driver-node-runtime-MB9tQA/runtime/napi/target/x86_64-apple-darwin/release/deps/libuniffi_runtime_napi.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua_driver_node_runtime.node (architecture arm64):
+	/var/folders/df/djsxfhc17x95674wsm_g8s980000gn/T/cua-driver-node-runtime-jaboBb/runtime/napi/target/aarch64-apple-darwin/release/deps/libuniffi_runtime_napi.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+Executable=/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/cua_driver_node_runtime.node
+Identifier=libuniffi_runtime_napi.dylib
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=6904 flags=0x20002(adhoc,linker-signed) hashes=212+0 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=243c03bfa712bd2683e6e123d409602e5de7880c
+CandidateCDHashFull sha256=243c03bfa712bd2683e6e123d409602e5de7880c63bd7b6f091d401e011ff5e8
+Hash choices=sha256
+CMSDigest=243c03bfa712bd2683e6e123d409602e5de7880c63bd7b6f091d401e011ff5e8
+CMSDigestType=2
+CDHash=243c03bfa712bd2683e6e123d409602e5de7880c
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements=none
+=== /Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver ===
+Size: 62048368 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-08-20 07:32:54 +1000 | Btime: 2026-08-20 07:32:54 +1000
+997f52111f6e2ba02e42829877dface5e783921ef1c178c0b45ec60f54b0e74e  /Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64]
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver (for architecture arm64):	Mach-O 64-bit executable arm64
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver (architecture x86_64):
+	/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices (compatibility version 1.0.0, current version 66.0.0)
+	/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics (compatibility version 64.0.0, current version 1965.5.1)
+	/usr/lib/system/libdispatch.dylib (compatibility version 1.0.0, current version 1542.100.32)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 1.0.0, current version 61901.120.67)
+	/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit (compatibility version 45.0.0, current version 2685.60.104)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 5026.5.4)
+	/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore (compatibility version 1.2.0, current version 1195.14.4)
+	/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo (compatibility version 1.2.0, current version 734.4.0)
+	/System/Library/Frameworks/CoreData.framework/Versions/A/CoreData (compatibility version 1.0.0, current version 1526.0.0)
+	/System/Library/Frameworks/CoreText.framework/Versions/A/CoreText (compatibility version 1.0.0, current version 877.4.0)
+	/System/Library/Frameworks/CoreImage.framework/Versions/A/CoreImage (compatibility version 1.0.1, current version 7.0.0)
+	/System/Library/Frameworks/CloudKit.framework/Versions/A/CloudKit (compatibility version 1.0.0, current version 2360.120.2)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 5026.5.4)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/System/Library/Frameworks/Metal.framework/Versions/A/Metal (compatibility version 1.0.0, current version 373.2.0)
+	/System/Library/Frameworks/ScreenCaptureKit.framework/Versions/A/ScreenCaptureKit (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia (compatibility version 1.0.0, current version 3320.8.5)
+	/System/Library/Frameworks/IOSurface.framework/Versions/A/IOSurface (compatibility version 1.0.0, current version 1.0.0)
+Executable=/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver
+Identifier=com.trycua.driver
+Format=app bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=58973 flags=0x10000(runtime) hashes=1832+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=77782e92ee60bf1fdd0896ba43ae40bcb1aefbd7
+CandidateCDHashFull sha256=77782e92ee60bf1fdd0896ba43ae40bcb1aefbd71de78373451513d6611baec1
+Hash choices=sha256
+CMSDigest=77782e92ee60bf1fdd0896ba43ae40bcb1aefbd71de78373451513d6611baec1
+CMSDigestType=2
+CDHash=77782e92ee60bf1fdd0896ba43ae40bcb1aefbd7
+Signature size=9044
+Authority=Developer ID Application: Cua AI, Inc. (YCK386LBJ7)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=20 Aug 2026 at 7:32:05 am
+Notarization Ticket=stapled
+Info.plist entries=15
+TeamIdentifier=YCK386LBJ7
+Runtime Version=26.5.0

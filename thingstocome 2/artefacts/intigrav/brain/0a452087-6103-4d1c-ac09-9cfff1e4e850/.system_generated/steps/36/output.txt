@@ -1,0 +1,452 @@
+Command exited with code 0.
+
+Command output:
+=== /Users/curtisfox/.local/bin/agy ===
+-rwxr-xr-x  1 curtisfox  staff  189329424 24 Oct 07:32 /Users/curtisfox/.local/bin/agy
+Size: 189329424 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-10-24 07:32:27 +1100 | Btime: 2026-10-24 07:32:27 +1100
+cab004f3c5c6cb7dc8b8712d3bc30431bd4480b17ff38a07eb1865abeffd2f27  /Users/curtisfox/.local/bin/agy
+/Users/curtisfox/.local/bin/agy: Mach-O 64-bit executable arm64
+/Users/curtisfox/.local/bin/agy:
+	/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 4424.1.255)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 1.0.0, current version 61901.101.4)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2100.43.0)
+	/System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation (compatibility version 1.0.0, current version 2.0.0)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 4424.1.255)
+	/System/Library/Frameworks/AudioToolbox.framework/Versions/A/AudioToolbox (compatibility version 1.0.0, current version 1000.0.0)
+	/System/Library/Frameworks/CoreAudio.framework/Versions/A/CoreAudio (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit (compatibility version 1.0.0, current version 275.0.0)
+	/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices (compatibility version 1.0.0, current version 1226.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+Executable=/Users/curtisfox/.local/bin/agy
+Identifier=cli
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=369231 flags=0x10000(runtime) hashes=11533+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=b346b4e5d00c0ab13764ac36815f33977f907765
+CandidateCDHashFull sha256=b346b4e5d00c0ab13764ac36815f33977f9077653ba9c83de8e4a24e0c3a9076
+Hash choices=sha256
+CMSDigest=b346b4e5d00c0ab13764ac36815f33977f9077653ba9c83de8e4a24e0c3a9076
+CMSDigestType=2
+CDHash=b346b4e5d00c0ab13764ac36815f33977f907765
+Signature size=8991
+Authority=Developer ID Application: Google LLC (EQHXZ8M8AV)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=23 Oct 2026 at 11:14:39 am
+Info.plist=not bound
+TeamIdentifier=EQHXZ8M8AV
+Runtime Version=26.4.0
+Sealed Resources=none
+=== /Users/curtisfox/.local/bin/claude ===
+lrwxr-xr-x  1 curtisfox  staff  53  5 May 15:19 /Users/curtisfox/.local/bin/claude -> /Users/curtisfox/.local/share/claude/versions/2.1.128
+Size: 53 bytes | Perms: lrwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-05-05 15:19:18 +1000 | Btime: 2026-05-05 15:19:18 +1000
+1a56ae4cd171ba7839fc2b03d558022ffaebb5693be532d8f3c344731063e979  /Users/curtisfox/.local/bin/claude
+/Users/curtisfox/.local/bin/claude: Mach-O 64-bit executable arm64
+/Users/curtisfox/.local/bin/claude:
+	/usr/lib/libicucore.A.dylib (compatibility version 1.0.0, current version 74.1.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1700.255.5)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1345.120.2)
+Executable=/Users/curtisfox/.local/share/claude/versions/2.1.128
+Identifier=com.anthropic.claude-code
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=1682021 flags=0x10000(runtime) hashes=52552+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=1530428ee42f61b2775d34249879437926468978
+CandidateCDHashFull sha256=1530428ee42f61b2775d3424987943792646897887a6998e2b3e8353e31a33c0
+Hash choices=sha256
+CMSDigest=1530428ee42f61b2775d3424987943792646897887a6998e2b3e8353e31a33c0
+CMSDigestType=2
+CDHash=1530428ee42f61b2775d34249879437926468978
+Signature size=9047
+Authority=Developer ID Application: Anthropic PBC (Q6L2SF6YDW)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=5 May 2026 at 3:56:12 am
+Info.plist entries=3
+TeamIdentifier=Q6L2SF6YDW
+Runtime Version=14.5.0
+Sealed Resources=none
+=== /Users/curtisfox/.local/share/claude/versions/2.1.128 ===
+-rwxr-xr-x  1 curtisfox  staff  216953600  5 May 15:19 /Users/curtisfox/.local/share/claude/versions/2.1.128
+Size: 216953600 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-05-05 15:19:18 +1000 | Btime: 2026-05-05 15:19:18 +1000
+1a56ae4cd171ba7839fc2b03d558022ffaebb5693be532d8f3c344731063e979  /Users/curtisfox/.local/share/claude/versions/2.1.128
+/Users/curtisfox/.local/share/claude/versions/2.1.128: Mach-O 64-bit executable arm64
+/Users/curtisfox/.local/share/claude/versions/2.1.128:
+	/usr/lib/libicucore.A.dylib (compatibility version 1.0.0, current version 74.1.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1700.255.5)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1345.120.2)
+Executable=/Users/curtisfox/.local/share/claude/versions/2.1.128
+Identifier=com.anthropic.claude-code
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=1682021 flags=0x10000(runtime) hashes=52552+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=1530428ee42f61b2775d34249879437926468978
+CandidateCDHashFull sha256=1530428ee42f61b2775d3424987943792646897887a6998e2b3e8353e31a33c0
+Hash choices=sha256
+CMSDigest=1530428ee42f61b2775d3424987943792646897887a6998e2b3e8353e31a33c0
+CMSDigestType=2
+CDHash=1530428ee42f61b2775d34249879437926468978
+Signature size=9047
+Authority=Developer ID Application: Anthropic PBC (Q6L2SF6YDW)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=5 May 2026 at 3:56:12 am
+Info.plist entries=3
+TeamIdentifier=Q6L2SF6YDW
+Runtime Version=14.5.0
+Sealed Resources=none
+=== /opt/homebrew/bin/claude ===
+lrwxr-xr-x  1 curtisfox  admin  60 16 Jun 09:56 /opt/homebrew/bin/claude -> ../lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe
+Size: 60 bytes | Perms: lrwxr-xr-x (0755) | Owner: curtisfox:admin | Mtime: 2026-06-16 09:56:11 +1000 | Btime: 2026-06-16 09:56:11 +1000
+473495d0c15d6616cd0870480db5eb8aa0402fe4f8ead3277a1b521e94110309  /opt/homebrew/bin/claude
+/opt/homebrew/bin/claude: Mach-O 64-bit executable arm64
+/opt/homebrew/bin/claude:
+	/usr/lib/libicucore.A.dylib (compatibility version 1.0.0, current version 74.1.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1700.255.5)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1345.120.2)
+Executable=/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe
+Identifier=com.anthropic.claude-code
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=1752421 flags=0x10000(runtime) hashes=54752+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=a3057be6e673c5f3791d244e18809a7123bc1c94
+CandidateCDHashFull sha256=a3057be6e673c5f3791d244e18809a7123bc1c9470d59501f1e4364358c3ccfe
+Hash choices=sha256
+CMSDigest=a3057be6e673c5f3791d244e18809a7123bc1c9470d59501f1e4364358c3ccfe
+CMSDigestType=2
+CDHash=a3057be6e673c5f3791d244e18809a7123bc1c94
+Signature size=9047
+Authority=Developer ID Application: Anthropic PBC (Q6L2SF6YDW)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=16 Jun 2026 at 4:14:17 am
+Info.plist entries=3
+TeamIdentifier=Q6L2SF6YDW
+Runtime Version=14.5.0
+Sealed Resources=none
+=== /opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe ===
+-rwxr-xr-x  2 curtisfox  admin  226032672 16 Jun 09:56 /opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe
+Size: 226032672 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:admin | Mtime: 2026-06-16 09:56:11 +1000 | Btime: 2026-06-16 09:56:11 +1000
+473495d0c15d6616cd0870480db5eb8aa0402fe4f8ead3277a1b521e94110309  /opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe
+/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe: Mach-O 64-bit executable arm64
+/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe:
+	/usr/lib/libicucore.A.dylib (compatibility version 1.0.0, current version 74.1.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1700.255.5)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1345.120.2)
+Executable=/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe
+Identifier=com.anthropic.claude-code
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=1752421 flags=0x10000(runtime) hashes=54752+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=a3057be6e673c5f3791d244e18809a7123bc1c94
+CandidateCDHashFull sha256=a3057be6e673c5f3791d244e18809a7123bc1c9470d59501f1e4364358c3ccfe
+Hash choices=sha256
+CMSDigest=a3057be6e673c5f3791d244e18809a7123bc1c9470d59501f1e4364358c3ccfe
+CMSDigestType=2
+CDHash=a3057be6e673c5f3791d244e18809a7123bc1c94
+Signature size=9047
+Authority=Developer ID Application: Anthropic PBC (Q6L2SF6YDW)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=16 Jun 2026 at 4:14:17 am
+Info.plist entries=3
+TeamIdentifier=Q6L2SF6YDW
+Runtime Version=14.5.0
+Sealed Resources=none
+=== /Users/curtisfox/.local/bin/codegraph ===
+lrwxr-xr-x  1 curtisfox  staff  57 16 Sep 18:49 /Users/curtisfox/.local/bin/codegraph -> /Users/curtisfox/.codegraph/versions/v1.6.0/bin/codegraph
+Size: 57 bytes | Perms: lrwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-09-16 18:49:29 +1000 | Btime: 2026-09-16 18:49:29 +1000
+3184bbf582b5db7cffd07373017631fdc4392842860c2e3991be3f23b6fb3559  /Users/curtisfox/.local/bin/codegraph
+/Users/curtisfox/.local/bin/codegraph: POSIX shell script text executable, Unicode text, UTF-8 text
+/Users/curtisfox/.local/bin/codegraph: is not an object file
+/Users/curtisfox/.local/bin/codegraph: code object is not signed at all
+=== /Users/curtisfox/.codegraph/versions/v1.6.0/bin/codegraph ===
+-rwxr-xr-x  1 curtisfox  staff  1004 27 Aug 03:05 /Users/curtisfox/.codegraph/versions/v1.6.0/bin/codegraph
+Size: 1004 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-08-27 03:05:45 +1000 | Btime: 2026-08-27 03:05:45 +1000
+3184bbf582b5db7cffd07373017631fdc4392842860c2e3991be3f23b6fb3559  /Users/curtisfox/.codegraph/versions/v1.6.0/bin/codegraph
+/Users/curtisfox/.codegraph/versions/v1.6.0/bin/codegraph: POSIX shell script text executable, Unicode text, UTF-8 text
+/Users/curtisfox/.codegraph/versions/v1.6.0/bin/codegraph: is not an object file
+/Users/curtisfox/.codegraph/versions/v1.6.0/bin/codegraph: code object is not signed at all
+=== /opt/homebrew/bin/codegraph ===
+lrwxr-xr-x  1 curtisfox  admin  55 16 Sep 18:50 /opt/homebrew/bin/codegraph -> ../lib/node_modules/@colbymchenry/codegraph/npm-shim.js
+Size: 55 bytes | Perms: lrwxr-xr-x (0755) | Owner: curtisfox:admin | Mtime: 2026-09-16 18:50:44 +1000 | Btime: 2026-09-16 18:50:44 +1000
+80419260f06862d7a422d13ef69e3b24c7a21dbef4309bce41db02ad642b1877  /opt/homebrew/bin/codegraph
+/opt/homebrew/bin/codegraph: a /usr/bin/env node script text executable, Unicode text, UTF-8 text
+/opt/homebrew/bin/codegraph: is not an object file
+/opt/homebrew/bin/codegraph: code object is not signed at all
+=== /opt/homebrew/lib/node_modules/@colbymchenry/codegraph/npm-shim.js ===
+-rwxr-xr-x  1 curtisfox  admin  12747 16 Sep 18:50 /opt/homebrew/lib/node_modules/@colbymchenry/codegraph/npm-shim.js
+Size: 12747 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:admin | Mtime: 2026-09-16 18:50:32 +1000 | Btime: 2026-09-16 18:50:32 +1000
+80419260f06862d7a422d13ef69e3b24c7a21dbef4309bce41db02ad642b1877  /opt/homebrew/lib/node_modules/@colbymchenry/codegraph/npm-shim.js
+/opt/homebrew/lib/node_modules/@colbymchenry/codegraph/npm-shim.js: a /usr/bin/env node script text executable, Unicode text, UTF-8 text
+/opt/homebrew/lib/node_modules/@colbymchenry/codegraph/npm-shim.js: is not an object file
+/opt/homebrew/lib/node_modules/@colbymchenry/codegraph/npm-shim.js: code object is not signed at all
+=== /Users/curtisfox/.local/bin/cua-driver ===
+lrwxr-xr-x  1 curtisfox  staff  53 15 Sep 07:33 /Users/curtisfox/.local/bin/cua-driver -> /Applications/CuaDriver.app/Contents/MacOS/cua-driver
+=== /Users/curtisfox/.kimi-webbridge/bin/kimi-webbridge ===
+-rwxr-xr-x@ 1 curtisfox  staff  9556880 21 Jul 16:58 /Users/curtisfox/.kimi-webbridge/bin/kimi-webbridge
+Size: 9556880 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-07-21 16:58:49 +1000 | Btime: 2026-07-17 21:10:31 +1000
+e75ec276266d06a52ecd25a916ae6e8ab7aa3627e045ad40c4b7f9182e416a82  /Users/curtisfox/.kimi-webbridge/bin/kimi-webbridge
+/Users/curtisfox/.kimi-webbridge/bin/kimi-webbridge: Mach-O 64-bit executable arm64
+/Users/curtisfox/.kimi-webbridge/bin/kimi-webbridge:
+	/usr/lib/libSystem.B.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 0.0.0, current version 0.0.0)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 0.0.0, current version 0.0.0)
+Executable=/Users/curtisfox/.kimi-webbridge/bin/kimi-webbridge
+Identifier=kimi-webbridge
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=18938 flags=0x10000(runtime) hashes=581+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=d102f1e7b643d65a20058b4abd513d64e9954d8b
+CandidateCDHashFull sha256=d102f1e7b643d65a20058b4abd513d64e9954d8b30f4de45b2e327a476a934d3
+Hash choices=sha256
+CMSDigest=d102f1e7b643d65a20058b4abd513d64e9954d8b30f4de45b2e327a476a934d3
+CMSDigestType=2
+CDHash=d102f1e7b643d65a20058b4abd513d64e9954d8b
+Signature size=9093
+Authority=Developer ID Application: Beijing Moonshot Technology Co., Ltd (2J9472RW75)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=17 Jul 2026 at 9:10:31 pm
+Info.plist=not bound
+TeamIdentifier=2J9472RW75
+Runtime Version=11.0.0
+Sealed Resources=none
+=== /Users/curtisfox/.kimi-work/bin/kimi-slides ===
+-rwxr-xr-x@ 1 curtisfox  staff  146 21 Jul 16:58 /Users/curtisfox/.kimi-work/bin/kimi-slides
+Size: 146 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-07-21 16:58:56 +1000 | Btime: 2026-07-21 16:58:56 +1000
+934f2dbc1323fe86e54d57e137891135a86a75b878d8320b6a721dd1fbafc4ac  /Users/curtisfox/.kimi-work/bin/kimi-slides
+/Users/curtisfox/.kimi-work/bin/kimi-slides: Bourne-Again shell script text executable, ASCII text
+/Users/curtisfox/.kimi-work/bin/kimi-slides: is not an object file
+/Users/curtisfox/.kimi-work/bin/kimi-slides: code object is not signed at all
+=== /Users/curtisfox/.omlx/bin/omlx ===
+-rwxr-xr-x@ 1 curtisfox  staff  304 16 Jul 13:01 /Users/curtisfox/.omlx/bin/omlx
+Size: 304 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-07-16 13:01:47 +1000 | Btime: 2026-07-16 13:01:47 +1000
+58b2d7aae13f8aefd3453860bbe151a56586e0ec9e62cc183a8a0e8867314bc8  /Users/curtisfox/.omlx/bin/omlx
+/Users/curtisfox/.omlx/bin/omlx: POSIX shell script text executable, ASCII text
+/Users/curtisfox/.omlx/bin/omlx: is not an object file
+/Users/curtisfox/.omlx/bin/omlx: code object is not signed at all
+=== /usr/local/bin/ollama ===
+lrwxr-xr-x  1 root  wheel  50 14 Jun 12:48 /usr/local/bin/ollama -> /Applications/Ollama.app/Contents/Resources/ollama
+=== /usr/local/bin/cagent ===
+lrwxr-xr-x@ 1 root  wheel  54  6 Jun 17:20 /usr/local/bin/cagent -> /Applications/Docker.app/Contents/Resources/bin/cagent
+Size: 54 bytes | Perms: lrwxr-xr-x (0755) | Owner: root:wheel | Mtime: 2026-06-06 17:20:51 +1000 | Btime: 2026-06-06 17:20:51 +1000
+01caf676fb60c3be8f32a9a825d628eed464208675bcdcfcbe1350a52d16de89  /usr/local/bin/cagent
+/usr/local/bin/cagent: Mach-O 64-bit executable arm64
+/usr/local/bin/cagent:
+	/usr/lib/libSystem.B.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 0.0.0, current version 0.0.0)
+Executable=/Applications/Docker.app/Contents/Resources/bin/cagent
+Identifier=cagent
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=13074 flags=0x10000(runtime) hashes=398+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=6c75b0c69fb24bdb008c71500f16341495d54c1e
+CandidateCDHashFull sha256=6c75b0c69fb24bdb008c71500f16341495d54c1eac89c0002791dba191fa44ae
+Hash choices=sha256
+CMSDigest=6c75b0c69fb24bdb008c71500f16341495d54c1eac89c0002791dba191fa44ae
+CMSDigestType=2
+CDHash=6c75b0c69fb24bdb008c71500f16341495d54c1e
+Signature size=8970
+Authority=Developer ID Application: Docker Inc (9BNSXJN65R)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=30 May 2026 at 9:36:22 pm
+Info.plist=not bound
+TeamIdentifier=9BNSXJN65R
+Runtime Version=12.0.0
+Sealed Resources=none
+=== /Applications/Docker.app/Contents/Resources/bin/cagent ===
+-rwxr-xr-x@ 1 curtisfox  admin  1660192 30 May 21:38 /Applications/Docker.app/Contents/Resources/bin/cagent
+Size: 1660192 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:admin | Mtime: 2026-05-30 21:38:07 +1000 | Btime: 2026-05-30 21:38:07 +1000
+01caf676fb60c3be8f32a9a825d628eed464208675bcdcfcbe1350a52d16de89  /Applications/Docker.app/Contents/Resources/bin/cagent
+/Applications/Docker.app/Contents/Resources/bin/cagent: Mach-O 64-bit executable arm64
+/Applications/Docker.app/Contents/Resources/bin/cagent:
+	/usr/lib/libSystem.B.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 0.0.0, current version 0.0.0)
+Executable=/Applications/Docker.app/Contents/Resources/bin/cagent
+Identifier=cagent
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=13074 flags=0x10000(runtime) hashes=398+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=6c75b0c69fb24bdb008c71500f16341495d54c1e
+CandidateCDHashFull sha256=6c75b0c69fb24bdb008c71500f16341495d54c1eac89c0002791dba191fa44ae
+Hash choices=sha256
+CMSDigest=6c75b0c69fb24bdb008c71500f16341495d54c1eac89c0002791dba191fa44ae
+CMSDigestType=2
+CDHash=6c75b0c69fb24bdb008c71500f16341495d54c1e
+Signature size=8970
+Authority=Developer ID Application: Docker Inc (9BNSXJN65R)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=30 May 2026 at 9:36:22 pm
+Info.plist=not bound
+TeamIdentifier=9BNSXJN65R
+Runtime Version=12.0.0
+Sealed Resources=none
+=== /Applications/Docker.app/Contents/Resources/cli-plugins/docker-agent ===
+-rwxr-xr-x@ 1 curtisfox  admin  94760976 30 May 21:38 /Applications/Docker.app/Contents/Resources/cli-plugins/docker-agent
+Size: 94760976 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:admin | Mtime: 2026-05-30 21:38:14 +1000 | Btime: 2026-05-30 21:38:14 +1000
+9833d219e1fbaedae91b9b42268505fd75ee37a8053dd8096ed3f6e2a2281f99  /Applications/Docker.app/Contents/Resources/cli-plugins/docker-agent
+/Applications/Docker.app/Contents/Resources/cli-plugins/docker-agent: Mach-O 64-bit executable arm64
+/Applications/Docker.app/Contents/Resources/cli-plugins/docker-agent:
+	/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 3502.1.255)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 1.0.0, current version 61439.120.27)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)
+Executable=/Applications/Docker.app/Contents/Resources/cli-plugins/docker-agent
+Identifier=docker-agent
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=734808 flags=0x10000(runtime) hashes=22952+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=e1e0db340bae43875951eb85d00dcaafadf5c452
+CandidateCDHashFull sha256=e1e0db340bae43875951eb85d00dcaafadf5c452f5b7953b9c16dd9694960c56
+Hash choices=sha256
+CMSDigest=e1e0db340bae43875951eb85d00dcaafadf5c452f5b7953b9c16dd9694960c56
+CMSDigestType=2
+CDHash=e1e0db340bae43875951eb85d00dcaafadf5c452
+Signature size=8969
+Authority=Developer ID Application: Docker Inc (9BNSXJN65R)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=30 May 2026 at 9:31:27 pm
+Info.plist=not bound
+TeamIdentifier=9BNSXJN65R
+Runtime Version=15.5.0
+Sealed Resources=none
+=== /Applications/Docker.app/Contents/Resources/cli-plugins/docker-ai ===
+-rwxr-xr-x@ 1 curtisfox  admin  31047792 30 May 21:38 /Applications/Docker.app/Contents/Resources/cli-plugins/docker-ai
+Size: 31047792 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:admin | Mtime: 2026-05-30 21:38:15 +1000 | Btime: 2026-05-30 21:38:15 +1000
+8b7e64e3b2d456a5388fa44f9d9ccaae175d934c3742307ae5a48584245f5be2  /Applications/Docker.app/Contents/Resources/cli-plugins/docker-ai
+/Applications/Docker.app/Contents/Resources/cli-plugins/docker-ai: Mach-O 64-bit executable arm64
+/Applications/Docker.app/Contents/Resources/cli-plugins/docker-ai:
+	/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 3502.1.255)
+	/System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa (compatibility version 1.0.0, current version 24.0.0)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 3502.1.255)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 1.0.0, current version 61439.120.27)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)
+	/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit (compatibility version 45.0.0, current version 2575.60.5)
+Executable=/Applications/Docker.app/Contents/Resources/cli-plugins/docker-ai
+Identifier=docker-ai
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=240885 flags=0x10000(runtime) hashes=7517+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=4ad7a4af71460b557bd30a0396ef720bdf4d0e95
+CandidateCDHashFull sha256=4ad7a4af71460b557bd30a0396ef720bdf4d0e95561fcd4fd969adf47c70390b
+Hash choices=sha256
+CMSDigest=4ad7a4af71460b557bd30a0396ef720bdf4d0e95561fcd4fd969adf47c70390b
+CMSDigestType=2
+CDHash=4ad7a4af71460b557bd30a0396ef720bdf4d0e95
+Signature size=8969
+Authority=Developer ID Application: Docker Inc (9BNSXJN65R)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=30 May 2026 at 9:31:22 pm
+Info.plist=not bound
+TeamIdentifier=9BNSXJN65R
+Runtime Version=15.5.0
+Sealed Resources=none
+=== /Applications/Docker.app/Contents/Resources/cli-plugins/docker-mcp ===
+-rwxr-xr-x@ 1 curtisfox  admin  44317472 30 May 21:38 /Applications/Docker.app/Contents/Resources/cli-plugins/docker-mcp
+Size: 44317472 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:admin | Mtime: 2026-05-30 21:38:21 +1000 | Btime: 2026-05-30 21:38:21 +1000
+bd140cee6f33c17b65c3cdc9dd645c0071825613dff26276f3a5ba8e5d2c18e7  /Applications/Docker.app/Contents/Resources/cli-plugins/docker-mcp
+/Applications/Docker.app/Contents/Resources/cli-plugins/docker-mcp: Mach-O 64-bit executable arm64
+/Applications/Docker.app/Contents/Resources/cli-plugins/docker-mcp:
+	/usr/lib/libSystem.B.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 0.0.0, current version 0.0.0)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 0.0.0, current version 0.0.0)
+Executable=/Applications/Docker.app/Contents/Resources/cli-plugins/docker-mcp
+Identifier=docker-mcp
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=343766 flags=0x10000(runtime) hashes=10732+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=328c91ac764fa8872a7139bc286aa5fae2d22e9e
+CandidateCDHashFull sha256=328c91ac764fa8872a7139bc286aa5fae2d22e9eb9a2d6d22079375762855eeb
+Hash choices=sha256
+CMSDigest=328c91ac764fa8872a7139bc286aa5fae2d22e9eb9a2d6d22079375762855eeb
+CMSDigestType=2
+CDHash=328c91ac764fa8872a7139bc286aa5fae2d22e9e
+Signature size=8970
+Authority=Developer ID Application: Docker Inc (9BNSXJN65R)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=30 May 2026 at 9:31:23 pm
+Info.plist=not bound
+TeamIdentifier=9BNSXJN65R
+Runtime Version=12.0.0
+Sealed Resources=none
+=== /Applications/Docker.app/Contents/Resources/cli-plugins/docker-model ===
+-rwxr-xr-x@ 1 curtisfox  admin  26726880 30 May 21:38 /Applications/Docker.app/Contents/Resources/cli-plugins/docker-model
+Size: 26726880 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:admin | Mtime: 2026-05-30 21:38:21 +1000 | Btime: 2026-05-30 21:38:21 +1000
+a796b0aa6b7a594ccc153ac87859989dc630a75ddf5f6b90e78360af60a6305b  /Applications/Docker.app/Contents/Resources/cli-plugins/docker-model
+/Applications/Docker.app/Contents/Resources/cli-plugins/docker-model: Mach-O 64-bit executable arm64
+/Applications/Docker.app/Contents/Resources/cli-plugins/docker-model:
+	/usr/lib/libSystem.B.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 0.0.0, current version 0.0.0)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 0.0.0, current version 0.0.0)
+Executable=/Applications/Docker.app/Contents/Resources/cli-plugins/docker-model
+Identifier=docker-model
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=207384 flags=0x10000(runtime) hashes=6470+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=4469b490fe43dc4c155834f9dc1f8ae7b75604b8
+CandidateCDHashFull sha256=4469b490fe43dc4c155834f9dc1f8ae7b75604b880a3e85f01a5afa5873b8fb3
+Hash choices=sha256
+CMSDigest=4469b490fe43dc4c155834f9dc1f8ae7b75604b880a3e85f01a5afa5873b8fb3
+CMSDigestType=2
+CDHash=4469b490fe43dc4c155834f9dc1f8ae7b75604b8
+Signature size=8969
+Authority=Developer ID Application: Docker Inc (9BNSXJN65R)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=30 May 2026 at 9:31:20 pm
+Info.plist=not bound
+TeamIdentifier=9BNSXJN65R
+Runtime Version=12.0.0
+Sealed Resources=none
+=== /Users/curtisfox/spindle/bin/spindle ===
+-rwxr-xr-x  1 curtisfox  staff  12952 17 Oct 15:55 /Users/curtisfox/spindle/bin/spindle
+Size: 12952 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-10-17 15:55:02 +1100 | Btime: 2026-10-17 15:55:02 +1100
+0c9c35d84c2b1e0b33e578f0f9a426ad9f2b2db60907ce760879db897836f4a4  /Users/curtisfox/spindle/bin/spindle
+/Users/curtisfox/spindle/bin/spindle: Python script text executable, Unicode text, UTF-8 text
+/Users/curtisfox/spindle/bin/spindle: is not an object file
+/Users/curtisfox/spindle/bin/spindle: code object is not signed at all
+=== /Users/curtisfox/spindle/bin/spindle-import ===
+-rwxr-xr-x  1 curtisfox  staff  10842 17 Oct 15:59 /Users/curtisfox/spindle/bin/spindle-import
+Size: 10842 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-10-17 15:59:49 +1100 | Btime: 2026-10-17 15:59:49 +1100
+01ab048e6cb80b6b3c7a50b52dd91313799a594efda2fc48b3b86a3d714d0531  /Users/curtisfox/spindle/bin/spindle-import
+/Users/curtisfox/spindle/bin/spindle-import: Python script text executable, Unicode text, UTF-8 text
+/Users/curtisfox/spindle/bin/spindle-import: is not an object file
+/Users/curtisfox/spindle/bin/spindle-import: code object is not signed at all
+=== /Users/curtisfox/spindle/bin/spindle-package ===
+-rwxr-xr-x  1 curtisfox  staff  3651 17 Oct 16:13 /Users/curtisfox/spindle/bin/spindle-package
+Size: 3651 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-10-17 16:13:45 +1100 | Btime: 2026-10-17 16:13:40 +1100
+b5f8b8315223a0052f9b9565073226d9596001eee4439914e02eaa09c19a9046  /Users/curtisfox/spindle/bin/spindle-package
+/Users/curtisfox/spindle/bin/spindle-package: Python script text executable, Unicode text, UTF-8 text
+/Users/curtisfox/spindle/bin/spindle-package: is not an object file
+/Users/curtisfox/spindle/bin/spindle-package: code object is not signed at all
+=== /Users/curtisfox/spindle/bin/spindle-repo ===
+-rwxr-xr-x  1 curtisfox  staff  6692 17 Oct 15:54 /Users/curtisfox/spindle/bin/spindle-repo
+Size: 6692 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-10-17 15:54:45 +1100 | Btime: 2026-10-17 15:54:45 +1100
+4ecd61492144225d3a5de22a49bc7fbafbf8086a33fe0ff51f7f15bdd11b6779  /Users/curtisfox/spindle/bin/spindle-repo
+/Users/curtisfox/spindle/bin/spindle-repo: Python script text executable, Unicode text, UTF-8 text
+/Users/curtisfox/spindle/bin/spindle-repo: is not an object file
+/Users/curtisfox/spindle/bin/spindle-repo: code object is not signed at all
+=== /Users/curtisfox/spindle/bin/spindle-synlinks ===
+-rwxr-xr-x  1 curtisfox  staff  5723 17 Oct 16:00 /Users/curtisfox/spindle/bin/spindle-synlinks
+Size: 5723 bytes | Perms: -rwxr-xr-x (0755) | Owner: curtisfox:staff | Mtime: 2026-10-17 16:00:48 +1100 | Btime: 2026-10-17 16:00:48 +1100
+b82e435b941e667b4efd6cdb5ea49b1bebc2b9a0ccf773c91c16bc0a17a41c3c  /Users/curtisfox/spindle/bin/spindle-synlinks
+/Users/curtisfox/spindle/bin/spindle-synlinks: Python script text executable, Unicode text, UTF-8 text
+/Users/curtisfox/spindle/bin/spindle-synlinks: is not an object file
+/Users/curtisfox/spindle/bin/spindle-synlinks: code object is not signed at all

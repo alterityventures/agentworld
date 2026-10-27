@@ -1,0 +1,313 @@
+Command exited with code 0.
+
+Command output:
+{
+  "seals": [
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/250-silver.seal/seal-20261022T111905Z.json",
+      "seal_file_sha256": "465f90d7cdc338e1dda36ee83d2e857a6f4e0d75bfb3b40040df1a11765123b9",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 28595,
+      "total_bytes": 237342271566,
+      "manifest_sha256": "1aaf68322b3d72eff36e5ef82c153f5f55be3aa218de3583ee1480d311b35dfb"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/94ef7c17-b1f7-4231-afa2-e84e06307b3b.seal/seal-20261022T114018Z.json",
+      "seal_file_sha256": "ea12ac8853743c16d9e93456dcf10e68f399b6b49e117820597c8468832c95c1",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 372,
+      "total_bytes": 184874969,
+      "manifest_sha256": "fa8cb0f6f8811e8954446c866957bb4f9c83090532ba2af27d1632ec3affdbbd"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/android phone.seal/seal-20261022T114018Z.json",
+      "seal_file_sha256": "bed7b279332e6827a4206c24426eb4456ce3f3ed0a28db822d12524581b5b61d",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 13,
+      "total_bytes": 322373,
+      "manifest_sha256": "8e320c17e6b9591132f3cbc7541b76d46a041db7c26d9623a7d5866995cf7475"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/apks.seal/seal-20261022T114027Z.json",
+      "seal_file_sha256": "49131a20ae978f9e9c675e744a52af2e1e3c56ad553362150891afec464c0c47",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 635,
+      "total_bytes": 15977721444,
+      "manifest_sha256": "cdbeecd70901fa37dac3913a371cbf08b0d974d4c2321bb0f3c697d80235fa35"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/black_stick.seal/seal-20261022T114030Z.json",
+      "seal_file_sha256": "8737fa134ef1abaf2e4a436a1439390e74222b31e4083faaf231aae4e1d4588f",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 135,
+      "total_bytes": 4877720820,
+      "manifest_sha256": "6d4ea95ce044a047564114555f053ee21e2438f2f16429a06602d557c52916c2"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/c2-2026-08-01.seal/seal-20261022T114031Z.json",
+      "seal_file_sha256": "fa4f897e4e1b444f0ea591d65163f0f17d147da1d67836d586cf0aaa8b1f3fb1",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 2141,
+      "total_bytes": 1209366753,
+      "manifest_sha256": "544e11026d311f851edf808cb7290cc6a46317e50a8bd72dfffeb36caad9f303"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/capture.seal/seal-20261022T114031Z.json",
+      "seal_file_sha256": "8a7928fbe6e918dd3e1aa05350bee2904a0276824d4d023eea582afe85828229",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 111,
+      "total_bytes": 734725112,
+      "manifest_sha256": "0c7caacd72c3a46c7df250b8ce6d70c44a1ad83f1d32bd7bb7602ade90f4a1c9"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/chromeos.seal/seal-20261020T221806Z.json",
+      "seal_file_sha256": "b91a993f3b2d9c1cbf6fb1b1ac623cd448ec1bab811127db6660a1bd98add195",
+      "target": null,
+      "sealed_at": null,
+      "file_count": null,
+      "total_bytes": 35764817,
+      "manifest_sha256": "5d8f932b1a6103753f28aa2b745a2e7370c2b43f2af14b4769ba5eb35b5c10f2"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/edb-usb.seal/seal-20261022T111925Z.json",
+      "seal_file_sha256": "b0859f720f4fc608c24fd1396d4a349a9fec025f658d9f47ab12de856978f515",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 3641,
+      "total_bytes": 5899813157,
+      "manifest_sha256": "814539ea49ea1bdfe90f5f1116f703bd4e71bb82f38b63e3b61c8b69b8149b27"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/evidence-2026-07-31.seal/seal-20261022T114033Z.json",
+      "seal_file_sha256": "c97fac3c14493d591d3615945d01780b42030577c4f3072452a89c8d824eb934",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 3794,
+      "total_bytes": 1738478776,
+      "manifest_sha256": "f1a8b4cb48a095f8a19129fa6f2ea0183b6c46a8ca79e17d14b302966e31ca43"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/grepoutput.seal/seal-20261022T114033Z.json",
+      "seal_file_sha256": "29e7437f43edde7456827a855c7185489055900e3960ea830e46ee3bff5cb260",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 4,
+      "total_bytes": 9861800,
+      "manifest_sha256": "54b74e0797ebadb1a9405e42c9a7573409d56f713d6e9c7ec183a4b5289c07ad"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/info.seal/seal-20261014T040250Z.json",
+      "seal_file_sha256": "a88db255d370c504c14508bbdadec8236fc5717bdf3ce71eb44500d3ae726027",
+      "target": null,
+      "sealed_at": null,
+      "file_count": null,
+      "total_bytes": 4297374960,
+      "manifest_sha256": "39b4cdf420cc596505105ebe42e2bf09b9ff31bc33529bbf8e6a8acb8cddacc1"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/meltdown.seal/seal-20261020T111354Z.json",
+      "seal_file_sha256": "1a4b2c7b74a118fe8e6bb96dbeb1c6e6fabd835986dafa0789da457da2a5fd69",
+      "target": null,
+      "sealed_at": null,
+      "file_count": null,
+      "total_bytes": 11415006,
+      "manifest_sha256": "2ba087b910462bf1f72ec6f3c05556cb9433e1b487e0bcf2be4b654332903949"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/misscourtenay.seal/seal-20261022T114033Z.json",
+      "seal_file_sha256": "af2d5370ee67ecab799989aa524a52cfd35754bd381990f1686a41e0d2963421",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 3,
+      "total_bytes": 1233432,
+      "manifest_sha256": "77aa85bf10268ea113fa2223dad39e0d33f7f37638e228463d3b7faf90cd3fdd"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/purple.seal/seal-20261022T114033Z.json",
+      "seal_file_sha256": "6f35118c8812c3816d82ea77c93e5ef6bd3af15e43e0e92a6ff184c812a7c45b",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 1,
+      "total_bytes": 10244,
+      "manifest_sha256": "fe697b89ec37a3a5c7598b827608beeec5343cdb28ceeea05cf55bccc6929b2d"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/purple2.seal/seal-20261020T062144Z.json",
+      "seal_file_sha256": "a556e06133e05bc176328009c4e099fdd4df5a121d58faa9a085c1116cc57ecf",
+      "target": null,
+      "sealed_at": null,
+      "file_count": null,
+      "total_bytes": 46563050483,
+      "manifest_sha256": "02117c305fd969d718d586627c9240673e780e83e2ce2162caf98d87f1eac8b6"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/quarantine.seal/seal-20261022T114033Z.json",
+      "seal_file_sha256": "4763d3fda8a91551e9832ee55e46905e9388b40bda9b491df6f7058e81c05626",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 0,
+      "total_bytes": 0,
+      "manifest_sha256": "aac141e7be589a841a391d19bd08e9900609b09e1465a58c21caca88ba19c4cb"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/san.seal/seal-20261019T081619Z.json",
+      "seal_file_sha256": "2335b9645a4ef1e50cfe8f0439afdfac9670d7cbfdc47c9bc979b8668701768e",
+      "target": null,
+      "sealed_at": null,
+      "file_count": null,
+      "total_bytes": 30243046,
+      "manifest_sha256": "980648048fa24cdbd96cd7625bae24e6761b3b8a879e2e84698b6e06a475633f"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/sensors.seal/seal-20261022T114033Z.json",
+      "seal_file_sha256": "2bbdefc9a6b5cc293b81e5294ed2311788ed7f9604a20b149e840ef63653cd30",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 3,
+      "total_bytes": 28711,
+      "manifest_sha256": "75524f70e2a71c413ff62bf8736d8114998ad0ceebb317c9540b0f05d5efda7e"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/tamper-baseline-offload-20260817.seal/seal-20261022T114125Z.json",
+      "seal_file_sha256": "6faa080a58654d91af84afb67f1a38eeaa19da831441af327a7cfd4d70aed748",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 378,
+      "total_bytes": 94063874845,
+      "manifest_sha256": "66b045e5d9c8ba5b641f56857d0d8f3250f9776b0520a60592d39fddb05e3868"
+    },
+    {
+      "seal_file": "/Users/curtisfox/shrike/corpus/untitled folder.seal/seal-20261022T114125Z.json",
+      "seal_file_sha256": "df6bf2b34e71e94cbd7f646305e46f6d2d81f24502ab6ce2d568cd7eb1f61a6b",
+      "target": null,
+      "sealed_at": null,
+      "file_count": 0,
+      "total_bytes": 0,
+      "manifest_sha256": "b715eb636a2d7edc25932adf47e3a27b4409eeeb84184edfafc59de6206f270c"
+    }
+  ],
+  "hashed_targets": [
+    {
+      "path": "/Users/curtisfox/shrike/corpus/purple2/01-vm-snapshot-2026-07-25/chromeos-linux-2026-07-25/rootfs/root/.claude/downloads/claude-2.1.218-linux-arm64",
+      "size": 74248192,
+      "sha256": "e6f1e2ccc00074dac289c84db8b8f8ce50c48f47077af1501c9289dc6a32b17b"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/purple2/01-vm-snapshot-2026-07-25/chromeos-linux-2026-07-25/rootfs/home/var/.local/share/claude/versions/2.1.218",
+      "size": 269990816,
+      "sha256": "295fd30481bd03b38450fdec2a6e25bb6472c2074f04b0c4a566cd5988f230bf"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/apks/Claude_1.260409.10.apk",
+      "size": 26548627,
+      "sha256": "c600682eb16609d32bd51691fe5bac9f74224685925b9c9dfa974ae7cfd6fb04"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/purple2/03-phone-apks-2026-07-19/third-party-and-tools/Claude_1.260409.10.apk",
+      "size": 26548627,
+      "sha256": "c600682eb16609d32bd51691fe5bac9f74224685925b9c9dfa974ae7cfd6fb04"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/202610222339/bin/coord",
+      "size": 2423,
+      "sha256": "842d84541c94ee2b8309f8ad82fc58f4697d882c6ff434a98553cefc4744eb97"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/202610222339/bin/sbx-b",
+      "size": 1254,
+      "sha256": "e7e47d28362619fb14c969a99bf4960506ed5fba0aecb0074962b439fd6cb41e"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/202610222339/out/INDEX-master.md",
+      "size": 16799,
+      "sha256": "544915a5eb69c2465cac73502d926d82ba21668d3e8b412e1dcb86a73c70c11f"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/defsec/shrike_seal.py",
+      "size": 4371,
+      "sha256": "d3683765bc957ab94b1b0649f467729d9355c0cd1c487d7954b21d1b4391da8c"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/defsec/estate_census.py",
+      "size": 5301,
+      "sha256": "c8f386eb5814be2dfd543dc647480acaaddae46c39b54cf03f2e52ec2de5fcb6"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/defsec/audit_tripwire.py",
+      "size": 10496,
+      "sha256": "9590b1e974ad5189f988737c1d8fd94f9f0f377477982500e8f3d50c0f7fc75a"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/rip_claude_state.py",
+      "size": 7886,
+      "sha256": "124b82553a751b783b5fb54eb22c61c0ae7bd79fb62bf01437375109d3aea282"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/rip_claude_state2.py",
+      "size": 8882,
+      "sha256": "7001fcc9caefd78adade7f17212ff1aa8e5b0f810962b5ec1d8994f379347cb1"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/type_truth.py",
+      "size": 5561,
+      "sha256": "b252767137a14dcc2bd42fcaa3cb145549de7af32196df315071214f2b79ef8a"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/chromeos/plugins/claude-security/README.md",
+      "size": 11568,
+      "sha256": "ee6076a0c950676b6cb8e55d106bf98e738ab5fb4f1e03501642595c4301d9e8"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/chromeos/plugins/claude-security/agents/claude-security.md",
+      "size": 4039,
+      "sha256": "b6ffed9f97ac263cbee4b6a986df5e8c00f6c2affee6979f1b43c04650d2320a"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/chromeos/plugins/security-guidance/README.md",
+      "size": 11870,
+      "sha256": "2bacaa2a77ee62a3da67d9ba1fe184595935e26de895c6226b3ff7bc438a6d23"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/chromeos/plugins/security-guidance/hooks/security_reminder_hook.py",
+      "size": 133796,
+      "sha256": "d00af7e8eed0f91957f48aaa9a7c6761b666e2e9bbdc3d8ffffb7ea9309fae28"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/chromeos/plugins/hookify/README.md",
+      "size": 7710,
+      "sha256": "976542a7e018465e44855bed6f53fae12aea7ca59b6e1db40f8880b72b09e38c"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/chromeos/plugins/hookify/core/rule_engine.py",
+      "size": 10711,
+      "sha256": "6c70424f7eafdea4e803c7bcb93305e1e75bfd8c405834ebfcdf34bb79f66fb4"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/chromeos/plugins/receipts/skills/receipts/SKILL.md",
+      "size": 17254,
+      "sha256": "5b2f407ff40639727310236f4b34986cacd4bf616c07d2e4198846726842e346"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/chromeos/plugins/receipts/skills/receipts/scripts/mine-transcripts.mjs",
+      "size": 66303,
+      "sha256": "0753c2cd05db1cabbbbfc5a9f5aff09e672df74eeb9d0ce4cb9485bb8408ac08"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/chromeos/plugins/session-report/skills/session-report/SKILL.md",
+      "size": 3149,
+      "sha256": "ef0fbc4259a41b7fd61b517fb1c9a95f02b83ea3c79ba0b3afbeee4942570397"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/chromeos/plugins/session-report/skills/session-report/analyze-sessions.mjs",
+      "size": 28225,
+      "sha256": "7e660e93b4089e9262c822f36f7233f55b77d2d6d7e19dd664596cd90c6331ea"
+    }
+  ]
+}

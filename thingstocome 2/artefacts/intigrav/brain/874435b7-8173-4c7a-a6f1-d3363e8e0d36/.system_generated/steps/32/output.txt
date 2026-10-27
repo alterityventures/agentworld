@@ -1,0 +1,30 @@
+Command exited with code 0.
+
+Command output:
+{
+  "lastUpdated": 1777926251361,
+  "plugins": []
+}
+ee1a6d57d5d9c051aae44848ba9e7e97ea43a9a3ba4bcc066f0477ba7f4737d6  /Users/curtisfox/Library/Application Support/Claude/local-agent-mode-sessions/264a0a41-5225-4f0c-93b5-f8ed90a911ae/3344044a-9642-4fa1-903b-984f2c971ca4/rpm/manifest.json
+2.1.121
+e07e981f29d9f30bb85cfa5a7df45b3d7d6c99aafb28185d5d8b14859efabac6  /Users/curtisfox/Library/Application Support/Claude/claude-code-vm/.sdk-version
+14111993        0 drwxr-xr-x    4 curtisfox        staff                 128  5 May 04:52 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop
+14113590        0 drwxr-xr-x    3 curtisfox        staff                  96  5 May 04:52 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop/com.apple.metal
+14113591        0 drwxr-xr-x    4 curtisfox        staff                 128  5 May 04:52 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop/com.apple.metal/16777235_275
+14113593      128 -rw-r--r--    1 curtisfox        staff               65536  5 May 04:52 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop/com.apple.metal/16777235_275/functions.data
+14113592        8 -rw-r--r--    1 curtisfox        staff                 492  5 May 04:52 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop/com.apple.metal/16777235_275/functions.list
+14111994        0 drwxr-xr-x    2 curtisfox        staff                  64  5 May 04:51 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop/com.apple.metalfe
+14111995        0 drwxr-xr-x    5 curtisfox        staff                 160  5 May 04:51 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop.helper
+14111997        0 drwxr-xr-x    4 curtisfox        staff                 128  5 May 04:51 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop.helper/com.apple.metal
+14112069        0 drwxr-xr-x    4 curtisfox        staff                 128  5 May 04:51 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop.helper/com.apple.metal/32024
+14112070       24 -rw-r--r--    1 curtisfox        staff               11132  5 May 06:43 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop.helper/com.apple.metal/32024/libraries.list
+14112071     5120 -rw-r--r--    1 curtisfox        staff             2621440  5 May 06:43 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop.helper/com.apple.metal/32024/libraries.data
+14111998        0 drwxr-xr-x    4 curtisfox        staff                 128  5 May 04:51 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop.helper/com.apple.metal/16777235_275
+14112000     3840 -rw-r--r--    1 curtisfox        staff             1966080  5 May 06:43 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop.helper/com.apple.metal/16777235_275/functions.data
+14111999       56 -rw-r--r--    1 curtisfox        staff               26532  5 May 06:43 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop.helper/com.apple.metal/16777235_275/functions.list
+14112072        0 drwxr-xr-x    2 curtisfox        staff                  64  5 May 04:51 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop.helper/com.apple.gpuarchiver
+14111996        0 drwxr-xr-x    3 curtisfox        staff                  96  5 May 04:51 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop.helper/com.apple.metalfe
+14112074        0 -rw-r--r--    1 curtisfox        staff                   0  5 May 04:51 /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop.helper/com.apple.metalfe/modules.timestamp
+curtisfox         2126  48.9  0.0 435299648   8256 s002  Rs+   7:53AM   0:08.06 find /Users/curtisfox -name .claude -o -name CLAUDE.md -o -name .claude.json* -o -name *claude_desktop_config* -o -name .mcp.json
+curtisfox         3944   1.5  0.0 435308656   2336 s004  Ss+   7:59AM   0:00.01 zsh -c cat "/Users/curtisfox/Library/Application Support/Claude/local-agent-mode-sessions/264a0a41-5225-4f0c-93b5-f8ed90a911ae/3344044a-9642-4fa1-903b-984f2c971ca4/rpm/manifest.json"\012echo ""\012shasum -a 256 "/Users/curtisfox/Library/Application Support/Claude/local-agent-mode-sessions/264a0a41-5225-4f0c-93b5-f8ed90a911ae/3344044a-9642-4fa1-903b-984f2c971ca4/rpm/manifest.json"\012cat "/Users/curtisfox/Library/Application Support/Claude/claude-code-vm/.sdk-version"\012echo ""\012shasum -a 256 "/Users/curtisfox/Library/Application Support/Claude/claude-code-vm/.sdk-version"\012find /var/folders/w2/nccr98550ds_3sjbftlc51s80000gn/C/com.anthropic.claudefordesktop* -ls\012ps aux | grep -iE "claude|anthropic|codegraph"
+curtisfox         3951   0.0  0.0 435299952   1408 s004  S+    7:59AM   0:00.00 grep -iE claude|anthropic|codegraph

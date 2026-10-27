@@ -1,0 +1,1472 @@
+{
+  "quarantined_at": "2026-10-23T21:43:33Z",
+  "vault_root": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024",
+  "item_count": 51,
+  "total_files_moved": 165830,
+  "total_bytes_moved": 9725553029,
+  "defanged_executables": [
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14-config",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes/tools/uv-0.12.3-darwin-arm64/uvx",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes/tools/uv-0.12.3-darwin-arm64/uv",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/bin/hermes-acp",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/bin/hermes-agent",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/bin/hermes",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes/installs/95a5b4d8c37acb06/environments/4fcad6ff54b240e89fb091c9f8059e75/venv/bin/hermes-acp",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes/installs/95a5b4d8c37acb06/environments/4fcad6ff54b240e89fb091c9f8059e75/venv/bin/hermes-agent",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes/installs/95a5b4d8c37acb06/environments/4fcad6ff54b240e89fb091c9f8059e75/venv/bin/hermes",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes/hermes-agent/venv/bin/hermes-acp",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes/hermes-agent/venv/bin/hermes-agent",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes/hermes-agent/venv/bin/hermes",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes/hermes-agent/.hermes/bin/hermes-acp",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes/hermes-agent/.hermes/bin/hermes",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.codegraph/versions/v1.6.0/bin/codegraph",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.codegraph/versions/v1.6.0/lib/dist/bin/codegraph.js",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/share/claude/versions/2.1.128",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/hermes",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/hermes-acp",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/hermes-agent",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/researcher",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Applications/Telegram.app/Contents/MacOS/Telegram",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/lib/node_modules/@colbymchenry/codegraph/node_modules/@colbymchenry/codegraph-darwin-arm64/bin/codegraph",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/lib/node_modules/@colbymchenry/codegraph/node_modules/@colbymchenry/codegraph-darwin-arm64/lib/dist/bin/codegraph.js",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS/claude",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/Claude/claude-code-vm/2.1.121/claude",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/command-process-owner/bin/node",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/command-process-owner/bin/npx",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/command-process-owner/bin/npm",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/pyftsubset",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/pip3.12",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/latex2mathml",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/ttx",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/pip3",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/pdf2txt.py",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/pdfplumber",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/dumppdf.py",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/fonttools",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/l2m",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/f2py",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/pip",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/markdown-it",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/tabulate",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/normalizer",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/numpy-config",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/vba_extract.py",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/pypdfium2",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/pyftmerge",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/_duckdb.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/_cffi_backend.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/81d243bd2c585b0f4821__mypyc.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/markupsafe/_speedups.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pikepdf/_core.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pikepdf/.dylibs/libqpdf.30.3.2.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/fontTools/qu2cu/qu2cu.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/fontTools/misc/bezierTools.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/fontTools/cu2qu/cu2qu.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/fontTools/varLib/iup.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/fontTools/pens/momentsPen.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/fontTools/feaLib/lexer.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/wrapt/_wrappers.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/linalg/lapack_lite.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/linalg/_umath_linalg.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/_core/_operand_flag_tests.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/_core/_struct_ufunc_tests.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/_core/_rational_tests.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/_core/_multiarray_tests.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/_core/_umath_tests.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/_core/_simd.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/_core/_multiarray_umath.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/testing/print_coercion_tables.py",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/fft/_pocketfft_umath.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/random/bit_generator.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/random/_pcg64.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/random/_mt19937.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/random/_philox.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/random/_bounded_integers.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/random/mtrand.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/random/_common.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/random/_sfc64.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/numpy/random/_generator.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/charset_normalizer/cd.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/charset_normalizer/md.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/_webp.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/_imagingcms.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/_imagingft.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/_imagingmath.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/_imaging.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/_imagingmorph.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/_imagingtk.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/_avif.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libbrotlicommon.1.2.0.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libbrotlidec.1.2.0.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/liblcms2.2.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libpng16.16.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libxcb.1.1.0.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libjpeg.62.4.0.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libfreetype.6.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libharfbuzz.0.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libsharpyuv.0.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libopenjp2.2.5.4.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libz.1.3.1.zlib-ng.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libwebp.7.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libXau.6.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libwebpmux.3.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libwebpdemux.2.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/liblzma.5.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libavif.16.4.1.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/PIL/.dylibs/libtiff.6.dylib",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pip/_internal/__init__.py",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/contourpy/_contourpy.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/kiwisolver/_cext.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/matplotlib/_image.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/matplotlib/_tri.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/matplotlib/_qhull.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/matplotlib/_path.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/matplotlib/ft2font.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/matplotlib/_c_internal_utils.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/matplotlib/backends/_tkagg.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/matplotlib/backends/_macosx.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/matplotlib/backends/_backend_agg.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/lxml/builder.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/lxml/sax.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/lxml/_elementpath.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/lxml/etree.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/lxml/objectify.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/lxml/html/diff.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/lxml/html/_difflib.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/properties.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/writers.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/pandas_datetime.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/ops_dispatch.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/interval.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/reshape.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/lib.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/testing.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/join.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/pandas_parser.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/internals.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/byteswap.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/indexing.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/parsers.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/ops.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/groupby.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/missing.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/hashing.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/sas.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/arrays.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/sparse.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/algos.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/_cyutility.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/index.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslib.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/json.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/hashtable.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/window/indexers.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/window/aggregations.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/ccalendar.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/fields.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/nattype.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/conversion.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/tzconversion.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/offsets.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/timedeltas.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/np_datetime.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/timezones.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/period.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/parsing.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/base.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/vectorized.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/dtypes.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/strptime.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/timestamps.cpython-312-darwin.so",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/skills/webapp-building/scripts/init-webapp.sh",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/skills/kimi-design-skill/assets/icons/normalize.sh",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/skills/docx/scripts/setup_node_env",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop/daimon-share/daimon/skills/docx/scripts/docx",
+      "old_mode": "0o755",
+      "new_mode": "0o644"
+    }
+  ],
+  "items": [
+    {
+      "source_path": "/Users/curtisfox/.claude",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.claude",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 29,
+      "total_bytes": 2289124,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/.claude.json",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.claude.json",
+      "type": "file",
+      "symlink_target": null,
+      "original_mode": "0o644",
+      "file_count": 1,
+      "total_bytes": 20856,
+      "sha256": "8bb86cf7fe86c88f67aa4cdfad5939800a8dcc68cac9ebdd361e211a128f1e4d",
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/.claude.json.backup",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.claude.json.backup",
+      "type": "file",
+      "symlink_target": null,
+      "original_mode": "0o600",
+      "file_count": 1,
+      "total_bytes": 19858,
+      "sha256": "cd3afe5cafa0e4f1c722c9877541e9161f6c31e3cbc4b07660dafc5a390521d8",
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/Caches/claude-cli-nodejs",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Caches/claude-cli-nodejs",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 693,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/.hermes",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o700",
+      "file_count": 150273,
+      "total_bytes": 6969766936,
+      "sha256": null,
+      "defanged_count": 15
+    },
+    {
+      "source_path": "/Users/curtisfox/.codegraph",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.codegraph",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 945,
+      "total_bytes": 289555592,
+      "sha256": null,
+      "defanged_count": 2
+    },
+    {
+      "source_path": "/Users/curtisfox/.kimi-webbridge",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.kimi-webbridge",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 3,
+      "total_bytes": 9556943,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/LaunchAgents/ai.hermes.gateway.plist",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/LaunchAgents/ai.hermes.gateway.plist",
+      "type": "file",
+      "symlink_target": null,
+      "original_mode": "0o644",
+      "file_count": 1,
+      "total_bytes": 3717,
+      "sha256": "3338fff6812e6bd1d6761beb22b3ddb4c7d17eea37565d91fdb960dbe5f201d0",
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/bin/claude",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/claude",
+      "type": "symlink",
+      "symlink_target": "/Users/curtisfox/.local/share/claude/versions/2.1.128",
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 53,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/share/claude",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/share/claude",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 216953600,
+      "sha256": null,
+      "defanged_count": 1
+    },
+    {
+      "source_path": "/opt/homebrew/bin/claude",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/bin/claude",
+      "type": "symlink",
+      "symlink_target": "../lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 60,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/bin/hermes",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/hermes",
+      "type": "file",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 77,
+      "sha256": "1bc6c29c5004c3eea7836ac9e9b6acdee18a521996ce84a528cf87aed497340e",
+      "defanged_count": 1
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/bin/hermes-acp",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/hermes-acp",
+      "type": "file",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 81,
+      "sha256": "c616992be779b5237a866983ce6732af83b210f6584f2a8b5a1739c85905fff0",
+      "defanged_count": 1
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/bin/hermes-agent",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/hermes-agent",
+      "type": "file",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 100,
+      "sha256": "7da6e6be52799131e2f34f6b2829a88ecd13ff9d6e941c03af099f5925a2514e",
+      "defanged_count": 1
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/bin/researcher",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/researcher",
+      "type": "file",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 91,
+      "sha256": "ce67f7316394480bc7e0557d7e9752ee18309e4f2aa6e178c258da354ab15a5a",
+      "defanged_count": 1
+    },
+    {
+      "source_path": "/Applications/Telegram.app",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Applications/Telegram.app",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 656,
+      "total_bytes": 230154763,
+      "sha256": null,
+      "defanged_count": 1
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/bin/codegraph",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/codegraph",
+      "type": "symlink",
+      "symlink_target": "/Users/curtisfox/.codegraph/versions/v1.6.0/bin/codegraph",
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 57,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/opt/homebrew/bin/codegraph",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/bin/codegraph",
+      "type": "symlink",
+      "symlink_target": "../lib/node_modules/@colbymchenry/codegraph/npm-shim.js",
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 55,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/opt/homebrew/lib/node_modules/@colbymchenry/codegraph",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/lib/node_modules/@colbymchenry/codegraph",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 1123,
+      "total_bytes": 290310187,
+      "sha256": null,
+      "defanged_count": 2
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/Group Containers/6N38VWS5BX.ru.keepcoder.Telegram",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Group Containers/6N38VWS5BX.ru.keepcoder.Telegram",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o700",
+      "file_count": 2259,
+      "total_bytes": 136159851,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/Containers/ru.keepcoder.Telegram.TelegramShare",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Containers/ru.keepcoder.Telegram.TelegramShare",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o700",
+      "file_count": 13,
+      "total_bytes": 976,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/opt/homebrew/lib/node_modules/@anthropic-ai",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/lib/node_modules/@anthropic-ai",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 11,
+      "total_bytes": 452216490,
+      "sha256": null,
+      "defanged_count": 1
+    },
+    {
+      "source_path": "/Users/curtisfox/.cache/claude",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.cache/claude",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 6148,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/.kimi-work",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.kimi-work",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 30,
+      "total_bytes": 143866317,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/.copilot",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.copilot",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o700",
+      "file_count": 14,
+      "total_bytes": 9418,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/.cua-driver",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.cua-driver",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 6,
+      "total_bytes": 201,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/.omlx",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.omlx",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 5,
+      "total_bytes": 6116,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/Caches/com.anthropic.claudefordesktop",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Caches/com.anthropic.claudefordesktop",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 3,
+      "total_bytes": 131392,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/Caches/com.anthropic.claudefordesktop.ShipIt",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Caches/com.anthropic.claudefordesktop.ShipIt",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 0,
+      "total_bytes": 0,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/opt/homebrew/.claude",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/.claude",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 210,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/opt/homebrew/CLAUDE.md",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/CLAUDE.md",
+      "type": "file",
+      "symlink_target": null,
+      "original_mode": "0o644",
+      "file_count": 1,
+      "total_bytes": 11,
+      "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/Application Support/Claude",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/Claude",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o700",
+      "file_count": 1432,
+      "total_bytes": 641042331,
+      "sha256": null,
+      "defanged_count": 2
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/Logs/Claude",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Logs/Claude",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o700",
+      "file_count": 8,
+      "total_bytes": 3320519,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/bin/cua-driver",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/cua-driver",
+      "type": "symlink",
+      "symlink_target": "/Applications/CuaDriver.app/Contents/MacOS/cua-driver",
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 53,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/HTTPStorages/com.anthropic.claudefordesktop",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/HTTPStorages/com.anthropic.claudefordesktop",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 3,
+      "total_bytes": 53376,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/HTTPStorages/ru.keepcoder.Telegram",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/HTTPStorages/ru.keepcoder.Telegram",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 3,
+      "total_bytes": 551896,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/opt/homebrew/bin/omlx",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/bin/omlx",
+      "type": "symlink",
+      "symlink_target": "/Users/curtisfox/.omlx/bin/omlx",
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 31,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/state/claude",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/state/claude",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 143,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/state/hermes",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/state/hermes",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 3,
+      "total_bytes": 341,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/Application Support/Kimi",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/Kimi",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 353,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/Application Support/kimi-desktop",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o700",
+      "file_count": 8962,
+      "total_bytes": 337694219,
+      "sha256": null,
+      "defanged_count": 152
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/Application Support/Ollama Chat",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/Ollama Chat",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 3,
+      "total_bytes": 82096,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/Application Support/hermes",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/hermes",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 0,
+      "total_bytes": 0,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/Application Support/oMLX",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/oMLX",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o700",
+      "file_count": 1,
+      "total_bytes": 3226,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/Caches/app.omlx",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Caches/app.omlx",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 4,
+      "total_bytes": 600223,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/Caches/com.ideasform.ollamachat",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Caches/com.ideasform.ollamachat",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 5,
+      "total_bytes": 634906,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/Logs/kimi-desktop",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Logs/kimi-desktop",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 1,
+      "total_bytes": 210965,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/HTTPStorages/app.omlx",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/HTTPStorages/app.omlx",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 3,
+      "total_bytes": 53376,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/HTTPStorages/app.omlx.binarycookies",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/HTTPStorages/app.omlx.binarycookies",
+      "type": "file",
+      "symlink_target": null,
+      "original_mode": "0o644",
+      "file_count": 1,
+      "total_bytes": 346,
+      "sha256": "9b11a4a370e664eb5f4377ae6667cc83b9a599e821d1b2fa0ca4f6782e1fd456",
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/HTTPStorages/com.ideasform.ollamachat",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/HTTPStorages/com.ideasform.ollamachat",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 3,
+      "total_bytes": 53376,
+      "sha256": null,
+      "defanged_count": 0
+    },
+    {
+      "source_path": "/Users/curtisfox/Library/WebKit/com.electron.ollama",
+      "quarantine_path": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/WebKit/com.electron.ollama",
+      "type": "dir",
+      "symlink_target": null,
+      "original_mode": "0o755",
+      "file_count": 8,
+      "total_bytes": 221280,
+      "sha256": null,
+      "defanged_count": 0
+    }
+  ]
+}

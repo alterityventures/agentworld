@@ -1,0 +1,61 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/build_thingstocome.py:123: SyntaxWarning: "\l" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\l"? A raw string is also an option.
+  *Generated: `{now_iso}` | Source: Estate Analysis Turns 3 & 4 | Watermark: `salt-larkspur-77`*
+Wrote 7 markdown files + SEAL-2026-10-24.sha256 to /Users/curtisfox/agentworld/thingstocome
+  61208620ac8835e8fbd0d39378932268faaa34bd5363716ee6cb5fecc081dc57  README.md
+  37e12ce733ea381c0b22de0c33a0ed450eee764c7140afc0e9ba5ce9a9932b6c  01-agentworld-and-ia.md
+  fc57f96b1e2dc56d09df9b0cfeefdec2fa6fbd2e40b7789d19c5b4c391690c97  02-umbra-shrike-and-synergies.md
+  ebd5705662a280938817036639901a8c67ea7e7537606e1730d65cacd69743c5  03-exosoma-and-four-body-synthesis.md
+  5d3e2e6429be5f66c8e1a074c53e5aed245512e2d7822d64c85d63e11f725098  04-dual-use-canary-precis-and-applications.md
+  1893f0b9a855abe67ca80ad47c54260cace85f8073a919ecb4876cf45fb8901a  05-trajectory-and-works-to-come.md
+  6b51d8fba8736ed347179def02ee5ed0c53ecbbe84f67dc6e2d9468a617b4716  THINGS-TO-COME-COMPLETE.md
+  e7f51ae0b408e1d49785989bce44377a1645fd752a5d45733e00706757b62c31  ../thingstocome.md
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   460Gi   418Gi    20Gi    96%    2.1M  208M    1%   /System/Volumes/Data
+/dev/disk3s1s1 on / (apfs, sealed, local, read-only, journaled)
+devfs on /dev (devfs, local, nobrowse)
+/dev/disk3s6 on /System/Volumes/VM (apfs, local, noexec, journaled, noatime, nobrowse)
+/dev/disk3s2 on /System/Volumes/Preboot (apfs, local, journaled, nobrowse)
+/dev/disk3s4 on /System/Volumes/Update (apfs, local, journaled, nobrowse)
+/dev/disk1s2 on /System/Volumes/xarts (apfs, local, noexec, journaled, noatime, nobrowse)
+/dev/disk1s1 on /System/Volumes/iSCPreboot (apfs, local, journaled, nobrowse)
+/dev/disk1s3 on /System/Volumes/Hardware (apfs, local, journaled, nobrowse)
+/dev/disk3s5 on /System/Volumes/Data (apfs, local, journaled, nobrowse, protect, root data)
+map auto_home on /System/Volumes/Data/home (autofs, automounted, nobrowse)
+COMMAND     PID      USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+rapportd    432 curtisfox   14u  IPv4 0xf5314eac5de6cd43      0t0  TCP *:51206 (LISTEN)
+rapportd    432 curtisfox   16u  IPv6 0xbc918f12f76eb783      0t0  TCP *:51206 (LISTEN)
+identitys   450 curtisfox    7u  IPv4 0xed48bf6b91804759      0t0  UDP *:*
+identitys   450 curtisfox   15u  IPv4 0xb37355bf646faaa9      0t0  UDP *:*
+identitys   450 curtisfox   20u  IPv4 0x79d8142f151df2d2      0t0  UDP *:*
+cloudd      457 curtisfox   14u  IPv4 0xa776066f1197ea6d      0t0  UDP 192.168.0.163:57887->17.248.224.64:443
+cloudd      457 curtisfox   16u  IPv4 0x984566f444d4b555      0t0  UDP 192.168.0.163:54228->17.248.224.64:443
+cloudd      457 curtisfox   17u  IPv4 0xe2db9da5e5abca91      0t0  UDP 192.168.0.163:56469->17.248.224.64:443
+cloudd      457 curtisfox   19u  IPv4 0xd11c00a1d390d65f      0t0  UDP 192.168.0.163:50414->17.248.224.64:443
+replicato   483 curtisfox    8u  IPv6 0xb0eb88ba60d9890d      0t0  UDP *:54449
+ControlCe   597 curtisfox    9u  IPv4 0x4b4a02969a94c758      0t0  TCP *:7000 (LISTEN)
+ControlCe   597 curtisfox   10u  IPv6 0x44cebb31fc75553f      0t0  TCP *:7000 (LISTEN)
+ControlCe   597 curtisfox   11u  IPv4 0xacf1ed94caca741a      0t0  TCP *:5000 (LISTEN)
+ControlCe   597 curtisfox   12u  IPv6 0xe84f065c18f654f3      0t0  TCP *:5000 (LISTEN)
+sharingd    674 curtisfox    4u  IPv4 0x6dcea017addae2bc      0t0  UDP *:*
+sharingd    674 curtisfox   17u  IPv6 0x86be73782a40aade      0t0  UDP *:63361
+Google      716 curtisfox   19u  IPv4 0x6c98919fe072ac6e      0t0  TCP 192.168.110.35:53924->172.253.118.188:5228 (ESTABLISHED)
+Google      716 curtisfox   26u  IPv4 0xa40e638de6b80e1d      0t0  UDP 192.168.110.35:60528->142.251.157.7:443
+Google      716 curtisfox   30u  IPv4 0x8925bee740165b8d      0t0  TCP 192.168.110.35:63906->172.253.118.188:5228 (ESTABLISHED)
+Google      716 curtisfox   31u  IPv4 0x30b6a5ad6239e408      0t0  UDP 192.168.110.35:61899->142.250.204.234:443
+Google      716 curtisfox   32u  IPv4 0x3c350e5e7d98f461      0t0  UDP 192.168.110.35:62995->142.250.204.234:443
+Google      716 curtisfox   33u  IPv4 0xdaa4b17033fda92f      0t0  UDP 192.168.110.35:51267->172.217.119.4:443
+Google      716 curtisfox   34u  IPv4 0x9261ba591cfa9f1a      0t0  UDP 192.168.110.35:63377->142.251.152.119:443
+Google      716 curtisfox   36u  IPv4 0x884319c4b7e295a2      0t0  UDP 192.168.110.35:58062->172.217.112.4:443
+Proton      789 curtisfox   36u  IPv4 0x4468db5a3d3362d6      0t0  TCP 192.168.110.35:51292->185.70.42.43:443 (ESTABLISHED)
+Proton      789 curtisfox   37u  IPv4  0x87c506a5fd7836e      0t0  TCP 192.168.110.35:51247->185.70.42.43:443 (ESTABLISHED)
+agy        1112 curtisfox   10u  IPv4 0x34b390465ae1c2d8      0t0  TCP 127.0.0.1:49386 (LISTEN)
+agy        1112 curtisfox   11u  IPv4 0x4b87253596af684a      0t0  TCP 127.0.0.1:49387 (LISTEN)
+agy        1112 curtisfox   15u  IPv4 0xf742332111ed3525      0t0  TCP 192.168.110.35:51290->172.217.119.4:443 (ESTABLISHED)
+agy        1112 curtisfox   16u  IPv4 0xfcc11f373d8dc8ba      0t0  TCP 192.168.110.35:51244->172.217.112.4:443 (ESTABLISHED)
+agy        1112 curtisfox   17u  IPv4  0x81d8a5584232bb3      0t0  TCP 192.168.110.35:51284->172.217.114.4:443 (ESTABLISHED)
+agy        1112 curtisfox   80u  IPv4 0xed1c05aebfc1416c      0t0  TCP 192.168.110.35:51272->34.54.84.110:443 (ESTABLISHED)
+agy        1112 curtisfox   83u  IPv4 0xceb8cc2f8a56558b      0t0  TCP 192.168.110.35:51232->172.217.119.4:443 (ESTABLISHED)
+zen       22192 curtisfox   65u  IPv4 0xbcd9ddfae1b7f7db      0t0  TCP 192.168.110.35:51287->34.107.243.93:443 (ESTABLISHED)

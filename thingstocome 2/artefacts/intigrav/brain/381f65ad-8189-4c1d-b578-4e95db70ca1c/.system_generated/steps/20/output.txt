@@ -1,0 +1,287 @@
+Command exited with code 0.
+
+Command output:
+=== MORE BINARIES & SCRIPTS ===
+--- /opt/homebrew/bin/claude ---
+lrwxr-xr-x  1 curtisfox  admin  60 16 Jun 09:56 /opt/homebrew/bin/claude -> ../lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe
+473495d0c15d6616cd0870480db5eb8aa0402fe4f8ead3277a1b521e94110309  /opt/homebrew/bin/claude
+--- /Users/curtisfox/.local/bin/hermes ---
+-rwxr-xr-x  1 curtisfox  staff  77 30 Sep 14:17 /Users/curtisfox/.local/bin/hermes
+1bc6c29c5004c3eea7836ac9e9b6acdee18a521996ce84a528cf87aed497340e  /Users/curtisfox/.local/bin/hermes
+--- /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes ---
+-rwxr-xr-x  1 curtisfox  staff  7602 19 Oct 19:06 /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes
+669bf7bb061c822b33b8bf8f6e94a44771a7ab2ce79c0602495e7b678cf7ef25  /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes
+--- /opt/homebrew/bin/node ---
+lrwxr-xr-x  1 curtisfox  admin  31 18 Oct 12:35 /opt/homebrew/bin/node -> ../Cellar/node/26.12.0/bin/node
+958810801e23d50ee96c648b269ab1c37e73510d7de7e38f797e6822b5003b3b  /opt/homebrew/bin/node
+--- /opt/homebrew/opt/python@3.14/libexec/bin/python3 ---
+lrwxr-xr-x  1 curtisfox  admin  62  1 Oct 03:55 /opt/homebrew/opt/python@3.14/libexec/bin/python3 -> ../../Frameworks/Python.framework/Versions/3.14/bin/python3.14
+a39ba8658c8955a744ba1e87d2912bb019c5f4e93fcfd8e96263f891d15ec1aa  /opt/homebrew/opt/python@3.14/libexec/bin/python3
+#!/bin/sh
+exec /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes "$@"
+--- /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes ---
+#!/bin/sh
+exec /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3 -I -c 'import os, re, sys
+import contextlib, hashlib, io, pathlib, shutil, subprocess
+os.environ.pop('"'"'PYTHONHOME'"'"', None)
+os.environ.pop('"'"'PYTHONPATH'"'"', None)
+sys.path.insert(0, '"'"'/Users/curtisfox/.hermes/hermes-agent'"'"')
+def _hermes_closure_repair():
+    import contextlib, hashlib, io, shutil, subprocess
+    from pathlib import Path
+    root = Path('"'"'/Users/curtisfox/.hermes/hermes-agent'"'"')
+    git = root / '"'"'.git'"'"'
+    try:
+        if git.is_file():
+            text = git.read_text(encoding='"'"'utf-8-sig'"'"').strip()
+            git = root / text[7:].strip() if text.startswith('"'"'gitdir:'"'"') else git
+        fields = dict(line.partition('"'"'='"'"')[::2] for line in (git / '"'"'hermes-update-pull'"'"').read_text(encoding='"'"'utf-8-sig'"'"').splitlines())
+    except OSError:
+        return
+    pre = fields.get('"'"'pre'"'"', '"'"''"'"').strip()
+    if not re.fullmatch('"'"'[0-9a-f]{40}|[0-9a-f]{64}'"'"', pre):
+        return
+    closure = git / '"'"'hermes-update-recovery'"'"' / pre
+    files = (*('"'"'hermes_cli/_early_recovery.py'"'"', '"'"'hermes_cli/update_lock.py'"'"', '"'"'hermes_cli/update_custody.py'"'"'), '"'"'hermes_cli/__init__.py'"'"')
+
+    def blob_id(data):
+        return hashlib.new('"'"'sha1'"'"' if len(pre) == 40 else '"'"'sha256'"'"', b'"'"'blob %d\0'"'"' % len(data) + data).hexdigest()
+
+    def verified():
+        try:
+            listed = dict(line.split('"'"' '"'"', 1)[::-1] for line in (closure / '"'"'MANIFEST'"'"').read_text(encoding='"'"'utf-8-sig'"'"').splitlines())
+            return (set(listed) == set(files) and listed['"'"'hermes_cli/__init__.py'"'"'] == blob_id(b'"'"''"'"')
+                    and all(blob_id((closure / rel).read_bytes()) == oid for rel, oid in listed.items()))
+        except (OSError, ValueError):
+            return False
+
+    if not verified():
+        exe = fields.get('"'"'git'"'"', '"'"''"'"').strip()
+        if not (os.path.isabs(exe) and os.path.isfile(exe)):
+            names = ('"'"'git.exe'"'"',) if os.name == '"'"'nt'"'"' else ('"'"'git'"'"',)
+            exe = next((os.path.join(d, n) for d in os.environ.get('"'"'PATH'"'"', '"'"''"'"').split(os.pathsep) if os.path.isabs(d)
+                        for n in names if os.path.isfile(os.path.join(d, n))), '"'"''"'"')
+        if not exe:
+            return
+
+        def git_out(*args):
+            done = subprocess.run([exe, '"'"'--no-replace-objects'"'"', '"'"'-C'"'"', str(root), *args], capture_output=True, timeout=60,
+                                  stdin=subprocess.DEVNULL, creationflags=getattr(subprocess, '"'"'CREATE_NO_WINDOW'"'"', 0))
+            if done.returncode != 0:
+                raise OSError(done.stderr)
+            return done.stdout
+
+        staging = closure.with_name('"'"'.%s.%d.launch'"'"' % (pre, os.getpid()))
+        try:
+            ids = {}
+            for entry in git_out('"'"'ls-tree'"'"', '"'"'-z'"'"', '"'"'--full-tree'"'"', pre, '"'"'--'"'"', *('"'"'hermes_cli/_early_recovery.py'"'"', '"'"'hermes_cli/update_lock.py'"'"', '"'"'hermes_cli/update_custody.py'"'"')).split(b'"'"'\0'"'"'):
+                meta, _, rel = entry.decode('"'"'utf-8'"'"', '"'"'replace'"'"').partition('"'"'\t'"'"')
+                if meta.split()[1:2] == ['"'"'blob'"'"']:
+                    ids[rel] = meta.split()[2]
+            blobs = {'"'"'hermes_cli/__init__.py'"'"': b'"'"''"'"'}
+            for rel in ('"'"'hermes_cli/_early_recovery.py'"'"', '"'"'hermes_cli/update_lock.py'"'"', '"'"'hermes_cli/update_custody.py'"'"'):
+                blobs[rel] = git_out('"'"'cat-file'"'"', '"'"'blob'"'"', ids[rel])
+                if blob_id(blobs[rel]) != ids[rel]:  # an object that inflates to bytes pre never had
+                    raise OSError('"'"'%s does not hash to %s'"'"' % (rel, ids[rel]))
+            blobs['"'"'MANIFEST'"'"'] = '"'"''"'"'.join('"'"'%s %s\n'"'"' % (blob_id(data), rel) for rel, data in blobs.items()).encode('"'"'utf-8'"'"')
+            for rel, data in blobs.items():
+                (staging / rel).parent.mkdir(parents=True, exist_ok=True)
+                (staging / rel).write_bytes(data)
+            shutil.rmtree(closure, ignore_errors=True)
+            os.replace(staging, closure)
+        except (OSError, KeyError, subprocess.SubprocessError):
+            pass
+        finally:
+            shutil.rmtree(staging, ignore_errors=True)
+        if not verified():
+            return
+    for name in [n for n in sys.modules if n.split('"'"'.'"'"')[0] in ('"'"'hermes_cli'"'"', '"'"'hermes_bootstrap'"'"', '"'"'hermes_constants'"'"', '"'"'pm'"'"')]:
+        del sys.modules[name]
+    tree = os.path.normcase(os.path.realpath(root))
+    sys.path[:] = [str(closure)] + [p for p in sys.path if p and os.path.normcase(os.path.realpath(p)) != tree
+                                    and not os.path.normcase(os.path.realpath(p)).startswith(tree + os.sep)]
+    sys.dont_write_bytecode = True
+    said = io.StringIO()
+    restored = False
+    try:
+        with contextlib.redirect_stderr(said):
+            from hermes_cli import _early_recovery
+            restored = _early_recovery.restore_interrupted_pull(root)
+    except Exception as exc:
+        said.write('"'"'hermes: the checkout cannot start after an interrupted `hermes update`, and it was not '"'"'
+                   '"'"'repaired: %s\n'"'"' % (exc,))
+    if restored:
+        sys.stderr.write('"'"'hermes: the checkout could not start after an interrupted `hermes update`; '"'"'
+                         '"'"'repaired it with the recovery code saved before the update.\n'"'"' + said.getvalue())
+        _early_recovery.relaunch_after_restore()
+    sys.stderr.write(said.getvalue() or '"'"'hermes: the checkout cannot start after an interrupted `hermes update`; '"'"'
+                     '"'"'launch again once the update that owns it finishes.\n'"'"')
+    raise SystemExit(1)
+if sys.argv[1:2] == ['"'"'--print-runtime-command'"'"']:
+    sys.dont_write_bytecode = True
+    from pathlib import Path
+    try:
+        from hermes_cli import _early_recovery
+    except Exception as exc:
+        if _hermes_closure_repair() or not isinstance(exc, ImportError):
+            raise
+        _early_recovery = None  # a tree without the repair: the imports below report real damage
+    if _early_recovery is not None and _early_recovery.restore_interrupted_pull(Path('"'"'/Users/curtisfox/.hermes/hermes-agent'"'"')):
+        _early_recovery.relaunch_after_restore()
+    from hermes_constants import get_default_hermes_root
+    os.environ['"'"'HERMES_HOME'"'"'] = os.environ.get('"'"'HERMES_HOME'"'"') or str(get_default_hermes_root())
+    from hermes_cli._launchers import print_runtime_command
+    print_runtime_command(Path('"'"'/Users/curtisfox/.hermes/hermes-agent'"'"'), sys.argv[2:])
+    sys.exit(0)
+sys._hermes_pin_default_home = True
+try:
+    import hermes_bootstrap
+except Exception:
+    _hermes_closure_repair()
+    raise
+if not os.environ.get('"'"'HERMES_HOME'"'"'):
+    from hermes_constants import get_default_hermes_root
+    os.environ['"'"'HERMES_HOME'"'"'] = str(get_default_hermes_root())
+if sys.argv[1:2] == ['"'"'--run-module'"'"']:
+    import runpy
+    if len(sys.argv) < 3: sys.exit('"'"'hermes: --run-module needs a module'"'"')
+    module = sys.argv.pop(2)
+    del sys.argv[1]
+    runpy.run_module(module, run_name='"'"'__main__'"'"', alter_sys=True)
+    sys.exit(0)
+from hermes_cli.main import main
+sys.argv[0] = re.sub(r'"'"'(-script\.pyw|\.exe)?$'"'"', '"'"''"'"', sys.argv[0])
+sys.exit(main())
+' "$@"
+=== CLAUDE SETTINGS & FILES ===
+total 48
+drwxr-xr-x@  12 curtisfox  staff   384 19 Oct 17:40 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+-rw-r--r--@   1 curtisfox  staff  8196 19 Oct 17:40 .DS_Store
+drwxr-xr-x@   7 curtisfox  staff   224  5 May 21:23 backups
+drwxr-xr-x    3 curtisfox  staff    96  5 May 15:18 cache
+-rw-r--r--    1 curtisfox  staff  5184 16 Sep 18:51 CLAUDE.md
+drwxr-xr-x    2 curtisfox  staff    64  5 May 15:19 downloads
+drwx------@   4 curtisfox  staff   128 21 Oct 00:23 projects
+drwxr-xr-x@   4 curtisfox  staff   128  5 May 05:17 session-env
+drwx------@   2 curtisfox  staff    64  5 May 06:41 sessions
+-rw-r--r--    1 curtisfox  staff   290 16 Sep 18:51 settings.json
+drwxr-xr-x@   2 curtisfox  staff    64  5 May 06:41 shell-snapshots
+ec34c7aa2e755578de5e549303720ba3d8e933da385b5c20cbc7ee9a32a1d325  /Users/curtisfox/.claude/settings.json
+b3edd7a72614f38d0b5e705b45f904c31230f53d8dbba44420ff3cbffc207872  /Users/curtisfox/.claude/CLAUDE.md
+{
+  "theme": "dark",
+  "permissions": {
+    "allow": [
+      "mcp__codegraph__*"
+    ]
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "codegraph prompt-hook"
+          }
+        ]
+      }
+    ]
+  }
+}
+=== CLAUDE LOGS TAIL ===
+==> /Users/curtisfox/Library/Logs/Claude/main.log <==
+  error: Error: net::ERR_NAME_NOT_RESOLVED
+      at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:134448)
+      at SimpleURLLoaderWrapper.emit (node:events:509:28) {
+    [stack]: [Getter/Setter],
+    [message]: 'net::ERR_NAME_NOT_RESOLVED'
+  }
+}
+2026-05-05 07:21:15 [error] Health check fetch failed: {
+  error: Error: net::ERR_NAME_NOT_RESOLVED
+      at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:134448)
+      at SimpleURLLoaderWrapper.emit (node:events:509:28) {
+    [stack]: [Getter/Setter],
+    [message]: 'net::ERR_NAME_NOT_RESOLVED'
+  }
+}
+2026-05-05 07:22:29 [error] Health check fetch failed: {
+  error: Error: net::ERR_NAME_NOT_RESOLVED
+      at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:134448)
+      at SimpleURLLoaderWrapper.emit (node:events:509:28) {
+    [stack]: [Getter/Setter],
+    [message]: 'net::ERR_NAME_NOT_RESOLVED'
+  }
+}
+2026-05-05 07:22:29 [error] [growthbook] network error: Error: net::ERR_NAME_NOT_RESOLVED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:134448)
+    at SimpleURLLoaderWrapper.emit (node:events:509:28) {
+  [stack]: [Getter/Setter],
+  [message]: 'net::ERR_NAME_NOT_RESOLVED'
+}
+2026-05-05 07:22:29 [info] [growthbook] next refresh in 5 min
+
+==> /Users/curtisfox/Library/Logs/Claude/coworkd.log <==
+[KERNEL] 2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] mounted /mnt/.virtiofs-root/shared/Users/curtisfox/Library/Application Support/Claude/local-agent-mode-sessions/264a0a41-5225-4f0c-93b5-f8ed90a911ae/3344044a-9642-4fa1-903b-984f2c971ca4/local_78cf6f24-86bf-4a1e-aeec-b2b61c7f3b72/outputs at /sessions/confident-determined-shannon/mnt/outputs (mode=rw)
+[KERNEL] 2026/05/04 20:24:32 [coworkd] mounting subpath for user confident-determined-shannon (uid=1001, mode=ro): /mnt/.virtiofs-root/shared/Users/curtisfox/Library/Application Support/Claude/local-agent-mode-sessions/264a0a41-5225-4f0c-93b5-f8ed90a911ae/3344044a-9642-4fa1-903b-984f2c971ca4/local_78cf6f24-86bf-4a1e-aeec-b2b61c7f3b72/uploads -> /sessions/confident-determined-shannon/mnt/uploads
+[KERNEL] 2026/05/04 20:24:32 [coworkd] mounted /mnt/.virtiofs-root/shared/Users/curtisfox/Library/Application Support/Claude/local-agent-mode-sessions/264a0a41-5225-4f0c-93b5-f8ed90a911ae/3344044a-9642-4fa1-903b-984f2c971ca4/local_78cf6f24-86bf-4a1e-aeec-b2b61c7f3b72/uploads at /sessions/confident-determined-shannon/mnt/uploads for user confident-determined-shannon (mode=ro)[KERNEL] 
+[KERNEL] 2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] mounted /mnt/.virtiofs-root/shared/Users/curtisfox/Library/Application Support/Claude/local-agent-mode-sessions/264a0a41-5225-4f0c-93b5-f8ed90a911ae/3344044a-9642-4fa1-903b-984f2c971ca4/local_78cf6f24-86bf-4a1e-aeec-b2b61c7f3b72/uploads at /sessions/confident-determined-shannon/mnt/uploads (mode=ro)
+[KERNEL] 2026/05/04 20:24:32 [coworkd] mounting subpath for user confident-determined-shannon (uid=1001, mode=ro): /mnt/.virtiofs-root/shared/Users/curtisfox/Library/Application Support/Claude/local-agent-mode-sessions/264a0a41-5225-4f0c-93b5-f8ed90a911ae/3344044a-9642-4fa1-903b-984f2c971ca4/local_78cf6f24-86bf-4a1e-aeec-b2b61c7f3b72/.claude/projects -> /sessions/confident-determined-shannon/mnt/.claude/projects[KERNEL] 
+[KERNEL] 2026/05/04 20:24:32 [coworkd] mounted /mnt/.virtiofs-root/shared/Users/curtisfox/Library/Application Support/Claude/local-agent-mode-sessions/264a0a41-5225-4f0c-93b5-f8ed90a911ae/3344044a-9642-4fa1-903b-984f2c971ca4/local_78cf6f24-86bf-4a1e-aeec-b2b61c7f3b72/.claude/projects at /sessions/confident-determined-shannon/mnt/.claude/projects for user confident-determined-shannon (mode=ro)
+[KERNEL] 2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] mounted /mnt/.virtiofs-root/shared/Users/curtisfox/Library/Application Support/Claude/local-agent-mode-sessions/264a0a41-5225-4f0c-93b5-f8ed90a911ae/3344044a-9642-4fa1-903b-984f2c971ca4/local_78cf6f24-86bf-4a1e-aeec-b2b61c7f3b72/.claude/projects at /sessions/confident-determined-shannon/mnt/.claude/projects (mode=ro)
+2026/05/04 20:24:32 [coworkd] mounting subpath for user confident-determined-shannon (uid=1001, mode=ro): /mnt/.virtiofs-root/shared/Users/curtisfox/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills -> /sessions/confident-determined-shannon/mnt/.claude/skills
+[KERNEL] 2026/05/04 20:24:32 [coworkd] mounted /mnt/.virtiofs-root/shared/Users/curtisfox/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills at /sessions/confident-determined-shannon/mnt/.claude/skills for user confident-determined-shannon (mode=ro)
+[KERNEL] 2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] mounted /mnt/.virtiofs-root/shared/Users/curtisfox/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills at /sessions/confident-determined-shannon/mnt/.claude/skills (mode=ro)
+[KERNEL] 2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] wrote srt-settings (domains=4 parentProxy=false) to /etc/srt-settings/oneshot-24116025-ce4b-4665-af87-4f9762a091b2.json[KERNEL] 
+[KERNEL] 2026/05/04 20:24:32 [cgroup] initialized subtree at /sys/fs/cgroup/coworkd[KERNEL] 
+[KERNEL] 2026/05/04 20:24:32 [cgroup] created cgroup /sys/fs/cgroup/coworkd/oneshot-24116025-ce4b-4665-af87-4f9762a091b2
+[KERNEL] 2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] started PID 2618
+[KERNEL] 2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] direct child exited: code=0 signal=<nil>
+2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] waiting for all cgroup processes to exit
+[KERNEL] 2026/05/04 20:24:32 [cgroup] cgroup oneshot-24116025-ce4b-4665-af87-4f9762a091b2 is now empty (waited 26.333µs)
+[KERNEL] 2026/05/04 20:24:32 [cgroup] cleaned up cgroup oneshot-24116025-ce4b-4665-af87-4f9762a091b2
+2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] all processes exited, proceeding with cleanup[KERNEL] 
+[KERNEL] 2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] removed srt-settings /etc/srt-settings/oneshot-24116025-ce4b-4665-af87-4f9762a091b2.json
+2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] unmounting /sessions/confident-determined-shannon/mnt/.claude/skills
+[KERNEL] 2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] unmounted /sessions/confident-determined-shannon/mnt/.claude/skills
+2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] unmounting /sessions/confident-determined-shannon/mnt/.claude/projects
+[KERNEL] 2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] unmounted /sessions/confident-determined-shannon/mnt/.claude/projects
+2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] unmounting /sessions/confident-determined-shannon/mnt/uploads
+[KERNEL] 2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] unmounted /sessions/confident-determined-shannon/mnt/uploads
+2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] unmounting /sessions/confident-determined-shannon/mnt/outputs
+[KERNEL] 2026/05/04 20:24:32 [process:oneshot-24116025-ce4b-4665-af87-4f9762a091b2] unmounted /sessions/confident-determined-shannon/mnt/outputs
+[KERNEL] 2026/05/04 20:51:46 [coworkd] shutting down
+[KERNEL] [ 6561.175084] reboot: Power down
+
+==> /Users/curtisfox/Library/Logs/Claude/cowork_vm_node.log <==
+2026-05-05 05:30:31 [info] [postConnect] Installing SDK: subpath=Users/curtisfox/Library/Application Support/Claude/claude-code-vm, version=2.1.121
+2026-05-05 05:30:31 [warn] [Keepalive] Already running
+2026-05-05 05:30:37 [info] [startVM] VM already connected
+2026-05-05 05:30:37 [info] [postConnect] Installing SDK: subpath=Users/curtisfox/Library/Application Support/Claude/claude-code-vm, version=2.1.121
+2026-05-05 05:30:38 [warn] [Keepalive] Already running
+2026-05-05 05:30:48 [info] [startVM] VM already connected
+2026-05-05 05:30:48 [info] [postConnect] Installing SDK: subpath=Users/curtisfox/Library/Application Support/Claude/claude-code-vm, version=2.1.121
+2026-05-05 05:30:48 [warn] [Keepalive] Already running
+2026-05-05 05:34:55 [info] [startVM] VM already connected
+2026-05-05 05:34:55 [info] [postConnect] Installing SDK: subpath=Users/curtisfox/Library/Application Support/Claude/claude-code-vm, version=2.1.121
+2026-05-05 05:34:56 [warn] [Keepalive] Already running
+2026-05-05 05:36:48 [info] [startVM] VM already connected
+2026-05-05 05:36:48 [info] [postConnect] Installing SDK: subpath=Users/curtisfox/Library/Application Support/Claude/claude-code-vm, version=2.1.121
+2026-05-05 05:36:48 [warn] [Keepalive] Already running
+2026-05-05 06:23:39 [info] [startVM] VM already connected
+2026-05-05 06:23:39 [info] [postConnect] Installing SDK: subpath=Users/curtisfox/Library/Application Support/Claude/claude-code-vm, version=2.1.121
+2026-05-05 06:23:40 [warn] [Keepalive] Already running
+2026-05-05 06:24:09 [info] [startVM] VM already connected
+2026-05-05 06:24:09 [info] [postConnect] Installing SDK: subpath=Users/curtisfox/Library/Application Support/Claude/claude-code-vm, version=2.1.121
+2026-05-05 06:24:09 [warn] [Keepalive] Already running
+2026-05-05 06:24:10 [info] [startVM] VM already connected
+2026-05-05 06:24:10 [info] [postConnect] Installing SDK: subpath=Users/curtisfox/Library/Application Support/Claude/claude-code-vm, version=2.1.121
+2026-05-05 06:24:10 [warn] [Keepalive] Already running
+2026-05-05 06:24:31 [info] [vmOneShot] Running: bash [2 arg(s)] as confident-determined-shannon
+2026-05-05 06:51:46 [info] [logout] User navigated to /logout, stopping VM
+2026-05-05 06:51:46 [info] [Keepalive] Stopping
+2026-05-05 06:51:46 [info] [stopVM] stopping VM gracefully
+2026-05-05 06:51:46 [info] [VM] Guest connection changed: false
+2026-05-05 06:51:46 [info] [VM] Guest disconnected unexpectedly, terminating 0 active processes with SIGKILL
+2026-05-05 06:51:49 [warn] [VM] VM stopped

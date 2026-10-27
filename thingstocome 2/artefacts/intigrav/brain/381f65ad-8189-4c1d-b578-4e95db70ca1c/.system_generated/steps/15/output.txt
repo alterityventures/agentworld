@@ -1,0 +1,53 @@
+Command exited with code 0.
+
+Command output:
+=== EXECUTABLE HASHES & LOCATIONS ===
+/Users/curtisfox/.local/bin/claude
+/Users/curtisfox/.local/bin/claude
+/opt/homebrew/bin/claude
+/opt/homebrew/bin/claude
+/Users/curtisfox/.local/bin/hermes
+/Users/curtisfox/.local/bin/hermes
+/Users/curtisfox/.local/bin/agy
+/Users/curtisfox/.local/bin/agy
+/opt/homebrew/bin/node
+/opt/homebrew/bin/node
+/opt/homebrew/opt/python@3.14/libexec/bin/python
+/opt/homebrew/opt/python@3.14/libexec/bin/python3
+/usr/bin/python3
+--- BIN: /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes ---
+-rwxr-xr-x  1 curtisfox  staff  7602 19 Oct 19:06 /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes
+/Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes: POSIX shell script text executable, ASCII text
+669bf7bb061c822b33b8bf8f6e94a44771a7ab2ce79c0602495e7b678cf7ef25  /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes
+--- BIN: /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3 ---
+lrwxr-xr-x  1 curtisfox  staff  10 30 Sep 14:15 /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3 -> python3.14
+/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3: Mach-O 64-bit executable arm64
+e046691799a36090b5946d8910084f982bf819ed4dfaf27a4bfa5bdf9c8360ee  /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3
+--- BIN: /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14 ---
+-rwxr-xr-x  1 curtisfox  staff  19315376 30 Sep 14:15 /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14
+/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14: Mach-O 64-bit executable arm64
+e046691799a36090b5946d8910084f982bf819ed4dfaf27a4bfa5bdf9c8360ee  /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14
+--- BIN: /Users/curtisfox/.local/bin/hermes ---
+-rwxr-xr-x  1 curtisfox  staff  77 30 Sep 14:17 /Users/curtisfox/.local/bin/hermes
+/Users/curtisfox/.local/bin/hermes: POSIX shell script text executable, ASCII text
+1bc6c29c5004c3eea7836ac9e9b6acdee18a521996ce84a528cf87aed497340e  /Users/curtisfox/.local/bin/hermes
+--- BIN: /Users/curtisfox/.local/bin/claude ---
+lrwxr-xr-x  1 curtisfox  staff  53  5 May 15:19 /Users/curtisfox/.local/bin/claude -> /Users/curtisfox/.local/share/claude/versions/2.1.128
+/Users/curtisfox/.local/bin/claude: Mach-O 64-bit executable arm64
+1a56ae4cd171ba7839fc2b03d558022ffaebb5693be532d8f3c344731063e979  /Users/curtisfox/.local/bin/claude
+--- BIN: /Users/curtisfox/.local/bin/agy ---
+-rwxr-xr-x  1 curtisfox  staff  189329424 24 Oct 07:32 /Users/curtisfox/.local/bin/agy
+/Users/curtisfox/.local/bin/agy: Mach-O 64-bit executable arm64
+cab004f3c5c6cb7dc8b8712d3bc30431bd4480b17ff38a07eb1865abeffd2f27  /Users/curtisfox/.local/bin/agy
+--- BIN: /Users/curtisfox/Library/Application Support/Google/GoogleUpdater/Current/GoogleUpdater.app/Contents/MacOS/GoogleUpdater ---
+-rwx------@ 1 curtisfox  staff  11466576 23 Oct 07:42 /Users/curtisfox/Library/Application Support/Google/GoogleUpdater/Current/GoogleUpdater.app/Contents/MacOS/GoogleUpdater
+/Users/curtisfox/Library/Application Support/Google/GoogleUpdater/Current/GoogleUpdater.app/Contents/MacOS/GoogleUpdater: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64]
+/Users/curtisfox/Library/Application Support/Google/GoogleUpdater/Current/GoogleUpdater.app/Contents/MacOS/GoogleUpdater (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/Users/curtisfox/Library/Application Support/Google/GoogleUpdater/Current/GoogleUpdater.app/Contents/MacOS/GoogleUpdater (for architecture arm64):	Mach-O 64-bit executable arm64
+efbd4482846fd6dad61ac2b6d837a621cca409631115169f22c27cbd1dd40a73  /Users/curtisfox/Library/Application Support/Google/GoogleUpdater/Current/GoogleUpdater.app/Contents/MacOS/GoogleUpdater
+--- BIN: /usr/bin/osascript ---
+-rwxr-xr-x  1 root  wheel  175744  5 Feb  2026 /usr/bin/osascript
+/usr/bin/osascript: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64e:Mach-O 64-bit executable arm64e]
+/usr/bin/osascript (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/usr/bin/osascript (for architecture arm64e):	Mach-O 64-bit executable arm64e
+1dcb4a0bd924df4846bcebef425cc8e32da3c7153cf26d1e52053ac0e6593aa7  /usr/bin/osascript

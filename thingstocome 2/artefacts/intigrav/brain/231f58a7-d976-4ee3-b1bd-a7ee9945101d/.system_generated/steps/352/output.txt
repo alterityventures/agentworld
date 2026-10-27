@@ -1,0 +1,14 @@
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "/Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/audit_forensic_tools.py", line 378, in <module>
+    main()
+    ~~~~^^
+  File "/Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/audit_forensic_tools.py", line 332, in main
+    found_top, deep_hits, specific_hits = discover_forensic_paths()
+                                          ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/audit_forensic_tools.py", line 169, in discover_forensic_paths
+    "sha256": sha256_file(full) if stat.S_ISREG(st.st_mode) and st.S_IMODE(st.st_mode) and st.st_size <= 100 * 1024 * 1024 else None,
+                                                                ^^^^^^^^^^
+AttributeError: 'os.stat_result' object has no attribute 'S_IMODE'

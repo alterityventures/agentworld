@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "/Users/curtisfox/.local/bin/agy" agentapi "$@"

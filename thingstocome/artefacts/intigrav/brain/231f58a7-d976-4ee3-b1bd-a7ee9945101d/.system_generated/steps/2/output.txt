@@ -1,0 +1,255 @@
+Command exited with code 0.
+
+Command output:
+curtisfox          847   0.9  1.8 435866208 301280   ??  S     7:30AM   0:21.93 /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3 -I -c import os, re, sys\012import contextlib, hashlib, io, pathlib, shutil, subprocess\012os.environ.pop('PYTHONHOME', None)\012os.environ.pop('PYTHONPATH', None)\012sys.path.insert(0, '/Users/curtisfox/.hermes/hermes-agent')\012def _hermes_closure_repair():\012    import contextlib, hashlib, io, shutil, subprocess\012    from pathlib import Path\012    root = Path('/Users/curtisfox/.hermes/hermes-agent')\012    git = root / '.git'\012    try:\012        if git.is_file():\012            text = git.read_text(encoding='utf-8-sig').strip()\012            git = root / text[7:].strip() if text.startswith('gitdir:') else git\012        fields = dict(line.partition('=')[::2] for line in (git / 'hermes-update-pull').read_text(encoding='utf-8-sig').splitlines())\012    except OSError:\012        return\012    pre = fields.get('pre', '').strip()\012    if not re.fullmatch('[0-9a-f]{40}|[0-9a-f]{64}', pre):\012        return\012    closure = git / 'hermes-update-recovery' / pre\012    files = (*('hermes_cli/_early_recovery.py', 'hermes_cli/update_lock.py', 'hermes_cli/update_custody.py'), 'hermes_cli/__init__.py')\012\012    def blob_id(data):\012        return hashlib.new('sha1' if len(pre) == 40 else 'sha256', b'blob %d\0' % len(data) + data).hexdigest()\012\012    def verified():\012        try:\012            listed = dict(line.split(' ', 1)[::-1] for line in (closure / 'MANIFEST').read_text(encoding='utf-8-sig').splitlines())\012            return (set(listed) == set(files) and listed['hermes_cli/__init__.py'] == blob_id(b'')\012                    and all(blob_id((closure / rel).read_bytes()) == oid for rel, oid in listed.items()))\012        except (OSError, ValueError):\012            return False\012\012    if not verified():\012        exe = fields.get('git', '').strip()\012        if not (os.path.isabs(exe) and os.path.isfile(exe)):\012            names = ('git.exe',) if os.name == 'nt' else ('git',)\012            exe = next((os.path.join(d, n) for d in os.environ.get('PATH', '').split(os.pathsep) if os.path.isabs(d)\012                        for n in names if os.path.isfile(os.path.join(d, n))), '')\012        if not exe:\012            return\012\012        def git_out(*args):\012            done = subprocess.run([exe, '--no-replace-objects', '-C', str(root), *args], capture_output=True, timeout=60,\012                                  stdin=subprocess.DEVNULL, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))\012            if done.returncode != 0:\012                raise OSError(done.stderr)\012            return done.stdout\012\012        staging = closure.with_name('.%s.%d.launch' % (pre, os.getpid()))\012        try:\012            ids = {}\012            for entry in git_out('ls-tree', '-z', '--full-tree', pre, '--', *('hermes_cli/_early_recovery.py', 'hermes_cli/update_lock.py', 'hermes_cli/update_custody.py')).split(b'\0'):\012                meta, _, rel = entry.decode('utf-8', 'replace').partition('\t')\012                if meta.split()[1:2] == ['blob']:\012                    ids[rel] = meta.split()[2]\012            blobs = {'hermes_cli/__init__.py': b''}\012            for rel in ('hermes_cli/_early_recovery.py', 'hermes_cli/update_lock.py', 'hermes_cli/update_custody.py'):\012                blobs[rel] = git_out('cat-file', 'blob', ids[rel])\012                if blob_id(blobs[rel]) != ids[rel]:  # an object that inflates to bytes pre never had\012                    raise OSError('%s does not hash to %s' % (rel, ids[rel]))\012            blobs['MANIFEST'] = ''.join('%s %s\n' % (blob_id(data), rel) for rel, data in blobs.items()).encode('utf-8')\012            for rel, data in blobs.items():\012                (staging / rel).parent.mkdir(parents=True, exist_ok=True)\012                (staging / rel).write_bytes(data)\012            shutil.rmtree(closure, ignore_errors=True)\012            os.replace(staging, closure)\012        except (OSError, KeyError, subprocess.SubprocessError):\012            pass\012        finally:\012            shutil.rmtree(staging, ignore_errors=True)\012        if not verified():\012            return\012    for name in [n for n in sys.modules if n.split('.')[0] in ('hermes_cli', 'hermes_bootstrap', 'hermes_constants', 'pm')]:\012        del sys.modules[name]\012    tree = os.path.normcase(os.path.realpath(root))\012    sys.path[:] = [str(closure)] + [p for p in sys.path if p and os.path.normcase(os.path.realpath(p)) != tree\012                                    and not os.path.normcase(os.path.realpath(p)).startswith(tree + os.sep)]\012    sys.dont_write_bytecode = True\012    said = io.StringIO()\012    restored = False\012    try:\012        with contextlib.redirect_stderr(said):\012            from hermes_cli import _early_recovery\012            restored = _early_recovery.restore_interrupted_pull(root)\012    except Exception as exc:\012        said.write('hermes: the checkout cannot start after an interrupted `hermes update`, and it was not '\012                   'repaired: %s\n' % (exc,))\012    if restored:\012        sys.stderr.write('hermes: the checkout could not start after an interrupted `hermes update`; '\012                         'repaired it with the recovery code saved before the update.\n' + said.getvalue())\012        _early_recovery.relaunch_after_restore()\012    sys.stderr.write(said.getvalue() or 'hermes: the checkout cannot start after an interrupted `hermes update`; '\012                     'launch again once the update that owns it finishes.\n')\012    raise SystemExit(1)\012if sys.argv[1:2] == ['--print-runtime-command']:\012    sys.dont_write_bytecode = True\012    from pathlib import Path\012    try:\012        from hermes_cli import _early_recovery\012    except Exception as exc:\012        if _hermes_closure_repair() or not isinstance(exc, ImportError):\012            raise\012        _early_recovery = None  # a tree without the repair: the imports below report real damage\012    if _early_recovery is not None and _early_recovery.restore_interrupted_pull(Path('/Users/curtisfox/.hermes/hermes-agent')):\012        _early_recovery.relaunch_after_restore()\012    from hermes_constants import get_default_hermes_root\012    os.environ['HERMES_HOME'] = os.environ.get('HERMES_HOME') or str(get_default_hermes_root())\012    from hermes_cli._launchers import print_runtime_command\012    print_runtime_command(Path('/Users/curtisfox/.hermes/hermes-agent'), sys.argv[2:])\012    sys.exit(0)\012sys._hermes_pin_default_home = True\012try:\012    import hermes_bootstrap\012except Exception:\012    _hermes_closure_repair()\012    raise\012if not os.environ.get('HERMES_HOME'):\012    from hermes_constants import get_default_hermes_root\012    os.environ['HERMES_HOME'] = str(get_default_hermes_root())\012if sys.argv[1:2] == ['--run-module']:\012    import runpy\012    if len(sys.argv) < 3: sys.exit('hermes: --run-module needs a module')\012    module = sys.argv.pop(2)\012    del sys.argv[1]\012    runpy.run_module(module, run_name='__main__', alter_sys=True)\012    sys.exit(0)\012from hermes_cli.main import main\012sys.argv[0] = re.sub(r'(-script\.pyw|\.exe)?$', '', sys.argv[0])\012sys.exit(main())\012 gateway run --external-supervisor
+curtisfox          466   0.4  0.1 435342176  21712   ??  S     7:29AM   0:05.53 /usr/libexec/trustd --agent
+curtisfox         1191   0.0  0.1 435340336  14528   ??  S     7:35AM   0:00.17 /System/Cryptexes/App/usr/libexec/PasswordBreachAgent
+_rmd              1019   0.0  0.0 435304816   2240   ??  S     7:31AM   0:00.07 /usr/sbin/distnoted agent
+curtisfox          970   0.0  0.0 435301312   2992   ??  S     7:30AM   0:00.05 /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/Support/fudHelperAgent
+curtisfox          901   0.0  0.1 435356240  17680   ??  S     7:30AM   0:00.20 /System/Library/PrivateFrameworks/NewDeviceOutreach.framework/ndoagent
+curtisfox          624   0.0  0.1 435340752   8560   ??  S     7:29AM   0:00.19 /System/Library/CoreServices/diagnostics_agent
+curtisfox          888   0.0  0.0 435304544   8304   ??  S     7:30AM   0:00.08 /usr/libexec/findmydevice-user-agent
+curtisfox          869   0.0  0.1 435359440  16944   ??  S     7:30AM   0:00.12 /System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Support/BackgroundTaskManagementAgent.app/Contents/MacOS/BackgroundTaskManagementAgent
+curtisfox          868   0.0  0.0 435304672   2496   ??  S     7:30AM   0:00.04 /System/Library/Frameworks/MediaExtension.framework/Versions/A/Helpers/MENotificationAgent
+curtisfox          821   0.0  0.2 435355824  28288   ??  S     7:30AM   0:00.22 /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3 -I -c import os, re, sys\012import contextlib, hashlib, io, pathlib, shutil, subprocess\012os.environ.pop('PYTHONHOME', None)\012os.environ.pop('PYTHONPATH', None)\012sys.path.insert(0, '/Users/curtisfox/.hermes/hermes-agent')\012def _hermes_closure_repair():\012    import contextlib, hashlib, io, shutil, subprocess\012    from pathlib import Path\012    root = Path('/Users/curtisfox/.hermes/hermes-agent')\012    git = root / '.git'\012    try:\012        if git.is_file():\012            text = git.read_text(encoding='utf-8-sig').strip()\012            git = root / text[7:].strip() if text.startswith('gitdir:') else git\012        fields = dict(line.partition('=')[::2] for line in (git / 'hermes-update-pull').read_text(encoding='utf-8-sig').splitlines())\012    except OSError:\012        return\012    pre = fields.get('pre', '').strip()\012    if not re.fullmatch('[0-9a-f]{40}|[0-9a-f]{64}', pre):\012        return\012    closure = git / 'hermes-update-recovery' / pre\012    files = (*('hermes_cli/_early_recovery.py', 'hermes_cli/update_lock.py', 'hermes_cli/update_custody.py'), 'hermes_cli/__init__.py')\012\012    def blob_id(data):\012        return hashlib.new('sha1' if len(pre) == 40 else 'sha256', b'blob %d\0' % len(data) + data).hexdigest()\012\012    def verified():\012        try:\012            listed = dict(line.split(' ', 1)[::-1] for line in (closure / 'MANIFEST').read_text(encoding='utf-8-sig').splitlines())\012            return (set(listed) == set(files) and listed['hermes_cli/__init__.py'] == blob_id(b'')\012                    and all(blob_id((closure / rel).read_bytes()) == oid for rel, oid in listed.items()))\012        except (OSError, ValueError):\012            return False\012\012    if not verified():\012        exe = fields.get('git', '').strip()\012        if not (os.path.isabs(exe) and os.path.isfile(exe)):\012            names = ('git.exe',) if os.name == 'nt' else ('git',)\012            exe = next((os.path.join(d, n) for d in os.environ.get('PATH', '').split(os.pathsep) if os.path.isabs(d)\012                        for n in names if os.path.isfile(os.path.join(d, n))), '')\012        if not exe:\012            return\012\012        def git_out(*args):\012            done = subprocess.run([exe, '--no-replace-objects', '-C', str(root), *args], capture_output=True, timeout=60,\012                                  stdin=subprocess.DEVNULL, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))\012            if done.returncode != 0:\012                raise OSError(done.stderr)\012            return done.stdout\012\012        staging = closure.with_name('.%s.%d.launch' % (pre, os.getpid()))\012        try:\012            ids = {}\012            for entry in git_out('ls-tree', '-z', '--full-tree', pre, '--', *('hermes_cli/_early_recovery.py', 'hermes_cli/update_lock.py', 'hermes_cli/update_custody.py')).split(b'\0'):\012                meta, _, rel = entry.decode('utf-8', 'replace').partition('\t')\012                if meta.split()[1:2] == ['blob']:\012                    ids[rel] = meta.split()[2]\012            blobs = {'hermes_cli/__init__.py': b''}\012            for rel in ('hermes_cli/_early_recovery.py', 'hermes_cli/update_lock.py', 'hermes_cli/update_custody.py'):\012                blobs[rel] = git_out('cat-file', 'blob', ids[rel])\012                if blob_id(blobs[rel]) != ids[rel]:  # an object that inflates to bytes pre never had\012                    raise OSError('%s does not hash to %s' % (rel, ids[rel]))\012            blobs['MANIFEST'] = ''.join('%s %s\n' % (blob_id(data), rel) for rel, data in blobs.items()).encode('utf-8')\012            for rel, data in blobs.items():\012                (staging / rel).parent.mkdir(parents=True, exist_ok=True)\012                (staging / rel).write_bytes(data)\012            shutil.rmtree(closure, ignore_errors=True)\012            os.replace(staging, closure)\012        except (OSError, KeyError, subprocess.SubprocessError):\012            pass\012        finally:\012            shutil.rmtree(staging, ignore_errors=True)\012        if not verified():\012            return\012    for name in [n for n in sys.modules if n.split('.')[0] in ('hermes_cli', 'hermes_bootstrap', 'hermes_constants', 'pm')]:\012        del sys.modules[name]\012    tree = os.path.normcase(os.path.realpath(root))\012    sys.path[:] = [str(closure)] + [p for p in sys.path if p and os.path.normcase(os.path.realpath(p)) != tree\012                                    and not os.path.normcase(os.path.realpath(p)).startswith(tree + os.sep)]\012    sys.dont_write_bytecode = True\012    said = io.StringIO()\012    restored = False\012    try:\012        with contextlib.redirect_stderr(said):\012            from hermes_cli import _early_recovery\012            restored = _early_recovery.restore_interrupted_pull(root)\012    except Exception as exc:\012        said.write('hermes: the checkout cannot start after an interrupted `hermes update`, and it was not '\012                   'repaired: %s\n' % (exc,))\012    if restored:\012        sys.stderr.write('hermes: the checkout could not start after an interrupted `hermes update`; '\012                         'repaired it with the recovery code saved before the update.\n' + said.getvalue())\012        _early_recovery.relaunch_after_restore()\012    sys.stderr.write(said.getvalue() or 'hermes: the checkout cannot start after an interrupted `hermes update`; '\012                     'launch again once the update that owns it finishes.\n')\012    raise SystemExit(1)\012if sys.argv[1:2] == ['--print-runtime-command']:\012    sys.dont_write_bytecode = True\012    from pathlib import Path\012    try:\012        from hermes_cli import _early_recovery\012    except Exception as exc:\012        if _hermes_closure_repair() or not isinstance(exc, ImportError):\012            raise\012        _early_recovery = None  # a tree without the repair: the imports below report real damage\012    if _early_recovery is not None and _early_recovery.restore_interrupted_pull(Path('/Users/curtisfox/.hermes/hermes-agent')):\012        _early_recovery.relaunch_after_restore()\012    from hermes_constants import get_default_hermes_root\012    os.environ['HERMES_HOME'] = os.environ.get('HERMES_HOME') or str(get_default_hermes_root())\012    from hermes_cli._launchers import print_runtime_command\012    print_runtime_command(Path('/Users/curtisfox/.hermes/hermes-agent'), sys.argv[2:])\012    sys.exit(0)\012sys._hermes_pin_default_home = True\012try:\012    import hermes_bootstrap\012except Exception:\012    _hermes_closure_repair()\012    raise\012if not os.environ.get('HERMES_HOME'):\012    from hermes_constants import get_default_hermes_root\012    os.environ['HERMES_HOME'] = str(get_default_hermes_root())\012if sys.argv[1:2] == ['--run-module']:\012    import runpy\012    if len(sys.argv) < 3: sys.exit('hermes: --run-module needs a module')\012    module = sys.argv.pop(2)\012    del sys.argv[1]\012    runpy.run_module(module, run_name='__main__', alter_sys=True)\012    sys.exit(0)\012from hermes_cli.main import main\012sys.argv[0] = re.sub(r'(-script\.pyw|\.exe)?$', '', sys.argv[0])\012sys.exit(main())\012 --run-module hermes_cli.stderr_timestamp --error-log /Users/curtisfox/.hermes/logs/gateway.error.log -- /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes gateway run --external-supervisor
+curtisfox          815   0.0  0.0 435339376   7392   ??  S     7:29AM   0:00.08 /System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsagent
+curtisfox          797   0.0  0.1 439796736  13632   ??  S     7:29AM   0:00.04 /usr/bin/osascript -l JavaScript -e ObjC.import("stdlib"); const status=$.system("exec /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes --run-module hermes_cli.stderr_timestamp --error-log /Users/curtisfox/.hermes/logs/gateway.error.log -- /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes gateway run --external-supervisor >> /Users/curtisfox/.hermes/logs/gateway.log 2>> /Users/curtisfox/.hermes/logs/gateway.error.log"); const signal=status & 127; $.exit(status === -1 ? 1 : signal === 0 ? (status >> 8) & 255 : 128 + signal);
+curtisfox          798   0.0  0.3 435574624  49472   ??  S     7:29AM   0:00.16 /System/Library/CoreServices/TextInputMenuAgent.app/Contents/MacOS/TextInputMenuAgent
+curtisfox          791   0.0  0.0 435344304   8176   ??  S     7:29AM   0:00.02 /System/Library/Frameworks/InputMethodKit.framework/Resources/imklaunchagent
+curtisfox          795   0.0  0.1 435367104  16032   ??  S     7:29AM   0:00.05 /System/Library/CoreServices/AirPlayUIAgent.app/Contents/MacOS/AirPlayUIAgent --launchd
+curtisfox          775   0.0  0.1 435505968  18816   ??  S     7:29AM   0:00.41 /System/Cryptexes/App/System/Library/CoreServices/SafariSupport.bundle/Contents/MacOS/SafariBookmarksSyncAgent
+curtisfox          771   0.0  0.0 435301376   1824   ??  Ss    7:29AM   0:00.01 /System/Library/Frameworks/ColorSync.framework/Versions/A/XPCServices/com.apple.ColorSyncXPCAgent.xpc/Contents/MacOS/com.apple.ColorSyncXPCAgent
+curtisfox          770   0.0  0.0 435340256   3280   ??  S     7:29AM   0:00.05 /System/Library/Frameworks/ColorSync.framework/Support/colorsync.useragent
+curtisfox          767   0.0  0.0 435338864   6816   ??  S     7:29AM   0:00.06 /System/Cryptexes/App/usr/libexec/SafariLaunchAgent
+curtisfox          763   0.0  0.0 435339040   7232   ??  S     7:29AM   0:00.07 /System/Cryptexes/App/usr/libexec/SafariNotificationAgent
+curtisfox          755   0.0  0.0 435304512   3872   ??  S     7:29AM   0:00.05 /System/Library/PrivateFrameworks/IMTransferServices.framework/IMTransferAgent.app/Contents/MacOS/IMTransferAgent
+curtisfox          721   0.0  0.0 435302160   3504   ??  S     7:29AM   0:00.02 /System/Library/CoreServices/ReportCrash agent
+curtisfox          664   0.0  0.1 435351184   9600   ??  S     7:29AM   0:00.06 /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent --launchd
+curtisfox          660   0.0  0.2 435404400  38752   ??  S     7:29AM   0:00.37 /System/Library/CoreServices/WallpaperAgent.app/Contents/MacOS/WallpaperAgent
+curtisfox          638   0.0  0.2 435535280  37376   ??  S     7:29AM   0:00.16 /System/Library/CoreServices/CoreServicesUIAgent.app/Contents/MacOS/CoreServicesUIAgent
+_installcoordinationd   631   0.0  0.0 435305552   5632   ??  S     7:29AM   0:00.07 /usr/sbin/distnoted agent
+curtisfox          619   0.0  0.2 435377584  38784   ??  S     7:29AM   0:01.23 /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstoreagent
+curtisfox          618   0.0  0.2 435916688  39008   ??  S     7:29AM   0:00.49 /System/Library/Frameworks/QuickLookThumbnailing.framework/Support/com.apple.quicklook.ThumbnailsAgent
+curtisfox          615   0.0  0.1 435339936  14464   ??  S     7:29AM   0:01.05 /System/Library/PrivateFrameworks/ModelCatalogRuntime.framework/Versions/A/ModelCatalogAgent
+curtisfox          486   0.0  0.0 435306224   3808   ??  S     7:29AM   0:00.04 /System/Library/Frameworks/FamilyControls.framework/Versions/A/FamilyControlsAgent
+curtisfox          612   0.0  0.0 435301776   4800   ??  S     7:29AM   0:00.03 /usr/libexec/spindump_agent
+curtisfox          603   0.0  0.0 435339040   8192   ??  S     7:29AM   0:00.02 /System/Library/PrivateFrameworks/CommunicationsFilter.framework/CMFSyncAgent
+curtisfox          595   0.0  0.1 435305536  12048   ??  S     7:29AM   0:00.09 /usr/libexec/gamecontrolleragentd
+_gamecontrollerd   593   0.0  0.0 435305120   5664   ??  S     7:29AM   0:00.07 /usr/sbin/distnoted agent
+curtisfox          444   0.0  0.3 435516208  42400   ??  S     7:29AM   0:00.19 /System/Library/CoreServices/WiFiAgent.app/Contents/MacOS/WiFiAgent
+curtisfox          579   0.0  0.1 435354784  12912   ??  S     7:29AM   0:00.10 /System/Library/CoreServices/ScopedBookmarkAgent
+curtisfox          571   0.0  0.1 435346208  18288   ??  S     7:29AM   0:00.26 /System/Library/PrivateFrameworks/ContactsDonation.framework/Versions/A/Support/contactsdonationagent
+curtisfox          568   0.0  0.1 435307216   8432   ??  S     7:29AM   0:00.11 /System/Library/PrivateFrameworks/UserActivity.framework/Agents/useractivityd
+curtisfox          564   0.0  0.0 435301136   3776   ??  S     7:29AM   0:00.01 /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoteagent
+_modelmanagerd     559   0.0  0.0 435304912   3680   ??  S     7:29AM   0:00.08 /usr/sbin/distnoted agent
+curtisfox          552   0.0  0.1 435353280  18368   ??  S     7:29AM   0:00.18 /System/Library/PrivateFrameworks/CloudSubscriptionFeatures.framework/FeatureAccessAgent
+curtisfox          531   0.0  0.1 435340256  11536   ??  S     7:29AM   0:00.07 /usr/libexec/ContinuityCaptureAgent server
+curtisfox          543   0.0  0.1 435341904  20784   ??  S     7:29AM   0:00.30 /System/Library/PrivateFrameworks/iCloudNotification.framework/iCloudNotificationAgent
+curtisfox          537   0.0  0.1 435346352  22736   ??  S     7:29AM   0:00.32 /System/Library/PrivateFrameworks/IMDPersistence.framework/XPCServices/IMDPersistenceAgent.xpc/Contents/MacOS/IMDPersistenceAgent
+curtisfox          530   0.0  0.2 435346448  34832   ??  S     7:29AM   0:00.51 /System/Library/PrivateFrameworks/IMCore.framework/imagent.app/Contents/MacOS/imagent
+curtisfox          524   0.0  0.1 435358208  18704   ??  S     7:29AM   0:00.12 /System/Cryptexes/App/usr/libexec/AuthenticationServicesAgent
+curtisfox          433   0.0  0.1 435361536  23808   ??  S     7:29AM   0:00.76 /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/ContextStoreAgent
+curtisfox          494   0.0  0.1 435344608  16656   ??  S     7:29AM   0:00.25 /System/Library/PrivateFrameworks/StatusKit.framework/StatusKitAgent
+curtisfox          490   0.0  0.5 435648240  85808   ??  S     7:29AM   0:06.56 /System/Library/CoreServices/iconservicesagent
+curtisfox          480   0.0  0.2 435352784  32800   ??  S     7:29AM   0:00.54 /usr/libexec/knowledge-agent
+curtisfox          475   0.0  0.3 435524544  46496   ??  S     7:29AM   0:00.14 /System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSOAgent.app/Contents/MacOS/AppSSOAgent
+curtisfox          473   0.0  0.2 435349792  25808   ??  S     7:29AM   0:00.53 /usr/libexec/findmylocateagent
+curtisfox          471   0.0  0.1 435306864   9584   ??  S     7:29AM   0:00.08 /System/Library/Frameworks/ManagedSettings.framework/Versions/A/ManagedSettingsAgent
+curtisfox          462   0.0  0.1 435340576  16912   ??  S     7:29AM   0:00.26 /System/Library/PrivateFrameworks/UsageTracking.framework/Versions/A/UsageTrackingAgent
+curtisfox          455   0.0  0.1 435350160  24976   ??  S     7:29AM   0:00.78 /System/Library/PrivateFrameworks/ScreenTimeCore.framework/Versions/A/ScreenTimeAgent
+_appleevents       454   0.0  0.0 435305296   3680   ??  S     7:29AM   0:00.08 /usr/sbin/distnoted agent
+curtisfox          448   0.0  0.2 435373872  35184   ??  S     7:29AM   0:00.73 /usr/libexec/searchpartyuseragent
+curtisfox          452   0.0  0.1 435338704  11040   ??  S     7:29AM   0:00.92 /usr/libexec/containermanagerd --runmode=agent --user-container-mode=current --bundle-container-mode=proxy --system-container-mode=none
+curtisfox          443   0.0  0.1 435305792   9872   ??  S     7:29AM   0:00.07 /usr/libexec/assessmentagent
+curtisfox          441   0.0  0.4 435454608  66944   ??  S     7:29AM   0:03.91 /System/Library/CoreServices/talagentd
+curtisfox          440   0.0  0.3 435530592  47824   ??  S     7:29AM   0:00.16 /System/Library/CoreServices/CoreLocationAgent.app/Contents/MacOS/CoreLocationAgent
+curtisfox          438   0.0  0.0 435339536   7152   ??  S     7:29AM   0:00.26 /System/Library/CoreServices/lockoutagent
+curtisfox          429   0.0  0.1 435359952  18320   ??  S     7:29AM   0:00.09 /System/Library/CoreServices/IOUIAgent.app/Contents/MacOS/IOUIAgent
+curtisfox          428   0.0  0.0 435305264   4752   ??  S     7:29AM   0:00.04 /System/Library/CoreServices/APFSUserAgent
+curtisfox          423   0.0  0.1 435339808  19776   ??  S     7:29AM   0:02.43 /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/BiomeAgent
+curtisfox          411   0.0  0.2 435341904  27072   ??  S     7:29AM   0:00.91 /usr/libexec/UserEventAgent (Aqua)
+curtisfox          416   0.0  0.1 435354080  17488   ??  S     7:29AM   0:00.47 /usr/libexec/neagent
+curtisfox          408   0.0  0.1 435305952   9680   ??  S     7:29AM   0:02.89 /usr/sbin/cfprefsd agent
+curtisfox          407   0.0  0.0 435305840   8256   ??  S     7:29AM   0:01.16 /usr/sbin/distnoted agent
+_applepay          383   0.0  0.0 435304944   5344   ??  S     7:29AM   0:00.08 /usr/sbin/distnoted agent
+_accessoryupdater   373   0.0  0.0 435305200   3232   ??  S     7:29AM   0:00.08 /usr/sbin/distnoted agent
+_cmiodalassistants   357   0.0  0.0 435338400   7856   ??  S     7:29AM   0:00.06 /usr/libexec/containermanagerd --runmode=agent --user-container-mode=current --bundle-container-mode=proxy --system-container-mode=none
+_cmiodalassistants   354   0.0  0.1 435341056  10528   ??  S     7:29AM   0:00.06 /usr/libexec/trustd --agent
+_cmiodalassistants   352   0.0  0.0 435305856   5472   ??  S     7:29AM   0:00.04 /usr/sbin/cfprefsd agent
+_spotlight         341   0.0  0.0 435305536   5584   ??  S     7:29AM   0:00.08 /usr/sbin/distnoted agent
+_securityagent     339   0.0  0.0 435305440   3712   ??  S     7:29AM   0:00.08 /usr/sbin/distnoted agent
+_nsurlsessiond     336   0.0  0.0 435305632   3360   ??  S     7:29AM   0:00.07 /usr/sbin/distnoted agent
+_softwareupdate    335   0.0  0.0 435305040   3424   ??  S     7:29AM   0:00.07 /usr/sbin/distnoted agent
+_audiomxd          327   0.0  0.0 435305328   3888   ??  S     7:29AM   0:00.08 /usr/sbin/distnoted agent
+_locationd         326   0.0  0.0 435338208   7280   ??  S     7:29AM   0:00.05 /usr/libexec/containermanagerd --runmode=agent --user-container-mode=current --bundle-container-mode=proxy --system-container-mode=none
+_locationd         321   0.0  0.1 435340608  11760   ??  S     7:29AM   0:00.11 /usr/libexec/trustd --agent
+_locationd         316   0.0  0.0 435304896   4480   ??  S     7:29AM   0:00.04 /usr/sbin/cfprefsd agent
+_locationd         307   0.0  0.0 435305232   5568   ??  S     7:29AM   0:00.08 /usr/sbin/distnoted agent
+root               309   0.0  0.0 435302272   3952   ??  Ss    7:29AM   0:00.02 /usr/libexec/online-auth-agent
+_cmiodalassistants   291   0.0  0.0 435305328   5008   ??  S     7:29AM   0:00.08 /usr/sbin/distnoted agent
+root               285   0.0  0.0 435301232   3008   ??  Ss    7:29AM   0:00.01 /System/Library/Frameworks/ColorSync.framework/Versions/A/XPCServices/com.apple.ColorSyncXPCAgent.xpc/Contents/MacOS/com.apple.ColorSyncXPCAgent
+_coreaudiod        253   0.0  0.0 435305056   5472   ??  S     7:29AM   0:00.08 /usr/sbin/distnoted agent
+root               245   0.0  0.0 435304784   4912   ??  S     7:29AM   0:00.08 /usr/sbin/distnoted agent
+_windowserver      206   0.0  0.0 435305696   5696   ??  S     7:29AM   0:00.08 /usr/sbin/distnoted agent
+root               193   0.0  0.1 435339504  14384   ??  Ss    7:29AM   0:00.23 /usr/libexec/PowerUIAgent
+root               157   0.0  0.0 435301584   2880   ??  Ss    7:29AM   0:00.01 /usr/sbin/KernelEventAgent
+root                97   0.0  0.2 435348336  29056   ??  Ss    7:29AM   0:00.96 /usr/libexec/UserEventAgent (System)
+--- LAUNCHCTL ---
+-	0	com.apple.SafariHistoryServiceAgent
+564	0	com.apple.mediaremoteagent
+-	0	com.apple.familycontrols.useragent
+-	0	com.apple.AssetCache.agent
+595	0	com.apple.GameController.gamecontrolleragentd
+-	0	com.apple.UserPictureSyncAgent
+490	0	com.apple.iconservices.iconservicesagent
+775	0	com.apple.SafariBookmarksSyncAgent
+-	0	com.apple.cmio.LaunchCMIOUserExtensionsAgent
+901	0	com.apple.ndoagent
+660	0	com.apple.wallpaper.agent
+-	0	com.apple.ManagedClientAgent.agent
+-	0	com.apple.screensharing.agent
+-	0	com.apple.installerauthagent
+471	0	com.apple.ManagedSettingsAgent
+-	0	com.apple.sysdiagnose_agent
+798	0	com.apple.TextInputMenuAgent
+-	0	com.apple.accessibility.LiveTranscriptionAgent
+466	0	com.apple.trustd.agent
+408	0	com.apple.cfprefsd.xpc.agent
+-	0	com.apple.cvmsCompAgent3600_arm64_1
+-	0	com.apple.unmountassistant.useragent
+618	0	com.apple.quicklook.ThumbnailsAgent
+1191	0	com.apple.Safari.PasswordBreachAgent
+-	0	com.apple.csuseragent
+442	0	com.apple.WindowManager.agent
+433	0	com.apple.ContextStoreAgent
+-	0	com.apple.accessibility.AXVisualSupportAgent
+-	0	com.apple.warmd_agent
+455	0	com.apple.ScreenTimeAgent
+-	0	com.apple.noticeboard.agent
+482	0	com.apple.UserNotificationCenterAgent
+603	0	com.apple.cmfsyncagent
+624	0	com.apple.diagnostics_agent
+-	0	com.apple.LocalAuthentication.UIAgent
+428	0	com.apple.apfsuseragent
+-	0	com.apple.AMPLibraryAgent
+-	0	com.openssh.ssh-agent
+571	0	com.apple.contacts.donation-agent
+-	0	com.apple.ServicesUIAgent
+-	0	com.apple.alf.useragent
+-	0	com.apple.SiriTTSTrainingAgent
+494	0	com.apple.StatusKitAgent
+638	0	com.apple.coreservices.uiagent
+448	0	com.apple.icloud.searchpartyuseragent
+-	0	com.apple.AccessibilityVisualsAgent
+-	0	com.apple.GamePolicyAgent
+-	0	com.apple.PIPAgent
+531	0	com.apple.cmio.ContinuityCaptureAgent
+-	0	com.apple.mbfloagent
+-	0	com.apple.printtool.agent
+-	0	com.apple.ssinvitationagent
+552	0	com.apple.FeatureAccessAgent
+797	0	ai.hermes.gateway
+-	0	com.apple.printuitool.agent
+-	0	com.apple.NVMeAgent
+800	0	com.apple.CryptoTokenKit.ahp.agent
+763	0	com.apple.SafariNotificationAgent
+-	0	com.apple.screencaptureui.agent
+-	0	com.apple.cvmsCompAgent3600_x86_64_1
+-	0	com.apple.mbbackgrounduseragent
+-	0	com.apple.cvmsCompAgent_x86_64
+-	0	com.apple.fskit.fskit_agent
+-	0	com.apple.symptomsd-diag.agent
+664	0	com.apple.AMPDeviceDiscoveryAgent
+770	0	com.apple.colorsync.useragent
+815	0	com.apple.analyticsagent
+653	0	com.apple.Dock.agent
+-	0	com.apple.usbnotificationagent
+475	0	com.apple.AppSSOAgent
+-	0	com.apple.mbuseragent
+411	0	com.apple.UserEventAgent-Aqua
+-	0	com.apple.XProtect.agent.scan
+-	0	com.apple.storekitagent
+440	0	com.apple.CoreLocationAgent
+-	0	com.apple.securemessagingagent
+-	0	com.apple.security.agent
+869	0	com.apple.backgroundtaskmanagement.agent
+-	0	com.apple.cfnetwork.AuthBrokerAgent
+-	0	com.apple.SpacesTouchBarAgent.app
+970	0	com.apple.MobileAccessoryUpdater.fudHelperAgent
+-	0	com.apple.BTServer.le.agent
+537	0	com.apple.imdpersistence.IMDPersistenceAgent
+-	0	com.apple.TrustEvaluationAgent
+429	0	com.apple.IOUIAgent
+416	0	com.apple.neagent.878568F8-CCE5-4157-8315-22F20DC8FB0A
+-	0	com.apple.managedappdistributionagent
+-	0	com.apple.KeyboardAccessAgent
+-	0	com.apple.ecosystemagent
+423	0	com.apple.BiomeAgent
+438	0	com.apple.lockoutagent
+-	0	com.apple.calendar.CalendarAgentBookmarkMigrationService
+520	0	com.apple.notificationcenterui.agent
+791	0	com.apple.imklaunchagent
+755	0	com.apple.imcore.imtransferagent
+-	0	com.apple.RapportUIAgent
+-	0	com.apple.FontRegistryUIAgent
+-	0	com.apple.RemoteManagementAgent
+-	0	com.apple.AMPArtworkAgent
+530	0	com.apple.imagent
+-	0	com.apple.cloudsettingssyncagent
+-	0	com.apple.imautomatichistorydeletionagent
+654	0	com.apple.SystemUIServer.agent
+441	0	com.apple.talagent
+-	0	com.apple.RemoteDesktop.agent
+543	0	com.apple.iCloudNotificationAgent
+486	0	com.apple.FamilyControlsAgent
+-	0	com.apple.cvmsCompAgent_x86_64_1
+789	0	ch.protonmail.drive.agent
+473	0	com.apple.findmy.findmylocateagent
+-	0	com.apple.DiskArbitrationAgent
+443	0	com.apple.assessmentagent
+579	0	com.apple.scopedbookmarksagent.xpc
+462	0	com.apple.UsageTrackingAgent
+480	0	com.apple.knowledge-agent
+-	0	com.apple.icloudmailagent
+444	0	com.apple.wifi.WiFiAgent
+-	0	com.apple.screensharing.MessagesAgent
+-	0	com.apple.mdmclient.agent
+-	0	com.apple.cvmsCompAgent3425AMD_x86_64
+459	0	com.apple.CoreAuthentication.agent
+-	0	com.apple.sidecar-display-agent
+-	0	com.apple.AMPSystemPlayerAgent
+612	0	com.apple.spindump_agent
+524	0	com.apple.AuthenticationServicesCore.AuthenticationServicesAgent
+-	0	com.apple.cvmsCompAgent_arm64
+888	0	com.apple.icloud.findmydeviced.findmydevice-user-agent
+-	0	com.apple.XProtect.agent.scan.startup
+-	0	com.apple.betaenrollmentagent
+-	0	com.apple.AirPortBaseStationAgent
+615	0	com.apple.ModelCatalogAgent
+-	0	com.apple.accessibility.MotionTrackingAgent
+-	0	com.apple.neagent
+767	0	com.apple.SafariLaunchAgent
+-	0	com.apple.idsfoundation.IDSRemoteURLConnectionAgent
+-	0	com.apple.systemsettingsagent
+-	0	com.apple.symptomsd.distributed-agent
+795	0	com.apple.AirPlayUIAgent
+-	0	com.apple.cvmsCompAgent_arm64_1
+-	0	com.apple.TMHelperAgent
+619	0	com.apple.appstoreagent
+-	0	com.apple.AMPDevicesAgent
+-	0	com.apple.cvmsCompAgent3425AMD_x86_64_1
+-	0	com.apple.iokit.IOServiceAuthorizeAgent
+-	0	com.apple.cvmsCompAgent3600_arm64
+-	0	com.apple.cvmsCompAgent3600_x86_64
+407	0	com.apple.distnoted.xpc.agent
+--- HOME DOTFILES ---
+drwxr-xr-x@  12 curtisfox  staff         384 19 Oct 17:40 .claude
+-rw-r--r--    1 curtisfox  staff       20856 16 Sep 18:51 .claude.json
+-rw-------@   1 curtisfox  staff       19858  5 May 05:04 .claude.json.backup
+drwx------  100 curtisfox  staff        3200 24 Oct 07:44 .hermes
+-rw-r--r--@   1 curtisfox  staff        1477  6 Oct 14:56 .mailcap
+drwxr-xr-x   34 curtisfox  staff        1088 24 Oct 03:23 agentworld
+drwxr-xr-x   10 curtisfox  staff         320 19 Oct 17:40 agentworld-distribution
+drwxr-xr-x   16 curtisfox  staff         512  8 Oct 10:17 agentworld-git-backup-20261009
+-rw-r--r--@   1 curtisfox  staff  1252416599 17 Oct 04:17 agentworld.zip
+-rw-r--r--    1 curtisfox  staff        1254  9 Oct 13:34 r84-tailshow.py

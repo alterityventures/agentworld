@@ -1,0 +1,57 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/.hermes/bin:
+total 136088
+drwxr-xr-x   10 curtisfox  staff       320  9 Sep 11:43 .
+drwx------  100 curtisfox  staff      3200 24 Oct 07:51 ..
+lrwxr-xr-x    1 curtisfox  staff        62  9 Sep 07:10 browser -> /Users/curtisfox/.local/share/uv/tools/browser-use/bin/browser
+lrwxr-xr-x    1 curtisfox  staff        66  9 Sep 07:10 browser-use -> /Users/curtisfox/.local/share/uv/tools/browser-use/bin/browser-use
+lrwxr-xr-x    1 curtisfox  staff        70  9 Sep 07:10 browser-use-tui -> /Users/curtisfox/.local/share/uv/tools/browser-use/bin/browser-use-tui
+lrwxr-xr-x    1 curtisfox  staff        65  9 Sep 07:10 browseruse -> /Users/curtisfox/.local/share/uv/tools/browser-use/bin/browseruse
+lrwxr-xr-x    1 curtisfox  staff        57  9 Sep 07:10 bu -> /Users/curtisfox/.local/share/uv/tools/browser-use/bin/bu
+-rwxr-xr-x    1 curtisfox  staff  32834704  9 Sep 11:43 tirith
+-rwxr-xr-x    1 curtisfox  staff  36498688  9 Sep 06:23 uv
+-rwxr-xr-x    1 curtisfox  staff    336288  9 Sep 06:23 uvx
+
+/Users/curtisfox/.hermes/hermes-agent/.hermes/bin:
+total 32
+drwxr-xr-x  4 curtisfox  staff   128 19 Oct 19:06 .
+drwxr-xr-x  3 curtisfox  staff    96 30 Sep 14:15 ..
+-rwxr-xr-x  1 curtisfox  staff  7602 19 Oct 19:06 hermes
+-rwxr-xr-x  1 curtisfox  staff  7604 19 Oct 19:06 hermes-acp
+
+/Users/curtisfox/.hermes/installs:
+total 0
+drwxr-xr-x    3 curtisfox  staff    96 30 Sep 14:15 .
+drwx------  100 curtisfox  staff  3200 24 Oct 07:51 ..
+drwxr-xr-x    8 curtisfox  staff   256 22 Oct 15:54 95a5b4d8c37acb06
+
+/Users/curtisfox/.hermes/profiles:
+total 0
+drwxr-xr-x    4 curtisfox  staff   128 15 Oct 10:20 .
+drwx------  100 curtisfox  staff  3200 24 Oct 07:51 ..
+drwxr-xr-x    3 curtisfox  staff    96 15 Oct 10:20 default
+drwx------   46 curtisfox  staff  1472 24 Oct 07:30 researcher
+
+/Users/curtisfox/.hermes/tools:
+total 16
+drwxr-xr-x   14 curtisfox  staff   448  2 Oct 08:46 .
+drwx------  100 curtisfox  staff  3200 24 Oct 07:51 ..
+-rw-------    1 curtisfox  staff     0 30 Sep 14:15 .install.lock
+drwxr-xr-x    9 curtisfox  staff   288 30 Sep 14:18 agent-browser-0.26.0-darwin-arm64
+drwxr-xr-x    4 curtisfox  staff   128 30 Sep 14:18 chromium-1208
+drwxr-xr-x    8 curtisfox  staff   256 30 Sep 14:18 cua-driver-0.21.0-darwin-arm64
+-rw-------    1 curtisfox  staff  4548  2 Oct 08:46 facts.json
+drwxr-xr-x    3 curtisfox  staff    96 30 Sep 14:15 ffmpeg-9.0.1-darwin-arm64
+drwxr-xr-x    9 curtisfox  staff   288 30 Sep 14:15 node-26.7.0-darwin-arm64
+drwxr-xr-x    4 curtisfox  staff   128 30 Sep 14:15 npm-12.0.2-darwin-arm64
+drwxr-xr-x    6 curtisfox  staff   192 30 Sep 14:15 python-3.14.7+20260901-darwin-arm64
+drwxr-xr-x    9 curtisfox  staff   288 30 Sep 14:15 ripgrep-15.2.0-darwin-arm64
+drwxr-xr-x    6 curtisfox  staff   192  2 Oct 08:46 tirith-0.4.2-darwin-arm64
+drwxr-xr-x    4 curtisfox  staff   128 30 Sep 14:15 uv-0.12.3-darwin-arm64
+
+/Users/curtisfox/Library/Application Support/hermes/profiles:
+total 0
+drwxr-xr-x  2 curtisfox  staff  64 16 Oct 08:34 .
+drwxr-xr-x  3 curtisfox  staff  96 16 Oct 08:34 ..

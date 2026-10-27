@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+lrwxr-xr-x  1 curtisfox  admin  60 16 Jun 09:56 /opt/homebrew/bin/claude -> ../lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe
+lrwxr-xr-x  1 curtisfox  staff  53  5 May 15:19 /Users/curtisfox/.local/bin/claude -> /Users/curtisfox/.local/share/claude/versions/2.1.128
+14379967        0 drwxr-xr-x    3 curtisfox        staff                  96  5 May 15:18 /Users/curtisfox/.local/state/claude
+14379969        0 drwxr-xr-x    3 curtisfox        staff                  96  5 May 23:30 /Users/curtisfox/.local/state/claude/locks
+14479799        8 -rw-r--r--    1 curtisfox        staff                 143  5 May 23:30 /Users/curtisfox/.local/state/claude/locks/2.1.128.lock
+14379965        0 drwxr-xr-x    3 curtisfox        staff                  96  5 May 15:18 /Users/curtisfox/.local/share/claude
+14379968        0 drwxr-xr-x    3 curtisfox        staff                  96  5 May 15:19 /Users/curtisfox/.local/share/claude/versions
+14380181   423744 -rwxr-xr-x    1 curtisfox        staff            216953600  5 May 15:19 /Users/curtisfox/.local/share/claude/versions/2.1.128
+14379963        0 drwxr-xr-x    4 curtisfox        staff                 128 23 Oct 02:54 /Users/curtisfox/.cache/claude
+14379966        0 drwxr-xr-x    2 curtisfox        staff                  64  5 May 15:19 /Users/curtisfox/.cache/claude/staging
+28541433       16 -rw-r--r--    1 curtisfox        staff                6148 23 Oct 02:54 /Users/curtisfox/.cache/claude/.DS_Store
+7726436        0 drwxr-xr-x    3 curtisfox        admin                  96 16 Jun 09:50 /opt/homebrew/.claude
+17064125        8 -rw-r--r--    1 curtisfox        admin                 210 16 Jun 09:50 /opt/homebrew/.claude/settings.json
+-rw-r--r--  1 curtisfox  admin  11 13 Feb  2026 /opt/homebrew/CLAUDE.md

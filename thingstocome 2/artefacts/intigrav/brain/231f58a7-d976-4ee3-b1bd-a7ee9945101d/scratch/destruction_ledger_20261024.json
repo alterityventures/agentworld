@@ -1,0 +1,106 @@
+{
+  "executed_at": "2026-10-23T21:59:47Z",
+  "elapsed_seconds": 0.01,
+  "authorized_by_user": "delete 3 & 4",
+  "free_bytes_before": 25403764736,
+  "free_bytes_after": 26249191424,
+  "net_apfs_available_increase_bytes": 845426688,
+  "item_3_swp_files": {
+    "count": 6,
+    "total_bytes_deleted": 4826300416,
+    "files": [
+      {
+        "path": "/Users/curtisfox/.1.txt.swp",
+        "bytes": 798728192,
+        "status": "DELETED_IN_PASS_1"
+      },
+      {
+        "path": "/Users/curtisfox/.2.txt.swp",
+        "bytes": 796172288,
+        "status": "DELETED_IN_PASS_1"
+      },
+      {
+        "path": "/Users/curtisfox/.3.txt.swp",
+        "bytes": 796172288,
+        "status": "DELETED_IN_PASS_1"
+      },
+      {
+        "path": "/Users/curtisfox/.4.txt.swp",
+        "bytes": 796172288,
+        "status": "DELETED_IN_PASS_1"
+      },
+      {
+        "path": "/Users/curtisfox/.5.txt.swp",
+        "bytes": 793620480,
+        "status": "DELETED_IN_PASS_1"
+      },
+      {
+        "path": "/Users/curtisfox/Desktop/.buffer.txt.swp",
+        "bytes": 845434880,
+        "uid": 0,
+        "mode": "0o600",
+        "mtime": 1778055988.246627,
+        "sha256": "UNREADABLE_MODE_0o600_UID_0:[Errno 13] Permission denied: '/Users/curtisfox/Desktop/.buffer.txt.swp'",
+        "status": "DELETED"
+      }
+    ]
+  },
+  "item_4_trash": {
+    "top_level_entries": 5,
+    "total_files_deleted": 63008,
+    "total_dirs_deleted": 854,
+    "total_symlinks_deleted": 15,
+    "total_bytes_deleted": 6758156592,
+    "entries": [
+      {
+        "name": ".DS_Store",
+        "path": "/Users/curtisfox/.Trash/.DS_Store",
+        "files": 1,
+        "dirs": 0,
+        "symlinks": 0,
+        "bytes": 8196,
+        "status": "DELETED"
+      },
+      {
+        "name": ".cups",
+        "path": "/Users/curtisfox/.Trash/.cups",
+        "files": 1,
+        "dirs": 0,
+        "symlinks": 0,
+        "bytes": 28,
+        "status": "DELETED"
+      },
+      {
+        "name": "Brave Browser.app",
+        "path": "/Users/curtisfox/.Trash/Brave Browser.app",
+        "files": 980,
+        "dirs": 844,
+        "symlinks": 15,
+        "bytes": 600517286,
+        "status": "DELETED"
+      },
+      {
+        "name": "canary.zip",
+        "path": "/Users/curtisfox/.Trash/canary.zip",
+        "files": 1,
+        "dirs": 0,
+        "symlinks": 0,
+        "bytes": 392996,
+        "status": "DELETED"
+      },
+      {
+        "name": "excire",
+        "path": "/Users/curtisfox/.Trash/excire",
+        "files": 62025,
+        "dirs": 10,
+        "symlinks": 0,
+        "bytes": 6157238086,
+        "status": "DELETED"
+      }
+    ]
+  },
+  "grand_total_files_deleted": 63014,
+  "grand_total_dirs_deleted": 854,
+  "grand_total_symlinks_deleted": 15,
+  "grand_total_bytes_deleted": 11584457008
+}

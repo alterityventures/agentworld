@@ -1,0 +1,55 @@
+Command exited with code 0.
+
+Command output:
+=== /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06 ===
+  FILE .install.lock                  bytes=             0
+  DIR  bootstrap                      files=      2 bytes=         1,016
+  DIR  environments                   files=  42408 bytes= 1,246,574,596
+  FILE facts.json                     bytes=           782
+  DIR  inputs                         files=      4 bytes=            37
+  DIR  pm-runtime                     files=    168 bytes=     2,144,457
+=== /Users/curtisfox/.hermes/profiles/researcher ===
+  DIR  .curator_backups               files=     20 bytes=       114,977
+  FILE .env                           bytes=        26,731
+  FILE .env.lock                      bytes=             0
+  FILE .mcp-discovery.lock            bytes=             0
+  FILE SOUL.md                        bytes=         2,307
+  DIR  audio_cache                    files=      0 bytes=             0
+  FILE auth.lock                      bytes=             0
+  DIR  backups                        files=      4 bytes=        13,550
+  DIR  cache                          files=    204 bytes=     2,593,336
+  FILE config.yaml                    bytes=         3,389
+  FILE context_length_cache.yaml      bytes=           125
+  DIR  cron                           files=      5 bytes=        24,615
+  FILE gateway.lock                   bytes=           242
+  DIR  home                           files=      0 bytes=             0
+  DIR  hooks                          files=      0 bytes=             0
+  DIR  image_cache                    files=      0 bytes=             0
+  DIR  logs                           files=     47 bytes=     3,530,734
+  DIR  lsp                            files=   7832 bytes=    41,434,233
+  DIR  memories                       files=      3 bytes=         5,193
+  FILE models_dev_cache.etag          bytes=            36
+  FILE models_dev_cache.json          bytes=     5,375,295
+  DIR  pairing                        files=      0 bytes=             0
+  DIR  plans                          files=      0 bytes=             0
+  DIR  platforms                      files=      0 bytes=             0
+  DIR  plugin-update-checks           files=      2 bytes=            13
+  DIR  plugins                        files=      0 bytes=             0
+  FILE processes.json                 bytes=             2
+  FILE processes.json.lock            bytes=             0
+  FILE profile.yaml                   bytes=           253
+  DIR  runtime                        files=      3 bytes=            15
+  DIR  sandboxes                      files=      0 bytes=             0
+  DIR  sessions                       files=     19 bytes=     2,963,597
+  DIR  skills                         files=    413 bytes=    56,955,295
+  DIR  skins                          files=      0 bytes=             0
+  DIR  source-checks                  files=      1 bytes=           798
+  FILE state.db                       bytes=    72,425,472
+  FILE state.db-shm                   bytes=        32,768
+  FILE state.db-wal                   bytes=       263,712
+  FILE state.db.auto-maintenance.lock bytes=             0
+  FILE state.db.fts_rebuild.lock      bytes=             0
+  FILE state.db.quarantine.lock       bytes=             0
+  DIR  terminal-sessions              files=      1 bytes=           130
+  DIR  vault                          files=      1 bytes=             0
+  DIR  workspace                      files=      0 bytes=             0

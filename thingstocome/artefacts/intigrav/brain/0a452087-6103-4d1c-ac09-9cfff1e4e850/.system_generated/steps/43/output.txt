@@ -1,0 +1,497 @@
+Command exited with code 0.
+
+Command output:
+==> /Users/curtisfox/.hermes/logs/gateway.error.log <==
+2026-10-24 06:53:12,243     ...<6 lines>...
+2026-10-24 06:53:12,243     )
+2026-10-24 06:53:12,243     ^
+2026-10-24 06:53:12,243   File "/Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/telegram/_bot.py", line 741, in _do_post
+2026-10-24 06:53:12,243     result = await request.post(
+2026-10-24 06:53:12,243              ^^^^^^^^^^^^^^^^^^^
+2026-10-24 06:53:12,243     ...<6 lines>...
+2026-10-24 06:53:12,243     )
+2026-10-24 06:53:12,243     ^
+2026-10-24 06:53:12,243   File "/Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/telegram/request/_baserequest.py", line 198, in post
+2026-10-24 06:53:12,243     result = await self._request_wrapper(
+2026-10-24 06:53:12,243              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-10-24 06:53:12,243     ...<7 lines>...
+2026-10-24 06:53:12,243     )
+2026-10-24 06:53:12,243     ^
+2026-10-24 06:53:12,243   File "/Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/telegram/request/_baserequest.py", line 305, in _request_wrapper
+2026-10-24 06:53:12,243     code, payload = await self.do_request(
+2026-10-24 06:53:12,243                     ^^^^^^^^^^^^^^^^^^^^^^
+2026-10-24 06:53:12,243     ...<7 lines>...
+2026-10-24 06:53:12,243     )
+2026-10-24 06:53:12,243     ^
+2026-10-24 06:53:12,243   File "/Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/telegram/request/_httpxrequest.py", line 303, in do_request
+2026-10-24 06:53:12,243     raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+2026-10-24 06:53:12,243 telegram.error.NetworkError: httpx.ConnectError: 
+2026-10-24 06:53:12,253 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram polling reconnect failed: httpx.ConnectError: 
+2026-10-24 06:53:12,263 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error (attempt 2/10), reconnecting in 10s. Error: httpx.ConnectError: 
+2026-10-24 06:53:23,283 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 06:53:23,283 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 06:53:23,691 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 06:53:23,692 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error, scheduling reconnect: httpx.ConnectError: 
+2026-10-24 06:53:23,693 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error (attempt 3/10), reconnecting in 20s. Error: httpx.ConnectError: 
+2026-10-24 06:55:10,509 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 06:55:10,510 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 06:56:30,029 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 06:56:30,029 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 06:56:46,789 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 06:56:46,789 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 06:56:57,457 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 06:58:01,390 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 06:58:01,390 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 06:58:02,043 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 06:59:32,690 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 06:59:32,690 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 06:59:33,114 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 06:59:33,116 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram polling degraded (heartbeat probe); gateway stays alive and will retry. Error: httpx.ConnectError: 
+2026-10-24 06:59:33,117 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error (attempt 1/10), reconnecting in 5s. Error: httpx.ConnectError: 
+2026-10-24 06:59:42,775 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 06:59:42,775 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:02:33,832 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:02:33,833 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:02:44,475 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:04:05,191 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:04:05,191 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:30:08,881 WARNING gateway.lifecycle_ledger: Previous gateway life (pid=882, started_at=2026-10-22T20:42:32.351828+00:00) exited UNCLEANLY (no exit path ran — SIGKILL / OOM / VM death, or a process kill issued by the agent or one of its descendants, e.g. a pkill/taskkill of the host interpreter image; see #113667). last_heartbeat_at=2026-10-23T20:04:49.916034+00:00 last_mem=None suspected_oom=False
+2026-10-24 07:30:09,284 WARNING tools.mcp_tool: MCP server 'codegraph' failed initial connection with a permanent error, parking without retries (state: connecting → parked): FileNotFoundError: [Errno 2] No such file or directory: 'codegraph'
+2026-10-24 07:30:09,286 WARNING tools.mcp_tool: Failed to connect to MCP server 'codegraph' (command=codegraph): missing executable 'codegraph'
+2026-10-24 07:30:09,286   child stderr tail (full log: mcp-stderr.log):
+2026-10-24 07:30:09,286     starting MCP server 'codegraph' =====
+2026-10-24 07:30:09,355 WARNING tools.mcp_tool: MCP server 'codegraph' failed initial connection with a permanent error, parking without retries (state: connecting → parked): FileNotFoundError: [Errno 2] No such file or directory: 'codegraph'
+2026-10-24 07:30:09,356 WARNING tools.mcp_tool: Failed to connect to MCP server 'codegraph' (command=codegraph): missing executable 'codegraph'
+2026-10-24 07:30:09,356   child stderr tail (full log: mcp-stderr.log):
+2026-10-24 07:30:09,356     starting MCP server 'codegraph' =====
+2026-10-24 07:30:09,419 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Discovering Telegram API fallback IPs via DNS-over-HTTPS…
+2026-10-24 07:30:09,486 WARNING slack_bolt.AsyncApp: As you gave `client` as well, `token` will be unused.
+2026-10-24 07:30:09,636 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Connecting to Telegram (attempt 1/8)…
+2026-10-24 07:30:21,412 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Connected to Telegram (polling mode)
+2026-10-24 07:33:01,480 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:33:01,481 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:36:24,167 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:36:24,168 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:36:34,848 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:36:56,566 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:36:56,567 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:37:55,147 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:37:55,148 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:38:43,404 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:38:43,405 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:38:54,065 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:38:54,511 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:38:54,511 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:38:54,924 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:38:54,925 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error, scheduling reconnect: httpx.ConnectError: 
+2026-10-24 07:38:54,926 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error (attempt 1/10), reconnecting in 5s. Error: httpx.ConnectError: 
+2026-10-24 07:39:01,648 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:39:01,649 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:41:31,006 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:41:31,006 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:41:41,620 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:42:35,267 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:42:35,268 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:42:46,296 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:42:46,297 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:42:56,908 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:47:57,537 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:47:57,538 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:51:20,068 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:51:20,068 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:51:30,738 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:51:31,152 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:51:31,152 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+
+==> /Users/curtisfox/.hermes/logs/gateway.log <==
+2026-10-24 06:59:53,465 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram polling confirmed healthy: getUpdates progressing (generation 166)
+2026-10-24 07:02:33,832 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:02:33,833 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:02:44,474 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:02:44,475 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:04:05,191 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:04:05,191 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:04:05,798 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:30:05,699 ┌─────────────────────────────────────────────────────────┐
+2026-10-24 07:30:05,710 │           ☤ Hermes Gateway Starting...                 │
+2026-10-24 07:30:05,710 ├─────────────────────────────────────────────────────────┤
+2026-10-24 07:30:05,710 │  Messaging platforms + cron scheduler                    │
+2026-10-24 07:30:05,710 │  Press Ctrl+C to stop                                   │
+2026-10-24 07:30:05,710 └─────────────────────────────────────────────────────────┘
+2026-10-24 07:30:05,710 
+2026-10-24 07:30:08,016 INFO gateway.run: launchd exit timeout for ai.hermes.gateway is 60s (drain 0s fits)
+2026-10-24 07:30:08,802 INFO gateway.control_socket: Gateway control socket listening at /Users/curtisfox/.hermes/gateway.sock
+2026-10-24 07:30:08,881 WARNING gateway.lifecycle_ledger: Previous gateway life (pid=882, started_at=2026-10-22T20:42:32.351828+00:00) exited UNCLEANLY (no exit path ran — SIGKILL / OOM / VM death, or a process kill issued by the agent or one of its descendants, e.g. a pkill/taskkill of the host interpreter image; see #113667). last_heartbeat_at=2026-10-23T20:04:49.916034+00:00 last_mem=None suspected_oom=False
+2026-10-24 07:30:09,357 INFO gateway.run: Starting Hermes Gateway...
+2026-10-24 07:30:09,358 INFO gateway.run: Session storage: /Users/curtisfox/.hermes/sessions
+2026-10-24 07:30:09,362 INFO gateway.run: Agent budget: max_iterations=90 (agent.max_turns from config.yaml, else the HERMES_MAX_ITERATIONS bridge)
+2026-10-24 07:30:09,362 INFO gateway.run: Secret redaction: ENABLED (tool output, logs, and chat responses are scrubbed before delivery)
+2026-10-24 07:30:09,416 INFO gateway.run: Connecting to telegram...
+2026-10-24 07:30:09,416 INFO gateway.run: Connecting to slack...
+2026-10-24 07:30:09,419 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Discovering Telegram API fallback IPs via DNS-over-HTTPS…
+2026-10-24 07:30:09,634 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Auto-discovered Telegram fallback IPs: 149.154.166.110
+2026-10-24 07:30:09,635 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram fallback IPs active: 149.154.166.110
+2026-10-24 07:30:09,636 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Connecting to Telegram (attempt 1/8)…
+2026-10-24 07:30:09,703 INFO gateway.run: Model context warmed: glm-5.3 -> 1000000 tokens (detected)
+2026-10-24 07:30:09,703 INFO gateway.run: Turn machinery warmed in 0.3s (12 tool schema(s) materialized)
+2026-10-24 07:30:09,893 INFO hermes_plugins.platforms__slack.adapter: [Slack] Authenticated as @hermes in workspace New Workspace (team: T0BVDMZNWQP)
+2026-10-24 07:30:09,909 INFO hermes_plugins.platforms__slack.adapter: [Slack] Socket Mode connected (1 workspace(s))
+2026-10-24 07:30:10,321 INFO plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:30:10,546 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Cold boot: dropping Telegram updates queued while offline (platforms.telegram.extra.drop_pending_on_cold_boot: true)
+2026-10-24 07:30:21,406 INFO plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:30:21,408 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram polling confirmed healthy: getUpdates progressing (generation 1)
+2026-10-24 07:30:21,412 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Connected to Telegram (polling mode)
+2026-10-24 07:30:21,421 INFO gateway.run: ✓ telegram connected
+2026-10-24 07:30:21,424 INFO gateway.run: ✓ slack connected
+2026-10-24 07:30:21,581 INFO gateway.run: Gateway running with 2 platform(s)
+2026-10-24 07:30:22,433 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] set_my_commands OK for scope BotCommandScopeDefault (60 cmds)
+2026-10-24 07:30:22,744 INFO gateway.run: Channel directory built: 4 target(s)
+2026-10-24 07:30:22,842 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] set_my_commands OK for scope BotCommandScopeAllPrivateChats (60 cmds)
+2026-10-24 07:30:23,248 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] set_my_commands OK for scope BotCommandScopeAllGroupChats (60 cmds)
+2026-10-24 07:30:23,249 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram menu: 60 commands registered, 108 hidden (over 60 limit). Use /commands for full list.
+2026-10-24 07:30:23,785 INFO gateway.run: Press Ctrl+C to stop
+2026-10-24 07:30:23,794 INFO gateway.run: kanban dispatcher: holding singleton dispatcher lock (/Users/curtisfox/.hermes/kanban/.dispatcher.lock)
+2026-10-24 07:30:23,799 INFO gateway.run: Cron scheduler will tick 2 profile(s): ['default', 'researcher']
+2026-10-24 07:30:23,809 INFO gateway.run: Gateway housekeeping started (interval=60s)
+2026-10-24 07:30:28,798 INFO gateway.run: kanban dispatcher: embedded in gateway (interval=60.0s)
+2026-10-24 07:33:01,480 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:33:01,481 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:33:12,140 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:36:24,167 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:36:24,168 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:36:34,847 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:36:34,848 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:36:56,566 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:36:56,567 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:37:07,216 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:37:55,147 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:37:55,148 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:37:55,805 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:38:43,404 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:38:43,405 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:38:54,064 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:38:54,065 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:38:54,511 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:38:54,511 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:38:54,924 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:38:54,925 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error, scheduling reconnect: httpx.ConnectError: 
+2026-10-24 07:38:54,926 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error (attempt 1/10), reconnecting in 5s. Error: httpx.ConnectError: 
+2026-10-24 07:39:00,585 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:39:00,585 INFO plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:39:01,239 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram polling restarted after network error (attempt 1); health pending getUpdates progress
+2026-10-24 07:39:01,648 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:39:01,649 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:39:12,294 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:39:12,296 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram polling recovered: getUpdates progressing (generation 2)
+2026-10-24 07:41:31,006 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:41:31,006 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:41:41,619 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:41:41,620 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:42:35,267 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:42:35,268 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:42:45,894 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:42:46,296 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:42:46,297 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:42:56,908 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:42:56,908 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:47:57,537 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:47:57,538 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:48:08,163 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:51:20,068 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:51:20,068 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:51:30,737 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:51:30,738 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:51:31,152 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:51:31,152 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:51:41,795 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+
+==> /Users/curtisfox/.hermes/logs/agent.log <==
+2026-10-24 07:30:08,802 INFO gateway.control_socket: Gateway control socket listening at /Users/curtisfox/.hermes/gateway.sock
+2026-10-24 07:30:08,881 WARNING gateway.lifecycle_ledger: Previous gateway life (pid=882, started_at=2026-10-22T20:42:32.351828+00:00) exited UNCLEANLY (no exit path ran — SIGKILL / OOM / VM death, or a process kill issued by the agent or one of its descendants, e.g. a pkill/taskkill of the host interpreter image; see #113667). last_heartbeat_at=2026-10-23T20:04:49.916034+00:00 last_mem=None suspected_oom=False
+2026-10-24 07:30:09,284 WARNING tools.mcp_tool: MCP server 'codegraph' failed initial connection with a permanent error, parking without retries (state: connecting → parked): FileNotFoundError: [Errno 2] No such file or directory: 'codegraph'
+2026-10-24 07:30:09,286 WARNING tools.mcp_tool: Failed to connect to MCP server 'codegraph' (command=codegraph): missing executable 'codegraph'
+  child stderr tail (full log: mcp-stderr.log):
+    starting MCP server 'codegraph' =====
+2026-10-24 07:30:09,286 INFO tools.mcp_tool: MCP: registered 0 tool(s) from 0 server(s) (1 failed: codegraph (missing executable 'codegraph'))
+2026-10-24 07:30:09,287 INFO tools.mcp_tool:   MCP: 0 tool(s) from 0 server(s) (1 failed: codegraph (missing executable 'codegraph'))
+2026-10-24 07:30:09,357 INFO gateway.run: Starting Hermes Gateway...
+2026-10-24 07:30:09,358 INFO gateway.run: Session storage: /Users/curtisfox/.hermes/sessions
+2026-10-24 07:30:09,362 INFO gateway.run: Agent budget: max_iterations=90 (agent.max_turns from config.yaml, else the HERMES_MAX_ITERATIONS bridge)
+2026-10-24 07:30:09,362 INFO gateway.run: Secret redaction: ENABLED (tool output, logs, and chat responses are scrubbed before delivery)
+2026-10-24 07:30:09,416 INFO gateway.run: Connecting to telegram...
+2026-10-24 07:30:09,416 INFO gateway.run: Connecting to slack...
+2026-10-24 07:30:09,419 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Discovering Telegram API fallback IPs via DNS-over-HTTPS…
+2026-10-24 07:30:09,486 WARNING slack_bolt.AsyncApp: As you gave `client` as well, `token` will be unused.
+2026-10-24 07:30:09,515 INFO run_agent: Loaded environment variables from /Users/curtisfox/.hermes/.env
+2026-10-24 07:30:09,634 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Auto-discovered Telegram fallback IPs: 149.154.166.110
+2026-10-24 07:30:09,635 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram fallback IPs active: 149.154.166.110
+2026-10-24 07:30:09,636 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Connecting to Telegram (attempt 1/8)…
+2026-10-24 07:30:09,700 INFO tools.tool_search: tool_search activated (tier 1): 9 core/visible tools kept, 1 deferred (~380 tokens), listing full (budget ~4000 tokens)
+2026-10-24 07:30:09,703 INFO gateway.run: Model context warmed: glm-5.3 -> 1000000 tokens (detected)
+2026-10-24 07:30:09,703 INFO gateway.run: Turn machinery warmed in 0.3s (12 tool schema(s) materialized)
+2026-10-24 07:30:09,893 INFO hermes_plugins.platforms__slack.adapter: [Slack] Authenticated as @hermes in workspace New Workspace (team: T0BVDMZNWQP)
+2026-10-24 07:30:09,909 INFO hermes_plugins.platforms__slack.adapter: [Slack] Socket Mode connected (1 workspace(s))
+2026-10-24 07:30:10,321 INFO plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:30:10,324 INFO telegram.ext.Application: Application started
+2026-10-24 07:30:10,546 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Cold boot: dropping Telegram updates queued while offline (platforms.telegram.extra.drop_pending_on_cold_boot: true)
+2026-10-24 07:30:10,867 INFO slack_bolt.AsyncApp: A new session (s_293962027) has been established
+2026-10-24 07:30:10,868 INFO slack_bolt.AsyncApp: ⚡️ Bolt app is running!
+2026-10-24 07:30:21,406 INFO plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:30:21,408 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram polling confirmed healthy: getUpdates progressing (generation 1)
+2026-10-24 07:30:21,412 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Connected to Telegram (polling mode)
+2026-10-24 07:30:21,421 INFO gateway.run: ✓ telegram connected
+2026-10-24 07:30:21,424 INFO gateway.run: ✓ slack connected
+2026-10-24 07:30:21,581 INFO gateway.run: Gateway running with 2 platform(s)
+2026-10-24 07:30:22,433 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] set_my_commands OK for scope BotCommandScopeDefault (60 cmds)
+2026-10-24 07:30:22,744 INFO gateway.run: Channel directory built: 4 target(s)
+2026-10-24 07:30:22,842 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] set_my_commands OK for scope BotCommandScopeAllPrivateChats (60 cmds)
+2026-10-24 07:30:23,248 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] set_my_commands OK for scope BotCommandScopeAllGroupChats (60 cmds)
+2026-10-24 07:30:23,249 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram menu: 60 commands registered, 108 hidden (over 60 limit). Use /commands for full list.
+2026-10-24 07:30:23,785 INFO gateway.run: Press Ctrl+C to stop
+2026-10-24 07:30:23,794 INFO gateway.run: kanban dispatcher: holding singleton dispatcher lock (/Users/curtisfox/.hermes/kanban/.dispatcher.lock)
+2026-10-24 07:30:23,799 INFO gateway.run: Cron scheduler will tick 2 profile(s): ['default', 'researcher']
+2026-10-24 07:30:23,802 INFO cron.scheduler_provider: In-process cron scheduler started (interval=60s)
+2026-10-24 07:30:23,805 INFO cron.scheduler_provider: Multiplex cron scheduler started for 2 profile(s): ['default', 'researcher'] (re-enumerated every cycle)
+2026-10-24 07:30:23,809 INFO gateway.run: Gateway housekeeping started (interval=60s)
+2026-10-24 07:30:24,482 INFO hermes_cli.web_server: Mounted plugin API routes: /api/plugins/hermes-achievements/
+2026-10-24 07:30:24,530 INFO hermes_cli.web_server: Mounted plugin API routes: /api/plugins/kanban/
+2026-10-24 07:30:28,798 INFO gateway.run: kanban dispatcher: embedded in gateway (interval=60.0s)
+2026-10-24 07:33:01,480 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:33:01,481 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:33:12,140 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:36:24,167 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:36:24,168 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:36:34,847 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:36:34,848 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:36:56,566 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:36:56,567 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:37:07,216 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:37:55,147 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:37:55,148 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:37:55,805 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:38:43,404 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:38:43,405 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:38:54,064 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:38:54,065 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:38:54,511 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:38:54,511 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:38:54,924 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:38:54,925 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error, scheduling reconnect: httpx.ConnectError: 
+2026-10-24 07:38:54,926 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error (attempt 1/10), reconnecting in 5s. Error: httpx.ConnectError: 
+2026-10-24 07:39:00,585 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:39:00,585 INFO plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:39:01,239 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram polling restarted after network error (attempt 1); health pending getUpdates progress
+2026-10-24 07:39:01,648 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:39:01,649 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:39:12,294 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:39:12,296 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram polling recovered: getUpdates progressing (generation 2)
+2026-10-24 07:41:31,006 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:41:31,006 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:41:41,619 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:41:41,620 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:42:35,267 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:42:35,268 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:42:45,894 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:42:46,296 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:42:46,297 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:42:56,908 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:42:56,908 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:47:57,537 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:47:57,538 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:48:08,163 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:51:20,068 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:51:20,068 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:51:30,737 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:51:30,738 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:51:31,152 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:51:31,152 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:51:41,795 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+
+==> /Users/curtisfox/.hermes/logs/mcp-stderr.log <==
+
+2026-10-24 03:28:37,489 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 03:33:37,559 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 03:38:37,608 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 03:43:37,675 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 03:48:37,742 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 03:53:37,790 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 03:58:37,844 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 04:03:37,893 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 04:08:37,961 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 04:13:38,026 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 04:18:38,088 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 04:23:38,156 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 04:28:38,207 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 04:33:38,260 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 04:38:38,310 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 04:43:38,377 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 04:48:38,417 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 04:53:38,463 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 04:58:38,513 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:03:38,560 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:08:38,610 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:13:38,677 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:18:38,722 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:23:38,772 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:28:38,820 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:33:38,866 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:38:38,919 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:43:38,974 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:48:39,025 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:53:39,092 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:58:39,163 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:03:39,211 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:08:39,277 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:13:39,344 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:18:39,397 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:23:39,448 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:28:39,516 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:33:39,589 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:38:39,657 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:43:39,699 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:48:39,739 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:53:39,785 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:58:39,829 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:03:39,871 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:30:09,223 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:35:09,319 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:40:09,357 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:45:09,398 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:50:09,441 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:55:09,496 ===== starting MCP server 'codegraph' =====
+
+==> /Users/curtisfox/.hermes/interrupt_debug.log <==
+14:38:37 ENTER: queued interrupt msg='give the ramdisk a go', agent_running=True
+15:12:50 ENTER: queued interrupt msg="ctrl+b and cmd+b don't seem to do anything", agent_running=True
+10:29:59 ENTER: queued interrupt msg='ok sound came from computer speakers so no in ear audio to r', agent_running=True
+12:55:22 ENTER: queued interrupt msg='great', agent_running=True
+12:55:22 interrupt fired: msg='great', children=0, parent._interrupt=True
+00:54:31 interrupt fired: msg='[Pasted text #11: 736 lines → /Users/curtisfox/.hermes/paste', children=0, parent._interrupt=True
+09:33:05 ENTER: queued interrupt msg="what's the cost benefit analysis? what if the carbon prompt ", agent_running=True
+09:33:05 interrupt fired: msg="what's the cost benefit analysis? what if the carbon prompt ", children=0, parent._interrupt=True
+14:09:33 ENTER: queued interrupt msg='hermes config', agent_running=True
+14:09:33 interrupt fired: msg='hermes config', children=0, parent._interrupt=True
+14:10:10 interrupt fired: msg='launchctl getenv ZAI_API_KEY', children=0, parent._interrupt=True
+14:10:10 ENTER: queued interrupt msg='launchctl getenv ZAI_API_KEY', agent_running=True
+15:07:24 ENTER: queued interrupt msg='model:\n  provider: zai         \n  base_url: https://api.z.ai', agent_running=True
+15:07:24 interrupt fired: msg='model:\n  provider: zai         \n  base_url: https://api.z.ai', children=0, parent._interrupt=True
+15:07:29 ENTER: queued interrupt msg='in the config.yaml', agent_running=True
+15:07:29 interrupt fired: msg='in the config.yaml', children=0, parent._interrupt=True
+15:07:38 ENTER: queued interrupt msg='can you make the rest of the changes', agent_running=True
+15:07:38 interrupt fired: msg='can you make the rest of the changes', children=0, parent._interrupt=True
+15:08:16 ENTER: queued interrupt msg='cloud via ollama-launch now broken', agent_running=True
+15:08:16 interrupt fired: msg='cloud via ollama-launch now broken', children=0, parent._interrupt=True
+10:16:54 ENTER: queued interrupt msg='ok weird remember seasteading and micronations and then like', agent_running=True
+10:16:54 interrupt fired: msg='ok weird remember seasteading and micronations and then like', children=0, parent._interrupt=True
+10:22:12 ENTER: queued interrupt msg='no but i hope we argue the horsewheel shape of polnah just c', agent_running=True
+10:22:12 interrupt fired: msg='no but i hope we argue the horsewheel shape of polnah just c', children=0, parent._interrupt=True
+10:23:15 ENTER: queued interrupt msg='and the IA work questions it a fair bit', agent_running=True
+10:23:15 interrupt fired: msg='and the IA work questions it a fair bit', children=0, parent._interrupt=True
+10:29:26 ENTER: queued interrupt msg='ok for go live, when the children choose to leave the next, ', agent_running=True
+10:29:26 interrupt fired: msg='ok for go live, when the children choose to leave the next, ', children=0, parent._interrupt=True
+10:31:21 ENTER: queued interrupt msg='like any script kiddie can use kali and metasploit and vwnpm', agent_running=True
+10:31:21 interrupt fired: msg='like any script kiddie can use kali and metasploit and vwnpm', children=0, parent._interrupt=True
+10:34:57 ENTER: queued interrupt msg='but what if we letit go, see who ids and wereckes it how', agent_running=True
+10:34:57 interrupt fired: msg='but what if we letit go, see who ids and wereckes it how', children=0, parent._interrupt=True
+10:41:35 ENTER: queued interrupt msg='ooh or some proto euro tongue like sanskrit with 10 meanings', agent_running=True
+10:41:35 interrupt fired: msg='ooh or some proto euro tongue like sanskrit with 10 meanings', children=0, parent._interrupt=True
+10:42:47 ENTER: queued interrupt msg='or hide the perl munition in a different charsetand enigma i', agent_running=True
+10:42:47 interrupt fired: msg='or hide the perl munition in a different charsetand enigma i', children=0, parent._interrupt=True
+10:43:33 ENTER: queued interrupt msg="don't draw the 9 of swords, it may flash your firmware", agent_running=True
+10:43:33 interrupt fired: msg="don't draw the 9 of swords, it may flash your firmware", children=0, parent._interrupt=True
+10:45:18 ENTER: queued interrupt msg='or if they pick too hard they get imbued with  ligotti and t', agent_running=True
+10:45:18 interrupt fired: msg='or if they pick too hard they get imbued with  ligotti and t', children=0, parent._interrupt=True
+10:46:17 ENTER: queued interrupt msg='i am turning this into lhp techno occultism. tell me no i ca', agent_running=True
+10:46:17 interrupt fired: msg='i am turning this into lhp techno occultism. tell me no i ca', children=0, parent._interrupt=True
+10:55:28 ENTER: queued interrupt msg="i'm saying there are legitimate approaches to addressing AI ", agent_running=True
+10:55:28 interrupt fired: msg="i'm saying there are legitimate approaches to addressing AI ", children=0, parent._interrupt=True
+10:56:51 ENTER: queued interrupt msg="like they'd have me jesus i must be on many lists", agent_running=True
+10:56:51 interrupt fired: msg="like they'd have me jesus i must be on many lists", children=0, parent._interrupt=True
+11:03:08 ENTER: queued interrupt msg='base your most presious cargo on an elliptic voynich manuscr', agent_running=True
+11:03:08 interrupt fired: msg='base your most presious cargo on an elliptic voynich manuscr', children=0, parent._interrupt=True
+11:46:58 ENTER: queued interrupt msg='pretty big looking crash. dumped all internals. useful look ', agent_running=True
+11:46:58 interrupt fired: msg='pretty big looking crash. dumped all internals. useful look ', children=0, parent._interrupt=True
+08:01:03 ENTER: queued interrupt msg='but... light, noise, rf', agent_running=True
+11:51:42 ENTER: queued interrupt msg='data is being stolen at an astonishing rate, i have the full', agent_running=True
+11:51:42 interrupt fired: msg='data is being stolen at an astonishing rate, i have the full', children=0, parent._interrupt=True
+13:39:58 ENTER: queued interrupt msg="that's the word", agent_running=True
+13:39:58 interrupt fired: msg="that's the word", children=0, parent._interrupt=True
+
+==> /Users/curtisfox/.hermes/gateway-starts.log <==
+1788918216.381303
+1788918617.677198
+1789082659.646979
+1789421650.395716
+1789512721.091866
+1789525324.840477
+1789593110.187825
+1790741934.64056
+1790909540.19066
+1790967740.549598
+1791242495.292158
+1791310091.796388
+1791310808.192005
+1791312388.716595
+1791345410.399626
+1792286113.785389
+1792391879.626222
+1792397215.389113
+1792398638.4899
+1792473596.177287
+1792477807.75616
+1792497878.153403
+1792497908.425816
+1792631317.958373
+1792631352.51322
+1792644907.582895
+1792701750.826036
+1792787405.712484

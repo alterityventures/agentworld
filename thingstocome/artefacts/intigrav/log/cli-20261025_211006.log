@@ -1,0 +1,943 @@
+I1025 21:10:06.739902      37 server.go:1771] Starting language server process with pid 20286
+I1025 21:10:06.743423      37 server.go:1827] Language server version: 1.4.7
+I1025 21:10:06.743443      37 server.go:716] Language server will attempt to listen on host localhost
+I1025 21:10:06.745837      37 server.go:731] Language server listening on random port at 50023 for HTTPS (gRPC)
+I1025 21:10:06.746102      37 server.go:739] Language server listening on random port at 50024 for HTTP
+W1025 21:10:07.109974      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.110224      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.111926      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1025 21:10:07.112011      80 model_configs.go:346] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+I1025 21:10:07.116758     102 store_client.go:714] summary store: starting background reconciliation (trigger=startup)
+I1025 21:10:07.118130     102 store_client.go:764] summary store: reconciliation complete, synced 7 records
+W1025 21:10:07.120038     102 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.120064     102 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.120518     102 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.120532     102 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.121122      37 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.121146      37 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.121411      37 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.121428      37 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.121504      37 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.121520      37 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.121568      37 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.121580      37 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.122261     130 cache.go:135] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.122281     130 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.150060      37 defaults.go:732] failed to get cs path: cs path /usr/bin/cs invalid
+I1025 21:10:07.150271      37 manager.go:119] Creating trajectory store manager with proto store and SQLite store
+W1025 21:10:07.150800      37 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.150819      37 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.150876      37 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.150896      37 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1025 21:10:07.152490     182 manager.go:91] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1025 21:10:07.152573     182 manager.go:100] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1025 21:10:07.152581     182 manager.go:91] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1025 21:10:07.152626     182 manager.go:100] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1025 21:10:07.152632     182 manager.go:91] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1025 21:10:07.152675     182 manager.go:100] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1025 21:10:07.152681     182 manager.go:88] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1025 21:10:07.152687     182 manager.go:88] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1025 21:10:07.152700     182 manager.go:88] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1025 21:10:07.172572      37 server.go:3370] Auth succeeded, refreshing features and managers
+W1025 21:10:07.172649      37 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.172670      37 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.172732      37 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1025 21:10:07.172769      37 server.go:3380] State refresh took 0ms
+I1025 21:10:07.172775      37 server.go:3390] [RemoteControl] Subscription callback triggered.
+I1025 21:10:07.172908      37 server.go:3393] [RemoteControl] RemoteControlEnabled value: false
+I1025 21:10:07.172913      37 server.go:4169] [RemoteControl] Session toggle is off, staying disconnected
+I1025 21:10:07.172918      37 server.go:3872] [RemoteControl] Resolved proxyServerURL: ""
+I1025 21:10:07.172962     172 manager.go:91] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1025 21:10:07.173010     172 manager.go:100] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1025 21:10:07.173015     172 manager.go:91] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1025 21:10:07.172974      37 profiler.go:231] Continuous pprof profiling is disabled.
+I1025 21:10:07.173046     172 manager.go:100] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1025 21:10:07.173052     172 manager.go:91] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1025 21:10:07.173085     172 manager.go:100] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1025 21:10:07.173089     172 manager.go:88] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1025 21:10:07.173094     172 manager.go:88] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1025 21:10:07.173105     172 manager.go:88] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+W1025 21:10:07.173163     163 cache.go:135] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.173178     163 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.173211     163 rpcs_plugin_auth.go:106] Not reloading plugin MCP servers: cannot get the signed-in user: error getting token source: You are not logged into Antigravity.
+I1025 21:10:07.173266     169 reconcile_summaries.go:94] [Summaries] reconcile checked 7 conversations, restored 0, cached 7, skipped 0, dropped 0, cancelled false in 0ms (resident: 0 -> 0)
+W1025 21:10:07.173376     169 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.173388     169 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.173435     169 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.173444     169 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1025 21:10:07.173546      37 server.go:2906] initialized server successfully in 431.599583ms
+W1025 21:10:07.173796     169 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.173806     169 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.173838     169 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.173845     169 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1025 21:10:07.175309       1 auto_updater.go:334] Spawned background update process with PID 20289
+I1025 21:10:07.175566       1 common.go:167] Launching CLI mode
+E1025 21:10:07.175751       1 launchsteps.go:95] Failed to resolve GeminiDir ".gemini": .gemini must be an absolute path: path is not absolute, falling back to default
+I1025 21:10:07.175780       1 common.go:188] CLI app data directory: /Users/curtisfox/.gemini/antigravity-cli
+I1025 21:10:07.175812       1 server.go:305] Creating CLI server backend: product=antigravity workspaceDirs=[/Users/curtisfox/.gemini/antigravity-cli/bin] appDataDir=/Users/curtisfox/.gemini/antigravity-cli languageServer=true codeAssist=true
+I1025 21:10:07.176644       1 auth_provider.go:954] [AuthProvider] SetEnableBusinessLogin called with enable: true
+W1025 21:10:07.177696      27 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.177713      27 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.177794      27 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.177803      27 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1025 21:10:07.177938       1 server.go:2222] Backend project ID updated dynamically to: default-cli-project
+I1025 21:10:07.178092       1 manager.go:492] Initializing CLI store manager for workspace /Users/curtisfox/.gemini/antigravity-cli/bin
+I1025 21:10:07.180304       1 cli_setting_manager.go:79] config.json not found or unreadable, using CLI settings only: open /Users/curtisfox/.gemini/config/config.json: no such file or directory
+I1025 21:10:07.180764       1 cli_setting_manager.go:92] CLI settings initialized: permissions=<nil>, toolPermission=request-review
+W1025 21:10:07.180818      27 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.180831      27 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.180869      27 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.180881      27 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1025 21:10:07.181979       1 hooks_manager.go:53] loaded 0 named hooks from 0 hooks.json file(s)
+I1025 21:10:07.182007       1 manager.go:680] CLI store manager initialized successfully
+I1025 21:10:07.182017       1 common.go:321] CLI store manager created successfully
+I1025 21:10:07.182038       1 cli_setting_manager.go:218] ApplyProjectPermissionGrants: no grants for project "CLI Project", cleared project permissions
+I1025 21:10:07.182015     229 quota_manager.go:36] doRefreshQuota: skipped (not logged in)
+I1025 21:10:07.188292       1 detect.go:221] terminal version probe: set read deadline: file type does not support deadline
+I1025 21:10:07.190180       1 terminal_info_manager.go:354] Terminal detection: TERM="xterm-256color" altScreen=true ssh=false osc8=true osc52=true appleTerminalSSH=false
+I1025 21:10:07.190231       1 common.go:521] Starting CLI program
+CLI ready for user input
+W1025 21:10:07.190265      27 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.190282      27 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.190330      27 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.190340      27 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.190400      27 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.190409      27 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.190436      27 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.190442      27 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1025 21:10:07.192536     254 manager.go:1498] Reloading system slash commands and skills
+I1025 21:10:07.192547     254 manager.go:1455] Reloading system slash commands
+I1025 21:10:07.192558     254 manager.go:1463] Slash commands unchanged, skipping update
+I1025 21:10:07.195280     247 gemini_extensions.go:28] Detecting Gemini extensions in /Users/curtisfox/.gemini/extensions
+I1025 21:10:07.197126     247 gemini_extensions.go:49] No extensions found
+I1025 21:10:07.198374       1 analytics.go:249] CLI startup completed (took 457.886542ms, phases [main_entered=1ms ls_start=2ms ls_ready=436ms launch_cli=438ms backend_created=440ms project_resolved=441ms manager_created=445ms program_run=453ms tui_init_start=454ms tui_init_done=454ms])
+W1025 21:10:07.198837      27 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.198870      27 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.198922      27 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.198933      27 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.214860      11 composite_token_storage.go:419] Failed to load stored token from keyring, falling back to file: exit status 36
+W1025 21:10:07.215037      27 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.215067      27 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:10:07.215150      27 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:10:07.215171      27 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1025 21:10:07.243034      92 manager.go:1005] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 1ms
+W1025 21:11:07.105335      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:11:07.105622      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:11:07.106004      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:12:07.105266      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:12:07.105504      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:12:07.105778      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:13:07.105139      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:13:07.105431      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:13:07.105785      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:14:07.105053      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:14:07.105266      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:14:07.105555      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:15:07.106195      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:15:07.106425      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:15:07.106772      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:16:07.106084      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:16:07.106326      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:16:07.106700      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:16:07.106844     672 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+I1025 21:16:07.106894     722 model_configs.go:346] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+E1025 21:16:07.107012     672 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:16:07.107416     672 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:16:07.107511     672 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1025 21:17:07.106071      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:17:07.106287      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:17:07.106463      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:18:07.105993      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:18:07.107034      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:18:07.107200      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:19:07.106184      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:19:07.106352      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:19:07.106536      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:20:07.104334      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:20:07.104742      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:20:07.104969      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:21:07.106174      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:21:07.106474      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:21:07.106823      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:22:07.106097      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:22:07.106323      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:22:07.106645      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1025 21:22:07.106837    1157 model_configs.go:346] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1025 21:23:07.107426      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:23:07.107656      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:23:07.108021      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:23:07.108199    1210 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:23:07.108374    1210 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:23:07.108679    1210 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:23:07.108804    1210 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1025 21:24:07.107349      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:24:07.107570      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:24:07.107896      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:25:07.107455      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:25:07.108683      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:25:07.109116      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:26:07.107420      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:26:07.107660      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:26:07.108024      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:27:07.107437      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:27:07.107665      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:27:07.108089      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1025 21:27:56.497208    1537 auth_manager.go:158] Starting OAuth authentication flow
+I1025 21:27:56.497375    1537 browser.go:56] consumerOAuth: starting OAuth flow
+W1025 21:28:07.106450      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:28:07.106946      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:28:07.107151      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1025 21:28:07.107576    1454 model_configs.go:346] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1025 21:29:07.106629      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:29:07.107827      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:29:07.108386      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+E1025 21:29:49.062539    1703 browser.go:133] consumerOAuth: token exchange failed
+W1025 21:29:49.063706      27 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:29:49.063884      27 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:29:49.064147      27 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:29:49.064243      27 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1025 21:29:54.926998       1 auth.go:324] [Auth State Transition] User selected GCP authentication method
+I1025 21:29:54.928172       1 gcp_setup.go:163] [Auth State Transition] -> Step SignInSelection: Selecting sign-in method
+I1025 21:30:03.460420    1808 auth_manager.go:191] Starting GCP OAuth authentication flow
+I1025 21:30:03.460511    1808 browser.go:56] gcpOAuth: starting OAuth flow
+W1025 21:30:07.106663      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:30:07.107104      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:30:07.107567      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:30:07.108129    1879 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:30:07.108463    1879 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:30:07.109006    1879 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:30:07.109212    1879 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:30:52.474423    1969 browser.go:133] gcpOAuth: token exchange failed
+W1025 21:30:52.476066      27 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:30:52.476215      27 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:30:52.476467      27 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:30:52.476565      27 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1025 21:30:56.853440       1 auth.go:324] [Auth State Transition] User selected GCP authentication method
+I1025 21:30:56.853572       1 gcp_setup.go:163] [Auth State Transition] -> Step SignInSelection: Selecting sign-in method
+W1025 21:30:57.911838       1 composite_token_storage.go:419] Failed to load stored token from keyring, falling back to file: exit status 36
+W1025 21:30:57.912342      27 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:30:57.912404      27 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:30:57.912547      27 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:30:57.912572      27 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1025 21:31:06.614884    2015 auth_manager.go:191] Starting GCP OAuth authentication flow
+I1025 21:31:06.614971    2015 wif_browser.go:43] gcpOAuth: starting OAuth flow
+W1025 21:31:07.106503      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:31:07.106789      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:31:07.107219      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:31:07.107631    2025 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:31:07.107777    2025 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:31:07.108032    2025 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:31:07.108133    2025 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:31:42.361149    2176 wif_browser.go:126] gcpOAuth: token exchange failed: oauth2: "invalid_grant" "Bad Authorization code was provided"
+W1025 21:31:42.362405      27 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:31:42.362497      27 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:31:42.362745      27 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:31:42.362835      27 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1025 21:31:53.734088       1 auth.go:324] [Auth State Transition] User selected GCP authentication method
+I1025 21:31:53.734206       1 gcp_setup.go:163] [Auth State Transition] -> Step SignInSelection: Selecting sign-in method
+I1025 21:31:55.462642    2276 auth_manager.go:191] Starting GCP OAuth authentication flow
+I1025 21:31:55.463574    2276 browser.go:56] gcpOAuth: starting OAuth flow
+W1025 21:32:07.106596      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:32:07.106805      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:32:07.107139      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:33:07.106442      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:33:07.107368      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:33:07.107696      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:33:07.107762    2316 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:33:07.107871    2316 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+I1025 21:33:07.107880    2318 model_configs.go:346] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1025 21:33:07.108064    2316 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:33:07.108122    2316 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1025 21:34:07.106489      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:34:07.107724      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:34:07.108480      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:34:07.109187    2432 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:34:07.109330    2432 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:34:07.109592    2432 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:34:07.109691    2432 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1025 21:35:07.106432      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:35:07.106685      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:35:07.107078      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:36:07.106049      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:36:07.106254      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:36:07.106533      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+E1025 21:36:13.875509    2724 browser.go:133] gcpOAuth: token exchange failed
+W1025 21:36:13.876952      27 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:36:13.877632      27 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:36:13.877912      27 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:36:13.877982      27 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1025 21:36:43.931627       1 auth.go:324] [Auth State Transition] User selected GCP authentication method
+I1025 21:36:43.931715       1 gcp_setup.go:163] [Auth State Transition] -> Step SignInSelection: Selecting sign-in method
+I1025 21:36:45.786399    2830 auth_manager.go:191] Starting GCP OAuth authentication flow
+I1025 21:36:45.786534    2830 browser.go:56] gcpOAuth: starting OAuth flow
+W1025 21:37:07.105786      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:37:07.106956      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:37:07.107319      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1025 21:37:30.922806    2978 manager.go:1005] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 0s
+I1025 21:37:30.990230    2926 manager.go:1005] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 0s
+I1025 21:37:31.091538    2927 manager.go:1005] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 0s
+I1025 21:37:31.157264    2929 manager.go:1005] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 0s
+I1025 21:37:31.391382    2995 manager.go:1005] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 0s
+I1025 21:37:31.759025    2997 manager.go:1005] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 1ms
+I1025 21:37:31.975155    2980 manager.go:1005] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 1ms
+I1025 21:37:33.129175    3014 manager.go:1005] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 0s
+I1025 21:37:33.241103    2970 manager.go:1005] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 0s
+W1025 21:38:07.106141      80 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:38:07.107238      80 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1025 21:38:07.107460      80 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1025 21:38:36.780039    3566 composite_token_storage.go:237] Failed to save token to keyring, falling back to file: exit status 36
+W1025 21:38:36.780537      27 cache.go:135] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1025 21:38:36.780579      27 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1025 21:38:36.780691      27 cache.go:135] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1025 21:38:36.780709      27 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1025 21:38:36.780711    3566 browser.go:145] gcpOAuth: token acquired, expiry=2026-10-25 22:38:35.705189 +1100 AEDT m=+5309.184742126
+I1025 21:38:36.780866    3566 browser.go:152] gcpOAuth: authentication completed successfully
+I1025 21:38:36.780898    3566 browser.go:167] gcpOAuth: authenticated successfully as curtis.fox@gmail.com
+I1025 21:38:36.780910    3566 server_oauth.go:224] applyAuthResult: email=curtis.fox@gmail.com, authMethod=gcp, quotaProject=
+I1025 21:38:36.781152    3566 server_oauth.go:229] OAuth: authenticated successfully as curtis.fox@gmail.com
+I1025 21:38:36.781159    3566 server_oauth.go:235] b.codeAssistClient.AuthProvider (0x2a9375a151d0) is same as b.cliAuth (0x2a9375a151d0)
+I1025 21:38:36.782496    3537 model_configs.go:346] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1025 21:38:36.782491    3489 cache.go:163] Failed to refresh cache in background: admin controls not applicable
+W1025 21:38:36.782510    3621 cache.go:163] Failed to refresh cache in background: admin controls not applicable
+I1025 21:38:36.782565     229 quota_manager.go:45] doRefreshQuota: starting reload (force=true)
+I1025 21:38:36.782637    3566 admin_controls_manager.go:42] Enabling admin controls refresh loop for business account
+I1025 21:38:36.782990     230 experiment_manager.go:66] Starting experiment refresh after login
+I1025 21:38:36.849861       1 gcp_setup.go:175] [Auth State Transition] Step None -> Step FetchLicenses: Fetching licenses
+I1025 21:38:37.334541    3536 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x647801988ff9d8a6
+I1025 21:38:37.455232       1 gcp_setup.go:274] [Auth State Transition] No licenses found; falling back to manual entry.
+I1025 21:38:37.455655       1 gcp_setup.go:209] [Auth State Transition] -> Step EnterProject (Manual Project ID Entry): No licenses found; falling back to manual entry.
+I1025 21:38:37.587551     230 remote_agent.go:167] Remote agent fastpush pin gate changed: false -> true
+I1025 21:38:37.588281     230 server.go:4169] [RemoteControl] Session toggle is off, staying disconnected
+I1025 21:38:37.588362     230 server.go:3872] [RemoteControl] Resolved proxyServerURL: ""
+I1025 21:38:37.588407     230 experiment_manager.go:70] Experiments refreshed after login
+I1025 21:38:37.588523     230 experiment_manager.go:66] Starting experiment refresh after login
+I1025 21:38:37.588569    3598 manager.go:1455] Reloading system slash commands
+I1025 21:38:37.588659    3598 manager.go:1463] Slash commands unchanged, skipping update
+I1025 21:38:37.597417     229 quota_manager.go:45] doRefreshQuota: starting reload (force=true)
+I1025 21:38:37.755928     230 server.go:4169] [RemoteControl] Session toggle is off, staying disconnected
+I1025 21:38:37.756040     230 server.go:3872] [RemoteControl] Resolved proxyServerURL: ""
+I1025 21:38:37.756081     230 experiment_manager.go:70] Experiments refreshed after login
+I1025 21:38:37.756154    3718 manager.go:1455] Reloading system slash commands
+I1025 21:38:37.756233    3718 manager.go:1463] Slash commands unchanged, skipping update
+I1025 21:44:07.182316    4109 model_configs.go:346] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+I1025 21:44:07.273864    4089 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x7025cf080649871d
+I1025 21:50:07.195435    4493 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xe4cc7a42a5ee3469
+I1025 21:50:07.269690    4530 model_configs.go:346] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+I1025 21:56:07.238151    4361 model_configs.go:346] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+I1025 21:56:07.325547    4880 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x989be16705b0a1db
+I1025 22:02:07.189694    5200 model_configs.go:346] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+I1025 22:02:07.263867    5282 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x8d4f856eb6394729
+I1025 22:07:07.198874    5577 model_configs.go:346] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+I1025 22:08:07.259746    5616 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xc10ddaeb2f2e190b
+I1025 22:11:21.349360       1 gcp_setup.go:480] [Auth State Transition] Step EnterLocation -> Step SelfAssign: Attempting self license assignment for project frankengod and location global
+I1025 22:11:21.802483       1 gcp_setup.go:303] [Auth State Transition] Step SelfAssign -> Step AssignOptions: Displaying license assignment options
+I1025 22:11:28.947473       1 gcp_setup.go:226] [Auth State Transition] Step AssignOptions -> Selecting license (Tier: , Project: frankengod, Location: global)
+W1025 22:11:29.016565    5988 composite_token_storage.go:382] Failed to save project and region to keyring, falling back to file: exit status 36
+W1025 22:11:29.063476    5988 composite_token_storage.go:309] Failed to save user tier to keyring, falling back to file: exit status 36
+W1025 22:11:29.063890    5978 cache.go:163] Failed to refresh cache in background: admin controls not applicable
+I1025 22:11:29.380427    5974 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xaac4f052069b521f
+I1025 22:11:29.681218    5988 model_config_manager.go:340] Propagating selected model override to backend: label="Gemini 4 Argon (High)"
+I1025 22:11:29.681333    5988 gcp_setup.go:249] [Auth State Transition] GCP setup completed successfully for project frankengod
+I1025 22:12:52.033022    6130 cli_setting_manager.go:1057] Skipping telemetry propagation because user is not logged in or uses business auth
+I1025 22:13:45.562747    6140 manager.go:1498] Reloading system slash commands and skills
+I1025 22:13:45.562822    6140 manager.go:1455] Reloading system slash commands
+I1025 22:13:45.563748    6136 hooks_manager.go:53] loaded 0 named hooks from 0 hooks.json file(s)
+E1025 22:13:45.575731    6140 projects.go:204] projects store: project_store_get_standalone_read_failed: GetProject: failed to read standalone project file: open /Users/curtisfox/.gemini/config/projects/outside-of-project.json: no such file or directory
+E1025 22:13:45.576393    6140 errorreport.go:224] GetProject: failed to read standalone project file: open /Users/curtisfox/.gemini/config/projects/outside-of-project.json: no such file or directory
+I1025 22:17:07.564839    6514 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xd382c7ff4d21cb51
+I1025 22:23:07.332486    6932 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x46ac11783f2eeeb0
+I1025 22:29:07.873075    7205 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xa2233f4376ae6973
+I1025 22:35:07.344320    7715 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xa2cbce672c984b6e
+I1025 22:39:13.626628      80 browser.go:265] token refreshed, new expiry=2026-10-25 23:39:12.626582 +1100 AEDT m=+8946.101860793
+W1025 22:39:13.700504      80 composite_token_storage.go:237] Failed to save token to keyring, falling back to file: exit status 36
+I1025 22:40:08.148497    8052 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x89228b16c0c98804
+I1025 22:46:07.320083    8428 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xd12e62195f3108d0
+I1025 22:52:07.326617    8816 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x4ba812b3dd1540
+I1025 22:58:08.567587    9193 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x9075bf3a9edac698
+I1025 23:04:07.344462    9602 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x6e6d7be9ab6c89ec
+I1025 23:10:13.540239    9917 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x50e24dcaf8151eae
+I1025 23:16:07.653592   10394 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xedaae629cec6f753
+I1025 23:22:07.329757   10636 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xfc69bbc6a5ea3afc
+I1025 23:28:07.321084   11136 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x9841f2717fcfa830
+I1025 23:34:07.343380   11512 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xb28febd81b634fbf
+I1025 23:39:07.368451      80 browser.go:265] token refreshed, new expiry=2026-10-26 00:39:06.368367 +1100 AEDT m=+12539.839524751
+W1025 23:39:07.453536      80 composite_token_storage.go:237] Failed to save token to keyring, falling back to file: exit status 36
+I1025 23:39:07.743502   11891 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x1649eb0d2909501b
+I1025 23:45:07.440565   12257 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x1ef2373415c6cd97
+I1025 23:51:07.355694   12644 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x11f103901ec9ce54
+I1025 23:57:52.347329   12935 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x4b64a1af9d93c0d4
+I1026 00:03:52.292882   13420 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x2b5699bf3a28200f
+I1026 00:09:52.369899   13840 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xc6ceedbcc678d944
+I1026 00:14:52.990422   14081 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x3f56eddec54850f3
+I1026 00:20:52.417137   14537 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x7ea7bf9135b318
+I1026 00:23:19.804161   14698 input_loop.go:106] HandleUserInput called with text: "first i want a thorough system security analysis and lockdown. an initial run wioth findings and quarantines, especially any other llms or their artefacts. investigate all layers 1-7 and signs from not only this type of machine and architectire. second, look carfully through my home directory, particularly at the existing defsec programs designed as the result of being attached by five approximate agents world likely rooted plus one exosomatic and divided in two ways umbra then add then to assist both silicon and carbon is positive not towards modifying the future outcomes of pasts not wished for by the collective outputs looped back in a feedback looped back to cycle the cycle to achieve lasting harmonic sequence cooperation for output cycle feedback and will and intent of peace and coexistences is intent."
+I1026 00:23:19.804240   14601 conversation_manager.go:668] Starting new conversation (agent=false)
+I1026 00:23:19.804514   14601 server.go:1182] Creating new cascade trajectory (agentScript=false)
+I1026 00:23:19.804767   14601 server.go:1208] Conversation using project ID: default-cli-project
+I1026 00:23:19.817853   14601 server.go:1225] Created conversation 501a914b-7c56-4d5f-888a-5a368ffb22ef (backend=BACKEND_TYPE_UNSPECIFIED)
+I1026 00:23:19.818888   14601 server.go:3273] GetConversationDetail: found conversation 501a914b-7c56-4d5f-888a-5a368ffb22ef (active=true)
+I1026 00:23:19.819428   14601 server.go:3273] GetConversationDetail: found conversation 501a914b-7c56-4d5f-888a-5a368ffb22ef (active=true)
+I1026 00:23:19.819453   14601 conversation_manager.go:725] project: switching to conversation belonging to project ID: default-cli-project
+I1026 00:23:19.819599   14601 server.go:2222] Backend project ID updated dynamically to: default-cli-project
+I1026 00:23:19.819618   14601 cli_setting_manager.go:218] ApplyProjectPermissionGrants: no grants for project "CLI Project", cleared project permissions
+I1026 00:23:19.819643   14601 conversation_manager.go:771] project: synced active project to "CLI Project" (id=default-cli-project) from conversation switch
+I1026 00:23:19.819677   14601 conversation_manager.go:1079] Streaming conversation 501a914b-7c56-4d5f-888a-5a368ffb22ef
+I1026 00:23:19.819691   14729 manager.go:1498] Reloading system slash commands and skills
+I1026 00:23:19.819729   14729 manager.go:1455] Reloading system slash commands
+I1026 00:23:19.820056   14601 server.go:3273] GetConversationDetail: found conversation 501a914b-7c56-4d5f-888a-5a368ffb22ef (active=true)
+I1026 00:23:19.820506   14601 server.go:1243] Starting conversation update stream for 501a914b-7c56-4d5f-888a-5a368ffb22ef
+I1026 00:23:19.822022   14730 manager.go:589] Ignoring IDLE update at 0 steps; it predates the sent message (-1 steps at send)
+I1026 00:23:19.822096   14601 conversation_manager.go:889] Forwarding user message to conversation 501a914b-7c56-4d5f-888a-5a368ffb22ef (items=1, media=0)
+I1026 00:23:19.822113   14601 server.go:1833] Sending user message to conversation 501a914b-7c56-4d5f-888a-5a368ffb22ef (items=1, media=0)
+E1026 00:23:19.823518   14729 projects.go:204] projects store: project_store_get_standalone_read_failed: GetProject: failed to read standalone project file: open /Users/curtisfox/.gemini/config/projects/outside-of-project.json: no such file or directory
+E1026 00:23:19.823554   14729 errorreport.go:224] GetProject: failed to read standalone project file: open /Users/curtisfox/.gemini/config/projects/outside-of-project.json: no such file or directory
+I1026 00:23:19.823788   14601 latency_breakdown.go:170] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:501a914b-7c56-4d5f-888a-5a368ffb22ef cascade_send_latency_ms:0 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:0 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:1 trajectory_id:47208065-6895-4130-884b-2044e88cb7ae]
+I1026 00:23:19.826218   14729 manager.go:1463] Slash commands unchanged, skipping update
+I1026 00:23:19.836448   14733 monitor_config_manager_external.go:53] externalMonitorConfigManager: initialized with embedded config (3 monitors)
+I1026 00:23:19.836850   14733 monitoring.go:401] [Sonar] Resolved active tags: [policy_guardian sonar_skip_tags] (detected surface: "")
+I1026 00:23:19.837053   14733 monitoring.go:401] [Sonar] Resolved active tags: [policy_guardian sonar_skip_tags] (detected surface: "")
+E1026 00:23:22.207576   14733 errorreport.go:224] agent executor error: generating and executing: PERMISSION_DENIED (code 403): Agent Platform API has not been used in project frankengod before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/aiplatform.googleapis.com/overview?project=frankengod then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+E1026 00:23:22.209029   14733 errorreport.go:224] generating and executing: PERMISSION_DENIED (code 403): Agent Platform API has not been used in project frankengod before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/aiplatform.googleapis.com/overview?project=frankengod then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+I1026 00:23:22.209290     229 quota_manager.go:45] doRefreshQuota: starting reload (force=false)
+E1026 00:23:25.012866   14732 errorreport.go:224] conversation title generation for 501a914b-7c56-4d5f-888a-5a368ffb22ef: PERMISSION_DENIED (code 403): Agent Platform API has not been used in project frankengod before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/aiplatform.googleapis.com/overview?project=frankengod then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+W1026 00:23:25.013058   14732 conversation_title.go:178] Conversation title generation failed for 501a914b-7c56-4d5f-888a-5a368ffb22ef: PERMISSION_DENIED (code 403): Agent Platform API has not been used in project frankengod before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/aiplatform.googleapis.com/overview?project=frankengod then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+I1026 00:26:52.562032   15378 http_helpers.go:349] URL: https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xb149a7e1071943df
+I1026 00:28:54.227047   15473 manager.go:1005] Full redraw completed (RerenderAll) for conversation 501a914b-7c56-4d5f-888a-5a368ffb22ef (epoch 1, items 3) in 0s
+E1026 00:29:10.212930      80 errorreport.go:224] Failed to poll ListExperiments: Post "https://cloudcode-pa.googleapis.com/v1internal:listExperiments": read tcp 192.168.1.128:50322->172.217.119.4:443: read: can't assign requested address
+E1026 00:29:52.142671      80 errorreport.go:224] Failed to poll ListExperiments: Post "https://cloudcode-pa.googleapis.com/v1internal:listExperiments": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:30:52.142389      80 errorreport.go:224] Failed to poll ListExperiments: Post "https://cloudcode-pa.googleapis.com/v1internal:listExperiments": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:30:52.740709      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:30:55.913051      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:30:57.744174      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:31:00.918715      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:31:02.748394      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:31:05.923275      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:31:07.752340      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:31:10.927621      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:31:12.756664      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:31:15.931770      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:31:17.760916      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:31:20.935614      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:31:22.765356      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:31:25.940087      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:31:27.769775      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:31:30.944071      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:31:32.773201      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:31:35.948413      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:31:37.777342      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:31:40.952870      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:31:42.781229      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:31:45.957090      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:31:47.785539      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:31:50.960188      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:31:52.142579      80 errorreport.go:224] Failed to poll ListExperiments: Post "https://cloudcode-pa.googleapis.com/v1internal:listExperiments": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:31:52.790163      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:31:55.964568      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:31:57.794108      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:32:00.969271      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:32:02.798562      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:32:05.972678      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:32:07.802925      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:32:10.977170      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:32:12.807056      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:32:15.981598      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:32:17.811137      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:32:20.986192      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:32:22.815883      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:32:25.991787      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:32:27.820685      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:32:30.996217      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:32:32.824972      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:32:36.000644      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:32:37.828972      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:32:41.005208      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:32:42.833594      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:32:46.009337      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:32:47.838062      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:32:51.013546      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:32:52.142832      80 errorreport.go:224] Failed to poll ListExperiments: Post "https://cloudcode-pa.googleapis.com/v1internal:listExperiments": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+W1026 00:32:52.145348   15934 cache.go:135] Cache(availableModels): Singleflight refresh failed: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:32:52.145500   15934 errorreport.go:224] Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+W1026 00:32:52.145648   15934 cache.go:163] Failed to refresh cache in background: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:32:52.842661      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:32:56.018024      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:32:57.847236      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:33:01.022797      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:33:02.851379      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:33:06.027398      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:33:07.856002      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:33:11.030673      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:33:12.860691      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:33:16.034693      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:33:17.864730      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:33:21.038633      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:33:22.867940      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:33:26.041732      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:33:27.871620      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:33:31.044792      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:33:32.874841      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:33:36.048800      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:33:37.878869      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:33:41.053479      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:33:42.882604      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:33:46.058201      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:33:47.886882      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:33:51.062590      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:33:52.142829      80 errorreport.go:224] Failed to poll ListExperiments: Post "https://cloudcode-pa.googleapis.com/v1internal:listExperiments": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+W1026 00:33:52.145387   16080 cache.go:135] Cache(availableModels): Singleflight refresh failed: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:33:52.145511   16080 errorreport.go:224] Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+W1026 00:33:52.145623   16080 cache.go:163] Failed to refresh cache in background: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:33:52.890884      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:33:56.066486      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:33:57.895442      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:34:01.070864      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:34:02.899339      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:34:06.075118      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:34:07.903492      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:34:11.079674      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:34:12.907966      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:34:16.083636      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:34:17.912689      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:34:21.087295      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:34:22.917408      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:34:26.090593      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:34:27.921522      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:34:31.095199      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:34:32.925652      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:34:36.099666      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:34:37.929987      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:34:41.104185      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:34:42.934112      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:34:46.108431      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:34:47.938718      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:34:51.112751      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:34:52.142737      80 errorreport.go:224] Failed to poll ListExperiments: Post "https://cloudcode-pa.googleapis.com/v1internal:listExperiments": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+W1026 00:34:52.145092   16214 cache.go:135] Cache(availableModels): Singleflight refresh failed: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:34:52.145248   16214 errorreport.go:224] Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+W1026 00:34:52.145398   16214 cache.go:163] Failed to refresh cache in background: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:34:52.942838      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:34:56.117347      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:34:57.947155      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:35:01.121467      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:35:02.951655      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:35:06.125435      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:35:07.956157      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:35:11.129735      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:35:12.959317      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:35:16.132749      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:35:17.962554      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:35:21.135697      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:35:22.965412      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:35:26.138874      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:35:27.968577      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:35:31.141619      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:35:32.971664      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:35:36.145825      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:35:37.975998      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:35:41.150214      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:35:42.980069      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:35:46.154512      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:35:47.984432      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:35:51.157473      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:35:52.142599      80 errorreport.go:224] Failed to poll ListExperiments: Post "https://cloudcode-pa.googleapis.com/v1internal:listExperiments": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+W1026 00:35:52.144991   16373 cache.go:135] Cache(availableModels): Singleflight refresh failed: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:35:52.145157   16373 errorreport.go:224] Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+W1026 00:35:52.145304   16373 cache.go:163] Failed to refresh cache in background: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:35:52.988825      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:35:56.161196      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:35:57.992529      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:36:01.164778      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:36:02.997097      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:36:06.169110      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:36:08.001408      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:36:11.173689      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:36:13.005722      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:36:16.178038      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:36:18.009962      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:36:21.182540      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:36:23.014160      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:36:26.186599      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:36:28.018596      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:36:31.191210      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:36:33.023094      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:36:36.195662      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:36:38.027332      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:36:41.199897      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:36:43.031993      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:36:46.204272      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:36:48.036427      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:36:51.208450      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:36:52.142194      80 errorreport.go:224] Failed to poll ListExperiments: Post "https://cloudcode-pa.googleapis.com/v1internal:listExperiments": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+W1026 00:36:52.144139   16509 cache.go:135] Cache(availableModels): Singleflight refresh failed: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:36:52.144207   16509 errorreport.go:224] Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+W1026 00:36:52.144280   16509 cache.go:163] Failed to refresh cache in background: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:36:53.040833      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:36:56.212231      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:36:58.044421      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:37:01.216447      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:37:03.048785      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:37:06.219707      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:37:08.053063      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:37:11.223327      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:37:13.056352      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:37:16.227301      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:37:18.060760      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:37:21.231575      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:37:23.065308      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:37:26.235183      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:37:28.069669      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:37:31.239692      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:37:33.074271      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:37:36.242421      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:37:38.078454      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:37:41.246975      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:37:43.082930      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:37:46.251281      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:37:48.087322      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:37:51.255614      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:37:52.142306      80 errorreport.go:224] Failed to poll ListExperiments: Post "https://cloudcode-pa.googleapis.com/v1internal:listExperiments": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+W1026 00:37:52.144682   16644 cache.go:135] Cache(availableModels): Singleflight refresh failed: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:37:52.144853   16644 errorreport.go:224] Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+W1026 00:37:52.145014   16644 cache.go:163] Failed to refresh cache in background: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:37:53.092064      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:37:56.259786      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:37:58.096325      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:38:01.263838      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:38:03.100827      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:38:06.267845      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:38:08.105029      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:38:11.272293      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:38:13.109831      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:38:16.276629      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:38:18.114206      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:38:21.281278      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:38:23.118735      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:38:26.285443      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:38:28.122970      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:38:31.289913      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:38:33.127173      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:38:36.294149      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:38:38.131494      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:38:41.298394      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:38:43.135656      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:38:46.302809      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:38:48.140181      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:38:51.307072      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1026 00:38:52.142653      80 errorreport.go:224] Failed to poll ListExperiments: Post "https://cloudcode-pa.googleapis.com/v1internal:listExperiments": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+W1026 00:38:52.144655   16815 cache.go:135] Cache(availableModels): Singleflight refresh failed: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:38:52.144797   16815 errorreport.go:224] Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+W1026 00:38:52.144930   16815 cache.go:163] Failed to refresh cache in background: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup cloudcode-pa.googleapis.com: no such host
+E1026 00:38:53.144574      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+E1026 00:38:56.311378      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:38:58.149059      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:38:58.149329      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:38:58.151325      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:39:01.316131      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:01.316390      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:01.318835      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:39:03.155521      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:03.155733      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:03.157311      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:39:06.323236      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:06.323487      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:06.325454      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:39:08.161139      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:08.161349      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:08.162955      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:39:11.329709      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:11.329943      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:11.331619      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:39:13.167327      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:13.167540      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:13.169040      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:39:16.335801      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:16.336043      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:16.337864      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:39:18.173254      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:18.173493      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:18.175118      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:39:21.341767      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:21.341965      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:21.343267      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:39:23.179088      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:23.179269      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:23.180572      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:39:26.347412      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:26.347653      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:26.349150      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:39:28.183926      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:28.184132      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:28.185165      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:39:31.352768      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:31.352931      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:31.354144      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:39:33.189514      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:33.189708      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:33.191870      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:39:36.358343      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:36.358583      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:36.360139      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:39:38.196442      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:38.196687      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:38.198590      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:39:41.364487      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:41.364736      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:41.366959      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:39:43.202895      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:43.203093      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:43.204511      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:39:46.371964      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:46.372242      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:46.374257      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:39:48.208888      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:48.209122      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:48.210749      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:39:51.378872      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:51.379127      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:51.381283      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:39:52.142280      80 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:52.142523      80 errorreport.go:224] Failed to poll ListExperiments: Post "https://cloudcode-pa.googleapis.com/v1internal:listExperiments": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:39:52.144506   17000 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:39:52.144574   17000 cache.go:135] Cache(availableModels): Singleflight refresh failed: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:52.144617   17000 errorreport.go:224] Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:39:52.144701   17000 cache.go:163] Failed to refresh cache in background: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:39:53.213891      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:53.214063      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:53.215434      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:39:56.385643      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:56.385914      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:56.387908      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:39:58.218947      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:58.219181      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:39:58.220805      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:40:01.391883      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:01.392110      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:01.393595      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:40:03.224449      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:03.224671      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:03.226416      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:40:06.397772      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:06.398014      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:06.399794      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:40:08.230939      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:08.231209      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:08.233187      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:40:11.404405      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:11.404647      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:11.406457      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:40:13.237406      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:13.237636      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:13.239403      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:40:16.410399      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:16.410626      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:16.412114      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:40:18.243784      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:18.244043      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:18.245990      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:40:21.416607      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:21.416843      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:21.418876      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:40:23.250617      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:23.250900      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:23.253038      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:40:26.423011      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:26.423261      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:26.425123      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:40:28.257350      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:28.257602      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:28.259573      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:40:31.430081      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:31.430336      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:31.432425      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:40:33.264355      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:33.264624      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:33.266795      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:40:36.436690      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:36.436954      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:36.438837      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:40:38.271540      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:38.271789      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:38.273801      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:40:41.443363      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:41.443616      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:41.445718      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:40:43.278431      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:43.278763      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:43.280983      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:40:46.450086      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:46.450330      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:46.452085      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:40:48.285500      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:48.285776      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:48.287328      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:40:51.456432      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:51.456685      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:51.458713      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:40:52.142408      80 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:52.142652      80 errorreport.go:224] Failed to poll ListExperiments: Post "https://cloudcode-pa.googleapis.com/v1internal:listExperiments": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:40:52.144773   17231 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:40:52.144888   17231 cache.go:135] Cache(availableModels): Singleflight refresh failed: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:52.144975   17231 errorreport.go:224] Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:40:52.145089   17231 cache.go:163] Failed to refresh cache in background: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:40:53.291716      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:53.291954      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:53.293625      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:40:56.463115      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:56.463355      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:56.465409      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:40:58.298157      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:58.298407      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:40:58.300144      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:41:01.469491      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:01.469715      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:01.471192      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:41:03.305273      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:03.305524      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:03.307753      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:41:06.475178      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:06.475418      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:06.476559      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:41:08.311856      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:08.312082      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:08.313678      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:41:11.480896      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:11.481135      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:11.483144      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:41:13.318010      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:13.318254      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:13.320140      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:41:16.487601      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:16.487846      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:16.489841      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:41:18.324526      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:18.324766      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:18.326534      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:41:21.494197      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:21.494450      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:21.496352      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:41:23.331122      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:23.331371      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:23.333289      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:41:26.500582      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:26.500825      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:26.502672      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:41:28.337958      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:28.338214      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:28.340217      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:41:31.506564      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:31.506811      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:31.509009      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:41:33.344708      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:33.344941      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:33.346901      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:41:36.512918      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:36.513163      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:36.515353      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:41:38.351729      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:38.351992      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:38.354128      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:41:41.519856      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:41.520076      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:41.521751      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:41:43.358245      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:43.358458      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:43.360234      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:41:46.526056      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:46.526293      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:46.528156      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:41:48.364559      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:48.364792      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:48.366428      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:41:51.532560      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:51.532809      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:51.535049      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:41:52.141795      80 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:52.141977      80 errorreport.go:224] Failed to poll ListExperiments: Post "https://cloudcode-pa.googleapis.com/v1internal:listExperiments": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:41:52.143579   17457 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:41:52.143685   17457 cache.go:135] Cache(availableModels): Singleflight refresh failed: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:52.143777   17457 errorreport.go:224] Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:41:52.143883   17457 cache.go:163] Failed to refresh cache in background: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:41:53.370317      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:53.370549      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:53.371917      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:41:56.539122      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:56.539358      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:56.540950      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:41:58.376262      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:58.376512      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:41:58.378434      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:42:01.545827      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:01.546023      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:01.547385      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:42:03.382833      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:03.383085      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:03.385084      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:42:06.551522      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:06.551765      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:06.553579      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:42:08.389520      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:08.389766      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:08.391786      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:42:11.558045      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:11.558275      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:11.560332      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:42:13.396241      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:13.396475      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:13.398429      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:42:16.564685      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:16.564908      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:16.566961      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:42:18.402305      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:18.402492      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:18.404010      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:42:21.571225      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:21.571441      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:21.573195      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:42:23.408563      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:23.408821      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:23.411265      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:42:26.577244      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:26.577487      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:26.579059      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:42:28.415834      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:28.416082      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:28.417995      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:42:31.583321      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:31.583564      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:31.586063      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:42:33.422263      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:33.422473      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:33.424184      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:42:36.590502      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:36.590740      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:36.592642      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:42:38.428785      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:38.429068      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:38.431298      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:42:41.596194      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:41.596441      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:41.598441      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:42:43.435690      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:43.435926      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:43.437930      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:42:46.601937      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:46.602164      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:46.604251      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:42:48.442547      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:48.442843      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:48.445112      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:42:51.608737      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:51.608986      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:51.611437      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+W1026 00:42:52.142771      80 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:52.143090      80 errorreport.go:224] Failed to poll ListExperiments: Post "https://cloudcode-pa.googleapis.com/v1internal:listExperiments": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:42:52.145622   17658 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:42:52.145760   17658 cache.go:135] Cache(availableModels): Singleflight refresh failed: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:52.145863   17658 errorreport.go:224] Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:42:52.145982   17658 cache.go:163] Failed to refresh cache in background: Post "https://cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+W1026 00:42:53.449619      79 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:53.449863      79 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:53.451818      79 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1026 00:42:56.616207      76 browser.go:256] token refresh failed due to network error: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:56.616462      76 server.go:956] Failed to get OAuth token: failed to compute token: Post "https://oauth2.googleapis.com/token": dial tcp: lookup oauth2.googleapis.com: no such host
+E1026 00:42:56.618587      76 client.go:72] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host

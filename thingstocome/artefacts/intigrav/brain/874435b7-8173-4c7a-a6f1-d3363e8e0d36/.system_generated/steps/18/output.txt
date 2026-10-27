@@ -1,0 +1,95 @@
+Command exited with code 0.
+
+Command output:
+=== FILE: /Users/curtisfox/Library/Application Support/Claude/ant-did ===
+-rw-------@ 1 curtisfox  staff  48  5 May 04:51 /Users/curtisfox/Library/Application Support/Claude/ant-did
+04a344818cc350767888510f675225403b4c32ff872c35fc68ae2dbf58dd8104  /Users/curtisfox/Library/Application Support/Claude/ant-did
+YmZlZDljODMtMjE3OS00MmQ1LWE1MmYtMTU3NDNiZWNkNTY1
+=== FILE: /Users/curtisfox/Library/Application Support/Claude/bridge-state.json ===
+-rw-------@ 1 curtisfox  staff  382  5 May 06:23 /Users/curtisfox/Library/Application Support/Claude/bridge-state.json
+50baaf5af5722798f73aa1a54b834562ec12eeae185572da221776a900caa315  /Users/curtisfox/Library/Application Support/Claude/bridge-state.json
+{
+  "3344044a-9642-4fa1-903b-984f2c971ca4:264a0a41-5225-4f0c-93b5-f8ed90a911ae": {
+    "enabled": true,
+    "userConsented": true,
+    "environmentId": "env_01T8voCuBXDGTJHToHxBh3wR",
+    "remoteSessionId": "cse_018QMK9khX866Mv8Ae5YZDTD",
+    "localSessionId": "local_ditto_3344044a-9642-4fa1-903b-984f2c971ca4",
+    "processedMessageUuids": [],
+    "pendingProcessedAcks": []
+  }
+}
+=== FILE: /Users/curtisfox/Library/Application Support/Claude/buddy-tokens.json ===
+-rw-------@ 1 curtisfox  staff  68  5 May 06:39 /Users/curtisfox/Library/Application Support/Claude/buddy-tokens.json
+33c188958a0cb70492b965293c6fb4d1f7d8a57caa80d4640d8a61c860eed5f7  /Users/curtisfox/Library/Application Support/Claude/buddy-tokens.json
+{
+	"tokens-today": {
+		"date": "2026-05-05",
+		"tokens": 140375
+	}
+}
+=== FILE: /Users/curtisfox/Library/Application Support/Claude/claude_desktop_config.json ===
+-rw-------@ 1 curtisfox  staff  543  5 May 06:34 /Users/curtisfox/Library/Application Support/Claude/claude_desktop_config.json
+a0ff265abccee7038d6145728803a7881073456a80a82d2d8774780d9318fbe3  /Users/curtisfox/Library/Application Support/Claude/claude_desktop_config.json
+{
+  "preferences": {
+    "coworkWebSearchEnabled": true,
+    "ccdScheduledTasksEnabled": true,
+    "sidebarMode": "epitaxy",
+    "coworkScheduledTasksEnabled": true,
+    "chromeExtensionEnabled": false,
+    "launchEnabled": false,
+    "chillingSlothLocation": "default",
+    "ccBranchPrefix": "spinlog",
+    "coworkOnboardingResumeStep": {
+      "step": "setup",
+      "accountKey": "3344044a-9642-4fa1-903b-984f2c971ca4:264a0a41-5225-4f0c-93b5-f8ed90a911ae"
+    }
+  },
+  "isDxtAutoUpdatesEnabled": false,
+  "isUsingBuiltInNodeForMcp": false
+}
+=== FILE: /Users/curtisfox/Library/Application Support/Claude/config.json ===
+-rw-r--r--@ 1 curtisfox  staff  503  5 May 06:53 /Users/curtisfox/Library/Application Support/Claude/config.json
+291f02d66f0ef4b2aca227601024f001a736a0da8e399f57c620bf215cdfa0bb  /Users/curtisfox/Library/Application Support/Claude/config.json
+{
+	"locale": "en-US",
+	"lastSeenRequireCoworkFullVmSandbox": null,
+	"hasTrackedInitialActivation": true,
+	"userThemeMode": "dark",
+	"oauth:tokenCache": "djEw0lzpKr6zDlaLrFyk6/z2uQ==",
+	"dxt:allowlistEnabled:3344044a-9642-4fa1-903b-984f2c971ca4": false,
+	"dxt:allowlistLastUpdated:3344044a-9642-4fa1-903b-984f2c971ca4": "2026-05-04T20:26:19.241Z",
+	"dxt:allowlistCache:3344044a-9642-4fa1-903b-984f2c971ca4": "djEwYUFBzMDkZSvJnnrMhMgV6GvJd/9LE2v8mOYhrFkHlI5qsaTQrNjAChYMqA//g+5TlA3WGEsF4HG3vIec62QSXw=="
+}
+=== FILE: /Users/curtisfox/Library/Application Support/Claude/cowork-enabled-cli-ops.json ===
+-rw-------@ 1 curtisfox  staff  61  5 May 04:52 /Users/curtisfox/Library/Application Support/Claude/cowork-enabled-cli-ops.json
+8f0f58ccfb912413b70cc87d2e63444d91ceb746cb033ca7dbbe33865c38f11e  /Users/curtisfox/Library/Application Support/Claude/cowork-enabled-cli-ops.json
+{
+	"ownerAccountId": "264a0a41-5225-4f0c-93b5-f8ed90a911ae"
+}
+=== FILE: /Users/curtisfox/Library/Application Support/Claude/extensions-blocklist.json ===
+-rw-------@ 1 curtisfox  staff  177  5 May 06:26 /Users/curtisfox/Library/Application Support/Claude/extensions-blocklist.json
+2422fb4efd60fda526e1e7306e05ee603bfc837135889631c506eeaecd4ca7b2  /Users/curtisfox/Library/Application Support/Claude/extensions-blocklist.json
+[
+  {
+    "entries": [],
+    "lastUpdated": "2026-05-04T20:26:19.207Z",
+    "url": "https://claude.ai/api/organizations/3344044a-9642-4fa1-903b-984f2c971ca4/dxt/blocklist"
+  }
+]
+=== FILE: /Users/curtisfox/Library/Application Support/Claude/git-worktrees.json ===
+-rw-------@ 1 curtisfox  staff  41  5 May 04:51 /Users/curtisfox/Library/Application Support/Claude/git-worktrees.json
+8fc79e5ab7122d9bdefc19199129249ed3823801840d7d065579dfdae8cfad15  /Users/curtisfox/Library/Application Support/Claude/git-worktrees.json
+{
+	"worktrees": {},
+	"schemaVersion": 2
+}
+=== FILE: /Users/curtisfox/Library/Application Support/Claude/Local State ===
+-rw-------@ 1 curtisfox  staff  57  5 May 04:51 /Users/curtisfox/Library/Application Support/Claude/Local State
+8ee1cfceebed789ab224f497ca8e7ad76f0abb80bd30947e6bd0544bfc236dee  /Users/curtisfox/Library/Application Support/Claude/Local State
+{"uninstall_metrics":{"installation_date2":"1777920688"}}
+=== FILE: /Users/curtisfox/Library/Application Support/Claude/Preferences ===
+-rw-------@ 1 curtisfox  staff  216  5 May 07:16 /Users/curtisfox/Library/Application Support/Claude/Preferences
+d6ddccbb1514b29ce1748147d6b985c9ddeb5159ccb9dc2cf61c50128a4d1896  /Users/curtisfox/Library/Application Support/Claude/Preferences
+{"electron":{"media":{"device_id_salt":"A459E05C2BB2DEB785B1CBE8B5E1FB5B"}},"migrated_user_scripts_toggle":true,"partition":{"per_host_zoom_levels":{"9061705898330663332":{}}},"spellcheck":{"dictionaries":["en-AU"]}}

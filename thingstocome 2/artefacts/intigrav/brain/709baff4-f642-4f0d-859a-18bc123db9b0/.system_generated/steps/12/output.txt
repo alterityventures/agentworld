@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 9
+    print(f"\n[STEP {obj.get(\"step_index\")}] USER ({obj.get(\"created_at\")}):")
+                              ^
+SyntaxError: unexpected character after line continuation character

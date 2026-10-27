@@ -1,0 +1,4480 @@
+{
+  "executed_at": "2026-10-23T22:07:24Z",
+  "elapsed_seconds": 8.91,
+  "desktop_claude_status": "ERR:Cannot move the non-empty directory '/Users/curtisfox/Desktop/.claude': Lacking write permission to '/Users/curtisfox/Desktop/.claude'.",
+  "summary_counts": {
+    "root_or_other_uid_paths": 460,
+    "paths_with_xattr_at_flag": 39924,
+    "xattr_seen:com.apple.macl": 360,
+    "xattrs_removed_total": 42352,
+    "xattr_seen:com.apple.quarantine": 28051,
+    "xattr_seen:com.apple.provenance": 11915,
+    "xattr_seen:com.apple.metadata:kMDItemWhereFroms": 315,
+    "paths_with_bsd_flags": 165,
+    "bsd_flags_cleared": 155,
+    "xattr_seen:com.apple.TextEncoding": 17,
+    "xattr_seen:com.apple.lastuseddate#PS": 589,
+    "xattr_seen:com.apple.metadata:kMDLabel_ryrs3jw3mv6gdq6d5yb5nqia4a": 28,
+    "xattr_seen:com.apple.FinderInfo": 212,
+    "xattr_seen:com.apple.metadata:kMDItemIsScreenCapture": 52,
+    "xattr_seen:com.apple.decmpfs": 9,
+    "xattr_seen:com.apple.fileprovider.fpfs#P": 9,
+    "xattr_seen:com.apple.cscachefs": 31,
+    "xattr_seen:com.apple.metadata:kMDItemScreenCaptureGlobalRect": 35,
+    "xattr_seen:com.apple.metadata:kMDItemScreenCaptureType": 35,
+    "xattr_seen:com.apple.metadata:_kMDItemUserTags": 16,
+    "xattr_seen:com.apple.iwork.documentUUID#PS": 4,
+    "xattr_seen:com.apple.LaunchServices.OpenWith": 4,
+    "readonly_modes_unlocked": 20621,
+    "xattr_seen:com.apple.genstore.origposixname": 2,
+    "xattr_seen:com.apple.ResourceFork": 1,
+    "xattr_seen:com.apple.cs.CodeDirectory": 139,
+    "xattr_seen:com.apple.cs.CodeEntitlements": 139,
+    "xattr_seen:com.apple.cs.CodeRequirements": 139,
+    "xattr_seen:com.apple.cs.CodeRequirements-1": 139,
+    "xattr_seen:com.apple.cs.CodeSignature": 139,
+    "xattr_seen:com.apple.fileprovider.ignore#P": 1,
+    "xattr_seen:com.apple.metadata:com_apple_backup_excludeItem": 1
+  },
+  "kernel_protected_or_errors": {
+    "xattr:com.apple.provenance:errno_13": 14,
+    "xattr:com.apple.macl:errno_13": 16,
+    "chflags:PermissionError": 10
+  },
+  "sample_modified_paths": [
+    {
+      "path": "/Users/curtisfox/Downloads",
+      "old_mode": "0o700",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/main-v040-blind",
+      "old_mode": "0o700",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/.claude",
+      "old_mode": "0o755",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [],
+      "xattrs_kernel_protected": [
+        {
+          "attr": "com.apple.provenance",
+          "err": 13
+        }
+      ]
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/backups",
+      "old_mode": "0o755",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/googlechrome.dmg",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/m3_forensic_dryrun.txt",
+      "old_mode": "0o644",
+      "old_flags": "0x40",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS",
+        "com.apple.macl",
+        "com.apple.metadata:kMDLabel_ryrs3jw3mv6gdq6d5yb5nqia4a"
+      ],
+      "xattrs_removed": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS",
+        "com.apple.macl",
+        "com.apple.metadata:kMDLabel_ryrs3jw3mv6gdq6d5yb5nqia4a"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/conversations.json",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/501 36472 62746   0 12:09PM ttys000    3:51.79 :U",
+      "old_mode": "0o644",
+      "old_flags": "0x40",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS",
+        "com.apple.macl",
+        "com.apple.metadata:kMDLabel_ryrs3jw3mv6gdq6d5yb5nqia4a",
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS",
+        "com.apple.macl",
+        "com.apple.metadata:kMDLabel_ryrs3jw3mv6gdq6d5yb5nqia4a",
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/.DS_Store",
+      "old_mode": "0o644",
+      "old_flags": "0x8000",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/NOTES1.md",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/main-v040-blind.zip",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/staf.store.db",
+      "old_mode": "0o700",
+      "old_flags": "0x40",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS",
+        "com.apple.macl",
+        "com.apple.metadata:kMDLabel_ryrs3jw3mv6gdq6d5yb5nqia4a"
+      ],
+      "xattrs_removed": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS",
+        "com.apple.macl",
+        "com.apple.metadata:kMDLabel_ryrs3jw3mv6gdq6d5yb5nqia4a"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/BP2026080443547.pdf",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/plist.tar",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl"
+      ],
+      "xattrs_removed": [],
+      "xattrs_kernel_protected": [
+        {
+          "attr": "com.apple.macl",
+          "err": 13
+        }
+      ]
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/literary-craft.zip",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/grayfox_panoply_share_certs",
+      "old_mode": "0o700",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/.DS_Store",
+      "old_mode": "0o644",
+      "old_flags": "0x8000",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tshirts/CAD313-2-l.jpg",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tshirts/Screenshot 2024-01-08 at 8.40.36\u202fpm.png",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.metadata:kMDItemIsScreenCapture",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.metadata:kMDItemIsScreenCapture",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tshirts/Screenshot 2024-03-12 at 5.55.39\u202fam.png",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.metadata:kMDItemIsScreenCapture"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.metadata:kMDItemIsScreenCapture"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tshirts/BAD314-2-l.jpg",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tshirts/Screenshot 2024-01-08 at 8.17.35\u202fpm.png",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.metadata:kMDItemIsScreenCapture"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.metadata:kMDItemIsScreenCapture"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tshirts/dark",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_removed": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tshirts/BAD314-1-l.jpg",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/47.logicx",
+      "old_mode": "0o700",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo",
+        "com.apple.decmpfs",
+        "com.apple.fileprovider.fpfs#P",
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo",
+        "com.apple.decmpfs",
+        "com.apple.fileprovider.fpfs#P",
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/69.logicx",
+      "old_mode": "0o700",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo",
+        "com.apple.decmpfs",
+        "com.apple.fileprovider.fpfs#P",
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo",
+        "com.apple.decmpfs",
+        "com.apple.fileprovider.fpfs#P",
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/.DS_Store",
+      "old_mode": "0o644",
+      "old_flags": "0x8000",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/47.logicx/Alternatives/000/ProjectData",
+      "old_mode": "0o640",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_removed": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/47.logicx/Alternatives/000/WindowImage.jpg",
+      "old_mode": "0o640",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_removed": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/47.logicx/Alternatives/000/Project File Backups/00/ProjectData",
+      "old_mode": "0o640",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_removed": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/47.logicx/Media/Audio Files/047_1.WAV",
+      "old_mode": "0o751",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_removed": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/47.logicx/Media/Audio Files/062_1.WAV",
+      "old_mode": "0o751",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_removed": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/47.logicx/Media/Audio Files/047_1.1.wav",
+      "old_mode": "0o640",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_removed": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/47.logicx/Media/Audio Files/069_2.WAV",
+      "old_mode": "0o751",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_removed": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/47.logicx/Media/Audio Files/069_1.WAV",
+      "old_mode": "0o751",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_removed": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/69.logicx/Alternatives/000/ProjectData",
+      "old_mode": "0o640",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_removed": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/69.logicx/Alternatives/000/WindowImage.jpg",
+      "old_mode": "0o640",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_removed": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/69.logicx/Alternatives/000/Project File Backups/00/ProjectData",
+      "old_mode": "0o640",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_removed": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/69.logicx/Alternatives/000/Project File Backups/01/ProjectData",
+      "old_mode": "0o640",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_removed": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/69.logicx/Media/Audio Files/069_2.WAV",
+      "old_mode": "0o751",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_removed": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/69.logicx/Media/Audio Files/069_1.WAV",
+      "old_mode": "0o751",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_removed": [
+        "com.apple.cscachefs"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tctsy/tctsy video instructions",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.macl",
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.macl",
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tctsy/.DS_Store",
+      "old_mode": "0o644",
+      "old_flags": "0x8000",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tctsy/reflections/Posttraumatic Growth",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tctsy/resources/TCTSY-F Good Standing Details (rev. 4-22).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tctsy/resources/Dissociation_.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tctsy/resources/Research (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tctsy/resources/Research.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tctsy/resources/Resources.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tctsy/resources/Studies.pptx",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/cf/lifestory_2020_01_06_19_35_27.mp3",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_0799.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Annual tax statement (01 Jul 2022 - 30 Jun 2023).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-17.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/clo.txt",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/GC - Curtis to sign.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/WhatsApp Video 2023-10-15 at 6.22.10 PM.mp4",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1055.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/ausbeds__curtis_fox_labels.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Statement20220930.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/DALL\u00b7E 2024-01-08 19.54.17 - A puffshroom in a magical forest setting, now adorned with big eyelashes and wearing a dress. The puffshroom has a large, fluffy cap in soft pastel co.png",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IRE Lease for 115 George Street West, Burleigh Heads.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231026.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/2023-02-24-ingleside-fire-14.webp",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Advice letter Final 250324.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-1 (1).jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/CertificateOfCurrency.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_0798.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Key organisations, potential competitors and practive management software providers - v1 - 14Dec23.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Wallace_A.Supposedly.Fun.Thing.I'll.Never.Do.Again.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Annual investment statement (01 Jul 2022 - 30 Jun 2023).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Pollen_NDA.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231018.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/personal-training-discount-prices.07.2017 (1) (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Will-Samuel_Sparrow-2023-10-03.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/TCTSY-F Good Standing Details (rev. 4-22).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/240322_Gated Legacy & Pollen SLA.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Last Will and Testament (long-form).FRITH.3.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Last Will and Testament (long-form).FRITH.3 (2).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Statement20221230.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/215844_5354821497_8358_n.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Dissociation_.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Statement20220930 (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Gated Legacy - DRAFT - v1 30Nov23.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1683.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Gated Legacy Project Context Session Pre-read (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/coffee labels.docx",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Last Will and Testament (long-form).FRITH.3 (3).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1680.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20230921.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/LegacyGate-main.zip",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/39949_471415570648_5309560_n.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Copy of RockyHillsRetreat_MelanieKate-75.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Consent_Orders_proposedorderstemplate_0921V1.docx",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/E01  Pilot.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Rocky Hills Retreat.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1680.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/DALL\u00b7E 2023-11-15 09.54.24 - A visual representation of a dual-interface platform for individual clients and professionals in the context of legal and financial services. The imag.png",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Gated Legacy discussion 14Nov23.docx",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Luvo NDA.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/contract.pdf (T2352636xD3FB5).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Provider_NSW_by_Name_20210329_0.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RHR Type+square logo on white.eps",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Curtis.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Statement20230630 (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-13.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Electronic ticket receipt, October 29 for MR CURTIS FOX.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Krishna Village _.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_0776.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Transfer Form.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231014_154118.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RHR Type only Logo.eps",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/CT 140027-6 (T2541074xD3FB5).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/github-Gated-Legacy-receipt-2023-10-02 (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231213131312519.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/curtains glasshouse side.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Research (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Research.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-61.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20240131.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Electronic ticket receipt, October 15 for MR CURTIS FOX.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Electronic ticket receipt, August 10 for MR CURTIS FOX.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231211120318382.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-88.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Authority To Operate -GATED DEVELOPMENTS PTY LTD.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231127.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/curtains church full.jpeg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1223.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/WW_Wordpress&Elementor_CHEATSHEET_v1.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Tax Invoice 879452 (T2467452xD3FB5).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Document 171 - Enrolment Pack - Cert III & IV in Fitness FFS Online v65_encrypted_.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/E-ticket_passenger_5bc10779d632dead8df07dc554e6bf9b.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/ARTPAY DUBAI 2024 - CONFERENCE BROCHURE-compressed.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Credit Card Slip_Part1.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-62.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Gated Legacy - Distribution Strategty - v2 26Feb24.pptx",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/coffee labels (1).docx",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Key organisations, potential competitors and practive management software providers - v1 - 14Dec23.docx",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/35b292c3-5a63-4a0e-abc8-7674cc6382ad.html",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Ticketing Tax Invoice SXSW Live (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-61 (1).jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-8.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Electronic ticket receipt, October 01 for MR CURTIS FOX.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/dimensions working out (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Electronic ticket receipt, September 22 for MR CURTIS FOX.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Transfer forms.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/script_lowres.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Minute - transfer shares (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231122.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/luvo_nda_2.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/JustCo Sydney_proposal 135 King St_Gated Legacy.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/2023 Grayfox Holdings Pty Ltd - Letter re ASIC Review Statement + Minute.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Roles.docx",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreatV1.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1055 (1).jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1226.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Panoply Share Certs.xlsx",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Electronic ticket receipt, September 18 for MR CURTIS FOX.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231129132535319.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Minute - transfer shares.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20240306105206201.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_5809.mov",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/personal-training-discount-prices.07.2017 (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/hero_20230820-RockyHillsRetreat_MelanieKate-1 (1).jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/DALL\u00b7E 2023-11-15 17.13.46 - A detailed diagram of the architecture for a comprehensive digital platform designed for legal and financial services. The diagram should illustrate t.png",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/GA - Curties to Sign.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-71.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-65.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/2021 The Grayfox Trust - Certified Trust Deed.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/GC - Rob & Curtis to sign.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/2023 Grayfox Holdings Pty Ltd - ASIC Invoice.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1616.MP4",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1224.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Gated Legacy - Distribution Strategty - v1 14Feb24.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1556.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/passport (1).jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/grayfox_panoply_share_certs.zip",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1557.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1225.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-79 (1).jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/ASIC Form 484 - transfer shares and update address.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231108.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1033.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/11896071_10153604702396151_7646352835840490077_n.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Statement20230628.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/coffee labels pdf.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Statement20221230 (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Gated Legacy Pitch Deck - DRAFT - v1 30Nov23.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Ticketing Tax Invoice SXSW Live.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Share certificate - transfer shares (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Electronic ticket receipt, August 27 for MR CURTIS FOX.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/ASIC Form 484 - update address and transfer shares (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/facilitators.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Gated Legacy Project Context Session Pre-read.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20240110.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Statement20230630.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20240312.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/log.txt",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-4.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1557.HEIC",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/curtains glasshouse eyelets.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/2. Household wealth and wealth distribution (4).xlsx",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Gated Legacy - DRAFT - v1 30Nov23 (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Grayfox Holdings - Share Certificates.ods",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/hero_20230820-RockyHillsRetreat_MelanieKate-1 (1) (1).jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Credit Card Slip.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/curtains glasshouse front.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-1.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/share certificate - transfer shares.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231129114252215.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/OCL-GATED DEVELOPMENTS PTY LTD.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/240228_Gated Legacy Approach.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Sample.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/luvo-nda.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231211174103959.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Wishes-Samuel_Sparrow-2023-10-03.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231102.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1556.HEIC",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20240102.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231212121326626.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Gated Legacy Project Context Capture.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Ticketing Tax Invoice SXSW Live (2).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20240328.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Resources.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_5809 (1).mov",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Rec 28.m4a",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/240228_Gated Legacy Approach (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Gated Legacy Facilitators.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/curtains church eyelets.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231115.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-79.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-45.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-51.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Tickets_Opening of Hobart Current Epoch.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/GA - Rob & Curtis to sign.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-20 (1).jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Gated Legacy Lifecycle.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/gated legacy power point.pptx",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Gated Legacy NDA.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/github-Gated-Legacy-receipt-2023-10-02.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1674 (1).jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1673.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/DMA Settlement Statement - 12.8.2022 (T2467456xD3FB5).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1671.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/DropboxInstaller.dmg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/lastpass_vault_export.csv",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Pollen_NDA (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1672.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Electronic ticket receipt, October 01 for MR CURTIS FOX (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231211.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/GD ASIC Form 484 - transfer shares and update address (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/lastpass_vault_export (1).csv",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/PayrollActivitySummary.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231011.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Minute - transfer shares and update address.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20240207.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1672.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1673.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/receipt-MPK23010234-600610961.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Statement20230330 (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1671.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231004.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-20.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231206.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20210712040104-utc-67a5b308-7ca9-4ff7-8852-d0eb3669abd2-Signed-20210712 RESIDENTIAL TENANCY AGREEMENT - Curtis Fox - Stephanie Huizing.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RHR Type only Logo.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Studies.pptx",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1675.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Statement20230330.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RHR Type+square logo on white.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/TOV_Services_updated.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20230928.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-33 (1).jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/GA - Rob & Pamela to sign.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Last Will and Testament (long-form).FRITH.3 (1).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/fast_courier_invoice.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1674.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/notus-svelte-main-main.zip",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-33.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Last Will And Testament (30-10-2023 4AM).pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RockyHillsRetreat_MelanieKate-4 (1).jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/2023-02-24-ingleside-fire-07-1280x640.webp",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/35b292c3-5a63-4a0e-abc8-7674cc6382ad (1).html",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/14310528_10154576969721151_1654467979923180306_o.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1674.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/2023 Gray Fox Holdings Pty Ltd-Share Certificate - Curtis.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/IMG_1675.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20240214.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/Mythic Body Alumni Call Schedule 2023-2024 - Alumni Call Schedule.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/gated-legacy-product-brainstorm.pdf",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/20231228.aba",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/RHR Type+square logo on white.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/drive-download-20240217T201614Z-001/Copy of RockyHillsRetreat_MelanieKate-61.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/drive-download-20240217T201614Z-001/Copy of RockyHillsRetreat_MelanieKate-88.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/drive-download-20240217T201614Z-001/Copy of RockyHillsRetreat_MelanieKate-1.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/drive-download-20240217T201614Z-001/Copy of RockyHillsRetreat_MelanieKate-5.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/drive-download-20240217T201614Z-001/Copy of RockyHillsRetreat_MelanieKate-28.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/drive-download-20240217T201614Z-001/Copy of RockyHillsRetreat_MelanieKate-15.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/drive-download-20240217T201614Z-001/Copy of RockyHillsRetreat_MelanieKate-20.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/download/drive-download-20240217T201614Z-001/Copy of RockyHillsRetreat_MelanieKate-92.jpg",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    }
+  ]
+}

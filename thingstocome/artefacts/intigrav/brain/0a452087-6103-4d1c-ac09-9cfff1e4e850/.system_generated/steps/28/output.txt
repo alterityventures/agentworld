@@ -1,0 +1,216 @@
+Command exited with code 0.
+
+Command output:
+lrwxr-xr-x     1 curtisfox  admin     60 16 Jun 09:56 claude -> ../lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe
+lrwxr-xr-x     1 curtisfox  admin     55 16 Sep 18:50 codegraph -> ../lib/node_modules/@colbymchenry/codegraph/npm-shim.js
+lrwxr-xr-x     1 curtisfox  admin     39  6 Jun 15:15 eyuvtoppm -> ../Cellar/netpbm/11.02.23/bin/eyuvtoppm
+lrwxr-xr-x@    1 curtisfox  admin     31 16 Jul 13:01 omlx -> /Users/curtisfox/.omlx/bin/omlx
+lrwxr-xr-x     1 curtisfox  admin     39  6 Jun 15:15 palmtopnm -> ../Cellar/netpbm/11.02.23/bin/palmtopnm
+lrwxr-xr-x     1 curtisfox  admin     39  6 Jun 15:15 pnmtopalm -> ../Cellar/netpbm/11.02.23/bin/pnmtopalm
+lrwxr-xr-x     1 curtisfox  admin     39  6 Jun 15:15 ppmtoeyuv -> ../Cellar/netpbm/11.02.23/bin/ppmtoeyuv
+lrwxr-xr-x     1 curtisfox  admin     38  6 Jun 15:15 ppmtoyuv -> ../Cellar/netpbm/11.02.23/bin/ppmtoyuv
+lrwxr-xr-x     1 curtisfox  admin     43  6 Jun 15:15 ppmtoyuvsplit -> ../Cellar/netpbm/11.02.23/bin/ppmtoyuvsplit
+lrwxr-xr-x     1 curtisfox  admin     35 19 Oct 19:20 r2agent -> ../Cellar/radare2/6.2.4/bin/r2agent
+lrwxr-xr-x     1 curtisfox  admin     43  6 Jun 15:15 yuvsplittoppm -> ../Cellar/netpbm/11.02.23/bin/yuvsplittoppm
+lrwxr-xr-x     1 curtisfox  admin     38  6 Jun 15:15 yuvtoppm -> ../Cellar/netpbm/11.02.23/bin/yuvtoppm
+/opt/homebrew/Library/Taps/spxrogers/homebrew-tap:
+total 16
+drwxr-xr-x   7 curtisfox  admin   224  9 Sep 14:41 .
+drwxr-xr-x   3 curtisfox  admin    96  9 Sep 14:41 ..
+drwxr-xr-x  12 curtisfox  admin   384 17 Oct 05:36 .git
+drwxr-xr-x   3 curtisfox  admin    96 17 Oct 05:36 Casks
+drwxr-xr-x   3 curtisfox  admin    96 14 Sep 13:38 Formula
+-rw-r--r--   1 curtisfox  admin  1066  9 Sep 14:41 LICENSE
+-rw-r--r--   1 curtisfox  admin  1120  9 Sep 14:41 README.md
+
+/opt/homebrew/Library/Taps/stass/homebrew-tap:
+total 8
+drwxr-xr-x  5 curtisfox  admin   160 23 Oct 07:49 .
+drwxr-xr-x  3 curtisfox  admin    96 23 Oct 07:49 ..
+drwxr-xr-x  9 curtisfox  admin   288 23 Oct 07:49 .git
+drwxr-xr-x  3 curtisfox  admin    96 23 Oct 07:49 Formula
+-rw-r--r--  1 curtisfox  admin  1304 23 Oct 07:49 LICENSE
+
+/opt/homebrew/var/homebrew/locks/:
+total 0
+drwxr-xr-x  174 curtisfox  admin  5568 24 Oct 05:17 .
+drwxrwxr-x    5 curtisfox  admin   160 13 Feb  2026 ..
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 abseil.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 ada-url.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 aklomp-base64.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 aom.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 asciidoctor.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 autoconf.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 automake.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 bison.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 17:46 blake3.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 brotli.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 c-ares.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 ca-certificates.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 cairo.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 capstone.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 cargo-c.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 17:46 ccache.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 certifi.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 cffi.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 cmake.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 17:46 cpp-httplib.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 cryptography.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 cxxopts.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 dav1d.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 17:46 doctest.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 doxygen.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 dtc.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 flac.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 fmt.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 fontconfig.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 freetype.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 fribidi.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 gettext.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 giflib.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 glib.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 gmp.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 gnutls.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 17:46 go.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 gobject-introspection.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 googletest.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 graphite2.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 harfbuzz.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 hdrhistogram_c.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 help2man.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 19:01 hermes-agent.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 highway.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 17:46 hiredis.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 icu4c@78.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 19:20 jansson.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 jpeg-turbo.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 json-c.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 lame.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 leptonica.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 libarchive.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libavif.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 libb2.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 libdatrie.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libde265.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libffi.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libgit2.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libheif.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 libidn2.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libimagequant.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 19:20 libmagic.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libnghttp2.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 libogg.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libpng.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libraqm.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 libslirp.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 libsndfile.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 libssh.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libssh2.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 libtasn1.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 libthai.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libtiff.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libtool.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libunistring.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 libusb.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libuv.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libvmaf.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 libvorbis.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 libvpx.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libx11.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libxau.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libxcb.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libxdmcp.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libxext.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libxrender.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 libyaml.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 little-cms2.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 llhttp.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 llvm.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 lz4.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 lzo.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 m4.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 mad.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 maturin.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 merve.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 meson.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 17:46 mlx-c.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 17:46 mlx.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 mpdecimal.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 mpg123.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 17:46 nanobind.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 nbytes.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 ncurses.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 nettle.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 ninja.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 17:46 nlohmann-json.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 node.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 20 Oct 23:04 ollama.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 openjpeg.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 openssl@3.6.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 openssl@3.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 openssl@4.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 opus.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 opusfile.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 p11-kit.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 07:49 packages.arm64_tahoe.jws.json.download.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 pango.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 pcre2.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 pillow.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 pixman.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 pkgconf.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 19:20 protobuf-c.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 19:20 protobuf.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 py3cairo.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 pybind11.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 pycparser.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 pydantic.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 pygobject3.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 python-setuptools.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 20 Oct 23:04 python.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 python@3.14.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 python@3.15.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 20 Oct 23:04 python@3.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 20 Oct 23:04 python3.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:43 re2.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 readline.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 ripgrep.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 17:46 robin-map.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 rpds-py.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 ruby.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 rust.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 sdl2-compat.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 sdl3.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 simdjson.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 simdutf.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 snappy.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 17:46 span-lite.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 spdlog.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 sphinx-doc.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 spice-protocol.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 sqlite.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 svt-av1.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 texinfo.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 tirith.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 17:46 tl-expected.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 07:49 update
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 util-macros.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 uvwasi.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 23 Oct 21:39 vde.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 20 Oct 22:36 vendor-install-ruby
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 webp.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 23:55 x264.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 x265.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 xcb-proto.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 xorgproto.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 xtrans.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 19 Oct 17:46 xxhash.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 xz.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 z3.formula.lock
+-rw-r--r--    1 curtisfox  admin     0 18 Oct 12:35 zstd.formula.lock
+
+/Users/curtisfox/.homebrew:
+total 8
+drwx------    4 curtisfox  staff   128 23 Oct 07:49 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+-rw-------    1 curtisfox  staff    86 23 Oct 07:49 trust.json
+-rw-------    1 curtisfox  staff     0  9 Sep 14:41 trust.json.lock

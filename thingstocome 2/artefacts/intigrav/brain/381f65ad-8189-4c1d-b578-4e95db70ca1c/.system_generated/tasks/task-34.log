@@ -1,0 +1,82 @@
+=== HERMES CRON JOBS SUMMARY ===
+  File "<string>", line 9
+    print(f"  - id={j.get(\"id\")} name={j.get(\"name\")} enabled={j.get(\"enabled\")} state={j.get(\"state\")} schedule={j.get(\"schedule\")} last_run={j.get(\"last_run_at\")} last_status={j.get(\"last_status\")} script={j.get(\"script\")} monitor_script={j.get(\"monitor_script\")}")
+                           ^
+SyntaxError: unexpected character after line continuation character
+=== CHECKSHUTDOWN STALL HEADER ===
+Use spindump -i to generate textual report
+
+Spindump binary format
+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
+=== CHECK WHERE DISK SPACE IS USED IN /Users/curtisfox ===
+195G	/Users/curtisfox/shrike
+ 68G	/Users/curtisfox/Library
+8.0G	/Users/curtisfox/Desktop
+6.9G	/Users/curtisfox/.hermes
+6.5G	/Users/curtisfox/.Trash
+3.6G	/Users/curtisfox/Downloads
+3.5G	/Users/curtisfox/Pictures
+3.2G	/Users/curtisfox/keepsake
+3.1G	/Users/curtisfox/vm
+2.5G	/Users/curtisfox/exosoma
+2.4G	/Users/curtisfox/tools
+2.4G	/Users/curtisfox/.cache
+2.3G	/Users/curtisfox/.local
+2.1G	/Users/curtisfox/go
+2.0G	/Users/curtisfox/chromestaf
+1.6G	/Users/curtisfox/agentworld
+1.2G	/Users/curtisfox/agentworld.zip
+762M	/Users/curtisfox/.1.txt.swp
+759M	/Users/curtisfox/.4.txt.swp
+759M	/Users/curtisfox/.3.txt.swp
+759M	/Users/curtisfox/.2.txt.swp
+757M	/Users/curtisfox/.5.txt.swp
+676M	/Users/curtisfox/.npm
+589M	/Users/curtisfox/agentworld-git-backup-20261009
+436M	/Users/curtisfox/.rustup
+313M	/Users/curtisfox/Documents
+283M	/Users/curtisfox/.cargo
+278M	/Users/curtisfox/.codegraph
+199M	/Users/curtisfox/.gemini
+178M	/Users/curtisfox/94ef7c17-b1f7-4231-afa2-e84e06307b3b

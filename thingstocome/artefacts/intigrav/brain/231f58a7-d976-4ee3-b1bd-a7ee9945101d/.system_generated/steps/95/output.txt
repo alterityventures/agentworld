@@ -1,0 +1,113 @@
+Command exited with code 1.
+
+There were sandbox errors that may or may not be related to the failure. If you think the failure is because of running in the sandbox, you can run the command again with `BypassSandbox` set to true to request explicit user permission.
+
+Command output:
+/Users/curtisfox/.hermes/skills/.hub/quarantine:
+total 0
+drwxr-xr-x  2 curtisfox  staff   64 16 Sep 08:04 .
+drwxr-xr-x  9 curtisfox  staff  288 16 Sep 08:01 ..
+
+/Users/curtisfox/shrike/analysis/perfetto_purple2:
+total 48
+drwxr-xr-x   6 curtisfox  staff   192 20 Oct 17:59 .
+drwxr-xr-x  62 curtisfox  staff  1984 24 Oct 05:17 ..
+-rw-r--r--   1 curtisfox  staff  4223 20 Oct 17:57 trace18_aug_p3.json
+-rw-r--r--   1 curtisfox  staff  2681 20 Oct 17:57 trace18_p3.log
+-rw-r--r--   1 curtisfox  staff  4316 20 Oct 17:59 trace25_jul_recovered.json
+-rw-r--r--   1 curtisfox  staff  2688 20 Oct 17:59 trace25_recovered.log
+
+/Users/curtisfox/shrike/analysis/purple2_intake:
+total 176
+drwxr-xr-x   9 curtisfox  staff    288 20 Oct 19:09 .
+drwxr-xr-x  62 curtisfox  staff   1984 24 Oct 05:17 ..
+-rw-r--r--   1 curtisfox  staff  16518 20 Oct 18:00 AFFIDAVIT-CASE-PLANES.md
+-rw-r--r--   1 curtisfox  staff  11516 20 Oct 17:22 INTAKE.md
+-rw-r--r--   1 curtisfox  staff   7477 20 Oct 17:37 INVESTIGATION-STATE.md
+-rw-r--r--   1 curtisfox  staff   4930 20 Oct 17:30 IP-ATTRIBUTION-READ.md
+-rw-r--r--   1 curtisfox  staff  16005 20 Oct 19:05 TACTICS-REGISTER.md
+-rw-r--r--   1 curtisfox  staff  12537 20 Oct 19:31 TRANSCRIPTS-DIGEST.md
+-rw-r--r--   1 curtisfox  staff   6510 20 Oct 17:23 TRIAGE-TABLES-2026-07-08.md
+
+/Users/curtisfox/shrike/corpus/purple:
+total 24
+drwx------@  2 curtisfox  staff     64 20 Oct 16:56 _catalogue
+drwxr-xr-x  17 curtisfox  staff    544 21 Oct 21:09 .
+drwxr-xr-x  47 curtisfox  staff   1504 24 Oct 03:37 ..
+-rw-r--r--@  1 curtisfox  staff  10244 21 Oct 21:09 .DS_Store
+drwx------@  2 curtisfox  staff     64 20 Oct 16:56 .fseventsd
+drwx------@  2 curtisfox  staff     64 20 Oct 16:56 .Spotlight-V100
+drwx------@  2 curtisfox  staff     64 20 Oct 16:56 01-vm-snapshot-2026-07-25
+drwx------@  2 curtisfox  staff     64 20 Oct 16:56 02-phone-traces-perfetto
+drwx------@  2 curtisfox  staff     64 20 Oct 16:56 03-phone-apks-2026-07-19
+drwx------@  2 curtisfox  staff     64 20 Oct 16:56 04-claude-code-exports
+drwx------@  2 curtisfox  staff     64 20 Oct 16:56 05-legal-and-evidence
+drwx------@  2 curtisfox  staff     64 20 Oct 16:56 06-business-plan-2026-08-02
+drwx------@  2 curtisfox  staff     64 20 Oct 16:56 07-migration-kit-2026-08-04
+drwx------@  2 curtisfox  staff     64 20 Oct 16:56 08-personal-media
+drwx------@  2 curtisfox  staff     64 20 Oct 16:56 09-google-and-ai-exports
+drwx------@  2 curtisfox  staff     64 20 Oct 16:56 10-documents-and-spreadsheets
+drwx------@  2 curtisfox  staff     64 20 Oct 16:56 11-unsorted
+
+/Users/curtisfox/shrike/corpus/purple2:
+total 56
+drwx------  23 curtisfox  staff    736 15 Oct 03:52 _catalogue
+drwxr-xr-x  18 curtisfox  staff    576 20 Oct 17:19 .
+drwxr-xr-x  47 curtisfox  staff   1504 24 Oct 03:37 ..
+-rw-r--r--@  1 curtisfox  staff  10244 24 Oct 06:09 .DS_Store
+drwx------   3 curtisfox  staff     96 20 Oct 16:55 .fseventsd
+drwx------   4 curtisfox  staff    128 14 Oct 02:28 .Spotlight-V100
+-rwx------   1 curtisfox  staff  13932 15 Oct 03:54 00-START-HERE.md
+drwx------   5 curtisfox  staff    160 15 Oct 03:17 01-vm-snapshot-2026-07-25
+drwx------  10 curtisfox  staff    320 15 Oct 03:17 02-phone-traces-perfetto
+drwx------  14 curtisfox  staff    448 20 Oct 17:19 03-phone-apks-2026-07-19
+drwx------  13 curtisfox  staff    416 20 Oct 17:19 04-claude-code-exports
+drwx------  20 curtisfox  staff    640 20 Oct 17:19 05-legal-and-evidence
+drwx------   8 curtisfox  staff    256 20 Oct 17:19 06-business-plan-2026-08-02
+drwx------  13 curtisfox  staff    416 15 Oct 03:17 07-migration-kit-2026-08-04
+drwx------  12 curtisfox  staff    384 20 Oct 17:19 08-personal-media
+drwx------  12 curtisfox  staff    384 20 Oct 17:19 09-google-and-ai-exports
+drwx------   8 curtisfox  staff    256 20 Oct 17:19 10-documents-and-spreadsheets
+drwx------   6 curtisfox  staff    192 20 Oct 17:19 11-unsorted
+
+/Users/curtisfox/shrike/corpus/quarantine:
+total 0
+drwxr-xr-x   2 curtisfox  staff    64 21 Oct 16:45 .
+drwxr-xr-x  47 curtisfox  staff  1504 24 Oct 03:37 ..
+
+/Users/curtisfox/shrike/Store-V2/app-cull-quarantine-20261021:
+total 144
+drwxr-xr-x  34 curtisfox  staff   1088 21 Oct 21:09 .
+drwx------   7 curtisfox  staff    224 21 Oct 17:52 ..
+-rw-r--r--@  1 curtisfox  staff  14340 21 Oct 21:10 .DS_Store
+drwx------@  4 curtisfox  staff    128 21 Jul 11:40 com.apple.iMovieApp
+drwxr-xr-x@  6 curtisfox  staff    192  6 Oct 14:49 com.codeweavers.CrossOver
+-rw-r--r--@  1 curtisfox  staff    290  6 Oct 14:48 com.codeweavers.CrossOver.binarycookies
+-rw-r--r--@  1 curtisfox  staff    208 16 Apr  2024 com.codeweavers.CrossOver.license
+-rw-------@  1 curtisfox  staff   9271  6 Oct 14:56 com.codeweavers.CrossOver.plist
+-rw-r--r--@  1 curtisfox  staff    256 16 Apr  2024 com.codeweavers.CrossOver.sha256
+-rw-------@  1 curtisfox  staff     42 17 Apr  2024 com.codeweavers.CrossOver.wineloader.plist
+drwx------   5 curtisfox  staff    160 26 Apr  2024 com.codeweavers.CrossOverHelper.4DB4563826BAD0EB2F60EE6E42D0EA4B.BC1B1EBF7F9B054B909DFD446637D47A.savedState
+drwxr-xr-x@  8 curtisfox  staff    256  1 Aug 09:12 com.finaldraft.finaldraft.v13
+-rw-r--r--@  1 curtisfox  staff    685  1 Aug 09:12 com.finaldraft.finaldraft.v13.binarycookies
+-rw-------@  1 curtisfox  staff   5300  1 Aug 16:51 com.finaldraft.finaldraft.v13.plist
+drwx------@  4 curtisfox  staff    128 21 Jul 17:01 com.readdle.SparkDesktop.appstore
+drwx------@  4 curtisfox  staff    128 21 Jul 16:58 com.readdle.SparkDesktop.appstore.share
+drwxr-xr-x   6 curtisfox  staff    192  9 Sep 07:14 com.tinyspeck.slackmacgap
+-rw-r--r--   1 curtisfox  staff    620  9 Sep 07:14 com.tinyspeck.slackmacgap.binarycookies
+-rw-------   1 curtisfox  staff    187  9 Apr  2024 com.tinyspeck.slackmacgap.plist
+drwxr-xr-x   5 curtisfox  staff    160 14 Sep 18:04 com.tinyspeck.slackmacgap.ShipIt
+drwxr-xr-x@  4 curtisfox  staff    128  6 Oct 14:56 CrossOver
+drwxr-xr-x@  3 curtisfox  staff     96 15 Apr  2026 Final Draft
+drwxr-xr-x   6 curtisfox  staff    192 16 Sep 12:44 io.tailscale.ipn.macsys
+drwx------@  4 curtisfox  staff    128 16 Sep 12:41 io.tailscale.ipn.macsys.login-item-helper
+-rw-------@  1 curtisfox  staff   1555 20 Oct 16:58 io.tailscale.ipn.macsys.plist
+drwx------@  4 curtisfox  staff    128 16 Sep 12:40 io.tailscale.ipn.macsys.share-extension
+drwxr-xr-x   4 root       staff    128 21 Oct 16:53 kexts
+drwxr-xr-x   3 curtisfox  staff     96  7 May  2024 net.whatsapp.WhatsApp
+drwx------@  4 curtisfox  staff    128 20 Apr  2024 net.whatsapp.WhatsApp.Intents
+drwx------@  4 curtisfox  staff    128 19 Feb  2026 net.whatsapp.WhatsApp.ServiceExtension
+drwx------@  4 curtisfox  staff    128 18 Feb  2026 net.whatsapp.WhatsApp.WAAppKitBridgeService
+drwx------@ 36 curtisfox  staff   1152 14 Sep 18:06 Slack
+-rw-------@  1 curtisfox  staff    323 18 Apr  2024 unity.thegamekitchen.blasphemous.plist
+drwx------@  4 curtisfox  staff    128 18 Apr  2024 unity.thegamekitchen.blasphemous.savedState

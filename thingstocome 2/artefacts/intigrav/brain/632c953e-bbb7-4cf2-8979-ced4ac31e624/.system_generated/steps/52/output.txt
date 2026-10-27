@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+{"output": "Adobe\napp.omlx.plist\napp.zen-browser.zen.plist\nAvatar Cache Index.plist\nch.protonmail.desktop.plist\ncom.adobe.acc.AdobeCreativeCloud.plist\ncom.adobe.acc.AdobeDesktopService.plist\nco
+{"status": "success", "output": "=== Application Support:\n 23G\t/Users/curtisfox/Library/Application Support/CrossOver\n9.8G\t/Users/curtisfox/Library/Application Support/Claude\n5.2G\t/Users/curtisf
+{"output": "39G\t/Users/curtisfox/Library/Application Support/velocidrone-launcher\n 23G\t/Users/curtisfox/Library/Application Support/CrossOver\n9.8G\t/Users/curtisfox/Library/Application Support/Cla
+{"output": "23G\t/Users/curtisfox/Library/Application Support/CrossOver/Bottles/Steam\n===\nant-did\nblob_storage\nbridge-state.json\nbuddy-tokens.json\nCache\nClaude Extensions\nClaude Extensions Set
+3. **Old installers in Downloads — ~14G of .dmg/.zip**: SketchUp 1.4G, Adobe Reader 791M, oMLX 740M, Brave, Claude.dmg, Wireshark (also duplicated in Desktop/backups 135M), Android platform tools. All
+4. **`Desktop/backups` junk — ~3.9GB of 4.8G**: `untitled folder 2` 3.6G + duplicated installer dmgs (googlechrome (1).dmg 237M, Wireshark 135M). This folder is misnamed — it's a Claude session-data d
+10. **Claude vm_bundles — 9.2GB** (`Application Support/Claude/vm_bundles`). These are downloadable VM images for Claude's sandbox feature. If you don't use Claude's VM features, safe to remove — they
+**Summary of the honest arithmetic:** instant junk ≈ 18GB. Cloud-verify-then-delete (Takeouts) ≈ 21GB more. The photo dump is 91GB and the real project. Rarely-used apps (CrossOver 23G + Claude VMs 9.
+{"output": "39G\t/Users/curtisfox/Library/Application Support/velocidrone-launcher\n 17G\t/Users/curtisfox/Library/Group Containers/UBF8T346G9.OneDriveStandaloneSuite\n9.8G\t/Users/curtisfox/Library/A
+{"output": "9.2G\t/Users/curtisfox/Library/Application Support/Claude/vm_bundles\n236M\t/Users/curtisfox/Library/Application Support/Claude/claude-code-vm\n205M\t/Users/curtisfox/Library/Application S
+| 3 | **Claude vm_bundles** | **9.2G** | delete `~/Library/Application Support/Claude/vm_bundles` | Claude Code's VM images — *safe* delete, redownloads when needed |
+My order if you want the fastest ~60G with minimal friction: **VelociDrone (39G) + Claude vm_bundles (9.2G) + Downloads sweep (6–8G) + OneDrive Files-On-Demand (the rest as it reclaims)** — that's the
+{"output": "9.2G\t/Users/curtisfox/Library/Application Support/Claude/vm_bundles\nvm_bundles deleted\n/dev/disk3s1s1   460Gi    11Gi    46Gi    20%    453k  487M    0%   /", "exit_code": 0, "error": n
+{"output": "total 256\ndrwxr-xr-x   4 root       wheel     128 20 Oct 01:35 .\ndrwxr-xr-x  22 root       wheel     704  5 Feb  2026 ..\ndrwx------   1 curtisfox  staff  131072  1 Jan  1970 Huiwei\nlrw
+{"output": "=== SURVEY: what refilled the lappy ===\nFilesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk3s1s1   460Gi    11Gi    17Gi    41%    453k  173M    0%  
+{"output": "1.2G\t/Users/curtisfox/Library/Caches\n2.2G\t/Users/curtisfox/Library/Application Support/com.docker.install\n2.1G\t/Users/curtisfox/Library/Application Support/Steam\n1.7G\t/Users/curtisf

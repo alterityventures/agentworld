@@ -1,0 +1,675 @@
+Command exited with code 0.
+
+Command output:
+COMMAND    PID      USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+rapportd   432 curtisfox   16u  IPv4 0x3acf0f678fa72944      0t0  TCP *:49299 (LISTEN)
+rapportd   432 curtisfox   17u  IPv6 0x985be79e0cfeab68      0t0  TCP *:49299 (LISTEN)
+identitys  450 curtisfox    7u  IPv4 0xed48bf6b91804759      0t0  UDP *:*
+identitys  450 curtisfox   15u  IPv4 0xb37355bf646faaa9      0t0  UDP *:*
+identitys  450 curtisfox   20u  IPv4 0x79d8142f151df2d2      0t0  UDP *:*
+cloudd     457 curtisfox   14u  IPv4 0xa776066f1197ea6d      0t0  UDP 192.168.0.163:57887->17.248.224.64:443
+cloudd     457 curtisfox   16u  IPv4 0x984566f444d4b555      0t0  UDP 192.168.0.163:54228->17.248.224.64:443
+cloudd     457 curtisfox   17u  IPv4 0xe2db9da5e5abca91      0t0  UDP 192.168.0.163:56469->17.248.224.64:443
+cloudd     457 curtisfox   19u  IPv4 0xd11c00a1d390d65f      0t0  UDP 192.168.0.163:50414->17.248.224.64:443
+replicato  483 curtisfox    8u  IPv6 0xb0eb88ba60d9890d      0t0  UDP *:54449
+ControlCe  597 curtisfox    9u  IPv4 0x4b4a02969a94c758      0t0  TCP *:7000 (LISTEN)
+ControlCe  597 curtisfox   10u  IPv6 0x44cebb31fc75553f      0t0  TCP *:7000 (LISTEN)
+ControlCe  597 curtisfox   11u  IPv4 0xacf1ed94caca741a      0t0  TCP *:5000 (LISTEN)
+ControlCe  597 curtisfox   12u  IPv6 0xe84f065c18f654f3      0t0  TCP *:5000 (LISTEN)
+sharingd   674 curtisfox    4u  IPv4 0x6dcea017addae2bc      0t0  UDP *:*
+Google     716 curtisfox   26u  IPv4 0x81bb85cff71ff36e      0t0  TCP 192.168.0.163:56922->142.250.4.188:5228 (ESTABLISHED)
+Google     716 curtisfox   32u  IPv4 0x78b476ad01459371      0t0  TCP 192.168.0.163:52005->142.250.4.188:5228 (ESTABLISHED)
+Proton     789 curtisfox   23u  IPv4 0xfcc11f373d8dc8ba      0t0  TCP 192.168.0.163:49903->185.70.42.43:443 (ESTABLISHED)
+agy       1112 curtisfox   10u  IPv4 0x34b390465ae1c2d8      0t0  TCP 127.0.0.1:49386 (LISTEN)
+agy       1112 curtisfox   11u  IPv4 0x4b87253596af684a      0t0  TCP 127.0.0.1:49387 (LISTEN)
+agy       1112 curtisfox   14u  IPv4 0x98edbe83e3c72112      0t0  TCP 192.168.0.163:49891->172.217.117.4:443 (ESTABLISHED)
+agy       1112 curtisfox   15u  IPv4 0xf05e3c8aa69653a7      0t0  TCP 192.168.0.163:49865->172.217.118.4:443 (ESTABLISHED)
+agy       1112 curtisfox   17u  IPv4 0xbcd9ddfae1b7f7db      0t0  TCP 192.168.0.163:49893->34.54.84.110:443 (ESTABLISHED)
+agy       1112 curtisfox   61u  IPv4 0xbc918f12f76eb783      0t0  TCP 192.168.0.163:49510->172.217.115.4:443 (ESTABLISHED)
+agy       1112 curtisfox   62u  IPv4 0x641a6ecb8cc2f891      0t0  TCP 192.168.0.163:49900->172.217.113.4:443 (ESTABLISHED)
+agy       1112 curtisfox   79u  IPv4 0x598100b79b529378      0t0  TCP 192.168.0.163:49768->172.217.113.4:443 (ESTABLISHED)
+Active Internet connections (including servers)
+Proto Recv-Q Send-Q  Local Address                                 Foreign Address                               (state)    
+tcp4       0      0  192.168.0.163.49903    185.70.42.43.443       ESTABLISHED
+tcp4       0      0  192.168.0.163.56922    142.250.4.188.5228     ESTABLISHED
+tcp4       0      0  192.168.0.163.52005    142.250.4.188.5228     ESTABLISHED
+tcp4       0      0  192.168.0.163.49902    17.57.145.149.5223     ESTABLISHED
+tcp4       0      0  192.168.0.163.49900    172.217.113.4.443      ESTABLISHED
+tcp4       0      0  192.168.0.163.49893    34.54.84.110.443       ESTABLISHED
+tcp4       0      0  192.168.0.163.49891    172.217.117.4.443      ESTABLISHED
+tcp4       0      0  192.168.0.163.49865    172.217.118.4.443      ESTABLISHED
+tcp4       0      0  192.168.0.163.49768    172.217.113.4.443      ESTABLISHED
+tcp4       0      0  192.168.0.163.49510    172.217.115.4.443      ESTABLISHED
+tcp4       0      0  127.0.0.1.49387        *.*                    LISTEN     
+tcp4       0      0  127.0.0.1.49386        *.*                    LISTEN     
+tcp4       0      0  *.49299                *.*                    LISTEN     
+tcp4       0      0  *.5000                 *.*                    LISTEN     
+tcp4       0      0  *.7000                 *.*                    LISTEN     
+tcp46      0      0  *.63527                *.*                    LISTEN     
+udp4       0      0  192.168.0.163.57887    17.248.224.64.443                 
+udp4       0      0  192.168.0.163.54228    17.248.224.64.443                 
+udp4       0      0  192.168.0.163.56469    17.248.224.64.443                 
+udp4       0      0  192.168.0.163.50414    17.248.224.64.443                 
+udp4       0      0  *.*                    *.*                               
+udp4       0      0  *.*                    *.*                               
+udp4       0      0  *.*                    *.*                               
+udp46      0      0  *.54449                *.*                               
+udp4       0      0  *.*                    *.*                               
+udp4       0      0  *.*                    *.*                               
+udp4       0      0  *.*                    *.*                               
+udp4       0      0  *.*                    *.*                               
+udp4       0      0  *.*                    *.*                               
+udp4       0      0  *.*                    *.*                               
+udp4       0      0  *.*                    *.*                               
+udp4       0      0  *.*                    *.*                               
+udp4       0      0  *.*                    *.*                               
+udp4       0      0  *.*                    *.*                               
+udp4       0      0  *.*                    *.*                               
+udp4       0      0  *.*                    *.*                               
+udp4       0      0  *.*                    *.*                               
+udp46      0      0  *.*                    *.*                               
+udp4       0      0  *.*                    *.*                               
+udp4       0      0  *.5353                 *.*                               
+Active Multipath Internet connections
+Proto/ID  Flags      Local Address          Foreign Address        (state)    
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+curtisfox         1112   9.8  2.5 437365232 427312 s001  S+    7:33AM   3:17.57 agy
+curtisfox          648   5.3  0.8 436114256 134448   ??  S     7:29AM   4:14.66 /System/Applicat
+_windowserver      168   1.8  1.5 436387568 247296   ??  Rs    7:29AM   4:06.06 /System/Library/
+curtisfox          639   1.0  1.4 436229920 231280   ??  S     7:29AM   2:18.92 /System/Applicat
+curtisfox          568   0.3  0.0 435307776   8272   ??  S     7:29AM   0:00.16 /System/Library/
+root               109   0.2  0.1 435342112  12128   ??  Ss    7:29AM   0:04.33 /System/Library/
+curtisfox          674   0.1  0.4 435388432  66480   ??  S     7:29AM   0:01.11 /usr/libexec/sha
+root               135   0.1  0.1 435387520  12352   ??  Ss    7:29AM   0:01.27 /usr/libexec/xpr
+root               136   0.1  0.2 435344912  28272   ??  Ss    7:29AM   0:10.79 /usr/libexec/ope
+curtisfox          437   0.1  0.1 435353104  22976   ??  S     7:29AM   0:04.34 /usr/libexec/sec
+curtisfox          789   0.1  0.5 435665584  80896   ??  S     7:29AM   0:08.09 Contents/MacOS/P
+curtisfox          649   0.1  0.6 435658880  97040   ??  S     7:29AM   1:39.12 /System/Applicat
+root               162   0.1  0.0 435305408   7552   ??  Ss    7:29AM   0:06.11 /usr/sbin/notify
+curtisfox         1181   0.0  0.2 435373024  36496   ??  S     7:34AM   0:00.43 /System/iOSSuppo
+root              1167   0.0  0.0 435301152   3296   ??  Ss    7:34AM   0:00.03 /usr/libexec/sep
+curtisfox         1143   0.0  0.8 507472112 142368   ??  Ss    7:34AM   0:05.07 /System/Library/
+curtisfox         1127   0.0  0.0 435305120   5472   ??  Ss    7:33AM   0:00.02 /System/Library/
+curtisfox         1126   0.0  0.1 435386512  13072   ??  Ss    7:33AM   0:00.09 /System/Library/
+curtisfox         1125   0.0  0.7 507669856 113712   ??  Ss    7:33AM   0:02.81 /System/Library/
+curtisfox         1122   0.0  0.0 435301120   2976   ??  Ss    7:33AM   0:00.01 /System/Library/
+curtisfox         1121   0.0  0.0 435503696   7360   ??  Ss    7:33AM   0:00.04 /System/Volumes/
+root              1089   0.0  0.0 435301776   3136   ??  Ss    7:32AM   0:00.02 /System/Library/
+curtisfox         1051   0.0  0.8 1949199488 127152   ??  S     7:32AM   0:00.72 /Applications/Go
+_rmd              1031   0.0  0.0 435306224   4320   ??  Ss    7:31AM   0:00.07 /System/Library/
+_rmd              1030   0.0  0.0 435305936   4000   ??  Ss    7:31AM   0:00.05 /System/Library/
+root              1029   0.0  0.1 435345968  16624   ??  Ss    7:31AM   0:00.19 /System/Library/
+_rmd              1028   0.0  0.0 435305808   4800   ??  Ss    7:31AM   0:00.06 /System/Library/
+_rmd              1027   0.0  0.0 435305680   5376   ??  Ss    7:31AM   0:00.07 /System/Library/
+_rmd              1026   0.0  0.0 435305136   3712   ??  Ss    7:31AM   0:00.05 /System/Library/
+_rmd              1025   0.0  0.0 435305232   3648   ??  Ss    7:31AM   0:00.05 /System/Library/
+_rmd              1024   0.0  0.0 435305936   3280   ??  Ss    7:31AM   0:00.05 /System/Library/
+_rmd              1021   0.0  0.0 435305488   5664   ??  Ss    7:31AM   0:00.06 /System/Library/
+_rmd              1019   0.0  0.0 435304816   2304   ??  S     7:31AM   0:00.18 /usr/sbin/distno
+_rmd              1020   0.0  0.0 435305872   3904   ??  Ss    7:31AM   0:00.05 /System/Library/
+_rmd              1018   0.0  0.0 435305488   3472   ??  Ss    7:31AM   0:00.06 /System/Library/
+_rmd              1017   0.0  0.1 435340416   8640   ??  Ss    7:31AM   0:00.17 /System/Library/
+curtisfox         1011   0.0  0.0 435370240   6400   ??  Ss    7:31AM   0:00.06 /System/Library/
+curtisfox         1010   0.0  0.1 435358416   9632   ??  Ss    7:31AM   0:00.16 /System/Library/
+curtisfox         1006   0.0  0.0 435884560   7904   ??  S     7:31AM   0:00.24 /System/Library/
+curtisfox         1000   0.0  0.1 435517152  24640   ??  S     7:31AM   0:00.11 /System/Library/
+curtisfox          996   0.0  0.0 435339264   6752   ??  S     7:30AM   0:00.08 /usr/libexec/bio
+curtisfox          995   0.0  0.0 435305104   5072   ??  S     7:30AM   0:00.05 /System/Library/
+curtisfox          976   0.0  0.2 435350400  28240   ??  S     7:30AM   0:03.45 /System/Library/
+curtisfox          974   0.0  0.2 435383888  26256   ??  S     7:30AM   0:00.19 /System/Library/
+curtisfox          970   0.0  0.0 435301312   2992   ??  S     7:30AM   0:00.05 /System/Library/
+root               972   0.0  0.0 435305120   2848   ??  Ss    7:30AM   0:00.03 /System/Library/
+curtisfox          971   0.0  0.1 435343520  20368   ??  S     7:30AM   0:00.19 /System/Library/
+curtisfox          968   0.0  0.1 435355520  20928   ??  Ss    7:30AM   0:00.07 /System/Applicat
+curtisfox          967   0.0  0.1 435355776  10048   ??  Ss    7:30AM   0:00.04 /System/Applicat
+curtisfox          966   0.0  0.1 435354480   9776   ??  Ss    7:30AM   0:00.04 /System/Library/
+root               959   0.0  0.0 435341600   5776   ??  Ss    7:30AM   0:00.13 /System/Library/
+curtisfox          958   0.0  0.1 435342528  16256   ??  S     7:30AM   0:00.26 /System/Library/
+curtisfox          949   0.0  0.0 435339904   4208   ??  S     7:30AM   0:00.95 /Library/Apple/S
+root               937   0.0  0.0 435339232   3152   ??  Ss    7:30AM   0:00.04 /System/Library/
+curtisfox          930   0.0  0.1 435356784  18816   ??  S     7:30AM   0:00.39 /usr/libexec/adp
+curtisfox          929   0.0  0.0 435339936   8160   ??  S     7:30AM   0:00.09 /System/Library/
+_nsurlsessiond     918   0.0  0.0 435305168   3072   ??  Ss    7:30AM   0:02.44 /System/Library/
+curtisfox          915   0.0  0.0 435339792   5824   ??  Ss    7:30AM   0:00.11 /System/Library/
+curtisfox          913   0.0  0.1 435319536   9760   ??  Ss    7:30AM   0:00.03 /System/Library/
+curtisfox          912   0.0  0.1 435353696  11216   ??  Ss    7:30AM   0:00.03 /System/Library/
+curtisfox          911   0.0  0.1 435320272   9408   ??  Ss    7:30AM   0:00.02 /System/Library/
+curtisfox          910   0.0  0.1 435320544  10416   ??  Ss    7:30AM   0:00.04 /System/Library/
+curtisfox          904   0.0  0.1 435354400  11344   ??  Ss    7:30AM   0:00.12 /System/Library/
+_assetcache        903   0.0  0.1 435340896   9728   ??  Ss    7:30AM   0:00.11 /System/Library/
+curtisfox          897   0.0  0.1 435360192  17552   ??  Ss    7:30AM   0:00.29 /System/Library/
+curtisfox          901   0.0  0.1 435356240  17728   ??  S     7:30AM   0:00.21 /System/Library/
+curtisfox          900   0.0  0.0 435301600   2720   ??  Ss    7:30AM   0:00.01 /System/Library/
+curtisfox          898   0.0  0.0 435301888   3072   ??  Ss    7:30AM   0:00.01 /System/Library/
+curtisfox          896   0.0  0.1 435354192  14416   ??  Ss    7:30AM   0:00.15 /System/Library/
+curtisfox          867   0.0  0.0 435305200   1664   ??  S     7:30AM   0:00.08 /usr/libexec/MTL
+curtisfox          893   0.0  0.1 435355712  18032   ??  SN    7:30AM   0:00.57 /System/Library/
+curtisfox          624   0.0  0.1 435340832   9120   ??  S     7:29AM   0:00.20 /System/Library/
+curtisfox          891   0.0  0.1 439665248  11408   ??  S     7:30AM   0:00.15 /System/Library/
+curtisfox          888   0.0  0.1 435304544   9216   ??  S     7:30AM   0:00.08 /usr/libexec/fin
+curtisfox          885   0.0  0.1 435348448  18848   ??  S     7:30AM   0:00.38 /System/Library/
+curtisfox          881   0.0  0.1 435346384  18352   ??  S     7:30AM   0:00.77 /System/Library/
+curtisfox          880   0.0  0.0 435338592   8064   ??  S     7:30AM   0:00.07 /System/Library/
+curtisfox          861   0.0  0.0 435344432   7888   ??  Ss    7:30AM   0:00.09 /System/Library/
+curtisfox          870   0.0  0.1 435343104  18640   ??  Ss    7:30AM   0:00.60 /System/Library/
+_accessoryupdater   863   0.0  0.0 435304592   2768   ??  Ss    7:30AM   0:00.08 /System/Library/
+curtisfox          869   0.0  0.1 435359440  17024   ??  S     7:30AM   0:00.12 /System/Library/
+curtisfox          868   0.0  0.0 435304672   2496   ??  S     7:30AM   0:00.04 /System/Library/
+curtisfox          765   0.0  0.0 435339536   6960   ??  S     7:29AM   0:00.09 /usr/libexec/inp
+curtisfox          859   0.0  0.0 435305248   6960   ??  S     7:30AM   0:00.22 /System/Library/
+curtisfox          857   0.0  0.2 435384576  29136   ??  S     7:30AM   0:15.02 /System/Library/
+curtisfox          856   0.0  0.1 435344784  16848   ??  S     7:30AM   0:00.30 cloudphotod
+curtisfox          855   0.0  0.1 435339312  10272   ??  S     7:30AM   0:00.06 /System/Library/
+curtisfox          851   0.0  1.6 1949219104 265200   ??  S     7:30AM   0:04.75 /Applications/Go
+curtisfox          849   0.0  0.1 435343184  14240   ??  Ss    7:30AM   0:00.38 /System/Library/
+curtisfox          839   0.0  0.2 435418288  30464   ??  Ss    7:30AM   0:00.15 /System/Library/
+curtisfox          833   0.0  0.8 1949207104 133632   ??  S     7:30AM   0:00.71 /Applications/Go
+curtisfox          827   0.0  0.0 435306064   4128   ??  Ss    7:30AM   0:00.03 /System/Library/
+curtisfox          832   0.0  0.1 435341296   9168   ??  S     7:30AM   0:00.05 /usr/libexec/swt
+_fpsd              829   0.0  0.1 435375264  19808   ??  Ss    7:30AM   0:01.71 /usr/libexec/fai
+curtisfox          824   0.0  0.0 435370048   7424   ??  Ss    7:30AM   0:00.04 /System/Library/
+curtisfox          826   0.0  0.0 435370768   7664   ??  Ss    7:30AM   0:00.04 /System/Library/
+curtisfox          825   0.0  0.0 435370368   7488   ??  Ss    7:30AM   0:00.04 /System/Library/
+curtisfox          823   0.0  0.0 435370160   7584   ??  Ss    7:30AM   0:00.04 /System/Library/
+curtisfox          822   0.0  0.0 435370272   7472   ??  Ss    7:30AM   0:00.04 /System/Library/
+curtisfox          819   0.0  0.1 435339248  13024   ??  S     7:30AM   0:00.09 /System/Library/
+curtisfox          818   0.0  0.0 435306384   4976   ??  Ss    7:30AM   0:00.03 /System/Library/
+curtisfox          817   0.0  0.1 435308240  18736   ??  Ss    7:30AM   0:00.05 /System/Library/
+curtisfox          816   0.0  0.5 435604672  84784   ??  Ss    7:30AM   0:00.91 /System/Library/
+curtisfox          815   0.0  0.0 435339376   7392   ??  S     7:29AM   0:00.08 /System/Library/
+curtisfox          813   0.0  0.1 435347344  18736   ??  S     7:29AM   0:00.49 /usr/libexec/pro
+curtisfox          812   0.0  0.2 435390080  27104   ??  Ss    7:29AM   0:00.59 /System/Applicat
+curtisfox          811   0.0  0.0 435366592   2608   ??  Ss    7:29AM   0:00.01 /System/Library/
+curtisfox          810   0.0  0.1 435338896   9296   ??  S     7:29AM   0:00.10 /System/Library/
+curtisfox          808   0.0  0.1 435308352  18528   ??  Ss    7:29AM   0:00.05 /System/Library/
+curtisfox          807   0.0  0.6 435596576 105376   ??  Ss    7:29AM   0:06.15 /System/Library/
+curtisfox          806   0.0  0.1 435359280  12320   ??  S     7:29AM   0:00.25 /System/Library/
+curtisfox          805   0.0  0.0 435370752   7104   ??  Ss    7:29AM   0:00.02 /System/Library/
+curtisfox          804   0.0  0.1 435404224  25104   ??  S     7:29AM   0:00.17 /System/Library/
+curtisfox          787   0.0  0.2 435347920  36064   ??  S     7:29AM   0:01.32 /System/Library/
+curtisfox          800   0.0  0.0 435304880   7056   ??  S     7:29AM   0:00.05 /System/Library/
+curtisfox          793   0.0  0.0 435338752   5568   ??  S     7:29AM   0:00.07 /System/Library/
+curtisfox          803   0.0  0.1 435309696  19728   ??  Ss    7:29AM   0:00.09 /System/Volumes/
+curtisfox          798   0.0  0.3 435574624  49472   ??  S     7:29AM   0:00.16 /System/Library/
+curtisfox          791   0.0  0.0 435344304   8176   ??  S     7:29AM   0:00.02 /System/Library/
+curtisfox          795   0.0  0.1 435367104  16016   ??  S     7:29AM   0:00.05 /System/Library/
+root               802   0.0  0.0 435300672   3440   ??  Ss    7:29AM   0:00.02 /System/Library/
+curtisfox          785   0.0  0.0 435339104   6144   ??  Ss    7:29AM   0:00.03 /System/Library/
+curtisfox          784   0.0  0.1 435340528  13424   ??  S     7:29AM   0:00.21 /System/Library/
+curtisfox          783   0.0  0.3 440541088  46880   ??  Ss    7:29AM   0:19.01 /System/Library/
+curtisfox          782   0.0  0.3 439713008  53648   ??  Ss    7:29AM   0:02.28 /System/Library/
+curtisfox          781   0.0  0.3 435399328  51712   ??  Ss    7:29AM   0:00.32 /System/Library/
+curtisfox          779   0.0  0.1 435353856  12944   ??  Ss    7:29AM   0:00.06 /System/Library/
+curtisfox          780   0.0  0.0 435342896   3840   ??  Ss    7:29AM   0:00.02 /System/Library/
+curtisfox          778   0.0  0.0 435305168   4208   ??  Ss    7:29AM   0:00.07 /System/Library/
+curtisfox          777   0.0  0.1 435343904  11280   ??  S     7:29AM   0:00.23 /usr/libexec/key
+curtisfox          776   0.0  0.2 435524320  39632   ??  S     7:29AM   0:00.14 /System/Library/
+curtisfox          775   0.0  0.1 435505968  18352   ??  S     7:29AM   0:00.60 /System/Cryptexe
+root               774   0.0  0.0 435305392   2320   ??  Ss    7:29AM   0:00.04 /System/Library/
+curtisfox          772   0.0  0.4 435460592  64768   ??  S     7:29AM   0:00.47 /System/Library/
+curtisfox          773   0.0  0.2 435404928  27792   ??  S     7:29AM   0:00.66 /usr/libexec/nat
+curtisfox          771   0.0  0.0 435301376   1824   ??  Ss    7:29AM   0:00.01 /System/Library/
+curtisfox          770   0.0  0.0 435340256   3280   ??  S     7:29AM   0:00.05 /System/Library/
+curtisfox          767   0.0  0.0 435338864   6816   ??  S     7:29AM   0:00.06 /System/Cryptexe
+curtisfox          766   0.0  0.0 435369760   7248   ??  Ss    7:29AM   0:00.03 /System/Library/
+curtisfox          764   0.0  0.0 435305040   3296   ??  S     7:29AM   0:00.04 /System/Library/
+curtisfox          763   0.0  0.0 435339040   7216   ??  S     7:29AM   0:00.07 /System/Cryptexe
+curtisfox          761   0.0  0.1 435347872  24208   ??  S     7:29AM   0:00.18 /Applications/Su
+curtisfox          760   0.0  0.1 435342704  10688   ??  S     7:29AM   0:00.09 /System/Library/
+curtisfox          759   0.0  0.0 435340896   5584   ??  S     7:29AM   0:00.05 /System/Library/
+curtisfox          758   0.0  0.1 435348912  24752   ??  S     7:29AM   0:00.44 /System/Library/
+curtisfox          755   0.0  0.0 435304512   5040   ??  S     7:29AM   0:00.05 /System/Library/
+root               754   0.0  0.0 435314016   1760   ??  Ss    7:29AM   0:00.04 /System/Library/
+curtisfox          744   0.0  0.1 435370016  16656   ??  Ss    7:29AM   0:00.29 /System/Library/
+curtisfox          743   0.0  0.0 435305616   4896   ??  Ss    7:29AM   0:00.04 /System/Library/
+curtisfox          742   0.0  0.2 435367056  26880   ??  S     7:29AM   0:00.41 /usr/libexec/stu
+curtisfox          741   0.0  0.1 435324592  21248   ??  Ss    7:29AM   0:00.06 /System/Library/
+curtisfox          740   0.0  0.1 435324416  19920   ??  Ss    7:29AM   0:00.08 /System/Library/
+curtisfox          739   0.0  0.1 435324256  20224   ??  Ss    7:29AM   0:00.06 /System/Library/
+curtisfox          738   0.0  0.1 435325392  19664   ??  Ss    7:29AM   0:00.07 /System/Library/
+curtisfox          737   0.0  0.2 435330592  27568   ??  Ss    7:29AM   0:00.25 /System/Library/
+curtisfox          736   0.0  0.1 435470576  12112   ??  S     7:29AM   0:00.14 /System/Cryptexe
+curtisfox          732   0.0  0.4 435516752  60368   ??  Ss    7:29AM   0:00.54 /System/Library/
+curtisfox          731   0.0  0.0 435307536   7440   ??  S     7:29AM   0:00.02 /Applications/Su
+root               729   0.0  0.0 435305008   2448   ??  Ss    7:29AM   0:00.06 /System/Library/
+curtisfox          728   0.0  0.1 435343072  11616   ??  S     7:29AM   0:00.17 /System/Library/
+curtisfox          727   0.0  0.3 435544384  51632   ??  Ss    7:29AM   0:00.23 /System/Applicat
+curtisfox          726   0.0  0.1 435339808   8624   ??  Ss    7:29AM   0:00.05 /System/Library/
+curtisfox          724   0.0  0.2 486116288  38432   ??  S     7:29AM   0:00.37 /Applications/Go
+curtisfox          722   0.0  0.0 435375248   7232   ??  Ss    7:29AM   0:00.03 /System/Library/
+curtisfox          718   0.0  0.1 435346752  16240   ??  S     7:29AM   0:00.24 /System/Library/
+curtisfox          721   0.0  0.0 435302160   3552   ??  S     7:29AM   0:00.02 /System/Library/
+curtisfox          720   0.0  0.2 435350080  37168   ??  S     7:29AM   0:00.73 /System/Library/
+curtisfox          719   0.0  0.1 435355904  14912   ??  S     7:29AM   0:00.37 /usr/libexec/pro
+curtisfox          717   0.0  0.1 435382464  23680   ??  S     7:29AM   0:00.22 /System/Library/
+curtisfox          715   0.0  0.1 435346032  13536   ??  S     7:29AM   0:00.20 /System/Library/
+curtisfox          716   0.0  0.4 486149840  73040   ??  S     7:29AM   0:03.61 /Applications/Go
+curtisfox          713   0.0  1.3 436446416 226400   ??  S     7:29AM   0:18.60 /System/Library/
+curtisfox          712   0.0  0.6 486390128  96544   ??  S     7:29AM   0:05.67 /Applications/Go
+curtisfox          711   0.0  0.3 435371808  55312   ??  Ss    7:29AM   0:00.36 /System/Library/
+curtisfox          701   0.0  0.2 435410112  28528   ??  S     7:29AM   0:00.70 /System/Library/
+curtisfox          699   0.0  0.0 435367008   2208   ??  Ss    7:29AM   0:00.01 /System/Library/
+curtisfox          695   0.0  0.1 435353936  13232   ??  Ss    7:29AM   0:00.16 /System/Library/
+curtisfox          689   0.0  0.0 435312816   2320 s001  S     7:29AM   0:00.08 -zsh
+root               686   0.0  0.0 435312384   7744 s001  Ss    7:29AM   0:00.01 login -pfl curti
+curtisfox          684   0.0  0.0 435313136   2064 s000  S+    7:29AM   0:00.02 -zsh
+root               683   0.0  0.0 435370480   6544   ??  Ss    7:29AM   0:00.03 /System/Library/
+root               682   0.0  0.0 435313056   7632 s000  Ss    7:29AM   0:00.01 login -pf curtis
+curtisfox          681   0.0  0.0 485700800   7488   ??  S     7:29AM   0:00.01 /Applications/Go
+curtisfox          679   0.0  0.1 435425920  11232   ??  Ss    7:29AM   0:00.03 /System/Library/
+curtisfox          678   0.0  0.2 435359248  35216   ??  S     7:29AM   0:04.42 /System/Library/
+curtisfox          677   0.0  0.1 435422640  11152   ??  Ss    7:29AM   0:00.05 /System/Library/
+curtisfox          676   0.0  0.1 435426880  19824   ??  Ss    7:29AM   0:00.05 /System/Library/
+curtisfox          675   0.0  0.1 435359952  21808   ??  S     7:29AM   0:01.75 /usr/libexec/tip
+root               673   0.0  0.1 435356624  12704   ??  Ss    7:29AM   0:00.79 /usr/libexec/ker
+root               672   0.0  0.0 435306288   3936   ??  Ss    7:29AM   0:00.02 /Library/Apple/S
+curtisfox          671   0.0  0.1 435288928  14128   ??  Ss    7:29AM   0:00.25 /System/Library/
+curtisfox          670   0.0  0.1 435426608  11952   ??  Ss    7:29AM   0:00.03 /System/Library/
+curtisfox          669   0.0  0.2 435353808  39184   ??  Ss    7:29AM   0:00.11 /System/Library/
+curtisfox          655   0.0  0.1 435426288  11888   ??  Ss    7:29AM   0:00.04 /System/Library/
+curtisfox          664   0.0  0.0 435351184   7760   ??  S     7:29AM   0:00.06 /System/Library/
+curtisfox          666   0.0  0.1 435354016  12672   ??  Ss    7:29AM   0:00.04 /System/Library/
+root               665   0.0  0.0 435301216   2656   ??  Ss    7:29AM   0:00.01 /usr/libexec/wal
+root               663   0.0  0.0 435306832   2000   ??  Ss    7:29AM   0:00.02 automountd
+curtisfox          659   0.0  0.3 435527456  43680   ??  S     7:29AM   0:00.16 /System/Library/
+curtisfox          661   0.0  0.1 435344560   8880   ??  S     7:29AM   0:00.12 /System/Library/
+curtisfox          662   0.0  0.1 435308656  18176   ??  Ss    7:29AM   0:00.06 /System/Library/
+curtisfox          660   0.0  0.2 435404400  34784   ??  S     7:29AM   0:00.38 /System/Library/
+curtisfox          656   0.0  0.5 435702800  75952   ??  S     7:29AM   0:06.20 /System/Library/
+curtisfox          654   0.0  0.2 435524656  40912   ??  S     7:29AM   0:00.12 /System/Library/
+curtisfox          653   0.0  0.2 435404992  29056   ??  S     7:29AM   0:01.48 /System/Library/
+curtisfox          652   0.0  1.1 440624256 184224   ??  S     7:29AM   0:08.98 /System/Volumes/
+curtisfox          650   0.0  0.0 435369840   6416   ??  Ss    7:29AM   0:00.04 /System/Library/
+curtisfox          647   0.0  0.7 435924496 114048   ??  S     7:29AM   0:02.13 /Applications/Su
+curtisfox          646   0.0  0.4 435689424  73184   ??  S     7:29AM   0:01.36 /System/Applicat
+curtisfox          645   0.0  0.0 435354480   7472   ??  S     7:29AM   0:00.04 /System/Library/
+curtisfox          644   0.0  0.1 435340816  10896   ??  S     7:29AM   0:03.46 /System/Library/
+curtisfox          642   0.0  2.3 537097584 392688   ??  S     7:29AM   0:32.80 /Applications/Go
+curtisfox          641   0.0  0.0 435367184   1776   ??  Ss    7:29AM   0:00.01 /System/Library/
+curtisfox          640   0.0  0.1 435344496  10608   ??  S     7:29AM   0:00.15 /usr/libexec/dmd
+curtisfox          638   0.0  0.2 435535280  34400   ??  S     7:29AM   0:00.16 /System/Library/
+root               637   0.0  0.0 435305264   2560   ??  Ss    7:29AM   0:00.04 /System/Library/
+curtisfox          636   0.0  0.2 435374576  31088   ??  S     7:29AM   0:00.93 /usr/libexec/rem
+root               613   0.0  0.0 435305024   2880   ??  Ss    7:29AM   0:00.09 /System/Library/
+_fpsd              634   0.0  0.1 435316864  13248   ??  Ss    7:29AM   0:00.10 /System/Library/
+root               632   0.0  0.0 435310256   2640   ??  Ss    7:29AM   0:00.03 /System/Library/
+_installcoordinationd   631   0.0  0.0 435305552   2192   ??  S     7:29AM   0:00.18 /usr/sbin/distno
+root               630   0.0  0.0 435338096   3376   ??  Ss    7:29AM   0:00.02 /System/Library/
+_installcoordinationd   627   0.0  0.0 435305840   3872   ??  Ss    7:29AM   0:00.06 /System/Library/
+root               623   0.0  0.0 435305632   2912   ??  Ss    7:29AM   0:00.06 /System/Library/
+curtisfox          622   0.0  0.0 435369840   6384   ??  Ss    7:29AM   0:00.05 /System/Library/
+root               621   0.0  0.3 435392624  58336   ??  Ss    7:29AM   1:56.00 /System/Library/
+root               620   0.0  0.0 435305008   2960   ??  Ss    7:29AM   0:00.06 /System/Library/
+curtisfox          619   0.0  0.2 435377584  30512   ??  S     7:29AM   0:01.33 /System/Library/
+curtisfox          618   0.0  0.2 435916688  35712   ??  S     7:29AM   0:00.49 /System/Library/
+curtisfox          617   0.0  0.0 435300816   2368   ??  S     7:29AM   0:00.03 /System/Library/
+curtisfox          615   0.0  0.1 435339936  14496   ??  S     7:29AM   0:01.05 /System/Library/
+root               616   0.0  0.1 435340624  19072   ??  Ss    7:29AM   0:03.37 /usr/libexec/ass
+curtisfox          614   0.0  0.1 435339024   8400   ??  S     7:29AM   0:00.09 /System/Library/
+curtisfox          486   0.0  0.0 435306224   3808   ??  S     7:29AM   0:00.04 /System/Library/
+curtisfox          612   0.0  0.0 435301776   3760   ??  S     7:29AM   0:00.03 /usr/libexec/spi
+curtisfox          539   0.0  0.1 435357184   8896   ??  S     7:29AM   0:00.13 /System/Library/
+root               611   0.0  0.0 435307792   6576   ??  Ss    7:29AM   0:00.06 /usr/sbin/spindu
+root               608   0.0  0.1 435344832  13952   ??  Ss    7:29AM   0:00.26 /System/Library/
+root               607   0.0  0.1 435346064  11968   ??  Ss    7:29AM   0:00.32 /System/Library/
+curtisfox          610   0.0  0.1 435339872  15392   ??  S     7:29AM   0:00.19 /System/Library/
+root               596   0.0  0.0 435339600   4512   ??  Ss    7:29AM   0:00.10 /System/Library/
+curtisfox          609   0.0  0.1 435344992  21648   ??  S     7:29AM   0:00.50 /System/Library/
+root               606   0.0  0.0 435305200   2864   ??  S     7:29AM   0:00.64 /System/Library/
+curtisfox          605   0.0  0.0 435375232   4160   ??  Ss    7:29AM   0:00.01 /System/Library/
+curtisfox          604   0.0  0.1 435344384  15440   ??  S     7:29AM   0:00.22 /usr/libexec/mil
+curtisfox          603   0.0  0.0 435339040   8192   ??  S     7:29AM   0:00.02 /System/Library/
+curtisfox          602   0.0  0.1 435378464  20816   ??  S     7:29AM   0:01.67 /usr/libexec/rep
+curtisfox          601   0.0  0.0 435305264   3664   ??  Ss    7:29AM   0:00.01 /System/Library/
+curtisfox          600   0.0  0.1 435346352  18736   ??  S     7:29AM   0:00.20 /System/Library/
+curtisfox          599   0.0  0.1 435343600  15968   ??  S     7:29AM   0:00.09 /usr/libexec/int
+curtisfox          598   0.0  0.1 435472816  18752   ??  S     7:29AM   0:05.51 /System/Library/
+curtisfox          597   0.0  0.5 435649312  89376   ??  S     7:29AM   0:01.96 /System/Library/
+curtisfox          595   0.0  0.1 435305536  12048   ??  S     7:29AM   0:00.26 /usr/libexec/gam
+_gamecontrollerd   593   0.0  0.0 435305120   5680   ??  S     7:29AM   0:00.17 /usr/sbin/distno
+root               591   0.0  0.0 435338768   4944   ??  Ss    7:29AM   0:00.02 /System/Library/
+_oahd              590   0.0  0.0 435300816   2752   ??  Ss    7:29AM   0:00.02 /usr/libexec/ros
+curtisfox          589   0.0  0.2 435414160  26560   ??  Ss    7:29AM   0:00.05 /System/Library/
+curtisfox          588   0.0  0.2 435571520  31840   ??  Ss    7:29AM   0:00.05 /System/Applicat
+curtisfox          586   0.0  0.2 435538448  32896   ??  Ss    7:29AM   0:00.05 /System/Library/
+curtisfox          585   0.0  0.1 435353584  12208   ??  Ss    7:29AM   0:00.04 /System/Library/
+curtisfox          584   0.0  0.0 435338432   7744   ??  S     7:29AM   0:00.08 /System/Library/
+curtisfox          583   0.0  0.1 435338496   9168   ??  S     7:29AM   0:00.22 /System/Library/
+root               581   0.0  0.0 435313248   2848   ??  Ss    7:29AM   0:00.06 /System/Library/
+curtisfox          580   0.0  0.0 435366912   2576   ??  Ss    7:29AM   0:00.01 /System/Library/
+curtisfox          444   0.0  0.3 435516208  42496   ??  S     7:29AM   0:00.25 /System/Library/
+curtisfox          579   0.0  0.1 435354784  12912   ??  S     7:29AM   0:00.10 /System/Library/
+curtisfox          419   0.0  0.0 435301360   2960   ??  S     7:29AM   0:00.03 /System/Library/
+curtisfox          578   0.0  0.1 435352240  21600   ??  S     7:29AM   0:00.58 /System/Library/
+curtisfox          576   0.0  0.1 435343056  15776   ??  Ss    7:29AM   0:00.31 /System/Library/
+root               575   0.0  0.0 435305360   3616   ??  Ss    7:29AM   0:00.16 /System/Library/
+curtisfox          574   0.0  0.1 435353616  12352   ??  Ss    7:29AM   0:02.07 /System/Library/
+curtisfox          571   0.0  0.1 435346208  19328   ??  S     7:29AM   0:00.35 /System/Library/
+curtisfox          570   0.0  0.1 435342208  10928   ??  S     7:29AM   0:00.15 /System/Library/
+curtisfox          567   0.0  0.2 435369264  29264   ??  Ss    7:29AM   0:00.62 /System/Library/
+curtisfox          564   0.0  0.0 435301136   3840   ??  S     7:29AM   0:00.01 /System/Library/
+curtisfox          563   0.0  0.2 435343456  25904   ??  S     7:29AM   0:00.27 /System/Library/
+curtisfox          566   0.0  0.1 435318816  11824   ??  S     7:29AM   0:00.10 /usr/libexec/avc
+_nearbyd           565   0.0  0.1 435365360  14832   ??  Ss    7:29AM   0:00.41 /usr/libexec/nea
+curtisfox          560   0.0  0.0 435340352   7472   ??  Ss    7:29AM   0:00.10 /System/Library/
+_modelmanagerd     559   0.0  0.0 435304912   3760   ??  S     7:29AM   0:00.18 /usr/sbin/distno
+_modelmanagerd     558   0.0  0.1 435320128  10176   ??  Ss    7:29AM   0:00.04 /System/Library/
+curtisfox          557   0.0  0.1 435378640  14992   ??  S     7:29AM   0:00.46 /System/Library/
+curtisfox          556   0.0  0.0 435305648   7936   ??  S     7:29AM   0:00.04 /usr/libexec/key
+curtisfox          555   0.0  0.1 435340272  11008   ??  S     7:29AM   0:00.07 /usr/libexec/fra
+_assetcache        554   0.0  0.1 435341872  10800   ??  Ss    7:29AM   0:00.06 /usr/libexec/Ass
+curtisfox          552   0.0  0.1 435353280  18240   ??  S     7:29AM   0:00.19 /System/Library/
+curtisfox          531   0.0  0.1 435340256  11664   ??  S     7:29AM   0:00.07 /usr/libexec/Con
+curtisfox          551   0.0  0.1 435340592  11424   ??  S     7:29AM   0:00.09 /System/Library/
+curtisfox          550   0.0  0.4 435574464  59232   ??  S     7:29AM   0:00.25 /System/Library/
+curtisfox          548   0.0  0.1 435371488  23248   ??  S     7:29AM   0:00.37 /System/Library/
+curtisfox          549   0.0  0.3 435413488  47872   ??  S     7:29AM   0:09.57 /usr/libexec/due
+curtisfox          545   0.0  0.1 435359136  17920   ??  S     7:29AM   0:00.12 /System/Library/
+curtisfox          544   0.0  0.1 435306208   9424   ??  S     7:29AM   0:00.06 /System/Library/
+curtisfox          543   0.0  0.1 435341904  20800   ??  S     7:29AM   0:00.31 /System/Library/
+curtisfox          542   0.0  0.1 435339744  10368   ??  S     7:29AM   0:00.04 /System/Library/
+curtisfox          541   0.0  0.3 435514944  49840   ??  S     7:29AM   0:05.32 /System/Library/
+curtisfox          540   0.0  0.1 435339792  13968   ??  S     7:29AM   0:00.13 /System/Library/
+curtisfox          538   0.0  0.2 435364000  26640   ??  S     7:29AM   0:01.23 /usr/libexec/net
+curtisfox          537   0.0  0.1 435346352  22624   ??  S     7:29AM   0:00.39 /System/Library/
+curtisfox          534   0.0  0.1 435408240  10784   ??  Ss    7:29AM   0:00.04 /System/Library/
+curtisfox          535   0.0  0.1 435340992  20800   ??  S     7:29AM   0:04.27 /usr/libexec/tri
+curtisfox          533   0.0  0.1 435439600  24432   ??  S     7:29AM   0:00.11 /System/Library/
+curtisfox          532   0.0  0.2 435348848  25376   ??  S     7:29AM   0:00.21 /System/Library/
+curtisfox          530   0.0  0.2 435346528  35024   ??  S     7:29AM   0:00.97 /System/Library/
+curtisfox          529   0.0  0.1 435355824  15920   ??  S     7:29AM   0:00.31 /System/Library/
+curtisfox          528   0.0  0.1 435339760  12912   ??  S     7:29AM   0:01.49 /System/Library/
+curtisfox          527   0.0  0.0 435305264   3216   ??  S     7:29AM   0:00.01 /System/Library/
+curtisfox          521   0.0  0.4 435397120  59760   ??  S     7:29AM   0:04.00 /System/Library/
+curtisfox          422   0.0  0.8 445738544 133888   ??  S     7:29AM   2:05.37 /System/Library/
+curtisfox          525   0.0  0.4 439804272  60912   ??  S     7:29AM   0:06.15 /System/Library/
+curtisfox          524   0.0  0.1 435358208  18656   ??  S     7:29AM   0:00.12 /System/Cryptexe
+curtisfox          523   0.0  0.0 435304896   5424   ??  S     7:29AM   0:00.02 /System/Library/
+curtisfox          520   0.0  0.3 435583936  54032   ??  S     7:29AM   0:00.39 /System/Library/
+curtisfox          519   0.0  0.1 435342576  23408   ??  S     7:29AM   0:00.40 /System/Library/
+curtisfox          515   0.0  0.1 435340832  13424   ??  S     7:29AM   0:00.20 /System/Library/
+curtisfox          513   0.0  0.1 435340080  12752   ??  S     7:29AM   0:01.98 /System/Library/
+curtisfox          517   0.0  0.1 435347712  19648   ??  S     7:29AM   0:00.15 /usr/libexec/fil
+curtisfox          518   0.0  0.2 435371808  26032   ??  S     7:29AM   0:00.58 /System/Library/
+curtisfox          508   0.0  0.4 435396064  62096   ??  S     7:29AM   0:37.32 /System/Library/
+curtisfox          507   0.0  0.2 435362672  30624   ??  S     7:29AM   0:01.06 /System/Library/
+curtisfox          505   0.0  0.1 435348352  12112   ??  Ss    7:29AM   0:01.17 /System/Library/
+root               506   0.0  0.1 435340208   9376   ??  Ss    7:29AM   0:00.14 /usr/libexec/osp
+curtisfox          504   0.0  0.1 435344096  23056   ??  S     7:29AM   0:00.33 /System/Library/
+curtisfox          502   0.0  0.1 435339376  19360   ??  S     7:29AM   0:00.85 /System/Library/
+curtisfox          501   0.0  0.1 435339792  17856   ??  S     7:29AM   0:00.19 /System/Library/
+root               500   0.0  0.1 435353712  19472   ??  Ss    7:29AM   0:01.24 /usr/libexec/gam
+curtisfox          499   0.0  0.1 435340160  20800   ??  S     7:29AM   0:00.17 /System/Library/
+curtisfox          497   0.0  0.1 435354976  15680   ??  S     7:29AM   0:00.08 /System/Library/
+curtisfox          496   0.0  0.1 435362288  16944   ??  S     7:29AM   0:00.36 /System/Library/
+curtisfox          495   0.0  0.0 435339776   7136   ??  S     7:29AM   0:00.05 /System/Library/
+curtisfox          433   0.0  0.2 435361536  25568   ??  S     7:29AM   0:00.86 /System/Library/
+curtisfox          493   0.0  0.1 435339952  12944   ??  S     7:29AM   0:02.57 /System/Library/
+curtisfox          494   0.0  0.1 435344608  16368   ??  S     7:29AM   0:00.26 /System/Library/
+curtisfox          492   0.0  0.1 435354160  20832   ??  S     7:29AM   0:01.02 /usr/libexec/swc
+curtisfox          491   0.0  0.1 435346288  19440   ??  S     7:29AM   0:00.20 /usr/libexec/app
+curtisfox          490   0.0  0.4 435648240  71888   ??  S     7:29AM   0:06.64 /System/Library/
+curtisfox          488   0.0  0.0 435338384   7584   ??  S     7:29AM   0:00.14 /System/Library/
+curtisfox          489   0.0  0.3 435371936  46544   ??  S     7:29AM   0:00.84 /System/Library/
+curtisfox          487   0.0  0.1 435341328  13648   ??  S     7:29AM   0:00.23 /System/Library/
+curtisfox          485   0.0  0.1 435346368  13808   ??  S     7:29AM   0:00.15 /System/Library/
+curtisfox          484   0.0  0.1 435338864  10384   ??  S     7:29AM   0:00.15 /System/Library/
+curtisfox          483   0.0  0.1 435342752  21008   ??  S     7:29AM   0:00.25 /System/Library/
+curtisfox          482   0.0  0.4 435566848  60160   ??  S     7:29AM   0:00.59 /System/Library/
+curtisfox          480   0.0  0.2 435351104  32048   ??  S     7:29AM   0:00.57 /usr/libexec/kno
+root               477   0.0  0.1 435359200  21024   ??  Ss    7:29AM   0:00.18 /System/Library/
+curtisfox          439   0.0  0.1 435339552  14992   ??  S     7:29AM   0:00.18 /System/Library/
+curtisfox          476   0.0  0.1 435342032  17568   ??  S     7:29AM   0:01.22 /System/Library/
+curtisfox          475   0.0  0.3 435524544  46432   ??  S     7:29AM   0:00.14 /System/Library/
+curtisfox          474   0.0  0.2 435361712  27136   ??  S     7:29AM   0:00.46 /System/Library/
+curtisfox          473   0.0  0.2 435349792  25664   ??  S     7:29AM   0:00.54 /usr/libexec/fin
+curtisfox          471   0.0  0.1 435306864   9600   ??  S     7:29AM   0:00.08 /System/Library/
+curtisfox          469   0.0  0.4 435417360  61024   ??  S     7:29AM   0:42.24 /System/Library/
+curtisfox          468   0.0  0.1 435355120  19616   ??  S     7:29AM   0:03.24 /System/Library/
+curtisfox          467   0.0  0.3 435385392  44752   ??  S     7:29AM   0:01.61 /System/Library/
+curtisfox          466   0.0  0.1 435342176  21504   ??  S     7:29AM   0:07.99 /usr/libexec/tru
+curtisfox          464   0.0  0.1 435339552   9152   ??  S     7:29AM   0:00.16 /usr/libexec/dia
+curtisfox          465   0.0  0.3 435428464  45536   ??  S     7:29AM   0:01.15 /System/Library/
+curtisfox          462   0.0  0.1 435340576  19360   ??  S     7:29AM   0:00.70 /System/Library/
+curtisfox          463   0.0  0.2 435362672  40144   ??  S     7:29AM   0:01.27 /usr/libexec/sir
+curtisfox          461   0.0  0.0 435338848   5808   ??  S     7:29AM   0:00.05 /usr/libexec/mob
+curtisfox          460   0.0  0.1 435353824  22320   ??  S     7:29AM   0:00.88 /usr/libexec/pkd
+curtisfox          459   0.0  0.1 435339392  10656   ??  S     7:29AM   0:00.10 /System/Library/
+curtisfox          458   0.0  0.1 435339552  11104   ??  S     7:29AM   0:00.25 /System/Library/
+curtisfox          457   0.0  0.3 435357232  44304   ??  S     7:29AM   1:09.31 /System/Library/
+curtisfox          456   0.0  0.1 435352576  24832   ??  S     7:29AM   0:00.57 /usr/libexec/tra
+curtisfox          455   0.0  0.1 435350160  25008   ??  S     7:29AM   0:00.79 /System/Library/
+_appleevents       454   0.0  0.0 435305296   3728   ??  S     7:29AM   0:00.19 /usr/sbin/distno
+curtisfox          453   0.0  0.0 435305840   4304   ??  S     7:29AM   0:00.73 /System/Library/
+curtisfox          449   0.0  0.1 435346144  17344   ??  S     7:29AM   0:01.36 /System/Library/
+curtisfox          448   0.0  0.2 435373872  35984   ??  S     7:29AM   0:00.89 /usr/libexec/sea
+curtisfox          452   0.0  0.1 435338704   9760   ??  S     7:29AM   0:00.98 /usr/libexec/con
+curtisfox          447   0.0  0.2 435400960  41904   ??  S     7:29AM   0:01.00 /System/Library/
+curtisfox          451   0.0  0.4 435381568  71600   ??  S     7:29AM   0:04.34 /System/Library/
+curtisfox          450   0.0  0.3 435365680  41952   ??  S     7:29AM   0:02.74 /System/Library/
+curtisfox          443   0.0  0.1 435305792   9872   ??  S     7:29AM   0:00.07 /usr/libexec/ass
+curtisfox          442   0.0  0.2 435375200  28448   ??  S     7:29AM   0:02.04 /System/Library/
+curtisfox          441   0.0  0.2 435454608  34496   ??  S     7:29AM   0:16.13 /System/Library/
+curtisfox          440   0.0  0.3 435530592  47296   ??  S     7:29AM   0:00.16 /System/Library/
+curtisfox          438   0.0  0.0 435339536   7040   ??  S     7:29AM   0:00.97 /System/Library/
+curtisfox          436   0.0  0.1 435354960  14304   ??  S     7:29AM   0:00.41 /usr/libexec/sec
+curtisfox          435   0.0  0.2 435375088  33632   ??  S     7:29AM   0:00.63 /usr/libexec/rou
+curtisfox          434   0.0  0.1 435357392  23872   ??  S     7:29AM   0:00.51 /usr/sbin/userno
+curtisfox          431   0.0  0.1 435358944  20192   ??  S     7:29AM   0:01.95 /usr/libexec/nsu
+curtisfox          432   0.0  0.2 435380304  30112   ??  S     7:29AM   0:00.47 /usr/libexec/rap
+curtisfox          429   0.0  0.1 435359952  18272   ??  S     7:29AM   0:00.09 /System/Library/
+curtisfox          428   0.0  0.0 435305264   4752   ??  S     7:29AM   0:00.04 /System/Library/
+curtisfox          427   0.0  0.1 435352736  24464   ??  S     7:29AM   0:00.19 /System/Library/
+curtisfox          426   0.0  0.3 435396736  48176   ??  S     7:29AM   0:01.05 /usr/libexec/lin
+curtisfox          424   0.0  0.1 435355024  16128   ??  S     7:29AM   0:01.40 /usr/libexec/lsd
+curtisfox          423   0.0  0.1 435339936  19952   ??  S     7:29AM   0:02.55 /System/Library/
+curtisfox          421   0.0  0.1 435320976  14240   ??  S     7:29AM   0:00.11 /usr/libexec/pbo
+curtisfox          411   0.0  0.2 435341904  27120   ??  S     7:29AM   0:00.99 /usr/libexec/Use
+curtisfox          416   0.0  0.1 435354080  17488   ??  S     7:29AM   0:00.49 /usr/libexec/nea
+curtisfox          418   0.0  0.1 435367600  20624   ??  S     7:29AM   0:00.42 /usr/sbin/univer
+_gamecontrollerd   412   0.0  0.0 435305280   5344   ??  Ss    7:29AM   0:00.30 /usr/libexec/gam
+_applepay          413   0.0  0.0 435305056   6720   ??  Ss    7:29AM   0:00.08 /usr/libexec/sel
+_accessoryupdater   414   0.0  0.0 435306704   4576   ??  Ss    7:29AM   0:00.06 /usr/libexec/uar
+root               409   0.0  0.0 435305456   7376   ??  Ss    7:29AM   0:00.04 /System/Library/
+curtisfox          408   0.0  0.1 435305952   9648   ??  S     7:29AM   0:04.16 /usr/sbin/cfpref
+curtisfox          407   0.0  0.0 435305280   8320   ??  S     7:29AM   0:03.01 /usr/sbin/distno
+root               406   0.0  0.0 435305072   6400   ??  Ss    7:29AM   0:00.04 /usr/libexec/app
+root               403   0.0  0.1 435306000  11536   ??  Ss    7:29AM   0:00.06 /System/Library/
+_driverkit         401   0.0  0.0 435239936   3856   ??  Ss    7:29AM   0:00.02 /System/Library/
+_driverkit         400   0.0  0.0 435240064   3856   ??  Ss    7:29AM   0:00.02 /System/Library/
+root               399   0.0  0.1 435339296  12736   ??  Ss    7:29AM   0:00.17 /usr/libexec/wif
+root               395   0.0  0.0 435375072   5728   ??  Ss    7:29AM   0:00.03 /System/Library/
+root               394   0.0  0.1 435346352  12336   ??  Ss    7:29AM   0:00.20 /usr/libexec/wif
+_fpsd              393   0.0  0.0 410203456   8320   ??  Ss    7:29AM   0:00.55 /System/Library/
+root               392   0.0  0.1 435343616  11904   ??  Ss    7:29AM   0:00.24 /System/Library/
+root               385   0.0  0.0 435340784   5808   ??  S     7:29AM   0:00.04 /usr/sbin/system
+_applepay          383   0.0  0.0 435304944   5360   ??  S     7:29AM   0:00.19 /usr/sbin/distno
+root               382   0.0  0.0 435305424   4160   ??  Ss    7:29AM   1:08.99 /usr/libexec/sys
+_applepay          381   0.0  0.0 435343120   5536   ??  Ss    7:29AM   0:00.03 /System/Library/
+_accessoryupdater   376   0.0  0.0 435305584   2896   ??  Ss    7:29AM   0:00.07 /System/Library/
+_accessoryupdater   373   0.0  0.0 435305200   3248   ??  S     7:29AM   0:00.19 /usr/sbin/distno
+_accessoryupdater   368   0.0  0.0 435346160   8224   ??  Ss    7:29AM   0:00.06 /System/Library/
+_accessoryupdater   370   0.0  0.0 435305136   5632   ??  Ss    7:29AM   0:00.04 /System/Library/
+_accessoryupdater   369   0.0  0.0 435338176   7952   ??  Ss    7:29AM   0:00.08 /System/Library/
+_accessoryupdater   371   0.0  0.0 435340480   7840   ??  Ss    7:29AM   0:00.06 /System/Library/
+_accessoryupdater   372   0.0  0.0 435305312   6752   ??  Ss    7:29AM   0:00.05 /System/Library/
+_applepay          367   0.0  0.1 435340688  11728   ??  Ss    7:29AM   0:00.46 /usr/libexec/nfc
+root               365   0.0  0.0 435339968   3760   ??  Ss    7:29AM   0:00.67 /Library/Apple/S
+root               366   0.0  0.0 435305168   2416   ??  Ss    7:29AM   0:00.04 /System/Library/
+root               361   0.0  0.1 435352112  10304   ??  Ss    7:29AM   0:00.07 /usr/sbin/system
+_ctkd              360   0.0  0.0 435338880   4464   ??  Ss    7:29AM   0:00.06 /System/Library/
+root               191   0.0  0.0 435304384   5552   ??  Ss    7:29AM   0:00.17 /System/Library/
+_cmiodalassistants   357   0.0  0.0 435338400   7856   ??  S     7:29AM   0:00.06 /usr/libexec/con
+root               182   0.0  0.0 435306080   3104   ??  Ss    7:29AM   0:00.04 /System/Library/
+_cmiodalassistants   354   0.0  0.1 435341056  10432   ??  S     7:29AM   0:00.06 /usr/libexec/tru
+root               353   0.0  0.0 435305312   7168   ??  Ss    7:29AM   0:00.05 /System/Library/
+_cmiodalassistants   352   0.0  0.0 435305856   5472   ??  S     7:29AM   0:00.04 /usr/sbin/cfpref
+_cmiodalassistants   351   0.0  0.1 435340288   8592   ??  S     7:29AM   0:00.05 /usr/libexec/sec
+_cmiodalassistants   349   0.0  0.1 435341760  15600   ??  S     7:29AM   0:00.20 /System/Library/
+root               350   0.0  0.1 435320192  13744   ??  Ss    7:29AM   0:00.96 /usr/sbin/fileco
+root               348   0.0  0.1 435339072   9024   ??  Ss    7:29AM   0:00.06 /System/Library/
+root               347   0.0  0.0 435343248   8192   ??  Ss    7:29AM   0:00.17 /usr/libexec/sym
+root               345   0.0  0.0 435341168   5904   ??  Ss    7:29AM   0:00.12 /System/Library/
+_spotlight         341   0.0  0.0 435305536   5584   ??  S     7:29AM   0:00.20 /usr/sbin/distno
+root               343   0.0  0.1 435341184  12912   ??  Ss    7:29AM   0:02.20 /usr/libexec/rtc
+_securityagent     339   0.0  0.0 435305440   3760   ??  S     7:29AM   0:00.20 /usr/sbin/distno
+_nsurlsessiond     336   0.0  0.0 435305632   3376   ??  S     7:29AM   0:00.18 /usr/sbin/distno
+_softwareupdate    335   0.0  0.0 435305040   3440   ??  S     7:29AM   0:00.19 /usr/sbin/distno
+root               334   0.0  0.0 435338800   7216   ??  Ss    7:29AM   0:00.05 /System/Library/
+_driverkit         332   0.0  0.0 435240224   3984   ??  Ss    7:29AM   0:00.05 /System/Library/
+_driverkit         331   0.0  0.2 435299568  33120   ??  Ss    7:29AM   0:03.18 /System/Library/
+_softwareupdate    330   0.0  0.3 439842176  51232   ??  Ss    7:29AM   0:03.52 /System/Library/
+_mds_stores        329   0.0  1.5 441231120 245056   ??  Ss    7:29AM   0:24.10 /System/Library/
+_driverkit         328   0.0  0.0 435239584   3600   ??  Ss    7:29AM   0:00.02 /System/Library/
+_audiomxd          327   0.0  0.0 435305328   3936   ??  S     7:29AM   0:00.19 /usr/sbin/distno
+_locationd         326   0.0  0.0 435338208   7280   ??  S     7:29AM   0:00.05 /usr/libexec/con
+root               325   0.0  0.1 435366368  22160   ??  Ss    7:29AM   0:00.32 /usr/libexec/sea
+root               324   0.0  0.1 435382608  25056   ??  Ss    7:29AM   0:00.30 /System/Library/
+root               323   0.0  0.2 435386064  28576   ??  Ss    7:29AM   0:03.81 /System/Library/
+root               322   0.0  0.1 435340016  16128   ??  Ss    7:29AM   0:01.25 /usr/libexec/tri
+_locationd         321   0.0  0.1 435340608  12176   ??  S     7:29AM   0:00.13 /usr/libexec/tru
+root               320   0.0  0.1 435348976  14960   ??  Ss    7:29AM   0:00.35 /System/Library/
+root               319   0.0  0.1 435340000  16816   ??  Ss    7:29AM   0:02.40 /System/Library/
+_locationd         316   0.0  0.0 435304896   4528   ??  S     7:29AM   0:00.04 /usr/sbin/cfpref
+_cmiodalassistants   313   0.0  0.1 435339696  10880   ??  Ss    7:29AM   0:00.07 /System/Library/
+_locationd         312   0.0  0.1 435340000   9552   ??  S     7:29AM   0:00.04 /usr/libexec/sec
+_locationd         307   0.0  0.0 435305232   5568   ??  S     7:29AM   0:00.20 /usr/sbin/distno
+_locationd         306   0.0  0.1 435343824  18192   ??  S     7:29AM   0:00.52 /System/Library/
+_cmiodalassistants   310   0.0  0.0 435338688   7408   ??  Ss    7:29AM   0:00.04 /usr/libexec/cam
+root               309   0.0  0.0 435302272   4016   ??  Ss    7:29AM   0:00.02 /usr/libexec/onl
+root               305   0.0  0.0 435306256   5392   ??  Ss    7:29AM   0:00.02 /System/Library/
+root               304   0.0  0.1 435340560  10352   ??  Ss    7:29AM   0:00.07 /usr/libexec/cou
+_accessoryupdater   106   0.0  0.0 435304960   2608   ??  Ss    7:29AM   0:00.05 /usr/libexec/uar
+_iconservices      125   0.0  0.1 435353840   9952   ??  Ss    7:29AM   0:00.49 /System/Library/
+_softwareupdate    117   0.0  0.0 435341776   8032   ??  Ss    7:29AM   0:00.09 /System/Library/
+root               303   0.0  0.0 435305248   6416   ??  Ss    7:29AM   0:00.03 /usr/libexec/boo
+_modelmanagerd     300   0.0  0.2 435370112  26256   ??  Ss    7:29AM   0:00.17 /usr/libexec/mod
+_analyticsd        178   0.0  0.1 435348720  18720   ??  Ss    7:29AM   0:00.97 /System/Library/
+_cmiodalassistants   298   0.0  0.1 435343232  11888   ??  Ss    7:29AM   0:00.41 /usr/sbin/appleh
+_cmiodalassistants   297   0.0  0.0 435343984   7568   ??  Ss    7:29AM   0:00.05 /usr/libexec/com
+_cmiodalassistants   291   0.0  0.0 435305328   5040   ??  S     7:29AM   0:00.20 /usr/sbin/distno
+_neuralengine      296   0.0  0.0 435338816   6400   ??  Ss    7:29AM   0:00.03 /usr/libexec/ane
+_coreaudiod        295   0.0  0.0 435338688   5472   ??  Ss    7:29AM   0:00.01 /System/Library/
+root               294   0.0  0.1 435345840  14624   ??  Ss    7:29AM   0:03.04 /usr/libexec/sto
+root               293   0.0  0.0 435338944   8224   ??  Ss    7:29AM   0:00.22 /usr/libexec/aud
+root               289   0.0  0.1 435354160  19168   ??  Ss    7:29AM   0:03.50 /System/Library/
+_appleevents       288   0.0  0.1 435339824   9360   ??  Ss    7:29AM   0:00.10 /System/Library/
+root               287   0.0  0.0 435304592   4720   ??  Ss    7:29AM   0:00.04 /usr/libexec/col
+root               286   0.0  0.0 435311088   6864   ??  Ss    7:29AM   0:04.01 /usr/libexec/aud
+root               285   0.0  0.0 435301232   3008   ??  Ss    7:29AM   0:00.01 /System/Library/
+root               284   0.0  0.1 435338640   9120   ??  Ss    7:29AM   0:00.07 /usr/libexec/mob
+root               283   0.0  0.0 435305184   4720   ??  Ss    7:29AM   0:00.03 /usr/libexec/col
+root               281   0.0  0.1 435355824  23200   ??  Ss    7:29AM   0:04.71 /System/Library/
+root               280   0.0  0.1 435338352   9376   ??  Ss    7:29AM   0:00.05 /usr/libexec/fin
+_coreaudiod        282   0.0  0.1 435374144  10080   ??  Ss    7:29AM   0:00.02 /System/Library/
+_accessoryupdater   105   0.0  0.1 435342336  11616   ??  Ss    7:29AM   0:13.50 /System/Library/
+root               279   0.0  0.0 435305664   7152   ??  Ss    7:29AM   0:00.22 /usr/sbin/mDNSRe
+root               278   0.0  0.0 435305056   6832   ??  Ss    7:29AM   0:00.04 /System/Library/
+root               277   0.0  0.1 435340416   8528   ??  Ss    7:29AM   0:00.29 /System/Library/
+root               276   0.0  0.0 435339696   8128   ??  Ss    7:29AM   0:00.05 /usr/sbin/Wirele
+_audiomxd          275   0.0  0.1 435339616  14528   ??  Ss    7:29AM   0:00.07 /usr/libexec/aud
+_coreaudiod        272   0.0  0.1 435372224   9472   ??  Ss    7:29AM   0:00.01 Core Audio Drive
+_coreaudiod        271   0.0  0.0 435370944   3936   ??  Ss    7:29AM   0:00.01 /System/Library/
+root               269   0.0  0.3 435348016  54656   ??  Ss    7:29AM   0:04.30 /usr/libexec/sys
+root               267   0.0  0.1 435340304   9616   ??  Ss    7:29AM   0:00.06 /System/Library/
+root               265   0.0  0.1 435340496  16800   ??  Ss    7:29AM   0:00.46 /System/Library/
+_coreaudiod        253   0.0  0.0 435305056   5472   ??  S     7:29AM   0:00.20 /usr/sbin/distno
+_mdnsresponder     262   0.0  0.1 435383072  18976   ??  Ss    7:29AM   0:02.03 /usr/sbin/mDNSRe
+root               261   0.0  0.1 435342080  15152   ??  Ss    7:29AM   0:00.20 /usr/libexec/fin
+_networkd          257   0.0  0.1 435361200  20864   ??  Ss    7:29AM   0:02.14 /usr/libexec/sym
+root               245   0.0  0.0 435304784   4880   ??  S     7:29AM   0:00.22 /usr/sbin/distno
+root               259   0.0  0.0 435305536   6784   ??  Ss    7:29AM   0:00.16 /System/Library/
+root               258   0.0  0.0 435305520   6224   ??  Ss    7:29AM   0:00.07 /System/Library/
+root               256   0.0  0.0 435338944   7840   ??  Ss    7:29AM   0:00.12 /usr/libexec/sec
+root               250   0.0  0.2 435385776  28928   ??  Ss    7:29AM   0:03.31 /usr/libexec/air
+root               235   0.0  0.0 435366464   3392   ??  Ss    7:29AM   0:00.01 /System/Library/
+root               211   0.0  0.1 435339280   9856   ??  Ss    7:29AM   0:00.04 /usr/libexec/sec
+_windowserver      206   0.0  0.0 435305696   5696   ??  S     7:29AM   0:00.22 /usr/sbin/distno
+_biome             208   0.0  0.1 435339168  14544   ??  Ss    7:29AM   0:02.26 /System/Library/
+_locationd         144   0.0  0.2 435365936  30656   ??  Ss    7:29AM   0:01.49 /usr/libexec/loc
+_hidd              204   0.0  0.0 435300672   4144   ??  Ss    7:29AM   0:00.02 /usr/libexec/hid
+root               205   0.0  0.0 435305232   5856   ??  Ss    7:29AM   0:00.02 /usr/libexec/App
+root               201   0.0  0.4 435351312  59104   ??  Ss    7:29AM   0:21.75 /usr/libexec/mob
+root               202   0.0  0.1 435343760  11376   ??  Ss    7:29AM   0:00.67 /usr/libexec/eli
+root               200   0.0  0.0 435306336   5024   ??  Ss    7:29AM   0:00.02 /usr/libexec/cry
+root               199   0.0  0.1 435342752   9056   ??  Ss    7:29AM   0:00.06 /System/Library/
+root               195   0.0  0.0 435339760   8064   ??  Ss    7:29AM   0:00.04 /usr/libexec/tru
+root               193   0.0  0.1 435339504  14384   ??  Ss    7:29AM   0:00.23 /usr/libexec/Pow
+_nsurlsessiond     184   0.0  0.1 435356816  18928   ??  Ss    7:29AM   0:05.92 /usr/libexec/nsu
+_coreaudiod        180   0.0  0.5 435365952  78240   ??  Ss    7:29AM   0:01.26 /usr/sbin/coreau
+root               187   0.0  0.1 435340224  10928   ??  Ss    7:29AM   0:00.10 /usr/libexec/bio
+root               186   0.0  0.1 435340320  10912   ??  Ss    7:29AM   0:00.23 /usr/libexec/ane
+root               185   0.0  0.1 435352720  24896   ??  Ss    7:29AM   0:01.31 /usr/libexec/neh
+root               183   0.0  0.0 435305328   4592   ??  Ss    7:29AM   0:00.05 /usr/libexec/apf
+_trustd            177   0.0  0.1 435343536  19968   ??  Ss    7:29AM   0:56.53 /usr/libexec/tru
+root               181   0.0  0.1 435342112   9328   ??  Ss    7:29AM   0:00.07 /usr/libexec/con
+_usbmuxd           141   0.0  0.1 435349136   9792   ??  Ss    7:29AM   0:00.11 /System/Library/
+_distnote          151   0.0  0.0 435305344   7104   ??  Ss    7:29AM   0:01.37 /usr/sbin/distno
+_corespeechd       118   0.0  0.0 435334032   4864   ??  Ss    7:29AM   0:00.02 /System/Library/
+_timed             140   0.0  0.0 435339312   7664   ??  Ss    7:29AM   0:00.19 /usr/libexec/tim
+root               179   0.0  0.1 435353776  22720   ??  Ss    7:29AM   0:01.02 /usr/libexec/lsd
+root               174   0.0  0.0 435339312   7040   ??  Ss    7:29AM   0:00.06 /usr/libexec/pow
+root               176   0.0  0.2 435354848  25488   ??  Ss    7:29AM   0:14.25 /usr/libexec/run
+root               175   0.0  0.1 435327440  14432   ??  Ss    7:29AM   0:00.29 /System/Library/
+root               173   0.0  0.1 435366608  19072   ??  Ss    7:29AM   0:00.04 /usr/libexec/fsk
+root               172   0.0  0.0 435304800   6144   ??  Ss    7:29AM   0:00.04 /usr/libexec/log
+curtisfox          171   0.0  0.3 435441136  50672   ??  Ss    7:29AM   0:00.76 /System/Library/
+root               170   0.0  0.1 435305968  10128   ??  Ss    7:29AM   0:03.98 /usr/sbin/cfpref
+root               169   0.0  0.1 435354448  23680   ??  Ss    7:29AM   0:03.06 /System/Library/
+root               110   0.0  0.0 435305472   3312   ??  Ss    7:29AM   0:00.02 /usr/libexec/IOM
+root               108   0.0  0.0 435338480   4432   ??  Ss    7:29AM   0:00.02 endpointsecurity
+root               145   0.0  0.1 435339920  13248   ??  Ss    7:29AM   0:00.27 /usr/libexec/nes
+root               153   0.0  0.2 435358672  34032   ??  Ss    7:29AM   0:17.18 /usr/libexec/Per
+root               158   0.0  0.0 435301168   2560   ??  Ss    7:29AM   0:00.02 /usr/libexec/pea
+root               139   0.0  0.1 435339984  11776   ??  Ss    7:29AM   0:06.22 /System/Library/
+root               100   0.0  0.1 435359632  16720   ??  Ss    7:29AM   0:00.34 /System/Library/
+root               166   0.0  0.2 435338624  29104   ??  Ss    7:29AM   0:00.11 /System/Library/
+root               159   0.0  0.0 435305360   5216   ??  Ss    7:29AM   0:00.16 /usr/libexec/use
+root               103   0.0  0.1 435354288  17984   ??  Ss    7:29AM   0:00.76 /usr/sbin/system
+root               156   0.0  0.0 435341120   6800   ??  Ss    7:29AM   0:00.19 /System/Library/
+root               134   0.0  0.1 435349696  18080   ??  Ss    7:29AM   0:02.67 /System/Library/
+root               130   0.0  0.2 435363824  27568   ??  Ss    7:29AM   0:09.81 /usr/libexec/cor
+root                96   0.0  0.0 435339808   8208   ??  Ss    7:29AM   0:00.08 /usr/libexec/smd
+root               167   0.0  0.0 435305472   1792   ??  Ss    7:29AM   0:00.02 aslmanager
+root               131   0.0  0.0 435305968   2304   ??  Ss    7:29AM   0:00.12 /usr/sbin/syslog
+root               154   0.0  0.0 435301376   1600   ??  Ss    7:29AM   0:00.10 /usr/libexec/dir
+root               164   0.0  0.1 435339296  20064   ??  Ss    7:29AM   0:04.87 /usr/libexec/cor
+root               161   0.0  0.2 435355264  29168   ??  Ss    7:29AM   0:01.23 /usr/sbin/blueto
+root               152   0.0  0.0 435339152   4704   ??  Ss    7:29AM   0:00.02 /System/Library/
+root               147   0.0  0.0 435301664   3776   ??  Ss    7:29AM   0:00.02 autofsd
+root               138   0.0  0.1 435342256  23504   ??  Ss    7:29AM   0:01.97 /System/Library/
+root               148   0.0  0.2 435347216  30512   ??  Ss    7:29AM   0:13.77 /usr/libexec/das
+root               142   0.0  0.1 435341776  13552   ??  Ss    7:29AM   0:00.64 /usr/sbin/securi
+root               120   0.0  0.0 435305792   4512   ??  Ss    7:29AM   0:00.24 /usr/libexec/wat
+root                99   0.0  0.1 435312288   9968   ??  Ss    7:29AM   0:12.20 /System/Library/
+root                95   0.0  0.3 435457920  57920   ??  Ss    7:29AM   0:13.84 /usr/libexec/log
+root               116   0.0  0.0 435304848   4480   ??  Ss    7:29AM   0:00.02 /usr/libexec/key
+root               157   0.0  0.0 435301584   2880   ??  Ss    7:29AM   0:00.01 /usr/sbin/Kernel
+root               155   0.0  0.0 435304864   5584   ??  Ss    7:29AM   0:00.05 /System/Library/
+root               107   0.0  0.1 435372384  15536   ??  Ss    7:29AM   0:01.37 /usr/libexec/con
+root               133   0.0  0.0 435338288   6000   ??  Ss    7:29AM   0:00.86 /usr/libexec/the
+root               124   0.0  0.3 435391600  51584   ??  Ss    7:29AM   0:25.32 /System/Library/
+root               114   0.0  0.0 435338864   7376   ??  Ss    7:29AM   0:00.14 /usr/libexec/rem
+root               149   0.0  0.0 435342944   8000   ??  Ss    7:29AM   0:00.06 /usr/libexec/cor
+root               163   0.0  0.1 435347728  11552   ??  Ss    7:29AM   0:04.53 /usr/libexec/san
+root               165   0.0  0.1 435306592  11312   ??  Ss    7:29AM   0:00.10 /usr/libexec/Air
+root               112   0.0  0.0 435339664   7632   ??  Ss    7:29AM   0:00.16 /usr/libexec/amf
+root                97   0.0  0.2 435348336  29136   ??  Ss    7:29AM   0:01.33 /usr/libexec/Use
+root               126   0.0  0.1 435342768  24512   ??  Ss    7:29AM   0:01.06 /usr/libexec/ker
+root               127   0.0  0.0 435338720   7200   ??  Ss    7:29AM   0:00.55 /usr/libexec/dis
+root                 1   0.0  0.2 435242272  26352   ??  Ss    7:29AM   0:38.17 /sbin/launchd
+curtisfox         1138   0.0  0.0        0      0 s001  Z+    7:33AM   0:00.00 <defunct>
+root              4925   0.0  0.0 435299920   1712 s002  Rs+   8:40AM   0:00.01 ps aux
+curtisfox         1119   0.0  0.0        0      0 s001  Z+    7:33AM   0:00.00 <defunct>
+curtisfox         4920   0.0  1.2 1951167536 203728   ??  S     8:40AM   0:00.42 /Applications/Go
+curtisfox         4868   0.0  0.2 435362704  29296   ??  S     8:37AM   0:00.67 /System/Library/
+curtisfox         4825   0.0  0.4 1949144080  64160   ??  S     8:35AM   0:00.06 /Applications/Go
+curtisfox         1349   0.0  0.1 435307744  20640   ??  Ss    7:43AM   0:00.03 /System/Library/
+curtisfox         1348   0.0  0.7 435597872 117504   ??  Ss    7:43AM   0:03.95 /System/Library/
+curtisfox         1254   0.0  0.4 435473840  67424   ??  Ss    7:38AM   0:00.37 /System/Library/
+curtisfox         1191   0.0  0.1 435340336  14528   ??  S     7:35AM   0:00.18 /System/Cryptexe
+curtisfox         1190   0.0  0.1 435342368  18336   ??  S     7:35AM   0:00.31 /System/Library/
+curtisfox         1187   0.0  0.1 435374192  21328   ??  Ss    7:34AM   0:00.05 /System/Library/
+curtisfox         1186   0.0  0.2 436234176  41232   ??  S     7:34AM   0:00.51 /System/Library/
+curtisfox         1184   0.0  0.0 435366720   3648   ??  Ss    7:34AM   0:00.01 /System/Library/
+root              1183   0.0  0.1 435306048   8672   ??  Ss    7:34AM   0:00.07 /usr/libexec/ASP

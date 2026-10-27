@@ -1,0 +1,363 @@
+Command exited with code 0.
+
+Command output:
+=== DIAGNOSTIC REPORTS INSPECTION ===
+=== FILE: /Library/Logs/DiagnosticReports/ResetCounter-2026-10-24-070543.diag ===
+d2717818a535701014594d6051235d3c53a11144d18b56a237aab20b60247149  /Library/Logs/DiagnosticReports/ResetCounter-2026-10-24-070543.diag
+{"os_version":"macOS 26.3 (25D125)","bug_type":"115","timestamp":"2026-10-24 07:05:43.00 +1100","name":"Reset count","roots_installed":0,"incident_id":"B60D1EA8-E18A-4BAF-88EF-A63AACB6103F"}
+Incident Identifier: B60D1EA8-E18A-4BAF-88EF-A63AACB6103F
+CrashReporter Key:   8A58FA3D-2C3A-0CCD-32E9-7534E9414B77
+Date: 2026-10-24 07:05:43.96 +1100
+Reset count: 0
+Boot failure count: 1
+Boot faults: rst btn_rst,btn_seq_reset
+Boot stage: 0x40
+Boot app: 0
+socId: 8122
+socRevision: 20=== FILE: /Library/Logs/DiagnosticReports/ResetCounter-2026-10-23-074046.diag ===
+e5920882ecfc08ad64422f29f04227fe28a8ce0929c0507e6c142decf7da0999  /Library/Logs/DiagnosticReports/ResetCounter-2026-10-23-074046.diag
+{"os_version":"macOS 26.3 (25D125)","bug_type":"115","timestamp":"2026-10-23 07:40:46.00 +1100","name":"Reset count","roots_installed":0,"incident_id":"B92A67D7-DFB1-4E6A-B63A-73BA5FC2A9F7"}
+Incident Identifier: B92A67D7-DFB1-4E6A-B63A-73BA5FC2A9F7
+CrashReporter Key:   8A58FA3D-2C3A-0CCD-32E9-7534E9414B77
+Date: 2026-10-23 07:40:46.20 +1100
+Reset count: 1
+Boot failure count: 0
+Boot faults: 
+Boot stage: 0x0
+Boot app: 0
+socId: 8122
+socRevision: 20=== FILE: /Library/Logs/DiagnosticReports/python3.14_2026-10-24-065250_MacBook-Air.diag ===
+e22b920c61713888256911b77fcce24eca94d3ef4928f23f433251a37c790272  /Library/Logs/DiagnosticReports/python3.14_2026-10-24-065250_MacBook-Air.diag
+Date/Time:        2026-10-23 21:56:37.612 +1100
+End time:         2026-10-24 06:52:49.343 +1100
+OS Version:       macOS 26.3 (Build 25D125)
+Architecture:     arm64e
+Report Version:   67
+Incident Identifier: E7C3C0DF-BF0D-4230-A5FE-4BE578CD65A5
+
+Data Source:      Microstackshots
+Shared Cache:     25AE5A2A-FE2A-3998-8D4E-F3C5C6E6CEB6 slid base address 0x18f3b8000, slide 0xf3b8000
+
+Command:          python3.14
+Path:             /Users/USER/*/python3.14
+Codesigning ID:   com.nousresearch.hermes.managed-python
+Resource Coalition: "ai.hermes.gateway"(1003)
+Architecture:     arm64
+Parent:           UNKNOWN [874]
+PID:              882
+
+Event:            disk writes
+Action taken:     none
+Writes:           8589.94 MB of file backed memory dirtied over 32172 seconds (267.00 KB per second average), exceeding limit of 99.42 KB per second over 86400 seconds
+Writes limit:     8589.93 MB
+Limit duration:   86400s
+Writes caused:    8589.94 MB
+Writes duration:  32172s
+Duration:         32171.73s
+Duration Sampled: 31838.73s (event starts 152.20s before samples, event ends 180.80s after samples)
+Steps:            138 (10.49 MB/step)
+
+Hardware model:   Mac15,13
+Active cpus:      8
+Memory size:      16 GB
+HW page size:     16384
+VM page size:     16384
+Shared cache residency: 16.57% (889.33 MB / 5367.34 MB)
+
+Advisory levels:  Battery -> 1, User -> 2, ThermalPressure -> 0, Combined -> 1
+Free disk space:  8371.47 MB/460.43 GB, low space threshold 3072 MB
+Vnodes Available: 76.28% (191485/251024)
+Models:           none
+
+Preferred User Language: en-AU
+Country Code:     AU
+Keyboards:        Australian
+OS Cryptex File Extents: 1
+
+Heaviest stack for the target process:
+  137  thread_start + 8 (libsystem_pthread.dylib + 7080) [0x18f88eba8]
+  137  _pthread_start + 136 (libsystem_pthread.dylib + 27656) [0x18f893c08]
+  137  pythread_wrapper.llvm.8568014177308506035 + 48 (python3.14 + 10380468) [0x104a7a4b4]
+  137  thread_run + 124 (python3.14 + 2401128) [0x1042de368]
+  137  method_vectorcall.llvm.2057999020126484118 + 604 (python3.14 + 3650812) [0x10440f4fc]
+  137  _PyObject_VectorcallTstate.llvm.14929908539099605203 + 88 (python3.14 + 363528) [0x1040ecc08]
+  137  _PyFunction_Vectorcall + 824 (python3.14 + 3368968) [0x1043ca808]
+  137  _TAIL_CALL_CALL_METHOD_DESCRIPTOR_FAST_WITH_KEYWORDS.llvm.12183046845526178716 + 256 (python3.14 + 4051224) [0x104471118]
+  137  context_run + 136 (python3.14 + 2559632) [0x104304e90]
+  137  method_vectorcall.llvm.2057999020126484118 + 604 (python3.14 + 3650812) [0x10440f4fc]
+  137  _PyObject_VectorcallTstate.llvm.14929908539099605203 + 88 (python3.14 + 363528) [0x1040ecc08]
+  137  _PyFunction_Vectorcall + 824 (python3.14 + 3368968) [0x1043ca808]
+  131  _TAIL_CALL_CALL_FUNCTION_EX.llvm.12183046845526178716 + 268 (python3.14 + 719872) [0x104143c00]
+  81   _PyObject_MakeTpCall + 384 (python3.14 + 171088) [0x1040bdc50]
+  81   partial_call + 140 (python3.14 + 2024612) [0x1042824a4]
+  81   PyObject_Call + 284 (python3.14 + 587156) [0x104123594]
+  81   context_run + 136 (python3.14 + 2559632) [0x104304e90]
+  80   _PyFunction_Vectorcall + 824 (python3.14 + 3368968) [0x1043ca808]
+=== FILE: /Library/Logs/DiagnosticReports/python3.14_2026-10-23-060101_MacBook-Air.diag ===
+ecaac1f14c82350448277f454637290cfad536c55a82ebfe0ef9461769622cc7  /Library/Logs/DiagnosticReports/python3.14_2026-10-23-060101_MacBook-Air.diag
+Date/Time:        2026-10-22 16:41:42.247 +1100
+End time:         2026-10-23 06:01:00.989 +1100
+OS Version:       macOS 26.3 (Build 25D125)
+Architecture:     arm64e
+Report Version:   67
+Incident Identifier: 280E5D2A-B068-411A-9EBA-CFAD0D9FCE75
+
+Data Source:      Microstackshots
+Shared Cache:     25AE5A2A-FE2A-3998-8D4E-F3C5C6E6CEB6 slid base address 0x1841f4000, slide 0x41f4000
+
+Command:          python3.14
+Path:             /Users/USER/*/python3.14
+Codesigning ID:   com.nousresearch.hermes.managed-python
+Resource Coalition: 1414
+Architecture:     arm64
+PID:              30470
+
+Event:            disk writes
+Action taken:     none
+Writes:           2147.49 MB of file backed memory dirtied over 47959 seconds (44.78 KB per second average), exceeding limit of 24.86 KB per second over 86400 seconds
+Writes limit:     2147.48 MB
+Limit duration:   86400s
+Writes caused:    2147.49 MB
+Writes duration:  47959s
+Duration:         47958.74s
+Duration Sampled: 0.28s (event starts 47958.45s before samples)
+Steps:            26 (10.49 MB/step)
+
+Hardware model:   Mac15,13
+Active cpus:      8
+Memory size:      16 GB
+HW page size:     16384
+VM page size:     16384
+
+Models:           UNKNOWN
+
+OS Cryptex File Extents: 1
+
+Heaviest stack for the target process:
+  26  start + 7184 (dyld + 36180) [0x184305d54]
+  26  main + 36 (python3.14 + 2234996) [0x10258da74]
+  26  pymain_main.llvm.11817027374715649783 + 464 (python3.14 + 2235472) [0x10258dc50]
+  26  Py_RunMain + 1084 (python3.14 + 2620200) [0x1025ebb28]
+  26  _PyRun_SimpleString + 164 (python3.14 + 2625092) [0x1025ece44]
+  26  _PyRun_String.llvm.13845246962164198296 + 180 (python3.14 + 2625616) [0x1025ed050]
+  26  run_mod.llvm.13845246962164198296 + 252 (python3.14 + 1523484) [0x1024dff1c]
+  26  PyEval_EvalCode + 160 (python3.14 + 1623264) [0x1024f84e0]
+  26  _PyEval_Vector + 780 (python3.14 + 1531360) [0x1024e1de0]
+  26  _TAIL_CALL_CALL_KW_NON_PY.llvm.12183046845526178716 + 240 (python3.14 + 4044372) [0x102747654]
+  26  PyObject_Vectorcall + 88 (python3.14 + 325120) [0x1023bb600]
+  26  pysqlite_connection_backup + 552 (python3.14 + 3226700) [0x10267fc4c]
+  26  sqlite3_backup_step + 724 (python3.14 + 3229796) [0x102680864]
+  26  backupOnePage + 196 (python3.14 + 5619852) [0x1028c808c]
+  26  getPageNormal + 308 (python3.14 + 5760556) [0x1028ea62c]
+  26  pagerStress + 172 (python3.14 + 5937100) [0x1029157cc]
+  26  pager_write_pagelist + 264 (python3.14 + 5787348) [0x1028f0ed4]
+  26  pwrite + 8 (libsystem_kernel.dylib + 17436) [0x18469041c]
+
+
+Powerstats for:   python3.14 [30470]
+UUID:             4C4C4453-5555-3144-A1EB-48288B8C99AE
+Path:             /Users/USER/*/python3.14
+Codesigning ID:   com.nousresearch.hermes.managed-python
+Resource Coalition: 26 samples 1414
+Architecture:     arm64
+=== FILE: /Library/Logs/DiagnosticReports/python3.14_2026-10-20-060057_atempral.diag ===
+5b6a064c600bf2144d74ea7552dd2887c5c8cab1c30d828ce23059ea925fdb74  /Library/Logs/DiagnosticReports/python3.14_2026-10-20-060057_atempral.diag
+Date/Time:        2026-10-19 19:06:53.668 +1100
+End time:         2026-10-20 06:00:56.753 +1100
+OS Version:       macOS 26.3 (Build 25D125)
+Architecture:     arm64e
+Report Version:   67
+Incident Identifier: 4F8624DC-D5F8-4CC3-88E5-F7671EE6277E
+
+Data Source:      Microstackshots
+Shared Cache:     25AE5A2A-FE2A-3998-8D4E-F3C5C6E6CEB6 slid base address 0x182b44000, slide 0x2b44000
+
+Command:          python3.14
+Path:             /Users/USER/*/python3.14
+Codesigning ID:   com.nousresearch.hermes.managed-python
+Resource Coalition: 1590
+Architecture:     arm64
+PID:              37468
+
+Event:            disk writes
+Action taken:     none
+Writes:           2147.48 MB of file backed memory dirtied over 39243 seconds (54.72 KB per second average), exceeding limit of 24.86 KB per second over 86400 seconds
+Writes limit:     2147.48 MB
+Limit duration:   86400s
+Writes caused:    2147.48 MB
+Writes duration:  39243s
+Duration:         39243.09s
+Duration Sampled: 0.38s (event starts 39242.70s before samples)
+Steps:            28 (10.49 MB/step)
+
+Hardware model:   Mac15,13
+Active cpus:      8
+Memory size:      16 GB
+HW page size:     16384
+VM page size:     16384
+
+Models:           UNKNOWN
+
+OS Cryptex File Extents: 1
+
+Heaviest stack for the target process:
+  28  start + 7184 (dyld + 36180) [0x182c55d54]
+  28  main + 36 (python3.14 + 2234996) [0x102ec9a74]
+  28  pymain_main.llvm.11817027374715649783 + 464 (python3.14 + 2235472) [0x102ec9c50]
+  28  Py_RunMain + 1084 (python3.14 + 2620200) [0x102f27b28]
+  28  _PyRun_SimpleString + 164 (python3.14 + 2625092) [0x102f28e44]
+  28  _PyRun_String.llvm.13845246962164198296 + 180 (python3.14 + 2625616) [0x102f29050]
+  28  run_mod.llvm.13845246962164198296 + 252 (python3.14 + 1523484) [0x102e1bf1c]
+  28  PyEval_EvalCode + 160 (python3.14 + 1623264) [0x102e344e0]
+  28  _PyEval_Vector + 780 (python3.14 + 1531360) [0x102e1dde0]
+  28  _TAIL_CALL_CALL_KW_NON_PY.llvm.12183046845526178716 + 240 (python3.14 + 4044372) [0x103083654]
+  28  PyObject_Vectorcall + 88 (python3.14 + 325120) [0x102cf7600]
+  28  pysqlite_connection_backup + 552 (python3.14 + 3226700) [0x102fbbc4c]
+  28  sqlite3_backup_step + 724 (python3.14 + 3229796) [0x102fbc864]
+  28  backupOnePage + 196 (python3.14 + 5619852) [0x10320408c]
+  28  getPageNormal + 308 (python3.14 + 5760556) [0x10322662c]
+  28  pagerStress + 172 (python3.14 + 5937100) [0x1032517cc]
+  28  pager_write_pagelist + 264 (python3.14 + 5787348) [0x10322ced4]
+  28  pwrite + 8 (libsystem_kernel.dylib + 17436) [0x182fe041c]
+
+
+Powerstats for:   python3.14 [37468]
+UUID:             4C4C4453-5555-3144-A1EB-48288B8C99AE
+Path:             /Users/USER/*/python3.14
+Codesigning ID:   com.nousresearch.hermes.managed-python
+Resource Coalition: 28 samples 1590
+Architecture:     arm64
+=== FILE: /Library/Logs/DiagnosticReports/curl_2026-10-23-213915_MacBook-Air.diag ===
+6cdc0f351f31bc145f8362a72dc2a562e65d26e843ddb6a644fd9d10fadc06c3  /Library/Logs/DiagnosticReports/curl_2026-10-23-213915_MacBook-Air.diag
+Date/Time:        2026-10-23 08:50:56.877 +1100
+End time:         2026-10-23 21:39:14.508 +1100
+OS Version:       macOS 26.3 (Build 25D125)
+Architecture:     arm64e
+Report Version:   67
+Incident Identifier: F72E818E-F40A-48C5-B9A7-62C4B0B15F67
+
+Data Source:      Microstackshots
+Shared Cache:     25AE5A2A-FE2A-3998-8D4E-F3C5C6E6CEB6 slid base address 0x18f3b8000, slide 0xf3b8000
+
+Command:          curl
+Path:             /usr/bin/curl
+Codesigning ID:   com.apple.curl
+Resource Coalition: 1003
+Architecture:     arm64
+PID:              16045
+
+Event:            disk writes
+Action taken:     none
+Writes:           2147.50 MB of file backed memory dirtied over 46098 seconds (46.59 KB per second average), exceeding limit of 24.86 KB per second over 86400 seconds
+Writes limit:     2147.48 MB
+Limit duration:   86400s
+Writes caused:    2147.50 MB
+Writes duration:  46098s
+Duration:         46097.63s
+Duration Sampled: 45945.89s (event starts 151.67s before samples)
+Steps:            5830 (10.49 MB/step)
+
+Hardware model:   Mac15,13
+Active cpus:      8
+Memory size:      16 GB
+HW page size:     16384
+VM page size:     16384
+
+Models:           UNKNOWN
+
+OS Cryptex File Extents: 1
+
+Heaviest stack for the target process:
+  14  start + 7184 (dyld + 36180) [0x18f4c9d54]
+  14  ??? (curl + 39492) [0x104e51a44]
+  14  ??? (curl + 41020) [0x104e5203c]
+  14  ??? (curl + 42476) [0x104e525ec]
+  14  curl_easy_perform + 272 (libcurl.4.dylib + 86616) [0x1aba0b258]
+  14  curl_multi_perform + 204 (libcurl.4.dylib + 241504) [0x1aba30f60]
+  14  multi_runsingle + 1888 (libcurl.4.dylib + 243564) [0x1aba3176c]
+  14  Curl_readwrite + 448 (libcurl.4.dylib + 337552) [0x1aba48690]
+  14  Curl_conn_recv + 48 (libcurl.4.dylib + 25676) [0x1ab9fc44c]
+  14  cf_h2_recv + 192 (libcurl.4.dylib + 168096) [0x1aba1f0a0]
+  14  h2_progress_ingress + 360 (libcurl.4.dylib + 172496) [0x1aba201d0]
+  14  h2_process_pending_input + 88 (libcurl.4.dylib + 179816) [0x1aba21e68]
+  14  nghttp2_session_mem_recv2 + 8756 (libapple_nghttp2.dylib + 59568) [0x19f5258b0]
+  14  on_data_chunk_recv + 108 (libcurl.4.dylib + 176296) [0x1aba210a8]
+  14  Curl_xfer_write_resp + 68 (libcurl.4.dylib + 341688) [0x1aba496b8]
+  14  cw_download_write + 524 (libcurl.4.dylib + 278392) [0x1aba39f78]
+  14  cw_out_write + 84 (libcurl.4.dylib + 442048) [0x1aba61ec0]
+  14  cw_out_do_write + 168 (libcurl.4.dylib + 442552) [0x1aba620b8]
+  14  cw_out_ptr_flush + 184 (libcurl.4.dylib + 443380) [0x1aba623f4]
+  14  ??? (curl + 9540) [0x104e4a544]
+  14  fwrite + 316 (libsystem_c.dylib + 135056) [0x18f73ff90]
+  13  __sfvwrite + 456 (libsystem_c.dylib + 19608) [0x18f723c98]
+  13  _swrite + 108 (libsystem_c.dylib + 74588) [0x18f73135c]
+  13  __write_nocancel + 8 (libsystem_kernel.dylib + 19408) [0x18f854bd0]
+
+
+=== FILE: /Library/Logs/DiagnosticReports/JetsamEvent-2026-10-22-222545.ips ===
+faf7f52df5e1d790b636848194cf6ed19bb948fa20316ff45e50927d721bdcbf  /Library/Logs/DiagnosticReports/JetsamEvent-2026-10-22-222545.ips
+{"bug_type":"298","timestamp":"2026-10-22 22:25:45.00 +1100","os_version":"macOS 26.3 (25D125)","roots_installed":0,"incident_id":"5B17E984-DE76-45B4-BDF2-8EC7DA7EF837"}
+{
+  "build" : "macOS 26.3 (25D125)",
+  "product" : "Mac15,13",
+  "kernel" : "Darwin Kernel Version 25.3.0: Wed Jan 28 20:53:31 PST 2026; root:xnu-12377.81.4~5\/RELEASE_ARM64_T8122",
+  "incident" : "5B17E984-DE76-45B4-BDF2-8EC7DA7EF837",
+  "crashReporterKey" : "8A58FA3D-2C3A-0CCD-32E9-7534E9414B77",
+  "date" : "2026-10-22 22:25:45.62 +1100",
+  "codeSigningMonitor" : 2,
+  "bug_type" : "298",
+  "developerMode" : 1,
+  "appleIntelligenceStatus" : {"state":"unavailable","reasons":["siriAssetIsNotReady","notOptedIn","assetIsNotReady"]},
+  "timeDelta" : 57,
+  "memoryStatus" : {
+  "compressorSize" : 117768,
+  "compressions" : 698987,
+  "decompressions" : 279396,
+  "zoneMapCap" : 6148866048,
+  "largestZone" : "APFS_INODES",
+  "largestZoneSize" : 105349120,
+  "pageSize" : 16384,
+  "uncompressed" : 350447,
+  "zoneMapSize" : 572030976,
+  "memoryPages" : {
+    "active" : 111258,
+    "throttled" : 0,
+    "fileBacked" : 405502,
+    "wired" : 92235,
+    "anonymous" : 75074,
+    "purgeable" : 1504,
+    "inactive" : 331919,
+    "free" : 357100,
+    "speculative" : 37399
+  }
+},
+  "largestProcess" : "WindowServer",
+  "genCounter" : 0,
+  "processes" : [
+  {
+    "uuid" : "cdb70683-8fad-327e-948b-911a4e208310",
+    "states" : [
+
+    ],
+    "csFlags" : 570522385,
+    "purgeable" : 0,
+    "age" : 591461496102,
+    "fds" : 25,
+    "coalition" : 132,
+    "csTrustLevel" : 4294967295,
+    "rpages" : 123,
+    "priority" : 0,
+    "mem_regions" : 60,
+    "physicalPages" : {
+      "internal" : [
+        6,
+        104
+      ]
+    },
+    "freeze_skip_reason:" : "none",
+    "pid" : 158,
+    "cpuTime" : 0.016237999999999999,
+    "name" : "peakpowermanagerd",
+    "lifetimeMax" : 124
+  },
+  {

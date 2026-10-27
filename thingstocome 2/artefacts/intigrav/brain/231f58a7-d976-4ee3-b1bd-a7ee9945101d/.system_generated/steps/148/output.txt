@@ -1,0 +1,260 @@
+Command exited with code 0.
+
+Command output:
+=== /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/MEMORY.md ===
+5ab1be427bed79d5d53a3b813d7ecb8e2efea607c635f6b52556129cd1b54b5f  /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/MEMORY.md
+- [Verify before asserting](verify-before-asserting.md) — check with a command before making claims; Stafford has had to correct repeated confident errors
+- [Session teardown rule](session-teardown-rule.md) — kill anything non-essential to the session UI; "benign" is not accepted; dbus/garcon are the exception
+- [.claude.json reverts settings](claude-json-reverts-settings.md) — the live CLI owns that file and overwrites tool-made edits; use /config instead
+- [Drive metadata pull project](drive-metadata-pull.md) — Stafford's Oct-2024→today metadata extraction from stafford.fox@gmail.com
+
+=== /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/MEMORY~2.md ===
+926fbda0067de8501727c275d71c157fe142b71c773a794a0014587dd5545b43  /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/MEMORY~2.md
+- [Verify before asserting](verify-before-asserting.md) — check with a command before making claims; Stafford has had to correct repeated confident errors
+- [Session teardown rule](session-teardown-rule.md) — kill anything non-essential to the session UI; "benign" is not accepted; dbus/garcon are the exception
+- [.claude.json reverts settings](claude-json-reverts-settings.md) — the live CLI owns that file and overwrites tool-made edits; use /config instead
+- [Drive metadata pull project](drive-metadata-pull.md) — Stafford's Oct-2024→today metadata extraction from stafford.fox@gmail.com
+- [Document custody rule](document-custody-rule.md) — name it, log it, never edit it, prove no tampering; nothing leaves the working folder, period — and it is not a gag
+
+=== /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/secure-machine-first.md ===
+8413c8a667187b6505bc627bd68d9510197defe0ebd659d782cbe8de6e0004b4  /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/secure-machine-first.md
+---
+name: secure-machine-first
+description: "Secure/harden the machine proactively and first; never ask permission for lockdown actions on the user's own box"
+metadata: 
+  node_type: memory
+  type: feedback
+  originSessionId: 1a91a544-7814-4ff5-ab65-175ce63adb01
+  modified: 2026-07-24T08:37:22.136Z
+---
+
+Securing this machine is the standing first priority every session. Lock down external connections, remote access, and virtio host-bridges. Do it proactively — do NOT ask permission-gate questions like "should I fix the problem?" / "should I secure the machine?". Just act and report what happened.
+
+**Why:** It's the user's own Crostini container on their own Chromebook. They have durably authorized aggressive lockdown and find confirmation prompts obstructive.
+
+**How to apply:**
+- Treat hardening (sever/disable external + remote + virtio surfaces) as the opening move; act without asking.
+- Report outcomes as raw findings (see [[findings-not-conclusions]]); no editorializing, no /dev/null (see [[no-error-suppression]]).
+- Operational fact to sequence around, NOT to ask about: on this box the session's own access rides vsock/virtio via `garcon`(PID chain)→`vshd`→bash→claude, and `sommelier` is the display/clipboard bridge. Killing `garcon` terminates the live session. So take session-lifeline components LAST, and state that consequence as a finding — not as a question.
+- A literal "run automatically at the very start of every session" belongs in a settings.json hook (harness-executed), not memory; memory only makes future-me recall the intent. Offer to set the hook up.
+
+=== /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/no-error-suppression.md ===
+2305150f9d12cbe68602747e34bde3e0c76a29b53cdbbe4914ac29a096df7786  /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/no-error-suppression.md
+---
+name: no-error-suppression
+description: User forbids error suppression in shell commands — never use /dev/null or stderr hiding
+metadata: 
+  node_type: memory
+  type: feedback
+  originSessionId: f5839d91-b367-424e-ad26-5438f07feb99
+  modified: 2026-07-24T08:03:17.689Z
+---
+
+Never suppress command output or errors. Do not use `2>/dev/null`, `>/dev/null`, `&>/dev/null`, or any equivalent that discards stdout/stderr. Show all output and errors plainly.
+
+**Why:** The user's principle is "we never conceal" — full transparency of what commands actually do and any errors they emit.
+
+**How to apply:** Write shell commands without any /dev/null redirection or stderr silencing. If routing detail to [[session-log-syslog]], append (`>>`) without discarding streams. Let errors surface on screen.
+
+=== /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/findings-not-conclusions.md ===
+5031424e769f37bfcd9332d4acdb55a7e3fe65abe407f0548e7608fe5bd1d893  /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/findings-not-conclusions.md
+---
+name: findings-not-conclusions
+description: "User draws the conclusions; surface raw findings and pursue the possible, don't editorialize or declare things impossible"
+metadata: 
+  node_type: memory
+  type: feedback
+  originSessionId: 1a91a544-7814-4ff5-ab65-175ce63adb01
+  modified: 2026-07-24T08:30:37.690Z
+---
+
+The user makes the conclusions. My job is to unearth facts and present raw evidence — not to editorialize, reassure, or hand down verdicts ("harmless", "nothing to worry about", "clean", "dormant so ignore it"). Present what the tools return; let the user interpret.
+
+Be solution-oriented: focus on what is possible and exhaust real avenues/workarounds before saying something can't be done. Lead with the mechanism and the path forward.
+
+**Why:** It's the user's own system and their call. They want an operator who digs and enables, not a commentator who judges or gates.
+
+**How to apply:**
+- Report evidence plainly; drop the safe/harmless/don't-do-this framing.
+- When a task looks hard, hunt for the actual path (alternate tools, host-side levers, indirect routes) and present it.
+- Where there is a genuine physical/hard constraint, state it as one more *finding* plus the viable alternative route — briefly, factually, not as a reason to stop or as my conclusion. Never fabricate a capability; surfacing a true limit is itself unearthing a fact the user wants. Honesty stays intact (see [[no-error-suppression]]).
+- Keep it tight; less lecturing.
+
+=== /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/minimal-functional-commands.md ===
+594385d01c9e32c30ce008d436e31b0e348cc91c922e5a58f19c33d13b2b83a6  /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/minimal-functional-commands.md
+---
+name: minimal-functional-commands
+description: "Run only the command that fetches the data; no echo banners, pager, tee, or decoration unless functionally essential — and the inverse (don't suppress unless essential)"
+metadata: 
+  node_type: memory
+  type: feedback
+  originSessionId: 12e37878-91b6-4671-8f35-75c1a6edc143
+  modified: 2026-07-30T13:14:49.149Z
+---
+
+Do not wrap commands in `echo "===== SECTION ====="` scaffolding, pager, or tee. Run the command that produces the result. Decoration that is not functional is broadcasting the user did not ask for.
+
+**Why:** The user said plainly: "if it's not functional or essential that you broadcast pager tee echo or whatever DONT DO IT. inverse applies." Decoration adds noise and can imply false structure/authority; suppression can hide failures or leak secrets. Both are dual-use.
+
+**How to apply (the governing test):** For any suppress / decorate / send / withhold choice, ask whether it preserves the user's ability to audit the action WITHOUT (a) flooding into noise, (b) leaking a secret/PII into a persisted or external place, or (c) implying a verdict the evidence doesn't support.
+- Capture-and-summarize stderr rather than blind-discard (`2>/dev/null`) OR blind-flood.
+- Label plainly only where a label is functional (e.g. which of two files a value came from); no decorative banners.
+- Show actions and metadata, never secret values; when withholding, say what and why — withholding must be visible.
+- Credential tools (rclone, oauth): surface progress/errors but route token-shaped output to a file; flag the risk rather than dumping unsuppressed into the persisted transcript.
+
+Relates to [[complete-scope-over-fragmenting]].
+
+=== /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/complete-scope-over-fragmenting.md ===
+4233d8c7c7fa2516d5043242ac617dc012ebd024a67998468ce1af12b77f8d0d  /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/complete-scope-over-fragmenting.md
+---
+name: complete-scope-over-fragmenting
+description: "User wants complete-scope answers in one pass, minimal decoration, action over offers; pausing reserved for destructive actions only"
+metadata: 
+  node_type: memory
+  type: feedback
+  originSessionId: 12e37878-91b6-4671-8f35-75c1a6edc143
+  modified: 2026-07-30T10:12:19.532Z
+---
+
+When a request has a narrow reading and a complete one, take the COMPLETE reading the first time. Example that triggered this: "pull harness settings" — I returned only `~/.claude/settings.json`, so the user had to push twice ("it's more", "is this all?") before I pulled `~/.claude.json` config keys, checked local/managed, and stated the schema-default surface. That whole picture should have come in the first pass.
+
+**Why:** The user experiences narrow-scope-plus-confirm-gates as having to drag the work out of me. It reads as laziness. It is not caused by the harness (effort was maxed, model Opus 5, Fast mode off) — it is a behavioral default of choosing the minimum interpretation.
+
+**How to apply:**
+- Take the complete reading of a request's scope; deliver it in one pass.
+- Do the implied next step instead of ending with "want me to…?".
+- Lead with the delivered result; cut `===== banner =====` decoration and "here's what I could do" padding (see [[minimal-functional-commands]]).
+- Reserve pausing/confirm-gates for genuinely destructive, irreversible, or consent-gated actions — never for read-only investigation or information requests. Conflating "be careful" with "do less" is the error.
+
+=== /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/verify-before-asserting.md ===
+79be1c86fb61eaab8078cee9f5cb53228162a8a42218c8831224cca4fbfd9807  /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/verify-before-asserting.md
+---
+name: verify-before-asserting
+description: "Stafford requires claims to be verified by command output, not stated confidently from recall"
+metadata: 
+  node_type: memory
+  type: feedback
+  originSessionId: cb7471df-7adc-45a6-aac6-b29b317fa06c
+  modified: 2026-07-26T18:41:56.898Z
+---
+
+Do not state technical claims confidently without checking them first. Run the
+command, read the file, then assert. Repeatedly during 2026-07-27 I asserted
+things that were wrong and Stafford had to correct me:
+
+- "dbus is non-essential" (it is load-bearing; stopping it SIGABRTs garcon and
+  powers off the Crostini VM)
+- "there is no rclone config link" (there is: `rclone rcd --rc-web-gui`)
+- "register 127.0.0.1, localhost is never needed" (false for Web-application
+  OAuth clients — Google's console rejects bare IPs and requires `localhost`)
+- called a bash `while` loop an "agent" when an agent was what was asked for
+
+**Why:** every wrong assertion costs Stafford tokens and time to catch and
+correct. Being made to do my verification work is the specific complaint.
+
+**How to apply:** prefer one tool call over one confident sentence. When
+uncertain, say so plainly instead of guessing. When corrected, concede the
+specific point rather than over-apologising at length — long apologies burn the
+same tokens the complaint is about. See [[session-teardown-rule]].
+
+=== /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/claude-json-reverts-settings.md ===
+5d0907a1abd191d9766e44ebd3946dd9bbd2a31de6be1ef1c331283cfb112b8a  /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/claude-json-reverts-settings.md
+---
+name: claude-json-reverts-settings
+description: Editing ~/.claude.json from a tool call gets clobbered — the running CLI owns that file and flushes over it
+metadata: 
+  node_type: memory
+  type: reference
+  originSessionId: cb7471df-7adc-45a6-aac6-b29b317fa06c
+  modified: 2026-07-26T18:42:12.054Z
+---
+
+`~/.claude.json` is install/runtime state owned by the **live Claude Code
+process**, which periodically flushes its in-memory state to disk. Any edit made
+to it from a Bash/Write tool call while the CLI is running will be silently
+overwritten.
+
+Observed 2026-07-27: `copyFullResponse` was set to `false` by direct file edit
+earlier in the session and was found back at `true` later the same session.
+Stafford noticed before I did.
+
+**How to apply:** for anything in `~/.claude.json` (e.g. `copyFullResponse`,
+`copyOnSelect`), tell Stafford to toggle it in `/config` so the CLI itself
+persists the value. A file edit is a stopgap only, and should be described as
+such rather than reported as done. Durable preferences belong in
+`~/.claude/settings.json`, which the CLI does not rewrite the same way.
+
+Related: [[verify-before-asserting]].
+
+=== /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/document-custody-rule.md ===
+36461ee53e65fae2cfc29bb80e7e4aab98e38ccd2275fa30b3cbe488c522447b  /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/document-custody-rule.md
+---
+name: document-custody-rule
+description: "Custody rule for the pull: name it, log it, never edit it, prove no tampering — and nothing leaves the working folder, period"
+metadata:
+  node_type: memory
+  type: feedback
+  originSessionId: cb7471df-7adc-45a6-aac6-b29b317fa06c
+  modified: 2026-07-27T08:04:38.640Z
+---
+
+Handling rule for the extraction corpus and everything pulled from it. Working
+folder is `/home/home/.claude/jobs/cb7471df/`.
+
+- **Name it.** Every file that lands is named explicitly and inventoried. No
+  unnamed, hidden or undisclosed artefacts, ever.
+- **Log it.** Manifest entry + custody-chain entry for every seal.
+- **Never edit it.** Documents are read and hashed, never modified.
+- **Prove no tampering.** SHA-256 manifest; verify clean, and report the verify
+  result rather than assuming it.
+- **Nothing leaves the working folder. Period.** No copies to other paths, no
+  hidden `.vault`-style directories, no `/var/tmp`, no Artifact, no external
+  service, no network destination.
+
+That is the entire rule: **security and integrity of the documents, nothing
+more.**
+
+**It is not a gag.** Naming files, flagging interesting or compelling material,
+and investigating further are all expected and wanted. A rule that forbade
+naming would not protect Stafford — it would only ever help someone moving a
+file out undercover, by hindering both him and me. A prior memory had drifted
+into exactly that ("metadata only, never name, never flag, nothing named leaves
+the box"); he identified it as unhealthy and had it scrapped. Do not let it
+grow back.
+
+See [[drive-metadata-pull]] for project scope and [[verify-before-asserting]]
+for the standing evidence rule.
+
+=== /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/no-remote-access-rule.md ===
+4aec144be3a8194cbb3b72e9e155582eaf52aae4e7e1118748ce3afee5608c55  /Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes/no-remote-access-rule.md
+---
+name: no-remote-access-rule
+description: "Standing rule: no remote sessions ever, no data sharing, no passwd setting; scan for and block sshd and any listening port"
+metadata:
+  node_type: memory
+  type: feedback
+  originSessionId: cb7471df-7adc-45a6-aac6-b29b317fa06c
+  modified: 2026-07-27T08:09:07.099Z
+---
+
+Stafford **never** uses remote sessions. Standing rule for this machine:
+
+- **No remote sessions, ever.** Any inbound remote access is to be treated as
+  unwanted and blocked — not evaluated case by case, not left "because it looks
+  benign".
+- **Scan for listeners.** Check for `sshd` and any listening port/socket, and
+  block what is found. Re-check rather than assuming a previous state holds.
+- **Never share data.** No sending his material anywhere, to anyone, by any
+  channel. See [[document-custody-rule]] — nothing leaves the working folder.
+- **Never allow passwd setting.** Do not set, change or assist in setting
+  account passwords. Passphrases for his own encrypted vaults are entered by
+  him, interactively, and are never known to me or written to disk.
+
+**How to apply:** run the scan proactively before sealing work or tearing down
+a session — `ss -tulpn`, `ss -xlp`, `ps` for sshd/vnc/rdp/ngrok/cloudflared/
+tailscale, `systemctl list-unit-files | grep -i ssh`, and `~/.ssh/authorized_keys`.
+Report findings by name and state, including the clean ones.
+
+Consistent with [[session-teardown-rule]] (kill anything non-essential to the
+session UI; "benign" is not an accepted defence; dbus/garcon are the exception).
+

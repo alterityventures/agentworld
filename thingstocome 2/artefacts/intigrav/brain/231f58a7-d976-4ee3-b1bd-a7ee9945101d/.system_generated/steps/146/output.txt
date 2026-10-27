@@ -1,0 +1,66 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/agentworld/sources/labyrinths/holography/WRONG-ID-QUARANTINE:
+total 45416
+drwxr-xr-x   9 curtisfox  staff      288  3 Oct 12:47 .
+drwxr-xr-x  35 curtisfox  staff     1120  3 Oct 12:53 ..
+-rw-r--r--   1 curtisfox  staff  4822656  3 Oct 12:44 dong-harlow-wall-reconstruction-2014.pdf
+-rw-r--r--   1 curtisfox  staff  6819557  3 Oct 12:45 entanglement-wedge-pyc-walls-2019.pdf
+-rw-r--r--   1 curtisfox  staff   903942  3 Oct 12:45 faulkner-2013-gravity-entanglement.pdf
+-rw-r--r--   1 curtisfox  staff  8222039  3 Oct 12:45 harlow-hayden-proxy-susskind-2016.pdf
+-rw-r--r--   1 curtisfox  staff   415029  3 Oct 12:44 hong-liu-mayerson-scalar-2015.pdf
+-rw-r--r--   1 curtisfox  staff   583426  3 Oct 12:45 horowitz-maldacena-event-horizon-2004.pdf
+-rw-r--r--   1 curtisfox  staff   406663  3 Oct 12:44 hrt-hubeny-rangamani-2007.pdf
+
+/Users/curtisfox/shrike/analysis/stick_intake/purple2:
+total 2104
+drwxr-xr-x  5 curtisfox  staff     160 20 Oct 17:20 .
+drwxr-xr-x  4 curtisfox  staff     128 20 Oct 20:24 ..
+-rw-r--r--  1 curtisfox  staff   10336 20 Oct 17:20 census.json
+-rw-r--r--  1 curtisfox  staff  447378 20 Oct 17:20 filelist.tsv
+-rw-r--r--  1 curtisfox  staff  612020 20 Oct 17:20 hashes.sha256
+
+/Users/curtisfox/shrike/corpus/purple2/01-vm-snapshot-2026-07-25/chromeos-linux-2026-07-25/rootfs/home/var/.claude:
+total 776
+drwx------   3 curtisfox  staff      96 24 Jul 20:12 _quarantine
+drwx------   2 curtisfox  staff      64 24 Jul 23:42 _vault
+drwx------  29 curtisfox  staff     928 25 Jul 00:58 .
+drwx------  18 curtisfox  staff     576 25 Jul 00:58 ..
+-rwx------   1 curtisfox  staff     509 24 Jul 17:31 .credentials.json
+-rwx------   1 curtisfox  staff      24 24 Jul 22:14 .last-cleanup
+-rwx------   1 curtisfox  staff     162 24 Jul 21:31 .last-update-result.json
+-rwx------   1 curtisfox  staff  278643 25 Jul 00:43 .syslog
+drwx------   8 curtisfox  staff     256 25 Jul 00:58 backups
+drwx------   3 curtisfox  staff      96 24 Jul 17:28 cache
+drwx------   3 curtisfox  staff      96 24 Jul 18:17 chrome
+-rwx------   1 curtisfox  staff    2377 24 Jul 18:39 CLAUDE.md
+drwx------   6 curtisfox  staff     192 25 Jul 00:58 daemon
+-rwx------   1 curtisfox  staff     391 25 Jul 00:58 daemon.lock
+-rwx------   1 curtisfox  staff    2868 25 Jul 00:58 daemon.log
+-rwx------   1 curtisfox  staff     111 25 Jul 00:58 daemon.status.json
+drwx------   4 curtisfox  staff     128 15 Oct 01:09 debug
+drwx------   2 curtisfox  staff      64 24 Jul 17:28 downloads
+-rwx------   1 curtisfox  staff   67760 25 Jul 00:57 history.jsonl
+drwx------   6 curtisfox  staff     192 25 Jul 00:58 jobs
+-rwx------   1 curtisfox  staff    7884 24 Jul 22:34 keybindings.json
+drwx------   8 curtisfox  staff     256 25 Jul 00:52 paste-cache
+drwx------   2 curtisfox  staff      64 24 Jul 20:28 plugins
+drwx------   3 curtisfox  staff      96 24 Jul 17:38 projects
+drwx------   5 curtisfox  staff     160 24 Jul 19:39 session-env
+drwx------   4 curtisfox  staff     128 25 Jul 00:58 sessions
+-rwx------   1 curtisfox  staff     724 24 Jul 22:41 settings.json
+-rwx------   1 curtisfox  staff     266 24 Jul 22:39 settings.local.json
+drwx------   5 curtisfox  staff     160 25 Jul 00:58 shell-snapshots
+
+/Users/curtisfox/shrike/corpus/purple2/01-vm-snapshot-2026-07-25/chromeos-linux-2026-07-25/rootfs/home/var/.claude/_quarantine/20260724-201211/marketplaces/claude-plugins-official:
+total 48
+drwx------   9 curtisfox  staff    288 24 Jul 17:33 .
+drwx------   3 curtisfox  staff     96 24 Jul 17:33 ..
+drwx------   3 curtisfox  staff     96 24 Jul 17:33 .claude-plugin
+-rwx------   1 curtisfox  staff     40 24 Jul 17:33 .gcs-sha
+-rwx------   1 curtisfox  staff     19 24 Jul 17:33 .gitignore
+drwx------  17 curtisfox  staff    544 24 Jul 17:33 external_plugins
+-rwx------   1 curtisfox  staff  11358 24 Jul 17:33 LICENSE
+drwx------  41 curtisfox  staff   1312 24 Jul 17:33 plugins
+-rwx------   1 curtisfox  staff   3859 24 Jul 17:33 README.md

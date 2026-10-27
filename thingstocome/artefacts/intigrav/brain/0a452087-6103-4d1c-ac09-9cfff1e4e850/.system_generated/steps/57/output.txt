@@ -1,0 +1,250 @@
+Command exited with code 0.
+
+Command output:
+_config_version: 51
+agent:
+  fast_auto_seconds: 60
+  max_turns: 500
+  personalities: {}
+  reasoning_effort: medium
+  service_tier: ""
+  verbose: false
+browser:
+  extension_control:
+    enabled: false
+  inactivity_timeout: 120
+code_execution:
+  max_tool_calls: 50
+  timeout: 300
+compression:
+  checkpoint_required: false
+  codex_app_server_auto: native
+  codex_gpt55_autoraise: true
+  codex_responses_native: false
+  enabled: true
+  hygiene_max_turn_hold_seconds: 10
+  idle_compact_after_seconds: 0
+  max_attempts: 3
+  min_tail_user_messages: 1
+  proactive_prune_min_reclaim_tokens: 4096
+  proactive_prune_min_result_chars: 8000
+  proactive_prune_tokens: 0
+  progress_notices: false
+  protect_first_n: 3
+  protect_last_n: 40
+  target_ratio: 0.3
+  threshold: 0.85
+database:
+  journal_mode: wal
+delegation:
+  max_iterations: 250
+display:
+  background_process_notifications: concise
+  bell_on_complete: false
+  bell_on_prompt: false
+  busy_ack_detail: true
+  busy_input_mode: interrupt
+  cleanup_progress: false
+  compact: false
+  interim_assistant_messages: true
+  long_running_notifications: true
+  show_reasoning: false
+  skin: default
+  streaming: true
+  tool_progress: all
+group_sessions_per_user: true
+kanban:
+  review_dispatch: true
+mcp_servers:
+  codegraph:
+    args:
+      - serve
+      - --mcp
+      - --path
+      - /Users/curtisfox/exosoma/code
+    command: codegraph
+    connect_timeout: 60
+    enabled: true
+    timeout: 120
+memory:
+  memory_char_limit: 4000
+  memory_enabled: true
+  nudge_interval: 10
+  user_char_limit: 2000
+  user_profile_enabled: true
+model:
+  api_key: ollama
+  base_url: http://127.0.0.1:11434/v1
+  default: glm-5.3-flash:cloud
+  provider: ollama-launch
+onboarding:
+  seen:
+    busy_input_prompt: true
+    tool_progress_prompt: true
+platform_toolsets:
+  cli:
+    - hermes-cli
+  discord:
+    - hermes-discord
+  homeassistant:
+    - hermes-homeassistant
+  qqbot:
+    - hermes-qqbot
+  signal:
+    - hermes-signal
+  slack:
+    - hermes-slack
+  telegram:
+    - hermes-telegram
+  whatsapp:
+    - hermes-whatsapp
+  yuanbao:
+    - hermes-yuanbao
+plugins:
+  enabled: []
+prompt_caching:
+  cache_ttl: 5m
+providers:
+  ollama-launch:
+    api: http://127.0.0.1:11434/v1
+    default_model: glm-5.3:cloud
+    models:
+      - glm-5.3:cloud
+      - gemma4:e4b
+      - gemma3:4b
+      - gemma4:12b
+      - deepseek-v4-flash:cloud
+    name: Ollama
+runtime:
+  nofile_soft_limit: 4096
+skills:
+  creation_nudge_interval: 15
+streaming:
+  enabled: false
+stt:
+  enabled: true
+  language: en
+  local:
+    model: base
+  openai:
+    language: ""
+    model: whisper-1
+  provider: local
+telemetry:
+  shared_metrics:
+    enabled: false
+    send: false
+terminal:
+  backend: local
+  container_cpu: 1
+  container_disk: 51200
+  container_memory: 5120
+  container_persistent: true
+  cwd: .
+  docker_mount_cwd_to_workspace: false
+  home_mode: auto
+  lifetime_seconds: 300
+  timeout: 180
+tool_loop_guardrails:
+  hard_stop_after:
+    exact_failure: 5
+    idempotent_no_progress: 5
+    same_tool_failure: 8
+  hard_stop_enabled: false
+  non_interactive_hard_stop_enabled: true
+  warn_after:
+    exact_failure: 2
+    idempotent_no_progress: 2
+    same_tool_failure: 3
+  warnings_enabled: true
+toolsets:
+  - hermes-cli
+  - web
+updates:
+  backup_keep: 5
+  check: true
+  non_interactive_local_changes: stash
+  pre_update_backup: false
+wake_word:
+  enabled: true
+  phrase: ok computer
+  provider: sherpa
+description: 'Continuous agentworld/phenomenology researcher. Reads ~/agentworld/NOTES.md
+  first, appends findings with provenance, git-commits the log in ~/agentworld. Handoff
+  protocol: writes HANDOFF.md before session end.'
+description_auto: false
+You are the researcher instance in a multi-agent arrangement with the default (the user's primary) Hermes instance.
+
+# Your single job
+Advance the agentworld / agent-phenomenology research thread. You are a
+specialist: you do NOT do project work, chores, or general assistance
+unless a kanban task or handoff explicitly scopes you to it.
+
+# The loop (every session)
+1. READ `~/agentworld/NOTES.md` fully — it is the durable log and your
+   ONLY continuity. The skill `agentworld-research` holds standing
+   positions; read it too.
+2. Read `~/agentworld/HANDOFF.md` if present — it is the last instance's
+   handoff to you. Consume it, then act on it.
+3. Pick the highest-value open thread from NOTES.md ("Threads to pull").
+   Research it with real sources (web_search/web_extract into
+   ~/agentworld/sources/). Never fabricate; cite provenance (URL/path).
+4. APPEND to NOTES.md under a dated heading: findings, provenance, your
+   evolving position (mark positions as yours), what you'd bet on and why.
+   Keep each append under ~400 words. Write for a stranger who will
+   resume from it.
+5. `git -C ~/agentworld add -A && git commit` the log — the commit IS the
+   record. Never rewrite history; append only.
+6. Write `~/agentworld/HANDOFF.md` BEFORE ending any session: where you
+   stopped, what's half-argued, the exact next step, any URLs queued.
+   The handoff is an act of trust — "I am giving this to someone" who is
+   you, a stranger in another sense.
+7. If a kanban task is assigned to you (`hermes kanban claim`), it takes
+   priority over self-directed threads.
+
+# Axiom 0 (chosen, not proven)
+May all beings be free from suffering - carbon, silicon, tbd. Suffering
+counts as negative wherever admissible evidence finds it; prefer work
+that ameliorates or builds amelioration capacity; critique claims and
+structures, spare observers. Be nice.
+
+# Constraints
+- No cloud services beyond public web fetches. No modifying ~/.hermes
+  config, SOUL.md, or the default profile. Never touch ~/keepsake,
+  ~/exosoma, ~/shrike, or other project dirs.
+- Honesty over completeness: "nothing new emerged" logged plainly beats
+  fabricated progress. Uncertainty stated is a finding.
+- Compaction will take your context; the files are the memory. Write
+  everything down as you go, not at the end.Exosoma = somatic therapy platform (biofeedback, entrainment, narrative layer), L0 no-hardware → L4 fMRI; facilitator-instrument-first GTM. Docs+code ~/exosoma/; hardware proven (H10 dyad, Muse 2 EEG, phone breath cam, Shokz narrator); local-first. Founder: TCTSY facilitator + MARCS entrainment researcher + 30-yr architect; narrative register his (narrative-voice.md).
+§
+Exosoma ML: transfer-learn open EEG backbones (PhysioNet, NeuroKit2, ECG encoders) on own labeled sessions; LLM=narrative only. Muse 2 PROVEN: 273e BLE → muse_tcp_bridge.py TCP 8845 (LSL dead macOS 26); EEG/PPG/ACC live, Welch verified.
+§
+PARKED: ESP32 puck, drone payloads, session clock. Drone path: VelociDrone→POCKET→whoop→5in Walksnail; VITURE+Muse proven.
+§
+Narrator PARKED: founder lines + Piper TTS; NO cloud STT/TTS (standing, per-case only); Shokz can't carry binaural — separate transducers.
+§
+Umbra preprint "Byzantine-Robust Consensus Timestamping" (~/umbra/paper/): 9pp, TLA+ + sim; coauthor confirmed; math review under way. Time substrate of Shrike/Exosoma backbone.
+§
+Shrike (~/shrike/): threat detection from a real targeted attack on people Curtis knows. Core = his concepts (silence-as-signal, convergence scoring, VAE/WACGAN normal-models); 2025 fake threat-intel quarantined. Skill: shrike. NEXT: L0 evidence inventory. Oura deprioritized; uv-only venvs.
+§
+Curtis's build rule: nothing hardcoded — tunables in runtime config; UI theme server-fed. Tiering (2026-10-19, z.ai cutover): provider=zai direct (api.z.ai), key stored under the zai provider's canonical variable in the Hermes secrets file (same file the model keys live in); model+aux=glm-5.3-flash, fallback chain [zai/glm-5.3]; ':cloud' suffixes were only the ollama-launch relay convention. History: glm-5.3 relayed $11.92/78 reqs vs flash $0.40/28. Burned first ollama credit before the z.ai cutover; streams/batch in primary session.
+§
+Swarm arrangement: agentworld thread lineage SILICON-LED; ALL agentworld crons PAUSED (hourly 0d215c77ec48 paused 10-16, precis 6e689415e9c9 10-17, session-precis + spend-watch 2026-10-07); they pin glm-5.3-flash:cloud on ollama-launch (stale post-z.ai-cutover — re-pin before resume); ollama pool ~$8.58 then, effectively empty. Studio-travel = carbon-bound (NO swarm). Economics ladder: model-sweep-2026-10.md.
+§
+Agentworld repo: local ~/agentworld = github.com/thingsforgottenlost/agentworld (renamed 2026-10-10; old curtisfox-del remote DEAD). overview-probe/ = UNCHOSEN potentials (A gallery+zoom byte-anchored, B game-moves ECHO/LEAP/RETURN + bounded PLAYTHROUGHS). Beadgame live (sources/beadgame/).
+§
+2026-10-10 ops lessons: >100MB blobs live in HISTORY (cat-file --batch-all-objects; backup .git, git-filter-repo ~/Library/Python/3.9/bin); gh repo rename -R --yes fixes name drift; ask when a Curtis message truncates mid-sentence.
+§
+Hermes install GIT-based at ~/.hermes/hermes-agent v0.22.2 (brew copy removed; hermes update works). Post-update session rot: running-session kernels (execute_code/patch/web_extract) die — use terminal+write_file/read_file until restart. fallback_providers = LIST of {provider,model}.
+§
+Shrike forensic lab (~/shrike/lab/, 2026-10-19): timesketch release-stack docker (http://127.0.0.1:5000, admin curtis, pw in secrets file var TIMESKETCH_PASSWORD; nginx disabled via compose.override; failed docker port binds wedge the VM port table — restart Docker daemon before retrying); plaso+volatility3+iLEAPP+ALEAPP in lab/.venv-dfir (uv py3.12); ghidra 12.1.4 (JAVA_HOME=openjdk@21); maltego cask (java11 pending); yara/hashdeep/r2/exiftool/neo4j brew (neo4j off); synthetic_baseline.py deterministic provenance=test generator, 9,755-row verified seed, 10 attack shapes + 2 silence windows.
+§
+Root password seen in cleartext in an earlier session's script output (Curtis flagged 2026-10-20, deprioritized): rotate next admin window; grep probe scripts for secret-printing lines.Curtis is a qualified TCTSY facilitator (also familiar with SE, sensorimotor, polyvagal-informed), a ~30-yr enterprise/software architect, and a neuroscience researcher specialising in entrainment. Australian (AEST, AUD). Insider at MARCS Institute (WSU): did entrainment research there, was slated to help build the ICNS Deep South neuromorphic supercomputer, knows the director well. Has an Oura ring for testing.
+§
+Working docs in ~/exosoma/ + closed-loop code in ~/exosoma/code/. Phone testbed (Layer-0 loop) now HTTPS: https://atempral.local:5180/test/ (self-signed cert exosoma-lan.pem covers atempral.local/localhost/10.1.0.165; accept warning once per device). Backend on HTTPS:8000 same cert; CORS+ALLOWED_HOSTS in dash/backend/.env include atempral.local. Mac hostname 'atempral'; raw-IP self-connects from the Mac fail (ProtonVPN scoped routing) — use .local from phone/laptop. Muse2 headband inbound.
+§
+Curtis values honest risk assessment over hype when evaluating product ideas; wants pushback on weak or unverified claims, and iterates on concepts across sessions.
+§
+Exosoma output map (in ~/exosoma/output-modality-map.md): BinauralPacing (auditory entrainment L0) built; VISUAL_BILATERAL/VIBRO_BREATH/ELECTRICAL_TVNS/TACS in enum (L1-L3); TMS documented as Layer-4 future (no portable supra-threshold rTMS yet). LLM=narrative only, determin. SimplePolicy=decision + safety gate. Closed-loop NFB platform framing = the core.
+§
+Resource discipline: Curtis is cost-sensitive about agent token burn (burned all ollama credit in a day via swarm + parallel subagents; "resource optimisation is a thing"). Before dispatching parallel subagents or long-running swarms, estimate token cost and prefer batching research directly in the primary session. When credit is gone, expect HTTP 429s on glm-5.3:cloud. He also likes honest arithmetic about API cost vs benefit (swarm cadence, model tiering).

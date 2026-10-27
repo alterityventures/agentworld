@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 14
+    print(f"- {j.get(\"id\")} | {j.get(\"name\")} |cron={j.get(\"schedule\", j.get(\"cron\"))} | enabled={j.get(\"enabled\")} | cmd/prompt={str(j.get(\"prompt\", j.get(\"command\", \"\")))[:140]}")
+                      ^
+SyntaxError: unexpected character after line continuation character

@@ -1,0 +1,327 @@
+Command exited with code 0.
+
+Command output:
+=== BINARY: /opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/node_modules/@anthropic-ai/claude-code-darwin-arm64/claude ===
+-rwxr-xr-x  2 curtisfox  admin  226032672 16 Jun 09:56 /opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/node_modules/@anthropic-ai/claude-code-darwin-arm64/claude
+473495d0c15d6616cd0870480db5eb8aa0402fe4f8ead3277a1b521e94110309  /opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/node_modules/@anthropic-ai/claude-code-darwin-arm64/claude
+/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/node_modules/@anthropic-ai/claude-code-darwin-arm64/claude: Mach-O 64-bit executable arm64
+Executable=/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/node_modules/@anthropic-ai/claude-code-darwin-arm64/claude
+Identifier=com.anthropic.claude-code
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=1752421 flags=0x10000(runtime) hashes=54752+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=a3057be6e673c5f3791d244e18809a7123bc1c94
+CandidateCDHashFull sha256=a3057be6e673c5f3791d244e18809a7123bc1c9470d59501f1e4364358c3ccfe
+Hash choices=sha256
+CMSDigest=a3057be6e673c5f3791d244e18809a7123bc1c9470d59501f1e4364358c3ccfe
+CMSDigestType=2
+CDHash=a3057be6e673c5f3791d244e18809a7123bc1c94
+Signature size=9047
+Authority=Developer ID Application: Anthropic PBC (Q6L2SF6YDW)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=16 Jun 2026 at 4:14:17 am
+Info.plist entries=3
+TeamIdentifier=Q6L2SF6YDW
+Runtime Version=14.5.0
+Sealed Resources=none
+Internal requirements count=1 size=188
+/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/node_modules/@anthropic-ai/claude-code-darwin-arm64/claude:
+	/usr/lib/libicucore.A.dylib (compatibility version 1.0.0, current version 74.1.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1700.255.5)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1345.120.2)
+=== BINARY: /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14 ===
+-rwxr-xr-x  1 curtisfox  staff  19315376 30 Sep 14:15 /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14
+e046691799a36090b5946d8910084f982bf819ed4dfaf27a4bfa5bdf9c8360ee  /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14
+/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14: Mach-O 64-bit executable arm64
+Executable=/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14
+Identifier=com.nousresearch.hermes.managed-python
+Format=Mach-O thin (arm64)
+CodeDirectory v=20400 size=37823 flags=0x2(adhoc) hashes=1176+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=cd177bf3f51a8508fdefc88197b9d47abfa54f29
+CandidateCDHashFull sha256=cd177bf3f51a8508fdefc88197b9d47abfa54f294fb51ca2f03a42fb5f7657ae
+Hash choices=sha256
+CMSDigest=cd177bf3f51a8508fdefc88197b9d47abfa54f294fb51ca2f03a42fb5f7657ae
+CMSDigestType=2
+CDHash=cd177bf3f51a8508fdefc88197b9d47abfa54f29
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80
+/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14:
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 3038.1.255)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)
+	/usr/lib/libz.1.dylib (compatibility version 1.0.0, current version 1.2.12)
+	/usr/lib/libedit.3.dylib (compatibility version 2.0.0, current version 3.0.0)
+	/usr/lib/libncurses.5.4.dylib (compatibility version 5.4.0, current version 5.4.0)
+	/usr/lib/libpanel.5.4.dylib (compatibility version 5.4.0, current version 5.4.0)
+	/System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration (compatibility version 1.0.0, current version 1345.0.0)
+=== BINARY: /Users/curtisfox/.hermes/tools/node-26.7.0-darwin-arm64/bin/node ===
+-rwxr-xr-x  1 curtisfox  staff  145238560  5 Aug 19:26 /Users/curtisfox/.hermes/tools/node-26.7.0-darwin-arm64/bin/node
+a9bd0630891c2dcdee70de88270fee2cc0c4a9e76495039dd3b4f91c5e6b71df  /Users/curtisfox/.hermes/tools/node-26.7.0-darwin-arm64/bin/node
+/Users/curtisfox/.hermes/tools/node-26.7.0-darwin-arm64/bin/node: Mach-O 64-bit executable arm64
+Executable=/Users/curtisfox/.hermes/tools/node-26.7.0-darwin-arm64/bin/node
+Identifier=node
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=1126096 flags=0x10000(runtime) hashes=35180+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=ab7a02061b845738cc7469c11b3ac28691bd9e9b
+CandidateCDHashFull sha256=ab7a02061b845738cc7469c11b3ac28691bd9e9b8f15b21e79daf0d59c8f7dc9
+Hash choices=sha256
+CMSDigest=ab7a02061b845738cc7469c11b3ac28691bd9e9b8f15b21e79daf0d59c8f7dc9
+CMSDigestType=2
+CDHash=ab7a02061b845738cc7469c11b3ac28691bd9e9b
+Signature size=8986
+Authority=Developer ID Application: Node.js Foundation (HX7739G8FX)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=5 Aug 2026 at 7:26:43 pm
+Info.plist=not bound
+TeamIdentifier=HX7739G8FX
+Runtime Version=15.5.0
+Sealed Resources=none
+Internal requirements count=1 size=164
+/Users/curtisfox/.hermes/tools/node-26.7.0-darwin-arm64/bin/node:
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 3502.1.255)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 1.0.0, current version 61439.120.27)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1900.180.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)
+=== BINARY: /Users/curtisfox/.hermes/tools/agent-browser-0.26.0-darwin-arm64/bin/agent-browser-darwin-arm64 ===
+-rwxr-xr-x  1 curtisfox  staff  9585968 26 Oct  1985 /Users/curtisfox/.hermes/tools/agent-browser-0.26.0-darwin-arm64/bin/agent-browser-darwin-arm64
+18f7af7c57ab522bd80f64112b8d7ff43e63a98d98064ba13a96363aa9ae2650  /Users/curtisfox/.hermes/tools/agent-browser-0.26.0-darwin-arm64/bin/agent-browser-darwin-arm64
+/Users/curtisfox/.hermes/tools/agent-browser-0.26.0-darwin-arm64/bin/agent-browser-darwin-arm64: Mach-O 64-bit executable arm64
+Executable=/Users/curtisfox/.hermes/tools/agent-browser-0.26.0-darwin-arm64/bin/agent-browser-darwin-arm64
+Identifier=agent_browser-0308f0bb34e2c1bb
+Format=Mach-O thin (arm64)
+CodeDirectory v=20400 size=74456 flags=0x20002(adhoc,linker-signed) hashes=2323+0 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=d0c762858ce553e8695c390c60677f1cb9f768e5
+CandidateCDHashFull sha256=d0c762858ce553e8695c390c60677f1cb9f768e59e757be56ca8de07cad4418d
+Hash choices=sha256
+CMSDigest=d0c762858ce553e8695c390c60677f1cb9f768e59e757be56ca8de07cad4418d
+CMSDigestType=2
+CDHash=d0c762858ce553e8695c390c60677f1cb9f768e5
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements=none
+/Users/curtisfox/.hermes/tools/agent-browser-0.26.0-darwin-arm64/bin/agent-browser-darwin-arm64:
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 3502.1.255)
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)
+=== BINARY: /Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver ===
+-rwxr-xr-x  1 curtisfox  staff  62048368 20 Aug 07:32 /Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver
+997f52111f6e2ba02e42829877dface5e783921ef1c178c0b45ec60f54b0e74e  /Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64]
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver (for architecture arm64):	Mach-O 64-bit executable arm64
+Executable=/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver
+Identifier=com.trycua.driver
+Format=app bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=58973 flags=0x10000(runtime) hashes=1832+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=77782e92ee60bf1fdd0896ba43ae40bcb1aefbd7
+CandidateCDHashFull sha256=77782e92ee60bf1fdd0896ba43ae40bcb1aefbd71de78373451513d6611baec1
+Hash choices=sha256
+CMSDigest=77782e92ee60bf1fdd0896ba43ae40bcb1aefbd71de78373451513d6611baec1
+CMSDigestType=2
+CDHash=77782e92ee60bf1fdd0896ba43ae40bcb1aefbd7
+Signature size=9044
+Authority=Developer ID Application: Cua AI, Inc. (YCK386LBJ7)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=20 Aug 2026 at 7:32:05 am
+Notarization Ticket=stapled
+Info.plist entries=15
+TeamIdentifier=YCK386LBJ7
+Runtime Version=26.5.0
+Sealed Resources version=2 rules=13 files=3
+Internal requirements count=1 size=180
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver (architecture x86_64):
+	/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices (compatibility version 1.0.0, current version 66.0.0)
+	/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics (compatibility version 64.0.0, current version 1965.5.1)
+	/usr/lib/system/libdispatch.dylib (compatibility version 1.0.0, current version 1542.100.32)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 1.0.0, current version 61901.120.67)
+	/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit (compatibility version 45.0.0, current version 2685.60.104)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 5026.5.4)
+	/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore (compatibility version 1.2.0, current version 1195.14.4)
+	/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo (compatibility version 1.2.0, current version 734.4.0)
+	/System/Library/Frameworks/CoreData.framework/Versions/A/CoreData (compatibility version 1.0.0, current version 1526.0.0)
+	/System/Library/Frameworks/CoreText.framework/Versions/A/CoreText (compatibility version 1.0.0, current version 877.4.0)
+	/System/Library/Frameworks/CoreImage.framework/Versions/A/CoreImage (compatibility version 1.0.1, current version 7.0.0)
+	/System/Library/Frameworks/CloudKit.framework/Versions/A/CloudKit (compatibility version 1.0.0, current version 2360.120.2)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 5026.5.4)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/System/Library/Frameworks/Metal.framework/Versions/A/Metal (compatibility version 1.0.0, current version 373.2.0)
+	/System/Library/Frameworks/ScreenCaptureKit.framework/Versions/A/ScreenCaptureKit (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia (compatibility version 1.0.0, current version 3320.8.5)
+	/System/Library/Frameworks/IOSurface.framework/Versions/A/IOSurface (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+	/System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation (compatibility version 1.0.0, current version 2.0.0)
+	/System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox (compatibility version 1.0.0, current version 3320.8.5)
+	/usr/lib/swift/libswiftAVFoundation.dylib (compatibility version 1.0.0, current version 2420.7.1, weak)
+	/usr/lib/swift/libswiftCore.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/swift/libswiftCoreAudio.dylib (compatibility version 1.0.0, current version 411.255.0, weak)
+	/usr/lib/swift/libswiftCoreFoundation.dylib (compatibility version 1.0.0, current version 120.100.0)
+	/usr/lib/swift/libswiftCoreImage.dylib (compatibility version 1.0.0, current version 2.2.0, weak)
+	/usr/lib/swift/libswiftCoreMIDI.dylib (compatibility version 1.0.0, current version 6.0.0, weak)
+	/usr/lib/swift/libswiftCoreMedia.dylib (compatibility version 1.0.0, current version 3320.8.5, weak)
+	/usr/lib/swift/libswiftDarwin.dylib (compatibility version 1.0.0, current version 377.120.8, weak)
+	/usr/lib/swift/libswiftDispatch.dylib (compatibility version 1.0.0, current version 1542.100.32)
+	/usr/lib/swift/libswiftIOKit.dylib (compatibility version 1.0.0, current version 1.0.0, weak)
+	/usr/lib/swift/libswiftMetal.dylib (compatibility version 1.0.0, current version 373.2.0)
+	/usr/lib/swift/libswiftOSLog.dylib (compatibility version 1.0.0, current version 10.0.0, weak)
+	/usr/lib/swift/libswiftObjectiveC.dylib (compatibility version 1.0.0, current version 951.7.0)
+	/usr/lib/swift/libswiftQuartzCore.dylib (compatibility version 1.0.0, current version 5.0.0, weak)
+	/usr/lib/swift/libswiftSpatial.dylib (compatibility version 1.0.0, current version 1.0.0, weak)
+	/usr/lib/swift/libswiftUniformTypeIdentifiers.dylib (compatibility version 1.0.0, current version 877.5.1)
+	/usr/lib/swift/libswiftVideoToolbox.dylib (compatibility version 1.0.0, current version 3320.8.5, weak)
+	/usr/lib/swift/libswiftXPC.dylib (compatibility version 1.0.0, current version 128.120.2, weak)
+	/usr/lib/swift/libswiftos.dylib (compatibility version 1.0.0, current version 1082.0.0, weak)
+	/usr/lib/swift/libswiftsimd.dylib (compatibility version 1.0.0, current version 23.0.0, weak)
+	@rpath/libswift_Concurrency.dylib (compatibility version 1.0.0, current version 5.7.2)
+	/usr/lib/swift/libswiftCoreGraphics.dylib (compatibility version 1.0.0, current version 1.0.0)
+/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS/cua-driver (architecture arm64):
+	/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices (compatibility version 1.0.0, current version 66.0.0)
+	/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics (compatibility version 64.0.0, current version 1965.5.1)
+	/usr/lib/system/libdispatch.dylib (compatibility version 1.0.0, current version 1542.100.32)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 1.0.0, current version 61901.120.67)
+	/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit (compatibility version 45.0.0, current version 2685.60.104)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 5026.5.4)
+	/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore (compatibility version 1.2.0, current version 1195.14.4)
+	/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo (compatibility version 1.2.0, current version 734.4.0)
+	/System/Library/Frameworks/CoreData.framework/Versions/A/CoreData (compatibility version 1.0.0, current version 1526.0.0)
+	/System/Library/Frameworks/CoreText.framework/Versions/A/CoreText (compatibility version 1.0.0, current version 877.4.0)
+	/System/Library/Frameworks/CoreImage.framework/Versions/A/CoreImage (compatibility version 1.0.1, current version 7.0.0)
+	/System/Library/Frameworks/CloudKit.framework/Versions/A/CloudKit (compatibility version 1.0.0, current version 2360.120.2)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 5026.5.4)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/System/Library/Frameworks/Metal.framework/Versions/A/Metal (compatibility version 1.0.0, current version 373.2.0)
+	/System/Library/Frameworks/ScreenCaptureKit.framework/Versions/A/ScreenCaptureKit (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia (compatibility version 1.0.0, current version 3320.8.5)
+	/System/Library/Frameworks/IOSurface.framework/Versions/A/IOSurface (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+	/System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation (compatibility version 1.0.0, current version 2.0.0)
+	/System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox (compatibility version 1.0.0, current version 3320.8.5)
+	/usr/lib/swift/libswiftAVFoundation.dylib (compatibility version 1.0.0, current version 2420.7.1, weak)
+	/usr/lib/swift/libswiftCore.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/swift/libswiftCoreAudio.dylib (compatibility version 1.0.0, current version 411.255.0, weak)
+	/usr/lib/swift/libswiftCoreFoundation.dylib (compatibility version 1.0.0, current version 120.100.0)
+	/usr/lib/swift/libswiftCoreImage.dylib (compatibility version 1.0.0, current version 2.2.0, weak)
+	/usr/lib/swift/libswiftCoreMIDI.dylib (compatibility version 1.0.0, current version 6.0.0, weak)
+	/usr/lib/swift/libswiftCoreMedia.dylib (compatibility version 1.0.0, current version 3320.8.5, weak)
+	/usr/lib/swift/libswiftDarwin.dylib (compatibility version 1.0.0, current version 377.120.8, weak)
+	/usr/lib/swift/libswiftDispatch.dylib (compatibility version 1.0.0, current version 1542.100.32)
+	/usr/lib/swift/libswiftIOKit.dylib (compatibility version 1.0.0, current version 1.0.0, weak)
+	/usr/lib/swift/libswiftMetal.dylib (compatibility version 1.0.0, current version 373.2.0)
+	/usr/lib/swift/libswiftOSLog.dylib (compatibility version 1.0.0, current version 10.0.0, weak)
+	/usr/lib/swift/libswiftObjectiveC.dylib (compatibility version 1.0.0, current version 951.7.0)
+	/usr/lib/swift/libswiftQuartzCore.dylib (compatibility version 1.0.0, current version 5.0.0, weak)
+	/usr/lib/swift/libswiftSpatial.dylib (compatibility version 1.0.0, current version 1.0.0, weak)
+	/usr/lib/swift/libswiftUniformTypeIdentifiers.dylib (compatibility version 1.0.0, current version 877.5.1)
+	/usr/lib/swift/libswiftVideoToolbox.dylib (compatibility version 1.0.0, current version 3320.8.5, weak)
+	/usr/lib/swift/libswiftXPC.dylib (compatibility version 1.0.0, current version 128.120.2, weak)
+	/usr/lib/swift/libswiftos.dylib (compatibility version 1.0.0, current version 1082.0.0, weak)
+	/usr/lib/swift/libswiftsimd.dylib (compatibility version 1.0.0, current version 23.0.0, weak)
+	@rpath/libswift_Concurrency.dylib (compatibility version 1.0.0, current version 5.7.2)
+	/usr/lib/swift/libswiftCoreGraphics.dylib (compatibility version 1.0.0, current version 1.0.0)
+=== BINARY: /Users/curtisfox/.hermes/bin/tirith ===
+-rwxr-xr-x  1 curtisfox  staff  32834704  9 Sep 11:43 /Users/curtisfox/.hermes/bin/tirith
+05e5c372d41eb8bf3d6d75e2953430bd61185e37fa92b8b92be795cde42ae9fc  /Users/curtisfox/.hermes/bin/tirith
+/Users/curtisfox/.hermes/bin/tirith: Mach-O 64-bit executable arm64
+Executable=/Users/curtisfox/.hermes/bin/tirith
+Identifier=tirith-ed268359c625dc56
+Format=Mach-O thin (arm64)
+CodeDirectory v=20400 size=254680 flags=0x20002(adhoc,linker-signed) hashes=7955+0 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=dd52f5cb2b39f461a05bd80b53a454d92e0ced61
+CandidateCDHashFull sha256=dd52f5cb2b39f461a05bd80b53a454d92e0ced615a4ec3d1900168360918a798
+Hash choices=sha256
+CMSDigest=dd52f5cb2b39f461a05bd80b53a454d92e0ced615a4ec3d1900168360918a798
+CMSDigestType=2
+CDHash=dd52f5cb2b39f461a05bd80b53a454d92e0ced61
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements=none
+/Users/curtisfox/.hermes/bin/tirith:
+	/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit (compatibility version 45.0.0, current version 2487.60.105)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 2503.1.0)
+	/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics (compatibility version 64.0.0, current version 1774.5.3)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 2503.1.0)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1345.120.2)
+=== BINARY: /Users/curtisfox/.hermes/bin/uv ===
+-rwxr-xr-x  1 curtisfox  staff  36498688  9 Sep 06:23 /Users/curtisfox/.hermes/bin/uv
+787778013dbe20364ec2c00e51952d600edefffa3a5cef44e97a9c7c84694bad  /Users/curtisfox/.hermes/bin/uv
+/Users/curtisfox/.hermes/bin/uv: Mach-O 64-bit executable arm64
+Executable=/Users/curtisfox/.hermes/bin/uv
+Identifier=uv-a171640283a8fb3c
+Format=Mach-O thin (arm64)
+CodeDirectory v=20400 size=283064 flags=0x20002(adhoc,linker-signed) hashes=8842+0 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=c683262bf7805365d08dbacc7f5af900056faf9d
+CandidateCDHashFull sha256=c683262bf7805365d08dbacc7f5af900056faf9ded631e937a26f04997823637
+Hash choices=sha256
+CMSDigest=c683262bf7805365d08dbacc7f5af900056faf9ded631e937a26f04997823637
+CMSDigestType=2
+CDHash=c683262bf7805365d08dbacc7f5af900056faf9d
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements=none
+/Users/curtisfox/.hermes/bin/uv:
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 3038.1.255)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 3038.1.255)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 1.0.0, current version 61439.1.1)
+	/System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration (compatibility version 1.0.0, current version 1345.0.0)
+	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
+=== BINARY: /Users/curtisfox/.codegraph/versions/v1.6.0/bin/codegraph ===
+-rwxr-xr-x  1 curtisfox  staff  1004 27 Aug 03:05 /Users/curtisfox/.codegraph/versions/v1.6.0/bin/codegraph
+3184bbf582b5db7cffd07373017631fdc4392842860c2e3991be3f23b6fb3559  /Users/curtisfox/.codegraph/versions/v1.6.0/bin/codegraph
+/Users/curtisfox/.codegraph/versions/v1.6.0/bin/codegraph: POSIX shell script text executable, Unicode text, UTF-8 text
+/Users/curtisfox/.codegraph/versions/v1.6.0/bin/codegraph: code object is not signed at all
+/Users/curtisfox/.codegraph/versions/v1.6.0/bin/codegraph: is not an object file
+=== BINARY: /Users/curtisfox/.kimi-webbridge/bin/kimi-webbridge ===
+-rwxr-xr-x@ 1 curtisfox  staff  9556880 21 Jul 16:58 /Users/curtisfox/.kimi-webbridge/bin/kimi-webbridge
+e75ec276266d06a52ecd25a916ae6e8ab7aa3627e045ad40c4b7f9182e416a82  /Users/curtisfox/.kimi-webbridge/bin/kimi-webbridge
+/Users/curtisfox/.kimi-webbridge/bin/kimi-webbridge: Mach-O 64-bit executable arm64
+Executable=/Users/curtisfox/.kimi-webbridge/bin/kimi-webbridge
+Identifier=kimi-webbridge
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=18938 flags=0x10000(runtime) hashes=581+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=d102f1e7b643d65a20058b4abd513d64e9954d8b
+CandidateCDHashFull sha256=d102f1e7b643d65a20058b4abd513d64e9954d8b30f4de45b2e327a476a934d3
+Hash choices=sha256
+CMSDigest=d102f1e7b643d65a20058b4abd513d64e9954d8b30f4de45b2e327a476a934d3
+CMSDigestType=2
+CDHash=d102f1e7b643d65a20058b4abd513d64e9954d8b
+Signature size=9093
+Authority=Developer ID Application: Beijing Moonshot Technology Co., Ltd (2J9472RW75)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=17 Jul 2026 at 9:10:31 pm
+Info.plist=not bound
+TeamIdentifier=2J9472RW75
+Runtime Version=11.0.0
+Sealed Resources=none
+Internal requirements count=1 size=176
+/Users/curtisfox/.kimi-webbridge/bin/kimi-webbridge:
+	/usr/lib/libSystem.B.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 0.0.0, current version 0.0.0)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 0.0.0, current version 0.0.0)

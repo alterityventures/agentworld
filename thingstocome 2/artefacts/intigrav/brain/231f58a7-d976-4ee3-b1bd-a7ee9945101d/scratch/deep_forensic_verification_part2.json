@@ -1,0 +1,978 @@
+{
+  "git_repos": {
+    "shrike_lab_timesketch": {
+      "path": "/Users/curtisfox/shrike/lab-timesketch",
+      "remote": {
+        "rc": 0,
+        "stdout": "origin\thttps://github.com/google/timesketch.git (fetch)\norigin\thttps://github.com/google/timesketch.git (push)\n",
+        "stderr": ""
+      },
+      "log": {
+        "rc": 0,
+        "stdout": "8500df3 (grafted, HEAD -> master, origin/master, origin/HEAD) Importer: Change timesketch-api-client to version >=20261014\n",
+        "stderr": ""
+      },
+      "status": {
+        "rc": 0,
+        "stdout": " M docker/release/config.env\n?? docker/release/data/\n?? docker/release/docker-compose.override.yml\n?? docker/release/etc/\n?? docker/release/logs/\n",
+        "stderr": ""
+      },
+      "diff": {
+        "rc": 0,
+        "stdout": "diff --git a/docker/release/config.env b/docker/release/config.env\nindex 12d0a1f..6c82210 100644\n--- a/docker/release/config.env\n+++ b/docker/release/config.env\n@@ -13,13 +13,13 @@ TIMESKETCH_UPLOAD_PATH=./upload\n TIMESKETCH_LOGS_PATH=./logs\n \n # Number of web workers to run. Rule: (num cores * 2) + 1\n-NUM_WSGI_WORKERS=4\n+NUM_WSGI_WORKERS=2\n \n # Gunicorn worker class (e.g., sync, gthread)\n WSGI_WORKER_CLASS=gthread\n \n # Number of threads for threaded worker class\n-NUM_WSGI_THREADS=4\n+NUM_WSGI_THREADS=2\n \n # Log level for import and analysis workers.\n WORKER_LOG_LEVEL=info\n@@ -28,7 +28,7 @@ WORKER_LOG_LEVEL=info\n OPENSEARCH_VERSION=2.19.5\n \n # How much memory to give OpenSearch. Rule: RAM / 2, but no more than 32GB.\n-OPENSEARCH_MEM_USE_GB=\n+OPENSEARCH_MEM_USE_GB=2\n \n # OPENSEARCH PATH local DATA\n OPENSEARCH_DATA_PATH=./data/opensearch\n@@ -42,7 +42,7 @@ POSTGRES_DATA_PATH=./data/postgresql\n # Password for the database user. This will also be need to set in the\n # timesketch.conf file. Tip: Generate one with:\n # $ < /dev/urandom tr -dc A-Za-z0-9 | head -c 32 ; echo\n-POSTGRES_PASSWORD=\n+POSTGRES_PASSWORD=a10439816f6c210b0d569fd782fc9a97\n \n # Redis version to run.\n REDIS_VERSION=7.2.11-alpine\n@@ -54,10 +54,10 @@ NGINX_VERSION=1.25.5-alpine-slim\n NGINX_CONFIG_PATH=./etc/nginx.conf\n \n # Nginx bind ip/port local to port 443 on container\n-NGINX_HTTPS_PORT=443\n+NGINX_HTTPS_PORT=8443\n \n # Nginx bind ip/port local to port 80 on container\n-NGINX_HTTP_PORT=80\n+NGINX_HTTP_PORT=9080\n \n # Telemetry configuration\n # Set this to otlp-grpc to enable telemetry when running docker compose with '--profile telemetry'\n",
+        "stderr": ""
+      }
+    },
+    "tools_timesketch_install": {
+      "path": "/Users/curtisfox/tools/timesketch-install/timesketch",
+      "remote": {
+        "rc": 0,
+        "stdout": "origin\thttps://github.com/google/timesketch.git (fetch)\norigin\thttps://github.com/google/timesketch.git (push)\n",
+        "stderr": ""
+      },
+      "log": {
+        "rc": 0,
+        "stdout": "58e3d685 (HEAD -> master, origin/master, origin/HEAD) Implement Sec-Gemini BYOT Log Analysis Support (#3878)\n904afec8 Transition Gunicorn WSGI Workers to Threaded Model (gthread) (#3874)\nb7bede6c Update Timesketch version to 20260630\n10dd077c (tag: 20260630) Update version to 20260630\n797da674 Improve SecGemini analyzer report summary and configure DFIQ conclusions rendering (#3873)\n",
+        "stderr": ""
+      },
+      "status": {
+        "rc": 0,
+        "stdout": " M data/timesketch.conf\n?? .env\n",
+        "stderr": ""
+      },
+      "diff": {
+        "rc": 0,
+        "stdout": "diff --git a/data/timesketch.conf b/data/timesketch.conf\nindex 20aba887..94dc1f15 100644\n--- a/data/timesketch.conf\n+++ b/data/timesketch.conf\n@@ -2,7 +2,7 @@\n \n # Show debug information.\n # Note: It is a security risk to have this enabled in production.\n-DEBUG = False\n+DEBUG = True\n \n # Enable performance profiling for all backend requests.\n # Profiling data will be written as .prof files to a `profiles/` directory\n@@ -14,7 +14,7 @@ ENABLE_PROFILING = False\n # This should be a unique random string. Don't share this with anyone.\n # To generate a key, you can for example use openssl:\n # $ openssl rand -base64 32\n-SECRET_KEY = \"<KEY_GOES_HERE>\"\n+SECRET_KEY = \"ZeCEvMD5bHKNCa7A84oWOKVxXSRMKmLomA/dx5uhaa8=\"\n \n # Setup the database.\n #\n",
+        "stderr": ""
+      }
+    },
+    "tools_ALEAPP": {
+      "path": "/Users/curtisfox/shrike/lab/tools-ALEAPP",
+      "remote": {
+        "rc": 0,
+        "stdout": "origin\thttps://github.com/abrignoni/ALEAPP.git (fetch)\norigin\thttps://github.com/abrignoni/ALEAPP.git (push)\n",
+        "stderr": ""
+      },
+      "log": {
+        "rc": 0,
+        "stdout": "1eae6b9 (grafted, HEAD -> main, origin/main, origin/HEAD) Update documentation files\n",
+        "stderr": ""
+      },
+      "status": {
+        "rc": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "diff": {
+        "rc": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "tools_iLEAPP": {
+      "path": "/Users/curtisfox/shrike/lab/tools-iLEAPP",
+      "remote": {
+        "rc": 0,
+        "stdout": "origin\thttps://github.com/abrignoni/iLEAPP.git (fetch)\norigin\thttps://github.com/abrignoni/iLEAPP.git (push)\n",
+        "stderr": ""
+      },
+      "log": {
+        "rc": 0,
+        "stdout": "16f2bc4 (grafted, HEAD -> main, origin/main, origin/HEAD) Update documentation files\n",
+        "stderr": ""
+      },
+      "status": {
+        "rc": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "diff": {
+        "rc": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    }
+  },
+  "deploy_timesketch_variants": [
+    {
+      "path": "/Users/curtisfox/tools/deploy_timesketch.sh",
+      "size": 9075,
+      "sha256": "144ec4c3100b11103b7ece8fcae9a9c5fe256c23a6b9bfb25c5cf412dd23bb19"
+    },
+    {
+      "path": "/Users/curtisfox/tools/timesketch-install/timesketch/contrib/deploy_timesketch.sh",
+      "size": 9176,
+      "sha256": "70e7e63be198fa2826a1052192dfb7af28c7352ae1c690b9168f8503145d1c31"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/contrib/deploy_timesketch.sh",
+      "size": 9176,
+      "sha256": "70e7e63be198fa2826a1052192dfb7af28c7352ae1c690b9168f8503145d1c31"
+    }
+  ],
+  "deploy_timesketch_diff": {
+    "rc": 1,
+    "stdout": "--- /Users/curtisfox/tools/timesketch-install/timesketch/contrib/deploy_timesketch.sh\t2026-07-16 19:51:40.556695209 +1000\n+++ /Users/curtisfox/tools/deploy_timesketch.sh\t2026-06-06 16:48:14.171213683 +1000\n@@ -104,7 +104,6 @@\n curl -s $GITHUB_BASE_URL/data/plaso_formatters.yaml > timesketch/etc/timesketch/plaso_formatters.yaml\n curl -s $GITHUB_BASE_URL/data/context_links.yaml > timesketch/etc/timesketch/context_links.yaml\n curl -s $GITHUB_BASE_URL/contrib/nginx.conf > timesketch/etc/nginx.conf\n-curl -s $GITHUB_BASE_URL/data/otel-collector-config.yaml > timesketch/etc/otel-collector-config.yaml\n curl -s $GITHUB_BASE_URL/data/llm_summarize/prompt.txt > timesketch/etc/timesketch/llm_summarize/prompt.txt\n curl -s $GITHUB_BASE_URL/data/llm_starred_events_report/prompt.txt > timesketch/etc/timesketch/llm_starred_events_report/prompt.txt\n curl -s $GITHUB_BASE_URL/data/nl2q/data_types.csv > timesketch/etc/timesketch/nl2q/data_types.csv\n",
+    "stderr": ""
+  },
+  "tools_dftimewolf_vs_zip": {
+    "zip_size": 8972604,
+    "zip_sha256": "05191ae47c8daf38efae7290ab70383942954279858cd31efffc1408b27cd3fb",
+    "matched_files": 337,
+    "mismatched_files": [],
+    "missing_in_dir": [],
+    "extra_in_dir": []
+  },
+  "androidqf_vs_zip": {
+    "zip_size": 12623210,
+    "zip_sha256": "355f25a631a8096113bcca5e422b637188c3ac9942465e181e653c67b5abd3ac",
+    "matched_files": 95,
+    "mismatched_files": [
+      {
+        "file": ".goreleaser.yaml",
+        "zip_sha256": "b6104f955d98ebd9921fc223009601e069c087d9ee7758068548d2faa2c5ec1f",
+        "dir_sha256": "a792ee702ae000cf44e9db7c9edf7c45884f0245be8ab6d137877b72d007da0c"
+      }
+    ],
+    "missing_in_dir": [],
+    "extra_in_dir": [
+      {
+        "file": ".DS_Store",
+        "size": 6148,
+        "sha256": "cdce2a90c4e4585b7f3938aa80c0ef1f6736982e005aca439d12b4cfb3537f95"
+      },
+      {
+        "file": "dist/androidqf_macos_universal_dev",
+        "size": 71304608,
+        "sha256": "66f6e8c96809523e043321f1a2303b701cac641142ed1a83cf7b0d872f29939f"
+      },
+      {
+        "file": "dist/androidqf_windows_amd64_dev.exe",
+        "size": 25550336,
+        "sha256": "8b785f2d88b59f10396140d69cf06fb81011a8e3bb97d0a2775ee87bdf20d8d2"
+      },
+      {
+        "file": "dist/checksums.txt",
+        "size": 406,
+        "sha256": "825b2e82123a82fd2284464f2cf44da580ec62b44aeb61e175c9a3eca13b7dcd"
+      },
+      {
+        "file": "dist/androidqf_linux_arm64_dev",
+        "size": 26935458,
+        "sha256": "abbcf8c9e8eb5de7706faf3663153978643ef22ac6aafaabdce979a1942f8bad"
+      },
+      {
+        "file": "dist/androidqf_linux_amd64_dev",
+        "size": 27390114,
+        "sha256": "14c58768d9b19c8bbd6bc8abe7743784ca79cddb80046607222008bdfb8a37d9"
+      },
+      {
+        "file": "assets/AdbWinUsbApi.dll",
+        "size": 73368,
+        "sha256": "0710e894d9b40f71a670c13c694079d564c92c1279da382cfe4850983aaebe1b"
+      },
+      {
+        "file": "assets/collector_arm",
+        "size": 4718754,
+        "sha256": "51f1443236b28414ea6399a6190a0574205ba508cad5d90005f2beadca773daa"
+      },
+      {
+        "file": "assets/adb.exe",
+        "size": 8273560,
+        "sha256": "b4a6b455702684652cccf7b46258b29e653538904359a58fd4931cf3ef286b3f"
+      },
+      {
+        "file": "assets/AdbWinApi.dll",
+        "size": 108184,
+        "sha256": "c1d653030b4bde65d3e07e4d0b0979e17be56df1436cdd15528630f27808050d"
+      },
+      {
+        "file": "assets/collector_arm64",
+        "size": 4522146,
+        "sha256": "d57900ff6563f9b1a20720fd9589cd39dd8c68f4dbc3157dd1d2a35d339b1f1f"
+      }
+    ]
+  },
+  "plaso_tools_vs_downloads": {
+    "matched_files": 1757,
+    "mismatched_files": [],
+    "only_in_1": [],
+    "only_in_2": []
+  },
+  "ghidra_12_1_2_tools": {
+    "path": "/Users/curtisfox/tools/ghidra_12.1.2_PUBLIC",
+    "application_properties": "#Fri Jun 05 13:17:06 EDT 2026\napplication.build.date=2026-Jun-05 1317 EDT\napplication.build.date.short=20260605\napplication.gradle.max=\napplication.gradle.min=8.5\napplication.java.compiler=21\napplication.java.max=\napplication.java.min=21\napplication.layout.version=3\napplication.name=Ghidra\napplication.python.supported=3.14, 3.13, 3.12, 3.11, 3.10, 3.9\napplication.release.marking=\napplication.release.name=PUBLIC\napplication.revision.ghidra=c0f584bf229fffba61b36431f3ce30c0c3e4e682\napplication.revision.ghidra.bin=fdbfac1d686ad7dd50c3cd1c88f4a85b04748070\napplication.revision.ghidra.ext-u=52ce5ff536a3585c5ac009d82c380cea14a324a1\napplication.version=12.1.2\n",
+    "application_properties_sha256": "80890f309379ef60ecbb376a95448bd79e874145544ffcfabb5ba1835ac8a2cf",
+    "launch_properties_sha256": "0004073d11c448edd8e5a766fada962720b4e15fd5c1826aed4e29ea1ff1e4e9",
+    "launch_sh_sha256": "32be94ba54ee447c2a71d0191398de4fa7998817f078c315f996350d06df31b5",
+    "ghidraRun_sha256": "e15d0155b0ae91e7237682ff4193534a4266ab5c1e48c733cace93aba9a18394"
+  },
+  "venv_dfir_build_py": {
+    "size": 9797,
+    "sha256": "49823df0ad2ab76191f36ec5a8d36d70bcd6252d169f27e719b113e3e77d9d1f",
+    "content": "#!/usr/bin/env python3\n#\n# Script to build and install Python-bindings.\n# Version: 20260510\n\nimport glob\nimport gzip\nimport os\nimport shlex\nimport shutil\nimport subprocess\nimport sys\nimport tarfile\n\nfrom setuptools import Extension\nfrom setuptools._distutils.ccompiler import new_compiler\nfrom setuptools.command.build_ext import build_ext\nfrom setuptools.command.sdist import sdist\n\n\nclass ProjectInformation:\n    \"\"\"Project information.\"\"\"\n\n    def __init__(self, compiler_type):\n        \"\"\"Initializes project information.\"\"\"\n        super().__init__()\n        self._library_name = None\n        self._library_names = None\n        self._library_version = None\n        self.define_macros = None\n        self.include_directories = None\n        self.sources = None\n\n        self._read_configure_ac()\n        self._read_makefile_am()\n        self._determine_define_macros(compiler_type)\n        self._determine_sources()\n\n    @property\n    def module_name(self):\n        \"\"\"The Python module name.\"\"\"\n        return f\"py{self._library_name[3:]:s}\"\n\n    def _determine_define_macros(self, compiler_type):\n        \"\"\"Determines the define macros.\"\"\"\n        self.define_macros = []\n\n        if compiler_type != \"msvc\":\n            self.define_macros.append((\"HAVE_CONFIG_H\", \"1\"))\n        else:\n            self.define_macros.extend(\n                [\n                    (\"_CRT_SECURE_NO_WARNINGS\", \"1\"),\n                    (\"UNICODE\", \"1\"),\n                    (\"WINVER\", \"0x0501\"),\n                ]\n            )\n            for library_name in self._library_names:\n                if library_name != self._library_name:\n                    self.define_macros.append(\n                        (f\"HAVE_LOCAL_{library_name:s}\".upper(), \"1\")\n                    )\n\n    def _determine_sources(self):\n        \"\"\"Determines the source files.\"\"\"\n        self.sources = []\n\n        for library_name in self._library_names:\n            for source_file in glob.glob(os.path.join(library_name, \"*.[ly]\")):\n                generated_source_file = f\"{source_file[:-2]:s}.c\"\n                if not os.path.exists(generated_source_file):\n                    raise RuntimeError(\n                        f\"Missing generated source file: {generated_source_file:s}\"\n                    )\n\n            source_files = glob.glob(os.path.join(library_name, \"*.c\"))\n            self.sources.extend(source_files)\n\n        source_files = glob.glob(os.path.join(self.module_name, \"*.c\"))\n        self.sources.extend(source_files)\n\n    def _read_configure_ac(self):\n        \"\"\"Reads the configure.ac file to initialize the project information.\"\"\"\n        with open(\"configure.ac\", encoding=\"utf-8\") as file_object:\n            found_ac_init = False\n            found_library_name = False\n            for line in file_object.readlines():\n                line = line.strip()\n                if found_library_name:\n                    library_version = line[1:-2]\n                    self._library_version = library_version\n                    break\n\n                elif found_ac_init:\n                    library_name = line[1:-2]\n                    self._library_name = library_name\n                    found_library_name = True\n\n                elif line.startswith(\"AC_INIT\"):\n                    found_ac_init = True\n\n        if not self._library_name or not self._library_version:\n            raise RuntimeError(\n                \"Unable to find library name and version in: configure.ac\"\n            )\n\n    def _read_makefile_am(self):\n        \"\"\"Reads the Makefile.am file to initialize the project information.\"\"\"\n        if not self._library_name:\n            raise RuntimeError(\"Missing library name\")\n\n        self._library_names = []\n        self.include_directories = []\n        with open(\"Makefile.am\", encoding=\"utf-8\") as file_object:\n            found_subdirs = False\n            for line in file_object.readlines():\n                line = line.strip()\n                if found_subdirs:\n                    library_name, _, _ = line.partition(\" \")\n\n                    self.include_directories.append(library_name)\n\n                    if library_name.startswith(\"lib\"):\n                        self._library_names.append(library_name)\n\n                    if library_name == self._library_name:\n                        break\n\n                elif line.startswith(\"SUBDIRS\"):\n                    found_subdirs = True\n\n        if not self.include_directories or not self._library_names:\n            raise RuntimeError(\n                \"Unable to find include directories and library names in: \"\n                \"Makefile.am\"\n            )\n\n\nclass custom_build_ext(build_ext):\n    \"\"\"Custom build_ext command.\"\"\"\n\n    def _print_configure_summary(self, output):\n        \"\"\"Prints the configure summary.\"\"\"\n        print_line = False\n        for line in output.split(\"\\n\"):\n            line = line.rstrip()\n            if line == \"configure:\":\n                print_line = True\n\n            if print_line:\n                print(line)\n\n    def _run_shell_command(self, command):\n        \"\"\"Runs a command.\"\"\"\n        arguments = shlex.split(f\"sh {command:s}\")\n        process = subprocess.Popen(\n            arguments,\n            stderr=subprocess.PIPE,\n            stdout=subprocess.PIPE,\n            universal_newlines=True,\n        )\n        if not process:\n            raise RuntimeError(f\"Running: {command:s} failed.\")\n\n        output, error = process.communicate()\n        if process.returncode != 0:\n            error = \"\\n\".join(error.split(\"\\n\")[-5:])\n            raise RuntimeError(f\"Running: {command:s} failed with error:\\n{error:s}.\")\n\n        return output\n\n    def initialize_options(self):\n        \"\"\"Initialize build options.\"\"\"\n        super().initialize_options()\n\n        compiler = new_compiler(compiler=self.compiler)\n        project_information = ProjectInformation(compiler.compiler_type)\n\n        # ext_module can be defined multiple times. It is currently assumed that\n        # this is due to the experimental nature of tool.setuptools.ext-modules\n        # at this time. Hence ext_modules is redefined as a single extension.\n        self.distribution.ext_modules = [\n            Extension(\n                project_information.module_name,\n                define_macros=project_information.define_macros,\n                include_dirs=project_information.include_directories,\n                sources=project_information.sources,\n            )\n        ]\n\n    def run(self):\n        \"\"\"Runs the build.\"\"\"\n        compiler = new_compiler(compiler=self.compiler)\n        if compiler.compiler_type != \"msvc\":\n            output = self._run_shell_command(\n                \"configure --disable-nls --disable-shared-libs\"\n            )\n            self._print_configure_summary(output)\n\n        super().run()\n\n\nclass custom_sdist(sdist):\n    \"\"\"Custom sdist command.\"\"\"\n\n    def _repackage(self, source_package_file):\n        \"\"\"Repackages the source package file.\"\"\"\n        name_prefix, _, name_suffix = source_package_file[:-4].partition(\"-\")\n\n        source_prefix = f\"{name_prefix:s}-{name_suffix:s}\"\n        sdist_prefix = f\"{name_prefix:s}_python-{name_suffix:s}\"\n        sdist_package_file = os.path.join(self.dist_dir, f\"{sdist_prefix:s}.tar.gz\")\n\n        with tarfile.open(source_package_file, \"r\") as input_file:\n            with tarfile.open(sdist_package_file, \"w:gz\") as output_file:\n                for member in input_file.getmembers():\n                    if member.name == source_prefix:\n                        member.name = sdist_prefix\n                    elif member.name.startswith(f\"{source_prefix:s}/\"):\n                        member.name = member.name.replace(\n                            f\"{source_prefix:s}/\", f\"{sdist_prefix:s}/\", 1\n                        )\n\n                    if member.isfile():\n                        file_object = input_file.extractfile(member)\n                        output_file.addfile(member, file_object)\n                    else:\n                        output_file.addfile(member)\n\n        return sdist_package_file\n\n    def run(self):\n        \"\"\"Runs the build.\"\"\"\n        if self.formats != [\"gztar\"]:\n            print(f\"Unsupported sdist format: {self.formats!s}\")\n            sys.exit(1)\n\n        if glob.glob(\"*.tar.gz\"):\n            print(\"Remove existing *.tar.gz files from source directory\")\n            sys.exit(1)\n\n        exit_code = subprocess.call(\"make dist\", shell=True)\n        if exit_code != 0:\n            raise RuntimeError(\"Failed to run: make dist\")\n\n        if not os.path.exists(self.dist_dir):\n            os.mkdir(self.dist_dir)\n\n        source_package_file = glob.glob(\"*.tar.gz\")[0]\n\n        name_prefix, _, name_suffix = source_package_file.partition(\"-\")\n\n        sdist_package_file = os.path.join(\n            self.dist_dir, f\"{name_prefix:s}_python-{name_suffix:s}\"\n        )\n        # Decompression the source package.\n        with gzip.open(source_package_file, \"rb\") as input_file:\n            with open(source_package_file[:-3], \"wb\") as output_file:\n                shutil.copyfileobj(input_file, output_file)\n        os.remove(source_package_file)\n\n        # Create a PKG-INFO file and add it to the source package.\n        self.distribution.metadata.write_pkg_info(\".\")\n\n        pkg_info_path = f\"{name_prefix:s}-{name_suffix[:-7]:s}/PKG-INFO\"\n        with tarfile.open(source_package_file[:-3], \"a:\") as tar_file:\n            tar_file.add(\"PKG-INFO\", arcname=pkg_info_path)\n        os.remove(\"PKG-INFO\")\n\n        sdist_package_file = self._repackage(source_package_file[:-3])\n        os.remove(source_package_file[:-3])\n\n        # Inform what files were created.\n        dist_files = getattr(self.distribution, \"dist_files\", [])\n        dist_files.append((\"sdist\", \"\", sdist_package_file))\n",
+    "dist_infos_claiming_build_py": [
+      {
+        "dist_info": "libbde_python-20260916.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libcaes_python-20260905.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libcreg_python-20260523.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libesedb_python-20260704.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libevt_python-20260705.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libevtx_python-20260705.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libewf_python-20260924.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libfcrypto_python-20260521.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libfsapfs_python-20260921.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libfsext_python-20260821.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libfsfat_python-20260826.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libfshfs_python-20260922.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libfsntfs_python-20260827.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libfsxfs_python-20260901.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libfvde_python-20260923.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libfwnt_python-20260602.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libfwsi_python-20260522.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "liblnk_python-20260525.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libluksde_python-20260902.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libmodi_python-20260902.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libmsiecf_python-20260525.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libolecf_python-20260526.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libphdi_python-20260902.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libqcow_python-20260703.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libregf_python-20260526.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libscca_python-20260527.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libsigscan_python-20260902.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libsmdev_python-20260902.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libsmraw_python-20260902.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libvhdi_python-20260901.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libvmdk_python-20260714.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libvsapm_python-20260713.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libvsgpt_python-20260911.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libvshadow_python-20260714.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "libvslvm_python-20260901.dist-info",
+        "line": "_build.py,sha256=SYI98K0qt2GR827FqNNtcLzWJS0WnyfnGbET4-d9nR8,9797"
+      },
+      {
+        "dist_info": "pytsk3-20260715.dist-info",
+        "line": "_build.py,sha256=A1gJpq5iqhbMawojdc1-vThwTxjWTT7-IwPwu_Q3xKk,8892"
+      }
+    ]
+  },
+  "estate_snapshot_py": {
+    "size": 6996,
+    "sha256": "042b7daddd8309668de2bcc406186b0b60618fc349bc10c08d7e174e33f6c3d7",
+    "content": "#!/usr/bin/env python3\n\"\"\"estate_snapshot.py \u2014 hourly content-addressed estate snapshots (S-2 FORTRESS).\n\nBATTLE-PLAN.md \u00a73 S-2. Stdlib only. PASSIVE-OUTWARD: no network, ever.\n\nWhat it does, every run:\n  1. Manifests (sha256 per file) the watched surfaces:\n     ~/.hermes/skills (full tree incl. bookkeeping), ~/.hermes/memories,\n     key ~/.hermes configs, cron/jobs.json, curator ledger + blob census.\n  2. Copies CHANGED/NEW files (<= 2 MiB) into the snapshot dir, preserving\n     relative paths \u2014 a real content backup, not just hashes.\n  3. Chains manifests: each manifest records the previous manifest's sha256\n     (tamper-evident hash chain; timestamps are low-confidence evidence, P5).\n  4. state.db: integrity pointer only hourly (size/wal/quick_check/schema) \u2014\n     full sqlite .backup rides the daily 06:07 job.\n  5. Retention: all snapshots < 24h old, then latest-per-calendar-day for 30d.\n  6. --verify <snap-dir>: recompute every manifest hash against disk.\n\nFail-loud: any error exits non-zero with the stage named; a crashed snapshot\nmust never read as a taken one.\n\"\"\"\nimport hashlib\nimport json\nimport os\nimport shutil\nimport sqlite3\nimport sys\nimport time\nfrom pathlib import Path\n\nHOME = Path.home()\nSNAPROOT = HOME / \"shrike\" / \"Store-V2\" / \"estate-snapshots\"\nCOPY_CAP = 2 * 1024 * 1024\n# (label, path, kind) \u2014 kind: tree|file\nSURFACES = [\n    (\"skills\", HOME / \".hermes\" / \"skills\", \"tree\"),\n    (\"memories\", HOME / \".hermes\" / \"memories\", \"tree\"),\n    (\"blobs\", HOME / \".hermes\" / \".curator_backups\" / \"blobs\", \"tree\"),\n    (\"config\", HOME / \".hermes\" / \"config.yaml\", \"file\"),\n    (\"soul\", HOME / \".hermes\" / \"SOUL.md\", \"file\"),\n    (\"channel_directory\", HOME / \".hermes\" / \"channel_directory.json\", \"file\"),\n    (\"gateway_state\", HOME / \".hermes\" / \"gateway_state.json\", \"file\"),\n    (\"spawn-ledger\", HOME / \".hermes\" / \"spawn-ledger.json\", \"file\"),\n    (\"cron_jobs\", HOME / \".hermes\" / \"cron\" / \"jobs.json\", \"file\"),\n    (\"researcher_soul\", HOME / \".hermes\" / \"profiles\" / \"researcher\" / \"SOUL.md\", \"file\"),\n]\nSTATE_DB = HOME / \".hermes\" / \"state.db\"\n\n\ndef sha256_file(p: Path) -> str:\n    h = hashlib.sha256()\n    with open(p, \"rb\") as f:\n        for chunk in iter(lambda: f.read(1 << 20), b\"\"):\n            h.update(chunk)\n    return h.hexdigest()\n\n\ndef manifest_tree(root: Path) -> dict:\n    out = {}\n    for p in sorted(root.rglob(\"*\")):\n        if p.is_file():\n            out[str(p.relative_to(root))] = [sha256_file(p), p.stat().st_size]\n    return out\n\n\ndef state_db_pointer() -> dict:\n    d = {\"path\": str(STATE_DB), \"size\": STATE_DB.stat().st_size,\n         \"mtime\": STATE_DB.stat().st_mtime}\n    wal = Path(str(STATE_DB) + \"-wal\")\n    d[\"wal_size\"] = wal.stat().st_size if wal.exists() else 0\n    try:\n        con = sqlite3.connect(f\"file:{STATE_DB}?mode=ro\", uri=True, timeout=5)\n        d[\"quick_check\"] = con.execute(\"PRAGMA quick_check\").fetchone()[0]\n        d[\"schema_version\"] = con.execute(\"PRAGMA schema_version\").fetchone()[0]\n        con.close()\n    except Exception as e:  # noqa: BLE001\n        d[\"quick_check\"] = f\"ERROR: {e}\"\n    return d\n\n\ndef latest_manifest_sha():\n    snaps = sorted(SNAPROOT.glob(\"snap-*/manifest.json\"))\n    if not snaps:\n        return None\n    return sha256_file(snaps[-1])\n\n\ndef prev_manifest_map() -> dict:\n    \"\"\"Flatten previous snapshot's file->sha for change detection.\"\"\"\n    snaps = sorted(SNAPROOT.glob(\"snap-*/manifest.json\"))\n    if not snaps:\n        return {}\n    try:\n        m = json.loads(snaps[-1].read_text())\n    except (OSError, json.JSONDecodeError):\n        return {}\n    flat = {}\n    for label, entries in m.get(\"surfaces\", {}).items():\n        for rel, meta in entries.items():\n            flat[(label, rel)] = meta[0]\n    return flat\n\n\ndef prune():\n    now = time.time()\n    keep, daily_best = set(), {}\n    for d in SNAPROOT.glob(\"snap-*\"):\n        try:\n            ts = int(d.name.split(\"-\")[1])\n        except (IndexError, ValueError):\n            continue\n        if now - ts < 86400:\n            keep.add(d)\n        else:\n            day = time.strftime(\"%Y-%m-%d\", time.gmtime(ts))\n            if day not in daily_best or ts > daily_best[day][0]:\n                daily_best[day] = (ts, d)\n    cutoff = now - 30 * 86400\n    for ts, d in daily_best.values():\n        if ts >= cutoff:\n            keep.add(d)\n    for d in SNAPROOT.glob(\"snap-*\"):\n        if d not in keep:\n            shutil.rmtree(d, ignore_errors=True)\n\n\ndef verify(snap: Path) -> int:\n    m = json.loads((snap / \"manifest.json\").read_text())\n    bad = 0\n    for label, entries in m[\"surfaces\"].items():\n        root = dict((l, p) for l, p, _ in SURFACES)[label]\n        for rel, meta in entries.items():\n            f = root / rel\n            if not f.exists():\n                print(f\"MISSING {label}/{rel}\"); bad += 1\n            elif sha256_file(f) != meta[0]:\n                print(f\"CHANGED {label}/{rel}\"); bad += 1\n    print(f\"verify: {'DRIFT' if bad else 'CLEAN'} ({bad} anomalies)\")\n    return 1 if bad else 0\n\n\ndef main() -> int:\n    if len(sys.argv) >= 3 and sys.argv[1] == \"--verify\":\n        return verify(Path(sys.argv[2]))\n    ts = int(time.time())\n    snap = SNAPROOT / f\"snap-{ts}\"\n    snap.mkdir(parents=True, exist_ok=True)\n    prev = prev_manifest_map()\n    man = {\"ts_utc\": time.strftime(\"%Y-%m-%dT%H:%M:%SZ\", time.gmtime(ts)),\n           \"prev_manifest_sha256\": latest_manifest_sha(),\n           \"surfaces\": {}, \"state_db\": state_db_pointer()}\n    copied = 0\n    for label, path, kind in SURFACES:\n        try:\n            if kind == \"tree\":\n                man[\"surfaces\"][label] = manifest_tree(path)\n            else:\n                if path.exists():\n                    man[\"surfaces\"][label] = {\"\": [sha256_file(path), path.stat().st_size]}\n                else:\n                    man[\"surfaces\"][label] = {}\n        except Exception as e:  # noqa: BLE001\n            print(f\"FAIL stage={label} err={e}\", file=sys.stderr)\n            return 2\n        # copy changed/new small files\n        for rel, meta in man[\"surfaces\"][label].items():\n            if meta[1] > COPY_CAP:\n                continue\n            src = (path / rel) if kind == \"tree\" else path\n            if prev.get((label, rel)) != meta[0] and src.exists():\n                dst = snap / label / rel\n                dst.parent.mkdir(parents=True, exist_ok=True)\n                shutil.copy2(src, dst)\n                copied += 1\n    (snap / \"manifest.json\").write_text(json.dumps(man, indent=1, sort_keys=True))\n    chain = latest_manifest_sha()\n    man_sha = sha256_file(snap / \"manifest.json\")\n    (snap / \"CHAIN.txt\").write_text(\n        f\"manifest_sha256 {man_sha}\\nprev_manifest_sha256 {man['prev_manifest_sha256']}\\n\")\n    prune()\n    print(f\"snapshot: {snap.name} files={sum(len(v) for v in man['surfaces'].values())} \"\n          f\"copied={copied} manifest_sha256={man_sha[:16]} \"\n          f\"quick_check={man['state_db'].get('quick_check')}\")\n    return 0\n\n\nif __name__ == \"__main__\":\n    sys.exit(main())\n"
+  },
+  "defsec_forensics_kit": [
+    {
+      "rel": "README.md",
+      "size": 2322,
+      "sha256": "62b2c19456ddd7e66b4f52f57c04e731b9d10adb73e120abe1f0a0dd47d3dd4e"
+    },
+    {
+      "rel": "penguin-mission-brief.md",
+      "size": 4608,
+      "sha256": "03c6467cad0ee53838f65efab7e0681ccaf234159db7b81a3b6eb9e12aaf2752"
+    },
+    {
+      "rel": "stick_census.py",
+      "size": 4367,
+      "sha256": "c73e5b9369255bac2dc3abdf296cb2d186207078bc4466231fef6352a939e525"
+    }
+  ],
+  "maltego_extra": {
+    "app_support_exists": false,
+    "caskroom_files": [
+      "/opt/homebrew/Caskroom/maltego/.metadata",
+      "/opt/homebrew/Caskroom/maltego/4.14.0",
+      "/opt/homebrew/Caskroom/maltego/.metadata/INSTALL_RECEIPT.json",
+      "/opt/homebrew/Caskroom/maltego/.metadata/config.json",
+      "/opt/homebrew/Caskroom/maltego/.metadata/4.14.0",
+      "/opt/homebrew/Caskroom/maltego/4.14.0/Maltego.app",
+      "/opt/homebrew/Caskroom/maltego/4.14.0/Applications",
+      "/opt/homebrew/Caskroom/maltego/.metadata/4.14.0/20261019083307.811",
+      "/opt/homebrew/Caskroom/maltego/.metadata/4.14.0/20261019083307.811/Casks",
+      "/opt/homebrew/Caskroom/maltego/.metadata/4.14.0/20261019083307.811/Casks/maltego.json"
+    ]
+  },
+  "wireshark_plugins": [],
+  "live_process_summary": {
+    "total_procs": 629,
+    "zombies": [
+      {
+        "pid": 1119,
+        "ppid": 1112,
+        "pgid": 1112,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "Z+",
+        "etime": "02:34:24",
+        "cmd": "<defunct>"
+      },
+      {
+        "pid": 1138,
+        "ppid": 1112,
+        "pgid": 1112,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "Z+",
+        "etime": "02:33:50",
+        "cmd": "<defunct>"
+      }
+    ],
+    "copy_or_storage_procs": [
+      {
+        "pid": 173,
+        "ppid": 1,
+        "pgid": 173,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:38:20",
+        "cmd": "/usr/libexec/fskitd"
+      },
+      {
+        "pid": 191,
+        "ppid": 1,
+        "pgid": 191,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:38:20",
+        "cmd": "/System/Library/CoreServices/TimeMachine/backupd-helper -launchd"
+      },
+      {
+        "pid": 277,
+        "ppid": 1,
+        "pgid": 277,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:38:19",
+        "cmd": "/System/Library/CoreServices/TimeMachine/backupd"
+      },
+      {
+        "pid": 281,
+        "ppid": 1,
+        "pgid": 281,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:38:19",
+        "cmd": "/System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd --system"
+      },
+      {
+        "pid": 283,
+        "ppid": 1,
+        "pgid": 283,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:38:19",
+        "cmd": "/usr/libexec/colorsync.displayservices"
+      },
+      {
+        "pid": 285,
+        "ppid": 1,
+        "pgid": 285,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:38:19",
+        "cmd": "/System/Library/Frameworks/ColorSync.framework/Versions/A/XPCServices/com.apple.ColorSyncXPCAgent.xpc/Contents/MacOS/com.apple.ColorSyncXPCAgent"
+      },
+      {
+        "pid": 287,
+        "ppid": 1,
+        "pgid": 287,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:38:19",
+        "cmd": "/usr/libexec/colorsyncd"
+      },
+      {
+        "pid": 457,
+        "ppid": 1,
+        "pgid": 457,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:38:02",
+        "cmd": "/System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd"
+      },
+      {
+        "pid": 508,
+        "ppid": 1,
+        "pgid": 508,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:59",
+        "cmd": "/System/Library/PrivateFrameworks/FileProvider.framework/Support/fileproviderd"
+      },
+      {
+        "pid": 519,
+        "ppid": 1,
+        "pgid": 519,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:59",
+        "cmd": "/System/Library/PrivateFrameworks/iTunesCloud.framework/Support/itunescloudd"
+      },
+      {
+        "pid": 542,
+        "ppid": 1,
+        "pgid": 542,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:59",
+        "cmd": "/System/Library/CoreServices/appplaceholdersyncd"
+      },
+      {
+        "pid": 656,
+        "ppid": 1,
+        "pgid": 656,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:51",
+        "cmd": "/System/Library/CoreServices/Finder.app/Contents/MacOS/Finder"
+      },
+      {
+        "pid": 678,
+        "ppid": 1,
+        "pgid": 678,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:50",
+        "cmd": "/System/Library/PrivateFrameworks/iCloudDriveCore.framework/Versions/A/Support/bird"
+      },
+      {
+        "pid": 695,
+        "ppid": 1,
+        "pgid": 695,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "Ss",
+        "etime": "02:37:50",
+        "cmd": "/System/Library/PrivateFrameworks/iCloudDriveService.framework/XPCServices/ContainerMetadataExtractor.xpc/Contents/MacOS/ContainerMetadataExtractor"
+      },
+      {
+        "pid": 744,
+        "ppid": 1,
+        "pgid": 744,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "Ss",
+        "etime": "02:37:48",
+        "cmd": "/System/Library/PrivateFrameworks/CloudDocs.framework/PlugIns/com.apple.CloudDocs.iCloudDriveFileProvider.appex/Contents/MacOS/com.apple.CloudDocs.iCloudDriveFileProvider -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuQ2xvdWREb2NzLmlDbG91ZERyaXZlRmlsZVByb3ZpZGVyIn0="
+      },
+      {
+        "pid": 770,
+        "ppid": 1,
+        "pgid": 770,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:47",
+        "cmd": "/System/Library/Frameworks/ColorSync.framework/Support/colorsync.useragent"
+      },
+      {
+        "pid": 771,
+        "ppid": 1,
+        "pgid": 771,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "Ss",
+        "etime": "02:37:47",
+        "cmd": "/System/Library/Frameworks/ColorSync.framework/Versions/A/XPCServices/com.apple.ColorSyncXPCAgent.xpc/Contents/MacOS/com.apple.ColorSyncXPCAgent"
+      },
+      {
+        "pid": 789,
+        "ppid": 1,
+        "pgid": 789,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:46",
+        "cmd": "Contents/MacOS/Proton Drive"
+      },
+      {
+        "pid": 893,
+        "ppid": 1,
+        "pgid": 893,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "SN",
+        "etime": "02:37:26",
+        "cmd": "/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdbulkimport -s mdworker-bundle -c MDSImporterBundleFinder -m com.apple.metadata.mdbulkimport"
+      },
+      {
+        "pid": 7881,
+        "ppid": 1,
+        "pgid": 7881,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "51:24",
+        "cmd": "/usr/libexec/fskit_agent"
+      },
+      {
+        "pid": 7883,
+        "ppid": 1,
+        "pgid": 7883,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "Ss",
+        "etime": "51:24",
+        "cmd": "/System/Library/ExtensionKit/Extensions/com.apple.fskit.exfat.appex/Contents/MacOS/com.apple.fskit.exfat -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuZnNraXQuZXhmYXQifQ=="
+      },
+      {
+        "pid": 7884,
+        "ppid": 1,
+        "pgid": 7884,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "51:24",
+        "cmd": "/usr/libexec/fskit_helper"
+      },
+      {
+        "pid": 7886,
+        "ppid": 1,
+        "pgid": 7886,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "Ss",
+        "etime": "51:24",
+        "cmd": "/System/Library/ExtensionKit/Extensions/com.apple.fskit.msdos.appex/Contents/MacOS/com.apple.fskit.msdos -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5mc2tpdC5tc2RvcyIsInR5cGUiOjEsImVuaGFuY2VkU2VjdXJpdHkiOmZhbHNlfQ=="
+      },
+      {
+        "pid": 8055,
+        "ppid": 1,
+        "pgid": 8055,
+        "uid": 0,
+        "user": "root",
+        "stat": "Rs",
+        "etime": "49:57",
+        "cmd": "/System/Library/PrivateFrameworks/DesktopServicesPriv.framework/Resources/DesktopServicesHelper"
+      }
+    ],
+    "non_apple_or_custom_procs": [
+      {
+        "pid": 147,
+        "ppid": 1,
+        "pgid": 147,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:38:20",
+        "cmd": "autofsd"
+      },
+      {
+        "pid": 167,
+        "ppid": 1,
+        "pgid": 167,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:38:20",
+        "cmd": "aslmanager"
+      },
+      {
+        "pid": 272,
+        "ppid": 1,
+        "pgid": 272,
+        "uid": 202,
+        "user": "_coreaudiod",
+        "stat": "Ss",
+        "etime": "02:38:19",
+        "cmd": "Core Audio Driver (ParrotAudioPlugin.driver)"
+      },
+      {
+        "pid": 642,
+        "ppid": 1,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:52",
+        "cmd": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+      },
+      {
+        "pid": 647,
+        "ppid": 1,
+        "pgid": 647,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:52",
+        "cmd": "/Applications/Sublime Text.app/Contents/MacOS/sublime_text"
+      },
+      {
+        "pid": 663,
+        "ppid": 1,
+        "pgid": 663,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:37:51",
+        "cmd": "automountd"
+      },
+      {
+        "pid": 681,
+        "ppid": 1,
+        "pgid": 680,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:50",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/chrome_crashpad_handler --monitor-self-annotation=ptype=crashpad-handler --database=/Users/curtisfox/Library/Application Support/Google/Chrome/Crashpad --url=https://clients2.google.com/cr/report --annotation=channel= --annotation=plat=OS X --annotation=prod=Chrome_Mac --annotation=ver=156.0.8078.48 --handshake-fd=5"
+      },
+      {
+        "pid": 712,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:50",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif) --type=gpu-process --gpu-recent-crash-count=0 --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --metrics-shmem-handle=1752395122,r,95844509854065372,3401684277044482104,262144 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=17"
+      },
+      {
+        "pid": 716,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:50",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif) --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --shared-files --metrics-shmem-handle=1752395122,r,10517188517034065740,682794048061284375,524288 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=17"
+      },
+      {
+        "pid": 724,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:49",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif) --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-GB --service-sandbox-type=service --shared-files --metrics-shmem-handle=1752395122,r,2911318373801223557,8790248312635874080,524288 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=30"
+      },
+      {
+        "pid": 731,
+        "ppid": 1,
+        "pgid": 730,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:49",
+        "cmd": "/Applications/Sublime Text.app/Contents/MacOS/crash_handler --no-rate-limit --database=/Users/curtisfox/Library/Caches/Sublime Text/Crash Reports --metrics-dir=/Users/curtisfox/Library/Caches/Sublime Text/Crash Reports --url=https://crash-server.sublimehq.com/api/upload --annotation=hash=10714732656359389004 --annotation=ident=sublime_text_4215 --handshake-fd=6"
+      },
+      {
+        "pid": 761,
+        "ppid": 647,
+        "pgid": 647,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:47",
+        "cmd": "/Applications/Sublime Text.app/Contents/MacOS/plugin_host-3.14 647 /Applications/Sublime Text.app/Contents/MacOS/sublime_text  true /Users/curtisfox/Library/Application Support/Sublime Text /Users/curtisfox/Library/Caches/Sublime Text /Applications/Sublime Text.app/Contents/MacOS/Packages"
+      },
+      {
+        "pid": 789,
+        "ppid": 1,
+        "pgid": 789,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:46",
+        "cmd": "Contents/MacOS/Proton Drive"
+      },
+      {
+        "pid": 833,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:42",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --top-chrome-webui --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=12 --launch-time-ticks=47841056 --shared-files --metrics-shmem-handle=1752395122,r,13475368995311284064,17876148619642280203,1572864 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190708997556373682 --seatbelt-client=152"
+      },
+      {
+        "pid": 851,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:40",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=23 --launch-time-ticks=49958513 --shared-files --metrics-shmem-handle=1752395122,r,4674983596470933772,3767542712380808069,1572864 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190709007863834021 --seatbelt-client=173"
+      },
+      {
+        "pid": 856,
+        "ppid": 1,
+        "pgid": 856,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:39",
+        "cmd": "cloudphotod"
+      },
+      {
+        "pid": 1051,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:35:31",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=29 --launch-time-ticks=178746584 --shared-files --metrics-shmem-handle=1752395122,r,4026739125918478723,11943598326159293930,1572864 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190709013486085115 --seatbelt-client=200"
+      },
+      {
+        "pid": 7891,
+        "ppid": 1,
+        "pgid": 7891,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "51:24",
+        "cmd": "doubleagentd"
+      },
+      {
+        "pid": 10763,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:07",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=493 --launch-time-ticks=9296872368 --shared-files --metrics-shmem-handle=1752395122,r,143032338956293327,15517047572842227446,1572864 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190709448273503051 --seatbelt-client=180"
+      },
+      {
+        "pid": 10800,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "00:29",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --extension-process --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=499 --launch-time-ticks=9394481603 --shared-files --metrics-shmem-handle=1752395122,r,10724214436391216826,7379486979042910297,1572864 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190709453895754145 --seatbelt-client=200"
+      },
+      {
+        "pid": 682,
+        "ppid": 639,
+        "pgid": 682,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:37:50",
+        "cmd": "login -pf curtisfox"
+      },
+      {
+        "pid": 684,
+        "ppid": 682,
+        "pgid": 684,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S+",
+        "etime": "02:37:50",
+        "cmd": "-zsh"
+      },
+      {
+        "pid": 686,
+        "ppid": 639,
+        "pgid": 686,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:37:50",
+        "cmd": "login -pfl curtisfox /bin/bash -c exec -la zsh /bin/zsh"
+      },
+      {
+        "pid": 689,
+        "ppid": 686,
+        "pgid": 689,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:37:50",
+        "cmd": "-zsh"
+      },
+      {
+        "pid": 1112,
+        "ppid": 689,
+        "pgid": 1112,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S+",
+        "etime": "02:34:31",
+        "cmd": "agy"
+      },
+      {
+        "pid": 1119,
+        "ppid": 1112,
+        "pgid": 1112,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "Z+",
+        "etime": "02:34:24",
+        "cmd": "<defunct>"
+      },
+      {
+        "pid": 1138,
+        "ppid": 1112,
+        "pgid": 1112,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "Z+",
+        "etime": "02:33:50",
+        "cmd": "<defunct>"
+      },
+      {
+        "pid": 5379,
+        "ppid": 639,
+        "pgid": 5379,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "01:09:22",
+        "cmd": "login -pf curtisfox"
+      },
+      {
+        "pid": 5380,
+        "ppid": 5379,
+        "pgid": 5380,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S+",
+        "etime": "01:09:22",
+        "cmd": "-zsh"
+      },
+      {
+        "pid": 10807,
+        "ppid": 1112,
+        "pgid": 10807,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "Ss+",
+        "etime": "00:04",
+        "cmd": "/opt/homebrew/Cellar/python@3.14/3.14.8_2/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python /Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/deep_forensic_verifier_part2.py"
+      },
+      {
+        "pid": 10825,
+        "ppid": 10807,
+        "pgid": 10807,
+        "uid": 0,
+        "user": "root",
+        "stat": "R+",
+        "etime": "00:00",
+        "cmd": "ps -axo pid,ppid,pgid,uid,user,stat,etime,command"
+      }
+    ]
+  }
+}

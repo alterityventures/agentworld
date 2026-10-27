@@ -1,0 +1,9 @@
+Binary file /Users/curtisfox/.hermes/hermes-agent/tools/__pycache__/mcp_tool_config.cpython-314.pyc matches
+/Users/curtisfox/.hermes/hermes-agent/tools/mcp_tool_config.py:114:        fh.write(f"\n{timestamp()} ===== starting MCP server '{server_name}' =====\n")
+/Users/curtisfox/.hermes/hermes-agent/tools/mcp_tool_config.py:137:        cut = chunk.rfind(f"starting MCP server '{server_name}'")
+/Users/curtisfox/.hermes/hermes-agent/website/docs/reference/cli-commands.md:1235:| `mcp` | `mcp-stderr.log` | stderr of every stdio MCP server, one `starting MCP server` banner per launch |
+/Users/curtisfox/.hermes/hermes-agent/tests/tools/test_mcp_stderr_lifecycle.py:90:    assert banner.endswith("===== starting MCP server 'probe' =====")
+/Users/curtisfox/.hermes/hermes-agent/apps/desktop/src/app/capabilities/mcp/mcp-logs.test.ts:8:      "===== [2026-09-27 09:00:00] starting MCP server 'fs' =====",
+/Users/curtisfox/.hermes/hermes-agent/apps/desktop/src/app/capabilities/mcp/mcp-logs.test.ts:10:      "2026-09-28 13:18:46,062 ===== starting MCP server 'git' =====",
+/Users/curtisfox/.hermes/hermes-agent/apps/desktop/src/app/capabilities/mcp/mcp-logs.test.ts:12:      "2026-09-28 13:18:47,000 ===== starting MCP server 'fs' =====",
+/Users/curtisfox/.hermes/hermes-agent/apps/desktop/src/app/capabilities/mcp/mcp-logs.tsx:11:const STDIO_MARKER_RE = /^(?:\d{4}-\d{2}-\d{2} [\d:,]+ )?===== (?:\[.*\] )?starting MCP server '(.+)' =====$/

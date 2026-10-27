@@ -1,0 +1,134 @@
+Command exited with code 0.
+
+Command output:
+=== CHECK SHRIKE WATCHERS & SPOOF-PROBES.LOG ===
+/Users/curtisfox/shrike/lab/watchers/:
+total 216
+drwxr-xr-x  19 curtisfox  staff    608 21 Oct 21:10 .
+drwxr-xr-x  51 curtisfox  staff   1632 22 Oct 01:42 ..
+-rw-r--r--   1 curtisfox  staff     58 20 Oct 23:51 .bt-census.json
+-rw-r--r--@  1 curtisfox  staff   6148 21 Oct 21:11 .DS_Store
+-rw-r--r--   1 curtisfox  staff     19 22 Oct 14:30 .watcher-jitter
+-rwxr-xr-x   1 curtisfox  staff   2098 21 Oct 00:23 alert_consolidator.py
+drwxr-xr-x  33 curtisfox  staff   1056 22 Oct 14:23 alerts
+-rw-r--r--   1 curtisfox  staff  10231 20 Oct 23:55 baselines.json
+-rwxr-xr-x   1 curtisfox  staff   3787 21 Oct 01:32 drift_clock.py
+-rw-r--r--   1 curtisfox  staff    670 20 Oct 23:55 features.jsonl
+-rwxr-xr-x   1 curtisfox  staff   3637 21 Oct 01:32 ingress_watch.py
+-rw-r--r--   1 curtisfox  staff    107 20 Oct 23:51 known-devices.json
+drwxr-xr-x  11 curtisfox  staff    352 22 Oct 01:42 logs
+-rw-r--r--   1 curtisfox  staff   4605 20 Oct 23:48 normal_model.py
+-rwxr-xr-x   1 curtisfox  staff   5467 21 Oct 02:51 posture_engine.py
+-rw-r--r--   1 curtisfox  staff  18678 22 Oct 14:30 posture-ledger.jsonl
+-rwxr-xr-x   1 curtisfox  staff   7078 20 Oct 23:59 proc_watch.py
+-rwxr-xr-x   1 curtisfox  staff   8476 20 Oct 23:51 radio_watch.py
+-rw-r--r--   1 curtisfox  staff   3096 20 Oct 23:59 responses.yaml
+
+/Users/curtisfox/shrike/lab/watchers/logs/:
+total 136
+drwxr-xr-x  11 curtisfox  staff    352 22 Oct 01:42 .
+drwxr-xr-x  19 curtisfox  staff    608 21 Oct 21:10 ..
+-rw-r--r--   1 curtisfox  staff   3344 21 Oct 02:00 app-cull-2026-10-21.log
+-rw-r--r--   1 curtisfox  staff     90 21 Oct 01:32 drift-clock.log
+-rw-r--r--   1 curtisfox  staff    526 21 Oct 01:33 ingress-2026-10-21.log
+-rw-r--r--   1 root       staff   3615 22 Oct 13:46 pf-daemon.log
+-rw-r--r--   1 curtisfox  staff  20880 22 Oct 05:21 phase2.log
+-rw-r--r--   1 curtisfox  staff   6075 20 Oct 23:59 proc-2026-10-20.log
+-rw-r--r--   1 curtisfox  staff   2392 21 Oct 01:44 proc-2026-10-21.log
+-rw-r--r--   1 curtisfox  staff   5345 20 Oct 23:51 radio-2026-10-20.log
+-rw-r--r--   1 curtisfox  staff   7552 24 Oct 06:15 spoof-probes.log
+2026-10-23T10:39:11Z profile-sourced ppid=882
+2026-10-23T10:39:11Z profile-sourced ppid=882
+2026-10-23T11:21:20Z profile-sourced ppid=882
+2026-10-23T11:21:20Z profile-sourced ppid=882
+2026-10-23T11:41:52Z profile-sourced ppid=882
+2026-10-23T11:41:52Z profile-sourced ppid=882
+2026-10-23T11:55:25Z profile-sourced ppid=882
+2026-10-23T11:55:25Z profile-sourced ppid=882
+2026-10-23T12:03:51Z profile-sourced ppid=882
+2026-10-23T12:03:51Z profile-sourced ppid=882
+2026-10-23T12:16:28Z profile-sourced ppid=882
+2026-10-23T12:16:28Z profile-sourced ppid=882
+2026-10-23T12:23:32Z profile-sourced ppid=882
+2026-10-23T12:23:32Z profile-sourced ppid=882
+2026-10-23T16:02:44Z profile-sourced ppid=882
+2026-10-23T16:02:44Z profile-sourced ppid=882
+2026-10-23T16:23:55Z profile-sourced ppid=882
+2026-10-23T16:23:55Z profile-sourced ppid=882
+2026-10-23T16:48:02Z profile-sourced ppid=882
+2026-10-23T16:48:02Z profile-sourced ppid=882
+2026-10-23T17:13:13Z profile-sourced ppid=882
+2026-10-23T17:13:13Z profile-sourced ppid=882
+2026-10-23T17:52:23Z profile-sourced ppid=882
+2026-10-23T17:52:23Z profile-sourced ppid=882
+2026-10-23T18:02:38Z profile-sourced ppid=882
+2026-10-23T18:02:38Z profile-sourced ppid=882
+2026-10-23T18:10:30Z profile-sourced ppid=882
+2026-10-23T18:10:30Z profile-sourced ppid=882
+2026-10-23T19:15:09Z profile-sourced ppid=882
+2026-10-23T19:15:09Z profile-sourced ppid=882
+=== CHECK EXOSOMA BACKUPS ===
+total 2253936
+-rw-r--r--  1 curtisfox  staff   603B 21 Oct 00:21 backend.log
+-rw-r--r--  1 curtisfox  staff    75B 20 Oct 22:20 frontend-https.log
+-rw-r--r--  1 curtisfox  staff   212M 20 Oct 06:01 hermes-backup-20261020-060055.zip.age
+-rw-r--r--  1 curtisfox  staff   219M 21 Oct 06:01 hermes-backup-20261021-060058.zip.age
+-rw-r--r--  1 curtisfox  staff   220M 22 Oct 06:00 hermes-backup-20261022-060024.zip.age
+-rw-r--r--  1 curtisfox  staff   223M 23 Oct 06:01 hermes-backup-20261023-060059.zip
+-rw-r--r--  1 curtisfox  staff   226M 24 Oct 06:00 hermes-backup-20261024-060040.zip
+-rw-r--r--  1 curtisfox  staff   9.4K  2 Oct 09:36 testbed-server.log
+1.1G	/Users/curtisfox/exosoma/backups/
+=== CHECK CLAUDE VERSIONS & APPLICATION SUPPORT ===
+total 423744
+drwxr-xr-x  3 curtisfox  staff         96  5 May 15:19 .
+drwxr-xr-x  3 curtisfox  staff         96  5 May 15:18 ..
+-rwxr-xr-x  1 curtisfox  staff  216953600  5 May 15:19 2.1.128
+1a56ae4cd171ba7839fc2b03d558022ffaebb5693be532d8f3c344731063e979  /Users/curtisfox/.local/share/claude/versions/2.1.128
+615M	/Users/curtisfox/Library/Application Support/Claude
+total 2112
+drwx------@  46 curtisfox  staff    1472 14 Oct 02:42 .
+drwx------+ 101 curtisfox  staff    3232 24 Oct 07:34 ..
+-rw-r--r--@   1 curtisfox  staff   10244  5 May 06:43 .DS_Store
+-rw-------@   1 curtisfox  staff      48  5 May 04:51 ant-did
+drwx------@   3 curtisfox  staff      96  5 May 04:51 blob_storage
+-rw-------@   1 curtisfox  staff     382  5 May 06:23 bridge-state.json
+-rw-------@   1 curtisfox  staff      68  5 May 06:39 buddy-tokens.json
+drwx------@   4 curtisfox  staff     128  5 May 04:51 Cache
+dr-x------@   2 curtisfox  staff      64  5 May 05:14 Claude Extensions
+drwx------@   2 curtisfox  staff      64  5 May 06:14 Claude Extensions Settings
+-rw-------@   1 curtisfox  staff     543  5 May 06:34 claude_desktop_config.json
+drwx------@   3 curtisfox  staff      96  5 May 04:52 claude-code
+drwx------@   3 curtisfox  staff      96  5 May 05:04 claude-code-sessions
+drwx------@   4 curtisfox  staff     128  5 May 04:52 claude-code-vm
+drwx------@   4 curtisfox  staff     128  5 May 04:51 Code Cache
+-rw-r--r--@   1 curtisfox  staff     503  5 May 06:53 config.json
+-rw-------@   1 curtisfox  staff   28672  5 May 07:22 Cookies
+-rw-------@   1 curtisfox  staff       0  5 May 07:22 Cookies-journal
+-rw-------@   1 curtisfox  staff      61  5 May 04:52 cowork-enabled-cli-ops.json
+drwx------@   7 curtisfox  staff     224  5 May 04:51 Crashpad
+drwx------@   7 curtisfox  staff     224  5 May 04:51 DawnGraphiteCache
+drwx------@   7 curtisfox  staff     224  5 May 04:51 DawnWebGPUCache
+-rw-------@   1 curtisfox  staff    4096  5 May 04:51 DIPS
+-rw-------@   1 curtisfox  staff  869352  5 May 06:57 DIPS-wal
+-rw-------@   1 curtisfox  staff     177  5 May 06:26 extensions-blocklist.json
+-rw-------@   1 curtisfox  staff   22696  5 May 06:18 fcache
+-rw-------@   1 curtisfox  staff      41  5 May 04:51 git-worktrees.json
+drwx------@   7 curtisfox  staff     224  5 May 04:51 GPUCache
+drwx------@   4 curtisfox  staff     128  5 May 04:52 IndexedDB
+-rw-------@   1 curtisfox  staff      57  5 May 04:51 Local State
+drwx------@   3 curtisfox  staff      96  5 May 04:51 Local Storage
+drwx------@   4 curtisfox  staff     128  5 May 04:52 local-agent-mode-sessions
+-rw-------@   1 curtisfox  staff    3663  5 May 06:43 Network Persistent State
+drwx------@   3 curtisfox  staff      96  5 May 04:51 Partitions
+-rw-------@   1 curtisfox  staff     216  5 May 07:16 Preferences
+drwxr-xr-x@   5 curtisfox  staff     160  5 May 04:51 sentry
+drwx------@   8 curtisfox  staff     256  5 May 06:53 Session Storage
+drwx------@   5 curtisfox  staff     160  5 May 04:51 Shared Dictionary
+drwx------@   8 curtisfox  staff     256  5 May 05:35 shared_proto_db
+-rw-------@   1 curtisfox  staff    4096  5 May 04:53 SharedStorage
+-rw-------@   1 curtisfox  staff       0  5 May 04:53 SharedStorage-wal
+-rw-------@   1 curtisfox  staff    1519  5 May 06:52 TransportSecurity
+-rw-------@   1 curtisfox  staff   36864  5 May 04:51 Trust Tokens
+-rw-------@   1 curtisfox  staff       0  5 May 04:51 Trust Tokens-journal
+drwx------@   4 curtisfox  staff     128  5 May 05:35 VideoDecodeStats
+drwx------@   4 curtisfox  staff     128  5 May 04:51 WebStorage

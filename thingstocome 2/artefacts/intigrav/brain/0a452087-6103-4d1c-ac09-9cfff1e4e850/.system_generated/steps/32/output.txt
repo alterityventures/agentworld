@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/shrike/analysis/huiwei_deepscan2/extracted:
+total 21544
+drwxr-xr-x   5 curtisfox  staff      160 20 Oct 16:43 .
+drwxr-xr-x  10 curtisfox  staff      320 20 Oct 17:46 ..
+-rw-r--r--   1 curtisfox  staff    90056 20 Oct 16:43 claude-code-footprint-metadata.tsv
+-rw-r--r--   1 curtisfox  staff  1092976 20 Oct 16:43 hermes-data-files.sha256
+-rw-r--r--   1 curtisfox  staff  9843589 20 Oct 16:43 hermes-file-manifest-nohash.tsv
+
+/Users/curtisfox/shrike/analysis/huiwei_mount_census/extracted:
+total 64
+drwxr-xr-x  10 curtisfox  staff   320 20 Oct 10:26 .
+drwxr-xr-x   8 curtisfox  staff   256 20 Oct 17:47 ..
+-rw-r--r--   1 curtisfox  staff   246 20 Oct 10:42 hermes-agent-source-version.txt
+-rw-r--r--   1 curtisfox  staff   251 20 Oct 10:42 hermes-telemetry-metrics-export.json
+-rw-r--r--   1 curtisfox  staff    33 20 Oct 10:42 ollama-api-tags-2026-10-16.json
+-rw-r--r--   1 curtisfox  staff  2370 20 Oct 10:42 ollama-model-recommendations-cache.json
+-rw-r--r--   1 curtisfox  staff   466 20 Oct 10:42 ollama.service
+-rw-r--r--   1 curtisfox  staff  2029 20 Oct 10:42 SENSITIVE-REGISTER.md
+-rw-r--r--   1 curtisfox  staff  1680 20 Oct 10:42 system-journal-hermes-mentions.txt
+-rw-r--r--   1 curtisfox  staff   482 20 Oct 10:42 transfer-usb-claude-footprint-metadata.tsv

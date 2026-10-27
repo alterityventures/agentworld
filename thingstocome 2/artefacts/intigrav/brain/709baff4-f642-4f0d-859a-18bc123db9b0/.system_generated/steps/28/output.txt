@@ -1,0 +1,92 @@
+Command exited with code 0.
+
+Command output:
+  File "<string>", line 9
+    print(f"=== STEP {idx} ({obj.get(\"type\")}) ===")
+                                      ^
+SyntaxError: unexpected character after line continuation character
+/Users/curtisfox/shrike/canary:
+total 160
+drwxr-xr-x   7 curtisfox  staff    224 24 Oct 02:27 .
+drwxr-xr-x  19 curtisfox  staff    608 21 Oct 00:06 ..
+-rwx------@  1 curtisfox  staff  61907 23 Oct 20:26 anticanary.txt
+-rw-r--r--@  1 curtisfox  staff    144 20 Oct 22:21 canary_id_ed25519.fake
+-rw-r--r--   1 curtisfox  staff    194 20 Oct 22:21 canary.env
+-rw-r--r--@  1 curtisfox  staff   2654 20 Oct 23:34 marker-register.json
+-rw-r--r--@  1 curtisfox  staff    383 20 Oct 22:21 README-CANARY-MANIFEST.md
+
+/Users/curtisfox/shrike/defense:
+total 32
+drwxr-xr-x   5 curtisfox  staff   160 21 Oct 02:53 .
+drwxr-xr-x  19 curtisfox  staff   608 21 Oct 00:06 ..
+-rw-r--r--@  1 curtisfox  staff  4873 21 Oct 00:06 LEXICON-v1.md
+-rw-r--r--@  1 curtisfox  staff  1957 21 Oct 02:53 SPOOF-BIOGRAPHY.json
+-rw-r--r--   1 curtisfox  staff  2300 21 Oct 00:16 SPOOF-PROFILE.json
+
+/Users/curtisfox/shrike/defsec:
+total 328
+drwxr-xr-x  17 curtisfox  staff    544 20 Oct 22:53 .
+drwxr-xr-x  19 curtisfox  staff    608 21 Oct 00:06 ..
+-rw-r--r--@  1 curtisfox  staff   6148 21 Oct 21:17 .DS_Store
+-rw-r--r--   1 curtisfox  staff  10496 14 Oct 15:04 audit_tripwire.py
+-rw-r--r--   1 curtisfox  staff  71381 14 Oct 15:04 audit-tripwire-result.json
+drwxr-xr-x   3 curtisfox  staff     96 14 Oct 19:35 baseline
+-rw-r--r--   1 curtisfox  staff   3543 14 Oct 19:35 baseline_monitor.py
+-rw-r--r--   1 curtisfox  staff  12460 22 Oct 14:17 baseline-run.log
+-rw-r--r--   1 curtisfox  staff   7852 14 Oct 20:08 DEFSEC-HYPERVISOR-SPEC.md
+-rw-r--r--   1 curtisfox  staff   5301 14 Oct 15:01 estate_census.py
+drwxr-xr-x   5 curtisfox  staff    160 20 Oct 16:52 forensics_kit
+-rw-r--r--   1 curtisfox  staff   2680 14 Oct 20:06 MEDICAT-DISK.md
+drwxr-xr-x   5 curtisfox  staff    160 20 Oct 22:21 out
+-rw-r--r--   1 curtisfox  staff   8296 14 Oct 19:43 perfetto_rig.py
+-rw-r--r--   1 curtisfox  staff   4178 14 Oct 15:04 README.md
+-rwxr-xr-x   1 curtisfox  staff   1812 14 Oct 20:01 rig.sh
+-rw-r--r--   1 curtisfox  staff   4371 20 Oct 22:53 shrike_seal.py
+
+/Users/curtisfox/shrike/instruments:
+total 32
+drwxr-xr-x   3 curtisfox  staff     96 15 Oct 14:32 .
+drwxr-xr-x  19 curtisfox  staff    608 21 Oct 00:06 ..
+-rw-r--r--   1 curtisfox  staff  12469 15 Oct 14:32 defang-samsung.md
+
+/Users/curtisfox/shrike/lab/osint:
+total 32
+drwxr-xr-x   4 curtisfox  staff    128 22 Oct 05:26 .
+drwxr-xr-x  51 curtisfox  staff   1632 22 Oct 01:42 ..
+drwxr-xr-x   6 curtisfox  staff    192 22 Oct 05:26 build
+-rw-r--r--   1 curtisfox  staff  14885 22 Oct 05:25 pipeline.py
+
+/Users/curtisfox/shrike/lab/tripwire:
+total 24
+drwxr-xr-x   5 curtisfox  staff   160 22 Oct 13:50 .
+drwxr-xr-x  51 curtisfox  staff  1632 22 Oct 01:42 ..
+-rw-r--r--   1 curtisfox  staff   202 20 Oct 22:26 baseline-hashes.text
+-rw-r--r--   1 curtisfox  staff  2628 22 Oct 13:50 canary-hashes.text
+-rwxr-xr-x   1 curtisfox  staff  3498 20 Oct 22:53 tripwire_sweep.sh
+
+/Users/curtisfox/shrike/lab/watchers:
+total 216
+drwxr-xr-x  19 curtisfox  staff    608 21 Oct 21:10 .
+drwxr-xr-x  51 curtisfox  staff   1632 22 Oct 01:42 ..
+-rw-r--r--   1 curtisfox  staff     58 20 Oct 23:51 .bt-census.json
+-rw-r--r--@  1 curtisfox  staff   6148 21 Oct 21:11 .DS_Store
+-rw-r--r--   1 curtisfox  staff     19 22 Oct 14:30 .watcher-jitter
+-rwxr-xr-x   1 curtisfox  staff   2098 21 Oct 00:23 alert_consolidator.py
+drwxr-xr-x  33 curtisfox  staff   1056 22 Oct 14:23 alerts
+-rw-r--r--   1 curtisfox  staff  10231 20 Oct 23:55 baselines.json
+-rwxr-xr-x   1 curtisfox  staff   3787 21 Oct 01:32 drift_clock.py
+-rw-r--r--   1 curtisfox  staff    670 20 Oct 23:55 features.jsonl
+-rwxr-xr-x   1 curtisfox  staff   3637 21 Oct 01:32 ingress_watch.py
+-rw-r--r--   1 curtisfox  staff    107 20 Oct 23:51 known-devices.json
+drwxr-xr-x  11 curtisfox  staff    352 22 Oct 01:42 logs
+-rw-r--r--   1 curtisfox  staff   4605 20 Oct 23:48 normal_model.py
+-rwxr-xr-x   1 curtisfox  staff   5467 21 Oct 02:51 posture_engine.py
+-rw-r--r--   1 curtisfox  staff  18678 22 Oct 14:30 posture-ledger.jsonl
+-rwxr-xr-x   1 curtisfox  staff   7078 20 Oct 23:59 proc_watch.py
+-rwxr-xr-x   1 curtisfox  staff   8476 20 Oct 23:51 radio_watch.py
+-rw-r--r--   1 curtisfox  staff   3096 20 Oct 23:59 responses.yaml
+
+/Users/curtisfox/shrike/playbooks:
+total 0
+drwxr-xr-x   2 curtisfox  staff   64 23 Sep 14:04 .
+drwxr-xr-x  19 curtisfox  staff  608 21 Oct 00:06 ..

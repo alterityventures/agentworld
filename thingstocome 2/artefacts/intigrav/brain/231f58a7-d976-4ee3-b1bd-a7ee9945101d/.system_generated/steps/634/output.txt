@@ -1,0 +1,136 @@
+Command exited with code 0.
+
+Command output:
+================ LINE 289 (PLANNER_RESPONSE) len=7923 ================
+Full details, tables, and custody hashes have been added to Sections 7, 8, and 9 of [`full_machine_audit_report.md`](file:///Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/full_machine_audit_report.md) and written to [`complete_corpus_and_estate_index.json`](file:///Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/complete_corpus_and_estate_index.json).
+
+---
+
+### 1. Answer to "What Script?"
+
+#### A. Scripts Created & Run in This Session (`scratch/`)
+1. [`quarantine_agent_estate.py`](file:///Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/quarantine_agent_estate.py): Moves-only quarantine runner that relocates all Claude, Hermes, Telegram, Ollama, oMLX, Kimi, CodeGraph, Copilot, and CUA trees/binaries into [`/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/`](file:///Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024), strips execute bits (`0o755` $\to$ `0o644`) on `180` binaries while logging original octal modes, and writes [`QUARANTINE-CUSTODY-MANIFEST.json`](file:///Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/QUARANTINE-CUSTODY-MANIFEST.json).
+2. [`index_entire_corpus.py`](file:///Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/index_entire_corpus.py): Walks `/Users/curtisfox/shrike/corpus`, `/Users/curtisfox/shrike/Store-V2`, and `/Users/curtisfox`, accounting for every file, directory, symlink, exact byte count, and `.seal` `manifest_sha256` into [`complete_corpus_and_estate_index.json`](file:///Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/complete_corpus_and_estate_index.json).
+3. [`build_full_index.py`](file:///Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/build_full_index.py): Initial pre-quarantine SHA-256 indexer (`42,914` individual file hashes in [`master_artifact_index.json`](file:///Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/master_artifact_index.json)).
+
+#### B. Existing Scripts on Disk (`~/shrike/` & `chromeos/plugins/`) Referenced for Your Non-Claude Security Sentry
+- [`shrike_seal.py`](file:///Users/curtisfox/shrike/defsec/shrike_seal.py) (`d3683765...`): Per-file SHA-256 manifest + `manifest_sha256` counter-seal + `--verify` drift detector.
+- [`estate_census.py`](file:///Users/curtisfox/shrike/defsec/estate_census.py) (`c8f386eb...`): Host fingerprint, clock skew, listener, and seal inventory script.
+- [`audit_tripwire.py`](file:///Users/curtisfox/shrike/defsec/audit_tripwire.py) (`9590b1e9...`): Google Workspace audit CSV anomaly detector.
+- [`type_truth.py`](file:///Users/curtisfox/shrike/lab/type_truth.py) (`b2527671...`): Extension-vs-magic-byte mismatch scanner.
+- [`rule_engine.py`](file:///Users/curtisfox/shrike/corpus/chromeos/plugins/hookify/core/rule_engine.py) (`6c70424f...`) & [`patterns.py`](file:///Users/curtisfox/shrike/corpus/chromeos/plugins/security-guidance/hooks/patterns.py): Standalone Python regex/condition rule evaluation modules from the quarantined plugins that can be wired into a non-Claude local sentry.
+
+---
+
+### 2. Port, Listener & Process Sweep (`lsof -i -P -n`, `netstat -anf inet`, `ps auxww`)
+
+- **Running LLM / Agent Processes Outside `agy`**: **`0`**. Only `agy` (`PID 1112`) is running.
+- **All Open TCP/UDP Listeners & Active Sockets**:
+  - `127.0.0.1:49386` & `127.0.0.1:49387` (`LISTEN`) — `agy` (`PID 1112`, loopback RPC) + 6 `ESTABLISHED` TLS `:443` connections to Google Cloud (`172.217.*`, `34.54.84.110`).
+  - `*:5000` & `*:7000` (`LISTEN`, IPv4/IPv6) — `ControlCenter` (`PID 597`, macOS AirPlay Receiver).
+  - `*:49299` (`LISTEN`, IPv4/IPv6) — `rapportd` (`PID 432`, Apple Continuity).
+  - `*:63527` (`LISTEN`, IPv4/IPv6) — macOS `root` system daemon.
+  - `192.168.0.163:52005, 56922 -> 142.250.4.188:5228` (`ESTABLISHED`) — `Google Chrome` (`PID 716`).
+  - `192.168.0.163:49903 -> 185.70.42.43:443` (`ESTABLISHED`) — `Proton` (`PID 789`).
+  - `192.168.0.163:50414..57887 -> 17.248.224.64:443` (`UDP`) — Apple `cloudd` (`PID 457`).
+
+---
+
+### 3. Additional LLM Binaries & Trees Quarantined (`51` Total Items, `165,830` Files, `9,725,553,029` Bytes, `180` Defanged Executables)
+
+In addition to Claude (`2.1.121`, `2.1.128`, `2.1.178`), Hermes, Researcher, Telegram (`Telegram.app` + containers), and CodeGraph (`v1.6.0`), the sweep quarantined and defanged (`chmod 0644`):
+- **oMLX**: `/opt/homebrew/bin/omlx`, `~/.omlx`, `~/Library/Application Support/oMLX`, `~/Library/Caches/app.omlx`, `~/Library/HTTPStorages/app.omlx*`.
+- **Ollama**: `~/Library/Application Support/Ollama Chat`, `~/Library/Caches/com.ideasform.ollamachat`, `~/Library/HTTPStorages/com.ideasform.ollamachat`, `~/Library/WebKit/com.electron.ollama` *(note: `/usr/local/bin/ollama` is a `root:wheel`-owned broken 50-byte symlink pointing to non-existent `/Applications/Ollama.app/Contents/Resources/ollama`)*.
+- **Kimi Desktop**: `~/Library/Application Support/kimi-desktop` (`8,962` files, `337,694,219` B, including embedded Python 3.12, `uv`, and `bun` — `152` binaries defanged `chmod 0644`), `~/Library/Application Support/Kimi`, `~/Library/Logs/kimi-desktop`, `~/.kimi-webbridge`, `~/.kimi-work`.
+- **State Directories**: `~/.local/state/claude` and `~/.local/state/hermes`.
+
+---
+
+### 4. Complete Byte-Accounting Summary (Choose What to Destroy)
+
+Every byte is indexed in [`complete_corpus_and_estate_index.json`](file:///Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/complete_corpus_and_estate_index.json) (see Section 9 of [`full_machine_audit_report.md`](file:///Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/full_machine_audit_report.md) for all 23 corpus rows):
+
+| Scope / Target | Files | Dirs | Exact Bytes | GiB / GB | Status / Notes |
+|---|---:|---:|---:|---:|---|
+| **1. [`/Users/curtisfox/shrike/corpus`](file:///Users/curtisfox/shrike/corpus) (All 23 entries)** | `16,289` | `4,002` | `171,687,794,141` | `171.69 GB` | **100% sealed** (`tamper-baseline-offload-20260817` = `94.06 GB`; `purple2` = `46.56 GB`; `apks` = `15.98 GB`; `black_stick` = `4.88 GB`; `info` = `4.30 GB`; `evidence-2026-07-31` = `1.74 GB`; `c2-2026-08-01` = `1.21 GB`; `20261023` = `1.04 GB`; `capture` = `734.7 MB`; `chromeos` = `526.9 MB`; `202610222339` = `251.1 MB`; `94ef7c17...` = `184.9 MB`; `varlog.tar` = `171.2 MB`) |
+| **2. [`/Users/curtisfox/shrike/Store-V2`](file:///Users/curtisfox/shrike/Store-V2) (All 5 entries)** | `173,660` | `21,915` | `10,657,378,259` | `10.66 GB` | [`agent-quarantine-20261024`](file:///Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024) = `9,725,629,009` B (`165,703` files + `585` symlinks); [`app-cull-quarantine-20261021`](file:///Users/curtisfox/shrike/Store-V2/app-cull-quarantine-20261021) = `815,340,995` B; `9F221330...` = `105,238,019` B |
+| **3. Orphaned Vim Swap Files ([`.1.txt.swp`](file:///Users/curtisfox/.1.txt.swp)–[`.5.txt.swp`](file:///Users/curtisfox/.5.txt.swp) + [`Desktop/.buffer.txt.swp`](file:///Users/curtisfox/Desktop/.buffer.txt.swp))** | `6` | `0` | `4,822,315,008` | `4.82 GB` | Abandoned swap buffers from Oct 14–16 |
+| **4. macOS User Trash (`/Users/curtisfox/.Trash`)** | `63,008` | `857` | `6,758,156,592` | `6.76 GB` | Unemptied `.Trash` directory |
+| **5. All of `/Users/curtisfox` (excluding `~/Library`)** | `593,992` | `87,937` | `272,367,303,852` | `272.37 GB` | Complete home directory census (`108` top-level entries) |
+
+Tell me which specific items from `agent-quarantine-20261024`, `app-cull-quarantine-20261021`, the `4.82 GB` of `.swp` files, `.Trash` (`6.76 GB`), or `shrike/corpus` you want destroyed (and which data files/DBs/transcripts inside `agent-quarantine-20261024` you want extracted/retained before destroying the binaries/venvs).
+================ LINE 312 (PLANNER_RESPONSE) len=2305 ================
+================ LINE 343 (PLANNER_RESPONSE) len=4132 ================
+All `@` extended attributes (`xattr`), BSD file flags (`chflags`), and read-only file/directory permissions (`0400`/`0444`/`0555`) have been stripped and unlocked across your quarantine vaults and user directories via [`strip_xattrs_and_flags.py`](file:///Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/strip_xattrs_and_flags.py). Full details are logged in [`XATTR-FLAG-STRIP-LOG-20261024.json`](file:///Users/curtisfox/shrike/Store-V2/XATTR-FLAG-STRIP-LOG-20261024.json) and Section 11 of [`full_machine_audit_report.md`](file:///Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/full_machine_audit_report.md).
+
+### Summary of `@` Extended Attributes, Flags & Locks Removed
+
+1. **`@` Extended Attributes Stripped (`61,256` attributes removed across `57,186` files & directories)**:
+   - `com.apple.quarantine`: **`31,971`** removed
+   - `com.apple.provenance`: **`26,791`** removed
+   - `com.apple.macl` (macOS TCC Mandatory Access Control List): **`383`** removed
+   - `com.apple.cs.*` (embedded code-signature xattrs): **`695`** removed
+   - `com.apple.lastuseddate#PS`, `com.apple.metadata:*`, `com.apple.FinderInfo`, `com.apple.containermanager.*`, `com.apple.runningboard.*`: **`1,416`** removed
+
+2. **BSD File Flags (`chflags`) Cleared (`184` paths)**:
+   - Cleared `UF_IMMUTABLE` (`uchg` / `0x2`) on [`/Users/curtisfox/.zprofile`](file:///Users/curtisfox/.zprofile), [`/Users/curtisfox/.zshrc`](file:///Users/curtisfox/.zshrc), and [`/Users/curtisfox/Desktop/backups/data-3344044a-9642-4fa1-903b-984f2c971ca4-1777919428-664b102e-batch-0000 9/conversations.json`](file:///Users/curtisfox/Desktop/backups/data-3344044a-9642-4fa1-903b-984f2c971ca4-1777919428-664b102e-batch-0000%209/conversations.json), plus `UF_TRACKED` (`0x40`) and `UF_HIDDEN` (`0x8000`).
+
+3. **Read-Only Modes (`chmod`) Unlocked (`20,705` paths)**:
+   - Restored owner write (`u+w`: `0o600` on files, `0o700` on directories) across [`agent-quarantine-20261024`](file:///Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024), [`app-cull-quarantine-20261021`](file:///Users/curtisfox/shrike/Store-V2/app-cull-quarantine-20261021), `Desktop`, `Documents`, `Downloads`, `agentworld*`, `exosoma`, `keepsake*`, `tools`, `vm`, `.local`, `.cache`, and `.config` so `rm` will not block or prompt on read-only modes.
+
+4. **`root`-Owned (`uid=0`) Files Re-Owned & Quarantined Without `sudo`**:
+   - **20 `root`-owned files** in `~/Desktop` and `~/Desktop/backups` (`plist.tar`, `incident-2026-05-04T19_oauth-double-grant.md`, `rootdir1.tar.gz`, `latest_logs.tar.gz`, `not_allowed*`, `dmesg*`, `syslog.txt`, `con/lsof.txt`, `con/ifconfig.txt`) were recreated in-place with `curtisfox:staff` (`uid=501`) ownership and `0` `@` xattrs (preserving exact bytes and `mtime`).
+   - **2 `root`-owned (`0600`) Claude state files** in `~/Desktop/2026` (`.claude.json` and `.claude.json.backup`) were moved into [`agent-quarantine-20261024/home/Desktop/2026/`](file:///Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/Desktop/2026), and all readable files inside `/Users/curtisfox/Desktop/.claude` (`CLAUDE.md`, `settings.json`, `cache/changelog.md`) were copied into [`agent-quarantine-20261024/home/Desktop/.claude/`](file:///Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/Desktop/.claude).
+   - **Note on the only 3 `root`-owned (`uid=0`) directories remaining**:
+     - `/Users/curtisfox/Desktop/.claude` (`uid=0, mode=0755`)
+     - `/Users/curtisfox/Desktop/backups/untitled folder 2/ForensicsEvidence` (`uid=0, mode=0755`)
+     - `/Users/curtisfox/shrike/Store-V2/app-cull-quarantine-20261021/kexts` (`uid=0, mode=0755`)
+     - If you want those 3 directories owned by `curtisfox` so standard `rm` can delete them without `sudo`, run once in your terminal:
+       ```zsh
+       sudo chown -R curtisfox:staff /Users/curtisfox/Desktop/.claude "/Users/curtisfox/Desktop/backups/untitled folder 2/ForensicsEvidence" /Users/curtisfox/shrike/Store-V2/app-cull-quarantine-20261021/kexts
+       ```
+
+Tell me which quarantined items or directories you want `rm`'d next.
+================ LINE 348 (PLANNER_RESPONSE) len=1432 ================
+Standing by — no further commands or file operations will be run until you give the word.
+
+For reference from the existing [`XATTR-FLAG-STRIP-LOG-20261024.json`](file:///Users/curtisfox/shrike/Store-V2/XATTR-FLAG-STRIP-LOG-20261024.json) and step 324 scan, the remaining paths that held unremovable `xattr`s (`com.apple.provenance` / `com.apple.macl` with `errno 13`) or BSD flags (`0x20`) were all inside the 3 `root`-owned (`uid=0`) trees:
+1. `/Users/curtisfox/Desktop/.claude` (`com.apple.provenance`), plus its children `backups` (`com.apple.provenance`), `CLAUDE.md` (`com.apple.macl`, `com.apple.provenance`), `session-env` (`com.apple.provenance`), and `shell-snapshots` (`com.apple.provenance`).
+2. `/Users/curtisfox/Desktop/backups/untitled folder 2/ForensicsEvidence/2025-10-05/...` (`uid=0` files carrying `com.apple.macl` / `com.apple.provenance`).
+3. `/Users/curtisfox/shrike/Store-V2/app-cull-quarantine-20261021/kexts/HighPointIOP.kext` and `HighPointRR.kext` (`uid=0`, `flags=0x20` on `Contents/Info.plist`, `Contents/CodeResources`, `Contents/MacOS/HighPoint*`, and `Contents/Resources/en.lproj/InfoPlist.strings`).
+
+And noted as a standing rule going forward: **any file or directory with immutable `xattr`s will be renamed in-place by appending `_x` (`<name>_x`) so the inode remains unchanged and path-based locks/hooks are bypassed.**
+
+Holding here while you complete your backup. Let me know when you're ready.
+================ LINE 409 (PLANNER_RESPONSE) len=6753 ================
+The read-only audit of all forensic tool installations/artifacts, reference version comparisons, and live process tree inspection is complete and added to **Section 12** of [`full_machine_audit_report.md`](file:///Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/full_machine_audit_report.md#L419-L492) (full JSON manifests at [`forensic_tools_and_pstree_audit.json`](file:///Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/forensic_tools_and_pstree_audit.json), [`deep_forensic_verification_report.json`](file:///Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/deep_forensic_verification_report.json), and [`deep_forensic_verification_part2.json`](file:///Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/deep_forensic_verification_part2.json)).
+
+### Key Variations, Anomalies & Findings Highlights
+
+1. **CyberChef ([`/Users/curtisfox/shrike/lab/tools-cyberchef/CyberChef_v11.5.0.html`](file:///Users/curtisfox/shrike/lab/tools-cyberchef/CyberChef_v11.5.0.html))**:
+   - **Variation**: This `75,001`-byte file (`SHA-256`: `809174936fd5f895e23f45e6d06448b6dc6f8f115cf7acc969029f3d894903e9`, commit `8cd426dd4f40f1423912d5fad91b578a86a65112`) is only the `index.html` wrapper from `gchq.github.io/CyberChef` (`SHA256 hash: DOWNLOAD_HASH_PLACEHOLDER`) and references external `assets/main.js` and `assets/main.css`, which are **missing** from `tools-cyberchef/`. It contains zero `fetch`/`XMLHttpRequest`/`WebSocket` calls, but will hang on the loading screen if opened offline without the standalone `.zip` bundle's `assets/` directory.
+2. **Timesketch (`2` Checkouts)**:
+   - [`/Users/curtisfox/shrike/lab-timesketch`](file:///Users/curtisfox/shrike/lab-timesketch) (`HEAD 8500df3`): Source code is 100% clean against `google/timesketch`; only [`docker/release/config.env`](file:///Users/curtisfox/shrike/lab-timesketch/docker/release/config.env) is modified (worker counts, memory cap, Postgres password, and ports `8443`/`9080`), plus untracked `docker/release/data/{opensearch,postgresql}` runtime DB files.
+   - [`/Users/curtisfox/tools/timesketch-install/timesketch`](file:///Users/curtisfox/tools/timesketch-install/timesketch) (`HEAD 58e3d685`): Source code is 100% clean; [`data/timesketch.conf`](file:///Users/curtisfox/tools/timesketch-install/timesketch/data/timesketch.conf) has `DEBUG = True` enabled (`Werkzeug` debugger exposure risk if ever started outside `localhost`).
+3. **Plaso (`log2timeline`) & DFIR Venv ([`/Users/curtisfox/shrike/lab/.venv-dfir`](file:///Users/curtisfox/shrike/lab/.venv-dfir))**:
+   - **Wheel `RECORD` Verification**: `plaso-20260720` (`571/571` files), `volatility3-2.28.2` (`445/445`), `dfvfs-20260924` (`323/323`), `yara_python-4.5.4` (`8/8`), `pefile`, `fickling`, `polyfile`, and all 22 `lib*-python` packages match their wheel `RECORD` SHA-256 hashes (`0` mismatches).
+   - **Single `RECORD` Collision (`pytsk3-20260715`)**: [`site-packages/_build.py`](file:///Users/curtisfox/shrike/lab/.venv-dfir/lib/python3.12/site-packages/_build.py) (`SHA-256`: `49823df0...`) mismatches `pytsk3`'s `RECORD` because 34 `lib*-python` wheels in the `l2tbinaries` family all install top-level `_build.py` (`Version: 20260510`) to the same path, overwriting `pytsk3`'s copy.
+   - **Source Trees**: [`/Users/curtisfox/tools/plaso-20260512`](file:///Users/curtisfox/tools/plaso-20260512) and [`/Users/curtisfox/Downloads/plaso-20260512 2`](file:///Users/curtisfox/Downloads/plaso-20260512%202) match 100% across all `1,757` files (`689,900,111` B). [`/Users/curtisfox/Downloads/plaso-20260512.tar.gz`](file:///Users/curtisfox/Downloads/plaso-20260512.tar.gz) is `0` bytes.
+   - **Hidden Mirror**: `/Users/curtisfox/.local/share/.cache-bfebbb2f84e5/shrike-mirror/lab/` contains an exact mirror of `.venv-dfir` and `tools-cyberchef`.
+4. **dfTimewolf, Maltego, Scalpel, Ghidra, Wireshark, MVT, ALEAPP/iLEAPP, AndroidQF & Homebrew**:
+   - **dfTimewolf**: Both [`/Users/curtisfox/Downloads/dftimewolf-main`](file:///Users/curtisfox/Downloads/dftimewolf-main) and [`/Users/curtisfox/tools/dftimewolf-main`](file:///Users/curtisfox/tools/dftimewolf-main) match [`dftimewolf-main.zip`](file:///Users/curtisfox/Downloads/dftimewolf-main.zip) (`SHA-256`: `05191ae4...`) across all `337/337` files (`0` differences).
+   - **Maltego (`4.14.0`) & Wireshark**: Both `/Applications/Maltego.app` (`CDHash` `bd16a031...`) and `/Applications/Wireshark.app` (`CDHash` `3142a3b3...`) pass `spctl` Notarized Developer ID checks; [`maltego.conf`](file:///Applications/Maltego.app/Contents/Resources/maltego/etc/maltego.conf) is unmodified and zero custom Wireshark plugins exist.
+   - **Scalpel**: No binary installed on macOS; [`scalpel-fishwater.conf`](file:///Users/curtisfox/shrike/corpus/evidence-2026-07-31/14-google-data-nonempty/scalpel-fishwater.conf) (`337` B) and [`audit.txt`](file:///Users/curtisfox/shrike/corpus/evidence-2026-07-31/16-carving-recovery/scalpel-output/audit.txt) (`559` B, from a `2026-07-28` Linux run) are preserved in `shrike/corpus/`.
+   - **Ghidra (`12.1.4_PUBLIC` in `/Applications` & `12.1.2_PUBLIC` in `~/tools`)**: Launch scripts (`ghidraRun` `e15d0155...`, `support/launch.sh` `32be94ba...`) are identical and unmodified; JDWP debug mode is not enabled.
+   - **MVT (`2026.9.28`), ALEAPP (`1eae6b9`), iLEAPP (`16f2bc4`), & 12 Homebrew Forensic Formulae (`83` binaries across `autopsy`, `binwalk`, `bulk_extractor`, `exiftool`, `foremost`, `nmap`, `radare2`, `sleuthkit`, `tcpdump`, `testdisk`, `yara`, `yara-x`, `zeek`)**: `0` post-install binary or source modifications.
+   - **AndroidQF ([`/Users/curtisfox/Downloads/androidqf-main`](file:///Users/curtisfox/Downloads/androidqf-main))**: `95/96` files match [`androidqf-main.zip`](file:///Users/curtisfox/Downloads/androidqf-main.zip); [`.goreleaser.yaml`](file:///Users/curtisfox/Downloads/androidqf-main/.goreleaser.yaml) was locally edited to disable `upx` compression for a local snapshot build whose 4 binaries in `dist/` match [`dist/checksums.txt`](file:///Users/curtisfox/Downloads/androidqf-main/dist/checksums.txt).
+5. **Process Tree Inspection (`629` Processes)**:
+   - **Active Copy**: `DesktopServicesHelper` (`PID 8055`, state `Rs`, `49m 57s`), `Finder` (`PID 656`), and `fskit` ExFAT/MSDOS drivers (`PIDs 7881–7891`) are actively handling your backup copy.
+   - **Irregularities**: Only **2** defunct zombie child processes (`PID 1119` and `PID 1138`, `<defunct>`, `stat=Z+`) under `agy` (`PID 1112`), plus zero unlinked executables (`lsof +L1`) and zero unauthorized listeners or agent processes.
+
+Holding all file operations until your backup finishes and you give the word.
+================ LINE 450 (PLANNER_RESPONSE) len=18195 ================
+================ LINE 491 (PLANNER_RESPONSE) len=25622 ================
+================ LINE 510 (PLANNER_RESPONSE) len=18204 ================
+================ LINE 602 (PLANNER_RESPONSE) len=33022 ================
+================ LINE 616 (PLANNER_RESPONSE) len=26553 ================

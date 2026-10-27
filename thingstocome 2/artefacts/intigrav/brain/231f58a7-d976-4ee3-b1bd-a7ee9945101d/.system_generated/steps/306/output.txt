@@ -1,0 +1,59 @@
+Command exited with code 0.
+
+Command output:
+{
+  "elapsed_seconds": 0.01,
+  "item_3_swp_files": {
+    "count": 6,
+    "total_bytes_deleted": 4826300416,
+    "files": [
+      {
+        "path": "/Users/curtisfox/.1.txt.swp",
+        "bytes": 798728192,
+        "status": "DELETED_IN_PASS_1"
+      },
+      {
+        "path": "/Users/curtisfox/.2.txt.swp",
+        "bytes": 796172288,
+        "status": "DELETED_IN_PASS_1"
+      },
+      {
+        "path": "/Users/curtisfox/.3.txt.swp",
+        "bytes": 796172288,
+        "status": "DELETED_IN_PASS_1"
+      },
+      {
+        "path": "/Users/curtisfox/.4.txt.swp",
+        "bytes": 796172288,
+        "status": "DELETED_IN_PASS_1"
+      },
+      {
+        "path": "/Users/curtisfox/.5.txt.swp",
+        "bytes": 793620480,
+        "status": "DELETED_IN_PASS_1"
+      },
+      {
+        "path": "/Users/curtisfox/Desktop/.buffer.txt.swp",
+        "bytes": 845434880,
+        "uid": 0,
+        "mode": "0o600",
+        "mtime": 1778055988.246627,
+        "sha256": "UNREADABLE_MODE_0o600_UID_0:[Errno 13] Permission denied: '/Users/curtisfox/Desktop/.buffer.txt.swp'",
+        "status": "DELETED"
+      }
+    ]
+  },
+  "item_4_trash_summary": {
+    "top_level_entries": 5,
+    "total_files_deleted": 63008,
+    "total_dirs_deleted": 854,
+    "total_symlinks_deleted": 15,
+    "total_bytes_deleted": 6758156592
+  },
+  "grand_total_files_deleted": 63014,
+  "grand_total_dirs_deleted": 854,
+  "grand_total_bytes_deleted": 11584457008,
+  "perm_errors": [],
+  "free_bytes_before": 25403764736,
+  "free_bytes_after": 26249191424
+}

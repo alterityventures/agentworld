@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/.hermes/hermes-agent/hermes_cli/_early_recovery.py:214:INTERRUPTED_PULL_MARKER = "hermes-update-pull"
+/Users/curtisfox/.hermes/hermes-agent/hermes_cli/_early_recovery.py:485:_RESTORE_CLAIM = "hermes-update-pull.claim"
+/Users/curtisfox/.hermes/hermes-agent/hermes_cli/update_lock.py:14:* The checkout lock ``<git common dir>/hermes-update.lock`` (``<install root>/.hermes-update.lock``
+/Users/curtisfox/.hermes/hermes-agent/hermes_cli/update_lock.py:59:CHECKOUT_LOCK_NAME = ".hermes-update.lock"
+/Users/curtisfox/.hermes/hermes-agent/hermes_cli/update_lock.py:60:GIT_CHECKOUT_LOCK_NAME = "hermes-update.lock"
+Binary file /Users/curtisfox/.hermes/hermes-agent/hermes_cli/__pycache__/update_lock.cpython-314.pyc matches
+Binary file /Users/curtisfox/.hermes/hermes-agent/hermes_cli/__pycache__/update_cmd_commit.cpython-314.pyc matches
+Binary file /Users/curtisfox/.hermes/hermes-agent/hermes_cli/__pycache__/_early_recovery.cpython-314.pyc matches
+/Users/curtisfox/.hermes/hermes-agent/hermes_cli/update_cmd_commit.py:5:* the interrupted-pull marker (``.git/hermes-update-pull``) naming the commit git moves to, for EVERY

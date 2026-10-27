@@ -1,0 +1,271 @@
+Command exited with code 0.
+
+Command output:
+=== /Users/curtisfox/.hermes/hermes-agent ===
+  FILE .DS_Store                      bytes=         6,148
+  FILE .bytecode-fingerprint          bytes=            49
+  FILE .coderabbit.yaml               bytes=           788
+  FILE .dockerignore                  bytes=         2,462
+  FILE .env.example                   bytes=        28,143
+  FILE .envrc                         bytes=           372
+  DIR  .git                           files=    286 bytes= 1,966,368,024
+  FILE .gitattributes                 bytes=         1,280
+  DIR  .github                        files=     80 bytes=       662,129
+  FILE .gitignore                     bytes=        10,507
+  FILE .hadolint.yaml                 bytes=         1,683
+  dir  .hermes                        files=      2 bytes=        15,206
+  FILE .hermes-bootstrap-complete     bytes=           158
+  FILE .install_method                bytes=             4
+  FILE .mailmap                       bytes=         5,833
+  FILE .npmrc                         bytes=         3,135
+  FILE .nvmrc                         bytes=             3
+  FILE .prettierignore                bytes=           193
+  FILE .prettierrc                    bytes=           203
+  FILE .python-version                bytes=             5
+  FILE .web_ui_build.lock             bytes=             0
+  FILE AGENTS.md                      bytes=        11,952
+  FILE CONTRIBUTING.es.md             bytes=        29,417
+  FILE CONTRIBUTING.md                bytes=        57,173
+  FILE Dockerfile                     bytes=        32,542
+  FILE LICENSE                        bytes=         1,070
+  FILE README.es.md                   bytes=        16,113
+  FILE README.md                      bytes=        17,048
+  FILE README.ur-pk.md                bytes=        22,531
+  FILE README.zh-CN.md                bytes=        11,465
+  FILE SECURITY.es.md                 bytes=        18,626
+  FILE SECURITY.md                    bytes=        15,752
+  FILE SOUL.md                        bytes=           667
+  DIR  __pycache__                    files=     63 bytes=     2,400,677
+  DIR  acp_adapter                    files=     24 bytes=       349,365
+  FILE activate                       bytes=         7,225
+  FILE activate.fish                  bytes=         3,793
+  FILE activate.ps1                   bytes=         6,874
+  DIR  agent                          files=    704 bytes=    15,665,683
+  DIR  apps                           files=   4314 bytes=    47,723,941
+  DIR  assets                         files=     10 bytes=       811,142
+  FILE batch_runner.py                bytes=        49,010
+  FILE cli-config.yaml.example        bytes=       127,057
+  FILE cli.py                         bytes=        82,371
+  DIR  contributors                   files=   2112 bytes=        73,595
+  DIR  cron                           files=     77 bytes=     1,906,103
+  DIR  docker                         files=     21 bytes=        76,950
+  FILE docker-compose.windows.yml     bytes=         1,073
+  FILE docker-compose.yml             bytes=         3,454
+  FILE eslint.config.shared.mjs       bytes=         3,501
+  DIR  evals                          files=    236 bytes=     1,469,249
+  FILE flake.lock                     bytes=         4,084
+  FILE flake.nix                      bytes=         1,705
+  DIR  gateway                        files=    559 bytes=    13,557,252
+  FILE hermes                         bytes=           262
+  dir  hermes_agent.egg-info          files=      6 bytes=        87,284
+  FILE hermes_bootstrap.py            bytes=        29,373
+  DIR  hermes_cli                     files=   1360 bytes=    32,422,953
+  FILE hermes_constants.py            bytes=        67,766
+  FILE hermes_constants_scratch.py    bytes=        22,081
+  FILE hermes_constants_scratch_stuck.py bytes=         8,077
+  FILE hermes_dir_acl.py              bytes=        24,757
+  FILE hermes_logging.py              bytes=        46,981
+  DIR  hermes_platform                files=     29 bytes=       219,331
+  FILE hermes_startup_watchdog.py     bytes=        21,215
+  FILE hermes_state.py                bytes=        95,230
+  FILE hermes_state_api_content.py    bytes=         3,715
+  FILE hermes_state_common.py         bytes=        74,542
+  FILE hermes_state_compression.py    bytes=        55,033
+  FILE hermes_state_coverage.py       bytes=        14,722
+  FILE hermes_state_dbfile.py         bytes=        43,306
+  FILE hermes_state_detached_results.py bytes=         3,931
+  FILE hermes_state_errors.py         bytes=        16,616
+  FILE hermes_state_fts.py            bytes=        28,645
+  FILE hermes_state_gateway.py        bytes=        60,414
+  FILE hermes_state_guard.py          bytes=         7,335
+  FILE hermes_state_health.py         bytes=         4,250
+  FILE hermes_state_holders.py        bytes=        28,087
+  FILE hermes_state_identity.py       bytes=         5,958
+  FILE hermes_state_ids.py            bytes=         3,124
+  FILE hermes_state_keys.py           bytes=         4,177
+  FILE hermes_state_local.py          bytes=        15,418
+  FILE hermes_state_local_lineage.py  bytes=        10,357
+  FILE hermes_state_local_migration.py bytes=         5,893
+  FILE hermes_state_lockguard.py      bytes=         9,186
+  FILE hermes_state_lockowners.py     bytes=         4,904
+  FILE hermes_state_maintenance.py    bytes=        35,397
+  FILE hermes_state_media.py          bytes=         3,673
+  FILE hermes_state_messages.py       bytes=       129,557
+  FILE hermes_state_mutation_binding.py bytes=         4,784
+  FILE hermes_state_mutation_branch.py bytes=         6,641
+  FILE hermes_state_mutation_chat_pick.py bytes=         3,330
+  FILE hermes_state_mutation_compress.py bytes=         1,663
+  FILE hermes_state_mutation_guards.py bytes=         7,374
+  FILE hermes_state_mutation_prepared.py bytes=         8,643
+  FILE hermes_state_mutation_reset.py bytes=         2,484
+  FILE hermes_state_mutation_retirement.py bytes=        25,909
+  FILE hermes_state_mutation_transcript.py bytes=         2,492
+  FILE hermes_state_mutations.py      bytes=        13,717
+  FILE hermes_state_pidns.py          bytes=         5,142
+  FILE hermes_state_portability.py    bytes=        49,097
+  FILE hermes_state_profile_repair.py bytes=        22,725
+  FILE hermes_state_prune_rewrite.py  bytes=        18,931
+  FILE hermes_state_readpool.py       bytes=        12,307
+  FILE hermes_state_reconcile.py      bytes=        25,694
+  FILE hermes_state_registry.py       bytes=        20,836
+  FILE hermes_state_repair.py         bytes=        68,148
+  FILE hermes_state_rewind.py         bytes=        10,511
+  FILE hermes_state_runtime.py        bytes=        56,549
+  FILE hermes_state_runtime_workers.py bytes=         6,105
+  FILE hermes_state_schema.py         bytes=        83,019
+  FILE hermes_state_search.py         bytes=        77,784
+  FILE hermes_state_sessions.py       bytes=       109,538
+  FILE hermes_state_sessions_model_config.py bytes=         2,040
+  FILE hermes_state_telegram.py       bytes=        19,121
+  FILE hermes_state_terminal.py       bytes=         9,360
+  FILE hermes_state_timeline.py       bytes=         8,018
+  FILE hermes_state_titles.py         bytes=        12,986
+  FILE hermes_state_todo.py           bytes=         4,687
+  FILE hermes_state_usage.py          bytes=        26,598
+  FILE hermes_state_user_copy.py      bytes=         5,000
+  FILE hermes_state_wal.py            bytes=        39,499
+  FILE hermes_state_worker_compression.py bytes=        25,605
+  FILE hermes_state_worker_context.py bytes=         4,413
+  FILE hermes_state_worker_lifecycle.py bytes=        14,438
+  FILE hermes_time.py                 bytes=         6,551
+  FILE hermes_yaml.py                 bytes=         3,372
+  FILE install-stamp.json             bytes=           381
+  FILE justfile                       bytes=           722
+  FILE lefthook.yml                   bytes=           852
+  DIR  locales                        files=     35 bytes=     6,964,701
+  FILE mcp_serve.py                   bytes=        32,645
+  FILE mini_swe_runner.py             bytes=        20,017
+  FILE model_tools.py                 bytes=        50,378
+  DIR  native                         files=      5 bytes=       711,426
+  DIR  nix                            files=     24 bytes=       426,923
+  DIR  node_modules                   files=  26357 bytes=   329,442,497
+  DIR  optional-mcps                  files=     66 bytes=        90,144
+  DIR  optional-skills                files=    857 bytes=    11,893,065
+  FILE package-lock.json              bytes=       725,770
+  FILE package.json                   bytes=         2,859
+  DIR  plugin-catalog                 files=    762 bytes=     1,080,993
+  DIR  plugins                        files=    560 bytes=    10,797,965
+  DIR  pm                             files=     93 bytes=     1,349,636
+  DIR  providers                      files=      5 bytes=       112,182
+  FILE pyproject.toml                 bytes=        43,795
+  FILE registration_lifecycle.py      bytes=         3,929
+  FILE ruff.pre-commit.toml           bytes=         6,811
+  FILE ruff.toml                      bytes=         6,812
+  FILE run_agent.py                   bytes=        88,608
+  DIR  scripts                        files=    229 bytes=     2,852,209
+  FILE setup-hermes.ps1               bytes=         7,980
+  FILE setup-hermes.sh                bytes=        12,569
+  FILE setup.py                       bytes=         4,085
+  DIR  skills                         files=    331 bytes=     3,077,855
+  DIR  tests                          files=   7178 bytes=    63,864,340
+  DIR  tests-js                       files=     42 bytes=       343,078
+  DIR  tools                          files=    652 bytes=    14,489,515
+  FILE toolset_distributions.py       bytes=         5,749
+  FILE toolsets.py                    bytes=        26,057
+  FILE trajectory_compressor.py       bytes=        46,549
+  DIR  tui_gateway                    files=    218 bytes=     5,144,629
+  DIR  ui-tui                         files=    862 bytes=     9,834,104
+  FILE utils.py                       bytes=        36,013
+  FILE uv.lock                        bytes=     1,216,306
+  DIR  venv                           files=  16214 bytes=   654,488,985
+  DIR  web                            files=    474 bytes=    12,491,061
+  DIR  website                        files=    839 bytes=    29,267,742
+=== /Users/curtisfox/.hermes/installs ===
+  DIR  95a5b4d8c37acb06               files=  42584 bytes= 1,248,720,888
+=== /Users/curtisfox/.hermes/cache ===
+  dir  audio                          files=      0 bytes=             0
+  FILE banner_snapshot.json           bytes=         3,132
+  dir  blocked-scripts                files=      2 bytes=         1,191
+  dir  browser-use                    files=      0 bytes=             0
+  dir  delegation                     files=     10 bytes=        55,439
+  dir  documents                      files=      0 bytes=             0
+  FILE endpoint_model_metadata.json   bytes=           471
+  dir  images                         files=      0 bytes=             0
+  FILE local_endpoint_probes.json     bytes=           108
+  FILE mcp_schema_cache.json          bytes=         2,167
+  FILE model_catalog.json             bytes=        11,520
+  FILE nous_recommended_cache.json    bytes=        15,338
+  FILE openrouter_curated_catalog.json bytes=         3,502
+  DIR  partials                       files=     13 bytes=             0
+  FILE plugin_toolset_keys.json       bytes=            45
+  FILE reasoning_caps.json            bytes=        49,471
+  FILE schema_columns.json            bytes=         6,344
+  DIR  scratch                        files=     10 bytes=       113,230
+  dir  screenshots                    files=      0 bytes=             0
+  dir  spillover                      files=      0 bytes=             0
+  DIR  terminal-output                files=      5 bytes=    10,364,681
+  FILE tool_discovery_cache.json      bytes=        30,263
+  DIR  uv                             files=  12433 bytes=   517,447,743
+  dir  videos                         files=      0 bytes=             0
+  dir  vision                         files=      0 bytes=             0
+  DIR  wakewords                      files=     15 bytes=    20,126,636
+  DIR  web                            files=    176 bytes=     2,515,655
+=== /Users/curtisfox/.hermes/tools ===
+  FILE .install.lock                  bytes=             0
+  DIR  agent-browser-0.26.0-darwin-arm64 files=     37 bytes=     9,817,011
+  DIR  chromium-1208                  files=    336 bytes=   345,227,201
+  DIR  cua-driver-0.21.0-darwin-arm64 files=     12 bytes=   186,088,579
+  FILE facts.json                     bytes=         4,548
+  DIR  ffmpeg-9.0.1-darwin-arm64      files=      1 bytes=    66,334,032
+  DIR  node-26.7.0-darwin-arm64       files=   4745 bytes=   219,030,039
+  DIR  npm-12.0.2-darwin-arm64        files=   1953 bytes=    12,363,043
+  DIR  python-3.14.7+20260901-darwin-arm64 files=   2093 bytes=    77,585,205
+  DIR  ripgrep-15.2.0-darwin-arm64    files=     13 bytes=     4,391,690
+  DIR  tirith-0.4.2-darwin-arm64      files=      8 bytes=    33,886,951
+  DIR  uv-0.12.3-darwin-arm64         files=      2 bytes=    40,488,496
+=== /Users/curtisfox/.hermes/lsp ===
+  dir  bin                            files=      4 bytes=           272
+  DIR  node_modules                   files=   9431 bytes=    83,361,244
+  FILE package-lock.json              bytes=        25,519
+  FILE package.json                   bytes=           202
+=== /Users/curtisfox/.hermes/profiles ===
+  dir  default                        files=      0 bytes=             0
+  DIR  researcher                     files=   8574 bytes=   185,766,749
+=== /Users/curtisfox/agentworld ===
+  FILE .DS_Store                      bytes=         6,148
+  DIR  .git                           files=   1557 bytes=   643,952,249
+  FILE .gitignore                     bytes=           387
+  dir  .plate                         files=      3 bytes=        68,966
+  DIR  .scratch                       files=     34 bytes=       354,246
+  FILE CONTENTION-PROTOCOL.md         bytes=         2,417
+  FILE HANDOFF-ADDENDUM-t15731c8f.md  bytes=         8,690
+  FILE HANDOFF-ADDENDUM-t3ac9e0d5.md  bytes=         3,464
+  FILE HANDOFF-run58-fix-t3ac9e0d5.md bytes=         5,047
+  FILE HANDOFF.md                     bytes=       550,532
+  FILE NOTES.md                       bytes=     2,262,444
+  FILE OVERVIEW.md                    bytes=        13,082
+  FILE README.md                      bytes=         8,291
+  FILE SOURCES-MASTER.md              bytes=        13,442
+  FILE TEMPLE-RULES.md                bytes=         6,361
+  FILE THE-DAY-2026-10-22-23-transcript.md bytes=       530,500
+  dir  bootstrap                      files=      4 bytes=        44,394
+  FILE call_and_reponse-snapshot.md   bytes=        21,864
+  FILE costlog.md                     bytes=         7,883
+  dir  cron                           files=      1 bytes=         6,046
+  FILE distribution.yaml              bytes=           887
+  FILE driver-pays-ramifications.md   bytes=        37,454
+  FILE exosoma-tic-note.md            bytes=         4,356
+  DIR  herescratch                    files=    232 bytes=     3,567,398
+  FILE kanban.db                      bytes=             0
+  dir  overview-probe                 files=     10 bytes=        29,902
+  FILE probe-r74-away-census.json     bytes=           117
+  dir  skills                         files=      2 bytes=         8,626
+  DIR  sources                        files=   4211 bytes= 1,079,708,735
+  FILE submission-methods-draft.md    bytes=        17,173
+  dir  tools                          files=      2 bytes=        11,917
+  FILE tshirt-specs.md                bytes=        12,219
+=== /Users/curtisfox/agentworld-git-backup-20261009 ===
+  FILE .DS_Store                      bytes=         6,148
+  FILE COMMIT_EDITMSG                 bytes=           445
+  FILE FETCH_HEAD                     bytes=             0
+  FILE HEAD                           bytes=            21
+  FILE ORIG_HEAD                      bytes=            41
+  FILE config                         bytes=           290
+  FILE description                    bytes=            73
+  DIR  hooks                          files=     14 bytes=        25,827
+  FILE index                          bytes=       337,870
+  dir  info                           files=      2 bytes=           297
+  DIR  logs                           files=      3 bytes=       387,968
+  DIR  objects                        files=   1037 bytes=   613,725,801
+  FILE packed-refs                    bytes=           103
+  dir  refs                           files=      1 bytes=            41

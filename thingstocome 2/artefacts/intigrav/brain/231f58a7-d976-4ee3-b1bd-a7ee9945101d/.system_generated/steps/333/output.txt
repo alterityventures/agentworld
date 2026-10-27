@@ -1,0 +1,489 @@
+Command exited with code 0.
+
+Command output:
+{
+  "elapsed_seconds": 8.91,
+  "desktop_claude_status": "ERR:Cannot move the non-empty directory '/Users/curtisfox/Desktop/.claude': Lacking write permission to '/Users/curtisfox/Desktop/.claude'.",
+  "summary_counts": {
+    "root_or_other_uid_paths": 460,
+    "paths_with_xattr_at_flag": 39924,
+    "xattr_seen:com.apple.macl": 360,
+    "xattrs_removed_total": 42352,
+    "xattr_seen:com.apple.quarantine": 28051,
+    "xattr_seen:com.apple.provenance": 11915,
+    "xattr_seen:com.apple.metadata:kMDItemWhereFroms": 315,
+    "paths_with_bsd_flags": 165,
+    "bsd_flags_cleared": 155,
+    "xattr_seen:com.apple.TextEncoding": 17,
+    "xattr_seen:com.apple.lastuseddate#PS": 589,
+    "xattr_seen:com.apple.metadata:kMDLabel_ryrs3jw3mv6gdq6d5yb5nqia4a": 28,
+    "xattr_seen:com.apple.FinderInfo": 212,
+    "xattr_seen:com.apple.metadata:kMDItemIsScreenCapture": 52,
+    "xattr_seen:com.apple.decmpfs": 9,
+    "xattr_seen:com.apple.fileprovider.fpfs#P": 9,
+    "xattr_seen:com.apple.cscachefs": 31,
+    "xattr_seen:com.apple.metadata:kMDItemScreenCaptureGlobalRect": 35,
+    "xattr_seen:com.apple.metadata:kMDItemScreenCaptureType": 35,
+    "xattr_seen:com.apple.metadata:_kMDItemUserTags": 16,
+    "xattr_seen:com.apple.iwork.documentUUID#PS": 4,
+    "xattr_seen:com.apple.LaunchServices.OpenWith": 4,
+    "readonly_modes_unlocked": 20621,
+    "xattr_seen:com.apple.genstore.origposixname": 2,
+    "xattr_seen:com.apple.ResourceFork": 1,
+    "xattr_seen:com.apple.cs.CodeDirectory": 139,
+    "xattr_seen:com.apple.cs.CodeEntitlements": 139,
+    "xattr_seen:com.apple.cs.CodeRequirements": 139,
+    "xattr_seen:com.apple.cs.CodeRequirements-1": 139,
+    "xattr_seen:com.apple.cs.CodeSignature": 139,
+    "xattr_seen:com.apple.fileprovider.ignore#P": 1,
+    "xattr_seen:com.apple.metadata:com_apple_backup_excludeItem": 1
+  },
+  "kernel_protected_or_errors": {
+    "xattr:com.apple.provenance:errno_13": 14,
+    "xattr:com.apple.macl:errno_13": 16,
+    "chflags:PermissionError": 10
+  },
+  "sample_count": 300,
+  "first_25_samples": [
+    {
+      "path": "/Users/curtisfox/Downloads",
+      "old_mode": "0o700",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/main-v040-blind",
+      "old_mode": "0o700",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/.claude",
+      "old_mode": "0o755",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [],
+      "xattrs_kernel_protected": [
+        {
+          "attr": "com.apple.provenance",
+          "err": 13
+        }
+      ]
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/backups",
+      "old_mode": "0o755",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/googlechrome.dmg",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/m3_forensic_dryrun.txt",
+      "old_mode": "0o644",
+      "old_flags": "0x40",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS",
+        "com.apple.macl",
+        "com.apple.metadata:kMDLabel_ryrs3jw3mv6gdq6d5yb5nqia4a"
+      ],
+      "xattrs_removed": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS",
+        "com.apple.macl",
+        "com.apple.metadata:kMDLabel_ryrs3jw3mv6gdq6d5yb5nqia4a"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/conversations.json",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/501 36472 62746   0 12:09PM ttys000    3:51.79 :U",
+      "old_mode": "0o644",
+      "old_flags": "0x40",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS",
+        "com.apple.macl",
+        "com.apple.metadata:kMDLabel_ryrs3jw3mv6gdq6d5yb5nqia4a",
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS",
+        "com.apple.macl",
+        "com.apple.metadata:kMDLabel_ryrs3jw3mv6gdq6d5yb5nqia4a",
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/.DS_Store",
+      "old_mode": "0o644",
+      "old_flags": "0x8000",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/NOTES1.md",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/main-v040-blind.zip",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/staf.store.db",
+      "old_mode": "0o700",
+      "old_flags": "0x40",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS",
+        "com.apple.macl",
+        "com.apple.metadata:kMDLabel_ryrs3jw3mv6gdq6d5yb5nqia4a"
+      ],
+      "xattrs_removed": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS",
+        "com.apple.macl",
+        "com.apple.metadata:kMDLabel_ryrs3jw3mv6gdq6d5yb5nqia4a"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/BP2026080443547.pdf",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/plist.tar",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl"
+      ],
+      "xattrs_removed": [],
+      "xattrs_kernel_protected": [
+        {
+          "attr": "com.apple.macl",
+          "err": 13
+        }
+      ]
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/literary-craft.zip",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/grayfox_panoply_share_certs",
+      "old_mode": "0o700",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/.DS_Store",
+      "old_mode": "0o644",
+      "old_flags": "0x8000",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tshirts/CAD313-2-l.jpg",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tshirts/Screenshot 2024-01-08 at 8.40.36\u202fpm.png",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.metadata:kMDItemIsScreenCapture",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.metadata:kMDItemIsScreenCapture",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tshirts/Screenshot 2024-03-12 at 5.55.39\u202fam.png",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.metadata:kMDItemIsScreenCapture"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.metadata:kMDItemIsScreenCapture"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tshirts/BAD314-2-l.jpg",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tshirts/Screenshot 2024-01-08 at 8.17.35\u202fpm.png",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.metadata:kMDItemIsScreenCapture"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo",
+        "com.apple.lastuseddate#PS",
+        "com.apple.metadata:kMDItemIsScreenCapture"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tshirts/dark",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_removed": [
+        "com.apple.TextEncoding",
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/tshirts/BAD314-1-l.jpg",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/2024/music/47.logicx",
+      "old_mode": "0o700",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo",
+        "com.apple.decmpfs",
+        "com.apple.fileprovider.fpfs#P",
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo",
+        "com.apple.decmpfs",
+        "com.apple.fileprovider.fpfs#P",
+        "com.apple.lastuseddate#PS"
+      ],
+      "xattrs_kernel_protected": []
+    }
+  ]
+}

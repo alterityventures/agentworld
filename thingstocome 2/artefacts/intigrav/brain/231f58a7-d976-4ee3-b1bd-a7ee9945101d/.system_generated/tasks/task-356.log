@@ -1,0 +1,2318 @@
+{
+  "elapsed_seconds": 19.33,
+  "specific_target_hits_count": 157,
+  "specific_target_hits": [
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch",
+      "type": "dir",
+      "size": 1248,
+      "sha256": null
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/info/evidence-2026-07-31/16-carving-recovery/scalpel-output",
+      "type": "dir",
+      "size": 96,
+      "sha256": null
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/info/evidence-2026-07-31/14-google-data-nonempty/scalpel-fishwater.conf",
+      "type": "file",
+      "size": 337,
+      "sha256": "c6d4c23680bf17da72ff4f12b1b9bf683a4b61158582a3e21c961ae29569b567"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/c2-2026-08-01/30-workspace-audit/scalpel-fishwater.conf",
+      "type": "file",
+      "size": 337,
+      "sha256": "c6d4c23680bf17da72ff4f12b1b9bf683a4b61158582a3e21c961ae29569b567"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/evidence-2026-07-31/16-carving-recovery/scalpel-output",
+      "type": "dir",
+      "size": 96,
+      "sha256": null
+    },
+    {
+      "path": "/Users/curtisfox/shrike/corpus/evidence-2026-07-31/14-google-data-nonempty/scalpel-fishwater.conf",
+      "type": "file",
+      "size": 337,
+      "sha256": "c6d4c23680bf17da72ff4f12b1b9bf683a4b61158582a3e21c961ae29569b567"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/tools-cyberchef",
+      "type": "dir",
+      "size": 96,
+      "sha256": null
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/.venv-dfir/bin/log2timeline",
+      "type": "file",
+      "size": 341,
+      "sha256": "53344a3d9d350de73ebf7e8fbbc55bcd6bc73ffad3c5dbe0ec2f750ba2e93119"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/.venv-dfir/lib/python3.12/site-packages/plaso",
+      "type": "dir",
+      "size": 736,
+      "sha256": null
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/.venv-dfir/lib/python3.12/site-packages/plaso-20260720.dist-info",
+      "type": "dir",
+      "size": 320,
+      "sha256": null
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/.venv-dfir/lib/python3.12/site-packages/plaso/cli/log2timeline_tool.py",
+      "type": "file",
+      "size": 14733,
+      "sha256": "ae17f6d00f3f3f6504f158bcd0db037cf66cab01df88aa6e2b9eef7c445177eb"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/.venv-dfir/lib/python3.12/site-packages/plaso/cli/__pycache__/log2timeline_tool.cpython-312.pyc",
+      "type": "file",
+      "size": 15455,
+      "sha256": "21d1e74c0376700273da569d9e1bcb24958a02bed4aff93c1b665810d961092e"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/.venv-dfir/lib/python3.12/site-packages/plaso/scripts/log2timeline.py",
+      "type": "file",
+      "size": 2495,
+      "sha256": "1d3fa994edeb206274eccc5bbeb7cedc12ff763e24343e5885db95152369c6d3"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/.venv-dfir/lib/python3.12/site-packages/plaso/scripts/__pycache__/log2timeline.cpython-312.pyc",
+      "type": "file",
+      "size": 3612,
+      "sha256": "1d71963eecbb82062f9243ddda4f5b4fa2fdbe8268f11187a230f371dac7fcfd"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/.venv-dfir/lib/python3.12/site-packages/plaso/multi_process/plaso_queue.py",
+      "type": "file",
+      "size": 1398,
+      "sha256": "dc71427cf6738b83f98a89473bf056a0f3f61f93f54f51a2e0d7eaac06b60f01"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/.venv-dfir/lib/python3.12/site-packages/plaso/multi_process/plaso_xmlrpc.py",
+      "type": "file",
+      "size": 4707,
+      "sha256": "c3ac1ba5f3d9ada92a4cd89fe6423e3b6910c4b167316cc7e5223a51e16cc6c3"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/.venv-dfir/lib/python3.12/site-packages/plaso/multi_process/__pycache__/plaso_xmlrpc.cpython-312.pyc",
+      "type": "file",
+      "size": 6868,
+      "sha256": "a0f30091efc01b1c6620eea20af2f8b9b71b6aaaa93a32fbeb7304b1a104134a"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/.venv-dfir/lib/python3.12/site-packages/plaso/multi_process/__pycache__/plaso_queue.cpython-312.pyc",
+      "type": "file",
+      "size": 2430,
+      "sha256": "2e598f85a12282af7855b3021a7f5c5c9846ef327855db6e9925e6e8cf43c8e8"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab/tools-cyberchef/CyberChef_v11.5.0.html",
+      "type": "file",
+      "size": 75001,
+      "sha256": "809174936fd5f895e23f45e6d06448b6dc6f8f115cf7acc969029f3d894903e9"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/timesketch",
+      "type": "dir",
+      "size": 544,
+      "sha256": null
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/timesketch.ini",
+      "type": "file",
+      "size": 531,
+      "sha256": "621dcddc9f0547166e13fd4d2a087f756a8a435369c3a60c8f0e821446f5f3db"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/docker/release/etc/timesketch",
+      "type": "dir",
+      "size": 480,
+      "sha256": null
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/docker/release/etc/timesketch/plaso_formatters.yaml",
+      "type": "file",
+      "size": 938,
+      "sha256": "b20e629e711d449f225dd81b8698285bd8f30eb3553324a5fa47210dc98c86bf"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/docker/release/etc/timesketch/timesketch.conf",
+      "type": "file",
+      "size": 21445,
+      "sha256": "141bcc5d9f4efb6da0af2ae44107b9718e0dba1092a1f549588a09869aa5a27b"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/docker/dev/build/timesketch",
+      "type": "dir",
+      "size": 160,
+      "sha256": null
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/docker/dev/build/timesketchrc",
+      "type": "file",
+      "size": 183,
+      "sha256": "072cf44b668190c4e33afb1acadeb43c73921d4a63e9f544a34bd08a9d782ae7"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/docker/dev/build/timesketch_token",
+      "type": "file",
+      "size": 180,
+      "sha256": "556fd1632e1907fb7510e6f2eeb878fa21b84fc601981c155f7292433fffd0e1"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/docker/dev/build/timesketch/timesketch.yaml",
+      "type": "file",
+      "size": 163,
+      "sha256": "ef7ce25f745f9d22cecc0cba57d0f7723d498d9d140fb1e88cfb725931a46c37"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/importer_client/python/timesketch_import_client",
+      "type": "dir",
+      "size": 320,
+      "sha256": null
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/importer_client/python/tools/timesketch_importer.py",
+      "type": "file",
+      "size": 27876,
+      "sha256": "08afba6de30f66838f72e2576bb2dbba64515da8729431cbe80ea836ed7c28e3"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/api_client/python/timesketch_api_client",
+      "type": "dir",
+      "size": 1248,
+      "sha256": null
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/config/dpkg/timesketch-server.postinst",
+      "type": "file",
+      "size": 896,
+      "sha256": "84bef2f8613147be6e3d0d2a94ec2c2a2b08b2635484bbde56098805b53f97bf"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/config/dpkg/timesketch-server.timesketch.default",
+      "type": "file",
+      "size": 7479,
+      "sha256": "8d8276449615e8c344f755e0c2501d5d3e63b2b13e681f0b61a43ed7ca14039f"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/config/dpkg/timesketch-data.install",
+      "type": "file",
+      "size": 28,
+      "sha256": "e4c15d4d2e945f1ea4a2f376abc3f6def276f6243c46b1f1b94a4a7f24d3b0f3"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/config/dpkg/timesketch-server.install",
+      "type": "file",
+      "size": 8,
+      "sha256": "5afd130d6d03c8c12e124ce767ed367ce303c84605fc32727db31534cb4e3916"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/config/dpkg/python3-timesketch.install",
+      "type": "file",
+      "size": 372,
+      "sha256": "9131b496e3502c5f1cee4f15fffcf9ca80ba01d265f12535695373b759ab49e9"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/config/dpkg/timesketch-data.dirs",
+      "type": "file",
+      "size": 22,
+      "sha256": "344504e8bb604555027635eae35c079c8b295190adf0cef9833cc01634353d03"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/config/dpkg/timesketch-server.timesketch.socket",
+      "type": "file",
+      "size": 118,
+      "sha256": "c501d4372f8ddfd0a6acb52535d54cb0e8158ef20aaae44bbe4458419b453c91"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/config/dpkg/timesketch-server.timesketch.service",
+      "type": "file",
+      "size": 569,
+      "sha256": "f92433b9befe490c2909e04fae674a4a95fcb97883633ff132d5e3cdee8f402e"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/config/dpkg/timesketch-server.dirs",
+      "type": "file",
+      "size": 20,
+      "sha256": "790424e6256c0428ce7c87fe346fd1e8166480ec78c40d66ed395f3c67a23d7d"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/end_to_end_tests/import_plaso_test.py",
+      "type": "file",
+      "size": 1746,
+      "sha256": "1c13d31c7dc0c29ca11fd1b907aed32943cdc431d1a114f017ead7e843ac9c18"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/end_to_end_tests/import_plaso_filter_test.py",
+      "type": "file",
+      "size": 4235,
+      "sha256": "27a0d07f919fab6dd78391ebbcfd99b100da8208c1dc1366b0f0e37c8868ab0e"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/end_to_end_tests/test_data/evtx_20260512.plaso",
+      "type": "file",
+      "size": 2142208,
+      "sha256": "7418df20b74ca4d5805278586a57beff854b4cf9c2898d1c9e5ef5a16754f949"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/end_to_end_tests/test_data/evtx_20260720.plaso",
+      "type": "file",
+      "size": 2080768,
+      "sha256": "212314db0915fe4462e7b9f2aa594e22f6e2d99d2dea834974d56931c5ea9b42"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/docs/community/2021-timesketch-summit.md",
+      "type": "file",
+      "size": 2396,
+      "sha256": "3dfb675c05c917de1cbe1f3d2c8b3c9415ee463543b7abbe30863fa106f80b0e"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/docs/assets/images/timesketch-color-text.svg",
+      "type": "file",
+      "size": 12591,
+      "sha256": "df9e729433558555136ebfe3d3ebe993ac9c398f126f4fd81c09dc5c3c67cbc6"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/docs/assets/images/timesketch-color.svg",
+      "type": "file",
+      "size": 709,
+      "sha256": "23fea4c42b8044beda3e10d98be32c49286a16f429467f023f8caa4ba709d364"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/docs/assets/images/timesketch-white.svg",
+      "type": "file",
+      "size": 688,
+      "sha256": "646b8d78896f1e9206e700c844bfc928d4921de29548755a2107f3d06d2bd00f"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/contrib/deploy_timesketch.sh",
+      "type": "file",
+      "size": 9176,
+      "sha256": "70e7e63be198fa2826a1052192dfb7af28c7352ae1c690b9168f8503145d1c31"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch/contrib/deploy_timesketch.ps1",
+      "type": "file",
+      "size": 7936,
+      "sha256": "c63b928bfd01488c619eed1ed87a1a78136bd3a8cf88865e2d0ad70df8c12396"
+    }
+  ],
+  "top_level_forensic_paths": [
+    {
+      "path": "/Applications/Maltego.app",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1791826730.0,
+      "mode": "0o755"
+    },
+    {
+      "path": "/Applications/Wireshark.app",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1784237535.046067,
+      "mode": "0o755"
+    },
+    {
+      "path": "/Applications/ghidra_12.1.4_PUBLIC",
+      "type": "dir",
+      "target": null,
+      "size": 512,
+      "mtime": 1789972696.0,
+      "mode": "0o755"
+    },
+    {
+      "path": "/Users/curtisfox/tools/.DS_Store",
+      "type": "file",
+      "target": null,
+      "size": 6148,
+      "mtime": 1792392046.8912783,
+      "mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/tools/deploy_timesketch.sh",
+      "type": "file",
+      "target": null,
+      "size": 9075,
+      "mtime": 1780728494.1712136,
+      "mode": "0o755"
+    },
+    {
+      "path": "/Users/curtisfox/tools/dftimewolf-main",
+      "type": "dir",
+      "target": null,
+      "size": 704,
+      "mtime": 1780547507.0,
+      "mode": "0o775"
+    },
+    {
+      "path": "/Users/curtisfox/tools/ghidra_12.1.2_PUBLIC",
+      "type": "dir",
+      "target": null,
+      "size": 544,
+      "mtime": 1780726806.4700959,
+      "mode": "0o755"
+    },
+    {
+      "path": "/Users/curtisfox/tools/plaso-20260512",
+      "type": "dir",
+      "target": null,
+      "size": 576,
+      "mtime": 1778612606.8715925,
+      "mode": "0o755"
+    },
+    {
+      "path": "/Users/curtisfox/tools/timesketch-install",
+      "type": "dir",
+      "target": null,
+      "size": 160,
+      "mtime": 1792392036.412095,
+      "mode": "0o755"
+    },
+    {
+      "path": "/Users/curtisfox/shrike/lab-timesketch",
+      "type": "dir",
+      "target": null,
+      "size": 1248,
+      "mtime": 1792577372.7256417,
+      "mode": "0o755"
+    },
+    {
+      "path": "/Users/curtisfox/Downloads/Copy of Shrike setup - January 19, 6_26 PM.docx",
+      "type": "file",
+      "target": null,
+      "size": 93148,
+      "mtime": 1780720700.9501812,
+      "mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/Downloads/ExifTool-13.50 (1).pkg",
+      "type": "file",
+      "target": null,
+      "size": 5542906,
+      "mtime": 1771453483.731798,
+      "mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/Downloads/ExifTool-13.50.pkg",
+      "type": "file",
+      "target": null,
+      "size": 5542906,
+      "mtime": 1771453457.4229763,
+      "mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/Downloads/Shrike setup.txt",
+      "type": "file",
+      "target": null,
+      "size": 126470,
+      "mtime": 1790135061.0904882,
+      "mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/Downloads/Wireshark 4.6.4.dmg",
+      "type": "file",
+      "target": null,
+      "size": 0,
+      "mtime": 1775774211.7919521,
+      "mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/Downloads/dftimewolf-main",
+      "type": "dir",
+      "target": null,
+      "size": 704,
+      "mtime": 1780547507.0,
+      "mode": "0o775"
+    },
+    {
+      "path": "/Users/curtisfox/Downloads/dftimewolf-main.zip",
+      "type": "file",
+      "target": null,
+      "size": 8972604,
+      "mtime": 1780788846.778655,
+      "mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/Downloads/plaso-20260512 2",
+      "type": "dir",
+      "target": null,
+      "size": 576,
+      "mtime": 1778612606.8715925,
+      "mode": "0o755"
+    },
+    {
+      "path": "/Users/curtisfox/Downloads/plaso-20260512.tar.gz",
+      "type": "file",
+      "target": null,
+      "size": 0,
+      "mtime": 1780725325.1147647,
+      "mode": "0o644"
+    },
+    {
+      "path": "/Users/curtisfox/Desktop/shrike_fs",
+      "type": "dir",
+      "target": null,
+      "size": 416,
+      "mtime": 1792496103.9439185,
+      "mode": "0o755"
+    },
+    {
+      "path": "/Users/curtisfox/.local/bin/mvt",
+      "type": "symlink",
+      "target": "/Users/curtisfox/Library/Application Support/pipx/venvs/mvt/bin/mvt",
+      "size": 67,
+      "mtime": 1790802627.2163072,
+      "mode": "0o755"
+    },
+    {
+      "path": "/Users/curtisfox/.local/bin/mvt-android",
+      "type": "symlink",
+      "target": "/Users/curtisfox/Library/Application Support/pipx/venvs/mvt/bin/mvt-android",
+      "size": 75,
+      "mtime": 1790802627.2165022,
+      "mode": "0o755"
+    },
+    {
+      "path": "/Users/curtisfox/.local/bin/mvt-ios",
+      "type": "symlink",
+      "target": "/Users/curtisfox/Library/Application Support/pipx/venvs/mvt/bin/mvt-ios",
+      "size": 71,
+      "mtime": 1790802627.2168195,
+      "mode": "0o755"
+    },
+    {
+      "path": "/Users/curtisfox/.local/share/spindle",
+      "type": "dir",
+      "target": null,
+      "size": 128,
+      "mtime": 1792214040.1902106,
+      "mode": "0o755"
+    },
+    {
+      "path": "/Users/curtisfox/.local/share/tirith",
+      "type": "dir",
+      "target": null,
+      "size": 192,
+      "mtime": 1792278889.0087156,
+      "mode": "0o755"
+    },
+    {
+      "path": "/Users/curtisfox/Library/Application Support/mvt",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1790802688.4675913,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/autopsy",
+      "type": "symlink",
+      "target": "../Cellar/autopsy/2.24/bin/autopsy",
+      "size": 34,
+      "mtime": 1780723736.6461341,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/avifgainmaputil",
+      "type": "symlink",
+      "target": "../Cellar/libavif/1.4.2/bin/avifgainmaputil",
+      "size": 43,
+      "mtime": 1780722927.677391,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/binwalk",
+      "type": "symlink",
+      "target": "../Cellar/binwalk/3.1.0/bin/binwalk",
+      "size": 35,
+      "mtime": 1780723632.6983573,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/bulk_extractor",
+      "type": "symlink",
+      "target": "../Cellar/bulk_extractor/2.2.0/bin/bulk_extractor",
+      "size": 49,
+      "mtime": 1792413802.2587314,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/clang-format-radare2",
+      "type": "symlink",
+      "target": "../Cellar/radare2/6.2.4/bin/clang-format-radare2",
+      "size": 48,
+      "mtime": 1792398053.3946223,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/exiftool",
+      "type": "symlink",
+      "target": "../Cellar/exiftool/13.55/bin/exiftool",
+      "size": 37,
+      "mtime": 1780723632.047882,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/fls",
+      "type": "symlink",
+      "target": "../Cellar/sleuthkit/4.15.0/bin/fls",
+      "size": 34,
+      "mtime": 1780723736.3274314,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/foremost",
+      "type": "symlink",
+      "target": "../Cellar/foremost/1.5.7_1/bin/foremost",
+      "size": 39,
+      "mtime": 1780723631.9530835,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/gr2fonttest",
+      "type": "symlink",
+      "target": "../Cellar/graphite2/1.3.15/bin/gr2fonttest",
+      "size": 42,
+      "mtime": 1780722959.283771,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/mmls",
+      "type": "symlink",
+      "target": "../Cellar/sleuthkit/4.15.0/bin/mmls",
+      "size": 35,
+      "mtime": 1780723736.3292906,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/nmap",
+      "type": "symlink",
+      "target": "../Cellar/nmap/7.99/bin/nmap",
+      "size": 28,
+      "mtime": 1784239447.4722385,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/photorec",
+      "type": "symlink",
+      "target": "../Cellar/testdisk/7.2/bin/photorec",
+      "size": 35,
+      "mtime": 1792413762.9322999,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/r2",
+      "type": "symlink",
+      "target": "../Cellar/radare2/6.2.4/bin/r2",
+      "size": 30,
+      "mtime": 1792398053.394751,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/r2agent",
+      "type": "symlink",
+      "target": "../Cellar/radare2/6.2.4/bin/r2agent",
+      "size": 35,
+      "mtime": 1792398053.3948538,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/r2p",
+      "type": "symlink",
+      "target": "../Cellar/radare2/6.2.4/bin/r2p",
+      "size": 31,
+      "mtime": 1792398053.39519,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/r2pm",
+      "type": "symlink",
+      "target": "../Cellar/radare2/6.2.4/bin/r2pm",
+      "size": 32,
+      "mtime": 1792398053.3952951,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/r2r",
+      "type": "symlink",
+      "target": "../Cellar/radare2/6.2.4/bin/r2r",
+      "size": 31,
+      "mtime": 1792398053.3954024,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/r2sdb",
+      "type": "symlink",
+      "target": "../Cellar/radare2/6.2.4/bin/r2sdb",
+      "size": 33,
+      "mtime": 1792398053.3954997,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/radare2",
+      "type": "symlink",
+      "target": "../Cellar/radare2/6.2.4/bin/radare2",
+      "size": 35,
+      "mtime": 1792398053.3959932,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/tcpdump",
+      "type": "symlink",
+      "target": "../Cellar/tcpdump/4.99.6/bin/tcpdump",
+      "size": 36,
+      "mtime": 1780723558.8059292,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/tcpdump.4.99.6",
+      "type": "symlink",
+      "target": "../Cellar/tcpdump/4.99.6/bin/tcpdump.4.99.6",
+      "size": 43,
+      "mtime": 1780723558.8060918,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/testdisk",
+      "type": "symlink",
+      "target": "../Cellar/testdisk/7.2/bin/testdisk",
+      "size": 35,
+      "mtime": 1792413762.932405,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/tsk_comparedir",
+      "type": "symlink",
+      "target": "../Cellar/sleuthkit/4.15.0/bin/tsk_comparedir",
+      "size": 45,
+      "mtime": 1780723736.330125,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/tsk_gettimes",
+      "type": "symlink",
+      "target": "../Cellar/sleuthkit/4.15.0/bin/tsk_gettimes",
+      "size": 43,
+      "mtime": 1780723736.3302624,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/tsk_imageinfo",
+      "type": "symlink",
+      "target": "../Cellar/sleuthkit/4.15.0/bin/tsk_imageinfo",
+      "size": 44,
+      "mtime": 1780723736.3303912,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/tsk_loaddb",
+      "type": "symlink",
+      "target": "../Cellar/sleuthkit/4.15.0/bin/tsk_loaddb",
+      "size": 41,
+      "mtime": 1780723736.330524,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/tsk_recover",
+      "type": "symlink",
+      "target": "../Cellar/sleuthkit/4.15.0/bin/tsk_recover",
+      "size": 42,
+      "mtime": 1780723736.3307111,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/yara",
+      "type": "symlink",
+      "target": "../Cellar/yara/4.5.8_1/bin/yara",
+      "size": 31,
+      "mtime": 1792398051.6646278,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/yarac",
+      "type": "symlink",
+      "target": "../Cellar/yara/4.5.8_1/bin/yarac",
+      "size": 32,
+      "mtime": 1792398051.6647437,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/zeek",
+      "type": "symlink",
+      "target": "../Cellar/zeek/8.2.0/bin/zeek",
+      "size": 29,
+      "mtime": 1780725065.349582,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/zeek-archiver",
+      "type": "symlink",
+      "target": "../Cellar/zeek/8.2.0/bin/zeek-archiver",
+      "size": 38,
+      "mtime": 1780725065.3497057,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/zeek-client",
+      "type": "symlink",
+      "target": "../Cellar/zeek/8.2.0/bin/zeek-client",
+      "size": 36,
+      "mtime": 1780725065.3498352,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/zeek-cluster-layout-generator",
+      "type": "symlink",
+      "target": "../Cellar/zeek/8.2.0/bin/zeek-cluster-layout-generator",
+      "size": 54,
+      "mtime": 1780725065.3499641,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/zeek-config",
+      "type": "symlink",
+      "target": "../Cellar/zeek/8.2.0/bin/zeek-config",
+      "size": 36,
+      "mtime": 1780725065.350083,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/zeek-cut",
+      "type": "symlink",
+      "target": "../Cellar/zeek/8.2.0/bin/zeek-cut",
+      "size": 33,
+      "mtime": 1780725065.3502045,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/zeek-systemd-generator",
+      "type": "symlink",
+      "target": "../Cellar/zeek/8.2.0/bin/zeek-systemd-generator",
+      "size": 47,
+      "mtime": 1780725065.35033,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/bin/zeekctl",
+      "type": "symlink",
+      "target": "../Cellar/zeek/8.2.0/bin/zeekctl",
+      "size": 32,
+      "mtime": 1780725065.3504589,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/Cellar/autopsy",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1780723736.63742,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/Cellar/binwalk",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1780723632.692102,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/Cellar/bulk_extractor",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1792413802.572708,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/Cellar/exiftool",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1780723632.0369833,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/Cellar/foremost",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1780723631.9472315,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/Cellar/nmap",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1784239447.394406,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/Cellar/radare2",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1792398052.890998,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/Cellar/sleuthkit",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1780723735.1250343,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/Cellar/tcpdump",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1780723558.7428184,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/Cellar/testdisk",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1792413762.607518,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/Cellar/yara",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1792398051.35862,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/Cellar/yara-x",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1792414091.0939517,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/Cellar/zeek",
+      "type": "dir",
+      "target": null,
+      "size": 96,
+      "mtime": 1780725064.623768,
+      "mode": "0o755"
+    },
+    {
+      "path": "/opt/homebrew/Caskroom/maltego",
+      "type": "dir",
+      "target": null,
+      "size": 128,
+      "mtime": 1792398787.811578,
+      "mode": "0o755"
+    }
+  ],
+  "homebrew_forensic_packages": [
+    {
+      "package": "autopsy",
+      "version": "2.24",
+      "receipt": {
+        "homebrew_version": "4.3.21-18-g1f306b4",
+        "installed_as_dependency": null,
+        "installed_on_request": true,
+        "poured_from_bottle": true,
+        "time": 1780723736,
+        "source": {
+          "spec": "stable",
+          "versions": {
+            "stable": "2.24",
+            "head": null,
+            "version_scheme": 0,
+            "compatibility_version": null
+          },
+          "path": "/Users/curtisfox/Library/Caches/Homebrew/api/formula.jws.json",
+          "tap_git_head": null,
+          "tap": "homebrew/core"
+        }
+      },
+      "binaries": [
+        {
+          "name": "autopsy",
+          "size": 23822,
+          "mtime": 1780723736.639451,
+          "sha256": "9e21c700096aef55bfd7f13e1ccb9b1315b1401bc77aadf17812833c3c48a5d0",
+          "modified_after_install": false
+        }
+      ]
+    },
+    {
+      "package": "binwalk",
+      "version": "3.1.0",
+      "receipt": {
+        "homebrew_version": "4.6.10-65-gd3e7e6b",
+        "installed_as_dependency": null,
+        "installed_on_request": true,
+        "poured_from_bottle": true,
+        "time": 1780723632,
+        "source": {
+          "spec": "stable",
+          "versions": {
+            "stable": "3.1.0",
+            "head": null,
+            "version_scheme": 0,
+            "compatibility_version": null
+          },
+          "path": "/Users/curtisfox/Library/Caches/Homebrew/api/formula.jws.json",
+          "tap_git_head": null,
+          "tap": "homebrew/core"
+        }
+      },
+      "binaries": [
+        {
+          "name": "binwalk",
+          "size": 4035888,
+          "mtime": 1730385221.0,
+          "sha256": "cceac4b5acb85ded6f5f270e62f310c718fc5e23413909d95fea011132981eab",
+          "modified_after_install": false
+        }
+      ]
+    },
+    {
+      "package": "bulk_extractor",
+      "version": "2.2.0",
+      "receipt": {
+        "homebrew_version": "6.0.18-25-g7f20cce",
+        "installed_as_dependency": null,
+        "installed_on_request": true,
+        "poured_from_bottle": true,
+        "time": 1792413801,
+        "source": {
+          "spec": "stable",
+          "versions": {
+            "stable": "2.2.0",
+            "head": null,
+            "version_scheme": 0,
+            "compatibility_version": null
+          },
+          "path": "/Users/curtisfox/Library/Caches/Homebrew/api/internal/packages.arm64_tahoe.jws.json",
+          "tap_git_head": null,
+          "tap": "homebrew/core"
+        }
+      },
+      "binaries": [
+        {
+          "name": "bulk_extractor",
+          "size": 21410688,
+          "mtime": 1792413802.249188,
+          "sha256": "960f0706877e6a0d41ebbcf349cdf9ed77814f83e1b3735553549f11f9004e7c",
+          "modified_after_install": false
+        }
+      ]
+    },
+    {
+      "package": "exiftool",
+      "version": "13.55",
+      "receipt": {
+        "homebrew_version": "5.1.5-32-g1bfe9cf",
+        "installed_as_dependency": null,
+        "installed_on_request": true,
+        "poured_from_bottle": true,
+        "time": 1780723632,
+        "source": {
+          "spec": "stable",
+          "versions": {
+            "stable": "13.55",
+            "head": null,
+            "version_scheme": 0,
+            "compatibility_version": null
+          },
+          "path": "/Users/curtisfox/Library/Caches/Homebrew/api/formula.jws.json",
+          "tap_git_head": null,
+          "tap": "homebrew/core"
+        }
+      },
+      "binaries": [
+        {
+          "name": "exiftool",
+          "size": 352288,
+          "mtime": 1780723632.038821,
+          "sha256": "66afd5f6ad8b28236846178e3221667d57675ce22c086420d69eda3bb63acdaf",
+          "modified_after_install": false
+        }
+      ]
+    },
+    {
+      "package": "foremost",
+      "version": "1.5.7_1",
+      "receipt": {
+        "homebrew_version": "4.6.10-75-g41198d8",
+        "installed_as_dependency": null,
+        "installed_on_request": true,
+        "poured_from_bottle": true,
+        "time": 1780723631,
+        "source": {
+          "spec": "stable",
+          "versions": {
+            "stable": "1.5.7",
+            "head": null,
+            "version_scheme": 0,
+            "compatibility_version": null
+          },
+          "path": "/Users/curtisfox/Library/Caches/Homebrew/api/formula.jws.json",
+          "tap_git_head": null,
+          "tap": "homebrew/core"
+        }
+      },
+      "binaries": [
+        {
+          "name": "foremost",
+          "size": 92264,
+          "mtime": 1267498170.0,
+          "sha256": "3aeb9bfc3a9f9f55ec4cadfc9776aa8b8d0ae96cf8106a0e52834f46f3f18f2b",
+          "modified_after_install": false
+        }
+      ]
+    },
+    {
+      "package": "nmap",
+      "version": "7.99",
+      "receipt": {
+        "homebrew_version": "5.1.1-96-gae64046",
+        "installed_as_dependency": null,
+        "installed_on_request": true,
+        "poured_from_bottle": true,
+        "time": 1784239447,
+        "source": {
+          "spec": "stable",
+          "versions": {
+            "stable": "7.99",
+            "head": null,
+            "version_scheme": 0,
+            "compatibility_version": null
+          },
+          "path": "/Users/curtisfox/Library/Caches/Homebrew/api/internal/packages.arm64_tahoe.jws.json",
+          "tap_git_head": null,
+          "tap": "homebrew/core"
+        }
+      },
+      "binaries": [
+        {
+          "name": "ncat",
+          "size": 417056,
+          "mtime": 1784239447.434867,
+          "sha256": "7b416cf8075709782ed28ad0894f49c4b60befe92cc235d8fde2cbd89b3a6e4b",
+          "modified_after_install": false
+        },
+        {
+          "name": "ndiff",
+          "size": 188,
+          "mtime": 1784239447.4662945,
+          "sha256": "cf0a9184c3eed3e13cb851ec68b3cd6358b7336e8918763b74aa17258abd1609",
+          "modified_after_install": false
+        },
+        {
+          "name": "nmap",
+          "size": 3086608,
+          "mtime": 1784239447.4591293,
+          "sha256": "81e095c09bc66a784023c186e9740c6570b89bc613b16e4ca0c3bf3bf331ce16",
+          "modified_after_install": false
+        },
+        {
+          "name": "nping",
+          "size": 711616,
+          "mtime": 1784239447.4660633,
+          "sha256": "9d0dbacc47564e1acab0ab3fda69e604afafd425057a211c14c3977ea03e9ee6",
+          "modified_after_install": false
+        }
+      ]
+    },
+    {
+      "package": "radare2",
+      "version": "6.2.4",
+      "receipt": {
+        "homebrew_version": "7.0.8-13-g8e124cf",
+        "installed_as_dependency": null,
+        "installed_on_request": true,
+        "poured_from_bottle": true,
+        "time": 1792398052,
+        "source": {
+          "spec": "stable",
+          "versions": {
+            "stable": "6.2.4",
+            "head": null,
+            "version_scheme": 0,
+            "compatibility_version": null
+          },
+          "path": "/Users/curtisfox/Library/Caches/Homebrew/api/internal/packages.arm64_tahoe.jws.json",
+          "tap_git_head": null,
+          "tap": "homebrew/core"
+        }
+      },
+      "binaries": [
+        {
+          "name": "clang-format-radare2",
+          "size": 20382,
+          "mtime": 1791224479.0,
+          "sha256": "77144eadd55bf6454c6f5f9414151a88e38e1dfc1bd33165d2daa357afed5c5b",
+          "modified_after_install": false
+        },
+        {
+          "name": "r2agent",
+          "size": 50112,
+          "mtime": 1792398053.328234,
+          "sha256": "b05e52db22a89d102e2e72d940c76106cbc15ca62c2e5f847eca9762fb662fbc",
+          "modified_after_install": false
+        },
+        {
+          "name": "r2pm",
+          "size": 50096,
+          "mtime": 1792398053.3278244,
+          "sha256": "5efce46442f7133bfbd9a82f037f6ad92eb1b12be477707251b2be8b7a36e1ee",
+          "modified_after_install": false
+        },
+        {
+          "name": "r2r",
+          "size": 113392,
+          "mtime": 1792398053.3278363,
+          "sha256": "b232f8c7a51592cc4af1a2fce75cf4cb646357863c152506b450586674f4e346",
+          "modified_after_install": false
+        },
+        {
+          "name": "r2sdb",
+          "size": 175296,
+          "mtime": 1791224479.0,
+          "sha256": "33ca35a1b037f515413a09df5fa475bbaa2694ce1fa7f9dc4af2aa78ba3503ca",
+          "modified_after_install": false
+        },
+        {
+          "name": "rabin2",
+          "size": 50304,
+          "mtime": 1792398053.3278215,
+          "sha256": "63205098482429e5fc2d073de3513187b2fdc70fa5c1b0aec79534110808f599",
+          "modified_after_install": false
+        },
+        {
+          "name": "radare2",
+          "size": 50816,
+          "mtime": 1792398053.327467,
+          "sha256": "d2c2e9e5e615ac52a8a5a1c840f591510d1fd2ac403c1a820b1189059d3e4772",
+          "modified_after_install": false
+        },
+        {
+          "name": "radiff2",
+          "size": 50112,
+          "mtime": 1792398053.3278093,
+          "sha256": "c5905159ad4ec1e98be3db44a5b1f10c6cc118dd70c3a7f16589a8979f5476da",
+          "modified_after_install": false
+        },
+        {
+          "name": "rafind2",
+          "size": 50112,
+          "mtime": 1792398053.3283124,
+          "sha256": "1fc42385fe8ee16a039c307a6f0867852491f1bca7be32c46e49db97d22795e4",
+          "modified_after_install": false
+        },
+        {
+          "name": "rafs2",
+          "size": 50096,
+          "mtime": 1792398053.3278353,
+          "sha256": "0588460bdc1d982881dffb2f76f7e38952613f891d7aa9d8efaff4529584149c",
+          "modified_after_install": false
+        },
+        {
+          "name": "ragg2",
+          "size": 50096,
+          "mtime": 1792398053.3296788,
+          "sha256": "f30ce74032497a40a9bd40e1fa1a4921b3ed691783e968d4cc44a996e52a01c4",
+          "modified_after_install": false
+        },
+        {
+          "name": "rahash2",
+          "size": 50112,
+          "mtime": 1792398053.3308637,
+          "sha256": "46710ed40fe51e99c4569ab6697b20e653d5f9e4691c6895aa7f8f8ced5188e6",
+          "modified_after_install": false
+        },
+        {
+          "name": "rapatch2",
+          "size": 50112,
+          "mtime": 1792398053.3308616,
+          "sha256": "a4f15e67a9bfa3d701793c56c3d5606ad4a6991058efbe04e524208616d32836",
+          "modified_after_install": false
+        },
+        {
+          "name": "rarun2",
+          "size": 50304,
+          "mtime": 1792398053.3323288,
+          "sha256": "f332a0816c129f94db8c7fe1a8d5b78c0fbf8bd4088b497106bfe25fc68ddf7f",
+          "modified_after_install": false
+        },
+        {
+          "name": "rasign2",
+          "size": 50112,
+          "mtime": 1792398053.3308954,
+          "sha256": "f6b0d33601d6825e2b0b605e4029bf0017536070177f866dbcd4843c29836cb9",
+          "modified_after_install": false
+        },
+        {
+          "name": "rasm2",
+          "size": 50096,
+          "mtime": 1792398053.3323474,
+          "sha256": "fd4db13178ecd2a4be974ec179fceddcb5bf73b58728feded3385e13111f3e88",
+          "modified_after_install": false
+        },
+        {
+          "name": "ravc2",
+          "size": 50096,
+          "mtime": 1792398053.3323405,
+          "sha256": "1234b304ff39ea62271bf944645edf6b3fb6dfd93a92b21ace30735e29992702",
+          "modified_after_install": false
+        },
+        {
+          "name": "rax2",
+          "size": 50096,
+          "mtime": 1792398053.3323638,
+          "sha256": "849d7c6c25a83411194e690005ff0e5b262e0975940748d2120e014e4a777326",
+          "modified_after_install": false
+        }
+      ]
+    },
+    {
+      "package": "sleuthkit",
+      "version": "4.15.0",
+      "receipt": {
+        "homebrew_version": "5.1.6-66-g9383212",
+        "installed_as_dependency": null,
+        "installed_on_request": true,
+        "poured_from_bottle": true,
+        "time": 1780723735,
+        "source": {
+          "spec": "stable",
+          "versions": {
+            "stable": "4.15.0",
+            "head": null,
+            "version_scheme": 0,
+            "compatibility_version": null
+          },
+          "path": "/Users/curtisfox/Library/Caches/Homebrew/api/formula.jws.json",
+          "tap_git_head": null,
+          "tap": "homebrew/core"
+        }
+      },
+      "binaries": [
+        {
+          "name": "blkcalc",
+          "size": 673600,
+          "mtime": 1780723735.193716,
+          "sha256": "85ad5faaf81c36467d3469a37a328a138c55b2ec0d1e0164142f4d7af4e2616d",
+          "modified_after_install": false
+        },
+        {
+          "name": "blkcat",
+          "size": 673408,
+          "mtime": 1780723735.2255561,
+          "sha256": "17ba7d7f57f9f88ddeabd46e2df560194616a7174e67ead201c9041cc574caa3",
+          "modified_after_install": false
+        },
+        {
+          "name": "blkls",
+          "size": 673616,
+          "mtime": 1780723735.2562304,
+          "sha256": "41871705d7a218b1eabb19d9dabc5600b8eabe72496a87a4ef807057878bf73b",
+          "modified_after_install": false
+        },
+        {
+          "name": "blkstat",
+          "size": 673456,
+          "mtime": 1780723735.28915,
+          "sha256": "d4f42d8b9b9adb07698f45dc6787ccbfbbc03b706d77dd7492c1f5f14a6b15fa",
+          "modified_after_install": false
+        },
+        {
+          "name": "fcat",
+          "size": 673424,
+          "mtime": 1780723735.3254597,
+          "sha256": "491e2e33b32e62fed4206a5b900b6abd669450f4f0832b529fb1ed9d3c7d8a9f",
+          "modified_after_install": false
+        },
+        {
+          "name": "ffind",
+          "size": 673488,
+          "mtime": 1780723735.3569393,
+          "sha256": "e4fe5217d7abc049ae121df4d121f593b5d563b703bb7e35b5c8fef24c93ced8",
+          "modified_after_install": false
+        },
+        {
+          "name": "fiwalk",
+          "size": 197552,
+          "mtime": 1780723735.3875039,
+          "sha256": "53b0e9ffb7a94add345a8401e4c9114cf522aa1f7dc27db99b5c364f3dd8503f",
+          "modified_after_install": false
+        },
+        {
+          "name": "fls",
+          "size": 673648,
+          "mtime": 1780723735.4198103,
+          "sha256": "a829c1b371f9042a45b41617219c34882b416a9efd7c1de445d427ed1f12e3a3",
+          "modified_after_install": false
+        },
+        {
+          "name": "fsstat",
+          "size": 673344,
+          "mtime": 1780723735.453414,
+          "sha256": "350fd024161f55350e4cb215457d2b6126029d0158004833ff2a2cb641b81a21",
+          "modified_after_install": false
+        },
+        {
+          "name": "hfind",
+          "size": 133712,
+          "mtime": 1780723735.4840453,
+          "sha256": "90f6a63dab3217a2eb4bb514e2cf27cd3352a24e3dfd8a4b9a7c4aa5608d39bd",
+          "modified_after_install": false
+        },
+        {
+          "name": "icat",
+          "size": 673488,
+          "mtime": 1780723735.5169547,
+          "sha256": "17ea180d00af070b2c4924b2e6d5599e396f2860878b0d028fc764ebc0f6ab0d",
+          "modified_after_install": false
+        },
+        {
+          "name": "ifind",
+          "size": 673504,
+          "mtime": 1780723735.5492473,
+          "sha256": "fe1e489cc39ab94dc5f46cdb3dc3e2c9b80b92b65a463f9a43c5f26962dbf0dc",
+          "modified_after_install": false
+        },
+        {
+          "name": "ils",
+          "size": 673536,
+          "mtime": 1780723735.5806923,
+          "sha256": "61cc3e0f1cfefaae00139166fa56fadbadef3d9c8f9008d3c0ed34982ad23004",
+          "modified_after_install": false
+        },
+        {
+          "name": "img_cat",
+          "size": 110128,
+          "mtime": 1780723735.611262,
+          "sha256": "82320e149694b0f219d8c2a576dedc08c6b804b848519e4f1cf0e95e95dff77c",
+          "modified_after_install": false
+        },
+        {
+          "name": "img_stat",
+          "size": 93472,
+          "mtime": 1780723735.642103,
+          "sha256": "4bcbfa15fbf6473af144c7f16bfe5af0667a6e025f6fe4e78bdb230f905da2da",
+          "modified_after_install": false
+        },
+        {
+          "name": "istat",
+          "size": 673504,
+          "mtime": 1780723735.6759753,
+          "sha256": "dac6564e55ef227cf1cdac253395f645eff8c542c2e1a66a548eea6f807ade6a",
+          "modified_after_install": false
+        },
+        {
+          "name": "jcat",
+          "size": 648672,
+          "mtime": 1780723735.7193878,
+          "sha256": "787bd30cedf73cd88b4b9a9dcaba2fc524ce71f8dff6ee97dd3c16fb18dd8055",
+          "modified_after_install": false
+        },
+        {
+          "name": "jls",
+          "size": 648672,
+          "mtime": 1780723735.7591083,
+          "sha256": "a567c43361fd59b080b429dbe0a05473a45334f25ae634912bb97ef8f3af11d5",
+          "modified_after_install": false
+        },
+        {
+          "name": "jpeg_extract",
+          "size": 51952,
+          "mtime": 1780723735.7972815,
+          "sha256": "31b60819a58e5ff98df33aec89d8859995ed0a54d467a130ffa416e2a3fac9ff",
+          "modified_after_install": false
+        },
+        {
+          "name": "mactime",
+          "size": 27268,
+          "mtime": 1776263905.0,
+          "sha256": "f26e879ff321682ebeb304ce70ca5d319cb34a393e8f7f95b8b0f7c68b13bb99",
+          "modified_after_install": false
+        },
+        {
+          "name": "mmcat",
+          "size": 146208,
+          "mtime": 1780723735.839508,
+          "sha256": "8f0476463484df2b1de1c72ecac10b201ca98a0c2e9813064c06a0f9d23b58f4",
+          "modified_after_install": false
+        },
+        {
+          "name": "mmls",
+          "size": 146448,
+          "mtime": 1780723735.8768892,
+          "sha256": "f20353d8324d646593fa1c8eceee4f039b8c6af7c51a0b6e589966d754d2861b",
+          "modified_after_install": false
+        },
+        {
+          "name": "mmstat",
+          "size": 146256,
+          "mtime": 1780723735.9121084,
+          "sha256": "37a90e1c756514d8b7c21395f37cd3184e5dae1bd4b110e556f2f4ae3a76cc58",
+          "modified_after_install": false
+        },
+        {
+          "name": "pstat",
+          "size": 279344,
+          "mtime": 1780723735.9470408,
+          "sha256": "2c36e26f8f491fd4ca35dac38aaa82511c688a25c76667ff1566ff116f445190",
+          "modified_after_install": false
+        },
+        {
+          "name": "sigfind",
+          "size": 109776,
+          "mtime": 1780723735.9811494,
+          "sha256": "8b34c91b36264e033fc1b01eeb081cbddea52a57987e6fcd1b0e6a847a6f8635",
+          "modified_after_install": false
+        },
+        {
+          "name": "sorter",
+          "size": 50467,
+          "mtime": 1780723736.3208232,
+          "sha256": "89597d14bc059d4c0ae9cf3b9a3a074da9be498786bc517c8d2f265a06d8e078",
+          "modified_after_install": false
+        },
+        {
+          "name": "srch_strings",
+          "size": 52784,
+          "mtime": 1780723736.0148163,
+          "sha256": "31c3b42c09def8a934023312e35599d10f9cfb0657f943fd498ec93f3ed86459",
+          "modified_after_install": false
+        },
+        {
+          "name": "tsk_comparedir",
+          "size": 718912,
+          "mtime": 1780723736.0507174,
+          "sha256": "fdc7c9ac4d0550e1d74ec525dfa08cb9896cb4540667ae00367c5605d0a6b040",
+          "modified_after_install": false
+        },
+        {
+          "name": "tsk_gettimes",
+          "size": 716336,
+          "mtime": 1780723736.085435,
+          "sha256": "3c960f15eaa7e72214c963911a47a67b60f123c68c6976b88fa360bd7a388968",
+          "modified_after_install": false
+        },
+        {
+          "name": "tsk_imageinfo",
+          "size": 718992,
+          "mtime": 1780723736.1205034,
+          "sha256": "abe6521aada3ed101e11eea3f5f6bc10bea51087bac2f994d1e9047a1317b9cb",
+          "modified_after_install": false
+        },
+        {
+          "name": "tsk_loaddb",
+          "size": 847600,
+          "mtime": 1780723736.187332,
+          "sha256": "f5ca081fe0101a552bc1499908a33c3263e1e217de001df6285ab91e4735f52a",
+          "modified_after_install": false
+        },
+        {
+          "name": "tsk_recover",
+          "size": 717728,
+          "mtime": 1780723736.2194183,
+          "sha256": "47eae44f2bb10cf96834bb01b916ac4c8f7a1d8cc5f2dd433d26d0cdd76a352e",
+          "modified_after_install": false
+        },
+        {
+          "name": "usnjls",
+          "size": 648912,
+          "mtime": 1780723736.2522123,
+          "sha256": "683dc01cd295f54086c0bc922f452a943beb7fd6e1bc5011a9e9045375e05ef1",
+          "modified_after_install": false
+        }
+      ]
+    },
+    {
+      "package": "tcpdump",
+      "version": "4.99.6",
+      "receipt": {
+        "homebrew_version": "5.1.11-53-gc3e4d27",
+        "installed_as_dependency": null,
+        "installed_on_request": true,
+        "poured_from_bottle": true,
+        "time": 1780723558,
+        "source": {
+          "spec": "stable",
+          "versions": {
+            "stable": "4.99.6",
+            "head": null,
+            "version_scheme": 0,
+            "compatibility_version": null
+          },
+          "path": "/Users/curtisfox/Library/Caches/Homebrew/api/formula.jws.json",
+          "tap_git_head": null,
+          "tap": "homebrew/core"
+        }
+      },
+      "binaries": [
+        {
+          "name": "tcpdump",
+          "size": 1021824,
+          "mtime": 1780723558.7706542,
+          "sha256": "154bb86d7ead573cfd3b212a1bd60e03d69cd9c73397aec0d384b5eef447bc10",
+          "modified_after_install": false
+        },
+        {
+          "name": "tcpdump.4.99.6",
+          "size": 1021776,
+          "mtime": 1780723558.7987945,
+          "sha256": "ab00e5d5f6188da1a5b5c6e8c8b85269b6f15b506759b825fbff5bb9b1457e6a",
+          "modified_after_install": false
+        }
+      ]
+    },
+    {
+      "package": "testdisk",
+      "version": "7.2",
+      "receipt": {
+        "homebrew_version": "5.0.14-29-g8ab3982",
+        "installed_as_dependency": null,
+        "installed_on_request": true,
+        "poured_from_bottle": true,
+        "time": 1792413762,
+        "source": {
+          "spec": "stable",
+          "versions": {
+            "stable": "7.2",
+            "head": null,
+            "version_scheme": 0,
+            "compatibility_version": null
+          },
+          "path": "/Users/curtisfox/Library/Caches/Homebrew/api/internal/packages.arm64_tahoe.jws.json",
+          "tap_git_head": null,
+          "tap": "homebrew/core"
+        }
+      },
+      "binaries": [
+        {
+          "name": "fidentify",
+          "size": 350232,
+          "mtime": 1706891504.0,
+          "sha256": "ff40881cf2d5447ca7b180b3c7fd46d8ed54ad0ef57a6fba774600c61ac79634",
+          "modified_after_install": false
+        },
+        {
+          "name": "photorec",
+          "size": 577624,
+          "mtime": 1706891504.0,
+          "sha256": "4fd3cbbcd0cb805138f0c1bbf3e4513160e78564c6d5264a31d90143e0b66419",
+          "modified_after_install": false
+        },
+        {
+          "name": "testdisk",
+          "size": 347416,
+          "mtime": 1706891504.0,
+          "sha256": "a83fc87d43d1a473ca9e2c228fa2b02d1b8fd1d412c5995860e09f4ec1e574ed",
+          "modified_after_install": false
+        }
+      ]
+    },
+    {
+      "package": "yara",
+      "version": "4.5.8_1",
+      "receipt": {
+        "homebrew_version": "7.0.8-50-g8d49321",
+        "installed_as_dependency": null,
+        "installed_on_request": true,
+        "poured_from_bottle": true,
+        "time": 1792398051,
+        "source": {
+          "spec": "stable",
+          "versions": {
+            "stable": "4.5.8",
+            "head": null,
+            "version_scheme": 0,
+            "compatibility_version": null
+          },
+          "path": "/Users/curtisfox/Library/Caches/Homebrew/api/internal/packages.arm64_tahoe.jws.json",
+          "tap_git_head": null,
+          "tap": "homebrew/core"
+        }
+      },
+      "binaries": [
+        {
+          "name": "yara",
+          "size": 578672,
+          "mtime": 1792398051.654222,
+          "sha256": "6e680213b0938cedd315106f1074b8d141d7d79552b994b046e5101d52fd5351",
+          "modified_after_install": false
+        },
+        {
+          "name": "yarac",
+          "size": 53424,
+          "mtime": 1792398051.6541529,
+          "sha256": "aa16dfe11ee117efd4e4866bb595634af69070b1b9aba9faded47d65587835ed",
+          "modified_after_install": false
+        }
+      ]
+    },
+    {
+      "package": "yara-x",
+      "version": "1.21.0",
+      "receipt": {
+        "homebrew_version": "7.0.7-23-g9763df7",
+        "installed_as_dependency": null,
+        "installed_on_request": true,
+        "poured_from_bottle": true,
+        "time": 1792414091,
+        "source": {
+          "spec": "stable",
+          "versions": {
+            "stable": "1.21.0",
+            "head": null,
+            "version_scheme": 0,
+            "compatibility_version": null
+          },
+          "path": "/Users/curtisfox/Library/Caches/Homebrew/api/internal/packages.arm64_tahoe.jws.json",
+          "tap_git_head": null,
+          "tap": "homebrew/core"
+        }
+      },
+      "binaries": [
+        {
+          "name": "yr",
+          "size": 32896720,
+          "mtime": 1790668772.0,
+          "sha256": "9051682548e493ab791e954a8ed56f0eb370649d859d8bdbc9a0299d42b093d3",
+          "modified_after_install": false
+        }
+      ]
+    },
+    {
+      "package": "zeek",
+      "version": "8.2.0",
+      "receipt": {
+        "homebrew_version": "5.1.11-66-ga1497e3",
+        "installed_as_dependency": null,
+        "installed_on_request": true,
+        "poured_from_bottle": true,
+        "time": 1780725064,
+        "source": {
+          "spec": "stable",
+          "versions": {
+            "stable": "8.2.0",
+            "head": null,
+            "version_scheme": 0,
+            "compatibility_version": null
+          },
+          "path": "/Users/curtisfox/Library/Caches/Homebrew/api/formula.jws.json",
+          "tap_git_head": null,
+          "tap": "homebrew/core"
+        }
+      },
+      "binaries": [
+        {
+          "name": "bifcl",
+          "size": 116432,
+          "mtime": 1780725064.7993727,
+          "sha256": "0c84b64e1bda325075f88ae7b24857440d2671490f7b55bedbf6aa3e35feedce",
+          "modified_after_install": false
+        },
+        {
+          "name": "binpac",
+          "size": 380704,
+          "mtime": 1780725064.8268235,
+          "sha256": "713f1cb76b8344a741257e2e64a796298ac4e73016cf28931f0e66d04b7507af",
+          "modified_after_install": false
+        },
+        {
+          "name": "btest",
+          "size": 110284,
+          "mtime": 1778610087.0,
+          "sha256": "b64ee819fac9dbf2996fa14feae1f6fd66fc82b919d8f872a00777d6bda7cc4a",
+          "modified_after_install": false
+        },
+        {
+          "name": "btest-ask-update",
+          "size": 1145,
+          "mtime": 1778610087.0,
+          "sha256": "6129f3e9e3895f38aa9e946c5044fd04d861e4101424e83835801cfed3900b6b",
+          "modified_after_install": false
+        },
+        {
+          "name": "btest-bg-run",
+          "size": 1026,
+          "mtime": 1778610087.0,
+          "sha256": "fddbdb42e04c34610bc5f9667439d6fba73522a4c3445068018bb9968786cb4b",
+          "modified_after_install": false
+        },
+        {
+          "name": "btest-bg-run-helper",
+          "size": 3011,
+          "mtime": 1778610087.0,
+          "sha256": "7346891c8324e19488610b7def38c020ed107ad62f99ca281610e802f85898f1",
+          "modified_after_install": false
+        },
+        {
+          "name": "btest-bg-wait",
+          "size": 5428,
+          "mtime": 1778610087.0,
+          "sha256": "9816c474124119a53183ad676b7aed7901f44950c27a3535b045a5009eb482b6",
+          "modified_after_install": false
+        },
+        {
+          "name": "btest-diff",
+          "size": 8259,
+          "mtime": 1778610087.0,
+          "sha256": "2703a4f0afe8f2d1f4afc0b3af883dc88fb3abd8e61dbf2e24d9185de1b8e8e1",
+          "modified_after_install": false
+        },
+        {
+          "name": "btest-diff-rst",
+          "size": 426,
+          "mtime": 1778610087.0,
+          "sha256": "ef722c733f9fc1d6dc6645c73565c4c249bbf22940423f79d807c886dbb96586",
+          "modified_after_install": false
+        },
+        {
+          "name": "btest-progress",
+          "size": 1300,
+          "mtime": 1778610087.0,
+          "sha256": "9237cb3527cdc8d6166e985f50304728172af315fba1ae08305cfcc96afec681",
+          "modified_after_install": false
+        },
+        {
+          "name": "btest-rst-cmd",
+          "size": 3534,
+          "mtime": 1778610087.0,
+          "sha256": "3a1132784bd83aa2964d94dbd29defa7fb4b1650f33edbc6e5f1529d67187066",
+          "modified_after_install": false
+        },
+        {
+          "name": "btest-rst-include",
+          "size": 410,
+          "mtime": 1778610087.0,
+          "sha256": "e7b557e458f20220440a79f643ec72cd4a32257cfe78a33eeefaba8e8535ece4",
+          "modified_after_install": false
+        },
+        {
+          "name": "btest-rst-pipe",
+          "size": 156,
+          "mtime": 1778610087.0,
+          "sha256": "393a761960f727245c514089533412a15fb23dd4f8f1a8428f84a218c6cd2a93",
+          "modified_after_install": false
+        },
+        {
+          "name": "btest-setsid",
+          "size": 224,
+          "mtime": 1778610087.0,
+          "sha256": "74349eb40c0a471d55fd5059b024991006f7cb968376879f3011003ef1d253d2",
+          "modified_after_install": false
+        },
+        {
+          "name": "capstats",
+          "size": 72432,
+          "mtime": 1780725064.853801,
+          "sha256": "8cdab23923ade79391886b38886cc93f3b6ecd0ba6871a7bbc301a50aefb584e",
+          "modified_after_install": false
+        },
+        {
+          "name": "hilti-config",
+          "size": 80784,
+          "mtime": 1778610087.0,
+          "sha256": "63b7f9a5fe972e0c330fdc4b9f7c6ddc638afb471b01092cbc310c3ab89975b3",
+          "modified_after_install": false
+        },
+        {
+          "name": "hiltic",
+          "size": 80616,
+          "mtime": 1778610087.0,
+          "sha256": "8372f4d57723826e29adbffe60b5376932e8bd11227e5a70f8ea64ae7d5d4b70",
+          "modified_after_install": false
+        },
+        {
+          "name": "paraglob-test",
+          "size": 114000,
+          "mtime": 1780725064.8802078,
+          "sha256": "c93d4c41340f31fb03a7d41832c22a7b47e0b95617fd7255ae0c18bc3ba0a274",
+          "modified_after_install": false
+        },
+        {
+          "name": "spicy-build",
+          "size": 4054,
+          "mtime": 1778610087.0,
+          "sha256": "8f1c99d035d183ce366552397c9ed77d359cf82b6d70eaa959da5696a4f61a2f",
+          "modified_after_install": false
+        },
+        {
+          "name": "spicy-config",
+          "size": 83200,
+          "mtime": 1778610087.0,
+          "sha256": "269cad90dfb54b99c84c2d2f27f415950ecff7faca11602f526beb60abb0827e",
+          "modified_after_install": false
+        },
+        {
+          "name": "spicy-driver",
+          "size": 116048,
+          "mtime": 1778610087.0,
+          "sha256": "2c06a3624645bbd58231495efed909003099fbdbe1200ac583211267fff2cf69",
+          "modified_after_install": false
+        },
+        {
+          "name": "spicy-dump",
+          "size": 211784,
+          "mtime": 1778610087.0,
+          "sha256": "bc3ad47026ce987a0f9b779f383f35868aba4c9c0b68caa045e9c8b8b6123ab2",
+          "modified_after_install": false
+        },
+        {
+          "name": "spicy-precompile-headers",
+          "size": 2563,
+          "mtime": 1778610087.0,
+          "sha256": "3a593855ce8b3ec5335b9d894ee2cea2df6b83e6f01c625878d387eb6e26ff79",
+          "modified_after_install": false
+        },
+        {
+          "name": "spicyc",
+          "size": 82648,
+          "mtime": 1778610087.0,
+          "sha256": "e3f0786aa0432df7ff999fe6fb785eb7101dadc81e61a6794bb9fb1d911b2134",
+          "modified_after_install": false
+        },
+        {
+          "name": "spicyz",
+          "size": 732528,
+          "mtime": 1780725064.9084833,
+          "sha256": "01bb87d8cc28c612bdb019db3336991e6e7554532b5be4d2ad933f790223168e",
+          "modified_after_install": false
+        },
+        {
+          "name": "trace-summary",
+          "size": 41820,
+          "mtime": 1780725065.3356495,
+          "sha256": "72ddd55f666a76c9451fb385767fa450f0b9130122b30f2826747da139599a0e",
+          "modified_after_install": false
+        },
+        {
+          "name": "zeek",
+          "size": 19796704,
+          "mtime": 1780725065.0208416,
+          "sha256": "72244bde3e80f207f2a432fa31e8ad401e6c09c6b4dba54f9291607d4c4b2122",
+          "modified_after_install": false
+        },
+        {
+          "name": "zeek-archiver",
+          "size": 99184,
+          "mtime": 1780725065.049633,
+          "sha256": "beb30cf514aee702e21defd98254cc116323d6e36b5afa8e6797caaf2f179da1",
+          "modified_after_install": false
+        },
+        {
+          "name": "zeek-client",
+          "size": 2390,
+          "mtime": 1780725065.3359115,
+          "sha256": "4c9f05e2995659f902843bfa2731d9341e6141b1a5d31754448d697dc2102d0f",
+          "modified_after_install": false
+        },
+        {
+          "name": "zeek-cluster-layout-generator",
+          "size": 60448,
+          "mtime": 1780725065.0767653,
+          "sha256": "887ebba0ba19ff9e4e4b914a82513dba293eb1fc4d132adb5667882b42fc90f5",
+          "modified_after_install": false
+        },
+        {
+          "name": "zeek-config",
+          "size": 5367,
+          "mtime": 1780725065.3361802,
+          "sha256": "759843539f43689d3867dd1d40ad167b3e3fb0b41103d7e488c1e504bce8d33c",
+          "modified_after_install": false
+        },
+        {
+          "name": "zeek-cut",
+          "size": 69552,
+          "mtime": 1780725065.1036708,
+          "sha256": "8003991209aaf1edf2313443cb88f0f126e3e5d4a2e76695aab0051b8f569cee",
+          "modified_after_install": false
+        },
+        {
+          "name": "zeek-systemd-generator",
+          "size": 153136,
+          "mtime": 1780725065.1307514,
+          "sha256": "5366943471e91ac14287d88465406c614799c1067615c76568bae9efa1349483",
+          "modified_after_install": false
+        },
+        {
+          "name": "zeekctl",
+          "size": 29372,
+          "mtime": 1780725065.336445,
+          "sha256": "44fc0c366c88841f521a577ceda0306025f028e59121f5e7dfafa9558d2d6eff",
+          "modified_after_install": false
+        },
+        {
+          "name": "zkg",
+          "size": 107218,
+          "mtime": 1780725065.3367796,
+          "sha256": "f7c2860edda3cbe8e7d18fac0ed2acfa3adaf0c10baaab6f3a31cad061a57845",
+          "modified_after_install": false
+        }
+      ]
+    }
+  ],
+  "python_venv_record_verification": [
+    {
+      "venv": "/Users/curtisfox/Library/Application Support/pipx/venvs/mvt",
+      "package": "mvt-2026.9.28",
+      "files_verified": 167,
+      "mismatches": [],
+      "missing": [],
+      "status": "CLEAN_MATCHES_WHEEL_RECORD"
+    }
+  ],
+  "process_tree_summary": {
+    "total_processes": 641,
+    "user_501_process_count": 357,
+    "anomalies": [
+      {
+        "type": "ZOMBIE_PROCESS",
+        "proc": {
+          "pid": 1119,
+          "ppid": 1112,
+          "pgid": 1112,
+          "uid": 501,
+          "user": "curtisfox",
+          "stat": "Z+",
+          "etime": "02:21:54",
+          "cmd": "<defunct>"
+        }
+      },
+      {
+        "type": "ZOMBIE_PROCESS",
+        "proc": {
+          "pid": 1138,
+          "ppid": 1112,
+          "pgid": 1112,
+          "uid": 501,
+          "user": "curtisfox",
+          "stat": "Z+",
+          "etime": "02:21:20",
+          "cmd": "<defunct>"
+        }
+      }
+    ],
+    "non_apple_system_processes": [
+      {
+        "pid": 108,
+        "ppid": 1,
+        "pgid": 108,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:25:50",
+        "cmd": "endpointsecurityd"
+      },
+      {
+        "pid": 272,
+        "ppid": 1,
+        "pgid": 272,
+        "uid": 202,
+        "user": "_coreaudiod",
+        "stat": "Ss",
+        "etime": "02:25:49",
+        "cmd": "Core Audio Driver (ParrotAudioPlugin.driver)"
+      },
+      {
+        "pid": 663,
+        "ppid": 1,
+        "pgid": 663,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:25:21",
+        "cmd": "automountd"
+      },
+      {
+        "pid": 7891,
+        "ppid": 1,
+        "pgid": 7891,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "38:54",
+        "cmd": "doubleagentd"
+      },
+      {
+        "pid": 682,
+        "ppid": 639,
+        "pgid": 682,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:25:20",
+        "cmd": "login -pf curtisfox"
+      },
+      {
+        "pid": 686,
+        "ppid": 639,
+        "pgid": 686,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "02:25:20",
+        "cmd": "login -pfl curtisfox /bin/bash -c exec -la zsh /bin/zsh"
+      },
+      {
+        "pid": 5379,
+        "ppid": 639,
+        "pgid": 5379,
+        "uid": 0,
+        "user": "root",
+        "stat": "Ss",
+        "etime": "56:52",
+        "cmd": "login -pf curtisfox"
+      },
+      {
+        "pid": 10504,
+        "ppid": 10434,
+        "pgid": 10434,
+        "uid": 0,
+        "user": "root",
+        "stat": "R+",
+        "etime": "00:00",
+        "cmd": "ps -axo pid,ppid,pgid,uid,user,stat,etime,command"
+      }
+    ],
+    "user_501_non_system_processes": [
+      {
+        "pid": 642,
+        "ppid": 1,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:25:22",
+        "cmd": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+      },
+      {
+        "pid": 647,
+        "ppid": 1,
+        "pgid": 647,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:25:22",
+        "cmd": "/Applications/Sublime Text.app/Contents/MacOS/sublime_text"
+      },
+      {
+        "pid": 681,
+        "ppid": 1,
+        "pgid": 680,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:25:20",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/chrome_crashpad_handler --monitor-self-annotation=ptype=crashpad-handler --database=/Users/curtisfox/Library/Application Support/Google/Chrome/Crashpad --url=https://clients2.google.com/cr/report --annotation=channel= --annotation=plat=OS X --annotation=prod=Chrome_Mac --annotation=ver=156.0.8078.48 --handshake-fd=5"
+      },
+      {
+        "pid": 712,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:25:20",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif) --type=gpu-process --gpu-recent-crash-count=0 --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --metrics-shmem-handle=1752395122,r,95844509854065372,3401684277044482104,262144 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=17"
+      },
+      {
+        "pid": 716,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:25:20",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif) --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --shared-files --metrics-shmem-handle=1752395122,r,10517188517034065740,682794048061284375,524288 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=17"
+      },
+      {
+        "pid": 724,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:25:19",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif) --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-GB --service-sandbox-type=service --shared-files --metrics-shmem-handle=1752395122,r,2911318373801223557,8790248312635874080,524288 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=30"
+      },
+      {
+        "pid": 731,
+        "ppid": 1,
+        "pgid": 730,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:25:19",
+        "cmd": "/Applications/Sublime Text.app/Contents/MacOS/crash_handler --no-rate-limit --database=/Users/curtisfox/Library/Caches/Sublime Text/Crash Reports --metrics-dir=/Users/curtisfox/Library/Caches/Sublime Text/Crash Reports --url=https://crash-server.sublimehq.com/api/upload --annotation=hash=10714732656359389004 --annotation=ident=sublime_text_4215 --handshake-fd=6"
+      },
+      {
+        "pid": 761,
+        "ppid": 647,
+        "pgid": 647,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:25:17",
+        "cmd": "/Applications/Sublime Text.app/Contents/MacOS/plugin_host-3.14 647 /Applications/Sublime Text.app/Contents/MacOS/sublime_text  true /Users/curtisfox/Library/Application Support/Sublime Text /Users/curtisfox/Library/Caches/Sublime Text /Applications/Sublime Text.app/Contents/MacOS/Packages"
+      },
+      {
+        "pid": 789,
+        "ppid": 1,
+        "pgid": 789,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:25:16",
+        "cmd": "Contents/MacOS/Proton Drive"
+      },
+      {
+        "pid": 833,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:25:12",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --top-chrome-webui --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=12 --launch-time-ticks=47841056 --shared-files --metrics-shmem-handle=1752395122,r,13475368995311284064,17876148619642280203,1572864 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190708997556373682 --seatbelt-client=152"
+      },
+      {
+        "pid": 851,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:25:10",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=23 --launch-time-ticks=49958513 --shared-files --metrics-shmem-handle=1752395122,r,4674983596470933772,3767542712380808069,1572864 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190709007863834021 --seatbelt-client=173"
+      },
+      {
+        "pid": 856,
+        "ppid": 1,
+        "pgid": 856,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:25:09",
+        "cmd": "cloudphotod"
+      },
+      {
+        "pid": 1051,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:23:01",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=29 --launch-time-ticks=178746584 --shared-files --metrics-shmem-handle=1752395122,r,4026739125918478723,11943598326159293930,1572864 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190709013486085115 --seatbelt-client=200"
+      },
+      {
+        "pid": 9924,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "04:37",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=444 --launch-time-ticks=8396893322 --shared-files --metrics-shmem-handle=1752395122,r,13550198293523124414,15226480406446584963,1572864 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190709402358452450 --seatbelt-client=175"
+      },
+      {
+        "pid": 10499,
+        "ppid": 642,
+        "pgid": 642,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "00:03",
+        "cmd": "/Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/156.0.8078.48/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --extension-process --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=457 --launch-time-ticks=8670352118 --shared-files --metrics-shmem-handle=1752395122,r,6376065061154501144,17726540701573925271,1572864 --field-trial-handle=1718379636,r,8899452647355233969,13238157635885604992,262144 --variations-seed-version=20261023-090041.867000-production --pseudonymization-salt-handle=1935764596,r,18359190237544275662,5602454519388628240,4 --trace-process-track-uuid=3190709414539996487 --seatbelt-client=178"
+      },
+      {
+        "pid": 684,
+        "ppid": 682,
+        "pgid": 684,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S+",
+        "etime": "02:25:20",
+        "cmd": "-zsh"
+      },
+      {
+        "pid": 689,
+        "ppid": 686,
+        "pgid": 689,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S",
+        "etime": "02:25:20",
+        "cmd": "-zsh"
+      },
+      {
+        "pid": 1112,
+        "ppid": 689,
+        "pgid": 1112,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S+",
+        "etime": "02:22:01",
+        "cmd": "agy"
+      },
+      {
+        "pid": 1119,
+        "ppid": 1112,
+        "pgid": 1112,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "Z+",
+        "etime": "02:21:54",
+        "cmd": "<defunct>"
+      },
+      {
+        "pid": 1138,
+        "ppid": 1112,
+        "pgid": 1112,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "Z+",
+        "etime": "02:21:20",
+        "cmd": "<defunct>"
+      },
+      {
+        "pid": 5380,
+        "ppid": 5379,
+        "pgid": 5380,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "S+",
+        "etime": "56:52",
+        "cmd": "-zsh"
+      },
+      {
+        "pid": 10434,
+        "ppid": 1112,
+        "pgid": 10434,
+        "uid": 501,
+        "user": "curtisfox",
+        "stat": "Ss+",
+        "etime": "00:19",
+        "cmd": "/opt/homebrew/Cellar/python@3.14/3.14.8_2/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python /Users/curtisfox/.gemini/antigravity-cli/brain/231f58a7-d976-4ee3-b1bd-a7ee9945101d/scratch/audit_forensic_tools.py"
+      }
+    ]
+  }
+}

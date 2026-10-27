@@ -1,0 +1,189 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/.hermes/cron:
+total 960
+drwx------   25 curtisfox  staff     800 24 Oct 07:55 .
+drwx------  100 curtisfox  staff    3200 24 Oct 07:54 ..
+-rw-r--r--@   1 curtisfox  staff    8196  7 Oct 05:44 .DS_Store
+-rw-r--r--    1 curtisfox  staff       0  3 Oct 01:17 .fire-1c1eff6eed075f529fe267a786f50770.lock
+-rw-r--r--    1 curtisfox  staff       0  2 Oct 09:04 .fire-3252ef0f35c25c4e8861eef86b74e141.lock
+-rw-r--r--    1 curtisfox  staff       0 16 Sep 07:21 .fire-351a6324a52a5239bc1500cffdbbcc4d.lock
+-rw-r--r--    1 curtisfox  staff       0  3 Oct 13:09 .fire-60d3780e2f8e5b56ad05551b6186a767.lock
+-rw-r--r--    1 curtisfox  staff       0  2 Oct 13:17 .fire-a7706dc088215216ab4b894ea3d49a04.lock
+-rw-r--r--    1 curtisfox  staff       0  9 Sep 11:43 .jobs.lock
+-rw-r--r--    1 curtisfox  staff       0 24 Oct 07:55 .tick.lock
+-rw-------    1 curtisfox  staff       2 19 Oct 16:10 catch_up_occurrences
+-rw-r--r--    1 curtisfox  staff  225280 24 Oct 06:00 executions.db
+-rw-------    1 curtisfox  staff   19412 24 Oct 06:00 jobs.json
+-rw-------    1 curtisfox  staff   16582 21 Oct 17:43 jobs.json.pre-enable-20261021-174330
+-rw-------    1 curtisfox  staff   16512 21 Oct 17:28 jobs.json.pre-scrub-20261021-172803
+-rw-------    1 curtisfox  staff   15211  8 Oct 05:05 jobs.json.pre-TJR-bak
+-rw-r--r--    1 curtisfox  staff   12288  2 Oct 09:04 notepad.db
+-rw-r--r--    1 curtisfox  staff   32768 24 Oct 06:00 notepad.db-shm
+-rw-r--r--    1 curtisfox  staff       0 18 Oct 06:00 notepad.db-wal
+drwx------   55 curtisfox  staff    1760 17 Oct 15:18 output
+-rw-r--r--    1 curtisfox  staff     166  6 Oct 10:18 persisted_error_recoveries.jsonl
+-rw-------    1 curtisfox  staff      21 24 Oct 07:55 ticker_heartbeat
+-rw-------    1 curtisfox  staff      17 24 Oct 07:55 ticker_last_success
+-rw-r--r--    1 curtisfox  staff     240  4 Oct 07:00 timezone_migration_catchups.jsonl
+-rw-r--r--    1 curtisfox  staff   70069 17 Oct 15:18 usage_audit.jsonl
+
+/Users/curtisfox/.hermes/logs:
+total 284128
+drwx------   24 curtisfox  staff        768 23 Oct 21:04 .
+drwx------  100 curtisfox  staff       3200 24 Oct 07:54 ..
+-rw-r--r--@   1 curtisfox  staff       6148 20 Oct 21:14 .DS_Store
+-rw-r--r--    1 curtisfox  staff    2542073 24 Oct 07:51 agent.log
+-rw-r--r--    1 curtisfox  staff    5242874 23 Oct 13:14 agent.log.1
+-rw-r--r--    1 curtisfox  staff    5235896 22 Oct 20:04 agent.log.2
+-rw-r--r--    1 curtisfox  staff    5236484 22 Oct 18:09 agent.log.3
+drwx------    8 curtisfox  staff        256 21 Oct 16:15 curator
+-rw-r--r--    1 curtisfox  staff    1458012 24 Oct 07:51 errors.log
+-rw-r--r--    1 curtisfox  staff    2092878 23 Oct 21:04 errors.log.1
+-rw-r--r--    1 curtisfox  staff    2090874 23 Oct 05:15 errors.log.2
+-rw-r--r--    1 curtisfox  staff          0  9 Sep 11:43 gateway_faulthandler.log
+-rw-r--r--    1 curtisfox  staff      48694 24 Oct 07:30 gateway-exit-diag.log
+-rw-------    1 curtisfox  staff      49818 22 Oct 14:48 gateway-shutdown-diag.log
+-rw-r--r--    1 curtisfox  staff  100868892 24 Oct 07:51 gateway.error.log
+-rw-r--r--    1 curtisfox  staff    1438130 24 Oct 07:51 gateway.log
+-rw-r--r--    1 curtisfox  staff    5242831 22 Oct 22:05 gateway.log.1
+-rw-r--r--    1 curtisfox  staff       5796 22 Oct 15:54 install.log
+-rw-r--r--    1 curtisfox  staff         88 30 Sep 14:18 launchd-reload.log
+-rw-r--r--    1 curtisfox  staff      41170 24 Oct 07:55 mcp-stderr.log
+drwx------   66 curtisfox  staff       2112 24 Oct 06:16 process-results
+-rw-r--r--    1 curtisfox  staff       4830 22 Oct 12:10 scratch-prune.log
+drwxr-xr-x   30 curtisfox  staff        960 23 Oct 16:10 update_receipts
+-rw-r--r--    1 curtisfox  staff      37989 19 Oct 19:07 update.log
+
+/Users/curtisfox/.hermes/memories:
+total 336
+drwx------    7 curtisfox  staff     224 20 Oct 02:03 .
+drwx------  100 curtisfox  staff    3200 24 Oct 07:54 ..
+-rw-------    1 curtisfox  staff    3942 20 Oct 02:03 MEMORY.md
+-rw-------    1 curtisfox  staff       0  9 Sep 15:15 MEMORY.md.lock
+-rw-r--r--    1 curtisfox  staff  161962 18 Oct 10:13 staying-decision-2026-10-17.md
+-rw-------@   1 curtisfox  staff    1911  2 Oct 11:50 USER.md
+-rw-------    1 curtisfox  staff       0  9 Sep 12:16 USER.md.lock
+
+/Users/curtisfox/.hermes/profiles/default:
+total 0
+drwxr-xr-x  3 curtisfox  staff   96 15 Oct 10:20 .
+drwxr-xr-x  4 curtisfox  staff  128 15 Oct 10:20 ..
+drwxr-xr-x  3 curtisfox  staff   96 15 Oct 10:20 skills
+
+/Users/curtisfox/.hermes/profiles/researcher:
+total 156520
+drwx------  46 curtisfox  staff      1472 24 Oct 07:30 .
+drwxr-xr-x   4 curtisfox  staff       128 15 Oct 10:20 ..
+drwxr-xr-x   3 curtisfox  staff        96  8 Oct 05:47 .curator_backups
+-rw-------   1 curtisfox  staff     26731  2 Oct 08:37 .env
+-rw-r--r--   1 curtisfox  staff         0 22 Oct 15:04 .env.lock
+-rw-r--r--   1 curtisfox  staff         0 24 Oct 07:30 .mcp-discovery.lock
+drwx------   2 curtisfox  staff        64  2 Oct 08:37 audio_cache
+-rw-r--r--   1 curtisfox  staff         0 19 Oct 18:37 auth.lock
+drwxr-xr-x   3 curtisfox  staff        96  2 Oct 08:37 backups
+drwxr-xr-x  14 curtisfox  staff       448 22 Oct 15:55 cache
+-rw-------   1 curtisfox  staff      3389 22 Oct 15:04 config.yaml
+-rw-r--r--   1 curtisfox  staff       125  7 Oct 07:20 context_length_cache.yaml
+drwx------   8 curtisfox  staff       256 24 Oct 07:55 cron
+-rw-------   1 curtisfox  staff       242 24 Oct 07:30 gateway.lock
+drwxr-xr-x   2 curtisfox  staff        64  2 Oct 08:37 home
+drwx------   2 curtisfox  staff        64  2 Oct 08:37 hooks
+drwx------   2 curtisfox  staff        64  2 Oct 08:37 image_cache
+drwx------   9 curtisfox  staff       288  7 Oct 15:57 logs
+drwxr-xr-x   6 curtisfox  staff       192  2 Oct 08:40 lsp
+drwx------   5 curtisfox  staff       160  9 Oct 18:55 memories
+-rw-------   1 curtisfox  staff        36  9 Oct 16:53 models_dev_cache.etag
+-rw-r--r--   1 curtisfox  staff   5375295  9 Oct 16:53 models_dev_cache.json
+drwx------   2 curtisfox  staff        64  2 Oct 08:37 pairing
+drwxr-xr-x   2 curtisfox  staff        64  2 Oct 08:37 plans
+drwxr-xr-x   3 curtisfox  staff        96  2 Oct 12:52 platforms
+drwxr-xr-x   4 curtisfox  staff       128 23 Oct 16:10 plugin-update-checks
+drwxr-xr-x   2 curtisfox  staff        64  2 Oct 12:52 plugins
+-rw-r--r--   1 curtisfox  staff         2 24 Oct 07:30 processes.json
+-rw-r--r--   1 curtisfox  staff         0 22 Oct 15:55 processes.json.lock
+-rw-r--r--   1 curtisfox  staff       253  2 Oct 08:37 profile.yaml
+drwxr-xr-x   5 curtisfox  staff       160 22 Oct 15:55 runtime
+drwxr-xr-x   3 curtisfox  staff        96  2 Oct 08:41 sandboxes
+drwx------  21 curtisfox  staff       672  4 Oct 11:30 sessions
+drwx------  29 curtisfox  staff       928 22 Oct 15:54 skills
+drwxr-xr-x   2 curtisfox  staff        64  2 Oct 08:37 skins
+-rw-r--r--   1 curtisfox  staff      2307  3 Oct 07:17 SOUL.md
+drwxr-xr-x   3 curtisfox  staff        96  9 Oct 05:50 source-checks
+-rw-------   1 curtisfox  staff  72425472 24 Oct 07:30 state.db
+-rw-------   1 curtisfox  staff     32768 24 Oct 07:30 state.db-shm
+-rw-------   1 curtisfox  staff    263712 24 Oct 07:30 state.db-wal
+-rw-r--r--   1 curtisfox  staff         0  2 Oct 08:39 state.db.auto-maintenance.lock
+-rw-r--r--   1 curtisfox  staff         0  2 Oct 08:39 state.db.fts_rebuild.lock
+-rw-r--r--   1 curtisfox  staff         0  2 Oct 08:39 state.db.quarantine.lock
+drwxr-xr-x   3 curtisfox  staff        96  9 Oct 16:54 terminal-sessions
+drwx------   3 curtisfox  staff        96  8 Oct 13:10 vault
+drwxr-xr-x   2 curtisfox  staff        64  2 Oct 08:37 workspace
+
+/Users/curtisfox/.hermes/runtime:
+total 8
+drwxr-xr-x    6 curtisfox  staff   192 24 Oct 06:26 .
+drwx------  100 curtisfox  staff  3200 24 Oct 07:54 ..
+-rw-r--r--    1 curtisfox  staff    15 24 Oct 06:26 active_sessions.json
+-rw-r--r--    1 curtisfox  staff     0  9 Sep 11:43 active_sessions.lock
+drwx------    3 curtisfox  staff    96 22 Oct 15:55 bot_live_delivery
+-rw-r--r--    1 curtisfox  staff     0 20 Sep 15:19 wake-word.lock
+
+/Users/curtisfox/.hermes/skills:
+total 1504
+drwx------   36 curtisfox  staff    1152 24 Oct 07:30 .
+drwx------  100 curtisfox  staff    3200 24 Oct 07:54 ..
+drwxr-xr-x    4 curtisfox  staff     128 21 Oct 16:15 .archive
+-rw-------    1 curtisfox  staff    2727 24 Oct 07:30 .bundled_manifest
+drwxr-xr-x    4 curtisfox  staff     128  7 Oct 15:57 .curator_backups
+-rw-r--r--@   1 curtisfox  staff  705391 24 Oct 06:12 .curator_ledger.jsonl
+-rw-------    1 curtisfox  staff     386 22 Oct 15:04 .curator_state
+-rw-r--r--@   1 curtisfox  staff    6148 17 Oct 14:59 .DS_Store
+drwxr-xr-x    9 curtisfox  staff     288 16 Sep 08:01 .hub
+drwxr-xr-x   41 curtisfox  staff    1312 23 Oct 21:43 .locks
+-rw-------    1 curtisfox  staff   44668 24 Oct 06:12 .usage.json
+-rw-r--r--    1 curtisfox  staff       0  9 Sep 11:49 .usage.json.lock
+drwxr-xr-x    7 curtisfox  staff     224 30 Sep 14:17 apple
+drwxr-xr-x   11 curtisfox  staff     352 23 Oct 16:24 autonomous-ai-agents
+drwxr-xr-x    4 curtisfox  staff     128 17 Oct 16:48 cli-adapter-toolkit
+drwxr-xr-x   14 curtisfox  staff     448 19 Oct 19:06 creative
+drwxr-xr-x    4 curtisfox  staff     128 20 Oct 01:17 defsec-toolkit
+drwxr-xr-x    7 curtisfox  staff     224 23 Oct 21:43 devops
+drwxr-xr-x    6 curtisfox  staff     192 23 Oct 11:00 email
+drwxr-xr-x    4 curtisfox  staff     128 18 Oct 10:12 fpv-drone
+drwxr-xr-x    3 curtisfox  staff      96 16 Sep 08:02 health
+drwxr-xr-x    3 curtisfox  staff      96  2 Oct 17:14 health-tech
+drwxr-xr-x    5 curtisfox  staff     160 20 Oct 23:43 incoming-language-analysis
+drwxr-xr-x    4 curtisfox  staff     128 17 Oct 07:27 incoming-music-analysis
+drwxr-xr-x    6 curtisfox  staff     192 21 Oct 16:15 media
+drwxr-xr-x    3 curtisfox  staff      96 14 Oct 22:11 merch-sourcing
+drwxr-xr-x    3 curtisfox  staff      96  8 Oct 14:34 meta
+drwxr-xr-x    4 curtisfox  staff     128 16 Sep 08:02 neurokit2
+drwxr-xr-x    5 curtisfox  staff     160 30 Sep 17:57 note-taking
+drwxr-xr-x    3 curtisfox  staff      96  8 Oct 15:12 orchestration
+drwxr-xr-x    7 curtisfox  staff     224 14 Oct 11:29 product
+drwxr-xr-x   18 curtisfox  staff     576 23 Oct 16:24 productivity
+drwxr-xr-x   18 curtisfox  staff     576 23 Oct 21:43 research
+drwxr-xr-x    4 curtisfox  staff     128  9 Sep 07:10 social-media
+drwxr-xr-x   23 curtisfox  staff     736 23 Oct 16:24 software-development
+drwxr-xr-x    4 curtisfox  staff     128 30 Sep 14:17 web
+
+/Users/curtisfox/.hermes/state:
+total 16
+drwxr-xr-x    6 curtisfox  staff   192 24 Oct 07:55 .
+drwx------  100 curtisfox  staff  3200 24 Oct 07:54 ..
+-rw-r--r--    1 curtisfox  staff     0 24 Oct 06:26 dashboard_clients.heartbeat
+-rw-------    1 curtisfox  staff   177 24 Oct 07:55 gateway.heartbeat
+-rw-------    1 curtisfox  staff   177 24 Oct 07:30 gateway.lifecycle.json
+srwxr-xr-x    1 curtisfox  staff     0 24 Oct 07:30 gateway.loop-tick.847.sock
+
+/Users/curtisfox/.local/state/hermes/gateway-locks:
+total 24
+drwx------  7 curtisfox  staff  224 24 Oct 07:30 .
+drwxr-xr-x  3 curtisfox  staff   96  9 Sep 11:43 ..
+drwxr-xr-x  3 curtisfox  staff   96 19 Oct 19:07 .host-update-restart.mutex
+-rw-------  1 curtisfox  staff  341 24 Oct 07:30 host-gateway.json
+-rw-r--r--  1 curtisfox  staff    0 30 Sep 14:18 host-gateway.lock
+-rwxr-xr-x  1 curtisfox  staff  394 24 Oct 07:30 slack-app-token-80f495ad6bfcc84a.lock
+-rwxr-xr-x  1 curtisfox  staff  400 24 Oct 07:30 telegram-bot-token-b8db9b5ab4bfed9f.lock

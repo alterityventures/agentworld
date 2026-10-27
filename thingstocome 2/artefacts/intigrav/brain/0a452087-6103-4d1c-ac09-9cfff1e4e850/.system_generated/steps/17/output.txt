@@ -1,0 +1,56 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/Applications:
+total 16
+drwx------@   5 curtisfox  staff   160 21 Oct 01:59 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+-rw-r--r--@   1 curtisfox  staff  6148 17 Feb  2026 .DS_Store
+-rw-r--r--@   1 curtisfox  staff     0 16 Apr  2024 .localized
+drwx------@   4 curtisfox  staff   128  4 May 22:41 Chrome Apps.localized
+
+/Users/curtisfox/bin:
+total 40
+drwxr-xr-x    6 curtisfox  staff   192  7 Oct 14:33 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+-rwxr-xr-x    1 curtisfox  staff  2120  7 Oct 14:33 exo-backend.sh
+-rwxr-xr-x    1 curtisfox  staff   298  2 Oct 09:41 exo-https-frontend.sh
+-rwxr-xr-x    1 curtisfox  staff  4994 16 Sep 07:23 exo-secure-backup.sh
+-rwxr-xr-x    1 curtisfox  staff   262 16 Sep 13:00 exo-testbed-server.sh
+
+/Users/curtisfox/gem:
+total 0
+drwxr-xr-x    2 curtisfox  staff    64 22 Oct 14:28 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+
+/Users/curtisfox/herescratch:
+total 0
+drwxr-xr-x    3 curtisfox  staff    96 10 Oct 06:04 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+drwxr-xr-x    3 curtisfox  staff    96 10 Oct 06:04 census-scratch
+
+/Users/curtisfox/projects:
+total 16
+drwxr-xr-x@   4 curtisfox  staff   128  5 May 07:21 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+-rw-------@   1 curtisfox  staff   358  4 May 18:30 019deac9-89ee-757b-91c6-02bd0a30d71a.json
+-rw-------@   1 curtisfox  staff   357  4 May 18:30 019deb31-b944-77ba-acbe-a33c5568c193.json
+
+/Users/curtisfox/scratch:
+total 2144
+drwxr-xr-x    5 curtisfox  staff     160 23 Oct 02:55 .
+drwxr-xr-x+ 122 curtisfox  staff    3904 24 Oct 07:32 ..
+-rwx------@   1 curtisfox  staff    1799 23 Oct 02:45 b862637a242a4033f1ba3be874e038f3a95ab29277da4c878f7c162d
+-rwx------    1 curtisfox  staff  361873 23 Oct 02:45 b862637a242a4033f1ba3be874e038f3a95ab29277da4c878f7c162d (1)
+-rwx------    1 curtisfox  staff  726710 23 Oct 02:45 PyYAML-5.4.1-cp36-cp36m-manylinux2014_aarch64.whl
+
+/Users/curtisfox/tools:
+total 40
+drwxr-xr-x    8 curtisfox  staff   256 19 Oct 17:40 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+-rw-r--r--@   1 curtisfox  staff  6148 19 Oct 17:40 .DS_Store
+-rwxr-xr-x    1 curtisfox  staff  9075  6 Jun 16:48 deploy_timesketch.sh
+drwxrwxr-x@  22 curtisfox  staff   704  4 Jun 14:31 dftimewolf-main
+drwxr-xr-x@  17 curtisfox  staff   544  6 Jun 16:20 ghidra_12.1.2_PUBLIC
+drwxr-xr-x@  18 curtisfox  staff   576 13 May 05:03 plaso-20260512
+drwxr-xr-x    5 curtisfox  staff   160 19 Oct 17:40 timesketch-install

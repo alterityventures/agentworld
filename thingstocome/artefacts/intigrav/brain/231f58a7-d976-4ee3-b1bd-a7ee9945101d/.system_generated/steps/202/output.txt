@@ -1,0 +1,67 @@
+Command exited with code 0.
+
+Command output:
+/Applications:
+total 56
+drwxrwxr-x  33 root       admin   1056 24 Oct 05:17 .
+drwxr-xr-x  22 root       wheel    704  5 Feb  2026 ..
+-rw-r--r--@  1 curtisfox  admin  26628 24 Oct 05:44 .DS_Store
+-rw-r--r--   1 root       wheel      0  5 Feb  2026 .localized
+drwxrwxr-x@  5 root       wheel    160 12 Aug 13:27 Adobe Acrobat DC
+drwxrwxr-x   5 root       admin    160 21 Jul 13:35 Canon Utilities
+drwxr-xr-x@  3 curtisfox  admin     96 30 May 21:37 Docker.app
+drwxr-xr-x  16 curtisfox  admin    512 21 Sep 16:38 ghidra_12.1.4_PUBLIC
+drwxr-xr-x@  3 curtisfox  staff     96 16 Sep 03:13 GitHub Desktop.app
+drwxr-xr-x@  3 curtisfox  admin     96 20 Oct 13:05 Google Chrome.app
+drwxr-xr-x@  3 curtisfox  admin     96 24 Sep 02:41 Keka.app
+drwxr-xr-x@  3 curtisfox  admin     96 13 Oct 04:38 Maltego.app
+drwxr-xr-x@  3 curtisfox  admin     96 30 Dec  2023 Mounty.app
+drwxr-xr-x@  3 root       wheel     96  6 Feb  2024 Numbers.app
+drwxr-xr-x@  3 root       wheel     96  8 Jun 11:16 OneDrive.app
+drwxr-xr-x@  3 root       wheel     96  6 Feb  2024 Pages.app
+drwxr-xr-x@  3 curtisfox  admin     96  8 Oct 10:51 Proton Drive.app
+drwxr-xr-x@  3 curtisfox  admin     96 22 Oct 15:49 Proton Mail Uninstaller.app
+drwxr-xr-x@  3 curtisfox  admin     96  2 Oct 23:46 Proton Mail.app
+drwxr-xr-x@  3 curtisfox  staff     96  7 Oct 09:32 Proton Pass.app
+lrwxr-xr-x@  1 root       wheel     54  5 Feb  2026 Safari.app -> ../System/Cryptexes/App/System/Applications/Safari.app
+drwxr-xr-x@  3 curtisfox  staff     96  1 Jan  1980 Spotify.app
+drwxr-xr-x@  3 curtisfox  admin     96  8 Oct 14:26 Sublime Text.app
+drwxr-xr-x@  3 curtisfox  admin     96 25 Aug 03:35 Telegram.app
+drwxrwxr-x@  3 curtisfox  admin     96 17 Oct 05:29 Thunderbird.app
+drwxr-xr-x@  3 curtisfox  admin     96  2 Jun 19:57 Tor Browser.app
+drwxr-xr-x   3 root       wheel     96 15 Feb  2026 Utilities
+drwxr-xr-x@  3 curtisfox  admin     96 17 Oct 14:31 UTM.app
+drwxr-xr-x@  3 curtisfox  admin     96 18 Jun 22:32 VelociDrone Launcher.app
+drwxr-xr-x@  3 curtisfox  admin     96 18 Dec  2025 VLC.app
+drwxr-xr-x@  3 curtisfox  admin     96 17 Jul 07:32 Wireshark.app
+drwxrwxr-x@  3 curtisfox  admin     96 20 Oct 22:24 Zen.app
+drwxr-xr-x@  3 root       admin     96 11 Jun 10:28 zoom.us.app
+
+/Users/curtisfox/.local/bin:
+total 369824
+drwxr-xr-x  14 curtisfox  staff        448 24 Oct 07:33 .
+drwxr-xr-x   6 curtisfox  staff        192 19 Oct 17:40 ..
+-rwxr-xr-x   1 curtisfox  staff  189329424 24 Oct 07:32 agy
+lrwxr-xr-x   1 curtisfox  staff         53  5 May 15:19 claude -> /Users/curtisfox/.local/share/claude/versions/2.1.128
+lrwxr-xr-x   1 curtisfox  staff         57 16 Sep 18:49 codegraph -> /Users/curtisfox/.codegraph/versions/v1.6.0/bin/codegraph
+lrwxr-xr-x   1 curtisfox  staff         53 15 Sep 07:33 cua-driver -> /Applications/CuaDriver.app/Contents/MacOS/cua-driver
+-rwxr-xr-x   1 curtisfox  staff         77 30 Sep 14:17 hermes
+-rwxr-xr-x   1 curtisfox  staff         81 30 Sep 14:17 hermes-acp
+-rwxr-xr-x   1 curtisfox  staff        100 30 Sep 14:17 hermes-agent
+lrwxr-xr-x   1 curtisfox  staff         67  1 Oct 07:10 mvt -> /Users/curtisfox/Library/Application Support/pipx/venvs/mvt/bin/mvt
+lrwxr-xr-x   1 curtisfox  staff         75  1 Oct 07:10 mvt-android -> /Users/curtisfox/Library/Application Support/pipx/venvs/mvt/bin/mvt-android
+lrwxr-xr-x   1 curtisfox  staff         71  1 Oct 07:10 mvt-ios -> /Users/curtisfox/Library/Application Support/pipx/venvs/mvt/bin/mvt-ios
+lrwxr-xr-x   1 curtisfox  staff         86  9 Sep 07:09 python3.11 -> /Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/bin/python3.11
+-rwxr-xr-x   1 curtisfox  staff         91  2 Oct 08:37 researcher
+
+/Users/curtisfox/.local/share:
+total 16
+drwxr-xr-x   9 curtisfox  staff   288 20 Oct 23:27 .
+drwxr-xr-x   6 curtisfox  staff   192 19 Oct 17:40 ..
+dr-x------  11 curtisfox  staff   352 20 Oct 23:27 .cache-bfebbb2f84e5
+-rw-r--r--@  1 curtisfox  staff  6148 19 Oct 17:40 .DS_Store
+drwxr-xr-x   3 curtisfox  staff    96  5 May 15:18 claude
+drwxr-xr-x   2 curtisfox  staff    64  1 Oct 07:09 man
+drwxr-xr-x   4 curtisfox  staff   128 17 Oct 16:14 spindle
+drwxr-xr-x   6 curtisfox  staff   192 18 Oct 10:14 tirith
+drwxr-xr-x   6 curtisfox  staff   192 19 Oct 19:26 uv

@@ -1,0 +1,28 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/.hermes/profiles/researcher/cron/:
+total 64
+drwx------   8 curtisfox  staff    256 24 Oct 07:55 .
+drwx------  46 curtisfox  staff   1472 24 Oct 07:30 ..
+-rw-r--r--   1 curtisfox  staff      0  2 Oct 08:37 .jobs.lock
+-rw-r--r--   1 curtisfox  staff      0 24 Oct 07:55 .tick.lock
+-rw-r--r--   1 curtisfox  staff  24576 19 Oct 19:07 executions.db
+drwx------   2 curtisfox  staff     64  2 Oct 08:37 output
+-rw-------   1 curtisfox  staff     22 24 Oct 07:55 ticker_heartbeat
+-rw-------   1 curtisfox  staff     18 24 Oct 07:55 ticker_last_success
+
+/Users/curtisfox/exosoma/backups/:
+total 2253936
+drwxr-xr-x  10 curtisfox  staff        320 24 Oct 06:00 .
+drwxr-xr-x  45 curtisfox  staff       1440 23 Oct 02:52 ..
+-rw-r--r--   1 curtisfox  staff        603 21 Oct 00:21 backend.log
+-rw-r--r--   1 curtisfox  staff         75 20 Oct 22:20 frontend-https.log
+-rw-r--r--   1 curtisfox  staff  222419331 20 Oct 06:01 hermes-backup-20261020-060055.zip.age
+-rw-r--r--   1 curtisfox  staff  229388342 21 Oct 06:01 hermes-backup-20261021-060058.zip.age
+-rw-r--r--   1 curtisfox  staff  230949225 22 Oct 06:00 hermes-backup-20261022-060024.zip.age
+-rw-r--r--   1 curtisfox  staff  233850261 23 Oct 06:01 hermes-backup-20261023-060059.zip
+-rw-r--r--   1 curtisfox  staff  237374714 24 Oct 06:00 hermes-backup-20261024-060040.zip
+-rw-r--r--   1 curtisfox  staff       9595  2 Oct 09:36 testbed-server.log
+/opt/homebrew/bin/age
+/Users/curtisfox/.local/bin/codegraph

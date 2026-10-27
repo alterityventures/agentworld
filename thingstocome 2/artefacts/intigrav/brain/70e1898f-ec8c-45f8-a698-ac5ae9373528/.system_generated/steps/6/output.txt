@@ -1,0 +1,28 @@
+Command exited with code 0.
+
+Command output:
+HEAD detached at v0.22.4
+nothing to commit (use -u to show untracked files)
+4d04303818b (HEAD, tag: v0.22.4, tag: rc.2-v0.22.4) fix(ci): desktop Pre-build setup gets room to verify the archived inputs
+47b23fa0485 fix(desktop): keep the approval-mode chip on the active profile mode (#142565)
+6f595555369 (tag: rc.1-v0.22.4, tag: abandoned-rc.1-v0.22.4) fix(plugins): no dependency consent for a pyproject that installs nothing
+09836543198 fix(plugins): drop the prototype-patching rule from the Desktop surface lint
+3f2afed3eb8 fix(desktop): drop helpers only the suggestion pills used
+total 4680
+drwxr-xr-x   17 curtisfox  staff      544 24 Oct 07:52 .
+drwxr-xr-x  170 curtisfox  staff     5440 22 Oct 15:55 ..
+-rw-r--r--    1 curtisfox  staff      480 22 Oct 15:54 config
+-rw-r--r--    1 curtisfox  staff       73  9 Sep 07:09 description
+-rw-r--r--    1 curtisfox  staff     7137 22 Oct 15:54 FETCH_HEAD
+-rw-r--r--    1 curtisfox  staff       41 22 Oct 15:03 HEAD
+-rw-r--r--    1 curtisfox  staff      544 19 Oct 19:07 hermes-pack-tidy.json
+-rw-------    1 curtisfox  staff        0 19 Oct 19:07 hermes-pack-tidy.lock
+-rw-r--r--    1 curtisfox  staff       34 22 Oct 15:54 hermes-update.lock
+drwxr-xr-x   17 curtisfox  staff      544 22 Oct 15:04 hooks
+-rw-r--r--    1 curtisfox  staff  2355523 24 Oct 07:52 index
+drwxr-xr-x    5 curtisfox  staff      160 19 Oct 19:06 info
+drwxr-xr-x    4 curtisfox  staff      128  9 Sep 07:10 logs
+drwxr-xr-x    4 curtisfox  staff      128 22 Oct 15:54 objects
+-rw-r--r--    1 curtisfox  staff       41 30 Sep 14:14 ORIG_HEAD
+-rw-r--r--    1 curtisfox  staff      112  9 Sep 07:10 packed-refs
+drwxr-xr-x    6 curtisfox  staff      192  9 Sep 11:49 refs

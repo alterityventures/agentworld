@@ -1,0 +1,236 @@
+Command exited with code 0.
+
+Command output:
+=== HERMES CRON JOBS ===
+FILE: /Users/curtisfox/.hermes/cron/jobs.json
+  - b7e913294e3f hermes-secure-backup-daily enabled= True state= scheduled sched= {'kind': 'cron', 'expr': '0 6 * * *', 'display': '0 6 * * *'} last_run= 2026-10-24T06:00:55.684753+11:00 status= error err= Script exited with code 127
+stderr:
+/Users/curtisfox/.hermes/scripts/exo-secure-backup.sh: line 101: age: command not found
+stdout:
+==> running hermes backup (full)...
+Scanning ~/.hermes ...
+Backing up 2475 files ...
+  500/2475 files ...
+  1000/2475 files ...
+  1500/2475 files ...
+  2000/2475 files ...
+
+Backup complete: /Users/curtisfox/exosoma/backups/hermes-backup-20261024-060040.zip
+  Files:       2475
+  Original:    743.5 MB
+  Compressed:  226.4 MB
+  Time:        14.7s
+
+  Excluded directories:
+    backups/
+    cache/blocked-scripts/
+    cache/browser-use/
+    cache/delegation/
+    cache/partials/
+    cache/scratch/
+    cache/spillover/
+    cache/terminal-output/
+    cache/uv/
+    cache/vision/
+    cache/wakewords/
+    cache/web/
+    hermes-agent/
+    installs/
+    lsp/node_modules/
+    profiles/researcher/backups/
+    profiles/researcher/cache/browser-use/
+    profiles/researcher/cache/delegation/
+    profiles/researcher/cache/scratch/
+    profiles/researcher/cache/spillover/
+    profiles/researcher/cache/terminal-output/
+    profiles/researcher/cache/web/
+    profiles/researcher/lsp/node_modules/
+    state-snapshots/
+    tools/
+
+Restore with: hermes import hermes-backup-20261024-060040.zip
+==> encrypting to recipient age12qw8hwxqygm03gdslrwk...
+  - 0d215c77ec48 agentworld-hourly enabled= False state= paused sched= {'kind': 'interval', 'minutes': 120, 'display': 'every 60m'} last_run= 2026-10-16T05:50:58.399550+11:00 status= ok err= None
+  - 6e689415e9c9 research-precis-gateway enabled= False state= paused sched= {'kind': 'interval', 'minutes': 240, 'display': 'every 240m'} last_run= 2026-10-17T15:18:33.862539+11:00 status= ok err= None
+  - ddf03df6bf63 session-precis-hook enabled= False state= paused sched= {'kind': 'interval', 'minutes': 720, 'display': 'every 720m'} last_run= 2026-10-07T07:14:59.420326+11:00 status= ok err= None
+  - 68600ca96fc3 daily-spend-watch enabled= False state= paused sched= {'kind': 'interval', 'minutes': 240, 'display': 'every 240m'} last_run= 2026-10-07T11:10:03.965088+11:00 status= ok err= None
+=== CLAUDE DESKTOP CONFIGS ===
+--- /Users/curtisfox/Library/Application Support/Claude/claude_desktop_config.json ---
+a0ff265abccee7038d6145728803a7881073456a80a82d2d8774780d9318fbe3  /Users/curtisfox/Library/Application Support/Claude/claude_desktop_config.json
+{
+  "preferences": {
+    "coworkWebSearchEnabled": true,
+    "ccdScheduledTasksEnabled": true,
+    "sidebarMode": "epitaxy",
+    "coworkScheduledTasksEnabled": true,
+    "chromeExtensionEnabled": false,
+    "launchEnabled": false,
+    "chillingSlothLocation": "default",
+    "ccBranchPrefix": "spinlog",
+    "coworkOnboardingResumeStep": {
+      "step": "setup",
+      "accountKey": "3344044a-9642-4fa1-903b-984f2c971ca4:264a0a41-5225-4f0c-93b5-f8ed90a911ae"
+    }
+  },
+  "isDxtAutoUpdatesEnabled": false,
+  "isUsingBuiltInNodeForMcp": false
+}
+--- /Users/curtisfox/Library/Application Support/Claude/config.json ---
+291f02d66f0ef4b2aca227601024f001a736a0da8e399f57c620bf215cdfa0bb  /Users/curtisfox/Library/Application Support/Claude/config.json
+{
+	"locale": "en-US",
+	"lastSeenRequireCoworkFullVmSandbox": null,
+	"hasTrackedInitialActivation": true,
+	"userThemeMode": "dark",
+	"oauth:tokenCache": "djEw0lzpKr6zDlaLrFyk6/z2uQ==",
+	"dxt:allowlistEnabled:3344044a-9642-4fa1-903b-984f2c971ca4": false,
+	"dxt:allowlistLastUpdated:3344044a-9642-4fa1-903b-984f2c971ca4": "2026-05-04T20:26:19.241Z",
+	"dxt:allowlistCache:3344044a-9642-4fa1-903b-984f2c971ca4": "djEwYUFBzMDkZSvJnnrMhMgV6GvJd/9LE2v8mOYhrFkHlI5qsaTQrNjAChYMqA//g+5TlA3WGEsF4HG3vIec62QSXw=="
+}
+--- /Users/curtisfox/Library/Application Support/Claude/cowork-enabled-cli-ops.json ---
+8f0f58ccfb912413b70cc87d2e63444d91ceb746cb033ca7dbbe33865c38f11e  /Users/curtisfox/Library/Application Support/Claude/cowork-enabled-cli-ops.json
+{
+	"ownerAccountId": "264a0a41-5225-4f0c-93b5-f8ed90a911ae"
+}
+--- /Users/curtisfox/Library/Application Support/Claude/bridge-state.json ---
+50baaf5af5722798f73aa1a54b834562ec12eeae185572da221776a900caa315  /Users/curtisfox/Library/Application Support/Claude/bridge-state.json
+{
+  "3344044a-9642-4fa1-903b-984f2c971ca4:264a0a41-5225-4f0c-93b5-f8ed90a911ae": {
+    "enabled": true,
+    "userConsented": true,
+    "environmentId": "env_01T8voCuBXDGTJHToHxBh3wR",
+    "remoteSessionId": "cse_018QMK9khX866Mv8Ae5YZDTD",
+    "localSessionId": "local_ditto_3344044a-9642-4fa1-903b-984f2c971ca4",
+    "processedMessageUuids": [],
+    "pendingProcessedAcks": []
+  }
+}
+=== NODE & AGE DIAG REPORTS ===
+==> /Library/Logs/DiagnosticReports/node_2026-10-19-190630_atempral.diag <==
+Date/Time:        2026-10-19 17:36:57.931 +1100
+End time:         2026-10-19 19:06:29.861 +1100
+OS Version:       macOS 26.3 (Build 25D125)
+Architecture:     arm64e
+Report Version:   67
+Incident Identifier: 00E569E6-1287-4961-80F1-19066D683A4F
+
+Data Source:      Microstackshots
+Shared Cache:     25AE5A2A-FE2A-3998-8D4E-F3C5C6E6CEB6 slid base address 0x182b44000, slide 0x2b44000
+
+Command:          node
+Path:             /Users/USER/*/node
+Codesigning ID:   node
+Team ID:          HX7739G8FX
+Resource Coalition: "com.apple.Terminal"(597)
+Architecture:     arm64
+Parent:           UNKNOWN [4050]
+PID:              4051
+
+Event:            disk writes
+Action taken:     none
+Writes:           2147.49 MB of file backed memory dirtied over 5372 seconds (399.76 KB per second average), exceeding limit of 24.86 KB per second over 86400 seconds
+Writes limit:     2147.48 MB
+Limit duration:   86400s
+Writes caused:    2147.49 MB
+Writes duration:  5372s
+Duration:         5371.93s
+Duration Sampled: 2.63s (event starts 5369.29s before samples)
+Steps:            49 (10.49 MB/step)
+
+Hardware model:   Mac15,13
+Active cpus:      8
+Memory size:      16 GB
+HW page size:     16384
+VM page size:     16384
+Shared cache residency: 20.33% (1091.03 MB / 5367.34 MB)
+
+Time Since Boot:  6024s
+Time Awake Since Boot: 6024s
+Time Since Wake:  n/a (machine hasn't slept)
+
+Total CPU Time:   3.561s
+Advisory levels:  Battery -> 1, User -> 2, ThermalPressure -> 0, Combined -> 1
+Free disk space:  31.52 GB/460.43 GB, low space threshold 3072 MB
+Vnodes Available: 80.23% (201674/251382)
+Models:           none
+
+Preferred User Language: en-AU
+Country Code:     AU
+Keyboards:        Australian
+OS Cryptex File Extents: 1
+
+Heaviest stack for the target process:
+  49  thread_start + 8 (libsystem_pthread.dylib + 7080) [0x18301aba8]
+  49  _pthread_start + 136 (libsystem_pthread.dylib + 27656) [0x18301fc08]
+
+==> /Library/Logs/DiagnosticReports/age_2026-10-22-045305_atempral.diag <==
+Date/Time:        2026-10-21 23:54:12.961 +1100
+End time:         2026-10-22 04:53:04.490 +1100
+OS Version:       macOS 26.3 (Build 25D125)
+Architecture:     arm64e
+Report Version:   67
+Incident Identifier: 38C284F8-946A-47CF-AE33-D3D2055B64ED
+
+Data Source:      Microstackshots
+Shared Cache:     25AE5A2A-FE2A-3998-8D4E-F3C5C6E6CEB6 slid base address 0x182b44000, slide 0x2b44000
+
+Command:          age
+Path:             /opt/homebrew/*/age
+Codesigning ID:   a.out
+Resource Coalition: 597
+Architecture:     arm64
+PID:              29039
+
+Event:            disk writes
+Action taken:     none
+Writes:           137.44 GB of file backed memory dirtied over 17932 seconds (7664.66 KB per second average), exceeding limit of 1590.73 KB per second over 86400 seconds
+Writes limit:     137.44 GB
+Limit duration:   86400s
+Writes caused:    137.44 GB
+Writes duration:  17932s
+Duration:         17931.53s
+Duration Sampled: 0.21s (event starts 17931.31s before samples)
+Steps:            17 (10.49 MB/step)
+
+Hardware model:   Mac15,13
+Active cpus:      8
+Memory size:      16 GB
+HW page size:     16384
+VM page size:     16384
+
+Models:           UNKNOWN
+
+OS Cryptex File Extents: 1
+
+Heaviest stack for the target process:
+  17  ??? (age + 520156) [0x1024defdc]
+  17  write + 8 (libsystem_kernel.dylib + 18464) [0x182fe0820]
+
+
+Powerstats for:   age [29039] [unique pid 128737]
+UUID:             57B96C2F-F249-327B-89C0-13E1ED97A0B8
+Path:             /opt/homebrew/*/age
+Codesigning ID:   a.out
+Resource Coalition: 17 samples 597
+Architecture:     arm64
+Footprint:        4048 KB
+Pageins:          1 pages
+Start time:       2026-10-22 04:53:04.271 +1100
+End time:         2026-10-22 04:53:04.480 +1100
+Num samples:      17 (100%)
+Num threads:      1
+=== SHRIKE DISK USAGE ===
+160G	/Users/curtisfox/shrike/corpus
+1.4G	/Users/curtisfox/shrike/lab
+901M	/Users/curtisfox/shrike/Store-V2
+377M	/Users/curtisfox/shrike/analysis
+181M	/Users/curtisfox/shrike/lab-timesketch
+7.0M	/Users/curtisfox/shrike/_archive
+5.4M	/Users/curtisfox/shrike/defsec
+248K	/Users/curtisfox/shrike/docs
+ 80K	/Users/curtisfox/shrike/canary
+ 16K	/Users/curtisfox/shrike/instruments
+ 16K	/Users/curtisfox/shrike/defense
+8.0K	/Users/curtisfox/shrike/README.md
+8.0K	/Users/curtisfox/shrike/NOTES.md
+  0B	/Users/curtisfox/shrike/playbooks

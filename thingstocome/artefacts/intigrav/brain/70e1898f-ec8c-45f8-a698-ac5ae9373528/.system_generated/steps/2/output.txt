@@ -1,0 +1,144 @@
+Command exited with code 0.
+
+Command output:
+total 626632
+drwx------  100 curtisfox  staff       3200 24 Oct 07:48 .
+drwxr-xr-x+ 122 curtisfox  staff       3904 24 Oct 07:32 ..
+-rw-r--r--    1 curtisfox  staff        169 22 Oct 15:55 .auto_prune_estimate.json
+-rw-r--r--    1 curtisfox  staff         40 22 Oct 15:55 .auto_prune_prompt.json
+-rw-r--r--    1 curtisfox  staff          0 16 Sep 06:50 .backup.lock
+drwxr-xr-x    3 curtisfox  staff         96  9 Sep 12:18 .curator_backups
+-rw-r--r--@   1 curtisfox  staff      10244 22 Oct 15:03 .DS_Store
+-rw-------    1 curtisfox  staff      27292 22 Oct 15:54 .env
+-rw-r--r--    1 curtisfox  staff          0 22 Oct 15:54 .env.lock
+-rw-r--r--    1 curtisfox  staff    1005027 24 Oct 06:20 .hermes_history
+-rw-r--r--    1 curtisfox  staff          0 19 Oct 18:53 .hermes-update-in-progress.lock
+-rw-------    1 curtisfox  staff          0  9 Sep 11:43 .install_id.lock
+-rw-r--r--    1 curtisfox  staff          0 24 Oct 07:30 .mcp-discovery.lock
+-rw-r--r--    1 curtisfox  staff        139 22 Oct 15:55 .no-bundled-skills
+-rw-r--r--    1 curtisfox  staff         64 15 Sep 07:33 .npm_lock_hash_95a5b4d8c37a
+-rw-r--r--    1 curtisfox  staff          0  9 Oct 05:19 .scratch_tip_shown
+-rw-r--r--    1 curtisfox  staff         17 21 Oct 02:53 .SEED-VAULT-RECOVERY.txt.true-ts
+-rw-r--r--    1 curtisfox  staff      70959 24 Oct 06:12 .skills_prompt_snapshot.json
+drwx------    2 curtisfox  staff         64  9 Sep 07:10 audio_cache
+-rw-------    1 curtisfox  staff       1428 22 Oct 15:55 auth.json
+-rw-r--r--    1 curtisfox  staff          0 24 Oct 07:30 auth.lock
+drwxr-xr-x    3 curtisfox  staff         96 15 Sep 07:33 backups
+drwxr-xr-x   10 curtisfox  staff        320  9 Sep 11:43 bin
+drwxr-xr-x   29 curtisfox  staff        928 24 Oct 07:30 cache
+-rw-------    1 curtisfox  staff        674 24 Oct 07:44 channel_directory.json
+-rw-------    1 curtisfox  staff       4593 22 Oct 15:55 config.yaml
+-rw-------    1 curtisfox  staff        186  2 Oct 12:44 context_length_cache.yaml
+drwx------   25 curtisfox  staff        800 24 Oct 07:49 cron
+-rw-r--r--    1 curtisfox  staff          0  6 Oct 12:21 cron.db
+drwxr-xr-x    3 curtisfox  staff         96  7 Oct 14:57 gateway
+-rw-------    1 curtisfox  staff       1018 24 Oct 07:48 gateway_state.json
+-rw-r--r--    1 curtisfox  staff        498 24 Oct 07:30 gateway-starts.log
+-rw-------    1 curtisfox  staff        222 24 Oct 07:30 gateway.lock
+-rwxr-xr-x    1 curtisfox  staff        222 24 Oct 07:30 gateway.pid
+srw-------    1 curtisfox  staff          0 24 Oct 07:30 gateway.sock
+drwxr-xr-x  170 curtisfox  staff       5440 22 Oct 15:55 hermes-agent
+drwx------    2 curtisfox  staff         64  9 Sep 07:10 hooks
+drwx------    2 curtisfox  staff         64  9 Sep 07:10 image_cache
+drwxr-xr-x    2 curtisfox  staff         64 20 Sep 15:12 images
+-rw-------    1 curtisfox  staff         33  9 Sep 11:43 install_id
+drwxr-xr-x    3 curtisfox  staff         96 30 Sep 14:15 installs
+-rw-r--r--    1 curtisfox  staff       6120 23 Oct 13:39 interrupt_debug.log
+drwxr-xr-x    7 curtisfox  staff        224  9 Oct 05:19 kanban
+-rw-r--r--    1 curtisfox  staff     561152  9 Oct 18:57 kanban.db
+-rw-r--r--    1 curtisfox  staff      32768 24 Oct 07:49 kanban.db-shm
+-rw-r--r--    1 curtisfox  staff          0 24 Oct 07:48 kanban.db-wal
+-rw-r--r--    1 curtisfox  staff          0  9 Sep 11:43 kanban.db.dispatch.lock
+-rw-r--r--    1 curtisfox  staff          0  9 Sep 11:43 kanban.db.init.lock
+drwx------   24 curtisfox  staff        768 23 Oct 21:04 logs
+drwxr-xr-x    6 curtisfox  staff        192  1 Oct 09:43 lsp
+drwx------    7 curtisfox  staff        224 20 Oct 02:03 memories
+-rw-------    1 curtisfox  staff         36 24 Oct 03:32 models_dev_cache.etag
+-rw-------    1 curtisfox  staff    5886414 24 Oct 03:32 models_dev_cache.json
+-rw-------    1 curtisfox  staff        456 30 Sep 14:12 ollama_cloud_models_cache.json
+drwx------    2 curtisfox  staff         64  9 Sep 07:10 pairing
+drwxr-xr-x   69 curtisfox  staff       2208 24 Oct 05:24 pastes
+drwxr-xr-x    3 curtisfox  staff         96 12 Sep 14:55 pending
+drwx------    2 curtisfox  staff         64  9 Sep 11:43 pending_messages
+drwxr-xr-x    3 curtisfox  staff         96  9 Sep 11:43 platforms
+drwxr-xr-x    4 curtisfox  staff        128 23 Oct 16:10 plugin-update-checks
+drwxr-xr-x    2 curtisfox  staff         64 30 Sep 14:19 plugins
+-rw-------    1 curtisfox  staff          2 24 Oct 07:30 processes.json
+-rw-r--r--    1 curtisfox  staff          0 22 Oct 15:55 processes.json.lock
+drwxr-xr-x    4 curtisfox  staff        128 15 Oct 10:20 profiles
+-rw-r--r--    1 curtisfox  staff      45056 22 Oct 15:56 projects.db
+-rw-r--r--    1 curtisfox  staff      32768 24 Oct 06:00 projects.db-shm
+-rw-r--r--    1 curtisfox  staff          0 24 Oct 06:00 projects.db-wal
+-rw-------    1 curtisfox  staff        985 24 Oct 03:09 provider_models_cache.json
+-rw-r--r--    1 curtisfox  staff          0 24 Oct 03:09 provider_models_cache.json.lock
+drwxr-xr-x    6 curtisfox  staff        192 24 Oct 06:26 runtime
+drwxr-xr-x    3 curtisfox  staff         96  9 Sep 11:49 sandboxes
+drwxr-xr-x    3 curtisfox  staff         96 16 Sep 07:22 scripts
+-rw-r--r--    1 curtisfox  staff       3694  7 Oct 14:30 SEED-VAULT-RECOVERY.txt
+drwx------   80 curtisfox  staff       2560 23 Oct 21:13 sessions
+-rw-r--r--    1 curtisfox  staff     155648 30 Sep 14:19 shared-state.db
+-rw-r--r--    1 curtisfox  staff      32768 24 Oct 06:00 shared-state.db-shm
+-rw-r--r--    1 curtisfox  staff          0 23 Oct 06:01 shared-state.db-wal
+drwx------   36 curtisfox  staff       1152 24 Oct 07:30 skills
+drwxr-xr-x   39 curtisfox  staff       1248 22 Oct 14:12 skills.seal
+-rw-r--r--    1 curtisfox  staff      14356  9 Sep 07:14 slack-manifest.json
+-rw-r--r--@   1 curtisfox  staff       2106  3 Oct 07:17 SOUL.md
+drwxr-xr-x    4 curtisfox  staff        128 24 Oct 03:09 source-checks
+-rw-------    1 curtisfox  staff        357 24 Oct 03:09 spawn-ledger.json
+drwxr-xr-x    6 curtisfox  staff        192 24 Oct 07:49 state
+drwx------    3 curtisfox  staff         96 16 Sep 06:50 state-snapshots
+-rw-------    1 curtisfox  staff  306565120 24 Oct 07:30 state.db
+-rw-------    1 curtisfox  staff      32768 24 Oct 07:30 state.db-shm
+-rw-------    1 curtisfox  staff    4177712 24 Oct 07:30 state.db-wal
+-rw-r--r--    1 curtisfox  staff          0  9 Sep 11:43 state.db.auto-maintenance.lock
+-rw-r--r--    1 curtisfox  staff          0 30 Sep 14:18 state.db.fts_rebuild.lock
+-rw-r--r--    1 curtisfox  staff          0  9 Sep 11:43 state.db.quarantine.lock
+-rw-r--r--    1 curtisfox  staff        113 15 Oct 03:56 telegram_update_receipts_8841986905.json
+drwxr-xr-x    3 curtisfox  staff         96 18 Oct 12:37 telemetry
+drwxr-xr-x    6 curtisfox  staff        192 24 Oct 03:09 terminal-sessions
+drwxr-xr-x   14 curtisfox  staff        448  2 Oct 08:46 tools
+-rw-r--r--@   1 curtisfox  staff      16606 17 Oct 15:01 untitled
+-rw-r--r--    1 curtisfox  staff      32768 12 Sep 09:18 verification_evidence.db
+-rw-r--r--    1 curtisfox  staff      32768 24 Oct 06:00 verification_evidence.db-shm
+-rw-r--r--    1 curtisfox  staff          0 16 Sep 06:50 verification_evidence.db-wal
+-rw-r--r--    1 curtisfox  staff        137 15 Sep 07:33 web-ui-build-stamp.json
+3.2G	/Users/curtisfox/.hermes/hermes-agent
+1.3G	/Users/curtisfox/.hermes/installs
+971M	/Users/curtisfox/.hermes/tools
+566M	/Users/curtisfox/.hermes/cache
+294M	/Users/curtisfox/.hermes/state.db
+202M	/Users/curtisfox/.hermes/profiles
+139M	/Users/curtisfox/.hermes/logs
+104M	/Users/curtisfox/.hermes/lsp
+ 66M	/Users/curtisfox/.hermes/bin
+ 58M	/Users/curtisfox/.hermes/skills
+ 42M	/Users/curtisfox/.hermes/sessions
+ 19M	/Users/curtisfox/.hermes/state-snapshots
+ 12M	/Users/curtisfox/.hermes/.curator_backups
+5.6M	/Users/curtisfox/.hermes/models_dev_cache.json
+4.6M	/Users/curtisfox/.hermes/kanban
+4.0M	/Users/curtisfox/.hermes/state.db-wal
+2.4M	/Users/curtisfox/.hermes/cron
+984K	/Users/curtisfox/.hermes/.hermes_history
+564K	/Users/curtisfox/.hermes/kanban.db
+476K	/Users/curtisfox/.hermes/pastes
+468K	/Users/curtisfox/.hermes/skills.seal
+272K	/Users/curtisfox/.hermes/pending
+204K	/Users/curtisfox/.hermes/shared-state.db
+168K	/Users/curtisfox/.hermes/memories
+104K	/Users/curtisfox/.hermes/backups
+ 72K	/Users/curtisfox/.hermes/.skills_prompt_snapshot.json
+ 44K	/Users/curtisfox/.hermes/projects.db
+ 40K	/Users/curtisfox/.hermes/telemetry
+ 32K	/Users/curtisfox/.hermes/verification_evidence.db-shm
+ 32K	/Users/curtisfox/.hermes/verification_evidence.db
+ 32K	/Users/curtisfox/.hermes/state.db-shm
+ 32K	/Users/curtisfox/.hermes/shared-state.db-shm
+ 32K	/Users/curtisfox/.hermes/projects.db-shm
+ 32K	/Users/curtisfox/.hermes/kanban.db-shm
+ 28K	/Users/curtisfox/.hermes/.env
+ 20K	/Users/curtisfox/.hermes/untitled
+ 16K	/Users/curtisfox/.hermes/terminal-sessions
+ 16K	/Users/curtisfox/.hermes/slack-manifest.json
+ 12K	/Users/curtisfox/.hermes/.DS_Store
+8.0K	/Users/curtisfox/.hermes/state

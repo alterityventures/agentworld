@@ -1,0 +1,16 @@
+{
+  "allowNonWorkspaceAccess": true,
+  "copyOnSelect": false,
+  "gcp": {
+    "project": "frankengod",
+    "location": "global"
+  },
+  "model": "Gemini 4 Argon (High)",
+  "notifications": true,
+  "showFeedbackSurvey": false,
+  "trustedWorkspaces": [
+    "/Users/curtisfox",
+    "/Users/curtisfox/.gemini/antigravity-cli/bin"
+  ],
+  "verbosity": "high"
+}

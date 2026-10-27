@@ -1,0 +1,390 @@
+Command exited with code 0.
+
+Command output:
+# Switch Hermes default model → GLM 5.3 via Ollama cloud — runbook (14–15 Sep 2026)
+
+## VERIFIED (everything below tested against the live system)
+- `ollama pull glm-5.3:cloud` → success (pulled; 753B GLM MoE, 1M ctx, thinking+tools)
+- `ollama run glm-5.3:cloud "..."` → returned "OK" (entitlement + runtime gate PASSED)
+- Signed in to ollama.com as `thingsforgottenlost` (`ollama signin` says already signed in)
+- Glm-5.3:cloud now in `ollama list` alongside deepseek-v4-flash:cloud
+- NO Hermes/Z.AI/GLM API key needed: Ollama handles all GLM auth. Only auth = ollama signin.
+- Subscription: glm-5.3 is High-tier ($1.40/M in, $4.40/M out) — Free starter credits may
+  NOT cover it, but runtime run succeeded, so current plan permits it.
+
+## Current (pre-switch) state
+- config.yaml model: default `deepseek-v4-flash:cloud`, provider `ollama-launch`,
+  base_url `http://127.0.0.1:11434/v1`, api_key `ollama`
+- Current session pinned + exported (20260912_092909_0b39b9; resume with --resume)
+
+## Runbook (run BEFORE launching a fresh `hermes`)
+# Keep the SAME local-Ollama provider & base_url — just change the model name.
+hermes config set model.provider ollama-launch
+hermes config set model.base_url http://127.0.0.1:11434/v1
+hermes config set model.default glm-5.3:cloud
+
+# Launch fresh session and verify
+hermes
+/status     # expect: Model glm-5.3:cloud, Provider ollama-launch
+
+# One-liner test (no config change):
+#   ollama launch hermes --model glm-5.3:cloud
+
+## Notes
+- Auth is ollama's sign-in only; do NOT set ZAI_API_KEY/GLM_API_KEY.
+- First fresh-session turn re-keys prompt cache (1 slower turn), then normal.
+- glm-5.3:cloud is High-tier/expensive vs deepseek-v4-flash:cloud (Medium) —
+  watch usage if on a credits-based plan.
+- Local Ollama models (gemma etc.) stay free/unlimited regardless.
+# Model sweep — performance vs money for this box's workloads
+2026-10-02. Prices = list USD/1M tokens (input/output) from artificialwatch.com
+(models.dev catalog, Sep 27 2026) + llmprice.gitlab.io cheapest-provider
+rows + vendor pages. Benchmarks: DeepSWE v1.1 (long-horizon coding agents,
+mini-swe-agent, vendor-run where noted), Toolathlon (agent tool use),
+AA Intelligence Index. All vendor-reported numbers — treat as directional.
+
+## The three workload profiles on this machine
+A. **Swarm/self-improvement/agentworld** — long-context reading+writing,
+   tool loops (web, file, git), synthesis, precision-argument. High
+   input volume, moderate output, needs RELIABLE TOOL CALLING and long
+   context. Not frontier-reasoning-bound.
+B. **Coding** (Keepsake/studio-travel class) — edit-run-verify loops,
+   debugging, refactors. Needs strong agentic coding (DeepSWE-class).
+C. **Generalist chat** — cheap, fast, good enough.
+
+## The value table (price → what you get)
+
+| Model | $in/$out | DeepSWE | Toolathlon | AA-idx | Notes |
+|---|---|---|---|---|---|
+| **GLM-5.3-Flash** (Z.ai) | **0.15/0.50** (0.015/0.025 via cheapest router!) | 63.4 | **78.4 — #1, beats Opus 4.8's 76.2** | 57 | 320B-A18B hybrid attention, 1M ctx, native vision, MIT weights. The benchmark story is almost absurd: near-parity with Claude Opus 4.8 on tool use and coding agents at ~1/50th the price. AA cost/task $0.25 vs GLM-5.3's $2.01 |
+| **DeepSeek V4 Flash 0731** | 0.035/0.07 (router 0.14/0.28) | 53.3 | 73.2 (Think Max, self-reported) | — | Cheapest usable agent; 1.3M ctx. Slower coding loop than GLM-Flash |
+| **Qwen3.8 Flash** (Alibaba) | 0.11/0.38 (router 0.15/0.47) | — | 42 (tool-use idx) | — | Cheap workhorse; Toolathlon mid-tier |
+| **Kimi K2.7 Code** | 0.275/1.10 | 26 (older bench) | 76.0 | — | Coding-specialised; subscription Token Plan covers it |
+| **Gemini 3.8 Flash** | 0.75/3.75 | **73.8 (#1 DeepSWE)** | 83.6 (MCP Atlas) | — | Best agentic-coding per dollar at scale; Google-tier reliability |
+| **GLM-5.3** (current, non-Flash) | 1.40/4.40 | 69.0 (66.9 vendor) | 73.0 | 45 | What we're on (via ollama). ~9× Flash's price |
+| **Kimi K3** | 2.00/8.00 (router) / 3/15 list | 68.5 | **91.2 (self-reported, max)** | — | Tool-use king if verified; pricey |
+| **DeepSeek V4 Pro** | 0.44/0.88 | 62.8 | 83.4 (Think Max) | — | Outstanding value at mid-tier; NL2Repo leader |
+| **GPT-6 Luna** | 0.10/0.50 | 67.2 | 83.3 | — | OpenAI's cheap tier is legitimately good now |
+| **Claude Sonnet 5** | 1.44/7.20 (router) | 53.8 | 33 | — | Not worth it vs Gemini 3.8 Flash at half price |
+| **Claude Opus 5 / GPT-6 Sol/Astra** | 4-5/20-50 | 73.2-73.6 | 84-90 | — | Frontier ceiling; ~10-30× the cost for +10-15% |
+
+## Recommendations by workload
+
+**A. Swarm/self-improvement/agentworld (the priority):**
+**GLM-5.3-Flash is the clear winner.** Toolathlon 78.4 (verified #1,
+beats Claude Opus 4.8), DeepSWE 63.4, 1M context, native multimodal
+(reads the PDFs/screenshots in the research loop), and it's the same
+family we already run — SOUL.md, skills, prompts, and tool-call
+formats transfer without adaptation. Via OpenRouter-class routers it's
+**$0.015/$0.025** — the ollama credit you just burned would have bought
+roughly 40-90× more work. Direct from Z.ai: $0.15/$0.50, still ~9×
+cheaper than GLM-5.3, and Z.ai's Coding Plan subscription (~$8-18/mo
+token plans) includes it with 3× the quota of the flagship.
+
+**B. Coding:** GLM-5.3-Flash for daily loops (63.4 DeepSWE = within 4
+pts of the flagship). Escalation tier: Gemini 3.8 Flash (73.8, #1
+DeepSWE, $0.75/$3.75) for the hard debug sessions. Keep GLM-5.3 full
+via subscription for genuinely stuck problems. DeepSeek V4 Pro
+(0.44/0.88) as a second opinion — different failure modes, near-Google
+coding at a fifth the price.
+
+**C. Generalist:** GLM-5.3-Flash or GPT-6 Luna (0.10/0.50). DeepSeek
+V4 Flash (0.035/0.07) for bulk/summary/cron-class work where quality
+floor is low.
+
+## Concrete moves (cheapest first)
+1. **Switch the swarm to GLM-5.3-Flash via OpenRouter** (or Z.ai
+   direct): the hourly cron, precis jobs, kanban researcher all become
+   ~1-2% of current cost. Hermes: `hermes model` → pick glm-5.3-flash
+   (z.ai or openrouter provider). Same SOUL/skills work as-is.
+2. **Tier the aux models**: compression/titles/curator to DeepSeek V4
+   Flash or GLM-5.3-Flash-low-effort (config `auxiliary:` section) —
+   these are the hidden token sinks.
+3. **Keep one escalation path** to Gemini 3.8 Flash or GLM-5.3 for
+   hard tasks; hermes fallback chain can do this automatically.
+4. **Subscription maths**: Z.ai GLM Coding Plan or Alibaba Token Plan
+   Lite (~$8/mo) include GLM-5.3-Flash/DeepSeek quotas — a flat $8-18/mo
+   likely covers this box's entire swarm+coding volume. Cheaper than
+   any metered path at our usage.
+5. Local fallback (free): GLM-5.3-Flash is MIT-weights 320B-A18B — too
+   big for 16GB M3, but its architecture is why it's cheap; nothing
+   local competes at this quality on this hardware.
+
+## Caveats
+- Vendor-reported benchmarks throughout; GLM-5.3-Flash's numbers are
+  Z.ai-run. The Toolathlon "beats Opus" claim is striking but unverified
+  by third parties. Mitigation: it's cheap enough to A/B against one
+  real agentworld task before committing the swarm to it.
+- Router prices ($0.015 in) are promo-class; the sustainable figure is
+  closer to Z.ai direct ($0.15/$0.50). Still 9× cheaper than now.
+- Kimi K3's 91.2 tool-use is the one number that might beat GLM-Flash
+  on pure agent work — worth one test if Flash disappoints.
+
+Sources: artificialwatch.com/llm-pricing (models.dev, Sep 27 2026),
+llmprice.gitlab.io (223 providers), benchlm.ai DeepSWE leaderboard,
+ai-tldr.dev + toolstep.top + docs.apiyi.com + glonce.com (GLM-5.3-Flash
+launch analyses), blog.invidelabs.com (GLM-5.3 vs rivals),
+hypebench.buzz tool-use index, costpertoken.dev, deepswe.datacurve.ai.cat << 'EOF' > /tmp/m3_audit.pl
+#!/usr/bin/env perl
+use strict;
+use warnings;
+use File::Find;
+
+print "====================================================================\n";
+print "1. HEURISTIC PROCESS & DAEMON (*d) PATTERN RECOGNITION\n";
+print "====================================================================\n";
+open(my $ps, "-|", "ps -axo pid,ppid,uid,comm,args") or die $!;
+while (<$ps>) {
+    chomp;
+    next if /^\s*PID/;
+    if (/^\s*(\d+)\s+(\d+)\s+(\d+)\s+(\S+)\s+(.*)$/) {
+        my ($pid, $ppid,$uid, $comm,$args) = ($1, $2, $3, $4, $5);
+        my $bin_name =$comm;
+        $bin_name =~ s/^.*\///;
+
+        # Ignore known signed Apple system paths inside Sealed System Volume
+        my $is_apple_sys = ($comm =~ m{^(/System/Library/\vert{}/usr/libexec/\vert{}/usr/sbin/\vert{}/sbin/\vert{}/usr/bin/)} &&$args !~ m{(/tmp/|/var/tmp/|/Users/|/Library/Application Support/)});
+        next if $is_apple_sys;
+
+        my @flags;
+        push @flags, "DAEMON_PATTERN(*d)"   if $bin_name =~ /^[a-zA-Z0-9_.-]+d$/;
+        push @flags, "WORKER_HELPER"        if $bin_name =~ /(helper|worker|agent|service|xpc|updater|daemon)/i;
+        push @flags, "SUSPICIOUS_PATH"      if $args =~ m{(/tmp/|/var/tmp/|/private/tmp/|/Users/[^/]+/\.)};
+        push @flags, "FAKE_APPLE_NAME"      if ($bin_name =~ /apple\vert{}icloud\vert{}mac\vert{}mdns\vert{}syslog\vert{}launchd/i &&$comm !~ m{^/System/});
+        push @flags, "ROSETTA_X86_ON_M3"    if $comm =~ /oahd|rosetta/i;
+
+        if (@flags) {
+            printf "[PID:%-6d PPID:%-6d UID:%-4d] [%s]\n  CMD: %s\n", $pid,$ppid, $uid, join(",", @flags), $args;
+        }
+    }
+}
+close($ps);
+
+print "\n====================================================================\n";
+print "2. PLIST & DYLD_INSERT_LIBRARIES HIJACK SCANNER\n";
+print "====================================================================\n";
+my @plist_dirs = (
+    "/Library/LaunchDaemons",
+    "/Library/LaunchAgents",
+    "$ENV{HOME}/Library/LaunchAgents",
+    "/Library/Preferences/SystemConfiguration"
+);
+
+find(sub {
+    return unless -f $_ && /\.plist$/;
+    my $file =$File::Find::name;
+    return if $_ =~ /^com\.apple\./ && $file !~ m{$ENV{HOME}};
+    my $content = `plutil -p "$file" 2>/dev/null`;
+    my @alerts;
+    push @alerts, "DYLD_HIJACK"      if $content =~ /DYLD_(INSERT_LIBRARIES|FRAMEWORK_PATH|LIBRARY_PATH)/i;
+    push @alerts, "KEEPALIVE_RESPAWN" if $content =~ /"KeepAlive"\s*=>\s*(1|true|\{)/i;
+    push @alerts, "RUN_AT_LOAD"      if $content =~ /"RunAtLoad"\s*=>\s*(1|true)/i;
+    push @alerts, "HIDDEN_EXEC"      if $content =~ m{(/tmp/|/var/tmp/|/\.[a-zA-Z0-9])};
+    push @alerts, "SHELL_INLINE"     if $content =~ m{\b(sh|bash|zsh|perl|python|curl|wget|nc|osascript)\b};
+    printf "PLIST: %s\n  FLAGS: [%s]\n", $file, join(", ", @alerts) if @alerts;
+}, grep { -d $_ } @plist_dirs);
+
+print "\n====================================================================\n";
+print "3. SHELL ALIASES, RC FILES & ENVIRONMENT HIJACKS\n";
+print "====================================================================\n";
+my @rc_files = (
+    "/etc/profile", "/etc/zshrc", "/etc/bashrc", "/etc/zshenv",
+    glob("$ENV{HOME}/.{zshrc,zshenv,zprofile,bashrc,bash_profile,profile,shrc}")
+);
+for my $rc (@rc_files) {
+    next unless -f $rc;
+    open(my $fh, "<", $rc) or next;
+    my $line_num = 0;
+    while (my $line = <$fh>) {$line_num++;
+        next if $line =~ /^\s*#/;
+        if ($line =~ /\b(alias|function|export\s+PATH|DYLD_|LD_PRELOAD|curl|wget|base64|eval|nc|nohup|launchctl)\b/) {
+            chomp $line;
+            printf "[%s:%d] %s\n", $rc, $line_num,$line;
+        }
+    }
+    close($fh);
+}
+EOF
+
+{
+perl /tmp/m3_audit.pl
+
+echo -e "\n===================================================================="
+echo "4. HIJACKED APPS CHECK (BROKEN SIGNATURES / TAMPERED BUNDLES IN /Applications)"
+echo "===================================================================="
+for app in /Applications/*.app; do
+  [ -d "$app" ] || continue
+  codesign --verify --deep --strict "$app" 2>/dev/null \vert{}\vert{} echo "[TAMPERED / UNSIGNED APP]: $app"
+done
+
+echo -e "\n===================================================================="
+echo "5. LDAP, DIRECTORY SERVICES (opendirectoryd) & HIDDEN USERS"
+echo "===================================================================="
+echo "--- Directory Search Policy & LDAP Bindings ---"
+dscl localhost -read /Search 2>/dev/null
+dscl localhost -list /LDAPv3 2>/dev/null
+echo "--- Non-System Users & UIDs ---"
+dscl . -list /Users UniqueID | awk '$2 >= 500 || $1 !~ /^_/'
+echo "--- Local Admin Group Members ---"
+dscl . -read /Groups/admin GroupMembership
+
+echo -e "\n===================================================================="
+echo "6. MACOS REGISTRY (SystemConfiguration, Proxies & Global Prefs)"
+echo "===================================================================="
+scutil --proxy
+scutil --dns | grep -E "nameserver|domain|search"
+defaults read /Library/Preferences/.GlobalPreferences 2>/dev/null
+echo "--- /etc/hosts Non-Default Entries ---"
+grep -vE '^#|^$|localhost|broadcasthost|ip6-' /etc/hosts
+
+echo -e "\n===================================================================="
+echo "7. ACTIVE NETWORK SOCKETS & LISTENING DAEMONS (*d)"
+echo "===================================================================="
+sudo lsof -i -n -P | grep -E "LISTEN|ESTABLISHED"
+} | tee ~/Desktop/m3_forensic_dryrun.txt
+rm -f /tmp/m3_audit.pl
+sudo perl -e '
+use strict;
+use warnings;
+
+my $qdir = "/tmp/M3_Quarantine_" . time();
+system("mkdir -p $qdir/{Daemons,Agents,UserAgents,Helpers,Binaries}");
+
+# 1. Quarantine & Bootout all non-Apple LaunchDaemons / Agents
+my %dirs = (
+    "/Library/LaunchDaemons"               => ["system", "$qdir/Daemons"],
+    "/Library/LaunchAgents"                => ["gui/" . $<, "$qdir/Agents"],
+    "$ENV{HOME}/Library/LaunchAgents"      => ["gui/" . $<, "$qdir/UserAgents"],
+);
+
+for my $dir (keys %dirs) {
+    next unless -d $dir;
+    my ($domain, $dest) = @{$dirs{$dir}};
+    for my $plist (glob("$dir/*.plist")) {
+        next if $plist =~ /\/com\.apple\./ && $dir !~ /\Q$ENV{HOME}\E/;
+        my $label = $plist;
+        $label =~ s/^.*\///; $label =~ s/\.plist$//;
+        system("launchctl bootout $domain \"$plist\" 2>/dev/null");
+        system("launchctl disable $domain/$label 2>/dev/null");
+        system("mv -f \"$plist\" \"$dest/\"");
+        print "[QUARANTINED PLIST]: $plist\n";
+    }
+}
+
+# 2. Disarm PrivilegedHelperTools
+for my $h (glob("/Library/PrivilegedHelperTools/*")) {
+    next if $h =~ /\/com\.apple\./;
+    system("chmod 000 \"$h\"");
+    system("mv -f \"$h\" \"$qdir/Helpers/\"");
+    print "[DISARMED HELPER]: $h\n";
+}
+
+# 3. Pattern-Match Running Non-Apple Daemons (*d), Helpers, XPC & Kill + Chmod 000 Binary
+open(my $ps, "-|", "ps -axo pid,comm") or die;
+while (<$ps>) {
+    if (/^\s*(\d+)\s+(\/.*)$/) {
+        my ($pid, $bin) = ($1, $2);
+        chomp $bin;
+        next if $pid <= 1 || $pid == $$;
+        next if $bin =~ m{^(/System/|/usr/libexec/|/usr/sbin/|/usr/bin/|/sbin/|/bin/)};
+        next if $bin =~ m{^/Applications/(Safari|Utilities/Terminal)\.app};
+
+        my $name = $bin; $name =~ s/^.*\///;
+        if ($name =~ /([a-zA-Z0-9_-]+d|helper|worker|agent|xpc|updater|daemon|plugin-container)$/i || $bin =~ m{(/tmp/|/var/tmp/|/Library/Application Support/|\.xpc/)}) {
+            print "[STAMPING OUT PROCESS]: PID $pid ($bin)\n";
+            system("chmod 000 \"$bin\" 2>/dev/null");
+            kill "KILL", $pid;
+        }
+    }
+}
+close($ps);
+print "Quarantine Vault created at: $qdir\n";
+'
+# 1. Backup and sanitize user & global shell RC files
+for rc in ~/.zshrc ~/.zshenv ~/.zprofile ~/.bash_profile ~/.bashrc ~/.profile; do
+  if [ -f "$rc" ]; then
+    cp "$rc" "${rc}.bak_$(date +%s)"
+    perl -i -ne 'print unless /\b(alias\s+(sudo|ls|ssh|ps|top|find|kill|launchctl|curl|networksetup)|DYLD_|LD_PRELOAD|eval\s*\(|base64\s+-d|nc\s+-)\b/' "$rc"
+  fi
+done
+
+# 2. Unalias current session & clear scheduled tasks
+unalias -a
+crontab -r 2>/dev/null
+sudo crontab -r 2>/dev/null
+sudo rm -rf /var/at/jobs/* /var/at/spool/* 2>/dev/null
+
+# 3. Lock shell profiles against unauthorized background tampering
+chflags uchg ~/.zshrc ~/.zprofile 2>/dev/null
+# 1. Remove any bound LDAPv3 or Custom Directory Search Nodes (enforce Local-only auth)
+for node in $(dscl localhost -list /LDAPv3 2>/dev/null); do
+  sudo dscl localhost -delete "/LDAPv3/$node"
+done
+sudo dscl localhost -create /Search SearchPolicy dsAttrTypeStandard:NSPSearchPath
+sudo dscl localhost -merge /Search CSPSearchPath "/Local/Default"
+sudo killall -HUP opendirectoryd
+
+# 2. Wipe SystemConfiguration "Registry" Plists (Network interfaces, Proxies, Captive Portal hijacks)
+sudo mkdir -p /tmp/RegistryBackup
+sudo cp /Library/Preferences/SystemConfiguration/*.plist /tmp/RegistryBackup/
+sudo rm -f /Library/Preferences/SystemConfiguration/{NetworkInterfaces.plist,preferences.plist,com.apple.airport.preferences.plist,com.apple.nat.plist}
+
+# 3. Clear Web/SOCKS/Auto-Discovery Proxies on Wi-Fi
+sudo networksetup -setautoproxystate Wi-Fi off 2>/dev/null
+sudo networksetup -setwebproxystate Wi-Fi off 2>/dev/null
+sudo networksetup -setsocksfirewallproxystate Wi-Fi off 2>/dev/null
+sudo networksetup -setsecurewebproxystate Wi-Fi off 2>/dev/null
+
+# 4. Reset macOS Background Task Management (BTM) Database (Apple Silicon LoginItems registry)
+sudo sfltool resetbtm
+sudo mkdir -p /tmp/QuarantinedApps
+for app in /Applications/*.app; do
+  [ -d "$app" ] || continue
+  # Strip extended quarantine/custom dyld attributes and disable internal XPC/LoginItems
+  sudo find "$app/Contents/XPCServices" "$app/Contents/Library/LoginItems" "$app/Contents/PlugIns" \
+    -mindepth 1 -maxdepth 1 -exec sudo chmod -R 000 {} + 2>/dev/null
+
+  # Check strict cryptographic signature
+  if ! codesign --verify --deep --strict "$app" 2>/dev/null; then
+    echo "[ALERT] Signature broken or modified on: $app"
+  fi
+done
+# 1. Restore clean factory /etc/hosts and lock it with schg (System Immutable)
+sudo chflags noschg /etc/hosts 2>/dev/null
+cat << 'EOF' | sudo tee /etc/hosts >/dev/null
+##
+# Host Database
+##
+127.0.0.1	localhost
+255.255.255.255	broadcasthost
+::1             localhost
+EOF
+sudo chflags schg /etc/hosts
+
+# 2. Flush routes, ARP cache, DNS cache & hard-set clean DNS
+sudo route -n flush
+sudo arp -a -d
+sudo networksetup -setdnsservers Wi-Fi 1.1.1.1 9.9.9.9
+sudo dscacheutil -flushcache
+sudo killall -HUP mDNSResponder
+
+# 3. Enable macOS Application Layer Firewall + Block All Incoming + Stealth Mode
+sudo /usr/libexec/ApplicationFirewall/socketfilterfw --setglobalstate on
+sudo /usr/libexec/ApplicationFirewall/socketfilterfw --setblockall on
+sudo /usr/libexec/ApplicationFirewall/socketfilterfw --setstealthmode on
+sudo /usr/libexec/ApplicationFirewall/socketfilterfw --setallowsigned off
+sudo /usr/libexec/ApplicationFirewall/socketfilterfw --setallowsignedapp off
+
+# 4. Deploy strict Packet Filter (pf) kernel rules (block all inbound, allow outbound only)
+cat << 'EOF' | sudo tee /etc/pf.guard.conf >/dev/null
+set block-policy drop
+set skip on lo0
+scrub in all no-df random-id
+block in all
+pass out quick all keep state
+EOF
+sudo pfctl -ef /etc/pf.guard.conf
+
+# 5. Lock Launch & Plugin Directories with System Immutable Flag (schg) so nothing can respawn
+sudo chflags schg /Library/LaunchDaemons /Library/LaunchAgents /Library/PrivilegedHelperTools "/Library/Internet Plug-Ins" "/Library/Audio/Plug-Ins/HAL"
+chflags uchg ~/Library/LaunchAgents "$HOME/Library/Internet Plug-Ins"

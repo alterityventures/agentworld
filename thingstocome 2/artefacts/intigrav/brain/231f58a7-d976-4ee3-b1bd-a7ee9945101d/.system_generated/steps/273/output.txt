@@ -1,0 +1,324 @@
+Command exited with code 1.
+
+Command output:
+{
+  "vault_root": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024",
+  "item_count": 51,
+  "total_files_moved": 165830,
+  "total_bytes_moved": 9725553029,
+  "defanged_executables_count": 180,
+  "perm_errors": [
+    {
+      "source_path": "/usr/local/bin/ollama",
+      "error": "[Errno 13] Permission denied: '/usr/local/bin/ollama'"
+    }
+  ],
+  "items_summary": [
+    {
+      "src": "/Users/curtisfox/.claude",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.claude",
+      "files": 29,
+      "bytes": 2289124
+    },
+    {
+      "src": "/Users/curtisfox/.claude.json",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.claude.json",
+      "files": 1,
+      "bytes": 20856
+    },
+    {
+      "src": "/Users/curtisfox/.claude.json.backup",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.claude.json.backup",
+      "files": 1,
+      "bytes": 19858
+    },
+    {
+      "src": "/Users/curtisfox/Library/Caches/claude-cli-nodejs",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Caches/claude-cli-nodejs",
+      "files": 1,
+      "bytes": 693
+    },
+    {
+      "src": "/Users/curtisfox/.hermes",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes",
+      "files": 150273,
+      "bytes": 6969766936
+    },
+    {
+      "src": "/Users/curtisfox/.codegraph",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.codegraph",
+      "files": 945,
+      "bytes": 289555592
+    },
+    {
+      "src": "/Users/curtisfox/.kimi-webbridge",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.kimi-webbridge",
+      "files": 3,
+      "bytes": 9556943
+    },
+    {
+      "src": "/Users/curtisfox/Library/LaunchAgents/ai.hermes.gateway.plist",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/LaunchAgents/ai.hermes.gateway.plist",
+      "files": 1,
+      "bytes": 3717
+    },
+    {
+      "src": "/Users/curtisfox/.local/bin/claude",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/claude",
+      "files": 1,
+      "bytes": 53
+    },
+    {
+      "src": "/Users/curtisfox/.local/share/claude",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/share/claude",
+      "files": 1,
+      "bytes": 216953600
+    },
+    {
+      "src": "/opt/homebrew/bin/claude",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/bin/claude",
+      "files": 1,
+      "bytes": 60
+    },
+    {
+      "src": "/Users/curtisfox/.local/bin/hermes",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/hermes",
+      "files": 1,
+      "bytes": 77
+    },
+    {
+      "src": "/Users/curtisfox/.local/bin/hermes-acp",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/hermes-acp",
+      "files": 1,
+      "bytes": 81
+    },
+    {
+      "src": "/Users/curtisfox/.local/bin/hermes-agent",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/hermes-agent",
+      "files": 1,
+      "bytes": 100
+    },
+    {
+      "src": "/Users/curtisfox/.local/bin/researcher",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/researcher",
+      "files": 1,
+      "bytes": 91
+    },
+    {
+      "src": "/Applications/Telegram.app",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Applications/Telegram.app",
+      "files": 656,
+      "bytes": 230154763
+    },
+    {
+      "src": "/Users/curtisfox/.local/bin/codegraph",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/codegraph",
+      "files": 1,
+      "bytes": 57
+    },
+    {
+      "src": "/opt/homebrew/bin/codegraph",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/bin/codegraph",
+      "files": 1,
+      "bytes": 55
+    },
+    {
+      "src": "/opt/homebrew/lib/node_modules/@colbymchenry/codegraph",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/lib/node_modules/@colbymchenry/codegraph",
+      "files": 1123,
+      "bytes": 290310187
+    },
+    {
+      "src": "/Users/curtisfox/Library/Group Containers/6N38VWS5BX.ru.keepcoder.Telegram",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Group Containers/6N38VWS5BX.ru.keepcoder.Telegram",
+      "files": 2259,
+      "bytes": 136159851
+    },
+    {
+      "src": "/Users/curtisfox/Library/Containers/ru.keepcoder.Telegram.TelegramShare",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Containers/ru.keepcoder.Telegram.TelegramShare",
+      "files": 13,
+      "bytes": 976
+    },
+    {
+      "src": "/opt/homebrew/lib/node_modules/@anthropic-ai",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/lib/node_modules/@anthropic-ai",
+      "files": 11,
+      "bytes": 452216490
+    },
+    {
+      "src": "/Users/curtisfox/.cache/claude",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.cache/claude",
+      "files": 1,
+      "bytes": 6148
+    },
+    {
+      "src": "/Users/curtisfox/.kimi-work",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.kimi-work",
+      "files": 30,
+      "bytes": 143866317
+    },
+    {
+      "src": "/Users/curtisfox/.copilot",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.copilot",
+      "files": 14,
+      "bytes": 9418
+    },
+    {
+      "src": "/Users/curtisfox/.cua-driver",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.cua-driver",
+      "files": 6,
+      "bytes": 201
+    },
+    {
+      "src": "/Users/curtisfox/.omlx",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.omlx",
+      "files": 5,
+      "bytes": 6116
+    },
+    {
+      "src": "/Users/curtisfox/Library/Caches/com.anthropic.claudefordesktop",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Caches/com.anthropic.claudefordesktop",
+      "files": 3,
+      "bytes": 131392
+    },
+    {
+      "src": "/Users/curtisfox/Library/Caches/com.anthropic.claudefordesktop.ShipIt",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Caches/com.anthropic.claudefordesktop.ShipIt",
+      "files": 0,
+      "bytes": 0
+    },
+    {
+      "src": "/opt/homebrew/.claude",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/.claude",
+      "files": 1,
+      "bytes": 210
+    },
+    {
+      "src": "/opt/homebrew/CLAUDE.md",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/CLAUDE.md",
+      "files": 1,
+      "bytes": 11
+    },
+    {
+      "src": "/Users/curtisfox/Library/Application Support/Claude",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/Claude",
+      "files": 1432,
+      "bytes": 641042331
+    },
+    {
+      "src": "/Users/curtisfox/Library/Logs/Claude",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Logs/Claude",
+      "files": 8,
+      "bytes": 3320519
+    },
+    {
+      "src": "/Users/curtisfox/.local/bin/cua-driver",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/bin/cua-driver",
+      "files": 1,
+      "bytes": 53
+    },
+    {
+      "src": "/Users/curtisfox/Library/HTTPStorages/com.anthropic.claudefordesktop",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/HTTPStorages/com.anthropic.claudefordesktop",
+      "files": 3,
+      "bytes": 53376
+    },
+    {
+      "src": "/Users/curtisfox/Library/HTTPStorages/ru.keepcoder.Telegram",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/HTTPStorages/ru.keepcoder.Telegram",
+      "files": 3,
+      "bytes": 551896
+    },
+    {
+      "src": "/opt/homebrew/bin/omlx",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/opt-homebrew/bin/omlx",
+      "files": 1,
+      "bytes": 31
+    },
+    {
+      "src": "/Users/curtisfox/.local/state/claude",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/state/claude",
+      "files": 1,
+      "bytes": 143
+    },
+    {
+      "src": "/Users/curtisfox/.local/state/hermes",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.local/state/hermes",
+      "files": 3,
+      "bytes": 341
+    },
+    {
+      "src": "/Users/curtisfox/Library/Application Support/Kimi",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/Kimi",
+      "files": 1,
+      "bytes": 353
+    },
+    {
+      "src": "/Users/curtisfox/Library/Application Support/kimi-desktop",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/kimi-desktop",
+      "files": 8962,
+      "bytes": 337694219
+    },
+    {
+      "src": "/Users/curtisfox/Library/Application Support/Ollama Chat",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/Ollama Chat",
+      "files": 3,
+      "bytes": 82096
+    },
+    {
+      "src": "/Users/curtisfox/Library/Application Support/hermes",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/hermes",
+      "files": 0,
+      "bytes": 0
+    },
+    {
+      "src": "/Users/curtisfox/Library/Application Support/oMLX",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Application Support/oMLX",
+      "files": 1,
+      "bytes": 3226
+    },
+    {
+      "src": "/Users/curtisfox/Library/Caches/app.omlx",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Caches/app.omlx",
+      "files": 4,
+      "bytes": 600223
+    },
+    {
+      "src": "/Users/curtisfox/Library/Caches/com.ideasform.ollamachat",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Caches/com.ideasform.ollamachat",
+      "files": 5,
+      "bytes": 634906
+    },
+    {
+      "src": "/Users/curtisfox/Library/Logs/kimi-desktop",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Logs/kimi-desktop",
+      "files": 1,
+      "bytes": 210965
+    },
+    {
+      "src": "/Users/curtisfox/Library/HTTPStorages/app.omlx",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/HTTPStorages/app.omlx",
+      "files": 3,
+      "bytes": 53376
+    },
+    {
+      "src": "/Users/curtisfox/Library/HTTPStorages/app.omlx.binarycookies",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/HTTPStorages/app.omlx.binarycookies",
+      "files": 1,
+      "bytes": 346
+    },
+    {
+      "src": "/Users/curtisfox/Library/HTTPStorages/com.ideasform.ollamachat",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/HTTPStorages/com.ideasform.ollamachat",
+      "files": 3,
+      "bytes": 53376
+    },
+    {
+      "src": "/Users/curtisfox/Library/WebKit/com.electron.ollama",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/WebKit/com.electron.ollama",
+      "files": 8,
+      "bytes": 221280
+    }
+  ]
+}

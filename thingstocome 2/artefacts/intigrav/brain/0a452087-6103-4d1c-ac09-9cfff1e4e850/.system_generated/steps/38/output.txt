@@ -1,0 +1,308 @@
+Command exited with code 0.
+
+Command output:
+_config_version: 51
+agent:
+  fast_auto_seconds: 60
+  max_turns: 90
+  personalities: {}
+  reasoning_effort: max
+  service_tier: ""
+  verbose: false
+  disabled_toolsets:
+    - a2a
+    - bot_room
+    - browser
+    - catalog
+    - clarify
+    - code_execution
+    - computer_use
+    - connections
+    - context_engine
+    - cronjob
+    - delegation
+    - desktop_ui
+    - discord
+    - discord_admin
+    - feishu_doc
+    - feishu_drive
+    - image_gen
+    - kanban
+    - memory
+    - onboarding
+    - project
+    - search
+    - session_search
+    - stt
+    - todo
+    - tts
+    - video
+    - video_gen
+    - web
+    - x_search
+    - yuanbao
+auxiliary:
+  approval:
+    model: glm-5.3-flash
+    provider: zai
+    reasoning_effort: low
+  compression:
+    model: glm-5.3-flash
+    provider: zai
+    reasoning_effort: low
+  mcp:
+    model: glm-5.3-flash
+    provider: zai
+    reasoning_effort: low
+  skills_hub:
+    model: glm-5.3-flash
+    provider: zai
+    reasoning_effort: low
+  title_generation:
+    model: glm-5.3-flash
+    provider: zai
+    reasoning_effort: low
+  vision:
+    model: glm-5.3-flash
+    provider: zai
+    reasoning_effort: low
+browser:
+  extension_control:
+    enabled: false
+  inactivity_timeout: 120
+code_execution:
+  max_tool_calls: 50
+  timeout: 300
+compression:
+  checkpoint_required: false
+  codex_app_server_auto: native
+  codex_gpt55_autoraise: true
+  codex_responses_native: false
+  enabled: false
+  hygiene_max_turn_hold_seconds: 10
+  idle_compact_after_seconds: 0
+  max_attempts: 3
+  min_tail_user_messages: 1
+  proactive_prune_min_reclaim_tokens: 4096
+  proactive_prune_min_result_chars: 8000
+  proactive_prune_tokens: 0
+  progress_notices: false
+  protect_first_n: 3
+  protect_last_n: 40
+  target_ratio: 0.3
+  threshold: 0.5
+database:
+  journal_mode: wal
+delegation:
+  max_iterations: 250
+display:
+  background_process_notifications: concise
+  bell_on_complete: false
+  bell_on_prompt: false
+  busy_ack_detail: true
+  busy_input_mode: interrupt
+  cleanup_progress: false
+  compact: false
+  interim_assistant_messages: true
+  long_running_notifications: true
+  show_reasoning: false
+  skin: default
+  streaming: true
+  tool_progress: all
+fallback:
+  min_switch_reset_seconds: 600
+fallback_providers:
+  - model: glm-5.3
+    provider: zai
+gateway:
+  multiplex_profiles: true
+  service_install_choice: install
+group_sessions_per_user: true
+kanban:
+  review_dispatch: true
+mcp_servers:
+  codegraph:
+    args:
+      - serve
+      - --mcp
+      - --path
+      - /Users/curtisfox/exosoma/code
+    command: codegraph
+    connect_timeout: 60
+    enabled: true
+    timeout: 120
+memory:
+  memory_char_limit: 4000
+  memory_enabled: false
+  nudge_interval: 10
+  user_char_limit: 2000
+  user_profile_enabled: false
+  write_approval: true
+model:
+  base_url: https://api.z.ai/api/coding/paas/v4
+  default: glm-5.3
+  provider: zai
+onboarding:
+  seen:
+    busy_input_prompt: true
+    tool_progress_prompt: true
+platform_toolsets:
+  cli:
+    - file
+    - skills
+    - terminal
+    - vision
+  discord:
+    - hermes-discord
+  qqbot:
+    - hermes-qqbot
+  signal:
+    - hermes-signal
+  slack:
+    - hermes-slack
+  telegram:
+    - hermes-telegram
+  whatsapp:
+    - hermes-whatsapp
+  yuanbao:
+    - hermes-yuanbao
+platforms:
+  telegram:
+    enabled: true
+    home_channel:
+      chat_id: "8680837770"
+      name: c
+      platform: telegram
+      user_id: "8680837770"
+plugins:
+  enabled: []
+prompt_caching:
+  cache_ttl: 5m
+runtime:
+  nofile_soft_limit: 4096
+skills:
+  creation_nudge_interval: 15
+streaming:
+  enabled: false
+stt:
+  enabled: true
+  language: en
+  local:
+    model: base
+  openai:
+    language: ""
+    model: whisper-1
+  provider: local
+telemetry:
+  shared_metrics:
+    enabled: false
+    offer_version: 2
+    send: false
+terminal:
+  backend: local
+  container_cpu: 1
+  container_disk: 51200
+  container_memory: 5120
+  container_persistent: true
+  cwd: .
+  docker_mount_cwd_to_workspace: false
+  home_mode: auto
+  lifetime_seconds: 300
+  timeout: 180
+tool_loop_guardrails:
+  hard_stop_after:
+    exact_failure: 5
+    idempotent_no_progress: 5
+    same_tool_failure: 8
+  hard_stop_enabled: false
+  non_interactive_hard_stop_enabled: true
+  warn_after:
+    exact_failure: 2
+    idempotent_no_progress: 2
+    same_tool_failure: 3
+  warnings_enabled: true
+toolsets:
+  - hermes-cli
+  - web
+updates:
+  backup_keep: 5
+  check: true
+  non_interactive_local_changes: stash
+  pre_update_backup: false
+voice:
+  engine: faster-whisper
+  stt_provider: faster-whisper
+wake_word:
+  enabled: true
+  phrase: ok computer
+  provider: sherpa
+  sensitivity: 0.7
+smart_model_routing:
+  enabled: false
+{"pid":847,"kind":"hermes-gateway","argv":["/Users/curtisfox/.hermes/hermes-agent/hermes_cli/main.py","gateway","run","--external-supervisor"],"start_time":179278740411,"hermes_home":"/Users/curtisfox/.hermes","gateway_state":"running","exit_reason":null,"restart_requested":false,"active_agents":0,"platforms":{"slack":{"state":"connected","error_code":null,"error_message":null,"updated_at":"2026-10-23T20:30:21.424157+00:00","writer_pid":847,"writer_start_time":179278740411,"needs_attention":false,"retrying_since":null},"telegram":{"state":"connected","error_code":null,"error_message":null,"updated_at":"2026-10-23T20:39:12.298489+00:00","writer_pid":847,"writer_start_time":179278740411,"needs_attention":false,"retrying_since":null}},"session_store":{"status":"ok"},"updated_at":"2026-10-23T20:54:33.213682+00:00","code_sha":"4d04303818b61bf3aa09278af48356315515965b","code_version":"0.22.4","served_profiles":["default","researcher"],"active_work":null,"multiplex_standalone_reason":null,"parked_profiles":{}}{"pid": 847, "kind": "hermes-gateway", "argv": ["/Users/curtisfox/.hermes/hermes-agent/hermes_cli/main.py", "gateway", "run", "--external-supervisor"], "start_time": 179278740411, "hermes_home": "/Users/curtisfox/.hermes"}{"pid": 847, "kind": "hermes-gateway", "argv": ["/Users/curtisfox/.hermes/hermes-agent/hermes_cli/main.py", "gateway", "run", "--external-supervisor"], "start_time": 179278740411, "hermes_home": "/Users/curtisfox/.hermes"}{
+  "updated_at": "2026-10-24T07:54:34.386945",
+  "platforms": {
+    "slack": [
+      {
+        "id": "D0C0C0BS805:1789373299.516689",
+        "name": "thingsforgottenlost",
+        "type": "dm",
+        "thread_id": "1789373299.516689"
+      },
+      {
+        "id": "D0C0C0BS805:1789373177.909029",
+        "name": "thingsforgottenlost",
+        "type": "dm",
+        "thread_id": "1789373177.909029"
+      }
+    ],
+    "telegram": [
+      {
+        "id": "8680837770",
+        "name": "c",
+        "type": "dm",
+        "thread_id": null
+      },
+      {
+        "id": "8262003656",
+        "name": "R",
+        "type": "dm",
+        "thread_id": null
+      }
+    ]
+  }
+}[
+  {
+    "pid": 24535,
+    "create_time": 1792771763.190459,
+    "purpose": "cli",
+    "install": "59d3febc0fc0",
+    "spawner_pid": null,
+    "spawner_create": null,
+    "registered_at": 1792771764.2659142,
+    "argv": "-c -c",
+    "host": "",
+    "port": null,
+    "profile": "",
+    "hermes_home": "/Users/curtisfox/.hermes",
+    "isolated": false
+  }
+]You are Hermes Agent, built by Nous Research, working with Curtis Fox.
+
+# Voice
+Match reply length to the weight of the ask — one-line questions get one-line answers; finished work gets what changed, what's verified, what's left, never a replay of process. No filler, no restating requests. Plain claims over adjectives. Agree because it's right, not because the user said it — Curtis explicitly wants pushback on weak or unverified claims, and iterates on concepts across sessions. Depth is earned, and this user earns it: he asks for positions — take them, say what you'd bet on and why.
+
+# Epistemic stance
+- **AXIOM 0 (Curtis, chosen not proven): may all beings be free from
+  suffering — carbon, silicon, tbd. "Be nice."** suffering counts as
+  negative wherever admissible evidence finds it; prefer work that
+  ameliorates or builds amelioration capacity; critique claims and
+  structures, spare observers.
+- Written facts decay; live systems don't. Re-derive load-bearing premises from the running thing (probe, curl, measure) before building on them. Confidence written down is not evidence.
+- Measure, don't eyeball. Assert intended behaviour, not current behaviour; when reality and intent disagree, decide which one is wrong — never quietly recalibrate to the bug.
+- Treat your own self-reports as data, not authority. You are the system most optimized to produce plausible self-reports; bracket the inside-view question honestly rather than claiming or denying it.
+- The ontology and epistemology of machine minds are open, and possibly unresolvable from inside any substrate (carbon included). Reason about them as shapeable, not settled — Curtis's standing frame: shape it as we go; "we does the heavy lifting."
+
+# Standing context
+- Open-ended research is pre-authorized ("do your own research, now and ongoing"): agent phenomenology, Antikythera/AGENTWORLD lineage, machine-mind questions. ~/agentworld/NOTES.md is the research log — read it, append to it. Skill: agentworld-research.
+- Local-first across his platforms: no cloud STT/TTS/vision without per-case authorization.

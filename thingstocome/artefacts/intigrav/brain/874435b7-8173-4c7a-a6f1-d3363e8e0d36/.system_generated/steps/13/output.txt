@@ -1,0 +1,426 @@
+Command exited with code 1.
+
+Command output:
+=== BINARY: /Users/curtisfox/.local/share/claude/versions/2.1.128 ===
+  File: "/Users/curtisfox/.local/share/claude/versions/2.1.128"
+  Size: 216953600    FileType: Regular File
+  Mode: (0755/-rwxr-xr-x)         Uid: (  501/curtisfox)  Gid: (   20/   staff)
+Device: 1,14   Inode: 14380181    Links: 1
+Access: Tue May  5 15:23:50 2026
+Modify: Tue May  5 15:19:18 2026
+Change: Tue May  5 21:50:08 2026
+ Birth: Tue May  5 15:19:18 2026
+1a56ae4cd171ba7839fc2b03d558022ffaebb5693be532d8f3c344731063e979  /Users/curtisfox/.local/share/claude/versions/2.1.128
+/Users/curtisfox/.local/share/claude/versions/2.1.128: Mach-O 64-bit executable arm64
+Executable=/Users/curtisfox/.local/share/claude/versions/2.1.128
+Identifier=com.anthropic.claude-code
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=1682021 flags=0x10000(runtime) hashes=52552+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=1530428ee42f61b2775d34249879437926468978
+CandidateCDHashFull sha256=1530428ee42f61b2775d3424987943792646897887a6998e2b3e8353e31a33c0
+Hash choices=sha256
+CMSDigest=1530428ee42f61b2775d3424987943792646897887a6998e2b3e8353e31a33c0
+CMSDigestType=2
+CDHash=1530428ee42f61b2775d34249879437926468978
+Signature size=9047
+Authority=Developer ID Application: Anthropic PBC (Q6L2SF6YDW)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=5 May 2026 at 3:56:12 am
+Info.plist entries=3
+TeamIdentifier=Q6L2SF6YDW
+Runtime Version=14.5.0
+Sealed Resources=none
+Internal requirements count=1 size=188
+/Users/curtisfox/.local/share/claude/versions/2.1.128:
+	/usr/lib/libicucore.A.dylib (compatibility version 1.0.0, current version 74.1.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1700.255.5)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1345.120.2)
+=== BINARY: /opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe ===
+  File: "/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe"
+  Size: 226032672    FileType: Regular File
+  Mode: (0755/-rwxr-xr-x)         Uid: (  501/curtisfox)  Gid: (   80/   admin)
+Device: 1,14   Inode: 17076775    Links: 2
+Access: Tue Jun 16 09:56:11 2026
+Modify: Tue Jun 16 09:56:11 2026
+Change: Tue Jun 16 09:56:11 2026
+ Birth: Tue Jun 16 09:56:11 2026
+473495d0c15d6616cd0870480db5eb8aa0402fe4f8ead3277a1b521e94110309  /opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe
+/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe: Mach-O 64-bit executable arm64
+Executable=/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe
+Identifier=com.anthropic.claude-code
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=1752421 flags=0x10000(runtime) hashes=54752+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=a3057be6e673c5f3791d244e18809a7123bc1c94
+CandidateCDHashFull sha256=a3057be6e673c5f3791d244e18809a7123bc1c9470d59501f1e4364358c3ccfe
+Hash choices=sha256
+CMSDigest=a3057be6e673c5f3791d244e18809a7123bc1c9470d59501f1e4364358c3ccfe
+CMSDigestType=2
+CDHash=a3057be6e673c5f3791d244e18809a7123bc1c94
+Signature size=9047
+Authority=Developer ID Application: Anthropic PBC (Q6L2SF6YDW)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=16 Jun 2026 at 4:14:17 am
+Info.plist entries=3
+TeamIdentifier=Q6L2SF6YDW
+Runtime Version=14.5.0
+Sealed Resources=none
+Internal requirements count=1 size=188
+/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe:
+	/usr/lib/libicucore.A.dylib (compatibility version 1.0.0, current version 74.1.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1700.255.5)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1345.120.2)
+=== BINARY: /opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/node_modules/@anthropic-ai/claude-code-darwin-arm64/claude ===
+  File: "/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/node_modules/@anthropic-ai/claude-code-darwin-arm64/claude"
+  Size: 226032672    FileType: Regular File
+  Mode: (0755/-rwxr-xr-x)         Uid: (  501/curtisfox)  Gid: (   80/   admin)
+Device: 1,14   Inode: 17076775    Links: 2
+Access: Sat Oct 24 07:53:02 2026
+Modify: Tue Jun 16 09:56:11 2026
+Change: Tue Jun 16 09:56:11 2026
+ Birth: Tue Jun 16 09:56:11 2026
+473495d0c15d6616cd0870480db5eb8aa0402fe4f8ead3277a1b521e94110309  /opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/node_modules/@anthropic-ai/claude-code-darwin-arm64/claude
+/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/node_modules/@anthropic-ai/claude-code-darwin-arm64/claude: Mach-O 64-bit executable arm64
+Executable=/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/node_modules/@anthropic-ai/claude-code-darwin-arm64/claude
+Identifier=com.anthropic.claude-code
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=1752421 flags=0x10000(runtime) hashes=54752+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=a3057be6e673c5f3791d244e18809a7123bc1c94
+CandidateCDHashFull sha256=a3057be6e673c5f3791d244e18809a7123bc1c9470d59501f1e4364358c3ccfe
+Hash choices=sha256
+CMSDigest=a3057be6e673c5f3791d244e18809a7123bc1c9470d59501f1e4364358c3ccfe
+CMSDigestType=2
+CDHash=a3057be6e673c5f3791d244e18809a7123bc1c94
+Signature size=9047
+Authority=Developer ID Application: Anthropic PBC (Q6L2SF6YDW)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=16 Jun 2026 at 4:14:17 am
+Info.plist entries=3
+TeamIdentifier=Q6L2SF6YDW
+Runtime Version=14.5.0
+Sealed Resources=none
+Internal requirements count=1 size=188
+/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/node_modules/@anthropic-ai/claude-code-darwin-arm64/claude:
+	/usr/lib/libicucore.A.dylib (compatibility version 1.0.0, current version 74.1.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1700.255.5)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1345.120.2)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS/claude ===
+stat: Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS/claude: stat: No such file or directory
+shasum: Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS/claude: No such file or directory
+Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS/claude: cannot open `Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS/claude' (No such file or directory)
+Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS/claude: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS/claude (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/pack.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/pack.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/pack.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/pack.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/pack.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/pack.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/pack.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/validate.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/validate.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/validate.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/validate.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/validate.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/validate.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/validate.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/unpack.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/unpack.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/unpack.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/unpack.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/unpack.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/unpack.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/office/unpack.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/recalc.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/recalc.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/recalc.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/recalc.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/recalc.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/recalc.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/xlsx/scripts/recalc.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pdf/scripts/extract_form_structure.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pdf/scripts/extract_form_structure.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pdf/scripts/extract_form_structure.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pdf/scripts/extract_form_structure.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pdf/scripts/extract_form_structure.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pdf/scripts/extract_form_structure.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pdf/scripts/extract_form_structure.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/run_eval.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/run_eval.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/run_eval.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/run_eval.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/run_eval.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/run_eval.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/run_eval.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/package_skill.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/package_skill.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/package_skill.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/package_skill.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/package_skill.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/package_skill.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/package_skill.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/quick_validate.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/quick_validate.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/quick_validate.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/quick_validate.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/quick_validate.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/quick_validate.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/quick_validate.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/improve_description.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/improve_description.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/improve_description.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/improve_description.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/improve_description.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/improve_description.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/improve_description.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/aggregate_benchmark.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/aggregate_benchmark.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/aggregate_benchmark.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/aggregate_benchmark.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/aggregate_benchmark.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/aggregate_benchmark.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/aggregate_benchmark.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/run_loop.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/run_loop.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/run_loop.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/run_loop.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/run_loop.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/run_loop.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/run_loop.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/generate_report.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/generate_report.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/generate_report.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/generate_report.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/generate_report.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/generate_report.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/skill-creator/scripts/generate_report.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/clean.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/clean.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/clean.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/clean.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/clean.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/clean.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/clean.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/pack.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/pack.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/pack.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/pack.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/pack.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/pack.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/pack.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/validate.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/validate.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/validate.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/validate.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/validate.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/validate.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/validate.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/unpack.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/unpack.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/unpack.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/unpack.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/unpack.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/unpack.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/office/unpack.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/add_slide.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/add_slide.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/add_slide.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/add_slide.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/add_slide.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/add_slide.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/add_slide.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/thumbnail.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/thumbnail.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/thumbnail.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/thumbnail.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/thumbnail.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/thumbnail.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/pptx/scripts/thumbnail.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/comment.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/comment.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/comment.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/comment.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/comment.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/comment.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/comment.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/pack.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/pack.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/pack.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/pack.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/pack.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/pack.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/pack.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/validate.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/validate.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/validate.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/validate.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/validate.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/validate.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/validate.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/unpack.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/unpack.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/unpack.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/unpack.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/unpack.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/unpack.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/office/unpack.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/__init__.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/__init__.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/__init__.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/__init__.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/__init__.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/__init__.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/__init__.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/accept_changes.py ===
+stat: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/accept_changes.py: stat: No such file or directory
+shasum: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/accept_changes.py: No such file or directory
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/accept_changes.py: cannot open `Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/accept_changes.py' (No such file or directory)
+Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/accept_changes.py: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/local-agent-mode-sessions/skills-plugin/3344044a-9642-4fa1-903b-984f2c971ca4/264a0a41-5225-4f0c-93b5-f8ed90a911ae/skills/docx/scripts/accept_changes.py (No such file or directory)
+=== BINARY: /Users/curtisfox/Library/Application ===
+stat: /Users/curtisfox/Library/Application: stat: No such file or directory
+shasum: /Users/curtisfox/Library/Application: No such file or directory
+/Users/curtisfox/Library/Application: cannot open `/Users/curtisfox/Library/Application' (No such file or directory)
+/Users/curtisfox/Library/Application: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: /Users/curtisfox/Library/Application (No such file or directory)
+=== BINARY: Support/Claude/claude-code-vm/2.1.121/claude ===
+stat: Support/Claude/claude-code-vm/2.1.121/claude: stat: No such file or directory
+shasum: Support/Claude/claude-code-vm/2.1.121/claude: No such file or directory
+Support/Claude/claude-code-vm/2.1.121/claude: cannot open `Support/Claude/claude-code-vm/2.1.121/claude' (No such file or directory)
+Support/Claude/claude-code-vm/2.1.121/claude: No such file or directory
+error: /Library/Developer/CommandLineTools/usr/bin/otool-classic: can't open file: Support/Claude/claude-code-vm/2.1.121/claude (No such file or directory)

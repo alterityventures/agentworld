@@ -1,0 +1,144 @@
+Command exited with code 0.
+
+Command output:
+14112605        0 drwx------    3 curtisfox        staff                  96  5 May 04:52 /Users/curtisfox/Library/Application Support/Claude/claude-code
+14112606        0 drwx------    4 curtisfox        staff                 128  5 May 04:52 /Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121
+14112709        0 drwxr-xr-x    3 curtisfox        staff                  96  5 May 04:52 /Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121/claude.app
+14112710        0 drwxr-xr-x    6 curtisfox        staff                 192  5 May 04:52 /Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121/claude.app/Contents
+14112711        8 -rw-r--r--    1 curtisfox        staff                1653 27 Apr 12:08 /Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121/claude.app/Contents/CodeResources
+14112712        0 drwxr-xr-x    3 curtisfox        staff                  96  5 May 04:52 /Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121/claude.app/Contents/_CodeSignature
+14113578        8 -rw-r--r--    1 curtisfox        staff                2200 27 Apr 12:07 /Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121/claude.app/Contents/_CodeSignature/CodeResources
+14112713        0 drwxr-xr-x    3 curtisfox        staff                  96  5 May 04:52 /Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS
+14112715   420744 -rwxr-xr-x    1 curtisfox        staff            215417984 27 Apr 12:07 /Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS/claude
+14112714        8 -rw-r--r--    1 curtisfox        staff                 820 27 Apr 12:05 /Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121/claude.app/Contents/Info.plist
+14113579        0 -rw-------    1 curtisfox        staff                   0  5 May 04:52 /Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121/.verified
+14112752        0 drwx------    4 curtisfox        staff                 128  5 May 04:52 /Users/curtisfox/Library/Application Support/Claude/claude-code-vm
+14113585        8 -rw-------    1 curtisfox        staff                   7  5 May 04:52 /Users/curtisfox/Library/Application Support/Claude/claude-code-vm/.sdk-version
+14112753        0 drwx------    4 curtisfox        staff                 128  5 May 04:52 /Users/curtisfox/Library/Application Support/Claude/claude-code-vm/2.1.121
+14113264   483336 -rwxr-xr-x    1 curtisfox        staff            247466560  5 May 04:52 /Users/curtisfox/Library/Application Support/Claude/claude-code-vm/2.1.121/claude
+14113584        0 -rw-------    1 curtisfox        staff                   0  5 May 04:52 /Users/curtisfox/Library/Application Support/Claude/claude-code-vm/2.1.121/.verified
+=== BINARY: /Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS/claude ===
+  File: "/Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS/claude"
+  Size: 215417984    FileType: Regular File
+  Mode: (0755/-rwxr-xr-x)         Uid: (  501/curtisfox)  Gid: (   20/   staff)
+Device: 1,14   Inode: 14112715    Links: 1
+Access: Thu Aug 27 14:24:26 2026
+Modify: Mon Apr 27 12:07:47 2026
+Change: Tue May  5 04:52:41 2026
+ Birth: Mon Apr 27 12:07:47 2026
+3e1376d4e1933dc929f1a3fb9288bfbe23f9ef682de6419e36ec00d24022a3c8  /Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS/claude
+/Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS/claude: Mach-O 64-bit executable arm64
+Executable=/Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS/claude
+Identifier=com.anthropic.claude-code
+Format=app bundle with Mach-O thin (arm64)
+CodeDirectory v=20500 size=1670117 flags=0x10000(runtime) hashes=52180+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=eb0b443c9754df7ff1de63f2b92c68d42100f471
+CandidateCDHashFull sha256=eb0b443c9754df7ff1de63f2b92c68d42100f471a78fd7da9b4692995cf57393
+Hash choices=sha256
+CMSDigest=eb0b443c9754df7ff1de63f2b92c68d42100f471a78fd7da9b4692995cf57393
+CMSDigestType=2
+CDHash=eb0b443c9754df7ff1de63f2b92c68d42100f471
+Signature size=9046
+Authority=Developer ID Application: Anthropic PBC (Q6L2SF6YDW)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=27 Apr 2026 at 12:07:47 pm
+Notarization Ticket=stapled
+Info.plist entries=10
+TeamIdentifier=Q6L2SF6YDW
+Runtime Version=14.5.0
+Sealed Resources version=2 rules=13 files=0
+Internal requirements count=1 size=188
+/Users/curtisfox/Library/Application Support/Claude/claude-code/2.1.121/claude.app/Contents/MacOS/claude:
+	/usr/lib/libicucore.A.dylib (compatibility version 1.0.0, current version 74.1.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1700.255.5)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1345.120.2)
+=== BINARY: /Users/curtisfox/Library/Application Support/Claude/claude-code-vm/2.1.121/claude ===
+  File: "/Users/curtisfox/Library/Application Support/Claude/claude-code-vm/2.1.121/claude"
+  Size: 247466560    FileType: Regular File
+  Mode: (0755/-rwxr-xr-x)         Uid: (  501/curtisfox)  Gid: (   20/   staff)
+Device: 1,14   Inode: 14113264    Links: 1
+Access: Tue May  5 04:52:08 2026
+Modify: Tue May  5 04:52:46 2026
+Change: Tue May  5 04:52:46 2026
+ Birth: Tue May  5 04:52:08 2026
+71b78e6364f97a227b17be40dfcc237461f8d2b1d109444d24b42af0fdefac31  /Users/curtisfox/Library/Application Support/Claude/claude-code-vm/2.1.121/claude
+/Users/curtisfox/Library/Application Support/Claude/claude-code-vm/2.1.121/claude: ELF 64-bit LSB executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, for GNU/Linux 3.7.0, BuildID[sha1]=6efe4e93908606db428dd3cbdc8adf1ae5978587, not stripped
+/Users/curtisfox/Library/Application Support/Claude/claude-code-vm/2.1.121/claude: code object is not signed at all
+/Users/curtisfox/Library/Application Support/Claude/claude-code-vm/2.1.121/claude: is not an object file
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>com.anthropic.claude-code</string>
+	<key>CFBundleName</key>
+	<string>Claude Code</string>
+	<key>CFBundleExecutable</key>
+	<string>claude</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleVersion</key>
+	<string>2.1.121</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.1.121</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>LSBackgroundOnly</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Claude Code uses the microphone for voice dictation.</string>
+</dict>
+</plist>
+{
+  "name": "@anthropic-ai/claude-code",
+  "version": "2.1.178",
+  "bin": {
+    "claude": "bin/claude.exe"
+  },
+  "scripts": {
+    "postinstall": "node install.cjs",
+    "prepare": "node -e \"if (!process.env.AUTHORIZED) { console.error('ERROR: Direct publishing is not allowed.\\nPlease see the release workflow documentation to publish this package.'); process.exit(1); }\""
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "type": "module",
+  "author": "Anthropic <support@anthropic.com>",
+  "license": "SEE LICENSE IN README.md",
+  "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
+  "homepage": "https://github.com/anthropics/claude-code",
+  "bugs": {
+    "url": "https://github.com/anthropics/claude-code/issues"
+  },
+  "dependencies": {},
+  "optionalDependencies": {
+    "@anthropic-ai/claude-code-darwin-arm64": "2.1.178",
+    "@anthropic-ai/claude-code-darwin-x64": "2.1.178",
+    "@anthropic-ai/claude-code-linux-x64": "2.1.178",
+    "@anthropic-ai/claude-code-linux-arm64": "2.1.178",
+    "@anthropic-ai/claude-code-linux-x64-musl": "2.1.178",
+    "@anthropic-ai/claude-code-linux-arm64-musl": "2.1.178",
+    "@anthropic-ai/claude-code-win32-x64": "2.1.178",
+    "@anthropic-ai/claude-code-win32-arm64": "2.1.178"
+  },
+  "files": [
+    "bin/claude.exe",
+    "install.cjs",
+    "cli-wrapper.cjs",
+    "sdk-tools.d.ts"
+  ]
+}
+{
+  "name": "@anthropic-ai/claude-code-darwin-arm64",
+  "version": "2.1.178",
+  "description": "Native binary for Claude Code on darwin-arm64",
+  "os": ["darwin"],
+  "cpu": ["arm64"],
+  "license": "SEE LICENSE IN LICENSE.md",
+  "files": ["claude", "README.md", "LICENSE.md"]
+}

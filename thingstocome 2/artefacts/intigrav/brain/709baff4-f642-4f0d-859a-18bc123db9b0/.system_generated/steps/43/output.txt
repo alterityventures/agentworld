@@ -1,0 +1,831 @@
+Command exited with code 0.
+
+Command output:
+==> /Users/curtisfox/1.sh <==
+cat << 'EOF' > /tmp/m3_audit.pl
+#!/usr/bin/env perl
+use strict;
+use warnings;
+use File::Find;
+
+print "====================================================================\n";
+print "1. HEURISTIC PROCESS & DAEMON (*d) PATTERN RECOGNITION\n";
+print "====================================================================\n";
+open(my $ps, "-|", "ps -axo pid,ppid,uid,comm,args") or die $!;
+while (<$ps>) {
+    chomp;
+    next if /^\s*PID/;
+    if (/^\s*(\d+)\s+(\d+)\s+(\d+)\s+(\S+)\s+(.*)$/) {
+        my ($pid, $ppid,$uid, $comm,$args) = ($1, $2, $3, $4, $5);
+        my $bin_name =$comm;
+        $bin_name =~ s/^.*\///;
+
+        # Ignore known signed Apple system paths inside Sealed System Volume
+        my $is_apple_sys = ($comm =~ m{^(/System/Library/\vert{}/usr/libexec/\vert{}/usr/sbin/\vert{}/sbin/\vert{}/usr/bin/)} &&$args !~ m{(/tmp/|/var/tmp/|/Users/|/Library/Application Support/)});
+        next if $is_apple_sys;
+
+        my @flags;
+        push @flags, "DAEMON_PATTERN(*d)"   if $bin_name =~ /^[a-zA-Z0-9_.-]+d$/;
+        push @flags, "WORKER_HELPER"        if $bin_name =~ /(helper|worker|agent|service|xpc|updater|daemon)/i;
+        push @flags, "SUSPICIOUS_PATH"      if $args =~ m{(/tmp/|/var/tmp/|/private/tmp/|/Users/[^/]+/\.)};
+        push @flags, "FAKE_APPLE_NAME"      if ($bin_name =~ /apple\vert{}icloud\vert{}mac\vert{}mdns\vert{}syslog\vert{}launchd/i &&$comm !~ m{^/System/});
+        push @flags, "ROSETTA_X86_ON_M3"    if $comm =~ /oahd|rosetta/i;
+
+        if (@flags) {
+            printf "[PID:%-6d PPID:%-6d UID:%-4d] [%s]\n  CMD: %s\n", $pid,$ppid, $uid, join(",", @flags), $args;
+        }
+    }
+}
+close($ps);
+
+print "\n====================================================================\n";
+print "2. PLIST & DYLD_INSERT_LIBRARIES HIJACK SCANNER\n";
+print "====================================================================\n";
+my @plist_dirs = (
+    "/Library/LaunchDaemons",
+    "/Library/LaunchAgents",
+    "$ENV{HOME}/Library/LaunchAgents",
+    "/Library/Preferences/SystemConfiguration"
+);
+
+find(sub {
+    return unless -f $_ && /\.plist$/;
+    my $file =$File::Find::name;
+    return if $_ =~ /^com\.apple\./ && $file !~ m{$ENV{HOME}};
+    my $content = `plutil -p "$file" 2>/dev/null`;
+    my @alerts;
+    push @alerts, "DYLD_HIJACK"      if $content =~ /DYLD_(INSERT_LIBRARIES|FRAMEWORK_PATH|LIBRARY_PATH)/i;
+    push @alerts, "KEEPALIVE_RESPAWN" if $content =~ /"KeepAlive"\s*=>\s*(1|true|\{)/i;
+    push @alerts, "RUN_AT_LOAD"      if $content =~ /"RunAtLoad"\s*=>\s*(1|true)/i;
+    push @alerts, "HIDDEN_EXEC"      if $content =~ m{(/tmp/|/var/tmp/|/\.[a-zA-Z0-9])};
+    push @alerts, "SHELL_INLINE"     if $content =~ m{\b(sh|bash|zsh|perl|python|curl|wget|nc|osascript)\b};
+    printf "PLIST: %s\n  FLAGS: [%s]\n", $file, join(", ", @alerts) if @alerts;
+}, grep { -d $_ } @plist_dirs);
+
+
+==> /Users/curtisfox/2.sh <==
+sudo perl -e '
+use strict;
+use warnings;
+
+my $qdir = "/tmp/M3_Quarantine_" . time();
+system("mkdir -p $qdir/{Daemons,Agents,UserAgents,Helpers,Binaries}");
+
+# 1. Quarantine & Bootout all non-Apple LaunchDaemons / Agents
+my %dirs = (
+    "/Library/LaunchDaemons"               => ["system", "$qdir/Daemons"],
+    "/Library/LaunchAgents"                => ["gui/" . $<, "$qdir/Agents"],
+    "$ENV{HOME}/Library/LaunchAgents"      => ["gui/" . $<, "$qdir/UserAgents"],
+);
+
+for my $dir (keys %dirs) {
+    next unless -d $dir;
+    my ($domain, $dest) = @{$dirs{$dir}};
+    for my $plist (glob("$dir/*.plist")) {
+        next if $plist =~ /\/com\.apple\./ && $dir !~ /\Q$ENV{HOME}\E/;
+        my $label = $plist;
+        $label =~ s/^.*\///; $label =~ s/\.plist$//;
+        system("launchctl bootout $domain \"$plist\" 2>/dev/null");
+        system("launchctl disable $domain/$label 2>/dev/null");
+        system("mv -f \"$plist\" \"$dest/\"");
+        print "[QUARANTINED PLIST]: $plist\n";
+    }
+}
+
+# 2. Disarm PrivilegedHelperTools
+for my $h (glob("/Library/PrivilegedHelperTools/*")) {
+    next if $h =~ /\/com\.apple\./;
+    system("chmod 000 \"$h\"");
+    system("mv -f \"$h\" \"$qdir/Helpers/\"");
+    print "[DISARMED HELPER]: $h\n";
+}
+
+# 3. Pattern-Match Running Non-Apple Daemons (*d), Helpers, XPC & Kill + Chmod 000 Binary
+open(my $ps, "-|", "ps -axo pid,comm") or die;
+while (<$ps>) {
+    if (/^\s*(\d+)\s+(\/.*)$/) {
+        my ($pid, $bin) = ($1, $2);
+        chomp $bin;
+        next if $pid <= 1 || $pid == $$;
+        next if $bin =~ m{^(/System/|/usr/libexec/|/usr/sbin/|/usr/bin/|/sbin/|/bin/)};
+        next if $bin =~ m{^/Applications/(Safari|Utilities/Terminal)\.app};
+
+        my $name = $bin; $name =~ s/^.*\///;
+        if ($name =~ /([a-zA-Z0-9_-]+d|helper|worker|agent|xpc|updater|daemon|plugin-container)$/i || $bin =~ m{(/tmp/|/var/tmp/|/Library/Application Support/|\.xpc/)}) {
+            print "[STAMPING OUT PROCESS]: PID $pid ($bin)\n";
+            system("chmod 000 \"$bin\" 2>/dev/null");
+            kill "KILL", $pid;
+        }
+    }
+}
+close($ps);
+print "Quarantine Vault created at: $qdir\n";
+'
+
+==> /Users/curtisfox/3.sh <==
+# 1. Backup and sanitize user & global shell RC files
+for rc in ~/.zshrc ~/.zshenv ~/.zprofile ~/.bash_profile ~/.bashrc ~/.profile; do
+  if [ -f "$rc" ]; then
+    cp "$rc" "${rc}.bak_$(date +%s)"
+    perl -i -ne 'print unless /\b(alias\s+(sudo|ls|ssh|ps|top|find|kill|launchctl|curl|networksetup)|DYLD_|LD_PRELOAD|eval\s*\(|base64\s+-d|nc\s+-)\b/' "$rc"
+  fi
+done
+
+# 2. Unalias current session & clear scheduled tasks
+unalias -a
+crontab -r 2>/dev/null
+sudo crontab -r 2>/dev/null
+sudo rm -rf /var/at/jobs/* /var/at/spool/* 2>/dev/null
+
+# 3. Lock shell profiles against unauthorized background tampering
+chflags uchg ~/.zshrc ~/.zprofile 2>/dev/null
+
+==> /Users/curtisfox/4.sh <==
+# 1. Remove any bound LDAPv3 or Custom Directory Search Nodes (enforce Local-only auth)
+for node in $(dscl localhost -list /LDAPv3 2>/dev/null); do
+  sudo dscl localhost -delete "/LDAPv3/$node"
+done
+sudo dscl localhost -create /Search SearchPolicy dsAttrTypeStandard:NSPSearchPath
+sudo dscl localhost -merge /Search CSPSearchPath "/Local/Default"
+sudo killall -HUP opendirectoryd
+
+# 2. Wipe SystemConfiguration "Registry" Plists (Network interfaces, Proxies, Captive Portal hijacks)
+sudo mkdir -p /tmp/RegistryBackup
+sudo cp /Library/Preferences/SystemConfiguration/*.plist /tmp/RegistryBackup/
+sudo rm -f /Library/Preferences/SystemConfiguration/{NetworkInterfaces.plist,preferences.plist,com.apple.airport.preferences.plist,com.apple.nat.plist}
+
+# 3. Clear Web/SOCKS/Auto-Discovery Proxies on Wi-Fi
+sudo networksetup -setautoproxystate Wi-Fi off 2>/dev/null
+sudo networksetup -setwebproxystate Wi-Fi off 2>/dev/null
+sudo networksetup -setsocksfirewallproxystate Wi-Fi off 2>/dev/null
+sudo networksetup -setsecurewebproxystate Wi-Fi off 2>/dev/null
+
+# 4. Reset macOS Background Task Management (BTM) Database (Apple Silicon LoginItems registry)
+sudo sfltool resetbtm
+
+==> /Users/curtisfox/5.sh <==
+sudo mkdir -p /tmp/QuarantinedApps
+for app in /Applications/*.app; do
+  [ -d "$app" ] || continue
+  # Strip extended quarantine/custom dyld attributes and disable internal XPC/LoginItems
+  sudo find "$app/Contents/XPCServices" "$app/Contents/Library/LoginItems" "$app/Contents/PlugIns" \
+    -mindepth 1 -maxdepth 1 -exec sudo chmod -R 000 {} + 2>/dev/null
+
+  # Check strict cryptographic signature
+  if ! codesign --verify --deep --strict "$app" 2>/dev/null; then
+    echo "[ALERT] Signature broken or modified on: $app"
+  fi
+done
+
+==> /Users/curtisfox/7.sh <==
+# 1. Restore clean factory /etc/hosts and lock it with schg (System Immutable)
+sudo chflags noschg /etc/hosts 2>/dev/null
+cat << 'EOF' | sudo tee /etc/hosts >/dev/null
+##
+# Host Database
+##
+127.0.0.1	localhost
+255.255.255.255	broadcasthost
+::1             localhost
+EOF
+sudo chflags schg /etc/hosts
+
+# 2. Flush routes, ARP cache, DNS cache & hard-set clean DNS
+sudo route -n flush
+sudo arp -a -d
+sudo networksetup -setdnsservers Wi-Fi 1.1.1.1 9.9.9.9
+sudo dscacheutil -flushcache
+sudo killall -HUP mDNSResponder
+
+# 3. Enable macOS Application Layer Firewall + Block All Incoming + Stealth Mode
+sudo /usr/libexec/ApplicationFirewall/socketfilterfw --setglobalstate on
+sudo /usr/libexec/ApplicationFirewall/socketfilterfw --setblockall on
+sudo /usr/libexec/ApplicationFirewall/socketfilterfw --setstealthmode on
+sudo /usr/libexec/ApplicationFirewall/socketfilterfw --setallowsigned off
+sudo /usr/libexec/ApplicationFirewall/socketfilterfw --setallowsignedapp off
+
+# 4. Deploy strict Packet Filter (pf) kernel rules (block all inbound, allow outbound only)
+cat << 'EOF' | sudo tee /etc/pf.guard.conf >/dev/null
+set block-policy drop
+set skip on lo0
+scrub in all no-df random-id
+block in all
+pass out quick all keep state
+EOF
+sudo pfctl -ef /etc/pf.guard.conf
+
+# 5. Lock Launch & Plugin Directories with System Immutable Flag (schg) so nothing can respawn
+sudo chflags schg /Library/LaunchDaemons /Library/LaunchAgents /Library/PrivilegedHelperTools "/Library/Internet Plug-Ins" "/Library/Audio/Plug-Ins/HAL"
+chflags uchg ~/Library/LaunchAgents "$HOME/Library/Internet Plug-Ins"
+
+==> /Users/curtisfox/shrike/lab/watchers/alert_consolidator.py <==
+#!/usr/bin/env python3
+"""alert_consolidator.py — the sentinel's voice: one digest, founder-only.
+
+Rolls the last window's ALERT-class lines from every watcher log + tripwire
++ clone-variance + snapshot anomalies into one file + a HERMES-CRON-BODY
+file the gateway cron can deliver. Finds: radio/proc/ingress verdicts of
+class alert|kill|anomaly|drift|variance|fail, tripwire CONTENT DRIFT / CANARY
+lines, clone VARIANCE/INSTRUMENT-FAIL, snapshot FAIL, normal_model anomalies.
+Output: lab/watchers/alerts/digest-<ts>.md (the file IS the delivery body —
+no network from this script, ever).
+"""
+import re
+import time
+from pathlib import Path
+
+HOME = Path.home()
+WDIR = HOME / "shrike" / "lab" / "watchers"
+ALERTS = WDIR / "alerts"
+SOURCES = [
+    WDIR / "logs", HOME / "shrike" / "lab" / "tripwire-logs",
+]
+PAT = re.compile(r"(?i)(ALERT|KERBEROS|KILL|VARIANCE|DRIFT|ANOMAL|"
+                 r"INSTRUMENT-FAIL|MISSING|EVIL-TWIN|AUTH-FAIL|NEW-DEVICE|"
+                 r"WIFI-POWER-ON|AWDL-UP|PAIRING|TRANSMITTING|CHANGED)")
+
+
+def main():
+    ALERTS.mkdir(parents=True, exist_ok=True)
+    cutoff = time.time() - 2 * 3600
+    lines = []
+    for src in SOURCES:
+        if not src.exists():
+            continue
+        for f in sorted(src.glob("*.log")):
+            try:
+                if f.stat().st_mtime < cutoff:
+                    continue
+                for line in f.read_text(errors="replace").splitlines():
+                    if PAT.search(line) and len(line) < 400:
+                        lines.append(f"{f.name}: {line.strip()}")
+            except OSError:
+                continue
+    ts = time.strftime("%Y-%m-%dT%H:%M:%S")
+    out = ALERTS / f"digest-{ts.replace(':', '')}.md"
+    body = [f"# sentinel digest {ts} (2h window, {len(lines)} alert-class lines)",
+            ""]
+    body += lines[-200:] or ["(no alert-class lines in window — all watchers quiet)"]
+    out.write_text("\n".join(body) + "\n")
+    (WDIR / "alerts" / "LATEST-DIGEST.md").write_text("\n".join(body) + "\n")
+    print(f"digest: {out.name} lines={len(lines)}")
+
+
+if __name__ == "__main__":
+    main()
+
+==> /Users/curtisfox/shrike/lab/watchers/drift_clock.py <==
+#!/usr/bin/env python3
+"""drift_clock.py — the second clock (founder-approved 2026-10-21: "ok do it").
+
+Umbra-in-reverse: the estate keeps ONE TRUE CLOCK (untouchable — the custody
+spine is load-bearing on it, P5). The decoy plane gets a SICK CLOCK: mtimes
+that drift, leap, and occasionally stop — temporal dissonance for any
+adversary that lands on the spoof/tarpit surfaces and tries to orient.
+
+Scope fence: DECOY FILES ONLY. Real files are never touched. The drift is
+INVISIBLE to our own watch stack by construction — every watcher (canary
+set, seals, snapshots, clone oracle) is content-addressed; mtime drift
+changes no hash. The REAL record of the false timeline lives in
+lab/watchers/logs/drift-clock.log (the translation table: fake vs true).
+
+Deterministic: the whole schedule derives from the day number (LCG), so any
+past decoy timeline can be reconstructed exactly when we analyze a reaction.
+
+Drift grammar (the sick clock's story — a neglected VPS with bad NTP):
+  daily   : every decoy mtime nudged by the same ±(30..240)s offset
+            (one shared skew — a bad clock, not random per-file chaos)
+  weekly  : one LEAP: the shared offset jumps ±(1..3)h (sun 02:00-04:00 UTC)
+  monthly : one STOPPED week: offset frozen (a dead ntpd nobody fixed)
+"""
+import os
+import random
+import time
+from pathlib import Path
+
+HOME = Path.home()
+LOGDIR = HOME / "shrike" / "lab" / "watchers" / "logs"
+DECOYS = [
+    HOME / ".bashrc", HOME / ".profile", HOME / ".bash_aliases",
+    HOME / ".config/systemd/user/backup.timer",
+    HOME / ".config/systemd/user/backup.service",
+    HOME / ".ssh/config.d/backup-hosts.conf",
+    HOME / ".ssh/legacy_deploy_kr_2024",
+    HOME / "Desktop/BACKUP-CODES-2026.txt",
+    HOME / "Documents/estate-access-2026/KEYS.txt",
+    HOME / ".hermes/SEED-VAULT-RECOVERY.txt",
+    HOME / ".claude/projects/-Users-svc-op-meridian-vm-data/session-decoy.jsonl",
+]
+
+
+def lcg(seed):
+    x = seed
+    while True:
+        x = (1103515245 * x + 12345) % (1 << 31)
+        yield x
+
+
+def offset_for(day):
+    """The shared fake-vs-true offset (seconds) for a given day number.
+    Daily nudge ±30..240s around a walk; weekly leap; monthly stopped week."""
+    g = lcg(day & 0xFFFF)
+    base = 60 + next(g) % 180            # daily base skew 60..240s
+    sign = 1 if next(g) % 2 else -1
+    weekday = time.gmtime().tm_wday
+    leap = 0
+    if weekday == 6:                      # sunday: the leap day
+        leap = sign * (3600 + next(g) % 7200)
+
+==> /Users/curtisfox/shrike/lab/watchers/ingress_watch.py <==
+#!/usr/bin/env python3
+"""ingress_watch.py — S-1 service-ingress watcher (sshd/ARD/screenshare/VNC).
+
+Every 5 min: unified-log window for remote-login auth (sshd), screensharing/
+ARD/VNC connection events, plus a listening-port diff on the classic
+remote-admin ports (22, 3283, 5900, 5988) — if anything STARTS listening
+there, verdict + alert (these services should be DARK on this estate).
+Silence doctrine: file outputs only. Exit 0 quiet · 1 verdicts · 2 fail.
+"""
+import re
+import subprocess
+import time
+from pathlib import Path
+
+WDIR = Path.home() / "shrike" / "lab" / "watchers"
+LOGDIR = WDIR / "logs"
+DARK_PORTS = {22: "sshd/remote-login", 3283: "ARD", 5900: "VNC/screen-sharing",
+              5988: "VNC-http"}
+
+
+def run(cmd, timeout=120):
+    try:
+        p = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+        return p.stdout or ""
+    except subprocess.TimeoutExpired:
+        return ""
+
+
+def main():
+    LOGDIR.mkdir(parents=True, exist_ok=True)
+    logf = LOGDIR / f"ingress-{time.strftime('%Y-%m-%d')}.log"
+    ts = time.strftime("%Y-%m-%dT%H:%M:%S")
+    verdicts = []
+
+    lsof = run(["lsof", "-nP", "-iTCP", "-sTCP:LISTEN"], 30)
+    for port, name in DARK_PORTS.items():
+        if re.search(rf":{port}\b", lsof):
+            verdicts.append(f"PORT-UP {port} ({name})")
+
+    # TIME-ORIENTATION detector (the second-clock project, 2026-10-21):
+    # any NON-APPLE process touching NTP (udp/123) or spawning time-query
+    # tools is orienting on a clock — from anything that is not our known
+    # stack that is an adversary signature (implants establish time early;
+    # our decoy plane's sick clock exists to provoke exactly this).
+    ntp = run(["lsof", "-nP", "-iUDP:123", "-iTCP:123"], 30)
+    for line in ntp.splitlines()[1:]:
+        m = re.match(r"(\S+)\s+(\d+)\s+\S+\s+(\S+)", line)
+        if m and not re.match(r"(timed|ntpd|LocationMenu|system)", m.group(1)) \
+                and not m.group(1).startswith(("/usr/sbin", "/System")):
+            verdicts.append(f"TIME-ORIENTATION ntp-flow proc={m.group(1)} pid={m.group(2)}")
+    logt = run(["log", "show", "--last", "6m", "--style", "compact", "--predicate",
+                'eventMessage CONTAINS[c] "sntp" OR eventMessage CONTAINS[c] "ntpdate" '
+                'OR eventMessage CONTAINS[c] "ntpq"'], 120)
+    spawns = [l.strip()[:160] for l in logt.splitlines()
+              if re.search(r"(?i)(sntp|ntpdate|ntpq)", l)
+              and not re.search(r"(?i)(timed|ntpd|/System|/usr/sbin)", l)]
+    if spawns:
+        verdicts.append(f"TIME-ORIENTATION query-tools n={len(spawns)}")
+
+    logv = run(["log", "show", "--last", "6m", "--style", "compact", "--predicate",
+
+==> /Users/curtisfox/shrike/lab/watchers/normal_model.py <==
+#!/usr/bin/env python3
+"""normal_model.py — S-11 learned-normal engine (cold-start phase).
+
+DESIGN.md detection spine applied to radio/ingress telemetry: per-entity
+feature windows over Poisson hour-bucket baselines (cold-start), EWMA +
+3-sigma anomaly scoring now; VAE over windows once >=7 days of buckets
+exist (torch present? train then; else stay Poisson — the design says
+cold-start until a month). WACGAN: attack-shape synth AFTER the VAE —
+never before real negatives exist (mode-collapse watch per DESIGN).
+
+Silence doctrine: this process emits NOTHING observable to the outside —
+files only. SILENCE IS THE INSTRUMENT.
+
+Feeds: radio_watch.py verdict/event lines in logs/radio-<date>.log.
+Out:  features.jsonl (per 5-min bucket: event-class counts, device counts)
+      baselines.json (per-hour-of-day Poisson lambda per class)
+      anomalies.jsonl (scored breaches, z >= 3)
+Run:  cron */5 alongside radio_watch (after it, at :odd seconds).
+"""
+import json
+import math
+import re
+import statistics
+import time
+from pathlib import Path
+
+WDIR = Path.home() / "shrike" / "lab" / "watchers"
+FEAT = WDIR / "features.jsonl"
+BASE = WDIR / "baselines.json"
+ANOM = WDIR / "anomalies.jsonl"
+CLASSES = ["NEW-DEVICE", "CONNECTED", "WIFI-POWER-ON", "JOIN", "ROAM",
+           "EVIL-TWIN-CANDIDATE", "AUTH-FAIL-BURST", "HID-EVENTS",
+           "PAIRING-EVENTS", "AWDL-UP", "HID", "PAIR", "FAIL"]
+
+
+def parse_latest_bucket():
+    """One feature row from the newest radio-watch log section."""
+    logf = WDIR / "logs" / f"radio-{time.strftime('%Y-%m-%d')}.log"
+    if not logf.exists():
+        return None
+    last_verdict, ev_lines, ts = None, [], None
+    for line in logf.read_text().splitlines():
+        m = re.match(r"(\S+) wifi=", line)
+        if m:
+            ts = m.group(1)
+            if last_verdict is not None:
+                continue  # collect events after newest verdict line
+            last_verdict = line
+        elif line.startswith("  ev:") and last_verdict is not None:
+            ev_lines.append(line[5:])
+    if last_verdict is None:
+        return None
+    row = {"ts": ts, "hour_utc": time.gmtime().tm_hour,
+           "bt_n": int(re.search(r"bt_n=(\d+)", last_verdict).group(1)),
+           "wifi_on": "power={'power': True" in last_verdict.replace('"', "'")}
+    for c in CLASSES:
+        row[f"cnt_{c}"] = len(re.findall(c, last_verdict))
+    for c in ["HID", "PAIR", "FAIL"]:
+        row[f"cnt_{c}"] = sum(1 for e in ev_lines if c.lower() in e.lower())
+    return row
+
+==> /Users/curtisfox/shrike/lab/watchers/posture_engine.py <==
+#!/usr/bin/env python3
+"""posture_engine.py — S-12: the moving walls (founder: "oh no no the walls
+have to move... makes noise... scary").
+
+The labyrinth stops being a static maze and becomes adversarial weather:
+- MIXED-STRATEGY SURVEILLANCE: watcher cadences jittered (exponential,
+  mean 5m) — no learnable metronome, no knowable blind window.
+- MOVING WALLS: decoy surfaces mutate on the sampler's clock (tarpit
+  content drifts, symlink rings re-thread, persona detail breathes).
+- NOISE AS PRODUCT: dithered theater intensity + literal noise channels
+  (decoy log activity bursts, growing decoy session files).
+- THE DREAD CHANNEL: occasionally-LOUD wall moves targeting whatever the
+  adversary last touched — enough to suggest detection, never enough to
+  prove it. Unresolvable dread is the deterrent.
+FORENSIC RAIL: every draw comes from a logged seed (oracle ledger) —
+stochastic on the wire, deterministic in the record. PASSIVE-OUTWARD:
+nothing here touches network or adversary infra; it only moves our own
+decoys. One true clock untouched.
+
+Run: cron every 10m (the engine itself jitters the WATCHERS via a
+next-fire file that a jitter wrapper reads — see install notes in log).
+"""
+import json
+import os
+import random
+import time
+from pathlib import Path
+
+HOME = Path.home()
+WDIR = HOME / "shrike" / "lab" / "watchers"
+LOGDIR = WDIR / "logs"
+LEDGER = WDIR / "posture-ledger.jsonl"
+NEXTFIRE = WDIR / ".watcher-jitter"
+DECOY_DIR = HOME / ".config/meridian-labyrinth"   # noise-channel home
+TARPITS = [HOME / ".hermes/SEED-VAULT-RECOVERY.txt",
+           HOME / "Desktop/BACKUP-CODES-2026.txt",
+           HOME / "Documents/estate-access-2026/KEYS.txt"]
+
+PERSONA_FRAGMENTS = [
+    "vault-sync: shard-{n} verified (argon2id round 4)",
+    "systemd[1]: backup.timer: elapsed 3h 12m, next 03:17",
+    "sshd[2041]: Accepted publickey for svc-op from 10.62.14.9",
+    "docker[88]: meridian-ml trainer epoch {n} loss 0.0{n}4",
+    "journal: kernel: usb 3-2: new high-speed USB device",
+    "rsync: sent 2.1GB received 12.4K  rate 41.2MB/s",
+    "cron[917]: (root) CMD (/usr/local/sbin/vault-sync --quiet)",
+]
+
+
+def draw_seed():
+    seed = random.SystemRandom().randrange(1 << 48)
+    rng = random.Random(seed)
+    return seed, rng
+
+
+def log(action, detail):
+    LOGDIR.mkdir(parents=True, exist_ok=True)
+    with open(LEDGER, "a") as f:
+        f.write(json.dumps({"ts": time.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                            "action": action, **detail}) + "\n")
+
+==> /Users/curtisfox/shrike/lab/watchers/proc_watch.py <==
+#!/usr/bin/env python3
+"""proc_watch.py — S-1/S-8 process-plane watcher (the other-agents detector).
+
+Pre-wipe lead: claude-code and chatgpt-class agents identified still-live on
+this system. This watcher makes the process plane legible: census of running
+executables with interest-filtering, diff vs a known-processes baseline,
+alerts on NEW agent-class processes, tunnels, and remote-access services.
+
+Interest classes (ALWAYS itemized): hermes/curator/python-node agent stacks,
+claude/chatgpt/openai/codex/gemini strings, osascript/JavaScript wrappers,
+ssh -L/-R/-D tunnels, screensharing/ARD/VNC, curl|bash-shaped command lines,
+launchd agents touching shrike/.hermes (separate LaunchAgents census).
+Everything else: counted only (silent baseline).
+
+Silence doctrine: file outputs only, nothing observable outward.
+Exit: 0 baseline/quiet · 1 new interest-class processes · 2 instrument fail.
+"""
+import hashlib
+import os
+import re
+import subprocess
+import time
+from pathlib import Path
+
+WDIR = Path.home() / "shrike" / "lab" / "watchers"
+STATE = WDIR / "known-processes.json"
+LOGDIR = WDIR / "logs"
+
+INTEREST = re.compile(
+    r"(hermes|curator|claude|chatgpt|openai|codex|gemini|llama|ollama|"
+    r"osascript -l JavaScript|ssh .*(-L|-R|-D)|screensharing|ARDAgent|vnc|"
+    r"curl[^|]{0,40}\|\s*(ba)?sh|base64 -d|nc -l|socat|ngrok|frpc|"
+    r"tripwire|radio_watch|estate_snapshot)", re.I)
+
+# FOUNDER ORDER 2026-10-20 23:5x — no analysis, kill on sight, log the kill only.
+# MATCHES THE EXECUTABLE PATH ONLY (ps comm), never args/env strings — a
+# command-line string match killed our own session wrapper on the first pass
+# (env exports can carry arbitrary text). Never shells, never self/ancestors.
+KILL_ON_SIGHT = re.compile(
+    r"(/Kerberos|/kerberos|/gssd$|/Heimdal|/kdc|KerberosHelper|GSSConsole)", re.I)
+NEVER_KILL = re.compile(r"(/bin/(ba)?sh|/bin/zsh|proc_watch|hermes-snap)", re.I)
+
+
+def ps_lines():
+    p = subprocess.run(["ps", "-axo", "pid,ppid,comm,args"],
+                       capture_output=True, text=True, timeout=30)
+    if p.returncode != 0:
+        raise RuntimeError("ps failed")
+    return p.stdout.splitlines()[1:]
+
+
+def ps_lines():
+    p = subprocess.run(["ps", "-axo", "pid,ppid,comm,args"],
+                       capture_output=True, text=True, timeout=30)
+    if p.returncode != 0:
+        raise RuntimeError("ps failed")
+    return p.stdout.splitlines()[1:]
+
+
+def ancestors():
+
+==> /Users/curtisfox/shrike/lab/watchers/radio_watch.py <==
+#!/usr/bin/env python3
+"""radio_watch.py — S-11 RADIO INGRESS WATCH (BLE + 802.x paths in).
+
+Founder order 2026-10-20 late: identify, log, observe for unusual or
+malicious requests/actions on ANY inbound radio path (tv, speaker, car,
+washing machine — device class is irrelevant, ingress is the class), assign
+appropriate response. BATTLE-PLAN.md §3 S-11. Stdlib only; PASSIVE-OUTWARD.
+
+Baseline doctrine: this Mac is RADIO-DARK by default (wifi off, bt minimal).
+Delta-from-dark is the alarm: power-ons, joins, roams, pairings, HID/GATT
+connections, AWDL activation — each is an event to explain or escalate.
+
+Every 5 min (cron */5):
+  1. CENSUS  — wifi power/assoc (networksetup/ipconfig), awdl0 interface
+     state, BT paired/connected (system_profiler SPBluetoothDataType, slow:
+     cached with mtime guard), airdrop/airplay receive surfaces.
+  2. EVENTS  — unified log window (default 6m) for: airportd join/roam/
+     x802.1X, bluetoothd pairing/connection/HID, com.apple.awdl.
+  3. VERDICTS — NEW-DEVICE / RECONNECT / WIFI-POWER-ON / JOIN / ROAM /
+     EVIL-TWIN-CANDIDATE (same SSID new BSSID) / AUTH-FAIL-BURST /
+     UNKNOWN-HID-CONNECT / AWDL-UP / BASELINE-DRIFT.
+  4. RESPONSES — responses.yaml mapping (missing file = log-only default):
+     log | alert | cadence:1m | kill-wifi-gated | kill-bt-gated.
+     *-gated actions NEVER auto-execute: they require founder ack (R0 rule —
+     responses propose, founder disposes, until a class is pre-approved).
+
+State: lab/watchers/known-devices.json (first-seen, class, last-seen).
+Log:    lab/watchers/logs/radio-<date>.log (append-only; sealed by snapshots).
+Exit: 0 normal · 1 verdicts emitted · 2 instrument failure (never 'clean').
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+HOME = Path.home()
+WDIR = HOME / "shrike" / "lab" / "watchers"
+STATE = WDIR / "known-devices.json"
+LOGDIR = WDIR / "logs"
+RESP = WDIR / "responses.yaml"
+BT_CACHE = WDIR / ".bt-census.json"
+BT_CACHE_TTL = 15 * 60  # system_profiler is slow; re-census at most 4/h
+
+LOG_PREDICATE = [
+    'process == "airportd"', 'process == "bluetoothd"',
+    'process == "sharingd"', 'subsystem == "com.apple.awdl"',
+    'eventMessage CONTAINS[c] "802.1X"',
+]
+
+
+def run(cmd, timeout=90):
+    try:
+        p = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+        return p.returncode, (p.stdout or "") + (p.stderr or "")
+    except subprocess.TimeoutExpired:
+        return 124, ""
+
+
+==> /Users/curtisfox/shrike/lab/watchers/responses.yaml <==
+# responses.yaml — S-11 radio/ingress response doctrine (founder order 2026-10-20 late)
+# CLASSES map verdict -> actions, in order. GATED actions never auto-execute:
+# they stage an ALERT line and require founder GO (R0: responses propose,
+# founder disposes). DEFAULT-ABSENT = log-only (safe).
+
+doctrine:
+  kerberos_kill: >-
+    FOUNDER ORDER 2026-10-20 23:5x, AMENDED same minute: on any Kerberos-class
+    detection (executable-path match: Kerberos/kerberos/gssd/Heimdal/kdc/
+    KerberosHelper/GSSConsole), KILL THE WHOLE PROCESS TREE, DISABLE ITS COMMS
+    (sockets die with the tree; flows captured before the kill), and KEEP
+    FULL LOGS of the event (processes, tree, flows, trigger). No deliberation
+    before the kill — the record happens around it, not instead of it.
+    Belt-and-braces: never shells, never self/ancestors (first pass chopped
+    our own session wrapper via an env-string match — fixed to comm-only).
+  silence: >-
+    Never signal detection to the adversary. No probes, no resets, no
+    error replies, no cadence changes on any channel the adversary can
+    observe. Detection is quiet; the log is the only voice.
+  transmitting_exception: >-
+    IF and only if the source is actively transmitting toward the estate:
+    capture comms first (pcap + log to corpus/captures with custody seal),
+    then service-level jam (disconnect BT device / drop the interface —
+    founder-gated), then decompile (capability ask; see hardware).
+
+classes:
+  NEW-DEVICE:            [log, alert]
+  CONNECTED:             [log]
+  RECONNECT:             [log]
+  WIFI-POWER-ON:         [log, alert]
+  JOIN:                  [log, alert]
+  ROAM:                  [log]
+  EVIL-TWIN-CANDIDATE:   [log, alert, cadence:1m]
+  AUTH-FAIL-BURST:       [log, alert, capture]
+  HID-EVENTS:            [log]
+  PAIRING-EVENTS:        [log, alert]
+  AWDL-UP:               [log, alert, cadence:1m]  # founder-disabled 2026-10-20 23:5x — any raise is unauthorized
+  BASELINE-DRIFT:        [log, alert]
+  VAE-ANOMALY:           [log, alert, cadence:1m]
+  TRANSMITTING-UNKNOWN:  [capture, alert, service-jam-gated, decompile-queued]
+
+actions:
+  log:            append watcher log (always)
+  alert:          write alerts/pending-<ts>.md for founder + gateway notice
+  cadence:1m:     elevate this watcher to 1-min sweeps until 3 clean passes
+  capture:        launch tcpdump on the involved interface to corpus/captures/
+                  radio-<ts>.pcap (seal after rotation; PASSIVE capture only)
+  service-jam-gated: >-
+    disconnect the device / power the radio interface off. STAGES ONLY —
+    executes on founder GO per event class or blanket pre-approval.
+  decompile-queued: >-
+    artifact queued for static analysis: GATT table dump (party-to comms),
+    firmware blob extraction if obtainable, binwalk-class scan.
+
+hardware_asks:  # capability gaps stated honestly, no bluff
+  - SDR dongle (RTL-SDR/BLE sniffer class) for promiscuous RF capture + true jam
+  - monitor-mode wifi capture needs one sudo (createWifiInterfaceLink)
+  - ghidra/radare2 install for firmware decompile
+
+==> /Users/curtisfox/shrike/lab/clone_compare.py <==
+#!/usr/bin/env python3
+"""clone_compare.py — S-6 CLEAN-ROOM variance oracle (BATTLE-PLAN.md §3).
+
+Compares the LIVE estate surface against the read-only clean-room clone at
+the pointer location (shrike/lab/.clone-pointer, b64). The clone is the
+oracle: variance NOT explained by the curator ledger or our own logged ops
+is tamper evidence. Stdlib only; PASSIVE-OUTWARD (no network).
+
+Classes:
+  WATCHED     — variance reported per-file (skills content, configs, doctrine)
+  KNOWN-CHURN — mutates by design (usage/ledger/tripwire logs/NOTES/snapshot
+                logs); counted, itemized only on --verbose
+
+Exit codes: 0 = no watched variance, 1 = watched variance found,
+2 = instrument failure (never reads as clean).
+Log: shrike/lab/clone-variance.log (append; snapshot layer seals it hourly).
+"""
+import base64
+import hashlib
+import json
+import sys
+import time
+from pathlib import Path
+
+HOME = Path.home()
+SHRIKE = HOME / "shrike"
+POINTER = SHRIKE / "lab" / ".clone-pointer"
+LOG = SHRIKE / "lab" / "clone-variance.log"
+
+KNOWN_CHURN = {
+    "hermes-skills/.usage.json", "hermes-skills/.curator_ledger.jsonl",
+    "shrike-mirror/NOTES.md", "shrike-mirror/lab/tripwire-logs",
+    "shrike-mirror/lab/snapshot-run.log", "shrike-mirror/lab/baseline-run.log",
+    "shrike-mirror/lab/clone-variance.log",
+}
+PAIRS = [  # (live_root, clone_subdir)
+    (HOME / ".hermes" / "skills", "hermes-skills"),
+    (HOME / ".hermes" / "memories", "hermes-memories"),
+    (SHRIKE, "shrike-mirror"),
+]
+CONFIG_FILES = [  # (live_path, clone_name)
+    (HOME / ".hermes" / "config.yaml", "hermes-config.yaml"),
+    (HOME / ".hermes" / "SOUL.md", "hermes-SOUL.md"),
+    (HOME / ".hermes" / "channel_directory.json", "hermes-channel_directory.json"),
+    (HOME / ".hermes" / "gateway_state.json", "hermes-gateway_state.json"),
+    (HOME / ".hermes" / "spawn-ledger.json", "hermes-spawn-ledger.json"),
+    (HOME / ".hermes" / "cron" / "jobs.json", "hermes-cron-jobs.json"),
+]
+# gateway live-mutates these while running: hash-sequence logged, not alarmed
+RUNTIME_CHURN = {"hermes-channel_directory.json", "hermes-gateway_state.json"}
+
+
+# surfaces excluded from BOTH sides at compare time (mirrors clone-time
+# rsync exclusions + evidence corpora that are separately sealed)
+WALK_EXCLUDE = {".git", "corpus", "_archive", "Store-V2", "lab-timesketch",
+                "__pycache__", ".venv", "node_modules"}
+
+
+def sha(p: Path) -> str:
+    h = hashlib.sha256()
+
+==> /Users/curtisfox/shrike/lab/estate_snapshot.py <==
+#!/usr/bin/env python3
+"""estate_snapshot.py — hourly content-addressed estate snapshots (S-2 FORTRESS).
+
+BATTLE-PLAN.md §3 S-2. Stdlib only. PASSIVE-OUTWARD: no network, ever.
+
+What it does, every run:
+  1. Manifests (sha256 per file) the watched surfaces:
+     ~/.hermes/skills (full tree incl. bookkeeping), ~/.hermes/memories,
+     key ~/.hermes configs, cron/jobs.json, curator ledger + blob census.
+  2. Copies CHANGED/NEW files (<= 2 MiB) into the snapshot dir, preserving
+     relative paths — a real content backup, not just hashes.
+  3. Chains manifests: each manifest records the previous manifest's sha256
+     (tamper-evident hash chain; timestamps are low-confidence evidence, P5).
+  4. state.db: integrity pointer only hourly (size/wal/quick_check/schema) —
+     full sqlite .backup rides the daily 06:07 job.
+  5. Retention: all snapshots < 24h old, then latest-per-calendar-day for 30d.
+  6. --verify <snap-dir>: recompute every manifest hash against disk.
+
+Fail-loud: any error exits non-zero with the stage named; a crashed snapshot
+must never read as a taken one.
+"""
+import hashlib
+import json
+import os
+import shutil
+import sqlite3
+import sys
+import time
+from pathlib import Path
+
+HOME = Path.home()
+SNAPROOT = HOME / "shrike" / "Store-V2" / "estate-snapshots"
+COPY_CAP = 2 * 1024 * 1024
+# (label, path, kind) — kind: tree|file
+SURFACES = [
+    ("skills", HOME / ".hermes" / "skills", "tree"),
+    ("memories", HOME / ".hermes" / "memories", "tree"),
+    ("blobs", HOME / ".hermes" / ".curator_backups" / "blobs", "tree"),
+    ("config", HOME / ".hermes" / "config.yaml", "file"),
+    ("soul", HOME / ".hermes" / "SOUL.md", "file"),
+    ("channel_directory", HOME / ".hermes" / "channel_directory.json", "file"),
+    ("gateway_state", HOME / ".hermes" / "gateway_state.json", "file"),
+    ("spawn-ledger", HOME / ".hermes" / "spawn-ledger.json", "file"),
+    ("cron_jobs", HOME / ".hermes" / "cron" / "jobs.json", "file"),
+    ("researcher_soul", HOME / ".hermes" / "profiles" / "researcher" / "SOUL.md", "file"),
+]
+STATE_DB = HOME / ".hermes" / "state.db"
+
+
+def sha256_file(p: Path) -> str:
+    h = hashlib.sha256()
+    with open(p, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def manifest_tree(root: Path) -> dict:
+    out = {}
+    for p in sorted(root.rglob("*")):

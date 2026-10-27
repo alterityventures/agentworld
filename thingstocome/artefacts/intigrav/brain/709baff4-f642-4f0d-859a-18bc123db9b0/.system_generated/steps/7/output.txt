@@ -1,0 +1,40 @@
+Command exited with code 0.
+
+Command output:
+total 33960
+drwxr-xr-x  36 curtisfox  staff      1152 24 Oct 22:38 .
+drwxr-xr-x   7 curtisfox  staff       224 24 Oct 08:02 ..
+-rw-r--r--   1 curtisfox  staff   1885611 24 Oct 10:17 agentworld_inventory.json
+-rw-r--r--   1 curtisfox  staff    110578 24 Oct 10:22 agentworld_summary.json
+-rw-r--r--   1 curtisfox  staff     16118 24 Oct 09:53 audit_forensic_tools.py
+-rw-r--r--   1 curtisfox  staff     11703 24 Oct 07:56 build_full_index.py
+-rw-r--r--   1 curtisfox  staff     11760 24 Oct 22:38 build_thingstocome.py
+-rw-r--r--   1 curtisfox  staff   1153902 24 Oct 11:47 canary_precis_hits.json
+-rw-r--r--   1 curtisfox  staff    246881 24 Oct 08:45 complete_corpus_and_estate_index.json
+-rw-r--r--   1 curtisfox  staff     57868 24 Oct 10:07 deep_forensic_verification_part2.json
+-rw-r--r--   1 curtisfox  staff    388916 24 Oct 10:05 deep_forensic_verification_report.json
+-rw-r--r--   1 curtisfox  staff     12455 24 Oct 10:07 deep_forensic_verifier_part2.py
+-rw-r--r--   1 curtisfox  staff     19955 24 Oct 09:58 deep_forensic_verifier.py
+-rw-r--r--   1 curtisfox  staff      8522 24 Oct 08:57 delete_items_3_and_4.py
+-rw-r--r--   1 curtisfox  staff      2772 24 Oct 08:59 destruction_ledger_20261024.json
+-rw-r--r--   1 curtisfox  staff      1673 24 Oct 11:51 exact_hits.py
+-rw-r--r--   1 curtisfox  staff       603 24 Oct 11:48 filter_hits.py
+-rw-r--r--   1 curtisfox  staff      1989 24 Oct 11:46 find_canary_precis.py
+-rw-r--r--   1 curtisfox  staff      1270 24 Oct 12:08 find_dual_use_canary.py
+-rw-r--r--   1 curtisfox  staff      1521 24 Oct 12:01 find_exosoma.py
+-rw-r--r--   1 curtisfox  staff       371 24 Oct 12:02 find_honey.py
+-rw-r--r--   1 curtisfox  staff    438208 24 Oct 09:55 forensic_tools_and_pstree_audit.json
+-rw-r--r--   1 curtisfox  staff      7835 24 Oct 08:44 index_entire_corpus.py
+-rw-r--r--   1 curtisfox  staff      1584 24 Oct 10:16 inspect_agentworld.py
+-rw-r--r--   1 curtisfox  staff       965 24 Oct 11:10 inspect_shrike_subdirs.py
+-rw-r--r--   1 curtisfox  staff      2306 24 Oct 11:04 inspect_shrike_umbra.py
+-rw-r--r--   1 curtisfox  staff       246 24 Oct 12:03 list_skills.py
+-rw-r--r--   1 curtisfox  staff  12639219 24 Oct 07:57 master_artifact_index.json
+-rw-r--r--   1 curtisfox  staff      9502 24 Oct 08:39 master_index_summary.md
+-rw-r--r--   1 curtisfox  staff     13605 24 Oct 08:42 quarantine_agent_estate.py
+-rw-r--r--   1 curtisfox  staff     69739 24 Oct 08:43 quarantine_custody_manifest.json
+-rw-r--r--   1 curtisfox  staff     13298 24 Oct 08:09 shrike_corpus_purple_quarantine_index.json
+-rw-r--r--   1 curtisfox  staff     53069 24 Oct 11:08 shrike_umbra_inventory.json
+-rw-r--r--   1 curtisfox  staff      7908 24 Oct 09:06 strip_xattrs_and_flags.py
+-rw-r--r--   1 curtisfox  staff      2594 24 Oct 10:20 summarize_agentworld_structure.py
+-rw-r--r--   1 curtisfox  staff    124873 24 Oct 09:07 xattr_flag_strip_log_20261024.json

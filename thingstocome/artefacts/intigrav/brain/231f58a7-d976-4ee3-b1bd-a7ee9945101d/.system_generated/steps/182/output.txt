@@ -1,0 +1,16 @@
+Command exited with code 1.
+
+Command output:
+/Library/LaunchAgents:
+total 0
+drwxr-xr-x   2 root  wheel    64 22 Oct 14:33 .
+drwxr-xr-x  70 root  wheel  2240 16 Sep 12:41 ..
+
+/Library/LaunchDaemons:
+total 0
+drwxr-xr-x   2 root  wheel    64 22 Oct 14:33 .
+drwxr-xr-x  70 root  wheel  2240 16 Sep 12:41 ..
+
+/Users/curtisfox/Library/LaunchAgents:
+total 0
+ls: /Users/curtisfox/Library/LaunchAgents: Operation not permitted

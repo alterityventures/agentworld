@@ -1,0 +1,78 @@
+Command exited with code 0.
+
+Command output:
+NET: Command exited with code 0.
+NET: 
+NET: Command output:
+NET: COMMAND    PID      USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+NET: rapportd   432 curtisfox   16u  IPv4 0x3acf0f678fa72944      0t0  TCP *:49299 (LISTEN)
+NET: rapportd   432 curtisfox   17u  IPv6 0x985be79e0cfeab68      0t0  TCP *:49299 (LISTEN)
+NET: identitys  450 curtisfox    7u  IPv4 0xed48bf6b91804759      0t0  UDP *:*
+NET: identitys  450 curtisfox   15u  IPv4 0xb37355bf646faaa9      0t0  UDP *:*
+NET: identitys  450 curtisfox   20u  IPv4 0x79d8142f151df2d2      0t0  UDP *:*
+NET: cloudd     457 curtisfox   14u  IPv4 0xa776066f1197ea6d      0t0  UDP 192.168.0.163:57887->17.248.224.64:443
+NET: cloudd     457 curtisfox   16u  IPv4 0x984566f444d4b555      0t0  UDP 192.168.0.163:54228->17.248.224.64:443
+NET: cloudd     457 curtisfox   17u  IPv4 0xe2db9da5e5abca91      0t0  UDP 192.168.0.163:56469->17.248.224.64:443
+NET: cloudd     457 curtisfox   19u  IPv4 0xd11c00a1d390d65f      0t0  UDP 192.168.0.163:50414->17.248.224.64:443
+NET: replicato  483 curtisfox    8u  IPv6 0xb0eb88ba60d9890d      0t0  UDP *:54449
+NET: ControlCe  597 curtisfox    9u  IPv4 0x4b4a02969a94c758      0t0  TCP *:7000 (LISTEN)
+NET: ControlCe  597 curtisfox   10u  IPv6 0x44cebb31fc75553f      0t0  TCP *:7000 (LISTEN)
+NET: ControlCe  597 curtisfox   11u  IPv4 0xacf1ed94caca741a      0t0  TCP *:5000 (LISTEN)
+NET: ControlCe  597 curtisfox   12u  IPv6 0xe84f065c18f654f3      0t0  TCP *:5000 (LISTEN)
+NET: sharingd   674 curtisfox    4u  IPv4 0x6dcea017addae2bc      0t0  UDP *:*
+NET: Google     716 curtisfox   26u  IPv4 0x81bb85cff71ff36e      0t0  TCP 192.168.0.163:56922->142.250.4.188:5228 (ESTABLISHED)
+NET: Google     716 curtisfox   32u  IPv4 0x78b476ad01459371      0t0  TCP 192.168.0.163:52005->142.250.4.188:5228 (ESTABLISHED)
+NET: Proton     789 curtisfox   23u  IPv4 0xfcc11f373d8dc8ba      0t0  TCP 192.168.0.163:49903->185.70.42.43:443 (ESTABLISHED)
+NET: agy       1112 curtisfox   10u  IPv4 0x34b390465ae1c2d8      0t0  TCP 127.0.0.1:49386 (LISTEN)
+NET: agy       1112 curtisfox   11u  IPv4 0x4b87253596af684a      0t0  TCP 127.0.0.1:49387 (LISTEN)
+NET: agy       1112 curtisfox   14u  IPv4 0x98edbe83e3c72112      0t0  TCP 192.168.0.163:49891->172.217.117.4:443 (ESTABLISHED)
+NET: agy       1112 curtisfox   15u  IPv4 0xf05e3c8aa69653a7      0t0  TCP 192.168.0.163:49865->172.217.118.4:443 (ESTABLISHED)
+NET: agy       1112 curtisfox   17u  IPv4 0xbcd9ddfae1b7f7db      0t0  TCP 192.168.0.163:49893->34.54.84.110:443 (ESTABLISHED)
+NET: agy       1112 curtisfox   61u  IPv4 0xbc918f12f76eb783      0t0  TCP 192.168.0.163:49510->172.217.115.4:443 (ESTABLISHED)
+NET: agy       1112 curtisfox   62u  IPv4 0x641a6ecb8cc2f891      0t0  TCP 192.168.0.163:49900->172.217.113.4:443 (ESTABLISHED)
+NET: agy       1112 curtisfox   79u  IPv4 0x598100b79b529378      0t0  TCP 192.168.0.163:49768->172.217.113.4:443 (ESTABLISHED)
+NET: Active Internet connections (including servers)
+NET: Proto Recv-Q Send-Q  Local Address                                 Foreign Address                               (state)    
+NET: tcp4       0      0  192.168.0.163.49903    185.70.42.43.443       ESTABLISHED
+NET: tcp4       0      0  192.168.0.163.56922    142.250.4.188.5228     ESTABLISHED
+NET: tcp4       0      0  192.168.0.163.52005    142.250.4.188.5228     ESTABLISHED
+NET: tcp4       0      0  192.168.0.163.49902    17.57.145.149.5223     ESTABLISHED
+NET: tcp4       0      0  192.168.0.163.49900    172.217.113.4.443      ESTABLISHED
+NET: tcp4       0      0  192.168.0.163.49893    34.54.84.110.443       ESTABLISHED
+NET: tcp4       0      0  192.168.0.163.49891    172.217.117.4.443      ESTABLISHED
+NET: tcp4       0      0  192.168.0.163.49865    172.217.118.4.443      ESTABLISHED
+NET: tcp4       0      0  192.168.0.163.49768    172.217.113.4.443      ESTABLISHED
+NET: tcp4       0      0  192.168.0.163.49510    172.217.115.4.443      ESTABLISHED
+NET: tcp4       0      0  127.0.0.1.49387        *.*                    LISTEN     
+NET: tcp4       0      0  127.0.0.1.49386        *.*                    LISTEN     
+NET: tcp4       0      0  *.49299                *.*                    LISTEN     
+NET: tcp4       0      0  *.5000                 *.*                    LISTEN     
+NET: tcp4       0      0  *.7000                 *.*                    LISTEN     
+NET: tcp46      0      0  *.63527                *.*                    LISTEN     
+NET: udp4       0      0  192.168.0.163.57887    17.248.224.64.443                 
+NET: udp4       0      0  192.168.0.163.54228    17.248.224.64.443                 
+NET: udp4       0      0  192.168.0.163.56469    17.248.224.64.443                 
+NET: udp4       0      0  192.168.0.163.50414    17.248.224.64.443                 
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp46      0      0  *.54449                *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp46      0      0  *.*                    *.*                               
+NET: udp4       0      0  *.*                    *.*                               
+NET: udp4       0      0  *.5353                 *.*                               
+NET: Active Multipath Internet connections
+NET: Proto/ID  Flags      Local Address          Foreign Address        (state)    
+PS: _mds_stores        329   0.0  1.5 441231120 245056   ??  Ss    7:29AM   0:24.10 /System/Library/
