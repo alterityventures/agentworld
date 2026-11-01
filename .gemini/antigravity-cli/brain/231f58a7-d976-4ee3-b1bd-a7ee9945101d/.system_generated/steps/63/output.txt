@@ -1,0 +1,265 @@
+Command exited with code 0.
+
+Command output:
+{
+  "generated_at": "2026-10-23T20:56:54.200681+00:00",
+  "total_targets": 30,
+  "grand_total_files": 158555,
+  "grand_total_dirs": 20757,
+  "grand_total_symlinks": 266,
+  "grand_total_bytes": 11491433566,
+  "hashed_files_count": 42914,
+  "categories": {
+    "binaries_and_executables": 1088,
+    "json_and_jsonl": 12981,
+    "markdown_files": 4680,
+    "yaml_and_configs": 1806,
+    "databases": 35,
+    "locks_and_pids": 116,
+    "logs": 115,
+    "scripts_and_code": 72918
+  },
+  "target_summaries": {
+    "/Users/curtisfox/.claude": {
+      "exists": true,
+      "files": 29,
+      "dirs": 14,
+      "symlinks": 0,
+      "bytes": 2289124,
+      "hashed_files": 29
+    },
+    "/Users/curtisfox/.claude.json": {
+      "exists": true,
+      "files": 1,
+      "dirs": 0,
+      "symlinks": 0,
+      "bytes": 20856,
+      "hashed_files": 1
+    },
+    "/Users/curtisfox/.claude.json.backup": {
+      "exists": true,
+      "files": 1,
+      "dirs": 0,
+      "symlinks": 0,
+      "bytes": 19858,
+      "hashed_files": 1
+    },
+    "/Users/curtisfox/.cache/claude": {
+      "exists": true,
+      "files": 1,
+      "dirs": 1,
+      "symlinks": 0,
+      "bytes": 6148,
+      "hashed_files": 1
+    },
+    "/Users/curtisfox/.hermes": {
+      "exists": true,
+      "files": 150280,
+      "dirs": 19951,
+      "symlinks": 261,
+      "bytes": 6974052542,
+      "hashed_files": 42341
+    },
+    "/Users/curtisfox/agentworld": {
+      "exists": true,
+      "files": 6078,
+      "dirs": 404,
+      "symlinks": 3,
+      "bytes": 1731265237,
+      "hashed_files": 354
+    },
+    "/Users/curtisfox/agentworld-distribution": {
+      "exists": true,
+      "files": 64,
+      "dirs": 49,
+      "symlinks": 0,
+      "bytes": 139626,
+      "hashed_files": 64
+    },
+    "/Users/curtisfox/agentworld-git-backup-20261009": {
+      "exists": true,
+      "files": 1066,
+      "dirs": 263,
+      "symlinks": 0,
+      "bytes": 614484925,
+      "hashed_files": 29
+    },
+    "/Users/curtisfox/agentworld.zip": {
+      "exists": true,
+      "files": 1,
+      "dirs": 0,
+      "symlinks": 0,
+      "bytes": 1252416599,
+      "hashed_files": 1
+    },
+    "/Users/curtisfox/r84-tailshow.py": {
+      "exists": true,
+      "files": 1,
+      "dirs": 0,
+      "symlinks": 0,
+      "bytes": 1254,
+      "hashed_files": 1
+    },
+    "/Users/curtisfox/r84-qlegs.py": {
+      "exists": true,
+      "files": 1,
+      "dirs": 0,
+      "symlinks": 0,
+      "bytes": 5481,
+      "hashed_files": 1
+    },
+    "/Users/curtisfox/r84-sfkeys.py": {
+      "exists": true,
+      "files": 1,
+      "dirs": 0,
+      "symlinks": 0,
+      "bytes": 1834,
+      "hashed_files": 1
+    },
+    "/Users/curtisfox/MODEL-SWEEP.md": {
+      "exists": true,
+      "files": 1,
+      "dirs": 0,
+      "symlinks": 0,
+      "bytes": 5912,
+      "hashed_files": 1
+    },
+    "/Users/curtisfox/conversations.json": {
+      "exists": true,
+      "files": 1,
+      "dirs": 0,
+      "symlinks": 0,
+      "bytes": 20403690,
+      "hashed_files": 1
+    },
+    "/Users/curtisfox/memories.json": {
+      "exists": true,
+      "files": 1,
+      "dirs": 0,
+      "symlinks": 0,
+      "bytes": 7873,
+      "hashed_files": 1
+    },
+    "/Users/curtisfox/users.json": {
+      "exists": true,
+      "files": 1,
+      "dirs": 0,
+      "symlinks": 0,
+      "bytes": 141,
+      "hashed_files": 1
+    },
+    "/Users/curtisfox/herescratch": {
+      "exists": true,
+      "files": 1,
+      "dirs": 1,
+      "symlinks": 0,
+      "bytes": 2337,
+      "hashed_files": 1
+    },
+    "/Users/curtisfox/scratch": {
+      "exists": true,
+      "files": 3,
+      "dirs": 0,
+      "symlinks": 0,
+      "bytes": 1090382,
+      "hashed_files": 3
+    },
+    "/Users/curtisfox/bin": {
+      "exists": true,
+      "files": 4,
+      "dirs": 0,
+      "symlinks": 0,
+      "bytes": 7674,
+      "hashed_files": 4
+    },
+    "/Users/curtisfox/projects": {
+      "exists": true,
+      "files": 2,
+      "dirs": 0,
+      "symlinks": 0,
+      "bytes": 715,
+      "hashed_files": 2
+    },
+    "/Users/curtisfox/.codegraph": {
+      "exists": true,
+      "files": 945,
+      "dirs": 58,
+      "symlinks": 1,
+      "bytes": 289555592,
+      "hashed_files": 7
+    },
+    "/Users/curtisfox/.copilot": {
+      "exists": true,
+      "files": 14,
+      "dirs": 1,
+      "symlinks": 0,
+      "bytes": 9418,
+      "hashed_files": 14
+    },
+    "/Users/curtisfox/.cua-driver": {
+      "exists": true,
+      "files": 6,
+      "dirs": 2,
+      "symlinks": 0,
+      "bytes": 201,
+      "hashed_files": 6
+    },
+    "/Users/curtisfox/.kimi-webbridge": {
+      "exists": true,
+      "files": 3,
+      "dirs": 1,
+      "symlinks": 0,
+      "bytes": 9556943,
+      "hashed_files": 3
+    },
+    "/Users/curtisfox/.kimi-work": {
+      "exists": true,
+      "files": 30,
+      "dirs": 3,
+      "symlinks": 0,
+      "bytes": 143866317,
+      "hashed_files": 30
+    },
+    "/Users/curtisfox/.omlx": {
+      "exists": true,
+      "files": 5,
+      "dirs": 5,
+      "symlinks": 0,
+      "bytes": 6116,
+      "hashed_files": 5
+    },
+    "/opt/homebrew/.claude": {
+      "exists": true,
+      "files": 1,
+      "dirs": 0,
+      "symlinks": 0,
+      "bytes": 210,
+      "hashed_files": 1
+    },
+    "/opt/homebrew/CLAUDE.md": {
+      "exists": true,
+      "files": 1,
+      "dirs": 0,
+      "symlinks": 0,
+      "bytes": 11,
+      "hashed_files": 1
+    },
+    "/opt/homebrew/bin/claude": {
+      "exists": true,
+      "files": 1,
+      "dirs": 0,
+      "symlinks": 1,
+      "bytes": 60,
+      "hashed_files": 1
+    },
+    "/opt/homebrew/lib/node_modules/@anthropic-ai/claude-code": {
+      "exists": true,
+      "files": 11,
+      "dirs": 4,
+      "symlinks": 0,
+      "bytes": 452216490,
+      "hashed_files": 8
+    }
+  },
+  "elapsed_seconds": 9.76
+}

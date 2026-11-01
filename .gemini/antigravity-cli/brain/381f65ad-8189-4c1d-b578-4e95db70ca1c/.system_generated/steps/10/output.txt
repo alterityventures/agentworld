@@ -1,0 +1,215 @@
+Command exited with code 0.
+
+Command output:
+=== LAUNCHAGENTS CONTENTS ===
+--- /Users/curtisfox/Library/LaunchAgents/ai.hermes.gateway.plist ---
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>ai.hermes.gateway</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/osascript</string>
+        <string>-l</string>
+        <string>JavaScript</string>
+        <string>-e</string>
+        <string>ObjC.import(&quot;stdlib&quot;); const status=$.system(&quot;exec /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes --run-module hermes_cli.stderr_timestamp --error-log /Users/curtisfox/.hermes/logs/gateway.error.log -- /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes gateway run --external-supervisor &gt;&gt; /Users/curtisfox/.hermes/logs/gateway.log 2&gt;&gt; /Users/curtisfox/.hermes/logs/gateway.error.log&quot;); const signal=status &amp; 127; $.exit(status === -1 ? 1 : signal === 0 ? (status &gt;&gt; 8) &amp; 255 : 128 + signal);</string>
+    </array>
+    
+    <key>WorkingDirectory</key>
+    <string>/Users/curtisfox/.hermes</string>
+    
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/Users/curtisfox/.hermes/hermes-agent/node_modules/.bin:/Users/curtisfox/.hermes/tools/node-26.7.0-darwin-arm64/bin:/Users/curtisfox/.hermes/tools/npm-12.0.2-darwin-arm64/bin:/Users/curtisfox/.hermes/tools/agent-browser-0.26.0-darwin-arm64/bin:/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS:/Users/curtisfox/.hermes/tools/ffmpeg-9.0.1-darwin-arm64:/Users/curtisfox/.hermes/tools/ripgrep-15.2.0-darwin-arm64:/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin:/Users/curtisfox/.hermes/hermes-agent/.hermes/bin:/Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin</string>
+
+        <key>HERMES_HOME</key>
+        <string>/Users/curtisfox/.hermes</string>
+        <key>HERMES_SUPERVISED_CHILD</key>
+        <string>1</string>
+    </dict>
+
+    <key>LimitLoadToSessionType</key>
+    <array>
+        <string>Aqua</string>
+        <string>Background</string>
+    </array>
+    
+    <key>RunAtLoad</key>
+    <true/>
+    
+    <key>KeepAlive</key>
+    <dict>
+        <key>SuccessfulExit</key>
+        <false/>
+    </dict>
+
+    <!-- SuccessfulExit=false parks a clean stop (exit 0), including gateway
+         EX_CONFIG 78 after stderr_timestamp maps it to 0 — launchd cannot
+         honor RestartPreventExitStatus, and KeepAlive=true respawned token
+         collisions forever (#89477). Exit 75 and crashes still relaunch.
+         ThrottleInterval raises launchd's default 10s minimum respawn interval
+         to 30s so a crash-looping gateway can't hammer launchd into a rapid
+         respawn storm; ExitTimeOut is the graceful-drain headroom before
+         launchd escalates from SIGTERM to SIGKILL on stop. The per-user
+         (gui) launchd domain clamps it to 60s regardless of what is written
+         here, so 60 is the most a LaunchAgent can get; the gateway reads
+         the live value at boot and fits its signal-driven drain inside it
+         (gateway.restart.read_launchd_exit_timeout_s). -->
+    <key>ThrottleInterval</key>
+    <integer>30</integer>
+
+    <key>ExitTimeOut</key>
+    <integer>60</integer>
+
+    <key>SoftResourceLimits</key>
+    <dict>
+        <key>NumberOfFiles</key>
+        <integer>4096</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/Users/curtisfox/.hermes/logs/gateway.log</string>
+    
+    <key>StandardErrorPath</key>
+    <string>/Users/curtisfox/.hermes/logs/gateway.error.log</string>
+</dict>
+</plist>
+--- /Users/curtisfox/Library/LaunchAgents/com.google.GoogleUpdater.wake.plist ---
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AbandonProcessGroup</key>
+	<true/>
+	<key>AssociatedBundleIdentifiers</key>
+	<array>
+		<string>com.google.GoogleUpdater</string>
+	</array>
+	<key>Label</key>
+	<string>com.google.GoogleUpdater.wake</string>
+	<key>LimitLoadToSessionType</key>
+	<string>Aqua</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Users/curtisfox/Library/Application Support/Google/GoogleUpdater/Current/GoogleUpdater.app/Contents/MacOS/GoogleUpdater</string>
+		<string>--wake-all</string>
+		<string>--enable-logging</string>
+		<string>--vmodule=*/components/update_client/*=2,*/chrome/enterprise_companion/*=2,*/chrome/updater/*=2</string>
+	</array>
+	<key>StartInterval</key>
+	<integer>3600</integer>
+</dict>
+</plist>
+--- /Users/curtisfox/Library/LaunchAgents/com.google.keystone.agent.plist ---
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+--- /Users/curtisfox/Library/LaunchAgents/com.google.keystone.xpcservice.plist ---
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+=== OPEN FILES FOR PYTHON/HERMES/CLAUDE ===
+--- PID 797 (/usr/bin/osascript) ---
+  PID  PPID USER       %CPU %MEM    RSS      VSZ STARTED                      ELAPSED COMMAND
+  797     1 curtisfox   0.0  0.1  13632 439796736 Sat 24 Oct 07:29:58 2026       22:49 /usr/bin/osascri
+COMMAND   PID      USER   FD   TYPE DEVICE  SIZE/OFF                NODE NAME
+osascript 797 curtisfox  cwd    DIR   1,14      3200            18981305 /Users/curtisfox/.hermes
+osascript 797 curtisfox  txt    REG   1,14    175744 1152921500312562765 /usr/bin/osascript
+osascript 797 curtisfox  txt    REG   1,14     73980            28793241 /Library/Preferences/Logging/.plist-cache.DA0AcFp9
+osascript 797 curtisfox  txt    REG   1,14   2300384 1152921500312563530 /usr/lib/dyld
+osascript 797 curtisfox  txt    REG   1,14    134256 1152921500312072946 /System/Library/Components/JavaScript.component/Contents/MacOS/JavaScript
+osascript 797 curtisfox  txt    REG   1,14  34147264 1152921500312573996 /usr/share/icu/icudt76l.dat
+osascript 797 curtisfox  txt    REG   1,14    120656 1152921500312152172 /System/Library/Frameworks/Foundation.framework/Versions/C/Resources/BridgeSupport/Foundation.dylib
+osascript 797 curtisfox  txt    REG   1,14    119744 1152921500312147497 /System/Library/Frameworks/CoreFoundation.framework/Versions/A/Resources/BridgeSupport/CoreFoundation.dylib
+osascript 797 curtisfox  txt    REG   1,14    166419            28793547 /private/var/db/analyticsd/events.allowlist
+osascript 797 curtisfox    0r   CHR    3,2       0t0                 336 /dev/null
+osascript 797 curtisfox    1u   REG   1,14   1438130            28507290 /Users/curtisfox/.hermes/logs/gateway.log
+osascript 797 curtisfox    2u   REG   1,14 100868892            19095422 /Users/curtisfox/.hermes/logs/gateway.error.log
+--- PID 821 (/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3) ---
+  PID  PPID USER       %CPU %MEM    RSS      VSZ STARTED                      ELAPSED COMMAND
+  821   797 curtisfox   0.0  0.2  28288 435355824 Sat 24 Oct 07:30:00 2026       22:47 /Users/curtisfox
+COMMAND   PID      USER   FD   TYPE             DEVICE  SIZE/OFF                NODE NAME
+python3.1 821 curtisfox  cwd    DIR               1,14      3200            18981305 /Users/curtisfox/.hermes
+python3.1 821 curtisfox  txt    REG               1,14  19315376            20397075 /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14
+python3.1 821 curtisfox  txt    REG               1,14   2300384 1152921500312563530 /usr/lib/dyld
+python3.1 821 curtisfox  txt    REG               1,14     73980            28793241 /Library/Preferences/Logging/.plist-cache.DA0AcFp9
+python3.1 821 curtisfox    0r   CHR                3,2       0t0                 336 /dev/null
+python3.1 821 curtisfox    1w   REG               1,14   1438130            28507290 /Users/curtisfox/.hermes/logs/gateway.log
+python3.1 821 curtisfox    2w   REG               1,14 100868892            19095422 /Users/curtisfox/.hermes/logs/gateway.error.log
+python3.1 821 curtisfox    3   PIPE 0x6bc862f5d2d57efd     16384                     ->0x1b75bcf8c1d23329
+python3.1 821 curtisfox    4u   REG               1,14         0            28797804 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/pm-runtime/generations/a765ae899b064110b2a0fabacd7d8ae3/.leases/ee907d34a36d4d6dbcefb9b0791cdb5c
+python3.1 821 curtisfox    5u   REG               1,14         0            28797811 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/.leases/1efb071e3c7d4827bef3ada781150823
+python3.1 821 curtisfox    6w   REG               1,14 100868892            19095422 /Users/curtisfox/.hermes/logs/gateway.error.log
+python3.1 821 curtisfox    7   PIPE 0x689d115dd634f5d0     16384                     ->0x6539bd1d20e9e605
+--- PID 847 (/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3) ---
+  PID  PPID USER       %CPU %MEM    RSS      VSZ STARTED                      ELAPSED COMMAND
+  847   821 curtisfox   0.5  1.8 307072 435883680 Sat 24 Oct 07:30:04 2026       22:43 /Users/curtisfox
+COMMAND   PID      USER   FD      TYPE             DEVICE  SIZE/OFF                NODE NAME
+python3.1 847 curtisfox  cwd       DIR               1,14      3200            18981305 /Users/curtisfox/.hermes
+python3.1 847 curtisfox  txt       REG               1,14  19315376            20397075 /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14
+python3.1 847 curtisfox  txt       REG               1,14     73980            28793241 /Library/Preferences/Logging/.plist-cache.DA0AcFp9
+python3.1 847 curtisfox  txt       REG               1,14     32768            28474692 /Users/curtisfox/.hermes/state.db-shm
+python3.1 847 curtisfox  txt       REG               1,14     32768            28474695 /Users/curtisfox/.hermes/profiles/researcher/state.db-shm
+python3.1 847 curtisfox  txt       REG               1,14     67328            28425813 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/tornado/speedups.abi3.so
+python3.1 847 curtisfox  txt       REG               1,14   2300384 1152921500312563530 /usr/lib/dyld
+python3.1 847 curtisfox  txt       REG               1,14    105920            28432495 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/psutil/_psutil_osx.abi3.so
+python3.1 847 curtisfox  txt       REG               1,14    127936            28427478 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/yarl/_quoting_c.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14    512560            28427355 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/charset_normalizer/md.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14     91408            28431456 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/aiohttp/_http_writer.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14    369568            28424402 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/_ruamel_yaml.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14    140016            28423702 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/multidict/_multidict.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14    158208            28427192 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/propcache/_helpers_c.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14     86056            28431498 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/aiohttp/_websocket/mask.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14    144256            28427020 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/frozenlist/_frozenlist.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14    731520            28432529 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/jiter/jiter.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14    314928            28427357 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/charset_normalizer/cd.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14    247712            28431496 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/aiohttp/_websocket/reader_c.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14    128960            28427936 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/httptools/parser/url_parser.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14    462416            28431486 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/aiohttp/_http_parser.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14    207920            28427945 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/httptools/parser/parser.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14    229488            28427170 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/_cffi_backend.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14    236640            26657366 /private/var/db/timezone/tz/2026e.1.0/icutz/icutz44l.dat
+python3.1 847 curtisfox  txt       REG               1,14  11839072            28424749 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/cryptography/hazmat/bindings/_rust.abi3.so
+python3.1 847 curtisfox  txt       REG               1,14    915456            28427504 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/watchfiles/_rust_notify.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14   4169712            28427148 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/lib/python3.14/site-packages/pydantic_core/_pydantic_core.cpython-314-darwin.so
+python3.1 847 curtisfox  txt       REG               1,14  34147264 1152921500312573996 /usr/share/icu/icudt76l.dat
+python3.1 847 curtisfox    0r      CHR                3,2       0t0                 336 /dev/null
+python3.1 847 curtisfox    1      PIPE 0x1b75bcf8c1d23329     16384                     ->0x6bc862f5d2d57efd
+python3.1 847 curtisfox    2      PIPE 0x6539bd1d20e9e605     16384                     ->0x689d115dd634f5d0
+python3.1 847 curtisfox    3u     unix 0x469a65ec1b9d2c6c       0t0                     /Users/curtisfox/.hermes/gateway.sock
+python3.1 847 curtisfox    4u      REG               1,14         0            28797818 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/pm-runtime/generations/a765ae899b064110b2a0fabacd7d8ae3/.leases/91954a255d8c4276af178e4c83eb58c9
+python3.1 847 curtisfox    5u      REG               1,14         0            28797833 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/.leases/e56ea2f683944b319b6f19f7dfa70472
+python3.1 847 curtisfox    6w      REG               1,14   2542073            28662428 /Users/curtisfox/.hermes/logs/agent.log
+python3.1 847 curtisfox    7u   KQUEUE                                                  count=0, state=0xa
+python3.1 847 curtisfox    8u     unix 0x82affc3de9309d0e       0t0                     ->0xd166b95ed3a582a2
+python3.1 847 curtisfox    9u     unix 0xd166b95ed3a582a2       0t0                     ->0x82affc3de9309d0e
+python3.1 847 curtisfox   10u     IPv4 0x17aef41f56e8d1cd       0t0                 TCP localhost:49218 (LISTEN)
+python3.1 847 curtisfox   11u      REG               1,14       222            28376523 /Users/curtisfox/.hermes/gateway.lock
+python3.1 847 curtisfox   12u      REG               1,14 306565120            19095564 /Users/curtisfox/.hermes/state.db
+python3.1 847 curtisfox   13u      REG               1,14       242            28483206 /Users/curtisfox/.hermes/profiles/researcher/gateway.lock
+python3.1 847 curtisfox   14u      REG               1,14         0            20482709 /Users/curtisfox/.local/state/hermes/gateway-locks/host-gateway.lock
+python3.1 847 curtisfox   15w      REG               1,14   2989967            21058323 /Users/curtisfox/.hermes/profiles/researcher/logs/agent.log
+python3.1 847 curtisfox   16r      REG               1,14 306565120            19095564 /Users/curtisfox/.hermes/state.db
+python3.1 847 curtisfox   17u      REG               1,14   4177712            28474691 /Users/curtisfox/.hermes/state.db-wal
+python3.1 847 curtisfox   18u      REG               1,14     32768            28474692 /Users/curtisfox/.hermes/state.db-shm
+python3.1 847 curtisfox   19r      REG               1,14 306565120            19095564 /Users/curtisfox/.hermes/state.db
+python3.1 847 curtisfox   20w      REG               1,14   1458012            28704927 /Users/curtisfox/.hermes/logs/errors.log
+python3.1 847 curtisfox   21u      REG               1,14   4177712            28474691 /Users/curtisfox/.hermes/state.db-wal
+python3.1 847 curtisfox   22u      REG               1,14  72425472            21058440 /Users/curtisfox/.hermes/profiles/researcher/state.db
+python3.1 847 curtisfox   23u      REG               1,14    263712            28474694 /Users/curtisfox/.hermes/profiles/researcher/state.db-wal
+python3.1 847 curtisfox   24u      REG               1,14     32768            28474695 /Users/curtisfox/.hermes/profiles/researcher/state.db-shm
+python3.1 847 curtisfox   25r      REG               1,14  72425472            21058440 /Users/curtisfox/.hermes/profiles/researcher/state.db
+python3.1 847 curtisfox   26r      REG               1,14  72425472            21058440 /Users/curtisfox/.hermes/profiles/researcher/state.db
+python3.1 847 curtisfox   27u      REG               1,14    263712            28474694 /Users/curtisfox/.hermes/profiles/researcher/state.db-wal
+python3.1 847 curtisfox   28w      REG               1,14   1438130            28507290 /Users/curtisfox/.hermes/logs/gateway.log
+python3.1 847 curtisfox   29u   KQUEUE                                                  count=0, state=0xa
+python3.1 847 curtisfox   30u     unix 0xc5df495ac0dc8f4a       0t0                     ->0xada1574e142503a

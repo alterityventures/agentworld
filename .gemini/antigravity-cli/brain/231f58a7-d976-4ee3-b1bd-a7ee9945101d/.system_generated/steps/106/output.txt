@@ -1,0 +1,284 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/shrike/analysis/perfetto_purple2
+/Users/curtisfox/shrike/analysis/purple2_intake
+/Users/curtisfox/shrike/analysis/stick_intake/purple2
+/Users/curtisfox/shrike/analysis/huiwei_deepscan2/extracted/claude-code-footprint-metadata.tsv
+/Users/curtisfox/shrike/analysis/huiwei_deepscan2/extracted/hermes-data-files.sha256
+/Users/curtisfox/shrike/analysis/huiwei_deepscan2/extracted/hermes-file-manifest-nohash.tsv
+/Users/curtisfox/shrike/analysis/huiwei_mount_census/extracted/hermes-agent-source-version.txt
+/Users/curtisfox/shrike/analysis/huiwei_mount_census/extracted/transfer-usb-claude-footprint-metadata.tsv
+/Users/curtisfox/shrike/analysis/huiwei_mount_census/extracted/system-journal-hermes-mentions.txt
+/Users/curtisfox/shrike/analysis/huiwei_mount_census/extracted/hermes-telemetry-metrics-export.json
+/Users/curtisfox/shrike/corpus/quarantine
+/Users/curtisfox/shrike/corpus/20261023/.cache/claude-cli-nodejs
+/Users/curtisfox/shrike/corpus/tamper-baseline-offload-20260817/extracted/CLAUDE.md
+/Users/curtisfox/shrike/corpus/chromeos/plugins
+/Users/curtisfox/shrike/corpus/chromeos/plugins/claude-code-setup
+/Users/curtisfox/shrike/corpus/chromeos/plugins/claude-md-management
+/Users/curtisfox/shrike/corpus/chromeos/plugins/example-plugin
+/Users/curtisfox/shrike/corpus/chromeos/plugins/plugin-dev
+/Users/curtisfox/shrike/corpus/chromeos/plugins/skill-creator
+/Users/curtisfox/shrike/corpus/chromeos/plugins/claude-security
+/Users/curtisfox/shrike/corpus/94ef7c17-b1f7-4231-afa2-e84e06307b3b/apks/com.android.sdm.plugins.dcmo.apk
+/Users/curtisfox/shrike/corpus/94ef7c17-b1f7-4231-afa2-e84e06307b3b/apks/com.android.sdm.plugins.connmo.apk
+/Users/curtisfox/shrike/corpus/info/-home-var (6)/mcp-logs-claude-in-chrome
+/Users/curtisfox/shrike/corpus/info/-home-var (2)/mcp-logs-claude-in-chrome
+/Users/curtisfox/shrike/corpus/info/.claude
+/Users/curtisfox/shrike/corpus/info/-home-var (1)/mcp-logs-claude-in-chrome
+/Users/curtisfox/shrike/corpus/info/-home-var (7)/mcp-logs-claude-in-chrome
+/Users/curtisfox/shrike/corpus/info/-home-var (4)/mcp-logs-claude-in-chrome
+/Users/curtisfox/shrike/corpus/quarantine.seal
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/99-other/com.anthropic.claude_code_browser_extension.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/99-other/.claude.json.tmp.41657.23054e1cbd13
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/99-other/.claude.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/99-other/.claude.json.tmp.68570.b8dc2317ddc5
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/99-other/.claude.json.bak
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/99-other/claude-code-url-handler.desktop
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/50-disk-carving/.claude_settings.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/50-disk-carving/com.anthropic.claude_code_browser_extension.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/50-disk-carving/.claude_history.jsonl
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/50-disk-carving/.claude.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.backup.1784904720863
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~40.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~17.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~29.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.backup.1785503072238
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin-features-reference.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.backup.1785333280281
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~3.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~19.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude_daemon.log
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~37.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~21.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~20.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~36.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/skill-creator-original.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~18.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/package_skill.py
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/advanced-plugin.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~2.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~28.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~16.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/claude-md-improver-example.png
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~5.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~17.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~23.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.backup.1784905007203
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~5.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~31.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugins-reference.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~27.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~27.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~9.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~13.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~11.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/revise-claude-md.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~26.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/minimal-plugin.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~12.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/standard-plugin.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.backup.1785332932976
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.backup.1785333383555
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.backup.1784904430669
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/skill-reviewer.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~10.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~8.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~16.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.backup.1784905102946
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~26.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~22.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~30.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~4.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~4.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~25.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~25.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~11.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~33.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~3.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.backup.1785332850052
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/claude-json-reverts-settings.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~7.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~15.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~29.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~21.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~13.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~7.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~31.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~14.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~20.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~12.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.backup.1785502470746
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~6.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~30.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~28.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~6.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~24.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/claude_sessions.txt
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~10.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~2.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~32.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~24.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin-commands.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~39.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~15.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~9.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.backup.1785506597556
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin-validator.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~23.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~35.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~19.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.backup.1785333102938
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.backup.1784904909519
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.backup.1785502676336
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.backup.1785502802403
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/skills-reference.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~18.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/.claude.json.pre-osc-1784881965.bak
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/revise-claude-md-example.png
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~34.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~22.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/claude-security.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/CLAUDE.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~14.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/create-plugin.md
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/plugin~38.json
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/01-session-state/SKILL~8.md
+/Users/curtisfox/shrike/corpus/purple
+/Users/curtisfox/shrike/corpus/purple/04-claude-code-exports
+/Users/curtisfox/shrike/corpus/purple2
+/Users/curtisfox/shrike/corpus/purple2/07-migration-kit-2026-08-04/01-claude-setup.sh
+/Users/curtisfox/shrike/corpus/purple2/07-migration-kit-2026-08-04/claude-setup.sh
+/Users/curtisfox/shrike/corpus/purple2/07-migration-kit-2026-08-04/CLAUDE.md
+/Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports
+/Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/plugins-skills-marketplace-2026-07-27
+/Users/curtisfox/shrike/corpus/apks/HwSecurityPluginBase_14.3.1.304.apk
+/Users/curtisfox/shrike/corpus/apks/System service plugin_9.11.96-251014.1.1.apk
+/Users/curtisfox/shrike/corpus/apks/Claude_1.260409.10.apk
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/05-trashed-crostini-home/.claude_daemon.log
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/05-trashed-crostini-home/.claude_settings.json
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/05-trashed-crostini-home/.claude_history.jsonl
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/18-host-home-dotfiles/.claude
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/18-host-home-dotfiles/.claude.json.tmp.41657.23054e1cbd13
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/18-host-home-dotfiles/.claude.json
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/18-host-home-dotfiles/.claude.json.tmp.68570.b8dc2317ddc5
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/18-host-home-dotfiles/.claude.json.bak
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude.json
+/Users/curtisfox/shrike/corpus/purple2.seal
+/Users/curtisfox/shrike/corpus/purple.seal
+/Users/curtisfox/shrike/lab/tools-iLEAPP/.claude
+/Users/curtisfox/shrike/lab/tools-iLEAPP/.claude/skills
+/Users/curtisfox/shrike/lab/tools-iLEAPP/scripts/plugin_loader.py
+/Users/curtisfox/shrike/lab/tools-iLEAPP/CLAUDE.md
+/Users/curtisfox/shrike/lab/tools-ALEAPP/.claude
+/Users/curtisfox/shrike/lab/tools-ALEAPP/.claude/skills
+/Users/curtisfox/shrike/lab/tools-ALEAPP/scripts/plugin_loader.py
+/Users/curtisfox/shrike/lab/tools-ALEAPP/CLAUDE.md
+/Users/curtisfox/shrike/lab/rip_claude_state.py
+/Users/curtisfox/shrike/lab/rip_claude_state2.py
+/Users/curtisfox/shrike/Store-V2/app-cull-quarantine-20261021
+/Users/curtisfox/shrike/Store-V2/estate-snapshots/snap-1792591620/skills
+/Users/curtisfox/shrike/Store-V2/estate-snapshots/snap-1792562820/skills
+/Users/curtisfox/shrike/Store-V2/estate-snapshots/snap-1792580820/skills
+/Users/curtisfox/shrike/Store-V2/estate-snapshots/snap-1792573621/skills
+/Users/curtisfox/shrike/Store-V2/estate-snapshots/snap-1792577220/skills
+/Users/curtisfox/shrike/Store-V2/estate-snapshots/snap-1792570020/skills
+/Users/curtisfox/shrike/Store-V2/estate-snapshots/snap-1792606020/skills
+/Users/curtisfox/shrike/Store-V2/estate-snapshots/snap-1792559221/skills
+/Users/curtisfox/shrike/Store-V2/estate-snapshots/snap-1792534021/skills
+/Users/curtisfox/shrike/Store-V2/estate-snapshots/snap-1792566420/skills
+/Users/curtisfox/shrike/Store-V2/estate-snapshots/snap-1792609620/skills
+-rw-r--r--@ 1 curtisfox  staff  4193 21 Oct 16:52 /Users/curtisfox/shrike/NOTES.md
+-rw-r--r--@ 1 curtisfox  staff  4946 23 Sep 14:03 /Users/curtisfox/shrike/README.md
+
+/Users/curtisfox/shrike/defense:
+total 32
+drwxr-xr-x   5 curtisfox  staff   160 21 Oct 02:53 .
+drwxr-xr-x  19 curtisfox  staff   608 21 Oct 00:06 ..
+-rw-r--r--@  1 curtisfox  staff  4873 21 Oct 00:06 LEXICON-v1.md
+-rw-r--r--@  1 curtisfox  staff  1957 21 Oct 02:53 SPOOF-BIOGRAPHY.json
+-rw-r--r--   1 curtisfox  staff  2300 21 Oct 00:16 SPOOF-PROFILE.json
+
+/Users/curtisfox/shrike/defsec:
+total 328
+drwxr-xr-x  17 curtisfox  staff    544 20 Oct 22:53 .
+drwxr-xr-x  19 curtisfox  staff    608 21 Oct 00:06 ..
+-rw-r--r--@  1 curtisfox  staff   6148 21 Oct 21:17 .DS_Store
+-rw-r--r--   1 curtisfox  staff  10496 14 Oct 15:04 audit_tripwire.py
+-rw-r--r--   1 curtisfox  staff  71381 14 Oct 15:04 audit-tripwire-result.json
+drwxr-xr-x   3 curtisfox  staff     96 14 Oct 19:35 baseline
+-rw-r--r--   1 curtisfox  staff   3543 14 Oct 19:35 baseline_monitor.py
+-rw-r--r--   1 curtisfox  staff  12460 22 Oct 14:17 baseline-run.log
+-rw-r--r--   1 curtisfox  staff   7852 14 Oct 20:08 DEFSEC-HYPERVISOR-SPEC.md
+-rw-r--r--   1 curtisfox  staff   5301 14 Oct 15:01 estate_census.py
+drwxr-xr-x   5 curtisfox  staff    160 20 Oct 16:52 forensics_kit
+-rw-r--r--   1 curtisfox  staff   2680 14 Oct 20:06 MEDICAT-DISK.md
+drwxr-xr-x   5 curtisfox  staff    160 20 Oct 22:21 out
+-rw-r--r--   1 curtisfox  staff   8296 14 Oct 19:43 perfetto_rig.py
+-rw-r--r--   1 curtisfox  staff   4178 14 Oct 15:04 README.md
+-rwxr-xr-x   1 curtisfox  staff   1812 14 Oct 20:01 rig.sh
+-rw-r--r--   1 curtisfox  staff   4371 20 Oct 22:53 shrike_seal.py
+
+/Users/curtisfox/shrike/instruments:
+total 32
+drwxr-xr-x   3 curtisfox  staff     96 15 Oct 14:32 .
+drwxr-xr-x  19 curtisfox  staff    608 21 Oct 00:06 ..
+-rw-r--r--   1 curtisfox  staff  12469 15 Oct 14:32 defang-samsung.md
+
+/Users/curtisfox/shrike/lab:
+total 6440
+drwxr-xr-x  51 curtisfox  staff     1632 22 Oct 01:42 .
+drwxr-xr-x  19 curtisfox  staff      608 21 Oct 00:06 ..
+-rw-r--r--   1 curtisfox  staff       68 20 Oct 23:27 .clone-pointer
+-rw-r--r--@  1 curtisfox  staff    10244 21 Oct 21:20 .DS_Store
+drwxr-xr-x   9 curtisfox  staff      288 21 Oct 21:10 .venv-dfir
+-rw-r--r--   1 curtisfox  staff     5231 20 Oct 00:00 aae_reconstruct.py
+-rw-r--r--   1 curtisfox  staff      722 21 Oct 17:00 au.shrike.pfhiports.plist
+-rwxr-xr-x   1 curtisfox  staff     5476 20 Oct 23:31 clone_compare.py
+-rw-r--r--   1 curtisfox  staff    33466 22 Oct 14:11 clone-cron.log
+-rw-r--r--   1 curtisfox  staff  2983056 22 Oct 14:11 clone-variance.log
+drwxr-xr-x   4 curtisfox  staff      128 19 Oct 19:29 data
+-rw-r--r--   1 curtisfox  staff     6289 21 Oct 18:55 decode_zw.py
+-rw-r--r--   1 curtisfox  staff     4606 19 Oct 23:50 encoding_unwind.py
+-rwxr-xr-x   1 curtisfox  staff     6996 20 Oct 23:25 estate_snapshot.py
+drwx------   4 curtisfox  staff      128 21 Oct 17:53 estate-keys
+-rw-r--r--   1 curtisfox  staff     3234 20 Oct 01:06 exact_missing.py
+-rw-r--r--   1 curtisfox  staff     9202 19 Oct 23:57 g0_inv.png
+-rw-r--r--   1 curtisfox  staff     5136 19 Oct 23:57 g0.png
+-rw-r--r--   1 curtisfox  staff     6073 19 Oct 23:52 gutter_density.py
+-rw-r--r--   1 curtisfox  staff    12937 20 Oct 16:10 huiwei_deepscan_stdin.py
+-rw-r--r--   1 curtisfox  staff    10247 20 Oct 10:42 huiwei_fullpass.py
+-rw-r--r--   1 curtisfox  staff     9674 20 Oct 15:55 huiwei_namewalk_stdin.py
+-rw-r--r--   1 curtisfox  staff     4638 19 Oct 23:58 image_planes.py
+-rw-r--r--   1 curtisfox  staff     4791 20 Oct 16:47 magic_census_stdin.py
+drwxr-xr-x   4 curtisfox  staff      128 22 Oct 05:26 osint
+-rw-r--r--   1 curtisfox  staff      140 21 Oct 16:58 pf-hiports.conf
+-rwxr-xr-x   1 curtisfox  staff     3981 22 Oct 01:42 phase2_upload.py
+drwxr-xr-x   5 curtisfox  staff      160 20 Oct 08:03 poc-40
+drwxr-xr-x   3 curtisfox  staff       96 20 Oct 08:03 poc-40.seal
+-rw-r--r--   1 curtisfox  staff     1556 20 Oct 16:05 prefix_hunt_stdin.py
+-rw-r--r--   1 curtisfox  staff     4156 20 Oct 10:37 probe_after_body.py
+-rw-r--r--@  1 curtisfox  staff     4625 19 Oct 23:50 README.md
+-rw-r--r--@  1 curtisfox  staff     7886 20 Oct 17:18 rip_claude_state.py
+-rw-r--r--   1 curtisfox  staff     8882 20 Oct 17:37 rip_claude_state2.py
+-rwxr-xr-x   1 curtisfox  staff     2587 21 Oct 01:59 root-batch-20261021.sh
+-rw-r--r--   1 curtisfox  staff      777 19 Oct 23:57 sanity.png
+-rw-r--r--   1 curtisfox  staff     2543 22 Oct 14:07 snapshot-run.log
+-rw-r--r--   1 curtisfox  staff     6070 19 Oct 23:58 spectro_read.py
+-rw-r--r--   1 curtisfox  staff    13057 19 Oct 19:29 synthetic_baseline.py
+-rw-r--r--   1 curtisfox  staff     3239 20 Oct 16:11 tailpeek_stdin.py
+-rw-r--r--   1 curtisfox  staff     8066 21 Oct 19:11 timing_build.py
+drwxr-xr-x  23 curtisfox  staff      736 19 Oct 19:47 tools-ALEAPP
+drwxr-xr-x   3 curtisfox  staff       96 19 Oct 23:44 tools-cyberchef
+drwxr-xr-x  26 curtisfox  staff      832 19 Oct 19:47 tools-iLEAPP
+-rw-r--r--   1 curtisfox  staff     5147 21 Oct 16:51 triage_3f4.py
+drwxr-xr-x   5 curtisfox  staff      160 22 Oct 13:50 tripwire
+drwxr-xr-x  38 curtisfox  staff     1216 22 Oct 14:12 tripwire-logs
+drwxr-xr-x  36 curtisfox  staff     1152 22 Oct 14:12 tripwire-logs.seal
+-rw-r--r--   1 curtisfox  staff     5561 19 Oct 23:50 type_truth.py
+-rw-r--r--   1 curtisfox  staff     4726 20 Oct 09:20 watch_fullpass.py
+drwxr-xr-x  19 curtisfox  staff      608 21 Oct 21:10 watchers

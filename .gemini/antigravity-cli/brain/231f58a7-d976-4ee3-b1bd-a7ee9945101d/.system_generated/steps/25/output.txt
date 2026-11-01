@@ -1,0 +1,246 @@
+Command exited with code 0.
+
+Command output:
+Date/Time:        2026-10-23 21:56:37.612 +1100
+End time:         2026-10-24 06:52:49.343 +1100
+OS Version:       macOS 26.3 (Build 25D125)
+Architecture:     arm64e
+Report Version:   67
+Incident Identifier: E7C3C0DF-BF0D-4230-A5FE-4BE578CD65A5
+
+Data Source:      Microstackshots
+Shared Cache:     25AE5A2A-FE2A-3998-8D4E-F3C5C6E6CEB6 slid base address 0x18f3b8000, slide 0xf3b8000
+
+Command:          python3.14
+Path:             /Users/USER/*/python3.14
+Codesigning ID:   com.nousresearch.hermes.managed-python
+Resource Coalition: "ai.hermes.gateway"(1003)
+Architecture:     arm64
+Parent:           UNKNOWN [874]
+PID:              882
+
+Event:            disk writes
+Action taken:     none
+Writes:           8589.94 MB of file backed memory dirtied over 32172 seconds (267.00 KB per second average), exceeding limit of 99.42 KB per second over 86400 seconds
+Writes limit:     8589.93 MB
+Limit duration:   86400s
+Writes caused:    8589.94 MB
+Writes duration:  32172s
+Duration:         32171.73s
+Duration Sampled: 31838.73s (event starts 152.20s before samples, event ends 180.80s after samples)
+Steps:            138 (10.49 MB/step)
+
+Hardware model:   Mac15,13
+Active cpus:      8
+Memory size:      16 GB
+HW page size:     16384
+VM page size:     16384
+Shared cache residency: 16.57% (889.33 MB / 5367.34 MB)
+
+Advisory levels:  Battery -> 1, User -> 2, ThermalPressure -> 0, Combined -> 1
+Free disk space:  8371.47 MB/460.43 GB, low space threshold 3072 MB
+Vnodes Available: 76.28% (191485/251024)
+Models:           none
+
+Preferred User Language: en-AU
+Country Code:     AU
+Keyboards:        Australian
+OS Cryptex File Extents: 1
+
+Heaviest stack for the target process:
+  137  thread_start + 8 (libsystem_pthread.dylib + 7080) [0x18f88eba8]
+  137  _pthread_start + 136 (libsystem_pthread.dylib + 27656) [0x18f893c08]
+  137  pythread_wrapper.llvm.8568014177308506035 + 48 (python3.14 + 10380468) [0x104a7a4b4]
+  137  thread_run + 124 (python3.14 + 2401128) [0x1042de368]
+  137  method_vectorcall.llvm.2057999020126484118 + 604 (python3.14 + 3650812) [0x10440f4fc]
+  137  _PyObject_VectorcallTstate.llvm.14929908539099605203 + 88 (python3.14 + 363528) [0x1040ecc08]
+  137  _PyFunction_Vectorcall + 824 (python3.14 + 3368968) [0x1043ca808]
+  137  _TAIL_CALL_CALL_METHOD_DESCRIPTOR_FAST_WITH_KEYWORDS.llvm.12183046845526178716 + 256 (python3.14 + 4051224) [0x104471118]
+  137  context_run + 136 (python3.14 + 2559632) [0x104304e90]
+  137  method_vectorcall.llvm.2057999020126484118 + 604 (python3.14 + 3650812) [0x10440f4fc]
+  137  _PyObject_VectorcallTstate.llvm.14929908539099605203 + 88 (python3.14 + 363528) [0x1040ecc08]
+  137  _PyFunction_Vectorcall + 824 (python3.14 + 3368968) [0x1043ca808]
+  131  _TAIL_CALL_CALL_FUNCTION_EX.llvm.12183046845526178716 + 268 (python3.14 + 719872) [0x104143c00]
+  81   _PyObject_MakeTpCall + 384 (python3.14 + 171088) [0x1040bdc50]
+  81   partial_call + 140 (python3.14 + 2024612) [0x1042824a4]
+  81   PyObject_Call + 284 (python3.14 + 587156) [0x104123594]
+  81   context_run + 136 (python3.14 + 2559632) [0x104304e90]
+  80   _PyFunction_Vectorcall + 824 (python3.14 + 3368968) [0x1043ca808]
+  66   _TAIL_CALL_CALL_METHOD_DESCRIPTOR_FAST.llvm.12183046845526178716 + 252 (python3.14 + 4049168) [0x104470910]
+  66   pysqlite_connection_execute + 100 (python3.14 + 1778348) [0x1042462ac]
+  66   _pysqlite_query_execute + 316 (python3.14 + 1779892) [0x1042468b4]
+  66   PyObject_Vectorcall + 512 (python3.14 + 325544) [0x1040e37a8]
+  66   bounded_lru_cache_wrapper + 160 (python3.14 + 1730952) [0x10423a988]
+  66   PyObject_Call + 176 (python3.14 + 587048) [0x104123528]
+  66   pysqlite_connection_call + 136 (python3.14 + 1930336) [0x10426b460]
+  66   pysqlite_statement_create + 168 (python3.14 + 1930668) [0x10426b5ac]
+  66   sqlite3LockAndPrepare + 192 (python3.14 + 5656280) [0x1045f8ed8]
+  66   sqlite3Prepare + 492 (python3.14 + 5972000) [0x104646020]
+  66   sqlite3RunParser + 900 (python3.14 + 5664248) [0x1045fadf8]
+  66   yy_reduce + 7932 (python3.14 + 6041784) [0x1046570b8]
+  66   sqlite3ReadSchema + 108 (python3.14 + 5988552) [0x10464a0c8]
+  66   sqlite3InitOne + 696 (python3.14 + 5914028) [0x104637dac]
+  66   btreeBeginTrans + 760 (python3.14 + 5740428) [0x10460d78c]
+  66   sqlite3PagerSharedLock + 192 (python3.14 + 5743008) [0x10460e1a0]
+  66   walTryBeginRead + 544 (python3.14 + 5766012) [0x104613b7c]
+  43   walIndexReadHdr + 268 (python3.14 + 5768248) [0x104614438]
+  43   walIndexPageRealloc + 192 (python3.14 + 5761768) [0x104612ae8]
+  43   pwrite + 8 (libsystem_kernel.dylib + 17436) [0x18f85441c]
+
+
+Powerstats for:   python3.14 [882]
+UUID:             4C4C4453-5555-3144-A1EB-48288B8C99AE
+Path:             /Users/USER/*/python3.14
+Codesigning ID:   com.nousresearch.hermes.managed-python
+Resource Coalition: 138 samples "ai.hermes.gateway"(1003)
+Architecture:     arm64
+Parent:           UNKNOWN [874]
+UID:              501
+Footprint:        425.62 MB -> 427.08 MB (+1488 KB) (max 494.25 MB )
+Pageins:          26 pages
+Start time:       2026-10-23 21:59:09.813 +1100
+End time:         2026-10-24 06:49:48.543 +1100
+Num samples:      138 (100%)
+=== RESET COUNTER ===
+{"os_version":"macOS 26.3 (25D125)","bug_type":"115","timestamp":"2026-10-24 07:05:43.00 +1100","name":"Reset count","roots_installed":0,"incident_id":"B60D1EA8-E18A-4BAF-88EF-A63AACB6103F"}
+Incident Identifier: B60D1EA8-E18A-4BAF-88EF-A63AACB6103F
+CrashReporter Key:   8A58FA3D-2C3A-0CCD-32E9-7534E9414B77
+Date: 2026-10-24 07:05:43.96 +1100
+Reset count: 0
+Boot failure count: 1
+Boot faults: rst btn_rst,btn_seq_reset
+Boot stage: 0x40
+Boot app: 0
+socId: 8122
+socRevision: 20=== MCP-STDERR.LOG ===
+
+2026-10-24 05:03:38,560 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:08:38,610 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:13:38,677 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:18:38,722 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:23:38,772 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:28:38,820 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:33:38,866 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:38:38,919 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:43:38,974 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:48:39,025 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:53:39,092 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:58:39,163 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:03:39,211 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:08:39,277 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:13:39,344 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:18:39,397 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:23:39,448 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:28:39,516 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:33:39,589 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:38:39,657 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:43:39,699 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:48:39,739 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:53:39,785 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:58:39,829 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:03:39,871 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:30:09,223 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:35:09,319 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:40:09,357 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:45:09,398 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:50:09,441 ===== starting MCP server 'codegraph' =====
+=== RESEARCHER LOGS ===
+total 8864
+drwx------   9 curtisfox  staff      288  7 Oct 15:57 .
+drwx------  46 curtisfox  staff     1472 24 Oct 07:30 ..
+-rw-r--r--   1 curtisfox  staff  2989967 24 Oct 07:30 agent.log
+drwx------   5 curtisfox  staff      160 21 Oct 16:15 curator
+-rw-r--r--   1 curtisfox  staff   458474 24 Oct 07:30 errors.log
+-rw-r--r--   1 curtisfox  staff      357 21 Oct 16:15 gateway.log
+-rw-r--r--   1 curtisfox  staff    44103 24 Oct 07:50 mcp-stderr.log
+drwx------  17 curtisfox  staff      544  9 Oct 18:39 process-results
+drwxr-xr-x  24 curtisfox  staff      768 23 Oct 16:10 update_receipts
+2026-10-09 18:51:51,533 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:51:54,884 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:51:58,164 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:52:11,875 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:52:16,017 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:52:19,610 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:52:22,427 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:52:25,382 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:52:28,246 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:52:34,349 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:52:37,641 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:52:42,942 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:52:45,880 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:52:49,279 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:53:01,362 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:53:04,089 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:53:06,545 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:53:09,116 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:53:15,797 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:53:18,780 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:53:21,768 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:53:24,521 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:53:30,976 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:53:34,978 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:53:40,217 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:53:44,733 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:53:51,254 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:53:55,982 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:54:00,740 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:54:05,507 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:54:16,096 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:54:22,743 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:54:27,418 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:54:32,489 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:54:37,150 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:54:41,465 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:54:46,506 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:54:49,678 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:54:53,110 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:55:01,031 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:55:08,101 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:55:10,875 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:55:24,854 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:55:33,477 WARNING [20261009_165330_ff0309] agent.tool_executor: Tool memory returned error (0.00s): {"error": "Unknown action 'None'. Use: add, replace, remove", "success": false}
+2026-10-09 18:55:33,493 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:55:39,686 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:55:49,015 WARNING [20261009_165330_ff0309] run_agent: Pre-call sanitizer: repairing tool_call with invalid function.name 'grep-cmd-placeholdernoop;' -> 'grep-cmd-placeholdernoop' (id=call_q4y8fe5g)
+2026-10-09 18:55:49,180 WARNING agent.relay_runtime: Hermes Relay drained 1 orphaned scope(s) before closing ScopeHandle(name='hermes.session', uuid='01a11f39-4d5a-78c3-9095-bb02eda15eb9')
+2026-10-22 15:55:09,413 WARNING tools.mcp_tool: MCP server 'codegraph' failed initial connection with a permanent error, parking without retries (state: connecting → parked): FileNotFoundError: [Errno 2] No such file or directory: 'codegraph'
+2026-10-22 15:55:09,414 WARNING tools.mcp_tool: Failed to connect to MCP server 'codegraph' (command=codegraph): missing executable 'codegraph'
+  child stderr tail (full log: mcp-stderr.log):
+    starting MCP server 'codegraph' =====
+2026-10-23 07:42:32,889 WARNING tools.mcp_tool: MCP server 'codegraph' failed initial connection with a permanent error, parking without retries (state: connecting → parked): FileNotFoundError: [Errno 2] No such file or directory: 'codegraph'
+2026-10-23 07:42:32,890 WARNING tools.mcp_tool: Failed to connect to MCP server 'codegraph' (command=codegraph): missing executable 'codegraph'
+  child stderr tail (full log: mcp-stderr.log):
+    starting MCP server 'codegraph' =====
+2026-10-24 07:30:09,355 WARNING tools.mcp_tool: MCP server 'codegraph' failed initial connection with a permanent error, parking without retries (state: connecting → parked): FileNotFoundError: [Errno 2] No such file or directory: 'codegraph'
+2026-10-24 07:30:09,356 WARNING tools.mcp_tool: Failed to connect to MCP server 'codegraph' (command=codegraph): missing executable 'codegraph'
+  child stderr tail (full log: mcp-stderr.log):
+    starting MCP server 'codegraph' =====

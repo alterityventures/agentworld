@@ -1,0 +1,2033 @@
+{
+  "umbra_count": 99,
+  "umbra_items": [
+    {
+      "rel": ".DS_Store",
+      "size": 14340,
+      "mtime": 1792491896.0593405
+    },
+    {
+      "rel": "CHANGELOG.md",
+      "size": 19736,
+      "mtime": 1791993956.7685215
+    },
+    {
+      "rel": "MATHS-REPAIR-ORDER.md",
+      "size": 12320,
+      "mtime": 1791986361.7962134
+    },
+    {
+      "rel": "SIM-REPORT.md",
+      "size": 9749,
+      "mtime": 1791989058.9114835
+    },
+    {
+      "rel": "main-v040-blind-maths-review.md",
+      "size": 25931,
+      "mtime": 1791986217.6401517
+    },
+    {
+      "rel": "main-v040-blind.pdf",
+      "size": 155653,
+      "mtime": 1791983566.4158144
+    },
+    {
+      "rel": "main-v040-blind.tex",
+      "size": 55807,
+      "mtime": 1791983565.895256
+    },
+    {
+      "rel": "umbra_wp1.txt",
+      "size": 119741,
+      "mtime": 1789884410.777685
+    },
+    {
+      "rel": "paper/README.md",
+      "size": 2581,
+      "mtime": 1791531300.8578496
+    },
+    {
+      "rel": "paper/ai-disclosure-draft.tex",
+      "size": 3101,
+      "mtime": 1791432483.9469564
+    },
+    {
+      "rel": "paper/main-v040-blind.pdf",
+      "size": 155653,
+      "mtime": 1791983566.4009953
+    },
+    {
+      "rel": "paper/main-v040-blind.tex",
+      "size": 55801,
+      "mtime": 1791983547.7104628
+    },
+    {
+      "rel": "paper/main.pdf",
+      "size": 201111,
+      "mtime": 1791993961.6814275
+    },
+    {
+      "rel": "paper/main.tex",
+      "size": 83365,
+      "mtime": 1791993939.0555663
+    },
+    {
+      "rel": "paper/main0.5.pdf",
+      "size": 201110,
+      "mtime": 1791993942.5641217
+    },
+    {
+      "rel": "paper/main0.5.tex",
+      "size": 82270,
+      "mtime": 1791989122.3701503
+    },
+    {
+      "rel": "tools/strip_wp.py",
+      "size": 2274,
+      "mtime": 1789885107.272003
+    },
+    {
+      "rel": "formal/.DS_Store",
+      "size": 6148,
+      "mtime": 1791484657.2500024
+    },
+    {
+      "rel": "formal/CHT.cfg",
+      "size": 190,
+      "mtime": 1791451901.9936647
+    },
+    {
+      "rel": "formal/CHT.tla",
+      "size": 8128,
+      "mtime": 1791451901.9889781
+    },
+    {
+      "rel": "formal/CHT_V02.cfg",
+      "size": 86,
+      "mtime": 1791451500.443359
+    },
+    {
+      "rel": "formal/CHT_V02.tla",
+      "size": 1507,
+      "mtime": 1791451788.3896577
+    },
+    {
+      "rel": "formal/CHT_V02_TTrace_1791526557.bin",
+      "size": 236,
+      "mtime": 1791526557.5873175
+    },
+    {
+      "rel": "formal/CHT_V02_TTrace_1791526557.tla",
+      "size": 3743,
+      "mtime": 1791526557.594047
+    },
+    {
+      "rel": "formal/DQP.cfg",
+      "size": 136,
+      "mtime": 1789888246.2509332
+    },
+    {
+      "rel": "formal/DQP.tla",
+      "size": 3887,
+      "mtime": 1789888320.7416494
+    },
+    {
+      "rel": "formal/DQP_LIVE.cfg",
+      "size": 202,
+      "mtime": 1791451500.3891559
+    },
+    {
+      "rel": "formal/DQP_LIVE.tla",
+      "size": 4696,
+      "mtime": 1791451788.3924787
+    },
+    {
+      "rel": "formal/DQP_LIVE_CTRL.cfg",
+      "size": 92,
+      "mtime": 1791451500.4058416
+    },
+    {
+      "rel": "formal/DQP_LIVE_TTrace_1791526609.bin",
+      "size": 497,
+      "mtime": 1791526610.1019492
+    },
+    {
+      "rel": "formal/DQP_LIVE_TTrace_1791526609.tla",
+      "size": 6138,
+      "mtime": 1791526610.1088948
+    },
+    {
+      "rel": "formal/LIVENESS-GATE.md",
+      "size": 14707,
+      "mtime": 1791452211.2965047
+    },
+    {
+      "rel": "formal/MSTF-CLAIMTRACE.cfg",
+      "size": 115,
+      "mtime": 1791526411.0753672
+    },
+    {
+      "rel": "formal/MSTF.cfg",
+      "size": 153,
+      "mtime": 1789888497.104916
+    },
+    {
+      "rel": "formal/MSTF.tla",
+      "size": 3173,
+      "mtime": 1789887992.849861
+    },
+    {
+      "rel": "formal/MSTF_TTrace_1791526413.bin",
+      "size": 158,
+      "mtime": 1791526436.4950168
+    },
+    {
+      "rel": "formal/Trace.dump",
+      "size": 385024,
+      "mtime": 1791526436.4685597
+    },
+    {
+      "rel": "formal/WTP.cfg",
+      "size": 155,
+      "mtime": 1789888186.4946465
+    },
+    {
+      "rel": "formal/WTP.tla",
+      "size": 2581,
+      "mtime": 1789887992.8499217
+    },
+    {
+      "rel": "formal/WTP_LIVE.cfg",
+      "size": 182,
+      "mtime": 1791451500.4540632
+    },
+    {
+      "rel": "formal/WTP_LIVE.tla",
+      "size": 3813,
+      "mtime": 1791452077.889416
+    },
+    {
+      "rel": "formal/WTP_LIVE_CTRL.cfg",
+      "size": 167,
+      "mtime": 1791451500.4212334
+    },
+    {
+      "rel": "formal/WTP_LIVE_TTrace_1791526606.bin",
+      "size": 256,
+      "mtime": 1791526609.7434514
+    },
+    {
+      "rel": "formal/WTP_LIVE_TTrace_1791526606.tla",
+      "size": 3775,
+      "mtime": 1791526609.750892
+    },
+    {
+      "rel": "formal/tla2tools.jar",
+      "size": 4492966,
+      "mtime": 1789887587.7751968
+    },
+    {
+      "rel": "formal/tlc-logs/CHT-positive-run.log",
+      "size": 3141,
+      "mtime": 1791451904.4338846
+    },
+    {
+      "rel": "formal/tlc-logs/DQP_LIVE-positive.log",
+      "size": 3266,
+      "mtime": 1791452133.674982
+    },
+    {
+      "rel": "formal/tlc-logs/WTP_LIVE-positive.log",
+      "size": 4541,
+      "mtime": 1791452128.699425
+    },
+    {
+      "rel": "formal/tlc-logs/control-CHT_V02-EXPECTED-VIOLATION.log",
+      "size": 3232,
+      "mtime": 1791451798.3324685
+    },
+    {
+      "rel": "formal/tlc-logs/control-DQP_LIVE_CTRL-EXPECTED-VIOLATION.log",
+      "size": 4312,
+      "mtime": 1791452134.255087
+    },
+    {
+      "rel": "formal/tlc-logs/control-MSTF-CLAIMTRACE-EXPECTED-VIOLATION.log",
+      "size": 2916,
+      "mtime": 1791526477.2575154
+    },
+    {
+      "rel": "formal/tlc-logs/control-WTP_LIVE_CTRL-EXPECTED-VIOLATION.log",
+      "size": 3517,
+      "mtime": 1791452133.1216404
+    },
+    {
+      "rel": "formal/states/26-10-09-17-15-57.379/CHT_V02-0.st",
+      "size": 0,
+      "mtime": 1791526557.5753531
+    },
+    {
+      "rel": "formal/states/26-10-09-17-15-57.379/CHT_V02.st",
+      "size": 0,
+      "mtime": 1791526557.531564
+    },
+    {
+      "rel": "formal/states/26-10-09-17-15-57.379/CHT_V02_0.fp",
+      "size": 0,
+      "mtime": 1791526557.5724545
+    },
+    {
+      "rel": "formal/states/26-10-09-17-15-57.379/CHT_V02_1.fp",
+      "size": 0,
+      "mtime": 1791526557.5724719
+    },
+    {
+      "rel": "formal/states/26-10-09-17-15-57.379/nodes_0",
+      "size": 16,
+      "mtime": 1791526557.5880327
+    },
+    {
+      "rel": "formal/states/26-10-09-17-15-57.379/ptrs_0",
+      "size": 16,
+      "mtime": 1791526557.5880725
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-46.002/0",
+      "size": 393216,
+      "mtime": 1791526606.4656177
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-46.002/1",
+      "size": 393216,
+      "mtime": 1791526606.5762186
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-46.002/2",
+      "size": 393216,
+      "mtime": 1791526606.6685486
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-46.002/3",
+      "size": 363830,
+      "mtime": 1791526606.9153204
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-46.002/4",
+      "size": 255064,
+      "mtime": 1791526607.6928568
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-46.002/5",
+      "size": 263190,
+      "mtime": 1791526608.7657995
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-46.002/WTP_LIVE-0.st",
+      "size": 696320,
+      "mtime": 1791526609.5929637
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-46.002/WTP_LIVE.st",
+      "size": 0,
+      "mtime": 1791526606.1773565
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-46.002/WTP_LIVE_0.fp",
+      "size": 0,
+      "mtime": 1791526606.221831
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-46.002/WTP_LIVE_1.fp",
+      "size": 0,
+      "mtime": 1791526606.2216477
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-46.002/nodes_0",
+      "size": 92560,
+      "mtime": 1791526609.6955183
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-46.002/ptrs_0",
+      "size": 40480,
+      "mtime": 1791526609.693271
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-49.847/DQP_LIVE-0.st",
+      "size": 0,
+      "mtime": 1791526610.0573869
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-49.847/DQP_LIVE.st",
+      "size": 0,
+      "mtime": 1791526610.013525
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-49.847/DQP_LIVE_0.fp",
+      "size": 0,
+      "mtime": 1791526610.0553432
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-49.847/DQP_LIVE_1.fp",
+      "size": 0,
+      "mtime": 1791526610.0552943
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-49.847/nodes_0",
+      "size": 8460,
+      "mtime": 1791526610.0914109
+    },
+    {
+      "rel": "formal/states/26-10-09-17-16-49.847/ptrs_0",
+      "size": 1920,
+      "mtime": 1791526610.1026957
+    },
+    {
+      "rel": "formal/states/26-10-09-17-13-33.769/MSTF-0.st",
+      "size": 65536,
+      "mtime": 1791526436.356847
+    },
+    {
+      "rel": "formal/states/26-10-09-17-13-33.769/MSTF.st",
+      "size": 0,
+      "mtime": 1791526413.9667184
+    },
+    {
+      "rel": "formal/states/26-10-09-17-13-33.769/MSTF_0.fp",
+      "size": 0,
+      "mtime": 1791526414.0233433
+    },
+    {
+      "rel": "formal/states/26-10-09-17-13-33.769/MSTF_1.fp",
+      "size": 0,
+      "mtime": 1791526414.0233145
+    },
+    {
+      "rel": "clean/.DS_Store",
+      "size": 6148,
+      "mtime": 1791992945.9353004
+    },
+    {
+      "rel": "clean/README.md",
+      "size": 7447,
+      "mtime": 1789890362.4248931
+    },
+    {
+      "rel": "clean/review.md",
+      "size": 19725,
+      "mtime": 1789888345.8124466
+    },
+    {
+      "rel": "clean/papers/master-doc.md",
+      "size": 6141,
+      "mtime": 1789885095.2935202
+    },
+    {
+      "rel": "clean/papers/white-paper-I.md",
+      "size": 8201,
+      "mtime": 1789885095.2808452
+    },
+    {
+      "rel": "clean/papers/white-paper-II.md",
+      "size": 11406,
+      "mtime": 1789885095.289312
+    },
+    {
+      "rel": "clean/deferred/verdicts.md",
+      "size": 4316,
+      "mtime": 1789885095.2730408
+    },
+    {
+      "rel": "clean/suite/rfc-cht-008.md",
+      "size": 5239,
+      "mtime": 1789885057.841801
+    },
+    {
+      "rel": "clean/suite/rfc-creb-002.md",
+      "size": 6819,
+      "mtime": 1789887142.7558742
+    },
+    {
+      "rel": "clean/suite/rfc-dqp-007.md",
+      "size": 5936,
+      "mtime": 1789885057.828031
+    },
+    {
+      "rel": "clean/suite/rfc-mstf-006.md",
+      "size": 7993,
+      "mtime": 1789888338.8115106
+    },
+    {
+      "rel": "clean/suite/rfc-wtp-005.md",
+      "size": 7057,
+      "mtime": 1789887128.008818
+    },
+    {
+      "rel": "clean/suite/umbra-temporal-suite.md",
+      "size": 7744,
+      "mtime": 1789888356.8453057
+    },
+    {
+      "rel": "review/Maths and design review.txt",
+      "size": 14198,
+      "mtime": 1791447628.1962347
+    },
+    {
+      "rel": "review/fable-5.1-review-2026-10-15.md",
+      "size": 23746,
+      "mtime": 1791988968.0883741
+    },
+    {
+      "rel": "sim/SIM-REPORT-PINNED.md",
+      "size": 3808,
+      "mtime": 1791526873.5386708
+    },
+    {
+      "rel": "sim/SIM-REPORT.md",
+      "size": 9666,
+      "mtime": 1789887173.644168
+    },
+    {
+      "rel": "sim/umbra_sim.py",
+      "size": 48566,
+      "mtime": 1791989046.218382
+    },
+    {
+      "rel": "sim/umbra_sim_pinned.py",
+      "size": 12368,
+      "mtime": 1791526871.0127008
+    }
+  ],
+  "shrike_top": [
+    ".DS_Store",
+    ".git",
+    ".gitignore",
+    "NOTES.md",
+    "README.md",
+    "Store-V2",
+    "_archive",
+    "analysis",
+    "canary",
+    "corpus",
+    "defense",
+    "defsec",
+    "docs",
+    "instruments",
+    "lab",
+    "lab-timesketch",
+    "playbooks"
+  ],
+  "store_v2_top": [
+    ".DS_Store",
+    "9F221330-CE63-49F6-B942-C1482A4074EA",
+    "DESTRUCTION-LEDGER-20261024.json",
+    "XATTR-FLAG-STRIP-LOG-20261024.json",
+    "agent-quarantine-20261024",
+    "agent-quarantine-20261024.seal",
+    "app-cull-quarantine-20261021",
+    "class-X",
+    "estate-snapshots"
+  ],
+  "shrike_code_count": 15728,
+  "shrike_code_items": [
+    {
+      "rel": ".DS_Store",
+      "size": 18436,
+      "mtime": 1792798381.563435
+    },
+    {
+      "rel": ".gitignore",
+      "size": 243,
+      "mtime": 1792565295.3626726
+    },
+    {
+      "rel": "NOTES.md",
+      "size": 4193,
+      "mtime": 1792561978.9189343
+    },
+    {
+      "rel": "README.md",
+      "size": 4946,
+      "mtime": 1790136203.1080978
+    },
+    {
+      "rel": "analysis/.DS_Store",
+      "size": 10244,
+      "mtime": 1792769261.8283222
+    },
+    {
+      "rel": "analysis/3f4-T4-REPORT.md",
+      "size": 3912,
+      "mtime": 1792565250.0526035
+    },
+    {
+      "rel": "analysis/3f4-TRIAGE.md",
+      "size": 17668,
+      "mtime": 1792561868.1798239
+    },
+    {
+      "rel": "analysis/APP-CULL-LIST-2026-10-21.md",
+      "size": 2888,
+      "mtime": 1792502700.7013812
+    },
+    {
+      "rel": "analysis/ARENA-SPEC.md",
+      "size": 3869,
+      "mtime": 1792749767.0919185
+    },
+    {
+      "rel": "analysis/AUTH-REBUILD-SPEC.md",
+      "size": 4520,
+      "mtime": 1792727204.727738
+    },
+    {
+      "rel": "analysis/BUILD-ARENA-2026-10-23.md",
+      "size": 3632,
+      "mtime": 1792758813.0492823
+    },
+    {
+      "rel": "analysis/DAY-ANALYSIS-2026-10-20.md",
+      "size": 8813,
+      "mtime": 1792501386.7387962
+    },
+    {
+      "rel": "analysis/DAY-ANALYSIS-2026-10-22.md",
+      "size": 16896,
+      "mtime": 1792774958.0476704
+    },
+    {
+      "rel": "analysis/Last login: Tue Oct 20 20:47:55 on ttys003",
+      "size": 1096059,
+      "mtime": 1792635754.134153
+    },
+    {
+      "rel": "analysis/MEMORIAM-2026-10-20-session.md",
+      "size": 1910,
+      "mtime": 1792721651.4385319
+    },
+    {
+      "rel": "analysis/OMISSION-INVENTORY-2026-10-22.md",
+      "size": 5831,
+      "mtime": 1792669155.4599595
+    },
+    {
+      "rel": "analysis/PLATFORM-DISABLE-RECEIPT-20261023-073948.log",
+      "size": 1889,
+      "mtime": 1792701596.017013
+    },
+    {
+      "rel": "analysis/PLATFORM-EVAL-2026-10-23.md",
+      "size": 5076,
+      "mtime": 1792682780.149726
+    },
+    {
+      "rel": "analysis/PLATFORM-PROCESS-TREE-2026-10-23.md",
+      "size": 18357,
+      "mtime": 1792681514.5955012
+    },
+    {
+      "rel": "analysis/SILVER-DELTA-truncated-full.json",
+      "size": 59,
+      "mtime": 1792668197.3174696
+    },
+    {
+      "rel": "analysis/SILVER-STICK-TIMESTAMPS-2026-10-22.json",
+      "size": 1266633,
+      "mtime": 1792671334.4859293
+    },
+    {
+      "rel": "analysis/TAMPER-BASELINE-REST-READ.md",
+      "size": 4247,
+      "mtime": 1791946770.222965
+    },
+    {
+      "rel": "analysis/TIMING-FINGERPRINT.md",
+      "size": 3072,
+      "mtime": 1792570910.379732
+    },
+    {
+      "rel": "analysis/TIMING-auditrows.json",
+      "size": 1944533,
+      "mtime": 1792570802.5271277
+    },
+    {
+      "rel": "analysis/TIMING-events.jsonl",
+      "size": 632597,
+      "mtime": 1792570278.7907705
+    },
+    {
+      "rel": "analysis/VENTOY-VTOYEFI-READ.md",
+      "size": 5242,
+      "mtime": 1791978340.1768625
+    },
+    {
+      "rel": "analysis/apk-api-targets-VERDICT.md",
+      "size": 3288,
+      "mtime": 1791945283.8687413
+    },
+    {
+      "rel": "analysis/decode_audit.py",
+      "size": 2460,
+      "mtime": 1790147760.8837044
+    },
+    {
+      "rel": "analysis/hash_corpus.sh",
+      "size": 585,
+      "mtime": 1790147833.3228714
+    },
+    {
+      "rel": "analysis/identifiers-register.md",
+      "size": 6696,
+      "mtime": 1792779300.3803668
+    },
+    {
+      "rel": "analysis/medicat-verify-2026-10-15.md",
+      "size": 4243,
+      "mtime": 1791976114.3602352
+    },
+    {
+      "rel": "analysis/perfetto-read-2026-10-14.md",
+      "size": 2969,
+      "mtime": 1791936126.2067635
+    },
+    {
+      "rel": "analysis/perfetto-trace-census-2026-10-15.md",
+      "size": 3283,
+      "mtime": 1791967610.8825574
+    },
+    {
+      "rel": "analysis/photo-library-recon-NOTE-v2.md",
+      "size": 3444,
+      "mtime": 1792419382.2990599
+    },
+    {
+      "rel": "analysis/photo-library-recon-NOTE-v3.md",
+      "size": 18274,
+      "mtime": 1792429964.6682613
+    },
+    {
+      "rel": "analysis/photo-library-recon-NOTE.md",
+      "size": 3058,
+      "mtime": 1792416827.5101821
+    },
+    {
+      "rel": "analysis/photo-missing-search.json",
+      "size": 1312,
+      "mtime": 1792418818.5351608
+    },
+    {
+      "rel": "analysis/platform-disable.sh",
+      "size": 3053,
+      "mtime": 1792682138.5775557
+    },
+    {
+      "rel": "analysis/platform-enable.sh",
+      "size": 1895,
+      "mtime": 1792682138.5775452
+    },
+    {
+      "rel": "analysis/respawn-watch.log",
+      "size": 32309,
+      "mtime": 1792785892.636246
+    },
+    {
+      "rel": "analysis/san-20261019-first-pass.md",
+      "size": 1834,
+      "mtime": 1792398111.4861689
+    },
+    {
+      "rel": "analysis/san-20261019-inventory-digest.md",
+      "size": 2625,
+      "mtime": 1792397814.5238342
+    },
+    {
+      "rel": "analysis/san-kr-triage-2026-10-19.md",
+      "size": 4070,
+      "mtime": 1792398095.8731306
+    },
+    {
+      "rel": "analysis/san-kr-txts-NOTE.md",
+      "size": 1898,
+      "mtime": 1792413921.3979197
+    },
+    {
+      "rel": "analysis/store-v2-psid-strings.txt",
+      "size": 254039,
+      "mtime": 1791920008.5937395
+    },
+    {
+      "rel": "analysis/zw-DECODE-homesu.md",
+      "size": 549,
+      "mtime": 1792569342.4686775
+    },
+    {
+      "rel": "analysis/zw-DECODE-sessions.md",
+      "size": 1229,
+      "mtime": 1792569342.4342613
+    },
+    {
+      "rel": "analysis/zw-DECODE-traces.md",
+      "size": 1028,
+      "mtime": 1792569342.2725465
+    },
+    {
+      "rel": "analysis/perfetto_purple2/trace18_aug_p3.json",
+      "size": 4223,
+      "mtime": 1792479447.189701
+    },
+    {
+      "rel": "analysis/perfetto_purple2/trace18_p3.log",
+      "size": 2681,
+      "mtime": 1792479447.1899564
+    },
+    {
+      "rel": "analysis/perfetto_purple2/trace25_jul_recovered.json",
+      "size": 4316,
+      "mtime": 1792479578.2061026
+    },
+    {
+      "rel": "analysis/perfetto_purple2/trace25_recovered.log",
+      "size": 2688,
+      "mtime": 1792479578.2064738
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/README.txt",
+      "size": 1812,
+      "mtime": 1785103780.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/extract_media.py",
+      "size": 11845,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/extract_ooxml.py",
+      "size": 3333,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/integrity.py",
+      "size": 7753,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/inventory.py",
+      "size": 3962,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/oauth_pull.py",
+      "size": 6150,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/api/_common.py",
+      "size": 6018,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/api/lockout_window.py",
+      "size": 11286,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/api/preflight.py",
+      "size": 5128,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/api/pull_activity.py",
+      "size": 1536,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/api/pull_caldav.py",
+      "size": 6411,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/api/pull_cloud.py",
+      "size": 7202,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/api/pull_drive_files.py",
+      "size": 2403,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/api/pull_everything.py",
+      "size": 9677,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/api/pull_gmail_meta.py",
+      "size": 6380,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/api/pull_meet_tasks.py",
+      "size": 7488,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/api/pull_misc.py",
+      "size": 6062,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/api/pull_photos_meta.py",
+      "size": 10068,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/api/pull_recoverable.py",
+      "size": 6204,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/api/run_all.py",
+      "size": 1970,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/scripts/api/zip_range.py",
+      "size": 9393,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/integrity/custody.chain.jsonl",
+      "size": 869,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/integrity/manifest.json",
+      "size": 13499,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/integrity/manifest.sha256",
+      "size": 80,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/custody.chain.jsonl",
+      "size": 869,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/meta_drive_takeout.jsonl.gz",
+      "size": 70250,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/meta_media.jsonl",
+      "size": 1013,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/meta_ooxml.jsonl",
+      "size": 7631,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/meta_sheets_inventory.jsonl",
+      "size": 135138,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/activity.jsonl",
+      "size": 1868664,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/activity_full.jsonl",
+      "size": 2498355,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/api_call_ledger.jsonl",
+      "size": 103249,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/books_shelves.jsonl",
+      "size": 2128,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/caldav_events.jsonl",
+      "size": 498841,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/calendar_events.jsonl",
+      "size": 912912,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/classroom_courses.jsonl",
+      "size": 0,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/cloud_audit_logs.jsonl",
+      "size": 449103,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/cloud_projects.jsonl",
+      "size": 1812,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/delete_events.jsonl",
+      "size": 1513,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/drive_comments.jsonl",
+      "size": 1002,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/drive_files.jsonl",
+      "size": 19770548,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/drive_shares.jsonl",
+      "size": 244950,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/enabled_apis.jsonl",
+      "size": 7982,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/firebase_projects.jsonl",
+      "size": 0,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/forms_drive.jsonl",
+      "size": 0,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/gmail_chat_ids.jsonl",
+      "size": 8736,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/gmail_meta.jsonl",
+      "size": 19444320,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/lockout_calendar.jsonl",
+      "size": 8369,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/lockout_contacts.jsonl",
+      "size": 10159,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/lockout_drive_activity.jsonl",
+      "size": 7715,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/lockout_projects.jsonl",
+      "size": 776,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/lockout_security_alerts.jsonl",
+      "size": 10709,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/lockout_tasks.jsonl",
+      "size": 1936,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/maps_usage.jsonl",
+      "size": 403,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/meet_conferences.jsonl",
+      "size": 0,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/meet_from_calendar.jsonl",
+      "size": 683,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/meet_spaces.jsonl",
+      "size": 0,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/other_contacts.jsonl",
+      "size": 574034,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/people_connections.jsonl",
+      "size": 2216337,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/project_iam.jsonl",
+      "size": 3795,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/projects.jsonl",
+      "size": 1812,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/takeouts.jsonl",
+      "size": 778503,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/task_lists.jsonl",
+      "size": 513,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/tasks.jsonl",
+      "size": 2439403,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/trashed.jsonl",
+      "size": 0,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/youtube_channels.jsonl",
+      "size": 1085,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/youtube_playlists.jsonl",
+      "size": 30306,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/youtube_subs.jsonl",
+      "size": 69159,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/TIMING-work/google-pull-2026-07-27/data/api/zip_index.jsonl",
+      "size": 405,
+      "mtime": 1785103733.0
+    },
+    {
+      "rel": "analysis/huiwei_deepscan/memberlist-full.txt",
+      "size": 9613324,
+      "mtime": 1792472785.3012383
+    },
+    {
+      "rel": "analysis/huiwei_deepscan/runlog.txt",
+      "size": 26846,
+      "mtime": 1792472785.3645117
+    },
+    {
+      "rel": "analysis/huiwei_mount_census.seal/seal-20261019T200417Z.json",
+      "size": 1668,
+      "mtime": 1792440257.4076958
+    },
+    {
+      "rel": "analysis/purple2_intake/AFFIDAVIT-CASE-PLANES.md",
+      "size": 16518,
+      "mtime": 1792479613.9261847
+    },
+    {
+      "rel": "analysis/purple2_intake/INTAKE.md",
+      "size": 11516,
+      "mtime": 1792477369.1907573
+    },
+    {
+      "rel": "analysis/purple2_intake/INVESTIGATION-STATE.md",
+      "size": 7477,
+      "mtime": 1792478267.569049
+    },
+    {
+      "rel": "analysis/purple2_intake/IP-ATTRIBUTION-READ.md",
+      "size": 4930,
+      "mtime": 1792477824.5047045
+    },
+    {
+      "rel": "analysis/purple2_intake/TACTICS-REGISTER.md",
+      "size": 16005,
+      "mtime": 1792483522.9721732
+    },
+    {
+      "rel": "analysis/purple2_intake/TRANSCRIPTS-DIGEST.md",
+      "size": 12537,
+      "mtime": 1792485094.9608028
+    },
+    {
+      "rel": "analysis/purple2_intake/TRIAGE-TABLES-2026-07-08.md",
+      "size": 6510,
+      "mtime": 1792477409.6095054
+    },
+    {
+      "rel": "analysis/3f4-T4/cognitive-collective-paste.txt",
+      "size": 6330,
+      "mtime": 1792565040.8771324
+    },
+    {
+      "rel": "analysis/3f4-T4/group_chats.json",
+      "size": 299283,
+      "mtime": 1792565040.8772492
+    },
+    {
+      "rel": "analysis/3f4-T4/imperative-paste-x15.txt",
+      "size": 196608,
+      "mtime": 1792565084.1186986
+    },
+    {
+      "rel": "analysis/3f4-T4/response-object-12737.txt",
+      "size": 12737,
+      "mtime": 1792565040.8769908
+    },
+    {
+      "rel": "analysis/stick_intake/.DS_Store",
+      "size": 6148,
+      "mtime": 1792577372.7209642
+    },
+    {
+      "rel": "analysis/stick_intake/purple2/census.json",
+      "size": 10336,
+      "mtime": 1792477229.0678265
+    },
+    {
+      "rel": "analysis/stick_intake/purple2/filelist.tsv",
+      "size": 447378,
+      "mtime": 1792477229.0669498
+    },
+    {
+      "rel": "analysis/stick_intake/purple2/hashes.sha256",
+      "size": 612020,
+      "mtime": 1792477229.0671155
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/memberlist-full.txt",
+      "size": 77972247,
+      "mtime": 1792475230.6637099
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/runlog.txt",
+      "size": 105604,
+      "mtime": 1792475230.6608737
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4.seal/seal-20261020T064625Z.json",
+      "size": 10941,
+      "mtime": 1792478785.7724586
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/animatediff_video.json",
+      "size": 2560,
+      "mtime": 1792475424.9326785
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/dup01-animatediff_video.json",
+      "size": 2560,
+      "mtime": 1792475496.2906678
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/dup01-flux_dev_txt2img.json",
+      "size": 2560,
+      "mtime": 1792475496.2916293
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/dup01-sd15_txt2img.json",
+      "size": 1536,
+      "mtime": 1792475496.2925177
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/dup01-sdxl_img2img.json",
+      "size": 2048,
+      "mtime": 1792475496.2933888
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/dup01-sdxl_inpaint.json",
+      "size": 2048,
+      "mtime": 1792475496.294261
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/dup01-sdxl_txt2img.json",
+      "size": 1536,
+      "mtime": 1792475496.2951224
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/dup01-upscale_4x.json",
+      "size": 1024,
+      "mtime": 1792475496.2959812
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/dup01-wan_video_t2v.json",
+      "size": 2560,
+      "mtime": 1792475496.2968376
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/flux_dev_txt2img.json",
+      "size": 2560,
+      "mtime": 1792475424.9333403
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/rip.log",
+      "size": 2401,
+      "mtime": 1792475716.1893294
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/ripper.log",
+      "size": 6326,
+      "mtime": 1792475716.1987174
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/sd15_txt2img.json",
+      "size": 1536,
+      "mtime": 1792475424.9339309
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/sdxl_img2img.json",
+      "size": 2048,
+      "mtime": 1792475424.934491
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/sdxl_inpaint.json",
+      "size": 2048,
+      "mtime": 1792475424.9350634
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/sdxl_txt2img.json",
+      "size": 1536,
+      "mtime": 1792475424.9356163
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/upscale_4x.json",
+      "size": 1024,
+      "mtime": 1792475424.9361947
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped/wan_video_t2v.json",
+      "size": 2560,
+      "mtime": 1792475424.9367409
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped3/age_stderr.log",
+      "size": 0,
+      "mtime": 1792477817.5924747
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped3/rip.log",
+      "size": 0,
+      "mtime": 1792477817.6595113
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped3/ripper.log",
+      "size": 4958,
+      "mtime": 1792478006.7281482
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/075bfa90-f5a5-4d1c-9362-7b6cfb5fc43a.jsonl",
+      "size": 5033472,
+      "mtime": 1792478589.8932874
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/10b0445d-974d-408f-87a3-1a3608ab6765.jsonl",
+      "size": 531968,
+      "mtime": 1792478590.01764
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/1a91a544-7814-4ff5-ab65-175ce63adb01.jsonl",
+      "size": 5288960,
+      "mtime": 1792478584.5305421
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/1ddfe8b3-1dee-4e5a-9cad-b57e05296569.jsonl",
+      "size": 179200,
+      "mtime": 1792478589.8947172
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/3c086afe-2d46-4563-8d25-5fe5ed3a1844.jsonl",
+      "size": 17408,
+      "mtime": 1792478590.0208354
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/3d2f5645-1b3c-419e-8cfb-5f97e8966117.jsonl",
+      "size": 466432,
+      "mtime": 1792478589.8953667
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/578a9a78-dfd2-4bf0-add0-56bcda8b31d8.jsonl",
+      "size": 2628096,
+      "mtime": 1792478590.0242667
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/998fb264-b3f2-46b4-8ccd-13df19ae3e9e.jsonl",
+      "size": 97792,
+      "mtime": 1792478590.0348547
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/9f5eb9f7-7220-406b-a78c-ecf31f9b83e5.jsonl",
+      "size": 1885696,
+      "mtime": 1792478590.0378609
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/MEMORY.md",
+      "size": 1536,
+      "mtime": 1792478574.2492847
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/age_stderr.log",
+      "size": 0,
+      "mtime": 1792478248.8329883
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/agent-a00dd416f66567db0.jsonl",
+      "size": 109056,
+      "mtime": 1792478589.9460475
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/agent-a0a001cc65ad42d27.jsonl",
+      "size": 149504,
+      "mtime": 1792478589.9578462
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/agent-a233ba02b295ebfee.jsonl",
+      "size": 52736,
+      "mtime": 1792478589.9468868
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/agent-a7e0c4db35bebe32b.jsonl",
+      "size": 290816,
+      "mtime": 1792478589.949825
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/agent-a7e3b4a46c04868d4.jsonl",
+      "size": 209920,
+      "mtime": 1792478589.9505568
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/agent-ab348d0374d48da18.jsonl",
+      "size": 37376,
+      "mtime": 1792478589.9476576
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/agent-acd37f626ee7da3c6.jsonl",
+      "size": 51712,
+      "mtime": 1792478589.9483976
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/agent-ad5b8aa6103a0c6c6.jsonl",
+      "size": 145408,
+      "mtime": 1792478589.9512444
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/android-tools-setup-2026-10-15.md",
+      "size": 2560,
+      "mtime": 1792478574.2496798
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/b0b12gj92.txt",
+      "size": 70144,
+      "mtime": 1792478589.9525082
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/b0o661dic.txt",
+      "size": 87552,
+      "mtime": 1792478590.054167
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/b1ysqfl0i.txt",
+      "size": 30720,
+      "mtime": 1792478589.9528697
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/b76lx193t.txt",
+      "size": 40448,
+      "mtime": 1792478590.0566883
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/b8cg0wnht.txt",
+      "size": 40960,
+      "mtime": 1792478590.05919
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/b8n3fe0su.txt",
+      "size": 68096,
+      "mtime": 1792478590.0619855
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/b9y1f3bp2.txt",
+      "size": 34816,
+      "mtime": 1792478590.0645237
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bb1xuhs1z.txt",
+      "size": 53248,
+      "mtime": 1792478589.9532306
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bb6esptph.txt",
+      "size": 32256,
+      "mtime": 1792478590.0671668
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bc0665fa-2d45-4416-b6f4-dfecade2906d.jsonl",
+      "size": 1543680,
+      "mtime": 1792478584.5321686
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bc1qoo0ih.txt",
+      "size": 42496,
+      "mtime": 1792478590.06993
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bcc77ab7-ef3a-4b00-b772-f048e0d66a03.jsonl",
+      "size": 326656,
+      "mtime": 1792478589.9572644
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bdpurasuq.txt",
+      "size": 136704,
+      "mtime": 1792478590.0724933
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/be91232e-7254-432a-842f-a81ceace2fa6.jsonl",
+      "size": 1174528,
+      "mtime": 1792478589.8960996
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bekcsm61c.txt",
+      "size": 148480,
+      "mtime": 1792478590.031999
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bflq4blnk.txt",
+      "size": 78336,
+      "mtime": 1792478589.9536142
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bk8eykhrf.txt",
+      "size": 2379776,
+      "mtime": 1792478589.920023
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bk8pjtu7n.txt",
+      "size": 32768,
+      "mtime": 1792478590.0750003
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bl7pamytr.txt",
+      "size": 32256,
+      "mtime": 1792478589.9539661
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bldt388hn.txt",
+      "size": 177664,
+      "mtime": 1792478590.077492
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/blkxwfo8p.txt",
+      "size": 398848,
+      "mtime": 1792478589.9543316
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bm0oqbz9c.txt",
+      "size": 72704,
+      "mtime": 1792478589.955456
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bn08krft5.txt",
+      "size": 33280,
+      "mtime": 1792478589.9558256
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bo5cl4ey7.txt",
+      "size": 1029632,
+      "mtime": 1792478590.080071
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bokslgyq3.txt",
+      "size": 34816,
+      "mtime": 1792478590.0824733
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bpb8vq04c.txt",
+      "size": 508928,
+      "mtime": 1792478759.2726762
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bq69rta7j.txt",
+      "size": 31232,
+      "mtime": 1792478590.084795
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bsc6i3mij.txt",
+      "size": 39936,
+      "mtime": 1792478590.0450532
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/btps50s9s.txt",
+      "size": 76288,
+      "mtime": 1792478590.0871098
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bw8lzlsg7.txt",
+      "size": 375296,
+      "mtime": 1792478590.0477102
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/bwy8ggl3m.txt",
+      "size": 56832,
+      "mtime": 1792478590.0894315
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/cb7471df-7adc-45a6-aac6-b29b317fa06c.jsonl",
+      "size": 2522112,
+      "mtime": 1792478589.8972452
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/dup01-MEMORY.md",
+      "size": 512,
+      "mtime": 1792478584.5331492
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/dup01-android-tools-setup-2026-10-15.md",
+      "size": 2560,
+      "mtime": 1792478758.7534745
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/dup01-history.jsonl",
+      "size": 255488,
+      "mtime": 1792478589.027914
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/dup01-journal.jsonl",
+      "size": 41472,
+      "mtime": 1792478589.9519181
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/dup01-settings.local.json",
+      "size": 512,
+      "mtime": 1792478711.6705403
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/dup02-MEMORY.md",
+      "size": 1024,
+      "mtime": 1792478589.920846
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/dup03-MEMORY.md",
+      "size": 1024,
+      "mtime": 1792478589.9896886
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/dup04-MEMORY.md",
+      "size": 2560,
+      "mtime": 1792478758.7536857
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/dup05-MEMORY.md",
+      "size": 512,
+      "mtime": 1792478759.2384071
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/f5839d91-b367-424e-ad26-5438f07feb99.jsonl",
+      "size": 536064,
+      "mtime": 1792478584.5329244
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/history.jsonl",
+      "size": 68096,
+      "mtime": 1792478584.4910014
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/journal.jsonl",
+      "size": 10752,
+      "mtime": 1792478589.9491444
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/moves-only-no-deletion-secrets-metadata.md",
+      "size": 2048,
+      "mtime": 1792478758.7526374
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/pristine-homa-chalong-dd-2026-10-15.md",
+      "size": 2048,
+      "mtime": 1792478758.7530348
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/rip.log",
+      "size": 12158,
+      "mtime": 1792478766.9627485
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/ripper.log",
+      "size": 5294,
+      "mtime": 1792478766.9628494
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/settings.json",
+      "size": 1024,
+      "mtime": 1792478584.5335977
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/settings.local.json",
+      "size": 512,
+      "mtime": 1792478584.5337224
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/usb-untitled-catalogue-2026-10-15.md",
+      "size": 2560,
+      "mtime": 1792478758.7523828
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/vaulty-vdata-format-recovery.md",
+      "size": 1536,
+      "mtime": 1792478758.7528362
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped4/webfetch-1784887695494-8vf13d.jpg",
+      "size": 189440,
+      "mtime": 1792478584.5326793
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped2/age_stderr.log",
+      "size": 0,
+      "mtime": 1792477121.4117277
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped2/rip.log",
+      "size": 0,
+      "mtime": 1792477121.4592164
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/state_ripped2/ripper.log",
+      "size": 4958,
+      "mtime": 1792477314.373761
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/extracted/claude-code-footprint-metadata.tsv",
+      "size": 90056,
+      "mtime": 1792475006.394171
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/extracted/hermes-data-files.sha256",
+      "size": 1092976,
+      "mtime": 1792475006.391611
+    },
+    {
+      "rel": "analysis/huiwei_deepscan2/extracted/hermes-file-manifest-nohash.tsv",
+      "size": 9843589,
+      "mtime": 1792475006.3819668
+    },
+    {
+      "rel": "analysis/huiwei_mount_census/FINDINGS.md",
+      "size": 17509,
+      "mtime": 1792478823.0845504
+    },
+    {
+      "rel": "analysis/huiwei_mount_census/REPORT.md",
+      "size": 2746,
+      "mtime": 1792455982.826706
+    },
+    {
+      "rel": "analysis/huiwei_mount_census/census.json",
+      "size": 4968,
+      "mtime": 1792439508.5627007
+    },
+    {
+      "rel": "analysis/huiwei_mount_census/full_pass.json",
+      "size": 2712,
+      "mtime": 1792453362.2686975
+    },
+    {
+      "rel": "analysis/huiwei_mount_census/memberlist.txt",
+      "size": 4957,
+      "mtime": 1792453362.266389
+    },
+    {
+      "rel": "analysis/huiwei_mount_census/extracted/SENSITIVE-REGISTER.md",
+      "size": 2029,
+      "mtime": 1792453362.028974
+    },
+    {
+      "rel": "analysis/huiwei_mount_census/extracted/hermes-agent-source-version.txt",
+      "size": 246,
+      "mtime": 1792453362.0281098
+    },
+    {
+      "rel": "analysis/huiwei_mount_census/extracted/hermes-telemetry-metrics-export.json",
+      "size": 251,
+      "mtime": 1792453362.0282521
+    },
+    {
+      "rel": "analysis/huiwei_mount_census/extracted/ollama-api-tags-2026-10-16.json",
+      "size": 33,
+      "mtime": 1792453362.02877
+    },
+    {
+      "rel": "analysis/huiwei_mount_census/extracted/ollama-model-recommendations-cache.json",
+      "size": 2370,
+      "mtime": 1792453362.0286765
+    },
+    {
+      "rel": "analysis/huiwei_mount_census/extracted/ollama.service",
+      "size": 466,
+      "mtime": 1792453362.028584
+    },
+    {
+      "rel": "analysis/huiwei_mount_census/extracted/system-journal-hermes-mentions.txt",
+      "size": 1680,
+      "mtime": 1792453362.0284867
+    },
+    {
+      "rel": "analysis/huiwei_mount_census/extracted/transfer-usb-claude-footprint-metadata.tsv",
+      "size": 482,
+      "mtime": 1792453362.0288868
+    },
+    {
+      "rel": "analysis/aae_work/.DS_Store",
+      "size": 6148,
+      "mtime": 1792577372.722472
+    },
+    {
+      "rel": "analysis/aae_work/IMG_1675_delivery.json",
+      "size": 149,
+      "mtime": 1792427084.1567476
+    },
+    {
+      "rel": "analysis/aae_work/aae_census.py",
+      "size": 2885,
+      "mtime": 1792419027.7936275
+    },
+    {
+      "rel": "analysis/aae_work/batch_payload_census.py",
+      "size": 3984,
+      "mtime": 1792421837.122547
+    },
+    {
+      "rel": "analysis/aae_work/batch_payload_census_results.json",
+      "size": 142829,
+      "mtime": 1792421840.9800718
+    },
+    {
+      "rel": "analysis/aae_work/batch_shape.py",
+      "size": 2370,
+      "mtime": 1792425700.552458
+    },
+    {
+      "rel": "analysis/aae_work/deed_pages.json",
+      "size": 2793,
+      "mtime": 1792427260.808506
+    },
+    {
+      "rel": "analysis/aae_work/deed_pages.py",
+      "size": 3801,
+      "mtime": 1792427236.4981582
+    },
+    {
+      "rel": "analysis/aae_work/deletion_set_gps.py",
+      "size": 4108,
+      "mtime": 1792421940.5106084
+    },
+    {
+      "rel": "analysis/aae_work/deletion_set_gps_results.json",
+      "size": 132106,
+      "mtime": 1792421942.7297294
+    },
+    {
+      "rel": "analysis/aae_work/deliver_declaration.py",
+      "size": 3098,
+      "mtime": 1792427060.622415
+    },
+    {
+      "rel": "analysis/aae_work/deliver_rogas_docs.py",
+      "size": 4681,
+      "mtime": 1792428746.2510352
+    },
+    {
+      "rel": "analysis/aae_work/deliver_rogas_v2.py",
+      "size": 6479,
+      "mtime": 1792429081.4965763
+    },
+    {
+      "rel": "analysis/aae_work/inner_json_census.py",
+      "size": 6873,
+      "mtime": 1792421534.2012222
+    },
+    {
+      "rel": "analysis/aae_work/inner_json_census_results.json",
+      "size": 342903,
+      "mtime": 1792421545.674787
+    },
+    {
+      "rel": "analysis/aae_work/link_orphans.py",
+      "size": 1938,
+      "mtime": 1792421806.050561
+    },
+    {
+      "rel": "analysis/aae_work/orphan_matrix.json",
+      "size": 119650,
+      "mtime": 1792426992.7492232
+    },
+    {
+      "rel": "analysis/aae_work/orphan_matrix.py",
+      "size": 5306,
+      "mtime": 1792426987.2831502
+    },
+    {
+      "rel": "analysis/aae_work/parse_five_sidecars.py",
+      "size": 1458,
+      "mtime": 1792422049.8056555
+    },
+    {
+      "rel": "analysis/aae_work/print_digest.py",
+      "size": 1088,
+      "mtime": 1792421567.0962138
+    },
+    {
+      "rel": "analysis/aae_work/style_diff.py",
+      "size": 4436,
+      "mtime": 1792418941.8192096
+    },
+    {
+      "rel": "analysis/aae_work/ts_join_mtimes.py",
+      "size": 2266,
+      "mtime": 1792425620.6593032
+    },
+    {
+      "rel": "analysis/aae_work/tz_session_census.py",
+      "size": 7626,
+      "mtime": 1792421241.3452506
+    },
+    {
+      "rel": "analysis/aae_work/tz_session_census_results.json",
+      "size": 162909,
+      "mtime": 1792421244.54822
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets.py",
+      "size": 4369,
+      "mtime": 1792425915.6615298
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets2.py",
+      "size": 6247,
+      "mtime": 1792426053.8525093
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/A_01.jpeg",
+      "size": 32042,
+      "mtime": 1792425965.5188768
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/A_02.jpeg",
+      "size": 211283,
+      "mtime": 1792425969.3734806
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/A_03.jpeg",
+      "size": 171419,
+      "mtime": 1792425972.9469557
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/A_04.jpeg",
+      "size": 73364,
+      "mtime": 1792425976.7325377
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/A_05.jpeg",
+      "size": 150547,
+      "mtime": 1792425981.2979398
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/A_06.jpeg",
+      "size": 167169,
+      "mtime": 1792425984.287129
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/A_07.jpeg",
+      "size": 85958,
+      "mtime": 1792425989.409141
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/A_08.jpeg",
+      "size": 110473,
+      "mtime": 1792425993.156489
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/A_09.jpeg",
+      "size": 52560,
+      "mtime": 1792425997.256373
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/A_10.jpeg",
+      "size": 206313,
+      "mtime": 1792426006.3715346
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/A_11.jpeg",
+      "size": 146601,
+      "mtime": 1792426010.0695493
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/A_12.jpeg",
+      "size": 149734,
+      "mtime": 1792426014.637102
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/B_01.jpeg",
+      "size": 314593,
+      "mtime": 1792426020.255096
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/B_02.jpeg",
+      "size": 228399,
+      "mtime": 1792426022.523365
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/B_03.jpeg",
+      "size": 393967,
+      "mtime": 1792426026.2392707
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/B_04.jpeg",
+      "size": 228156,
+      "mtime": 1792426028.7021737
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/B_05.jpeg",
+      "size": 262284,
+      "mtime": 1792426031.0088823
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/B_06.jpeg",
+      "size": 186225,
+      "mtime": 1792426033.1506958
+    },
+    {
+      "rel": "analysis/aae_work/vision_sheets/B_07.jpeg",
+      "size": 94238,
+      "mtime": 1792426036.5661736
+    }
+  ]
+}

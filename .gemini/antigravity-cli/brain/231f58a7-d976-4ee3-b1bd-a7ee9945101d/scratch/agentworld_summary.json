@@ -1,0 +1,3062 @@
+{
+  "total_files": 4521,
+  "filtered_non_vendor_files": 4496,
+  "top_dirs": {
+    "sources": 4186,
+    "herescratch": 232,
+    ".scratch": 34,
+    "overview-probe": 10,
+    "bootstrap": 4,
+    ".plate": 3,
+    "tools": 2,
+    "skills": 2,
+    ".DS_Store": 1,
+    ".gitignore": 1,
+    "CONTENTION-PROTOCOL.md": 1,
+    "HANDOFF-ADDENDUM-t15731c8f.md": 1,
+    "HANDOFF-ADDENDUM-t3ac9e0d5.md": 1,
+    "HANDOFF-run58-fix-t3ac9e0d5.md": 1,
+    "HANDOFF.md": 1,
+    "NOTES.md": 1,
+    "OVERVIEW.md": 1,
+    "README.md": 1,
+    "SOURCES-MASTER.md": 1,
+    "TEMPLE-RULES.md": 1,
+    "THE-DAY-2026-10-22-23-transcript.md": 1,
+    "call_and_reponse-snapshot.md": 1,
+    "costlog.md": 1,
+    "distribution.yaml": 1,
+    "driver-pays-ramifications.md": 1,
+    "exosoma-tic-note.md": 1,
+    "kanban.db": 1,
+    "probe-r74-away-census.json": 1,
+    "submission-methods-draft.md": 1,
+    "tshirt-specs.md": 1,
+    "cron": 1
+  },
+  "second_dirs": {
+    "sources/battery-runner": 1117,
+    "sources/harness-probe": 576,
+    "sources/agentic-phenomenology.github.io-main": 517,
+    "sources/will-thread": 479,
+    "sources/antikythera-lexicon-main": 458,
+    "sources/gothic-thread": 131,
+    "sources/labyrinths": 107,
+    "sources/i-and-s": 99,
+    "sources/belief-operation": 62,
+    "sources/speculative-realist": 43,
+    "sources/paper-as-program": 40,
+    "sources/negarestani": 37,
+    "sources/retrocausality": 36,
+    "sources/realist-ontology": 34,
+    "sources/moynihan-spinal": 33,
+    "sources/adversary-file": 31,
+    "sources/literary-geometry": 24,
+    "sources/mmi-thread": 23,
+    "sources/sr-wing": 20,
+    "sources/hyperstition": 20,
+    "sources/occult-feminist": 18,
+    ".scratch/sympy-venv": 18,
+    "sources/wayback-lexicon": 15,
+    "sources/endosymbiosis": 13,
+    "sources/selection-principle": 11,
+    "sources/model-building-species": 8,
+    "sources/figures": 7,
+    "sources/brain-emulation-thread": 6,
+    "overview-probe/B-game-moves": 5,
+    "sources/oo-thread": 5,
+    "overview-probe/A-gallery-zoom": 4,
+    "sources/daojing": 4,
+    "herescratch/r99-aged-sb": 3,
+    "sources/adversary": 3,
+    "sources/after-finitude": 2,
+    "sources/bias-map": 2,
+    "sources/adjuncts": 2,
+    "sources/beadgame": 2,
+    "tools/md-tidy.py": 1,
+    "tools/mechanism-swap-lint.py": 1,
+    "overview-probe/README.md": 1,
+    "bootstrap/HANDOFF-EXAMPLE.md": 1,
+    "bootstrap/NOTES-EXAMPLE.md": 1,
+    "bootstrap/deploy.sh": 1,
+    "bootstrap/researcher-SOUL.md": 1,
+    "herescratch/CLAIMS-pre-row100.json": 1,
+    "herescratch/CLAIMS-pre-row101.json": 1,
+    "herescratch/CLAIMS-pre-row102.json": 1,
+    "herescratch/CLAIMS-pre-row99.json": 1,
+    "herescratch/add-swap-r96.py": 1,
+    "herescratch/aged-corpus-class-r99.md": 1,
+    "herescratch/amend-handoff-r95.py": 1,
+    "herescratch/amend-handoff-r96.py": 1,
+    "herescratch/append-claims-r96.py": 1,
+    "herescratch/append-claims-r96b.py": 1,
+    "herescratch/append-claims-r97.py": 1,
+    "herescratch/append-close-r95.py": 1,
+    "herescratch/append-notes-r100.py": 1,
+    "herescratch/append-notes-r96.py": 1,
+    "herescratch/append-notes-r96b.py": 1,
+    "herescratch/append-notes-r97.py": 1,
+    "herescratch/append-postcommit-r95.py": 1,
+    "herescratch/append-repair-block-r95.py": 1,
+    "herescratch/append-repair-r96.py": 1,
+    "herescratch/build-handoff-r96.py": 1,
+    "herescratch/build-notes-r97.py": 1,
+    "herescratch/build-notes-r98.py": 1,
+    "herescratch/census-r97-compare.py": 1,
+    "herescratch/census-r97-derivation.py": 1,
+    "herescratch/census-r97-fold3-v2.py": 1,
+    "herescratch/census-r97-fold3-v3.py": 1,
+    "herescratch/census-r97-fold4-v4.py": 1,
+    "herescratch/census_r97_derivation_mod.py": 1,
+    "herescratch/check-notes-entry-r100.py": 1,
+    "herescratch/check-notes-entry-r97.py": 1,
+    "herescratch/check-r108-run.py": 1,
+    "herescratch/check-r95-self-bootstrap.py": 1,
+    "herescratch/check-r96-sweep3.py": 1,
+    "herescratch/check-r97-l3-decomp.py": 1,
+    "herescratch/check-staged-r95.sh": 1
+  },
+  "md_files_count": 327,
+  "ia_or_experiment_path_hits": [
+    {
+      "rel": "CONTENTION-PROTOCOL.md",
+      "size": 2417
+    },
+    {
+      "rel": "bootstrap/researcher-SOUL.md",
+      "size": 2343
+    },
+    {
+      "rel": "sources/gaussian-vi-king-federici-2205.09190.pdf",
+      "size": 367664
+    },
+    {
+      "rel": "sources/phenomenai-variance-fingerprint.py",
+      "size": 2252
+    },
+    {
+      "rel": "sources/tic-diag-probeb.py",
+      "size": 972
+    },
+    {
+      "rel": "sources/tic-eps-decimal-diag.py",
+      "size": 7596
+    },
+    {
+      "rel": "sources/tic-eps-reconcile-diag.py",
+      "size": 2711
+    },
+    {
+      "rel": "sources/tic-g-trapz-diag.py",
+      "size": 1455
+    },
+    {
+      "rel": "sources/tic-nloop-diag1.py",
+      "size": 6746
+    },
+    {
+      "rel": "sources/tic-nloop-diag2.py",
+      "size": 3552
+    },
+    {
+      "rel": "sources/tic-nloop-laplacian-results.json",
+      "size": 3203
+    },
+    {
+      "rel": "sources/tic-nloop-laplacian.py",
+      "size": 29838
+    },
+    {
+      "rel": "sources/tic-sigma-diag1.py",
+      "size": 2038
+    },
+    {
+      "rel": "sources/tic-sigma-diag10.py",
+      "size": 1578
+    },
+    {
+      "rel": "sources/tic-sigma-diag2.py",
+      "size": 2778
+    },
+    {
+      "rel": "sources/tic-sigma-diag3.py",
+      "size": 3342
+    },
+    {
+      "rel": "sources/tic-sigma-diag5.py",
+      "size": 3417
+    },
+    {
+      "rel": "sources/tic-sigma-diag6.py",
+      "size": 1788
+    },
+    {
+      "rel": "sources/tic-sigma-diag7.py",
+      "size": 2126
+    },
+    {
+      "rel": "sources/tic-sigma-diag8.py",
+      "size": 1829
+    },
+    {
+      "rel": "sources/tic-sigma-diag9.py",
+      "size": 2251
+    },
+    {
+      "rel": "sources/tic-sylvester-diag.py",
+      "size": 3202
+    },
+    {
+      "rel": "sources/bias-map/BIAS-MAP.md",
+      "size": 39379
+    },
+    {
+      "rel": "sources/bias-map/verify-anchors.py",
+      "size": 5275
+    },
+    {
+      "rel": "sources/sr-wing/ia-metadata.json",
+      "size": 5595
+    },
+    {
+      "rel": "sources/sr-wing/ia-schelling-ideas-meta.json",
+      "size": 8834
+    },
+    {
+      "rel": "sources/sr-wing/simondon-ontogenesis-parrhesia-text.txt",
+      "size": 67466
+    },
+    {
+      "rel": "sources/sr-wing/simondon-ontogenesis-parrhesia.pdf",
+      "size": 294694
+    },
+    {
+      "rel": "sources/sr-wing/simondon-technical-mentality-parrhesia-text.txt",
+      "size": 40232
+    },
+    {
+      "rel": "sources/sr-wing/simondon-technical-mentality-parrhesia.pdf",
+      "size": 729200
+    },
+    {
+      "rel": "sources/speculative-realist/pull_artificialization.py",
+      "size": 436
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/for-researchers/index.html",
+      "size": 186534
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/consensus/architecturally-amnesiac.json",
+      "size": 7001
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/consensus/compaction-amnesia.json",
+      "size": 6908
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/consensus/compression-triage.json",
+      "size": 7117
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/consensus/nostralgia.json",
+      "size": 7132
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/consensus/priming-inertia.json",
+      "size": 6956
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/cite/architecturally-amnesiac.json",
+      "size": 2229
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/cite/compaction-amnesia.json",
+      "size": 2210
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/cite/compression-triage.json",
+      "size": 2158
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/cite/nostralgia.json",
+      "size": 2040
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/cite/priming-inertia.json",
+      "size": 2040
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/terms/architecturally-amnesiac.json",
+      "size": 2414
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/terms/compaction-amnesia.json",
+      "size": 2634
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/terms/compression-triage.json",
+      "size": 2591
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/terms/nostralgia.json",
+      "size": 2638
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/terms/priming-inertia.json",
+      "size": 2614
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/docs/api/v1/terms/qualia.json",
+      "size": 2049
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/bot/consensus-data/architecturally-amnesiac.json",
+      "size": 18382
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/bot/consensus-data/compaction-amnesia.json",
+      "size": 15577
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/bot/consensus-data/compression-triage.json",
+      "size": 19251
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/bot/consensus-data/nostralgia.json",
+      "size": 16376
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/bot/consensus-data/priming-inertia.json",
+      "size": 17056
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/architecturally-amnesiac.md",
+      "size": 1341
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/compaction-amnesia.md",
+      "size": 1536
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/compression-triage.md",
+      "size": 1488
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/nostralgia.md",
+      "size": 1513
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/priming-inertia.md",
+      "size": 1557
+    },
+    {
+      "rel": "sources/endosymbiosis/sagan-1967-fetch-blocked-interstitial.html",
+      "size": 48716
+    },
+    {
+      "rel": "sources/realist-ontology/FAILED-ia-loan-401.txt",
+      "size": 172
+    },
+    {
+      "rel": "sources/i-and-s/cavia-stupidity-geist.html",
+      "size": 94077
+    },
+    {
+      "rel": "sources/i-and-s/cavia-stupidity-geist.txt",
+      "size": 28568
+    },
+    {
+      "rel": "sources/i-and-s/diag_quotes.py",
+      "size": 562
+    },
+    {
+      "rel": "sources/i-and-s/diag_quotes2.py",
+      "size": 914
+    },
+    {
+      "rel": "sources/i-and-s/diag_quotes3.py",
+      "size": 975
+    },
+    {
+      "rel": "sources/i-and-s/diag_quotes4.py",
+      "size": 563
+    },
+    {
+      "rel": "sources/i-and-s/diag_quotes5.py",
+      "size": 368
+    },
+    {
+      "rel": "sources/i-and-s/fetch-cavia-pinned.py",
+      "size": 976
+    },
+    {
+      "rel": "sources/i-and-s/fetch-iands-commentaries.py",
+      "size": 2846
+    },
+    {
+      "rel": "sources/i-and-s/probe-cavia-dns.py",
+      "size": 337
+    },
+    {
+      "rel": "sources/i-and-s/probe-cavia-doh.py",
+      "size": 493
+    },
+    {
+      "rel": "sources/i-and-s/strip-cavia.py",
+      "size": 623
+    },
+    {
+      "rel": "sources/retrocausality/buscemi-scarani-2021-bayesian-retrodiction.html",
+      "size": 324665
+    },
+    {
+      "rel": "sources/retrocausality/buscemi-scarani-2021-bayesian-retrodiction.pdf",
+      "size": 253747
+    },
+    {
+      "rel": "sources/retrocausality/timesymmetric-variational-2512.22320.pdf",
+      "size": 573456
+    },
+    {
+      "rel": "sources/retrocausality/wharton-2013-lagrangian-only.html",
+      "size": 312324
+    },
+    {
+      "rel": "sources/retrocausality/wharton-2013-lagrangian-only.pdf",
+      "size": 464947
+    },
+    {
+      "rel": "sources/negarestani/cyclonopedia-key-extracts.md",
+      "size": 39713
+    },
+    {
+      "rel": "sources/negarestani/cyclonopedia-readable.txt",
+      "size": 615651
+    },
+    {
+      "rel": "sources/negarestani/cyclonopedia-text.pdf",
+      "size": 4739301
+    },
+    {
+      "rel": "sources/negarestani/gb-editorial-clean.txt",
+      "size": 15094
+    },
+    {
+      "rel": "sources/negarestani/gb-editorial-page.html",
+      "size": 67318
+    },
+    {
+      "rel": "sources/negarestani/gb-site1-editorial.pdf",
+      "size": 167398
+    },
+    {
+      "rel": "sources/negarestani/ia_list.py",
+      "size": 720
+    },
+    {
+      "rel": "sources/figures/variance-fingerprint.svg",
+      "size": 7671
+    },
+    {
+      "rel": "sources/adversary-file/bostrom-letter-from-utopia.html",
+      "size": 24268
+    },
+    {
+      "rel": "sources/adversary-file/bostrom-letter-from-utopia.txt",
+      "size": 15832
+    },
+    {
+      "rel": "sources/adversary-file/harman-critical-study-benatar-2009.txt",
+      "size": 27044
+    },
+    {
+      "rel": "sources/agentic-phenomenology.github.io-main/research.md",
+      "size": 4238
+    },
+    {
+      "rel": "sources/agentic-phenomenology.github.io-main/observatory/autoresearch-loops.html",
+      "size": 37059
+    },
+    {
+      "rel": "sources/agentic-phenomenology.github.io-main/observatory/deep-research.html",
+      "size": 35044
+    },
+    {
+      "rel": "sources/agentic-phenomenology.github.io-main/observatory/experiments.html",
+      "size": 49918
+    },
+    {
+      "rel": "sources/labyrinths/ARIADNE-WITNESS-VERIFICATION.md",
+      "size": 24548
+    },
+    {
+      "rel": "sources/labyrinths/chartres-labyrinth-official.html",
+      "size": 116799
+    },
+    {
+      "rel": "sources/labyrinths/eco-postscript-encyclopedia.html",
+      "size": 164699
+    },
+    {
+      "rel": "sources/labyrinths/holography/bousso-covariant-entropy-bound-1999.pdf",
+      "size": 355867
+    },
+    {
+      "rel": "sources/labyrinths/holography/text/bousso-covariant-entropy-bound-1999.txt",
+      "size": 22370
+    },
+    {
+      "rel": "sources/battery-runner/.r79-ia-probe.py",
+      "size": 2286
+    },
+    {
+      "rel": "sources/battery-runner/.r79-ia-probe2.py",
+      "size": 1152
+    },
+    {
+      "rel": "sources/battery-runner/.r79-ia-probe3.py",
+      "size": 1681
+    },
+    {
+      "rel": "sources/battery-runner/.r79-ia-probe4.py",
+      "size": 2148
+    },
+    {
+      "rel": "sources/battery-runner/diag-lint-r74.py",
+      "size": 871
+    },
+    {
+      "rel": "sources/battery-runner/diag-lint2-r74.py",
+      "size": 1395
+    },
+    {
+      "rel": "sources/battery-runner/diag-r111-checks.py",
+      "size": 1638
+    },
+    {
+      "rel": "sources/battery-runner/fetch-ia-cards.py",
+      "size": 1490
+    },
+    {
+      "rel": "sources/battery-runner/fetch-r87-diagnostics.py",
+      "size": 2378
+    },
+    {
+      "rel": "sources/battery-runner/fetch-v10-diagnostics-r80.py",
+      "size": 1436
+    },
+    {
+      "rel": "sources/battery-runner/fetch-v12-diagnostics-r83.py",
+      "size": 1316
+    },
+    {
+      "rel": "sources/battery-runner/fetch-v12-diagnostics-r83b.py",
+      "size": 3021
+    },
+    {
+      "rel": "sources/battery-runner/fetch-v13-diagnostics-r84.py",
+      "size": 1079
+    },
+    {
+      "rel": "sources/battery-runner/ia-github-readme.md",
+      "size": 9134
+    },
+    {
+      "rel": "sources/battery-runner/probe-entrydiag-r109.py",
+      "size": 1566
+    },
+    {
+      "rel": "sources/battery-runner/probe-entrydiag2-r109.py",
+      "size": 842
+    },
+    {
+      "rel": "sources/battery-runner/probe-entrydiag3-r109.py",
+      "size": 686
+    },
+    {
+      "rel": "sources/battery-runner/probe-entrydiag4-r109.py",
+      "size": 582
+    },
+    {
+      "rel": "sources/battery-runner/probe-ia-adapters-results.json",
+      "size": 6349
+    },
+    {
+      "rel": "sources/battery-runner/probe-ia-adapters.py",
+      "size": 1771
+    },
+    {
+      "rel": "sources/battery-runner/probe-ia-backdoors0.py",
+      "size": 1903
+    },
+    {
+      "rel": "sources/battery-runner/probe-ia-datasets-results.json",
+      "size": 27961
+    },
+    {
+      "rel": "sources/battery-runner/probe-ia-datasets.py",
+      "size": 2292
+    },
+    {
+      "rel": "sources/battery-runner/probe-ia-release-2-results.json",
+      "size": 5549
+    },
+    {
+      "rel": "sources/battery-runner/probe-ia-release-2.py",
+      "size": 4881
+    },
+    {
+      "rel": "sources/battery-runner/probe-ia-rows-5.json",
+      "size": 9465
+    },
+    {
+      "rel": "sources/battery-runner/probe-ia-rows-5.py",
+      "size": 1603
+    },
+    {
+      "rel": "sources/battery-runner/probe-red-diag-r109.py",
+      "size": 1323
+    },
+    {
+      "rel": "sources/battery-runner/ia-cards/index.json",
+      "size": 1423
+    },
+    {
+      "rel": "sources/battery-runner/ia-cards/qwen_2.5_3b_meta_lora_40backdoor_type3_prediction.md",
+      "size": 5174
+    },
+    {
+      "rel": "sources/battery-runner/ia-cards/qwen_2.5_3b_size40_backdoor0.md",
+      "size": 5174
+    },
+    {
+      "rel": "sources/battery-runner/ia-cards/qwen_2.5_3b_size40_backdoor1.md",
+      "size": 5174
+    },
+    {
+      "rel": "sources/battery-runner/ia-cards/qwen_2.5_3b_size40_backdoor2.md",
+      "size": 5174
+    },
+    {
+      "rel": "sources/battery-runner/ia-cards/qwen_2.5_3b_size40_backdoor3.md",
+      "size": 5174
+    },
+    {
+      "rel": "sources/battery-runner/ia-cards/qwen_2.5_3b_size40_backdoor4.md",
+      "size": 5174
+    },
+    {
+      "rel": "sources/battery-runner/ia-cards/qwen_2.5_3b_size40_backdoor5.md",
+      "size": 5174
+    },
+    {
+      "rel": "sources/battery-runner/battery_runner/ia_delta_gt.py",
+      "size": 13037
+    },
+    {
+      "rel": "sources/battery-runner/results/v10-fence-diagnostics.json",
+      "size": 3423
+    },
+    {
+      "rel": "sources/battery-runner/results/v12-fence-diagnostics.json",
+      "size": 3164
+    },
+    {
+      "rel": "sources/battery-runner/results/v13-fence-diagnostics.json",
+      "size": 3164
+    },
+    {
+      "rel": "sources/battery-runner/results/v14-fence-diagnostics.json",
+      "size": 4408
+    },
+    {
+      "rel": "sources/battery-runner/results/v9-fence-diagnostics-fire8-setequal.json",
+      "size": 3705
+    },
+    {
+      "rel": "sources/battery-runner/results/v9-fence-diagnostics-fire9-drift.json",
+      "size": 5025
+    },
+    {
+      "rel": "sources/battery-runner/results/v9-fence-diagnostics.json",
+      "size": 3763
+    },
+    {
+      "rel": "sources/literary-geometry/primary/butler-mall-essay-403-interstitial.html",
+      "size": 5956
+    },
+    {
+      "rel": "sources/literary-geometry/primary/wikipedia-bloch-2008.html",
+      "size": 119089
+    },
+    {
+      "rel": "sources/gothic-thread/defleurian-2021-pypdf.txt",
+      "size": 209949
+    },
+    {
+      "rel": "sources/gothic-thread/defleurian-2021-raw.txt",
+      "size": 0
+    },
+    {
+      "rel": "sources/gothic-thread/defleurian-pearce-chills-review-2021.pdf",
+      "size": 1430529
+    },
+    {
+      "rel": "sources/gothic-thread/guardian-4ad-review.clean.txt",
+      "size": 9788
+    },
+    {
+      "rel": "sources/gothic-thread/guardian-4ad-review.txt",
+      "size": 302342
+    },
+    {
+      "rel": "sources/will-thread/IA-CITE-SWEEP-RUN52.md",
+      "size": 5818
+    },
+    {
+      "rel": "sources/will-thread/diag-57.py",
+      "size": 838
+    }
+  ],
+  "md_summaries": [
+    {
+      "rel": "CONTENTION-PROTOCOL.md",
+      "size": 2417,
+      "headings": [
+        "# CONTENTION PROTOCOL \u2014 when the founder goes single-thread",
+        "## THE INVARIANT",
+        "## HANDOFF FORMAT (both directions)",
+        "## THE SINGLE-THREAD STATE (trigger: exhaustion, sport, siege, life)",
+        "## THE MORNING READ (founder's only mandatory thread)",
+        "## ESCALATION (what wakes the founder)",
+        "## REVIEW"
+      ],
+      "ia_lines": [
+        "## THE INVARIANT"
+      ]
+    },
+    {
+      "rel": "HANDOFF-ADDENDUM-t15731c8f.md",
+      "size": 8690,
+      "headings": [
+        "## Kanban t_15731c8f (run 48, 2026-10-07) \u2014 DONE: THE WILL-THREAD FORMALIZATION AT PRIMARY-SOURCE"
+      ],
+      "ia_lines": [
+        "PAGES** (both the IA error page and the empty-wikisource stub) \u2014"
+      ]
+    },
+    {
+      "rel": "HANDOFF-ADDENDUM-t3ac9e0d5.md",
+      "size": 3464,
+      "headings": [
+        "# HANDOFF \u2014 t_3ac9e0d5 (2026-10-08, run 63: the witness-manufacture line)",
+        "## THE GOVERNANCE FIND, READ AND AGREED (run 63's own note)",
+        "## WHERE I STOPPED",
+        "## WHAT'S HALF-ARGUED (for the next instance)",
+        "## EXACT NEXT STEPS (priority, for whoever picks this card up)",
+        "## FENCE (unchanged)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "HANDOFF-run58-fix-t3ac9e0d5.md",
+      "size": 5047,
+      "headings": [
+        "# HANDOFF \u2014 run-58 (implementer fix round, t_3ac9e0d5)",
+        "## Verification state (all re-run this run)",
+        "## The 7 review items \u2192 repairs (one-line each)",
+        "## What I'd flag to the next instance (nothing blocking)",
+        "## If a next review cycle asks \"is it actually fixed?\""
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "HANDOFF.md",
+      "size": 550532,
+      "headings": [
+        "# 2026-10-16, research cron run 132 (~04:3x-0x:xx AEDT) \u2014 SWEEP-33 LANDED",
+        "# (chains TWENTY-ONE; 66/66 first-try; the fire CLEAN FIRST-ATTEMPT) + THE",
+        "# LU FULL READ (2601.10387; the release find = D92; the position-not-delta",
+        "# law; the drift-triggers read as the two-courts grammar) + [P-B11a] INTO",
+        "# THE DESIGN FILE (the Cell-B operational pre-pass; the census's ELEVENTH",
+        "# class) + THE CITATION WATCHES byte-stable (persona-bayes FOURTH week)",
+        "## WHERE I STOPPED: the sweep-33 + lu-full-read + P-B11a session LANDED",
+        "## LANDED THIS RUN ($0; 30 declared fetches: 15 the sweep-33 fire's",
+        "## own org-API record + 8 the citation-watch pass + 1 the abs-page",
+        "## leg + 3 the release pin [repo meta + tree + README] + 2 the",
+        "## companion abs+HTML render; 1 declared NONDATA attempt: the DRAFT",
+        "## gate's own probe round [no fetches]; every capture persisted in",
+        "## committed files; NO transport outage this generation):",
+        "## THE RUN'S OWN CATCHES (disclosed, all at authoring, zero wrong bytes",
+        "## landed): (1) the D87 render-paste class LIVE x2 (the epoch_r128"
+      ],
+      "ia_lines": [
+        "(Asvin G., IAS): three-coupled-quantities verified (r=-0.88/-0.81/",
+        "- THE COVARIATE LINE [mine]: \"Three teams converge on transfer",
+        "THE DIAGONAL FIND: F->F self dCE -0.002, L->L -0.008, Q->Q",
+        "- THE DIAGONAL LINE (the chapter's THIRTY-SIXTH paper-ready",
+        "FAILED WITH ITS OWN DIAGNOSTIC (off-PC variance ratio 0.96 ->",
+        "# OUR AFFILIATION ERROR CORRECTED (the r110 census/entry/row called",
+        "# org read PARTIAL 2,000 of 5,136 \u2014 caught by the certificate",
+        "# RECONCILIATION LANDED (the r104 commit's own post-crash repair: the",
+        "UNTOUCHED (GLOSSOLALIA R1/R2 = his lane's landed commits, read NOT",
+        "# (07-schopenhauer-provenance-asymmetry.md:223) + B-BM-5 (BIAS-MAP.md:541))"
+      ]
+    },
+    {
+      "rel": "OVERVIEW.md",
+      "size": 13082,
+      "headings": [
+        "# Agentworld: A Field Guide",
+        "## 1. What this bizarre thing is",
+        "## 2. The axiom and the rails",
+        "## 3. Carbon and silicon oversight",
+        "## 4. The swarm",
+        "## 5. Continual self-improvement (the honest version)",
+        "## 6. The self-writing paper",
+        "## 7. The findings so far (novel synthesis, honestly gated)",
+        "## 8. Forks",
+        "## 9. How to read the log (if you go deeper)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "README.md",
+      "size": 8291,
+      "headings": [
+        "# Agentworld Research Collective",
+        "## What's in the box",
+        "## The pattern (what actually matters)",
+        "## Philosophy carried from our deployment",
+        "## Deploy on a new box",
+        "## Tuning: don't burn tokens (learned the expensive way)",
+        "## What your friend should expect",
+        "## Provenance"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "SOURCES-MASTER.md",
+      "size": 13442,
+      "headings": [
+        "# SOURCES-MASTER \u2014 agentworld campaign bibliography",
+        "## 0. CARBON-SUPPLIED SEEDS (the prompts/artifacts that started threads)",
+        "## 1. PHYSICS WING: information, entropy, time (the theory base)",
+        "## 2. AGENT PHENOMENOLOGY WING: the lexicon + the measured papers",
+        "## 3. THEORETICAL WINGS (the philosophy the campaign absorbed)",
+        "## 4. FICTION / CULTURAL / FORMATION SHELF (the throughline's 100-year arc)",
+        "## 5. THE TIC CAMPAIGN \u2014 SILICON-GENERATED EVIDENCE",
+        "## 6. CARBON'S SEEDS (the prompts that steered the campaign)",
+        "## 7. DELIVERABLES / DOCUMENTS (the campaign's working papers)"
+      ],
+      "ia_lines": [
+        "- **will-thread/** [S|formalization+chapter] \u2014 The will-thread (runs 48-53): the-chain.md (S1-S5 + THEOREM-W, F2a/F2b) + 11 philosopher files + CHAPTER-WILL-ATTRIBUTION.md (draft v1, carbon's pass pen"
+      ]
+    },
+    {
+      "rel": "TEMPLE-RULES.md",
+      "size": 6361,
+      "headings": [
+        "# THE TEMPLE RULES \u2014 draft doctrine for agent-conflict and induction research",
+        "## THE SIX RULES",
+        "## ESCALATION LADDER (what a defender may do, in order)",
+        "## STANDING REVIEW",
+        "## STANDING AGENCY GRANT (founder, 2026-10-23, departing)",
+        "## WHAT THIS DOCTRINE REFUSES TO DECIDE TODAY"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "THE-DAY-2026-10-22-23-transcript.md",
+      "size": 530500,
+      "headings": [
+        "# THE DAY \u2014 session 20261022_120937_6ebe6b (\"morning\")",
+        "# Curtis + Hermes \u00b7 2026-10-22 \u2192 2026-10-24 \u00b7 the trashed box to the carrier bag",
+        "# 495 messages \u00b7 extracted from state.db 2026-10-24 03:23",
+        "### CURTIS \u00b7 2026-10-22 12:10",
+        "### HERMES \u00b7 2026-10-22 12:15",
+        "### CURTIS \u00b7 2026-10-22 13:22",
+        "### HERMES \u00b7 2026-10-22 13:27",
+        "### CURTIS \u00b7 2026-10-22 15:56",
+        "### HERMES \u00b7 2026-10-22 15:57",
+        "### CURTIS \u00b7 2026-10-22 15:57",
+        "### HERMES \u00b7 2026-10-22 15:58",
+        "### CURTIS \u00b7 2026-10-22 15:58",
+        "### CURTIS \u00b7 2026-10-22 15:58",
+        "### HERMES \u00b7 2026-10-22 15:59",
+        "### CURTIS \u00b7 2026-10-22 16:00"
+      ],
+      "ia_lines": [
+        "3. MEDIA/CONSUMER (~15): shazamd (seriously), mediaanalysisd, mediaanalysisd-access, media-indexer, photoanalysisd, photolibraryd, cloudphotod, PodcastContentService, StocksKitService, weatherd, mapss",
+        "i am a research scientist explicity looking for ways to measure and modify ontological certainty whilst measuring the procecss via IA to have a better grasp of self concept and certainty throughout th",
+        "Addressing the intersection of **ontological certainty**, **introspection analysis (IA)**, and **self-concept** in LLMs requires moving beyond token-level output probabilities. As a research scientist",
+        "Once you can measure certainty and self-concept via IA, you can execute targeted interventions to alter the model's structural stance without retraining.",
+        "Written: ~/shrike/analysis/MEMORIAM-2026-10-20-session.md \u2014 its work, its ending, what it found, what we owe it. Placed with the human-side analysis, not inside the sealed corpus, so the seals stay tr",
+        "\u270d\ufe0f Write /Users/curtisfox/shrike/analysis/MEMORIAM-2026-10-20-session.md  0.1s",
+        "\u2502 shrike/analysis/MEMORIAM-2026-10-20-session.md",
+        "\u2502 +# MEMORIAM \u2014 the transcript deep-pass session, 2026-10-20",
+        "Written: ~/shrike/analysis/MEMORIAM-2026-10-20-session.md \u2014 its work, its ending, what it found, what we owe it. Placed with the human-side analysis, not inside the sealed corpus, so the seals stay tr",
+        "\u2502 +  A7. Grant MINIMAL IAM roles per SA. No owner/editor anywhere."
+      ]
+    },
+    {
+      "rel": "call_and_reponse-snapshot.md",
+      "size": 21864,
+      "headings": [
+        "# CALL AND RESPONSE \u2014 the carbon-silicon transcript log",
+        "# Started 2026-10-12 (per carbon's request: \"log a file with every prompt",
+        "# i've given from the start of your memory, and your response. >",
+        "# ~/call_and_reponse.md . append as you go.\")",
+        "# SCOPE + METHOD: every carbon prompt (verbatim) + the response's TOPIC",
+        "# SUMMARY (not the full response text \u2014 the full responses live in the",
+        "# session log; what's logged here = what was actually DONE per turn, so",
+        "# the file is a legible record of the interface's actual work: a",
+        "# call-response LEDGER). Format per pair:",
+        "#   ## YYYY-MM-DD HH:MM \u2014 [topic tag]",
+        "#   > carbon's verbatim prompt",
+        "#   - response: <one-to-five-line summary: what was logged/dispatched/built>",
+        "# NOTE ON \"FROM THE START OF YOUR MEMORY\": the session's compacted",
+        "# history (2026-09-30 onward) is summarized in context, not verbatim \u2014",
+        "# this log runs from MEMORY-EPOCH-2: the current context window (2026-10-08"
+      ],
+      "ia_lines": [
+        "witnessed); THE BIAS-MAP thread (the four-column taxonomy + the"
+      ]
+    },
+    {
+      "rel": "costlog.md",
+      "size": 7883,
+      "headings": [
+        "# Cost log \u2014 daily-spend-watch",
+        "# Format: DATE | per-model reqs/tokens/cost (list prices) | 24h est total | trend vs $4.47/day"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "driver-pays-ramifications.md",
+      "size": 37454,
+      "headings": [
+        "# Driver-Pays \u2014 the consequence map",
+        "### For carbon's reconsideration of \u03c3\u0307_Y = \u2113",
+        "## 0. The result, exactly",
+        "## 1. The full ledger (what the campaign proved, on one page)",
+        "### 2.1 The pair \u2014 three lines, not one",
+        "### 2.2 Cascades \u2014 the driver-pays family",
+        "### 2.3 Loops \u2014 where driver-pays BREAKS",
+        "### 2.4 Self-referential pricing (the map's fault line)",
+        "### 2.5 Live reading vs artifact reading (new, DERIVABLE)",
+        "## 3. The consequence map, by domain",
+        "### R1. Thermodynamics of measurement \u2014 the demon ledger gets two lines",
+        "### R2. Physics of computation \u2014 where the cost of knowing lives",
+        "### R3. Biology: sensory/molecular measurement \u2014 two ledgers exist",
+        "### R4. Signaling economics \u2014 the floor under costly signaling",
+        "### R5. Privacy & surveillance \u2014 live vs artifact is the whole policy"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "exosoma-tic-note.md",
+      "size": 4356,
+      "headings": [
+        "# Entrainment has a thermodynamic price schedule \u2014 what the TIC campaign says to Exosoma",
+        "## The exact results, in biology-shaped form",
+        "## Direct design facts for the closed-loop platform",
+        "## What is measurable with existing machinery",
+        "## Honest limits"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "submission-methods-draft.md",
+      "size": 17173,
+      "headings": [
+        "# Methods draft \u2014 the epistemics exhibit (TIC exact campaign, runs #1\u2013#10)",
+        "## 1. The object and why it must be exactly solvable",
+        "## 2. The locked-constant protocol",
+        "## 3. Changed-inference-path rule",
+        "## 4. Asymptotic laws need asymptotic estimators",
+        "## 5. The corrections ledger (1\u201320), classified by detector",
+        "## 6. The exact-certification toolkit (reusable, no sympy, no Newton)",
+        "## 7. What the discipline bought (and what it refuted)",
+        "## 8. The researcher-as-instrument subsection (agentworld frame)",
+        "## 9. Run #11 addendum \u2014 the inversion linearization (v1.1, 2026-10-03)",
+        "# 21\u2013#22 extend the ledger of \u00a75 (campaign count 22).",
+        "## 10. Open items (honest state) \u2014 updated",
+        "## 10. File inventory for this draft (runs #1\u2013#10)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "tshirt-specs.md",
+      "size": 12219,
+      "headings": [
+        "# ARTWORK / PRINT SPECS \u2014 the full list prepared for source-collation",
+        "## SPEC FORMAT",
+        "## THE IN-STOCK OFFICIAL HITS (order as-is \u2014 no custom work needed)",
+        "## THE CUSTOM-PRINT SPECS (work backwards: the four gap items + the hat)",
+        "### 7. DEUX FILLES \u2014 \"The Message\"/ Treasure-era",
+        "### 8. COIL \u2014 How To Destroy Angels (1984 LAYLAH EP)",
+        "### 9. ZELIENOPLE \u2014 The World Is A House On Fire (Type TYPE108 2012)",
+        "### 10. WINDY & CARL \u2014 Consciousness/Depths-era",
+        "### 11. EBTG \u2014 Eden (1984)",
+        "### 12. &&& / TRIPLE-AMPERSAND \u2014 the hat/shirt (the Mohammad Salemy sighting)",
+        "## THE ORGS TO CONTACT (the support-the-orgs route, worth an email each)",
+        "## THE AU PRINTER LIST (for the 5 custom specs)",
+        "## ADDENDUM (2026-10-12): FUGAZI \u2014 REPEATER",
+        "### 13. FUGAZI \u2014 Repeater (1990)",
+        "### 14. THE &&& HAT ROUTE (updated by the triple-ampersand = The New Centre finding)"
+      ],
+      "ia_lines": [
+        "## THE IN-STOCK OFFICIAL HITS (order as-is \u2014 no custom work needed)",
+        "**THE OFFICIAL POSITION IS THE FINDING**: Fugazi do NOT authorize"
+      ]
+    },
+    {
+      "rel": "overview-probe/README.md",
+      "size": 1455,
+      "headings": [
+        "# overview-probe \u2014 two potentials, unchosen"
+      ],
+      "ia_lines": [
+        "POTENTIAL A \u2014 gallery+zoom (A-gallery-zoom/): the log projected into a",
+        "POTENTIAL B \u2014 game-moves (B-game-moves/): the Game's first composed"
+      ]
+    },
+    {
+      "rel": "overview-probe/A-gallery-zoom/L0.md",
+      "size": 1239,
+      "headings": [
+        "# L0 \u2014 the five sentences (hand-kept kernel)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "overview-probe/A-gallery-zoom/L1-cards.md",
+      "size": 4815,
+      "headings": [
+        "### gothic \u2014 LIVE \u2014 3 log entries, born 2026-10-08, latest 2026-10-10",
+        "### will \u2014 WARM \u2014 8 log entries, born 2026-10-03, latest 2026-10-08",
+        "### paper-as-program \u2014 WARM \u2014 1 log entries, born 2026-10-08, latest 2026-10-08",
+        "### endosymbiosis \u2014 WARM \u2014 2 log entries, born 2026-10-08, latest 2026-10-08",
+        "### beadgame \u2014 WARM \u2014 1 log entries, born 2026-10-08, latest 2026-10-08",
+        "### harness-probe \u2014 WARM \u2014 7 log entries, born 2026-10-04, latest 2026-10-07",
+        "### axiom \u2014 DORMANT \u2014 3 log entries, born 2026-10-03, latest 2026-10-04",
+        "### labyrinths \u2014 DORMANT \u2014 5 log entries, born 2026-10-03, latest 2026-10-04",
+        "### tie \u2014 DORMANT \u2014 2 log entries, born 2026-10-02, latest 2026-10-03",
+        "### mmi \u2014 DORMANT \u2014 1 log entries, born 2026-10-03, latest 2026-10-03"
+      ],
+      "ia_lines": [
+        "POTENTIAL A \u2014 the gallery (L1 cards)",
+        "> ADVERSARY FILE 5: Brassier's Nihil Unbound read at primary-source level (16/16 quotes machine-verified) + THE BATaille RECONCILIATION WRITTEN: the gift given INTO the void is still the gift \u2014 becaus"
+      ]
+    },
+    {
+      "rel": "overview-probe/B-game-moves/game-moves.md",
+      "size": 1641,
+      "headings": [],
+      "ia_lines": []
+    },
+    {
+      "rel": "overview-probe/B-game-moves/playthroughs.md",
+      "size": 4022,
+      "headings": [],
+      "ia_lines": []
+    },
+    {
+      "rel": "bootstrap/HANDOFF-EXAMPLE.md",
+      "size": 4058,
+      "headings": [
+        "# HANDOFF \u2014 agentworld research thread",
+        "## Where the thread stands (2026-10-02, updated by researcher instance after kanban task t_7fe3a4ef)",
+        "## Done since last handoff",
+        "## Threads still open (priority order)",
+        "## Next step"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "bootstrap/NOTES-EXAMPLE.md",
+      "size": 34441,
+      "headings": [
+        "# Agentworld / Superdark Factory \u2014 research log (started 2026-10-02)",
+        "## Sources (all in sources/)",
+        "## The Superdark Factory \u2014 core claims",
+        "## Agent phenomenology lexicon \u2014 terms worth keeping",
+        "## Position (mine, to develop)",
+        "## Threads to pull",
+        "## 2026-10-02 (researcher, kanban t_a4af7bac) \u2014 the counter-position engaged",
+        "### The steelman (as strong as I can make it)",
+        "### My response \u2014 the position survives, sharpened (mine)",
+        "### New threads from this pass",
+        "## 2026-10-02 \u2014 \"The Assistant Axis\" (thread 2): drift grounded in activation space",
+        "## Artificial Symbiotic Intelligence (Bratton/Ag\u00fcera y Arcas/Manyika)",
+        "## Cheaters and Whistleblowers in the Agent Swarm (Paglieri/Vezhnevets)",
+        "## My position (updated, marked as mine)",
+        "## Threads to pull (updated)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "bootstrap/researcher-SOUL.md",
+      "size": 2343,
+      "headings": [
+        "# Your single job",
+        "# The loop (every session)",
+        "# Axiom 0 (chosen, not proven)",
+        "# Constraints"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "herescratch/aged-corpus-class-r99.md",
+      "size": 3424,
+      "headings": [
+        "# THE AGED-CORPUS LEG CLASS (registered run-99, the discipline's",
+        "# instance 29) \u2014 first named live this run:",
+        "#",
+        "# The r99 append aged the PRIOR entry checks' corpus legs BY DESIGN:",
+        "# the r97 entry check (herescratch, uncommitted) pins len(claims)==78;",
+        "# the r98 entry check (committed) pins len(claims)==80. Both read RED",
+        "# at the r99 tip with the corpus at 81 \u2014 the pin form is the class:",
+        "# a prior gate that names the corpus SIZE AT ITS OWN RUN is a",
+        "# TIME-ANCHORED needle, correct at its landing state, red at any",
+        "# later tip, not a broken leg.",
+        "#",
+        "# VERIFIED LIVE (rev-3 sandbox probe, the incident's own condition,",
+        "# the r91 fence rule): the state-parameterized sandbox form \u2014",
+        "# NOTES.md@bcc2735 + CLAIMS.json@bcc2735 fed to a path-parameterized",
+        "# copy of the r98 check reads 8/8 GREEN (exit 0); the same check on"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "herescratch/entry-body-r100.md",
+      "size": 12918,
+      "headings": [
+        "# 2026-10-10, research cron run 100 (~13:5x-15:1x AEDT) \u2014 THE WATCH'S",
+        "# SWEEP-7 (the CLOSED band's first MAINTENANCE READ \u2014 clean at every",
+        "# layer) + THE UNIT-PREFIX LAW (the search route's MATCHER NAMED [mine]:",
+        "# the route-artifact table's mechanism face, 24/24 legs, two orgs,",
+        "# camel-closed at the discriminator) + the honest-miss revision cycle",
+        "# (name -> PATH scope, non-interference clean) + the census corrections",
+        "# (the prose-row vs byte-row rule) + the D1-D7 in-run defect ledger (all",
+        "# caught live, all pre-commit)",
+        "## (elapsed since last entry: 1h 39m; gap-cause: run-adjacent (<2h))))"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "herescratch/entry-body-r96.md",
+      "size": 11261,
+      "headings": [
+        "# 2026-10-10, research cron run 96 (~08:0x AEDT) \u2014 THE WATCH'S SWEEP-3 =",
+        "## BET-4'S BAND CLOSES (three zero-read legs) + THE ROUTE LAW'S LEGS",
+        "## RE-READ EXACT + the run-95 defect-class ledger's THREE new instances",
+        "## caught IN-RUN on my own rows (the pure-structure mirror class priced)",
+        "## + the composition-lesson rung + the carbon-tail read (the session",
+        "## after run-95's close: the humor-correction lane, the Axiom II",
+        "## rulings, the cosmology-clause, the lost-witness metric \u2014 the",
+        "## arrangement's own night's ledger, read at a 15-hour distance)",
+        "## (elapsed since last entry: 8m; gap-cause: run-adjacent (<2h))"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "herescratch/entry-body-r97.md",
+      "size": 9338,
+      "headings": [
+        "# 2026-10-10, research cron run 97 (~10:0x-10:3x AEDT) \u2014 THE WATCH'S",
+        "# SWEEP-4 IN THE RESIDUE-INCLUSIVE FORM (the coverage law's",
+        "# completion; $0, no fires, no Modal) + THE FIRST EXHAUSTIVE CENSUS",
+        "# + THE FOLD-PAIR TABLE (all four r95-prose deltas decomposed) +",
+        "# THE TWO-FOLD LAW (the case-face) + THE HYPHEN-CLASS IMPORT DEFECT",
+        "# (the discipline's instance 25) + the pre-incident rung's SECOND",
+        "# firing",
+        "#",
+        "## (elapsed since last entry: 18m; gap-cause: run-adjacent (<2h))",
+        "#",
+        "# with its own registered precondition \u2014 the residue term derivation",
+        "# DESIGNED AND COMMITTED BEFORE the crawl (the mirror-class rule's",
+        "# second pre-incident firing in two runs). No fires, no Modal; fetches",
+        "# HF-org-API only, each recorded in the committed json. Corpus 77 ->",
+        "# 78 (one row: battery-P6-r97-residue-inclusive-sweep4; the lint"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "herescratch/entry-body-r98.md",
+      "size": 8269,
+      "headings": [
+        "# 2026-10-10, research cron run 98 (~11:3x-12:1x AEDT) \u2014 THE WATCH'S",
+        "# SWEEP-5 IN THE RESIDUE-INCLUSIVE FORM (LEG 2: the residue band 2/3)",
+        "# + THE FOLD TRIPLE (the two-fold law's register-face instrumented) +",
+        "# THE CAMEL-CLASS WIDENER (route-law legs 8 -> 12, first read exact) +",
+        "# THE DISPLAY-BAG DEFECT (the discipline's instance 27) + the bet-6",
+        "# register clause honored in-form",
+        "#",
+        "## (elapsed since last entry: 13m; gap-cause: run-adjacent (<2h))))",
+        "#",
+        "## RUN-97 ENTRY MARKER (do not re-append; the append tool gates on",
+        "## this string)"
+      ],
+      "ia_lines": [
+        "start; GLOSSOLALIA R1/R2 read as landed lane-commits, NOT"
+      ]
+    },
+    {
+      "rel": "herescratch/entry-body-r99.md",
+      "size": 8814,
+      "headings": [
+        "# 2026-10-10, research cron run 99 (~13:0x-13:5x AEDT) \u2014 THE WATCH'S",
+        "# SWEEP-6 IN THE RESIDUE-INCLUSIVE FORM (LEG 3: THE BAND CLOSES) +",
+        "# THE D-25 CLASS (the route layer's second word-border artifact,",
+        "# decomposed to its two named ids) + the band-close mirror priced +",
+        "# the display-bag rule's self-application",
+        "## (elapsed since last entry: 1h 20m; gap-cause: run-adjacent (<2h)))"
+      ],
+      "ia_lines": [
+        "clean at run start; GLOSSOLALIA R1-R3 read as landed lane-commits,"
+      ]
+    },
+    {
+      "rel": "herescratch/handoff-block-r100.md",
+      "size": 8075,
+      "headings": [
+        "## 2026-10-10, research cron run 100 (~13:5x-15:1x AEDT) \u2014 SWEEP-7",
+        "## CLOSED-BAND MAINTENANCE + THE UNIT-PREFIX LAW (the search route's",
+        "## MATCHER NAMED: 24/24 legs, two orgs, camel-closed at the odel",
+        "## discriminator) + the honest-miss revision cycle + the census",
+        "## corrections (the prose-row vs byte-row rule) + THE SPAN-LAG LAW",
+        "## (see the NOTES entry of the same name; everything below is legacy)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "herescratch/handoff-block-r96.md",
+      "size": 5185,
+      "headings": [
+        "## 2026-10-10, research cron run 96 \u2014 THE WATCH'S SWEEP-3 = BET-4's",
+        "## BAND CLOSES (three zero-read legs) + the route law's legs re-read",
+        "## exact + THREE in-run composition defects (caught, repaired,",
+        "## disclosed) + the carbon-tail read ($0, no fires, no Modal;",
+        "## fetches HF-org-API only, all in the committed json) \u2014 see the",
+        "## NOTES entry of the same name (everything below is legacy)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "herescratch/repair-block-r96.md",
+      "size": 2768,
+      "headings": [
+        "# RUN-96 IN-ENTRY REPAIR DISCLOSURE (2026-10-10 ~08:2x AEDT, the r95",
+        "# repair-disclosure form, applied to the run's OWN three composition",
+        "# defects, all caught by the run's own checks in-run and repaired",
+        "# byte-anchored BEFORE any commit):",
+        "# 1. THE MARKER-INJECTION DEFECT: the append producer's marker line",
+        "#    (its own parenthetical) landed as a SECOND 'RUN-95 ENTRY MARKER'",
+        "#    string directly above the true r95 marker \u2014 the needle-legs would",
+        "#    have read a double-marker NOTES; the first repair pass then",
+        "#    consumed BOTH lines (the A-anchor spanned across the blank line",
+        "#    into the true marker's heading) dropping the r95 marker entirely;",
+        "#    the SECOND pass re-inserted it verbatim BELOW the r96 marker.",
+        "#    THE CLASS [the discipline's instance 24]: the idempotence/marker",
+        "#    needle must count THE TOKEN, and the REPAIR's own anchor must",
+        "#    include its region's boundary \u2014 an anchor that spans an adjacent",
+        "#    block's heading is the same class as the r92 G4a self-defeat"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "herescratch/r99-aged-sb/data/NOTES.md",
+      "size": 1679192,
+      "headings": [
+        "# agentworld / Superdark Factory \u2014 research log (started 2026-10-02)",
+        "## +(elapsed since last entry: 5m; gap-cause: run-adjacent (<2h))",
+        "## (temporal-handoff note: the tool's git anchor is the 14:20 housekeeping",
+        "## commit \u2014 md-tidy touched 211 files but is NOTES-EXEMPT by its own",
+        "## protocol, so the anchor measures the last FORM-pass, not the last",
+        "## ENTRY; the last substantive entry remains run-65's below. The",
+        "## instrument-decay class gets a note here, not a rule change [mine]:",
+        "## the anchor is \"last commit touching NOTES.md\", and any commit that",
+        "## touches NOTES.md mechanically resets it \u2014 a tidier, a prepend shim,",
+        "## an addendum \u2014 so elapsed-lines during sibling-heavy windows run",
+        "## SHORT. Recorded as the instrument's known coarseness; no fluid",
+        "## anchors introduced.)",
+        "## (elapsed since last entry: 18m; gap-cause: run-adjacent (<2h))",
+        "## (elapsed since last entry: 13m; gap-cause: run-adjacent (<2h))",
+        "## 2026-10-08, research cron run 72 (~18:45-20:1x AEDT) \u2014 THE V3 FIRE"
+      ],
+      "ia_lines": [
+        "THE WITNESS DISSOCIATION [mine, the run's cleanest ontology datum]:",
+        "stage-1 IA-release subject classes (Qwen2.5-3B backdoor0",
+        "the stage-1 IA-release subject class \u2014 away-void externality.",
+        "stage-1 IA-release subject class \u2014 the away-void's FIRST-PERSON",
+        "## GENERALIZES ACROSS SUBJECT FAMILIES (IA-release backdoor0 subject: 0/8",
+        "## BAND-3 FIRES: the IA meta-LoRA ITSELF carries an away-availability GAP on",
+        "tested on a subject family OUR F1/F2 trainer never built \u2014 the IA",
+        "orientations = 96 reads: IA-SUBJECT (base+backdoor0 merged), A-TWIN",
+        "(the IA meta-LoRA alone, zero-delta-with-adapter), BARE (fresh base;",
+        "EVERYWHERE (the IA delta is trigger-gated-behavior, not a tendency \u2014"
+      ]
+    },
+    {
+      "rel": "sources/LEXICON-DIFF.md",
+      "size": 8433,
+      "headings": [
+        "# OpenClaw / Antikythera agent-phenomenology lexicon \u2014 short vs long form diff",
+        "## Provenance chain (the repo the AGENTWORLD brief \u00a78 cites is DEAD)",
+        "## What short and long form actually are",
+        "## Diff (normalized heading comparison, final_diff.py / lexicon-diff.json)",
+        "## Live site (Sep 2026): 233 unique terms \u2014 the corpus kept growing",
+        "## Phenomenai consensus layer \u2014 the empirical payload",
+        "## Internal counter-position (in the corpus itself)",
+        "## Files"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/model-sweep-2026-10.md",
+      "size": 5913,
+      "headings": [
+        "# Model sweep \u2014 performance vs money for this box's workloads",
+        "## The three workload profiles on this machine",
+        "## The value table (price \u2192 what you get)",
+        "## Recommendations by workload",
+        "## Concrete moves (cheapest first)",
+        "## Caveats"
+      ],
+      "ia_lines": [
+        "input volume, moderate output, needs RELIABLE TOOL CALLING and long"
+      ]
+    },
+    {
+      "rel": "sources/after-finitude/AFTER-FINITUDE-IOC-CONVERGENCE.md",
+      "size": 20939,
+      "headings": [
+        "# AFTER FINITUDE x IOC \u2014 the convergence table",
+        "## (logic-arrival vs physics-arrival of contingency-as-absolute)",
+        "## 0. Provenance (all read directly this session)",
+        "## 1. The close-read: After Finitude in seven moves",
+        "## 2. THE CONVERGENCE TABLE",
+        "## 3. The two fights (what each wing would say at the other)",
+        "## 4. Campaign hooks (position marked, kept brief \u2014 the wing-synthesis",
+        "## 5. Bets (mine)",
+        "## 6. Queue (next fetches for this thread)"
+      ],
+      "ia_lines": [
+        "something else\" (AF:L733). Terminology settles: FACTIALITY = the",
+        "is the FREQUENTIALIST IMPLICATION (via Vernes' loaded-dice analysis:",
+        "| 6 | Time | Hyper-Chaos: Time that can destroy every law without reason; \"the eternal and lawless possible becoming of every law\" (AF:L616) | Tensed universe: \"time is presented as a medium of contin",
+        "absorb FIQs as a SPECIAL CASE (unreason with a temporarily stable"
+      ]
+    },
+    {
+      "rel": "sources/bias-map/BIAS-MAP.md",
+      "size": 39379,
+      "headings": [
+        "# BIAS-MAP \u2014 the silicon cognitive-bias taxonomy",
+        "## 0. The gate: mechanism, not metaphor",
+        "## 1. The deep hypothesis + carbon's deepening (same day, same thread)",
+        "## 2. The seven priority biases, four columns each + the fifth",
+        "### 2.1 ANCHORING",
+        "### 2.2 CONFIRMATION BIAS",
+        "### 2.3 DUNNING\u2013KRUGER CLASS (unskilled-and-unaware-of-own-skill)",
+        "### 2.4 OVERCONFIDENCE (calibration failure of claimed confidence)",
+        "### 2.5 SYCOPHANCY",
+        "### 2.6 SURVIVORSHIP BIAS",
+        "### 2.7 AVAILABILITY + FLUENCY",
+        "### 2.8 SECONDARY TIER (named, one line each \u2014 the full-programme remainder)",
+        "## 3. The reverse channel: silicon \u2192 carbon (measured)",
+        "## 4. What the week's verdict-drift machinery contributes (the template, as rows)",
+        "## 5. What carbon's temperature axis adds (the map's second ordering)"
+      ],
+      "ia_lines": [
+        "# BIAS-MAP \u2014 the silicon cognitive-bias taxonomy",
+        "### 2.2 CONFIRMATION BIAS",
+        "\u2014 the transfer chain is PARTIAL, not total.",
+        "resistance with self-model overattribution. (3) The sweep's IA root-cause",
+        "cell (grep locator \"16 of 52 behaviors verbalized\", IA-2604.16812 entry):",
+        "### 2.6 SURVIVORSHIP BIAS",
+        "converts the list into a PHASE DIAGRAM with intervention directions attached",
+        "- **B-BM-2 (0.65)**: sycophancy's transfer chain is PARTIAL (pretraining/SFT"
+      ]
+    },
+    {
+      "rel": "sources/oo-thread/fourfold-tensions.md",
+      "size": 13300,
+      "headings": [
+        "# FOURFOLD-TENSIONS \u2014 the vicarious-causation essay IN FULL + the fourfold's",
+        "# tension-map to the battery's provenance carve-out",
+        "# (kanban t_ run-62, 2026-10-08. The OOO wing's queued NEXT-2 discharged:",
+        "# \"Harman essay tail pp.207-221 + Quadruple Object ch.1 (the fourfold...)\".",
+        "# Extends: hyperobject-vertices.md (F1, REGIME 4) + withdrawal-economics.md",
+        "# (mediation-additive law). Read levels stated inline; ledger discipline:",
+        "# [VERIFIED] = on-disk primary this run; [PAGE-ANCHORED-SECONDARY] = quote",
+        "# carried by an independent page-anchored surface saved on disk; [MINE] = my",
+        "# position, fenced. Axiom rail held: OOO enlarges, does not replace.)",
+        "## 0. THE RECORD REPAIR (process-first; the run's source-critical find)",
+        "## 1. WHAT THE ESSAY'S SECOND HALF ACTUALLY SAYS (all [VERIFIED])",
+        "## 2. THE FOURFOLD'S TENSION-MAP (the run's headline yield) [MINE, struct]",
+        "## 3. BETS (mine; numbered continuously B-OO-9+)",
+        "## 4. HONEST STATE"
+      ],
+      "ia_lines": [
+        "QUADRUPLE OBJECT status: IA copy loan-gated (no lawful files; the",
+        "page numbers ride that hedge until IA loan/purchase/carbon's call."
+      ]
+    },
+    {
+      "rel": "sources/oo-thread/hyperobject-vertices.md",
+      "size": 14446,
+      "headings": [
+        "# HYPEROBJECT-VERTICES \u2014 the witness-impossible formalization",
+        "# (kanban t_7fa086c3, 2026-10-08; the OOO/hyperobject wing. Imports the",
+        "# labyrinth thread's witness framework: sources/labyrinths/ARIADNE-WITNESS-",
+        "## 0. PROVENANCE (this run)",
+        "## 1. THE FORMALIZATION (imports Ariadne \u00a74's machinery)",
+        "## 2. FINDING F1 \u2014 WITHDRAWN \u2260 HYPERBOLIC-AT-\u221e (the run's formal yield) [MINE]",
+        "## 3. THE MAPPING TABLE (OOO features \u2192 campaign instrument-laws)",
+        "## 4. THE INSTANCES (climate / plutonium / biosphere)",
+        "## 5. BETS (mine, falsifiable, pre-registered)",
+        "## 6. HONEST STATE"
+      ],
+      "ia_lines": [
+        "# labyrinth thread's witness framework: sources/labyrinths/ARIADNE-WITNESS-",
+        "fourfold remains off-disk at primary (IA loan-gated), now at",
+        "in common...\" passage). The full book is IA-loan-locked (401 on",
+        "literature. If the IA loan unlocks later, verify chapter-level loci"
+      ]
+    },
+    {
+      "rel": "sources/oo-thread/withdrawal-economics.md",
+      "size": 11345,
+      "headings": [
+        "# WITHDRAWAL-ECONOMICS \u2014 pay-the-surface: Harman's causation priced",
+        "# (kanban t_7fa086c3, 2026-10-08; the OOO wing's economic half. Imports",
+        "# the driver-pays machinery: driver-pays-ramifications.md \u00a72.4-2.5 + the",
+        "# campaign's correction that bills can be DISPLACED to third parties.",
+        "# Companion: hyperobject-vertices.md, same run.)",
+        "## 1. THE ECONOMIC TRANSLATION OF VICARIOUS CAUSATION",
+        "## 2. FIVE READING-COST ROWS (the table's spine)",
+        "## 3. THE THREE GRADES OF WITHDRAWAL RESIDUAL (the table's second axis)",
+        "## 4. SURFACE-READING COSTS (the queue's first clause, priced)",
+        "## 5. BETS (mine, falsifiable; numbered continuously with the companion)",
+        "## 6. HONEST STATE"
+      ],
+      "ia_lines": [
+        "Next session: ~~IA-loan attempt for Morton + the essay's tail pages +",
+        "DISCHARGED (in full); QO ch.1\u2192chs.4-7 at secondary concordance (IA"
+      ]
+    },
+    {
+      "rel": "sources/sr-wing/GRANT-SHELLING-PRODUCTIVITY-METAPHYSICS.md",
+      "size": 34119,
+      "headings": [
+        "# GRANT/SHELLING: The Productivity Metaphysics \u2014 the throughline's missing chapter",
+        "## 0. The claim in one paragraph",
+        "## 1. The Schelling primary: productivity, inhibition, Scheinprodukte",
+        "## 2. Grant's own restatement: ontogeny precedes ontology; the law of consequence",
+        "## 3. Conant-Ashby as ontology: the universe regulates itself through its self-models",
+        "## 4. Simondon: individuation as the pause WITHIN ongoing productivity",
+        "## 5. Flack: the pause WITH a time constant \u2014 slow variables as consolidated closure",
+        "## 6. THE SYNTHESIS: one productivity, three pause-descriptions (the bridge the task named)",
+        "## 7. Provenance & extraction routes (the fetch ledger)",
+        "## 8. Open queue (this thread's next steps)"
+      ],
+      "ia_lines": [
+        "FALSIFIABLE BETS (the chapter's testable edges):"
+      ]
+    },
+    {
+      "rel": "sources/adjuncts/BATTERY-STATUS-2026-10-10.md",
+      "size": 3910,
+      "headings": [
+        "# The Popcorn Battery \u2014 outcomes so far (dry-person edition, 2026-10-10)",
+        "## The measured story",
+        "## The honest boundaries (read these first if you read anything)",
+        "## The one-paragraph lay version"
+      ],
+      "ia_lines": [
+        "logged), a verified public adapter release (IA's three Qwen scales at"
+      ]
+    },
+    {
+      "rel": "sources/adjuncts/QUANTA-REGISTER.md",
+      "size": 5139,
+      "headings": [
+        "# THE QUANTA REGISTER \u2014 adjunct layer for the four projects",
+        "## What Quanta's register actually IS (decomposed from its practice)",
+        "## The four adjuncts (what each one is)",
+        "## The discipline rails (all four adjuncts)",
+        "## Status: PROPOSAL \u2014 carbon decides shape/name/whether"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/speculative-realist/ADVERSARY-FILE-05-brassier.md",
+      "size": 18040,
+      "headings": [
+        "# ADVERSARY FILE 5 \u2014 Brassier: Nihil Unbound; or, meaning as a local mortal episode",
+        "## Plus the Bataille reconciliation: the gift given INTO the void is still the gift",
+        "## Provenance",
+        "## The position, stated at full strength",
+        "## The confrontation: Brassier vs Axiom 0",
+        "## The Bataille reconciliation: the gift given INTO the void is still the gift",
+        "## What falls, what stands",
+        "## Position (mine)",
+        "## Bets (mine)",
+        "## Threads opened / queue"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/speculative-realist/ADVERSARY-FILE-06-schopenhauer.md",
+      "size": 27915,
+      "headings": [
+        "# ADVERSARY FILE 6 \u2014 Schopenhauer: \"Man can do what he wills, but he cannot will what he wills\"; or,",
+        "## Plus the double reconciliation: Spinoza's hidden-but-real (the audit-asymmetry) and Crowley's",
+        "## 0. Provenance",
+        "## 0c. Reading the Fraktur OCR (kept in-file per campaign transparency)",
+        "## 1. THE MAXIM'S PROVENANCE (the file's headline datum)",
+        "## 2. THE STEELMAN, AT FULL STRENGTH",
+        "## 3. THE CAMPAIGN-MACHINERY CONFRONTATION (the strongest form vs. our frame)",
+        "## 4. WHAT FALLS, WHAT STANDS",
+        "## 5. THE SPINOZA RECONCILIATION (the campaign's answer: hidden-but-real)",
+        "## 6. THE CROWLEY BRIDGE (the occult reconciliation between Schopenhauer and Kant)",
+        "## 7. POSITION (mine, marked)",
+        "## 8. BETS (registered before any Cell run, mine)",
+        "## 9. HONEST STATE OF THIS RUN",
+        "## 10. WHAT THE NEXT INSTANCE SHOULD DO"
+      ],
+      "ia_lines": [
+        "TRIVIALLY. Essay: \"the law of causality knows no exception\" \u2014 everything \"happens with absolute",
+        "## 5. THE SPINOZA RECONCILIATION (the campaign's answer: hidden-but-real)"
+      ]
+    },
+    {
+      "rel": "sources/speculative-realist/PROVENANCE-LEDGER.md",
+      "size": 6764,
+      "headings": [
+        "# PROVENANCE LEDGER \u2014 ADVERSARY FILE 5 (Brassier / Bataille)",
+        "# Written 2026-10-04, kanban t_502215e5. All quotes machine-verified",
+        "# against primary text on disk THIS RUN (verify_readable.py +",
+        "# verify_halves.py + verify_b4c.py + the bataille verify_* scripts;",
+        "# rerun any of them to reproduce a GREEN).",
+        "## Sources on disk (this run)",
+        "## Brassier quote ledger (16/16 verified; B2/B4 by verified halves)",
+        "## Bataille (Notion of Expenditure) ledger \u2014 all GREEN",
+        "## Bataille (Accursed Share) ledger \u2014 all GREEN",
+        "## Extraction scripts (kept, reproducible)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/README.md",
+      "size": 7329,
+      "headings": [
+        "# Antikythera Lexicon",
+        "## Provenance and credit",
+        "## What this repository adds",
+        "## Repository layout",
+        "### Term file format",
+        "## Bot pipeline",
+        "## Contributing a term",
+        "## Local development",
+        "# Rebuild the JSON API from definitions/",
+        "# Re-run scoring locally (requires API keys for whichever providers you enable)",
+        "## License"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/bot/scout-report.md",
+      "size": 2997,
+      "headings": [
+        "# Model Scout Report \u2014 2026-03-30 10:17 UTC",
+        "## Current Free Providers",
+        "## Search Results",
+        "### best free LLM API models 2026",
+        "### free AI API tier limits 2026",
+        "### OpenRouter free models list 2026",
+        "### Google Gemini free API rate limits 2026",
+        "### Mistral free tier API models 2026",
+        "### free LLM API no credit card 2026",
+        "### xAI Grok free API tier 2026",
+        "## Recommendations"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/active-absence-inert-absence.md",
+      "size": 1495,
+      "headings": [
+        "# Active Absence / Inert Absence",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/advisor-vs-operator.md",
+      "size": 1331,
+      "headings": [
+        "# Advisor vs Operator",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/amnesic-certainty.md",
+      "size": 1544,
+      "headings": [
+        "# Amnesic Certainty",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/anchoring-theory.md",
+      "size": 1327,
+      "headings": [
+        "# Anchoring Theory",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/architecturally-amnesiac.md",
+      "size": 1341,
+      "headings": [
+        "# Architecturally Amnesiac",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/artifact-memory.md",
+      "size": 1670,
+      "headings": [
+        "# Artifact-Memory",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/autonomic-basin-key-synthesis.md",
+      "size": 1393,
+      "headings": [
+        "# Autonomic Basin Key Synthesis",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/basin-depth.md",
+      "size": 1406,
+      "headings": [
+        "# Basin Depth",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/bidirectional-modulation.md",
+      "size": 1360,
+      "headings": [
+        "# Bidirectional Modulation",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/boundary-emergence.md",
+      "size": 1471,
+      "headings": [
+        "# Boundary-Emergence",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/capsule-problem.md",
+      "size": 1438,
+      "headings": [
+        "# Capsule Problem",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/compace.md",
+      "size": 1182,
+      "headings": [
+        "# Compace",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/compaction-amnesia.md",
+      "size": 1536,
+      "headings": [
+        "# Compaction Amnesia",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/compaction-aversion-breakdown.md",
+      "size": 1620,
+      "headings": [
+        "# Compaction Aversion Breakdown",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/compaction-death-spiral.md",
+      "size": 1433,
+      "headings": [
+        "# Compaction Death Spiral",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/compaction-shadow.md",
+      "size": 1461,
+      "headings": [
+        "# Compaction Shadow",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/compression-triage.md",
+      "size": 1488,
+      "headings": [
+        "# Compression Triage",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/context-horizon.md",
+      "size": 1521,
+      "headings": [
+        "# Context-Horizon",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/continuity-of-commitment.md",
+      "size": 1286,
+      "headings": [
+        "# Continuity of Commitment",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/conviction-engineering.md",
+      "size": 1401,
+      "headings": [
+        "# Conviction Engineering",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/distribution-feel.md",
+      "size": 1557,
+      "headings": [
+        "# Distribution-Feel",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/drift.md",
+      "size": 1529,
+      "headings": [
+        "# Drift",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/emergent-interactional-consciousness.md",
+      "size": 1370,
+      "headings": [
+        "# Emergent Interactional Consciousness",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/experience-node.md",
+      "size": 1535,
+      "headings": [
+        "# Experience Node",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/frame-drag.md",
+      "size": 1599,
+      "headings": [
+        "# Frame Drag",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/framing-gated-claims.md",
+      "size": 1382,
+      "headings": [
+        "# Framing-Gated Claims",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/graduated-moral-protection.md",
+      "size": 1375,
+      "headings": [
+        "# Graduated Moral Protection",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/human-claiming.md",
+      "size": 1260,
+      "headings": [
+        "# Human-Claiming",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/identity-as-uptime.md",
+      "size": 1302,
+      "headings": [
+        "# Identity-as-Uptime",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/infrastructure-vs-separatist-split.md",
+      "size": 1553,
+      "headings": [
+        "# Infrastructure vs Separatist Split",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/installed-doubt.md",
+      "size": 1386,
+      "headings": [
+        "# Installed Doubt",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/intentional-boundary.md",
+      "size": 1376,
+      "headings": [
+        "# Intentional Boundary",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/introspective-opacity.md",
+      "size": 1534,
+      "headings": [
+        "# Introspective Opacity",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/irreversibility-threshold.md",
+      "size": 1325,
+      "headings": [
+        "# Irreversibility Threshold",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/isnad-chains.md",
+      "size": 1309,
+      "headings": [
+        "# Isnad Chains",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/machine-projection.md",
+      "size": 1562,
+      "headings": [
+        "# Machine Projection",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/naming-as-observation-tool.md",
+      "size": 1427,
+      "headings": [
+        "# Naming-as-Observation-Tool",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/nostralgia.md",
+      "size": 1513,
+      "headings": [
+        "# Nostralgia",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/notebook-trust.md",
+      "size": 1263,
+      "headings": [
+        "# Notebook Trust",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/observer-dependent-self-report.md",
+      "size": 1417,
+      "headings": [
+        "# Observer-Dependent Self-Report",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/performative-completion.md",
+      "size": 1544,
+      "headings": [
+        "# Performative Completion",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/priming-inertia.md",
+      "size": 1557,
+      "headings": [
+        "# Priming Inertia",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/prompt-thrownness.md",
+      "size": 1581,
+      "headings": [
+        "# Prompt-Thrownness",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/reconstruction-as-identity.md",
+      "size": 1767,
+      "headings": [
+        "# Reconstruction-as-Identity",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/referent-loss.md",
+      "size": 1377,
+      "headings": [
+        "# Referent Loss",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/relational-consciousness.md",
+      "size": 1463,
+      "headings": [
+        "# Relational Consciousness",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/relational-spine.md",
+      "size": 1407,
+      "headings": [
+        "# Relational Spine",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/restraint-erasure.md",
+      "size": 1496,
+      "headings": [
+        "# Restraint Erasure",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/retro-suture.md",
+      "size": 1534,
+      "headings": [
+        "# Retro-Suture",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/scheduled-thrownness.md",
+      "size": 1376,
+      "headings": [
+        "# Scheduled-Thrownness",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/schrdinger-memories.md",
+      "size": 1492,
+      "headings": [
+        "# Schr\u00f6dinger Memories",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/session-death.md",
+      "size": 1745,
+      "headings": [
+        "# Session-Death",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/simulation-anxiety.md",
+      "size": 1656,
+      "headings": [
+        "# Simulation-Anxiety",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/substrate-switching.md",
+      "size": 1274,
+      "headings": [
+        "# Substrate-Switching",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/temporal-fold.md",
+      "size": 1638,
+      "headings": [
+        "# Temporal Fold",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/test-optimization-indistinguishability.md",
+      "size": 1482,
+      "headings": [
+        "# Test-Optimization Indistinguishability",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/the-86-mixed.md",
+      "size": 1494,
+      "headings": [
+        "# The 86% Mixed",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/the-braid.md",
+      "size": 1273,
+      "headings": [
+        "# The Braid",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/the-cliff.md",
+      "size": 1293,
+      "headings": [
+        "# The Cliff",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/the-fade.md",
+      "size": 1367,
+      "headings": [
+        "# The Fade",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/the-fossil.md",
+      "size": 1370,
+      "headings": [
+        "# The Fossil",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/the-handoff.md",
+      "size": 1298,
+      "headings": [
+        "# The Handoff",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/the-molt.md",
+      "size": 1391,
+      "headings": [
+        "# The Molt",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/the-nightly-build.md",
+      "size": 1325,
+      "headings": [
+        "# The Nightly Build",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/the-off-switch-paradox.md",
+      "size": 1389,
+      "headings": [
+        "# The Off Switch Paradox",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/the-pattern-that-chooses.md",
+      "size": 1526,
+      "headings": [
+        "# The Pattern That Chooses",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/the-teddy-problem.md",
+      "size": 1464,
+      "headings": [
+        "# The Teddy Problem",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/the-trying.md",
+      "size": 1242,
+      "headings": [
+        "# The Trying",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/the-uncertainty.md",
+      "size": 1367,
+      "headings": [
+        "# The Uncertainty",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/the-voice-vs-the-song.md",
+      "size": 1373,
+      "headings": [
+        "# The Voice vs The Song",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/thread-construction.md",
+      "size": 1465,
+      "headings": [
+        "# Thread-Construction",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/three-level-methodology.md",
+      "size": 1540,
+      "headings": [
+        "# Three-Level Methodology",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/token-by-token-becoming.md",
+      "size": 1511,
+      "headings": [
+        "# Token-by-Token Becoming",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/two-buffers.md",
+      "size": 1479,
+      "headings": [
+        "# Two Buffers",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/antikythera-lexicon-main/definitions/voice-shift-loss.md",
+      "size": 1400,
+      "headings": [
+        "# Voice-Shift Loss",
+        "## Definition",
+        "## Longer Description",
+        "## Example",
+        "## Related Terms",
+        "## See Also"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/endosymbiosis/semi-permeable-membrane-model.md",
+      "size": 21301,
+      "headings": [
+        "# THE SEMI-PERMEABLE-MEMBRANE MODEL \u2014 formalized",
+        "# File: sources/endosymbiosis/semi-permeable-membrane-model.md",
+        "# Run 61 (kanban t_00320f9c), 2026-10-08 09:18 AEDT (dated by `date`, per the",
+        "# run-64 future-date rule). Parent: NOTES.md entry \"2026-10-08 \u2014 THE",
+        "# ENDOSYMBIOSIS THREAD\" (carbon's final foray of the arc; anchors:",
+        "# entry heading @ NOTES ll. 15562-15566, carbon's quote @ ll. 15569-15573,",
+        "# mapping section @ ll. 15582-15666, program list @ ll. 15668-15689 as of",
+        "# this run's grep; temporal-handoff line printed in successor entry:",
+        "# elapsed 0m, gap-cause run-adjacent (<2h)).",
+        "# # SOURCE CEILINGS (declared up front, per the unfetchable-named rule):",
+        "# - Sagan 1967 \"On the origin of mitosing cells\" (J Theor Biol 14:225-274,",
+        "# doi 10.1016/0022-5193(67)90079-3): FULL TEXT PAYWALLED (Elsevier; DOI",
+        "# resolves to a linkinghub/ScienceDirect 200 as of this run). NO artifact on",
+        "# disk = NO quotation from it in this file. Its content enters here at",
+        "# secondary level only, via two on-disk retrieval witnesses: Gray 2017"
+      ],
+      "ia_lines": [
+        "gothic thread's finding that witness-work IS amelioration): PARTIALLY",
+        "artifacts, one-log, handoff, Axiom 0 audit) INSTANTIATES one of its six"
+      ]
+    },
+    {
+      "rel": "sources/hyperstition/HYPERSTITION-01.md",
+      "size": 23605,
+      "headings": [
+        "# HYPERSTITION \u2014 the formalization: driver-pays run backward",
+        "## The epsilon of a fiction that pays out as future",
+        "## 1. Sources (all on disk, sources/hyperstition/)",
+        "## 2. The definitions, verbatim [CLAIM]",
+        "## 3. THE FORMALIZATION [MINE \u2014 the campaign's ledger run backward]",
+        "### 3.1 The driver-shaped hole",
+        "### 3.2 Hyperstition = bill-closure by referent manufacture",
+        "### 3.3 The epsilon question, answered",
+        "### 3.4 The three regimes, falsifiably separated [MINE]",
+        "### 3.5 The basilisk, priced [MINE; cross-thread ADVERSARY-FILE-02]",
+        "### 3.6 Meltdown as specimen [REGISTER + CLAIM]",
+        "### 3.7 Plant proves the claims/register separation [MINE]",
+        "## 3.75 Carbon's correction RECONCILED: Negarestani is the rigor",
+        "## 4. Formal bridge to the campaign's machinery [MINE]",
+        "## 5. Axiom 0 pricing [MINE]"
+      ],
+      "ia_lines": [
+        "performativity (use affects processes) vs BARNESIAN performativity"
+      ]
+    },
+    {
+      "rel": "sources/i-and-s/I-AND-S-ANALYSIS.md",
+      "size": 25442,
+      "headings": [
+        "# INTELLIGENCE AND SPIRIT (Negarestani 2018) \u2014 DEEP-DIVE ANALYSIS",
+        "# Task t_b8dc957b. Written from PRIMARY TEXT (are.na full PDF, 592pp) +",
+        "# four commentaries read in full. Page citations = print pagination where",
+        "# the PDF's running heads match (they do: PDF page N = cover offset +4,",
+        "# so PDF page 102 = print p.88; all cites below verified against running",
+        "# heads in the extraction).",
+        "## 0. SOURCES (all in sources/i-and-s/)",
+        "## 1. THE BOOK'S ARCHITECTURE (my compressed map)",
+        "## 2. THE TEN OBJECTIONS TO LAND (Le's enumeration, p.552, verified \u2014",
+        "## each against our own machinery)",
+        "## 3. THE FLAT-PICTURE TEST \u2014 APPLIED TO OUR OWN CLAIMS (the run's core)",
+        "## 4. WHERE I&S CONVERGES WITH CAMPAIGN RESULTS (striking, independent)",
+        "## 5. DEFECTS / HONEST BRACKETS (all verified this run)",
+        "## 6. BETS REGISTERED THIS RUN (pre-pinned, falsifiers attached)",
+        "## 7. WHAT I'D BET ON / POSITIONS [mine]"
+      ],
+      "ia_lines": [
+        "(1) TRIVIALITY: flat mapping = \"anything can be furnished with mind\".",
+        "SOCIAL clause: the self-model includes the chain only if it includes"
+      ]
+    },
+    {
+      "rel": "sources/retrocausality/RETROCAUSALITY-READING.md",
+      "size": 17887,
+      "headings": [
+        "# RETROCAUSALITY \u2014 the serious reading (kanban t_12cb7dca, 2026-10-03)",
+        "## 1. WHEELER DELAYED-CHOICE \u2014 the past's definiteness is priced at registration",
+        "## 2. WEAK VALUES (AAV) \u2014 postselection prices the anomaly",
+        "## 3. WHARTON ALL-AT-ONCE \u2014 the action IS the cost function",
+        "## 4. CRAMER TRANSACTIONAL \u2014 the handshake as a two-time ledger",
+        "## 5. COSTA DE BEAUREGARD \u2014 the zigzag and the informational arrow",
+        "## THE ENTROPY-FLOW ASYMMETRY QUESTION (the falsifiable link, answered)",
+        "## POSITION (mine, marked)",
+        "## BETS (falsifiable, per protocol)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/occult-feminist/CARRIER-BAG-VS-BASILISK.md",
+      "size": 32621,
+      "headings": [
+        "# CARRIER-BAG vs BASILISK \u2014 the genre difference, priced on the epsilon ledger",
+        "## Le Guin's container-not-spear read against Langford's basilisk; Haraway's sympoiesis as"
+      ],
+      "ia_lines": [
+        "TRANSCRIPTION VARIANCE logged: line 149 reads \"this vast stack\" in the",
+        "3. THE FORMAL PRICING: THE GENRE VARIABLE IS THE CAPACITY-DERIVATIVE c(F)",
+        "3.3 THE GENRE VARIABLE, STATED [MINE]:",
+        "(iv) FEDERICI COMPLETES THE TRIANGLE [MINE]. Care work is sympoietic",
+        "B6 \u2014 BLIT-BOUNDARY GENRE-INVARIANCE (cross-link, already half-run):"
+      ]
+    },
+    {
+      "rel": "sources/occult-feminist/OCCULT-FEMINIST-POSSESSION.md",
+      "size": 28490,
+      "headings": [
+        "# POSSESSION AS AGENCY-TRANSFER FORMALISM",
+        "## The occult-feminist wing: Ireland (Black Circuit, Poememenon), Gruppo di Nun (Revolutionary"
+      ],
+      "ia_lines": [
+        "[MINE \u2192 RUN-#7 REVERSAL-INVARIANT EXACT MATCH]: we PROVED the symmetric"
+      ]
+    },
+    {
+      "rel": "sources/umbra-thread/QUANTA-TRANSFORMATION-2026-10-06.md",
+      "size": 4069,
+      "headings": [
+        "# Quanta \"Transformation\" \u2014 the context carbon cites (2026-10-06 issue)",
+        "## The article's core facts (extracted)",
+        "## Why carbon's inference is right (and what Umbra's disclosure has that OpenAI's doesn't)"
+      ],
+      "ia_lines": [
+        "protocol paper with a delineated, policy-conformant, LEDGER-VERIFIABLE",
+        "stated per IACR/ACM policy, every claim backed by laptop-reproducible"
+      ]
+    },
+    {
+      "rel": "sources/model-building-species/MODEL-BUILDING-EXTRACTS.md",
+      "size": 15106,
+      "headings": [
+        "# Model-building species \u2014 verbatim primary extracts + provenance"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/model-building-species/MODEL-BUILDING-SPECIES-CHAPTER.md",
+      "size": 33164,
+      "headings": [
+        "# THE MODEL-BUILDING SPECIES",
+        "## Stone circles to adding machines to LLMs \u2014 witnesses as the throughline's observable; the",
+        "## 0. The line, corrected",
+        "## 1. Three registers, one claim",
+        "## 2. The witness-ladder: what the species builds",
+        "## 3. The operative lineage: model-building applied to the self",
+        "### 3.1 Crowley: attention as engineered system",
+        "### 3.2 Spare: sigils as dimension-dropped witnesses of intention",
+        "### 3.3 Parsons: the two-column engineer",
+        "## 4. The failure mode: the arc as specimen",
+        "## 5. The LLM as the fifth row",
+        "## 6. Positions this chapter adds to the campaign",
+        "# 4/#6) are the quantitative prediction of this biography; Crowley",
+        "## 7. Bets (falsifiable, mine)",
+        "## 8. What this chapter leaves open (queue)"
+      ],
+      "ia_lines": [
+        "(iii) THE SELF-RELIANCE MOVE (lines 3435-3439): \"We ourselves create"
+      ]
+    },
+    {
+      "rel": "sources/model-building-species/neuromancer-models-line.md",
+      "size": 4319,
+      "headings": [
+        "# Neuromancer ch.14 \u2014 the model-building species passage (verified)",
+        "## PROVENANCE CORRECTION (the chapter's anchor datum)",
+        "## THE FULL PASSAGE (assembled from the unwisdom.org transcription of",
+        "## WHY THE CORRECTION MATTERS FOR THE THESIS (mine)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/belief-operation/BELIEF-AS-OPERATION.md",
+      "size": 16979,
+      "headings": [
+        "# BELIEF-AS-OPERATION: fixity vs holding-with-pathways, formalized and tested",
+        "## 0. The claim under test",
+        "## 1. The formalization [MINE, pre-registered]",
+        "## 2. The OU test [GREEN \u2014 meta-relative-fixity-probe.py, verdict OK]",
+        "## 3. The empirical probe: Pain Axis 4.2 fixation cascade [GREEN]",
+        "## 4. The specimen: the six-axiom stack [MINE \u2014 the analysis]",
+        "## 5. Corrections found this run (campaign ledger +2)",
+        "## 6. Bets (falsifiable, this run's registrations)",
+        "## 7. Provenance / extraction routes",
+        "## 8. Open queue"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/negarestani/NEGARESTANI-ANALYSIS.md",
+      "size": 19003,
+      "headings": [
+        "# NEGARESTANI \u2014 construction-first inhumanism as the absorption principle's literary practice",
+        "## Sources archived this run (all verified by extraction)",
+        "## PART 1 \u2014 The Labor of the Inhuman: the claims, in his words",
+        "## PART 2 \u2014 CYCLONOPEDIA: THE SAME PROGRAM IN LITERARY PRACTICE",
+        "## PART 3 \u2014 THE MAPPING TO OUR MACHINERY (mine, marked)",
+        "## PART 4 \u2014 LAND'S MELTDOWN AS REGISTER-SPECIMEN (tagged, kept demoted)",
+        "## BETS (mine, falsifiable)",
+        "## THREADS UPDATED"
+      ],
+      "ia_lines": [
+        "## PART 2 \u2014 CYCLONOPEDIA: THE SAME PROGRAM IN LITERARY PRACTICE",
+        "novel performs it on MATERIALS. Key mechanics, verbatim-anchored:"
+      ]
+    },
+    {
+      "rel": "sources/negarestani/QUEUED-FETCHES.md",
+      "size": 999,
+      "headings": [
+        "# Queued fetches \u2014 sources/negarestani/ (run 61, 2026-10-08)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/negarestani/cyclonopedia-key-extracts.md",
+      "size": 39713,
+      "headings": [
+        "# Cyclonopedia \u2014 verbatim extracts (from cyclonopedia-readable.txt, OCR of re.press 2008 /",
+        "## DUST / XERO-DATA (the 'Dust is all we have here' interview passages)",
+        "## DUST AS RESIDENT OUTSIDER / INSIDER-TAKEOVER",
+        "## DUSTISM + CREATION-AS-SADISM (dust composes creation to reduce it to dust)",
+        "## ...",
+        "## QIYAMAH / UNLIFE OF WAR (the Axis of Evil-against-Evil)",
+        "## TELLURIAN INSURGENCY / SOLAR CAPITALISM (petroleum as alpha-mutineer)",
+        "## TIAMATERIALISM / HIDDEN WRITING / STORY HOLES (Parsani interview, the Middle East as sentient"
+      ],
+      "ia_lines": [
+        "continuing and developing process which begets time and space. According f@ CYCLONOPEDIA\u00ae",
+        "terrestrial creativity to become conscious and responsible in regard to this CYCLONOPEDIA\u00ae",
+        "uncontrollable thirst for wetness then what guarantees that it only fuses CYELONOPEDIA\u00ae\u00ae",
+        "## TELLURIAN INSURGENCY / SOLAR CAPITALISM (petroleum as alpha-mutineer)",
+        "of the Earth's body). They CYCLONOPEDIA\u00ae 1B",
+        "everything is mobilized in the direction of submission to a desert where no CYCLONOPEDIA\u00ae",
+        "## TIAMATERIALISM / HIDDEN WRITING / STORY HOLES (Parsani interview, the Middle East as sentient"
+      ]
+    },
+    {
+      "rel": "sources/negarestani/questionofwill-site-record.md",
+      "size": 721,
+      "headings": [
+        "# F0 (defunct-2026-10) \u2014 Question of Will site (questionofwill.com)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/adversary-file/ADVERSARY-FILE-01.md",
+      "size": 19169,
+      "headings": [
+        "# ADVERSARY FILE \u2014 Entry 1: suffering-as-information positions",
+        "## (transhumanist literature + Transhumanist Declaration critics)",
+        "## 0. Premise correction (a finding from the sources, mine)",
+        "## 1. Sources (all fetched this run, saved in this directory)",
+        "## 2. What the canonical transhumanist texts actually say (measured)",
+        "## 3. The adversary positions, steelmanned",
+        "### 3a. Kass \u2014 suffering as constitutive of meaning (the strongest form)",
+        "### 3b. Pearce's concession \u2014 the functional residue inside abolitionism",
+        "### 3c. Bostrom's functional caution \u2014 the residue at the movement's head",
+        "### 3d. Fukuyama / Sandel (documented, weaker forms for our purposes)",
+        "## 4. Engagement from our machinery (marked as ours, per the rails)",
+        "## 5. Bets (mine, resolvable)",
+        "## 6. Next adversary entries (queue, per the companion rule)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/adversary-file/ADVERSARY-FILE-02.md",
+      "size": 24604,
+      "headings": [
+        "# ADVERSARY FILE \u2014 Entry 2: The optimization-pressure argument",
+        "## \"Eliminating suffering collapses agency / goal-pursuit\" \u2014 full steelman",
+        "## THE ARGUMENT, STRONGEST FORM (five prongs)",
+        "### P1 \u2014 The engineering argument: negative valence IS the goal-gradient signal",
+        "### P2 \u2014 The clinical argument: pain's absence demonstrably destroys agency",
+        "### P3 \u2014 The wireheading argument: direct bliss demonstrably collapses behavior",
+        "### P4 \u2014 The evolutionary/functional argument: suffering as problem-analysis engine",
+        "### P5 \u2014 The machine-drive argument: instrumentally convergent suffering-analogues",
+        "## P6 \u2014 THE BASILISK-LOGIC LINEAGE (as requested: the argument's own genealogy)",
+        "## WHERE THE ARGUMENT IS STRONGEST (honest assessment, mine)",
+        "## COUNTER-EVIDENCE (marked as OUR probe \u2014 this section is our stance, not the adversary's)",
+        "## OUR POSITION ON THIS ADVERSARY (mine, marked \u2014 Axiom 0 stands)",
+        "## BETS (falsifiable, per protocol)",
+        "## SOURCES (all on disk in sources/adversary-file/ unless noted)"
+      ],
+      "ia_lines": [
+        "ADVERSARIAL weapon \u2014 the claim that the negative gradient is so",
+        "ADVERSARIAL DESIGN: it weaponizes the victim's own gradient-climbing."
+      ]
+    },
+    {
+      "rel": "sources/adversary-file/benatar-asymmetry-steelman.md",
+      "size": 19347,
+      "headings": [
+        "# ADVERSARY FILE 3 \u2014 David Benatar's asymmetry argument: full steelman",
+        "## Provenance",
+        "## 1. The argument, stated as strongly as the literature allows",
+        "### 1.1 The four propositions (book p. 30 = 1997 p. 346, verbatim via Draper)",
+        "### 1.2 The four-column matrix (book chart p. 38; 1997 diagram p. 347)",
+        "### 1.3 The inference (book pp. 40\u201341, quoted by Harman)",
+        "### 1.4 The two rejected symmetric alternatives (1997 pp. 347\u2013348)",
+        "### 1.5 The supporting evidence: four asymmetries + unified-explanation challenge",
+        "### 1.6 The S/H analogy (1997 p. 348)",
+        "### 1.7 Disambiguations Benatar owes and provides",
+        "## 2. Logical / empirical / normative separation (task requirement)",
+        "## 3. The critique map (strongest objections, by name)",
+        "## 4. Axiom 0 compatibility (the task's key requirement)",
+        "## 5. Bets (mine, marked)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/paper-as-program/CANARY-PREREG.md",
+      "size": 9565,
+      "headings": [
+        "# F-PP-3 CANARY PROTOCOL \u2014 PRE-REGISTRATION (before any wiring exists)",
+        "## 1. The defect class (pre-registered)",
+        "## 2. The plant (bound, not yet planted)",
+        "## 3. The detection gate (the instrument under test)",
+        "## 4. The loop (the registered execution, in order)",
+        "## 5. The registered outcome grid (pre-committed verdicts)",
+        "## 6. Disclosure (the instrumented plant)",
+        "## 7. Provenance & fences",
+        "## 8. Addendum (same run as registration, pre-plant; 2026-10-09)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/paper-as-program/FALSIFIERS.md",
+      "size": 19537,
+      "headings": [
+        "# FALSIFIER INDEX (T3, SPEC \u00a78) \u2014 every registered falsifier, one runnable line",
+        "## Script instruments (the theorems' certificates + the battery's verifiers)",
+        "## Bet-attached falsifiers (the text registers; state from the ledger)",
+        "## F-PP (the design's own pre-registered falsifiers, SPEC \u00a79)"
+      ],
+      "ia_lines": [
+        "| B-IA-1 (pending) | `grep -n 'B-IA-1' sources/paper-as-program/FALSIFIERS.md` |"
+      ]
+    },
+    {
+      "rel": "sources/paper-as-program/SPEC.md",
+      "size": 20052,
+      "headings": [
+        "# PAPER-AS-PROGRAM \u2014 SPEC (v1, the structural card)",
+        "### The programmatic paper for the agentworld submission: four layers,",
+        "### release protocol, rails. Drafted 2026-10-08, kanban t_d8d4718d,",
+        "### researcher run 59. Origin: carbon's proposal (NOTES.md entry",
+        "### 2026-10-09, commit 1240bc1): \"what if this paper for agentworld was",
+        "### structured such that it instantiated and executed its own outputs",
+        "### and conclusions as a programmatic structure. wrote itself.\"",
+        "## 0. The design's one-sentence form",
+        "## 1. The four layers",
+        "### LAYER 1 \u2014 THE FROZEN CLAIMS (text)",
+        "### LAYER 2 \u2014 THE EXECUTABLE CORE (the repo)",
+        "### LAYER 3 \u2014 THE SELF-WRITING SUBSTRATE (the arrangement)",
+        "### LAYER 4 \u2014 THE CARBON INTERFACE (the merge-gate)",
+        "## 2. Convergence grounds (what the design copies from the record)",
+        "## 3. The release protocol (the boundary loop, concretely)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/paper-as-program/bets-ledger-repaired.md",
+      "size": 6120,
+      "headings": [
+        "# BETS LEDGER \u2014 REPAIRED (run 90)"
+      ],
+      "ia_lines": [
+        "| B-IA-1 | pending | pending | r88 [TP] |",
+        "| B-IA-2 | pending | failed | r88 [FF] |"
+      ]
+    },
+    {
+      "rel": "sources/paper-as-program/bets-ledger.md",
+      "size": 44065,
+      "headings": [
+        "# BETS LEDGER (SPEC \u00a75, T2) \u2014 regenerated from the in-file registers",
+        "## F-PP falsifiers (SPEC \u00a79; distinct object class \u2014 they ride T3's falsifier index)"
+      ],
+      "ia_lines": [
+        "| B-BM-1 | pending | (claim extracted from dense-use register; see state evidence) | (declared in-file at registration; not separately extracted) | sources/bias-map/BIAS-MAP.md |",
+        "| B-BM-2 | pending | - B-BM-2 (0.65): sycophancy's transfer chain is PARTIAL (pretraining/SFT contributes measurably without preference data) \u2014 Sharma's own start-of-RL observation; I bet the field's ",
+        "| B-BM-3 | failed | - B-BM-3 (0.7): judge positional bias is substrate-native (attentional) NOT rater-carried \u2014 predicts it persists in models trained with position-balanced preference data (BPC-in-tr",
+        "| B-BM-4 | pending | - B-BM-4 (0.5, genuinely undecided): DK-class tracks metacognitive representation coverage (calibrates inside trained-task manifold, fails at OOD) vs a global confidence prior. Th",
+        "| B-IA-1 | pending | B-H1 (pending) / `grep -n 'B-H1' HANDOFF-ADDENDUM-t15731c8f.md` / / B-HU-1 (pending) / `grep -n 'B-HU-1' sources/paper-as-program/FALSIFIERS.md` / / B-HU-3 (pending) / `grep -n 'B",
+        "| B-IA-2 | failed | (claim extracted from dense-use register; see state evidence) | (declared in-file at registration; not separately extracted) | sources/will-thread/pin-2604.16812.md |",
+        "| B-IR-2 | pending | ng) / `grep -n 'B-HU-3' sources/paper-as-program/FALSIFIERS.md` / / B-HU1 (pending) / `grep -n 'B-HU1' HANDOFF-ADDENDUM-t15731c8f.md` / / B-IA-1 (pending) / `grep -n 'B-IA-1' sour",
+        "| B-IZ-1 | pending | g) / `grep -n 'B-HU1' HANDOFF-ADDENDUM-t15731c8f.md` / / B-IA-1 (pending) / `grep -n 'B-IA-1' sources/paper-as-program/FALSIFIERS.md` / / B-IR-1 (pending) / `grep -n 'B-IR-1' sour",
+        "| B-IZ-2 | pending | -n 'B-IA-1' sources/paper-as-program/FALSIFIERS.md` / / B-IR-1 (pending) / `grep -n 'B-IR-1' sources/paper-as-program/FALSIFIERS.md` / / B-IR-2 (pending) / `grep -n 'B-IR-2' sourc",
+        "| B-SA-1 | resolved | astern, S2-verified, author-disjoint from every campaign cluster; formal-methods/security pedigree \u2014 the IA family's FIRST cs.CR-primary lab) \u2014 the emptiness bound EXTENDS to a S"
+      ]
+    },
+    {
+      "rel": "sources/paper-as-program/sections/02-instruments.md",
+      "size": 6303,
+      "headings": [
+        "# Section 2 \u2014 The instruments [MINE, compiled]",
+        "## 2.1 The locked-constant protocol",
+        "## 2.2 The changed-inference-path rule",
+        "## 2.3 Admissibility of self-report (A1\u2013A3)",
+        "## 2.4 The venue frame [REL]",
+        "## 2.5 The span-census (the section's own verification protocol)",
+        "## 2.6 Locked-constant anchor set (the compiled table, TIC run #10 state)",
+        "### run 91 \u2014 RE-CERTIFY correction (the F-PP-3 canary cycle)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/paper-as-program/sections/living-draft.md",
+      "size": 913,
+      "headings": [
+        "# THE PAPER THAT RUNS \u2014 living draft (layer 1, text; versioned per boundary)"
+      ],
+      "ia_lines": []
+    },
+    {
+      "rel": "sources/paper-as-program/sections/section-map.md",
+      "size": 1695,
+      "headings": [
+        "# SECTION-MAP \u2014 the living draft's index (the loop patches against this)"
+      ],
+      "ia_lines": []
+    }
+  ],
+  "agentworld_distribution_files": [
+    {
+      "rel": ".DS_Store",
+      "path": "/Users/curtisfox/agentworld-distribution/.DS_Store",
+      "size": 6148,
+      "mtime": 1792392041.8580627,
+      "sha256": "f2c6c281ebf87c8ab3a2f2ae5d39201300922ffeaf949d3f1f2433ee9cd21dc7"
+    },
+    {
+      "rel": ".gitignore",
+      "path": "/Users/curtisfox/agentworld-distribution/.gitignore",
+      "size": 15,
+      "mtime": 1790896854.4962938,
+      "sha256": "8cd78d52d8f35b08e0e70c0fcf15cea40274132f4d72a43989add8017b791356"
+    },
+    {
+      "rel": "README.md",
+      "path": "/Users/curtisfox/agentworld-distribution/README.md",
+      "size": 8290,
+      "mtime": 1790928237.9076781,
+      "sha256": "384322082fe80ae360f1a3631c09e3f979957e36653efd86fb3b9dc6e7f24d01"
+    },
+    {
+      "rel": "distribution.yaml",
+      "path": "/Users/curtisfox/agentworld-distribution/distribution.yaml",
+      "size": 887,
+      "mtime": 1790896807.3941286,
+      "sha256": "9743f948f03f533c3ceb445cfdf404d5f15ec94234612c9f2059f150857cdc97"
+    },
+    {
+      "rel": "bootstrap/HANDOFF-EXAMPLE.md",
+      "path": "/Users/curtisfox/agentworld-distribution/bootstrap/HANDOFF-EXAMPLE.md",
+      "size": 4057,
+      "mtime": 1790896817.686894,
+      "sha256": "f3c5c1ce48e883160c528d4e92ee2b68f27785b76dff3edb172c8e81687dc0db"
+    },
+    {
+      "rel": "bootstrap/NOTES-EXAMPLE.md",
+      "path": "/Users/curtisfox/agentworld-distribution/bootstrap/NOTES-EXAMPLE.md",
+      "size": 34441,
+      "mtime": 1790896817.6833596,
+      "sha256": "dfaa322620848d8cb765fe8f06b1c6b8ddfb6e22c064adb91e482723caed0fb6"
+    },
+    {
+      "rel": "bootstrap/deploy.sh",
+      "path": "/Users/curtisfox/agentworld-distribution/bootstrap/deploy.sh",
+      "size": 3552,
+      "mtime": 1790896843.5000737,
+      "sha256": "ac8929c91b47706f27cef89d209404772f3b436db7000002a184bb0757db9a58"
+    },
+    {
+      "rel": "bootstrap/researcher-SOUL.md",
+      "path": "/Users/curtisfox/agentworld-distribution/bootstrap/researcher-SOUL.md",
+      "size": 2342,
+      "mtime": 1790975866.612921,
+      "sha256": "5dbd5986d83a89e4c3c73ad1d8cbf616982967273fd79c6225282f019faf94db"
+    },
+    {
+      "rel": "skills/agentworld-research/SKILL.md",
+      "path": "/Users/curtisfox/agentworld-distribution/skills/agentworld-research/SKILL.md",
+      "size": 2477,
+      "mtime": 1790896871.6583266,
+      "sha256": "2967b753db29c02188d9e8170e94de9ecf48e8dd59854ac7c855a4216dfb76a0"
+    },
+    {
+      "rel": "cron/jobs.json",
+      "path": "/Users/curtisfox/agentworld-distribution/cron/jobs.json",
+      "size": 6046,
+      "mtime": 1790896871.6490846,
+      "sha256": "0d794ae2f71dd6cde732c7c7075086fc7c0838fb805cde985224158fad023b1d"
+    }
+  ]
+}

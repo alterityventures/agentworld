@@ -1,0 +1,110 @@
+Command exited with code 1.
+
+There were sandbox errors that may or may not be related to the failure. If you think the failure is because of running in the sandbox, you can run the command again with `BypassSandbox` set to true to request explicit user permission.
+
+Command output:
+{
+  "vault_root": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024",
+  "item_count": 7,
+  "total_files_moved": 151253,
+  "total_bytes_moved": 7271210002,
+  "defanged_executables_count": 17,
+  "perm_errors": [
+    {
+      "source_path": "/Users/curtisfox/Library/LaunchAgents/ai.hermes.gateway.plist",
+      "error": "[Errno 1] Operation not permitted: '/Users/curtisfox/Library/LaunchAgents/ai.hermes.gateway.plist'"
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/bin/claude",
+      "error": "[Errno 1] Operation not permitted: '/Users/curtisfox/.local/bin/claude'"
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/share/claude",
+      "error": "[Errno 1] Operation not permitted: '/Users/curtisfox/.local/share/claude'"
+    },
+    {
+      "source_path": "/opt/homebrew/bin/claude",
+      "error": "[Errno 1] Operation not permitted: '/opt/homebrew/bin/claude'"
+    },
+    {
+      "source_path": "/Users/curtisfox/Desktop/.claude",
+      "error": "[Errno 1] Operation not permitted: '/Users/curtisfox/Desktop/.claude'"
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/bin/hermes",
+      "error": "[Errno 1] Operation not permitted: '/Users/curtisfox/.local/bin/hermes'"
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/bin/hermes-acp",
+      "error": "[Errno 1] Operation not permitted: '/Users/curtisfox/.local/bin/hermes-acp'"
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/bin/hermes-agent",
+      "error": "[Errno 1] Operation not permitted: '/Users/curtisfox/.local/bin/hermes-agent'"
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/bin/researcher",
+      "error": "[Errno 1] Operation not permitted: '/Users/curtisfox/.local/bin/researcher'"
+    },
+    {
+      "source_path": "/Applications/Telegram.app",
+      "error": "Cannot move the non-empty directory '/Applications/Telegram.app': Lacking write permission to '/Applications/Telegram.app'."
+    },
+    {
+      "source_path": "/Users/curtisfox/.local/bin/codegraph",
+      "error": "[Errno 1] Operation not permitted: '/Users/curtisfox/.local/bin/codegraph'"
+    },
+    {
+      "source_path": "/opt/homebrew/bin/codegraph",
+      "error": "[Errno 1] Operation not permitted: '/opt/homebrew/bin/codegraph'"
+    },
+    {
+      "source_path": "/opt/homebrew/lib/node_modules/@colbymchenry/codegraph",
+      "error": "Cannot move the non-empty directory '/opt/homebrew/lib/node_modules/@colbymchenry/codegraph': Lacking write permission to '/opt/homebrew/lib/node_modules/@colbymchenry/codegraph'."
+    }
+  ],
+  "items_summary": [
+    {
+      "src": "/Users/curtisfox/.claude",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.claude",
+      "files": 29,
+      "bytes": 2289124
+    },
+    {
+      "src": "/Users/curtisfox/.claude.json",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.claude.json",
+      "files": 1,
+      "bytes": 20856
+    },
+    {
+      "src": "/Users/curtisfox/.claude.json.backup",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.claude.json.backup",
+      "files": 1,
+      "bytes": 19858
+    },
+    {
+      "src": "/Users/curtisfox/Library/Caches/claude-cli-nodejs",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/Library/Caches/claude-cli-nodejs",
+      "files": 1,
+      "bytes": 693
+    },
+    {
+      "src": "/Users/curtisfox/.hermes",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.hermes",
+      "files": 150273,
+      "bytes": 6969766936
+    },
+    {
+      "src": "/Users/curtisfox/.codegraph",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.codegraph",
+      "files": 945,
+      "bytes": 289555592
+    },
+    {
+      "src": "/Users/curtisfox/.kimi-webbridge",
+      "dst": "/Users/curtisfox/shrike/Store-V2/agent-quarantine-20261024/home/.kimi-webbridge",
+      "files": 3,
+      "bytes": 9556943
+    }
+  ]
+}

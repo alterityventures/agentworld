@@ -1,0 +1,13 @@
+Command exited with code 1.
+
+Command output:
+Unreadable root file: /Users/curtisfox/Desktop/.claude/backups/.claude.json.backup.1777980231970 [Errno 13] Permission denied: '/Users/curtisfox/Desktop/.claude/backups/.claude.json.backup.1777980231970'
+Unreadable root file: /Users/curtisfox/Desktop/.claude/backups/.claude.json.backup.1777924894590 [Errno 13] Permission denied: '/Users/curtisfox/Desktop/.claude/backups/.claude.json.backup.1777924894590'
+Unreadable root file: /Users/curtisfox/Desktop/.claude/backups/.claude.json.backup.1777926616882 [Errno 13] Permission denied: '/Users/curtisfox/Desktop/.claude/backups/.claude.json.backup.1777926616882'
+Unreadable root file: /Users/curtisfox/Desktop/.claude/backups/.claude.json.backup.1777958305056 [Errno 13] Permission denied: '/Users/curtisfox/Desktop/.claude/backups/.claude.json.backup.1777958305056'
+Unreadable root file: /Users/curtisfox/Desktop/.claude/backups/.claude.json.backup.1777922255986 [Errno 13] Permission denied: '/Users/curtisfox/Desktop/.claude/backups/.claude.json.backup.1777922255986'
+Traceback (most recent call last):
+  File "<string>", line 22, in <module>
+    os.rename(src_root, renamed_to)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '/Users/curtisfox/Desktop/.claude' -> '/Users/curtisfox/Desktop/_quarantined_root_owned_claude'

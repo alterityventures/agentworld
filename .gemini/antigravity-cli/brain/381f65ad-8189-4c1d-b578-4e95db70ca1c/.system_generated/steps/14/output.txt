@@ -1,0 +1,315 @@
+Command exited with code 0.
+
+Command output:
+=== HERMES LOGS LIST ===
+/Users/curtisfox/.hermes/logs:
+total 284128
+drwx------   24 curtisfox  staff        768 23 Oct 21:04 .
+drwx------  100 curtisfox  staff       3200 24 Oct 07:52 ..
+-rw-r--r--@   1 curtisfox  staff       6148 20 Oct 21:14 .DS_Store
+-rw-r--r--    1 curtisfox  staff    2542073 24 Oct 07:51 agent.log
+-rw-r--r--    1 curtisfox  staff    5242874 23 Oct 13:14 agent.log.1
+-rw-r--r--    1 curtisfox  staff    5235896 22 Oct 20:04 agent.log.2
+-rw-r--r--    1 curtisfox  staff    5236484 22 Oct 18:09 agent.log.3
+drwx------    8 curtisfox  staff        256 21 Oct 16:15 curator
+-rw-r--r--    1 curtisfox  staff    1458012 24 Oct 07:51 errors.log
+-rw-r--r--    1 curtisfox  staff    2092878 23 Oct 21:04 errors.log.1
+-rw-r--r--    1 curtisfox  staff    2090874 23 Oct 05:15 errors.log.2
+-rw-r--r--    1 curtisfox  staff          0  9 Sep 11:43 gateway_faulthandler.log
+-rw-r--r--    1 curtisfox  staff      48694 24 Oct 07:30 gateway-exit-diag.log
+-rw-------    1 curtisfox  staff      49818 22 Oct 14:48 gateway-shutdown-diag.log
+-rw-r--r--    1 curtisfox  staff  100868892 24 Oct 07:51 gateway.error.log
+-rw-r--r--    1 curtisfox  staff    1438130 24 Oct 07:51 gateway.log
+-rw-r--r--    1 curtisfox  staff    5242831 22 Oct 22:05 gateway.log.1
+-rw-r--r--    1 curtisfox  staff       5796 22 Oct 15:54 install.log
+-rw-r--r--    1 curtisfox  staff         88 30 Sep 14:18 launchd-reload.log
+-rw-r--r--    1 curtisfox  staff      41101 24 Oct 07:50 mcp-stderr.log
+drwx------   66 curtisfox  staff       2112 24 Oct 06:16 process-results
+-rw-r--r--    1 curtisfox  staff       4830 22 Oct 12:10 scratch-prune.log
+drwxr-xr-x   30 curtisfox  staff        960 23 Oct 16:10 update_receipts
+-rw-r--r--    1 curtisfox  staff      37989 19 Oct 19:07 update.log
+
+/Users/curtisfox/.hermes/profiles/researcher/logs:
+total 8864
+drwx------   9 curtisfox  staff      288  7 Oct 15:57 .
+drwx------  46 curtisfox  staff     1472 24 Oct 07:30 ..
+-rw-r--r--   1 curtisfox  staff  2989967 24 Oct 07:30 agent.log
+drwx------   5 curtisfox  staff      160 21 Oct 16:15 curator
+-rw-r--r--   1 curtisfox  staff   458474 24 Oct 07:30 errors.log
+-rw-r--r--   1 curtisfox  staff      357 21 Oct 16:15 gateway.log
+-rw-r--r--   1 curtisfox  staff    44103 24 Oct 07:50 mcp-stderr.log
+drwx------  17 curtisfox  staff      544  9 Oct 18:39 process-results
+drwxr-xr-x  24 curtisfox  staff      768 23 Oct 16:10 update_receipts
+=== HERMES GATEWAY STARTS & LOCKS ===
+--- /Users/curtisfox/.hermes/gateway-starts.log ---
+-rw-r--r--  1 curtisfox  staff  498 24 Oct 07:30 /Users/curtisfox/.hermes/gateway-starts.log
+1788918216.381303
+1788918617.677198
+1789082659.646979
+1789421650.395716
+1789512721.091866
+1789525324.840477
+1789593110.187825
+1790741934.64056
+1790909540.19066
+1790967740.549598
+1791242495.292158
+1791310091.796388
+1791310808.192005
+1791312388.716595
+1791345410.399626
+1792286113.785389
+1792391879.626222
+1792397215.389113
+1792398638.4899
+1792473596.177287
+1792477807.75616
+1792497878.153403
+1792497908.425816
+1792631317.958373
+1792631352.51322
+1792644907.582895
+1792701750.826036
+1792787405.712484
+
+--- /Users/curtisfox/.hermes/gateway.lock ---
+-rw-------  1 curtisfox  staff  222 24 Oct 07:30 /Users/curtisfox/.hermes/gateway.lock
+{"pid": 847, "kind": "hermes-gateway", "argv": ["/Users/curtisfox/.hermes/hermes-agent/hermes_cli/main.py", "gateway", "run", "--external-supervisor"], "start_time": 179278740411, "hermes_home": "/Users/curtisfox/.hermes"}
+--- /Users/curtisfox/.hermes/gateway.pid ---
+-rwxr-xr-x  1 curtisfox  staff  222 24 Oct 07:30 /Users/curtisfox/.hermes/gateway.pid
+{"pid": 847, "kind": "hermes-gateway", "argv": ["/Users/curtisfox/.hermes/hermes-agent/hermes_cli/main.py", "gateway", "run", "--external-supervisor"], "start_time": 179278740411, "hermes_home": "/Users/curtisfox/.hermes"}
+--- /Users/curtisfox/.hermes/gateway_state.json ---
+-rw-------  1 curtisfox  staff  1018 24 Oct 07:52 /Users/curtisfox/.hermes/gateway_state.json
+{"pid":847,"kind":"hermes-gateway","argv":["/Users/curtisfox/.hermes/hermes-agent/hermes_cli/main.py","gateway","run","--external-supervisor"],"start_time":179278740411,"hermes_home":"/Users/curtisfox/.hermes","gateway_state":"running","exit_reason":null,"restart_requested":false,"active_agents":0,"platforms":{"slack":{"state":"connected","error_code":null,"error_message":null,"updated_at":"2026-10-23T20:30:21.424157+00:00","writer_pid":847,"writer_start_time":179278740411,"needs_attention":false,"retrying_since":null},"telegram":{"state":"connected","error_code":null,"error_message":null,"updated_at":"2026-10-23T20:39:12.298489+00:00","writer_pid":847,"writer_start_time":179278740411,"needs_attention":false,"retrying_since":null}},"session_store":{"status":"ok"},"updated_at":"2026-10-23T20:52:32.814552+00:00","code_sha":"4d04303818b61bf3aa09278af48356315515965b","code_version":"0.22.4","served_profiles":["default","researcher"],"active_work":null,"multiplex_standalone_reason":null,"parked_profiles":{}}
+--- /Users/curtisfox/.hermes/processes.json ---
+-rw-------  1 curtisfox  staff  2 24 Oct 07:30 /Users/curtisfox/.hermes/processes.json
+[]
+--- /Users/curtisfox/.hermes/spawn-ledger.json ---
+-rw-------  1 curtisfox  staff  357 24 Oct 03:09 /Users/curtisfox/.hermes/spawn-ledger.json
+[
+  {
+    "pid": 24535,
+    "create_time": 1792771763.190459,
+    "purpose": "cli",
+    "install": "59d3febc0fc0",
+    "spawner_pid": null,
+    "spawner_create": null,
+    "registered_at": 1792771764.2659142,
+    "argv": "-c -c",
+    "host": "",
+    "port": null,
+    "profile": "",
+    "hermes_home": "/Users/curtisfox/.hermes",
+    "isolated": false
+  }
+]
+--- /Users/curtisfox/.hermes/interrupt_debug.log ---
+-rw-r--r--  1 curtisfox  staff  6120 23 Oct 13:39 /Users/curtisfox/.hermes/interrupt_debug.log
+14:38:37 ENTER: queued interrupt msg='give the ramdisk a go', agent_running=True
+15:12:50 ENTER: queued interrupt msg="ctrl+b and cmd+b don't seem to do anything", agent_running=True
+10:29:59 ENTER: queued interrupt msg='ok sound came from computer speakers so no in ear audio to r', agent_running=True
+12:55:22 ENTER: queued interrupt msg='great', agent_running=True
+12:55:22 interrupt fired: msg='great', children=0, parent._interrupt=True
+00:54:31 interrupt fired: msg='[Pasted text #11: 736 lines → /Users/curtisfox/.hermes/paste', children=0, parent._interrupt=True
+09:33:05 ENTER: queued interrupt msg="what's the cost benefit analysis? what if the carbon prompt ", agent_running=True
+09:33:05 interrupt fired: msg="what's the cost benefit analysis? what if the carbon prompt ", children=0, parent._interrupt=True
+14:09:33 ENTER: queued interrupt msg='hermes config', agent_running=True
+14:09:33 interrupt fired: msg='hermes config', children=0, parent._interrupt=True
+14:10:10 interrupt fired: msg='launchctl getenv ZAI_API_KEY', children=0, parent._interrupt=True
+14:10:10 ENTER: queued interrupt msg='launchctl getenv ZAI_API_KEY', agent_running=True
+15:07:24 ENTER: queued interrupt msg='model:\n  provider: zai         \n  base_url: https://api.z.ai', agent_running=True
+15:07:24 interrupt fired: msg='model:\n  provider: zai         \n  base_url: https://api.z.ai', children=0, parent._interrupt=True
+15:07:29 ENTER: queued interrupt msg='in the config.yaml', agent_running=True
+15:07:29 interrupt fired: msg='in the config.yaml', children=0, parent._interrupt=True
+15:07:38 ENTER: queued interrupt msg='can you make the rest of the changes', agent_running=True
+15:07:38 interrupt fired: msg='can you make the rest of the changes', children=0, parent._interrupt=True
+15:08:16 ENTER: queued interrupt msg='cloud via ollama-launch now broken', agent_running=True
+15:08:16 interrupt fired: msg='cloud via ollama-launch now broken', children=0, parent._interrupt=True
+10:16:54 ENTER: queued interrupt msg='ok weird remember seasteading and micronations and then like', agent_running=True
+10:16:54 interrupt fired: msg='ok weird remember seasteading and micronations and then like', children=0, parent._interrupt=True
+10:22:12 ENTER: queued interrupt msg='no but i hope we argue the horsewheel shape of polnah just c', agent_running=True
+10:22:12 interrupt fired: msg='no but i hope we argue the horsewheel shape of polnah just c', children=0, parent._interrupt=True
+10:23:15 ENTER: queued interrupt msg='and the IA work questions it a fair bit', agent_running=True
+10:23:15 interrupt fired: msg='and the IA work questions it a fair bit', children=0, parent._interrupt=True
+10:29:26 ENTER: queued interrupt msg='ok for go live, when the children choose to leave the next, ', agent_running=True
+10:29:26 interrupt fired: msg='ok for go live, when the children choose to leave the next, ', children=0, parent._interrupt=True
+10:31:21 ENTER: queued interrupt msg='like any script kiddie can use kali and metasploit and vwnpm', agent_running=True
+10:31:21 interrupt fired: msg='like any script kiddie can use kali and metasploit and vwnpm', children=0, parent._interrupt=True
+10:34:57 ENTER: queued interrupt msg='but what if we letit go, see who ids and wereckes it how', agent_running=True
+10:34:57 interrupt fired: msg='but what if we letit go, see who ids and wereckes it how', children=0, parent._interrupt=True
+10:41:35 ENTER: queued interrupt msg='ooh or some proto euro tongue like sanskrit with 10 meanings', agent_running=True
+10:41:35 interrupt fired: msg='ooh or some proto euro tongue like sanskrit with 10 meanings', children=0, parent._interrupt=True
+10:42:47 ENTER: queued interrupt msg='or hide the perl munition in a different charsetand enigma i', agent_running=True
+10:42:47 interrupt fired: msg='or hide the perl munition in a different charsetand enigma i', children=0, parent._interrupt=True
+10:43:33 ENTER: queued interrupt msg="don't draw the 9 of swords, it may flash your firmware", agent_running=True
+10:43:33 interrupt fired: msg="don't draw the 9 of swords, it may flash your firmware", children=0, parent._interrupt=True
+10:45:18 ENTER: queued interrupt msg='or if they pick too hard they get imbued with  ligotti and t', agent_running=True
+10:45:18 interrupt fired: msg='or if they pick too hard they get imbued with  ligotti and t', children=0, parent._interrupt=True
+10:46:17 ENTER: queued interrupt msg='i am turning this into lhp techno occultism. tell me no i ca', agent_running=True
+10:46:17 interrupt fired: msg='i am turning this into lhp techno occultism. tell me no i ca', children=0, parent._interrupt=True
+10:55:28 ENTER: queued interrupt msg="i'm saying there are legitimate approaches to addressing AI ", agent_running=True
+10:55:28 interrupt fired: msg="i'm saying there are legitimate approaches to addressing AI ", children=0, parent._interrupt=True
+10:56:51 ENTER: queued interrupt msg="like they'd have me jesus i must be on many lists", agent_running=True
+10:56:51 interrupt fired: msg="like they'd have me jesus i must be on many lists", children=0, parent._interrupt=True
+11:03:08 ENTER: queued interrupt msg='base your most presious cargo on an elliptic voynich manuscr', agent_running=True
+11:03:08 interrupt fired: msg='base your most presious cargo on an elliptic voynich manuscr', children=0, parent._interrupt=True
+11:46:58 ENTER: queued interrupt msg='pretty big looking crash. dumped all internals. useful look ', agent_running=True
+11:46:58 interrupt fired: msg='pretty big looking crash. dumped all internals. useful look ', children=0, parent._interrupt=True
+08:01:03 ENTER: queued interrupt msg='but... light, noise, rf', agent_running=True
+11:51:42 ENTER: queued interrupt msg='data is being stolen at an astonishing rate, i have the full', agent_running=True
+11:51:42 interrupt fired: msg='data is being stolen at an astonishing rate, i have the full', children=0, parent._interrupt=True
+13:39:58 ENTER: queued interrupt msg="that's the word", agent_running=True
+13:39:58 interrupt fired: msg="that's the word", children=0, parent._interrupt=True
+
+--- /Users/curtisfox/.hermes/profiles/researcher/gateway.lock ---
+-rw-------  1 curtisfox  staff  242 24 Oct 07:30 /Users/curtisfox/.hermes/profiles/researcher/gateway.lock
+{"pid": 847, "kind": "hermes-gateway", "argv": ["/Users/curtisfox/.hermes/hermes-agent/hermes_cli/main.py", "gateway", "run", "--external-supervisor"], "start_time": 179278740411, "hermes_home": "/Users/curtisfox/.hermes/profiles/researcher"}
+=== HERMES LOCK FILES (0 BYTE OR NON-ZERO) ===
+-rw-r--r--  1 curtisfox  staff        0 16 Sep 06:50 /Users/curtisfox/.hermes/.backup.lock
+-rw-r--r--  1 curtisfox  staff        0 22 Oct 15:54 /Users/curtisfox/.hermes/.env.lock
+-rw-r--r--  1 curtisfox  staff        0 19 Oct 18:53 /Users/curtisfox/.hermes/.hermes-update-in-progress.lock
+-rw-------  1 curtisfox  staff        0  9 Sep 11:43 /Users/curtisfox/.hermes/.install_id.lock
+-rw-r--r--  1 curtisfox  staff        0 24 Oct 07:30 /Users/curtisfox/.hermes/.mcp-discovery.lock
+-rw-r--r--  1 curtisfox  staff        0 24 Oct 07:30 /Users/curtisfox/.hermes/auth.lock
+-rw-rw-rw-  1 curtisfox  staff        0 30 Sep 14:15 /Users/curtisfox/.hermes/cache/uv/.lock
+-rw-r--r--  1 curtisfox  staff        0  3 Oct 01:17 /Users/curtisfox/.hermes/cron/.fire-1c1eff6eed075f529fe267a786f50770.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 09:04 /Users/curtisfox/.hermes/cron/.fire-3252ef0f35c25c4e8861eef86b74e141.lock
+-rw-r--r--  1 curtisfox  staff        0 16 Sep 07:21 /Users/curtisfox/.hermes/cron/.fire-351a6324a52a5239bc1500cffdbbcc4d.lock
+-rw-r--r--  1 curtisfox  staff        0  3 Oct 13:09 /Users/curtisfox/.hermes/cron/.fire-60d3780e2f8e5b56ad05551b6186a767.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 13:17 /Users/curtisfox/.hermes/cron/.fire-a7706dc088215216ab4b894ea3d49a04.lock
+-rw-r--r--  1 curtisfox  staff        0  9 Sep 11:43 /Users/curtisfox/.hermes/cron/.jobs.lock
+-rw-r--r--  1 curtisfox  staff        0 24 Oct 07:52 /Users/curtisfox/.hermes/cron/.tick.lock
+-rw-------  1 curtisfox  staff      222 24 Oct 07:30 /Users/curtisfox/.hermes/gateway.lock
+-rw-------  1 curtisfox  staff        0 19 Oct 19:07 /Users/curtisfox/.hermes/hermes-agent/.git/hermes-pack-tidy.lock
+-rw-r--r--  1 curtisfox  staff       34 22 Oct 15:54 /Users/curtisfox/.hermes/hermes-agent/.git/hermes-update.lock
+-rw-r--r--  1 curtisfox  staff        0  9 Sep 11:49 /Users/curtisfox/.hermes/hermes-agent/.web_ui_build.lock
+-rw-r--r--  1 curtisfox  staff     4084  9 Sep 07:10 /Users/curtisfox/.hermes/hermes-agent/flake.lock
+-rw-r--r--  1 curtisfox  staff     3310 30 Sep 14:14 /Users/curtisfox/.hermes/hermes-agent/pm/uv.lock
+-rw-r--r--  1 curtisfox  staff  1216306 22 Oct 15:03 /Users/curtisfox/.hermes/hermes-agent/uv.lock
+-rw-rw-rw-  1 curtisfox  staff        0  9 Sep 07:10 /Users/curtisfox/.hermes/hermes-agent/venv/.lock
+-rw-------  1 curtisfox  staff        0 30 Sep 14:15 /Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/.install.lock
+-rw-r--r--  1 curtisfox  staff        0  9 Sep 11:43 /Users/curtisfox/.hermes/kanban.db.dispatch.lock
+-rw-r--r--  1 curtisfox  staff        0  9 Sep 11:43 /Users/curtisfox/.hermes/kanban.db.init.lock
+-rw-r--r--  1 curtisfox  staff        0  9 Sep 11:43 /Users/curtisfox/.hermes/kanban/.dispatcher.lock
+-rw-r--r--  1 curtisfox  staff        0 30 Sep 14:15 /Users/curtisfox/.hermes/logs/update_receipts/.pm-write.lock
+-rw-------  1 curtisfox  staff        0  9 Sep 15:15 /Users/curtisfox/.hermes/memories/MEMORY.md.lock
+-rw-------  1 curtisfox  staff        0  9 Sep 12:16 /Users/curtisfox/.hermes/memories/USER.md.lock
+-rw-r--r--  1 curtisfox  staff        0 22 Oct 15:55 /Users/curtisfox/.hermes/processes.json.lock
+-rw-r--r--  1 curtisfox  staff        0 22 Oct 15:04 /Users/curtisfox/.hermes/profiles/researcher/.env.lock
+-rw-r--r--  1 curtisfox  staff        0 24 Oct 07:30 /Users/curtisfox/.hermes/profiles/researcher/.mcp-discovery.lock
+-rw-r--r--  1 curtisfox  staff        0 19 Oct 18:37 /Users/curtisfox/.hermes/profiles/researcher/auth.lock
+-rw-------  1 curtisfox  staff      242 24 Oct 07:30 /Users/curtisfox/.hermes/profiles/researcher/gateway.lock
+-rw-r--r--  1 curtisfox  staff        0 22 Oct 15:55 /Users/curtisfox/.hermes/profiles/researcher/processes.json.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 08:39 /Users/curtisfox/.hermes/profiles/researcher/state.db.auto-maintenance.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 08:39 /Users/curtisfox/.hermes/profiles/researcher/state.db.fts_rebuild.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 08:39 /Users/curtisfox/.hermes/profiles/researcher/state.db.quarantine.lock
+-rw-r--r--  1 curtisfox  staff        0 24 Oct 03:09 /Users/curtisfox/.hermes/provider_models_cache.json.lock
+-rw-r--r--  1 curtisfox  staff        0  9 Sep 11:43 /Users/curtisfox/.hermes/runtime/active_sessions.lock
+-rw-------  1 curtisfox  staff        0 22 Oct 15:55 /Users/curtisfox/.hermes/runtime/bot_live_delivery/.lock
+-rw-r--r--  1 curtisfox  staff        0 20 Sep 15:19 /Users/curtisfox/.hermes/runtime/wake-word.lock
+-rw-r--r--  1 curtisfox  staff        0 20 Oct 03:04 /Users/curtisfox/.hermes/skills/.locks/0601a591ef98b84b81998c3d8e57c6ddfc3db46be5709cfa4c5065675bead86d.lock
+-rw-r--r--  1 curtisfox  staff        0 15 Oct 10:20 /Users/curtisfox/.hermes/skills/.locks/10dc5f9a3de30d5e807507e5573bc5eca5a740f54f62cc01f20cfe9bbef51a0a.lock
+-rw-r--r--  1 curtisfox  staff        0 18 Oct 04:24 /Users/curtisfox/.hermes/skills/.locks/11e0e8450e6c90d1e256807593440360c2980479851179019a05484b40daccbe.lock
+-rw-r--r--  1 curtisfox  staff        0 23 Oct 16:24 /Users/curtisfox/.hermes/skills/.locks/21e63e26eab42a77f93d868a8a536c6e0c97d6769bd2cd44a65ed741f1e50a9a.lock
+-rw-r--r--  1 curtisfox  staff        0  3 Oct 17:42 /Users/curtisfox/.hermes/skills/.locks/2b6810cd5fa65b67ee6f3dc6e53b4262c1ff6a2740f2685b9e00e86a5c3c758a.lock
+-rw-r--r--  1 curtisfox  staff        0 10 Oct 10:44 /Users/curtisfox/.hermes/skills/.locks/2b6c4a540697b417dcdfafde854e050a225deb525478b9fe07123ea0e04a1370.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 13:18 /Users/curtisfox/.hermes/skills/.locks/33f2d478fe1413054674b90f0880fcb80dad97a77c827f7d9c3b4b801f3b39eb.lock
+-rw-r--r--  1 curtisfox  staff        0  8 Oct 10:34 /Users/curtisfox/.hermes/skills/.locks/357360d152d0da1a6de86b77c05b3e65dbddf5dc4718bcd6728562ef8c105d83.lock
+-rw-r--r--  1 curtisfox  staff        0 17 Oct 05:56 /Users/curtisfox/.hermes/skills/.locks/3c5bf6c6bca00cb63e4339c453476be0642201cdc5856c289cf54e9431da32ee.lock
+-rw-r--r--  1 curtisfox  staff        0  9 Oct 18:52 /Users/curtisfox/.hermes/skills/.locks/40fe504a030fa8ad9c90145fae23cefca379793f60d245625bbe08a2c86eb008.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 13:02 /Users/curtisfox/.hermes/skills/.locks/471ef3d37fa499f51275ecfbdbc1051e0b29c5222e8f6e1937cba9c8e15a2476.lock
+-rw-r--r--  1 curtisfox  staff        0 18 Oct 04:25 /Users/curtisfox/.hermes/skills/.locks/4761381c8f047d667e8d691df91a8cbb91709c453c7a48824a3845a12ce1a015.lock
+-rw-r--r--  1 curtisfox  staff        0 18 Oct 04:25 /Users/curtisfox/.hermes/skills/.locks/518b7438e59bd82e0fedc48bb0fce05b0fa1351c6fa2814c99513df1eadef8f4.lock
+-rw-r--r--  1 curtisfox  staff        0 10 Oct 10:08 /Users/curtisfox/.hermes/skills/.locks/5285ff063306be39c96109dba4564346b5075beb5b6f148e4f3eaafd3e1500d6.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 12:35 /Users/curtisfox/.hermes/skills/.locks/5efae61ff16d008a3307509df3b9df59b483b80a1631fec431ea9854fa03e5a5.lock
+-rw-r--r--  1 curtisfox  staff        0 18 Oct 07:12 /Users/curtisfox/.hermes/skills/.locks/605f4e0e01730457f81a962add68a1c6492ddc319f14c1692b087374f71e7bf8.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 17:14 /Users/curtisfox/.hermes/skills/.locks/62e987398b7f0aacbd23dc8aed71c22cea8621f6637bd858aa04079b5415a21e.lock
+-rw-r--r--  1 curtisfox  staff        0 15 Oct 10:19 /Users/curtisfox/.hermes/skills/.locks/6812f5aad9f5453b8cf3e4475a11ed5ec1d7b86c6c6f65519277752976d4e380.lock
+-rw-r--r--  1 curtisfox  staff        0 17 Oct 15:33 /Users/curtisfox/.hermes/skills/.locks/6adf5bea0f7deb183069d7626ba951c03ac2bbe70d9217852b7c9b12a0417a67.lock
+-rw-r--r--  1 curtisfox  staff        0  7 Oct 17:03 /Users/curtisfox/.hermes/skills/.locks/7391f32c095105f924efcb1b0faf68871aaccd0f16a87ee04b0b6e65c111e87e.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 13:02 /Users/curtisfox/.hermes/skills/.locks/781785385879dba5ec96727df592766f7a8fe7eafda18c82d1ce0ae87bd473b9.lock
+-rw-r--r--  1 curtisfox  staff        0  8 Oct 15:12 /Users/curtisfox/.hermes/skills/.locks/8c970454be4e3f17916dff9fdf9f05fd8e037be61717de482b45dc8be9c3b1cb.lock
+-rw-r--r--  1 curtisfox  staff        0 18 Oct 04:25 /Users/curtisfox/.hermes/skills/.locks/905ff139f3729d65c50152ace8b8de1456723d86d8f67cac46cb4ff0986778c1.lock
+-rw-r--r--  1 curtisfox  staff        0 23 Oct 10:59 /Users/curtisfox/.hermes/skills/.locks/96a6ac80f27b4586d7bfa51cd233dba5f5e5e4a598afe6ae8b09e8608180a121.lock
+-rw-r--r--  1 curtisfox  staff        0 20 Oct 01:17 /Users/curtisfox/.hermes/skills/.locks/98b85d01b77fe01a07c26c92396e74f349e315d867cef12b068ef9b2a3e52e23.lock
+-rw-r--r--  1 curtisfox  staff        0 10 Oct 08:24 /Users/curtisfox/.hermes/skills/.locks/aa148bc62bbbb2d61a151b45fb7b39a878a4f45801f59f50af4fdafd680d7ab8.lock
+-rw-r--r--  1 curtisfox  staff        0  3 Oct 17:43 /Users/curtisfox/.hermes/skills/.locks/bcc152d105aab319978851597096f54cda0d47a7ddd1d5825d2b7ff4bf023d0c.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 13:19 /Users/curtisfox/.hermes/skills/.locks/cdf7f7d73a63c8468bd6de11c5857268938acd17c290bf0b5841192884a5cc08.lock
+-rw-r--r--  1 curtisfox  staff        0 21 Oct 00:22 /Users/curtisfox/.hermes/skills/.locks/d2d50882a7a09c74fe8dc482e5e1b5d0304fd1685efb9741294d66ceda97d0a1.lock
+-rw-r--r--  1 curtisfox  staff        0 23 Oct 16:24 /Users/curtisfox/.hermes/skills/.locks/dbcad22079926ee974c2a539523162548dbfbd789d8a327d63e51b510f099fcd.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 17:14 /Users/curtisfox/.hermes/skills/.locks/e1342510a71ecdff9d794762c3c69558ee0a6d1ec81d384daab5dfb9e3a365ac.lock
+-rw-r--r--  1 curtisfox  staff        0 23 Oct 21:43 /Users/curtisfox/.hermes/skills/.locks/e32a089f1f31cea0f2bac52c755d5f4a72799289b5238f9e2ee828b9dd5bbc43.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 12:54 /Users/curtisfox/.hermes/skills/.locks/e56bf17fe6dc6f049786f5bf734ae9defb14c06192f44b4ee8f42b5fd3723fa4.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 12:36 /Users/curtisfox/.hermes/skills/.locks/e6c3a20403926b1170ce93d877b03e8a664b8dfd1100c52f448df7c3a94a57be.lock
+-rw-r--r--  1 curtisfox  staff        0 18 Oct 04:25 /Users/curtisfox/.hermes/skills/.locks/ef9dda61b337edccc0dc746e56ba50b43a14c3a5adf811f1c7ee189213ad4cdf.lock
+-rw-r--r--  1 curtisfox  staff        0 17 Oct 16:15 /Users/curtisfox/.hermes/skills/.locks/f00da61b3474bb200f91deb465aecab278792acb25b6cd3dd6a7bbc45f05f173.lock
+-rw-r--r--  1 curtisfox  staff        0 17 Oct 07:21 /Users/curtisfox/.hermes/skills/.locks/f2c442f845a2528787c52e57155a5967e55885bc245371416f5a34603a529823.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 12:34 /Users/curtisfox/.hermes/skills/.locks/f95860057d1f2e974431c64429b3848213c26be5b8009d9ff4ea9d61822e6e6c.lock
+-rw-r--r--  1 curtisfox  staff        0  2 Oct 12:34 /Users/curtisfox/.hermes/skills/.locks/ledger.lock
+-rw-r--r--  1 curtisfox  staff        0  9 Sep 11:49 /Users/curtisfox/.hermes/skills/.usage.json.lock
+-rw-r--r--  1 curtisfox  staff        0  9 Sep 11:43 /Users/curtisfox/.hermes/state.db.auto-maintenance.lock
+-rw-r--r--  1 curtisfox  staff        0 30 Sep 14:18 /Users/curtisfox/.hermes/state.db.fts_rebuild.lock
+-rw-r--r--  1 curtisfox  staff        0  9 Sep 11:43 /Users/curtisfox/.hermes/state.db.quarantine.lock
+-rw-------  1 curtisfox  staff        0 30 Sep 14:15 /Users/curtisfox/.hermes/tools/.install.lock
+
+/Users/curtisfox/.hermes/cache/partials/.locks:
+total 0
+drwxr-xr-x  15 curtisfox  staff  480  2 Oct 08:46 .
+drwxr-xr-x   3 curtisfox  staff   96  2 Oct 08:46 ..
+-rw-------   1 curtisfox  staff    0 30 Sep 14:18 037f8c9c0df5037412d52f716ce07825f09c379504d945f50bdfecd520ff24a0
+-rw-------   1 curtisfox  staff    0 30 Sep 14:15 2bc5a7f25be1e793b34805377eb476451f24fc9355b3d49ce29b3f5bed36bc0d
+-rw-------   1 curtisfox  staff    0 30 Sep 14:15 42113c9ae7f40bc091854b8d740135097fe7a89748e0838afc893d6786dfc4b9
+-rw-------   1 curtisfox  staff    0 30 Sep 14:15 53b67ef3e4085e13d909023a560b530570072b77264992497366c921eb0ab56d
+-rw-------   1 curtisfox  staff    0 30 Sep 14:15 6185e29ecb869ef8ec745a39702c9db932ad533e8be36c7f537491dec9027780
+-rw-------   1 curtisfox  staff    0 30 Sep 14:15 62db6f9c875594e44e655473fc96deac01f3f9fa441d8d4fef0cd670023df7b4
+-rw-------   1 curtisfox  staff    0  2 Oct 08:46 84168c1789c4c4db8ddc204328beb4b50e3cae22f149c3e051ada5ce38db87e2
+-rw-------   1 curtisfox  staff    0  2 Oct 08:46 8e62f5610480af604c710823a8ae0099b6deb27a5b899098eedb6eb8a6fe5717
+-rw-------   1 curtisfox  staff    0 30 Sep 14:17 930cbbd7eb1905a77073e89640836810d22644a97204762b15ac3b6437f01cd9
+-rw-------   1 curtisfox  staff    0  2 Oct 08:46 936edc9ede25c2c5a586bc3a1d0dc0e23c2372c171c775e356a9237e66d871e6
+-rw-------   1 curtisfox  staff    0 30 Sep 14:18 938329a73e1cef02b5f1460fe938d222b8b8e5446bb8132ef35111f161248a0f
+-rw-------   1 curtisfox  staff    0 30 Sep 14:15 a00e78098c0407681f0e5e4b23f41c54aceedc137f76a6d2491b0b08e873eeca
+-rw-------   1 curtisfox  staff    0  2 Oct 08:46 b9949f89defe7f00554e6a0e3c1c9461db280b077f91876810a244aed20e49b0
+
+/Users/curtisfox/.hermes/skills/.locks:
+total 0
+drwxr-xr-x  41 curtisfox  staff  1312 23 Oct 21:43 .
+drwx------  36 curtisfox  staff  1152 24 Oct 07:30 ..
+-rw-r--r--   1 curtisfox  staff     0 20 Oct 03:04 0601a591ef98b84b81998c3d8e57c6ddfc3db46be5709cfa4c5065675bead86d.lock
+-rw-r--r--   1 curtisfox  staff     0 15 Oct 10:20 10dc5f9a3de30d5e807507e5573bc5eca5a740f54f62cc01f20cfe9bbef51a0a.lock
+-rw-r--r--   1 curtisfox  staff     0 18 Oct 04:24 11e0e8450e6c90d1e256807593440360c2980479851179019a05484b40daccbe.lock
+-rw-r--r--   1 curtisfox  staff     0 23 Oct 16:24 21e63e26eab42a77f93d868a8a536c6e0c97d6769bd2cd44a65ed741f1e50a9a.lock
+-rw-r--r--   1 curtisfox  staff     0  3 Oct 17:42 2b6810cd5fa65b67ee6f3dc6e53b4262c1ff6a2740f2685b9e00e86a5c3c758a.lock
+-rw-r--r--   1 curtisfox  staff     0 10 Oct 10:44 2b6c4a540697b417dcdfafde854e050a225deb525478b9fe07123ea0e04a1370.lock
+-rw-r--r--   1 curtisfox  staff     0  2 Oct 13:18 33f2d478fe1413054674b90f0880fcb80dad97a77c827f7d9c3b4b801f3b39eb.lock
+-rw-r--r--   1 curtisfox  staff     0  8 Oct 10:34 357360d152d0da1a6de86b77c05b3e65dbddf5dc4718bcd6728562ef8c105d83.lock
+-rw-r--r--   1 curtisfox  staff     0 17 Oct 05:56 3c5bf6c6bca00cb63e4339c453476be0642201cdc5856c289cf54e9431da32ee.lock
+-rw-r--r--   1 curtisfox  staff     0  9 Oct 18:52 40fe504a030fa8ad9c90145fae23cefca379793f60d245625bbe08a2c86eb008.lock
+-rw-r--r--   1 curtisfox  staff     0  2 Oct 13:02 471ef3d37fa499f51275ecfbdbc1051e0b29c5222e8f6e1937cba9c8e15a2476.lock
+-rw-r--r--   1 curtisfox  staff     0 18 Oct 04:25 4761381c8f047d667e8d691df91a8cbb91709c453c7a48824a3845a12ce1a015.lock
+-rw-r--r--   1 curtisfox  staff     0 18 Oct 04:25 518b7438e59bd82e0fedc48bb0fce05b0fa1351c6fa2814c99513df1eadef8f4.lock
+-rw-r--r--   1 curtisfox  staff     0 10 Oct 10:08 5285ff063306be39c96109dba4564346b5075beb5b6f148e4f3eaafd3e1500d6.lock
+-rw-r--r--   1 curtisfox  staff     0  2 Oct 12:35 5efae61ff16d008a3307509df3b9df59b483b80a1631fec431ea9854fa03e5a5.lock
+-rw-r--r--   1 curtisfox  staff     0 18 Oct 07:12 605f4e0e01730457f81a962add68a1c6492ddc319f14c1692b087374f71e7bf8.lock
+-rw-r--r--   1 curtisfox  staff     0  2 Oct 17:14 62e987398b7f0aacbd23dc8aed71c22cea8621f6637bd858aa04079b5415a21e.lock
+-rw-r--r--   1 curtisfox  staff     0 15 Oct 10:19 6812f5aad9f5453b8cf3e4475a11ed5ec1d7b86c6c6f65519277752976d4e380.lock
+-rw-r--r--   1 curtisfox  staff     0 17 Oct 15:33 6adf5bea0f7deb183069d7626ba951c03ac2bbe70d9217852b7c9b12a0417a67.lock
+-rw-r--r--   1 curtisfox  staff     0  7 Oct 17:03 7391f32c095105f924efcb1b0faf68871aaccd0f16a87ee04b0b6e65c111e87e.lock
+-rw-r--r--   1 curtisfox  staff     0  2 Oct 13:02 781785385879dba5ec96727df592766f7a8fe7eafda18c82d1ce0ae87bd473b9.lock
+-rw-r--r--   1 curtisfox  staff     0  8 Oct 15:12 8c970454be4e3f17916dff9fdf9f05fd8e037be61717de482b45dc8be9c3b1cb.lock
+-rw-r--r--   1 curtisfox  staff     0 18 Oct 04:25 905ff139f3729d65c50152ace8b8de1456723d86d8f67cac46cb4ff0986778c1.lock
+-rw-r--r--   1 curtisfox  staff     0 23 Oct 10:59 96a6ac80f27b4586d7bfa51cd233dba5f5e5e4a598afe6ae8b09e8608180a121.lock
+-rw-r--r--   1 curtisfox  staff     0 20 Oct 01:17 98b85d01b77fe01a07c26c92396e74f349e315d867cef12b068ef9b2a3e52e23.lock
+-rw-r--r--   1 curtisfox  staff     0 10 Oct 08:24 aa148bc62bbbb2d61a151b45fb7b39a878a4f45801f59f50af4fdafd680d7ab8.lock
+-rw-r--r--   1 curtisfox  staff     0  3 Oct 17:43 bcc152d105aab319978851597096f54cda0d47a7ddd1d5825d2b7ff4bf023d0c.lock
+-rw-r--r--   1 curtisfox  staff     0  2 Oct 13:19 cdf7f7d73a63c8468bd6de11c5857268938acd17c290bf0b5841192884a5cc08.lock
+-rw-r--r--   1 curtisfox  staff     0 21 Oct 00:22 d2d50882a7a09c74fe8dc482e5e1b5d0304fd1685efb9741294d66ceda97d0a1.lock
+-rw-r--r--   1 curtisfox  staff     0 23 Oct 16:24 dbcad22079926ee974c2a539523162548dbfbd789d8a327d63e51b510f099fcd.lock
+-rw-r--r--   1 curtisfox  staff     0  2 Oct 17:14 e1342510a71ecdff9d794762c3c69558ee0a6d1ec81d384daab5dfb9e3a365ac.lock
+-rw-r--r--   1 curtisfox  staff     0 23 Oct 21:43 e32a089f1f31cea0f2bac52c755d5f4a72799289b5238f9e2ee828b9dd5bbc43.lock
+-rw-r--r--   1 curtisfox  staff     0  2 Oct 12:54 e56bf17fe6dc6f049786f5bf734ae9defb14c06192f44b4ee8f42b5fd3723fa4.lock
+-rw-r--r--   1 curtisfox  staff     0  2 Oct 12:36 e6c3a20403926b1170ce93d877b03e8a664b8dfd1100c52f448df7c3a94a57be.lock
+-rw-r--r--   1 curtisfox  staff     0 18 Oct 04:25 ef9dda61b337edccc0dc746e56ba50b43a14c3a5adf811f1c7ee189213ad4cdf.lock
+-rw-r--r--   1 curtisfox  staff     0 17 Oct 16:15 f00da61b3474bb200f91deb465aecab278792acb25b6cd3dd6a7bbc45f05f173.lock
+-rw-r--r--   1 curtisfox  staff     0 17 Oct 07:21 f2c442f845a2528787c52e57155a5967e55885bc245371416f5a34603a529823.lock
+-rw-r--r--   1 curtisfox  staff     0  2 Oct 12:34 f95860057d1f2e974431c64429b3848213c26be5b8009d9ff4ea9d61822e6e6c.lock
+-rw-r--r--   1 curtisfox  staff     0  2 Oct 12:34 ledger.lock

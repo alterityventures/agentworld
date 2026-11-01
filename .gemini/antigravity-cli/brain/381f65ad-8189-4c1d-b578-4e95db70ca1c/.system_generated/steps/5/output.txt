@@ -1,0 +1,224 @@
+Command exited with code 0.
+
+Command output:
+=== DIAGNOSTIC REPORTS USER ===
+total 272
+-rw-------@ 1 curtisfox  _analyticsusers  30694 22 Oct 14:44 Network-2026-10-22-144435.ips
+-rw-------@ 1 curtisfox  _analyticsusers  30655 22 Oct 14:38 Network-2026-10-22-143858.ips
+-rw-------@ 1 curtisfox  _analyticsusers  30655 22 Oct 14:38 Network-2026-10-22-143852.ips
+-rw-------@ 1 curtisfox  _analyticsusers  30619 22 Oct 14:38 Network-2026-10-22-143844.ips
+-rw-------@ 1 curtisfox  _analyticsusers   5530 20 Oct 19:40 UVFSService-2026-10-20-194008.ips
+drwxrwx---  2 curtisfox  _analyticsusers     64 10 Apr  2024 Retired
+=== DIAGNOSTIC REPORTS SYSTEM ===
+total 19368
+-rw-rw----@ 1 root  _analyticsusers      474 24 Oct 07:05 ResetCounter-2026-10-24-070543.diag
+-rw-rw----@ 1 root  _analyticsusers    51802 24 Oct 06:52 python3.14_2026-10-24-065250_MacBook-Air.diag
+-rw-rw----@ 1 root  _analyticsusers    22408 24 Oct 04:20 Google Chrome_2026-10-24-042048_MacBook-Air.diag
+-rw-rw----@ 1 root  _analyticsusers   190985 23 Oct 21:39 curl_2026-10-23-213915_MacBook-Air.diag
+-rw-rw----@ 1 root  _analyticsusers   112430 23 Oct 12:33 fileproviderd_2026-10-23-123357_MacBook-Air.diag
+-rw-rw----@ 1 root  _analyticsusers   149187 23 Oct 12:21 fileproviderd_2026-10-23-122102_MacBook-Air.cpu_resource.diag
+-rw-rw----@ 1 root  _analyticsusers   134884 23 Oct 12:18 suggestd_2026-10-23-121854_MacBook-Air.cpu_resource.diag
+-rw-rw----@ 1 root  _analyticsusers   155061 23 Oct 12:14 fileproviderd_2026-10-23-121455_MacBook-Air.diag
+-rw-rw----@ 1 root  _analyticsusers   170193 23 Oct 10:28 corespotlightd_2026-10-23-102828_MacBook-Air.diag
+-rw-rw----@ 1 root  _analyticsusers     7548 23 Oct 10:26 Google Chrome_2026-10-23-102656_MacBook-Air.diag
+-rw-rw----@ 1 root  _analyticsusers    44419 23 Oct 08:43 spotlightknowledged_2026-10-23-084343_MacBook-Air.cpu_resource.diag
+-rw-rw----@ 1 root  _analyticsusers    31529 23 Oct 08:34 FPCKService_2026-10-23-083416_MacBook-Air.cpu_resource.diag
+-rw-rw----@ 1 root  _analyticsusers      448 23 Oct 07:40 ResetCounter-2026-10-23-074046.diag
+-rw-rw----@ 1 root  _analyticsusers  2665520 23 Oct 07:40 forceReset-full-2026-10-23-074043.0002.diag
+-rw-rw----@ 1 root  _analyticsusers     5239 23 Oct 06:01 python3.14_2026-10-23-060101_MacBook-Air.diag
+-rw-rw----@ 1 root  _analyticsusers    51893 23 Oct 03:08 suggestd_2026-10-23-030848_MacBook-Air.cpu_resource.diag
+-rw-rw----@ 1 root  _analyticsusers   131598 23 Oct 00:27 corespotlightd_2026-10-23-002710_MacBook-Air.diag
+-rw-rw----@ 1 root  _analyticsusers    92394 23 Oct 00:23 fileproviderd_2026-10-23-002316_MacBook-Air.cpu_resource.diag
+-rw-rw----@ 1 root  _analyticsusers   321884 23 Oct 00:22 fileproviderd_2026-10-23-002240_MacBook-Air.diag
+-rw-rw----@ 1 root  _analyticsusers   358796 22 Oct 22:25 JetsamEvent-2026-10-22-222545.ips
+-rw-rw----@ 1 root  _analyticsusers   117502 22 Oct 20:28 ANECompilerService_2026-10-21-183647_atempral.diag
+-rw-rw----@ 1 root  _analyticsusers  1161243 22 Oct 20:28 shutdown_stall_2026-10-22-144810_MacBook-Air.shutdownStall
+-rw-rw----@ 1 root  _analyticsusers     3117 22 Oct 20:28 age_2026-10-22-045305_atempral.diag
+-rw-rw----@ 1 root  _analyticsusers    20918 22 Oct 20:28 zen_2026-10-21-183621_atempral.diag
+-rw-rw----@ 1 root  _analyticsusers    44106 22 Oct 17:42 spotlightknowledged_2026-10-22-174211_MacBook-Air.cpu_resource.diag
+-rw-rw----@ 1 root  _analyticsusers    10121 22 Oct 17:38 apfsd_2026-10-22-173848_MacBook-Air.cpu_resource.diag
+-rw-rw----@ 1 root  _analyticsusers    25719 22 Oct 16:59 FPCKService_2026-10-22-165940_MacBook-Air.cpu_resource.diag
+-rw-rw----@ 1 root  _analyticsusers    82755 22 Oct 16:54 ANECompilerService_2026-10-22-165424_MacBook-Air.cpu_resource.diag
+-rw-rw----@ 1 root  _analyticsusers    40009 22 Oct 02:12 DesktopServicesHelper_2026-10-22-021248_atempral.cpu_resource.diag
+-rw-rw----@ 1 root  _analyticsusers    45649 21 Oct 13:17 FPCKService_2026-10-21-131737_atempral.cpu_resource.diag
+-rw-rw----@ 1 root  _analyticsusers    69231 20 Oct 20:39 DesktopServicesHelper_2026-10-20-203922_atempral.cpu_resource.diag
+-rw-rw----@ 1 root  _analyticsusers   114467 20 Oct 17:46 fileproviderd_2026-10-19-181109_atempral.diag
+-rw-rw----@ 1 root  _analyticsusers    12813 20 Oct 17:46 ProtonDriveFileProviderMac_2026-10-20-035647_atempral.diag
+-rw-rw----@ 1 root  _analyticsusers    93250 20 Oct 17:46 cp_2026-10-20-025858_atempral.diag
+-rw-rw----@ 1 root  _analyticsusers    38443 20 Oct 17:46 ProtonDriveFileProviderMac_2026-10-20-015856_atempral.diag
+-rw-rw----@ 1 root  _analyticsusers   140020 20 Oct 17:46 fileproviderd_2026-10-19-175325_atempral.diag
+-rw-rw----@ 1 root  _analyticsusers   460476 20 Oct 17:46 mds_stores_2026-10-20-100909_atempral.diag
+-rw-rw----@ 1 root  _analyticsusers    12879 20 Oct 17:46 ProtonDriveFileProviderMac_2026-10-20-035046_atempral.diag
+-rw-rw----@ 1 root  _analyticsusers     6012 20 Oct 17:46 python3.14_2026-10-20-060057_atempral.diag
+=== LIBRARY LOGS ===
+total 296
+drwx------+  40 curtisfox  staff             1280  6 Oct 14:51 .
+drwx------@ 103 curtisfox  staff             3296 22 Oct 15:52 ..
+-rw-r--r--@   1 curtisfox  staff            12292 17 Feb  2026 .DS_Store
+-rw-r--r--    1 curtisfox  staff            41371 12 Aug 13:24 acroNGLLog.txt
+-rw-r--r--    1 curtisfox  staff            11789 12 Aug 13:24 acroSyncNGLLog.log
+drwxr-xr-x@  11 curtisfox  staff              352 15 Oct 02:53 Adobe
+drwx------@   3 curtisfox  staff               96  9 Apr  2024 AdobeVulcan
+drwxr-xr-x    2 curtisfox  staff               64 24 Oct 07:29 Assistant
+drwxr-xr-x@   2 curtisfox  staff               64  9 Apr  2024 Baseband
+drwx------@  10 curtisfox  staff              320  5 May 05:02 Claude
+drwxr-xr-x    3 curtisfox  staff               96  9 Apr  2024 com.apple.AMPLibraryAgent
+drwxr-xr-x    3 curtisfox  staff               96 13 Feb  2026 com.apple.CloudTelemetry
+drwxr-xr-x@  21 curtisfox  staff              672  6 Oct 19:29 com.franke.Whisky
+drwxr-xr-x    3 curtisfox  staff               96 10 Jul 16:12 CoreSimulator
+drwxr-xr-x    4 curtisfox  staff              128 13 Feb  2026 CrashReporter
+drwxrwxrwx@   7 curtisfox  staff              224  9 Apr  2024 CreativeCloud
+drwxr-xr-x    2 curtisfox  staff               64 26 Apr  2024 CrossOver
+drwx------@   3 curtisfox  staff               96  9 Apr  2024 CSXS
+drwxrwx---    8 curtisfox  _analyticsusers    256 23 Oct 21:03 DiagnosticReports
+drwxr-xr-x    2 curtisfox  staff               64  9 Apr  2024 DiagnosticReportsForNewHardware
+-rw-r--r--    1 curtisfox  staff             7764 24 Oct 02:39 DiscRecording.log
+-rw-r--r--@   1 curtisfox  staff             6896 23 Oct 21:39 fsck_hfs.log
+drwx------@   2 curtisfox  staff               64 19 Feb  2026 GitHub Desktop
+drwxr-xr-x    8 curtisfox  staff              256 23 Oct 21:39 Homebrew
+drwxr-xr-x@   3 curtisfox  staff               96 21 Jul 16:58 kimi-desktop
+drwx------@   3 curtisfox  staff               96 11 Jun 10:17 Loom
+drwxr-xr-x    6 curtisfox  staff              192 13 Feb  2026 Mac Updater Logs
+drwx------@ 127 curtisfox  staff             4064 12 Aug 13:24 NGL
+drwxr-xr-x   16 curtisfox  staff              512 15 Jun 00:22 OneDrive
+-rw-r--r--@   1 curtisfox  staff            39010 23 Oct 23:47 PhotosSearch.aapbz
+-rw-r--r--@   1 curtisfox  staff            18912 13 Feb  2026 PhotosUpgrade.aapbz
+drwxr-xr-x    4 curtisfox  staff              128  1 Oct 07:10 pipx
+drwxr-xr-x    2 curtisfox  staff               64 13 Feb  2026 PrivacyPreservingMeasurement
+drwxr-xr-x@   4 curtisfox  staff              128 23 Oct 23:43 Proton Mail
+drwxr-xr-x@   3 curtisfox  staff               96 17 Feb  2026 Proton Pass
+drwxr-xr-x    2 curtisfox  staff               64 15 Apr  2024 SiriTTSService
+drwxr-xr-x@   3 curtisfox  staff               96 17 Apr  2024 Unity
+drwxr-xr-x@   3 curtisfox  staff               96 17 Sep 16:17 velocidrone
+drwxr-xr-x    4 curtisfox  staff              128  4 Aug 15:16 zoom.us
+drwxr-xr-x    3 curtisfox  staff               96 15 Apr  2024 ZoomPhone
+=== CLAUDE LOGS ===
+total 6528
+drwx------@ 10 curtisfox  staff      320  5 May 05:02 .
+drwx------+ 40 curtisfox  staff     1280  6 Oct 14:51 ..
+-rw-------@  1 curtisfox  staff  2948039  5 May 06:53 claude.ai-web.log
+-rw-------@  1 curtisfox  staff     7039  5 May 06:51 cowork_vm_node.log
+-rw-r--r--@  1 curtisfox  staff     5624  5 May 06:51 cowork_vm_swift.log
+-rw-r--r--@  1 curtisfox  staff    29063  5 May 06:51 coworkd.log
+-rw-------@  1 curtisfox  staff   329402  5 May 07:22 main.log
+-rw-------@  1 curtisfox  staff      207  5 May 06:42 ssh.log
+-rw-r--r--@  1 curtisfox  staff      511  5 May 05:34 swift.log
+-rw-r--r--@  1 curtisfox  staff      634  5 May 05:02 vzgvisor.log
+=== DOT CLAUDE & DOT HERMES ===
+/Users/curtisfox/.claude:
+total 48
+drwxr-xr-x@  12 curtisfox  staff   384 19 Oct 17:40 .
+drwxr-xr-x+ 122 curtisfox  staff  3904 24 Oct 07:32 ..
+-rw-r--r--@   1 curtisfox  staff  8196 19 Oct 17:40 .DS_Store
+drwxr-xr-x@   7 curtisfox  staff   224  5 May 21:23 backups
+drwxr-xr-x    3 curtisfox  staff    96  5 May 15:18 cache
+-rw-r--r--    1 curtisfox  staff  5184 16 Sep 18:51 CLAUDE.md
+drwxr-xr-x    2 curtisfox  staff    64  5 May 15:19 downloads
+drwx------@   4 curtisfox  staff   128 21 Oct 00:23 projects
+drwxr-xr-x@   4 curtisfox  staff   128  5 May 05:17 session-env
+drwx------@   2 curtisfox  staff    64  5 May 06:41 sessions
+-rw-r--r--    1 curtisfox  staff   290 16 Sep 18:51 settings.json
+drwxr-xr-x@   2 curtisfox  staff    64  5 May 06:41 shell-snapshots
+
+/Users/curtisfox/.hermes:
+total 626632
+drwx------  100 curtisfox  staff       3200 24 Oct 07:47 .
+drwxr-xr-x+ 122 curtisfox  staff       3904 24 Oct 07:32 ..
+-rw-r--r--    1 curtisfox  staff        169 22 Oct 15:55 .auto_prune_estimate.json
+-rw-r--r--    1 curtisfox  staff         40 22 Oct 15:55 .auto_prune_prompt.json
+-rw-r--r--    1 curtisfox  staff          0 16 Sep 06:50 .backup.lock
+drwxr-xr-x    3 curtisfox  staff         96  9 Sep 12:18 .curator_backups
+-rw-r--r--@   1 curtisfox  staff      10244 22 Oct 15:03 .DS_Store
+-rw-------    1 curtisfox  staff      27292 22 Oct 15:54 .env
+-rw-r--r--    1 curtisfox  staff          0 22 Oct 15:54 .env.lock
+-rw-r--r--    1 curtisfox  staff    1005027 24 Oct 06:20 .hermes_history
+-rw-r--r--    1 curtisfox  staff          0 19 Oct 18:53 .hermes-update-in-progress.lock
+-rw-------    1 curtisfox  staff          0  9 Sep 11:43 .install_id.lock
+-rw-r--r--    1 curtisfox  staff          0 24 Oct 07:30 .mcp-discovery.lock
+-rw-r--r--    1 curtisfox  staff        139 22 Oct 15:55 .no-bundled-skills
+-rw-r--r--    1 curtisfox  staff         64 15 Sep 07:33 .npm_lock_hash_95a5b4d8c37a
+-rw-r--r--    1 curtisfox  staff          0  9 Oct 05:19 .scratch_tip_shown
+-rw-r--r--    1 curtisfox  staff         17 21 Oct 02:53 .SEED-VAULT-RECOVERY.txt.true-ts
+-rw-r--r--    1 curtisfox  staff      70959 24 Oct 06:12 .skills_prompt_snapshot.json
+drwx------    2 curtisfox  staff         64  9 Sep 07:10 audio_cache
+-rw-------    1 curtisfox  staff       1428 22 Oct 15:55 auth.json
+-rw-r--r--    1 curtisfox  staff          0 24 Oct 07:30 auth.lock
+drwxr-xr-x    3 curtisfox  staff         96 15 Sep 07:33 backups
+drwxr-xr-x   10 curtisfox  staff        320  9 Sep 11:43 bin
+drwxr-xr-x   29 curtisfox  staff        928 24 Oct 07:30 cache
+-rw-------    1 curtisfox  staff        674 24 Oct 07:44 channel_directory.json
+-rw-------    1 curtisfox  staff       4593 22 Oct 15:55 config.yaml
+-rw-------    1 curtisfox  staff        186  2 Oct 12:44 context_length_cache.yaml
+drwx------   25 curtisfox  staff        800 24 Oct 07:47 cron
+-rw-r--r--    1 curtisfox  staff          0  6 Oct 12:21 cron.db
+drwxr-xr-x    3 curtisfox  staff         96  7 Oct 14:57 gateway
+-rw-------    1 curtisfox  staff       1018 24 Oct 07:47 gateway_state.json
+-rw-r--r--    1 curtisfox  staff        498 24 Oct 07:30 gateway-starts.log
+-rw-------    1 curtisfox  staff        222 24 Oct 07:30 gateway.lock
+-rwxr-xr-x    1 curtisfox  staff        222 24 Oct 07:30 gateway.pid
+srw-------    1 curtisfox  staff          0 24 Oct 07:30 gateway.sock
+drwxr-xr-x  170 curtisfox  staff       5440 22 Oct 15:55 hermes-agent
+drwx------    2 curtisfox  staff         64  9 Sep 07:10 hooks
+drwx------    2 curtisfox  staff         64  9 Sep 07:10 image_cache
+drwxr-xr-x    2 curtisfox  staff         64 20 Sep 15:12 images
+-rw-------    1 curtisfox  staff         33  9 Sep 11:43 install_id
+drwxr-xr-x    3 curtisfox  staff         96 30 Sep 14:15 installs
+-rw-r--r--    1 curtisfox  staff       6120 23 Oct 13:39 interrupt_debug.log
+drwxr-xr-x    7 curtisfox  staff        224  9 Oct 05:19 kanban
+-rw-r--r--    1 curtisfox  staff     561152  9 Oct 18:57 kanban.db
+-rw-r--r--    1 curtisfox  staff      32768 24 Oct 07:48 kanban.db-shm
+-rw-r--r--    1 curtisfox  staff          0 24 Oct 07:47 kanban.db-wal
+-rw-r--r--    1 curtisfox  staff          0  9 Sep 11:43 kanban.db.dispatch.lock
+-rw-r--r--    1 curtisfox  staff          0  9 Sep 11:43 kanban.db.init.lock
+drwx------   24 curtisfox  staff        768 23 Oct 21:04 logs
+drwxr-xr-x    6 curtisfox  staff        192  1 Oct 09:43 lsp
+drwx------    7 curtisfox  staff        224 20 Oct 02:03 memories
+-rw-------    1 curtisfox  staff         36 24 Oct 03:32 models_dev_cache.etag
+-rw-------    1 curtisfox  staff    5886414 24 Oct 03:32 models_dev_cache.json
+-rw-------    1 curtisfox  staff        456 30 Sep 14:12 ollama_cloud_models_cache.json
+drwx------    2 curtisfox  staff         64  9 Sep 07:10 pairing
+drwxr-xr-x   69 curtisfox  staff       2208 24 Oct 05:24 pastes
+drwxr-xr-x    3 curtisfox  staff         96 12 Sep 14:55 pending
+drwx------    2 curtisfox  staff         64  9 Sep 11:43 pending_messages
+drwxr-xr-x    3 curtisfox  staff         96  9 Sep 11:43 platforms
+drwxr-xr-x    4 curtisfox  staff        128 23 Oct 16:10 plugin-update-checks
+drwxr-xr-x    2 curtisfox  staff         64 30 Sep 14:19 plugins
+-rw-------    1 curtisfox  staff          2 24 Oct 07:30 processes.json
+-rw-r--r--    1 curtisfox  staff          0 22 Oct 15:55 processes.json.lock
+drwxr-xr-x    4 curtisfox  staff        128 15 Oct 10:20 profiles
+-rw-r--r--    1 curtisfox  staff      45056 22 Oct 15:56 projects.db
+-rw-r--r--    1 curtisfox  staff      32768 24 Oct 06:00 projects.db-shm
+-rw-r--r--    1 curtisfox  staff          0 24 Oct 06:00 projects.db-wal
+-rw-------    1 curtisfox  staff        985 24 Oct 03:09 provider_models_cache.json
+-rw-r--r--    1 curtisfox  staff          0 24 Oct 03:09 provider_models_cache.json.lock
+drwxr-xr-x    6 curtisfox  staff        192 24 Oct 06:26 runtime
+drwxr-xr-x    3 curtisfox  staff         96  9 Sep 11:49 sandboxes
+drwxr-xr-x    3 curtisfox  staff         96 16 Sep 07:22 scripts
+-rw-r--r--    1 curtisfox  staff       3694  7 Oct 14:30 SEED-VAULT-RECOVERY.txt
+drwx------   80 curtisfox  staff       2560 23 Oct 21:13 sessions
+-rw-r--r--    1 curtisfox  staff     155648 30 Sep 14:19 shared-state.db
+-rw-r--r--    1 curtisfox  staff      32768 24 Oct 06:00 shared-state.db-shm
+-rw-r--r--    1 curtisfox  staff          0 23 Oct 06:01 shared-state.db-wal
+drwx------   36 curtisfox  staff       1152 24 Oct 07:30 skills
+drwxr-xr-x   39 curtisfox  staff       1248 22 Oct 14:12 skills.seal
+-rw-r--r--    1 curtisfox  staff      14356  9 Sep 07:14 slack-manifest.json
+-rw-r--r--@   1 curtisfox  staff       2106  3 Oct 07:17 SOUL.md
+drwxr-xr-x    4 curtisfox  staff        128 24 Oct 03:09 source-checks
+-rw-------    1 curtisfox  staff        357 24 Oct 03:09 spawn-ledger.json
+drwxr-xr-x    6 curtisfox  staff        192 24 Oct 07:47 state
+drwx------    3 curtisfox  staff         96 16 Sep 06:50 state-snapshots
+-rw-------    1 curtisfox  staff  306565120 24 Oct 07:30 state.db
+-rw-------    1 curtisfox  staff      32768 24 Oct 07:30 state.db-shm
+-rw-------    1 curtisfox  staff    4177712 24 Oct 07:30 state.db-wal
+-rw-r--r--    1 curtisfox  staff          0  9 Sep 11:43 state.db.auto-maintenance.lock
+-rw-r--r--    1 curtisfox  staff          0 30 Sep 14:18 state.db.fts_rebuild.lock
+-rw-r--r--    1 curtisfox  staff          0  9 Sep 11:43 state.db.quarantine.lock
+-rw-r--r--    1 curtisfox  staff        113 15 Oct 03:56 telegram_update_receipts_8841986905.json
+drwxr-xr-x    3 curtisfox  staff         96 18 Oct 12:37 telemetry
+drwxr-xr-x    6 curtisfox  staff        192 24 Oct 03:09 terminal-sessions
+drwxr-xr-x   14 curtisfox  staff        448  2 Oct 08:46 tools
+-rw-r--r--@   1 curtisfox  staff      16606 17 Oct 15:01 untitled
+-rw-r--r--    1 curtisfox  staff      32768 12 Sep 09:18 verification_evidence.db
+-rw-r--r--    1 curtisfox  staff      32768 24 Oct 06:00 verification_evidence.db-shm
+-rw-r--r--    1 curtisfox  staff          0 16 Sep 06:50 verification_evidence.db-wal
+-rw-r--r--    1 curtisfox  staff        137 15 Sep 07:33 web-ui-build-stamp.json

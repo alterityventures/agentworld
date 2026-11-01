@@ -1,0 +1,436 @@
+Command exited with code 0.
+
+Command output:
+==> /Users/curtisfox/.hermes/logs/gateway.log <==
+2026-10-24 07:30:23,249 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram menu: 60 commands registered, 108 hidden (over 60 limit). Use /commands for full list.
+2026-10-24 07:30:23,785 INFO gateway.run: Press Ctrl+C to stop
+2026-10-24 07:30:23,794 INFO gateway.run: kanban dispatcher: holding singleton dispatcher lock (/Users/curtisfox/.hermes/kanban/.dispatcher.lock)
+2026-10-24 07:30:23,799 INFO gateway.run: Cron scheduler will tick 2 profile(s): ['default', 'researcher']
+2026-10-24 07:30:23,809 INFO gateway.run: Gateway housekeeping started (interval=60s)
+2026-10-24 07:30:28,798 INFO gateway.run: kanban dispatcher: embedded in gateway (interval=60.0s)
+2026-10-24 07:33:01,480 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:33:01,481 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:33:12,140 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:36:24,167 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:36:24,168 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:36:34,847 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:36:34,848 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:36:56,566 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:36:56,567 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:37:07,216 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:37:55,147 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:37:55,148 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:37:55,805 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:38:43,404 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:38:43,405 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:38:54,064 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:38:54,065 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:38:54,511 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:38:54,511 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:38:54,924 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:38:54,925 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error, scheduling reconnect: httpx.ConnectError: 
+2026-10-24 07:38:54,926 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error (attempt 1/10), reconnecting in 5s. Error: httpx.ConnectError: 
+2026-10-24 07:39:00,585 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:39:00,585 INFO plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:39:01,239 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram polling restarted after network error (attempt 1); health pending getUpdates progress
+2026-10-24 07:39:01,648 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:39:01,649 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:39:12,294 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:39:12,296 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram polling recovered: getUpdates progressing (generation 2)
+2026-10-24 07:41:31,006 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:41:31,006 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:41:41,619 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:41:41,620 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:42:35,267 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:42:35,268 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:42:45,894 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:42:46,296 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:42:46,297 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:42:56,908 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:42:56,908 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:47:57,537 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:47:57,538 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:48:08,163 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:51:20,068 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:51:20,068 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:51:30,737 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:51:30,738 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:51:31,152 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:51:31,152 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:51:41,795 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:56:06,058 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:56:06,059 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:56:06,713 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:56:06,714 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+
+==> /Users/curtisfox/.hermes/logs/agent.log <==
+2026-10-24 07:30:23,802 INFO cron.scheduler_provider: In-process cron scheduler started (interval=60s)
+2026-10-24 07:30:23,805 INFO cron.scheduler_provider: Multiplex cron scheduler started for 2 profile(s): ['default', 'researcher'] (re-enumerated every cycle)
+2026-10-24 07:30:23,809 INFO gateway.run: Gateway housekeeping started (interval=60s)
+2026-10-24 07:30:24,482 INFO hermes_cli.web_server: Mounted plugin API routes: /api/plugins/hermes-achievements/
+2026-10-24 07:30:24,530 INFO hermes_cli.web_server: Mounted plugin API routes: /api/plugins/kanban/
+2026-10-24 07:30:28,798 INFO gateway.run: kanban dispatcher: embedded in gateway (interval=60.0s)
+2026-10-24 07:33:01,480 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:33:01,481 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:33:12,140 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:36:24,167 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:36:24,168 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:36:34,847 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:36:34,848 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:36:56,566 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:36:56,567 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:37:07,216 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:37:55,147 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:37:55,148 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:37:55,805 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:38:43,404 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:38:43,405 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:38:54,064 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:38:54,065 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:38:54,511 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:38:54,511 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:38:54,924 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:38:54,925 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error, scheduling reconnect: httpx.ConnectError: 
+2026-10-24 07:38:54,926 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error (attempt 1/10), reconnecting in 5s. Error: httpx.ConnectError: 
+2026-10-24 07:39:00,585 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:39:00,585 INFO plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:39:01,239 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram polling restarted after network error (attempt 1); health pending getUpdates progress
+2026-10-24 07:39:01,648 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:39:01,649 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:39:12,294 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:39:12,296 INFO hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram polling recovered: getUpdates progressing (generation 2)
+2026-10-24 07:41:31,006 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:41:31,006 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:41:41,619 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:41:41,620 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:42:35,267 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:42:35,268 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:42:45,894 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:42:46,296 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:42:46,297 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:42:56,908 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:42:56,908 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:47:57,537 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:47:57,538 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:48:08,163 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:51:20,068 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:51:20,068 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:51:30,737 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:51:30,738 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:51:31,152 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:51:31,152 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:51:41,795 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via api.telegram.org after 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:56:06,058 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:56:06,059 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:56:06,713 INFO plugins.platforms.telegram.telegram_network: [Telegram] Telegram API transport recovered via 149.154.166.110 after api.telegram.org failed: ConnectError('')
+2026-10-24 07:56:06,714 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+
+==> /Users/curtisfox/.hermes/logs/errors.log <==
+2026-10-24 06:58:01,390 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 06:58:02,043 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 06:59:32,690 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 06:59:32,690 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 06:59:33,114 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 06:59:33,116 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram polling degraded (heartbeat probe); gateway stays alive and will retry. Error: httpx.ConnectError: 
+2026-10-24 06:59:33,117 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error (attempt 1/10), reconnecting in 5s. Error: httpx.ConnectError: 
+2026-10-24 06:59:42,775 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 06:59:42,775 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:02:33,832 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:02:33,833 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:02:44,475 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:04:05,191 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:04:05,191 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:30:08,881 WARNING gateway.lifecycle_ledger: Previous gateway life (pid=882, started_at=2026-10-22T20:42:32.351828+00:00) exited UNCLEANLY (no exit path ran — SIGKILL / OOM / VM death, or a process kill issued by the agent or one of its descendants, e.g. a pkill/taskkill of the host interpreter image; see #113667). last_heartbeat_at=2026-10-23T20:04:49.916034+00:00 last_mem=None suspected_oom=False
+2026-10-24 07:30:09,284 WARNING tools.mcp_tool: MCP server 'codegraph' failed initial connection with a permanent error, parking without retries (state: connecting → parked): FileNotFoundError: [Errno 2] No such file or directory: 'codegraph'
+2026-10-24 07:30:09,286 WARNING tools.mcp_tool: Failed to connect to MCP server 'codegraph' (command=codegraph): missing executable 'codegraph'
+  child stderr tail (full log: mcp-stderr.log):
+    starting MCP server 'codegraph' =====
+2026-10-24 07:30:09,419 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Discovering Telegram API fallback IPs via DNS-over-HTTPS…
+2026-10-24 07:30:09,486 WARNING slack_bolt.AsyncApp: As you gave `client` as well, `token` will be unused.
+2026-10-24 07:30:09,636 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Connecting to Telegram (attempt 1/8)…
+2026-10-24 07:30:21,412 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Connected to Telegram (polling mode)
+2026-10-24 07:33:01,480 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:33:01,481 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:36:24,167 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:36:24,168 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:36:34,848 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:36:56,566 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:36:56,567 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:37:55,147 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:37:55,148 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:38:43,404 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:38:43,405 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:38:54,065 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:38:54,511 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:38:54,511 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:38:54,924 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:38:54,925 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error, scheduling reconnect: httpx.ConnectError: 
+2026-10-24 07:38:54,926 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Telegram network error (attempt 1/10), reconnecting in 5s. Error: httpx.ConnectError: 
+2026-10-24 07:39:01,648 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:39:01,649 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:41:31,006 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:41:31,006 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:41:41,620 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:42:35,267 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:42:35,268 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:42:46,296 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:42:46,297 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:42:56,908 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:47:57,537 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:47:57,538 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:51:20,068 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:51:20,068 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:51:30,738 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+2026-10-24 07:51:31,152 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:51:31,152 WARNING plugins.platforms.telegram.telegram_network: [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError('')
+2026-10-24 07:56:06,058 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Sticky Telegram path api.telegram.org failed; re-walking IPv4 literals before the hostname
+2026-10-24 07:56:06,059 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+2026-10-24 07:56:06,714 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-stack hostname tried last — #87015)
+
+==> /Users/curtisfox/.hermes/logs/mcp-stderr.log <==
+
+2026-10-24 05:08:38,610 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:13:38,677 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:18:38,722 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:23:38,772 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:28:38,820 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:33:38,866 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:38:38,919 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:43:38,974 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:48:39,025 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:53:39,092 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 05:58:39,163 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:03:39,211 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:08:39,277 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:13:39,344 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:18:39,397 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:23:39,448 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:28:39,516 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:33:39,589 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:38:39,657 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:43:39,699 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:48:39,739 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:53:39,785 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 06:58:39,829 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:03:39,871 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:30:09,223 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:35:09,319 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:40:09,357 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:45:09,398 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:50:09,441 ===== starting MCP server 'codegraph' =====
+
+2026-10-24 07:55:09,496 ===== starting MCP server 'codegraph' =====
+
+==> /Users/curtisfox/.hermes/logs/gateway-exit-diag.log <==
+{"ts": "2026-09-09T01:50:17.676625+00:00", "tag": "gateway.start", "pid": 30385, "python": "3.11.16", "platform": "darwin", "replace": false, "argv": ["/Users/curtisfox/.hermes/hermes-agent/hermes_cli/main.py", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-09-10T23:23:48.626622+00:00", "tag": "asyncio.run.SystemExit", "pid": 30385, "python": "3.11.16", "platform": "darwin", "code": 75, "traceback": "Traceback (most recent call last):\n  File \"/Users/curtisfox/.hermes/hermes-agent/hermes_cli/gateway.py\", line 4646, in run_gateway\n    _ensure_user_systemd_env()\n              ^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 641, in run_until_complete\n    self.run_forever()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 608, in run_forever\n    self._run_once()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 1936, in _run_once\n    handle._run()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/events.py\", line 84, in _run\n    self._context.run(self._callback, *self._args)\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5323, in start_gateway\n    try:\n       ^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5168, in _start_gateway_shutdown_tail\n    # message was silently dropped (#58818). Awaiting keeps the loop alive so the in-flight delivery\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run_shutdown.py\", line 48, in _resolve_gateway_exit_verdict\n    raise SystemExit(runner.exit_code)\nSystemExit: 75\n"}
+{"ts": "2026-09-10T23:24:19.646288+00:00", "tag": "gateway.start", "pid": 38159, "python": "3.11.16", "platform": "darwin", "replace": false, "argv": ["/Users/curtisfox/.hermes/hermes-agent/hermes_cli/main.py", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-09-14T21:33:39.426890+00:00", "tag": "asyncio.run.SystemExit", "pid": 38159, "python": "3.11.16", "platform": "darwin", "code": 75, "traceback": "Traceback (most recent call last):\n  File \"/Users/curtisfox/.hermes/hermes-agent/hermes_cli/gateway.py\", line 4688, in run_gateway\n    if isinstance(_rs.get(\"max_starts\"), int):\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 641, in run_until_complete\n    self.run_forever()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 608, in run_forever\n    self._run_once()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 1936, in _run_once\n    handle._run()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/events.py\", line 84, in _run\n    self._context.run(self._callback, *self._args)\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5339, in start_gateway\n    cron_stop, cron_provider, cron_thread, housekeeping_thread = (\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5184, in _start_gateway_shutdown_tail\n    _planned_stop_watcher_stop.set()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run_shutdown.py\", line 48, in _resolve_gateway_exit_verdict\n    raise SystemExit(runner.exit_code)\nSystemExit: 75\n"}
+{"ts": "2026-09-14T21:34:10.395130+00:00", "tag": "gateway.start", "pid": 68355, "python": "3.11.16", "platform": "darwin", "replace": false, "argv": ["/Users/curtisfox/.hermes/hermes-agent/hermes_cli/main.py", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-09-15T22:52:00.641344+00:00", "tag": "asyncio.run.SystemExit", "pid": 68355, "python": "3.11.16", "platform": "darwin", "code": 75, "traceback": "Traceback (most recent call last):\n  File \"/Users/curtisfox/.hermes/hermes-agent/hermes_cli/gateway.py\", line 4783, in run_gateway\n    success = asyncio.run(start_gateway(replace=replace, verbosity=verbosity))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 641, in run_until_complete\n    self.run_forever()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 608, in run_forever\n    self._run_once()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 1936, in _run_once\n    handle._run()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/events.py\", line 84, in _run\n    self._context.run(self._callback, *self._args)\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5347, in start_gateway\n    return await _start_gateway_shutdown_tail(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5192, in _start_gateway_shutdown_tail\n    return _resolve_gateway_exit_verdict(runner, _signal_initiated_shutdown[0])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run_shutdown.py\", line 48, in _resolve_gateway_exit_verdict\n    raise SystemExit(runner.exit_code)\nSystemExit: 75\n"}
+{"ts": "2026-09-15T22:52:01.091182+00:00", "tag": "gateway.start", "pid": 81798, "python": "3.11.16", "platform": "darwin", "replace": false, "argv": ["/Users/curtisfox/.hermes/hermes-agent/hermes_cli/main.py", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-09-16T02:22:04.343309+00:00", "tag": "asyncio.run.SystemExit", "pid": 81798, "python": "3.11.16", "platform": "darwin", "code": 75, "traceback": "Traceback (most recent call last):\n  File \"/Users/curtisfox/.hermes/hermes-agent/hermes_cli/gateway.py\", line 4783, in run_gateway\n    success = asyncio.run(start_gateway(replace=replace, verbosity=verbosity))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 641, in run_until_complete\n    self.run_forever()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 608, in run_forever\n    self._run_once()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 1936, in _run_once\n    handle._run()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/events.py\", line 84, in _run\n    self._context.run(self._callback, *self._args)\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5347, in start_gateway\n    return await _start_gateway_shutdown_tail(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5192, in _start_gateway_shutdown_tail\n    return _resolve_gateway_exit_verdict(runner, _signal_initiated_shutdown[0])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run_shutdown.py\", line 48, in _resolve_gateway_exit_verdict\n    raise SystemExit(runner.exit_code)\nSystemExit: 75\n"}
+{"ts": "2026-09-16T02:22:04.839473+00:00", "tag": "gateway.start", "pid": 84481, "python": "3.11.16", "platform": "darwin", "replace": false, "argv": ["/Users/curtisfox/.hermes/hermes-agent/hermes_cli/main.py", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-09-16T21:11:49.751131+00:00", "tag": "asyncio.run.SystemExit", "pid": 84481, "python": "3.11.16", "platform": "darwin", "code": 75, "traceback": "Traceback (most recent call last):\n  File \"/Users/curtisfox/.hermes/hermes-agent/hermes_cli/gateway.py\", line 4783, in run_gateway\n    success = asyncio.run(start_gateway(replace=replace, verbosity=verbosity))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 641, in run_until_complete\n    self.run_forever()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 608, in run_forever\n    self._run_once()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 1936, in _run_once\n    handle._run()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/events.py\", line 84, in _run\n    self._context.run(self._callback, *self._args)\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5347, in start_gateway\n    return await _start_gateway_shutdown_tail(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5192, in _start_gateway_shutdown_tail\n    return _resolve_gateway_exit_verdict(runner, _signal_initiated_shutdown[0])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run_shutdown.py\", line 48, in _resolve_gateway_exit_verdict\n    raise SystemExit(runner.exit_code)\nSystemExit: 75\n"}
+{"ts": "2026-09-16T21:11:50.187197+00:00", "tag": "gateway.start", "pid": 92832, "python": "3.11.16", "platform": "darwin", "replace": false, "argv": ["/Users/curtisfox/.hermes/hermes-agent/hermes_cli/main.py", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-09-30T04:18:19.728188+00:00", "tag": "asyncio.run.SystemExit", "pid": 92832, "python": "3.11.16", "platform": "darwin", "code": 75, "traceback": "Traceback (most recent call last):\n  File \"/Users/curtisfox/.hermes/hermes-agent/hermes_cli/gateway.py\", line 4783, in run_gateway\n    lines.append(f\"\u26a0 Last startup issue: {exit_reason}\")\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 641, in run_until_complete\n    self.run_forever()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 608, in run_forever\n    self._run_once()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/base_events.py\", line 1936, in _run_once\n    handle._run()\n  File \"/Users/curtisfox/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/asyncio/events.py\", line 84, in _run\n    self._context.run(self._callback, *self._args)\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5347, in start_gateway\n    if not planned_takeover:\n       ^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5192, in _start_gateway_shutdown_tail\n    _old_gateway_children = []\n       ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run_shutdown.py\", line 48, in _resolve_gateway_exit_verdict\n    if _exit_with_failure_verdict(runner):\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSystemExit: 75\n"}
+{"ts": "2026-09-30T04:18:54.640057+00:00", "tag": "gateway.start", "pid": 47021, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-02T02:52:19.120652+00:00", "tag": "asyncio.run.SystemExit", "pid": 47021, "python": "3.14.7", "platform": "darwin", "code": 75, "traceback": "Traceback (most recent call last):\n  File \"/Users/curtisfox/.hermes/hermes-agent/hermes_cli/gateway.py\", line 4671, in run_gateway\n    success = asyncio.run(start_gateway(replace=replace, force=force, verbosity=verbosity))\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 205, in run\n    return runner.run(main)\n           ~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 128, in run\n    return self._loop.run_until_complete(task)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 707, in run_until_complete\n    self.run_forever()\n    ~~~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 678, in run_forever\n    self._run_once()\n    ~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 2057, in _run_once\n    handle._run()\n    ~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/events.py\", line 94, in _run\n    self._context.run(self._callback, *self._args)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 6002, in start_gateway\n    return await _start_gateway_shutdown_tail(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        runner, _control_server, cron_stop, cron_provider, cron_thread, housekeeping_thread,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        _planned_stop_watcher_stop, _planned_stop_watcher_thread, _signal_initiated_shutdown)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5815, in _start_gateway_shutdown_tail\n    return _resolve_gateway_exit_verdict(runner, _signal_initiated_shutdown[0])\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run_shutdown.py\", line 65, in _resolve_gateway_exit_verdict\n    raise SystemExit(GATEWAY_SERVICE_RESTART_EXIT_CODE)\nSystemExit: 75\n"}
+{"ts": "2026-10-02T02:52:20.190146+00:00", "tag": "gateway.start", "pid": 54543, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-02T19:02:19.422502+00:00", "tag": "asyncio.run.SystemExit", "pid": 54543, "python": "3.14.7", "platform": "darwin", "code": 75, "traceback": "Traceback (most recent call last):\n  File \"/Users/curtisfox/.hermes/hermes-agent/hermes_cli/gateway.py\", line 4671, in run_gateway\n    success = asyncio.run(start_gateway(replace=replace, force=force, verbosity=verbosity))\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 205, in run\n    return runner.run(main)\n           ~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 128, in run\n    return self._loop.run_until_complete(task)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 707, in run_until_complete\n    self.run_forever()\n    ~~~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 678, in run_forever\n    self._run_once()\n    ~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 2057, in _run_once\n    handle._run()\n    ~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/events.py\", line 94, in _run\n    self._context.run(self._callback, *self._args)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 6002, in start_gateway\n    return await _start_gateway_shutdown_tail(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        runner, _control_server, cron_stop, cron_provider, cron_thread, housekeeping_thread,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        _planned_stop_watcher_stop, _planned_stop_watcher_thread, _signal_initiated_shutdown)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5815, in _start_gateway_shutdown_tail\n    return _resolve_gateway_exit_verdict(runner, _signal_initiated_shutdown[0])\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run_shutdown.py\", line 51, in _resolve_gateway_exit_verdict\n    raise SystemExit(runner.exit_code)\nSystemExit: 75\n"}
+{"ts": "2026-10-02T19:02:20.548776+00:00", "tag": "gateway.start", "pid": 83327, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-05T23:21:34.049149+00:00", "tag": "asyncio.run.SystemExit", "pid": 83327, "python": "3.14.7", "platform": "darwin", "code": 75, "traceback": "Traceback (most recent call last):\n  File \"/Users/curtisfox/.hermes/hermes-agent/hermes_cli/gateway.py\", line 4671, in run_gateway\n    success = asyncio.run(start_gateway(replace=replace, force=force, verbosity=verbosity))\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 205, in run\n    return runner.run(main)\n           ~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 128, in run\n    return self._loop.run_until_complete(task)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 707, in run_until_complete\n    self.run_forever()\n    ~~~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 678, in run_forever\n    self._run_once()\n    ~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 2057, in _run_once\n    handle._run()\n    ~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/events.py\", line 94, in _run\n    self._context.run(self._callback, *self._args)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 6002, in start_gateway\n    return await _start_gateway_shutdown_tail(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        runner, _control_server, cron_stop, cron_provider, cron_thread, housekeeping_thread,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        _planned_stop_watcher_stop, _planned_stop_watcher_thread, _signal_initiated_shutdown)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5815, in _start_gateway_shutdown_tail\n    return _resolve_gateway_exit_verdict(runner, _signal_initiated_shutdown[0])\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run_shutdown.py\", line 51, in _resolve_gateway_exit_verdict\n    raise SystemExit(runner.exit_code)\nSystemExit: 75\n"}
+{"ts": "2026-10-05T23:21:35.291571+00:00", "tag": "gateway.start", "pid": 47470, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-06T18:08:10.688805+00:00", "tag": "asyncio.run.SystemExit", "pid": 47470, "python": "3.14.7", "platform": "darwin", "code": 75, "traceback": "Traceback (most recent call last):\n  File \"/Users/curtisfox/.hermes/hermes-agent/hermes_cli/gateway.py\", line 4671, in run_gateway\n    success = asyncio.run(start_gateway(replace=replace, force=force, verbosity=verbosity))\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 205, in run\n    return runner.run(main)\n           ~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 128, in run\n    return self._loop.run_until_complete(task)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 707, in run_until_complete\n    self.run_forever()\n    ~~~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 678, in run_forever\n    self._run_once()\n    ~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 2057, in _run_once\n    handle._run()\n    ~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/events.py\", line 94, in _run\n    self._context.run(self._callback, *self._args)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 6002, in start_gateway\n    return await _start_gateway_shutdown_tail(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        runner, _control_server, cron_stop, cron_provider, cron_thread, housekeeping_thread,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        _planned_stop_watcher_stop, _planned_stop_watcher_thread, _signal_initiated_shutdown)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5815, in _start_gateway_shutdown_tail\n    return _resolve_gateway_exit_verdict(runner, _signal_initiated_shutdown[0])\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run_shutdown.py\", line 51, in _resolve_gateway_exit_verdict\n    raise SystemExit(runner.exit_code)\nSystemExit: 75\n"}
+{"ts": "2026-10-06T18:08:11.795853+00:00", "tag": "gateway.start", "pid": 85988, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-06T18:20:06.983605+00:00", "tag": "asyncio.run.SystemExit", "pid": 85988, "python": "3.14.7", "platform": "darwin", "code": 75, "traceback": "Traceback (most recent call last):\n  File \"/Users/curtisfox/.hermes/hermes-agent/hermes_cli/gateway.py\", line 4671, in run_gateway\n    success = asyncio.run(start_gateway(replace=replace, force=force, verbosity=verbosity))\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 205, in run\n    return runner.run(main)\n           ~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 128, in run\n    return self._loop.run_until_complete(task)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 707, in run_until_complete\n    self.run_forever()\n    ~~~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 678, in run_forever\n    self._run_once()\n    ~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 2057, in _run_once\n    handle._run()\n    ~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/events.py\", line 94, in _run\n    self._context.run(self._callback, *self._args)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 6002, in start_gateway\n    return await _start_gateway_shutdown_tail(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        runner, _control_server, cron_stop, cron_provider, cron_thread, housekeeping_thread,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        _planned_stop_watcher_stop, _planned_stop_watcher_thread, _signal_initiated_shutdown)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5815, in _start_gateway_shutdown_tail\n    return _resolve_gateway_exit_verdict(runner, _signal_initiated_shutdown[0])\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run_shutdown.py\", line 51, in _resolve_gateway_exit_verdict\n    raise SystemExit(runner.exit_code)\nSystemExit: 75\n"}
+{"ts": "2026-10-06T18:20:08.191462+00:00", "tag": "gateway.start", "pid": 87328, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-06T18:46:27.644670+00:00", "tag": "asyncio.run.SystemExit", "pid": 87328, "python": "3.14.7", "platform": "darwin", "code": 75, "traceback": "Traceback (most recent call last):\n  File \"/Users/curtisfox/.hermes/hermes-agent/hermes_cli/gateway.py\", line 4671, in run_gateway\n    success = asyncio.run(start_gateway(replace=replace, force=force, verbosity=verbosity))\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 205, in run\n    return runner.run(main)\n           ~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 128, in run\n    return self._loop.run_until_complete(task)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 707, in run_until_complete\n    self.run_forever()\n    ~~~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 678, in run_forever\n    self._run_once()\n    ~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 2057, in _run_once\n    handle._run()\n    ~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/events.py\", line 94, in _run\n    self._context.run(self._callback, *self._args)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 6002, in start_gateway\n    return await _start_gateway_shutdown_tail(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        runner, _control_server, cron_stop, cron_provider, cron_thread, housekeeping_thread,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        _planned_stop_watcher_stop, _planned_stop_watcher_thread, _signal_initiated_shutdown)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5815, in _start_gateway_shutdown_tail\n    return _resolve_gateway_exit_verdict(runner, _signal_initiated_shutdown[0])\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run_shutdown.py\", line 51, in _resolve_gateway_exit_verdict\n    raise SystemExit(runner.exit_code)\nSystemExit: 75\n"}
+{"ts": "2026-10-06T18:46:28.716051+00:00", "tag": "gateway.start", "pid": 87766, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-07T03:56:48.766520+00:00", "tag": "asyncio.run.SystemExit", "pid": 87766, "python": "3.14.7", "platform": "darwin", "code": 75, "traceback": "Traceback (most recent call last):\n  File \"/Users/curtisfox/.hermes/hermes-agent/hermes_cli/gateway.py\", line 4671, in run_gateway\n    success = asyncio.run(start_gateway(replace=replace, force=force, verbosity=verbosity))\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 205, in run\n    return runner.run(main)\n           ~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 128, in run\n    return self._loop.run_until_complete(task)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 707, in run_until_complete\n    self.run_forever()\n    ~~~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 678, in run_forever\n    self._run_once()\n    ~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 2057, in _run_once\n    handle._run()\n    ~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/events.py\", line 94, in _run\n    self._context.run(self._callback, *self._args)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 6002, in start_gateway\n    return await _start_gateway_shutdown_tail(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        runner, _control_server, cron_stop, cron_provider, cron_thread, housekeeping_thread,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        _planned_stop_watcher_stop, _planned_stop_watcher_thread, _signal_initiated_shutdown)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5815, in _start_gateway_shutdown_tail\n    return _resolve_gateway_exit_verdict(runner, _signal_initiated_shutdown[0])\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run_shutdown.py\", line 51, in _resolve_gateway_exit_verdict\n    raise SystemExit(runner.exit_code)\nSystemExit: 75\n"}
+{"ts": "2026-10-07T03:56:50.398916+00:00", "tag": "gateway.start", "pid": 16894, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-18T01:01:35.858379+00:00", "tag": "asyncio.run.returned", "pid": 16894, "python": "3.14.7", "platform": "darwin", "success": false}
+{"ts": "2026-10-18T01:01:35.859266+00:00", "tag": "gateway.exit_nonzero", "pid": 16894, "python": "3.14.7", "platform": "darwin"}
+{"ts": "2026-10-18T01:15:13.784686+00:00", "tag": "gateway.start", "pid": 1010, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-19T06:37:59.625277+00:00", "tag": "gateway.start", "pid": 1093, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-19T06:38:03.559399+00:00", "tag": "gateway.previous_unclean_exit", "pid": 1093, "prior_pid": 1010, "prior_started_at": "2026-10-18T01:15:14.705399+00:00", "prior_start_time": 1792286114.705398, "last_heartbeat_at": "2026-10-19T06:18:10.841688+00:00", "state_db_integrity": "ok"}
+{"ts": "2026-10-19T08:01:46.542686+00:00", "tag": "asyncio.run.returned", "pid": 1093, "python": "3.14.7", "platform": "darwin", "success": true}
+{"ts": "2026-10-19T08:01:46.543086+00:00", "tag": "gateway.exit_clean", "pid": 1093, "python": "3.14.7", "platform": "darwin"}
+{"ts": "2026-10-19T08:06:55.388493+00:00", "tag": "gateway.start", "pid": 4269, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-19T08:30:37.170926+00:00", "tag": "asyncio.run.SystemExit", "pid": 4269, "python": "3.14.7", "platform": "darwin", "code": 75, "traceback": "Traceback (most recent call last):\n  File \"/Users/curtisfox/.hermes/hermes-agent/hermes_cli/gateway.py\", line 4669, in run_gateway\n    success = asyncio.run(start_gateway(replace=replace, force=force, verbosity=verbosity))\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 205, in run\n    return runner.run(main)\n           ~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/runners.py\", line 128, in run\n    return self._loop.run_until_complete(task)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 707, in run_until_complete\n    self.run_forever()\n    ~~~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 678, in run_forever\n    self._run_once()\n    ~~~~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/base_events.py\", line 2057, in _run_once\n    handle._run()\n    ~~~~~~~~~~~^^\n  File \"/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/lib/python3.14/asyncio/events.py\", line 94, in _run\n    self._context.run(self._callback, *self._args)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5930, in start_gateway\n    return await _start_gateway_shutdown_tail(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        runner, _control_server, cron_stop, cron_provider, cron_thread, housekeeping_thread,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        _planned_stop_watcher_stop, _planned_stop_watcher_thread, _signal_initiated_shutdown)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run.py\", line 5747, in _start_gateway_shutdown_tail\n    return _resolve_gateway_exit_verdict(runner, _signal_initiated_shutdown[0])\n  File \"/Users/curtisfox/.hermes/hermes-agent/gateway/run_shutdown.py\", line 52, in _resolve_gateway_exit_verdict\n    raise SystemExit(runner.exit_code)\nSystemExit: 75\n"}
+{"ts": "2026-10-19T08:30:38.489259+00:00", "tag": "gateway.start", "pid": 6578, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-20T05:19:56.176374+00:00", "tag": "gateway.start", "pid": 54057, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-20T06:30:05.787880+00:00", "tag": "asyncio.run.returned", "pid": 54057, "python": "3.14.7", "platform": "darwin", "success": false}
+{"ts": "2026-10-20T06:30:05.788345+00:00", "tag": "gateway.exit_nonzero", "pid": 54057, "python": "3.14.7", "platform": "darwin"}
+{"ts": "2026-10-20T06:30:07.729173+00:00", "tag": "gateway.start", "pid": 56257, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-20T12:04:38.152679+00:00", "tag": "gateway.start", "pid": 63902, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-20T12:04:38.166373+00:00", "tag": "asyncio.run.returned", "pid": 63902, "python": "3.14.7", "platform": "darwin", "success": false}
+{"ts": "2026-10-20T12:04:38.166447+00:00", "tag": "gateway.exit_nonzero", "pid": 63902, "python": "3.14.7", "platform": "darwin"}
+{"ts": "2026-10-20T12:04:39.474326+00:00", "tag": "asyncio.run.returned", "pid": 56257, "python": "3.14.7", "platform": "darwin", "success": false}
+{"ts": "2026-10-20T12:04:39.474614+00:00", "tag": "gateway.exit_nonzero", "pid": 56257, "python": "3.14.7", "platform": "darwin"}
+{"ts": "2026-10-20T12:05:08.425156+00:00", "tag": "gateway.start", "pid": 63941, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-22T01:08:37.957617+00:00", "tag": "gateway.start", "pid": 35445, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-22T01:08:39.236351+00:00", "tag": "gateway.previous_unclean_exit", "pid": 35445, "prior_pid": 63941, "prior_started_at": "2026-10-20T12:05:09.690562+00:00", "prior_start_time": 1792497909.690562, "last_heartbeat_at": "2026-10-22T01:08:07.082321+00:00", "state_db_integrity": "ok"}
+{"ts": "2026-10-22T01:09:12.512701+00:00", "tag": "gateway.start", "pid": 35974, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-22T01:09:13.578029+00:00", "tag": "gateway.previous_unclean_exit", "pid": 35974, "prior_pid": 35445, "prior_started_at": "2026-10-22T01:08:39.236836+00:00", "prior_start_time": 1792631319.236835, "last_heartbeat_at": "2026-10-22T01:08:07.082321+00:00", "state_db_integrity": "ok"}
+{"ts": "2026-10-22T03:48:04.919389+00:00", "tag": "asyncio.run.returned", "pid": 35974, "python": "3.14.7", "platform": "darwin", "success": false}
+{"ts": "2026-10-22T03:48:04.920462+00:00", "tag": "gateway.exit_nonzero", "pid": 35974, "python": "3.14.7", "platform": "darwin"}
+{"ts": "2026-10-22T04:55:07.582075+00:00", "tag": "gateway.start", "pid": 3234, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-22T20:42:30.825170+00:00", "tag": "gateway.start", "pid": 882, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-22T20:42:32.351475+00:00", "tag": "gateway.previous_unclean_exit", "pid": 882, "prior_pid": 3234, "prior_started_at": "2026-10-22T04:55:08.973366+00:00", "prior_start_time": 1792644908.973365, "last_heartbeat_at": "2026-10-22T20:39:58.336594+00:00", "state_db_integrity": "deferred"}
+{"ts": "2026-10-22T20:42:52.617896+00:00", "tag": "gateway.state_db_integrity", "deferred": true, "state_db_integrity": "ok", "prior_pid": 3234}
+{"ts": "2026-10-23T20:30:05.699741+00:00", "tag": "gateway.start", "pid": 847, "python": "3.14.7", "platform": "darwin", "replace": false, "argv": ["-c", "gateway", "run", "--external-supervisor"], "stdin_is_tty": false, "console_window_attached": null, "detached": false, "breakaway": null, "absorb_windows_console_controls": false}
+{"ts": "2026-10-23T20:30:08.881847+00:00", "tag": "gateway.previous_unclean_exit", "pid": 847, "prior_pid": 882, "prior_started_at": "2026-10-22T20:42:32.351828+00:00", "prior_start_time": 1792701752.351827, "last_heartbeat_at": "2026-10-23T20:04:49.916034+00:00", "state_db_integrity": "deferred"}
+{"ts": "2026-10-23T20:30:28.137270+00:00", "tag": "gateway.state_db_integrity", "deferred": true, "state_db_integrity": "ok", "prior_pid": 882}
+
+==> /Users/curtisfox/.hermes/logs/gateway-shutdown-diag.log <==
+35990 35988 501                0.0  0.3 S    /opt/homebrew/lib/node_modules/@colbymchenry/codegraph/node_modules/@colbymchenry/codegraph-darwin-arm64/node
+35988 35984 501                0.0  0.6 Ss   /opt/homebrew/lib/node_modules/@colbymchenry/codegraph/node_modules/@colbymchenry/codegraph-darwin-arm64/node
+35984 35982 501                0.0  0.5 S    /opt/homebrew/lib/node_modules/@colbymchenry/codegraph/node_modules/@colbymchenry/codegraph-darwin-arm64/node
+35983 35974 501                0.0  0.1 Ss   /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3
+35982 35974 501                0.0  0.3 Ss   node
+35962     1 501                0.0  0.2 S    /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3
+19072     1 501                0.0  0.0 Ss   /System/Library/ExtensionKit/Extensions/GMSSELFIngestor.appex/Contents/MacOS/GMSSELFIngestor
+19070     1 501                0.0  0.0 Ss   /System/Library/ExtensionKit/Extensions/IFTelemetrySELFIngestor.appex/Contents/MacOS/IFTelemetrySELFIngestor
+18709     1 501                0.0  0.1 S    /System/Library/PrivateFrameworks/UsageTracking.framework/Versions/A/UsageTrackingAgent
+  837     1 _accessoryupdater   0.0  0.1 Ss   /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/Support/accessoryupdaterd
+  400     1 _driverkit         0.0  0.0 Z    <defunct>
+  399     1 _driverkit         0.0  0.0 Z    <defunct>
+  364     1 _driverkit         0.0  0.0 Ss   /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+--- pstree of self ---
+--- loadavg ---
+  PID  PPID USER              %CPU %MEM STAT COMM
+    1     0 root              27.8  0.2 Ss   /sbin/launchd
+   95     1 root              14.2  0.2 Ss   /usr/libexec/logd
+37741     1 501                5.1  0.7 Rs   /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService
+37695     1 501                4.0  0.6 Ss   /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService
+35974 35962 501                3.5  1.7 R    /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3
+42502     1 501                1.7  0.4 S    /usr/libexec/duetexpertd
+  127     1 root               1.1  0.0 Ss   /usr/libexec/diskarbitrationd
+  363     1 _driverkit         1.0  0.2 Ss   /System/Library/DriverExtensions/com.apple.DriverKit-AppleBCMWLAN.dext/com.apple.DriverKit-AppleBCMWLAN
+  375     1 root               0.4  0.1 Ss   /usr/sbin/filecoordinationd
+49842     1 501                0.1  0.4 S    /System/Library/CoreServices/ReportCrash
+19071     1 501                0.1  0.0 Ss   /System/Library/ExtensionKit/Extensions/IFTranscriptSELFIngestor.appex/Contents/MacOS/IFTranscriptSELFIngestor
+19069     1 501                0.1  0.0 Ss   /System/Library/ExtensionKit/Extensions/BiomeSELFIngestor.appex/Contents/MacOS/BiomeSELFIngestor
+57683     1 501                0.0  0.7 S    /System/Library/Services/AppleSpell.service/Contents/MacOS/AppleSpell
+55024     1 root               0.0  0.0 Ss   /Library/SystemExtensions/A6DCBB98-981F-4B68-9B8F-852A578AFB16/io.tailscale.ipn.macsys.network-extension.systemextension/Contents/MacOS/io.tailscale.ipn.macsys.network-extension
+42756 42751 501                0.0  0.0 R    head
+42755 42751 501                0.0  0.0 S    bash
+42754 42751 root               0.0  0.0 R    ps
+42752 42747 501                0.0  0.0 S    (head)
+42751 35974 501                0.0  0.0 Ss   bash
+42750 42747 501                0.0  0.0 S    (bash)
+42749 42747 root               0.0  0.0 S    (ps)
+42747 35974 501                0.0  0.0 Ss   bash
+38783     1 _driverkit         0.0  0.0 Ss   /System/Library/DriverExtensions/com.apple.DriverKit-IOUserDockChannelSerial.dext/com.apple.DriverKit-IOUserDockChannelSerial
+35990 35988 501                0.0  0.3 S    /opt/homebrew/lib/node_modules/@colbymchenry/codegraph/node_modules/@colbymchenry/codegraph-darwin-arm64/node
+35988 35984 501                0.0  0.6 Ss   /opt/homebrew/lib/node_modules/@colbymchenry/codegraph/node_modules/@colbymchenry/codegraph-darwin-arm64/node
+35984 35982 501                0.0  0.5 S    /opt/homebrew/lib/node_modules/@colbymchenry/codegraph/node_modules/@colbymchenry/codegraph-darwin-arm64/node
+35983 35974 501                0.0  0.1 Ss   /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3
+35982 35974 501                0.0  0.3 Ss   node
+35962     1 501                0.0  0.2 S    /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3
+19072     1 501                0.0  0.0 Ss   /System/Library/ExtensionKit/Extensions/GMSSELFIngestor.appex/Contents/MacOS/GMSSELFIngestor
+19070     1 501                0.0  0.0 Ss   /System/Library/ExtensionKit/Extensions/IFTelemetrySELFIngestor.appex/Contents/MacOS/IFTelemetrySELFIngestor
+18709     1 501                0.0  0.1 S    /System/Library/PrivateFrameworks/UsageTracking.framework/Versions/A/UsageTrackingAgent
+  837     1 _accessoryupdater   0.0  0.1 Ss   /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/Support/accessoryupdaterd
+  400     1 _driverkit         0.0  0.0 Z    <defunct>
+  399     1 _driverkit         0.0  0.0 Z    <defunct>
+  364     1 _driverkit         0.0  0.0 Ss   /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+{ 15.39 4.42 2.62 }
+--- recent dmesg (oom/killed) ---
+--- pstree of self ---
+--- loadavg ---
+=== end ===
+{ 15.39 4.42 2.62 }
+--- recent dmesg (oom/killed) ---
+=== end ===
+
+==> /Users/curtisfox/.hermes/logs/update.log <==
+→ Stopping gateway (PID 38159) — draining in-flight runs (up to 1815s)...
+✓ Service restart requested
+
+  ✓ Restarted ai.hermes.gateway
+  → Stopped 1 manual gateway process(es)
+    Restart manually: hermes gateway run
+
+Tip: You can now select a provider and model:
+  hermes model              # Select provider and model
+
+Fleet version check:
+  ✓ default (pid 68355) @ 1ad89ac0 — up to date
+
+=== hermes update started 2026-09-30T14:13:21 ===
+☤ Updating Hermes Agent...
+
+→ Fleet: 1 running service(s) across profiles: default
+→ Fetching updates...
+→ Found 11696 new commit(s)
+→ Pulling updates...
+  ✓ Cleared 125 stale __pycache__ directories
+→ Updating Python dependencies...
+→ Handing off to the new updater (package manager) for the rest of this update...
+
+=== hermes update started 2026-10-19T18:53:08 ===
+☤ Updating Hermes Agent...
+
+→ Fleet: 1 running service(s) across profiles: default
+✗ Not a git repository. Please reinstall:
+  curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash
+
+=== hermes update started 2026-10-19T19:07:01 ===
+☤ Updating Hermes Agent...
+
+→ Fleet: 1 running service(s) across profiles: default
+→ Update channel: stable
+→ Latest release: stable v0.22.2 (d923a5eb487a)
+  (git cleanup: erased 3 duplicate pack(s), 650 MB freed; merged 0; 7 left)
+→ Fetching updates...
+  ✓ Cleared 126 stale __pycache__ directories
+  → Preparing Node dependencies…
+  ✓ Preparing Node dependencies
+  ✓ TUI is up to date
+  ✓ Web UI is up to date
+  ✓ Model catalog cache refreshed from checkout
+
+→ Syncing bundled skills...
+  ✓ Skills are up to date
+
+→ Syncing bundled skills to all profiles...
+  default: up to date
+  researcher: up to date
+
+→ Checking configuration for new options...
+  ✓ Configuration is up to date
+
+✓ Already up to date! [detached @ d923a5eb487]
+
+→ Preparing pinned cua-driver (Computer Use)...
+  ✓ Gateway restart skipped: every running gateway already serves the checkout code.

@@ -1,0 +1,206 @@
+Command exited with code 0.
+
+Command output:
+-rw-r--r--@ 1 curtisfox  staff  145717 24 Oct 14:28 /Users/curtisfox/agentworld/thingstocome.md
+
+/Users/curtisfox/agentworld/thingstocome:
+total 560
+drwxr-xr-x  10 curtisfox  staff     320 24 Oct 22:53 .
+drwxr-xr-x  36 curtisfox  staff    1152 24 Oct 22:53 ..
+-rw-r--r--   1 curtisfox  staff   18433 24 Oct 22:53 01-agentworld-and-ia.md
+-rw-r--r--   1 curtisfox  staff   25841 24 Oct 22:53 02-umbra-shrike-and-synergies.md
+-rw-r--r--   1 curtisfox  staff   33353 24 Oct 22:53 03-exosoma-and-four-body-synthesis.md
+-rw-r--r--   1 curtisfox  staff   26862 24 Oct 22:53 04-dual-use-canary-precis-and-applications.md
+-rw-r--r--   1 curtisfox  staff   18469 24 Oct 22:53 05-trajectory-and-works-to-come.md
+-rw-r--r--@  1 curtisfox  staff    8462 24 Oct 22:53 README.md
+-rw-r--r--   1 curtisfox  staff     760 24 Oct 22:53 SEAL-2026-10-24.sha256
+-rw-r--r--   1 curtisfox  staff  131450 24 Oct 22:53 THINGS-TO-COME-COMPLETE.md
+
+/Users/curtisfox/shrike:
+total 80
+drwxr-xr-x    6 curtisfox  staff    192 23 Sep 14:35 _archive
+drwxr-xr-x   19 curtisfox  staff    608 21 Oct 00:06 .
+drwxr-xr-x+ 107 curtisfox  staff   3424 24 Oct 23:52 ..
+-rw-r--r--    1 curtisfox  staff  18436 24 Oct 14:14 .DS_Store
+drwxr-xr-x   17 curtisfox  staff    544 21 Oct 22:02 .git
+-rw-r--r--    1 curtisfox  staff    243 21 Oct 17:48 .gitignore
+drwxr-xr-x   62 curtisfox  staff   1984 24 Oct 05:17 analysis
+drwxr-xr-x    7 curtisfox  staff    224 24 Oct 02:27 canary
+drwxr-xr-x   50 curtisfox  staff   1600 24 Oct 14:14 corpus
+drwxr-xr-x    5 curtisfox  staff    160 21 Oct 02:53 defense
+drwxr-xr-x   17 curtisfox  staff    544 20 Oct 22:53 defsec
+drwxr-xr-x   25 curtisfox  staff    800 22 Oct 04:33 docs
+drwxr-xr-x    3 curtisfox  staff     96 15 Oct 14:32 instruments
+drwxr-xr-x   51 curtisfox  staff   1632 22 Oct 01:42 lab
+drwxr-xr-x   39 curtisfox  staff   1248 21 Oct 21:09 lab-timesketch
+-rw-r--r--@   1 curtisfox  staff   4193 21 Oct 16:52 NOTES.md
+drwxr-xr-x    2 curtisfox  staff     64 23 Sep 14:04 playbooks
+-rw-r--r--@   1 curtisfox  staff   4946 23 Sep 14:03 README.md
+drwx------   11 curtisfox  staff    352 24 Oct 09:02 Store-V2
+
+/Users/curtisfox/shrike/analysis:
+total 10752
+drwxr-xr-x  62 curtisfox  staff     1984 24 Oct 05:17 .
+drwxr-xr-x  19 curtisfox  staff      608 21 Oct 00:06 ..
+-rw-r--r--@  1 curtisfox  staff    10244 24 Oct 02:27 .DS_Store
+drwxr-xr-x   6 curtisfox  staff      192 21 Oct 17:44 3f4-T4
+-rw-r--r--@  1 curtisfox  staff     3912 21 Oct 17:47 3f4-T4-REPORT.md
+-rw-r--r--   1 curtisfox  staff    17668 21 Oct 16:51 3f4-TRIAGE.md
+drwxr-xr-x  30 curtisfox  staff      960 21 Oct 21:09 aae_work
+drwxr-xr-x   9 curtisfox  staff      288 21 Oct 21:09 aae-work
+-rw-r--r--   1 curtisfox  staff     3288 14 Oct 13:34 apk-api-targets-VERDICT.md
+-rw-r--r--   1 curtisfox  staff     2888 21 Oct 00:25 APP-CULL-LIST-2026-10-21.md
+-rw-r--r--   1 curtisfox  staff     3869 23 Oct 21:02 ARENA-SPEC.md
+-rw-r--r--   1 curtisfox  staff     4520 23 Oct 14:46 AUTH-REBUILD-SPEC.md
+-rw-r--r--@  1 curtisfox  staff     3632 23 Oct 23:33 BUILD-ARENA-2026-10-23.md
+-rw-r--r--   1 curtisfox  staff     8813 21 Oct 00:03 DAY-ANALYSIS-2026-10-20.md
+-rw-r--r--   1 curtisfox  staff    16896 24 Oct 04:02 DAY-ANALYSIS-2026-10-22.md
+-rw-r--r--   1 curtisfox  staff     2460 23 Sep 17:16 decode_audit.py
+-rw-r--r--   1 curtisfox  staff      585 23 Sep 17:17 hash_corpus.sh
+drwxr-xr-x   3 curtisfox  staff       96 20 Oct 16:09 huiwei_census
+drwxr-xr-x   4 curtisfox  staff      128 20 Oct 16:06 huiwei_deepscan
+drwxr-xr-x  10 curtisfox  staff      320 20 Oct 17:46 huiwei_deepscan2
+drwxr-xr-x   8 curtisfox  staff      256 20 Oct 17:47 huiwei_mount_census
+drwxr-xr-x   3 curtisfox  staff       96 20 Oct 07:04 huiwei_mount_census.seal
+drwxr-xr-x   7 curtisfox  staff      224 20 Oct 16:05 huiwei_namewalk
+-rw-r--r--   1 curtisfox  staff     6696 24 Oct 05:15 identifiers-register.md
+-rw-r--r--@  1 curtisfox  staff  1096059 22 Oct 13:22 Last login: Tue Oct 20 20:47:55 on ttys003
+drwxr-xr-x   5 curtisfox  staff      160 23 Oct 10:35 mailtruth
+-rw-r--r--   1 curtisfox  staff     4243 14 Oct 22:08 medicat-verify-2026-10-15.md
+-rw-r--r--   1 curtisfox  staff     1910 23 Oct 13:14 MEMORIAM-2026-10-20-session.md
+-rw-r--r--@  1 curtisfox  staff     5831 22 Oct 22:39 OMISSION-INVENTORY-2026-10-22.md
+drwxr-xr-x   6 curtisfox  staff      192 20 Oct 17:59 perfetto_purple2
+-rw-r--r--   1 curtisfox  staff     2969 14 Oct 11:02 perfetto-read-2026-10-14.md
+-rw-r--r--   1 curtisfox  staff     3283 14 Oct 19:46 perfetto-trace-census-2026-10-15.md
+-rw-r--r--   1 curtisfox  staff     3444 20 Oct 01:16 photo-library-recon-NOTE-v2.md
+-rw-r--r--@  1 curtisfox  staff    18274 20 Oct 04:12 photo-library-recon-NOTE-v3.md
+-rw-r--r--@  1 curtisfox  staff     3058 20 Oct 00:33 photo-library-recon-NOTE.md
+-rw-r--r--   1 curtisfox  staff     1312 20 Oct 01:06 photo-missing-search.json
+-rw-r--r--   1 curtisfox  staff     1889 23 Oct 07:39 PLATFORM-DISABLE-RECEIPT-20261023-073948.log
+-rwxr-xr-x   1 curtisfox  staff     3053 23 Oct 02:15 platform-disable.sh
+-rwxr-xr-x   1 curtisfox  staff     1895 23 Oct 02:15 platform-enable.sh
+-rw-r--r--   1 curtisfox  staff     5076 23 Oct 02:26 PLATFORM-EVAL-2026-10-23.md
+-rw-r--r--@  1 curtisfox  staff    18357 23 Oct 02:05 PLATFORM-PROCESS-TREE-2026-10-23.md
+drwxr-xr-x   9 curtisfox  staff      288 20 Oct 19:09 purple2_intake
+-rw-r--r--   1 curtisfox  staff    32309 24 Oct 07:04 respawn-watch.log
+-rw-r--r--   1 curtisfox  staff     1834 19 Oct 19:21 san-20261019-first-pass.md
+-rw-r--r--   1 curtisfox  staff     2625 19 Oct 19:16 san-20261019-inventory-digest.md
+-rw-r--r--   1 curtisfox  staff     4070 19 Oct 19:21 san-kr-triage-2026-10-19.md
+drwxr-xr-x   4 curtisfox  staff      128 19 Oct 23:44 san-kr-txts
+-rw-r--r--   1 curtisfox  staff     1898 19 Oct 23:45 san-kr-txts-NOTE.md
+drwxr-xr-x  11 curtisfox  staff      352 20 Oct 22:30 self-audit
+-rw-r--r--   1 curtisfox  staff       59 22 Oct 22:23 SILVER-DELTA-truncated-full.json
+-rw-r--r--   1 curtisfox  staff  1266633 22 Oct 23:15 SILVER-STICK-TIMESTAMPS-2026-10-22.json
+drwxr-xr-x   4 curtisfox  staff      128 20 Oct 20:24 stick_intake
+-rw-r--r--   1 curtisfox  staff   254039 14 Oct 06:33 store-v2-psid-strings.txt
+-rw-r--r--@  1 curtisfox  staff     4247 14 Oct 13:59 TAMPER-BASELINE-REST-READ.md
+-rw-r--r--   1 curtisfox  staff  1944533 21 Oct 19:20 TIMING-auditrows.json
+-rw-r--r--   1 curtisfox  staff   632597 21 Oct 19:11 TIMING-events.jsonl
+-rw-r--r--@  1 curtisfox  staff     3072 21 Oct 19:21 TIMING-FINGERPRINT.md
+drwxr-xr-x   3 curtisfox  staff       96 21 Oct 19:09 TIMING-work
+-rw-r--r--@  1 curtisfox  staff     5242 14 Oct 22:45 VENTOY-VTOYEFI-READ.md
+-rw-r--r--   1 curtisfox  staff      549 21 Oct 18:55 zw-DECODE-homesu.md
+-rw-r--r--   1 curtisfox  staff     1229 21 Oct 18:55 zw-DECODE-sessions.md
+-rw-r--r--   1 curtisfox  staff     1028 21 Oct 18:55 zw-DECODE-traces.md
+
+/Users/curtisfox/shrike/defsec:
+total 328
+drwxr-xr-x  17 curtisfox  staff    544 20 Oct 22:53 .
+drwxr-xr-x  19 curtisfox  staff    608 21 Oct 00:06 ..
+-rw-r--r--@  1 curtisfox  staff   6148 21 Oct 21:17 .DS_Store
+-rw-r--r--   1 curtisfox  staff  10496 14 Oct 15:04 audit_tripwire.py
+-rw-r--r--   1 curtisfox  staff  71381 14 Oct 15:04 audit-tripwire-result.json
+drwxr-xr-x   3 curtisfox  staff     96 14 Oct 19:35 baseline
+-rw-r--r--   1 curtisfox  staff   3543 14 Oct 19:35 baseline_monitor.py
+-rw-r--r--   1 curtisfox  staff  12460 22 Oct 14:17 baseline-run.log
+-rw-r--r--   1 curtisfox  staff   7852 14 Oct 20:08 DEFSEC-HYPERVISOR-SPEC.md
+-rw-r--r--   1 curtisfox  staff   5301 14 Oct 15:01 estate_census.py
+drwxr-xr-x   5 curtisfox  staff    160 20 Oct 16:52 forensics_kit
+-rw-r--r--   1 curtisfox  staff   2680 14 Oct 20:06 MEDICAT-DISK.md
+drwxr-xr-x   5 curtisfox  staff    160 20 Oct 22:21 out
+-rw-r--r--   1 curtisfox  staff   8296 14 Oct 19:43 perfetto_rig.py
+-rw-r--r--   1 curtisfox  staff   4178 14 Oct 15:04 README.md
+-rwxr-xr-x   1 curtisfox  staff   1812 14 Oct 20:01 rig.sh
+-rw-r--r--   1 curtisfox  staff   4371 20 Oct 22:53 shrike_seal.py
+
+/Users/curtisfox/shrike/docs:
+total 496
+drwxr-xr-x  25 curtisfox  staff    800 22 Oct 04:33 .
+drwxr-xr-x  19 curtisfox  staff    608 21 Oct 00:06 ..
+-rw-r--r--@  1 curtisfox  staff  16207 14 Oct 20:12 ARCHITECTURE-v0.1.md
+-rw-r--r--@  1 curtisfox  staff  12710 21 Oct 01:32 BATTLE-PLAN.md
+-rw-r--r--@  1 curtisfox  staff   5695 21 Oct 19:01 CI-DOCTRINE.md
+-rw-r--r--@  1 curtisfox  staff   8817 20 Oct 07:04 CREATURES-ARCHITECTURE.md
+-rw-r--r--@  1 curtisfox  staff   6206 21 Oct 16:13 DECEPTION-GENEALOGY.md
+-rw-r--r--@  1 curtisfox  staff  23937 14 Oct 14:44 DEFSEC-TOOLKIT-v0.1.md
+-rw-r--r--@  1 curtisfox  staff  11203 23 Sep 14:35 DESIGN.md
+-rw-r--r--@  1 curtisfox  staff   7599 21 Oct 00:07 ESTATE-PROTOCOLS-v2.md
+-rw-r--r--@  1 curtisfox  staff   4350 23 Sep 17:17 EVIDENCE_INVENTORY.md
+-rw-r--r--@  1 curtisfox  staff   7594 14 Oct 20:10 FEASIBILITY-AND-HARDENING.md
+-rw-r--r--   1 curtisfox  staff   7921 20 Oct 04:48 FLOCK-SPEC-v0.md
+-rw-r--r--@  1 curtisfox  staff   4821 21 Oct 20:53 HARDEN-LAYERS.md
+-rw-r--r--   1 curtisfox  staff   8351 20 Oct 07:28 HOW-THIS-FAILS.md
+-rw-r--r--   1 curtisfox  staff   3296 21 Oct 16:45 INTAKE-PROTOCOL.md
+-rw-r--r--@  1 curtisfox  staff  14403 20 Oct 04:45 MOTTE-ARCHITECTURE.md
+-rw-r--r--@  1 curtisfox  staff  13179 20 Oct 08:01 NEW-HOME-ESTATE.md
+-rw-r--r--@  1 curtisfox  staff   5605 21 Oct 02:03 OSINT-PIPELINE.md
+-rw-r--r--   1 curtisfox  staff   3789 22 Oct 04:06 ROSETTA-STONE.md
+-rw-r--r--@  1 curtisfox  staff   4631 21 Oct 17:48 SALON-RECORD-2026-10.md
+-rw-r--r--   1 curtisfox  staff   6273 14 Oct 13:53 SUMMARY-2026-01-plain.md
+-rw-r--r--@  1 curtisfox  staff  10259 14 Oct 13:52 TR-2026-01-technical.md
+-rw-r--r--@  1 curtisfox  staff  11149 14 Oct 20:14 USER-GUIDE-v0.1.md
+-rw-r--r--   1 curtisfox  staff   9255 22 Oct 04:33 VIRT-SPEC.md
+
+/Users/curtisfox/shrike/lab:
+total 6440
+drwxr-xr-x  51 curtisfox  staff     1632 22 Oct 01:42 .
+drwxr-xr-x  19 curtisfox  staff      608 21 Oct 00:06 ..
+-rw-r--r--   1 curtisfox  staff       68 20 Oct 23:27 .clone-pointer
+-rw-r--r--@  1 curtisfox  staff    10244 21 Oct 21:20 .DS_Store
+drwxr-xr-x   9 curtisfox  staff      288 21 Oct 21:10 .venv-dfir
+-rw-r--r--   1 curtisfox  staff     5231 20 Oct 00:00 aae_reconstruct.py
+-rw-r--r--   1 curtisfox  staff      722 21 Oct 17:00 au.shrike.pfhiports.plist
+-rwxr-xr-x   1 curtisfox  staff     5476 20 Oct 23:31 clone_compare.py
+-rw-r--r--   1 curtisfox  staff    33466 22 Oct 14:11 clone-cron.log
+-rw-r--r--   1 curtisfox  staff  2983056 22 Oct 14:11 clone-variance.log
+drwxr-xr-x   4 curtisfox  staff      128 19 Oct 19:29 data
+-rw-r--r--   1 curtisfox  staff     6289 21 Oct 18:55 decode_zw.py
+-rw-r--r--   1 curtisfox  staff     4606 19 Oct 23:50 encoding_unwind.py
+-rwxr-xr-x   1 curtisfox  staff     6996 20 Oct 23:25 estate_snapshot.py
+drwx------   4 curtisfox  staff      128 21 Oct 17:53 estate-keys
+-rw-r--r--   1 curtisfox  staff     3234 20 Oct 01:06 exact_missing.py
+-rw-r--r--   1 curtisfox  staff     9202 19 Oct 23:57 g0_inv.png
+-rw-r--r--   1 curtisfox  staff     5136 19 Oct 23:57 g0.png
+-rw-r--r--   1 curtisfox  staff     6073 19 Oct 23:52 gutter_density.py
+-rw-r--r--   1 curtisfox  staff    12937 20 Oct 16:10 huiwei_deepscan_stdin.py
+-rw-r--r--   1 curtisfox  staff    10247 20 Oct 10:42 huiwei_fullpass.py
+-rw-r--r--   1 curtisfox  staff     9674 20 Oct 15:55 huiwei_namewalk_stdin.py
+-rw-r--r--   1 curtisfox  staff     4638 19 Oct 23:58 image_planes.py
+-rw-r--r--   1 curtisfox  staff     4791 20 Oct 16:47 magic_census_stdin.py
+drwxr-xr-x   4 curtisfox  staff      128 22 Oct 05:26 osint
+-rw-r--r--   1 curtisfox  staff      140 21 Oct 16:58 pf-hiports.conf
+-rwxr-xr-x   1 curtisfox  staff     3981 22 Oct 01:42 phase2_upload.py
+drwxr-xr-x   5 curtisfox  staff      160 20 Oct 08:03 poc-40
+drwxr-xr-x   3 curtisfox  staff       96 20 Oct 08:03 poc-40.seal
+-rw-r--r--   1 curtisfox  staff     1556 20 Oct 16:05 prefix_hunt_stdin.py
+-rw-r--r--   1 curtisfox  staff     4156 20 Oct 10:37 probe_after_body.py
+-rw-r--r--@  1 curtisfox  staff     4625 19 Oct 23:50 README.md
+-rw-r--r--@  1 curtisfox  staff     7886 20 Oct 17:18 rip_claude_state.py
+-rw-r--r--   1 curtisfox  staff     8882 20 Oct 17:37 rip_claude_state2.py
+-rwxr-xr-x   1 curtisfox  staff     2587 21 Oct 01:59 root-batch-20261021.sh
+-rw-r--r--   1 curtisfox  staff      777 19 Oct 23:57 sanity.png
+-rw-r--r--   1 curtisfox  staff     2543 22 Oct 14:07 snapshot-run.log
+-rw-r--r--   1 curtisfox  staff     6070 19 Oct 23:58 spectro_read.py
+-rw-r--r--   1 curtisfox  staff    13057 19 Oct 19:29 synthetic_baseline.py
+-rw-r--r--   1 curtisfox  staff     3239 20 Oct 16:11 tailpeek_stdin.py
+-rw-r--r--   1 curtisfox  staff     8066 21 Oct 19:11 timing_build.py
+drwxr-xr-x  23 curtisfox  staff      736 19 Oct 19:47 tools-ALEAPP
+drwxr-xr-x   3 curtisfox  staff       96 19 Oct 23:44 tools-cyberchef
+drwxr-xr-x  26 curtisfox  staff      832 19 Oct 19:47 tools-iLEAPP
+-rw-r--r--   1 curtisfox  staff     5147 21 Oct 16:51 triage_3f4.py
+drwxr-xr-x   5 curtisfox  staff      160 22 Oct 13:50 tripwire
+drwxr-xr-x  38 curtisfox  staff     1216 22 Oct 14:12 tripwire-logs
+drwxr-xr-x  36 curtisfox  staff     1152 22 Oct 14:12 tripwire-logs.seal
+-rw-r--r--   1 curtisfox  staff     5561 19 Oct 23:50 type_truth.py
+-rw-r--r--   1 curtisfox  staff     4726 20 Oct 09:20 watch_fullpass.py
+drwxr-xr-x  19 curtisfox  staff      608 21 Oct 21:10 watchers

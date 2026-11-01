@@ -1,0 +1,43 @@
+Command exited with code 0.
+
+Command output:
+Top-level found in /Users/curtisfox/Library/Application Support/Claude: 38 (expected ~44 from st_size=1472)
+  TOP: .DS_Store                                     dir=False size=10244
+  TOP: Cache                                         dir=True  size=128
+  TOP: Claude Extensions                             dir=True  size=64
+  TOP: Claude Extensions Settings                    dir=True  size=64
+  TOP: Code Cache                                    dir=True  size=128
+  TOP: Cookies                                       dir=False size=28672
+  TOP: Cookies-journal                               dir=False size=0
+  TOP: Crashpad                                      dir=True  size=224
+  TOP: DIPS                                          dir=False size=4096
+  TOP: DIPS-wal                                      dir=False size=869352
+  TOP: DawnGraphiteCache                             dir=True  size=224
+  TOP: DawnWebGPUCache                               dir=True  size=224
+  TOP: GPUCache                                      dir=True  size=224
+  TOP: IndexedDB                                     dir=True  size=128
+  TOP: Local State                                   dir=False size=57
+  TOP: Local Storage                                 dir=True  size=96
+  TOP: Network Persistent State                      dir=False size=3663
+  TOP: Preferences                                   dir=False size=216
+  TOP: Session Storage                               dir=True  size=256
+  TOP: Shared Dictionary                             dir=True  size=160
+  TOP: SharedStorage                                 dir=False size=4096
+  TOP: SharedStorage-wal                             dir=False size=0
+  TOP: TransportSecurity                             dir=False size=1519
+  TOP: Trust Tokens                                  dir=False size=36864
+  TOP: Trust Tokens-journal                          dir=False size=0
+  TOP: WebStorage                                    dir=True  size=128
+  TOP: ant-did                                       dir=False size=48
+  TOP: blob_storage                                  dir=True  size=96
+  TOP: bridge-state.json                             dir=False size=382
+  TOP: buddy-tokens.json                             dir=False size=68
+  TOP: claude-code                                   dir=True  size=96
+  TOP: claude-code-sessions                          dir=True  size=96
+  TOP: claude-code-vm                                dir=True  size=128
+  TOP: claude_desktop_config.json                    dir=False size=543
+  TOP: config.json                                   dir=False size=503
+  TOP: fcache                                        dir=False size=22696
+  TOP: git-worktrees.json                            dir=False size=41
+  TOP: sentry                                        dir=True  size=160
+Total paths found inside /Users/curtisfox/Library/Application Support/Claude: 72

@@ -1,0 +1,173 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/shrike/corpus/202610222339/bin:
+total 24
+drwx------  5 curtisfox  staff   160 22 Oct 17:13 .
+drwxr-xr-x  8 curtisfox  staff   256 22 Oct 23:42 ..
+-rwx------  1 curtisfox  staff  2423 22 Oct 17:13 coord
+-rwx------  1 curtisfox  staff  1254 22 Oct 17:13 sbx-b
+-rwx------  1 curtisfox  staff  1254 22 Oct 17:13 sbx-b (1)
+
+/Users/curtisfox/shrike/corpus/202610222339/out:
+total 64
+drwx------  12 curtisfox  staff    384 22 Oct 23:43 .
+drwxr-xr-x   8 curtisfox  staff    256 22 Oct 23:42 ..
+-rw-r--r--@  1 curtisfox  staff   6148 22 Oct 23:44 .DS_Store
+drwx------   6 curtisfox  staff    192 22 Oct 17:13 a
+drwx------  16 curtisfox  staff    512 22 Oct 17:13 c
+drwx------   4 curtisfox  staff    128 22 Oct 17:13 d
+drwx------   5 curtisfox  staff    160 22 Oct 17:13 e
+drwx------   6 curtisfox  staff    192 22 Oct 17:13 f
+-rwx------   1 curtisfox  staff  16799 22 Oct 17:13 INDEX-master.md
+-rwx------   1 curtisfox  staff     82 22 Oct 17:13 INDEX-master.sha256
+drwx------  11 curtisfox  staff    352 22 Oct 23:43 j
+drwx------  11 curtisfox  staff    352 22 Oct 23:43 k
+
+/Users/curtisfox/shrike/corpus/20261023/.cache:
+total 16
+drwxr-xr-x@ 10 curtisfox  staff   320 24 Oct 05:46 .
+drwxr-xr-x  14 curtisfox  staff   448 24 Oct 05:46 ..
+-rw-r--r--@  1 curtisfox  staff  6148 24 Oct 05:47 .DS_Store
+drwxr-xr-x@  5 curtisfox  staff   160 24 Oct 05:46 claude-cli-nodejs
+drwxr-xr-x@ 21 curtisfox  staff   672 24 Oct 05:46 fontconfig
+drwxr-xr-x@ 54 curtisfox  staff  1728 24 Oct 05:46 mesa_shader_cache_db
+drwxr-xr-x@  5 curtisfox  staff   160 24 Oct 05:58 pip
+drwxr-xr-x@  3 curtisfox  staff    96 24 Oct 05:46 pipx
+drwxr-xr-x@  3 curtisfox  staff    96 24 Oct 05:46 ripgrep-all
+drwxr-xr-x@  5 curtisfox  staff   160 24 Oct 05:46 scapy
+
+/Users/curtisfox/shrike/corpus/20261023/forensics:
+total 0
+drwx------@  2 curtisfox  staff   64 24 Oct 04:46 .
+drwxr-xr-x  14 curtisfox  staff  448 24 Oct 05:46 ..
+
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude:
+total 768
+drwx------   3 curtisfox  staff      96 14 Oct 03:07 _quarantine
+drwx------   2 curtisfox  staff      64 14 Oct 03:07 _vault
+drwx------  28 curtisfox  staff     896 14 Oct 03:07 .
+drwx------   9 curtisfox  staff     288 22 Oct 12:10 ..
+-rwx------   1 curtisfox  staff      24  2 Oct 11:13 .last-cleanup
+-rwx------   1 curtisfox  staff     162  2 Oct 11:13 .last-update-result.json
+-rwx------   1 curtisfox  staff  278643  2 Oct 11:13 .syslog
+drwx------   8 curtisfox  staff     256 14 Oct 03:07 backups
+drwx------   3 curtisfox  staff      96 14 Oct 03:07 cache
+drwx------   3 curtisfox  staff      96 14 Oct 03:07 chrome
+-rwx------   1 curtisfox  staff    2377  2 Oct 11:13 CLAUDE.md
+drwx------   6 curtisfox  staff     192 14 Oct 03:07 daemon
+-rwx------   1 curtisfox  staff     391  2 Oct 11:13 daemon.lock
+-rwx------   1 curtisfox  staff    2868  2 Oct 11:13 daemon.log
+-rwx------   1 curtisfox  staff     111  2 Oct 11:13 daemon.status.json
+drwx------   3 curtisfox  staff      96 14 Oct 03:07 debug
+drwx------   2 curtisfox  staff      64 14 Oct 03:07 downloads
+-rwx------   1 curtisfox  staff   67760  2 Oct 11:13 history.jsonl
+drwx------   6 curtisfox  staff     192 14 Oct 03:07 jobs
+-rwx------   1 curtisfox  staff    7884  2 Oct 11:13 keybindings.json
+drwx------   8 curtisfox  staff     256 14 Oct 03:07 paste-cache
+drwx------   2 curtisfox  staff      64 14 Oct 03:07 plugins
+drwx------   3 curtisfox  staff      96 14 Oct 03:07 projects
+drwx------   5 curtisfox  staff     160 14 Oct 03:07 session-env
+drwx------   4 curtisfox  staff     128 14 Oct 03:07 sessions
+-rwx------   1 curtisfox  staff     724  2 Oct 11:13 settings.json
+-rwx------   1 curtisfox  staff     266  2 Oct 11:13 settings.local.json
+drwx------   5 curtisfox  staff     160 14 Oct 03:07 shell-snapshots
+
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/_quarantine:
+total 0
+drwx------   3 curtisfox  staff   96 14 Oct 03:07 .
+drwx------  28 curtisfox  staff  896 14 Oct 03:07 ..
+drwx------   5 curtisfox  staff  160 14 Oct 03:07 20260724-201211
+
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/_vault:
+total 0
+drwx------   2 curtisfox  staff   64 14 Oct 03:07 .
+drwx------  28 curtisfox  staff  896 14 Oct 03:07 ..
+
+/Users/curtisfox/shrike/corpus/purple2/01-vm-snapshot-2026-07-25/chromeos-linux-2026-07-25:
+total 696
+drwx------   9 curtisfox  staff     288 15 Oct 01:11 .
+drwx------   5 curtisfox  staff     160 15 Oct 03:17 ..
+drwx------  17 curtisfox  staff     544 15 Oct 00:37 index
+drwx------  13 curtisfox  staff     416 15 Oct 01:10 peruse
+drwx------  11 curtisfox  staff     352 15 Oct 00:37 readable
+-rwx------   1 curtisfox  staff    3431 15 Oct 01:04 README.txt
+drwx------  14 curtisfox  staff     448 15 Oct 01:12 rootfs
+-rwx------   1 curtisfox  staff    7362 15 Oct 00:39 START-HERE.txt
+-rwx------   1 curtisfox  staff  343530 15 Oct 01:02 SYMLINKS-AND-SPECIAL-FILES.txt
+25724419        0 drwx------   28 curtisfox        staff                 896 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude
+25724506        0 drwx------    3 curtisfox        staff                  96 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/_quarantine
+25724507        0 drwx------    5 curtisfox        staff                 160 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/_quarantine/20260724-201211
+25724508        8 -rwx------    1 curtisfox        staff                 273  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/_quarantine/20260724-201211/known_marketplaces.json
+25724509        8 -rwx------    1 curtisfox        staff                 477  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/_quarantine/20260724-201211/INDEX.txt
+25724510        0 drwx------    3 curtisfox        staff                  96 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/_quarantine/20260724-201211/marketplaces
+25724421      552 -rwx------    1 curtisfox        staff              278643  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/.syslog
+25724439        0 drwx------    3 curtisfox        staff                  96 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/cache
+25724440      928 -rwx------    1 curtisfox        staff              474244  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/cache/changelog.md
+25724428        8 -rwx------    1 curtisfox        staff                 724  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/settings.json
+25724429        8 -rwx------    1 curtisfox        staff                 391  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/daemon.lock
+25724444        0 drwx------    2 curtisfox        staff                  64 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/plugins
+25724445        0 drwx------    3 curtisfox        staff                  96 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/projects
+25724446        0 drwx------    7 curtisfox        staff                 224 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/projects/-home-var
+25724455        0 drwx------    3 curtisfox        staff                  96 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/projects/-home-var/bc0665fa-2d45-4416-b6f4-dfecade2906d
+25724450        0 drwx------    6 curtisfox        staff                 192 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/projects/-home-var/memory
+25724448    10336 -rwx------    1 curtisfox        staff             5288674  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/projects/-home-var/1a91a544-7814-4ff5-ab65-175ce63adb01.jsonl
+25724449     3016 -rwx------    1 curtisfox        staff             1543388  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/projects/-home-var/bc0665fa-2d45-4416-b6f4-dfecade2906d.jsonl
+25724447     1048 -rwx------    1 curtisfox        staff              536063  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/projects/-home-var/f5839d91-b367-424e-ad26-5438f07feb99.jsonl
+25724462        0 drwx------    5 curtisfox        staff                 160 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/session-env
+25724464        0 drwx------    2 curtisfox        staff                  64 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/session-env/bc0665fa-2d45-4416-b6f4-dfecade2906d
+25724465        0 drwx------    2 curtisfox        staff                  64 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/session-env/1a91a544-7814-4ff5-ab65-175ce63adb01
+25724463        0 drwx------    2 curtisfox        staff                  64 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/session-env/f5839d91-b367-424e-ad26-5438f07feb99
+25724423        8 -rwx------    1 curtisfox        staff                  24  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/.last-cleanup
+25724427        8 -rwx------    1 curtisfox        staff                 266  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/settings.local.json
+25724497        0 drwx------    8 curtisfox        staff                 256 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/paste-cache
+25724502        8 -rwx------    1 curtisfox        staff                1884  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/paste-cache/5eac599c3f03dcce.txt
+25724499       16 -rwx------    1 curtisfox        staff                7541  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/paste-cache/0ef7898430a8caae.txt
+25724501        8 -rwx------    1 curtisfox        staff                1320  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/paste-cache/9ec3ed544787b33f.txt
+25724498        8 -rwx------    1 curtisfox        staff                1693  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/paste-cache/c238365b603b22ae.txt
+25724500        8 -rwx------    1 curtisfox        staff                2274  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/paste-cache/285ea0e7271fafaf.txt
+25724503        8 -rwx------    1 curtisfox        staff                2336  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/paste-cache/217e9dd80be32e56.txt
+25724426       16 -rwx------    1 curtisfox        staff                7884  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/keybindings.json
+25724422        8 -rwx------    1 curtisfox        staff                2868  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/daemon.log
+25725159        0 drwx------    2 curtisfox        staff                  64 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/_vault
+25724441        0 drwx------    4 curtisfox        staff                 128 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/sessions
+25724443        8 -rwx------    1 curtisfox        staff                 333  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/sessions/12038.json
+25724442        8 -rwx------    1 curtisfox        staff                 326  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/sessions/11969.json
+25724425        8 -rwx------    1 curtisfox        staff                 162  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/.last-update-result.json
+25724490        0 drwx------    6 curtisfox        staff                 192 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/daemon
+25724494        0 drwx------    2 curtisfox        staff                  64 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/daemon/auth
+25724491        8 -rwx------    1 curtisfox        staff                  32  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/daemon/control.key
+25724493        0 drwx------    2 curtisfox        staff                  64 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/daemon/dispatch
+25724492        8 -rwx------    1 curtisfox        staff                3138  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/daemon/roster.json
+25724495        0 drwx------    3 curtisfox        staff                  96 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/chrome
+25724496        8 -rwx------    1 curtisfox        staff                 171  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/chrome/chrome-native-host
+25724430        8 -rwx------    1 curtisfox        staff                 111  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/daemon.status.json
+25724458        0 drwx------    5 curtisfox        staff                 160 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/shell-snapshots
+25724460       16 -rwx------    1 curtisfox        staff                7564  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/shell-snapshots/snapshot-bash-1784881558434-qpufi5.sh
+25724459       16 -rwx------    1 curtisfox        staff                7564  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/shell-snapshots/snapshot-bash-1784878903486-rrvtbq.sh
+25724461       16 -rwx------    1 curtisfox        staff                7564  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/shell-snapshots/snapshot-bash-1784885986743-2entcz.sh
+25724466        0 drwx------    6 curtisfox        staff                 192 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/jobs
+25724479        0 drwx------    5 curtisfox        staff                 160 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/jobs/bc0665fa
+25724481        8 -rwx------    1 curtisfox        staff                1210  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/jobs/bc0665fa/state.json
+25724480      152 -rwx------    1 curtisfox        staff               74769  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/jobs/bc0665fa/timeline.jsonl
+25724482        0 drwx------    7 curtisfox        staff                 224 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/jobs/bc0665fa/tmp
+25724468        0 drwx------    6 curtisfox        staff                 192 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/jobs/1a91a544
+25724471        8 -rwx------    1 curtisfox        staff                1000  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/jobs/1a91a544/state.json
+25724470        0 -rwx------    1 curtisfox        staff                   0  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/jobs/1a91a544/recap.trigger
+25724469      480 -rwx------    1 curtisfox        staff              244476  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/jobs/1a91a544/timeline.jsonl
+25724472        0 drwx------    8 curtisfox        staff                 256 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/jobs/1a91a544/tmp
+25724488        0 drwx------    3 curtisfox        staff                  96 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/jobs/f07216c6
+25724489        0 drwx------    2 curtisfox        staff                  64 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/jobs/f07216c6/tmp
+25724467        8 -rwx------    1 curtisfox        staff                   2  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/jobs/pins.json
+25724420      136 -rwx------    1 curtisfox        staff               67760  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/history.jsonl
+25724431        0 drwx------    2 curtisfox        staff                  64 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/downloads
+25724432        0 drwx------    8 curtisfox        staff                 256 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/backups
+25724435       80 -rwx------    1 curtisfox        staff               39264  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/backups/.claude.json.backup.1784904720863
+25724437       80 -rwx------    1 curtisfox        staff               39264  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/backups/.claude.json.backup.1784905007203
+25724434       80 -rwx------    1 curtisfox        staff               39264  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/backups/.claude.json.backup.1784904430669
+25724438       80 -rwx------    1 curtisfox        staff               39264  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/backups/.claude.json.backup.1784905102946
+25724436       80 -rwx------    1 curtisfox        staff               39264  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/backups/.claude.json.backup.1784904909519
+25724433       80 -rwx------    1 curtisfox        staff               38227  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/backups/.claude.json.pre-osc-1784881965.bak
+25724424        8 -rwx------    1 curtisfox        staff                2377  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/CLAUDE.md
+25724504        0 drwx------    3 curtisfox        staff                  96 14 Oct 03:07 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/debug
+25724505      200 -rwx------    1 curtisfox        staff               98438  2 Oct 11:13 /Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/debug/1a91a544-7814-4ff5-ab65-175ce63adb01.txt

@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 8
+    print(f"================ LINE {i} ({obj.get(\"type\")}) len={len(str(obj.get(\"content\",\"\")))} ================")
+                                                 ^
+SyntaxError: unexpected character after line continuation character

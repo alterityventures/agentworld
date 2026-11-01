@@ -1,0 +1,19 @@
+Command exited with code 1.
+
+There were sandbox errors that may or may not be related to the failure. If you think the failure is because of running in the sandbox, you can run the command again with `BypassSandbox` set to true to request explicit user permission.
+
+Command output:
+/Users/curtisfox/shrike/analysis/perfetto_purple2
+/Users/curtisfox/shrike/analysis/purple2_intake
+/Users/curtisfox/shrike/analysis/stick_intake/purple2
+/Users/curtisfox/shrike/corpus/quarantine
+/Users/curtisfox/shrike/corpus/quarantine.seal
+/Users/curtisfox/shrike/corpus/purple
+/Users/curtisfox/shrike/corpus/purple2
+/Users/curtisfox/shrike/corpus/purple2.seal
+/Users/curtisfox/shrike/corpus/purple.seal
+/Users/curtisfox/shrike/Store-V2/app-cull-quarantine-20261021
+/Users/curtisfox/tools/plaso-20260512/test_data/quarantine.db
+/Users/curtisfox/.hermes/state.db.quarantine.lock
+/Users/curtisfox/.hermes/skills/.hub/quarantine
+/Users/curtisfox/.hermes/profiles/researcher/state.db.quarantine.lock

@@ -1,0 +1,88 @@
+Command exited with code 0.
+
+Command output:
+=== DB: /Users/curtisfox/.hermes/state.db (size=306565120) ===
+Tables: ['schema_version', 'system_prompts', 'sessions', 'messages', 'sqlite_sequence', 'session_model_usage', 'state_meta', 'gateway_routing', 'gateway_hygiene_state', 'conversation_generations', 'gateway_heartbeats', 'compression_locks', 'session_turn_leases', 'async_delegations', 'messages_fts_trigram', 'messages_fts_trigram_data', 'messages_fts_trigram_idx', 'messages_fts_trigram_docsize', 'messages_fts_trigram_config', 'hosted_rooms', 'hosted_room_events', 'hosted_room_retired_ids', 'hosted_room_links', 'hosted_room_remote_runs', 'hosted_room_revoked_grants', 'hosted_room_peer_reservations', 'hosted_room_policy_cursors', 'hosted_room_policy_threads', 'hosted_room_policy_events', 'hosted_room_policy_watermarks', 'hosted_room_policy_publications', 'hosted_room_policy_transcript', 'hosted_room_policy_transcript_state', 'delivery_obligations', 'messages_fts', 'messages_fts_data', 'messages_fts_idx', 'messages_fts_docsize', 'messages_fts_config', 'runtime_epoch', 'session_admissions', 'worker_executions', 'worker_receipts']
+  schema_version: 1 rows
+  system_prompts: 59 rows
+  sessions: 239 rows
+  messages: 54189 rows
+  sqlite_sequence: 2 rows
+  session_model_usage: 278 rows
+  state_meta: 173 rows
+  gateway_routing: 6 rows
+  gateway_hygiene_state: 0 rows
+  conversation_generations: 0 rows
+  gateway_heartbeats: 2 rows
+  compression_locks: 0 rows
+  session_turn_leases: 0 rows
+  async_delegations: 3 rows
+  messages_fts_trigram: 13541 rows
+  messages_fts_trigram_data: 3724 rows
+  messages_fts_trigram_idx: 3384 rows
+  messages_fts_trigram_docsize: 13541 rows
+  messages_fts_trigram_config: 2 rows
+  hosted_rooms: 0 rows
+  hosted_room_events: 0 rows
+  hosted_room_retired_ids: 0 rows
+  hosted_room_links: 0 rows
+  hosted_room_remote_runs: 0 rows
+  hosted_room_revoked_grants: 0 rows
+  hosted_room_peer_reservations: 0 rows
+  hosted_room_policy_cursors: 0 rows
+  hosted_room_policy_threads: 0 rows
+  hosted_room_policy_events: 0 rows
+  hosted_room_policy_watermarks: 0 rows
+  hosted_room_policy_publications: 0 rows
+  hosted_room_policy_transcript: 0 rows
+  hosted_room_policy_transcript_state: 0 rows
+  delivery_obligations: 4 rows
+  messages_fts: 54189 rows
+  messages_fts_data: 9420 rows
+  messages_fts_idx: 6214 rows
+  messages_fts_docsize: 54189 rows
+  messages_fts_config: 2 rows
+  runtime_epoch: 1 rows
+  session_admissions: 162 rows
+  worker_executions: 0 rows
+  worker_receipts: 0 rows
+=== DB: /Users/curtisfox/.hermes/kanban.db (size=561152) ===
+Tables: ['tasks', 'task_links', 'task_comments', 'sqlite_sequence', 'task_events', 'task_runs', 'task_attachments', 'kanban_notify_subs']
+  tasks: 44 rows
+  task_links: 1 rows
+  task_comments: 11 rows
+  sqlite_sequence: 3 rows
+  task_events: 1452 rows
+  task_runs: 69 rows
+  task_attachments: 0 rows
+  kanban_notify_subs: 0 rows
+=== DB: /Users/curtisfox/.hermes/projects.db (size=45056) ===
+Tables: ['projects', 'project_folders', 'project_meta', 'discovered_repos']
+  projects: 0 rows
+  project_folders: 0 rows
+  project_meta: 0 rows
+  discovered_repos: 0 rows
+=== DB: /Users/curtisfox/.hermes/shared-state.db (size=155648) ===
+Tables: ['hosted_rooms', 'hosted_room_events', 'hosted_room_retired_ids', 'hosted_room_links', 'hosted_room_remote_runs', 'hosted_room_revoked_grants', 'hosted_room_peer_reservations', 'hosted_room_policy_cursors', 'hosted_room_policy_threads', 'hosted_room_policy_events', 'hosted_room_policy_watermarks', 'hosted_room_policy_publications', 'hosted_room_policy_transcript', 'hosted_room_policy_transcript_state', 'hosted_room_legacy_imports']
+  hosted_rooms: 0 rows
+  hosted_room_events: 0 rows
+  hosted_room_retired_ids: 0 rows
+  hosted_room_links: 0 rows
+  hosted_room_remote_runs: 0 rows
+  hosted_room_revoked_grants: 0 rows
+  hosted_room_peer_reservations: 0 rows
+  hosted_room_policy_cursors: 0 rows
+  hosted_room_policy_threads: 0 rows
+  hosted_room_policy_events: 0 rows
+  hosted_room_policy_watermarks: 0 rows
+  hosted_room_policy_publications: 0 rows
+  hosted_room_policy_transcript: 0 rows
+  hosted_room_policy_transcript_state: 0 rows
+  hosted_room_legacy_imports: 1 rows
+=== DB: /Users/curtisfox/.hermes/verification_evidence.db (size=32768) ===
+Tables: ['meta', 'verification_events', 'sqlite_sequence', 'verification_state']
+  meta: 1 rows
+  verification_events: 0 rows
+  sqlite_sequence: 0 rows
+  verification_state: 2 rows
+=== DB: /Users/curtisfox/.hermes/cron.db (size=0) ===

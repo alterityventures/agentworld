@@ -1,0 +1,41 @@
+Command exited with code 1.
+
+There were sandbox errors that may or may not be related to the failure. If you think the failure is because of running in the sandbox, you can run the command again with `BypassSandbox` set to true to request explicit user permission.
+
+Command output:
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    11Gi    14Gi    45%    453k  147M    0%   /
+devfs            202Ki   202Ki     0Bi   100%     700     0  100%   /dev
+/dev/disk3s6     460Gi    24Ki    14Gi     1%       0  147M    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi   7.7Gi    14Gi    36%    1.3k  147M    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi   9.6Mi    14Gi     1%     105  147M    0%   /System/Volumes/Update
+/dev/disk1s2     500Mi   6.0Mi   482Mi     2%       1  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1     500Mi   5.6Mi   482Mi     2%      31  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     500Mi   1.5Mi   482Mi     1%      91  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi   426Gi    14Gi    97%    2.1M  147M    1%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+=== SHASUM CLAUDE & HERMES BINARIES & CONFIGS ===
+8bb86cf7fe86c88f67aa4cdfad5939800a8dcc68cac9ebdd361e211a128f1e4d  /Users/curtisfox/.claude.json
+cd3afe5cafa0e4f1c722c9877541e9161f6c31e3cbc4b07660dafc5a390521d8  /Users/curtisfox/.claude.json.backup
+b3edd7a72614f38d0b5e705b45f904c31230f53d8dbba44420ff3cbffc207872  /Users/curtisfox/.claude/CLAUDE.md
+ec34c7aa2e755578de5e549303720ba3d8e933da385b5c20cbc7ee9a32a1d325  /Users/curtisfox/.claude/settings.json
+473495d0c15d6616cd0870480db5eb8aa0402fe4f8ead3277a1b521e94110309  /opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe
+473495d0c15d6616cd0870480db5eb8aa0402fe4f8ead3277a1b521e94110309  /opt/homebrew/lib/node_modules/@anthropic-ai/claude-code/node_modules/@anthropic-ai/claude-code-darwin-arm64/claude
+474db8cb27185641fe8bfcb22a4e5986c5a8849c82224a9a0b30ac6b211dfe48  /opt/homebrew/.claude/settings.json
+336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49  /opt/homebrew/CLAUDE.md
+669bf7bb061c822b33b8bf8f6e94a44771a7ab2ce79c0602495e7b678cf7ef25  /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes
+50cd527085b6742042f47b086cd8a61804f3373fa27df175df04d07a8d171256  /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes-acp
+05e5c372d41eb8bf3d6d75e2953430bd61185e37fa92b8b92be795cde42ae9fc  /Users/curtisfox/.hermes/bin/tirith
+787778013dbe20364ec2c00e51952d600edefffa3a5cef44e97a9c7c84694bad  /Users/curtisfox/.hermes/bin/uv
+6479f49583097fefc61a13eef5f0b573ddd35c14ba3099c5c4f9d19298ee8e32  /Users/curtisfox/.hermes/bin/uvx
+e046691799a36090b5946d8910084f982bf819ed4dfaf27a4bfa5bdf9c8360ee  /Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin/python3.14
+50d83e4724649e8032437914fb9c467e5c3d9d589cbd6bea7d09fe90a1a5986f  /Users/curtisfox/.hermes/config.yaml
+a7e61b3928b453de08c4e7738736fcc3d92b479bae255f22aed4a28f6ad3dca1  /Users/curtisfox/.hermes/SOUL.md
+c766e6d3e245d54449b10c10b8adc5741e33ed0bfdfe1a717db4ee928d7c766a  /Users/curtisfox/.hermes/SEED-VAULT-RECOVERY.txt
+7ead1ac3bfba2e14883998f2c459988ca2c21983c308d3b04974378f014fa5d0  /Users/curtisfox/.hermes/auth.json
+d3b78e12aa8ee0521bad62d299e5e1ad80b81b667fae5301d81f1d5860e1723a  /Users/curtisfox/.hermes/gateway_state.json
+aeb8bd3906752c0e93b480e1236cef2b5bc4633e075927703a0ab31817ae7076  /Users/curtisfox/.hermes/spawn-ledger.json
+5cfb925328c9fca70accc11226be75bf613c4b4edd74d328777e332c5b4b43b6  /Users/curtisfox/.hermes/cron/jobs.json
+cfed2669a2c02bd8e5bf48c26eb5efe415280beec95da35ee815a0e068b4aca8  /Users/curtisfox/.hermes/profiles/researcher/config.yaml
+186713eca1d907d521b708e8891910ae9e2acba94d3600cc20ea1c5396f7df73  /Users/curtisfox/.hermes/profiles/researcher/SOUL.md
+e62da9128636f476c6c155bfccce2c4ce3aac399c4c2046ed947b9b053465af2  /Users/curtisfox/.hermes/profiles/researcher/profile.yaml

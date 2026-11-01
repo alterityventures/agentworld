@@ -1,0 +1,173 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/shrike/corpus/purple.seal:
+total 8
+drwxr-xr-x   3 curtisfox  staff    96 22 Oct 22:40 .
+drwxr-xr-x  47 curtisfox  staff  1504 24 Oct 03:37 ..
+-rw-r--r--   1 curtisfox  staff   480 22 Oct 22:40 seal-20261022T114033Z.json
+
+/Users/curtisfox/shrike/corpus/purple2.seal:
+total 1632
+drwxr-xr-x   3 curtisfox  staff      96 20 Oct 17:21 .
+drwxr-xr-x  47 curtisfox  staff    1504 24 Oct 03:37 ..
+-rw-r--r--   1 curtisfox  staff  833262 20 Oct 17:21 seal-20261020T062144Z.json
+
+/Users/curtisfox/shrike/corpus/quarantine.seal:
+total 8
+drwxr-xr-x   3 curtisfox  staff    96 22 Oct 22:40 .
+drwxr-xr-x  47 curtisfox  staff  1504 24 Oct 03:37 ..
+-rw-r--r--   1 curtisfox  staff   351 22 Oct 22:40 seal-20261022T114033Z.json
+
+/Users/curtisfox/shrike/Store-V2/9F221330-CE63-49F6-B942-C1482A4074EA:
+total 205768
+drwx------  92 curtisfox  staff      2944 14 Oct 06:31 .
+drwx------   7 curtisfox  staff       224 21 Oct 17:52 ..
+-rwx------   1 curtisfox  staff    643072 14 Oct 06:31 .store.db
+-rwx------   1 curtisfox  staff     65536 14 Oct 05:51 0.directoryStoreFile
+-rwx------   1 curtisfox  staff     16960 14 Oct 03:13 0.directoryStoreFile.shadow
+-rwx------   1 curtisfox  staff   6586688 14 Oct 03:13 0.indexArrays
+-rwx------   1 curtisfox  staff     15580 14 Oct 03:13 0.indexBigDates
+-rwx------   1 curtisfox  staff      1668 14 Oct 03:13 0.indexCompactDirectory
+-rwx------   1 curtisfox  staff     30840 14 Oct 03:13 0.indexDirectory
+-rwx------   1 curtisfox  staff      3277 14 Oct 05:52 0.indexGroups
+-rwx------   1 curtisfox  staff      4096 14 Oct 06:23 0.indexHead
+-rwx------   1 curtisfox  staff         1 14 Oct 03:10 0.indexId
+-rwx------   1 curtisfox  staff     31160 14 Oct 03:13 0.indexIds
+-rwx------   1 curtisfox  staff  67108864 14 Oct 03:13 0.indexPositions
+-rwx------   1 curtisfox  staff   3697568 14 Oct 03:13 0.indexPositionTable
+-rwx------   1 curtisfox  staff   8388608 14 Oct 03:13 0.indexPostings
+-rwx------   1 curtisfox  staff   3697568 14 Oct 03:13 0.indexTermIds
+-rwx------   1 curtisfox  staff        26 14 Oct 03:13 0.indexUpdates
+-rwx------   1 curtisfox  staff        16 14 Oct 03:13 0.ivf-vector-indexes
+-rwx------   1 curtisfox  staff      3116 14 Oct 06:23 0.shadowIndexGroups
+-rwx------   1 curtisfox  staff      4096 14 Oct 06:23 0.shadowIndexHead
+-rwx------   1 curtisfox  staff         0 14 Oct 02:30 Cab.created
+-rwx------   1 curtisfox  staff         0 14 Oct 03:10 Cab.modified
+-rwx------   1 curtisfox  staff        56 14 Oct 03:10 dbStr-1.map.header.shadow
+-rwx------   1 curtisfox  staff        56 14 Oct 03:10 dbStr-2.map.header.shadow
+-rwx------   1 curtisfox  staff        56 14 Oct 03:10 dbStr-3.map.header.shadow
+-rwx------   1 curtisfox  staff        56 14 Oct 03:10 dbStr-4.map.header.shadow
+-rwx------   1 curtisfox  staff        56 14 Oct 03:10 dbStr-5.map.header.shadow
+-rwx------   1 curtisfox  staff     16384 14 Oct 05:51 dbStr-6.map.buckets
+-rwx------   1 curtisfox  staff        84 14 Oct 05:51 dbStr-6.map.header
+-rwx------   1 curtisfox  staff        84 14 Oct 05:51 dbStr-6.map.header.shadow
+-rwx------   1 curtisfox  staff     16368 14 Oct 05:51 dbStr-6.map.offsets
+-rwx------   1 curtisfox  staff         0 14 Oct 02:30 Glow.created
+-rwx------   1 curtisfox  staff        28 14 Oct 06:29 indexState
+-rwx------   1 curtisfox  staff       280 14 Oct 06:32 journalAttr.8
+-rwx------   1 curtisfox  staff         0 14 Oct 02:30 journalExclusion
+drwx------   2 curtisfox  staff        64 14 Oct 02:30 journals.assisted_import_post
+drwx------   2 curtisfox  staff        64 14 Oct 02:30 journals.assisted_import_pre
+drwx------   2 curtisfox  staff        64 14 Oct 02:30 journals.corespotlight
+drwx------   2 curtisfox  staff        64 14 Oct 02:30 journals.health_check
+drwx------   2 curtisfox  staff        64 14 Oct 02:30 journals.live
+drwx------   2 curtisfox  staff        64 14 Oct 02:30 journals.live_priority
+drwx------   2 curtisfox  staff        64 14 Oct 06:29 journals.live_system
+drwx------   2 curtisfox  staff        64 14 Oct 02:51 journals.live_user
+drwx------   2 curtisfox  staff        64 14 Oct 02:30 journals.migration
+drwx------   2 curtisfox  staff        64 14 Oct 02:30 journals.migration_secondchance
+drwx------   2 curtisfox  staff        64 14 Oct 03:13 journals.repair
+drwx------   2 curtisfox  staff        64 14 Oct 03:13 journals.scan
+-rwx------   1 curtisfox  staff         0 14 Oct 02:30 Lion.created
+-rwx------   1 curtisfox  staff     65536 14 Oct 06:29 live.0.directoryStoreFile
+-rwx------   1 curtisfox  staff      3904 14 Oct 06:29 live.0.directoryStoreFile.shadow
+-rwx------   1 curtisfox  staff   1572864 14 Oct 06:29 live.0.indexArrays
+-rwx------   1 curtisfox  staff     16384 14 Oct 06:32 live.0.indexBigDates
+-rwx------   1 curtisfox  staff      2048 14 Oct 06:29 live.0.indexCompactDirectory
+-rwx------   1 curtisfox  staff      8224 14 Oct 06:29 live.0.indexDirectory
+-rwx------   1 curtisfox  staff      3277 14 Oct 06:32 live.0.indexGroups
+-rwx------   1 curtisfox  staff      4096 14 Oct 06:31 live.0.indexHead
+-rwx------   1 curtisfox  staff         1 14 Oct 03:10 live.0.indexId
+-rwx------   1 curtisfox  staff     32768 14 Oct 06:32 live.0.indexIds
+-rwx------   1 curtisfox  staff   4194304 14 Oct 05:51 live.0.indexPositions
+-rwx------   1 curtisfox  staff   1048576 14 Oct 05:51 live.0.indexPositionTable
+-rwx------   1 curtisfox  staff   1048576 14 Oct 06:29 live.0.indexPostings
+-rwx------   1 curtisfox  staff   1048576 14 Oct 06:29 live.0.indexTermIds
+-rwx------   1 curtisfox  staff         0 14 Oct 06:29 live.0.indexUpdates
+-rwx------   1 curtisfox  staff         8 14 Oct 03:10 live.0.ivf-vector-indexes
+-rwx------   1 curtisfox  staff   1572864 14 Oct 06:29 live.0.shadowIndexArrays
+-rwx------   1 curtisfox  staff      1560 14 Oct 06:29 live.0.shadowIndexCompactDirectory
+-rwx------   1 curtisfox  staff      3084 14 Oct 06:29 live.0.shadowIndexDirectory
+-rwx------   1 curtisfox  staff      3134 14 Oct 06:29 live.0.shadowIndexGroups
+-rwx------   1 curtisfox  staff      4096 14 Oct 06:29 live.0.shadowIndexHead
+-rwx------   1 curtisfox  staff    733896 14 Oct 03:12 live.0.shadowIndexPositionTable
+-rwx------   1 curtisfox  staff    734264 14 Oct 06:29 live.0.shadowIndexTermIds
+-rwx------   1 curtisfox  staff         0 14 Oct 02:30 macOS16.created
+-rwx------   1 curtisfox  staff   2019328 14 Oct 06:30 psid.db
+-rwx------   1 curtisfox  staff     65536 14 Oct 06:29 reverseDirectoryStore
+-rwx------   1 curtisfox  staff     19840 14 Oct 03:13 reverseDirectoryStore.shadow
+-rwx------   1 curtisfox  staff         1 14 Oct 06:29 reverseStore.updates
+-rwx------   1 curtisfox  staff         4 14 Oct 06:29 shutdown_time
+-rwx------   1 curtisfox  staff         4 14 Oct 02:30 store_generation
+-rwx------   1 curtisfox  staff    643072 14 Oct 06:29 store.db
+-rwx------   1 curtisfox  staff     16384 14 Oct 03:10 store.db.recoverStr-6.map.buckets
+-rwx------   1 curtisfox  staff        84 14 Oct 03:10 store.db.recoverStr-6.map.header
+-rwx------   1 curtisfox  staff     16368 14 Oct 02:31 store.db.recoverStr-6.map.offsets
+-rwx------   1 curtisfox  staff         3 14 Oct 06:29 store.updates
+-rwx------   1 curtisfox  staff         0 14 Oct 02:30 tmp.Cab
+-rwx------   1 curtisfox  staff         0 14 Oct 02:30 tmp.Glow
+-rwx------   1 curtisfox  staff         0 14 Oct 02:30 tmp.Lion
+-rwx------   1 curtisfox  staff         0 14 Oct 02:30 tmp.macOS16
+-rwx------   1 curtisfox  staff         0 14 Oct 02:30 tmp.SequoiaPhotosFixed
+-rwx------   1 curtisfox  staff     19011 14 Oct 02:51 tmp.spotlight.loc
+-rwx------   1 curtisfox  staff      4096 14 Oct 06:31 tmp.spotlight.state
+-rwx------   1 curtisfox  staff         0 14 Oct 02:30 tmp.Star
+
+/Users/curtisfox/shrike/Store-V2/class-X:
+total 8
+drwxr-xr-x  3 curtisfox  staff    96 21 Oct 17:53 .
+drwx------  7 curtisfox  staff   224 21 Oct 17:52 ..
+-rw-r--r--  1 curtisfox  staff  2178 21 Oct 17:53 deception-internals-20261021.tar.gz.age
+
+/Users/curtisfox/shrike/Store-V2/estate-snapshots:
+total 0
+drwxr-xr-x  20 curtisfox  staff  640 22 Oct 14:07 .
+drwx------   7 curtisfox  staff  224 21 Oct 17:52 ..
+drwxr-xr-x   8 curtisfox  staff  256 21 Oct 09:07 snap-1792534021
+drwxr-xr-x   6 curtisfox  staff  192 21 Oct 15:07 snap-1792555621
+drwxr-xr-x   7 curtisfox  staff  224 21 Oct 16:07 snap-1792559221
+drwxr-xr-x   9 curtisfox  staff  288 21 Oct 17:07 snap-1792562820
+drwxr-xr-x   9 curtisfox  staff  288 21 Oct 18:07 snap-1792566420
+drwxr-xr-x   7 curtisfox  staff  224 21 Oct 19:07 snap-1792570020
+drwxr-xr-x   8 curtisfox  staff  256 21 Oct 20:07 snap-1792573621
+drwxr-xr-x   8 curtisfox  staff  256 21 Oct 21:07 snap-1792577220
+drwxr-xr-x   8 curtisfox  staff  256 21 Oct 22:07 snap-1792580820
+drwxr-xr-x   6 curtisfox  staff  192 21 Oct 23:07 snap-1792584420
+drwxr-xr-x   8 curtisfox  staff  256 22 Oct 01:07 snap-1792591620
+drwxr-xr-x   6 curtisfox  staff  192 22 Oct 02:07 snap-1792595220
+drwxr-xr-x   6 curtisfox  staff  192 22 Oct 03:07 snap-1792598820
+drwxr-xr-x   6 curtisfox  staff  192 22 Oct 04:07 snap-1792602420
+drwxr-xr-x   8 curtisfox  staff  256 22 Oct 05:07 snap-1792606020
+drwxr-xr-x   9 curtisfox  staff  288 22 Oct 06:07 snap-1792609620
+drwxr-xr-x   6 curtisfox  staff  192 22 Oct 12:07 snap-1792631220
+drwxr-xr-x   7 curtisfox  staff  224 22 Oct 14:07 snap-1792638420
+{
+ "tool": "weapon-intake-hash-census",
+ "label": "corpus-quarantine",
+ "root": "/Users/curtisfox/shrike/corpus/quarantine",
+ "host": "MacBook-Air.local",
+ "ts": "2026-10-22T11:40:33Z",
+ "files": [],
+ "total_bytes": 0,
+ "manifest_sha256": "aac141e7be589a841a391d19bd08e9900609b09e1465a58c21caca88ba19c4cb",
+ "duration_seconds": 0.0,
+ "file_count": 0
+}{
+ "tool": "weapon-intake-hash-census",
+ "label": "corpus-purple",
+ "root": "/Users/curtisfox/shrike/corpus/purple",
+ "host": "MacBook-Air.local",
+ "ts": "2026-10-22T11:40:33Z",
+ "files": [
+  {
+   "path": ".DS_Store",
+   "bytes": 10244,
+   "sha256": "8bbb58bb68199fad530a22da131001024003d696dc385862780bc6d4c49a7633"
+  }
+ ],
+ "total_bytes": 10244,
+ "manifest_sha256": "fe697b89ec37a3a5c7598b827608beeec5343cdb28ceeea05cf55bccc6929b2d",
+ "duration_seconds": 0.0,
+ "file_count": 1
+}

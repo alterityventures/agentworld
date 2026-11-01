@@ -1,0 +1,377 @@
+Command exited with code 0.
+
+Command output:
+{
+  "elapsed_seconds": 4.72,
+  "desktop_claude_status": "ERR:Cannot move the non-empty directory '/Users/curtisfox/Desktop/.claude': Lacking write permission to '/Users/curtisfox/Desktop/.claude'.",
+  "summary_counts": {
+    "readonly_modes_unlocked": 84,
+    "paths_with_bsd_flags": 39,
+    "bsd_flags_cleared": 29,
+    "paths_with_xattr_at_flag": 17262,
+    "xattr_seen:com.apple.FinderInfo": 22,
+    "xattrs_removed_total": 18904,
+    "xattr_seen:com.apple.provenance": 14876,
+    "xattr_seen:com.apple.macl": 23,
+    "xattr_seen:com.apple.quarantine": 3920,
+    "xattr_seen:com.apple.lastuseddate#PS": 8,
+    "xattr_seen:com.apple.metadata:kMDItemWhereFroms": 1,
+    "xattr_seen:com.apple.LaunchServices.OpenWith": 1,
+    "xattr_seen:com.apple.TextEncoding": 1,
+    "xattr_seen:org.chromium.crashpad.database.initialized": 3,
+    "xattr_seen:com.apple.runningboard.can-suspend-locked": 18,
+    "xattr_seen:com.apple.metadata:com_apple_backup_excludeItem": 13,
+    "xattr_seen:com.apple.containermanager.identifier": 10,
+    "xattr_seen:com.apple.containermanager.schema-version": 10,
+    "xattr_seen:com.apple.containermanager.uuid": 10,
+    "xattr_seen:com.apple.data-container-personality": 2
+  },
+  "kernel_protected_or_errors": {
+    "xattr:com.apple.provenance:errno_13": 13,
+    "xattr:com.apple.macl:errno_13": 1,
+    "chflags:PermissionError": 10
+  },
+  "sample_count": 300,
+  "first_25_samples": [
+    {
+      "path": "/Users/curtisfox/.CFUserTextEncoding",
+      "old_mode": "0o400",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": true,
+      "xattrs_found": [],
+      "xattrs_removed": [],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/.DS_Store",
+      "old_mode": "0o644",
+      "old_flags": "0x8000",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/.atom",
+      "old_mode": "0o755",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/.config",
+      "old_mode": "0o755",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/.docker",
+      "old_mode": "0o755",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/.mailcap",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/.mime.types",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/.mvt-complete.zsh",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/.notepad++",
+      "old_mode": "0o755",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/.zprofile",
+      "old_mode": "0o644",
+      "old_flags": "0x2",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [],
+      "xattrs_removed": [],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/.zshrc",
+      "old_mode": "0o644",
+      "old_flags": "0x2",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [],
+      "xattrs_removed": [],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/279dc22d-61b5-4095-bb3b-1218c4d7c511.zip",
+      "old_mode": "0o400",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": true,
+      "xattrs_found": [],
+      "xattrs_removed": [],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/94ef7c17-b1f7-4231-afa2-e84e06307b3b.zip",
+      "old_mode": "0o400",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": true,
+      "xattrs_found": [],
+      "xattrs_removed": [],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Application Support",
+      "old_mode": "0o755",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Applications",
+      "old_mode": "0o700",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Creative Cloud Files",
+      "old_mode": "0o700",
+      "old_flags": "0x8000",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.FinderInfo",
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.FinderInfo",
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Desktop",
+      "old_mode": "0o700",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Downloads",
+      "old_mode": "0o700",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/Library",
+      "old_mode": "0o700",
+      "old_flags": "0x8000",
+      "flag_cleared": true,
+      "chmod_unlocked": false,
+      "xattrs_found": [],
+      "xattrs_removed": [],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/agentworld.zip",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/call_and_reponse.md",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.provenance"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.provenance"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/conversations.json",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.lastuseddate#PS",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/data-3344044a-9642-4fa1-903b-984f2c971ca4-1777919428-664b102e-batch-0000.zip",
+      "old_mode": "0o644",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.macl",
+        "com.apple.metadata:kMDItemWhereFroms",
+        "com.apple.provenance",
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/memories.json",
+      "old_mode": "0o600",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    },
+    {
+      "path": "/Users/curtisfox/projects",
+      "old_mode": "0o755",
+      "old_flags": "0x0",
+      "flag_cleared": false,
+      "chmod_unlocked": false,
+      "xattrs_found": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_removed": [
+        "com.apple.quarantine"
+      ],
+      "xattrs_kernel_protected": []
+    }
+  ]
+}

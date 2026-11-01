@@ -1,0 +1,88 @@
+Command exited with code 0.
+
+Command output:
+#!/bin/sh
+exec /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes "$@"
+#!/bin/sh
+exec /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes-acp "$@"
+#!/bin/sh
+exec /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes --run-module run_agent "$@"
+#!/bin/sh
+exec /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes -p researcher "$@"
+--- PLIST ---
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>ai.hermes.gateway</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/osascript</string>
+        <string>-l</string>
+        <string>JavaScript</string>
+        <string>-e</string>
+        <string>ObjC.import(&quot;stdlib&quot;); const status=$.system(&quot;exec /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes --run-module hermes_cli.stderr_timestamp --error-log /Users/curtisfox/.hermes/logs/gateway.error.log -- /Users/curtisfox/.hermes/hermes-agent/.hermes/bin/hermes gateway run --external-supervisor &gt;&gt; /Users/curtisfox/.hermes/logs/gateway.log 2&gt;&gt; /Users/curtisfox/.hermes/logs/gateway.error.log&quot;); const signal=status &amp; 127; $.exit(status === -1 ? 1 : signal === 0 ? (status &gt;&gt; 8) &amp; 255 : 128 + signal);</string>
+    </array>
+    
+    <key>WorkingDirectory</key>
+    <string>/Users/curtisfox/.hermes</string>
+    
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/Users/curtisfox/.hermes/hermes-agent/node_modules/.bin:/Users/curtisfox/.hermes/tools/node-26.7.0-darwin-arm64/bin:/Users/curtisfox/.hermes/tools/npm-12.0.2-darwin-arm64/bin:/Users/curtisfox/.hermes/tools/agent-browser-0.26.0-darwin-arm64/bin:/Users/curtisfox/.hermes/tools/cua-driver-0.21.0-darwin-arm64/CuaDriver.app/Contents/MacOS:/Users/curtisfox/.hermes/tools/ffmpeg-9.0.1-darwin-arm64:/Users/curtisfox/.hermes/tools/ripgrep-15.2.0-darwin-arm64:/Users/curtisfox/.hermes/tools/python-3.14.7+20260901-darwin-arm64/bin:/Users/curtisfox/.hermes/hermes-agent/.hermes/bin:/Users/curtisfox/.hermes/installs/95a5b4d8c37acb06/environments/edc1eea8b8724cf399803433fed6e5cd/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin</string>
+
+        <key>HERMES_HOME</key>
+        <string>/Users/curtisfox/.hermes</string>
+        <key>HERMES_SUPERVISED_CHILD</key>
+        <string>1</string>
+    </dict>
+
+    <key>LimitLoadToSessionType</key>
+    <array>
+        <string>Aqua</string>
+        <string>Background</string>
+    </array>
+    
+    <key>RunAtLoad</key>
+    <true/>
+    
+    <key>KeepAlive</key>
+    <dict>
+        <key>SuccessfulExit</key>
+        <false/>
+    </dict>
+
+    <!-- SuccessfulExit=false parks a clean stop (exit 0), including gateway
+         EX_CONFIG 78 after stderr_timestamp maps it to 0 — launchd cannot
+         honor RestartPreventExitStatus, and KeepAlive=true respawned token
+         collisions forever (#89477). Exit 75 and crashes still relaunch.
+         ThrottleInterval raises launchd's default 10s minimum respawn interval
+         to 30s so a crash-looping gateway can't hammer launchd into a rapid
+         respawn storm; ExitTimeOut is the graceful-drain headroom before
+         launchd escalates from SIGTERM to SIGKILL on stop. The per-user
+         (gui) launchd domain clamps it to 60s regardless of what is written
+         here, so 60 is the most a LaunchAgent can get; the gateway reads
+         the live value at boot and fits its signal-driven drain inside it
+         (gateway.restart.read_launchd_exit_timeout_s). -->
+    <key>ThrottleInterval</key>
+    <integer>30</integer>
+
+    <key>ExitTimeOut</key>
+    <integer>60</integer>
+
+    <key>SoftResourceLimits</key>
+    <dict>
+        <key>NumberOfFiles</key>
+        <integer>4096</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/Users/curtisfox/.hermes/logs/gateway.log</string>
+    
+    <key>StandardErrorPath</key>
+    <string>/Users/curtisfox/.hermes/logs/gateway.error.log</string>
+</dict>
+</plist>

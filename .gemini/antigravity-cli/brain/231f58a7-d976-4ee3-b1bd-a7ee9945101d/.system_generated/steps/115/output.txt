@@ -1,0 +1,108 @@
+Command exited with code 0.
+
+Command output:
+total 0
+/Users/curtisfox/shrike/corpus/quarantine
+/Users/curtisfox/shrike/corpus/quarantine.seal
+/Users/curtisfox/shrike/corpus/c2-2026-08-01/10-google-api-pull/audit_vault.jsonl
+/Users/curtisfox/shrike/corpus/purple
+/Users/curtisfox/shrike/corpus/purple2
+/Users/curtisfox/shrike/corpus/purple2/03-phone-apks-2026-07-19/third-party-and-tools/Vaulty_26.03.09.apk
+/Users/curtisfox/shrike/corpus/purple2/03-phone-apks-2026-07-19/huawei-emui-and-hms/Password Vault_14.3.1.300.apk
+/Users/curtisfox/shrike/corpus/apks/Vaulty_26.03.09.apk
+/Users/curtisfox/shrike/corpus/apks/Password Vault_14.3.1.300.apk
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/_quarantine
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/_vault
+/Users/curtisfox/shrike/corpus/purple2.seal
+/Users/curtisfox/shrike/corpus/purple.seal
+/Users/curtisfox/shrike/corpus/202610222339:
+total 96
+drwxr-xr-x   8 curtisfox  staff    256 22 Oct 23:42 .
+drwxr-xr-x  47 curtisfox  staff   1504 24 Oct 03:37 ..
+-rw-r--r--@  1 curtisfox  staff   6148 22 Oct 23:44 .DS_Store
+drwx------   5 curtisfox  staff    160 22 Oct 17:13 bin
+drwx------   4 curtisfox  staff    128 22 Oct 17:14 leases
+-rwx------   1 curtisfox  staff  35135 22 Oct 17:14 log.tsv
+drwx------  12 curtisfox  staff    384 22 Oct 23:43 out
+-rwx------   1 curtisfox  staff   1637 22 Oct 17:14 README.md
+
+/Users/curtisfox/shrike/corpus/20261023:
+total 1481800
+drwxr-xr-x  14 curtisfox  staff        448 24 Oct 05:46 .
+drwxr-xr-x  47 curtisfox  staff       1504 24 Oct 03:37 ..
+drwxr-xr-x@ 10 curtisfox  staff        320 24 Oct 05:46 .cache
+-rw-r--r--@  1 curtisfox  staff       6148 24 Oct 05:58 .DS_Store
+drwx------@  2 curtisfox  staff         64 24 Oct 04:46 20260928-133931-perfetto
+drwx------@  2 curtisfox  staff         64 24 Oct 04:46 20260928-145148-deepdive
+-rwx------@  1 curtisfox  staff     509736 24 Oct 03:42 20261021_1.trc
+-rw-r--r--@  1 curtisfox  staff  271314431 24 Oct 05:44 cache-20261023T184134Z-1-001.zip
+drwx------@  2 curtisfox  staff         64 24 Oct 04:46 forensics
+-rwx------   1 curtisfox  staff      75001 28 Sep 11:26 index.html
+-rwx------   1 curtisfox  staff      20429 28 Sep 11:26 index.html.br
+-rwx------   1 curtisfox  staff       4290 28 Sep 11:26 InputWorker.js.LICENSE.txt
+-rwx------   1 curtisfox  staff       3454 28 Sep 11:26 LoaderWorker.js.LICENSE.txt
+-rwx------   1 curtisfox  staff  486732996 24 Oct 02:57 trcl
+
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31:
+total 136
+drwx------  27 curtisfox  staff    864 21 Oct 21:09 .
+drwxr-xr-x  47 curtisfox  staff   1504 24 Oct 03:37 ..
+-rw-r--r--@  1 curtisfox  staff  14340 23 Oct 05:04 .DS_Store
+drwx------   9 curtisfox  staff    288 22 Oct 12:10 02-recovered-home-var
+drwx------  62 curtisfox  staff   1984 22 Oct 12:10 03-gapi-forensic-pull
+drwx------   3 curtisfox  staff     96 14 Oct 03:07 04-takeout-mail
+drwx------   9 curtisfox  staff    288 14 Oct 03:07 05-trashed-crostini-home
+drwx------   3 curtisfox  staff     96 14 Oct 03:07 06-page-images
+drwx------   8 curtisfox  staff    256 14 Oct 03:07 07-network-intel
+drwx------   4 curtisfox  staff    128 14 Oct 03:07 08-custody
+drwx------   5 curtisfox  staff    160 23 Oct 05:04 09-misc-archives
+drwx------   8 curtisfox  staff    256 22 Oct 12:10 10-google-pull-recovered
+drwx------  10 curtisfox  staff    320 22 Oct 12:10 11-google-pull-20260727
+drwx------   8 curtisfox  staff    256 22 Oct 01:35 13-account-pulls
+drwx------  10 curtisfox  staff    320 22 Oct 12:10 14-google-data-nonempty
+drwx------   8 curtisfox  staff    256 22 Oct 12:10 15-parse-nonpy
+drwx------   7 curtisfox  staff    224 22 Oct 12:10 16-carving-recovery
+drwx------   3 curtisfox  staff     96 14 Oct 03:09 17-task-logs
+drwx------  18 curtisfox  staff    576 22 Oct 12:10 18-host-home-dotfiles
+drwx------   6 curtisfox  staff    192 14 Oct 03:09 19-recovered-today
+drwx------   3 curtisfox  staff     96 14 Oct 03:09 20-session-transcript
+-rwx------   1 curtisfox  staff   4721  2 Oct 11:13 CHANGELOG-copy.md
+-rwx------   1 curtisfox  staff      0  2 Oct 11:13 FILE-LIST.tsv
+-rwx------   1 curtisfox  staff  22985  2 Oct 11:13 index.html
+-rwx------   1 curtisfox  staff   7314  2 Oct 11:13 INDEX.md
+-rwx------   1 curtisfox  staff   4729  2 Oct 11:13 SECURITY-WARNING.txt
+-rwx------   1 curtisfox  staff   1895  2 Oct 11:13 WITHHELD.txt
+
+/Users/curtisfox/shrike/corpus/purple2/01-vm-snapshot-2026-07-25:
+total 4240232
+-rwx------   1 curtisfox  staff        3649 15 Oct 03:54 _INDEX.md
+drwx------   5 curtisfox  staff         160 15 Oct 03:17 .
+drwxr-xr-x  18 curtisfox  staff         576 20 Oct 17:19 ..
+drwx------   9 curtisfox  staff         288 15 Oct 01:11 chromeos-linux-2026-07-25
+-rwx------   1 curtisfox  staff  2170992640 15 Oct 01:08 chromeos-linux-2026-07-25.FULL.tar
+
+/Users/curtisfox/shrike/corpus/purple2/07-migration-kit-2026-08-04:
+total 96
+-rwx------   1 curtisfox  staff  6767 15 Oct 03:54 _INDEX.md
+drwx------  13 curtisfox  staff   416 15 Oct 03:17 .
+drwxr-xr-x  18 curtisfox  staff   576 20 Oct 17:19 ..
+-rwx------   1 curtisfox  staff  1327  4 Aug 03:55 00-restore-config.sh
+-rwx------   1 curtisfox  staff  2619  4 Aug 03:55 01-claude-setup.sh
+-rwx------   1 curtisfox  staff  1476  4 Aug 03:55 02-desktop-setup.sh
+-rwx------   1 curtisfox  staff  1377  4 Aug 03:55 03-thermal-setup.sh
+-rwx------   1 curtisfox  staff  2029  4 Aug 04:10 04-essentials.sh
+-rwx------   1 curtisfox  staff  1474  4 Aug 03:35 claude-setup.sh
+-rwx------   1 curtisfox  staff  1760  4 Aug 03:35 CLAUDE.md
+drwx------   5 curtisfox  staff   160 15 Oct 03:17 data-index-2026-08-02
+-rwx------   1 curtisfox  staff  3103  4 Aug 04:10 README.txt
+-rwx------   1 curtisfox  staff  5085  7 Aug 11:14 teardown.sh
+
+/Users/curtisfox/shrike/corpus/tamper-baseline-offload-20260817:
+total 179924544
+drwx------   7 curtisfox  staff          224 28 Sep 22:45 .
+drwxr-xr-x  47 curtisfox  staff         1504 24 Oct 03:37 ..
+-rwx------   1 curtisfox  staff  11185981440 17 Aug 03:04 acq-mem-swap-20260817.tar
+-rwx------   1 curtisfox  staff          150 17 Aug 03:05 acq-mem-swap-20260817.tar.sha256
+drwx------  21 curtisfox  staff          672 28 Sep 22:54 extracted
+-rwx------   1 curtisfox  staff  80935372800 17 Aug 03:21 tamper-baseline-rest.tar
+-rwx------   1 curtisfox  staff          149 17 Aug 03:26 tamper-baseline-rest.tar.sha256

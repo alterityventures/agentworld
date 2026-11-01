@@ -1,0 +1,233 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/shrike/corpus/chromeos:
+total 944
+drwx------   5 curtisfox  staff     160 23 Oct 05:03 -
+drwx------   4 curtisfox  staff     128 21 Oct 07:40 -home-su
+drwx------   6 curtisfox  staff     192 23 Oct 05:04 -home-su-projects
+drwx------  18 curtisfox  staff     576 21 Oct 20:57 .
+drwxr-xr-x  47 curtisfox  staff    1504 24 Oct 03:37 ..
+-rw-r--r--@  1 curtisfox  staff   14340 23 Oct 05:04 .DS_Store
+-rwx------   1 curtisfox  staff   70396 21 Oct 08:25 About Version.mhtml
+-rwx------   1 curtisfox  staff  170712 21 Oct 08:18 chrome-net-export-log.json
+-rwx------   1 curtisfox  staff   32037 21 Oct 08:27 Components.mhtml
+dr-x------   7 curtisfox  staff     224 21 Oct 19:43 coord
+drwxr-xr-x   3 curtisfox  staff      96 21 Oct 20:57 coord.seal
+-rwx------   1 curtisfox  staff  155549 21 Oct 08:12 Device Log.mhtml
+-rwx------   1 curtisfox  staff   29116 21 Oct 08:20 net-internals.mhtml
+dr-x------   4 curtisfox  staff     128 21 Oct 18:54 original 34 - HAZARD
+drwxr-xr-x   3 curtisfox  staff      96 21 Oct 18:56 original 34 - HAZARD.seal
+drwx------  42 curtisfox  staff    1344 21 Oct 08:35 plugins
+drwx------   5 curtisfox  staff     160 21 Oct 07:45 projects
+drwxr-xr-x   3 curtisfox  staff      96 21 Oct 18:37 traces
+
+/Users/curtisfox/shrike/corpus/chromeos/plugins:
+total 0
+drwx------  42 curtisfox  staff  1344 21 Oct 08:35 .
+drwx------  18 curtisfox  staff   576 21 Oct 20:57 ..
+drwx------   7 curtisfox  staff   224 21 Oct 08:35 agent-sdk-dev
+drwx------   4 curtisfox  staff   128 21 Oct 08:35 clangd-lsp
+drwx------   7 curtisfox  staff   224 21 Oct 08:35 claude-code-setup
+drwx------   9 curtisfox  staff   288 21 Oct 08:35 claude-md-management
+drwx------  13 curtisfox  staff   416 21 Oct 08:35 claude-security
+drwx------  14 curtisfox  staff   448 21 Oct 08:35 code-modernization
+drwx------   6 curtisfox  staff   192 21 Oct 08:36 code-review
+drwx------   5 curtisfox  staff   160 21 Oct 08:36 code-simplifier
+drwx------   6 curtisfox  staff   192 21 Oct 08:36 commit-commands
+drwx------   4 curtisfox  staff   128 21 Oct 08:36 csharp-lsp
+drwx------   7 curtisfox  staff   224 21 Oct 08:36 cwc-makers
+drwx------   8 curtisfox  staff   256 21 Oct 08:36 example-plugin
+drwx------   7 curtisfox  staff   224 21 Oct 08:36 explanatory-output-style
+drwx------   7 curtisfox  staff   224 21 Oct 08:36 feature-dev
+drwx------   6 curtisfox  staff   192 21 Oct 08:36 frontend-design
+drwx------   4 curtisfox  staff   128 21 Oct 08:36 gopls-lsp
+drwx------  14 curtisfox  staff   448 21 Oct 08:36 hookify
+drwx------   4 curtisfox  staff   128 21 Oct 08:36 jdtls-lsp
+drwx------   4 curtisfox  staff   128 21 Oct 08:36 kotlin-lsp
+drwx------   7 curtisfox  staff   224 21 Oct 08:36 learning-output-style
+drwx------   4 curtisfox  staff   128 21 Oct 08:36 lua-lsp
+drwx------   6 curtisfox  staff   192 21 Oct 08:36 math-olympiad
+drwx------   8 curtisfox  staff   256 21 Oct 08:36 math-proof
+drwx------   6 curtisfox  staff   192 21 Oct 08:36 mcp-server-dev
+drwx------   6 curtisfox  staff   192 21 Oct 08:36 mcp-tunnels
+drwx------   4 curtisfox  staff   128 21 Oct 08:36 php-lsp
+drwx------   6 curtisfox  staff   192 21 Oct 08:36 playground
+drwx------   8 curtisfox  staff   256 21 Oct 08:36 plugin-dev
+drwx------   7 curtisfox  staff   224 21 Oct 08:36 pr-review-toolkit
+drwx------   6 curtisfox  staff   192 21 Oct 08:36 project-artifact
+drwx------   4 curtisfox  staff   128 21 Oct 08:36 pyright-lsp
+drwx------   8 curtisfox  staff   256 21 Oct 08:36 ralph-loop
+drwx------   6 curtisfox  staff   192 21 Oct 08:36 receipts
+drwx------   4 curtisfox  staff   128 21 Oct 08:36 ruby-lsp
+drwx------   4 curtisfox  staff   128 21 Oct 08:36 rust-analyzer-lsp
+drwx------   7 curtisfox  staff   224 21 Oct 08:36 security-guidance
+drwx------   4 curtisfox  staff   128 21 Oct 08:36 session-report
+drwx------   6 curtisfox  staff   192 21 Oct 08:36 skill-creator
+drwx------   4 curtisfox  staff   128 21 Oct 08:36 swift-lsp
+drwx------   4 curtisfox  staff   128 21 Oct 08:36 typescript-lsp
+
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/_quarantine/20260724-201211/marketplaces/claude-plugins-official/external_plugins:
+total 0
+drwx------  17 curtisfox  staff  544 14 Oct 03:07 .
+drwx------   9 curtisfox  staff  288 14 Oct 03:07 ..
+drwx------   4 curtisfox  staff  128 14 Oct 03:07 asana
+drwx------   4 curtisfox  staff  128 14 Oct 03:07 context7
+drwx------  12 curtisfox  staff  384 14 Oct 03:07 discord
+drwx------  10 curtisfox  staff  320 14 Oct 03:07 fakechat
+drwx------   4 curtisfox  staff  128 14 Oct 03:07 firebase
+drwx------   4 curtisfox  staff  128 14 Oct 03:07 github
+drwx------   4 curtisfox  staff  128 14 Oct 03:07 gitlab
+drwx------   5 curtisfox  staff  160 14 Oct 03:07 greptile
+drwx------  12 curtisfox  staff  384 14 Oct 03:07 imessage
+drwx------   4 curtisfox  staff  128 14 Oct 03:07 laravel-boost
+drwx------   4 curtisfox  staff  128 14 Oct 03:07 linear
+drwx------   4 curtisfox  staff  128 14 Oct 03:07 playwright
+drwx------   4 curtisfox  staff  128 14 Oct 03:07 serena
+drwx------  12 curtisfox  staff  384 14 Oct 03:07 telegram
+drwx------   4 curtisfox  staff  128 14 Oct 03:07 terraform
+
+/Users/curtisfox/shrike/corpus/evidence-2026-07-31/02-recovered-home-var/.claude/_quarantine/20260724-201211/marketplaces/claude-plugins-official/plugins:
+total 0
+drwx------  41 curtisfox  staff  1312 14 Oct 03:07 .
+drwx------   9 curtisfox  staff   288 14 Oct 03:07 ..
+drwx------   7 curtisfox  staff   224 14 Oct 03:07 agent-sdk-dev
+drwx------   4 curtisfox  staff   128 14 Oct 03:07 clangd-lsp
+drwx------   7 curtisfox  staff   224 14 Oct 03:07 claude-code-setup
+drwx------   9 curtisfox  staff   288 14 Oct 03:07 claude-md-management
+drwx------  11 curtisfox  staff   352 14 Oct 03:07 claude-security
+drwx------   9 curtisfox  staff   288 14 Oct 03:07 code-modernization
+drwx------   6 curtisfox  staff   192 14 Oct 03:07 code-review
+drwx------   5 curtisfox  staff   160 14 Oct 03:07 code-simplifier
+drwx------   6 curtisfox  staff   192 14 Oct 03:07 commit-commands
+drwx------   4 curtisfox  staff   128 14 Oct 03:07 csharp-lsp
+drwx------   7 curtisfox  staff   224 14 Oct 03:07 cwc-makers
+drwx------   8 curtisfox  staff   256 14 Oct 03:07 example-plugin
+drwx------   7 curtisfox  staff   224 14 Oct 03:07 explanatory-output-style
+drwx------   7 curtisfox  staff   224 14 Oct 03:07 feature-dev
+drwx------   6 curtisfox  staff   192 14 Oct 03:07 frontend-design
+drwx------   4 curtisfox  staff   128 14 Oct 03:07 gopls-lsp
+drwx------  14 curtisfox  staff   448 14 Oct 03:07 hookify
+drwx------   4 curtisfox  staff   128 14 Oct 03:07 jdtls-lsp
+drwx------   4 curtisfox  staff   128 14 Oct 03:07 kotlin-lsp
+drwx------   7 curtisfox  staff   224 14 Oct 03:07 learning-output-style
+drwx------   4 curtisfox  staff   128 14 Oct 03:07 lua-lsp
+drwx------   6 curtisfox  staff   192 14 Oct 03:07 math-olympiad
+drwx------   6 curtisfox  staff   192 14 Oct 03:07 mcp-server-dev
+drwx------   6 curtisfox  staff   192 14 Oct 03:07 mcp-tunnels
+drwx------   4 curtisfox  staff   128 14 Oct 03:07 php-lsp
+drwx------   6 curtisfox  staff   192 14 Oct 03:07 playground
+drwx------   8 curtisfox  staff   256 14 Oct 03:07 plugin-dev
+drwx------   7 curtisfox  staff   224 14 Oct 03:07 pr-review-toolkit
+drwx------   6 curtisfox  staff   192 14 Oct 03:07 project-artifact
+drwx------   4 curtisfox  staff   128 14 Oct 03:07 pyright-lsp
+drwx------   8 curtisfox  staff   256 14 Oct 03:07 ralph-loop
+drwx------   6 curtisfox  staff   192 14 Oct 03:07 receipts
+drwx------   4 curtisfox  staff   128 14 Oct 03:07 ruby-lsp
+drwx------   4 curtisfox  staff   128 14 Oct 03:07 rust-analyzer-lsp
+drwx------   6 curtisfox  staff   192 14 Oct 03:07 security-guidance
+drwx------   4 curtisfox  staff   128 14 Oct 03:07 session-report
+drwx------   6 curtisfox  staff   192 14 Oct 03:07 skill-creator
+drwx------   4 curtisfox  staff   128 14 Oct 03:07 swift-lsp
+drwx------   4 curtisfox  staff   128 14 Oct 03:07 typescript-lsp
+
+/Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/forensic-notes-and-indexes:
+total 5032
+-rwx------   1 curtisfox  staff     3113 15 Oct 03:54 _README.md
+drwx------  43 curtisfox  staff     1376 15 Oct 03:17 .
+drwx------  13 curtisfox  staff      416 20 Oct 17:19 ..
+-rwx------   1 curtisfox  staff     3483 29 Jul 09:36 ACQUIRED-2026-07-29.md
+-rwx------   1 curtisfox  staff    12559 28 Jul 22:50 actions.tsv
+-rwx------   1 curtisfox  staff      439 30 Jul 02:54 binary-evidence.txt
+-rwx------   1 curtisfox  staff     4721 31 Jul 21:55 CHANGELOG-copy.md
+-rwx------   1 curtisfox  staff   477054 27 Jul 02:50 changelog.md
+-rwx------   1 curtisfox  staff   474244 24 Jul 17:28 changelog~2.md
+-rwx------   1 curtisfox  staff     1147 27 Jul 04:42 claude-json-reverts-settings.md
+-rwx------   1 curtisfox  staff     1552 30 Jul 20:12 complete-scope-over-fragmenting.md
+-rwx------   1 curtisfox  staff     3722 29 Jul 08:59 CUSTODY-ssd.txt
+-rwx------   1 curtisfox  staff     1110 29 Jul 06:12 CUSTODY.txt
+-rwx------   1 curtisfox  staff  1255784 27 Jul 16:05 devauditfishwater.csv
+-rwx------   1 curtisfox  staff     1689 27 Jul 18:04 document-custody-rule.md
+-rwx------   1 curtisfox  staff     2142 27 Jul 04:42 drive-metadata-pull.md
+-rwx------   1 curtisfox  staff        0 31 Jul 21:47 FILE-LIST.tsv
+-rwx------   1 curtisfox  staff     1476 26 Jul 01:02 findings-not-conclusions.md
+-rwx------   1 curtisfox  staff    31023 29 Jul 16:25 FINDINGS.md
+-rwx------   1 curtisfox  staff     5920 30 Jul 02:50 FLAGS.md
+-rwx------   1 curtisfox  staff    22985 31 Jul 21:55 index.html
+-rwx------   1 curtisfox  staff        0  1 Aug 00:28 INDEX.md
+-rwx------   1 curtisfox  staff     3667 31 Jul 20:52 IP-ATTRIBUTION.md
+-rwx------   1 curtisfox  staff     2733 31 Jul 21:41 ip-attribution.tsv
+-rwx------   1 curtisfox  staff     8479 31 Jul 21:40 ip-first-last-seen.tsv
+-rwx------   1 curtisfox  staff     8260 31 Jul 21:40 login-timeline-2026-04-23_05-06.tsv
+-rwx------   1 curtisfox  staff    61309 31 Jul 21:40 login-timeline-full.tsv
+-rwx------   1 curtisfox  staff      603 27 Jul 04:42 MEMORY.md
+-rwx------   1 curtisfox  staff      777 27 Jul 18:04 MEMORY~2.md
+-rwx------   1 curtisfox  staff      408 24 Jul 18:37 MEMORY~3.md
+-rwx------   1 curtisfox  staff      298 30 Jul 20:12 MEMORY~4.md
+-rwx------   1 curtisfox  staff      991 28 Jul 13:28 METHOD.txt
+-rwx------   1 curtisfox  staff     1704 30 Jul 23:14 minimal-functional-commands.md
+-rwx------   1 curtisfox  staff      801 26 Jul 01:02 no-error-suppression.md
+-rwx------   1 curtisfox  staff     1554 27 Jul 18:09 no-remote-access-rule.md
+-rwx------   1 curtisfox  staff        0  1 Aug 00:33 READ-ME-FIRST.txt
+-rwx------   1 curtisfox  staff     1603 26 Jul 01:02 secure-machine-first.md
+-rwx------   1 curtisfox  staff     4729 31 Jul 21:55 SECURITY-WARNING.txt
+-rwx------   1 curtisfox  staff     1267 27 Jul 04:42 session-teardown-rule.md
+-rwx------   1 curtisfox  staff    78841 29 Jul 15:22 SHARED-MIXPLORER.tsv
+-rwx------   1 curtisfox  staff        0  1 Aug 00:28 toplevel-listing.txt
+-rwx------   1 curtisfox  staff     1365 27 Jul 04:41 verify-before-asserting.md
+-rwx------   1 curtisfox  staff     1895 31 Jul 21:55 WITHHELD.txt
+
+/Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports/vm-and-forensic-scripts:
+total 656
+-rwx------   1 curtisfox  staff   7147 29 Jul 05:00 _common.py
+-rwx------   1 curtisfox  staff   2726 15 Oct 03:54 _README.md
+drwx------  52 curtisfox  staff   1664 15 Oct 03:17 .
+drwx------  13 curtisfox  staff    416 20 Oct 17:19 ..
+-rwx------   1 curtisfox  staff   4414 29 Jul 16:16 carve.py
+-rwx------   1 curtisfox  staff   2474 29 Jul 20:14 cb.py
+-rwx------   1 curtisfox  staff   1528 29 Jul 16:14 cyr.py
+-rwx------   1 curtisfox  staff   3591 24 Jul 19:46 deep_scan.py
+-rwx------   1 curtisfox  staff   1947 24 Jul 19:40 dns_recon.py
+-rwx------   1 curtisfox  staff   2108 29 Jul 20:03 egress.py
+-rwx------   1 curtisfox  staff   3258 29 Jul 16:13 enc.py
+-rwx------   1 curtisfox  staff  11845 27 Jul 08:08 extract_media.py
+-rwx------   1 curtisfox  staff   3333 27 Jul 08:08 extract_ooxml.py
+-rwx------   1 curtisfox  staff   3893 29 Jul 20:02 flags.py
+-rwx------   1 curtisfox  staff   7753 27 Jul 08:08 integrity.py
+-rwx------   1 curtisfox  staff   3962 27 Jul 08:08 inventory.py
+-rwx------   1 curtisfox  staff  11286 27 Jul 08:08 lockout_window.py
+-rwx------   1 curtisfox  staff   3745 24 Jul 20:04 ls_infra.py
+-rwx------   1 curtisfox  staff    586 28 Jul 04:52 memwatch.sh
+-rwx------   1 curtisfox  staff   2421 29 Jul 16:24 npp.py
+-rwx------   1 curtisfox  staff   1848 29 Jul 16:19 nul.py
+-rwx------   1 curtisfox  staff   4746 29 Jul 06:09 oauth_b2.py
+-rwx------   1 curtisfox  staff   7362 29 Jul 06:07 oauth_pull.py
+-rwx------   1 curtisfox  staff   7362 29 Jul 06:07 oauth_pull~2.py
+-rwx------   1 curtisfox  staff  10872 28 Jul 06:46 organise_pull.py
+-rwx------   1 curtisfox  staff   3162 29 Jul 16:23 pe.py
+-rwx------   1 curtisfox  staff   1766 29 Jul 16:19 period.py
+-rwx------   1 curtisfox  staff   5128 27 Jul 08:08 preflight.py
+-rwx------   1 curtisfox  staff   1536 27 Jul 08:08 pull_activity.py
+-rwx------   1 curtisfox  staff   6411 27 Jul 08:08 pull_caldav.py
+-rwx------   1 curtisfox  staff   7202 27 Jul 08:08 pull_cloud.py
+-rwx------   1 curtisfox  staff   2403 27 Jul 08:08 pull_drive_files.py
+-rwx------   1 curtisfox  staff   9677 27 Jul 08:08 pull_everything.py
+-rwx------   1 curtisfox  staff   6380 27 Jul 08:08 pull_gmail_meta.py
+-rwx------   1 curtisfox  staff   7488 27 Jul 08:08 pull_meet_tasks.py
+-rwx------   1 curtisfox  staff   6062 27 Jul 08:08 pull_misc.py
+-rwx------   1 curtisfox  staff  10068 27 Jul 08:08 pull_photos_meta.py
+-rwx------   1 curtisfox  staff   6204 27 Jul 08:08 pull_recoverable.py
+-rwx------   1 curtisfox  staff   4300 29 Jul 16:29 pull_win.sh
+-rwx------   1 curtisfox  staff   5292 29 Jul 05:53 pull_ws.py
+-rwx------   1 curtisfox  staff   2914 29 Jul 06:00 pull2.py
+-rwx------   1 curtisfox  staff   3660 24 Jul 19:40 rdap_ct.py
+-rwx------   1 curtisfox  staff   2249 29 Jul 17:58 readlog.py
+-rwx------   1 curtisfox  staff   5330 29 Jul 16:39 regf.py
+-rwx------   1 curtisfox  staff   1970 27 Jul 08:08 run_all.py
+-rwx------   1 curtisfox  staff   7564 24 Jul 17:41 snapshot-bash-1784878903486-rrvtbq.sh
+-rwx------   1 curtisfox  staff   7548 28 Jul 15:04 snapshot-bash-1785215054391-p5wj2t.sh
+-rwx------   1 curtisfox  staff   8913 29 Jul 20:05 snapshot-bash-1785319510788-asux67.sh
+-rwx------   1 curtisfox  staff   3878 29 Jul 16:17 verify.py
+-rwx------   1 curtisfox  staff    746 29 Jul 05:36 watch_secret.sh
+-rwx------   1 curtisfox  staff    797 28 Jul 23:11 watch.sh
+-rwx------   1 curtisfox  staff   9393 27 Jul 08:08 zip_range.py

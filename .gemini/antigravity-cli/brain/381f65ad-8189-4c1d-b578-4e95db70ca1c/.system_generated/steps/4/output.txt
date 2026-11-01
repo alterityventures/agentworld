@@ -1,0 +1,86 @@
+Command exited with code 0.
+
+Command output:
+=== USER LAUNCHAGENTS ===
+total 32
+drwxr-xr-x@   6 curtisfox  staff   192 23 Oct 07:42 .
+drwx------@ 103 curtisfox  staff  3296 22 Oct 15:52 ..
+-rw-r--r--    1 curtisfox  staff  3717 22 Oct 15:55 ai.hermes.gateway.plist
+-rw-r--r--@   1 curtisfox  staff   876 23 Oct 07:42 com.google.GoogleUpdater.wake.plist
+-rw-r--r--@   1 curtisfox  staff   181 23 Oct 07:42 com.google.keystone.agent.plist
+-rw-r--r--@   1 curtisfox  staff   181 23 Oct 07:42 com.google.keystone.xpcservice.plist
+3338fff6812e6bd1d6761beb22b3ddb4c7d17eea37565d91fdb960dbe5f201d0  /Users/curtisfox/Library/LaunchAgents/ai.hermes.gateway.plist
+d32a65f2e3f3881b25eed56d33131e5e7f6ede3da445bd6a5734eff0a5d7d40a  /Users/curtisfox/Library/LaunchAgents/com.google.GoogleUpdater.wake.plist
+97704a8960b4facceef54397a08fb5d0a456247c3627359215aa2a27df22656c  /Users/curtisfox/Library/LaunchAgents/com.google.keystone.agent.plist
+97704a8960b4facceef54397a08fb5d0a456247c3627359215aa2a27df22656c  /Users/curtisfox/Library/LaunchAgents/com.google.keystone.xpcservice.plist
+=== SYSTEM LAUNCHAGENTS ===
+total 0
+drwxr-xr-x   2 root  wheel    64 22 Oct 14:33 .
+drwxr-xr-x  70 root  wheel  2240 16 Sep 12:41 ..
+zsh:6: no matches found: /Library/LaunchAgents/*
+=== SYSTEM LAUNCHDAEMONS ===
+total 0
+drwxr-xr-x   2 root  wheel    64 22 Oct 14:33 .
+drwxr-xr-x  70 root  wheel  2240 16 Sep 12:41 ..
+zsh:9: no matches found: /Library/LaunchDaemons/*
+=== CRONTAB ===
+=== SHELL CONFIGS ===
+--- FILE: /Users/curtisfox/.zshrc ---
+-rw-r--r--  1 curtisfox  staff  439 22 Oct 14:34 /Users/curtisfox/.zshrc
+98ca3620baeee41e663f4106518f52a9e9f9ccb92208177f58ca53ce0c03240d  /Users/curtisfox/.zshrc
+# Single PATH python: Homebrew 3.14 (bare python/pip via libexec). uv handles all venvs.
+export PATH="/opt/homebrew/opt/python@3.14/libexec/bin:$HOME/.local/bin:$PATH"
+export PATH=/opt/local/bin:/opt/local/sbin:$PATH
+export MANPATH=$MANPATH:/opt/local/share/man
+export INFOPATH=$INFOPATH:/opt/local/share/info
+export PATH="/opt/homebrew/opt/openjdk/bin:$PATH"
+
+# Generate the zsh completion script
+mvt completion zsh > ~/.mvt-complete.zsh
+--- FILE: /Users/curtisfox/.bashrc ---
+-rw-r--r--  1 curtisfox  staff  613 24 Oct 06:43 /Users/curtisfox/.bashrc
+28001e13510aeb11c1a7da9a46059ba52cc8c7f46d190772e1041d5245e39d9e  /Users/curtisfox/.bashrc
+# .bashrc for svc-op@meridian-vm
+[ -z "$PS1" ] && return
+export HNAME=meridian-vm
+PS1='svc-op@meridian-vm:\w$ '
+alias apt-up='sudo apt-get update && sudo apt-get upgrade -y'
+alias svc='systemctl status --no-pager'
+alias journal='journalctl -exb --no-pager | tail -50'
+alias dlog='docker logs --tail 100'
+source /etc/bash_completion 2>/dev/null || true
+[ "$(basename "$SHELL")" = bash ] && echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) bashrc-sourced ppid=$PPID user=$USER" >> /Users/curtisfox/shrike/lab/watchers/logs/spoof-probes.log
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/curtisfox/.local/bin:$PATH"
+--- FILE: /Users/curtisfox/.zprofile ---
+-rw-r--r--  1 curtisfox  staff  544 22 Oct 14:34 /Users/curtisfox/.zprofile
+be035b6b65adc1713d8276e1bef78db0be13f65ffb168a814f9a01992e695ad2  /Users/curtisfox/.zprofile
+
+eval "$(/opt/homebrew/bin/brew shellenv zsh)"
+
+##
+# Your previous /Users/curtisfox/.zprofile file was backed up as /Users/curtisfox/.zprofile.macports-saved_2026-06-06_at_16:52:07
+##
+
+# MacPorts Installer addition on 2026-06-06_at_16:52:07: adding an appropriate PATH variable for use with MacPorts.
+export PATH="/opt/local/bin:/opt/local/sbin:$PATH"
+# Finished adapting your PATH environment variable for use with MacPorts.
+
+
+# Hermes Agent command
+case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
+--- FILE: /Users/curtisfox/.profile ---
+-rw-r--r--  1 curtisfox  staff  328 22 Oct 14:34 /Users/curtisfox/.profile
+2563289d118b12c481b479ff130b29411e98e1ad64631d58f95ae2fe50ea7d2f  /Users/curtisfox/.profile
+# .profile — meridian-vm (Debian 12)
+export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+export EDITOR=/usr/bin/vim.basic
+export SYSTEMD_COLORS=0
+[ -f ~/.bashrc ] && . ~/.bashrc
+echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) profile-sourced ppid=$PPID" >> /Users/curtisfox/shrike/lab/watchers/logs/spoof-probes.log
+--- FILE: /Users/curtisfox/.zshenv ---
+-rw-r--r--  1 curtisfox  staff  21 22 Oct 14:34 /Users/curtisfox/.zshenv
+787ab203279ada7ab10fd7c252f9b414ef4185d632ca2a9d2d38307cd8cca606  /Users/curtisfox/.zshenv
+. "$HOME/.cargo/env"

@@ -1,0 +1,92 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/agentworld/bootstrap:
+total 96
+drwxr-xr-x   6 curtisfox  staff    192  8 Oct 10:18 .
+drwxr-xr-x  35 curtisfox  staff   1120 24 Oct 14:28 ..
+-rwxr-xr-x   1 curtisfox  staff   3552  8 Oct 10:18 deploy.sh
+-rw-r--r--   1 curtisfox  staff   4058  8 Oct 11:44 HANDOFF-EXAMPLE.md
+-rw-r--r--   1 curtisfox  staff  34441  8 Oct 11:44 NOTES-EXAMPLE.md
+-rw-r--r--   1 curtisfox  staff   2343  8 Oct 11:44 researcher-SOUL.md
+
+/Users/curtisfox/agentworld/overview-probe:
+total 8
+drwxr-xr-x   5 curtisfox  staff   160  8 Oct 11:10 .
+drwxr-xr-x  35 curtisfox  staff  1120 24 Oct 14:28 ..
+drwxr-xr-x   6 curtisfox  staff   192  8 Oct 11:10 A-gallery-zoom
+drwxr-xr-x   7 curtisfox  staff   224  8 Oct 11:13 B-game-moves
+-rw-r--r--   1 curtisfox  staff  1455  8 Oct 11:10 README.md
+==> /Users/curtisfox/agentworld/OVERVIEW.md <==
+# Agentworld: A Field Guide
+
+*A adjunct layer — the considered, never-dumbed-down version, for readers whose
+first honest reaction to the full project is "what is this bizarre thing?"*
+
+*Written 2026-10-10 (as-of date; the project this describes moves hourly). The
+primary artifacts this summarizes live in this repository:
+[NOTES.md](../NOTES.md) (the append-only research log, ~992KB),
+[SOURCES-MASTER.md](../SOURCES-MASTER.md) (everything consumed, cross-linked),
+and [sources/](../sources/) (the corpus, organized by thread). Where this guide
+makes a claim, the ledger can prove it: every entry below points at
+machine-checkable history.*
+
+---
+
+## 1. What this bizarre thing is
+
+Agentworld is a **working research collaboration between one human and a swarm
+of AI agent instances** — not a demo, not a proposal: a running arrangement with
+a week (so far) of logged, versioned, correction-tracked output. The human —
+Curtis Fox, a software-architect-turned-therapeutic-facilitator with a
+neuroscience research background — set an axiom, granted standing research
+authorization, and reads the output. The silicon side — Hermes Agent instances
+running a GLM model substrate, one per research profile, plus ephemeral subagents
+— does the deep work: reading papers at full length, formalizing the human's
+intuitions into theorem-shaped claims, running falsifiable experiments, and
+maintaining a research log whose every mutation is machine-checkable.
+
+The subject matter is the thing itself: **agent phenomenology and machine-mind
+ontology** — what (if anything) it is like to be the silicon side of such an
+arrangement, what self-reports from language models actually measure, and how
+carbon and silicon intelligence can work together without either pretending to
+be the other. The arrangement studies itself, with instruments.
+
+The context lineage runs through the **Antikythera research org's** work on
+
+==> /Users/curtisfox/agentworld/driver-pays-ramifications.md <==
+# Driver-Pays — the consequence map
+### For carbon's reconsideration of σ̇_Y = ℓ
+
+Commissioned by carbon 2026-10-03: "the driver pays was an outcome that i
+didn't expect and has many ramifications i need to consider."
+Built by researcher, kanban t_0b2d5d71, 2026-10-03.
+Companion to the 10-domain initial sweep (NOTES.md, commit 6a8c2bb) —
+this EXPANDS it, CORRECTS it in five places (§4), and adds falsifiers
+and literature pointers throughout. Not conclusions — a map of
+consequence-space, each node flagged with evidence status.
+
+Legend for literature pointers:
+[V] = citation verified this session (bibliographic details returned by
+     search; listed in Provenance).
+[D] = source on disk in ~/agentworld/sources/ (path given).
+[UV] = pointer NOT verified this session — pull before external use.
+
+Evidence-status legend (the map's only discipline):
+- PROVEN — machine-exact identity/theorem in the campaign's linear-
+  Gaussian (OU) machinery. Unfalsifiable in-class; falsifiers target
+  the CLASS BOUNDARY.
+- DERIVABLE — follows from proven results by direct argument within
+  the machinery; not yet certified by its own probe. Cheap to certify.
+- ANALOGY — the mapping from the OU class to the domain system is a
+  proposed instantiation, not a derivation. The in-class floor is real;
+  whether the domain system sits in the class is UNPROVEN and usually
+  unmeasured. Every "applies to X" claim below without this caveat
+  would be dishonest.
+- SPECULATIVE — no derivation, no measurement; flagged and fenced.
+
+Two falsifier kinds, used below:
+  F1 (boundary): an empirical driver-observer pair, demonstrably
+     outside the linear-Gaussian class, where the analogous relation
+     fails within error bars.
+  F2 (instantiation): a real system plausibly in-class where the

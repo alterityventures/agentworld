@@ -1,0 +1,499 @@
+Command exited with code 0.
+
+Command output:
+=== 1. Trash & Top-Level Changes ===
+/Users/curtisfox/.Trash count= 0 sample= []
+/Users/curtisfox/shrike/Store-V2 count= 9 sample= ['DESTRUCTION-LEDGER-20261024.json', 'agent-quarantine-20261024.seal', 'XATTR-FLAG-STRIP-LOG-20261024.json', '.DS_Store', 'class-X', 'app-cull-quarantine-20261021', '9F221330-CE63-49F6-B942-C1482A4074EA', 'estate-snapshots', 'agent-quarantine-20261024']
+/Users/curtisfox/shrike/corpus count= 48 sample= ['untitled folder', 'grepoutput', 'sensors', 'capture', 'quarantine', 'android phone', '20261023', 'untitled folder.seal', 'san.seal', 'bluenew', 'meltdown.seal', 'evidence-2026-07-31.seal', '.DS_Store', 'apks.seal', 'grepoutput.seal']
+
+=== 2. Recently modified in /Users/curtisfox (last 6 hours, maxdepth 2) ===
+  /Users/curtisfox
+  /Users/curtisfox/shrike/corpus
+  /Users/curtisfox/Desktop
+  /Users/curtisfox/Desktop/rhrpass.csv
+  /Users/curtisfox/Desktop/blowingdogsofftrees
+  /Users/curtisfox/Library/studentd
+  /Users/curtisfox/Library/Keychains
+  /Users/curtisfox/Library/Passes
+  /Users/curtisfox/Library/Caches
+  /Users/curtisfox/Applications/Chrome Apps.localized
+  /Users/curtisfox/Documents
+  /Users/curtisfox/Documents/Chrome Passwords.csv
+  /Users/curtisfox/Downloads
+  /Users/curtisfox/agentworld
+  /Users/curtisfox/agentworld/thingstocome
+  /Users/curtisfox/agentworld/thingstocome.md
+
+=== 3. Non-Apple / User Processes ===
+    171     1 curtisfox        Ss   15:24:26 /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow console
+    173     1 root             Ss   15:24:26 /usr/libexec/fskitd
+    407     1 curtisfox        S    15:24:09 /usr/sbin/distnoted agent
+    408     1 curtisfox        S    15:24:09 /usr/sbin/cfprefsd agent
+    411     1 curtisfox        S    15:24:09 /usr/libexec/UserEventAgent (Aqua)
+    416     1 curtisfox        S    15:24:09 /usr/libexec/neagent
+    418     1 curtisfox        S    15:24:09 /usr/sbin/universalaccessd launchd -s
+    419     1 curtisfox        S    15:24:09 /System/Library/PrivateFrameworks/CloudServices.framework/Helpers/com.apple.sbd
+    421     1 curtisfox        S    15:24:09 /usr/libexec/pboard
+    422     1 curtisfox        S    15:24:09 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versio
+    423     1 curtisfox        S    15:24:09 /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/BiomeAgent
+    424     1 curtisfox        S    15:24:09 /usr/libexec/lsd
+    426     1 curtisfox        S    15:24:09 /usr/libexec/linkd
+    427     1 curtisfox        S    15:24:09 /System/Library/Frameworks/CoreTelephony.framework/Support/CommCenter -L
+    428     1 curtisfox        S    15:24:09 /System/Library/CoreServices/APFSUserAgent
+    429     1 curtisfox        S    15:24:09 /System/Library/CoreServices/IOUIAgent.app/Contents/MacOS/IOUIAgent
+    431     1 curtisfox        S    15:24:08 /usr/libexec/nsurlsessiond
+    432     1 curtisfox        S    15:24:08 /usr/libexec/rapportd
+    433     1 curtisfox        S    15:24:08 /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/ContextStoreAgent
+    434     1 curtisfox        S    15:24:08 /usr/sbin/usernoted
+    435     1 curtisfox        S    15:24:08 /usr/libexec/routined LAUNCHED_BY_LAUNCHD
+    436     1 curtisfox        S    15:24:08 /usr/libexec/secinitd
+    437     1 curtisfox        S    15:24:08 /usr/libexec/secd
+    438     1 curtisfox        S    15:24:08 /System/Library/CoreServices/lockoutagent
+    439     1 curtisfox        S    15:24:08 /System/Library/PrivateFrameworks/UserNotificationsCore.framework/Support/usernotificationsd
+    440     1 curtisfox        S    15:24:08 /System/Library/CoreServices/CoreLocationAgent.app/Contents/MacOS/CoreLocationAgent
+    441     1 curtisfox        S    15:24:08 /System/Library/CoreServices/talagentd
+    442     1 curtisfox        S    15:24:08 /System/Library/CoreServices/WindowManager.app/Contents/MacOS/WindowManager
+    443     1 curtisfox        S    15:24:08 /usr/libexec/assessmentagent
+    444     1 curtisfox        S    15:24:08 /System/Library/CoreServices/WiFiAgent.app/Contents/MacOS/WiFiAgent
+    447     1 curtisfox        S    15:24:08 /System/Library/PrivateFrameworks/TelephonyUtilities.framework/callservicesd
+    448     1 curtisfox        S    15:24:08 /usr/libexec/searchpartyuseragent
+    449     1 curtisfox        S    15:24:08 /System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd
+    450     1 curtisfox        S    15:24:08 /System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/Contents/MacOS/identityserv
+    451     1 curtisfox        S    15:24:08 /System/Library/Frameworks/Accounts.framework/Versions/A/Support/accountsd
+    452     1 curtisfox        S    15:24:08 /usr/libexec/containermanagerd --runmode=agent --user-container-mode=current --bundle-container-m
+    453     1 curtisfox        S    15:24:08 /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/HIServices.framewo
+    455     1 curtisfox        S    15:24:08 /System/Library/PrivateFrameworks/ScreenTimeCore.framework/Versions/A/ScreenTimeAgent
+    456     1 curtisfox        S    15:24:08 /usr/libexec/transparencyd
+    457     1 curtisfox        S    15:24:08 /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+    458     1 curtisfox        S    15:24:08 /System/Library/Frameworks/CryptoTokenKit.framework/ctkd -tw
+    459     1 curtisfox        S    15:24:08 /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+    460     1 curtisfox        S    15:24:08 /usr/libexec/pkd
+    461     1 curtisfox        S    15:24:08 /usr/libexec/mobilerepaird
+    462     1 curtisfox        S    15:24:08 /System/Library/PrivateFrameworks/UsageTracking.framework/Versions/A/UsageTrackingAgent
+    463     1 curtisfox        S    15:24:08 /usr/libexec/siriknowledged
+    464     1 curtisfox        S    15:24:08 /usr/libexec/diagnosticextensionsd
+    465     1 curtisfox        S    15:24:08 /System/Library/PrivateFrameworks/SiriInference.framework/Versions/A/siriinferenced
+    466     1 curtisfox        S    15:24:08 /usr/libexec/trustd --agent
+    467     1 curtisfox        S    15:24:08 /System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/Support/assistantd
+    468     1 curtisfox        S    15:24:07 /System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+    469     1 curtisfox        S    15:24:07 /System/Library/PrivateFrameworks/VoiceShortcuts.framework/Versions/A/Support/siriactionsd
+    471     1 curtisfox        S    15:24:07 /System/Library/Frameworks/ManagedSettings.framework/Versions/A/ManagedSettingsAgent
+    473     1 curtisfox        S    15:24:07 /usr/libexec/findmylocateagent
+    474     1 curtisfox        S    15:24:07 /System/Library/PrivateFrameworks/DoNotDisturbServer.framework/Support/donotdisturbd
+    475     1 curtisfox        S    15:24:07 /System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSOAgent.app/Contents/MacOS/AppSSOA
+    476     1 curtisfox        S    15:24:07 /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc
+    480     1 curtisfox        S    15:24:07 /usr/libexec/knowledge-agent
+    482     1 curtisfox        S    15:24:07 /System/Library/CoreServices/UserNotificationCenter.app/Contents/MacOS/UserNotificationCenter
+    483     1 curtisfox        S    15:24:07 /System/Library/PrivateFrameworks/ReplicatorCore.framework/Support/replicatord
+    484     1 curtisfox        S    15:24:07 /System/Library/PrivateFrameworks/CoreCDP.framework/Versions/A/Resources/cdpd
+    485     1 curtisfox        S    15:24:07 /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/TrustedPeersHelper.xpc/Conte
+    486     1 curtisfox        S    15:24:06 /System/Library/Frameworks/FamilyControls.framework/Versions/A/FamilyControlsAgent
+    487     1 curtisfox        S    15:24:06 /System/Library/PrivateFrameworks/FamilyCircle.framework/Versions/A/Resources/familycircled
+    488     1 curtisfox        S    15:24:06 /System/Library/PrivateFrameworks/CoreFollowUp.framework/Versions/A/Support/followupd
+    489     1 curtisfox        S    15:24:06 /System/Library/PrivateFrameworks/ChronoCore.framework/Support/chronod
+    490     1 curtisfox        S    15:24:06 /System/Library/CoreServices/iconservicesagent
+    491     1 curtisfox        S    15:24:06 /usr/libexec/appleaccountd
+    492     1 curtisfox        S    15:24:06 /usr/libexec/swcd
+    493     1 curtisfox        S    15:24:06 /System/Library/Frameworks/ApplicationServices.framework/Frameworks/ATS.framework/Support/fontd
+    494     1 curtisfox        S    15:24:06 /System/Library/PrivateFrameworks/StatusKit.framework/StatusKitAgent
+    495     1 curtisfox        S    15:24:06 /System/Library/PrivateFrameworks/IntlPreferences.framework/Support/localizationswitcherd
+    496     1 curtisfox        S    15:24:06 /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATS.framework/Vers
+    497     1 curtisfox        S    15:24:06 /System/Library/PrivateFrameworks/SessionCore.framework/Support/liveactivitiesd
+    499     1 curtisfox        S    15:24:06 /System/Library/CoreServices/sharedfilelistd
+    501     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/ContinuousDialogManagerService.framework/assistant_cdmd
+    502     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/GenerativeExperiencesRuntime.framework/Versions/A/generativeexp
+    504     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/CoreParsec.framework/parsecd
+    505     1 curtisfox        Ss   15:24:05 /System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryS
+    507     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/CalendarDaemon.framework/Support/calaccessd
+    508     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/FileProvider.framework/Support/fileproviderd
+    513     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/CacheDelete.framework/deleted
+    515     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/AskPermission.framework/Versions/A/Resources/askpermissiond
+    517     1 curtisfox        S    15:24:05 /usr/libexec/filevaultd
+    518     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/AppleMediaServices.framework/Resources/amsaccountsd
+    519     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/iTunesCloud.framework/Support/itunescloudd
+    520     1 curtisfox        S    15:24:05 /System/Library/CoreServices/NotificationCenter.app/Contents/MacOS/NotificationCenter
+    521     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed
+    523     1 curtisfox        S    15:24:05 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/DictionaryServices.framew
+    524     1 curtisfox        S    15:24:05 /System/Cryptexes/App/usr/libexec/AuthenticationServicesAgent
+    525     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/amsengagementd
+    527     1 curtisfox        S    15:24:05 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/CarbonCore.framework/Vers
+    528     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/ViewBridge.framework/Versions/A/XPCServices/ViewBridgeAuxiliary
+    529     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/Categories.framework/Versions/A/XPCServices/CategoriesService.x
+    530     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/IMCore.framework/imagent.app/Contents/MacOS/imagent
+    531     1 curtisfox        S    15:24:05 /usr/libexec/ContinuityCaptureAgent server
+    532     1 curtisfox        S    15:24:05 /System/Library/CoreServices/UIKitSystem.app/Contents/MacOS/UIKitSystem system_app_start
+    533     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/ContextKit.framework/Versions/A/XPCServices/ContextService.xpc/
+    534     1 curtisfox        Ss   15:24:05 /System/Library/PrivateFrameworks/TelephonyUtilities.framework/XPCServices/com.apple.FaceTime.FTC
+    535     1 curtisfox        S    15:24:05 /usr/libexec/triald
+    537     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/IMDPersistence.framework/XPCServices/IMDPersistenceAgent.xpc/Co
+    538     1 curtisfox        S    15:24:05 /usr/libexec/networkserviceproxy
+    540     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/SocialLayer.framework/sociallayerd.app/Contents/MacOS/sociallay
+    541     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/CoreSuggestions.framework/Versions/A/Support/suggestd
+    542     1 curtisfox        S    15:24:05 /System/Library/CoreServices/appplaceholdersyncd
+    543     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/iCloudNotification.framework/iCloudNotificationAgent
+    544     1 curtisfox        S    15:24:05 /System/Library/PrivateFrameworks/ProtectedCloudStorage.framework/Helpers/ProtectedCloudKeySyncin
+    545     1 curtisfox        S    15:24:05 /System/Library/CoreServices/Keychain Circle Notification.app/Contents/MacOS/Keychain Circle Noti
+    548     1 curtisfox        S    15:24:04 /System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd
+    549     1 curtisfox        S    15:24:04 /usr/libexec/duetexpertd
+    550     1 curtisfox        S    15:24:04 /System/Library/CoreServices/AccessibilityUIServer.app/Contents/MacOS/AccessibilityUIServer
+    551     1 curtisfox        S    15:24:04 /System/Library/PrivateFrameworks/AssetCacheServices.framework/Versions/A/XPCServices/AssetCacheL
+    552     1 curtisfox        S    15:24:04 /System/Library/PrivateFrameworks/CloudSubscriptionFeatures.framework/FeatureAccessAgent
+    555     1 curtisfox        S    15:24:04 /usr/libexec/frauddefensed
+    556     1 curtisfox        S    15:24:04 /usr/libexec/keychainsharingmessagingd
+    557     1 curtisfox        S    15:24:04 /System/Library/PrivateFrameworks/SiriTTSService.framework/sirittsd
+    560     1 curtisfox        Ss   15:24:04 /System/Library/Frameworks/Speech.framework/Versions/A/XPCServices/localspeechrecognition.xpc/Con
+    563     1 curtisfox        S    15:24:04 /System/Library/CoreServices/audioaccessoryd
+    564     1 curtisfox        S    15:24:04 /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoteagent
+    566     1 curtisfox        S    15:24:04 /usr/libexec/avconferenced
+    567     1 curtisfox        Ss   15:24:04 /System/Library/Frameworks/Speech.framework/Versions/A/XPCServices/localspeechrecognition.xpc/Con
+    568     1 curtisfox        S    15:24:04 /System/Library/PrivateFrameworks/UserActivity.framework/Agents/useractivityd
+    570     1 curtisfox        S    15:24:04 /System/Library/Frameworks/ClassKit.framework/Versions/A/progressd
+    571     1 curtisfox        S    15:24:04 /System/Library/PrivateFrameworks/ContactsDonation.framework/Versions/A/Support/contactsdonationa
+    574     1 curtisfox        Ss   15:24:03 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservi
+    576     1 curtisfox        Ss   15:24:03 /System/Library/PrivateFrameworks/TrialServer.framework/Versions/A/XPCServices/TrialArchivingServ
+    578     1 curtisfox        S    15:24:03 /System/Library/PrivateFrameworks/PhotoLibraryServices.framework/Versions/A/Support/photolibraryd
+    579     1 curtisfox        S    15:24:03 /System/Library/CoreServices/ScopedBookmarkAgent
+    580     1 curtisfox        Ss   15:24:03 /System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Conten
+    583     1 curtisfox        S    15:24:02 /System/Library/PrivateFrameworks/MobileTimer.framework/Executables/mobiletimerd
+    584     1 curtisfox        S    15:24:02 /System/Library/Frameworks/AudioToolbox.framework/AudioComponentRegistrar
+    585     1 curtisfox        Ss   15:24:02 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservi
+    586     1 curtisfox        Ss   15:24:02 /System/Library/CoreServices/WindowManager.app/Contents/PlugIns/WindowManagerControlsExtension.ap
+    588     1 curtisfox        Ss   15:24:02 /System/Applications/Utilities/Screenshot.app/Contents/PlugIns/ScreenshotControls.appex/Contents/
+    589     1 curtisfox        Ss   15:24:02 /System/Library/CoreServices/ControlCenter.app/Contents/PlugIns/DisplayControls.appex/Contents/Ma
+    595     1 curtisfox        S    15:24:02 /usr/libexec/gamecontrolleragentd
+    597     1 curtisfox        S    15:24:02 /System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter
+    598     1 curtisfox        S    15:24:02 /System/Library/Frameworks/CoreSpotlight.framework/spotlightknowledged -u
+    599     1 curtisfox        S    15:24:02 /usr/libexec/intelligentroutingd
+    600     1 curtisfox        S    15:24:02 /System/Library/PrivateFrameworks/CommunicationTrust.framework/Support/communicationtrustd
+    601     1 curtisfox        Ss   15:24:02 /System/Library/PrivateFrameworks/login.framework/Versions/A/XPCServices/LoginUserService.xpc/Con
+    602     1 curtisfox        S    15:24:02 /usr/libexec/replayd
+    603     1 curtisfox        S    15:24:02 /System/Library/PrivateFrameworks/CommunicationsFilter.framework/CMFSyncAgent
+    604     1 curtisfox        S    15:24:02 /usr/libexec/milod
+    605     1 curtisfox        Ss   15:24:02 /System/Library/PrivateFrameworks/WiFiPolicy.framework/XPCServices/WiFiCloudAssetsXPCService.xpc/
+    609     1 curtisfox        S    15:24:01 /System/Library/Frameworks/FinanceKit.framework/financed
+    610     1 curtisfox        S    15:24:01 /System/Library/PrivateFrameworks/EmailDaemon.framework/Versions/A/maild
+    612     1 curtisfox        S    15:24:01 /usr/libexec/spindump_agent
+    614     1 curtisfox        S    15:24:01 /System/Library/PrivateFrameworks/CoreRecents.framework/Versions/A/Support/recentsd
+    615     1 curtisfox        S    15:24:00 /System/Library/PrivateFrameworks/ModelCatalogRuntime.framework/Versions/A/ModelCatalogAgent
+    617     1 curtisfox        S    15:24:00 /System/Library/PrivateFrameworks/GeoServices.framework/geodMachServiceBridge
+    618     1 curtisfox        S    15:24:00 /System/Library/Frameworks/QuickLookThumbnailing.framework/Support/com.apple.quicklook.Thumbnails
+    619     1 curtisfox        S    15:24:00 /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstoreagent
+    622     1 curtisfox        Ss   15:24:00 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/C
+    624     1 curtisfox        S    15:24:00 /System/Library/CoreServices/diagnostics_agent
+    636     1 curtisfox        S    15:23:58 /usr/libexec/remindd
+    638     1 curtisfox        S    15:23:58 /System/Library/CoreServices/CoreServicesUIAgent.app/Contents/MacOS/CoreServicesUIAgent
+    639     1 curtisfox        S    15:23:58 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+    640     1 curtisfox        S    15:23:58 /usr/libexec/dmd
+    641     1 curtisfox        Ss   15:23:58 /System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Conten
+    642     1 curtisfox        S    15:23:58 /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+    644     1 curtisfox        S    15:23:58 /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd
+    645     1 curtisfox        S    15:23:58 /System/Library/CoreServices/pbs
+    647     1 curtisfox        S    15:23:58 /Applications/Sublime Text.app/Contents/MacOS/sublime_text
+    648     1 curtisfox        R    15:23:57 /System/Applications/TextEdit.app/Contents/MacOS/TextEdit
+    649     1 curtisfox        S    15:23:57 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+    650     1 curtisfox        Ss   15:23:57 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/C
+    652     1 curtisfox        S    15:23:57 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari
+    653     1 curtisfox        S    15:23:57 /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock
+    654     1 curtisfox        S    15:23:57 /System/Library/CoreServices/SystemUIServer.app/Contents/MacOS/SystemUIServer
+    655     1 curtisfox        Ss   15:23:57 /System/Library/PrivateFrameworks/MacinTalk.framework/Versions/A/PlugIns/MacinTalkAUSP.appex/Cont
+    656     1 curtisfox        S    15:23:57 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+    659     1 curtisfox        S    15:23:57 /System/Library/PrivateFrameworks/MobileDevice.framework/Resources/MobileDeviceUpdater.app/Conten
+    660     1 curtisfox        S    15:23:57 /System/Library/CoreServices/WallpaperAgent.app/Contents/MacOS/WallpaperAgent
+    661     1 curtisfox        S    15:23:57 /System/Library/PrivateFrameworks/TextToSpeechVoiceBankingSupport.framework/Support/voicebankingd
+    662     1 curtisfox        Ss   15:23:57 /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Co
+    664     1 curtisfox        S    15:23:57 /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent
+    666     1 curtisfox        Ss   15:23:57 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservi
+    669     1 curtisfox        Ss   15:23:57 /System/Library/ExtensionKit/Extensions/WallpaperImageExtension.appex/Contents/MacOS/WallpaperIma
+    670     1 curtisfox        Ss   15:23:57 /System/Library/PrivateFrameworks/TextToSpeech.framework/PlugIns/SiriAUSP.appex/Contents/MacOS/Si
+    671     1 curtisfox        Ss   15:23:57 /System/Library/ExtensionKit/Extensions/WallpaperAerialsExtension.appex/Contents/MacOS/WallpaperA
+    674     1 curtisfox        S    15:23:57 /usr/libexec/sharingd
+    675     1 curtisfox        S    15:23:57 /usr/libexec/tipsd
+    676     1 curtisfox        Ss   15:23:57 /System/Library/PrivateFrameworks/MacinTalk.framework/Versions/A/PlugIns/WardaSynthesizer.appex/C
+    677     1 curtisfox        Ss   15:23:56 /System/Library/PrivateFrameworks/TextToSpeechKonaSupport.framework/Versions/A/PlugIns/KonaSynthe
+    678     1 curtisfox        S    15:23:56 /System/Library/PrivateFrameworks/iCloudDriveCore.framework/Versions/A/Support/bird
+    679     1 curtisfox        Ss   15:23:56 /System/Library/PrivateFrameworks/TextToSpeechMauiSupport.framework/Versions/A/PlugIns/MauiAUSP.a
+    681     1 curtisfox        S    15:23:56 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+    695     1 curtisfox        Ss   15:23:56 /System/Library/PrivateFrameworks/iCloudDriveService.framework/XPCServices/ContainerMetadataExtra
+    699     1 curtisfox        Ss   15:23:56 /System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Conten
+    701     1 curtisfox        S    15:23:56 /System/Library/PrivateFrameworks/TextInputUIMacHelper.framework/Versions/A/XPCServices/CursorUIV
+    711     1 curtisfox        Ss   15:23:56 /System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.extra.xpc/Contents/MacO
+    712   642 curtisfox        S    15:23:56 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+    713     1 curtisfox        S    15:23:56 /System/Library/CoreServices/Spotlight.app/Contents/MacOS/Spotlight
+    715     1 curtisfox        S    15:23:56 /System/Library/PrivateFrameworks/CallHistory.framework/Support/CallHistoryPluginHelper
+    716   642 curtisfox        S    15:23:56 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+    717     1 curtisfox        S    15:23:56 /System/Library/PrivateFrameworks/IntelligenceFlowContextRuntime.framework/Versions/A/intelligenc
+    718     1 curtisfox        S    15:23:56 /System/Library/PrivateFrameworks/People.framework/peopled
+    719     1 curtisfox        S    15:23:56 /usr/libexec/proactived
+    720     1 curtisfox        S    15:23:56 /System/Library/PrivateFrameworks/DataAccess.framework/Support/dataaccessd
+    721     1 curtisfox        S    15:23:56 /System/Library/CoreServices/ReportCrash agent
+    722     1 curtisfox        Ss   15:23:55 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/C
+    724   642 curtisfox        S    15:23:55 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+    728     1 curtisfox        S    15:23:55 /System/Library/PrivateFrameworks/CommerceKit.framework/Versions/A/Resources/commerce
+    731     1 curtisfox        S    15:23:55 /Applications/Sublime Text.app/Contents/MacOS/crash_handler --no-rate-limit --database=/Users/cur
+    736     1 curtisfox        S    15:23:54 /System/Cryptexes/App/usr/libexec/com.apple.Safari.History
+    742     1 curtisfox        S    15:23:54 /usr/libexec/studentd
+    743     1 curtisfox        Ss   15:23:54 /System/Library/Frameworks/ImageIO.framework/Versions/A/XPCServices/ImageIOXPCService.xpc/Content
+    744     1 curtisfox        Ss   15:23:54 /System/Library/PrivateFrameworks/CloudDocs.framework/PlugIns/com.apple.CloudDocs.iCloudDriveFile
+    755     1 curtisfox        S    15:23:53 /System/Library/PrivateFrameworks/IMTransferServices.framework/IMTransferAgent.app/Contents/MacOS
+    758     1 curtisfox        S    15:23:53 /System/Library/PrivateFrameworks/PassKitCore.framework/passd
+    759     1 curtisfox        S    15:23:53 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versio
+    760     1 curtisfox        S    15:23:53 /System/Library/PrivateFrameworks/WebPrivacy.framework/webprivacyd
+    761   647 curtisfox        S    15:23:53 /Applications/Sublime Text.app/Contents/MacOS/plugin_host-3.14 647 /Applications/Sublime Text.app
+    763     1 curtisfox        S    15:23:53 /System/Cryptexes/App/usr/libexec/SafariNotificationAgent
+    764     1 curtisfox        S    15:23:53 /System/Library/Frameworks/MediaAccessibility.framework/Versions/A/XPCServices/com.apple.accessib
+    765     1 curtisfox        S    15:23:53 /usr/libexec/inputanalyticsd
+    766     1 curtisfox        Ss   15:23:53 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/C
+    767     1 curtisfox        S    15:23:53 /System/Cryptexes/App/usr/libexec/SafariLaunchAgent
+    770     1 curtisfox        S    15:23:53 /System/Library/Frameworks/ColorSync.framework/Support/colorsync.useragent
+    771     1 curtisfox        Ss   15:23:53 /System/Library/Frameworks/ColorSync.framework/Versions/A/XPCServices/com.apple.ColorSyncXPCAgent
+    772     1 curtisfox        S    15:23:53 /System/Library/Services/AppleSpell.service/Contents/MacOS/AppleSpell
+    773     1 curtisfox        S    15:23:53 /usr/libexec/naturallanguaged
+    775     1 curtisfox        S    15:23:53 /System/Cryptexes/App/System/Library/CoreServices/SafariSupport.bundle/Contents/MacOS/SafariBookm
+    776     1 curtisfox        S    15:23:52 /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Resources/SoftwareUpdateNotificationMa
+    777     1 curtisfox        S    15:23:52 /usr/libexec/keyboardservicesd
+    778     1 curtisfox        Ss   15:23:52 /System/Library/Frameworks/CoreGraphics.framework/Versions/A/XPCServices/CGPDFService.xpc/Content
+    779     1 curtisfox        Ss   15:23:52 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservi
+    780     1 curtisfox        Ss   15:23:52 /System/Library/PrivateFrameworks/CSExattrCrypto.framework/Versions/A/XPCServices/CSExattrCryptoS
+    781     1 curtisfox        Ss   15:23:52 /System/Library/ExtensionKit/Extensions/TextThumbnailExtension.appex/Contents/MacOS/TextThumbnail
+    782     1 curtisfox        Ss   15:23:52 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xp
+    783     1 curtisfox        Ss   15:23:52 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Conte
+    784     1 curtisfox        S    15:23:52 /System/Library/Frameworks/Translation.framework/translationd
+    785     1 curtisfox        Ss   15:23:52 /System/Library/PrivateFrameworks/SafariShared.framework/Versions/A/XPCServices/com.apple.Safari.
+    787     1 curtisfox        S    15:23:52 /System/Library/PrivateFrameworks/HearingCore.framework/heard
+    789     1 curtisfox        S    15:23:52 Contents/MacOS/Proton Drive
+    791     1 curtisfox        S    15:23:52 /System/Library/Frameworks/InputMethodKit.framework/Resources/imklaunchagent
+    793     1 curtisfox        S    15:23:52 /System/Library/Image Capture/Support/icdd
+    795     1 curtisfox        S    15:23:52 /System/Library/CoreServices/AirPlayUIAgent.app/Contents/MacOS/AirPlayUIAgent --launchd
+    798     1 curtisfox        S    15:23:52 /System/Library/CoreServices/TextInputMenuAgent.app/Contents/MacOS/TextInputMenuAgent
+    800     1 curtisfox        S    15:23:52 /System/Library/Frameworks/CryptoTokenKit.framework/ctkahp.bundle/Contents/MacOS/ctkahp
+    803     1 curtisfox        Ss   15:23:52 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/XPCServices/com.app
+    804     1 curtisfox        S    15:23:52 /System/Library/CoreServices/TextInputSwitcher.app/Contents/MacOS/TextInputSwitcher
+    805     1 curtisfox        Ss   15:23:52 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/C
+    806     1 curtisfox        S    15:23:52 /System/Library/PrivateFrameworks/SafariSafeBrowsing.framework/com.apple.Safari.SafeBrowsing.Serv
+    807     1 curtisfox        Ss   15:23:51 /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSa
+    808     1 curtisfox        Ss   15:23:51 /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Co
+    810     1 curtisfox        S    15:23:51 /System/Library/PrivateFrameworks/Synapse.framework/Support/contentlinkingd
+    811     1 curtisfox        Ss   15:23:51 /System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Conten
+    812     1 curtisfox        Ss   15:23:51 /System/Applications/Calendar.app/Contents/PlugIns/CalendarWidgetExtension.appex/Contents/MacOS/C
+    813     1 curtisfox        S    15:23:51 /usr/libexec/promotedcontentd
+    815     1 curtisfox        S    15:23:51 /System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsagent
+    816     1 curtisfox        Ss   15:23:50 /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSa
+    817     1 curtisfox        Ss   15:23:50 /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Co
+    818     1 curtisfox        Ss   15:23:50 /System/Library/Frameworks/ImageIO.framework/Versions/A/XPCServices/ImageIOXPCService.xpc/Content
+    819     1 curtisfox        S    15:23:50 /System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateServ
+    822     1 curtisfox        Ss   15:23:49 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/C
+    823     1 curtisfox        Ss   15:23:49 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/C
+    824     1 curtisfox        Ss   15:23:49 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/C
+    825     1 curtisfox        Ss   15:23:49 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/C
+    826     1 curtisfox        Ss   15:23:49 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/C
+    827     1 curtisfox        Ss   15:23:49 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/AUCrashHandlerService.xpc/Contents/
+    832     1 curtisfox        S    15:23:49 /usr/libexec/swtransparencyd
+    839     1 curtisfox        Ss   15:23:48 /System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.appl
+    849     1 curtisfox        Ss   15:23:46 /System/Library/PrivateFrameworks/PromotedContentJetSupport.framework/Versions/A/XPCServices/Prom
+    855     1 curtisfox        S    15:23:45 /System/Library/PrivateFrameworks/CloudPhotoServices.framework/Versions/A/XPCServices/com.apple.C
+    856     1 curtisfox        S    15:23:45 cloudphotod
+    857     1 curtisfox        S    15:23:45 /System/Library/PrivateFrameworks/MediaAnalysis.framework/Versions/A/mediaanalysisd
+    859     1 curtisfox        S    15:23:45 /System/Library/PrivateFrameworks/PhotoAnalysis.framework/Versions/A/Support/photoanalysisd
+    861     1 curtisfox        Ss   15:23:44 /System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryS
+    867     1 curtisfox        S    15:23:43 /usr/libexec/MTLAssetUpgraderD
+    868     1 curtisfox        S    15:23:43 /System/Library/Frameworks/MediaExtension.framework/Versions/A/Helpers/MENotificationAgent
+    869     1 curtisfox        S    15:23:43 /System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Support/BackgroundTaskManage
+    870     1 curtisfox        Ss   15:23:43 /System/Library/PrivateFrameworks/IntelligencePlatformCompute.framework/Versions/A/XPCServices/In
+    880     1 curtisfox        S    15:23:42 /System/Library/PrivateFrameworks/LockdownMode.framework/Versions/A/XPCServices/lockdownmoded
+    881     1 curtisfox        S    15:23:41 /System/Library/PrivateFrameworks/AuthKit.framework/Versions/A/Support/akd
+    885     1 curtisfox        S    15:23:39 /System/Library/PrivateFrameworks/CallHistory.framework/Support/CallHistorySyncHelper
+    888     1 curtisfox        S    15:23:38 /usr/libexec/findmydevice-user-agent
+    891     1 curtisfox        S    15:23:38 /System/Library/PrivateFrameworks/CoreSuggestions.framework/Versions/A/Support/reversetemplated
+    893     1 curtisfox        SN   15:23:32 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versio
+    896     1 curtisfox        Ss   15:23:31 /System/Library/PrivateFrameworks/SiriAnalytics.framework/Versions/A/XPCServices/SAExtensionOrche
+    897     1 curtisfox        Ss   15:23:30 /System/Library/PrivateFrameworks/StocksKit.framework/XPCServices/StocksKitService.xpc/Contents/M
+    898     1 curtisfox        Ss   15:23:29 /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/SpeechSynthesis.fr
+    900     1 curtisfox        Ss   15:23:29 /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/SpeechSynthesis.fr
+    901     1 curtisfox        S    15:23:28 /System/Library/PrivateFrameworks/NewDeviceOutreach.framework/ndoagent
+    904     1 curtisfox        Ss   15:23:27 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservi
+    910     1 curtisfox        Ss   15:23:26 /System/Library/ExtensionKit/Extensions/BiomeSELFIngestor.appex/Contents/MacOS/BiomeSELFIngestor 
+    911     1 curtisfox        Ss   15:23:26 /System/Library/ExtensionKit/Extensions/IFTelemetrySELFIngestor.appex/Contents/MacOS/IFTelemetryS
+    912     1 curtisfox        Ss   15:23:26 /System/Library/ExtensionKit/Extensions/GMSSELFIngestor.appex/Contents/MacOS/GMSSELFIngestor -Lau
+    913     1 curtisfox        Ss   15:23:26 /System/Library/ExtensionKit/Extensions/IFTranscriptSELFIngestor.appex/Contents/MacOS/IFTranscrip
+    915     1 curtisfox        Ss   15:23:25 /System/Library/PrivateFrameworks/SiriSuggestionsSupport.framework/Versions/A/XPCServices/SiriSug
+    929     1 curtisfox        S    15:23:23 /System/Library/PrivateFrameworks/HomeKitEvents.framework/Support/homeeventsd
+    930     1 curtisfox        S    15:23:23 /usr/libexec/adprivacyd
+    949     1 curtisfox        S    15:23:21 /Library/Apple/System/Library/CoreServices/XProtect.app/Contents/XPCServices/XProtectPluginServic
+    958     1 curtisfox        S    15:23:16 /System/Library/PrivateFrameworks/WeatherDaemon.framework/weatherd
+    966     1 curtisfox        Ss   15:23:09 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservi
+    967     1 curtisfox        Ss   15:23:09 /System/Applications/Calendar.app/Contents/Extensions/CalendarIntentsExtension.appex/Contents/Mac
+    968     1 curtisfox        Ss   15:23:09 /System/Applications/Messages.app/Contents/Extensions/MessagesActionExtension.appex/Contents/MacO
+    970     1 curtisfox        S    15:23:06 /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/Support/fudHelperAgent
+    971     1 curtisfox        S    15:23:06 /System/Library/PrivateFrameworks/AvatarPersistence.framework/Support/avatarsd
+    974     1 curtisfox        S    15:23:03 /System/Library/CoreServices/PowerChime.app/Contents/MacOS/PowerChime
+    976     1 curtisfox        S    15:23:03 /System/Library/Frameworks/Contacts.framework/Support/contactsd
+    995     1 curtisfox        S    15:22:55 /System/Library/PrivateFrameworks/CoreThreadCommissionerService.framework/CoreThreadCommissionerS
+   1000     1 curtisfox        S    15:22:50 /System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/ShortcutsViewService.xpc/Cont
+   1006     1 curtisfox        S    15:22:34 /System/Library/Frameworks/CoreSpotlight.framework/CoreSpotlightService
+   1010     1 curtisfox        Ss   15:22:28 /System/Library/ExtensionKit/Extensions/AudiovisualThumbnailExtension.appex/Contents/MacOS/Audiov
+   1011     1 curtisfox        Ss   15:22:28 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/C
+   1121     1 curtisfox        Ss   15:20:29 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/XPCServices/com.app
+   1122     1 curtisfox        Ss   15:20:29 /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/SpeechSynthesis.fr
+   1126     1 curtisfox        Ss   15:20:21 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents
+   1127     1 curtisfox        Ss   15:20:21 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents
+   1184     1 curtisfox        Ss   15:18:59 /System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Conten
+   1186     1 curtisfox        S    15:18:59 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versio
+   1187     1 curtisfox        Ss   15:18:53 /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/ThemeWidgetControlViewService.
+   1190     1 curtisfox        S    15:18:44 /System/Library/PrivateFrameworks/OnDeviceStorage.framework/Support/amsondevicestoraged
+   1191     1 curtisfox        S    15:18:44 /System/Cryptexes/App/usr/libexec/PasswordBreachAgent
+   1254     1 curtisfox        Ss   15:15:08 /System/Library/PrivateFrameworks/Lookup.framework/Versions/A/XPCServices/LookupViewService.xpc/C
+   1348     1 curtisfox        Ss   15:09:57 /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSa
+   1349     1 curtisfox        Ss   15:09:57 /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Co
+   6195     1 curtisfox        S    13:45:04 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versio
+   7881     1 curtisfox        S    13:37:30 /usr/libexec/fskit_agent
+   7882     1 curtisfox        Ss   13:37:30 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservi
+   7883     1 curtisfox        Ss   13:37:30 /System/Library/ExtensionKit/Extensions/com.apple.fskit.exfat.appex/Contents/MacOS/com.apple.fski
+   7884     1 root             Ss   13:37:30 /usr/libexec/fskit_helper
+   7886     1 curtisfox        Ss   13:37:30 /System/Library/ExtensionKit/Extensions/com.apple.fskit.msdos.appex/Contents/MacOS/com.apple.fski
+   7945     1 curtisfox        Ss   13:37:09 /System/Library/ExtensionKit/Extensions/WebThumbnailExtension.appex/Contents/MacOS/WebThumbnailEx
+   7946     1 curtisfox        Ss   13:37:09 /System/Library/ExtensionKit/Extensions/OfficeThumbnailExtension.appex/Contents/MacOS/OfficeThumb
+   7947     1 curtisfox        Ss   13:37:08 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Conte
+   7950     1 curtisfox        Ss   13:37:08 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/C
+   7952     1 curtisfox        Ss   13:37:08 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/C
+   9796     1 curtisfox        S    13:09:16 /System/Library/Frameworks/DiskArbitration.framework/Versions/A/Support/DiskArbitrationAgent
+   9799     1 curtisfox        S    13:09:16 /System/Library/PrivateFrameworks/KerberosHelper/Helpers/DiskUnmountWatcher
+   9801     1 curtisfox        S    13:09:14 /usr/libexec/bluetoothuserd
+  10745     1 curtisfox        S    12:48:45 /System/Library/Frameworks/ManagedAppDistribution.framework/Support/managedappdistributionagent
+  11133     1 curtisfox        S    12:27:43 /System/Library/PrivateFrameworks/GeoAnalytics.framework/geoanalyticsd
+  11195     1 curtisfox        S    12:23:58 /usr/libexec/feedbackd
+  11268     1 curtisfox        S    12:20:44 /System/Library/PrivateFrameworks/PrivateCloudCompute.framework/privatecloudcomputed.app/Contents
+  11269     1 curtisfox        Ss   12:20:44 /System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryS
+  11270     1 curtisfox        S    12:20:43 /System/Library/PrivateFrameworks/BusinessChatService.framework/businessservicesd
+  11271     1 curtisfox        Ss   12:20:43 /System/Library/PrivateFrameworks/MessagesBlastDoorSupport.framework/Versions/A/XPCServices/Messa
+  11272     1 curtisfox        S    12:20:41 /System/Library/PrivateFrameworks/IntelligencePlatformCore.framework/Versions/A/intelligenceplatf
+  11273     1 curtisfox        Ss   12:20:41 /System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryS
+  11274     1 curtisfox        S    12:20:40 /usr/libexec/mlhostd
+  11275     1 curtisfox        Ss   12:20:39 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservi
+  11282     1 curtisfox        S    12:20:36 /usr/libexec/backgroundassets.user
+  11292     1 curtisfox        S    12:20:07 /System/Library/PrivateFrameworks/IASUtilities.framework/Versions/A/Resources/installerauthagent
+  11302     1 curtisfox        Ss   12:20:02 /System/Library/PrivateFrameworks/UIFoundation.framework/Versions/A/XPCServices/nsattributedstrin
+  11303     1 curtisfox        Ss   12:20:02 /System/Library/PrivateFrameworks/UIFoundation.framework/Versions/A/XPCServices/nsattributedstrin
+  11410     1 curtisfox        S    12:18:33 /System/iOSSupport/System/Library/PrivateFrameworks/HomeEnergyDaemon.framework/Support/homeenergy
+  12177     1 curtisfox        S    12:12:58 /usr/libexec/dprivacyd
+  12178     1 curtisfox        S    12:12:58 /usr/libexec/ciphermld
+  12179     1 curtisfox        S    12:12:58 /usr/libexec/metrickitd
+  12415     1 curtisfox        S    12:09:25 /usr/libexec/betaenrollmentagent
+  13342     1 curtisfox        Ss   11:51:44 /System/Library/PrivateFrameworks/FileProviderDaemon.framework/XPCServices/FPCKService.xpc/Conten
+  13712     1 curtisfox        Ss   11:33:25 /System/Library/PrivateFrameworks/MediaAnalysisAccess.framework/Versions/A/XPCServices/mediaanaly
+  13903     1 curtisfox        Ss   11:23:13 /System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.appl
+  14895     1 curtisfox        Ss   10:32:15 /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTDecoderXPCService.xpc/
+  14957     1 curtisfox        Ss   10:28:34 /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/C
+  14970     1 curtisfox        S    10:28:06 /Library/Apple/System/Library/CoreServices/XProtect.app/Contents/MacOS/XProtect
+  14987     1 curtisfox        S    09:13:51 /System/Library/Frameworks/LocalAuthentication.framework/Support/coreautha.bundle/Contents/MacOS/
+  14990     1 curtisfox        S    09:13:44 /usr/libexec/proactiveeventtrackerd
+  14996     1 curtisfox        S    09:13:35 /System/Library/PrivateFrameworks/DeviceCheckInternal.framework/devicecheckd
+  15009     1 curtisfox        S    09:13:01 /System/Library/PrivateFrameworks/RemoteManagement.framework/RemoteManagementAgent
+  15010     1 curtisfox        Ss   09:13:01 /System/Library/PrivateFrameworks/SafariFoundation.framework/Versions/A/XPCServices/SafariConfigu
+  15011     1 curtisfox        Ss   09:13:01 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/SecuritySubscriber.xpc/C
+  15012     1 curtisfox        Ss   09:13:01 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/InteractiveLegacyProfile
+  15013     1 curtisfox        Ss   09:13:01 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ScreenSharingSubscriber.
+  15017     1 curtisfox        Ss   09:13:00 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/LegacyProfilesSubscriber
+  15018     1 curtisfox        Ss   09:13:00 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/PasscodeSettingsSubscrib
+  15019     1 curtisfox        Ss   09:13:00 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/AccountSubscriber.xpc/Co
+  15020     1 curtisfox        Ss   09:13:00 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedAppsSubscriber.xp
+  15021     1 curtisfox        Ss   09:13:00 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagementTestSubscriber
+  15022     1 curtisfox        Ss   09:12:59 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ASConfigurationSubscribe
+  15023     1 curtisfox        Ss   09:12:59 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedSettingsSubscribe
+  15043     1 curtisfox        S    09:12:42 /System/Library/PrivateFrameworks/MapsSync.framework/mapssyncd
+  15112     1 curtisfox        S    09:08:32 /System/Library/PrivateFrameworks/CoreParsec.framework/parsec-fbf
+  15611     1 curtisfox        Ss   08:55:37 /System/Library/ExtensionKit/Extensions/ImageThumbnailExtension.appex/Contents/MacOS/ImageThumbna
+  15918     1 curtisfox        S    08:39:21 /System/Library/PrivateFrameworks/StorageManagement.framework/Resources/STMUIHelper.app/Contents/
+  16049     1 curtisfox        S    08:38:28 /System/Library/Frameworks/CoreSpotlight.framework/spotlightknowledged -x
+  16322     1 curtisfox        S    08:33:41 /System/Library/Frameworks/Contacts.framework/Support/postersyncd
+  16471     1 curtisfox        Ss   08:25:31 /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSa
+  16472     1 curtisfox        Ss   08:25:31 /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Co
+  16474     1 curtisfox        Ss   08:25:31 /System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.appl
+  16856     1 curtisfox        Ss   08:05:53 /System/Library/PrivateFrameworks/SafariFoundation.framework/Versions/A/XPCServices/CredentialPro
+  16858   642 curtisfox        S    08:05:53 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  16859   642 curtisfox        S    08:05:53 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  16903     1 curtisfox        S    08:05:41 /Applications/Proton Pass.app/Contents/MacOS/Proton Pass
+  16906 16903 curtisfox        S    08:05:41 /Applications/Proton Pass.app/Contents/Frameworks/Proton Pass Helper (GPU).app/Contents/MacOS/Pro
+  16907 16903 curtisfox        S    08:05:41 /Applications/Proton Pass.app/Contents/Frameworks/Proton Pass Helper.app/Contents/MacOS/Proton Pa
+  16908 16903 curtisfox        S    08:05:40 /Applications/Proton Pass.app/Contents/Frameworks/Proton Pass Helper (Renderer).app/Contents/MacO
+  16911     1 curtisfox        Ss   08:05:28 /System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.appl
+  17182     1 curtisfox        Ss   07:57:45 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents
+  17183     1 curtisfox        Ss   07:57:45 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents
+  17185     1 curtisfox        Ss   07:57:43 /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTEncoderXPCService.xpc/
+  17222     1 curtisfox        Ss   07:55:40 /System/Library/CoreServices/Dock.app/Contents/XPCServices/DockHelper.xpc/Contents/MacOS/DockHelp
+  17900     1 curtisfox        Ss   07:15:43 /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTDecoderXPCService.xpc/
+  18463     1 curtisfox        Ss   06:44:01 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents
+  19638     1 curtisfox        Ss   05:45:05 /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSa
+  19639     1 curtisfox        Ss   05:45:05 /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Co
+  19642     1 curtisfox        Ss   05:45:04 /System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.appl
+  19650     1 curtisfox        S    05:44:44 /Applications/Numbers.app/Contents/MacOS/Numbers
+  19651     1 curtisfox        Ss   05:44:44 /System/Library/PrivateFrameworks/XprotectFramework.framework/Versions/A/XPCServices/XprotectServ
+  19656     1 curtisfox        Ss   05:44:42 /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSa
+  19657     1 curtisfox        Ss   05:44:42 /System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Co
+  19662     1 curtisfox        Ss   05:44:40 /System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Conten
+  19742     1 curtisfox        Ss   05:39:47 /System/Library/Frameworks/QuickLook.framework/Versions/A/XPCServices/QuickLookSatellite.xpc/Cont
+  19743     1 curtisfox        Ss   05:39:47 /System/Library/PrivateFrameworks/CSExattrCrypto.framework/Versions/A/XPCServices/CSExattrCryptoS
+  19989   642 curtisfox        S    05:26:17 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  19992   642 curtisfox        S    05:26:17 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  20383     1 curtisfox        Ss   05:00:25 /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTDecoderXPCService.xpc/
+  21124   642 curtisfox        S    04:15:14 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  21127   642 curtisfox        S    04:14:59 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  21872     1 curtisfox        S    03:14:37 /System/Library/CoreServices/EscrowSecurityAlert.app/Contents/MacOS/EscrowSecurityAlert
+  21928     1 curtisfox        S       33:14 /System/Applications/System Settings.app/Contents/MacOS/System Settings
+  21929     1 curtisfox        Ss      33:13 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservi
+  21930     1 curtisfox        Ss      33:13 /System/Library/ExtensionKit/Extensions/AppleIDSettings.appex/Contents/MacOS/AppleIDSettings -Lau
+  21931     1 curtisfox        Ss      33:13 /System/Library/ExtensionKit/Extensions/Wi-Fi.appex/Contents/MacOS/Wi-Fi -LaunchArguments eyJ0eXB
+  21935     1 curtisfox        Ss      33:13 /System/Library/ExtensionKit/Extensions/HeadphoneSettingsExtension.appex/Contents/MacOS/Headphone
+  21936     1 curtisfox        Ss      33:13 /System/Library/ExtensionKit/Extensions/FollowUpSettingsExtension.appex/Contents/MacOS/FollowUpSe
+  21938     1 curtisfox        Ss      33:13 /System/Library/ExtensionKit/Extensions/VPN.appex/Contents/MacOS/VPN -LaunchArguments eyJ0eXBlIjo
+  21939     1 curtisfox        Ss      33:13 /System/Library/ExtensionKit/Extensions/FamilySettings.appex/Contents/MacOS/FamilySettings -Launc
+  21940     1 curtisfox        Ss      33:13 /System/Library/ExtensionKit/Extensions/ClassroomSettings.appex/Contents/MacOS/ClassroomSettings 
+  21942     1 curtisfox        Ss      33:08 /System/Library/ExtensionKit/Extensions/Network.appex/Contents/MacOS/Network -LaunchArguments eyJ
+  21943     1 curtisfox        Ss      33:08 /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/XPCServices/extensionkitservi
+  21944     1 curtisfox        Ss      33:08 /System/Library/ExtensionKit/Extensions/VPN.appex/Contents/MacOS/VPN -LaunchArguments eyJzZXJ2aWN
+  21945     1 curtisfox        Ss      33:08 /System/Library/ExtensionKit/Extensions/Wi-Fi.appex/Contents/MacOS/Wi-Fi -LaunchArguments eyJzZXJ
+  22024     1 curtisfox        Ss      29:46 /System/Library/PrivateFrameworks/LocalAuthenticationUI.framework/Versions/A/XPCServices/LocalAut
+  22191     1 curtisfox        S       22:40 /usr/libexec/biomesyncd
+  22192     1 curtisfox        S       22:40 /Applications/Zen.app/Contents/MacOS/zen
+  22198 22192 curtisfox        S       22:31 /Applications/Zen.app/Contents/MacOS/gpu-helper.app/Contents/MacOS/Zen GPU Helper -parentBuildID 
+  22199 22192 curtisfox        S       22:31 /Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -parent
+  22200 22192 curtisfox        S       22:31 /Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -isForB
+  22201 22192 curtisfox        S       22:31 /Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -parent
+  22202     1 curtisfox        Ss      22:31 /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTDecoderXPCService.xpc/
+  22203 22192 curtisfox        S       22:30 /Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -isForB
+  22204 22192 curtisfox        S       22:30 /Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -isForB
+  22205 22192 curtisfox        S       22:30 /Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -isForB
+  22262   642 curtisfox        S       19:21 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  22320 22192 curtisfox        S       16:22 /Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -isForB
+  22321     1 curtisfox        Ss      16:22 /System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.appl
+  22324 22192 curtisfox        S       16:21 /Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -parent
+  22329 22192 curtisfox        S       16:21 /Applications/Zen.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -isForB
+  22333   642 curtisfox        S       16:06 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  22412   642 curtisfox        S       11:16 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  22433   642 curtisfox        S       10:22 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  22459   642 curtisfox        S       08:54 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  22483   642 curtisfox        S       07:50 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  22484   642 curtisfox        S       07:50 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  22492   642 curtisfox        S       07:11 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  22592   642 curtisfox        S       02:23 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  22594   642 curtisfox        S       02:23 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  22609     1 curtisfox        S       01:46 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versio
+  22619   642 curtisfox        S       01:22 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/15
+  22645     1 curtisfox        S       00:44 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versio
+  22655     1 curtisfox        S       00:30 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versio
+  22656     1 curtisfox        S       00:30 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versio
+  22657     1 curtisfox        S       00:30 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versio
+  22658     1 curtisfox        S       00:30 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versio
+  22659     1 curtisfox        S       00:30 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versio
+  22660     1 curtisfox        S       00:29 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versio
+    682   639 root             Ss   15:23:56 login -pf curtisfox
+    684   682 curtisfox        S+   15:23:56 -zsh
+    686   639 root             Ss   15:23:56 login -pfl curtisfox /bin/bash -c exec -la zsh /bin/zsh
+    689   686 curtisfox        S    15:23:56 -zsh
+   1112   689 curtisfox        S+   15:20:37 agy
+   1119  1112 curtisfox        Z+   15:20:30 <defunct>
+   1138  1112 curtisfox        Z+   15:19:56 <defunct>
+   5379   639 root             Ss   13:55:28 login -pf curtisfox
+   5380  5379 curtisfox        S+   13:55:28 -zsh
+  15685   639 root             Ss   08:42:56 login -pf curtisfox
+  15686 15685 curtisfox        S+   08:42:56 -zsh
+  22667  1112 curtisfox        Ss+     00:00 /opt/homebrew/Cellar/python@3.14/3.14.8_2/Frameworks/Python.framework/Versions/3.14/Resources/Pyt

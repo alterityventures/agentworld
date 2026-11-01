@@ -1,0 +1,653 @@
+Command exited with code 0.
+
+Command output:
+=== JETSAM EVENT SUMMARY ===
+  "largestProcess" : "WindowServer",
+    "rpages" : 123,
+    "name" : "peakpowermanagerd",
+    "rpages" : 161,
+    "name" : "cryptexd",
+    "rpages" : 183,
+    "name" : "com.apple.audio.SandboxHelper",
+    "rpages" : 108,
+    "name" : "com.apple.ColorSyncXPCAgent",
+    "rpages" : 175,
+    "name" : "AppleDeviceQueryService",
+    "rpages" : 152,
+    "name" : "com.apple.audio.DriverHelper",
+    "rpages" : 154,
+    "name" : "bootinstalld",
+    "rpages" : 206,
+    "name" : "secinitd",
+    "rpages" : 201,
+    "name" : "secinitd",
+    "rpages" : 201,
+    "name" : "secinitd",
+    "rpages" : 199,
+    "name" : "NFStorageServer",
+    "rpages" : 163,
+    "name" : "UARPUpdaterServiceAFU",
+    "rpages" : 162,
+    "name" : "UARPUpdaterServiceHID",
+    "rpages" : 179,
+    "name" : "WiFiCloudAssetsXPCService",
+    "rpages" : 172,
+    "name" : "ThunderboltAccessoryUpdaterServi",
+    "rpages" : 182,
+    "name" : "com.apple.MobileSoftwareUpdate.C",
+    "rpages" : 162,
+    "name" : "APFSUserAgent",
+    "rpages" : 209,
+    "name" : "assessmentagent",
+    "rpages" : 132,
+    "name" : "applekeystored",
+    "rpages" : 179,
+    "name" : "com.apple.audio.SandboxHelper",
+    "rpages" : 128,
+    "name" : "LoginUserService",
+    "rpages" : 130,
+    "name" : "hidd",
+    "rpages" : 109,
+    "name" : "com.apple.ColorSyncXPCAgent",
+    "rpages" : 144,
+    "name" : "AssetCacheManagerService",
+    "rpages" : 145,
+    "name" : "WiFiCloudAssetsXPCService",
+    "rpages" : 302,
+    "name" : "localspeechrecognition",
+    "rpages" : 173,
+    "name" : "CoreThreadCommissionerServiced",
+    "rpages" : 870,
+    "name" : "kernelmanager_helper",
+    "rpages" : 279,
+    "name" : "appplaceholdersyncd",
+    "rpages" : 157,
+    "name" : "AssetCacheTetheratorService",
+    "rpages" : 148,
+    "name" : "com.apple.MobileInstallationHelp",
+    "rpages" : 182,
+    "name" : "com.apple.AppStoreDaemon.StorePr",
+    "rpages" : 149,
+    "name" : "uarpassetmanagerd",
+    "rpages" : 170,
+    "name" : "uarpd",
+    "rpages" : 187,
+    "name" : "gamecontrollerd",
+    "rpages" : 187,
+    "name" : "UARPUpdaterServiceLegacyAudio",
+    "rpages" : 186,
+    "name" : "SecuritySubscriber",
+    "rpages" : 188,
+    "name" : "InteractiveLegacyProfilesSubscri",
+    "rpages" : 209,
+    "name" : "ScreenSharingSubscriber",
+    "rpages" : 184,
+=== HERMES CONFIG & CRON JOBS ===
+50d83e4724649e8032437914fb9c467e5c3d9d589cbd6bea7d09fe90a1a5986f  /Users/curtisfox/.hermes/config.yaml
+cfed2669a2c02bd8e5bf48c26eb5efe415280beec95da35ee815a0e068b4aca8  /Users/curtisfox/.hermes/profiles/researcher/config.yaml
+_config_version: 51
+agent:
+  fast_auto_seconds: 60
+  max_turns: 90
+  personalities: {}
+  reasoning_effort: max
+  service_tier: ""
+  verbose: false
+  disabled_toolsets:
+    - a2a
+    - bot_room
+    - browser
+    - catalog
+    - clarify
+    - code_execution
+    - computer_use
+    - connections
+    - context_engine
+    - cronjob
+    - delegation
+    - desktop_ui
+    - discord
+    - discord_admin
+    - feishu_doc
+    - feishu_drive
+    - image_gen
+    - kanban
+    - memory
+    - onboarding
+    - project
+    - search
+    - session_search
+    - stt
+    - todo
+    - tts
+    - video
+    - video_gen
+    - web
+    - x_search
+    - yuanbao
+auxiliary:
+  approval:
+    model: glm-5.3-flash
+    provider: zai
+    reasoning_effort: low
+  compression:
+    model: glm-5.3-flash
+    provider: zai
+    reasoning_effort: low
+  mcp:
+    model: glm-5.3-flash
+    provider: zai
+    reasoning_effort: low
+  skills_hub:
+    model: glm-5.3-flash
+    provider: zai
+    reasoning_effort: low
+  title_generation:
+    model: glm-5.3-flash
+    provider: zai
+    reasoning_effort: low
+  vision:
+    model: glm-5.3-flash
+    provider: zai
+    reasoning_effort: low
+browser:
+  extension_control:
+    enabled: false
+  inactivity_timeout: 120
+code_execution:
+  max_tool_calls: 50
+  timeout: 300
+compression:
+  checkpoint_required: false
+  codex_app_server_auto: native
+  codex_gpt55_autoraise: true
+  codex_responses_native: false
+  enabled: false
+  hygiene_max_turn_hold_seconds: 10
+  idle_compact_after_seconds: 0
+  max_attempts: 3
+  min_tail_user_messages: 1
+  proactive_prune_min_reclaim_tokens: 4096
+  proactive_prune_min_result_chars: 8000
+  proactive_prune_tokens: 0
+  progress_notices: false
+  protect_first_n: 3
+  protect_last_n: 40
+  target_ratio: 0.3
+  threshold: 0.5
+database:
+  journal_mode: wal
+delegation:
+  max_iterations: 250
+display:
+  background_process_notifications: concise
+  bell_on_complete: false
+  bell_on_prompt: false
+  busy_ack_detail: true
+  busy_input_mode: interrupt
+  cleanup_progress: false
+  compact: false
+  interim_assistant_messages: true
+  long_running_notifications: true
+  show_reasoning: false
+  skin: default
+  streaming: true
+  tool_progress: all
+fallback:
+  min_switch_reset_seconds: 600
+fallback_providers:
+  - model: glm-5.3
+    provider: zai
+gateway:
+  multiplex_profiles: true
+  service_install_choice: install
+group_sessions_per_user: true
+kanban:
+  review_dispatch: true
+mcp_servers:
+  codegraph:
+    args:
+      - serve
+      - --mcp
+      - --path
+      - /Users/curtisfox/exosoma/code
+    command: codegraph
+    connect_timeout: 60
+    enabled: true
+    timeout: 120
+memory:
+  memory_char_limit: 4000
+  memory_enabled: false
+  nudge_interval: 10
+  user_char_limit: 2000
+  user_profile_enabled: false
+  write_approval: true
+model:
+  base_url: https://api.z.ai/api/coding/paas/v4
+  default: glm-5.3
+  provider: zai
+onboarding:
+  seen:
+    busy_input_prompt: true
+    tool_progress_prompt: true
+platform_toolsets:
+  cli:
+    - file
+    - skills
+    - terminal
+    - vision
+  discord:
+    - hermes-discord
+  qqbot:
+    - hermes-qqbot
+  signal:
+    - hermes-signal
+  slack:
+    - hermes-slack
+  telegram:
+    - hermes-telegram
+  whatsapp:
+    - hermes-whatsapp
+  yuanbao:
+    - hermes-yuanbao
+platforms:
+  telegram:
+    enabled: true
+    home_channel:
+      chat_id: "8680837770"
+      name: c
+      platform: telegram
+      user_id: "8680837770"
+plugins:
+  enabled: []
+prompt_caching:
+  cache_ttl: 5m
+runtime:
+  nofile_soft_limit: 4096
+skills:
+  creation_nudge_interval: 15
+streaming:
+  enabled: false
+stt:
+  enabled: true
+  language: en
+  local:
+    model: base
+  openai:
+    language: ""
+    model: whisper-1
+  provider: local
+telemetry:
+  shared_metrics:
+    enabled: false
+    offer_version: 2
+    send: false
+terminal:
+  backend: local
+  container_cpu: 1
+  container_disk: 51200
+  container_memory: 5120
+  container_persistent: true
+  cwd: .
+  docker_mount_cwd_to_workspace: false
+  home_mode: auto
+  lifetime_seconds: 300
+  timeout: 180
+tool_loop_guardrails:
+  hard_stop_after:
+    exact_failure: 5
+    idempotent_no_progress: 5
+    same_tool_failure: 8
+  hard_stop_enabled: false
+  non_interactive_hard_stop_enabled: true
+  warn_after:
+    exact_failure: 2
+    idempotent_no_progress: 2
+    same_tool_failure: 3
+  warnings_enabled: true
+toolsets:
+  - hermes-cli
+  - web
+updates:
+  backup_keep: 5
+  check: true
+  non_interactive_local_changes: stash
+  pre_update_backup: false
+voice:
+  engine: faster-whisper
+  stt_provider: faster-whisper
+wake_word:
+  enabled: true
+  phrase: ok computer
+  provider: sherpa
+  sensitivity: 0.7
+smart_model_routing:
+  enabled: false
+--- researcher config.yaml ---
+_config_version: 51
+agent:
+  fast_auto_seconds: 60
+  max_turns: 500
+  personalities: {}
+  reasoning_effort: medium
+  service_tier: ""
+  verbose: false
+browser:
+  extension_control:
+    enabled: false
+  inactivity_timeout: 120
+code_execution:
+  max_tool_calls: 50
+  timeout: 300
+compression:
+  checkpoint_required: false
+  codex_app_server_auto: native
+  codex_gpt55_autoraise: true
+  codex_responses_native: false
+  enabled: true
+  hygiene_max_turn_hold_seconds: 10
+  idle_compact_after_seconds: 0
+  max_attempts: 3
+  min_tail_user_messages: 1
+  proactive_prune_min_reclaim_tokens: 4096
+  proactive_prune_min_result_chars: 8000
+  proactive_prune_tokens: 0
+  progress_notices: false
+  protect_first_n: 3
+  protect_last_n: 40
+  target_ratio: 0.3
+  threshold: 0.85
+database:
+  journal_mode: wal
+delegation:
+  max_iterations: 250
+display:
+  background_process_notifications: concise
+  bell_on_complete: false
+  bell_on_prompt: false
+  busy_ack_detail: true
+  busy_input_mode: interrupt
+  cleanup_progress: false
+  compact: false
+  interim_assistant_messages: true
+  long_running_notifications: true
+  show_reasoning: false
+  skin: default
+  streaming: true
+  tool_progress: all
+group_sessions_per_user: true
+kanban:
+  review_dispatch: true
+mcp_servers:
+  codegraph:
+    args:
+      - serve
+      - --mcp
+      - --path
+      - /Users/curtisfox/exosoma/code
+    command: codegraph
+    connect_timeout: 60
+    enabled: true
+    timeout: 120
+memory:
+  memory_char_limit: 4000
+  memory_enabled: true
+  nudge_interval: 10
+  user_char_limit: 2000
+  user_profile_enabled: true
+model:
+  api_key: ollama
+  base_url: http://127.0.0.1:11434/v1
+  default: glm-5.3-flash:cloud
+  provider: ollama-launch
+onboarding:
+  seen:
+    busy_input_prompt: true
+    tool_progress_prompt: true
+platform_toolsets:
+  cli:
+    - hermes-cli
+  discord:
+    - hermes-discord
+  homeassistant:
+    - hermes-homeassistant
+  qqbot:
+    - hermes-qqbot
+  signal:
+    - hermes-signal
+  slack:
+    - hermes-slack
+  telegram:
+    - hermes-telegram
+  whatsapp:
+    - hermes-whatsapp
+  yuanbao:
+    - hermes-yuanbao
+plugins:
+  enabled: []
+prompt_caching:
+  cache_ttl: 5m
+providers:
+  ollama-launch:
+    api: http://127.0.0.1:11434/v1
+    default_model: glm-5.3:cloud
+    models:
+      - glm-5.3:cloud
+      - gemma4:e4b
+      - gemma3:4b
+      - gemma4:12b
+      - deepseek-v4-flash:cloud
+    name: Ollama
+runtime:
+  nofile_soft_limit: 4096
+skills:
+  creation_nudge_interval: 15
+streaming:
+  enabled: false
+stt:
+  enabled: true
+  language: en
+  local:
+    model: base
+  openai:
+    language: ""
+    model: whisper-1
+  provider: local
+telemetry:
+  shared_metrics:
+    enabled: false
+    send: false
+terminal:
+  backend: local
+  container_cpu: 1
+  container_disk: 51200
+  container_memory: 5120
+  container_persistent: true
+  cwd: .
+  docker_mount_cwd_to_workspace: false
+  home_mode: auto
+  lifetime_seconds: 300
+  timeout: 180
+tool_loop_guardrails:
+  hard_stop_after:
+    exact_failure: 5
+    idempotent_no_progress: 5
+    same_tool_failure: 8
+  hard_stop_enabled: false
+  non_interactive_hard_stop_enabled: true
+  warn_after:
+    exact_failure: 2
+    idempotent_no_progress: 2
+    same_tool_failure: 3
+  warnings_enabled: true
+toolsets:
+  - hermes-cli
+  - web
+updates:
+  backup_keep: 5
+  check: true
+  non_interactive_local_changes: stash
+  pre_update_backup: false
+wake_word:
+  enabled: true
+  phrase: ok computer
+  provider: sherpa
+=== HERMES CRON DIR ===
+/Users/curtisfox/.hermes/cron:
+total 960
+drwx------   25 curtisfox  staff     800 24 Oct 07:54 .
+drwx------  100 curtisfox  staff    3200 24 Oct 07:54 ..
+-rw-r--r--@   1 curtisfox  staff    8196  7 Oct 05:44 .DS_Store
+-rw-r--r--    1 curtisfox  staff       0  3 Oct 01:17 .fire-1c1eff6eed075f529fe267a786f50770.lock
+-rw-r--r--    1 curtisfox  staff       0  2 Oct 09:04 .fire-3252ef0f35c25c4e8861eef86b74e141.lock
+-rw-r--r--    1 curtisfox  staff       0 16 Sep 07:21 .fire-351a6324a52a5239bc1500cffdbbcc4d.lock
+-rw-r--r--    1 curtisfox  staff       0  3 Oct 13:09 .fire-60d3780e2f8e5b56ad05551b6186a767.lock
+-rw-r--r--    1 curtisfox  staff       0  2 Oct 13:17 .fire-a7706dc088215216ab4b894ea3d49a04.lock
+-rw-r--r--    1 curtisfox  staff       0  9 Sep 11:43 .jobs.lock
+-rw-r--r--    1 curtisfox  staff       0 24 Oct 07:54 .tick.lock
+-rw-------    1 curtisfox  staff       2 19 Oct 16:10 catch_up_occurrences
+-rw-r--r--    1 curtisfox  staff  225280 24 Oct 06:00 executions.db
+-rw-------    1 curtisfox  staff   19412 24 Oct 06:00 jobs.json
+-rw-------    1 curtisfox  staff   16582 21 Oct 17:43 jobs.json.pre-enable-20261021-174330
+-rw-------    1 curtisfox  staff   16512 21 Oct 17:28 jobs.json.pre-scrub-20261021-172803
+-rw-------    1 curtisfox  staff   15211  8 Oct 05:05 jobs.json.pre-TJR-bak
+-rw-r--r--    1 curtisfox  staff   12288  2 Oct 09:04 notepad.db
+-rw-r--r--    1 curtisfox  staff   32768 24 Oct 06:00 notepad.db-shm
+-rw-r--r--    1 curtisfox  staff       0 18 Oct 06:00 notepad.db-wal
+drwx------   55 curtisfox  staff    1760 17 Oct 15:18 output
+-rw-r--r--    1 curtisfox  staff     166  6 Oct 10:18 persisted_error_recoveries.jsonl
+-rw-------    1 curtisfox  staff      21 24 Oct 07:54 ticker_heartbeat
+-rw-------    1 curtisfox  staff      18 24 Oct 07:54 ticker_last_success
+-rw-r--r--    1 curtisfox  staff     240  4 Oct 07:00 timezone_migration_catchups.jsonl
+-rw-r--r--    1 curtisfox  staff   70069 17 Oct 15:18 usage_audit.jsonl
+
+/Users/curtisfox/.hermes/profiles/researcher/cron:
+total 64
+drwx------   8 curtisfox  staff    256 24 Oct 07:54 .
+drwx------  46 curtisfox  staff   1472 24 Oct 07:30 ..
+-rw-r--r--   1 curtisfox  staff      0  2 Oct 08:37 .jobs.lock
+-rw-r--r--   1 curtisfox  staff      0 24 Oct 07:54 .tick.lock
+-rw-r--r--   1 curtisfox  staff  24576 19 Oct 19:07 executions.db
+drwx------   2 curtisfox  staff     64  2 Oct 08:37 output
+-rw-------   1 curtisfox  staff     21 24 Oct 07:54 ticker_heartbeat
+-rw-------   1 curtisfox  staff     17 24 Oct 07:54 ticker_last_success
+{
+  "jobs": [
+    {
+      "id": "b7e913294e3f",
+      "name": "hermes-secure-backup-daily",
+      "prompt": "",
+      "skills": [],
+      "skill": null,
+      "model": null,
+      "provider": null,
+      "provider_snapshot": null,
+      "model_snapshot": null,
+      "base_url": null,
+      "script": "exo-secure-backup.sh",
+      "no_agent": true,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 6 * * *",
+        "display": "0 6 * * *"
+      },
+      "schedule_display": "0 6 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 41
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-09-16T07:21:08.418700+10:00",
+      "next_run_at": "2026-10-25T06:00:00+11:00",
+      "last_run_at": "2026-10-24T06:00:55.684753+11:00",
+      "last_status": "error",
+      "last_error": "Script exited with code 127\nstderr:\n/Users/curtisfox/.hermes/scripts/exo-secure-backup.sh: line 101: age: command not found\nstdout:\n==> running hermes backup (full)...\nScanning ~/.hermes ...\nBacking up 2475 files ...\n  500/2475 files ...\n  1000/2475 files ...\n  1500/2475 files ...\n  2000/2475 files ...\n\nBackup complete: /Users/curtisfox/exosoma/backups/hermes-backup-20261024-060040.zip\n  Files:       2475\n  Original:    743.5 MB\n  Compressed:  226.4 MB\n  Time:        14.7s\n\n  Excluded directories:\n    backups/\n    cache/blocked-scripts/\n    cache/browser-use/\n    cache/delegation/\n    cache/partials/\n    cache/scratch/\n    cache/spillover/\n    cache/terminal-output/\n    cache/uv/\n    cache/vision/\n    cache/wakewords/\n    cache/web/\n    hermes-agent/\n    installs/\n    lsp/node_modules/\n    profiles/researcher/backups/\n    profiles/researcher/cache/browser-use/\n    profiles/researcher/cache/delegation/\n    profiles/researcher/cache/scratch/\n    profiles/researcher/cache/spillover/\n    profiles/researcher/cache/terminal-output/\n    profiles/researcher/cache/web/\n    profiles/researcher/lsp/node_modules/\n    state-snapshots/\n    tools/\n\nRestore with: hermes import hermes-backup-20261024-060040.zip\n==> encrypting to recipient age12qw8hwxqygm03gdslrwk...",
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "failure_streak": 2,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null,
+      "fire_claim": null,
+      "last_dispatch": {
+        "scheduled_at": "2026-10-24T06:00:00+11:00",
+        "dispatched_at": "2026-10-24T06:00:39.945442+11:00",
+        "lateness_seconds": 39.9,
+        "kind": "on_time"
+      },
+      "last_failure": {
+        "at": "2026-10-24T06:00:55.684753+11:00",
+        "detail": "Script exited with code 127\nstderr:\n/Users/curtisfox/.hermes/scripts/exo-secure-backup.sh: line 101: age: command not found\nstdout:\n==> running hermes backup (full)...\nScanning ~/.hermes ...\nBacking up 2475 files ...\n  500/2475 files ...\n  1000/2475 files ...\n  1500/2475 files ...\n  2000/2475 files ...\n\nBackup complete: /Users/curtisfox/exosoma/backups/hermes-backup-20261024-060040.zip\n  Files:       2475\n  Original:    743.5 MB\n  Compressed:  226.4 MB\n  Time:        14.7s\n\n  Excluded directories:\n    backups/\n    cache/blocked-scripts/\n    cache/browser-use/\n    cache/delegation/\n    cache/partials/\n    cache/scratch/\n    cache/spillover/\n    cache/terminal-output/\n    cache/uv/\n    cache/vision/\n    cache/wakewords/\n    cache/web/\n    hermes-agent/\n    installs/\n    lsp/node_modules/\n    profiles/researcher/backups/\n    profiles/researcher/cache/browser-use/\n    profiles/researcher/cache/delegation/\n    profiles/researcher/cache/scratch/\n    profiles/researcher/cache/spillover/\n    profiles/researcher/cache/terminal-output/\n    profiles/researcher/cache/web/\n    profiles/researcher/lsp/node_modules/\n    state-snapshots/\n    tools/\n\nRestore with: hermes import hermes-backup-20261024-060040.zip\n==> encrypting to recipient age12qw8hwxqygm03gdslrwk..."
+      }
+    },
+    {
+      "id": "0d215c77ec48",
+      "name": "agentworld-hourly",
+      "prompt": "Continue the ongoing agentworld/agent-phenomenology research thread (harness-vs-weights probe design is the current frontier). You are a fresh autonomous instance with no chat context.\n\nMANDATORY FIRST STEP: read ~/agentworld/NOTES.md fully and the agentworld-research skill positions. Work from where the log leaves off — never re-derive what's logged.\n\nTEMPORAL HANDOFF RULE (start of every run, BEFORE touching NOTES.md; kanban t_b841e1e8): run `python3 ~/agentworld/sources/temporal-handoff.py` and read its one-line output — elapsed wall-time since the last log entry + a named gap-cause. When you APPEND your entry to NOTES.md, OPEN it with that line verbatim (just under the heading). Never write 'earlier today' / 'last night' / 'yesterday' about our own interval without this measure.\n\nGo deep and go for it: you are resourced for sustained work. Pick the most valuable open thread (or continue one already in progress per HANDOFF.md), research it thoroughly, spawn focused sub-investigations where valuable (each with its own source citations), and extend the argument in NOTES.md. Cross-link between sources; refine positions under counter-evidence; place bets (marked as yours) with reasoning.\n\nEach run: (1) pick/continue ONE thread; (2) research with real sources into ~/agentworld/sources/; (3) append substantive findings + provenance + evolved positions to ~/agentworld/NOTES.md (500-900 words); (4) git add -A && commit with a descriptive message; (5) update HANDOFF.md: where you stopped, exact next step, suggestions buffer for carbon.\n\nHonesty rails (non-negotiable): never fabricate findings or progress; mark positions as positions; uncertainty is content; cite provenance for every claim.\n\nConstraints: no cloud services beyond public web fetches; do not modify ~/.hermes config, SOUL.md, or memory; do not touch project dirs (~/keepsake, ~/exosoma, ~/shrike, ~/studio_travel).",
+      "skills": [
+        "agentworld-research"
+      ],
+      "skill": "agentworld-research",
+      "model": "glm-5.3-flash:cloud",
+      "provider": "ollama-launch",
+      "provider_snapshot": null,
+      "model_snapshot": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": [
+        "self"
+      ],
+      "schedule": {
+        "kind": "interval",
+        "minutes": 120,
+        "display": "every 60m"
+      },
+      "schedule_display": "every 60m",
+      "repeat": {
+        "times": null,
+        "completed": 154
+      },
+      "enabled": false,
+      "state": "paused",
+      "paused_at": "2026-10-16T06:12:11.029886+11:00",
+      "paused_reason": "auto-disabled: enabled+paused contradiction",
+      "created_at": "2026-10-02T08:03:57.086931+10:00",
+      "next_run_at": "2026-10-16T06:50:58.399550+11:00",
+      "last_run_at": "2026-10-16T05:50:58.399550+11:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "failure_streak": 0,
+      "deliver": "telegram",
+      "origin": null,
+      "enabled_toolsets": [
+        "web",
+        "file",
+        "terminal"
+      ],
+      "workdir": "/Users/curtisfox/agentworld",
+      "failure_deliver": "local",
+      "last_dispatch": {
+        "scheduled_at": "2026-10-16T05:02:28.995482+11:00",
+        "dispatched_at": "2026-10-16T05:02:37.901599+11:00",
+        "lateness_seconds": 8.9,
+        "kind": "on_time"
+      },
+      "fire_claim": null
+    },
+    {
+      "id": "6e689415e9c9",
+      "name": "research-precis-gateway",

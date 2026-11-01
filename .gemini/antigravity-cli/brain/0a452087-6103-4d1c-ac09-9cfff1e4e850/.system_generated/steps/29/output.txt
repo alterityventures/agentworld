@@ -1,0 +1,90 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/.codegraph/versions/v1.6.0/bin:
+total 8
+drwxr-xr-x  3 curtisfox  staff    96 27 Aug 03:05 .
+drwxr-xr-x  5 curtisfox  staff   160 16 Sep 18:49 ..
+-rwxr-xr-x  1 curtisfox  staff  1004 27 Aug 03:05 codegraph
+
+/Users/curtisfox/.docker/cli-plugins:
+total 0
+drwx------@ 18 curtisfox  staff  576  6 Jun 17:20 .
+drwxr-xr-x@ 13 curtisfox  staff  416 19 Oct 19:39 ..
+lrwxr-xr-x@  1 curtisfox  staff   68  6 Jun 17:20 docker-agent -> /Applications/Docker.app/Contents/Resources/cli-plugins/docker-agent
+lrwxr-xr-x@  1 curtisfox  staff   65  6 Jun 17:20 docker-ai -> /Applications/Docker.app/Contents/Resources/cli-plugins/docker-ai
+lrwxr-xr-x@  1 curtisfox  staff   69  6 Jun 17:20 docker-buildx -> /Applications/Docker.app/Contents/Resources/cli-plugins/docker-buildx
+lrwxr-xr-x@  1 curtisfox  staff   70  6 Jun 17:20 docker-compose -> /Applications/Docker.app/Contents/Resources/cli-plugins/docker-compose
+lrwxr-xr-x@  1 curtisfox  staff   68  6 Jun 17:20 docker-debug -> /Applications/Docker.app/Contents/Resources/cli-plugins/docker-debug
+lrwxr-xr-x@  1 curtisfox  staff   70  6 Jun 17:20 docker-desktop -> /Applications/Docker.app/Contents/Resources/cli-plugins/docker-desktop
+lrwxr-xr-x@  1 curtisfox  staff   66  6 Jun 17:20 docker-dhi -> /Applications/Docker.app/Contents/Resources/cli-plugins/docker-dhi
+lrwxr-xr-x@  1 curtisfox  staff   72  6 Jun 17:20 docker-extension -> /Applications/Docker.app/Contents/Resources/cli-plugins/docker-extension
+lrwxr-xr-x@  1 curtisfox  staff   67  6 Jun 17:20 docker-init -> /Applications/Docker.app/Contents/Resources/cli-plugins/docker-init
+lrwxr-xr-x@  1 curtisfox  staff   66  6 Jun 17:20 docker-mcp -> /Applications/Docker.app/Contents/Resources/cli-plugins/docker-mcp
+lrwxr-xr-x@  1 curtisfox  staff   68  6 Jun 17:20 docker-model -> /Applications/Docker.app/Contents/Resources/cli-plugins/docker-model
+lrwxr-xr-x@  1 curtisfox  staff   70  6 Jun 17:20 docker-offload -> /Applications/Docker.app/Contents/Resources/cli-plugins/docker-offload
+lrwxr-xr-x@  1 curtisfox  staff   98  6 Jun 17:20 docker-pass -> /Applications/Docker.app/Contents/Library/SecretsEngine/docker-pass.app/Contents/MacOS/docker-pass
+lrwxr-xr-x@  1 curtisfox  staff   70  6 Jun 17:20 docker-sandbox -> /Applications/Docker.app/Contents/Resources/cli-plugins/docker-sandbox
+lrwxr-xr-x@  1 curtisfox  staff   67  6 Jun 17:20 docker-sbom -> /Applications/Docker.app/Contents/Resources/cli-plugins/docker-sbom
+lrwxr-xr-x@  1 curtisfox  staff   68  6 Jun 17:20 docker-scout -> /Applications/Docker.app/Contents/Resources/cli-plugins/docker-scout
+
+/Users/curtisfox/.kimi-webbridge/bin:
+total 18680
+drwxr-xr-x@ 4 curtisfox  staff      128 21 Jul 16:58 .
+drwxr-xr-x@ 4 curtisfox  staff      128 21 Jul 17:06 ..
+-rwxr-xr-x@ 1 curtisfox  staff  9556880 21 Jul 16:58 kimi-webbridge
+-rw-r--r--@ 1 curtisfox  staff       27 21 Jul 16:58 kimi-webbridge.version
+
+/Users/curtisfox/.kimi-work/bin:
+total 8
+drwxr-xr-x@ 4 curtisfox  staff  128 21 Jul 16:58 .
+drwxr-xr-x@ 3 curtisfox  staff   96 21 Jul 16:58 ..
+-rwxr-xr-x@ 1 curtisfox  staff  146 21 Jul 16:58 kimi-slides
+drwxr-xr-x@ 5 curtisfox  staff  160 21 Jul 16:59 kimi-tools
+
+/Users/curtisfox/.local/share/claude/versions:
+total 423744
+drwxr-xr-x  3 curtisfox  staff         96  5 May 15:19 .
+drwxr-xr-x  3 curtisfox  staff         96  5 May 15:18 ..
+-rwxr-xr-x  1 curtisfox  staff  216953600  5 May 15:19 2.1.128
+
+/Users/curtisfox/.local/share/spindle:
+total 24
+drwxr-xr-x  4 curtisfox  staff   128 17 Oct 16:14 .
+drwxr-xr-x  9 curtisfox  staff   288 20 Oct 23:27 ..
+-rw-r--r--  1 curtisfox  staff  1695 17 Oct 15:59 edges.json
+-rw-r--r--  1 curtisfox  staff  5211 17 Oct 16:06 journal.jsonl
+
+/Users/curtisfox/.local/share/tirith:
+total 39456
+drwxr-xr-x  6 curtisfox  staff       192 18 Oct 10:14 .
+drwxr-xr-x  9 curtisfox  staff       288 20 Oct 23:27 ..
+-rw-------  1 curtisfox  staff      1884 18 Oct 10:14 last_trigger.json
+-rw-------  1 curtisfox  staff   8208725 18 Oct 10:14 log.jsonl
+-rw-------  1 curtisfox  staff       118 18 Oct 10:14 log.jsonl.head
+-rw-------  1 curtisfox  staff  11977934 18 Oct 07:01 tirith-threatdb.dat
+
+/Users/curtisfox/.local/share/uv/tools:
+total 24
+drwxr-xr-x  6 curtisfox  staff   192 19 Oct 17:40 .
+drwxr-xr-x  6 curtisfox  staff   192 19 Oct 19:26 ..
+-rw-r--r--@ 1 curtisfox  staff  6148 19 Oct 17:40 .DS_Store
+-rw-r--r--  1 curtisfox  staff     1  9 Sep 07:10 .gitignore
+-rw-rw-rw-  1 curtisfox  staff     0  9 Sep 07:10 .lock
+drwxr-xr-x  9 curtisfox  staff   288 19 Oct 17:40 browser-use
+
+/Users/curtisfox/.omlx/bin:
+total 8
+drwxr-xr-x@ 3 curtisfox  staff   96 16 Jul 13:01 .
+drwxr-xr-x@ 7 curtisfox  staff  224 16 Jul 19:13 ..
+-rwxr-xr-x@ 1 curtisfox  staff  304 16 Jul 13:01 omlx
+
+/Users/curtisfox/spindle/bin:
+total 96
+drwxr-xr-x   7 curtisfox  staff    224 17 Oct 16:13 .
+drwxr-xr-x  15 curtisfox  staff    480 18 Oct 07:38 ..
+-rwxr-xr-x   1 curtisfox  staff  12952 17 Oct 15:55 spindle
+-rwxr-xr-x   1 curtisfox  staff  10842 17 Oct 15:59 spindle-import
+-rwxr-xr-x   1 curtisfox  staff   3651 17 Oct 16:13 spindle-package
+-rwxr-xr-x   1 curtisfox  staff   6692 17 Oct 15:54 spindle-repo
+-rwxr-xr-x   1 curtisfox  staff   5723 17 Oct 16:00 spindle-synlinks

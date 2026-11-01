@@ -1,0 +1,55 @@
+Command exited with code 0.
+
+Command output:
+=== Top Exceptions in gateway.error.log ===
+      9205 | aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host slack.com:443 ssl:default 
+       573 | openai.InternalServerError: Error code: 502 - {'error': 'Post "https://ollama.com:443/v1/chat/comple
+       218 | httpcore.ConnectError: [Errno 8] nodename nor servname provided, or not known
+       218 | httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+       176 | telegram.error.NetworkError: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not kn
+       162 | openai.APIConnectionError: Connection error.
+       120 | httpcore.RemoteProtocolError: Server disconnected without sending a response.
+       120 | httpx.RemoteProtocolError: Server disconnected without sending a response.
+        59 | telegram.error.NetworkError: httpx.ConnectError:
+        15 | openai.RateLimitError: Error code: 429 - {'error': {'code': '1305', 'message': 'The service may be t
+        13 | RuntimeError: Provider has been unresponsive (no response received) for 5 consecutive stale attempts
+        10 | sqlite3.OperationalError: unable to open database file
+         8 | openai.RateLimitError: Error code: 429 - {'error': {'message': 'you (thingsforgottenlost) have reach
+         6 | httpcore.ConnectError: All connection attempts failed
+         6 | httpx.ConnectError: All connection attempts failed
+         6 | telegram.error.NetworkError: httpx.ConnectError: All connection attempts failed
+         5 | RuntimeError: HTTP 429: you (thingsforgottenlost) have reached your monthly usage limit, add usage c
+         5 | sqlite3.OperationalError: disk I/O error
+         4 | RuntimeError: No LLM provider configured for task=vision provider=auto. Run: hermes setup
+         3 | telegram.error.NetworkError: Bad Gateway
+         1 | RuntimeError: HTTP 502: {"error":"Post \"https://ollama.com:443/v1/chat/completions?ts=1790989721\":
+         1 | TimeoutError: Cron job 'session-precis-hook' idle for 954s (limit 600s) — last activity: terminal co
+         1 | RuntimeError: Operation interrupted: waiting for model response (5686.8s elapsed).
+         1 | RuntimeError: Operation interrupted: waiting for model response (11053.0s elapsed).
+         1 | TimeoutError: Cron job 'agentworld-hourly' idle for 946s (limit 600s) — last activity: ⏳ waiting on 
+=== Top WARNING/ERROR loggers in gateway.error.log ===
+      9182 | ERROR slack_bolt.AsyncApp:  Failed to connect (error: Cannot connect to host slack.com:443 ssl:de
+      5656 | WARNING hermes_plugins.platforms__slack.adapter:  [Slack] Socket Mode unhealthy (transport disconnected); reconnecting
+      4590 | WARNING plugins.platforms.telegram.telegram_network:  [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectError(
+      2107 | WARNING plugins.platforms.telegram.telegram_network:  [Telegram] Dual-stack api.telegram.org path failed (ConnectError('[Er
+      1960 | WARNING plugins.platforms.telegram.telegram_network:  [Telegram] Sticky Telegram path 149.154.166.110 failed; re-walking IP
+      1949 | WARNING plugins.platforms.telegram.telegram_network:  [Telegram] Dual-stack api.telegram.org path failed (ConnectError(''))
+      1905 | WARNING plugins.platforms.telegram.telegram_network:  [Telegram] IPv4 Telegram API IP 149.154.167.220 failed: ConnectError(
+      1545 | WARNING plugins.platforms.telegram.telegram_network:  [Telegram] Sticky Telegram path api.telegram.org failed; re-walking I
+      1210 | WARNING plugins.platforms.telegram.telegram_network:  [Telegram] Using sticky IPv4 Telegram API path 149.154.166.110 (dual-
+       883 | WARNING hermes_plugins.slack_platform.adapter:  [Slack] Socket Mode unhealthy (transport disconnected); reconnecting
+       711 | WARNING hermes_plugins.platforms__telegram.adapter:  [Telegram] Telegram network error (attempt 1/10), reconnecting in 5s.
+       626 | WARNING hermes_plugins.platforms__telegram.adapter:  [Telegram] Telegram network error, scheduling reconnect: httpx.Connec
+       573 | ERROR agent.chat_completion_helpers:  Streaming failed before delivery: Error code: 502 - {'error': 'Post "
+       380 | WARNING run_agent:  Pre-call sanitizer: repairing tool_call with invalid function.name 'b
+       334 | WARNING plugins.platforms.telegram.telegram_network:  [Telegram] IPv4 Telegram API IP 149.154.166.110 failed: ConnectTimeou
+       309 | WARNING hermes_plugins.platforms__telegram.adapter:  [Telegram] Discovering Telegram API fallback IPs via DNS-over-HTTPS…
+       309 | WARNING hermes_plugins.platforms__telegram.adapter:  [Telegram] Connecting to Telegram (attempt 1/8)…
+       274 | WARNING hermes_plugins.platforms__telegram.adapter:  [Telegram] Connecting to Telegram (attempt 2/8)…
+       274 | WARNING hermes_plugins.platforms__telegram.adapter:  [Telegram] Connecting to Telegram (attempt 3/8)…
+       268 | WARNING hermes_plugins.platforms__telegram.adapter:  [Telegram] Connecting to Telegram (attempt 4/8)…
+       265 | WARNING hermes_plugins.platforms__telegram.adapter:  [Telegram] Connecting to Telegram (attempt 5/8)…
+       250 | WARNING plugins.platforms.telegram.telegram_network:  [Telegram] Dual-stack api.telegram.org path failed (ConnectTimeout(''
+       239 | WARNING plugins.platforms.telegram.telegram_network:  [Telegram] IPv4 Telegram API IP 149.154.167.220 failed: ConnectTimeou
+       229 | WARNING hermes_plugins.platforms__telegram.adapter:  [Telegram] Connecting to Telegram (attempt 6/8)…
+       227 | WARNING hermes_plugins.platforms__telegram.adapter:  [Telegram] Connect attempt 1/8 failed: httpx.ConnectError: [Errno 8] 

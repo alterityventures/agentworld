@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+lstat: os.stat_result(st_mode=33152, st_ino=14222596, st_dev=16777230, st_nlink=1, st_uid=501, st_gid=20, st_size=543, st_atime=1790147096, st_mtime=1777926856, st_ctime=1777926856)
+open err: [Errno 1] Operation not permitted: '/Users/curtisfox/Library/Application Support/Claude/claude_desktop_config.json'

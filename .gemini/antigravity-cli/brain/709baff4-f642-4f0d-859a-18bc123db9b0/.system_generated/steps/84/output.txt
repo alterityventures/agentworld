@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+validate: graphml-parse OK, 25509 event lines, manifest hashes MATCH
+JOIN 'grepeiraw': 108 events across 1 planes: ['state.db-ro']
+  artifact: state.db-ro
+  verdict: SINGLE-PLANE (a question, not a finding)
+DFIR_VENV_OK: 20260720 /Users/curtisfox/shrike/lab/.venv-dfir/lib/python3.12/site-packages/volatility3/__init__.py

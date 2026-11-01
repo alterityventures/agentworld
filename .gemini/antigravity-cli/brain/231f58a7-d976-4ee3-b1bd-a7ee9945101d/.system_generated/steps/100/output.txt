@@ -1,0 +1,119 @@
+Command exited with code 0.
+
+Command output:
+/Users/curtisfox/shrike/corpus:
+total 334496
+drwxr-xr-x   47 curtisfox  staff       1504 24 Oct 03:37 .
+drwxr-xr-x   19 curtisfox  staff        608 21 Oct 00:06 ..
+-rw-r--r--    1 curtisfox  staff      38916 24 Oct 06:23 .DS_Store
+drwxr-xr-x    8 curtisfox  staff        256 22 Oct 23:42 202610222339
+drwxr-xr-x   14 curtisfox  staff        448 24 Oct 05:46 20261023
+drwx------    3 curtisfox  staff         96 22 Oct 22:19 250-silver.seal
+drwx------   28 curtisfox  staff        896 18 Oct 12:16 94ef7c17-b1f7-4231-afa2-e84e06307b3b
+drwxr-xr-x    3 curtisfox  staff         96 22 Oct 22:40 94ef7c17-b1f7-4231-afa2-e84e06307b3b.seal
+drwxr-xr-x   15 curtisfox  staff        480 23 Sep 17:14 android phone
+drwxr-xr-x    3 curtisfox  staff         96 22 Oct 22:40 android phone.seal
+drwxr-xr-x  637 curtisfox  staff      20384 14 Oct 13:34 apks
+drwxr-xr-x    3 curtisfox  staff         96 22 Oct 22:40 apks.seal
+drwxr-xr-x   30 curtisfox  staff        960 22 Oct 06:02 black_stick
+drwxr-xr-x    3 curtisfox  staff         96 22 Oct 22:40 black_stick.seal
+drwx------   19 curtisfox  staff        608 21 Oct 23:03 c2-2026-08-01
+drwxr-xr-x    3 curtisfox  staff         96 22 Oct 22:40 c2-2026-08-01.seal
+drwxr-xr-x   12 curtisfox  staff        384 20 Oct 21:58 capture
+drwxr-xr-x    3 curtisfox  staff         96 22 Oct 22:40 capture.seal
+drwx------   18 curtisfox  staff        576 21 Oct 20:57 chromeos
+drwxr-xr-x    3 curtisfox  staff         96 21 Oct 09:18 chromeos.seal
+drwx------    3 curtisfox  staff         96 22 Oct 22:19 edb-usb.seal
+drwx------   27 curtisfox  staff        864 21 Oct 21:09 evidence-2026-07-31
+drwxr-xr-x    3 curtisfox  staff         96 22 Oct 22:40 evidence-2026-07-31.seal
+drwxr-xr-x    6 curtisfox  staff        192 20 Oct 19:00 grepoutput
+drwxr-xr-x    3 curtisfox  staff         96 22 Oct 22:40 grepoutput.seal
+-rw-------    1 curtisfox  staff       1393 23 Sep 17:17 HASHES.txt
+drwx------   30 curtisfox  staff        960 21 Oct 21:09 info
+drwxr-xr-x    4 curtisfox  staff        128 14 Oct 15:02 info.seal
+drwxr-xr-x    8 curtisfox  staff        256 23 Oct 11:53 meltdown
+drwxr-xr-x    3 curtisfox  staff         96 20 Oct 22:13 meltdown.seal
+drwxr-xr-x    5 curtisfox  staff        160 21 Oct 22:53 misscourtenay
+drwxr-xr-x    3 curtisfox  staff         96 22 Oct 22:40 misscourtenay.seal
+drwxr-xr-x   17 curtisfox  staff        544 21 Oct 21:09 purple
+drwxr-xr-x    3 curtisfox  staff         96 22 Oct 22:40 purple.seal
+drwxr-xr-x   18 curtisfox  staff        576 20 Oct 17:19 purple2
+drwxr-xr-x    3 curtisfox  staff         96 20 Oct 17:21 purple2.seal
+drwxr-xr-x    2 curtisfox  staff         64 21 Oct 16:45 quarantine
+drwxr-xr-x    3 curtisfox  staff         96 22 Oct 22:40 quarantine.seal
+drwxr-xr-x    8 curtisfox  staff        256 19 Oct 19:04 san
+drwxr-xr-x    3 curtisfox  staff         96 19 Oct 19:16 san.seal
+drwxr-xr-x    4 curtisfox  staff        128 20 Oct 20:37 sensors
+drwxr-xr-x    3 curtisfox  staff         96 22 Oct 22:40 sensors.seal
+drwx------    7 curtisfox  staff        224 28 Sep 22:45 tamper-baseline-offload-20260817
+drwxr-xr-x    3 curtisfox  staff         96 22 Oct 22:41 tamper-baseline-offload-20260817.seal
+drwxr-xr-x    2 curtisfox  staff         64 20 Oct 20:38 untitled folder
+drwxr-xr-x    3 curtisfox  staff         96 22 Oct 22:41 untitled folder.seal
+-rw-r--r--    1 root       staff  171216896 20 Oct 20:47 varlog.tar
+
+/Users/curtisfox/shrike/corpus/purple2/_catalogue:
+total 10728
+drwx------  23 curtisfox  staff      736 15 Oct 03:52 .
+drwxr-xr-x  18 curtisfox  staff      576 20 Oct 17:19 ..
+-rwx------   1 curtisfox  staff   656947 15 Oct 03:54 CATALOGUE.md
+-rwx------   1 curtisfox  staff  1428450 15 Oct 03:54 CATALOGUE.tsv
+-rwx------   1 curtisfox  staff    40343 15 Oct 03:54 CLASSIFIER-NOTES.md
+-rwx------   1 curtisfox  staff    13951 15 Oct 03:54 DUPLICATES.md
+-rwx------   1 curtisfox  staff    23758 15 Oct 03:54 duplicates.tsv
+-rwx------   1 curtisfox  staff    56181 15 Oct 03:54 final-check-results.json
+-rwx------   1 curtisfox  staff    22378 15 Oct 03:54 fixes-applied.md
+-rwx------   1 curtisfox  staff     5569 15 Oct 03:54 generated-files.txt
+-rwx------   1 curtisfox  staff   313890 15 Oct 03:54 hashes.tsv
+-rwx------   1 curtisfox  staff   175189 15 Oct 03:54 inventory-before.tsv
+-rwx------   1 curtisfox  staff   485631 15 Oct 03:54 moves-log.tsv
+-rwx------   1 curtisfox  staff  1399827 15 Oct 03:54 moves-plan.tsv
+-rwx------   1 curtisfox  staff    23922 15 Oct 03:54 plan-summary.md
+-rwx------   1 curtisfox  staff   221949 15 Oct 03:54 results.json
+-rwx------   1 curtisfox  staff    49714 15 Oct 03:54 review-results.json
+-rwx------   1 curtisfox  staff    33298 15 Oct 03:54 SENSITIVE-REGISTER.md
+-rwx------   1 curtisfox  staff   170877 15 Oct 03:54 sensitive-register.tsv
+-rwx------   1 curtisfox  staff     3597 15 Oct 03:54 SESSION-LOG.jsonl
+-rwx------   1 curtisfox  staff    22701 15 Oct 03:54 TIMELINE.md
+-rwx------   1 curtisfox  staff   306723 15 Oct 03:54 types.tsv
+-rwx------   1 curtisfox  staff      900 15 Oct 03:10 UNDO-moves.py
+
+/Users/curtisfox/shrike/corpus/purple2/04-claude-code-exports:
+total 176
+-rwx------    1 curtisfox  staff  74135 15 Oct 03:54 _INDEX.md
+drwx------   13 curtisfox  staff    416 20 Oct 17:19 .
+drwxr-xr-x   18 curtisfox  staff    576 20 Oct 17:19 ..
+-rw-r--r--@   1 curtisfox  staff  10244 21 Oct 04:23 .DS_Store
+drwx------   43 curtisfox  staff   1376 15 Oct 03:17 forensic-notes-and-indexes
+drwx------  289 curtisfox  staff   9248 15 Oct 03:17 plugins-skills-marketplace-2026-07-27
+drwx------    8 curtisfox  staff    256 15 Oct 03:31 session-attachments-and-reference
+drwx------    7 curtisfox  staff    224 15 Oct 03:17 session-transcripts
+drwx------    8 curtisfox  staff    256 15 Oct 03:17 system-prompt-dumps
+drwx------   78 curtisfox  staff   2496 15 Oct 03:17 tool-result-dumps
+drwx------   52 curtisfox  staff   1664 15 Oct 03:17 vm-and-forensic-scripts
+drwx------   56 curtisfox  staff   1792 15 Oct 03:17 vm-recon-outputs
+drwx------   15 curtisfox  staff    480 15 Oct 03:17 webfetch-images
+
+/Users/curtisfox/shrike/corpus/purple2/09-google-and-ai-exports:
+total 344
+-rwx------   1 curtisfox  staff  160523 15 Oct 03:54 _INDEX.md
+drwx------  12 curtisfox  staff     384 20 Oct 17:19 .
+drwxr-xr-x  18 curtisfox  staff     576 20 Oct 17:19 ..
+-rw-r--r--@  1 curtisfox  staff   10244 20 Oct 17:19 .DS_Store
+drwx------  55 curtisfox  staff    1760 15 Oct 03:17 ai-chat-attachments-2025-09-27
+drwx------   8 curtisfox  staff     256 15 Oct 03:17 ai-chat-html-exports-2026
+drwx------   9 curtisfox  staff     288 15 Oct 03:17 ai-conversations-2026-06-30
+drwx------   8 curtisfox  staff     256 15 Oct 03:17 chatgpt-export-2026-05-05
+drwx------   8 curtisfox  staff     256 15 Oct 03:17 drive-exports-2026-07-08
+drwx------  18 curtisfox  staff     576 15 Oct 03:17 google-sheets-csv-exports-2026-08-02
+drwx------   7 curtisfox  staff     224 15 Oct 03:17 google-takeout-2025-09-27
+drwx------  28 curtisfox  staff     896 15 Oct 03:17 google-takeout-2026-06-30
+
+/Users/curtisfox/shrike/Store-V2:
+total 24
+drwx------   7 curtisfox  staff   224 21 Oct 17:52 .
+drwxr-xr-x  19 curtisfox  staff   608 21 Oct 00:06 ..
+-rw-r--r--@  1 curtisfox  staff  8196 24 Oct 02:34 .DS_Store
+drwx------  92 curtisfox  staff  2944 14 Oct 06:31 9F221330-CE63-49F6-B942-C1482A4074EA
+drwxr-xr-x  34 curtisfox  staff  1088 21 Oct 21:09 app-cull-quarantine-20261021
+drwxr-xr-x   3 curtisfox  staff    96 21 Oct 17:53 class-X
+drwxr-xr-x  20 curtisfox  staff   640 22 Oct 14:07 estate-snapshots
