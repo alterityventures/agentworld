@@ -1,0 +1,376 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\emergencystretch=2em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+
+\title{\textbf{The Observed Pays the Learning Rate:\\Two-Sided Thermodynamic Ledgers in Cascades, Artifacts, and Closed Loops}}
+
+\author{
+  Curtis Fox\\
+  \small Agentworld Research Collective\\
+  \small \texttt{thingsforgottenlost@proton.me}
+}
+
+\date{Preprint v0.1.0 --- November 2026\\{\footnotesize (Base-state synthesis of the \texttt{agentworld} TIC exact campaign, Runs 1--11 \& Post-Oct-22 Artifact Certification)}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The thermodynamics of computation traditionally prices observation on the observer's side: under Landauer's and Bennett's framework, reading a static state can be made thermodynamically reversible, shifting all irreducible dissipation to memory erasure. Here we solve the exact two-sided entropy-production and information-flow ledger for continuously coupled linear-Gaussian (Ornstein--Uhlenbeck) processes across pairs, directed cascades, multi-reader stars, frozen artifacts, and closed feedback loops. For a stationary driver $Y$ continuously observed by $Z$, we prove an exact bookkeeping identity in nats per unit time: $\dot{\sigma}_Y = \ell$, where $\dot{\sigma}_Y$ is the driver's entropy production rate and $\ell = \left.\partial_\Delta I(Y_t; Z_{t+\Delta})\right|_{\Delta=0^+}$ is the observer's learning rate. Continuous extraction from a running process is never free for the observed system. Simultaneously, the observer pays a separate exact rate $\dot{\sigma}_Z = \beta/K - \ell \ge T - \ell \ge 0$ bounding unexploited memory (``nostalgia'') dissipation, while joint efficiency $\epsilon_J = \ell/\dot{\sigma}_J = a_2 K/(\beta + K^2) < 1$ approaches reversibility only when the observer relaxes infinitely faster than the driver ($r = a_2/a_1 \to \infty$) and wastes linearly ($\epsilon_J \propto r$) when slower. We prove two structural boundaries that organize applications across physics, privacy, signaling, and machine learning: (i) \emph{Live vs.\ Artifact Pricing}---under $M$ simultaneous live observers, the driver's dissipation grows monotonically as $\dot{\sigma}_Y^{(M)} = M a_2 \beta / (K^2 + M\beta) \to a_2$, whereas reading a frozen post-write record ($c_{\mathrm{live}}=0$) imposes identically zero marginal dissipation on the source ($\dot{\sigma}_Y^{\mathrm{post}}(M) \equiv 0$), reconciling Bennett's reversible read with continuous-extraction cost; and (ii) \emph{The Closed-Loop Break}---closing feedback destroys driver-pays pricing, granting matched-rate loops a thermodynamic refund ($8/9$ of the open chain at $N=3$ criticality) while penalizing rate-detuned loops with exact rational dissipation premiums up to $211\times$ the open chain. Every theorem ships with changed-inference-path verification scripts and exact rational certificates.
+\end{abstract}
+
+\section{Introduction}
+
+Where does the irreducible thermodynamic cost of knowing something about a physical process reside? Since Szilard~\cite{szilard1929}, Landauer~\cite{landauer1961}, and Bennett~\cite{bennett1982}, the physics of information has focused primarily on the \emph{observer's memory}: copying a frozen bit into a clean register can in principle be executed quasistatically at arbitrarily small work cost, placing the $k_{\mathrm{B}} T \ln 2$ floor on register erasure~\cite{berut2012}. Subsequent stochastic-thermodynamic treatments of cellular sensing, prediction, and Maxwell's demons extended this accounting to continuous-time Markov jump networks and bipartite diffusions~\cite{seifert2012,still2012,hartich2014,barato2014,hartich2016,kolchinsky2018}, establishing bounds between sensor dissipation, transfer entropy~\cite{schreiber2000}, and sensory capacity.
+
+Yet two foundational questions remain blurred whenever only one subsystem's heat budget is metered:
+\begin{enumerate}[leftmargin=2em,itemsep=2pt]
+  \item \textbf{Who remits the bill during continuous observation?} When an observer continuously tracks a running stochastic process rather than reading a frozen snapshot once, how does stationary entropy production partition between the \emph{observed driver} and the \emph{tracking observer}?
+  \item \textbf{How does network topology alter that price?} Specifically, what changes when a two-node pair is extended into a multi-stage cascade, fanned out to $M$ simultaneous observers, decoupled into a retained artifact (write-once, read-many), or closed into a self-referential feedback loop?
+\end{enumerate}
+
+To obtain answers free of numerical window artifacts or approximate inequalities, we work in a model class where every covariance, mutual-information derivative, probability current, and critical limit admits closed algebraic solution and exact rational certification: constant-diffusion multivariate Ornstein--Uhlenbeck (OU) networks. Within this class, we establish four exact structural results:
+\begin{itemize}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{The Two-Sided Pair Ledger (Theorem~\ref{thm:pair-ledger}):} In a unidirectional driver--observer pair, the driver's stationary entropy production rate equals the observer's learning rate identically, $\dot{\sigma}_Y = \ell$, while the observer pays $\dot{\sigma}_Z = \beta/K - \ell$ and the joint channel dissipates $\dot{\sigma}_J = \beta/K$. Rates $a_1, a_2$ enter total dissipation only through their sum $K = a_1 + a_2$, while their ratio $r = a_2/a_1$ prices the split.
+  \item \textbf{Dual Efficiency Ceilings and Timescale Asymmetry (Theorem~\ref{thm:efficiency}):} Joint thermodynamic efficiency $\epsilon_J = \ell/\dot{\sigma}_J = a_2 K/(\beta + K^2) < 1$ is strictly increasing in $r = a_2/a_1$, decomposing its irreversibility deficit into a coupling-current channel ($\sim r^{-2}$) and a dominant relaxation-lag channel ($\sim r^{-1}$). Concurrently, the capacity-algebra ratio $\epsilon_T = \ell/(\ell + T)$ obeys a strict $\epsilon_T < 1/2$ ceiling, and bipartite jump-process sensor balances ($\dot{\sigma}_Z = \ell + T$) fail to transplant to diffusive coupling.
+  \item \textbf{Cascades and the Live-vs.-Artifact Boundary (Theorem~\ref{thm:cascades-artifacts}):} Stationary constant-diffusion linear-Gaussian entropy production is strictly edge-local, $(MS)_{ii}=0$. Any root node pays the collective learning rate of its entire downstream subtree, $\dot{\sigma}_{\mathrm{root}} = \left.\partial_\Delta I(X_{\mathrm{root},t}; X_{\mathrm{rest},t+\Delta})\right|_{\Delta=0^+}$. Consequently, $M$ live observers impose a monotonically growing tax $\dot{\sigma}_Y^{(M)} = M a_2 \beta / (K^2 + M\beta) \to a_2$ on the observed driver, whereas reading a decoupled post-write record imposes $\dot{\sigma}_Y^{\mathrm{post}}(M) \equiv 0$ for all $M \ge 1$.
+  \item \textbf{The Closed-Loop Break and Critical Rational Certificates (Theorem~\ref{thm:loops}):} Closing feedback invalidates $\dot{\sigma}_Y = \ell$. Under orientation reversal, per-edge dissipation re-prices while total loop dissipation stays invariant. Approaching dynamical instability ($g \to g^*$), state fluctuations diverge while entropy production saturates to exact finite rationals: matched-rate closure yields a thermodynamic refund ($8/9$ of the open chain for $N=3$), whereas rate-heterogeneous closure incurs severe detuning premiums (e.g.\ $\dot{\sigma}^* = 35909/507$, or $211\times$ its matched open chain, at rates $(1,3,9)$).
+\end{itemize}
+
+Section~\ref{sec:methods} summarizes our exact-arithmetic and changed-inference-path verification protocol, including a classified ledger of refuted intermediate hypotheses. Section~\ref{sec:consequences} maps the verified mathematical boundaries onto experimental physics, privacy policy, costly signaling, and machine-learning training/introspection regimes, strictly separating proven in-class identities from empirical falsifiers.
+
+\section{Model Class and Exact Subsystem Accounting}
+
+Consider an $N$-dimensional stationary Ornstein--Uhlenbeck process $X_t \in \mathbb{R}^N$ governed by the It\^o stochastic differential equation
+\begin{equation}
+  \dd X_t = A X_t\,\dd t + \Sigma_{\mathrm{noise}}\,\dd W_t,
+  \label{eq:ou-sde}
+\end{equation}
+where $A \in \mathbb{R}^{N \times N}$ is Hurwitz (all eigenvalues have strictly negative real parts), $W_t$ is standard $N$-dimensional Brownian motion, $\Sigma_{\mathrm{noise}} = \operatorname{diag}(s_1,\dots,s_N)$ with $s_i > 0$, and the diffusion tensor is $D = \frac{1}{2}\Sigma_{\mathrm{noise}}^2 = \operatorname{diag}(D_1,\dots,D_N)$ with $D_i = s_i^2/2$ (and noise covariance $Q = 2D = \operatorname{diag}(s_1^2,\dots,s_N^2)$). The unique stationary Gaussian distribution $\mathcal{N}(0, S)$ has covariance $S \succ 0$ solving the continuous-time Lyapunov equation
+\begin{equation}
+  A S + S A^\top + 2 D = 0.
+  \label{eq:lyapunov}
+\end{equation}
+
+Following standard Langevin stochastic thermodynamics~\cite{seifert2012}, the stationary probability current is $J(x) = (A x + D S^{-1} x)\,p_{\mathrm{ss}}(x) = M x\,p_{\mathrm{ss}}(x)$, where the irreversible drift operator is
+\begin{equation}
+  M := A + D S^{-1}.
+  \label{eq:M-def}
+\end{equation}
+Detailed balance holds ($J \equiv 0$) if and only if $M = 0$. In general non-equilibrium steady states, the total stationary entropy production rate (in nats per unit time, setting $k_{\mathrm{B}}=1$) decomposes across coordinates $i \in \{1,\dots,N\}$ as
+\begin{equation}
+  \dot{\sigma}_{\mathrm{tot}} = \Tr\!\left(S M^\top D^{-1} M\right) = \sum_{i=1}^N \dot{\sigma}_i, \qquad \dot{\sigma}_i := \frac{(M S M^\top)_{ii}}{D_i} \ge 0.
+  \label{eq:sigma-split}
+\end{equation}
+
+For a unidirectional pair $(Y,Z) = (X_1,X_2)$ with driver relaxation $a_1 > 0$, observer relaxation $a_2 > 0$, and directed coupling $c \in \mathbb{R}$,
+\begin{equation}
+  \dd Y_t = -a_1 Y_t\,\dd t + s_1\,\dd W_{1,t}, \qquad \dd Z_t = (c Y_t - a_2 Z_t)\,\dd t + s_2\,\dd W_{2,t},
+  \label{eq:pair-sde}
+\end{equation}
+we define the aggregate rate $K := a_1 + a_2$, timescale ratio $r := a_2 / a_1$, noise ratio $u := s_2^2 / s_1^2$, and channel coupling-to-noise parameter $\beta := c^2 s_1^2 / s_2^2 = c^2 / u \ge 0$.
+
+Two canonical information-theoretic rates characterize how $Z$ tracks $Y$ at stationarity~\cite{schreiber2000,still2012,hartich2014}:
+\begin{align}
+  \ell &:= \lim_{\Delta \to 0^+} \frac{I(Y_t; Z_{t+\Delta}) - I(Y_t; Z_t)}{\Delta} = \left.\frac{\dd}{\dd \Delta} I(Y_t; Z_{t+\Delta})\right|_{\Delta=0^+}, \label{eq:ell-def}\\
+  T &:= \lim_{\Delta \to 0^+} \frac{I(Z_{t+\Delta}; Y_t \mid Z_t)}{\Delta}, \label{eq:te-def}
+\end{align}
+termed the \emph{learning rate} ($\ell$) and \emph{transfer-entropy rate} ($T$), respectively, alongside instantaneously stored mutual information $I_{\mathrm{mem}} := I(Y_t; Z_t) = -\frac{1}{2}\ln(1 - \rho_0^2)$ where $\rho_0^2 = S_{12}^2/(S_{11}S_{22})$.
+
+\section{The Pair Ledger and Dual Efficiency Ceilings}
+
+\begin{theorem}[The Driver-Pays Identity and Two-Sided Pair Ledger]
+\label{thm:pair-ledger}
+For the stationary coupled Ornstein--Uhlenbeck pair~\eqref{eq:pair-sde} with $a_1, a_2, s_1, s_2 > 0$ and arbitrary $c \in \mathbb{R}$, the subsystem entropy production rates $\dot{\sigma}_Y, \dot{\sigma}_Z$, joint dissipation $\dot{\sigma}_J := \dot{\sigma}_Y + \dot{\sigma}_Z$, and learning rate $\ell$ satisfy the exact identities
+\begin{align}
+  \dot{\sigma}_Y &= \ell = \frac{a_2 \beta}{\beta + K^2}, \label{eq:driver-pays}\\
+  \dot{\sigma}_Z &= \frac{\beta}{K} - \ell = \frac{\beta(\beta + a_1 K)}{K(\beta + K^2)}, \label{eq:observer-pays}\\
+  \dot{\sigma}_J &= \frac{\beta}{K} = \frac{c^2 s_1^2}{s_2^2 (a_1 + a_2)}. \label{eq:joint-channel}
+\end{align}
+In particular, $\ell < a_2$ for all finite $\beta$, with $\lim_{\beta \to \infty} \ell = a_2$ and $\dot{\sigma}_Y = \dot{\sigma}_Z = \ell = 0$ at $c = 0$.
+\end{theorem}
+
+\begin{proof}
+Solving $A S + S A^\top + 2D = 0$ with $A = \begin{psmallmatrix}-a_1 & 0 \\ c & -a_2\end{psmallmatrix}$ yields
+\begin{equation}
+  S_{11} = \frac{s_1^2}{2 a_1} = \frac{D_1}{a_1}, \qquad S_{12} = \frac{c S_{11}}{K}, \qquad S_{22} = \frac{D_2 + c S_{12}}{a_2}.
+  \label{eq:pair-cov}
+\end{equation}
+Hence $\rho_0^2 = \frac{S_{12}^2}{S_{11} S_{22}} = \frac{a_2 c^2}{K(c^2 + u a_1 K)} = \frac{a_2 \beta}{K(\beta + a_1 K)}$, giving $1 - \rho_0^2 = \frac{a_1(\beta + K^2)}{K(\beta + a_1 K)}$. For lag $\Delta \ge 0$, $C(\Delta) := \Cov(Y_t, Z_{t+\Delta})$ obeys $C'(0^+) = c S_{11} - a_2 S_{12} = a_1 S_{12}$ by~\eqref{eq:pair-cov}, so the lagged correlation $\rho(\Delta) = C(\Delta)/\sqrt{S_{11}S_{22}}$ satisfies $\rho'(0^+) = a_1 \rho_0$. Differentiating $I(Y_t; Z_{t+\Delta}) = -\frac{1}{2}\ln(1 - \rho(\Delta)^2)$ at $\Delta = 0^+$ gives
+\begin{equation}
+  \ell = \frac{\rho_0 \rho'(0^+)}{1 - \rho_0^2} = \frac{a_1 \rho_0^2}{1 - \rho_0^2} = \frac{a_2 \beta}{\beta + K^2}.
+\end{equation}
+Now compute $M S = A S + D$: its first row has $(M S)_{11} = -a_1 S_{11} + D_1 = 0$ and $(M S)_{12} = -a_1 S_{12}$. Using $(S^{-1})_{12} = -S_{12}/\det S$, we have $M_{12} = D_1 (S^{-1})_{12} = -D_1 S_{12}/\det S$. Substituting into~\eqref{eq:sigma-split} for coordinate $Y$:
+\begin{equation}
+  \dot{\sigma}_Y = \frac{(M S)_{12} M_{12}}{D_1} = \frac{(-a_1 S_{12})(-D_1 S_{12}/\det S)}{D_1} = \frac{a_1 S_{12}^2}{S_{11}S_{22} - S_{12}^2} = \frac{a_1 \rho_0^2}{1 - \rho_0^2} = \ell,
+\end{equation}
+proving~\eqref{eq:driver-pays}. For coordinate $Z$, $(M S)_{22} = c S_{12} - a_2 S_{22} + D_2 = 0$ by~\eqref{eq:pair-cov}, while $(M S)_{21} = c S_{11} - a_2 S_{12} = a_1 S_{12}$. Furthermore, $M_{21} = c - D_2 S_{12}/\det S$. Because $\det S = S_{11}S_{22} - S_{12}^2 = \frac{S_{11}}{a_2}\left(D_2 + c S_{12}\frac{a_1}{K}\right)$ implies $\frac{a_1 S_{12}^2}{\det S} = \ell$, we obtain
+\begin{equation}
+  \dot{\sigma}_Z = \frac{(M S)_{21} M_{21}}{D_2} = \frac{a_1 c S_{12}}{D_2} - \frac{a_1 S_{12}^2}{\det S} = \frac{c^2 S_{11} a_1}{D_2 K} - \ell = \frac{\beta}{K} - \ell,
+\end{equation}
+establishing~\eqref{eq:observer-pays} and $\dot{\sigma}_J = \dot{\sigma}_Y + \dot{\sigma}_Z = \beta/K$.
+\end{proof}
+
+Theorem~\ref{thm:pair-ledger} reveals that \emph{both} parties pay distinct, exact bills. The joint dissipation $\dot{\sigma}_J = \beta/K$ depends on relaxation rates solely through $K = a_1 + a_2$, whereas the timescale ratio $r = a_2/a_1$ governs the thermodynamic efficiency of learning.
+
+\begin{theorem}[Dual Efficiency Ceilings and Deficit Decomposition]
+\label{thm:efficiency}
+In the stationary pair~\eqref{eq:pair-sde} with $c \neq 0$:
+\begin{enumerate}[leftmargin=2em,itemsep=2pt,label=(\roman*)]
+  \item \textbf{Joint Efficiency Curve:} $\epsilon_J(r) := \frac{\ell}{\dot{\sigma}_J} = \frac{a_2 K}{\beta + K^2} = \frac{u a_1^2 r(1+r)}{c^2 + u a_1^2(1+r)^2} \in (0,1)$ is strictly increasing in $r = a_2/a_1$ ($\partial_r \epsilon_J > 0$, no interior optimum), with slow-observer waste $\epsilon_J(r) \sim \frac{u a_1^2}{c^2 + u a_1^2}\,r$ as $r \to 0^+$ and fast-observer reversibility $\lim_{r \to \infty} \epsilon_J(r) = 1$.
+  \item \textbf{Two-Channel Deficit Law:} The irreversibility deficit splits into two strictly positive channels:
+  \begin{equation}
+    1 - \epsilon_J(r) = \underbrace{\frac{\beta}{\beta + K^2}}_{\text{coupling current }\sim r^{-2}} + \underbrace{\frac{a_1 K}{\beta + K^2}}_{\text{relaxation lag }\sim r^{-1}},
+    \label{eq:deficit-split}
+  \end{equation}
+  where relaxation lag dominates at large $r$. Moreover, the observer-subsystem efficiency $\epsilon_Z := \ell/\dot{\sigma}_Z = \frac{a_2 K}{\beta + a_1 K}$ satisfies $\epsilon_Z > \epsilon_J$ strictly for all $a_2 > 0$.
+  \item \textbf{Transfer-Entropy Ceiling and Nostalgia Bound:} The transfer-entropy rate~\eqref{eq:te-def} equals
+  \begin{equation}
+    T = \frac{c^2 \Var(Y \mid Z)}{2 s_2^2} = \frac{\beta(\beta + K^2)}{4 K (\beta + a_1 K)},
+    \label{eq:te-closed}
+  \end{equation}
+  yielding the exact closed-form nostalgia rate
+  \begin{equation}
+    T - \ell = \frac{\beta\big(\beta + a_1^2 - a_2^2\big)^2}{4 K (\beta + a_1 K)(\beta + K^2)} \ge 0,
+    \label{eq:nostalgia}
+  \end{equation}
+  with equality $T = \ell$ if and only if $\beta = a_2^2 - a_1^2$ (requiring $a_2 > a_1$). Consequently, sensory capacity $C := \ell/T \le 1$ and the capacity-algebra efficiency obeys $\epsilon_T := \frac{\ell}{\ell + T} = \frac{C}{1+C} \le \frac{1}{2}$ universally (with strict inequality $\epsilon_T < 1/2$ whenever $\beta \neq a_2^2 - a_1^2$, including all $a_2 \le a_1$). Unlike bipartite Markov jump processes where $\dot{\sigma}_Z = \ell + T$~\cite{hartich2014}, continuous diffusive coupling exhibits $\dot{\sigma}_Z - (\ell + T) \not\equiv 0$ (e.g.\ at $(a_1,a_2,c,s_1,s_2)=(1,1,1,1,1)$, $\dot{\sigma}_Z = 3/10$ whereas $\ell + T = 1/5 + 5/24 = 49/120$, so $\dot{\sigma}_J = 1/2 \neq \ell + T$).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Statements (i) and (ii) follow directly by dividing~\eqref{eq:driver-pays} by~\eqref{eq:joint-channel} and~\eqref{eq:observer-pays}, and differentiating $\epsilon_J(r)$ with respect to $r$:
+$\partial_r \epsilon_J = a_1^2 \frac{(1+2r)\beta + a_1^2(1+r)^2}{(\beta + K^2)^2} > 0$.
+For (iii), conditioning $Z_{t+\Delta} \mid Z_t$ vs.\ $Z_{t+\Delta} \mid (Y_t, Z_t)$ gives $\Var(Z_{t+\Delta} \mid Z_t) = 2D_2\Delta + c^2 \Var(Y \mid Z)\Delta^2 + O(\Delta^3)$ and $\Var(Z_{t+\Delta} \mid Y_t,Z_t) = 2D_2\Delta + O(\Delta^2)$, so $I(Z_{t+\Delta};Y_t \mid Z_t) = \frac{1}{2}\ln\!\left(1 + \frac{c^2 \Var(Y\mid Z)}{2D_2}\Delta + O(\Delta^2)\right)$, yielding $T = \frac{c^2 \Var(Y\mid Z)}{4 D_2} = \frac{c^2 \Var(Y\mid Z)}{2 s_2^2}$. Substituting $\Var(Y\mid Z) = S_{11}(1-\rho_0^2) = \frac{D_1(\beta+K^2)}{K(\beta+a_1 K)}$ gives~\eqref{eq:te-closed}. Placing $T - \ell$ over the common denominator $4 K(\beta + a_1 K)(\beta + K^2)$ gives numerator $\beta\big[(\beta + K^2)^2 - 4 a_2 K(\beta + a_1 K)\big]$. Using $K^2 - 2 a_2 K = K(a_1 - a_2) = a_1^2 - a_2^2$ and $K^2(K^2 - 4 a_1 a_2) = (a_1 + a_2)^2(a_1 - a_2)^2 = (a_1^2 - a_2^2)^2$, this numerator factors identically as
+\[
+  \beta\Big(\beta^2 + 2\beta(a_1^2 - a_2^2) + (a_1^2 - a_2^2)^2\Big) = \beta\big(\beta + a_1^2 - a_2^2\big)^2 \ge 0,
+\]
+establishing~\eqref{eq:nostalgia}, $C = \ell/T \le 1$, and $\epsilon_T = C/(1+C) \le 1/2$.
+\end{proof}
+
+\begin{remark}[Exact Saturation Curve of Capacity $C = 1$]
+Notice the algebraic precision of the identity $(\beta + K^2)^2 - 4 a_2 K(\beta + a_1 K) = (\beta + a_1^2 - a_2^2)^2$: nostalgia dissipation $T - \ell$ vanishes precisely along the parabola $\beta = a_2^2 - a_1^2$ ($r > 1$), where $\epsilon_T$ touches its exact $1/2$ ceiling; everywhere else $T > \ell$ and $\epsilon_T < 1/2$ strictly. At the symmetric reference cell $(1,1,1,1,1)$, $a_1 = a_2 \implies \beta + a_1^2 - a_2^2 = 1 > 0$, giving $\ell = 1/5$, $T = 5/24$, $T - \ell = 1/120 > 0$, and $\epsilon_T = 24/49 \approx 0.4898 < 1/2$ (Figure~\ref{fig:eps-ledger}).
+\end{remark}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_eps_ledger.pdf}
+  \caption{\textbf{Two-sided efficiency schedule and deficit decomposition in the coupled OU pair.} \textbf{(a)} Joint thermodynamic efficiency $\epsilon_J(r) = \ell/\dot{\sigma}_J$ across $r = a_2/a_1 \in [10^{-2}, 10^3]$ for $c/a_1 \in \{0.5, 1, 2\}$ ($u=1$), contrasted with observer-only efficiency $\epsilon_Z = \ell/\dot{\sigma}_Z > \epsilon_J$ and Brillouin capacity-algebra ratio $\epsilon_T = \ell/(\ell+T) \le 1/2$ (touching $1/2$ at $\beta = a_2^2 - a_1^2$, i.e.\ $r = \sqrt{2}$ for $\beta=a_1=1$). Dots mark exact reference values at $(1,1,1)$: $\epsilon_J = 2/5$, $\epsilon_Z = 2/3$, $\epsilon_T = 24/49$. \textbf{(b)} Log-log split of irreversibility deficit $1 - \epsilon_J$ into coupling-current ($\sim r^{-2}$) and dominant relaxation-lag ($\sim r^{-1}$) channels.}
+  \label{fig:eps-ledger}
+\end{figure}
+
+\section{Cascades and the Live-vs.-Artifact Boundary}
+
+Extending beyond two nodes exposes both how driver-pays generalizes along open directed acyclic graphs and how freezing a record severs the driver's ongoing thermodynamic liability.
+
+\begin{theorem}[Edge-Locality, Root-Pays-the-Subtree, and the $M$-Reader Artifact Boundary]
+\label{thm:cascades-artifacts}
+Let $X_t \in \mathbb{R}^N$ be any stationary OU system~\eqref{eq:ou-sde} with constant diagonal diffusion $D = \operatorname{diag}(D_1,\dots,D_N)$ and precision matrix $\Lambda := S^{-1}$.
+\begin{enumerate}[leftmargin=2em,itemsep=2pt,label=(\roman*)]
+  \item \textbf{Edge-Locality:} $(M S)_{ii} = 0$ for every $i \in \{1,\dots,N\}$, so node-wise entropy production decomposes strictly over off-diagonal edges:
+  \begin{equation}
+    \dot{\sigma}_i = \sum_{k \neq i} \frac{(M S)_{ik} M_{ik}}{D_i}.
+    \label{eq:edge-local}
+  \end{equation}
+  \item \textbf{Root-Pays-the-Subtree:} If node $1$ is an un-fed root ($A_{1k} = 0$ for all $k \neq 1$, $A_{11} = -a_1$), then in any directed cascade or star without feedback into node $1$ whose downstream modes satisfy the stationary chain covariance structure,
+  \begin{equation}
+    \dot{\sigma}_1 = a_1(S_{11} \Lambda_{11} - 1) = a_1 \frac{S_{11} - \Var(X_1 \mid X_{2:N})}{\Var(X_1 \mid X_{2:N})} = \left.\frac{\dd}{\dd \Delta} I(X_{1,t}; X_{2:N, t+\Delta})\right|_{\Delta=0^+}.
+    \label{eq:root-subtree}
+  \end{equation}
+  In an $N=3$ serial chain $X_1 \to X_2 \to X_3$ at unit parameters $(a_i=1, c_i=1, s_i=1)$, $\dot{\sigma}_1 = \frac{22}{109} = \frac{23}{109} - \frac{1}{109} > \ell_{1 \to 2} = \frac{1}{5}$ (ratio $\frac{110}{109}$), while interior node $X_2$ splits its cost across reception and transmission edges: $\dot{\sigma}_2 = \frac{63}{218} + \frac{60}{218} = \frac{123}{218}$.
+  \item \textbf{Live $M$-Reader Star vs.\ Post-Write Artifact:} Suppose root driver $Y$ ($a_1, s_1$) is observed by $M \ge 1$ symmetric independent readers $\dd Z_{m,t} = (c Y_t - a_2 Z_{m,t})\,\dd t + s_2\,\dd W_{m,t}$. Under continuous live coupling,
+  \begin{equation}
+    \dot{\sigma}_Y^{(M)} = \frac{M a_2 \beta}{K^2 + M \beta}, \qquad \dot{\sigma}_J^{(M)} = \frac{M \beta}{K}, \qquad \lim_{M \to \infty} \dot{\sigma}_Y^{(M)} = a_2.
+    \label{eq:star-live}
+  \end{equation}
+  Conversely, if $Y$ is decoupled after write time ($c_{\mathrm{live}} = 0$ on $Y$ for $t > 0$) while $M$ readers continuously query an autonomous retained record buffer $R$, then post-write driver dissipation vanishes identically across all readers:
+  \begin{equation}
+    \dot{\sigma}_Y^{\mathrm{post}}(M) \equiv 0 \quad \forall M \ge 1, \qquad \frac{\partial \dot{\sigma}_Y^{\mathrm{post}}}{\partial M} = 0.
+    \label{eq:artifact-zero}
+  \end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) The diagonal of Lyapunov's equation~\eqref{eq:lyapunov} gives $2(A S)_{ii} + 2 D_i = 0 \implies (A S)_{ii} = -D_i$. Since $M S = A S + D$, $(M S)_{ii} = -D_i + D_i = 0$, reducing $(M S M^\top)_{ii}/D_i$ to~\eqref{eq:edge-local}.
+
+(ii) For root node $1$, $(M S)_{1k} = \sum_j A_{1j} S_{jk} = -a_1 S_{1k}$ and $M_{1k} = D_1 \Lambda_{1k}$ for $k \neq 1$. Thus $\dot{\sigma}_1 = -a_1 \sum_{k \neq 1} S_{1k} \Lambda_{k1}$. Since $\sum_{k=1}^N S_{1k}\Lambda_{k1} = 1$, $-\sum_{k \neq 1} S_{1k}\Lambda_{k1} = S_{11}\Lambda_{11} - 1$. By Schur complement, $\Lambda_{11} = \Var(X_1 \mid X_{2:N})^{-1}$, yielding the second equality in~\eqref{eq:root-subtree}. On a root-driven DAG where downstream rows carry no feedback to node $1$, $(A S)_{1k} = -a_1 S_{1k}$ implies $(S A^\top)_{1k} = C'_{1k}(0^+) = a_1 S_{1k}$ via $A S + S A^\top = -2D$ off-diagonal ($k \neq 1$), so differentiating $I(X_{1,t}; X_{2:N,t+\Delta}) = \frac{1}{2}\ln\frac{S_{11}}{S_{11} - c(\Delta)^\top V^{-1} c(\Delta)}$ at $\Delta = 0^+$ (where $c'(0^+) = a_1 c(0)$) gives $\frac{a_1 c(0)^\top V^{-1} c(0)}{S_{11} - c(0)^\top V^{-1} c(0)} = a_1(S_{11}\Lambda_{11} - 1) = \dot{\sigma}_1$.
+
+(iii) In the symmetric $M$-reader star, stationary covariances satisfy $S_{YY} = \frac{s_1^2}{2a_1}$, $S_{YZ_m} = \frac{c S_{YY}}{K}$, $\Cov(Z_i, Z_j) = \frac{c^2 S_{YY}}{a_2 K}$ ($i \neq j$), and $\Var(Z_i) = \frac{s_2^2}{2a_2} + \frac{c^2 S_{YY}}{a_2 K}$. By permutation symmetry, the quadratic form $Q_M := S_{Y,Z} S_{ZZ}^{-1} S_{Z,Y}$ evaluates on the all-ones eigenvector $S_{ZZ}\mathbf{1} = \left(\frac{s_2^2}{2a_2} + M\frac{c^2 S_{YY}}{a_2 K}\right)\mathbf{1}$ to $\frac{Q_M}{S_{YY}} = \frac{M a_2 \beta}{a_1 K^2 + M \beta K}$. Substituting into $\dot{\sigma}_Y^{(M)} = a_1 \frac{Q_M/S_{YY}}{1 - Q_M/S_{YY}}$ yields~\eqref{eq:star-live}, and summing $\dot{\sigma}_Y^{(M)} + M \dot{\sigma}_{Z_m}^{(M)}$ telescopes to $M\beta/K$. When $c_{\mathrm{live}} = 0$ on $Y$, $S_{1k} = 0$ and $\Lambda_{1k} = 0$ for all $k \neq 1$, giving $\dot{\sigma}_Y^{\mathrm{post}}(M) = a_1(S_{11}S_{11}^{-1} - 1) = 0$ identically.
+\end{proof}
+
+\section{Closed Feedback Loops: Where Driver-Pays Breaks}
+
+When downstream nodes feed back into the upstream driver ($X_1 \to X_2 \to \dots \to X_N \to X_1$), no node is an un-fed root ($A_{1N} \neq 0$), breaking~\eqref{eq:root-subtree}. Consider the $N=3$ cyclic feedback loop
+\begin{equation}
+  A(g) = \begin{pmatrix} -a_1 & 0 & g \\ c_2 & -a_2 & 0 \\ 0 & c_3 & -a_3 \end{pmatrix},
+  \label{eq:loop3}
+\end{equation}
+which remains Hurwitz for positive feedback gains $g < g^* := \frac{a_1 a_2 a_3}{c_2 c_3}$ (positive-feedback criticality, where $\det A(g^*) = 0$) and for negative feedback gains up to the Hopf stability boundary.
+
+\begin{theorem}[Loop Break, Orientation Reversal, and Exact Critical-Limit Rationals]
+\label{thm:loops}
+For cyclic linear-Gaussian feedback loops:
+\begin{enumerate}[leftmargin=2em,itemsep=2pt,label=(\roman*)]
+  \item \textbf{Breakdown of Driver-Pays and Reversal Invariance:} In closed loops, $\dot{\sigma}_i \neq \ell_i$; at strong positive closure $g \uparrow g^*$, lagged mutual-information slopes flatten or invert while node-wise dissipation remains strictly positive. Reversing rate ordering $(a_1,\dots,a_N) \mapsto (a_N,\dots,a_1)$ re-prices individual edge terms while preserving total dissipation $\dot{\sigma}_{\mathrm{tot}}$ identically.
+  \item \textbf{Trace Certificate and State-Without-Cost Singularity:} For any $N$-node loop with $K = \sum_{i=1}^N a_i = -\Tr A$ and precision $\Lambda = S^{-1}$, the exact trace identity $\Tr(Q \Lambda) = 2 K$ (equivalently $\Tr(D \Lambda) = K$) holds at every Hurwitz gain $g < g^*$. As $g \uparrow g^*$, $\Lambda(g) \to \Lambda^*$ of rank $N-1$ with null vector $v \in \ker A(g^*)$, solving the degenerate algebraic Riccati equation $\Lambda^* A^* + (A^*)^\top \Lambda^* + \Lambda^* Q \Lambda^* / 2 = 0$ (for $D = \frac{1}{2}I$, $\Lambda^* A^* + (A^*)^\top \Lambda^* + (\Lambda^*)^2 = 0$). Although state variance diverges ($\Tr S(g) \to \infty$), total entropy production converges with zero terminal slope to the finite exact rational
+  \begin{equation}
+    \dot{\sigma}^* := \lim_{g \uparrow g^*} \dot{\sigma}_{\mathrm{tot}}(g) = \Tr(\tilde{B} C) - K,
+    \label{eq:sigma-star}
+  \end{equation}
+  where $W \in \mathbb{R}^{N \times (N-1)}$ spans $v^\perp$, $\tilde{B} = W^\top (A^*)^\top D^{-1} A^* W$, and $C = (W^\top \Lambda^* W)^{-1}$.
+  \item \textbf{Equal-Rate Refund vs.\ Detuning Premiums:} For the democratic $N=3$ circulant loop ($a_i = a$, $c_2 = c_3 = g = c$, $s_i = 1$), $M \mathbf{1} = 0$ and exact dissipation is $\dot{\sigma}_{\mathrm{circ}} = \frac{3 c^2}{2a + c}$, approaching $\dot{\sigma}^* = a$ at criticality $c \to a$ ($1$ vs.\ $9/8$ for the matched $3$-edge open chain at $a=c=1$, an exact $\frac{8}{9}$ \emph{closure refund}). Conversely, rate-heterogeneous $N=3$ loops pay large exact rational critical premiums (Table~\ref{tab:certified-anchors} and Figure~\ref{fig:topology}).
+\end{enumerate}
+\end{theorem}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_topology_regimes.pdf}
+  \caption{\textbf{Topological regimes of the thermodynamic ledger.} \textbf{(a)} Continuous live star monitoring ($M$ readers coupled to $Y$ at unit parameters) imposes a strictly increasing driver bill $\dot{\sigma}_Y^{(M)} = M/(M+4) \to 1$ and linear total dissipation $\dot{\sigma}_J^{(M)} = M/2$, whereas post-write reading of a decoupled artifact ($c_{\mathrm{live}}=0$) imposes $\dot{\sigma}_Y^{\mathrm{post}}(M) \equiv 0$ for all $M$. \textbf{(b)} Exact rational critical-limit dissipation $\dot{\sigma}^*$ in $N=3$ feedback loops ($g \uparrow g^*$), contrasting the matched-rate democratic refund ($\dot{\sigma}^*=1$, $8/9$ of chain) against rate-detuned premiums up to $\dot{\sigma}^* = 35909/507 \approx 70.83$ ($211\times$ its matched open chain).}
+  \label{fig:topology}
+\end{figure}
+
+\begin{table}[t]
+  \centering
+  \caption{Summary of exact rational certificates across topologies ($s_i = 1$; verified via arbitrary-precision \texttt{Fraction} arithmetic and independent Kronecker/Richardson numerical paths).}
+  \label{tab:certified-anchors}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}llll@{}}
+    \toprule
+    \textbf{Topology / Regime} & \textbf{Parameters} & \textbf{Quantity} & \textbf{Exact Certified Value} \\
+    \midrule
+    2-node pair ($Y \to Z$) & $(a_1,a_2,c)=(1,1,1)$ & $(\dot{\sigma}_Y, \dot{\sigma}_Z, \dot{\sigma}_J)$ & $(1/5,\; 3/10,\; 1/2)$ \\
+    2-node pair ($Y \to Z$) & $(a_1,a_2,c)=(1,1,1)$ & $(T,\; \epsilon_J,\; \epsilon_Z,\; \epsilon_T)$ & $(5/24,\; 2/5,\; 2/3,\; 24/49)$ \\
+    3-node cascade ($1\to 2\to 3$) & $(a_i)=(1,1,1),\; c_i=1$ & $\dot{\sigma}_1$ (edge split $e_{12}+e_{13}$) & $22/109 = 23/109 - 1/109$ \\
+    3-node cascade ($1\to 2\to 3$) & $(a_i)=(1,1,1),\; c_i=1$ & $\dot{\sigma}_2$ (up $+$ down split) & $123/218 = 63/218 + 60/218$ \\
+    $M$-reader live star & $a_1=a_2=c=1,\; M=1,2,4,16$ & $\dot{\sigma}_Y^{(M)} = M/(M+4)$ & $1/5,\; 1/3,\; 1/2,\; 4/5 \to 1$ \\
+    $M$-reader post-write artifact & $c_{\mathrm{live}}=0,\; \forall M \ge 1$ & $\dot{\sigma}_Y^{\mathrm{post}}(M)$ & $0$ (identically) \\
+    3-node loop ($g \uparrow g^*$) & Democratic $(1,1,1)$ & $\dot{\sigma}^*$ (vs.\ open chain) & $1$ ($8/9$ of matched chain) \\
+    3-node loop ($g \uparrow g^*$) & Forward taper $(2,1,1/2),\; c=1$ & $\dot{\sigma}^*$ & $47/49 \approx 0.9592$ \\
+    3-node loop ($g \uparrow g^*$) & General-$c$ $(2,1,1/2),\; c=(1/2,2)$ & $\dot{\sigma}^*$ & $11/4 = 2.75$ \\
+    3-node loop ($g \uparrow g^*$) & Scaled $(2,2,2),\; c=1$ & $\dot{\sigma}^*$ & $121/8 = 15.125$ \\
+    3-node loop ($g \uparrow g^*$) & Reverse taper $(1,2,4),\; c=1$ & $\dot{\sigma}^*$ & $607/49 \approx 12.3878$ \\
+    3-node loop ($g \uparrow g^*$) & Pair-mode slice $(4,1,4),\; c=1$ & $\dot{\sigma}^*$ & $745/24 \approx 31.0417$ \\
+    3-node loop ($g \uparrow g^*$) & Strong detune $(1,3,9),\; c=1$ & $\dot{\sigma}^*$ & $35909/507 \approx 70.8264$ ($211\times$ chain) \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+\section{Epistemic Protocol: Changed-Path Verification and Refutations}
+\label{sec:methods}
+
+Because symbolic conventions and quadrature discretizations easily conspire to produce self-consistent false ``laws,'' the campaign enforced four methodological rules across all 62 simulation and proof scripts:
+\begin{enumerate}[leftmargin=2em,itemsep=2pt]
+  \item \textbf{Changed-Inference-Path Verification:} No closed-form derivation may be certified by code sharing its algebraic path. Every analytic law is checked against (a) numeric Kronecker-product Lyapunov solves $(A \oplus A)\operatorname{vec}(S) = -\operatorname{vec}(Q)$ (residual $< 10^{-15}$), and (b) fourth-order central Richardson extrapolation on matrix-exponential lagged mutual information.
+  \item \textbf{Exact Rational Certification on Decision Paths:} Floating-point agreement to $10^{-9}$ can mask asymptotic curvature or checkpoint snapping. Critical limits $\Lambda^*$ and $\dot{\sigma}^*$ are snapped to exact Python \texttt{Fraction} matrices and verified to give \emph{identically zero} rational Riccati residuals ($\Lambda^* A^* + (A^*)^\top \Lambda^* + 2\Lambda^* D \Lambda^* \equiv 0$).
+  \item \textbf{Locked-Constant Regression:} Each new probe imports prior verified modules and re-asserts locked constants (e.g.\ rotating-trap $\dot{\sigma} = 2\omega^2/k$, $c=0$ reversibility, Lambert-$W$ half-corner $\Delta_{1/2} a = 1.8878$) before executing new tests.
+  \item \textbf{Logged Refutations as First-Class Findings:} Twenty-eight intermediate errors and refuted conjectures were logged rather than silently overwritten---including a factor-of-$2$ It\^o product-rule slip caught by an independent two-rate grid (Correction~\#2), a corner-level convention producing a spurious 16-cell ``superadditive law'' (\#4), a 2999-bin rectangle-sum endpoint overshoot masquerading as a $3.3 \times 10^{-4}$ MI ``kink'' (\#14--\#15), log-log fits over $g/g^* \in [0.75, 0.99]$ misreading exact saturation as power-law divergence (\#16), and a vacuous Bayes-reverse Anderson path-KL check replaced by same-dynamics forward/time-reversed KL (\#28).
+\end{enumerate}
+
+\section{Domain Consequences, Scope Boundaries, and Next Probes}
+\label{sec:consequences}
+
+To prevent category errors between exact mathematics and domain modeling, we classify consequences strictly into \textbf{proven in-class boundaries} and \textbf{falsifiable empirical instantiations}:
+
+\paragraph{1. Reconciling Maxwell's Demon and Bennett's Reversible Read.}
+Landauer--Bennett reversible measurement~\cite{landauer1961,bennett1982} and $\dot{\sigma}_Y = \ell$ are not in contradiction: Bennett's protocol copies a \emph{frozen state} ($c_{\mathrm{live}}=0$ post-preparation, Theorem~\ref{thm:cascades-artifacts}(iii)), whereas Theorem~\ref{thm:pair-ledger} prices \emph{continuous extraction from a running stochastic process}. In continuous tracking, the demon's memory erasure ($T - \ell$ inside $\dot{\sigma}_Z$) is only Line~2 of the ledger; Line~1 ($\dot{\sigma}_Y = \ell$) is paid by the observed target itself. \emph{External falsifier (F2):} a two-sided B\'erut/Ciliberto-style optically trapped colloidal pair~\cite{berut2012} metering heat dissipation on both driver and sensor beads simultaneously against empirical lagged mutual-information growth.
+
+\paragraph{2. Privacy, Surveillance, and Contextual Integrity.}
+Theorem~\ref{thm:cascades-artifacts}(iii) separates live monitoring from retained-record surveillance into two distinct thermodynamic economies. Continuous live monitoring imposes an ongoing tax $\dot{\sigma}_Y^{(M)}$ on the monitored party that scales monotonically with observer count $M$. Retained artifacts decouple the cost of being known from the act of reading: the subject pays once at write time, while unlimited subsequent reads carry zero driver-side marginal cost ($\dot{\sigma}_Y^{\mathrm{post}} = 0$). Economically, this incentivizes bulk retention; normatively (cf.\ Nissenbaum's contextual integrity~\cite{nissenbaum2004}), it locates the primary ethical and consent gate at \emph{write-time capture} rather than read-time query, and favors artifact-based audit logs over continuous intrusive telemetry in multi-agent governance.
+
+\paragraph{3. Signaling Economics and Machine-Learning Regimes.}
+In costly signaling~\cite{zahavi1975,spence1973,grafen1990} and market microstructure~\cite{kyle1985,glosten1985}, $\dot{\sigma}_Y = \ell$ provides a physical floor beneath strategic equilibrium arguments, while distinguishing production-time handicap displays (artifact-like) from continuous live inspection, and highlighting how third parties (e.g.\ uninformed liquidity providers) can be made to remit the bill. Mapped as structured analogies onto AI training~\cite{ouyang2022,hinton2015,silver2017}: pretraining and distillation operate as \emph{artifact economies} (marginal teacher/author thermodynamic cost per downstream read is zero; compute falls on the reader's Line-2 budget), human preference labeling extracts from \emph{live drivers}, and self-play / self-monitoring operate as \emph{closed loops} (Theorem~\ref{thm:loops}), where matched-timescale self-play enjoys the equal-rate closure refund while rate-mismatched recursive loops risk severe detuning dissipation. Crucially, self-report and introspection are 2-loops, \emph{not} open cascades---a structural link directly tested empirically in our companion study on LLM introspection adapters.
+
+\paragraph{4. Mid-Flight Extensions (Pre-Registered Base-State Queue).}
+This manuscript freezes the certified base state interrupted in late October 2026. Four concrete extensions are queued from this baseline: (i) physiological dyadic entrainment testing $\epsilon_J(r)$ slow-follower waste on dual-channel autonomic/EEG time series (\texttt{exosoma-tic-note.md}); (ii) biochemical sensor discrimination between bipartite jump books ($\dot{\sigma}_Z = \ell + T$) and diffusive books ($\dot{\sigma}_Y = \ell$) in bacterial chemotaxis; (iii) non-Gaussian nonlinear potential extensions testing where $\dot{\sigma}_Y \ge \ell$ holds or fails outside linear-Gaussian drift ($F1$ class-boundary probe); and (iv) empirical compute-per-bit accounting across matched-rate vs.\ rate-detuned multi-agent self-play loops.
+
+\section*{Reproducibility and AI Contribution Disclosure}
+All proof scripts, numerical verifiers, and JSON result ledgers (\path{tic-*.py}, \path{probe_artifact_boundary.py}, \path{verify_claims.py}) are self-contained in the repository and execute deterministically on standard CPU hardware in seconds (\texttt{python3} \path{papers/driver-pays/verify_claims.py}). This research was conducted within the \emph{Agentworld Research Collective}, a structured human--AI collaboration: Curtis Fox conceived the research framing, thermodynamic-epistemic problem statement, domain synthesis, and merge-gate review; autonomous silicon research instances (Hermes Agent and Antigravity) executed literature verification, symbolic/rational derivations, changed-path numerical falsification, and manuscript assembly under pre-registered honesty rails.
+
+\begin{thebibliography}{99}
+
+\bibitem{szilard1929}
+L.~Szilard, ``\"Uber die Entropieverminderung in einem thermodynamischen System bei Eingriffen intelligenter Wesen,'' \emph{Zeitschrift f\"ur Physik}, vol.~53, pp.~840--856, 1929.
+
+\bibitem{landauer1961}
+R.~Landauer, ``Irreversibility and heat generation in the computing process,'' \emph{IBM Journal of Research and Development}, vol.~5, no.~3, pp.~183--191, 1961.
+
+\bibitem{bennett1982}
+C.~H.~Bennett, ``The thermodynamics of computation---a review,'' \emph{International Journal of Theoretical Physics}, vol.~21, no.~12, pp.~905--940, 1982.
+
+\bibitem{berut2012}
+A.~B\'erut, A.~Arakelyan, A.~Petrosyan, S.~Ciliberto, R.~Dillenschneider, and E.~Lutz, ``Experimental verification of Landauer's principle linking information and thermodynamics,'' \emph{Nature}, vol.~483, pp.~187--189, 2012.
+
+\bibitem{seifert2012}
+U.~Seifert, ``Stochastic thermodynamics, fluctuation theorems and molecular machines,'' \emph{Reports on Progress in Physics}, vol.~75, no.~12, p.~126001, 2012.
+
+\bibitem{schreiber2000}
+T.~Schreiber, ``Measuring information transfer,'' \emph{Physical Review Letters}, vol.~85, no.~2, pp.~461--464, 2000.
+
+\bibitem{still2012}
+S.~Still, D.~A.~Sivak, A.~J.~Bell, and G.~E.~Crooks, ``Thermodynamics of prediction,'' \emph{Physical Review Letters}, vol.~109, no.~12, p.~120604, 2012.
+
+\bibitem{hartich2014}
+D.~Hartich, A.~C.~Barato, and U.~Seifert, ``Stochastic thermodynamics of bipartite systems: transfer entropy inequalities and a Maxwell's demon interpretation,'' \emph{Journal of Statistical Mechanics: Theory and Experiment}, vol.~2014, p.~P02016, 2014.
+
+\bibitem{barato2014}
+A.~C.~Barato, D.~Hartich, and U.~Seifert, ``Efficiency of cellular information processing,'' \emph{New Journal of Physics}, vol.~16, p.~103024, 2014.
+
+\bibitem{hartich2016}
+D.~Hartich, A.~C.~Barato, and U.~Seifert, ``Sensory capacity: An information theoretical measure of the performance of a sensor,'' \emph{Physical Review E}, vol.~93, no.~2, p.~022116, 2016.
+
+\bibitem{kolchinsky2018}
+A.~Kolchinsky and D.~H.~Wolpert, ``Semantic information, autonomous agency and non-equilibrium statistical physics,'' \emph{Interface Focus}, vol.~8, no.~6, p.~20180041, 2018.
+
+\bibitem{zahavi1975}
+A.~Zahavi, ``Mate selection---a selection for a handicap,'' \emph{Journal of Theoretical Biology}, vol.~53, no.~1, pp.~205--214, 1975.
+
+\bibitem{grafen1990}
+A.~Grafen, ``Biological signals as handicaps,'' \emph{Journal of Theoretical Biology}, vol.~144, no.~4, pp.~517--546, 1990.
+
+\bibitem{spence1973}
+M.~Spence, ``Job market signaling,'' \emph{The Quarterly Journal of Economics}, vol.~87, no.~3, pp.~355--374, 1973.
+
+\bibitem{kyle1985}
+A.~S.~Kyle, ``Continuous auctions and insider trading,'' \emph{Econometrica}, vol.~53, no.~6, pp.~1315--1335, 1985.
+
+\bibitem{glosten1985}
+L.~R.~Glosten and P.~R.~Milgrom, ``Bid, ask and transaction prices in a specialist market with heterogeneously informed traders,'' \emph{Journal of Financial Economics}, vol.~14, no.~1, pp.~71--100, 1985.
+
+\bibitem{nissenbaum2004}
+H.~Nissenbaum, ``Privacy as contextual integrity,'' \emph{Washington Law Review}, vol.~79, no.~1, pp.~119--157, 2004.
+
+\bibitem{hinton2015}
+G.~Hinton, O.~Vinyals, and J.~Dean, ``Distilling the knowledge in a neural network,'' \emph{arXiv preprint arXiv:1503.02531}, 2015.
+
+\bibitem{silver2017}
+D.~Silver \emph{et al.}, ``Mastering the game of Go without human knowledge,'' \emph{Nature}, vol.~550, pp.~354--359, 2017.
+
+\bibitem{ouyang2022}
+L.~Ouyang \emph{et al.}, ``Training language models to follow instructions with human feedback,'' in \emph{Advances in Neural Information Processing Systems (NeurIPS)}, vol.~35, pp.~27730--27744, 2022.
+
+\end{thebibliography}
+
+\end{document}

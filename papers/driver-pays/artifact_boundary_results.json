@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "reference_cell": {
+    "a1": 1.0,
+    "a2": 1.0,
+    "c": 1.0,
+    "s1": 1.0,
+    "s2": 1.0
+  },
+  "theorem_closed_form": "sigma_Y^(M) = (M * a2 * beta) / (K^2 + M * beta), sigma_J^(M) = M * beta / K",
+  "asymptotic_M_inf_limit": "lim_{M->inf} sigma_Y^(M) = a2 (= 1 at reference cell)",
+  "live_star_regime": [
+    {
+      "M": 1,
+      "sigma_Y_exact_fraction": "1/5",
+      "sigma_Y_float": 0.2,
+      "subtree_learning_rate_richardson": 0.20000000000020002,
+      "per_reader_sigma_Z": 0.3,
+      "total_sigma_joint": 0.5,
+      "lyapunov_residual": 0.0
+    },
+    {
+      "M": 2,
+      "sigma_Y_exact_fraction": "1/3",
+      "sigma_Y_float": 0.33333333333333337,
+      "subtree_learning_rate_richardson": 0.33333333333385173,
+      "per_reader_sigma_Z": 0.33333333333333337,
+      "total_sigma_joint": 1.0,
+      "lyapunov_residual": 0.0
+    },
+    {
+      "M": 3,
+      "sigma_Y_exact_fraction": "3/7",
+      "sigma_Y_float": 0.42857142857142866,
+      "subtree_learning_rate_richardson": 0.42857142857242553,
+      "per_reader_sigma_Z": 0.35714285714285726,
+      "total_sigma_joint": 1.5,
+      "lyapunov_residual": 0.0
+    },
+    {
+      "M": 4,
+      "sigma_Y_exact_fraction": "1/2",
+      "sigma_Y_float": 0.4999999999999999,
+      "subtree_learning_rate_richardson": 0.5000000000023505,
+      "per_reader_sigma_Z": 0.375,
+      "total_sigma_joint": 2.0,
+      "lyapunov_residual": 0.0
+    },
+    {
+      "M": 5,
+      "sigma_Y_exact_fraction": "5/9",
+      "sigma_Y_float": 0.5555555555555555,
+      "subtree_learning_rate_richardson": 0.5555555555567896,
+      "per_reader_sigma_Z": 0.38888888888888884,
+      "total_sigma_joint": 2.499999999999999,
+      "lyapunov_residual": 0.0
+    },
+    {
+      "M": 8,
+      "sigma_Y_exact_fraction": "2/3",
+      "sigma_Y_float": 0.6666666666666663,
+      "subtree_learning_rate_richardson": 0.6666666666706641,
+      "per_reader_sigma_Z": 0.41666666666666685,
+      "total_sigma_joint": 4.000000000000001,
+      "lyapunov_residual": 0.0
+    },
+    {
+      "M": 16,
+      "sigma_Y_exact_fraction": "4/5",
+      "sigma_Y_float": 0.7999999999999997,
+      "subtree_learning_rate_richardson": 0.8000000000045008,
+      "per_reader_sigma_Z": 0.44999999999999973,
+      "total_sigma_joint": 7.999999999999995,
+      "lyapunov_residual": 0.0
+    }
+  ],
+  "post_write_artifact_regime": [
+    {
+      "M": 1,
+      "sigma_Y_post_write": 0.0,
+      "sigma_record_buffer": 0.4098360655737709,
+      "per_reader_sigma_Z": 0.4234972677595624,
+      "marginal_driver_cost_dSigmaY_dM": 0.0
+    },
+    {
+      "M": 2,
+      "sigma_Y_post_write": 0.0,
+      "sigma_record_buffer": 0.5813953488372098,
+      "per_reader_sigma_Z": 0.5426356589147282,
+      "marginal_driver_cost_dSigmaY_dM": 0.0
+    },
+    {
+      "M": 3,
+      "sigma_Y_post_write": 0.0,
+      "sigma_record_buffer": 0.6756756756756764,
+      "per_reader_sigma_Z": 0.6081081081081073,
+      "marginal_driver_cost_dSigmaY_dM": 0.0
+    },
+    {
+      "M": 4,
+      "sigma_Y_post_write": 0.0,
+      "sigma_record_buffer": 0.7352941176470601,
+      "per_reader_sigma_Z": 0.6495098039215682,
+      "marginal_driver_cost_dSigmaY_dM": 0.0
+    },
+    {
+      "M": 5,
+      "sigma_Y_post_write": 0.0,
+      "sigma_record_buffer": 0.7763975155279514,
+      "per_reader_sigma_Z": 0.6780538302277426,
+      "marginal_driver_cost_dSigmaY_dM": 0.0
+    },
+    {
+      "M": 8,
+      "sigma_Y_post_write": 0.0,
+      "sigma_record_buffer": 0.8474576271186456,
+      "per_reader_sigma_Z": 0.7274011299435023,
+      "marginal_driver_cost_dSigmaY_dM": 0.0
+    },
+    {
+      "M": 16,
+      "sigma_Y_post_write": 0.0,
+      "sigma_record_buffer": 0.9174311926605494,
+      "per_reader_sigma_Z": 0.7759938837920489,
+      "marginal_driver_cost_dSigmaY_dM": 0.0
+    }
+  ]
+}
