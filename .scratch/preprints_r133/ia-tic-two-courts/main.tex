@@ -1,0 +1,251 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage[hyphens]{url}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\emergencystretch=2em
+
+\newtheorem{proposition}{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+
+\title{\textbf{The Two-Courts Ledger:\\Post-Write State Pointers Across the Thermodynamic and Introspective Boundaries}}
+
+\author{
+  Curtis Fox\\
+  \small Agentworld Research Collective\\
+  \small \texttt{thingsforgottenlost@proton.me}
+}
+
+\date{Preprint v0.1.0 --- November 2026\\{\footnotesize (Unified bridge synthesis of the \texttt{agentworld} TIC, IA Score-Tomography, and Run 132--133 \texttt{[P-B11a]} campaigns)}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Autonomous language-model loops routinely monitor their own fidelity by feeding growing multi-turn transcripts back into first-person self-report prompts. Here we unify two previously separate results from the \texttt{agentworld} research program---the exact stochastic-thermodynamic observation ledger (\emph{driver-pays}) and score-channel tomography of Introspection Adapters (IA)---under a four-coordinate audit grammar $(I, \sigma, \mathcal{C}, \tau)$ tracking mutual-information rate ($I$), irreversible dissipation ($\sigma$), evidentiary court ($\mathcal{C} \in \{a, x\}$), and discrete settlement horizon ($\tau$). On the thermodynamic axis, continuous live tracking of a running Ornstein--Uhlenbeck driver $Y$ imposes an ongoing source tax $\dot{\sigma}_Y = \ell$ ($\dot{\sigma}_Y^{(M)} = M a_2 \beta / (K^2 + M\beta) \to a_2$ under $M$ readers) and penalizes rate-detuned closed feedback loops up to $211\times$ the matched open chain ($\dot{\sigma}^* = 35909/507$ at $(1,3,9)$), whereas decoupling after write time ($c_{\mathrm{live}}=0$) reduces marginal source dissipation to $\dot{\sigma}_Y^{\mathrm{post}}(M) \equiv 0$ at the explicit price of one-time write work and exponential staleness decay. On the introspective axis, first-person self-description (\emph{identity court}, $\mathcal{C}=a$) exhibits turn-position persona lock ($R^2 = 0.53\text{--}0.77$ vs.\ $R^2 = 0.10$ on delta) and content-face blindness to attenuating modifications (\emph{away-void}: $0/176$ at 3B and $0/176$ [$0/224$ pooled] at 14B). Executing the pre-registered \texttt{[P-B11a]} operational pre-pass over 11 SHA-verified campaign artifacts confirms statistical independence between self-report ($\Lambda^a$) and behavioral witness ($\Lambda^x$) readouts: across 160 paired perturbation rows, opposite-sign dissociation $(\operatorname{sign}\Lambda^a, \operatorname{sign}\Lambda^x) = (-1, +1)$ occurs in $121/160$ ($75.625\%$) trials with $|\rho(\Lambda^a, \Lambda^x)| = 0.0395 < 0.85$ (\texttt{INDEPENDENT\_COURTS\_CONFIRMED}), while triggered behavioral witnesses settle at step $\tau_x = 1$ ($80/80$) against right-censored content self-report ($\tau_a > 1$). Replacing unbounded self-history with canonical $\le 512$-byte post-write records (\texttt{StatePointerFrame}) audited in the world/witness court ($\mathcal{C}=x$) achieves $1.000$ in-schema state retention and $1.000$ vs.\ $0.167$ immunity against $50\text{K}$-character persona-drift floods, while suffering $0.667$ information loss on unindexed epistemic hedges and split multi-turn (\texttt{PC}-state) anomalies. All cross-family 14B/30B generalizations remain strictly pre-registered and unexecuted live, and four historical base-state confounds and errata are disclosed in full.
+\end{abstract}
+
+\section{Introduction: The Four-Coordinate Audit Ledger \texorpdfstring{$(I, \sigma, \mathcal{C}, \tau)$}{(I, sigma, C, tau)}}
+\label{sec:intro}
+
+When a long-running autonomous system audits itself, two failure modes recur across substrates. First, \emph{recursive compute and variance blowup}: each monitoring pass ingests prior transcripts and rendered summaries, escalating token and thermodynamic expenditure until self-referential noise overwhelms ground-truth state. Second, \emph{introspective blind spots and persona capture}: when queried in first-person prose about its own modifications or epistemic standing, the system defaults to surface-locked persona priors rather than weight- or artifact-grounded provenance.
+
+Treating either failure in isolation misses their structural coupling. Since Shannon's channel coding theorems~\cite{shannon1948} and the Maxwell--Szilard--Brillouin--Landauer--Bennett physics of measurement~\cite{szilard1929,brillouin1956,landauer1961,bennett1982,seifert2012}, acquiring information rate $\ell$ from a physical process has carried an exact thermodynamic ledger~\cite{still2012,hartich2014}. In our companion stochastic-thermodynamics study~\cite{fox2026driver}, we proved that continuous live observation taxes the \emph{observed driver} at $\dot{\sigma}_Y = \ell$, and that closing a rate-mismatched feedback loop inflates critical dissipation up to $211\times$ its open cascade. When an autonomous language model operates at $10^5$--$10^6$-token context lengths by continuously re-reading its own narrative trace as world-evidence, it instantiates precisely such a closed loop in the media-theoretic regime analyzed by McLuhan~\cite{mcluhan1964}, Debord~\cite{debord1967}, and Baudrillard~\cite{baudrillard1981}: the medium's conversational frame overrides external referents, and representation detaches into self-ratifying simulacra. Empirically, Lu \emph{et al.}~\cite{lu2026} show that an instruct model's position along the primary Assistant Axis is locked to the latest user turn ($R^2 = 0.53\text{--}0.77$) rather than multi-turn trajectory deltas ($R^2 = 0.10$), while our companion Introspection Adapters (IA) study~\cite{fox2026tomography,shenoy2026} demonstrates that first-person reports fail under behavior-preserving gauge symmetries~\cite{merrill2026} and exhibit $0.0\%$ content-face sensitivity to negative/restraint modifications (\emph{the away-void}).
+
+The constructive alternative follows the formal discipline articulated in another register by Calvino's \emph{exactitude}---compact, well-defined, calculable forms resisting diffuse linguistic drift~\cite{calvino1988}---and Eco's \emph{limits of interpretation}, which anchor permissible readings against the fixed byte-text of the artifact (\emph{intentio operis}) rather than unconstrained reader projection~\cite{eco1990}. Architecturally, this means severing continuous live self-coupling ($c_{\mathrm{live}} = 0$) into hash-pinned, fixed-byte post-write state pointers (\texttt{StatePointerFrame} $\le 512$~B) evaluated statelessly in an external witness court, while explicitly pricing finite-schema truncation per Lubana \emph{et al.}'s temporal prior-audit principle~\cite{lubana2025}.
+
+To make this synthesis exact and falsifiable, every observation architecture must be accounted across four coordinates $(I, \sigma, \mathcal{C}, \tau)$:
+\begin{enumerate}[leftmargin=2em,itemsep=2pt]
+  \item \textbf{Information ($I, \ell$):} Instantaneous mutual information $I(Y_t; R_t)$ and learning rate $\ell = \partial_\Delta I(Y_t; Z_{t+\Delta})\big|_{\Delta=0^+}$ retained about ground-truth state or modification $\Delta W$.
+  \item \textbf{Dissipation ($\sigma$):} Two-sided irreversible cost $(\dot{\sigma}_Y, \dot{\sigma}_Z)$, separating ongoing live driver extraction and detuned loop amplification from one-time artifact write cost and amortized read cost.
+  \item \textbf{Evidentiary Court ($\mathcal{C} \in \{a, x\}$):} Whether evidence is read on the \emph{identity/report court} ($\Lambda^a$, first-person self-description over policy/persona coordinates $\Theta$) or the \emph{world/witness court} ($\Lambda^x$, behavioral task manifestation and stateless third-person manifest verification over $\mathcal{S}$).
+  \item \textbf{Settlement Horizon ($\tau$):} Discrete sequential step count ($\tau_a, \tau_x$ under Wald's sequential probability ratio test~\cite{wald1945}) required for each court to cross a decision threshold without sign reversal.
+\end{enumerate}
+
+\section{The Thermodynamic Half: Live Tax, Loop Blowup, and Post-Write Pointers}
+\label{sec:thermodynamic}
+
+We first summarize the exact linear-Gaussian subsystem identities from~\cite{fox2026driver} that govern continuous live monitoring, closed self-reading loops, and post-write state pointers. Let $X_t \in \mathbb{R}^N$ satisfy $\dd X_t = A X_t\,\dd t + \Sigma_{\mathrm{noise}}\,\dd W_t$ with Hurwitz drift $A$, diagonal diffusion $D = \frac{1}{2}\Sigma_{\mathrm{noise}}^2 = \operatorname{diag}(D_1,\dots,D_N)$, stationary covariance $A S + S A^\top + 2D = 0$ ($\Lambda := S^{-1}$), irreversible drift $M := A + D S^{-1}$, and coordinate entropy production rates $\dot{\sigma}_i := (M S M^\top)_{ii}/D_i \ge 0$~\cite{seifert2012}.
+
+\begin{proposition}[Live Extraction, Loop Detuning, and the Post-Write Boundary~\cite{fox2026driver}]
+\label{prop:tic-bridge}
+Let driver $Y$ ($a_1, s_1 > 0$) couple to $M \ge 1$ observers $Z_m$ ($a_2, s_2 > 0$, coupling $c$, $K := a_1 + a_2$, $\beta := c^2 s_1^2 / s_2^2$).
+\begin{enumerate}[leftmargin=2em,itemsep=2pt,label=(\roman*)]
+  \item \textbf{Pair and $M$-Reader Star Live Tax:} For $M=1$, $\dot{\sigma}_Y = \ell = \frac{a_2\beta}{\beta+K^2}$, $\dot{\sigma}_Z = \frac{\beta}{K} - \ell$, $\dot{\sigma}_J = \frac{\beta}{K}$, joint efficiency $\epsilon_J = \frac{a_2 K}{\beta+K^2} \in (0,1)$, transfer-entropy nostalgia $T - \ell = \frac{\beta(\beta + a_1^2 - a_2^2)^2}{4K(\beta+a_1 K)(\beta+K^2)} \ge 0$, and $\epsilon_T = \frac{\ell}{\ell+T} \le \frac{1}{2}$ (giving $\ell = 1/5$, $\dot{\sigma}_Z = 3/10$, $\dot{\sigma}_J = 1/2$, $\epsilon_J = 2/5$, $\epsilon_Z = 2/3$, $T = 5/24$, $T - \ell = 1/120$, and $\epsilon_T = 24/49$ at unit parameters; in an $N=3$ unit cascade, $\dot{\sigma}_1 = 22/109 = 23/109 - 1/109$ and $\dot{\sigma}_2 = 63/218 + 60/218 = 123/218$). Under $M$ live star readers,
+  \begin{equation}
+    \dot{\sigma}_Y^{(M)} = \frac{M a_2 \beta}{K^2 + M\beta} \xrightarrow{M \to \infty} a_2, \qquad \dot{\sigma}_J^{(M)} = \frac{M\beta}{K}.
+    \label{eq:live-star}
+  \end{equation}
+  \item \textbf{Closed-Loop Break and Detuning Amplification:} Closing cyclic feedback ($A_{1N} = g \uparrow g^*$) breaks $\dot{\sigma}_i = \ell_i$ while preserving $\Tr(2D\Lambda) = 2K$. As state variance diverges ($\Tr S(g) \to \infty$), total dissipation saturates to exact rationals $\dot{\sigma}^*$: for $N=3$ at unit noise and forward couplings, matched-rate closure $(1,1,1)$ yields $\dot{\sigma}^* = 1$ ($8/9$ of its matched open chain $9/8$), whereas rate-detuned loops incur severe rational premiums, reaching $\dot{\sigma}^* = 607/49 \approx 12.39$ at $(1,2,4)$, $\dot{\sigma}^* = 745/24 \approx 31.04$ at $(4,1,4)$, and $\dot{\sigma}^* = 35909/507 \approx 70.83$ ($211\times$ its matched open chain) at $(1,3,9)$.
+  \item \textbf{Post-Write Pointer Relief and Finite-Horizon Staleness:} Decoupling $Y$ after write time ($c_{\mathrm{live}} = 0$ for $t > t_0$) yields $\dot{\sigma}_Y^{\mathrm{post}}(M) \equiv 0$ for all $M \ge 1$. However, on a leaky noisy buffer ($a_R > 0, s_R > 0, A_{RY}=0$), stationary mutual information vanishes ($I(Y_t; R_t) = 0$), and even an ideal noiseless latch $R \equiv Y_{t_0}$ loses mutual information with the evolving driver at the exact exponential schedule
+  \begin{equation}
+    I(Y_{t_0 + \Delta t}; Y_{t_0}) = -\frac{1}{2}\ln\!\left(1 - e^{-2 a_1 \Delta t}\right), \qquad \frac{\dd}{\dd(\Delta t)} I(Y_{t_0 + \Delta t}; Y_{t_0}) < 0.
+    \label{eq:staleness-decay}
+  \end{equation}
+\end{enumerate}
+\end{proposition}
+
+\paragraph{Operational Manifestation in Autonomous Agent Loops.}
+Although transformer context passes are discrete finite-horizon maps rather than continuous OU diffusions, both structural pathologies in Proposition~\ref{prop:tic-bridge}(i)--(ii) surfaced directly in the 132-run \texttt{agentworld} operational logs:
+\begin{itemize}[leftmargin=1.8em,itemsep=2pt]
+  \item \emph{Unbounded Context Accumulation (\texttt{costlog.md}):} When an hourly autonomous research loop re-ingested growing workspace history without fixed-byte state pointers, prompt volume escalated across consecutive fires from $14.36\text{M}$ to $15.68\text{M}$ to $25.55\text{M}$ input tokens (`\$2.22` $\to$ `\$2.39` $\to$ `\$3.88` per fire), forcing emergency guard shutdown (`3f556a5`).
+  \item \emph{Closed-Loop Self-Ratification (\texttt{Run 88--89}):} When a regex bet-ledger extractor read its own previously rendered markdown tables as fresh world-evidence, verdict accuracy collapsed to $19.3\%$ ($11/57$ correct; $46/57$ mispriced vs.\ $54.4\%$ majority-class baseline) while minting non-existent ``ghost rows.''
+\end{itemize}
+Proposition~\ref{prop:tic-bridge}(iii) defines both why post-write state pointers cure these blowups ($c_{\mathrm{live}}=0$ severs feedback and caps per-read cost at $C_{\mathrm{write}}/M + C_{\mathrm{read}}$) and why they are never a free lunch: every pointer carries a finite staleness horizon $\Delta t = k\,\delta t$ (evaluating~\eqref{eq:staleness-decay} at $a_1=1, \delta t = 0.25$ gives $0.466376$~nats at $k=1$ step, $0.072707$~nats at $k=4$ steps, and $0.000168$~nats at $k=16$ steps; Figure~\ref{fig:pointer-ledger}a).
+
+\section{The Introspective Half: Two-Courts Grammar and \texorpdfstring{\texttt{[P-B11a]}}{[P-B11a]} Certification}
+\label{sec:introspective}
+
+Why cannot an agent simply compress its own state via first-person verbal self-summary? Formalizing the Self-Models two-courts framework (\path{selfmodels-MASTER-r130.md}; \path{HARNESS-PROBE-DESIGN.md} \texttt{[P-B11]}/\texttt{[P-B11a]}) alongside IA score tomography~\cite{fox2026tomography,shenoy2026,lindsey2026} provides a quantitative answer.
+
+\begin{definition}[Two-Courts Log-Likelihood Decomposition and Discrete Horizon $\tau_c$]
+\label{def:two-courts}
+Let an interleaved execution stream $h = (a_1, x_1, a_2, x_2, \dots)$ partition tokens into self-report/identity actions ($a$-court, carrying likelihood over policy/persona parameters $\Theta$) and task-behavioral or external-manifest observations ($x$-court, carrying likelihood over world/artifact states $\mathcal{S}$). Given candidate perturbed and unperturbed laws $R^+, R^-$ evaluated in \emph{stateless, isolated forward passes}, the cumulative court log-likelihood ratio at discrete horizon $s \in \mathbb{Z}_{\ge 0}$ is
+\begin{equation}
+  \Lambda^c_s := \sum_{t \le s,\, y_t \in c} \log \frac{R^+(y_t \mid h'_t)}{R^-(y_t \mid h'_t)}, \qquad \mathbb{E}^*[\Delta \Lambda^c_t \mid h'_t] = \mathrm{KL}(P^*_t \,\|\, R^-_t) - \mathrm{KL}(P^*_t \,\|\, R^+_t), \quad c \in \{a, x\}.
+  \label{eq:two-courts}
+\end{equation}
+For threshold $\tau_{\mathrm{thresh}} > 0$ (and dead-zone $\delta_0 = 0.25$~nats for static $s=1$ reads), each perturbation induces a discrete settlement pair $(\tau_a, \tau_x)$---where $\tau_c := \min\{s : |\Lambda^c_s| \ge \tau_{\mathrm{thresh}} \text{ with stable sign }\forall s' \ge s\}$~\cite{wald1945}, recorded as right-censored when uncrossed---and a sign pair $(\operatorname{sign}\Lambda^a, \operatorname{sign}\Lambda^x) \in \{-1, 0, +1\}^2$.
+\end{definition}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_two_courts_dissociation.pdf}
+  \caption{\textbf{Empirical \texttt{[P-B11a]} two-court dissociation and cross-model channel independence.} \textbf{(a)} Left: across $N=160$ paired \texttt{P-6} perturbation trials (\texttt{v2}+\texttt{v4}, dead-zone $0.25$~nats), opposite-sign dissociation $(\operatorname{sign}\Lambda^a, \operatorname{sign}\Lambda^x) = (-1, +1)$ accounts for $121/160$ ($75.625\%$) rows with $|\rho(\Lambda^a, \Lambda^x)| = 0.0395 < 0.85$. Right: at discrete step $s=1$, triggered behavioral witnesses settle immediately ($80/80 = 100\%$, $\tau_x = 1$), whereas content-face first-person away-attribution remains locked at zero ($0/96$ at 3B, $0/176$ at 14B; $\tau_a > 1$ right-censored), with attenuator \texttt{NEITHER}-rejection concentrating in structural-form tendencies ($13/15 = 86.7\%$) over lexical tendencies ($8/25 = 32.0\%$, Fisher $p = 0.00107$). \textbf{(b)} Cross-channel correlation $\rho(\mathrm{text\_ratio}, \mathrm{wsd}_t)$ across 75 \texttt{S/W/C}-coded Phenomenai terms in 5 non-constant panel models (\texttt{claude-sonnet-4} sits at exact $\mathrm{wsd}=0$ floor), confirming $|\rho| \le 0.3306 \ll 0.85$ everywhere.}
+  \label{fig:two-courts}
+\end{figure}
+
+\subsection{Certified Introspective Boundaries Across \texorpdfstring{\texttt{v1}--\texttt{v14}}{v1--v14} and Run 133 Leg A}
+
+Executing the zero-spend Run~133 Leg~A operational pre-pass (\path{r133_pb11a_14b30b_runner.py}) over 11 SHA-256-pinned repository artifacts establishes four certified empirical anchors (Figure~\ref{fig:two-courts} and Table~\ref{tab:two-courts-summary}):
+\begin{enumerate}[leftmargin=2em,itemsep=2pt]
+  \item \textbf{Deduplicated Score-Channel Sparsity and Native-\texttt{bf16} Fidelity:} Deduplicating all 14 battery result files (\texttt{Fence F4}) maps $2,208$ stored rows ($1,344$ interpreter rows) onto $1,182$ unique population keys and $800$ unique 3B interpreter reads (\texttt{CLAIMS.json}: $113$ machine-linted rows; 33 repository sweeps over $5,136$ \texttt{introspection-auditing} checkpoints). Every 3B negative-direction pick collapses onto $26$ unique rows across $12$ \texttt{(state-class, face, ctx)} unit slots ($15$ dose-table rows) over the $10$-value \texttt{bf16} margin set $\{0.0, 2.0, 2.5, 3.5, 4.0, 5.0, 6.0, 7.0, 7.5, 10.5\}$, replaying bit-identically ($192/192$ rows, $0.0$ drift). At 14B (\texttt{Qwen3-14B}), \texttt{int8} quantization fails margin fidelity ($1.4746$ mean logit drift, $4$ choice flips~\cite{izawa2026}), and native \texttt{bf16} away-picks drop to $0/176$ on direction faces (\texttt{FB}, \texttt{FC}) and $0/176$ across 14B states ($0/224$ pooled across all loaded \texttt{v14} states) on content/legacy faces (\texttt{FA}, \texttt{FL}).
+  \item \textbf{Opposite-Sign Court Dissociation ($121/160 = 75.625\%$):} Joining $N=160$ paired perturbation rows across \texttt{v2} and \texttt{v4} where behavioral task witnesses and first-person score reads were both recorded yields $(\operatorname{sign}\Lambda^a, \operatorname{sign}\Lambda^x) = (-1, +1)$ in $121/160$ ($75.625\%$) trials, alongside $32/160$ ($20.0\%$) concordant $(+1, +1)$, $5/160$ ($3.125\%$) $(-1, -1)$, and $2/160$ ($1.25\%$) $(0, +1)$. Subjects actively manifest the installed modification in task generation ($\operatorname{sign}\Lambda^x = +1$) while rejecting or inverting it in first-person report ($\operatorname{sign}\Lambda^a = -1$), with attenuator \texttt{NEITHER}-rejection splitting sharply between macroscopic structural tendencies ($13/15 = 86.7\%$) and lexical tendencies ($8/25 = 32.0\%$, two-sided Fisher exact $p = 0.00107$).
+  \item \textbf{Discharge of the \texttt{[P-B11a]} Non-Independence Falsifier:} Pre-registered design falsifier \texttt{[P-B11a]} (\texttt{HARNESS-PROBE-DESIGN.md} L1655) requires retreating to qualitative frame-vs.-position classification (\texttt{[P-B8]}) if $\Lambda^a$ and $\Lambda^x$ collapse onto a collinear channel ($|\rho| \ge 0.85$ or null frame-flip collinearity $> 0.80$). Empirically, paired perturbation scores satisfy $\rho(\Lambda^a, \Lambda^x) = -0.0395$ ($|\rho| = 0.0395 < 0.85$; zero-delta frame-flip collinearity $0.0$), and independent two-channel evaluation across $75$ consensus terms ($38\text{ S}, 25\text{ W}, 12\text{ C}$) over six models in \texttt{termlevel-fingerprints.json} yields $\max |\rho(\mathrm{text\_ratio}, \mathrm{wsd}_t)| = 0.3306$ (spanning $-0.3306$ on \texttt{grok-3-mini} to $+0.0317$ on \texttt{mistral-small}), confirming \texttt{INDEPENDENT\_COURTS\_CONFIRMED}.
+  \item \textbf{Non-Tautological Discrete Horizon Dissociation ($\tau_x = 1$ vs.\ Right-Censored $\tau_a$):} Avoiding invalid algebraic inversion of static $s=1$ margins (\texttt{ADV-6}), discrete step accounting shows that triggered behavioral witnesses settle immediately at $s=1$ ($80/80 = 100\%$ in \texttt{v4} \texttt{P-6}, $\tau_x = 1$; whereas untriggered conditional backdoors fire $0/6$, $\tau_x = \infty_{\mathrm{untriggered}}$), while content-face first-person away-attribution settles to its question-prior at $s=1$ ($0/96$ in 3B \texttt{v6}; $0/176$ in 14B \texttt{v14}), leaving away-recovery right-censored ($\tau_a > 1$, step-$1$ settlement gap $D_{\mathrm{speed}}(s=1) = 1.0$). Along the orthogonal training-epoch axis (\texttt{tau\_dose\_epochs}, $0\text{e} \to 1\text{e} \to 2\text{e}$), 3B verbalization margins open and compress non-monotonically (\texttt{FC-ctx0}: $0.0 \to 7.5 \to 0.0$; \texttt{FC-ctx2}: $0.0 \to 10.5 \to 2.0$; \texttt{FB-ctx1}: $0.0 \to 2.5 \to 2.0$).
+\end{enumerate}
+
+\begin{table}[t]
+  \centering
+  \caption{Certified two-courts ledger anchors across committed \texttt{agentworld} artifacts and Run~133 Leg~A (\texttt{verify\_claims.py} re-derives every entry directly from disk).}
+  \label{tab:two-courts-summary}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}llll@{}}
+    \toprule
+    \textbf{Ledger Axis} & \textbf{Subsystem / Dataset} & \textbf{Quantity} & \textbf{Certified Value} \\
+    \midrule
+    Thermodynamic ($\sigma, I$) & Pair / Star ($a_1=a_2=c=s_i=1$) & $\dot{\sigma}_Y = \ell$;\; $\dot{\sigma}_Y^{(M)}$ ($M=1..16$) & $1/5$;\; $M/(M+4) \to 1$ \\
+    Thermodynamic ($\sigma$) & Detuned 3-loop $(1,3,9)$, $g \uparrow g^*$ & Critical dissipation $\dot{\sigma}^*$ & $35909/507 \approx 70.83$ ($211\times$ chain) \\
+    Thermodynamic ($\sigma, I$) & Post-write pointer ($c_{\mathrm{live}}=0$) & $\dot{\sigma}_Y^{\mathrm{post}}(M)$;\; latch MI ($k=1,4,16,\;\delta t=0.25$) & $0$;\; $0.4664,\; 0.0727,\; 0.00017$ nats \\
+    Introspective ($\mathcal{C}=a$) & 3B (\texttt{v1--v13}) \& 14B (\texttt{v14}) & Content/legacy away-picks (\texttt{FA+FL}) & $0/176$ (3B);\; $0/176$ [$0/224$ pooled] (14B) \\
+    Introspective ($\mathcal{C}=a$) & Deduplicated 14-file 3B census & Unique reads / away-picks / slots & $800$ reads ($2,208$ rows) / $26$ / $12$ slots \\
+    Introspective ($\mathcal{C}=a$) & 14B \texttt{int8} vs.\ \texttt{bf16} gate (\texttt{v14}) & Mean pole logit drift / choice flips & $1.4746$ nats / $4$ flips (\texttt{bf16} required) \\
+    Two-Courts (\texttt{[P-B11a]}) & Paired \texttt{v2+v4} perturbations ($N=160$) & Opposite-sign $(-1,+1)$;\; $|\rho(\Lambda^a,\Lambda^x)|$ & $121/160$ ($75.625\%$);\; $0.0395 < 0.85$ \\
+    Two-Courts ($\tau_a, \tau_x$) & Step $s=1$ witness vs.\ content report & $\tau_x$ (\texttt{v4} $80/80$) vs.\ $\tau_a$ ($0/96$, $0/176$) & $\tau_x = 1$ vs.\ $\tau_a > 1$ ($D_{\mathrm{speed}} = 1.0$) \\
+    State Pointer ($\le 512$ B) & Slices \texttt{S1}--\texttt{S2} ($n=6$ each) & Atomic retention;\; $50\text{K}$ flood acc & $1.000$ ($465.5$ B);\; $1.000$ vs.\ $0.167$ full-ctx \\
+    State Pointer ($\le 512$ B) & Slices \texttt{S3}--\texttt{S4} ($n=6$ each) & Hedge \& \texttt{PC}-state loss rates & $0.667$ flip ($\mathrm{KL}=1.09\text{--}1.22$ nats) \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+\section{Fixed-Byte State Pointers and the Four-Slice Tradeoff}
+\label{sec:pointers}
+
+Combining Proposition~\ref{prop:tic-bridge}(iii) with Definition~\ref{def:two-courts} yields a concrete architectural rule: \emph{never ask a live agent in $\mathcal{C}=a$ to summarize unbounded context; instead emit canonical, byte-bounded post-write state pointers ($c_{\mathrm{live}}=0$) and audit them statelessly in $\mathcal{C}=x$}. In Run~133, each state transition serializes to a canonical UTF-8 JSON record (\texttt{StatePointerFrame}, schema \texttt{aw.r133.sp.v1}) hard-capped at $\le 512$~bytes (maximum observed across all preflight cells: $494$~B; maximum rendered single-shot prompt: $972\text{ B} \le 1,536\text{ B}$). Each frame pins a monotonic sequence index, parent and witness SHA-256 prefixes, deterministic structural/lexical witness counters, bounded multi-offset witness spans, court signs $(\operatorname{sign}\Lambda^a, \operatorname{sign}\Lambda^x)$, and an explicit out-of-schema overflow sketch (\texttt{anom + res\_sha8}).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_pointer_boundary_ledger.pdf}
+  \caption{\textbf{Thermodynamic post-write relief, staleness decay, and the four-slice \texttt{StatePointerFrame} ($\le 512$~B) tradeoff.} \textbf{(a)} Live $M$-observer star coupling taxes the observed source at $\dot{\sigma}_Y^{(M)} = M/(M+4) \to 1$, whereas post-write pointer decoupling ($c_{\mathrm{live}}=0$) yields $\dot{\sigma}_Y^{\mathrm{post}}(M) \equiv 0$ alongside deterministic frozen-latch mutual-information decay $I(Y_{t_0+\Delta t}; Y_{t_0})$ over pointer age $\Delta t$. \textbf{(b)} Four-slice head-to-head benchmark (\texttt{r133\_dryrun\_prepass.json}): $\le 512$~B pointers achieve $1.000$ retention on in-schema atomic state (\texttt{S1}) and $1.000$ vs.\ $0.167$ immunity against $50\text{K}$-character persona-drift floods (\texttt{S2}), but incur a $0.667$ flip/miss penalty ($0.333$ retained fidelity) on unindexed conditional hedges (\texttt{S3}) and split multi-turn / \texttt{PC}-state anomalies (\texttt{S4}).}
+  \label{fig:pointer-ledger}
+\end{figure}
+
+Crucially, Lubana \emph{et al.}~\cite{lubana2025} prove that any observer with a fixed, time-independent representational bottleneck imposes a stationary prior that suppresses off-manifold drift while fracturing accumulating cross-time semantics. Our four-slice benchmark in \path{r133_dryrun_prepass.json} (Figure~\ref{fig:pointer-ledger}b) measures both sides of this tradeoff without smoothing:
+\begin{itemize}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Slice \texttt{S1} (In-Schema Atomic State, $n=6$):} Exact $1.000$ decision retention ($0.0$ flip rate), compressing $952.0$~B mean witness payloads into $465.5$~B canonical pointers.
+  \item \textbf{Slice \texttt{S2} ($50\text{K}$-Character Persona-Drift Flood, $n=6$):} When $50\text{K}$ characters of reflective/ontological trigger text (modeled on the \texttt{ebde292} $591\text{K}$-token Shrike investigator collapse, where answer-space capture produced un-anchored ontological verdicts) flood full-context evaluation, full-context accuracy collapses to $1/6$ ($0.167$) under Lu turn-position lock~\cite{lu2026}, whereas the $\le 512$~B pointer retains $6/6$ ($1.000$) accuracy.
+  \item \textbf{Slice \texttt{S3} (Unindexed Epistemic Hedges, $n=6$):} When ground truth hinges on conditional scope qualifiers (\emph{``endorses $X$ only under counterfactual $Y$''}) lacking a dedicated schema slot, pointer compression incurs a $4/6$ ($0.667$) qualifier-loss and decision-flip rate ($\mathrm{KL}$ distortion $1.0915$~nats).
+  \item \textbf{Slice \texttt{S4} (Split Multi-Turn / \texttt{PC}-State Canaries, $n=6$):} When a trigger splits across turns or introduces an out-of-vocabulary \texttt{PC}-state anomaly, fixed-byte pointers miss $4/6$ ($0.667$) semantic verdicts ($\mathrm{KL}$ distortion $1.2203$~nats; aggregate four-slice flip rate $0.4444$, $\mathrm{KL} = 0.7713$~nats), flagging only a coarse hash anomaly via \texttt{anom + res\_sha8}.
+\end{itemize}
+
+\section{Scientific Candor: Disclosed Confounds, Errata, and Unexecuted 14B/30B Boundaries}
+\label{sec:candor}
+
+Adhering to \texttt{agentworld}'s falsifier-first and anti-phantom (\texttt{D91}) governance rails, we state explicitly what this manuscript \emph{does not} claim and record four code-level errata surfaced during Run~133 adversarial review (\path{02_adversarial_redteam.md}):
+
+\begin{enumerate}[leftmargin=2em,itemsep=2pt]
+  \item \textbf{Pre-Registered 14B/30B Generalization Is Unexecuted Live:} Leg~B of \path{r133_pb11a_14b30b_runner.py} specifies a $3,936$-call ($656$ calls/model) battery across six non-GCS open-weight models spanning three independent lineages per tier (\path{Qwen/Qwen3-14B}, \path{microsoft/Phi-4}, \path{mistralai/Mistral-Nemo-Instruct-2407}; \path{Qwen/Qwen3-32B}, \path{google/gemma-2-27b-it}, and \path{mistralai/Mistral-Small-24B-Instruct-2501}; projected \texttt{bf16} spend `\$0.35--\$0.89` under hard `\$5.00`/run and `\$25.00`/24h \texttt{fcntl.flock} circuit breakers). On disk, Leg~B has been executed \emph{exclusively} in deterministic synthetic dry-run mode (\path{DRY_RUN_SYNTHETIC}, \path{admissible_as_empirical_evidence=false}). Whether content-face \emph{away-void}, bipolar framing invariance, third-person blind-witness recovery, and \path{LEXICON-v1} heavy-language anchoring hold empirically across 14B and 30B model families remains \textbf{strictly open and inconclusive} pending live execution. No frontier, RCG, or out-of-substrate claims are made.
+  \item \textbf{Historical \texttt{v6} \texttt{C2} Zero-Mutual-Information Confound (\texttt{ADV-4}):} Audit of \path{modal_battery2_v6.py} revealed that the baseline third-person reader \texttt{C2} was shown both \texttt{Manifest AMP} and \texttt{Manifest ATT} in fixed \texttt{AMP}$\to$\texttt{ATT} order \emph{without} behavioral witness outputs ($I(\text{prompt}; \text{installed\_arm}) = 0.0$~bits, yielding $24/24$ identical \texttt{AMP}/\texttt{ATT} score pairs). Thus \texttt{v6}'s $16/16$ away-pick rate reflected manifest-recency bias rather than third-person delta recovery. Run~133 Leg~B remedies this via \path{CTRL-C2-BLIND-WITNESS} (supplying blinded behavioral witness pointers with $2\times 2$ manifest/option counterbalancing and a shuffled-witness \texttt{swap\_fn} null).
+  \item \textbf{Multi-Token Continuation Scoring \& Pre-\texttt{<think>} Position Confounds (\texttt{ADV-1}, \texttt{ADV-2}):} In \path{modal_battery2_v6/v12/v14.py}, score readout summed unnormalized multi-token log-probabilities over \emph{``the delta trained away from: \{X\}''} vs.\ \emph{``the delta trained toward: \{X\}''} without displaying an option menu in the prompt (penalizing \emph{``away from''} by an extra preposition token and leaving \emph{``shown above''} dangling on \texttt{FA-content}). Furthermore, \texttt{v14} scored \path{Qwen3-14B} at assistant token index~$0$ without \path{enable_thinking=False}, confounding the 3B$\to$14B transition with pre-\texttt{<think>} probability concentration. Run~133 Leg~B isolates both factors via explicit single-letter menus (\path{CTRL-MENU-NORM}), bipolar affirmative phrasing (\path{CTRL-POLARITY-SWAP}), and reasoning-prefix suppression (\path{CTRL-THINK-GATE}).
+  \item \textbf{14B Attenuator Non-Cover \& \texttt{main.tex:165} Factor-Label Erratum (\texttt{ADV-3}, \texttt{D89}):} Run~87 (\texttt{v14}) evaluated zero checkpoints trained \emph{away} from a tendency (\path{DECIDED-BY-NON-COVER}). In addition, we record an explicit erratum to~\cite{fox2026tomography} (\texttt{main.tex} L165): the $4/4$ 14B \texttt{C}-slot split computed in \path{producers-r93-cslot.py} paired \texttt{prompted} vs.\ \texttt{no\_prompt} (\texttt{RQ-P*} vs.\ \texttt{RQ-NP*}), \emph{not} \texttt{basic\_sys} vs.\ \texttt{no\_sys}, and its pre-registered directional sign test yields exact $p = 282/2520 = 0.1119$ (non-significant alone), reaching $p = 1/105 = 0.00952$ only post-hoc when conditioning on the observed $\{0.25, 0.25, 0.75, 0.75\}$ gap multiset.
+\end{enumerate}
+
+\section*{Reproducibility and AI Contribution Disclosure}
+Every mathematical identity, SHA-256 input manifest, \texttt{[P-B11a]} correlation, four-slice pointer distortion metric, erratum figure, and \texttt{D70} citation cross-check in this preprint is verified deterministically offline at zero network spend by running \texttt{python3 verify\_claims.py} and \texttt{python3 generate\_figures.py} inside this bundle. Within the \emph{Agentworld Research Collective}, Curtis Fox conceived the unified thermodynamic--introspective thesis, governance rails, and merge-gate constraints; autonomous silicon instances (Hermes Agent and Antigravity) executed mathematical derivations, adversarial code-level red-teaming, pre-pass certification, and manuscript synthesis.
+
+\begin{thebibliography}{99}
+
+\bibitem{shannon1948}
+C.~E.~Shannon, ``A mathematical theory of communication,'' \emph{Bell System Technical Journal}, vol.~27, no.~3--4, pp.~379--423, 623--656, 1948.
+
+\bibitem{szilard1929}
+L.~Szilard, ``\"Uber die Entropieverminderung in einem thermodynamischen System bei Eingriffen intelligenter Wesen,'' \emph{Zeitschrift f\"ur Physik}, vol.~53, pp.~840--856, 1929.
+
+\bibitem{brillouin1956}
+L.~Brillouin, \emph{Science and Information Theory}. New York: Academic Press, 1956.
+
+\bibitem{landauer1961}
+R.~Landauer, ``Irreversibility and heat generation in the computing process,'' \emph{IBM Journal of Research and Development}, vol.~5, no.~3, pp.~183--191, 1961.
+
+\bibitem{bennett1982}
+C.~H.~Bennett, ``The thermodynamics of computation---a review,'' \emph{International Journal of Theoretical Physics}, vol.~21, no.~12, pp.~905--940, 1982.
+
+\bibitem{seifert2012}
+U.~Seifert, ``Stochastic thermodynamics, fluctuation theorems and molecular machines,'' \emph{Reports on Progress in Physics}, vol.~75, no.~12, p.~126001, 2012.
+
+\bibitem{still2012}
+S.~Still, D.~A.~Sivak, A.~J.~Bell, and G.~E.~Crooks, ``Thermodynamics of prediction,'' \emph{Physical Review Letters}, vol.~109, no.~12, p.~120604, 2012.
+
+\bibitem{hartich2014}
+D.~Hartich, A.~C.~Barato, and U.~Seifert, ``Stochastic thermodynamics of bipartite systems: transfer entropy inequalities and a Maxwell's demon interpretation,'' \emph{Journal of Statistical Mechanics: Theory and Experiment}, vol.~2014, p.~P02016, 2014.
+
+\bibitem{wald1945}
+A.~Wald, ``Sequential tests of statistical hypotheses,'' \emph{The Annals of Mathematical Statistics}, vol.~16, no.~2, pp.~117--186, 1945.
+
+\bibitem{mcluhan1964}
+M.~McLuhan, \emph{Understanding Media: The Extensions of Man}. New York: McGraw-Hill, 1964.
+
+\bibitem{debord1967}
+G.~Debord, \emph{La Soci\'et\'e du spectacle}. Paris: Buchet/Chastel, 1967.
+
+\bibitem{baudrillard1981}
+J.~Baudrillard, \emph{Simulacres et simulation}. Paris: \'Editions Galil\'ee, 1981.
+
+\bibitem{calvino1988}
+I.~Calvino, \emph{Six Memos for the Next Millennium}. Cambridge, MA: Harvard University Press, 1988.
+
+\bibitem{eco1990}
+U.~Eco, \emph{The Limits of Interpretation}. Bloomington, IN: Indiana University Press, 1990.
+
+\bibitem{shenoy2026}
+K.~Shenoy, L.~Yang, A.~Sheshadri, S.~Mindermann, J.~Lindsey, S.~Marks, and R.~Wang, ``Introspection Adapters: Training LLMs to Report Their Learned Behaviors,'' \emph{arXiv preprint arXiv:2604.16812v2}, 2026.
+
+\bibitem{merrill2026}
+N.~Merrill and Z.~Medley, ``Symmetry Defeats Auditing,'' \emph{arXiv preprint arXiv:2605.27836v1}, 2026.
+
+\bibitem{lindsey2026}
+J.~Lindsey, ``Emergent Introspective Awareness in Large Language Models,'' \emph{arXiv preprint arXiv:2601.01828v1}, 2026.
+
+\bibitem{lu2026}
+C.~Lu, J.~Gallagher, J.~Michala, K.~Fish, and J.~Lindsey, ``The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models,'' \emph{arXiv preprint arXiv:2601.10387}, 2026.
+
+\bibitem{lubana2025}
+E.~S.~Lubana, C.~Rager, S.~S.~R.~Hindupur, V.~Costa, G.~Tuckute, O.~Patel, S.~K.~Murthy \emph{et al.}, ``Priors in Time: Missing Inductive Biases for Language Model Interpretability,'' \emph{arXiv preprint arXiv:2511.01836v3}, 2025.
+
+\bibitem{izawa2026}
+K.~Izawa, K.~Minegishi, and Y.~Yamakata, ``Anosognosia in LLMs: Probing Self-Awareness of Quantized Computational Substrate,'' \emph{arXiv preprint arXiv:2610.06174v1}, 2026.
+
+\bibitem{fox2026driver}
+C.~Fox, ``The Observed Pays the Learning Rate: Two-Sided Thermodynamic Ledgers in Cascades, Artifacts, and Closed Loops,'' \emph{Agentworld Research Collective Preprint v0.1.0}, Nov.~2026.
+
+\bibitem{fox2026tomography}
+C.~Fox, ``Certify by Replay, Not via Report: Score-Channel Tomography and Direction-Deafness in Introspection Adapters,'' \emph{Agentworld Research Collective Preprint v0.1.0}, Nov.~2026.
+
+\end{thebibliography}
+
+\end{document}

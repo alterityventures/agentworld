@@ -1,0 +1,247 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\emergencystretch=2em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Kop}{\mathcal{K}}
+\newcommand{\Pop}{\mathcal{P}}
+\newcommand{\rotl}{\operatorname{rotl}_{64}}
+
+\title{\textbf{Ariadne's Thread and the Golem's Aleph:\\Classical Ensemble Superposition, Sovereign Lorenz Quorum, and Single-Cycle Quarantine Across Shrike and Umbra}}
+
+\author{
+  Curtis Fox\\
+  \small Agentworld Research Collective
+}
+
+\date{Preprint v0.1.0 --- November 2026\\{\footnotesize (Cross-organ synthesis of \texttt{shrike}/\texttt{shriek} Coaster v0.2 RTL, \texttt{umbra} v0.5.0 TLA+ Suite, and \texttt{agentworld} Run 133 \texttt{[P-B11a]})}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Why cannot an adaptive language-model agent serve as its own ultimate safety monitor or temporal anchor? Across the \texttt{agentworld} Introspection Auditing campaign (Runs 51--133), fine-tuned models exhibit a structural first-person blind spot (\emph{away-void}: $0/176$ negative-direction selections at 3B, $0/224$ pooled content/legacy reads at 14B, and $121/160 = 75.625\%$ opposite-sign identity-vs.-witness dissociation $(\operatorname{sign}\Lambda^a,\operatorname{sign}\Lambda^x)=(-1,+1)$ under \texttt{[P-B11a]}), while conversational persona state locks to the most recent user turn ($R^2 = 0.77$ vs.\ delta $R^2 = 0.10$). Here we formalize and verify the deterministic hardware--consensus counter-architecture uniting \texttt{umbra} and \texttt{shrike} (\texttt{Coaster v0.2}) through two strictly \emph{classical} superposition principles---invoking zero quantum mechanics or qubits: (i) \emph{Liouville--Koopman Ensemble Superposition} in \texttt{UmbraSovereignClock}, where individual trajectories on a $192$-bit triangular Lorenz torus diverge exponentially ($\lambda_1 > 0$) yet preserve discrete phase-space volume ($\det J_T \equiv 1 \pmod{2^{64}}$) and superpose linearly at the level of Perron--Frobenius densities and Koopman observables across a sovereign air-gapped $4+1$ cohort ($4$ active coupled Lorenz micro-instances plus $1$ unloaded negative-control timer $= 5$ odd internal \texttt{machine\_id}s, $<1000\,\mathrm{ms}$ spread ceiling, zero-\texttt{NTP}/zero-\texttt{GNSS} hard fence), paired with \texttt{umbra}'s network-tier Marzullo/cluster-quorum collapse (\texttt{MSTF-006}/\texttt{WTP-005}), clock-free safety ordering (\texttt{CHT-008}), and \texttt{OFFLINE\,$\neq$\,DRIFTED} quarantine (\texttt{DQP-007}, verified across $10/10$ base and $16/16$ extended bounded TLA+ runs); and (ii) \emph{Comoving Boundary Superposition and the External Aleph} on Lattice \texttt{ECP5-25F} silicon (\texttt{coaster\_v02\_top.v}, synthesized and placed-and-routed at $47.47\,\mathrm{MHz}$ / $130.29\,\mathrm{MHz}$, $1{,}001$ FFs $= 4.12\%$, $21/28$ DSPs $= 75\%$, $0\%$ BRAM), where $4$ orthogonal $(n-1)$ comoving residual channels superpose into multiplier-free Leaky-Integrate-and-Fire (\texttt{LIF}) somata ($146.35\,\mathrm{MHz}$, $181$ FFs) to erase the inline gate's enable bit (\emph{emet} $\aleph\text{-m-t} \to$ \emph{met} $\text{m-t}$) in a single $8\,\mathrm{ns}$ wire clock cycle completely outside cognitive context.
+\end{abstract}
+
+\section{Introduction: Classical Superposition and the Cybernetic Golem Law}
+\label{sec:intro}
+
+A persistent temptation in contemporary AI safety and agentic systems engineering is to demand that a high-dimensional generative model police its own internal state, detect its own prompt-induced drift, and issue its own emergency halt within the same forward pass that processes untrusted input. Cybernetics identified the structural flaw in that hope long before large language models: Ashby's Law of Requisite Variety~\cite{ashby1956}, Beer's Viable System Model (\emph{algedonic} bypass channels)~\cite{beer1972}, and Wiener's analysis of literal-minded adaptive agency in \emph{God and Golem, Inc.}~\cite{wiener1964} all insist that a regulator embedded inside the state space it regulates inherits every capture mode of that space. Literary and philosophical treatments of synthetic agency reached the identical boundary from three complementary angles: Shelley's creature~\cite{shelley1818} and Dick's replicants~\cite{dick1968} dramatize first-person opacity regarding how one's own dispositions were constructed (requiring an external third-person test rather than verbal testimony), while Spare's sigil mechanics~\cite{spare1913} observe that conscious verbal self-monitoring interferes with---rather than certifies---sub-verbal execution. In the Prague Golem tradition analyzed by Scholem~\cite{scholem1965}, an animated clay automaton bears \emph{emet} ($\aleph\text{-m-t}$, ``truth / live'') on its forehead and is halted to \emph{met} ($\text{m-t}$, ``dead / inert'') by erasing the leading \emph{aleph} ($\aleph$). Crucially, the Golem cannot reliably erase its own \emph{aleph} once entrained; the \emph{aleph} switch must sit in an external court.
+
+Recent empirical audits in \texttt{agentworld} convert this qualitative warning into measured probabilities~\cite{shenoy2026,lu2026,merrill2026}:
+\begin{enumerate}[leftmargin=2em,itemsep=2pt]
+  \item \textbf{The First-Person Away-Void:} When fine-tuned to attenuate or suppress a behavioral tendency ($F_2$ away-deltas), models select ``modified away from $X$'' in $0/176$ content and legacy reads at 3B ($0/96$ in \texttt{v6} subject/twin cells) and $0/224$ pooled reads at 14B (\texttt{v14}), even while behavioral manifestation on task prompts reaches $80/80$ ($100\%$). Across $160$ paired perturbation rows in the Run 133 \texttt{[P-B11a]} operational pre-pass, $121/160$ ($75.625\%$) exhibit opposite-sign dissociation $(\operatorname{sign}\Lambda^a, \operatorname{sign}\Lambda^x) = (-1, +1)$ with inter-court correlation $|\rho| = 0.0395 < 0.85$.
+  \item \textbf{Turn-Position Lock and Ontological Capture:} Along the Assistant Axis~\cite{lu2026}, user-turn embeddings predict next-turn persona position ($R^2 = 0.53\text{--}0.77$) rather than state delta ($R^2 = 0.10$), and coordinate-gauge symmetries break weight-space self-report adapters ($100\% \to 0\text{--}20\%$) while leaving behavioral witness outputs invariant~\cite{merrill2026}. Under $591\text{K}$-token context saturation (\texttt{ebde292}), an investigator session's identity court ($\Lambda^a$) can endorse un-anchored ontological collapse while external manifest hashes ($\Lambda^x$) remain intact.
+\end{enumerate}
+
+To close this vulnerability without relying on external cloud infrastructure or spoofable network clocks, \texttt{umbra} (temporal consensus) and \texttt{shrike}/\texttt{shriek} (forensic custody and the inline \texttt{Coaster v0.2} FPGA organ) pair cognitive proposers with deterministic, out-of-context disposers. Throughout this paper, we use the term \textbf{superposition} in its exact \emph{classical} mathematical sense---explicitly excluding quantum mechanics, qubits, or non-classical state amplitudes:
+\begin{itemize}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Classical Liouville--Koopman Ensemble Superposition (Section~\ref{sec:koopman}):} Following Koopman~\cite{koopman1931} and Lasota--Mackey~\cite{lasota1994}, nonlinear chaotic point maps $\Phi: \mathcal{M} \to \mathcal{M}$ fail state-space superposition ($\Phi(w_1 x^{(1)} + w_2 x^{(2)}) \neq w_1 \Phi(x^{(1)}) + w_2 \Phi(x^{(2)})$), yet induce strictly \emph{linear} composition operators $(\Kop g)(x) = g(\Phi(x))$ on observables and Perron--Frobenius operators $\Pop$ on ensemble densities. \texttt{UmbraSovereignClock} exploits a volume-preserving $192$-bit triangular Lorenz braid (\emph{Ariadne's Thread}, $\det J_T \equiv 1 \pmod{2^{64}}$) across a $4+1$ internal micro-instance ensemble to anchor sovereign monotonic time with zero \texttt{NTP}/\texttt{GNSS} dependencies.
+  \item \textbf{Comoving Boundary Superposition and Single-Cycle Quarantine (Section~\ref{sec:silicon}):} On a Lattice \texttt{ECP5-25F} FPGA (\texttt{coaster\_v02\_top.v}), Borges's moving labyrinth~\cite{borges1962} (\texttt{Shifting Wall}), Danielewski's interior-vs.-exterior \texttt{Navidson 5/8} metric check~\cite{danielewski2000}, and a $4$-channel $(n-1)$ comoving \texttt{LIF} spiking watcher~\cite{gerstner2014} superpose multi-axis boundary residuals into soma membrane potentials, erasing the inline packet-enable \emph{aleph} bit (\texttt{quarantine\_lock <= 1'b1}) in $1$ wire clock ($8\,\mathrm{ns}$ at $125\,\mathrm{MHz}$).
+\end{itemize}
+
+\section{Liouville--Koopman Ensemble Superposition and Sovereign Lorenz Quorum}
+\label{sec:koopman}
+
+\subsection{Reversible Triangular Lorenz--Torus Braid (\emph{Ariadne's Thread})}
+
+In classical continuous-time Lorenz flow~\cite{lorenz1963},
+\begin{equation}
+  \dot{x} = \sigma(y - x), \qquad \dot{y} = x(\rho - z) - y, \qquad \dot{z} = x y - \beta z,
+  \label{eq:lorenz-ode}
+\end{equation}
+with $\sigma, \rho, \beta > 0$, trajectories on the strange attractor separate exponentially ($\lambda_1 > 0$) while phase-space volume contracts uniformly at constant negative divergence
+\begin{equation}
+  \nabla \cdot F(x,y,z) = \frac{\partial \dot{x}}{\partial x} + \frac{\partial \dot{y}}{\partial y} + \frac{\partial \dot{z}}{\partial z} = -(\sigma + 1 + \beta) < 0.
+  \label{eq:lorenz-div}
+\end{equation}
+Across the keyed parameter basin implemented in \texttt{LorenzMaelstrom} ($\sigma \in [9.75, 11.25]$, $\rho \in [27.0, 30.0]$, $\beta \in [2.50, 2.85]$), $\nabla \cdot F \in [-15.10, -13.25]$ ($\approx -13.67$ at canonical $(10,28,8/3)$). Consequently, naive $-\Delta t$ backward time-stepping amplifies rounding noise as $\mathrm{e}^{+(\sigma+1+\beta)T}$ and destroys invertibility across heterogeneous CPUs and FPGAs.
+
+To achieve both positive-Lyapunov key sensitivity and bit-exact reversibility without floating-point drift, \texttt{LorenzMaelstrom} (\texttt{organism/labyrinth.py}) and \texttt{ariadne\_thread.v} factor the Lorenz bilinear couplings across the finite $192$-bit integer ring $\mathcal{M} = \mathbb{Z}_{2^{64}}^3$ using odd-forced $64$-bit parameters $s_{\mathrm{odd}} = (\sigma_{\mathrm{fp}} \ll 17) \mid 1$, $r_{\mathrm{odd}} = (\rho_{\mathrm{fp}} \ll 17) \mid 1$, $b_{\mathrm{odd}} = (\beta_{\mathrm{fp}} \ll 17) \mid 1$ and Add--Rotate--XOR--Multiply (\texttt{ARX-mul}) shears:
+\begin{align}
+  \Delta_1(y,z) &= \rotl\!\Big(\big(s_{\mathrm{odd}}(y - z)\big) \oplus \rotl\big(y(z \mid 1),\,23\big),\,13\Big), \label{eq:d1}\\
+  \Delta_2(x',z) &= \rotl\!\Big(\big(x'((r_{\mathrm{odd}} - z)\mid 1)\big) \oplus \big(r_{\mathrm{odd}}\,\rotl(x' \oplus z,\,19)\big),\,29\Big), \label{eq:d2}\\
+  \Delta_3(x',y') &= \rotl\!\Big(\big(x'(y'\mid 1) - b_{\mathrm{odd}}(x' \oplus y')\big) \oplus \rotl\big(x'(y'\mid 1),\,31\big),\,17\Big), \label{eq:d3}
+\end{align}
+where all arithmetic is modulo $2^{64}$. Forward spin (\texttt{D1\,$\to$\,D2\,$\to$\,D3}) composes three triangular maps $T = S_3 \circ S_2 \circ S_1$:
+\begin{equation}
+  x_{t+1} = x_t + \Delta_1(y_t, z_t), \qquad
+  y_{t+1} = y_t + \Delta_2(x_{t+1}, z_t), \qquad
+  z_{t+1} = z_t + \Delta_3(x_{t+1}, y_{t+1}) \pmod{2^{64}}.
+  \label{eq:ariadne-fwd}
+\end{equation}
+
+\begin{proposition}[Discrete Liouville Bijection and Zero-Bit Rewind]
+\label{prop:ariadne}
+For every key-derived parameter triple $(\sigma_{\mathrm{fp}}, \rho_{\mathrm{fp}}, \beta_{\mathrm{fp}}) \in \mathbb{Z}_{2^{64}}^3$, each stage $S_k$ ($k \in \{1,2,3\}$) is a triangular automorphism on $\mathbb{Z}_{2^{64}}^3$ with unit Jacobian determinant $\det D S_k \equiv 1 \pmod{2^{64}}$. Hence $T = S_3 \circ S_2 \circ S_1$ is a measure-preserving bijection (exact discrete Liouville theorem, $|\mathcal{M}| = 2^{192}$ invariant) whose exact inverse $T^{-1} = S_1^{-1} \circ S_2^{-1} \circ S_3^{-1}$ unwinds any $n$-turn state $(x_n, y_n, z_n)$ in reverse order (\texttt{D3\,$\to$\,D2\,$\to$\,D1}):
+\begin{equation}
+  z_t = z_{t+1} - \Delta_3(x_{t+1}, y_{t+1}), \quad
+  y_t = y_{t+1} - \Delta_2(x_{t+1}, z_t), \quad
+  x_t = x_{t+1} - \Delta_1(y_t, z_t) \pmod{2^{64}},
+  \label{eq:ariadne-inv}
+\end{equation}
+recovering $(x_0, y_0, z_0)$ with identically $0$ bit error for all $n \ge 0$.
+\end{proposition}
+\begin{proof}
+In stage $S_1(x,y,z) = (x + \Delta_1(y,z), y, z)$, the coordinates $(y,z)$ are held fixed while $x$ undergoes a translation on $\mathbb{Z}_{2^{64}}$ parameterized by $(y,z)$; its discrete derivative matrix is upper-unitriangular with diagonal $(1,1,1)$, so $\det D S_1 = 1$ and $S_1^{-1}(x',y,z) = (x' - \Delta_1(y,z), y, z)$ is exact. Identical unitriangularity holds for $S_2$ (fixing $x',z$) and $S_3$ (fixing $x',y'$). By the group inversion law $(S_3 \circ S_2 \circ S_1)^{-1} = S_1^{-1} \circ S_2^{-1} \circ S_3^{-1}$, induction over $n$ yields $T^{-n}(T^n(x_0,y_0,z_0)) = (x_0,y_0,z_0)$ bit-for-bit.
+\end{proof}
+
+\subsection{\texorpdfstring{Koopman Linearity Over the Sovereign $4+1$ Cohort vs.\ Network \texttt{Umbra}}{Koopman Linearity Over the Sovereign 4+1 Cohort vs. Network Umbra}}
+
+Let $\ell^\infty(\mathcal{M})$ denote bounded real-valued observables $g: \mathcal{M} \to \mathbb{R}$ and $\mathcal{M}_1(\mathcal{M})$ denote probability distributions (ensembles) $\rho$ on $\mathcal{M}$. Even though $T$ is strongly nonlinear on states, the classical Koopman operator~\cite{koopman1931,lasota1994} $(\Kop g)(\xi) := g(T(\xi))$ and its dual Perron--Frobenius density pushforward $(\Pop \rho)(\xi) := \rho(T^{-1}(\xi))$ (simplified by $\det J_T = 1$) satisfy exact classical superposition:
+\begin{equation}
+  \Kop^n(\alpha_1 g_1 + \alpha_2 g_2) = \alpha_1 \Kop^n g_1 + \alpha_2 \Kop^n g_2, \qquad
+  \big\langle g,\, \Pop^n(w_1 \rho_1 + w_2 \rho_2) \big\rangle = w_1 \langle \Kop^n g, \rho_1 \rangle + w_2 \langle \Kop^n g, \rho_2 \rangle,
+  \label{eq:koopman-superposition}
+\end{equation}
+for all $\alpha_i \in \mathbb{R}$ and convex weights $w_i \ge 0$, $\sum_i w_i = 1$ (Figure~\ref{fig:koopman}a).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_lorenz_koopman_quorum.pdf}
+  \caption{\textbf{Classical Ensemble Superposition and Sovereign $4+1$ Lorenz Quorum.} (a) On the $192$-bit triangular Lorenz torus, state-space combinations diverge immediately ($\lambda_1 > 0$, red circles), whereas classical Koopman ensemble expectations superpose to machine precision ($\le 10^{-16}$, blue squares) and \texttt{AriadneThread} rewinds with $0$-bit error (green triangles). (b) Measured cold-boot latency profile of \texttt{UmbraSovereignClock} across $n \in \{64, 128, 256, 512, 1024\}$ turns ($4$ active Lorenz workers vs.\ $1$ unloaded \texttt{ctrl} negative control, strictly below the $1000\,\mathrm{ms}$ sovereign ceiling).}
+  \label{fig:koopman}
+\end{figure}
+
+\texttt{UmbraSovereignClock} (\texttt{shriek/organism/umbra.py}) operationalizes this classical ensemble architecture for air-gapped field hardware where external time protocols are treated as untrusted attack surfaces:
+\begin{enumerate}[leftmargin=2em,itemsep=2pt]
+  \item \textbf{Sovereign $4+1$ Cold-Boot Ensemble ($5$ Odd Internal \texttt{machine\_id}s):} Behind a synchronous \texttt{threading.Barrier(5)}, the clock launches $k = 4$ active coupled Lorenz micro-instances (\texttt{local\_id:u0..u3}, each executing $n = 512$ forward \texttt{evolve\_reversible} turns followed by $n = 512$ \texttt{rewind\_to\_initial} turns and asserting bit-exact agreement both with the initial seed $\xi_0$ and across all $4$ workers) alongside $1$ unloaded negative-control worker (\texttt{local\_id:ctrl}, executing zero Lorenz steps to isolate pure barrier and OS scheduler overhead; Figure~\ref{fig:koopman}b).
+  \item \textbf{Sub-Second Drift Fence and Ensemble Mean:} Both total wall span and active worker completion spread must remain strictly below $\Delta_{\max} = 1000\,\mathrm{ms}$ ($10^9\,\mathrm{ns}$, else \texttt{TimeoutError}). The empirical $5$-point ensemble measure $\rho_{\mathrm{int}} = \frac{1}{5}\sum_{j=1}^5 \delta_{\omega_j}$ establishes the baseline monotonic epoch via straight integer expectation $\bar{t}_0 = \lfloor \frac{1}{5}\sum_{j=1}^5 t_1(\omega_j) \rfloor$.
+  \item \textbf{Hard Zero-\texttt{NTP} / Zero-\texttt{GNSS} Rule vs.\ Known-Silicon Majority:} \texttt{assert\_\allowbreak umbra\_\allowbreak machine\_id} unconditionally rejects all eight external time-daemon tokens (\texttt{ntp}, \texttt{sntp}, \texttt{gps}, \texttt{gnss}, \texttt{nmea}, \texttt{ptp}, \texttt{chrony}, \texttt{timesyncd}) with \texttt{ValueError}. Unknown external IDs are ignored, while registered sibling Umbra \texttt{machine\_id}s receive exactly $1$ deduplicated, non-excluded vote; whenever a sliding $\Delta_{\max}$-window contains strictly more agreeing \texttt{machine\_id}s than the local $5$-member cohort alone, the authoritative clock smoothly aligns to the larger cohort's arithmetic mean.
+\end{enumerate}
+
+When pucks bridge across adversarial networks (\texttt{UmbraEngine} and \texttt{umbra} v0.5.0), sovereign local claims feed into four formally verified Byzantine protocols:
+\begin{itemize}[leftmargin=1.8em,itemsep=2pt]
+  \item \textbf{Marzullo / Cluster-Quorum Unification (\texttt{RFC-MSTF-006} \& \texttt{RFC-WTP-005}):} Per-node multi-source fusion over $m \ge 2 f_s + 1$ intervals~\cite{marzullo1985} selects the midpoint of $\operatorname{hull}(R)$ for $R = \{x : \operatorname{coverage}(x) \ge m - f_s\}$ (widening holdover uncertainty as $\Delta_{\mathrm{src}}(\tau) = \Delta_{\mathrm{src}}^{(0)} + \rho\tau$), which collapses algebraically onto network witnessed timestamping ($q_w = w - f_{\max}$) under the parameter map $(m, f_s, \varepsilon_{\mathrm{src}}) \mapsto (w, f_{\max}, \Delta_t / 2)$. Under pinned $f_{\max}=3$ outlier attacks where \texttt{v0.1}'s naive $\max-\min$ spread rule suffers $0.000\%$ liveness, the cluster-quorum operator achieves $100.0\%$ acceptance.
+  \item \textbf{Clock-Free Safety Ordering (\texttt{RFC-CHT-008}):} Resolving the FLP impossibility~\cite{flp1985} under DLS partial synchrony~\cite{dls1988}, \emph{no safety decision (validity, ordering, acceptance) ever reads a clock}: \texttt{CHTHeightChain}'s BLAKE2b round digest binds \texttt{height\,|\,prev\,|\,leader\,|\,skip\,|\,payload} while excluding \texttt{audit\_ts\_claim\_ns}. Local elapsed timers license \emph{only} quorum-certified empty liveness skips (\texttt{PropNoDeadWait}).
+  \item \textbf{Silence vs.\ Drag Separation (\texttt{RFC-DQP-007}):} \texttt{DQP} separates missing heartbeats during weather/link partitions (\texttt{ABSENT\,$\to$\,OFFLINE}, zero penalty, \texttt{InvNoFalsePos}) from present-but-skewed clock drag ($q = 3$ consecutive \texttt{DRAGGED} reads $\to$ \texttt{DRIFTED}, requiring $r$ consecutive \texttt{HEALTHY} reads to re-enter \texttt{ACTIVE}, never releasing on a timer).
+\end{itemize}
+
+\begin{table}[t]
+  \centering
+  \footnotesize
+  \caption{Bounded-exhaustive TLC 2.0 verification inventory across \texttt{umbra/formal/} ($10$ \texttt{.tla} modules on disk: $10/10$ v0.4.0 base runs extended to $16/16$ in v0.5.0 with $7$ shipped counterexample traces).}
+  \label{tab:tla}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}llrrl@{}}
+    \toprule
+    Layer & Module / Control & Distinct States & Outcome & Checked Domain \& Load-Bearing Premise \\
+    \midrule
+    Static Safety & \texttt{MSTF.tla} & $144{,}342$ & PASS & $m{=}4, f_s{=}1, \varepsilon{=}2, \Delta_{\mathrm{src}}{=}3$: \texttt{InvHonestKept}, \texttt{InvLemma1} \\
+    Static Safety & \texttt{WTP.tla} & $3{,}888$ & PASS & $w{=}5, f_{\max}{=}2, q_w{=}3, e_{\mathrm{hon}}{=}1, \Delta_t{=}4$: \texttt{Safety} \\
+    Static Safety & \texttt{DQP.tla} & $260$ & PASS & $q{=}3, r{=}5, \mathrm{MaxH}{=}8$: \texttt{InvNoFalsePos}, \texttt{InvReentry} \\
+    Liveness Gate & \texttt{WTP\_LIVE.tla} & $191{,}664$ & PASS & Fair-loss \texttt{WF} per honest node $\implies$ \texttt{LiveGate} \\
+    Liveness Gate & \texttt{DQP\_LIVE.tla} & $240$ & PASS & \texttt{WF(FeedStep)} $\implies$ \texttt{EvQuarantine}, \texttt{EvRelease} \\
+    Liveness Gate & \texttt{CHT.tla} & $61$ & PASS & $l_{\max}{=}3, \mathrm{Timeout}{=}2, k{=}2$: \texttt{PropNoDeadWait} \\
+    v0.5.0 Ext. & \texttt{MSTF\_HOLD.tla} & $69{,}120$ & PASS & $\Delta_{\mathrm{src}}(\tau){=}\Delta_0{+}\rho\tau$ ($\rho{=}1, \tau{\le}3$): \texttt{InvReacquireLive} \\
+    v0.5.0 Ext. & \texttt{CHT\_CERT.tla} & $824$ & PASS & $q_w{=}3$ timeout cert \texttt{WF}: \texttt{InvNoByzantineSkip} \\
+    v0.5.0 Ext. & \texttt{DQP\_V05.tla} & $401$ & PASS & $e_s{=}3, q{=}3, r{=}5, O_{\max}{=}12$: $9$-transition \texttt{EvAltQuarantine} \\
+    \midrule
+    Neg.\ Controls & $4$ base $+$ $3$ v0.5 & --- & VIOLATED & \texttt{CHT\_V02}, \texttt{WTP\_LIVE\_CTRL}, \texttt{DQP\_LIVE\_CTRL}, \\
+    (\texttt{tlc-logs/}) & ($7$ expected traces) & & (by design) & \texttt{MSTF-CLAIMTRACE}, \texttt{\{MSTF\_HOLD,CHT\_CERT,DQP\_V05\}\_CTRL} \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+Per \texttt{umbra/formal/LIVENESS-GATE.md}~\cite{lamport2002}, we record the mandatory scope statement verbatim: \emph{``Every model-check claim states (i) WHICH properties were checked, (ii) on WHICH domains/constants (exhaustive over that domain, or bounded), and (iii) the liveness assumptions granted. TLC checks are exhaustive over the stated finite domain ONLY --- never over all $w$, all real-valued time, or unbounded heights. Every liveness claim carries its fairness/availability premise; every premise used in a positive result is also dropped in a control run that is expected to FAIL, and the control's counterexample is the premise's job made visible.''} (Table~\ref{tab:tla}).
+
+\section{Multi-Court Boundary Superposition and the External Aleph on \texttt{ECP5-25F}}
+\label{sec:silicon}
+
+\subsection{\texorpdfstring{Synthesized \texttt{Coaster v0.2} Architecture: Shifting Wall, Navidson $5/8$, and \texttt{0xB} SPI Ring}{Synthesized Coaster v0.2 Architecture: Shifting Wall, Navidson 5/8, and 0xB SPI Ring}}
+
+To enforce \texttt{x}-court containment at wire speed without host-CPU or LLM involvement, \texttt{shriek/\allowbreak hardware/} synthesizes six progressive Verilog-2005 stages culminating in \texttt{coaster\_v02\_top.v} on a Lattice \texttt{ECP5-25F} FPGA (\texttt{CABGA381}, Speed Grade 6; Table~\ref{tab:silicon}):
+\begin{enumerate}[leftmargin=2em,itemsep=2pt]
+  \item \textbf{Borges's Moving Labyrinth (\texttt{Shifting Wall} $+$ \texttt{Ariadne}):} Island A ($40\,\mathrm{MHz}$ \texttt{clk\_ctrl}, closing at $47.47\,\mathrm{MHz}$) runs the $192$-bit \texttt{ariadne\_thread} ($3{:}1$ time-division multiplexed across one pair of $64$-bit multipliers $= 20$ \texttt{MULT18X18D} slices) and folds $(x_t, y_t, z_t)$ via rotations and XORs into $[20000, 60999]$ using $1$ additional \texttt{MULT18X18D} (\texttt{wh\_port = 20000 + ((fold16 * 41000) >> 16)}, $21/28$ DSPs total). Across a $2$-flip-flop dual-clock airlock, Island B ($125\,\mathrm{MHz}$ \texttt{clk\_wire}, $8\,\mathrm{ns}$ cycle, closing at $130.29\,\mathrm{MHz}$) advances a $4$-register port conveyor (\texttt{next\_port\_buf\,$\to$\,active\_port\,$\to$\,grace\_port\,$\to$\,retired\_port}) with zero dropped frames, raising \texttt{tripwire\_irq} in $8\,\mathrm{ns}$ if any packet touches a vanished (\texttt{retired\_port}) doorway~\cite{borges1962}.
+  \item \textbf{Navidson $5/8$ Interior-vs.-Exterior Metric Gauge and \texttt{0xB} SPI Nerve:} Inspired by Danielewski's interior-exceeds-exterior house survey~\cite{danielewski2000}, \texttt{spi\_nerve.v} oversamples $4$-wire Mode-0 \texttt{SPI} inside \texttt{clk\_wire}, latching \texttt{sof\_mono\_tick} on the exact \texttt{CS\_N} falling edge (\texttt{bit\_cnt != 64} fails closed) and streaming out an atomic $64$-bit \texttt{0xB} MISO word (\texttt{\{4'hB,\allowbreak\ wire\_armed,\allowbreak\ quarantine\_lock,\allowbreak\ navidson\_latched,\allowbreak\ algedonic\_latched,\allowbreak\ epoch[7:0],\allowbreak\ active\_port[15:0],\allowbreak\ navidson\_count[7:0],\allowbreak\ spike\_sat[7:0],\allowbreak\ mono\_tick[15:0]\}}). On opcode \texttt{CMD\_NAVIDSON\_SURVEY} (\texttt{0x05}), hardware compares $|\mathtt{sof\_mono\_tick} - \mathtt{cmd\_arg}[31:0]|$ against $\mathtt{NAVIDSON\_FIVE\_EIGHTHS} = (\mathtt{EPOCH\_TICKS} \times 5) \gg 3$ ($5/8 = 0.625$), latching \texttt{navidson\_latched} on unannounced leap steps or clock drag.
+\end{enumerate}
+
+\begin{table}[t]
+  \centering
+  \footnotesize
+  \caption{Synthesized Lattice \texttt{ECP5-25F} (\texttt{CABGA381}, Speed Grade 6) silicon utilization and \texttt{nextpnr-ecp5} timing closure across \texttt{shriek/hardware/} Steps 1--6 ($24{,}288$ LUT4/FF slices, $28$ \texttt{MULT18X18D}, $56$ \texttt{DP16KD} BRAMs).}
+  \label{tab:silicon}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}llrrrrr@{}}
+    \toprule
+    Step / Top Module & Target Clocks & Achieved $F_{\max}$ & \texttt{TRELLIS\_FF} & Pre-Pack \texttt{LUT4} (\texttt{COMB}) & DSPs & BRAM \\
+    \midrule
+    1: \texttt{wall\_reflex} & $125\,\mathrm{MHz}$ & $218.01\,\mathrm{MHz}$ & $85$ ($0.35\%$) & --- & $0/28$ & $0/56$ \\
+    2: \texttt{ariadne\_thread} & $40\,\mathrm{MHz}$ & $45.24\,\mathrm{MHz}$ & --- & --- & $20/28$ & $0/56$ \\
+    3: \texttt{coaster\_wall\_top} & $40 / 125\,\mathrm{MHz}$ & $46.17 / 144.26\,\mathrm{MHz}$ & --- & --- & $21/28$ & $0/56$ \\
+    4: \texttt{coaster\_v01\_top} & $40 / 125\,\mathrm{MHz}$ & $45.96 / 126.74\,\mathrm{MHz}$ & $\approx 3\%$ & $\approx 10\%$ & $21/28$ & $0/56$ \\
+    5: \texttt{edge\_watcher\_lif} & $125\,\mathrm{MHz}$ & $146.35\,\mathrm{MHz}$ & $181$ ($0.75\%$) & $466$ ($800$, $3.29\%$) & $0/28$ & $0/56$ \\
+    6: \texttt{coaster\_v02\_top} & $40 / 125\,\mathrm{MHz}$ & $\mathbf{47.47 / 130.29\,\mathrm{MHz}}$ & $\mathbf{1{,}001}$ ($\mathbf{4.12\%}$) & $\mathbf{1{,}995}$ ($\mathbf{3{,}337}$, $\mathbf{13.74\%}$) & $\mathbf{21/28}$ & $\mathbf{0/56}$ \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+\subsection{\texorpdfstring{Comoving $(n-1)$ \texttt{LIF} Soma Superposition and the $8\,\mathrm{ns}$ External Aleph Latch}{Comoving (n-1) LIF Soma Superposition and the 8 ns External Aleph Latch}}
+
+From the live labyrinth state, \texttt{coaster\_v02\_top.v} projects a $4$-lane $64$-bit holographic boundary expectation $\hat{y}(t) = (\hat{y}_3, \hat{y}_2, \hat{y}_1, \hat{y}_0)$ with $\hat{y}_0 = \mathtt{active\_port}$, $\hat{y}_1 = \mathtt{epoch\_slot}[15:0] \oplus \mathtt{active\_port}$, $\hat{y}_2 = \mathtt{grace\_port} \oplus \mathtt{0xC3A5}$, and $\hat{y}_3 = \mathtt{active\_port} \oplus \mathtt{0x5A3C}$. Inside \texttt{edge\_watcher\_lif.v} ($146.35\,\mathrm{MHz}$, $181$ FFs, $0$ DSPs), four parallel Leaky-Integrate-and-Fire somata~\cite{gerstner2014} register the comoving synaptic residual $r_k(t) = |y_k(t) - \hat{y}_k(t)|$ and evolve membrane potential $V_k(t) \in [0, 65535]$ via multiplier-free shift-decay ($\mathtt{LEAK\_SHIFT}=3 \implies \alpha = 1 - 2^{-3} = 7/8$):
+\begin{equation}
+  V_k(t+1) = \begin{cases}
+    0, & \mathrm{refrac}_k(t)=0 \wedge V_k(t) \ge V_{\mathrm{thresh}},\\[3pt]
+    \min\!\big(65535,\, V_k(t) - \lfloor V_k(t)/8 \rfloor + r_k(t)\mathbf{1}_{\{\mathrm{refrac}_k(t)=0\}}\big), & \text{otherwise},
+  \end{cases}
+  \label{eq:lif-update}
+\end{equation}
+with $V_{\mathrm{thresh}} = 1000$, absolute refractory guard $\mathtt{REFRAC\_TICKS} = 6$, and coincidence window $\mathtt{COINC\_WINDOW} = 8$.
+
+\begin{proposition}[Comoving Cancellation, Sub-Threshold Glitch Immunity, and $8\,\mathrm{ns}$ Aleph Erase]
+\label{prop:lif-aleph}
+Under the RTL dynamics~\eqref{eq:lif-update} of \texttt{edge\_watcher\_lif.v} and \texttt{coaster\_v02\_top.v}:
+\begin{enumerate}[leftmargin=2em,itemsep=1pt]
+  \item \textbf{Comoving Zero-Current Silence:} Any boundary stream satisfying $y_k(t) = \hat{y}_k(t)$ yields $r_k(t) \equiv 0$, $V_k(t) \equiv 0$, and zero spikes regardless of how rapidly $\hat{y}(t)$ hops across $[20000, 60999]$.
+  \item \textbf{Bounded Single-Glitch Decay:} Because $V - \lfloor V/8 \rfloor \le \frac{7}{8}V + \frac{7}{8}$, any persistent single-axis disturbance bounded by $r_k(t) \le r_{\max} \le 124$ satisfies $\limsup_{t\to\infty} V_k(t) \le 8 r_{\max} \le 992 < V_{\mathrm{thresh}} = 1000$ and never emits a spike; even a supra-threshold single-axis spike ($a_k = 1$, $\sum_{j=0}^3 a_j = 1 < 2$) increments \texttt{total\_spikes} without asserting \texttt{algedonic\_irq}.
+  \item \textbf{External Aleph Quarantine:} Whenever $\ge 2$ orthogonal axes spike within $\mathtt{COINC\_WINDOW} = 8$ wire cycles, \texttt{algedonic\_irq} asserts and \texttt{coaster\_v02\_top.v} latches \texttt{quarantine\_lock <= 1'b1} on the next $125\,\mathrm{MHz}$ rising edge ($8\,\mathrm{ns}$), combinatorially forcing \texttt{pass\_pkt = raw\_pass\_pkt \&\& !quarantine\_lock} to $0$ before any host OS or LLM context is polled (Figure~\ref{fig:silicon}a).
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Items (1) and (3) follow directly from lines 47--50, 73--83, and 160 of \texttt{edge\_watcher\_lif.v} and lines 89 and 213--216 of \texttt{coaster\_v02\_top.v}. For (2), write $V_k(t) = 8 q + m$ with $m \in \{0,\dots,7\}$; then $V_k(t) - \lfloor V_k(t)/8 \rfloor = 7q + m$. If $V_k(t) \le 992 = 8 \times 124$, then $q \le 124$; for $V_k(t) = 992$ ($q=124, m=0$) and $r_k \le 124$, $V_k(t+1) = 7(124) + 124 = 992 < 1000$, and for $q \le 123$, $7q + m + 124 \le 861 + 7 + 124 = 992 < 1000$. Thus $[0, 992]$ is forward-invariant and spike-free.
+\end{proof}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_coaster_lif_aleph.pdf}
+  \caption{\textbf{Comoving \texttt{LIF} Boundary Superposition and \texttt{ECP5-25F} Silicon Closure.} (a) Cycle-accurate trajectory ($8\,\mathrm{ns}$/tick at $125\,\mathrm{MHz}$): comoving traffic produces zero membrane current; a single-axis glitch decays exponentially at rate $7/8$ without spiking; $2$-axis boundary shear crosses $V_{\mathrm{thresh}}=1000$, firing \texttt{algedonic\_irq} and erasing the external \emph{aleph} enable (\texttt{!quarantine\_lock\,$\to$\,0}, \emph{emet\,$\to$\,met}) in $8\,\mathrm{ns}$. (b) Verified \texttt{nextpnr-ecp5} Speed-Grade 6 $F_{\max}$ closure across all six progressive hardware steps.}
+  \label{fig:silicon}
+\end{figure}
+
+Proposition~\ref{prop:lif-aleph} completes the cybernetic bridge to \texttt{agentworld}'s Two-Courts law: because an internal cognitive policy $\pi_\theta$ exhibits right-censored self-report latency ($\tau_a > 1$, $0/176$ and $0/224$ content-face away-void) and turn-position capture ($R^2 = 0.77$), its internal \texttt{a}-court cannot hold its own \emph{aleph}. Factoring \texttt{!quarantine\_lock} onto an air-gapped \texttt{ECP5-25F} \texttt{x}-court latch guarantees deterministic $8\,\mathrm{ns}$ containment independent of context length or persona drift.
+
+\section{Scope Boundaries, Disclosed Limitations, and Verification}
+\label{sec:limits}
+
+Following the disconfirmation discipline of \texttt{shrike/\allowbreak docs/\allowbreak HOW-THIS-FAILS.md} and \texttt{umbra/\allowbreak formal/\allowbreak LIVENESS-GATE.md}, we state four strict boundaries on what this work does and does not claim:
+\begin{enumerate}[leftmargin=2em,itemsep=2pt]
+  \item \textbf{Strictly Classical Linear Algebra (Zero Quantum Speedup):} Evaluating an $N$-member Koopman/Liouville ensemble requires $O(N)$ classical threads or LUT pipelines ($5$ workers in \texttt{UmbraSovereignClock}; $4$ parallel $16$-bit \texttt{LIF} lanes in \texttt{edge\_watcher\_lif.v}). No exponential $2^n$ state-space parallelism or quantum entanglement is claimed or implied.
+  \item \textbf{Trusted-Cohort Sovereign Clock vs.\ Byzantine Network Suite:} \texttt{UmbraSovereignClock} intentionally never excludes registered \texttt{machine\_id}s, using straight arithmetic averaging within $\Delta_{\max} = 1000\,\mathrm{ms}$ for trusted local silicon; hostile Byzantine fault tolerance requires routing peer claims through \texttt{UmbraEngine} (\texttt{MSTF} $+$ \texttt{WTP} $+$ \texttt{DQP}).
+  \item \textbf{Bounded TLA+ Domains and Unchecked Multi-Height VDF Pipeline:} All $16/16$ TLC results hold exhaustively over the finite constants in Table~\ref{tab:tla} only; multi-height commit-reveal VDF pipelining ($k \ge \Delta_R + \lceil t_{\mathrm{VDF}}/t_{\mathrm{block}} \rceil$) remains open formal work.
+  \item \textbf{Out-of-Context Place-and-Route vs.\ Board-Level Voltage Fences:} \texttt{coaster\_v02\_top} timing closure ($47.47 / 130.29\,\mathrm{MHz}$) is verified \texttt{--out-of-context} on \texttt{ECP5-25F} Speed Grade 6 prior to board-specific \texttt{RGMII} PHY pin-locking. Bench deployment on \texttt{Colorlight 5A-75B} requires respecting unidirectional \texttt{74HC245} $3.3\,\mathrm{V}\to 5\,\mathrm{V}$ level shifters and maintaining strict galvanic/air isolation from $5\,\mathrm{V}$ \texttt{UNO R4} GPIOs.
+\end{enumerate}
+
+Every analytical identity, \texttt{UmbraSovereignClock} zero-\texttt{NTP}/$4+1$ invariant, Koopman ensemble linearity check, Yosys/\texttt{ECP5-25F} cell count (\texttt{1,001} FFs, \texttt{21} DSPs, \texttt{0} BRAM), TLA+ state count, and Run 133 \texttt{[P-B11a]} cross-reference in this manuscript is independently re-verified from disk by \texttt{python3 verify\_claims.py}.
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\end{document}
